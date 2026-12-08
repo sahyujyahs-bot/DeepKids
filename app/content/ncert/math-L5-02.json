@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Fractions",
   "source": "NCERT Maths Mela, Class 5, Chapter 2 (pages 17–31)",
-  "summary": "Your child starts with Tamanna's puzzle about two chocolates and learns that fractions can be compared only when they are parts of the same whole. They make a fraction kit and find equivalent fractions, compare fractions by the top number, the bottom number, and by using 1 and 1/2 as marks, and meet fractions greater than 1 with Raman's parathas. The big ideas: equal parts, one amount with many names, and a fraction can be more than one whole.",
+  "summary": "The book begins with Tamanna's two chocolates and teaches that fractions can only be compared when they are parts of the same whole. Children make a fraction kit, find equivalent fractions, compare fractions using the same top number, the same bottom number, and 1 and 1/2 as marks, and meet fractions greater than 1 through parathas and pizza.",
   "goals": [
     "By the end your child can say why fractions of different wholes cannot be compared.",
     "By the end your child can find equivalent fractions using a fraction kit and by multiplying top and bottom by the same number.",
@@ -91,6 +91,54 @@
         "scissors",
         "squared paper or the grid on page 17",
         "red, blue and yellow crayons"
+      ],
+      "pages": "Page 17",
+      "book": "Tamanna says one third of her chocolate can be bigger than half of another, and the child learns why the whole must be the same.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Whose half is bigger?",
+          "mins": 8,
+          "need": "Two rotis or two paper circles, one big (a dinner plate) and one small (a saucer)",
+          "why": "Your child sees that two halves can be different amounts to eat when the wholes are different sizes.",
+          "steps": [
+            "Cut or fold each circle in half.",
+            "Ask: which half would you rather have? They will say the big one.",
+            "Ask: both are a half, so why is one more to eat? (The whole was bigger.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can one third of a chocolate be bigger than half of another chocolate? When?\"",
+          "why": "Your child learns that 1/2 is bigger than 1/3 only when both come from the same whole.",
+          "good": "\"Yes, when the first chocolate is much bigger.\"",
+          "next": "Say: we say 1/2 > 1/3 only when both are parts of the same whole."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child shades fractions of the same grid and counts squares to see what each fraction is worth."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does equal mean when we cut into parts? How can we check that parts are equal?\"",
+          "why": "Your child learns that fractions work only when parts are equal, and that we can check by laying one piece on another.",
+          "good": "\"The same size. Lay one on the other.\"",
+          "next": "Ask for an everyday example, such as a laddoo, chikki or a mango. Has anyone ever given you a bigger half?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is sharing equally always sharing fairly? Think of a baby and a very hungry grown-up.\"",
+          "open": true,
+          "why": "Maths can tell us whether parts are equal. It cannot tell us whether equal is fair, because fair is something people decide. Your child thinks about the difference between measuring and deciding.",
+          "good": "An answer with a reason, such as \"a hungrier person may need more.\"",
+          "next": "Do not give an answer. Both views have good points: equal is simple and anyone can check it, while fair depends on need."
+        }
       ]
     },
     {
@@ -130,6 +178,40 @@
         "8 strips of paper 24 cm long",
         "scissors",
         "a ruler and pencil"
+      ],
+      "pages": "Pages 18–19",
+      "book": "The child learns that 1/3 and 2/6 are the same amount, makes a fraction kit, and finds equivalent fractions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are 1/3 and 2/6 the same amount? Where have you heard the word equivalent?\"",
+          "why": "Your child learns that two fractions can be different names for the same part of the same whole, called equivalent fractions.",
+          "good": "\"Yes. Same part, two names.\"",
+          "next": "Ask if equivalent sounds like equal."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a set of fraction pieces to cover, compare and test fractions with their hands."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many 1/6 pieces cover a 1/3 piece? What do you notice about the top and bottom numbers?\"",
+          "why": "Your child finds the pattern in 1/3 = 2/6: both numbers double.",
+          "good": "\"The top doubles and the bottom doubles.\"",
+          "next": "If stuck, say: cut every piece into two equal parts. Repeat for 1/4, 1/5 and 1/6 if they are in the kit."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we need a line between the top and bottom numbers? Who should get the credit for the way we write numbers?\"",
+          "why": "In old Indian maths books, including the Bakhshali manuscript, three fourths was written with 3 above 4 and no line between them. The line was added later. Your child sees that the line shows the top is shared out into the bottom number of equal parts, and that Indian mathematicians had a part in how we write fractions.",
+          "good": "\"Without the line the two numbers look like a pair.\"",
+          "next": "Show 3/4 without the bar and ask what they notice."
+        }
       ]
     },
     {
@@ -173,6 +255,54 @@
         "Textbook pages 19–21",
         "the fraction kit",
         "paper and pencil"
+      ],
+      "pages": "Pages 19–21",
+      "book": "The child uses the kit to make wholes and sees the pattern in equivalent fractions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at 1/2 = 2/4 = 3/6 = 4/8. What happens to the top number? And the bottom? Why must we do both?\"",
+          "why": "Your child learns that to keep a fraction the same, we multiply the top and bottom by the same number.",
+          "good": "\"Both are multiplied by the same number.\"",
+          "next": "Say: if you only change the bottom, the pieces change size."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many 1/12 pieces will cover 1/3? How could you know without the kit?\"",
+          "why": "Your child practises predicting first, then checking, and finds a rule: divide 12 by 3.",
+          "good": "\"4. I divide 12 by 3.\"",
+          "next": "Let them check with the kit, then try 1/2, 1/4 and 1/6 with 1/12 pieces."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a whole in different ways",
+          "mins": 10,
+          "need": "The fraction kit",
+          "why": "Your child builds a whole from different pieces and learns that some tasks do not work, and says why.",
+          "steps": [
+            "Make a whole using only 1/6 and 1/12 pieces.",
+            "Make a whole using 1/12, 1/4 and 1/2 pieces.",
+            "Make a whole using five pieces of the same size, then seven.",
+            "Some may not work. Find out which and say why.",
+            "Write or draw each combination."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will 1/3 = 10/30 hold? Check by dividing 30 by 10.\"",
+          "why": "Your child tests a rule on a big example, after dividing the wholes into more equal parts as Sameer does.",
+          "good": "\"Yes. 30 ÷ 10 is 3, so it is 1/3.\"",
+          "next": "Ask them to find other names for 2/5 the same way."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -216,6 +346,47 @@
         "Textbook pages 22–23",
         "the fraction kit",
         "paper and pencil"
+      ],
+      "pages": "Pages 22–23",
+      "book": "The child fills in equivalent fractions and compares fractions with the same bottom number or the same top number.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you find the missing top number in 3/4 = ?/16?\"",
+          "why": "Your child uses the rule of multiplying top and bottom by the same number to find a missing number.",
+          "good": "\"4 × 4 = 16, so 3 × 4 = 12.\"",
+          "next": "For tick-the-pairs tasks, ask how they know: multiply or divide top and bottom by the same number."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who ate more, the one who ate 2/3 of the chikki or the one who ate 1/3?\"",
+          "why": "Your child learns that when bottom numbers are equal, the pieces are the same size, so the bigger top number is the bigger fraction.",
+          "good": "\"2 pieces of the same size beat 1 piece.\"",
+          "next": "Ask them to write 2/3 > 1/3 and then ask: is 7/8 greater than 3/8? How many pieces more?"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 1/5 or 1/6? Why?\"",
+          "why": "Your child learns that when the top numbers are equal, the fraction with the bigger bottom number is smaller, because the pieces are cut smaller.",
+          "good": "\"1/5. When you cut into more pieces, each piece is smaller.\"",
+          "next": "Cover 4/6 and 4/5 of a paratha with the kit if needed."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 1/8 bigger than 1/3 because 8 is bigger than 3?\"",
+          "why": "Many children and adults think this at first, because with whole numbers 8 is more than 3. The bottom number counts how many parts the whole was cut into: a 24 cm strip cut into 8 parts gives 3 cm pieces, and cut into 3 parts gives 8 cm pieces.",
+          "good": "\"No. More parts means smaller parts.\"",
+          "next": "Cut a strip of paper both ways and measure the pieces."
+        }
       ]
     },
     {
@@ -248,6 +419,48 @@
         "4 chapatis or paper circles",
         "scissors if using paper",
         "paper and pencil"
+      ],
+      "pages": "Pages 24–27",
+      "book": "Raman's father cuts parathas into halves and fourths, and the child sees that fractions can be greater than 1.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five halves of a paratha",
+          "mins": 15,
+          "need": "Paper circles or real chapatis, paper to draw a number line",
+          "why": "Your child learns that fractions can be more than one whole and how to write them as a mixed number.",
+          "steps": [
+            "Put 5 half pieces on the table. Ask: how many whole parathas is that? (Two wholes and one half.)",
+            "Write 5/2 = 2 1/2.",
+            "Show it on a number line from 0 to 3 divided in halves.",
+            "Do 7 half pieces. Ask: how many whole parathas is that? (3 and 1/2.)",
+            "If stuck, put the pieces in pairs."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child shares real chapatis in halves and fourths and writes what each person ate as a fraction and a mixed number."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If Dadaji takes 9 pieces of 1/4 paratha, how many parathas is that? How many fourths make one paratha?\"",
+          "why": "Your child turns a fraction like 9/4 into 2 1/4 and sees it on a number line with each unit divided in four.",
+          "good": "\"4 fourths make one. 9/4 is 2 and 1/4.\"",
+          "next": "Do the family members with 7, 6, 8, 10 and 12 quarter pieces, one at a time. Ask: who ate a whole number of parathas? (Maa ate 2 and Baba ate 3.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say the pieces are shared 'fairly'? Who decides how much each person should get at home?\"",
+          "open": true,
+          "why": "Your child thinks about how food is shared in real homes, where fair may mean different things for different people.",
+          "good": "An answer with a reason from their own life.",
+          "next": "Do not give an answer. Ask who gets a bigger share at your home and why."
+        }
       ]
     },
     {
@@ -293,6 +506,55 @@
           "task": "Gather measuring cups or a steel cup and spoons",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 27–28",
+      "book": "A pizza story and number-line tasks give more practice with fractions greater than 1.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Raman's pizza",
+          "mins": 12,
+          "need": "Paper, pencil",
+          "why": "Your child moves slices between people on paper and sees thirds adding to a whole and more.",
+          "steps": [
+            "Draw two circles split into 3 slices each: 6 slices for 6 people.",
+            "Dadiji and Dadaji give their slices to Raman, Maa and Baba to Radhika.",
+            "Ask: how many slices does Raman have now? (3/3 = 1 whole pizza.)",
+            "Raman eats 2 slices and gives 1 to Radhika. Ask: how much does Radhika have? (4/3 = 1 1/3.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know a fraction is more than one whole without drawing it?\"",
+          "why": "Your child learns to look at the top and bottom: if the top number is bigger than the bottom, the fraction is more than 1.",
+          "good": "\"The top number is bigger than the bottom.\"",
+          "next": "Ask them to circle every fraction more than 1 in the tasks on page 28."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child uses fractions in a real recipe with measuring cups."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could you write 3/4 as a sum of two unit fractions? If you had to share 3 rotis among 4 children using only halves and fourths, how would you cut them?\"",
+          "why": "Ahmes, an Egyptian scribe, copied the Rhind papyrus about 1650 to 1550 BCE (sources differ), in which almost every fraction is written as a sum of unit fractions, which have 1 on top, such as 1/2 + 1/4 for 3/4. Your child sees that there can be more than one way to share, and why unit fractions are easy to share equally.",
+          "good": "\"1/2 + 1/4.\"",
+          "next": "Ask if there is more than one way to cut the rotis. Historians do not know why the scribes wrote this way."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it called an improper fraction? Is that name fair?\"",
+          "open": true,
+          "why": "Fractions like 7/4 are perfectly good numbers. Your child learns to question a name that sounds like a mistake.",
+          "good": "\"They are good numbers. The name is not fair.\"",
+          "next": "Let them say what they would call it."
+        }
       ]
     },
     {
@@ -331,6 +593,46 @@
         "Textbook pages 29–31",
         "the fraction kit",
         "paper and pencil"
+      ],
+      "pages": "Pages 29–31",
+      "book": "The child compares fractions using 1 and 1/2 as reference points.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 7/8 more or less than 1? Is 8/7?\"",
+          "why": "Your child learns that a fraction with a top smaller than the bottom is less than 1, and with a top bigger than the bottom is more than 1.",
+          "good": "\"7/8 is less than 1. 8/7 is more than 1.\"",
+          "next": "Do pairs on page 29, asking for each: is it above or below 1?"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 5/8 more than 1/2? How do you know?\"",
+          "why": "Your child learns that 4/8 = 1/2, so 5/8 is more, and that half is a good mark for comparing awkward fractions.",
+          "good": "\"4/8 is a half, so 5/8 is more.\"",
+          "next": "To find a fraction equal to 1/2, double the top number to get the bottom. If one is above half and the other below, you are done."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child learns that many small fish choose the larger group, and that scientists are still studying how they compare amounts."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you find 5 of 6 harder to compare than 1 of 6? Why?\"",
+          "open": true,
+          "why": "Scientists found that the closer two group sizes are, the more fish make mistakes, and people can feel the same. Nobody yet knows how fish do this.",
+          "good": "\"Close numbers are harder to tell apart.\"",
+          "next": "Do not give an answer. Say scientists are still finding out."
+        }
       ]
     },
     {
@@ -367,6 +669,49 @@
         "Textbook page 31",
         "the fraction kit",
         "paper and pencil"
+      ],
+      "pages": "Page 31 and whole chapter",
+      "book": "Ants in a line, then a review of the chapter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If one ant is 1/4 cm long, how long are 12 ants in a line? How many ants make 1 cm?\"",
+          "why": "Your child uses fractions to measure length and sees 12/4 = 3.",
+          "good": "\"3 cm. 4 ants make 1 cm.\"",
+          "next": "Let them draw a number line with a mark at every 1/4 cm."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We said 1/2 is not always bigger than 1/3. When is it?\"",
+          "why": "Your child recalls the main idea of the chapter: fractions can only be compared when they are parts of the same whole.",
+          "good": "\"Only when the wholes are the same.\"",
+          "next": "Ask which idea helped most: the kit, the number line, or 1 and 1/2 as marks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Paper strips or drawings",
+          "why": "Your child shows they understand fractions by teaching them to someone else.",
+          "steps": [
+            "Ask your child to be the teacher.",
+            "They show you why 2/3 is bigger than 1/3 and why 1/3 = 2/6.",
+            "Then they explain to a younger child how to tell which of 5/8 and 3/7 is bigger.",
+            "Ask one question as a student. If they are stuck, ask: is it more or less than half?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Were fractions invented by people, or were they always there waiting to be discovered?\"",
+          "open": true,
+          "why": "Mathematicians and philosophers have argued about this for more than 2,000 years, and no test has settled it. One side says two quarters make a half whoever does the sum. The other says the whole, the meaning of equal and the way of writing all had to be chosen first.",
+          "good": "Any answer with a reason.",
+          "next": "There are two sides, so do not give an answer."
+        }
       ]
     }
   ],

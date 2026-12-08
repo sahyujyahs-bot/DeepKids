@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Unit 2A: Decimals in context, Positive and negative numbers, Odd and even numbers",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 2A core activities 9.1 to 11.2 (pages 42-57). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child meets decimals with a metre strip, learns that numbers go below zero, discovers the rules of odd and even sums, and then builds quick mental ways to add, subtract, multiply and divide. Throughout, they notice what people chose (the dot, the minus sign, the cricket 'overs' notation) and what is true whatever we choose.",
+  "summary": "The book teaches decimals with tenths and hundredths, negative numbers on a number line, and the rules for odd and even sums. It then teaches quick mental ways to add, subtract, multiply and divide. It uses number lines, worked examples and written exercises.",
   "goals": [
     "By the end your child can read, write and order decimals with tenths and hundredths.",
     "By the end your child can place negative numbers on a number line and say which is smaller.",
@@ -85,6 +85,38 @@
           "task": "Cut a 1 metre strip of paper or collect an old tailor's tape",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book introduces decimals through measures.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Find numbers with a dot in them: a price like 49.50, a height like 1.35 m, a packet weight like 0.5 kg. What does the dot do?\"",
+          "why": "Your child sees decimals in real life and learns that a decimal writes a part of one whole.",
+          "good": "\"It separates rupees from paise\", or \"it shows a part of one.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a decimal from a real length and sees that tenths are 10 cm parts of a metre."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many tenths of a metre is 30 cm?\"",
+          "why": "Your child links centimetres to tenths of a metre.",
+          "good": "\"3 tenths, so 0.3 m.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"3.47 has 3 ones, 4 tenths and 7 hundredths. Which is bigger, 0.5 m or 0.45 m?\"",
+          "why": "Many children think 0.45 is bigger because 45 is more than 5. Your child learns that decimals are compared by tenths first.",
+          "good": "\"0.5 m, because it is 50 cm and 0.45 m is 45 cm.\"",
+          "next": "Use the metre strip, or money: half a rupee is 50 paise. Say \"A decimal does not get bigger just because it has more digits.\""
+        }
       ]
     },
     {
@@ -114,6 +146,47 @@
       "need": [
         "Learner's Book pages 42 to 57 (Core activity 9.1)",
         "paper, ruler, pencil"
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book orders decimals, rounds them and adds tenths.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many 10 paise coins make a rupee? How many 1 paise coins?\"",
+          "why": "Your child links tenths and hundredths to rupees and paise.",
+          "good": "\"10, so one coin is 0.1 of a rupee. 100, so 0.01.\"",
+          "next": "Ask your child to show you ₹0.30 and ₹0.07 with imaginary coins."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number line of tenths",
+          "mins": 20,
+          "need": "Paper, ruler",
+          "why": "Your child places and orders decimals and learns that a zero on the end of a decimal does not change its value.",
+          "steps": [
+            "Draw a number line from 0 to 2, 20 cm long, with a mark every 1 cm.",
+            "Label 0, 1 and 2 and every 0.1 in between.",
+            "Place 0.7, 1.3, 1.05 (halfway between 1.0 and 1.1) and 1.9.",
+            "Ask \"Which whole number is 1.7 closest to? And 1.2?\" (2, then 1.)",
+            "Order 2.3, 2.03, 2.30 and 3.2: 2.03, then 2.3 and 2.30 (they are equal), then 3.2.",
+            "Say \"A zero on the end does not change the value, because it is the same place with no more parts.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Adding tenths",
+          "mins": 17,
+          "why": "Your child adds decimals by counting tenths and turns the answer into a whole and a part.",
+          "steps": [
+            "Ask \"A tailor uses 0.7 m of cloth for a pocket and 0.6 m for a flap. How much cloth?\"",
+            "Count on the number line: 7 tenths and 6 tenths make 13 tenths, which is 1.3 m.",
+            "Do 0.9 + 0.4, 1.5 + 0.8 and 2.4 - 0.7. The answers are 1.3, 2.3 and 1.7.",
+            "If stuck, turn decimals into centimetres (90 cm + 40 cm) and back."
+          ]
+        }
       ]
     },
     {
@@ -145,6 +218,64 @@
         "Learner's Book pages 42 to 57 (Core activity 9.2)",
         "paper, ruler, pencil",
         "a thermometer if you have one"
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book introduces negative numbers on a number line and a thermometer.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"It was minus 20 in Ladakh in winter. What does minus mean here?\"",
+          "why": "Your child links negative numbers to a real temperature below zero.",
+          "good": "\"Colder than zero.\"",
+          "next": "Say \"We need numbers that go below zero.\" Draw a tall line like a thermometer with 0 in the middle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number line from -10 to 10",
+          "mins": 22,
+          "need": "Paper",
+          "why": "Your child learns to move along a number line below zero and to say which number is smaller.",
+          "steps": [
+            "Draw a number line from -10 to 10.",
+            "Ask \"Start at 3 and go back 5. Where do you land?\" (-2.)",
+            "Ask \"Start at -4 and go up 6.\" (2.)",
+            "Ask \"Which is further left, -7 or -2?\" (-7, so it is smaller.)",
+            "Ask your child to order 5, -3, 0, -8 and 2 from smallest: -8, -3, 0, 2, 5.",
+            "If stuck, say \"Further left is smaller, always.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is -2 less cold than -9?\"",
+          "why": "Your child links smaller numbers to colder temperatures.",
+          "good": "\"Yes, it is a higher temperature.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Brahmagupta, a mathematician in India, wrote in 628 about numbers for debts and numbers for fortunes. He wrote that a debt taken from zero is a fortune. If you owe someone money, is it still a number? What would you want from a number to make it useful?\"",
+          "why": "Your child meets a mathematician from India who gave rules for negative numbers and zero, and sees that numbers can be made to fit real life.",
+          "open": true,
+          "next": "Tell it in your own words. Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you owe your friend ₹5 and pay back ₹3, how much do you still owe?\"",
+          "why": "Your child links debts to negative numbers.",
+          "good": "\"₹2, so -5 + 3 = -2.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For many years, some mathematicians elsewhere did not trust negative numbers. Why might a number below nothing feel strange?\"",
+          "why": "Your child learns that ideas we take for granted were once doubted, and that people argued about them.",
+          "open": true,
+          "next": "Accept any reasoned answer."
+        }
       ]
     },
     {
@@ -182,6 +313,41 @@
           "task": "Cut two long strips of paper for the thermometer",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book uses negative numbers for temperature, lifts and money.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child practises moving up and down through zero and writes each move as a number sentence."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many degrees are there between -4 and 3?\"",
+          "why": "Your child learns to find a difference across zero.",
+          "good": "\"7: 4 to reach zero and 3 more.\"",
+          "next": "Say that tall buildings often write basement floors as -1 or -2."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is -10 bigger or smaller than -2? Which is bigger, -1 or -100?\"",
+          "why": "Your child learns that a negative number with more below zero is smaller.",
+          "good": "\"-10 is smaller, because it is colder. -1 is bigger.\"",
+          "next": "A bank balance of -100 means owing a hundred. Ask your child to make up a lift or thermometer question for you."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where is zero on the number line? Is it positive, negative or neither? Why do you think we needed that agreement?\"",
+          "why": "Your child learns that zero is the dividing point, neither positive nor negative, and that people agreed on this.",
+          "open": true,
+          "good": "\"Neither. It is the dividing point.\"",
+          "next": "Accept any reasoned answer about why we needed it."
+        }
       ]
     },
     {
@@ -215,6 +381,43 @@
         "30 dry beans or small stones",
         "paper, pencil",
         "Worksheet 1"
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book asks your child to find rules for adding odd and even numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pairs and left-overs",
+          "mins": 8,
+          "need": "9 dry beans or small stones",
+          "why": "Your child learns what odd and even mean by making pairs.",
+          "steps": [
+            "Ask \"Can you put 9 beans in pairs with none left?\" (No: one left over.)",
+            "Do the same for 10.",
+            "Say \"A number is even if it splits into pairs with none left, and odd if one is left over.\"",
+            "Ask for the next three odd numbers after 9: 11, 13, 15."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child predicts, tests and finds the rule for odd and even sums."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is odd + odd always even, and not just for the sums we tried?\"",
+          "why": "Your child learns that a reason can show a rule is true for every pair of odd numbers, not only the ones tested. Each odd number has one bean left over, and the two left-overs make a pair.",
+          "good": "\"Each odd number has one left over, and the two left-overs make a pair.\"",
+          "next": "If stuck, draw the pairs for 7 + 5 and look at the two left-over beans."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -246,6 +449,43 @@
         "Learner's Book pages 42 to 57 (Core activity 10.1)",
         "5 paper cups, a small sweet or button",
         "paper, pencil"
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book teaches adding and subtracting near multiples of 10.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child plays a counting game about honeybees, and learns that nobody has yet asked a bee how it counts, so this question is still open."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Round, then fix",
+          "mins": 25,
+          "need": "Paper",
+          "why": "Your child learns to add and subtract numbers near a multiple of 10 by rounding and then fixing.",
+          "steps": [
+            "Do 58 + 39. 39 is 1 less than 40, so 58 + 40 = 98, then take away 1: 97.",
+            "Do 83 - 29. 29 is 1 less than 30, so 83 - 30 = 53, then add back 1: 54.",
+            "Practise 246 + 198 (add 200, take 2: 444), 507 - 296 (take 300, add 4: 211) and 75 + 49 (124).",
+            "Ask \"Why do we put the 1 back?\" (We took away a bit too much.)",
+            "Let your child draw a bar picture."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check with the opposite",
+          "mins": 10,
+          "why": "Your child learns to check an answer by working backwards.",
+          "steps": [
+            "If 83 - 29 = 54, then 54 + 29 should be 83. Check it as 54 + 30 - 1.",
+            "Ask your child to check 246 + 198 by taking 198 from the answer.",
+            "Say \"Maths lets us check an answer by working backwards.\""
+          ]
+        }
       ]
     },
     {
@@ -277,6 +517,45 @@
         "Learner's Book pages 42 to 57 (Core activity 10.2)",
         "paper, pencil",
         "Worksheet 2"
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book shows several ways to subtract and asks which suits the numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 1002 - 997? Would you take away in a column? What if we count up from 997?\"",
+          "why": "Your child learns that when two numbers are close, counting up is quicker.",
+          "good": "\"3 to reach 1000, then 2 more: 5.\"",
+          "next": "Say \"When the two numbers are close, count up. The answer is the gap.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count up, adjust or split",
+          "mins": 22,
+          "why": "Your child learns three ways to subtract and picks the one that suits each sum.",
+          "steps": [
+            "Count up: 400 - 167. 3 to 170, then 230 to 400, so 233.",
+            "Adjust: 83 - 29 = 54.",
+            "Split: 546 - 283. 546 - 200 = 346, then 346 - 80 = 266, then 266 - 3 = 263.",
+            "Give six sums: 700 - 695, 91 - 38, 364 - 152, 500 - 238, 1000 - 998, 77 - 29.",
+            "Ask your child to say which method fits each before solving. Check by adding back."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which is the best way to subtract? Who decides?\"",
+          "why": "Your child learns that there is no single right method: the best one is the one you can do in your head.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue for their own way."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -306,6 +585,48 @@
       "need": [
         "Learner's Book pages 42 to 57 (Core activity 11.1)",
         "paper, pencil, squared paper if you have it"
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book teaches multiplying two- and three-digit numbers by splitting, and doubling and halving.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 15 × 6 if you do it as 30 × 3?\"",
+          "why": "Your child learns that doubling one number and halving the other keeps the answer the same.",
+          "good": "\"90.\"",
+          "next": "Try 25 × 8: halve 8 to 4, double 25 to 50, so 50 × 4 = 200."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Split the big number",
+          "mins": 27,
+          "need": "Paper",
+          "why": "Your child learns to multiply by splitting a number into tens and ones.",
+          "steps": [
+            "Show 34 × 6 as 30 × 6 = 180 plus 4 × 6 = 24, so 204. Draw a box with two parts.",
+            "Do 23 × 4 (92), 47 × 5 (47 × 10 = 470, half is 235) and 126 × 3 (300 + 60 + 18 = 378).",
+            "Ask your child to explain each in words.",
+            "If stuck, shrink the numbers: 12 × 3 as 10 × 3 and 2 × 3."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"There are many correct ways to do 47 × 5. Which way would you choose? Why?\"",
+          "why": "Your child learns that choosing a method is up to them, and that every correct way gives the same answer.",
+          "open": true,
+          "next": "Do not name one best way."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A shopkeeper sells 24 eggs in a tray, and you buy 6 trays. How many eggs?\"",
+          "why": "Your child uses splitting for a real market problem.",
+          "good": "\"144: 20 × 6 = 120 and 4 × 6 = 24.\"",
+          "next": "Ask your child to make a similar story and solve it by splitting."
+        }
       ]
     },
     {
@@ -337,6 +658,48 @@
         "Learner's Book pages 42 to 57 (Core activity 11.2)",
         "75 beans or paper balls, 12 small containers",
         "paper, pencil"
+      ],
+      "pages": "Pages 42–57",
+      "book": "The book teaches dividing a two-digit number by a single digit, with remainders.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fair sharing",
+          "mins": 8,
+          "need": "13 beans",
+          "why": "Your child learns what a remainder is by sharing real things.",
+          "steps": [
+            "Share 12 beans among 4 children: 3 each.",
+            "Share 13 beans among 4: 3 each and 1 left over.",
+            "Say \"The left-over is the remainder.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chunk it",
+          "mins": 22,
+          "why": "Your child learns to divide by splitting the number into chunks.",
+          "steps": [
+            "Do 72 ÷ 6: 60 ÷ 6 = 10 and 12 ÷ 6 = 2, so 12.",
+            "Do 84 ÷ 7 (12), 91 ÷ 7 (13) and 95 ÷ 4 (80 ÷ 4 = 20, 15 ÷ 4 = 3 remainder 3, so 23 remainder 3).",
+            "Check with multiplication: 23 × 4 = 92 and 92 + 3 = 95."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know the remainder must be smaller than the number you divide by?\"",
+          "why": "Your child learns why a remainder cannot be as big as the divisor.",
+          "good": "\"If it were not, you could put another one in each share.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child sees that maths gives the number, but people choose what to do with the left-overs."
+        }
       ]
     },
     {
@@ -367,6 +730,36 @@
       "need": [
         "Worksheet 3",
         "paper, pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review and a check.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me one idea from this unit as if I were a younger child: how to compare 0.5 and 0.45, how to add two odd numbers, or how to do 83 - 29 in your head.\"",
+          "why": "Teaching it back shows what your child really understands and what needs another look. Negative numbers and remainders are the two most likely to need it.",
+          "good": "They give reasons, not only steps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did people choose here, and what is true whatever we choose?\"",
+          "why": "Your child separates what people agreed on from what is true anyway. We chose the dot, the minus sign and the names, but odd + odd making even is true however we write it.",
+          "good": "\"We chose the dot and the minus sign. Odd + odd is even whatever we choose.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do your worksheet puzzles: how did you start? How can you check?\"",
+          "why": "Your child learns to explain how they began a problem and to check it themselves.",
+          "next": "Ask this for each puzzle. Do not rush."
+        }
       ]
     }
   ],

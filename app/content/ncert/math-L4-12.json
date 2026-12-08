@@ -1,875 +1,1342 @@
 {
- "key": "ncert|math|4|12",
- "board": "ncert",
- "subj": "math",
- "level": 4,
- "n": 12,
- "title": "Ticking Clocks and Turning Calendar",
- "source": "NCERT Maths Mela, Class 4, Chapter 12 (pages 175–183)",
- "summary": "Your child compares February in a leap year and a normal year, finds the weekday of dates and the age of a packet using expiry dates, and meets calendars that follow the Moon. They count the hours in a day, read time with AM, PM and the 24-hour clock, and work out how long things take. The big ideas: our calendar and clock are human choices fitted to the Earth's turning and its trip round the Sun, and different communities fit them differently.",
- "goals": [
-  "By the end your child can say how many days are in a leap year and why we need leap years.",
-  "By the end your child can find the day of the week for yesterday, tomorrow and other dates from a calendar.",
-  "By the end your child can work out how long ago a packet was made and how long before it expires.",
-  "By the end your child can read and write time with AM, PM and the 24-hour clock.",
-  "By the end your child can find how long something takes and what the time will be after a number of minutes."
- ],
- "words": [
-  [
-   "leap year",
-   "a year with 366 days, with 29 February"
+  "key": "ncert|math|4|12",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 12,
+  "title": "Ticking Clocks and Turning Calendar",
+  "source": "NCERT Maths Mela, Class 4, Chapter 12 (pages 175–183)",
+  "summary": "The book compares February in a leap year and a normal year, finds the day of the week for dates, works out the age of a packet from its expiry date, and meets calendars that follow the Moon. It then counts the hours in a day, reads time with AM, PM and the 24-hour clock, and works out how long things take.",
+  "goals": [
+    "By the end your child can say how many days are in a leap year and why we need leap years.",
+    "By the end your child can find the day of the week for yesterday, tomorrow and other dates from a calendar.",
+    "By the end your child can work out how long ago a packet was made and how long before it expires.",
+    "By the end your child can read and write time with AM, PM and the 24-hour clock.",
+    "By the end your child can find how long something takes and what the time will be after a number of minutes."
   ],
-  [
-   "calendar",
-   "a chart of the days, weeks and months of a year"
-  ],
-  [
-   "AM",
-   "the hours from midnight until noon (before midday)"
-  ],
-  [
-   "PM",
-   "the hours from noon until midnight (after midday)"
-  ],
-  [
-   "24-hour clock",
-   "a way of writing time from 00:00 to 23:59, with no AM or PM"
-  ],
-  [
-   "hour",
-   "60 minutes"
-  ],
-  [
-   "quarter of an hour",
-   "15 minutes"
-  ],
-  [
-   "expiry date",
-   "the date after which a packet should not be eaten or used"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Leap years and February",
-   "goal": "Find out why some Februaries have 29 days, using the calendars of 2024 and 2025 (pages 175 and 176).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "A birthday that comes rarely",
-     "mins": 6,
-     "do": "Ask your child 'Imagine your birthday was on 29 February. How often would you have a real birthday?' Let them guess. Then say 'Parv, the boy in our book, was born on 29 February 2016. His real birthday comes only every four years.' Ask 'How old do you think Parv is by the calendar, and how many birthdays has he had?' Do not rush; just let them wonder."
-    },
-    {
-     "kind": "read",
-     "title": "Parv's birthday (page 175)",
-     "mins": 9,
-     "do": "Open page 175. Read what Parv says: years with 29 February are called leap years, they have one extra day and come every four years. Look at the two February calendars printed side by side, 2024 and 2025. Ask your child to count the days in each by touching the dates: 29 and 28. Ask 'Where does the extra day sit in the calendar?' (At the end of the month, a 29th.) Ask 'What day of the week is 1 February in each year?' (Thursday in 2024, Saturday in 2025.)"
-    },
-    {
-     "kind": "do",
-     "title": "Leap years before and after 2024 (page 176, questions 2 and 3)",
-     "mins": 12,
-     "do": "Page 176. Fill in the leap years: ..., 2016, 2020, 2024, 2028, 2032, 2036. Ask 'What do you notice?' (They go up by 4; each is a number you can say in the 4 times table: 2024 ÷ 4 = 506.) Question 3: most years have 365 days; a leap year has 366. Ask your child to say why we need a leap year in their own words. If they are stuck, say 'The Earth takes a little more than 365 days to go once round the Sun: about 365 and a quarter. A day is added every fourth year to catch up.'"
-    },
-    {
-     "kind": "think",
-     "title": "Is the rule really 'every four years'?",
-     "mins": 10,
-     "do": "Say honestly that 'every four years' is a simplification. The full rule: a year is a leap year if it divides by 4, except that a year ending in 00 is a leap year only if it divides by 400. So 1900 was not a leap year, 2000 was, 2100 will not be. Ask 'Why would we need such a rule? Is 365 and a quarter exact?' (The Earth takes about 365.2422 days, a bit less than 365 and a quarter, so the extra days must be left out sometimes.) Say this rule was a human choice, made in 1582 by astronomers working for Pope Gregory XIII; it spread over the world in the next centuries, including to India. Many calendars in India work differently."
-    },
-    {
-     "kind": "talk",
-     "title": "Which year will be next?",
-     "mins": 8,
-     "do": "Ask your child to write the leap years from 2024 to 2040 on paper. Then ask 'Which is the next leap year after this year?' If they say the wrong one, ask them to count in fours from 2024."
-    }
-   ],
-   "need": [
-    "Textbook pages 175–176",
-    "a calendar of this year and next year",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Days, dates and our family calendar",
-   "goal": "Name days of the week for yesterday and tomorrow, read dates in the DD/MM/YYYY way, and make a family date chart (page 176).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Yesterday, today, tomorrow (page 176, question 5)",
-     "mins": 8,
-     "do": "Page 176, question 5. Ask your child to fill in today, yesterday, tomorrow, the day after tomorrow and the day before yesterday, by looking at the calendar. Ask 'If today is Thursday, what was the day before yesterday?' (Tuesday.) Then make it harder: 'What will the day be 10 days from now?' (Three days later on the week.) If stuck, say 'Count on your fingers along the week.'"
-    },
-    {
-     "kind": "do",
-     "title": "Mondays and birthdays (page 176, questions 6 and 7)",
-     "mins": 12,
-     "do": "Question 6: if 1 July is a Monday, the next Mondays are 8 July and 15 July. Ask 'How did you find it?' (Add 7.) Question 7: Laali was born on 04/07/2014 and Chotu on 04/12/2019. Ask 'Who is older?' (Laali.) 'By how much?' (5 years and 5 months.) Read the 'Do You Know' box: 04/07/2024 is written in DD/MM/YYYY, so it is read 'the 4th of July 2024'. Ask 'When will Laali turn 5?' (04/07/2019.) 'When is Chotu's 10th birthday?' (04/12/2029.) Say that some countries write month first, so 04/07 could mean 7 April there; this is a human choice, like the order of letters."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: our family date chart",
-     "mins": 20,
-     "do": "Do Activity a1. Build a chart of your family's birthdays and festivals with the day of the week they fall on this year.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Which festival is in which month? (page 176, question 4)",
-     "mins": 5,
-     "do": "Ask your child to write the names of their favourite festivals and the month each falls in. Ask 'Does every festival fall in the same month every year?' Say 'Some festivals like Pongal and Christmas are on nearly the same date each year; others like Diwali, Onam and Eid move. We will see why on day 4.'"
-    }
-   ],
-   "need": [
-    "Textbook page 176",
-    "a calendar of this year",
-    "paper and pencil",
-    "a list of family birthdays"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Expiry dates and a pattern in the months",
-   "goal": "Work out how old a packet is and how long it is safe, and find the pattern in weekdays across months (page 177).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Biscuit packet dates (page 177, question 8)",
-     "mins": 14,
-     "do": "Find the 'Mfg' (manufactured) and 'Exp' or 'Use by' dates on a biscuit packet or any packaged food. Write them in DD/MM/YYYY. Work out how old the packet is today (how many months and days since it was made) and how many days it is still safe. For example: made 10 January, today 25 March: 2 months and 15 days old. Use the calendar to count months, then the days left over. If the packet says '6 months from the date of manufacture', ask 'What date is that?'"
-    },
-    {
-     "kind": "do",
-     "title": "Weekday pattern across months (page 177, question 9)",
-     "mins": 15,
-     "do": "Find the weekday of 15 July (or any date in the month you are in). Then find the weekday of the 15th of the next month, and the month after. Write them in a row. Ask 'What pattern do you see?' Give hints: a month with 31 days is 4 weeks and 3 days, so the same date comes 3 weekdays later; a 30-day month shifts by 2 weekdays. Ask your child to guess before checking: 'If 15 July is a Wednesday, what is 15 August?' (Saturday, 3 days later.) Then challenge them to find the weekday of the same date next month for a date of their choice, and test the guess on the calendar."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: calendar and dates (core)",
-     "mins": 12,
-     "do": "Do Worksheet 1. Read each item aloud. Let your child use a real calendar for the items about weekdays.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "talk",
-     "title": "Which packets last longest?",
-     "mins": 4,
-     "do": "Ask 'Which food in the kitchen lasts the longest before it spoils? Which the shortest?' Let your child go and look, then tell you the dates. Say that expiry dates are chosen by the maker, and people have to trust them."
-    }
-   ],
-   "need": [
-    "Textbook page 177",
-    "a biscuit packet or other packet with manufacturing and expiry dates",
-    "a calendar of this year and next year",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Other calendars: months that follow the Moon",
-   "goal": "Explore a calendar of your family's community, find out when its year begins and why festivals move (page 177).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Moon and months (page 177, 'Let Us Explore')",
-     "mins": 12,
-     "do": "Read the box 'Let Us Explore' on page 177. Ask your child to ask a grown-up in the family which calendar they use for festivals (Hindu, Islamic, Sikh, Tamil, Malayalam, Christian or another). Ask: when does the year begin in it? Is it the same as 1 January? Many calendars have a different new year: Ugadi in March or April for the Telugu and Kannada new year, Puthandu (Tamil New Year) around 14 April, Vishu in Kerala around the same time, the Islamic new year at Muharram that moves through the seasons, and Diwali, which is the new year for many Gujarati traders. Write what you find."
-    },
-    {
-     "kind": "do",
-     "title": "Moon watching",
-     "mins": 13,
-     "do": "Look at the calendar for the day of the new moon (amavasya) and full moon (purnima) in this month. Go outside at night, find the Moon and draw its shape. Ask 'How many days between two full moons?' (About 29 or 30.) Say that the word 'month' comes from the Moon. Ask 'How many such months fit in a year?' (About 12 months of 29 or 30 days gives 354 days: 11 days fewer than 365.)"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: calendars that agree and disagree",
-     "mins": 10,
-     "do": "Read Voice v1 in your own words. Ask the 'ask' question and listen to your child's thinking. Do not give the answer.",
-     "ref": "v1"
-    },
-    {
-     "kind": "do",
-     "title": "Make a Moon table",
-     "mins": 10,
-     "do": "On paper, make a table with the days of the Moon: write the date of the last new moon, the date of the next new moon and count the days between. Check with the calendar of your community if it names them. Ask 'Is the gap always the same?' (It is about 29.5 days on average: sometimes 29 days, sometimes 30.)"
-    }
-   ],
-   "need": [
-    "Textbook page 177",
-    "a calendar that shows moon phases (Panchang or your community's calendar)",
-    "paper and pencil",
-    "a clear evening to see the Moon"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "How many hours in a day?",
-   "goal": "Count the hours of a doctor's day, see 24 hours in a full day and meet plants that keep time (page 178).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "The doctor's day (page 178)",
-     "mins": 14,
-     "do": "Open page 178. The picture is a clock face showing a doctor's day. Ask your child to read each activity and write how many hours it takes: waking up and cooking and getting ready, the trip to the hospital, hours at the hospital, the way home, resting and cooking, dinner and TV, sleep. Add all the hours: from 6 in the morning to 6 in the evening is 12 hours, and from 6 in the evening to 6 in the morning is 12 hours. Total 24 hours. Ask 'Is that enough for everything the doctor wants to do?'"
-    },
-    {
-     "kind": "do",
-     "title": "Make your own day circle",
-     "mins": 10,
-     "do": "Draw a big circle on paper for 24 hours, or use two small clock circles for the day and night. Ask your child to colour the parts for sleep, school or learning time, play, meals, and helping at home. Add up the hours for each. Ask 'Which part is the biggest? Which is the smallest? Is anyone's day the same as yours?' Say 'Every person has the same 24 hours.'"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: plants that tell the time",
-     "mins": 15,
-     "do": "Do Activity a2. Look at a touch-me-not plant or a four-o'clock flower and see when it opens and closes. Talk about how plants and animals keep time.",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "Why 24? Why 60?",
-     "mins": 6,
-     "do": "Ask 'Why do you think a day has 24 hours and an hour has 60 minutes? Does nature say so?' (A day is the Earth turning once; hours, minutes and seconds are human choices.) Say that long ago, people in Babylon counted in sixties, and people in ancient Egypt cut the day and the night into twelve parts each. We kept these. Some people tried to change to ten hours a day, and in France in the 1790s they briefly did, but it did not last."
-    }
-   ],
-   "need": [
-    "Textbook page 178",
-    "paper, pencil and colours",
-    "a touch-me-not plant or a four-o'clock plant, or any tree or flower you can watch"
-   ],
-   "prep": [
-    {
-     "task": "Find a touch-me-not (Mimosa), four-o'clock plant or tamarind tree nearby and note where it is",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "title": "AM, PM and the 24-hour clock",
-   "goal": "Tell morning from evening with AM and PM and read the 24-hour clock (pages 179 and 180).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "8 o'clock twice (page 179)",
-     "mins": 10,
-     "do": "Open page 179. There are two clocks showing 8:00: one morning, one night. Ask 'How can we tell which one?' Say 'We write AM for before noon and PM for after noon.' The letters stand for Latin words (ante meridiem and post meridiem), 'before midday' and 'after midday'. Ask 'What do you do at 8 AM? At 8 PM?' Then look at the 24-hour clock: 08:00 and 20:00. Ask 'How are these two related?' (20 − 12 = 8.)"
-    },
-    {
-     "kind": "do",
-     "title": "Fill the table (page 180)",
-     "mins": 15,
-     "do": "Page 180. Fill in the table, writing times in AM/PM and in digital 24-hour form. Answers: 9:45 AM is 9:45 hours; 11:20 AM is 11:20 hours; 3:00 PM is 15:00; 5:20 PM is 17:20; 8:00 PM is 20:00. Midnight (12:00 AM) is 00:00 hours. After noon, add 12 to the hour. Ask 'What do you do to go from PM to 24-hour time?' (Add 12.) 'From 24-hour back to PM?' (Subtract 12.) If stuck, count on a real clock from 12 to 13 (1 PM)."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: clock and time (stretch)",
-     "mins": 14,
-     "do": "Do Worksheet 2. Use a real clock to check any item your child is not sure about.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Where do we see 24-hour time?",
-     "mins": 6,
-     "do": "Ask 'Where have you seen the 24-hour time?' (Train and flight tickets, hospital rosters, mobile phones, digital clocks.) Say that the 24-hour way avoids mistakes because 08:00 and 20:00 can never be confused. Ask 'Why would a railway want that?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 179–180",
-    "a real clock with hands",
-    "a digital clock or a phone",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Hours and minutes",
-   "goal": "Find how long something takes, and what the time will be after a given number of minutes (pages 181 and 182).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Raghav's milk run (page 181)",
-     "mins": 10,
-     "do": "Open page 181. Raghav leaves home at 8:20 AM and returns at 8:35 AM. Ask 'How long did he take?' Let them look at a clock and count from 20 to 35 minutes: 15 minutes. Show on a real clock: put the minute hand on 4 (20 minutes), then move it to 7 (35 minutes). Count the spaces: each space is 5 minutes."
-    },
-    {
-     "kind": "do",
-     "title": "Show the time on the clock (page 181)",
-     "mins": 12,
-     "do": "Question 1 on page 181. Raghav starts homework at 10:20 AM and takes 25 minutes. Move the minute hand 25 minutes on a real clock: it ends at 10:45. Muneera starts reading at 4:15 PM and reads for 45 minutes: it ends at 5:00 PM. Ask 'How did you know when it passes the hour?' Good answer: '4:15 plus 45 minutes goes to 4:60, which is 5:00'. Let your child draw the clock hands in the book."
-    },
-    {
-     "kind": "do",
-     "title": "Akira's morning (page 182)",
-     "mins": 15,
-     "do": "Page 182. Akira leaves for school at 8:00 AM. Time after 15 minutes: 8:15 (she reaches school). Then 15 minutes of assembly: 8:30. Then 20 minutes of dance practice: 8:50. Then a 10 minute break: ends at 9:00 AM. Add the minutes: 15 + 15 + 20 + 10 = 60. Two children argue: one says Akira spent 'one hour', the other says '60 minutes'. Ask 'Who is right?' (Both: 1 hour is 60 minutes.)"
-    },
-    {
-     "kind": "talk",
-     "title": "Half and quarter (page 182)",
-     "mins": 8,
-     "do": "Look at the shaded clocks: one hour is 60 minutes; half an hour is 30 minutes; a quarter of an hour is 15 minutes; three quarters is 45 minutes. Ask 'Why is it called a quarter when the number is 15?' (15 is one quarter of 60.) Let your child put the minute hand on 3 for a quarter past, 6 for half past, 9 for a quarter to."
-    }
-   ],
-   "need": [
-    "Textbook pages 181–182",
-    "a real clock with hands (or a paper clock with a moving hand)",
-    "pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Reading clocks, timing jobs",
-   "goal": "Check the time-reading mistakes on page 183 and measure how long real jobs take.",
-   "steps": [
-    {
-     "kind": "think",
-     "title": "Who read the clock right? (page 183)",
-     "mins": 12,
-     "do": "Open page 183, 'Let Us Check'. Three friends, Raghu, Raghav and Rani, read the same clocks and give different answers. For each clock, ask 'Who is right? What did the others do wrong?' The commonest mistakes: reading the short hand as minutes and the long one as hours; and reading the minute hand at 4 as 4 minutes, not 20. Say the rule: the short hand shows hours, the long hand shows minutes, and one step on the long hand is one minute, but each number is 5 minutes. Practise by setting the clock to 3:20, 5:35 and 7:07."
-    },
-    {
-     "kind": "exp",
-     "title": "How long does it take?",
-     "mins": 23,
-     "do": "Do Experiment e1. Guess and then measure how long a minute feels, how long it takes to boil milk (ask an adult to do the boiling), fill a bucket from the tap, and brush your teeth. Write the guess and the measured time in the table.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "Five minutes (page 183)",
-     "mins": 10,
-     "do": "The book asks 'What activities can you do in 5 minutes?' Make a list: write your name 20 times; tie shoelaces 10 times; drink water, brush teeth. Ask 'What can you not do in 5 minutes?' (Bake a cake, cook rice, walk to the next town.) Ask 'What would you like to do if you had one extra hour?'"
-    }
-   ],
-   "need": [
-    "Textbook page 183",
-    "a real clock with hands",
-    "a stopwatch or a phone timer",
-    "a bucket and a tap, a steel pot (for milk), toothbrush",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Review, think harder, teach it back",
-   "goal": "Put the chapter together with the challenge worksheet and a final check.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick review: time",
-     "mins": 8,
-     "do": "Ask aloud: 'How many days in a leap year? How many minutes in an hour? How do you write 5:20 PM in the 24-hour clock? How many days in February this year?' Let your child answer quickly."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: calendar and clock puzzles (challenge)",
-     "mins": 17,
-     "do": "Do Worksheet 3. In the calendar section, ask your child to check against a real calendar. For the writing questions, ask 'Why do calendars need leap days or leap months?'",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud, one at a time. If your child is unsure, let them use a calendar and a clock."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach you one thing: why a leap year has 366 days, how to read the 24-hour clock, or how to find how long something took. Listen for 'the Earth takes about 365 and a quarter days to go round the Sun'. End by asking 'What would you ask the Moon if you could talk to it about time?'"
-    }
-   ],
-   "need": [
-    "Worksheet 3",
-    "a calendar and a clock"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Calendar and dates",
-   "day": 3,
-   "sections": [
+  "words": [
     [
-     "A. Leap years",
-     [
-      {
-       "t": "fill",
-       "p": "A leap year has ____ days.",
-       "a": [
-        "366"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "In a leap year, February has ____ days.",
-       "a": [
-        "29"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these is a leap year?",
-       "opts": [
-        "2026",
-        "2028",
-        "2030",
-        "2031"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "The leap years after 2024 are 2028 and ____.",
-       "a": [
-        "2032"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A child born on 29 February 2016 has the next birthday on 29 February in",
-       "opts": [
-        "2017",
-        "2018",
-        "2019",
-        "2020"
-       ],
-       "a": 3
-      }
-     ]
+      "leap year",
+      "a year with 366 days, with 29 February"
     ],
     [
-     "B. Days and dates",
-     [
-      {
-       "t": "mcq",
-       "p": "Today is Thursday. The day before yesterday was",
-       "opts": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Saturday"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "1 July is a Monday. The next Monday is ____ July.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The Monday after that is ____ July.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "In the DD/MM/YYYY way, 12/03/2025 means",
-       "opts": [
-        "12 March 2025",
-        "3 December 2025",
-        "12 December 2025",
-        "March 12, 3025"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A packet was made on 10 March and expires on 10 September of the same year. It lasts ____ months.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "table",
-       "p": "Fill in the number of days.",
-       "cols": [
-        "Month",
-        "Days"
-       ],
-       "rows": 4,
-       "prefill": [
-        "April",
-        "July",
-        "February 2025",
-        "February 2028"
-       ]
-      }
-     ]
+      "calendar",
+      "a chart of the days, weeks and months of a year"
+    ],
+    [
+      "AM",
+      "the hours from midnight until noon (before midday)"
+    ],
+    [
+      "PM",
+      "the hours from noon until midnight (after midday)"
+    ],
+    [
+      "24-hour clock",
+      "a way of writing time from 00:00 to 23:59, with no AM or PM"
+    ],
+    [
+      "hour",
+      "60 minutes"
+    ],
+    [
+      "quarter of an hour",
+      "15 minutes"
+    ],
+    [
+      "expiry date",
+      "the date after which a packet should not be eaten or used"
     ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Clock and time",
-   "day": 6,
-   "sections": [
-    [
-     "A. The 24-hour clock",
-     [
-      {
-       "t": "mcq",
-       "p": "9:45 AM in the 24-hour clock is",
-       "opts": [
-        "09:45",
-        "21:45",
-        "19:45",
-        "09:15"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "3:00 PM is ____:00 hours.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "5:20 PM is ____:20 hours.",
-       "a": [
-        "17"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "20:00 hours is ____ PM.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "23:45 hours is",
-       "opts": [
-        "11:45 PM",
-        "11:45 AM",
-        "3:45 PM",
-        "2:45 AM"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "12:00 AM is",
-       "opts": [
-        "noon",
-        "midnight",
-        "nine in the morning",
-        "evening"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Minutes and hours",
-     [
-      {
-       "t": "fill",
-       "p": "Raghav leaves at 8:20 AM and comes back at 8:35 AM. He took ____ minutes.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A story that starts at 4:15 PM and lasts 45 minutes ends at ____:00 PM.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A quarter of an hour is ____ minutes.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Three quarters of an hour is ____ minutes.",
-       "a": [
-        "45"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A train leaves at 9:50 AM and takes 2 hours 30 minutes. It arrives at ____:20 PM.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "School begins at 8:00 AM and ends at 2:00 PM. How many hours is that?",
-       "opts": [
-        "4",
-        "6",
-        "8",
-        "12"
-       ],
-       "a": 1
-      },
-      {
-       "t": "match",
-       "p": "Match the same time.",
-       "pairs": [
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Leap years and February",
+      "goal": "Find out why some Februaries have 29 days, using the calendars of 2024 and 2025 (pages 175 and 176).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A birthday that comes rarely",
+          "mins": 6,
+          "do": "Ask your child 'Imagine your birthday was on 29 February. How often would you have a real birthday?' Let them guess. Then say 'Parv, the boy in our book, was born on 29 February 2016. His real birthday comes only every four years.' Ask 'How old do you think Parv is by the calendar, and how many birthdays has he had?' Do not rush; just let them wonder."
+        },
+        {
+          "kind": "read",
+          "title": "Parv's birthday (page 175)",
+          "mins": 9,
+          "do": "Open page 175. Read what Parv says: years with 29 February are called leap years, they have one extra day and come every four years. Look at the two February calendars printed side by side, 2024 and 2025. Ask your child to count the days in each by touching the dates: 29 and 28. Ask 'Where does the extra day sit in the calendar?' (At the end of the month, a 29th.) Ask 'What day of the week is 1 February in each year?' (Thursday in 2024, Saturday in 2025.)"
+        },
+        {
+          "kind": "do",
+          "title": "Leap years before and after 2024 (page 176, questions 2 and 3)",
+          "mins": 12,
+          "do": "Page 176. Fill in the leap years: ..., 2016, 2020, 2024, 2028, 2032, 2036. Ask 'What do you notice?' (They go up by 4; each is a number you can say in the 4 times table: 2024 ÷ 4 = 506.) Question 3: most years have 365 days; a leap year has 366. Ask your child to say why we need a leap year in their own words. If they are stuck, say 'The Earth takes a little more than 365 days to go once round the Sun: about 365 and a quarter. A day is added every fourth year to catch up.'"
+        },
+        {
+          "kind": "think",
+          "title": "Is the rule really 'every four years'?",
+          "mins": 10,
+          "do": "Say honestly that 'every four years' is a simplification. The full rule: a year is a leap year if it divides by 4, except that a year ending in 00 is a leap year only if it divides by 400. So 1900 was not a leap year, 2000 was, 2100 will not be. Ask 'Why would we need such a rule? Is 365 and a quarter exact?' (The Earth takes about 365.2422 days, a bit less than 365 and a quarter, so the extra days must be left out sometimes.) Say this rule was a human choice, made in 1582 by astronomers working for Pope Gregory XIII; it spread over the world in the next centuries, including to India. Many calendars in India work differently."
+        },
+        {
+          "kind": "talk",
+          "title": "Which year will be next?",
+          "mins": 8,
+          "do": "Ask your child to write the leap years from 2024 to 2040 on paper. Then ask 'Which is the next leap year after this year?' If they say the wrong one, ask them to count in fours from 2024."
+        }
+      ],
+      "need": [
+        "Textbook pages 175–176",
+        "a calendar of this year and next year",
+        "paper and pencil"
+      ],
+      "pages": "Pages 175–176",
+      "book": "Parv was born on 29 February. The book shows February in 2024 and 2025 and asks about leap years.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Imagine your birthday was on 29 February. How often would you have a real birthday?\"",
+          "when": "To start",
+          "why": "Your child wonders about why some years have an extra day, before the book explains it.",
+          "good": "\"Only every four years.\"",
+          "next": "Say that Parv was born on 29 February 2016. Do not rush. Let them wonder how old he is by the calendar."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at February in 2024 and in 2025. How many days does each have? Where does the extra day sit?\"",
+          "why": "Your child counts the dates on two calendars and sees the extra day at the end.",
+          "good": "29 days in 2024 and 28 in 2025. The extra day is the 29th, at the end.",
+          "next": "Ask: \"What day of the week is 1 February in each year?\" (Thursday in 2024, Saturday in 2025.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The leap years go ..., 2016, 2020, 2024, 2028, 2032, 2036. What do you notice?\"",
+          "why": "Your child sees that leap years go up by 4 and are in the 4 times table.",
+          "good": "\"They go up by 4.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need a leap year? Say it in your own words.\"",
+          "why": "Your child learns that the Earth takes a little more than 365 days to go once round the Sun, about 365 and a quarter, so a day is added every fourth year to catch up.",
+          "good": "\"The Earth takes a bit more than 365 days, so we add a day.\"",
+          "next": "If stuck, say: \"The Earth takes about 365 and a quarter days to go round the Sun.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We say a leap year comes every four years. That is a simplification. Why would we need a more careful rule? Is 365 and a quarter exact?\"",
+          "why": "Your child learns that the full rule is: a year is a leap year if it divides by 4, except that a year ending in 00 is a leap year only if it divides by 400. So 1900 was not a leap year, 2000 was and 2100 will not be. The Earth takes about 365.2422 days, a bit less than 365 and a quarter, so some extra days must be left out.",
+          "good": "\"The extra bit is not exactly a quarter.\"",
+          "next": "Say that the rule was a human choice made in 1582, under Pope Gregory XIII, and spread over the world later, including to India. Many calendars in India work differently."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which leap year is next?",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child counts in fours to write leap years and finds the next one.",
+          "steps": [
+            "Ask your child to write the leap years from 2024 to 2040.",
+            "Ask: \"Which is the next leap year after this year?\"",
+            "If they say the wrong one, ask them to count in fours from 2024."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Days, dates and our family calendar",
+      "goal": "Name days of the week for yesterday and tomorrow, read dates in the DD/MM/YYYY way, and make a family date chart (page 176).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Yesterday, today, tomorrow (page 176, question 5)",
+          "mins": 8,
+          "do": "Page 176, question 5. Ask your child to fill in today, yesterday, tomorrow, the day after tomorrow and the day before yesterday, by looking at the calendar. Ask 'If today is Thursday, what was the day before yesterday?' (Tuesday.) Then make it harder: 'What will the day be 10 days from now?' (Three days later on the week.) If stuck, say 'Count on your fingers along the week.'"
+        },
+        {
+          "kind": "do",
+          "title": "Mondays and birthdays (page 176, questions 6 and 7)",
+          "mins": 12,
+          "do": "Question 6: if 1 July is a Monday, the next Mondays are 8 July and 15 July. Ask 'How did you find it?' (Add 7.) Question 7: Laali was born on 04/07/2014 and Chotu on 04/12/2019. Ask 'Who is older?' (Laali.) 'By how much?' (5 years and 5 months.) Read the 'Do You Know' box: 04/07/2024 is written in DD/MM/YYYY, so it is read 'the 4th of July 2024'. Ask 'When will Laali turn 5?' (04/07/2019.) 'When is Chotu's 10th birthday?' (04/12/2029.) Say that some countries write month first, so 04/07 could mean 7 April there; this is a human choice, like the order of letters."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our family date chart",
+          "mins": 20,
+          "do": "Do Activity a1. Build a chart of your family's birthdays and festivals with the day of the week they fall on this year.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Which festival is in which month? (page 176, question 4)",
+          "mins": 5,
+          "do": "Ask your child to write the names of their favourite festivals and the month each falls in. Ask 'Does every festival fall in the same month every year?' Say 'Some festivals like Pongal and Christmas are on nearly the same date each year; others like Diwali, Onam and Eid move. We will see why on day 4.'"
+        }
+      ],
+      "need": [
+        "Textbook page 176",
+        "a calendar of this year",
+        "paper and pencil",
+        "a list of family birthdays"
+      ],
+      "pages": "Page 176",
+      "book": "Yesterday, today and tomorrow, Mondays in July, and dates written as DD/MM/YYYY.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Yesterday, today, tomorrow",
+          "mins": 8,
+          "need": "A calendar",
+          "why": "Your child names days of the week for dates before and after today.",
+          "steps": [
+            "Fill in today, yesterday, tomorrow, the day after tomorrow and the day before yesterday from the calendar.",
+            "Ask: \"If today is Thursday, what was the day before yesterday?\" (Tuesday.)",
+            "Make it harder: \"What will the day be 10 days from now?\" Three days later on the week.",
+            "If stuck, say: \"Count on your fingers along the week.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 1 July is a Monday, what are the next Mondays? How did you find them?\"",
+          "why": "Your child sees that the same weekday comes back every 7 days.",
+          "good": "8 July and 15 July, by adding 7."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Laali was born on 04/07/2014 and Chotu on 04/12/2019. Who is older? By how much?\"",
+          "why": "Your child reads dates written as day, month, year and works out the difference.",
+          "good": "Laali, by 5 years and 5 months.",
+          "next": "Ask: \"When will Laali turn 5?\" (04/07/2019.) \"When is Chotu's 10th birthday?\" (04/12/2029.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In some countries people write the month first, so 04/07 means 7 April. Who is right?\"",
+          "open": true,
+          "why": "Your child learns that the order of day and month is a human choice, like the order of letters. Both are correct where they are used, but one date can be read two ways, which can cause mix-ups.",
+          "good": "\"Both, because people agreed differently.\"",
+          "next": "Do not give an answer. Ask how we could write a date so nobody mixes it up."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a chart of the family's birthdays and festivals with the day of the week they fall on this year."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Write your favourite festivals and the month each falls in. Does every festival fall in the same month every year?\"",
+          "why": "Your child sees that some festivals, like Pongal and Christmas, fall on nearly the same date each year, while others, like Diwali, Onam and Eid, move. They will find out why in the next part.",
+          "good": "\"Some move.\""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Expiry dates and a pattern in the months",
+      "goal": "Work out how old a packet is and how long it is safe, and find the pattern in weekdays across months (page 177).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Biscuit packet dates (page 177, question 8)",
+          "mins": 14,
+          "do": "Find the 'Mfg' (manufactured) and 'Exp' or 'Use by' dates on a biscuit packet or any packaged food. Write them in DD/MM/YYYY. Work out how old the packet is today (how many months and days since it was made) and how many days it is still safe. For example: made 10 January, today 25 March: 2 months and 15 days old. Use the calendar to count months, then the days left over. If the packet says '6 months from the date of manufacture', ask 'What date is that?'"
+        },
+        {
+          "kind": "do",
+          "title": "Weekday pattern across months (page 177, question 9)",
+          "mins": 15,
+          "do": "Find the weekday of 15 July (or any date in the month you are in). Then find the weekday of the 15th of the next month, and the month after. Write them in a row. Ask 'What pattern do you see?' Give hints: a month with 31 days is 4 weeks and 3 days, so the same date comes 3 weekdays later; a 30-day month shifts by 2 weekdays. Ask your child to guess before checking: 'If 15 July is a Wednesday, what is 15 August?' (Saturday, 3 days later.) Then challenge them to find the weekday of the same date next month for a date of their choice, and test the guess on the calendar."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: calendar and dates (core)",
+          "mins": 12,
+          "do": "Do Worksheet 1. Read each item aloud. Let your child use a real calendar for the items about weekdays.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "Which packets last longest?",
+          "mins": 4,
+          "do": "Ask 'Which food in the kitchen lasts the longest before it spoils? Which the shortest?' Let your child go and look, then tell you the dates. Say that expiry dates are chosen by the maker, and people have to trust them."
+        }
+      ],
+      "need": [
+        "Textbook page 177",
+        "a biscuit packet or other packet with manufacturing and expiry dates",
+        "a calendar of this year and next year",
+        "paper and pencil"
+      ],
+      "pages": "Page 177",
+      "book": "Working out the age of a packet from its dates, and a pattern in weekdays across months.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Biscuit packet dates",
+          "mins": 14,
+          "need": "A food packet, a calendar",
+          "why": "Your child works out how old a packet is and how long it is safe, using real dates.",
+          "steps": [
+            "Find the \"Mfg\" (made) and \"Exp\" or \"Use by\" dates on a packet. Write them as DD/MM/YYYY.",
+            "Work out how old the packet is today. For example: made 10 January, today 25 March, so 2 months and 15 days old.",
+            "Work out how many days it is still safe.",
+            "If the packet says \"6 months from the date of manufacture\", ask: \"What date is that?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 15 July is a Wednesday, what day is 15 August?\"",
+          "why": "Your child learns that a month of 31 days is 4 weeks and 3 days, so the same date comes 3 weekdays later. A 30-day month shifts the weekday by 2.",
+          "good": "Saturday, 3 days later.",
+          "next": "Ask them to guess the weekday of the same date next month for a date of their choice, then check on the calendar."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weekday pattern across months",
+          "mins": 15,
+          "need": "A calendar",
+          "why": "Your child finds the weekday of the 15th for three months in a row and looks for a pattern.",
+          "steps": [
+            "Find the weekday of 15 July (or any date this month).",
+            "Find the weekday of the 15th of the next month and the month after. Write them in a row.",
+            "Ask: \"What pattern do you see?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Expiry dates are chosen by the maker. Which food in the kitchen lasts the longest before it spoils? Which the shortest? Can we trust the dates?\"",
+          "open": true,
+          "why": "Your child looks at the dates in their own kitchen and thinks about trust: we cannot see inside a packet, so we depend on the maker. People also use their eyes, nose and old ways of keeping food, like pickling and drying.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Let them go and look, then tell you the dates."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Other calendars: months that follow the Moon",
+      "goal": "Explore a calendar of your family's community, find out when its year begins and why festivals move (page 177).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Moon and months (page 177, 'Let Us Explore')",
+          "mins": 12,
+          "do": "Read the box 'Let Us Explore' on page 177. Ask your child to ask a grown-up in the family which calendar they use for festivals (Hindu, Islamic, Sikh, Tamil, Malayalam, Christian or another). Ask: when does the year begin in it? Is it the same as 1 January? Many calendars have a different new year: Ugadi in March or April for the Telugu and Kannada new year, Puthandu (Tamil New Year) around 14 April, Vishu in Kerala around the same time, the Islamic new year at Muharram that moves through the seasons, and Diwali, which is the new year for many Gujarati traders. Write what you find."
+        },
+        {
+          "kind": "do",
+          "title": "Moon watching",
+          "mins": 13,
+          "do": "Look at the calendar for the day of the new moon (amavasya) and full moon (purnima) in this month. Go outside at night, find the Moon and draw its shape. Ask 'How many days between two full moons?' (About 29 or 30.) Say that the word 'month' comes from the Moon. Ask 'How many such months fit in a year?' (About 12 months of 29 or 30 days gives 354 days: 11 days fewer than 365.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: calendars that agree and disagree",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Ask the 'ask' question and listen to your child's thinking. Do not give the answer.",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Make a Moon table",
+          "mins": 10,
+          "do": "On paper, make a table with the days of the Moon: write the date of the last new moon, the date of the next new moon and count the days between. Check with the calendar of your community if it names them. Ask 'Is the gap always the same?' (It is about 29.5 days on average: sometimes 29 days, sometimes 30.)"
+        }
+      ],
+      "need": [
+        "Textbook page 177",
+        "a calendar that shows moon phases (Panchang or your community's calendar)",
+        "paper and pencil",
+        "a clear evening to see the Moon"
+      ],
+      "pages": "Page 177",
+      "book": "\"Let Us Explore\": a calendar from your family's community, and months that follow the Moon.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which calendar does our family use for festivals? When does its year begin? Is it the same as 1 January?\"",
+          "when": "Ask a grown-up in the family",
+          "why": "Your child learns that calendars differ. Some begin their year in different places, such as Ugadi in March or April, Puthandu around 14 April, Vishu in Kerala around the same time, and the Islamic new year in Muharram, which moves through the seasons.",
+          "good": "Any answer from the family. Write down what you find.",
+          "next": "Be ready for a calendar you do not know: Hindu, Islamic, Sikh, Tamil, Malayalam, Christian or another."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Moon watching",
+          "mins": 13,
+          "need": "A calendar that shows the Moon, paper",
+          "why": "Your child watches the Moon and finds how long a month is.",
+          "steps": [
+            "Find the day of the new moon (amavasya) and the full moon (purnima) on the calendar.",
+            "Go outside at night, find the Moon and draw its shape.",
+            "Ask: \"How many days between two full moons?\" About 29 or 30.",
+            "Say that the word \"month\" comes from the Moon."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a month is about 29 or 30 days, how many days are in 12 such months? How does that compare with 365?\"",
+          "why": "Your child multiplies and sees that 12 moon months make about 354 days, 11 days fewer than a year of the seasons.",
+          "good": "About 354. It is 11 fewer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a Moon table",
+          "mins": 10,
+          "need": "Paper, calendar",
+          "why": "Your child measures the gap between new moons.",
+          "steps": [
+            "Write the date of the last new moon and the date of the next new moon. Count the days between.",
+            "Check with the calendar of your community if it names them.",
+            "Ask: \"Is the gap always the same?\" It is about 29.5 days on average, sometimes 29 and sometimes 30."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"One calendar keeps festivals in the same season. Another keeps months in step with the Moon. Which would you pick, and why? Is there a right answer?\"",
+          "open": true,
+          "why": "Your child learns that Indian astronomers and calendar makers have followed both the Sun and the Moon. Twelve moon months are about 11 days short of a year, so the Hindu calendar adds an extra month (adhika masa) about every 32 to 33 months to keep festivals in their season. The Islamic calendar does not add it, so its festivals move through the seasons. Both are chosen ways.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Both ways work for the people who use them."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "How many hours in a day?",
+      "goal": "Count the hours of a doctor's day, see 24 hours in a full day and meet plants that keep time (page 178).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The doctor's day (page 178)",
+          "mins": 14,
+          "do": "Open page 178. The picture is a clock face showing a doctor's day. Ask your child to read each activity and write how many hours it takes: waking up and cooking and getting ready, the trip to the hospital, hours at the hospital, the way home, resting and cooking, dinner and TV, sleep. Add all the hours: from 6 in the morning to 6 in the evening is 12 hours, and from 6 in the evening to 6 in the morning is 12 hours. Total 24 hours. Ask 'Is that enough for everything the doctor wants to do?'"
+        },
+        {
+          "kind": "do",
+          "title": "Make your own day circle",
+          "mins": 10,
+          "do": "Draw a big circle on paper for 24 hours, or use two small clock circles for the day and night. Ask your child to colour the parts for sleep, school or learning time, play, meals, and helping at home. Add up the hours for each. Ask 'Which part is the biggest? Which is the smallest? Is anyone's day the same as yours?' Say 'Every person has the same 24 hours.'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: plants that tell the time",
+          "mins": 15,
+          "do": "Do Activity a2. Look at a touch-me-not plant or a four-o'clock flower and see when it opens and closes. Talk about how plants and animals keep time.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Why 24? Why 60?",
+          "mins": 6,
+          "do": "Ask 'Why do you think a day has 24 hours and an hour has 60 minutes? Does nature say so?' (A day is the Earth turning once; hours, minutes and seconds are human choices.) Say that long ago, people in Babylon counted in sixties, and people in ancient Egypt cut the day and the night into twelve parts each. We kept these. Some people tried to change to ten hours a day, and in France in the 1790s they briefly did, but it did not last."
+        }
+      ],
+      "need": [
+        "Textbook page 178",
+        "paper, pencil and colours",
+        "a touch-me-not plant or a four-o'clock plant, or any tree or flower you can watch"
+      ],
+      "prep": [
+        {
+          "task": "Find a touch-me-not (Mimosa), four-o'clock plant or tamarind tree nearby and note where it is",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 178",
+      "book": "A doctor's day shown on a clock face, and plants that keep time.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The doctor's day",
+          "mins": 14,
+          "need": "Page 178",
+          "why": "Your child reads a day on a clock and adds the hours.",
+          "steps": [
+            "Ask your child to read each activity and write how many hours it takes: waking up, cooking and getting ready, the trip to the hospital, hours at the hospital, the way home, resting and cooking, dinner and TV, sleep.",
+            "Add the hours. From 6 in the morning to 6 in the evening is 12 hours, and from 6 in the evening to 6 in the morning is 12 hours. Total 24.",
+            "Ask: \"Is that enough for everything the doctor wants to do?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make your own day circle",
+          "mins": 10,
+          "need": "Paper, colours",
+          "why": "Your child sees their own day as parts of 24 hours and adds the hours for each.",
+          "steps": [
+            "Draw a big circle for 24 hours, or two small clock circles for day and night.",
+            "Colour the parts for sleep, school or learning time, play, meals and helping at home.",
+            "Add up the hours for each.",
+            "Ask: \"Which part is the biggest? Which is the smallest? Is anyone's day the same as yours?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Everyone has the same 24 hours. Why do some days feel long and others short?\"",
+          "why": "Your child sees that the clock is steady but how time feels is not.",
+          "good": "\"When I am having fun it goes quickly.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees that plants, living beings with their own sense of time, open and close at certain times of the day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a day has 24 hours and an hour has 60 minutes? Does nature say so?\"",
+          "open": true,
+          "why": "A day is the Earth turning once, but hours, minutes and seconds are human choices. Long ago, people in Babylon counted in sixties, and people in ancient Egypt cut the day and the night into twelve parts each. We kept these. In France in the 1790s people briefly tried ten hours a day, but it did not last.",
+          "good": "\"Nature says one day. People chose the rest.\"",
+          "next": "Do not give an answer. Ask how they would divide a day if they chose."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "AM, PM and the 24-hour clock",
+      "goal": "Tell morning from evening with AM and PM and read the 24-hour clock (pages 179 and 180).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "8 o'clock twice (page 179)",
+          "mins": 10,
+          "do": "Open page 179. There are two clocks showing 8:00: one morning, one night. Ask 'How can we tell which one?' Say 'We write AM for before noon and PM for after noon.' The letters stand for Latin words (ante meridiem and post meridiem), 'before midday' and 'after midday'. Ask 'What do you do at 8 AM? At 8 PM?' Then look at the 24-hour clock: 08:00 and 20:00. Ask 'How are these two related?' (20 − 12 = 8.)"
+        },
+        {
+          "kind": "do",
+          "title": "Fill the table (page 180)",
+          "mins": 15,
+          "do": "Page 180. Fill in the table, writing times in AM/PM and in digital 24-hour form. Answers: 9:45 AM is 9:45 hours; 11:20 AM is 11:20 hours; 3:00 PM is 15:00; 5:20 PM is 17:20; 8:00 PM is 20:00. Midnight (12:00 AM) is 00:00 hours. After noon, add 12 to the hour. Ask 'What do you do to go from PM to 24-hour time?' (Add 12.) 'From 24-hour back to PM?' (Subtract 12.) If stuck, count on a real clock from 12 to 13 (1 PM)."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: clock and time (stretch)",
+          "mins": 14,
+          "do": "Do Worksheet 2. Use a real clock to check any item your child is not sure about.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Where do we see 24-hour time?",
+          "mins": 6,
+          "do": "Ask 'Where have you seen the 24-hour time?' (Train and flight tickets, hospital rosters, mobile phones, digital clocks.) Say that the 24-hour way avoids mistakes because 08:00 and 20:00 can never be confused. Ask 'Why would a railway want that?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 179–180",
+        "a real clock with hands",
+        "a digital clock or a phone",
+        "paper and pencil"
+      ],
+      "pages": "Pages 179–180",
+      "book": "Two clocks show 8 o'clock, one in the morning and one at night. AM, PM and the 24-hour clock.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Two clocks both show 8:00. One is morning, one is night. How can we tell which?\"",
+          "why": "Your child learns AM for before noon and PM for after noon. The letters stand for Latin words, ante meridiem and post meridiem, which mean before midday and after midday.",
+          "good": "\"AM and PM.\"",
+          "next": "Ask: \"What do you do at 8 AM? At 8 PM?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In 24-hour time the two clocks are 08:00 and 20:00. How are they related?\"",
+          "why": "Your child sees that 20 is 8 more than 12, so after noon you add 12.",
+          "good": "\"20 minus 12 is 8.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the table",
+          "mins": 15,
+          "need": "Page 180, a real clock",
+          "why": "Your child changes between AM or PM time and 24-hour time.",
+          "steps": [
+            "Fill in the table. 9:45 AM is 09:45. 11:20 AM is 11:20. 3:00 PM is 15:00. 5:20 PM is 17:20. 8:00 PM is 20:00.",
+            "Midnight (12:00 AM) is 00:00.",
+            "Ask: \"What do you do to go from PM to 24-hour time?\" (Add 12.) \"From 24-hour back to PM?\" (Subtract 12.)",
+            "If stuck, count on a real clock from 12 to 13 (1 PM)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen the 24-hour time? Why would a railway want it?\"",
+          "why": "Your child sees that 24-hour time avoids mistakes, because 08:00 and 20:00 can never be confused.",
+          "good": "Train and flight tickets, hospitals, mobile phones."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Hours and minutes",
+      "goal": "Find how long something takes, and what the time will be after a given number of minutes (pages 181 and 182).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Raghav's milk run (page 181)",
+          "mins": 10,
+          "do": "Open page 181. Raghav leaves home at 8:20 AM and returns at 8:35 AM. Ask 'How long did he take?' Let them look at a clock and count from 20 to 35 minutes: 15 minutes. Show on a real clock: put the minute hand on 4 (20 minutes), then move it to 7 (35 minutes). Count the spaces: each space is 5 minutes."
+        },
+        {
+          "kind": "do",
+          "title": "Show the time on the clock (page 181)",
+          "mins": 12,
+          "do": "Question 1 on page 181. Raghav starts homework at 10:20 AM and takes 25 minutes. Move the minute hand 25 minutes on a real clock: it ends at 10:45. Muneera starts reading at 4:15 PM and reads for 45 minutes: it ends at 5:00 PM. Ask 'How did you know when it passes the hour?' Good answer: '4:15 plus 45 minutes goes to 4:60, which is 5:00'. Let your child draw the clock hands in the book."
+        },
+        {
+          "kind": "do",
+          "title": "Akira's morning (page 182)",
+          "mins": 15,
+          "do": "Page 182. Akira leaves for school at 8:00 AM. Time after 15 minutes: 8:15 (she reaches school). Then 15 minutes of assembly: 8:30. Then 20 minutes of dance practice: 8:50. Then a 10 minute break: ends at 9:00 AM. Add the minutes: 15 + 15 + 20 + 10 = 60. Two children argue: one says Akira spent 'one hour', the other says '60 minutes'. Ask 'Who is right?' (Both: 1 hour is 60 minutes.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Half and quarter (page 182)",
+          "mins": 8,
+          "do": "Look at the shaded clocks: one hour is 60 minutes; half an hour is 30 minutes; a quarter of an hour is 15 minutes; three quarters is 45 minutes. Ask 'Why is it called a quarter when the number is 15?' (15 is one quarter of 60.) Let your child put the minute hand on 3 for a quarter past, 6 for half past, 9 for a quarter to."
+        }
+      ],
+      "need": [
+        "Textbook pages 181–182",
+        "a real clock with hands (or a paper clock with a moving hand)",
+        "pencil"
+      ],
+      "pages": "Pages 181–182",
+      "book": "Finding how long something takes and what time it will be after some minutes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Raghav leaves home at 8:20 AM and returns at 8:35 AM. How long did he take?\"",
+          "why": "Your child counts the minutes between two times on a clock.",
+          "good": "15 minutes.",
+          "next": "Show on a real clock: minute hand on 4 (20 minutes), then on 7 (35 minutes). Each space is 5 minutes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Show the time on the clock",
+          "mins": 12,
+          "need": "A real clock, the book",
+          "why": "Your child moves the minute hand and finds what time it will be after some minutes.",
+          "steps": [
+            "Raghav starts homework at 10:20 AM and takes 25 minutes. Move the minute hand 25 minutes. It ends at 10:45.",
+            "Muneera starts reading at 4:15 PM for 45 minutes. It ends at 5:00 PM.",
+            "Ask: \"How did you know when it passes the hour?\" (4:15 plus 45 minutes goes to 4:60, which is 5:00.)",
+            "Let them draw the clock hands in the book."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Akira's morning",
+          "mins": 15,
+          "need": "Page 182, paper",
+          "why": "Your child adds up times that follow one another.",
+          "steps": [
+            "Akira leaves for school at 8:00 AM. After 15 minutes she reaches school: 8:15.",
+            "Assembly takes 15 minutes: 8:30. Dance practice takes 20 minutes: 8:50. A break takes 10 minutes: 9:00 AM.",
+            "Add the minutes: 15 + 15 + 20 + 10 = 60."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One child says Akira spent one hour, another says 60 minutes. Who is right?\"",
+          "why": "Your child sees that one hour and 60 minutes are the same length of time.",
+          "good": "\"Both are right.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it called a quarter of an hour when the number is 15?\"",
+          "why": "Your child sees that 15 is one quarter of 60, and links half an hour to 30 and three quarters to 45.",
+          "good": "\"15 is one quarter of 60.\"",
+          "next": "Let them put the minute hand on 3 for a quarter past, 6 for half past, 9 for a quarter to."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Reading clocks, timing jobs",
+      "goal": "Check the time-reading mistakes on page 183 and measure how long real jobs take.",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Who read the clock right? (page 183)",
+          "mins": 12,
+          "do": "Open page 183, 'Let Us Check'. Three friends, Raghu, Raghav and Rani, read the same clocks and give different answers. For each clock, ask 'Who is right? What did the others do wrong?' The commonest mistakes: reading the short hand as minutes and the long one as hours; and reading the minute hand at 4 as 4 minutes, not 20. Say the rule: the short hand shows hours, the long hand shows minutes, and one step on the long hand is one minute, but each number is 5 minutes. Practise by setting the clock to 3:20, 5:35 and 7:07."
+        },
+        {
+          "kind": "exp",
+          "title": "How long does it take?",
+          "mins": 23,
+          "do": "Do Experiment e1. Guess and then measure how long a minute feels, how long it takes to boil milk (ask an adult to do the boiling), fill a bucket from the tap, and brush your teeth. Write the guess and the measured time in the table.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Five minutes (page 183)",
+          "mins": 10,
+          "do": "The book asks 'What activities can you do in 5 minutes?' Make a list: write your name 20 times; tie shoelaces 10 times; drink water, brush teeth. Ask 'What can you not do in 5 minutes?' (Bake a cake, cook rice, walk to the next town.) Ask 'What would you like to do if you had one extra hour?'"
+        }
+      ],
+      "need": [
+        "Textbook page 183",
+        "a real clock with hands",
+        "a stopwatch or a phone timer",
+        "a bucket and a tap, a steel pot (for milk), toothbrush",
+        "paper and pencil"
+      ],
+      "pages": "Page 183",
+      "book": "Reading clocks that three friends read differently, and a list of what we can do in 5 minutes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Three friends read the same clock and give different answers. Who is right? What did the others do wrong?\"",
+          "why": "Your child finds common mistakes: mixing up the short and long hand, and reading the minute hand at 4 as 4 minutes instead of 20.",
+          "good": "They name the mistake in each answer.",
+          "next": "Say the rule: the short hand shows hours, the long hand shows minutes, and each number is 5 minutes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Set the clock",
+          "mins": 8,
+          "need": "A real clock",
+          "why": "Your child practises reading and showing time.",
+          "steps": [
+            "Set the clock to 3:20, 5:35 and 7:07.",
+            "Ask your child to say each time and explain where each hand is."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child guesses and then measures how long real jobs take, and sees that our feeling of time is not as exact as a clock."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What activities can you do in 5 minutes? What can you not do?\"",
+          "why": "Your child gets a feel for how long 5 minutes is.",
+          "good": "Write your name 20 times, tie shoelaces 10 times, drink water. Not: bake a cake, cook rice, walk to the next town."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would you like to do if you had one extra hour?\"",
+          "open": true,
+          "why": "Your child thinks about how they choose to use their time. Who decides how a child's hours are used, and who decides for an adult?",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Listen."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review, think harder, teach it back",
+      "goal": "Put the chapter together with the challenge worksheet and a final check.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick review: time",
+          "mins": 8,
+          "do": "Ask aloud: 'How many days in a leap year? How many minutes in an hour? How do you write 5:20 PM in the 24-hour clock? How many days in February this year?' Let your child answer quickly."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: calendar and clock puzzles (challenge)",
+          "mins": 17,
+          "do": "Do Worksheet 3. In the calendar section, ask your child to check against a real calendar. For the writing questions, ask 'Why do calendars need leap days or leap months?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud, one at a time. If your child is unsure, let them use a calendar and a clock."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you one thing: why a leap year has 366 days, how to read the 24-hour clock, or how to find how long something took. Listen for 'the Earth takes about 365 and a quarter days to go round the Sun'. End by asking 'What would you ask the Moon if you could talk to it about time?'"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "a calendar and a clock"
+      ],
+      "pages": "Whole chapter",
+      "book": "A review of the whole chapter and a chance to teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many days are in a leap year? How many minutes in an hour? How many days in February this year?\"",
+          "why": "Your child answers quickly to show what they remember.",
+          "good": "366, 60 and the right number for this year."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you write 5:20 PM in the 24-hour clock?\"",
+          "why": "Your child adds 12 to the hour after noon.",
+          "good": "17:20."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do calendars need leap days or leap months?\"",
+          "why": "Your child links the year, the Earth's trip round the Sun and the Moon's months to why calendars need extra days or months.",
+          "good": "\"Because the Earth does not take a whole number of days to go round the Sun.\"",
+          "next": "Let them check on a real calendar, then say it in their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me one thing: why a leap year has 366 days, how to read the 24-hour clock, or how to find how long something took.\"",
+          "why": "Teaching shows what your child really understands. Listen for \"the Earth takes about 365 and a quarter days to go round the Sun\".",
+          "good": "A clear explanation using their own words.",
+          "next": "If unsure, let them use a calendar and a clock."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would you ask the Moon if you could talk to it about time?\"",
+          "open": true,
+          "why": "Your child thinks about time as something from nature, not only from clocks.",
+          "good": "Any answer.",
+          "next": "Do not give an answer."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Calendar and dates",
+      "day": 3,
+      "sections": [
         [
-         "8:00 AM",
-         "08:00"
+          "A. Leap years",
+          [
+            {
+              "t": "fill",
+              "p": "A leap year has ____ days.",
+              "a": [
+                "366"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In a leap year, February has ____ days.",
+              "a": [
+                "29"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is a leap year?",
+              "opts": [
+                "2026",
+                "2028",
+                "2030",
+                "2031"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The leap years after 2024 are 2028 and ____.",
+              "a": [
+                "2032"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A child born on 29 February 2016 has the next birthday on 29 February in",
+              "opts": [
+                "2017",
+                "2018",
+                "2019",
+                "2020"
+              ],
+              "a": 3
+            }
+          ]
         ],
         [
-         "8:00 PM",
-         "20:00"
-        ],
-        [
-         "12:00 noon",
-         "12:00"
-        ],
-        [
-         "Midnight",
-         "00:00"
+          "B. Days and dates",
+          [
+            {
+              "t": "mcq",
+              "p": "Today is Thursday. The day before yesterday was",
+              "opts": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Saturday"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1 July is a Monday. The next Monday is ____ July.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The Monday after that is ____ July.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In the DD/MM/YYYY way, 12/03/2025 means",
+              "opts": [
+                "12 March 2025",
+                "3 December 2025",
+                "12 December 2025",
+                "March 12, 3025"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A packet was made on 10 March and expires on 10 September of the same year. It lasts ____ months.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Fill in the number of days.",
+              "cols": [
+                "Month",
+                "Days"
+              ],
+              "rows": 4,
+              "prefill": [
+                "April",
+                "July",
+                "February 2025",
+                "February 2028"
+              ]
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Calendar and clock puzzles",
-   "day": 9,
-   "sections": [
-    [
-     "A. Calendar puzzles",
-     [
-      {
-       "t": "mcq",
-       "p": "1 January 2025 was a Wednesday. What day was 1 February 2025 (31 days later)?",
-       "opts": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "In a year that is not a leap year, 1 February and 1 March fall on",
-       "opts": [
-        "the same day of the week",
-        "the next day of the week",
-        "days two apart"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A 30-day month moves the same date forward by ____ days of the week.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A 31-day month moves the same date forward by ____ days of the week.",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these is a leap year? (A year ending in 00 must divide by 400.)",
-       "opts": [
-        "1900",
-        "2000",
-        "2100",
-        "2200"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Chotu was born on 04/12/2019. He turns 10 on 04/12/____.",
-       "a": [
-        "2029"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Time puzzles and ideas",
-     [
-      {
-       "t": "fill",
-       "p": "A doctor sleeps 7 hours and works 9 hours. The remaining time in the 24 hours is ____ hours.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A film starts at 6:45 PM and lasts 2 hours 30 minutes. It ends at ____:15 PM.",
-       "a": [
-        "9"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A packet was made 20 days ago and stays good for 180 days. It has ____ days left.",
-       "a": [
-        "160"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The Islamic calendar has 12 months of 29 or 30 days, about 354 days in all, so its dates move about ____ days earlier each year in our calendar.",
-       "a": [
-        "11"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why do calendars need leap days or leap months? Use the idea that the Earth takes about 365 and a quarter days to go round the Sun.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "A day has 24 hours and an hour has 60 minutes. Is that how nature is, or did people choose it? What do you think?",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "How long does it take?",
-   "day": 8,
-   "question": "How well can we guess how long a minute is, and how long common jobs take?",
-   "need": [
-    "a clock with a second hand or a phone timer",
-    "paper and pencil",
-    "a tap and a bucket",
-    "an adult to boil the milk",
-    "a toothbrush"
-   ],
-   "steps": [
-    "Close your eyes. Say 'start'. Open them when you think one minute has passed. A partner reads the timer and tells you the real time. Do this three times and write each result.",
-    "Write your guess for how long each job takes: boiling a small pan of milk, filling a 10 litre bucket from the tap, brushing your teeth, writing your name 10 times.",
-    "Now time each job. An adult does the boiling. Write the real time next to your guess.",
-    "Compare. Which guesses were close? Which were far off?",
-    "Do the minute guess again with a different activity: count slowly in your head, or sing a song. See if your guess changes."
-   ],
-   "predict": "Ask: 'Do you think a minute is longer when you are waiting or when you are busy? Will your guesses be too long or too short?'",
-   "observe": "Guesses for a minute are usually not exact, and they change with what we are doing. Time feels long when we wait and short when we are busy. The clock stays the same. Jobs that need waiting (milk, water) are easier to measure than to guess.",
-   "why": "A minute is a fixed length of time, 60 seconds, decided by people and measured by the clock; our feeling of time is not as exact. Our brain does not have a ruler for time, so we use clocks.",
-   "safety": "An adult does the boiling; keep children away from hot milk.",
-   "time": "25 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: our family date chart",
-   "day": 2,
-   "mins": 20,
-   "need": [
-    "a calendar of this year",
-    "paper and pencil",
-    "the birthdays and festival dates of your family"
-   ],
-   "steps": [
-    "List the birthdays of everyone in your family and the festivals you celebrate (for example Pongal, Onam, Ugadi, Vishu, Diwali, Eid, Christmas, Baisakhi or any your family keeps).",
-    "Look up each date on this year's calendar and write the day of the week.",
-    "Write the number of days from today to each date (count the days in each month between).",
-    "Mark which are in the next 30 days. Which is the nearest? Which is the furthest?",
-    "Ask: for which people does the birthday fall on a different weekday every year? (All of them, because 365 is not a multiple of 7: 365 = 52 × 7 + 1, so from one year to the next the same date moves forward by one weekday, or by two when a 29 February lies in between.)"
-   ],
-   "outcome": "A family chart with each date, its weekday this year, and the number of days to go."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: plants that tell the time",
-   "day": 5,
-   "mins": 15,
-   "need": [
-    "a touch-me-not (Mimosa pudica) plant, a four-o'clock plant or a tamarind tree",
-    "paper and pencil",
-    "a clock"
-   ],
-   "steps": [
-    "Visit the plant at three times in a day: early morning, noon and evening. Look at the leaves or flowers each time and draw or write what you see. Touch-me-not leaves open in the day and fold at night; they also fold when touched. Four-o'clock flowers open late in the afternoon.",
-    "Tell your child: in 1729 a French scientist, Jean-Jacques d'Ortous de Mairan, put a plant in a dark cupboard and found that its leaves still opened and closed on the daily schedule. So the plant has a clock of its own.",
-    "Say that scientists have since found that plants, animals and even tiny single cells have these body clocks; the work on how they work inside cells won a Nobel Prize in 2017. We still do not know everything about them.",
-    "Ask 'The plant does not read a watch. How might it know when evening comes?' (It senses light, and its own clock keeps going.)",
-    "Count how many hours the leaves stayed open, from morning to when they fold. Write it as a number of hours and minutes."
-   ],
-   "outcome": "A record of the plant at three times, and the idea that living things keep time without clocks."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The Indian lunisolar calendar tradition (the panchang), India",
-   "idea": "For many centuries Indian astronomers and calendar makers have followed both the Sun and the Moon. A lunar month is about 29.5 days, so 12 months make about 354 days, which is 11 days short of the year of the seasons. To stop festivals drifting through the seasons, the Hindu calendar adds an extra month (adhika masa) about every 32 to 33 months.",
-   "then": "Different parts of India have kept different calendars. In many southern and western regions the month runs from new moon to new moon; in the north many follow full moon to full moon. The Tamil calendar counts months by the Sun.",
-   "now": "These calendars are still used to fix festivals such as Ugadi, Diwali and Onam (which follows its own Malayalam calendar). Other calendars choose differently: the Islamic calendar is purely lunar and has no extra month, so Ramadan moves through the seasons, and the international calendar follows the Sun and ignores the Moon.",
-   "status": "accepted",
-   "ask": "One calendar keeps festivals in the same season. Another keeps months in step with the Moon. Which would you pick, and why? Is there a right answer?",
-   "day": 4
-  }
- ],
- "check": [
-  {
-   "q": "How many days are there in a leap year? In February of a leap year?",
-   "a": "366 days; 29 days in February."
-  },
-  {
-   "q": "Why do we need leap years?",
-   "a": "The Earth takes about 365 and a quarter days to go round the Sun, so every fourth year we add one day to keep the calendar in step with the seasons."
-  },
-  {
-   "q": "Name the leap years just before and after 2024.",
-   "a": "2020 and 2028."
-  },
-  {
-   "q": "If 1 July is a Monday, which dates are the next two Mondays?",
-   "a": "8 July and 15 July."
-  },
-  {
-   "q": "Write 5:20 PM in 24-hour time. Write 20:00 hours in AM/PM.",
-   "a": "17:20; 8:00 PM."
-  },
-  {
-   "q": "A story starts at 4:15 PM and takes 45 minutes. When does it end?",
-   "a": "5:00 PM."
-  },
-  {
-   "q": "How many minutes are in a quarter of an hour? Half an hour?",
-   "a": "15 minutes; 30 minutes."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Clock and time",
+      "day": 6,
+      "sections": [
+        [
+          "A. The 24-hour clock",
+          [
+            {
+              "t": "mcq",
+              "p": "9:45 AM in the 24-hour clock is",
+              "opts": [
+                "09:45",
+                "21:45",
+                "19:45",
+                "09:15"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "3:00 PM is ____:00 hours.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5:20 PM is ____:20 hours.",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "20:00 hours is ____ PM.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "23:45 hours is",
+              "opts": [
+                "11:45 PM",
+                "11:45 AM",
+                "3:45 PM",
+                "2:45 AM"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "12:00 AM is",
+              "opts": [
+                "noon",
+                "midnight",
+                "nine in the morning",
+                "evening"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Minutes and hours",
+          [
+            {
+              "t": "fill",
+              "p": "Raghav leaves at 8:20 AM and comes back at 8:35 AM. He took ____ minutes.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A story that starts at 4:15 PM and lasts 45 minutes ends at ____:00 PM.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of an hour is ____ minutes.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Three quarters of an hour is ____ minutes.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A train leaves at 9:50 AM and takes 2 hours 30 minutes. It arrives at ____:20 PM.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "School begins at 8:00 AM and ends at 2:00 PM. How many hours is that?",
+              "opts": [
+                "4",
+                "6",
+                "8",
+                "12"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the same time.",
+              "pairs": [
+                [
+                  "8:00 AM",
+                  "08:00"
+                ],
+                [
+                  "8:00 PM",
+                  "20:00"
+                ],
+                [
+                  "12:00 noon",
+                  "12:00"
+                ],
+                [
+                  "Midnight",
+                  "00:00"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Calendar and clock puzzles",
+      "day": 9,
+      "sections": [
+        [
+          "A. Calendar puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "1 January 2025 was a Wednesday. What day was 1 February 2025 (31 days later)?",
+              "opts": [
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "In a year that is not a leap year, 1 February and 1 March fall on",
+              "opts": [
+                "the same day of the week",
+                "the next day of the week",
+                "days two apart"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A 30-day month moves the same date forward by ____ days of the week.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A 31-day month moves the same date forward by ____ days of the week.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is a leap year? (A year ending in 00 must divide by 400.)",
+              "opts": [
+                "1900",
+                "2000",
+                "2100",
+                "2200"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Chotu was born on 04/12/2019. He turns 10 on 04/12/____.",
+              "a": [
+                "2029"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Time puzzles and ideas",
+          [
+            {
+              "t": "fill",
+              "p": "A doctor sleeps 7 hours and works 9 hours. The remaining time in the 24 hours is ____ hours.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A film starts at 6:45 PM and lasts 2 hours 30 minutes. It ends at ____:15 PM.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A packet was made 20 days ago and stays good for 180 days. It has ____ days left.",
+              "a": [
+                "160"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The Islamic calendar has 12 months of 29 or 30 days, about 354 days in all, so its dates move about ____ days earlier each year in our calendar.",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do calendars need leap days or leap months? Use the idea that the Earth takes about 365 and a quarter days to go round the Sun.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A day has 24 hours and an hour has 60 minutes. Is that how nature is, or did people choose it? What do you think?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How long does it take?",
+      "day": 8,
+      "question": "How well can we guess how long a minute is, and how long common jobs take?",
+      "need": [
+        "a clock with a second hand or a phone timer",
+        "paper and pencil",
+        "a tap and a bucket",
+        "an adult to boil the milk",
+        "a toothbrush"
+      ],
+      "steps": [
+        "Close your eyes. Say 'start'. Open them when you think one minute has passed. A partner reads the timer and tells you the real time. Do this three times and write each result.",
+        "Write your guess for how long each job takes: boiling a small pan of milk, filling a 10 litre bucket from the tap, brushing your teeth, writing your name 10 times.",
+        "Now time each job. An adult does the boiling. Write the real time next to your guess.",
+        "Compare. Which guesses were close? Which were far off?",
+        "Do the minute guess again with a different activity: count slowly in your head, or sing a song. See if your guess changes."
+      ],
+      "predict": "Ask: 'Do you think a minute is longer when you are waiting or when you are busy? Will your guesses be too long or too short?'",
+      "observe": "Guesses for a minute are usually not exact, and they change with what we are doing. Time feels long when we wait and short when we are busy. The clock stays the same. Jobs that need waiting (milk, water) are easier to measure than to guess.",
+      "why": "A minute is a fixed length of time, 60 seconds, decided by people and measured by the clock; our feeling of time is not as exact. Our brain does not have a ruler for time, so we use clocks.",
+      "safety": "An adult does the boiling; keep children away from hot milk.",
+      "time": "25 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: our family date chart",
+      "day": 2,
+      "mins": 20,
+      "need": [
+        "a calendar of this year",
+        "paper and pencil",
+        "the birthdays and festival dates of your family"
+      ],
+      "steps": [
+        "List the birthdays of everyone in your family and the festivals you celebrate (for example Pongal, Onam, Ugadi, Vishu, Diwali, Eid, Christmas, Baisakhi or any your family keeps).",
+        "Look up each date on this year's calendar and write the day of the week.",
+        "Write the number of days from today to each date (count the days in each month between).",
+        "Mark which are in the next 30 days. Which is the nearest? Which is the furthest?",
+        "Ask: for which people does the birthday fall on a different weekday every year? (All of them, because 365 is not a multiple of 7: 365 = 52 × 7 + 1, so from one year to the next the same date moves forward by one weekday, or by two when a 29 February lies in between.)"
+      ],
+      "outcome": "A family chart with each date, its weekday this year, and the number of days to go."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: plants that tell the time",
+      "day": 5,
+      "mins": 15,
+      "need": [
+        "a touch-me-not (Mimosa pudica) plant, a four-o'clock plant or a tamarind tree",
+        "paper and pencil",
+        "a clock"
+      ],
+      "steps": [
+        "Visit the plant at three times in a day: early morning, noon and evening. Look at the leaves or flowers each time and draw or write what you see. Touch-me-not leaves open in the day and fold at night; they also fold when touched. Four-o'clock flowers open late in the afternoon.",
+        "Tell your child: in 1729 a French scientist, Jean-Jacques d'Ortous de Mairan, put a plant in a dark cupboard and found that its leaves still opened and closed on the daily schedule. So the plant has a clock of its own.",
+        "Say that scientists have since found that plants, animals and even tiny single cells have these body clocks; the work on how they work inside cells won a Nobel Prize in 2017. We still do not know everything about them.",
+        "Ask 'The plant does not read a watch. How might it know when evening comes?' (It senses light, and its own clock keeps going.)",
+        "Count how many hours the leaves stayed open, from morning to when they fold. Write it as a number of hours and minutes."
+      ],
+      "outcome": "A record of the plant at three times, and the idea that living things keep time without clocks."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Indian lunisolar calendar tradition (the panchang), India",
+      "idea": "For many centuries Indian astronomers and calendar makers have followed both the Sun and the Moon. A lunar month is about 29.5 days, so 12 months make about 354 days, which is 11 days short of the year of the seasons. To stop festivals drifting through the seasons, the Hindu calendar adds an extra month (adhika masa) about every 32 to 33 months.",
+      "then": "Different parts of India have kept different calendars. In many southern and western regions the month runs from new moon to new moon; in the north many follow full moon to full moon. The Tamil calendar counts months by the Sun.",
+      "now": "These calendars are still used to fix festivals such as Ugadi, Diwali and Onam (which follows its own Malayalam calendar). Other calendars choose differently: the Islamic calendar is purely lunar and has no extra month, so Ramadan moves through the seasons, and the international calendar follows the Sun and ignores the Moon.",
+      "status": "accepted",
+      "ask": "One calendar keeps festivals in the same season. Another keeps months in step with the Moon. Which would you pick, and why? Is there a right answer?",
+      "day": 4
+    }
+  ],
+  "check": [
+    {
+      "q": "How many days are there in a leap year? In February of a leap year?",
+      "a": "366 days; 29 days in February."
+    },
+    {
+      "q": "Why do we need leap years?",
+      "a": "The Earth takes about 365 and a quarter days to go round the Sun, so every fourth year we add one day to keep the calendar in step with the seasons."
+    },
+    {
+      "q": "Name the leap years just before and after 2024.",
+      "a": "2020 and 2028."
+    },
+    {
+      "q": "If 1 July is a Monday, which dates are the next two Mondays?",
+      "a": "8 July and 15 July."
+    },
+    {
+      "q": "Write 5:20 PM in 24-hour time. Write 20:00 hours in AM/PM.",
+      "a": "17:20; 8:00 PM."
+    },
+    {
+      "q": "A story starts at 4:15 PM and takes 45 minutes. When does it end?",
+      "a": "5:00 PM."
+    },
+    {
+      "q": "How many minutes are in a quarter of an hour? Half an hour?",
+      "a": "15 minutes; 30 minutes."
+    }
+  ]
 }

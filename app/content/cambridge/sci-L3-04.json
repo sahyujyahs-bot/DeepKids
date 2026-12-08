@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Our five senses",
   "source": "Cambridge Primary Science Learner's Book 3 (Board and Cross, 1st edition, 2014), Unit 4 'Our five senses' (pages 38–45)",
-  "summary": "Your child learns that a sense is a way of finding out about the world, and investigates all five: hearing (finding where a sound comes from), touch (feeling hot, cold, rough, smooth, wet and dry with the skin), taste and smell (and how they work together, tested by holding the nose), and sight (making and using an eye test chart). They compare human senses with animals that hear, smell or see better than we do, and find out that some old ideas about the senses, like the 'tongue map', were wrong.",
+  "summary": "The book teaches that a sense is a way of finding out about the world. Children test hearing, touch, taste, smell and sight with blindfold games, a two-point touch test, a taste test with the nose held, and a home-made eye chart. They also compare people with animals that hear, smell or see better, and meet the old 'tongue map' idea that turned out to be wrong.",
   "goals": [
     "By the end your child can name the five senses and the body part used for each, and explain that the senses work together.",
     "By the end your child can describe a test for finding the direction of a sound and explain why two ears help.",
@@ -16,17 +16,50 @@
     "By the end your child can give examples of animals with very good hearing, smell or eyesight and explain why each needs it."
   ],
   "words": [
-    ["sense", "a way of finding out about the world around you; we have five: sight, hearing, touch, taste and smell"],
-    ["hearing", "the sense that lets us detect sounds, using our ears"],
-    ["touch", "the sense that lets our skin feel pressure, heat, cold, pain, roughness, smoothness, wetness and dryness"],
-    ["tongue", "the muscle in the mouth that is covered with taste buds and helps us taste, chew and speak"],
-    ["taste buds", "tiny groups of cells, mostly on the tongue, that sense tastes"],
-    ["sweet", "the taste of sugar, gur, honey and ripe mango"],
-    ["sour", "the sharp taste of lemon, tamarind (imli), raw mango and curd"],
-    ["bitter", "the taste of karela, neem leaves and black coffee"],
-    ["eyesight", "how well your eyes can see, close up and far away"],
-    ["blindfold", "a cloth tied over the eyes so a person cannot see"],
-    ["conclude", "to decide what your results show"]
+    [
+      "sense",
+      "a way of finding out about the world around you; we have five: sight, hearing, touch, taste and smell"
+    ],
+    [
+      "hearing",
+      "the sense that lets us detect sounds, using our ears"
+    ],
+    [
+      "touch",
+      "the sense that lets our skin feel pressure, heat, cold, pain, roughness, smoothness, wetness and dryness"
+    ],
+    [
+      "tongue",
+      "the muscle in the mouth that is covered with taste buds and helps us taste, chew and speak"
+    ],
+    [
+      "taste buds",
+      "tiny groups of cells, mostly on the tongue, that sense tastes"
+    ],
+    [
+      "sweet",
+      "the taste of sugar, gur, honey and ripe mango"
+    ],
+    [
+      "sour",
+      "the sharp taste of lemon, tamarind (imli), raw mango and curd"
+    ],
+    [
+      "bitter",
+      "the taste of karela, neem leaves and black coffee"
+    ],
+    [
+      "eyesight",
+      "how well your eyes can see, close up and far away"
+    ],
+    [
+      "blindfold",
+      "a cloth tied over the eyes so a person cannot see"
+    ],
+    [
+      "conclude",
+      "to decide what your results show"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -74,7 +107,63 @@
         "a small bell or two steel spoons",
         "notebook and pencil, a timer"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 38–39",
+      "book": "The book explains what a sense is, lists the senses, and has your child point at sounds with a blindfold on.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many different ways can you find out about this mango?\"",
+          "when": "Hold a ripe mango, banana or orange.",
+          "why": "Your child uses sight, touch, smell, hearing and taste on one fruit and sees that each is a way of finding out about the world.",
+          "good": "Colour, soft or hard, smell near the stalk, the squelch when pressed, then taste.",
+          "next": "Count the ways on fingers, then say: each of these ways is called a sense."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One-minute sound hunt",
+          "mins": 7,
+          "need": "A timer, paper and pencil",
+          "why": "Your child practises listening closely and describing sounds as loud, quiet, near or far.",
+          "steps": [
+            "Sit by an open window or on the balcony and set a one-minute timer.",
+            "Both close your eyes and stay silent. Then each write or draw every sound you heard.",
+            "Compare lists. Ask: \"Which was loudest? Which was the quietest you could just hear? Which were near and which were far? How could you tell?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out that two ears help us work out where a sound comes from, and that straight in front or behind is hardest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Cup your hands behind your ears and listen to the fan. Does it sound louder?\"",
+          "why": "Your child feels that a bigger ear shape catches more sound, which links to animals with big ears.",
+          "good": "\"Yes, my hands catch more sound.\"",
+          "next": "Ask why a rabbit, donkey or elephant has big ears, and why a dog or cow turns its ears."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Even when you are asleep, are your ears working? What wakes you up?\"",
+          "why": "Your child learns that ears never close, so hearing is a sense that keeps watching for us even while we sleep.",
+          "good": "\"Yes, that is why an alarm wakes me.\"",
+          "next": "Ask what sounds would wake you and which you would sleep through."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We say we have five senses. Can you think of other things your body can tell you, like when you are spinning, hungry or in pain?\"",
+          "why": "Your child learns that the usual list of five is a simple start, and that the body also senses balance, pain, hunger and where its own parts are.",
+          "open": true,
+          "next": "Do not give a number. Let them list what they can feel with eyes closed."
+        }
+      ]
     },
     {
       "n": 2,
@@ -123,7 +212,54 @@
         "optional: coconut shell, silk cloth, jute bag",
         "a paper clip or two toothpicks"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 39",
+      "book": "The book says all our skin can feel, shows how pain warns us, and asks what happens if you were blind.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did we find it hardest to tell where the sound came from? Why?\"",
+          "why": "Your child uses their own results to explain that a sound from straight in front or behind reaches both ears at the same moment.",
+          "good": "\"Straight in front and behind, because both ears hear it together.\"",
+          "next": "Ask what they can conclude about why we have two ears."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child describes things by touch alone, using words like rough, smooth, wet, dry, hot and cold."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The steel tumbler and the wooden spoon are in the same room. Why does the steel feel colder?\"",
+          "why": "Your child learns that touch tells us how fast heat leaves our hand, not the real temperature. Metal takes heat from fingers quickly, so it feels cold.",
+          "good": "\"Metal takes the warmth from my fingers faster.\"",
+          "next": "Ask them to feel a tile floor and a rug in the same room."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out that fingertips and lips feel more finely than the back or arm because they have many more touch sensors close together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it useful to feel pain? What would happen if you could not feel it?\"",
+          "why": "Your child understands that pain protects us, for example by making us pull our hand away from a hot tawa before it burns badly.",
+          "good": "\"I would not know I was hurt and could get burnt badly.\"",
+          "next": "Mention that a few people are born unable to feel pain and have to be very careful."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where on your body is your sense of touch? Is it the same everywhere?\"",
+          "why": "Your child pulls together the idea that all skin can feel, but some places feel more sharply than others.",
+          "good": "\"All over, but fingertips and lips feel the most.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -166,6 +302,73 @@
         {
           "task": "Make a little karela juice (grate a piece and squeeze) or wash a few neem leaves; buy cotton buds",
           "when": "morning"
+        }
+      ],
+      "pages": "Pages 39–40",
+      "book": "The book asks what it is like to be blind, then starts taste with the tongue, taste buds, and how smell helps us stay safe.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Walk with your eyes covered",
+          "mins": 9,
+          "need": "A blindfold or dupatta, and a parent walking beside them",
+          "why": "Your child feels how much we use touch, hearing and smell when sight is missing, and thinks about how people who are blind find their way.",
+          "steps": [
+            "Blindfold your child and walk beside them slowly from the bed to the kitchen. Stay close for safety.",
+            "Take the blindfold off and ask: \"Which senses did you use? What did you feel, hear and smell on the way?\"",
+            "Tell them how people who are blind use touch to read Braille, a white cane to feel the path, and hearing to cross roads. Louis Braille, who lost his sight as a small child in France, made his dot alphabet as a teenager. Braille is also used for Hindi, Tamil and other Indian languages, and many Indian banknotes have raised marks you can feel."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you have a cold, does food taste the same? Why do you think that happens?\"",
+          "why": "Your child links taste and smell: a blocked nose makes food taste dull because smell is part of flavour.",
+          "good": "\"It tastes dull because I cannot smell it.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a bad-smelling fish be dangerous to eat?\"",
+          "why": "Your child learns that smell and taste warn us about food that may be rotten and make us ill.",
+          "good": "\"It may be rotten and full of germs.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look at your tongue",
+          "mins": 6,
+          "need": "A mirror, a torch, a cotton bud, a drop of water with haldi or food colouring",
+          "why": "Your child sees the tiny bumps on the tongue where the taste buds sit and learns that taste buds are replaced every week or two.",
+          "steps": [
+            "Your child sticks out their tongue and looks closely with the torch.",
+            "Dab a little haldi water on the tip with a cotton bud. The bumps show up as small pale dots.",
+            "Say: the taste buds are tucked into the sides of these bumps, too small to see. An adult has a few thousand and each lasts only about one to two weeks."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Test the tongue map",
+          "mins": 18,
+          "need": "Four cups: sugar water, salt water, lemon or tamarind water, and karela juice or a crushed neem leaf in water. Cotton buds, plain water.",
+          "why": "Your child tests a claim in old school books for themselves, using evidence instead of just trusting the page.",
+          "steps": [
+            "Say: old books showed a tongue map, with sweet only at the tip, bitter only at the back, and sour and salty on the sides. Now test it.",
+            "Your child rinses with plain water. Dab each liquid with a fresh cotton bud on the tip, then the side, then the back of the tongue, rinsing between each.",
+            "They say what they taste and how strongly (a lot, a little, nothing). Fill a table: Taste, Tip, Side, Back.",
+            "Ask: \"Did you taste sweet at the back? Bitter at the tip?\" Most children do."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your cotton bud test disagreed with the book. When your evidence disagrees with a book, what should you do? How would you make sure your test was fair first?\"",
+          "why": "In 1901 David Hänig found that some parts of the tongue were only slightly more sensitive to some tastes. In 1942 a famous book redrew this as a map where each taste had one place, and it was copied for decades. Your child learns that a book can be wrong and that a fair test can show it.",
+          "open": true,
+          "good": "\"Repeat it, use the same amount each time, rinse, and ask other people.\"",
+          "next": "Do not tell them the book is right or wrong. Ask what more they could test."
         }
       ]
     },
@@ -214,7 +417,53 @@
         "5 food samples on separate plates (apple, raw potato or cucumber, onion, banana, pickle or chutney), clean spoons",
         "6 small covered boxes or katoris with jeera, elaichi, laung, hing, ginger and mint or curry leaves"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 40–41",
+      "book": "The book looks at animals with small and big noses, then has your child taste foods with and without smell.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these animals do you think can smell best: a bear, a mouse, a butterfly, a monkey, a goat, a lion, an elephant?\"",
+          "why": "Your child guesses and gives a reason. Bears smell food far away, elephants use their trunk as a nose and butterflies smell with their feelers.",
+          "next": "Ask why a snake keeps flicking its tongue. It collects smells from the air and passes them to a smelling place in the roof of its mouth."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds out that taste and smell work together, so food tastes much less clear when the nose is held."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child names everyday spices by smell alone and sees how good a human nose can be."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need to smell and taste food?\"",
+          "why": "Your child understands that taste and smell let us enjoy food and also warn us about rotten or sour food.",
+          "good": "\"To enjoy food and to know if milk or food has gone bad.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do some animals have a very good sense of smell?\"",
+          "why": "Your child thinks about how smell helps animals find food far away or under the ground, sense enemies, find family, and find their way. Dogs also help police and rescuers this way.",
+          "good": "Any reason linked to finding food, danger, family or the way.",
+          "next": "Ask which animals around your home use smell most."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dog can follow a person's trail across a city. You named six spices with your eyes shut. What test would you need to decide fairly who has the better nose, a dog or a human?\"",
+          "why": "For over a hundred years people said humans smell badly. In 2017 the neuroscientist John McGann argued this is partly a myth: the human smell area has a similar number of nerve cells to many other mammals, and people can tell apart a huge number of smells. Your child learns that this is still debated and thinks about what a fair test would be.",
+          "open": true,
+          "next": "Do not give an answer. Help them say what the same test for both would look like."
+        }
+      ]
     },
     {
       "n": 5,
@@ -260,7 +509,66 @@
         "warm clear tomato soup or dal water, or a small piece of cheese",
         "a green chilli, a glass of milk or a spoon of curd"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 40–41, and beyond",
+      "book": "The book covers sweet, salty, sour and bitter. This part goes further, to umami, chilli and India's six tastes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods could you name with your nose held? Which could you not?\"",
+          "why": "Your child uses their own results to say that taste and smell work together, and that much of what we call flavour is really smell.",
+          "good": "\"I mixed up apple and potato when I could not smell.\"",
+          "next": "Explain that when you chew, smells float up the back of the mouth into the nose."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "A taste that is none of the four",
+          "mins": 10,
+          "need": "A sip of warm clear tomato soup or dal water, or a tiny piece of mushroom or cheese",
+          "why": "Your child tastes something savoury that is not sweet, sour, salty or bitter and meets the fifth basic taste, umami.",
+          "steps": [
+            "Give them a sip or a small piece. Ask: \"Is this sweet, sour, salty or bitter?\"",
+            "Most say none, it is just tasty. Explain that a Japanese chemistry professor named this taste umami in 1908, from a soup made with kombu seaweed.",
+            "It took almost a hundred years for other scientists to accept it as a basic taste."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For almost a hundred years many scientists did not accept umami until they found the sensor for it on the tongue. Was it fair to wait for that evidence, or should people's own tasting have been enough?\"",
+          "why": "Kikunae Ikeda of Japan named this taste in 1908 and was right, but others waited for proof. Your child thinks about when to trust your own experience and when to ask for more evidence.",
+          "open": true,
+          "next": "Do not give an answer. Ask what each side would say."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Is chilli a taste?",
+          "mins": 8,
+          "need": "A grain-sized piece of green chilli, a glass of milk or curd",
+          "why": "Your child learns that chilli heat is not picked up by taste buds but by nerves that feel heat and pain.",
+          "steps": [
+            "Place the tiniest piece of green chilli on the tip of the tongue for a second. Have milk or curd ready.",
+            "Ask: \"What do you feel?\" Explain that a chemical in chilli (capsaicin) switches on the nerves that feel heat and pain, so it is closer to touch than taste. Milk and curd help because the chemical dissolves in fat.",
+            "Ask: \"Why does touching your eye after cutting chillies sting?\" The same nerves are in your eyes."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ayurveda names six tastes: sweet, sour, salty, pungent, bitter and astringent. Which does a scientist today say the taste buds sense, and which are really felt by touch and pain nerves?\"",
+          "why": "Your child sees that traditional Indian cooks and healers noticed real differences. Pungent (chilli, ginger) and astringent (raw banana, unripe guava, strong tea) are felt as touch or pain, even though science explains them differently.",
+          "good": "Taste buds: sweet, sour, salty, bitter and umami. Touch and pain: pungent and astringent.",
+          "next": "Point out that both ways of describing food can be useful."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 6,
@@ -299,7 +607,66 @@
         "a white card and a pen",
         "two pencils"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 42",
+      "book": "The book looks at eyesight in people and animals, including the tiger, owl and a mole that finds its way by smell.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the furthest thing you have ever seen?\"",
+          "why": "Your child thinks about how far our eyes can see, from nearby things to the Moon, Sun and stars.",
+          "good": "\"The Moon, the Sun or the stars.\"",
+          "next": "Explain that the light of a far galaxy left it millions of years ago, long before humans like us existed."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees that the pupil changes size by itself to let in more light in the dark and less in the bright."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Find your blind spot",
+          "mins": 10,
+          "need": "A card, pen and ruler",
+          "why": "Your child finds a hole in their own vision and learns that the brain fills it in.",
+          "steps": [
+            "Draw a cross on the left of the card and a dot about 8 cm to the right of it.",
+            "Hold the card at arm's length, cover the left eye and stare at the cross with the right eye.",
+            "Slowly bring the card closer while still staring at the cross. At about 25–30 cm the dot vanishes. Move closer and it returns.",
+            "Explain: at the back of each eye the nerve to the brain leaves, and there are no light-sensing cells there. Ask: \"Why don't we notice this hole when both eyes are open?\" (The two eyes cover for each other and the brain fills in the gap.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Why two eyes?",
+          "mins": 8,
+          "need": "Two pencils",
+          "why": "Your child discovers that two eyes help us judge how far away things are.",
+          "steps": [
+            "Close one eye and try to touch the tips of two pencils together at arm's length, one in each hand.",
+            "Try again with both eyes open. It is much easier.",
+            "Explain that each eye sees from a slightly different place and the brain uses the difference to judge distance."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A tiger and an owl have eyes at the front. A goat and a pigeon have eyes on the sides. Why is it useful for a goat to see behind itself?\"",
+          "why": "Your child learns that eyes at the front are good for judging distance when hunting, while eyes at the sides let an animal watch for danger almost all the way around.",
+          "good": "\"To spot a hunter sneaking up.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A mole has poor eyesight. How does it find its way around?\"",
+          "why": "Your child learns that animals with weak sight use other senses, like smell and touch, to find their way, so no sense is better than another for every living being.",
+          "good": "\"It uses its nose.\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -345,6 +712,45 @@
           "task": "Find a wall in good light with 3 m of clear floor in front of it",
           "when": "night before"
         }
+      ],
+      "pages": "Page 43",
+      "book": "The book has your child make and use an eye test chart and asks about close-up and distance seeing.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a fair test and compares results for each eye and for different people."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How far down the chart could you read? Was it the same for both eyes? Did other people have the same result?\"",
+          "why": "Your child reads their own results and sees that eyes can differ from each other and from person to person.",
+          "next": "Say clearly: our chart is a fun test, not a real one. If anyone struggled to read the middle rows, they should see an eye doctor."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do you need to see things close up? When do you need to see things far away?\"",
+          "why": "Your child links eyesight to real life, such as threading a needle or picking stones from rice, and reading a bus number or catching a cricket ball.",
+          "good": "Close: threading a needle, reading. Far: bus number, board, crossing the road."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do animals that do not see well find out about their world?\"",
+          "why": "Your child learns that other senses can take over: bats use echoes of their own squeaks, earthworms feel vibrations, and snakes smell with their tongues.",
+          "good": "Smell, touch, hearing or feeling vibrations."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Dr V did not discover a new operation. He found a way to do it for millions of people. Is that as important as making a discovery? Why or why not?\"",
+          "why": "Dr Govindappa Venkataswamy of Tamil Nadu founded the Aravind Eye Hospital in Madurai in 1976 with 11 beds, to cure cataract blindness. Poor patients were treated free or cheaply, paid for by those who could pay. Your child thinks about whether organising something so everyone can get it matters as much as inventing it.",
+          "open": true,
+          "next": "Do not give an answer. Explain cataract with a steamed-up glass: looking through it is blurry, like a cloudy lens, and an operation swaps it for a clear one."
+        }
       ]
     },
     {
@@ -389,7 +795,56 @@
         "Learner's Book pages 44–45",
         "the bell, blindfold, spice boxes, tongue table and eye chart from this unit"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with Check your progress questions on pages 44–45.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The animals pictured have a very good sense of smell. Give two reasons why they need it.\"",
+          "why": "Your child uses what they learned about smell to give reasons, such as finding food, sensing danger or finding young.",
+          "good": "Any two: food, danger, enemies, young, a mate."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you carry out a taste test fairly? How could you find out if taste and smell are linked?\"",
+          "why": "Your child plans a fair test: blindfold, clean spoons, separate plates, the same small amount, then repeat with the nose held and compare.",
+          "good": "Same amount, clean spoons, repeat with the nose held."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "need": "The bell, blindfold, spice boxes, tongue table and eye chart",
+          "why": "Your child explains ideas in their own words, which is the best way to make them stay.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent are the student for about 5 minutes.",
+            "They use the real things from the chapter to teach: how two ears find a sound, what skin can feel, how taste and smell work together, how to test eyesight.",
+            "Ask two student questions: \"Why can't you taste food properly with a cold?\" and \"Is it true that you taste sweet only on the tip of your tongue?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which sense would you most hate to lose? Which sense do you think you could get by without?\"",
+          "why": "Your child thinks about what each sense gives us, and that people who lack one sense often find other ways to enjoy and understand the world.",
+          "open": true,
+          "next": "Do not give an answer. Ask what other senses they would lean on."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -399,21 +854,140 @@
       "title": "The five senses",
       "day": 5,
       "sections": [
-        ["A. Senses and body parts", [
-          {"t": "match", "p": "Match each sense to the body part we use.", "pairs": [["Sight", "Eyes"], ["Hearing", "Ears"], ["Smell", "Nose"], ["Taste", "Tongue"], ["Touch", "Skin"]]},
-          {"t": "fill", "p": "A sense is a way of finding out about the ____ around you.", "a": ["world"]},
-          {"t": "mcq", "p": "Which of these makes the quietest sound?", "opts": ["A motorbike", "A man shouting", "A pin dropping", "A radio"], "a": 2}
-        ]],
-        ["B. Hearing and touch", [
-          {"t": "mcq", "p": "In the pointing test, finding the sound was harder with one ear blocked. This shows that:", "opts": ["Two ears help us find where a sound comes from", "We cannot hear with one ear", "Sounds are quieter at night", "The bell was broken"], "a": 0},
-          {"t": "sort", "p": "Sort the touch words.", "items": ["ice cube", "sandpaper", "silk dupatta", "wet tissue", "steel plate", "dry tissue"], "cats": ["Cold", "Rough", "Smooth", "Wet", "Dry"]},
-          {"t": "fill", "p": "Our sense of touch is in all of our ____.", "a": ["skin"]}
-        ]],
-        ["C. Taste and smell", [
-          {"t": "match", "p": "Match each food to its taste.", "pairs": [["Gur", "Sweet"], ["Imli", "Sour"], ["Karela", "Bitter"], ["Salted peanuts", "Salty"]]},
-          {"t": "mcq", "p": "When Ravi had a blocked nose, his dosa tasted of almost nothing. Why?", "opts": ["The dosa was cold", "Taste and smell work together, and he could not smell", "His tongue was asleep", "Dosas have no taste"], "a": 1},
-          {"t": "write", "p": "Why is it useful that rotten food smells bad?", "lines": 2}
-        ]]
+        [
+          "A. Senses and body parts",
+          [
+            {
+              "t": "match",
+              "p": "Match each sense to the body part we use.",
+              "pairs": [
+                [
+                  "Sight",
+                  "Eyes"
+                ],
+                [
+                  "Hearing",
+                  "Ears"
+                ],
+                [
+                  "Smell",
+                  "Nose"
+                ],
+                [
+                  "Taste",
+                  "Tongue"
+                ],
+                [
+                  "Touch",
+                  "Skin"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A sense is a way of finding out about the ____ around you.",
+              "a": [
+                "world"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these makes the quietest sound?",
+              "opts": [
+                "A motorbike",
+                "A man shouting",
+                "A pin dropping",
+                "A radio"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Hearing and touch",
+          [
+            {
+              "t": "mcq",
+              "p": "In the pointing test, finding the sound was harder with one ear blocked. This shows that:",
+              "opts": [
+                "Two ears help us find where a sound comes from",
+                "We cannot hear with one ear",
+                "Sounds are quieter at night",
+                "The bell was broken"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort the touch words.",
+              "items": [
+                "ice cube",
+                "sandpaper",
+                "silk dupatta",
+                "wet tissue",
+                "steel plate",
+                "dry tissue"
+              ],
+              "cats": [
+                "Cold",
+                "Rough",
+                "Smooth",
+                "Wet",
+                "Dry"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Our sense of touch is in all of our ____.",
+              "a": [
+                "skin"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Taste and smell",
+          [
+            {
+              "t": "match",
+              "p": "Match each food to its taste.",
+              "pairs": [
+                [
+                  "Gur",
+                  "Sweet"
+                ],
+                [
+                  "Imli",
+                  "Sour"
+                ],
+                [
+                  "Karela",
+                  "Bitter"
+                ],
+                [
+                  "Salted peanuts",
+                  "Salty"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When Ravi had a blocked nose, his dosa tasted of almost nothing. Why?",
+              "opts": [
+                "The dosa was cold",
+                "Taste and smell work together, and he could not smell",
+                "His tongue was asleep",
+                "Dosas have no taste"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why is it useful that rotten food smells bad?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -422,19 +996,87 @@
       "title": "Senses in new situations",
       "day": 8,
       "sections": [
-        ["A. Which senses?", [
-          {"t": "table", "p": "Which senses do you use in each situation?", "cols": ["Situation", "Senses used"], "rows": 4, "prefill": ["Crossing a busy road", "Choosing a ripe mango at the market", "Finding the light switch in the dark", "Knowing the milk on the stove is boiling over"]},
-          {"t": "write", "p": "A cow has eyes on the sides of its head; a tiger has eyes at the front. Explain how each helps the animal.", "lines": 3}
-        ]],
-        ["B. Animals", [
-          {"t": "sort", "p": "Which sense does each animal rely on most to find food or stay safe?", "items": ["owl hunting a mouse at night", "mole digging underground", "bear finding food far away", "snake flicking its tongue", "eagle spotting a fish from the sky", "rabbit with big ears"], "cats": ["Sight", "Smell", "Hearing"]},
-          {"t": "write", "p": "Police dogs at airports can find things hidden in bags. Which sense do they use, and why are dogs good at it?", "lines": 2}
-        ]],
-        ["C. Eyes", [
-          {"t": "mcq", "p": "When you come out of a dark room into the sun, your pupils:", "opts": ["Get bigger", "Get smaller", "Stay the same", "Change colour"], "a": 1},
-          {"t": "write", "p": "Nani can read the bus number from far away but needs glasses to read the newspaper. What does this tell you about her eyes?", "lines": 2},
-          {"t": "fill", "p": "On our eye test chart, we stood ____ metres away from the wall.", "a": ["3", "three"]}
-        ]]
+        [
+          "A. Which senses?",
+          [
+            {
+              "t": "table",
+              "p": "Which senses do you use in each situation?",
+              "cols": [
+                "Situation",
+                "Senses used"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Crossing a busy road",
+                "Choosing a ripe mango at the market",
+                "Finding the light switch in the dark",
+                "Knowing the milk on the stove is boiling over"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A cow has eyes on the sides of its head; a tiger has eyes at the front. Explain how each helps the animal.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Animals",
+          [
+            {
+              "t": "sort",
+              "p": "Which sense does each animal rely on most to find food or stay safe?",
+              "items": [
+                "owl hunting a mouse at night",
+                "mole digging underground",
+                "bear finding food far away",
+                "snake flicking its tongue",
+                "eagle spotting a fish from the sky",
+                "rabbit with big ears"
+              ],
+              "cats": [
+                "Sight",
+                "Smell",
+                "Hearing"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Police dogs at airports can find things hidden in bags. Which sense do they use, and why are dogs good at it?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Eyes",
+          [
+            {
+              "t": "mcq",
+              "p": "When you come out of a dark room into the sun, your pupils:",
+              "opts": [
+                "Get bigger",
+                "Get smaller",
+                "Stay the same",
+                "Change colour"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Nani can read the bus number from far away but needs glasses to read the newspaper. What does this tell you about her eyes?",
+              "lines": 2
+            },
+            {
+              "t": "fill",
+              "p": "On our eye test chart, we stood ____ metres away from the wall.",
+              "a": [
+                "3",
+                "three"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -443,19 +1085,69 @@
       "title": "Testing senses and testing ideas",
       "day": 8,
       "sections": [
-        ["A. Fair tests", [
-          {"t": "write", "p": "Kiran tests her brother's taste with his nose held, using a big spoon of apple and a tiny crumb of potato. Is this fair? What should she change?", "lines": 3},
-          {"t": "write", "p": "Plan a test to find out whether children or grandparents can hear quieter sounds. What will you change, what will you keep the same, and what will you measure?", "lines": 4}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if you could not feel pain at all? Would that be good or dangerous? Give two reasons.", "lines": 3},
-          {"t": "write", "p": "Chilli feels 'hot' but it is not sensed by taste buds. How could you test whether a person can 'taste' chilli with their nose held?", "lines": 3}
-        ]],
-        ["C. Comparing ideas", [
-          {"t": "match", "p": "Match each idea to what scientists think now.", "pairs": [["The tongue map (sweet only at the tip)", "Rejected: all tastes are sensed all over the tongue"], ["Umami is a basic taste (Ikeda, 1908)", "Accepted: taste buds have umami sensors"], ["Humans have a very poor sense of smell", "Debated: humans may smell better than once thought"]]},
-          {"t": "write", "p": "The tongue map was printed in school books for many years. Your own test on Day 3 showed it was wrong. Why do you think nobody checked it for so long?", "lines": 3},
-          {"t": "write", "p": "Dr Venkataswamy's hospital does many operations at low cost by using a very organised system. Do you think the best science is only discoveries, or also finding ways to help many people? Explain.", "lines": 3}
-        ]]
+        [
+          "A. Fair tests",
+          [
+            {
+              "t": "write",
+              "p": "Kiran tests her brother's taste with his nose held, using a big spoon of apple and a tiny crumb of potato. Is this fair? What should she change?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Plan a test to find out whether children or grandparents can hear quieter sounds. What will you change, what will you keep the same, and what will you measure?",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if you could not feel pain at all? Would that be good or dangerous? Give two reasons.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Chilli feels 'hot' but it is not sensed by taste buds. How could you test whether a person can 'taste' chilli with their nose held?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing ideas",
+          [
+            {
+              "t": "match",
+              "p": "Match each idea to what scientists think now.",
+              "pairs": [
+                [
+                  "The tongue map (sweet only at the tip)",
+                  "Rejected: all tastes are sensed all over the tongue"
+                ],
+                [
+                  "Umami is a basic taste (Ikeda, 1908)",
+                  "Accepted: taste buds have umami sensors"
+                ],
+                [
+                  "Humans have a very poor sense of smell",
+                  "Debated: humans may smell better than once thought"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "The tongue map was printed in school books for many years. Your own test on Day 3 showed it was wrong. Why do you think nobody checked it for so long?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Dr Venkataswamy's hospital does many operations at low cost by using a very organised system. Do you think the best science is only discoveries, or also finding ways to help many people? Explain.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -465,7 +1157,12 @@
       "title": "Pointing at sounds (Activity 4.1a)",
       "day": 1,
       "question": "Can we tell where a sound is coming from without looking? Do we need both ears to do it?",
-      "need": ["a blindfold", "a small bell or two steel spoons", "a stool in the middle of a room", "a results table"],
+      "need": [
+        "a blindfold",
+        "a small bell or two steel spoons",
+        "a stool in the middle of a room",
+        "a results table"
+      ],
       "steps": [
         "Blindfold the listener and sit them on a stool in the middle of the room.",
         "Ring the bell or tap the spoons once from one of 8 places: front, behind, left, right, above the head, low near the floor, front-left, back-right.",
@@ -485,7 +1182,10 @@
       "title": "Where is touch sharpest? The two-point test",
       "day": 2,
       "question": "Are some parts of our skin better at feeling small details than others?",
-      "need": ["a paper clip bent into a U with ends 1 cm apart (or two toothpicks)", "a results table"],
+      "need": [
+        "a paper clip bent into a U with ends 1 cm apart (or two toothpicks)",
+        "a results table"
+      ],
       "steps": [
         "Bend a paper clip so its two ends are about 1 cm apart.",
         "The person being tested closes their eyes.",
@@ -505,7 +1205,13 @@
       "title": "Do you like or dislike this food? Taste with and without smell (Activity 4.2)",
       "day": 4,
       "question": "Does smell help us taste? Can we name foods when we cannot smell them?",
-      "need": ["a blindfold", "5 food samples cut into same-sized pieces on separate plates: apple, raw potato or cucumber, onion, banana, a little pickle or chutney", "clean spoons", "a glass of water for rinsing", "a results table"],
+      "need": [
+        "a blindfold",
+        "5 food samples cut into same-sized pieces on separate plates: apple, raw potato or cucumber, onion, banana, a little pickle or chutney",
+        "clean spoons",
+        "a glass of water for rinsing",
+        "a results table"
+      ],
       "steps": [
         "Cut each food into small pieces of the same size.",
         "Blindfold the taster. They hold their nose firmly.",
@@ -525,7 +1231,11 @@
       "title": "Watch the pupil change",
       "day": 6,
       "question": "What does the black hole in the middle of the eye (the pupil) do in bright light and in the dark?",
-      "need": ["a mirror", "a room that can be made dark, or cupped hands", "a bright light"],
+      "need": [
+        "a mirror",
+        "a room that can be made dark, or cupped hands",
+        "a bright light"
+      ],
       "steps": [
         "In a bright room, look at the pupil (the black centre) in the mirror and draw its size inside the coloured iris.",
         "Sit in the dark, or cup hands over both eyes, for 30 seconds.",
@@ -546,7 +1256,16 @@
       "title": "Touch test (Activity 4.1b)",
       "day": 2,
       "mins": 13,
-      "need": ["a blindfold", "wet and dry tissues", "ice cubes on a steel plate", "sandpaper or pumice", "a wooden spoon", "a plastic box", "a steel tumbler", "optional: coconut shell, silk cloth, jute bag"],
+      "need": [
+        "a blindfold",
+        "wet and dry tissues",
+        "ice cubes on a steel plate",
+        "sandpaper or pumice",
+        "a wooden spoon",
+        "a plastic box",
+        "a steel tumbler",
+        "optional: coconut shell, silk cloth, jute bag"
+      ],
       "steps": [
         "Blindfold your partner.",
         "Give them each item in turn, in any order.",
@@ -561,7 +1280,12 @@
       "title": "Spice box smell game",
       "day": 4,
       "mins": 8,
-      "need": ["6 small covered boxes or katoris", "jeera, elaichi, laung, hing, a slice of ginger, mint or curry leaves", "a blindfold", "a score sheet"],
+      "need": [
+        "6 small covered boxes or katoris",
+        "jeera, elaichi, laung, hing, a slice of ginger, mint or curry leaves",
+        "a blindfold",
+        "a score sheet"
+      ],
       "steps": [
         "Put a pinch of each spice into a separate covered box.",
         "Blindfold the player.",
@@ -576,7 +1300,14 @@
       "title": "Make and use an eye test (Activity 4.3)",
       "day": 7,
       "mins": 16,
-      "need": ["a large sheet of paper", "a thick marker", "a ruler", "a metre ruler or measuring tape", "tape", "a spoon or card to cover one eye"],
+      "need": [
+        "a large sheet of paper",
+        "a thick marker",
+        "a ruler",
+        "a metre ruler or measuring tape",
+        "tape",
+        "a spoon or card to cover one eye"
+      ],
       "steps": [
         "Write rows of letters on the paper, getting smaller: 1 letter 8 cm tall, then rows at 6 cm, 4 cm, 2 cm, 1 cm and 0.5 cm.",
         "Stick the chart on a wall in good light.",
@@ -631,12 +1362,33 @@
     }
   ],
   "check": [
-    {"q": "What are the five senses, and which body part do we use for each?", "a": "Sight (eyes), hearing (ears), smell (nose), taste (tongue), touch (skin)."},
-    {"q": "Why is it easier to tell where a sound comes from with two ears than one?", "a": "The sound reaches one ear slightly sooner and louder than the other, and the brain compares the two ears to work out the direction."},
-    {"q": "Where on your body is your sense of touch, and what can it feel?", "a": "In all of your skin; it feels hot and cold, rough and smooth, wet and dry, pressure and pain. It is sharpest on the fingertips and lips."},
-    {"q": "Name four tastes the tongue can sense, with a food for each.", "a": "Sweet (gur), sour (lemon), salty (salt), bitter (karela); the fifth is umami (tomato, cheese)."},
-    {"q": "Why can't you taste food well when your nose is blocked?", "a": "Taste and smell work together; much of a food's flavour is smell from the food reaching the nose, so without smell only the basic tastes are left."},
-    {"q": "How did we test our eyesight, and how did we make it fair?", "a": "With a chart of letters getting smaller, read from 3 m away, one eye at a time; everyone stood at the same distance, in the same light, with the same chart."},
-    {"q": "Why do tigers and owls have very good eyesight, and how does a mole find its way?", "a": "Tigers and owls need it to hunt prey; a mole has poor eyesight and uses its nose (smell) and touch instead."}
+    {
+      "q": "What are the five senses, and which body part do we use for each?",
+      "a": "Sight (eyes), hearing (ears), smell (nose), taste (tongue), touch (skin)."
+    },
+    {
+      "q": "Why is it easier to tell where a sound comes from with two ears than one?",
+      "a": "The sound reaches one ear slightly sooner and louder than the other, and the brain compares the two ears to work out the direction."
+    },
+    {
+      "q": "Where on your body is your sense of touch, and what can it feel?",
+      "a": "In all of your skin; it feels hot and cold, rough and smooth, wet and dry, pressure and pain. It is sharpest on the fingertips and lips."
+    },
+    {
+      "q": "Name four tastes the tongue can sense, with a food for each.",
+      "a": "Sweet (gur), sour (lemon), salty (salt), bitter (karela); the fifth is umami (tomato, cheese)."
+    },
+    {
+      "q": "Why can't you taste food well when your nose is blocked?",
+      "a": "Taste and smell work together; much of a food's flavour is smell from the food reaching the nose, so without smell only the basic tastes are left."
+    },
+    {
+      "q": "How did we test our eyesight, and how did we make it fair?",
+      "a": "With a chart of letters getting smaller, read from 3 m away, one eye at a time; everyone stood at the same distance, in the same light, with the same chart."
+    },
+    {
+      "q": "Why do tigers and owls have very good eyesight, and how does a mole find its way?",
+      "a": "Tigers and owls need it to hunt prey; a mole has poor eyesight and uses its nose (smell) and touch instead."
+    }
   ]
 }

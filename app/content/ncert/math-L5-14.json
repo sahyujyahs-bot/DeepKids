@@ -6,7 +6,7 @@
   "n": 14,
   "title": "Maps and Locations",
   "source": "NCERT Maths Mela, Class 5, Chapter 14 (pages 171–178)",
-  "summary": "Your child finds east, west, north and south by facing the rising Sun, describes the position of things in a room and on a street map, follows a school bus route and a metro route, and gives directions with turns. They read an ant's path on a grid and find animals on a zoo grid by two numbers, an east number first and a north number second. The big ideas: directions are agreed by people but come from the Sun and the Earth, and two numbers can say where any point is.",
+  "summary": "The book teaches how to find east, west, north and south by facing the rising Sun, and how to describe where things are on maps of a camp, a room, a street and a metro. Your child follows a bus route with turns, makes a treasure map with a key, follows an ant on a grid, and finds animals on a zoo grid with two numbers, east first and north second.",
   "goals": [
     "By the end your child can find east, west, north and south by facing the rising Sun.",
     "By the end your child can say which hand points to which direction and what direction they face after a turn.",
@@ -85,6 +85,63 @@
         "Textbook page 171",
         "index cards",
         "paper and pencil"
+      ],
+      "pages": "Page 171",
+      "book": "A story of Siberian cranes at Bharatpur and a rhyme about four little chicks lead to finding the four directions by facing the rising Sun.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"From which side of our house do you see the Sun come up? Where does it go down?\"",
+          "why": "Your child connects directions to what they see every day.",
+          "good": "They point to the side the Sun rises and the side it sets.",
+          "next": "Write \"rising\" and \"setting\" on a card. Say that people everywhere have used the Sun to know directions."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Be Manu: face the rising Sun",
+          "mins": 15,
+          "why": "Your child learns which hand points to which direction, by standing and turning.",
+          "steps": [
+            "Go outside early in the morning if you can, or use a drawing. Stand with your child facing the direction where the Sun rises.",
+            "Say: \"This direction is east.\" Ask: \"Which hand points in which direction?\" The left hand points north and the right hand points south. Behind you is west.",
+            "Fill in the blanks on page 171 and answer \"which way is west?\"",
+            "Say honestly that the Sun rises exactly in the east on only two days of the year. On other days it rises a little north or south of east, but east is still a good first guide."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our four directions in our own words",
+          "mins": 10,
+          "need": "Card",
+          "why": "Your child learns the Sanskrit and Hindi names of the directions, and why dakshin also means the right hand.",
+          "steps": [
+            "Write the four directions on a card with the names: purva or poorab (east), paschim (west), uttar (north), dakshin (south).",
+            "Say: \"Dakshin also means the right hand side, because when you face the rising Sun in the east, south is on your right.\"",
+            "Ask: \"What do you call the south of India? Which cities are in the south?\" (Chennai, Kochi, Madurai, Bengaluru)",
+            "Ask your child to stick the card on a wall for the week."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do birds know where to go when they fly so far?\"",
+          "why": "Nobody knows everything yet. Scientists think birds use the Sun, the stars, landmarks and the Earth's magnetic field. Your child learns that a big question can be open.",
+          "good": "Ideas about the Sun, stars or landmarks.",
+          "next": "Do not give an answer. Tell the cranes' story: the Siberian cranes visited Bharatpur in winter in earlier years, but have not been seen there for many years, a sad story for a bird in danger.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a top of the map? Who decided north goes up?\"",
+          "why": "Maps usually put north at the top, but that is a choice people made, and other maps have put other directions up. Your child learns that the top of a map is chosen.",
+          "good": "\"People decided.\"",
+          "next": "Look at a map with a north arrow on it. Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -123,6 +180,61 @@
         "colour pencils",
         "paper",
         "Worksheet 1"
+      ],
+      "pages": "Page 172",
+      "book": "A bird-watching camp map and a room map ask you to read clues and give directions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bird watching camp",
+          "mins": 15,
+          "why": "Your child reads clues about direction on a map and draws a north arrow.",
+          "steps": [
+            "Look at the camp map on page 172 with the road, lake and tents. Read the four clues one at a time and colour the tents.",
+            "Each time ask: \"Which way is the lake from this tent? Is the tent to the west of the road?\"",
+            "Draw an N arrow. Ask for the direction of each tent from the lake. Then draw a tent to the east of the lake, as the page asks.",
+            "If stuck, say: \"On a map, north is at the top, east on the right, west on the left and south at the bottom, unless the map shows an arrow that says otherwise.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Map of a room",
+          "mins": 12,
+          "why": "Your child describes where things are from a person in the middle of a room.",
+          "steps": [
+            "Look at the picture of the room on page 172. The girl stands in the middle.",
+            "Write the direction of the window, bed, cupboard and bedside table in relation to her.",
+            "Ask: \"If the girl turns to face the window, which hand is toward the bed?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a compass rose",
+          "mins": 8,
+          "need": "Paper, pencil",
+          "why": "Your child learns the in-between directions.",
+          "steps": [
+            "On paper draw a plus sign. Write N at the top, S at the bottom, E on the right and W on the left. Mark where the Sun rises and sets.",
+            "Ask: \"What would be between north and east?\" People call it north-east. Such directions are in between."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the Earth turned the other way, which way would the Sun rise?\"",
+          "why": "Your child learns that east and west come from the Sun and the Earth, even though people chose the names.",
+          "good": "\"The other way.\"",
+          "next": "Use a ball and a torch in a dark room. Do not give an answer first.",
+          "open": true
+        }
       ]
     },
     {
@@ -159,6 +271,66 @@
         "Textbook page 173",
         "paper",
         "pencil and colours"
+      ],
+      "pages": "Page 173",
+      "book": "You draw a plan of your room with a direction arrow and fill a table of what lies east, west, north and south.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw my room",
+          "mins": 20,
+          "need": "Paper, pencil",
+          "why": "Your child draws a plan from above and uses directions to place things.",
+          "steps": [
+            "Ask your child to stand in the middle of their room, facing east, and draw a plan from above, as if a bird were looking down.",
+            "Put the bed, door, window, cupboard and other things where they are. Draw the direction arrow N on the plan.",
+            "Fill the table: what is to the east, west, north and south. Check the answers by pointing.",
+            "If the room has a doorway in a different direction, mark it with a gap in the wall."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I stand at the door and face the window, which direction am I facing? Now I turn right. Which way?\"",
+          "why": "Your child works out which way they face after a turn.",
+          "good": "\"East, then south.\"",
+          "next": "Play Simon says: \"Face east. Now turn left. Which way do you face?\" (north). Keep going for several turns."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find north in the house",
+          "mins": 8,
+          "need": "Paper arrow",
+          "why": "Your child finds north with the morning Sun and uses it for a real choice.",
+          "steps": [
+            "On a sunny morning find north with the rising Sun and put a small paper arrow on the wall or floor.",
+            "Ask: \"If we want to dry papad where the sun is strongest at noon, which side of the house is best?\" For much of the year in most of India the noon Sun is in the south part of the sky, but check on your own day.",
+            "Say that farmers and builders have used this for ages."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mark a friend's house",
+          "mins": 7,
+          "need": "Paper",
+          "why": "Your child places a house on a street using compass directions.",
+          "steps": [
+            "Draw a simple map of your street with two houses on each side.",
+            "Ask your child to write \"north\" on one side of the street, then say where the neighbour's house is from yours.",
+            "Write down one sentence: \"The temple is to the ____ of our house.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a farmer want to know which way the sun comes from?\"",
+          "why": "Farmers choose where to grow crops, dry grain and put a house by using the Sun's path. Your child links directions to people's work.",
+          "good": "\"To know where it is sunny.\"",
+          "open": true
+        }
       ]
     },
     {
@@ -195,6 +367,59 @@
         "Textbook pages 173–174",
         "a finger and pencil",
         "paper"
+      ],
+      "pages": "Pages 173-174",
+      "book": "A letter about a school bus trip, and a street map with a dotted bus route, ask you to fill in directions and turns.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the bus start? Which way does it go first?\"",
+          "why": "Your child traces the bus route with a finger and says the direction of each part.",
+          "when": "Page 173, zoo trip letter",
+          "good": "\"It starts at the school and goes north.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bus route",
+          "mins": 20,
+          "why": "Your child works out the direction after each turn.",
+          "steps": [
+            "Do the Bus Route on page 174. Read each blank: the bus goes north and turns right on a road. Ask: \"If the bus goes north and turns right, which way is it now going?\" (east)",
+            "Fill the road names and directions in the blanks, then the second stop with a left or right turn.",
+            "Then answer (a) to (e): who lives east of Jaideep's house, mark the route from Ravi's house to the park, which stop is closer to Lali's house, trace Golu's route to the nearest stop, and which way Prem walks to reach Stop 2.",
+            "Ask for the direction at every step, not just the name of the road."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the bus need to know east and west, or is left and right enough?\"",
+          "why": "Your child learns that left and right depend on which way you face, but east and west do not change.",
+          "good": "\"Both. A driver needs both.\"",
+          "next": "Say: \"If a bus goes north, then right is east. If it goes south, then right is west.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Give directions to a place",
+          "mins": 7,
+          "why": "Your child gives clear directions with both turns and compass directions.",
+          "steps": [
+            "Ask your child to give you directions from your front door to a nearby shop, using at least three directions with both turn left or right and a compass direction.",
+            "Walk it, or imagine it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A visitor does not know the lanes near your home. Which is easier for them: compass directions or 'turn left at the tea stall'? Why?\"",
+          "why": "Both help in different ways. People who are new to a place often use landmarks, and a map reader uses directions. Your child sees that people give directions in different ways.",
+          "good": "\"Landmarks are easier. Directions are exact.\"",
+          "next": "Do not give an answer. Try both with a real visitor.",
+          "open": true
+        }
       ]
     },
     {
@@ -232,6 +457,66 @@
         "Textbook pages 175–176",
         "paper and pencil",
         "a small object to hide"
+      ],
+      "pages": "Pages 175-176",
+      "book": "A metro map of Delhi shows routes between two stations, and a Let Us Do task asks you to make a map with hidden things.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the metro map",
+          "mins": 13,
+          "why": "Your child learns to read a map key and to follow lines.",
+          "steps": [
+            "Read page 175: the children get off the bus at the Qutb Minar metro station and take the metro to the Supreme Court station.",
+            "Look at the key to the symbols and say what the coloured lines show (different routes).",
+            "Mark Qutb Minar on the Yellow Line and Supreme Court on the Blue Line.",
+            "Note that metro maps do not show real distances. They show the order of stations and how lines meet."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Trace routes",
+          "mins": 12,
+          "why": "Your child compares two routes between the same stations.",
+          "steps": [
+            "Do (a) to (d) on page 176. Trace two different routes between the two stations.",
+            "Check Lali's idea: Yellow Line, change at Hauz Khas to the Magenta Line, and then find which station to change again.",
+            "Count the stations on each route and say which has the fewest.",
+            "Use the map in the book to count, because lines and stations may change over time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the fewest stations always the best route? What else matters?\"",
+          "why": "Your child learns that the best route depends on more than counting stations.",
+          "good": "Changing lines, waiting time, price."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a map of a place at home or school with a key and hidden objects."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen to your treasure map without the key?\"",
+          "why": "Your child learns that a key tells the reader what the symbols mean.",
+          "good": "\"No one could know what the symbols mean.\"",
+          "next": "Say: \"A key is a promise between the map-maker and the reader.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who draws the maps we use, and who decides what goes on them?\"",
+          "why": "A map shows what its maker thinks matters, and leaves out the rest. Your child learns to ask who made a map and why.",
+          "good": "\"The mapmaker. They choose what to show.\"",
+          "next": "Compare two maps of the same place if you can. Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -271,6 +556,64 @@
         "squared paper",
         "a magnetic compass or phone compass app (optional)",
         "colour pencils"
+      ],
+      "pages": "Pages 177-178",
+      "book": "An ant walks a grid to the sugar, bread and apple, and a zoo map shows how two numbers say where a point is.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The ant and the anthill",
+          "mins": 14,
+          "why": "Your child follows a path on a grid and writes the direction after each step.",
+          "steps": [
+            "Do the ant problem on page 177. The ant can only walk along dotted lines, and each square is 1 cm.",
+            "Read each question and ask your child to trace the path with a finger: the laddoos are 2 cm east. Find the sugar, the bread and the apple by counting squares and writing the direction after each leg.",
+            "Ask for another route to the apple and ask which one is shortest (the one with the fewest cm).",
+            "Note that the shortest route on the grid can be several."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find animals on the zoo grid",
+          "mins": 13,
+          "why": "Your child reads a point as two numbers and learns that the order matters.",
+          "steps": [
+            "Read page 178. To reach the panda we start at 0, move one step east and then one step north: (1, 1). The tortoise is at (4, 1): 4 east, 1 north.",
+            "Say: \"We always write east first, then north.\" Ask what is at (1, 4).",
+            "Do questions 1 to 3 with the map: read the animals at (11,11), (2,6), (6,4), (3,10), (11,3) and (10,9); find the positions of the lion, elephant, tortoise, deer, panda and crocodile; place coloured dots."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are (2,6) and (6,2) the same place?\"",
+          "why": "Your child learns that the order of the two numbers matters.",
+          "good": "\"No. One is 2 east and 6 north. The other is 6 east and 2 north.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child tries to walk to a goal using landmarks and then a compass, as a bird might."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Describe where your bed is in your room with two numbers: how many steps east and how many steps north of the door?\"",
+          "why": "Your child uses coordinates to place something in their own room.",
+          "good": "\"3 steps east, 2 north.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In a map grid, why must (3, 5) and (5, 3) be different places? What if everyone chose to write north first, then east: would the maths change?\"",
+          "why": "René Descartes (1596-1650) showed in a book of 1637 how to describe a point on a page with two numbers. A story says the idea came from watching a fly on the ceiling, but this is only a legend. Your child sees that the order is an agreement, and that the idea works either way if everyone agrees.",
+          "good": "\"The places would be the same. Only the writing would change.\"",
+          "next": "Do not give an answer first. Ask them to try it.",
+          "open": true
+        }
       ]
     },
     {
@@ -309,6 +652,56 @@
         "Worksheets 2 and 3",
         "squared paper",
         "pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "A review part with two worksheets, a check and teaching back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act out turns",
+          "mins": 8,
+          "why": "Your child learns turns by standing and turning, which checks the written answers.",
+          "steps": [
+            "Ask your child to stand and face a direction. Call out turns: \"Turn right.\" \"Turn left.\" \"Turn around.\"",
+            "After each, ask: \"Which direction are you facing now?\" Let them point."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you find the four directions using the morning Sun?\"",
+          "why": "Your child teaches the main idea of the chapter, which helps it stay.",
+          "good": "\"Face the rising Sun. That is east. Left hand is north, right hand is south, behind is west.\"",
+          "next": "Ask them to point to the directions in the room while they answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you describe the way from the front door to a shop?\"",
+          "why": "Your child puts directions and turns together.",
+          "good": "A route with turns and compass directions.",
+          "next": "Accept clear words such as \"3 east, 2 south\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do people on the other side of the Earth see the Sun rise in the same direction?\"",
+          "why": "Because the Earth turns the same way for everyone, the Sun comes up in about the east almost everywhere, though near the poles it behaves very differently. Your child learns that east comes from the way the Earth turns.",
+          "good": "They guess and give a reason.",
+          "next": "Use a ball and a torch in a dark room. Do not give an answer first.",
+          "open": true
+        }
       ]
     }
   ],

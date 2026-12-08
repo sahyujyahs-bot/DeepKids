@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Working with numbers to 100",
   "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 5 'Working with numbers to 100' (pages 79-100). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
-  "summary": "Your child builds the facts that make calculating quick: pairs that make 10, adding and subtracting to 20, tens and ones to 100, and then equal groups, arrays, sharing and grouping. They test whether the order matters, find fact families, and meet legs in groups and the book Lilavati. The big ideas: adding and multiplying work in any order but taking away does not, and every operation can be undone by another.",
+  "summary": "Your child builds the facts that make calculating quick: pairs that make 10, adding and subtracting to 20, tens and ones to 100, and then equal groups, arrays, sharing and grouping. They test whether the order matters, find fact families, and meet legs in groups and the book Lilavati.",
   "goals": [
     "By the end your child can say pairs that make 10 and add and subtract within 20.",
     "By the end your child can add and subtract tens, and two-digit numbers with ones, up to 100.",
@@ -89,6 +89,55 @@
         "10 beans, 2 bowls",
         "number cards 0–10 (two sets)",
         "paper and pencil"
+      ],
+      "pages": "Pages 79–80",
+      "book": "The book opens the unit with questions about number pairs and starts adding facts.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Fold down some fingers. How many are up and how many are down? What do they make together?\"",
+          "when": "Hold up both hands.",
+          "why": "Your child sees the pairs that make 10, called number bonds, using their own hands.",
+          "good": "\"3 and 7 make 10.\"",
+          "next": "Do 6 and 4, 5 and 5, 9 and 1. Ask which pair is a double."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bonds with beans",
+          "mins": 12,
+          "need": "10 beans, two bowls",
+          "why": "Your child finds all the ways to split 10 and sees the pattern.",
+          "steps": [
+            "Give 10 beans and two bowls.",
+            "Ask your child to split the beans between the bowls in every way and write each pair: 0+10, 1+9, 2+8 and so on to 10+0.",
+            "Ask: how many pairs? 11. Do you see a pattern? One goes up as the other goes down.",
+            "Ask: is 3+7 the same as 7+3? Yes."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bond snap",
+          "mins": 7,
+          "why": "Your child recalls pairs that make 10 quickly in a game.",
+          "steps": [
+            "Make cards with 0 to 10, two sets, and deal them out.",
+            "Each player turns over a card at the same time.",
+            "If two cards make 10, call Ten! and take the pile.",
+            "Ask the winner: how did you know so fast?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is 10 so special? Why do we count in tens and not in sevens or twelves?\"",
+          "why": "Many people count in tens, perhaps because we have ten fingers. Some peoples in the past used other bases, such as twelve or sixty. Your child sees that counting in tens is a choice, not the only way, so do not give an answer.",
+          "good": "\"Because we have ten fingers.\"",
+          "next": "Say: people in different places have counted in different ways.",
+          "open": true
+        }
       ]
     },
     {
@@ -125,6 +174,48 @@
         "Textbook pages 81–83",
         "20 beans",
         "paper and pencil"
+      ],
+      "pages": "Pages 81–83",
+      "book": "The book teaches adding to 20, and your child explains their own trick.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Double 3? Double 7? How can doubles help with 6 + 7?\"",
+          "why": "Your child uses a double and adds or takes one, a quick trick for near doubles.",
+          "good": "\"6+6 is 12, and one more is 13.\"",
+          "next": "Do doubles 1 to 10 quickly."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make ten, then add",
+          "mins": 13,
+          "why": "Your child fills up to 10 first and adds the rest, which makes adding to 20 quick.",
+          "steps": [
+            "Show 8 + 5 with beans.",
+            "Ask: how can you make ten first? Take 2 from the 5 to make 10 with the 8, and 3 are left: 13.",
+            "Do 9 + 6, 7 + 8, 6 + 9 and 8 + 7 the same way.",
+            "Ask your child to draw the moving of beans. If stuck, say: which number is close to ten? Fill it up."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 8 + 5 the same as 5 + 8? Try it with beans.\"",
+          "why": "Your child learns that adding in any order gives the same answer.",
+          "good": "\"Yes, both are 13.\"",
+          "next": "Say: we will meet a rule that is not like this: subtraction."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a number that does not give the same answer when you add in a different order?\"",
+          "why": "Adding always works either way round. Your child asks whether any case breaks the rule, which is how mathematicians test an idea.",
+          "good": "\"I could not find one.\"",
+          "next": "Say: checking a few examples does not prove it, but it makes us trust it.",
+          "open": true
+        }
       ]
     },
     {
@@ -162,6 +253,46 @@
         "Textbook pages 84–86",
         "beans",
         "Worksheet 1"
+      ],
+      "pages": "Pages 84–86",
+      "book": "The book teaches subtraction, with a bar or number line your child can draw beside it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 15 take away 6? How can we find out?\"",
+          "when": "Show both ways.",
+          "why": "Your child learns two ways, counting back and counting up, and chooses the one that suits the numbers.",
+          "good": "\"Count back 6 from 15.\" Or: \"Count up from 6 to 15, 9 steps.\"",
+          "next": "Say: both are right."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fact families",
+          "mins": 12,
+          "why": "Your child sees how addition and subtraction go together with three numbers.",
+          "steps": [
+            "Draw a house with three numbers: 6, 7 and 13.",
+            "Ask your child to write four sums: 6+7=13, 7+6=13, 13−6=7, 13−7=6.",
+            "Do it for 8, 9, 17.",
+            "Ask: is 13 − 7 the same as 7 − 13? No."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can we add in any order but not take away in any order?\"",
+          "why": "Adding two groups gives the same total either way round. Taking away depends on which one you start with, because you cannot take 13 from 7 with these numbers.",
+          "good": "\"You cannot take a big number from a small one.\"",
+          "next": "Show it with beans.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -199,6 +330,42 @@
         "Textbook pages 87–89",
         "hundred square",
         "soft ball or paper and pencil for the scoreboard"
+      ],
+      "pages": "Pages 87–89",
+      "book": "The book adds and subtracts tens, and your child says each sum aloud first.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put a counter on 30. What is 30 + 40? What is 80 − 30?\"",
+          "when": "Use the hundred square.",
+          "why": "Your child moves along the hundred square to see that tens add like ones.",
+          "good": "\"70. 50.\"",
+          "next": "Say: 3 tens + 4 tens = 7 tens."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child keeps the score of a cricket match and adds runs to a total within 100."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 40 + 30 easier or harder than 4 + 3? Why?\"",
+          "why": "Your child sees that the same sum in tens is just as easy.",
+          "good": "\"The same. It is 7 tens.\"",
+          "next": "Say: tens are a unit we chose, so we can add them like ones."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we write 38 as 3 and 8? Who first wrote numbers this way?\"",
+          "why": "Our way of writing numbers, with a place for tens and a place for ones, grew in India and was carried across the world. Your child sees that something we use daily came from Indian thinkers.",
+          "good": "\"I do not know.\"",
+          "next": "Say: Indian mathematicians gave the world the zero and the place-value way of writing numbers.",
+          "open": true
+        }
       ]
     },
     {
@@ -235,6 +402,51 @@
         "Textbook pages 90–91",
         "paper for number lines",
         "beans, bundles"
+      ],
+      "pages": "Pages 90–91",
+      "book": "The book teaches bridging ten, and your child says how they did each sum.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How far is 38 from 40? How far is 57 from 60?\"",
+          "when": "Say it as a quick game.",
+          "why": "Your child finds the gap to the next ten, a stepping stone for adding.",
+          "good": "\"2. 3.\"",
+          "next": "Do five more."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jump over the ten",
+          "mins": 13,
+          "why": "Your child splits a number to land on a ten and adds or subtracts without counting one by one.",
+          "steps": [
+            "Draw a number line from 30 to 50.",
+            "Do 38 + 5: jump 2 to 40, then 3 more to 43. Ask: why split the 5 into 2 and 3? To land on 40 first.",
+            "Do 47 + 6, 59 + 4, 65 + 8.",
+            "Subtract: 42 − 5. Jump back 2 to 40, then 3 more to 37.",
+            "Show it with beans: 38 is 3 tens and 8 ones, and adding 5 makes 13 ones, which is 1 ten and 3 ones, so 4 tens and 3 ones."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did anyone get 43 a different way? Can you find another road to the same answer?\"",
+          "why": "There is more than one way to get to the right answer, such as 38 + 2 + 3 or 40 + 3. Your child sees that many methods are valid.",
+          "good": "\"38 + 2 + 3.\" Or: \"40 + 3.\"",
+          "next": "Say: different roads, same place.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you count on your fingers, is that cheating?\"",
+          "why": "Counting on fingers is honest and many people do it, and it can lead to quicker methods. Your child sees that every method is a way of thinking.",
+          "good": "Any answer with a reason.",
+          "next": "Praise the honesty and show the number line as a quicker way.",
+          "open": true
+        }
       ]
     },
     {
@@ -271,6 +483,45 @@
       "need": [
         "Textbook pages 92–93",
         "Worksheet 2"
+      ],
+      "pages": "Pages 92–93",
+      "book": "The book has mixed adding and subtracting stories, and your child decides if there will be more or less before choosing the sum.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I think of a number, add 10, and get 45. What was it?\"",
+          "why": "Your child learns that subtracting undoes adding by going backwards.",
+          "good": "\"35.\"",
+          "next": "Do three more."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check by turning round",
+          "mins": 10,
+          "why": "Your child checks a sum by doing the opposite sum, and catches mistakes.",
+          "steps": [
+            "Give 56 − 20 = 36. Ask: how can we check? 36 + 20 = 56.",
+            "Do 43 + 30 = 73 and 91 − 7 = 84.",
+            "Ask your child to make a mistake on purpose, like 52 + 30 = 72, for you to check.",
+            "Show how the mistake appears: 72 − 30 = 42, not 52."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you do when your answer feels wrong? Is a wrong answer a bad thing?\"",
+          "why": "Mathematicians make many mistakes and find them by checking. Your child learns that checking is part of maths.",
+          "good": "\"I check it again.\"",
+          "next": "Say: a mistake you find is a mistake you fixed.",
+          "open": true
+        }
       ]
     },
     {
@@ -308,6 +559,42 @@
         "Textbook pages 94–95",
         "30 beans on a tray",
         "paper and pencil"
+      ],
+      "pages": "Pages 94–95",
+      "book": "The book teaches equal groups and arrays, and your child says each as rows of or groups of.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many wheels on 3 bicycles? On 4 autos?\"",
+          "why": "Your child sees that adding the same number again and again is the start of multiplying. Autos have 3 wheels.",
+          "good": "\"6 wheels. 12 wheels.\"",
+          "next": "Let them draw groups and count: 2+2+2=6 and 3+3+3+3=12."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes an array, turns it round, and tests whether the order matters in multiplying, adding and subtracting."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many dots or idlis in each row? How many rows? How many in all?\"",
+          "when": "Look at a kolam grid or a tray of idlis.",
+          "why": "Your child finds arrays in a kolam grid or a tray of idlis.",
+          "good": "\"4 in a row, 3 rows, 12 in all.\"",
+          "next": "Show the sign × and say it as times."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If 3 × 4 and 4 × 3 are the same for the numbers we tried, are they the same for all numbers?\"",
+          "why": "Checking a few examples does not prove it for all numbers. Mathematicians prove it with a picture of an array turned round that works for every array.",
+          "good": "\"I think so, but I only tried a few.\"",
+          "next": "Say: trying a few is a good start, and proving is the next step.",
+          "open": true
+        }
       ]
     },
     {
@@ -345,6 +632,46 @@
         "Textbook pages 96–97",
         "hundred square",
         "paper and pencil"
+      ],
+      "pages": "Pages 96–97",
+      "book": "The book teaches the 2, 5 and 10 times tables, in order.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count in 2s to 20, in 5s to 50 and in 10s to 100. What do you notice about the numbers you land on for 5s?\"",
+          "when": "Use the hundred square.",
+          "why": "Your child links counting in steps to times tables and spots the pattern in the 5s.",
+          "good": "\"They end in 0 or 5.\"",
+          "next": "Shade the numbers on the hundred square."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write the tables",
+          "mins": 12,
+          "why": "Your child writes the 2s, 5s and 10s as multiplication and finds that 10s are easiest.",
+          "steps": [
+            "Write 1×2=2, 2×2=4 up to 10×2=20. Do the same for 5 and 10.",
+            "Ask: what is 6 × 5? 30.",
+            "Ask: is 7 × 10 easier or harder than 7 × 2? Why? 7 tens make 70.",
+            "If stuck, count on the hundred square."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child works out the legs of humans, dogs, hens, ants and spiders in groups."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are spiders insects? How can you tell?\"",
+          "why": "Insects have six legs and spiders have eight, so spiders are not insects. Your child sees that living beings are sorted by clear rules, as in the Carroll diagrams.",
+          "good": "\"No, spiders have eight legs.\"",
+          "next": "Say: sorting beings by a rule is how scientists tell groups apart."
+        }
       ]
     },
     {
@@ -382,6 +709,45 @@
         "Textbook pages 98–99",
         "20 clay balls or beans",
         "bowls or cups for boxes"
+      ],
+      "pages": "Pages 98–99",
+      "book": "The book teaches division, and your child draws a picture before writing the sum.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Share these 12 beans fairly among 3 people. What if there are 4 people?\"",
+          "why": "Your child sees that sharing equally is dividing.",
+          "good": "\"4 each. 3 each.\"",
+          "next": "Deal one bean at a time."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child shares 20 laddoos among friends and in boxes to see that division is both sharing and grouping."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Division is undoing multiplying",
+          "mins": 5,
+          "why": "Your child sees that multiplication and division are a fact family, like adding and taking away.",
+          "steps": [
+            "Write 4 × 5 = 20.",
+            "Ask your child to write two division sums: 20 ÷ 5 = 4 and 20 ÷ 4 = 5.",
+            "Ask: why can we do that? They are a fact family."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if you share 14 laddoos among 4 and some are left? What should we do with the left over?\"",
+          "why": "Some left over is called a remainder. People can cut it, give it away or keep it, which is a choice. Your child sees that sharing involves more than numbers, so do not give an answer.",
+          "good": "Any answer with a reason.",
+          "next": "Say: we talk about remainders more later.",
+          "open": true
+        }
       ]
     },
     {
@@ -420,6 +786,47 @@
         "Textbook page 100",
         "paper and pencil",
         "Worksheet 3"
+      ],
+      "pages": "Page 100",
+      "book": "The book's last page has an investigation, and the problems here come from the book Lilavati.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 6+7, 14−8, double 9, 3×5, 10×4 and 12÷2? Which was hardest, and how did you work it out?\"",
+          "why": "Your child practises the unit mentally and explains their method, not just the answer.",
+          "good": "\"13, 6, 18, 15, 40, 6.\"",
+          "next": "Let them give the method."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears about Bhaskaracharya's book Lilavati, which put sums into stories."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A peacock has 7 feathers in each of 3 bunches. How many feathers? Can you turn a story from your day into a sum?\"",
+          "why": "Problems in story form were part of maths long ago and still are. Your child sees that maths is hiding in everyday things.",
+          "good": "\"3 × 7 = 21.\"",
+          "next": "Ask them to make up a story for 4 × 5.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a teacher put sums into stories and verse?\"",
+          "why": "Tradition says Lilavati is named after Bhaskaracharya's daughter, but historians have no proof of the story. Your child sees that stories can make sums easier to remember, so do not give an answer.",
+          "good": "Any idea with a reason.",
+          "next": "Say: we do not know for sure who Lilavati was.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
       ]
     },
     {
@@ -456,6 +863,56 @@
         "a dice",
         "number cards",
         "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The games below give mixed practice with adding, subtracting, times and sharing.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Race to 100",
+          "mins": 12,
+          "why": "Your child adds and subtracts to reach a target and sees which is harder.",
+          "steps": [
+            "Play with a dice and two players.",
+            "Each roll, add the number to your running total. First to reach 100 or past it wins.",
+            "Play again, subtracting from 100 to reach 0.",
+            "Ask: which was harder? Why? Let your child do all the adding."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Times table bingo",
+          "mins": 12,
+          "why": "Your child recalls the 2, 5 and 10 times tables quickly.",
+          "steps": [
+            "Make a 3 by 3 grid with numbers from the tables, such as 6, 10, 15, 20, 25, 30, 40, 50, 18.",
+            "Call out sums such as 5×4 or 10×3. If the answer is on your grid, cover it.",
+            "First to cover a line wins. Swap and let your child be the caller."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spot the mistake",
+          "mins": 6,
+          "why": "Your child finds the error in a wrong sum and says how they know.",
+          "steps": [
+            "Write four wrong sums: 34 + 20 = 44; 56 − 10 = 66; 5 × 3 = 8; 12 ÷ 2 = 24.",
+            "Ask: how can you tell it is wrong?",
+            "Praise the checking, not just the correcting."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you do when your answer feels wrong?\"",
+          "why": "Mathematicians make many mistakes and find them by checking. Your child learns that checking is part of maths.",
+          "good": "\"I check it again.\"",
+          "next": "Say: mistakes are friends.",
+          "open": true
+        }
       ]
     },
     {
@@ -491,6 +948,39 @@
       "need": [
         "Check questions",
         "beans"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review; here your child teaches it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 7 + 3, 8 + 6, 15 − 7, 40 + 30, 76 − 20, 38 + 5, 4 × 5, 3 × 10 and 20 ÷ 5?\"",
+          "why": "Your child pulls together every skill of the unit and can use beans or fingers if needed.",
+          "good": "\"10, 14, 8, 70, 56, 43, 20, 30, 4.\"",
+          "next": "Let them try without beans next time."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child explains the method in their own words, which shows what they understood.",
+          "steps": [
+            "Ask your child to teach you, a toy or a sibling how to do 38 + 5 with a number line.",
+            "Ask them to show how to check it by turning it round.",
+            "Ask: what would you say to someone who says subtraction works in any order?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are there patterns in the prime numbers that nobody has found yet?\"",
+          "why": "Mathematicians still ask questions about the way numbers multiply, and some are unsolved. Your child sees that children can ask them too.",
+          "good": "Any idea with a reason.",
+          "next": "Say: some of these questions have no answer yet.",
+          "open": true
+        }
       ]
     }
   ],

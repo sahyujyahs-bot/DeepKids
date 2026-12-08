@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Living in Harmony",
   "source": "NCERT Our Wondrous World, Class 3, Unit 2, Chapter 6 (pages 72–83), Reprint 2026-27",
-  "summary": "We share our homes and surroundings with many animals and plants: some we invite and care for, some just move in. Through Shambhu and the mango tree, your child learns how animals and plants help each other (a monkey drops a mango seed, a squirrel buries nuts) and how we depend on plants for food, medicine, fibre, wood, shade and fresh air, and on animals for milk and company. They get to know one animal closely, test which food ants like best, talk to their plant friend, count legs from two to eight, and hear the true story of Valparai's children welcoming the Grey Wagtails. Along the way they meet people and scientists who found ways for humans, trees and wild animals to live together.",
+  "summary": "The book shows that we share our homes and surroundings with many animals and plants, and that plants, animals and people depend on one another. It uses a story about a mango tree and a monkey, pictures, discussion, an ant test, a squirrel box, and a true story from Valparai. Your child gets to know one animal closely, tests which food ants like, and tries to catch seeds that hitch a ride on a sock.",
   "goals": [
     "By the end your child can name animals and plants that live in or visit their home, sort them into those we care for and uninvited guests, and say why uninvited ones come (food, water, shelter).",
     "By the end your child can explain how animals help plants by dispersing seeds and making soil fertile, using the mango and squirrel examples and their own sock-seed test.",
@@ -16,16 +16,46 @@
     "By the end your child can describe ways people protect trees and wild animals, such as the Chipko movement and the Valparai wagtail welcome, and weigh what works."
   ],
   "words": [
-    ["harmony", "living together peacefully, each caring for the others and sharing space and food fairly"],
-    ["depend", "to need something or someone; we depend on plants for food"],
-    ["shelter", "a safe place to live, rest or hide"],
-    ["uninvited", "not asked to come; lizards, ants and mosquitoes are uninvited guests in our homes"],
-    ["disperse", "to spread things far and wide; animals disperse seeds by carrying, eating or burying them"],
-    ["fertile", "rich in plant food, so plants grow well; animal waste and rotted leaves make soil fertile"],
-    ["fibre", "a long, thin thread from a plant or animal, such as cotton, jute or wool, used to make cloth and rope"],
-    ["compassion", "feeling for others when they are hurt or need help, and wanting to help them"],
-    ["migrate", "to travel a long way at the same time each year to a place with better weather or food, like the Grey Wagtail"],
-    ["scatter-hoard", "to hide food in many small hidden stores, as squirrels do with nuts and seeds"]
+    [
+      "harmony",
+      "living together peacefully, each caring for the others and sharing space and food fairly"
+    ],
+    [
+      "depend",
+      "to need something or someone; we depend on plants for food"
+    ],
+    [
+      "shelter",
+      "a safe place to live, rest or hide"
+    ],
+    [
+      "uninvited",
+      "not asked to come; lizards, ants and mosquitoes are uninvited guests in our homes"
+    ],
+    [
+      "disperse",
+      "to spread things far and wide; animals disperse seeds by carrying, eating or burying them"
+    ],
+    [
+      "fertile",
+      "rich in plant food, so plants grow well; animal waste and rotted leaves make soil fertile"
+    ],
+    [
+      "fibre",
+      "a long, thin thread from a plant or animal, such as cotton, jute or wool, used to make cloth and rope"
+    ],
+    [
+      "compassion",
+      "feeling for others when they are hurt or need help, and wanting to help them"
+    ],
+    [
+      "migrate",
+      "to travel a long way at the same time each year to a place with better weather or food, like the Grey Wagtail"
+    ],
+    [
+      "scatter-hoard",
+      "to hide food in many small hidden stores, as squirrels do with nuts and seeds"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -66,8 +96,70 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 72–73, 78", "notebook and pencil", "a shallow bowl of water and a few grains", "a phone to call an elder if needed"],
-      "prep": []
+      "need": [
+        "Textbook pages 72–73, 78",
+        "notebook and pencil",
+        "a shallow bowl of water and a few grains",
+        "a phone to call an elder if needed"
+      ],
+      "prep": [],
+      "pages": "Pages 72–73, 78",
+      "book": "The book shows a big picture of animals and plants living around a home, and asks which ones live with your child.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Home census",
+          "mins": 6,
+          "need": "The notebook",
+          "why": "Your child learns that many living beings share our home, not only people.",
+          "steps": [
+            "Ask: \"Who lives in our home? Count the people. Now count everyone else!\"",
+            "Walk through each room for 5 minutes. Look in corners, on walls, at the balcony, under the sink and at windows.",
+            "Your child writes down every one they find, for example a house lizard, ants, a spider, a pigeon, a tulsi pot, mosquitoes or mould on old bread."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these animals and plants did we bring in, and which came by themselves?\"",
+          "why": "Your child sorts the census into two lists and sees that we welcome some and some just move in.",
+          "good": "Brought in: tulsi, money plant, a pet. Came by themselves: lizards, ants, pigeons, spiders."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make an animal table",
+          "mins": 6,
+          "why": "Your child practises noting where each animal lives.",
+          "steps": [
+            "Draw two columns: Name of the animal and Place where you have seen them.",
+            "Start with Monkey, Tree. Aim for five rows, for example House lizard, kitchen wall."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which animals and plants did you keep at home when you were young? Tell me a story about one.\"",
+          "when": "Ask an elder at home.",
+          "why": "Your child hears how life with animals and plants has changed, and links it to their own home.",
+          "next": "Ask: \"Do we keep the same animals and plants today? Why or why not?\" Smaller homes, no space for a cow, milk in packets."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child watches one animal for many days and learns to describe it carefully."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who else, besides people, calls our home their home?\"",
+          "open": true,
+          "why": "Your child thinks about whether a house belongs only to the people who built it, or to everyone who lives in it, including lizards and ants.",
+          "next": "Do not give an answer. Ask if a lizard would say the wall is hers."
+        }
+      ]
     },
     {
       "n": 2,
@@ -101,8 +193,60 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 74, 79", "a pinch of sugar or jaggery, a bit of papad or murukku, a piece of chapati, idli or rice", "a phone timer", "notebook", "the water bowl"],
-      "prep": []
+      "need": [
+        "Textbook pages 74, 79",
+        "a pinch of sugar or jaggery, a bit of papad or murukku, a piece of chapati, idli or rice",
+        "a phone timer",
+        "notebook",
+        "the water bowl"
+      ],
+      "prep": [],
+      "pages": "Pages 74, 79",
+      "book": "The book asks about uninvited animals, how we feel about them, and gives an ant test.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which uninvited animals visit your home? Why do you think they come? How do you feel about them?\"",
+          "why": "Your child thinks about why animals come: crumbs, sugar, water, warmth, dark corners and insects to eat.",
+          "good": "They come for food, water or a safe place."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you do when you do not like an animal in your home?\"",
+          "why": "Your child learns not to hurt animals even when they dislike or fear them. Animals that share our homes mostly do not hurt us unless they feel threatened.",
+          "next": "Say that taking away what they come for is kinder than chasing them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the house lizard our enemy or our helper?\"",
+          "why": "Your child learns that a house lizard eats mosquitoes, moths and flies, is not poisonous, and can drop her tail to escape and grow a new one.",
+          "good": "A helper."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we have fewer ants and cockroaches without killing them?\"",
+          "why": "Your child learns to solve the problem by removing what draws them in.",
+          "good": "Cover food, wipe crumbs and sugar, fix leaking taps, close cracks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes a guess first, tests it, and learns how ants find food and call others."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do the other ants follow one ant to the food?\"",
+          "why": "A worker ant that finds food leaves a smell trail on her way back, and others follow it and add more. Your child learns that ants talk without sounds.",
+          "good": "\"She leaves a smell for the others.\"",
+          "next": "Wipe a bit of the trail with a damp cloth and watch what the ants do."
+        }
+      ]
     },
     {
       "n": 3,
@@ -136,8 +280,66 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 75–76", "an old fuzzy sock", "a tray, soil and water", "a magnifying glass if available", "a coconut, cotton and a bean pod if you have them"],
-      "prep": [{"task": "Find an old sock you can throw away later and a patch of grass or weeds nearby", "when": "night before"}]
+      "need": [
+        "Textbook pages 75–76",
+        "an old fuzzy sock",
+        "a tray, soil and water",
+        "a magnifying glass if available",
+        "a coconut, cotton and a bean pod if you have them"
+      ],
+      "prep": [
+        {
+          "task": "Find an old sock you can throw away later and a patch of grass or weeds nearby",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 75–76",
+      "book": "The book tells the story of Shambhu and a mango tree, where a monkey drops a seed, and shows what we get from plants.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A mango tree cannot walk. How do her babies get to new places?\"",
+          "why": "Your child learns that seeds are spread by animals, wind, water and bursting pods.",
+          "good": "Animals carry or drop them, wind blows them, water floats them, pods pop open.",
+          "next": "Show a coconut, a tuft of cotton and a dried pea or bean pod if you have them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do peepal and banyan trees grow on walls and roofs?\"",
+          "why": "Your child learns that birds eat the figs and drop the seeds in their droppings, so the seeds land in odd places.",
+          "good": "Birds ate the figs and dropped the seeds."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child learns that seeds can hook onto fur or clothes and travel, and sees it for themselves."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which animal's fur is the sock pretending to be?\"",
+          "why": "Your child links the sock to a real animal that carries seeds.",
+          "good": "A goat's, a dog's or a cow's."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets something from the mango tree, and what does the mango tree get?\"",
+          "why": "The tree feeds many animals. Your child thinks about the tree's own side: her seeds get carried to new places.",
+          "next": "Ask: \"Do you think the tree plans this, or does it just happen?\" There is no single answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is this really a partnership, or does each one just do its own thing?\"",
+          "open": true,
+          "why": "Some biologists say bees and flowers help each other on purpose. Others say a bee may visit only for food. Some bees even bite into a flower and take nectar without carrying pollen.",
+          "next": "Do not give an answer. Ask what you would watch to find out."
+        }
+      ]
     },
     {
       "n": 4,
@@ -172,8 +374,68 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 76–77", "a bedsheet to lay things on", "a phone camera", "worksheet ws1", "the sock tray"],
-      "prep": []
+      "need": [
+        "Textbook pages 76–77",
+        "a bedsheet to lay things on",
+        "a phone camera",
+        "worksheet ws1",
+        "the sock tray"
+      ],
+      "prep": [],
+      "pages": "Pages 76–77",
+      "book": "The book asks how we depend on plants and animals, and shows seven uses of plants.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do we depend on plants and animals? How do plants help animals? How do animals help plants?\"",
+          "why": "Your child names the give and take between people, plants and animals.",
+          "good": "We get food, milk, clothes, medicine, wood, fresh air and company. Plants give food, shade and homes. Animals carry pollen and seeds, and their dung makes soil rich."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three-way arrows",
+          "mins": 6,
+          "why": "Your child draws how people, plants and animals depend on one another.",
+          "steps": [
+            "Draw three pictures: Me, Plant, Animal.",
+            "Draw arrows between them and write one thing on each arrow."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds how much of our home comes from plants."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name one thing in our house that does NOT come from a plant.\"",
+          "why": "Your child checks the idea against things around them.",
+          "good": "Steel, glass or plastic. Plastic is made from oil, which formed from ancient living things."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do animals and plants depend on us?\"",
+          "why": "Your child sees that people also have duties: pets and cows need food and care, garden plants need water, and wild ones need us not to cut forests or dirty rivers."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are plants and animals here for us?\"",
+          "open": true,
+          "why": "Many people speak as if plants and animals exist to serve people. Another view is that each lives her own life and was here for a very long time before any people. Your child learns to notice this way of speaking.",
+          "next": "Do not give an answer. Ask: \"What would a mango tree say?\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -207,8 +469,64 @@
           "do": "Go to a tree, park or compound where the striped palm squirrels (gilahri) live, and watch for 6 minutes. Your child notes what the squirrel does: does it carry food in its mouth, dig, hide something, sit up and look around, chase another squirrel, or make a loud 'chip-chip' call (often a warning of a cat or hawk)? If your Activity a1 animal is a squirrel, add this to its page. Ask: 'What tells you the squirrel is watching out for danger?' (Stops, sits up, flicks its tail, calls.)"
         }
       ],
-      "need": ["Textbook page 77", "12 peanuts in shells or 12 small pebbles", "a tray of sand or a few plant pots", "a tree or park with squirrels"],
-      "prep": []
+      "need": [
+        "Textbook page 77",
+        "12 peanuts in shells or 12 small pebbles",
+        "a tray of sand or a few plant pots",
+        "a tree or park with squirrels"
+      ],
+      "prep": [],
+      "pages": "Page 77",
+      "book": "The book says squirrels plant trees by burying nuts and forgetting where they hid them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a squirrel bury nuts? What happens to a nut that is never dug up?\"",
+          "why": "Your child learns that squirrels save food for later, and a nut left in the soil can sprout into a tree.",
+          "good": "To save food for when it is scarce. It can grow into a tree."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you think squirrels really forget, or do they remember most of their nuts?\"",
+          "open": true,
+          "why": "Your child makes a guess before the test, so they care about the answer.",
+          "next": "Do the hide-and-find test, then come back to this."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child plays the squirrel and finds out how well a person remembers hiding places, which helps them understand what scientists found."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Squirrel watch",
+          "mins": 7,
+          "why": "Your child learns how a squirrel shows she is watching for danger.",
+          "steps": [
+            "Go to a tree or compound where palm squirrels live and watch for 6 minutes.",
+            "Note whether she carries food, digs, hides something, sits up, chases another squirrel, or calls \"chip-chip\".",
+            "Ask: \"What tells you she is watching out for danger?\" She stops, sits up, flicks her tail or calls."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How could you tell whether a squirrel found a nut by remembering, by smelling or by luck? What test would tell them apart?\"",
+          "why": "Lucia Jacobs, a scientist who studies animal memory, tested grey squirrels in 1991 and found they found far more of their own nuts than nuts buried by others. Your child learns that the book's idea was tested and corrected by careful experiments.",
+          "next": "If stuck, ask: \"What if you bury nuts in a new place and a stranger squirrel looks for them?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If squirrels remember most nuts, how do new trees still grow?\"",
+          "why": "Squirrels hide more nuts than they eat, and some are caught by hawks or cats before they come back. Your child learns that the book's story is partly right in its result but not in its reason.",
+          "good": "They hide more than they need and some are never collected."
+        }
+      ]
     },
     {
       "n": 6,
@@ -250,8 +568,71 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 77–78", "the hidden peanuts or pebbles", "a phone timer", "the sock tray", "the animal observation page"],
-      "prep": []
+      "need": [
+        "Textbook pages 77–78",
+        "the hidden peanuts or pebbles",
+        "a phone timer",
+        "the sock tray",
+        "the animal observation page"
+      ],
+      "prep": [],
+      "pages": "Pages 77–78",
+      "book": "The book explains the words dispersing and fertile and says we get milk and company from animals.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the hidden nuts",
+          "mins": 8,
+          "why": "Your child compares what they found with their guess and thinks about what a squirrel does.",
+          "steps": [
+            "Give your child exactly 3 minutes to find the 12 peanuts or pebbles hidden yesterday.",
+            "Count how many were found and compare with the guess.",
+            "Ask which hiding places they remembered best and why.",
+            "Ask: \"If the leftover peanuts were in soil outside, what might happen to them?\" They could sprout."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the words dispersing and fertile mean?\"",
+          "why": "Your child learns that dispersing is spreading things far and wide, and fertile soil is full of plant food so plants grow well. Many Indian villages mix cow dung into fields for this reason.",
+          "good": "Dispersing is spreading far. Fertile soil is rich soil."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we get from cows, buffaloes and goats? How should we treat them?\"",
+          "why": "Your child links what we receive to kindness and care.",
+          "good": "Milk and company, and we should treat them with care."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the sock tray",
+          "mins": 3,
+          "why": "Your child watches for green shoots and counts them.",
+          "steps": [
+            "Look for tiny green shoots in the sock tray.",
+            "Count them, draw one and water the tray."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What surprised or made you laugh about your animal this week?\"",
+          "why": "Your child ends the observation by telling a short story. They write 5 or 6 sentences and read them aloud to the family.",
+          "next": "Keep watching your animal for a few minutes each day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would the women of Reni care so much about their forest?\"",
+          "why": "In 1974 Gaura Devi and about 27 women and girls of Reni village in Uttarakhand stood in front of the trees when loggers came, and the trees were saved. This was the Chipko movement; chipko means to hug or stick to. Your child learns that people with little power can protect a forest.",
+          "good": "The forest gave them firewood, fodder, water from springs and held the hillside together.",
+          "next": "Ask: \"How could you find out if cutting a forest really dries up springs? What would you compare?\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -285,8 +666,62 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 79–80", "a mug of water for the plant friend", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 79–80",
+        "a mug of water for the plant friend",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 79–80",
+      "book": "The book asks your child to visit their plant friend, play a guessing game, and think about living together.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Visit your plant friend",
+          "mins": 8,
+          "why": "Your child learns that a quiet place with a plant can help them feel calm and listened to.",
+          "steps": [
+            "Go to the plant friend. Let your child sit by her, touch the bark or leaves and quietly tell her about something this week.",
+            "Give them privacy. You do not have to listen.",
+            "Afterwards ask: \"How did you feel after sharing your feelings with the plant?\"",
+            "Give the plant some water."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess Who I Am",
+          "mins": 10,
+          "why": "Your child shows what they know about how an animal or tree looks and moves, using only their body.",
+          "steps": [
+            "One person whispers the name of an animal, bird, insect or tree into a partner's ear. The partner acts it out without speaking, and the others guess.",
+            "Try a frog (squat, hop, flick the tongue) and a peepal tree (stand tall, arms out as branches, hands fluttering like leaves).",
+            "Take turns: crow, elephant, ant, snake, banyan, peacock.",
+            "After each, ask: \"Which body part did you use most to show it?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When elephants walk into a village field and eat the crop, whose fault is it?\"",
+          "open": true,
+          "why": "Your child sees both sides: the farmer loses months of work, and the elephants follow food and old paths while their forests have shrunk.",
+          "next": "Do not give an answer. Ask what could help both."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Elephants are scared of bees. How could a village use that?\"",
+          "why": "Lucy King, working in Kenya, found elephants walk away from the sound of angry bees. She tested fences of beehives that swing when an elephant pushes the wire. Your child sees how a problem between people and wild animals can have a gentle solution.",
+          "next": "Ask: \"If a village puts up beehive fences and has fewer raids, can we be sure the fences did it? What else might have changed?\" Scientists still debate how well it works."
+        }
+      ]
     },
     {
       "n": 8,
@@ -326,8 +761,70 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 82–83", "a phone for pictures of a Grey Wagtail", "chart paper and colours", "worksheet ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 82–83",
+        "a phone for pictures of a Grey Wagtail",
+        "chart paper and colours",
+        "worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Pages 82–83",
+      "book": "The book tells the true story of children in Valparai who welcome Grey Wagtails, and has a legs-counting activity.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are they called wagtails? What would you title this story?\"",
+          "why": "Your child learns that wagtails wag their long tails up and down as they walk. They write their own title for the Valparai story.",
+          "good": "Wagtails wag or bob their tails."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Grey Wagtail travels from the northern mountains to the warmer south for winter. Why might she do that?\"",
+          "why": "Your child links a bird's travel to food and weather.",
+          "good": "In winter the mountains are freezing and insects are hard to find. The south is warmer with many insects."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Welcome poster for a bird",
+          "mins": 8,
+          "need": "Paper and pens",
+          "why": "Your child learns about one bird well enough to welcome her, as the Valparai children do.",
+          "steps": [
+            "Pick a bird that visits at a certain time of year, or one you see every day.",
+            "Draw her and write her name in English and in your home language, when she comes, and one fact about her.",
+            "Stick it on the window facing out."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two, four, six or eight legs",
+          "mins": 9,
+          "why": "Your child learns to tell groups of animals by counting legs.",
+          "steps": [
+            "Your child names and draws animals with two legs (birds, people), four legs (cow, dog, cat, lizard, frog), six legs (insects like ants, bees and butterflies) and eight legs (spiders, scorpions, ticks).",
+            "Rule: every insect has 6 legs and every spider has 8.",
+            "Ask: \"An ant and a spider are both small. How can you tell them apart?\" Count legs: ant 6, spider 8.",
+            "Bonus: \"What about a millipede or an earthworm?\" Many legs, and no legs."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can a town and a rainforest share the same hills?\"",
+          "open": true,
+          "why": "In Valparai, in Tamil Nadu, ecologists Divya Mudappa and T. R. Shankar Raman work with tea companies and local people to replant native forest and help wild animals such as the lion-tailed macaque live alongside people.",
+          "next": "Do not give an answer. Ask what you would count, year after year, to know if the macaques are doing well."
+        }
+      ]
     },
     {
       "n": 9,
@@ -360,8 +857,62 @@
           "do": "Your child is the teacher and you are the student. Using the animal story from Activity a1, the ant results, the sock tray, the plant-product photo and the welcome poster, they teach you in 5 minutes: who shares our home and why they come; how animals help plants (seeds, soil); what plants give us; how people protect trees and animals. Ask two 'student' questions: 'Why did the ants go to the sugar first?' and 'Do squirrels really forget their nuts?' End with a family pact: choose one thing to do for two weeks for animals and plants near home (a daily water bowl, a covered dustbin, watering the plant friend) and write it on the fridge."
         }
       ],
-      "need": ["Textbook page 81", "the sock tray, animal story, ant results, plant-product photo and welcome poster", "paper for the family pact"],
-      "prep": []
+      "need": [
+        "Textbook page 81",
+        "the sock tray, animal story, ant results, plant-product photo and welcome poster",
+        "paper for the family pact"
+      ],
+      "prep": [],
+      "pages": "Page 81, whole chapter",
+      "book": "The book ends with reflection questions and writing about the animals your child met.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the seeds on the sock come from? Would they have reached our home without us?\"",
+          "why": "Your child counts the seedlings and explains that seeds hooked onto the sock as they hook onto an animal's fur. We carried them.",
+          "good": "\"They stuck to the sock. No, we carried them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we care for plants and animals near us?\"",
+          "why": "Your child names real, kind things they can do for the plants and animals near their home.",
+          "good": "Water bowls in summer, not plucking leaves for fun, not teasing animals, keeping food waste away from plastic, not cutting trees."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Smallest to largest",
+          "mins": 8,
+          "why": "Your child lists and sorts the animals they saw this week by size.",
+          "steps": [
+            "Write the names of all the animals, birds and insects seen this week from the smallest to the largest. For example: ant, mosquito, spider, lizard, sparrow, crow, cat, dog, goat, cow, elephant.",
+            "Complete the sentence: \"I like looking at ___ because ___.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "The animal story, ant results, sock tray, plant-product photo, welcome poster",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and you are the student. In 5 minutes they teach who shares our home and why they come, how animals help plants, what plants give us, and how people protect trees and animals.",
+            "Ask two student questions: \"Why did the ants go to the sugar first?\" and \"Do squirrels really forget their nuts?\"",
+            "End with a family pact: choose one thing to do for two weeks for animals and plants near home, like a daily water bowl or a covered dustbin, and write it on the fridge."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A spray kills the ants in our kitchen. Who else might it harm?\"",
+          "open": true,
+          "why": "Your child thinks about how poisons spread to other animals and to us, and about other ways to live with ants.",
+          "next": "Do not give an answer. Ask what we could do about the ants without poison."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -371,20 +922,111 @@
       "title": "Living together",
       "day": 4,
       "sections": [
-        ["A. Our home", [
-          {"t": "sort", "p": "Sort these: did we bring them into our home, or did they come by themselves?", "items": ["Tulsi plant", "House lizard", "Pet dog", "Ants", "Money plant", "Spider", "Goldfish", "Mosquito"], "cats": ["We brought them", "They came by themselves"]},
-          {"t": "mcq", "p": "Why do ants come into our kitchen?", "opts": ["To play", "To find food like sugar and crumbs", "Because they like the light", "To sleep"], "a": 1},
-          {"t": "write", "p": "Why should we not hurt an animal even if we are scared of it?", "lines": 2}
-        ]],
-        ["B. Shambhu and the mango tree", [
-          {"t": "fill", "p": "The monkey ate a mango and threw out the ____. A new plant can grow from it.", "a": ["seed"]},
-          {"t": "fill", "p": "Squirrels bury ____ and some of them grow into trees.", "a": ["nuts", "seeds"]},
-          {"t": "match", "p": "Match the plant product to its use.", "pairs": [["Cotton", "Fibre for clothes"], ["Teak or sheesham", "Wood for houses and furniture"], ["Tulsi and haldi", "Medicine"], ["Mango", "Fruit"], ["A big tree", "Shade and shelter for animals"]]}
-        ]],
-        ["C. We need each other", [
-          {"t": "mcq", "p": "Animals make the soil fertile through their:", "opts": ["Songs", "Waste (dung)", "Feathers only", "Footprints"], "a": 1},
-          {"t": "draw", "p": "Draw yourself, a plant and an animal. Draw arrows and write one thing each gives the other."}
-        ]]
+        [
+          "A. Our home",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these: did we bring them into our home, or did they come by themselves?",
+              "items": [
+                "Tulsi plant",
+                "House lizard",
+                "Pet dog",
+                "Ants",
+                "Money plant",
+                "Spider",
+                "Goldfish",
+                "Mosquito"
+              ],
+              "cats": [
+                "We brought them",
+                "They came by themselves"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do ants come into our kitchen?",
+              "opts": [
+                "To play",
+                "To find food like sugar and crumbs",
+                "Because they like the light",
+                "To sleep"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why should we not hurt an animal even if we are scared of it?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Shambhu and the mango tree",
+          [
+            {
+              "t": "fill",
+              "p": "The monkey ate a mango and threw out the ____. A new plant can grow from it.",
+              "a": [
+                "seed"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Squirrels bury ____ and some of them grow into trees.",
+              "a": [
+                "nuts",
+                "seeds"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the plant product to its use.",
+              "pairs": [
+                [
+                  "Cotton",
+                  "Fibre for clothes"
+                ],
+                [
+                  "Teak or sheesham",
+                  "Wood for houses and furniture"
+                ],
+                [
+                  "Tulsi and haldi",
+                  "Medicine"
+                ],
+                [
+                  "Mango",
+                  "Fruit"
+                ],
+                [
+                  "A big tree",
+                  "Shade and shelter for animals"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. We need each other",
+          [
+            {
+              "t": "mcq",
+              "p": "Animals make the soil fertile through their:",
+              "opts": [
+                "Songs",
+                "Waste (dung)",
+                "Feathers only",
+                "Footprints"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "Draw yourself, a plant and an animal. Draw arrows and write one thing each gives the other."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -393,19 +1035,109 @@
       "title": "New animals, same ideas",
       "day": 7,
       "sections": [
-        ["A. How seeds travel", [
-          {"t": "match", "p": "Match the seed to how it is dispersed.", "pairs": [["Coconut", "Floats on water"], ["Semal cotton", "Blown by wind"], ["Peepal fig", "Eaten by birds and dropped in droppings"], ["Burr with hooks", "Sticks to animal fur"], ["Acorn or peanut", "Buried by squirrels"]]},
-          {"t": "write", "p": "A peepal tree is growing out of a crack high on an old wall. How did its seed get there?", "lines": 2}
-        ]],
-        ["B. The ant test", [
-          {"t": "table", "p": "Write your ant test results.", "cols": ["Food", "Ants after 5 min", "Ants after 20 min", "What they did"], "rows": 3, "prefill": ["Sweet", "Fried", "Boiled"]},
-          {"t": "mcq", "p": "Your ants went to the sugar first. Which is the best next test to check if they like sugar or are just going to the nearest food?", "opts": ["Use more sugar", "Swap the positions of the foods and test again", "Test at night only", "Use bigger pieces of papad"], "a": 1}
-        ]],
-        ["C. Legs and lives", [
-          {"t": "sort", "p": "Sort by number of legs.", "items": ["Crow", "Cow", "Ant", "Spider", "Butterfly", "Lizard", "Scorpion", "Person"], "cats": ["Two", "Four", "Six", "Eight"]},
-          {"t": "write", "p": "A cow gives milk and the farmer gives it food and shelter. Write one more pair like this: what each gives the other.", "lines": 2},
-          {"t": "write", "p": "Grey Wagtails come to Valparai in winter. Name a bird or animal near you that comes only in a certain season.", "lines": 2}
-        ]]
+        [
+          "A. How seeds travel",
+          [
+            {
+              "t": "match",
+              "p": "Match the seed to how it is dispersed.",
+              "pairs": [
+                [
+                  "Coconut",
+                  "Floats on water"
+                ],
+                [
+                  "Semal cotton",
+                  "Blown by wind"
+                ],
+                [
+                  "Peepal fig",
+                  "Eaten by birds and dropped in droppings"
+                ],
+                [
+                  "Burr with hooks",
+                  "Sticks to animal fur"
+                ],
+                [
+                  "Acorn or peanut",
+                  "Buried by squirrels"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A peepal tree is growing out of a crack high on an old wall. How did its seed get there?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. The ant test",
+          [
+            {
+              "t": "table",
+              "p": "Write your ant test results.",
+              "cols": [
+                "Food",
+                "Ants after 5 min",
+                "Ants after 20 min",
+                "What they did"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Sweet",
+                "Fried",
+                "Boiled"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Your ants went to the sugar first. Which is the best next test to check if they like sugar or are just going to the nearest food?",
+              "opts": [
+                "Use more sugar",
+                "Swap the positions of the foods and test again",
+                "Test at night only",
+                "Use bigger pieces of papad"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Legs and lives",
+          [
+            {
+              "t": "sort",
+              "p": "Sort by number of legs.",
+              "items": [
+                "Crow",
+                "Cow",
+                "Ant",
+                "Spider",
+                "Butterfly",
+                "Lizard",
+                "Scorpion",
+                "Person"
+              ],
+              "cats": [
+                "Two",
+                "Four",
+                "Six",
+                "Eight"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A cow gives milk and the farmer gives it food and shelter. Write one more pair like this: what each gives the other.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Grey Wagtails come to Valparai in winter. Name a bird or animal near you that comes only in a certain season.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -414,19 +1146,62 @@
       "title": "Harmony puzzles and different views",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "In our squirrel test, a child hid 12 peanuts and found 9. What fraction were left behind? If 100 squirrels each left the same fraction of 12 nuts, how many nuts could sprout?", "lines": 3},
-          {"t": "write", "p": "An ant and a spider are on the wall. Without touching them, give two ways to tell which is which.", "lines": 2}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all the squirrels, birds and monkeys near a forest disappeared? What would happen to the forest's trees in 50 years?", "lines": 3},
-          {"t": "write", "p": "What if everyone in your building kept food covered and wiped all crumbs for a month? What would happen to the ants and cockroaches, and to the lizards?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "The book says squirrels forget where they hide nuts. Scientists found squirrels remember many of them. Can both be partly true? How?", "lines": 3},
-          {"t": "mcq", "p": "Beehive fences kept elephants away from many farms, but not every time. What is the most scientific way to decide if they work?", "opts": ["Ask one farmer", "Compare many farms with and without the fences over the same seasons", "Watch one elephant once", "Read a story about it"], "a": 1},
-          {"t": "write", "p": "The Chipko women hugged trees to stop them being cut. A timber worker needed the job to feed his family. How could both be helped?", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "In our squirrel test, a child hid 12 peanuts and found 9. What fraction were left behind? If 100 squirrels each left the same fraction of 12 nuts, how many nuts could sprout?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "An ant and a spider are on the wall. Without touching them, give two ways to tell which is which.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the squirrels, birds and monkeys near a forest disappeared? What would happen to the forest's trees in 50 years?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if everyone in your building kept food covered and wiped all crumbs for a month? What would happen to the ants and cockroaches, and to the lizards?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "The book says squirrels forget where they hide nuts. Scientists found squirrels remember many of them. Can both be partly true? How?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Beehive fences kept elephants away from many farms, but not every time. What is the most scientific way to decide if they work?",
+              "opts": [
+                "Ask one farmer",
+                "Compare many farms with and without the fences over the same seasons",
+                "Watch one elephant once",
+                "Read a story about it"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "The Chipko women hugged trees to stop them being cut. A timber worker needed the job to feed his family. How could both be helped?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -436,7 +1211,15 @@
       "title": "Busy, clever ants: which food do they like best? (Book Activity 2, page 79)",
       "day": 2,
       "question": "When we put out sweet, fried and boiled food, which will ants come to first, and how many will come?",
-      "need": ["a pinch of sugar or jaggery", "a bit of papad or murukku", "a piece of chapati, idli, rice or bread", "a place on the floor or near the plant friend where ants are often seen", "a ruler or a foot-long scale", "a phone timer", "a magnifying glass if available"],
+      "need": [
+        "a pinch of sugar or jaggery",
+        "a bit of papad or murukku",
+        "a piece of chapati, idli, rice or bread",
+        "a place on the floor or near the plant friend where ants are often seen",
+        "a ruler or a foot-long scale",
+        "a phone timer",
+        "a magnifying glass if available"
+      ],
       "steps": [
         "Write your answers to the 'Make a Guess' questions on page 79.",
         "Put the three foods in a straight line, one foot apart.",
@@ -456,7 +1239,12 @@
       "title": "Sock seed hitchhikers",
       "day": 3,
       "question": "Do seeds hitch a ride on animals' fur (and on us) and grow in a new place?",
-      "need": ["an old, fuzzy sock", "a patch of grass or weeds", "a magnifying glass if available", "a tray, soil and water"],
+      "need": [
+        "an old, fuzzy sock",
+        "a patch of grass or weeds",
+        "a magnifying glass if available",
+        "a tray, soil and water"
+      ],
       "steps": [
         "Pull the old sock over one shoe.",
         "Walk slowly through a patch of grass or weeds for 5 minutes, brushing against the plants.",
@@ -476,7 +1264,12 @@
       "title": "Be a squirrel: the hide-and-find test",
       "day": 5,
       "question": "If we hide nuts in many places like a squirrel, how many can we find again the next day?",
-      "need": ["12 peanuts in shells or 12 small pebbles", "hiding places such as plant pots, cushions, books, a tray of sand", "a phone timer", "notebook"],
+      "need": [
+        "12 peanuts in shells or 12 small pebbles",
+        "hiding places such as plant pots, cushions, books, a tray of sand",
+        "a phone timer",
+        "notebook"
+      ],
       "steps": [
         "Write your guess: how many of the 12 will you find tomorrow?",
         "Hide the 12 peanuts one at a time, alone, in 12 different places. Do not write anything down.",
@@ -498,7 +1291,11 @@
       "title": "Get to know an animal (Book Activity 1, page 78)",
       "day": 1,
       "mins": 12,
-      "need": ["one animal you see often (crow, pigeon, sparrow, myna, street dog, cat, goat, cow)", "a shallow bowl of water and a few grains", "an observation page in the notebook"],
+      "need": [
+        "one animal you see often (crow, pigeon, sparrow, myna, street dog, cat, goat, cow)",
+        "a shallow bowl of water and a few grains",
+        "an observation page in the notebook"
+      ],
       "steps": [
         "Choose the animal and give it a name if you like.",
         "Keep a bowl of water and some grains where it comes; refresh the water every day.",
@@ -515,7 +1312,11 @@
       "title": "Plant-product treasure hunt",
       "day": 4,
       "mins": 14,
-      "need": ["a bedsheet", "labels: Food, Medicine, Fibre, Wood, Others", "a phone camera"],
+      "need": [
+        "a bedsheet",
+        "labels: Food, Medicine, Fibre, Wood, Others",
+        "a phone camera"
+      ],
       "steps": [
         "Lay the bedsheet on the floor and place the five labels on it.",
         "In 10 minutes, find as many things in the house as you can that come from plants.",
@@ -570,12 +1371,33 @@
     }
   ],
   "check": [
-    {"q": "Name two animals or plants we bring into our homes and two that come by themselves. Why do the uninvited ones come?", "a": "Brought in: tulsi, money plant, a pet dog, fish. Came by themselves: lizards, ants, spiders, pigeons, mosquitoes. They come for food, water, warmth and shelter."},
-    {"q": "How do animals help plants? Give two ways.", "a": "They disperse seeds (a monkey throws out a mango seed, birds drop seeds in droppings, squirrels bury nuts, burrs stick to fur) and make the soil fertile with their waste; bees and butterflies also carry pollen."},
-    {"q": "Name five uses of plants from the book.", "a": "Fruit, vegetables, medicine, fibre for clothes, wood for houses, shade, shelter for animals and fresh air."},
-    {"q": "In the ant test, which food did the ants go to first, and why did a line of ants form?", "a": "Usually the sweet food (sugar or jaggery). A worker ant that finds food leaves a smell trail back to the nest; others follow it and add to it, so a line forms."},
-    {"q": "Do squirrels forget where they bury nuts? How do they plant trees?", "a": "They remember many of their stores, but they hide more than they eat and some are never collected (the squirrel may be caught by a predator), so leftover nuts sprout into trees."},
-    {"q": "How many legs do a bird, a cow, an ant and a spider have?", "a": "Bird 2, cow 4, ant 6 (all insects have 6), spider 8."},
-    {"q": "Why do some birds come to a place only for the winter months?", "a": "Where they spend the summer, winter is too cold and food is hard to find. They fly to warmer places to feed, and go back when it warms up."}
+    {
+      "q": "Name two animals or plants we bring into our homes and two that come by themselves. Why do the uninvited ones come?",
+      "a": "Brought in: tulsi, money plant, a pet dog, fish. Came by themselves: lizards, ants, spiders, pigeons, mosquitoes. They come for food, water, warmth and shelter."
+    },
+    {
+      "q": "How do animals help plants? Give two ways.",
+      "a": "They disperse seeds (a monkey throws out a mango seed, birds drop seeds in droppings, squirrels bury nuts, burrs stick to fur) and make the soil fertile with their waste; bees and butterflies also carry pollen."
+    },
+    {
+      "q": "Name five uses of plants from the book.",
+      "a": "Fruit, vegetables, medicine, fibre for clothes, wood for houses, shade, shelter for animals and fresh air."
+    },
+    {
+      "q": "In the ant test, which food did the ants go to first, and why did a line of ants form?",
+      "a": "Usually the sweet food (sugar or jaggery). A worker ant that finds food leaves a smell trail back to the nest; others follow it and add to it, so a line forms."
+    },
+    {
+      "q": "Do squirrels forget where they bury nuts? How do they plant trees?",
+      "a": "They remember many of their stores, but they hide more than they eat and some are never collected (the squirrel may be caught by a predator), so leftover nuts sprout into trees."
+    },
+    {
+      "q": "How many legs do a bird, a cow, an ant and a spider have?",
+      "a": "Bird 2, cow 4, ant 6 (all insects have 6), spider 8."
+    },
+    {
+      "q": "Why do some birds come to a place only for the winter months?",
+      "a": "Where they spend the summer, winter is too cold and food is hard to find. They fly to warmer places to feed, and go back when it warms up."
+    }
   ]
 }

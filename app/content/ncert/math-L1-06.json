@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Vegetable Farm",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 6 (pages 64–71)",
-  "summary": "Your child adds numbers up to 20 using baskets of vegetables, counts on from the bigger number with a bead frame, finds that the same sum can be done in more than one way, and makes ten first. They take away within 20, hop backwards and forwards on a number strip to see how different sums reach the same answer, solve short stories about diyas, buses and toffees, and plant a seed or sapling and keep a record of its growth. The big idea: the answer is the same, but there are many ways to reach it.",
+  "summary": "The book teaches adding numbers up to 20 with baskets of vegetables and a bead frame, counting on from the bigger number, and making ten first. Your child then takes away within 20, hops forwards and backwards on a number strip, solves short stories and grows a seedling.",
   "goals": [
     "By the end your child can add two numbers with a total up to 20 using a bead frame or by counting on.",
     "By the end your child can say why it helps to start from the bigger number.",
@@ -93,6 +93,46 @@
           "task": "Soak 6 methi or moong seeds in water",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 64–65",
+      "book": "The book adds the contents of two vegetable baskets and starts a plant-growing project.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the vegetables at home",
+          "mins": 5,
+          "need": "Vegetables from your kitchen",
+          "why": "Your child counts real things and adds two groups, using groups of ten for bigger numbers.",
+          "steps": [
+            "Ask: \"How many tomatoes? How many onions? How many lemons?\"",
+            "Ask: \"How many tomatoes and onions together?\"",
+            "If it is more than 10, put 10 in one group and count the rest."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"8 radishes and 8 radishes. How many altogether?\"",
+          "why": "Your child counts on from 8 and sees that a number added to itself is a double.",
+          "good": "\"Sixteen.\"",
+          "next": "Ask them to count on: 8... 9, 10, 11, 12, 13, 14, 15, 16."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child grows a seedling and measures it with paper strips to compare growth over the week."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who grew the tomatoes in our kitchen? How many people did it take to get a tomato from a field to our home?\"",
+          "why": "Your child links food to the many people who grow, pick, carry and sell it. Farmers, many of them women, grow the food we eat in India, and their work is hard.",
+          "good": "\"Farmers, people who pick, carry and sell.\"",
+          "next": "Ask: \"How could we thank the people who grow our food?\"",
+          "open": true
+        }
       ]
     },
     {
@@ -136,6 +176,48 @@
           "task": "Collect 20 beads or buttons",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 66–67",
+      "book": "The book adds by counting on from the bigger number with a bead frame called a ginladi.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sees that 12 is a full row of 10 and 2 more, which helps with adding past ten."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count on with the beads",
+          "mins": 10,
+          "need": "The bead frame",
+          "why": "Your child adds by counting the first number on the beads and then counting on.",
+          "steps": [
+            "To add 12 and 4, count 12 beads. Then count 4 more: 13, 14, 15, 16.",
+            "Do 13 + 4, 14 + 5, 6 + 8 and 5 + 7.",
+            "For 6 + 8, ask: \"Is it easier to start from 6 or from 8?\" Start from the bigger one."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hop and find the sum",
+          "mins": 6,
+          "why": "Your child uses a sum they know to find the next sum.",
+          "steps": [
+            "Start from 8 + 5 = 13.",
+            "Use it to do 13 + 3 = 16.",
+            "Then do 2 + 16 and 4 + 12. Ask them to find other pairs that make 8, 13, 10 and 18."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does 3 + 9 give the same as 9 + 3? Which one is quicker to do in your head?\"",
+          "why": "Your child learns that the order does not change the total, but starting from the bigger number is quicker. Mathematicians also look for short ways.",
+          "good": "\"Both are 12, but starting from 9 is quicker.\""
+        }
       ]
     },
     {
@@ -175,6 +257,62 @@
         "bead frame",
         "paper strips, pencil",
         "your sapling pot"
+      ],
+      "pages": "Pages 67–68",
+      "book": "The book shows two ways to add 12 and 6, counting on and making ten first.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make ten first",
+          "mins": 10,
+          "need": "Beads or buttons",
+          "why": "Your child learns to add by making ten first, which is quick and works with bigger numbers.",
+          "steps": [
+            "Show 12 as a full row of 10 and 2 beads.",
+            "Put 6 more beads with the 2 to make 8.",
+            "Now there are 10 and 8, which is 18.",
+            "Ask: \"Can you do it a different way?\" Let them try."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Laddoos and bangles",
+          "mins": 6,
+          "why": "Your child chooses how to solve two real sums and says why.",
+          "steps": [
+            "Aman has 8 laddoos and Charanjeet brings 6. How many altogether?",
+            "Sheena has 12 bangles and gets 6 more from her sister.",
+            "Let them use beads, counting on or making ten. Ask: \"Which way did you pick? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sapna counted on from 12. Gauri made ten first. Who is right?\"",
+          "why": "Your child sees that two people can get the same answer in two different ways, and both are right.",
+          "next": "Do not pick a winner. Ask which way each one prefers and why.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the seedling",
+          "mins": 5,
+          "need": "The seedling pot, paper strip",
+          "why": "Your child measures growth by comparing a paper strip, which compares lengths without numbers.",
+          "steps": [
+            "Look at your pot. Has anything come up?",
+            "Measure the tallest shoot with a paper strip and stick it in your notebook. Write the date.",
+            "If nothing has come up, say: \"Seeds take their own time, and that is fine.\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -214,6 +352,56 @@
         "bead frame",
         "paper slips for coins",
         "paper and pencil"
+      ],
+      "pages": "Pages 68–69",
+      "book": "The book plans a picnic and takes away within 20 with the bead frame.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan a picnic",
+          "mins": 8,
+          "need": "Paper, pencil",
+          "why": "Your child adds real things from a plan of their own.",
+          "steps": [
+            "Your child draws what they would take to a picnic, at least two kinds of food.",
+            "They write how many there are altogether.",
+            "Ask: \"If your friend brings 5 more, how many then?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Take away on the beads",
+          "mins": 12,
+          "need": "The bead frame",
+          "why": "Your child takes away within 20 with real beads and sees what is left.",
+          "steps": [
+            "Show 15 beads, take away 9 and count what is left. It is 6.",
+            "Do 16 - 4, 12 - 5, 14 - 7, 15 - 5, 15 - 0 and 17 - 9.",
+            "Ask: \"What happens when you take away 0?\" Nothing changes."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child hears that a plant counts two touches before it closes, so counting is not only done by people."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would counting two touches be useful to the plant?\"",
+          "why": "Your child thinks about why a plant that eats insects should not close on a raindrop. Scientists think counting touches may keep it from wasting effort.",
+          "next": "Do not claim the plant thinks.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child buys things in a pretend market, which shows adding and taking away with coins."
+        }
       ]
     },
     {
@@ -253,6 +441,56 @@
         "chalk or paper slips 0 to 20",
         "paper strips, pencil",
         "your sapling pot"
+      ],
+      "pages": "Page 70",
+      "book": "The book shows hopping forward and back on a number strip to reach the same place.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One friend jumps 2 steps ahead from 6. Another jumps 7 steps back from 15. Where did each end up?\"",
+          "why": "Your child sees that adding and taking away can reach the same number.",
+          "good": "\"Both reach 8.\"",
+          "next": "Ask them to draw the hops on a number strip."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds many ways to reach one number from different starting points."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add, take away and match",
+          "mins": 6,
+          "why": "Your child works out sums and finds the ones with the same answer.",
+          "steps": [
+            "Do 8 + 7 and 17 - 2. Both are 15.",
+            "Do 9 + 9 with 18 - 0, and 10 + 2 with 15 - 3.",
+            "Ask: \"How can an adding sum and a taking-away sum give the same answer?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the seedling again",
+          "mins": 4,
+          "need": "The seedling pot, paper strip",
+          "why": "Your child compares today's shoot with the first strip and sees how much it grew.",
+          "steps": [
+            "Measure the tallest shoot with a new strip. Stick it next to the first.",
+            "Ask: \"How much taller is it?\" Write the date."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can one place be reached in many ways? Is there one right way to get there?\"",
+          "why": "Your child sees that many routes lead to the same number, so there is not one right way of thinking in maths.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -284,6 +522,56 @@
         "Textbook page 71",
         "bead frame or beans",
         "paper and pencil"
+      ],
+      "pages": "Page 71",
+      "book": "The book gives story problems with one or two steps.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act out the story",
+          "mins": 10,
+          "need": "Beads",
+          "why": "Your child acts out each step of a story, so they know whether to add or take away.",
+          "steps": [
+            "A potter had 9 diyas, sold 5, then made 7 more. Start with 9, take away 5, add 7. Answer: 11.",
+            "6 children are in the bus, 8 get on and 7 get down. Answer: 7.",
+            "Ask them what happens at each step."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the missing number",
+          "mins": 10,
+          "why": "Your child finds the unknown number by counting up or counting back.",
+          "steps": [
+            "18 seats in a bus, 9 children sitting. How many more can sit?",
+            "Kuljeet had 14 toffees and now has 6. How many did she share?",
+            "Ask: \"We can start from 6 and count up to 14, or start from 14 and count back to 6.\" Let them find a way."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"4 tumblers stand and 2 have fallen over. Is that 4 + 2 or 6 - 2? Who decides?\"",
+          "why": "Your child learns that the same picture can be told as an adding sum or a taking-away sum, depending on the question you ask.",
+          "next": "Listen to the question asked.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"5 idlis and 3 idlis. 5 crows and 3 crows. Why is the sum the same when the stories are so different?\"",
+          "why": "Your child sees that a sum keeps only how many, and drops the taste, the colour and the names.",
+          "good": "\"Both are eight.\"",
+          "next": "Ask: \"What does the sum leave out?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -323,6 +611,52 @@
         "your sapling pot and three paper strips",
         "a soft toy",
         "bead frame"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review of adding and taking away within 20.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Final seedling check",
+          "mins": 5,
+          "need": "The seedling pot, paper strip",
+          "why": "Your child compares the growth over the week.",
+          "steps": [
+            "Measure the shoot a last time and stick the strip in your notebook.",
+            "Line up the three strips.",
+            "Ask: \"How much did it grow between the first and the last? Which days did it grow the most?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show a soft toy how to find 13 + 5 in two ways. How do we find 15 - 6?\"",
+          "why": "Teaching someone else shows what your child really understands.",
+          "good": "\"Count on, or make ten first.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When we add 8 + 6, does it matter which way we do it, as long as we get 14?\"",
+          "why": "Some people see 8 + 6 as 8 + 2 + 4, and some as 6 + 4 + 4. There is no one right way to think, and people are free to choose in maths.",
+          "good": "\"No, the answer is the same.\"",
+          "open": true,
+          "next": "Do not say which way is best."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 1 + 1 always 2? What about one drop of water joined to another?\"",
+          "why": "Your child learns that a sum fits things that stay separate. Two drops of water make one drop, so the sum is not wrong, it just does not fit things that join.",
+          "open": true,
+          "next": "Do not give an answer first."
+        }
       ]
     }
   ],

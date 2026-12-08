@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Unit 3A: Special numbers, Exploring fractions, Fractions, decimals and mixed numbers",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 3A core activities 18.1 to 20.1 (pages 82-91). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child builds square and triangular numbers from beans, finds factors and primes, and builds a fraction wall to see equal fractions. They connect fractions, decimals and mixed numbers, see that a fraction is a division, and use ratio to scale a recipe.",
+  "summary": "The book teaches square and triangular numbers, factors and primes, and fractions with a fraction wall. It then connects fractions, decimals and mixed numbers, shows that a fraction is a division, and uses ratio to scale a recipe. It uses beans, strips and worked examples.",
   "goals": [
     "By the end your child can name square and triangular numbers and find factors, multiples and primes.",
     "By the end your child can find equal fractions with a fraction wall and compare fractions.",
@@ -78,6 +78,54 @@
         "Learner's Book pages 82 to 91 (follow Core activity 18.1)",
         "30 beans, buttons or small stones",
         "paper and pencil"
+      ],
+      "pages": "Pages 82–91",
+      "book": "The book introduces square and triangular numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you make a perfect square out of 16 beans? Out of 12 beans?\"",
+          "why": "Your child learns that a square number can be arranged in a square.",
+          "good": "\"16 makes 4 by 4. 12 makes a 3 by 4 rectangle but not a square.\"",
+          "next": "Ask for the next square number after 16 (25)."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Squares and triangles of beans",
+          "mins": 22,
+          "need": "Beans",
+          "why": "Your child finds patterns in square and triangular numbers.",
+          "steps": [
+            "Build squares of 1, 4, 9, 16 and 25 beans.",
+            "Ask \"How many extra beans do we add each time?\" (3, 5, 7, 9: odd numbers.)",
+            "Build triangles of 1, 3, 6, 10 and 15 beans, with rows of 1, then 2, then 3.",
+            "Ask \"How many beans to add to go from 10 to 15?\" (5, the next row.)",
+            "Write both lists on paper."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gave square numbers and triangular numbers their names?\"",
+          "why": "Your child learns that these numbers have names because people noticed the shapes, not because nature labels them.",
+          "good": "\"People did, because they noticed the shapes.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Two triangles make a rectangle",
+          "mins": 15,
+          "need": "12 beans",
+          "why": "Your child sees why a triangular number is half of a rectangle. The picture shows it, so do not force a rule.",
+          "steps": [
+            "Take a triangle of 6 beans (rows of 1, 2, 3).",
+            "Put another triangle of 6 upside down next to it. They make a 3 by 4 rectangle of 12.",
+            "Ask \"How many in a triangular number of n rows?\" Listen for half of n times n + 1.",
+            "Check: 4 rows is half of 4 × 5 = 10. Ask \"Does this work for 5 rows?\" (15.)"
+          ]
+        }
       ]
     },
     {
@@ -109,6 +157,67 @@
         "Learner's Book pages 82 to 91",
         "12 beans, 7 beans",
         "paper and pencil, a hundred square"
+      ],
+      "pages": "Pages 82–91",
+      "book": "The book teaches factors, multiples and primes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Factor pairs",
+          "mins": 15,
+          "need": "12 beans and 7 beans",
+          "why": "Your child learns factors, multiples and primes from rectangles.",
+          "steps": [
+            "Take 12 beans. Ask \"In how many ways can you make a rectangle?\" (1 by 12, 2 by 6, 3 by 4.)",
+            "Say 1, 2, 3, 4, 6 and 12 are the factors of 12.",
+            "A multiple of 3 is a number in the 3 times table.",
+            "Do the same for 7 beans (1 by 7 only).",
+            "A number with exactly two factors, 1 and itself, is prime. List the primes to 20: 2, 3, 5, 7, 11, 13, 17, 19."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The sieve",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child finds all the primes up to 50 by crossing out multiples.",
+          "steps": [
+            "Write 1 to 50 in a grid.",
+            "Cross out 1. Circle 2 and cross out its multiples. Then circle 3 and cross out its multiples, then 5, then 7.",
+            "What remains are the primes up to 50.",
+            "Ask \"Which even number is prime?\" (Only 2.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is 1 not prime?\"",
+          "why": "Your child learns that people chose this rule so every number has just one prime factorisation (12 = 2 × 2 × 3 only).",
+          "open": true,
+          "next": "Let them think first, then share the reason."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Short and long sounds",
+          "mins": 15,
+          "why": "Your child finds a number pattern that Indian scholars of poetry counted: the ways to build a line from short and long sounds. The count 1, 2, 3, 5, 8, 13 was written clearly by Virahanka (about the 7th or 8th century) and Hemachandra (about 1150).",
+          "steps": [
+            "Clap a short beat (1) and a long beat (2). Find the ways to make 3 beats: S-S-S, S-L, L-S (3 ways).",
+            "4 beats: 5 ways. Ask for 5 beats, then see the pattern 1, 2, 3, 5, 8.",
+            "Ask \"What is the next number?\" (13: 5 + 8.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets a mathematical pattern named after them? Does it matter whose name is on it?\"",
+          "why": "Your child learns that the pattern 1, 2, 3, 5, 8, 13 was counted by scholars in India long before it got a name elsewhere, and thinks about who gets credit.",
+          "open": true,
+          "next": "Tell it in your own words. Do not give an answer."
+        }
       ]
     },
     {
@@ -146,6 +255,38 @@
           "task": "Cut 7 strips of paper 24 cm by 3 cm",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 82–91",
+      "book": "The book builds a fraction wall to find equal fractions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we share one roti equally between 2 people, what does each get? Between 4? Which is bigger, one quarter or one half?\"",
+          "why": "Your child learns that a fraction needs equal parts.",
+          "good": "\"A half; a quarter. A half is bigger.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child builds a fraction wall and finds equal fractions, such as 1/2 = 2/4 = 4/8, for themselves."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 3/5 or 2/3? Which is smaller, 5/8 or 3/4? How do you know from the wall?\"",
+          "why": "Your child compares fractions using equal parts.",
+          "good": "\"2/3. 5/8. Because 3/4 = 6/8, so 5/8 is less than 6/8.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does multiplying the top and bottom by the same number not change the amount?\"",
+          "why": "Your child learns that equal fractions are the same amount cut into more or fewer pieces.",
+          "open": true,
+          "next": "Look at the wall together. Accept any reasoned answer."
+        }
       ]
     },
     {
@@ -178,6 +319,43 @@
         "metre strip or ruler",
         "paper and pencil",
         "Worksheet 1"
+      ],
+      "pages": "Pages 82–91",
+      "book": "The book connects fractions, decimals and mixed numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One number, many names",
+          "mins": 20,
+          "need": "A metre strip",
+          "why": "Your child sees that fractions, decimals and mixed numbers are different names for the same amounts.",
+          "steps": [
+            "On a metre strip: a half is 50 cm = 0.5 m, a quarter 25 cm = 0.25 m, three quarters 0.75 m, one tenth 0.1 m.",
+            "Ask \"What is 7/10 as a decimal?\" (0.7.)",
+            "Draw a number line from 0 to 2 and mark 1 3/4.",
+            "Say 1 3/4 is 7/4: 4 quarters in each whole make 4, plus 3."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would you say a half, 0.5 or 50 percent? Which name is best?\"",
+          "why": "Your child learns that the best name depends on what we are doing. Shop prices use decimals, and recipes often use fractions.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 1/3 a decimal? Why can a fraction sometimes say something exactly that a decimal cannot?\"",
+          "why": "Your child learns that 1/3 is 0.333... with the 3s never ending, so the fraction says it exactly.",
+          "good": "\"The 3s never end, so we write 1/3.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -210,6 +388,44 @@
         "paper circles, scissors",
         "20 beans",
         "paper and pencil"
+      ],
+      "pages": "Pages 82–91",
+      "book": "The book connects fractions with division and finds a fraction of an amount.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child shares rotis and sees that a fraction is a division."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"3 ÷ 4 = 3/4 and 5 ÷ 2 = 2 1/2. What is the same here?\"",
+          "why": "Your child learns that a fraction is a division.",
+          "good": "\"A fraction is a division.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fraction of an amount",
+          "mins": 15,
+          "need": "20 beans if needed",
+          "why": "Your child finds a fraction of an amount by dividing first, then multiplying.",
+          "steps": [
+            "Say 3/4 of 20: divide by 4 (5), times 3 (15).",
+            "Practise 2/5 of 35 (14), 1/3 of 24 (8) and 3/10 of 50 (15).",
+            "Ask \"Why does dividing first make it easy?\"",
+            "If your child needs to see it, use 20 beans in 4 piles."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is half of a half? Is half of a big roti more than half of a small one?\"",
+          "why": "Your child learns that a fraction always refers to a whole, so half of a bigger thing can be more than half of a smaller thing.",
+          "good": "\"A quarter. Yes, half of a big roti is more.\""
+        }
       ]
     },
     {
@@ -242,6 +458,38 @@
         "rice, dal or any ingredients with a measuring cup",
         "squash, spoons, glasses",
         "paper and pencil"
+      ],
+      "pages": "Pages 82–91",
+      "book": "The book teaches ratio and scaling a recipe.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does amma or paati make idli batter? How many cups of rice and how many of dal?\"",
+          "why": "Your child links ratio to a family recipe. Families differ, and many use about 3 or 4 cups of rice to 1 cup of urad dal.",
+          "good": "\"For every 3 cups of rice, 1 cup of dal.\"",
+          "next": "Say \"We call that a ratio.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child scales a family recipe up and sees that every ingredient doubles when the people double."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Same ratio, same taste",
+          "mins": 15,
+          "need": "Squash syrup, water, spoons",
+          "why": "Your child learns that ratio is about the relationship, not the amounts.",
+          "steps": [
+            "Make squash with 1 spoon of syrup to 4 spoons of water.",
+            "Ask \"What do I use for 3 spoons of syrup?\" (12 spoons of water.)",
+            "Ask \"Will it taste the same as the first?\" (The same strength.)",
+            "Ask \"What if I used 3 spoons of syrup and 4 of water?\" (Much stronger.)"
+          ]
+        }
       ]
     },
     {
@@ -281,6 +529,42 @@
           "task": "Buy a pineapple or find a picture of a sunflower",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 82–91",
+      "book": "The book solves proportion problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Missing numbers",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child solves proportion problems and sees each row multiplied by the same number.",
+          "steps": [
+            "Ask \"2 cups of rice for 4 people: how much for 10?\" (5.)",
+            "Ask \"3 girls for every 2 boys; there are 12 girls; how many boys?\" (8.)",
+            "Ask \"1 mango costs ₹15; what do 4 cost?\" (₹60.)",
+            "Make a table so your child sees each row multiplied by the same number."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When does proportion not work?\"",
+          "why": "Your child learns that proportion stops working when the rule changes, for example a seller gives a discount for big orders.",
+          "good": "\"If the price per mango changes for big orders.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child counts spirals in a pineapple, pine cone or sunflower. In many of these plants the counts are neighbouring numbers of 1, 2, 3, 5, 8, 13, 21, 34. It is common, not a law, and scientists are still studying why it helps the plant."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -311,6 +595,29 @@
       "need": [
         "Worksheet 3",
         "paper, pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review and a check.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to find equal fractions with a wall, or how to scale a recipe.\"",
+          "why": "Teaching it back shows what your child really understands. Equal fractions and ratio scaling are the most likely to need another look.",
+          "good": "They give reasons, not only steps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did people choose here, and what is true whatever we choose?\"",
+          "why": "Your child separates what people chose from what is true anyway. We chose the names and that 1 is not prime, but 3/6 is the same amount as 1/2, and a 3 to 1 mix tastes the same at any size.",
+          "good": "\"We chose the names. 3/6 is 1/2 whatever we call it.\""
+        }
       ]
     }
   ],

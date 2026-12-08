@@ -1,0 +1,95 @@
+{
+ "unit": "sci.water.rainwater-harvesting.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "Chennai's Pallikaranai marsh, which once soaked up flood water like a sponge, has shrunk, by one common estimate, from about 5,500 hectares long ago to roughly 600 as buildings spread over it. A hectare is a square with sides of 100 metres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "In Bengaluru, families of the Mannu Vaddar community, traditional well-diggers, have dug thousands of recharge wells with the group Biome."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A dug well reaches down perhaps 10 or 20 metres. A borewell can go down 300. Since the 1960s, India has drilled crores of them. Today India pumps roughly 240 cubic kilometres of groundwater a year. One cubic kilometre is a block of water a kilometre long, a kilometre wide and a kilometre deep, which is a thousand billion litres. That is about a quarter of all the groundwater pumped in the world. It is more than China and the United States together. Most of it waters crops. In many districts, more is pumped out each year than the rain puts back. So the water table falls, wells are drilled deeper, and shallow wells and village ponds go dry. Rainwater harvesting puts water back. It works only if less is taken out than goes in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Growing one kilogram of rice with pumped water can use about 2,000 to 5,000 litres, depending on how it is counted."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In a dry land, the water table sinks far down in summer and rises after the rains. How do you reach water whose level keeps changing? Builders in Gujarat and Rajasthan answered with the stepwell. They dug a deep trench down to the groundwater and lined it with stone steps and pillared halls, level below level. In the monsoon the water rises and covers the lower steps. In summer people walk down to it. Deep in the earth the air is cool, so a stepwell was also a place to rest. Rani ki Vav, in Patan, Gujarat, was built in the 11th century CE by Queen Udayamati. It goes down seven levels."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Chand Baori, at Abhaneri in Rajasthan, built about the 8th or 9th century CE (the date is not certain), has about 3,500 narrow steps on 13 levels."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "The Adalaj stepwell near Ahmedabad was completed in 1499 CE; tradition says Queen Rudabai saw it finished."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "Gadisar lake at Jaisalmer was rebuilt about 1367 CE and supplied the town for hundreds of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In the 1980s the Alwar district of Rajasthan was drying. Wells were empty, and men had left the villages to find work. In 1985 a young man, Rajendra Singh, came to the village of Gopalpura wanting to help. An old farmer, Mangu Lal Meena, told him that the village needed water above all, and that the old johads could be rebuilt. He showed him where the village's old johads had stood. A johad is a curved earth wall across the path of the rain. It makes a pond in the monsoon, and the pond slowly soaks away into the ground. The villagers rebuilt theirs by hand. Wells filled. Over fifteen years, villages across Alwar built thousands. The Arvari, a river dry for decades, began to flow all year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In 1999 about 70 villages formed the Arvari River Parliament to agree on rules, such as keeping out thirsty crops like sugarcane."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "The Rajasthan government, in a dispute with the Alwar villages"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "It said the rivers and streams belonged to the state, and took the village community to court over works built without its approval. The question of who has the right to hold back a stream remained."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "On a steep hillside, rain is gone in minutes. In Meghalaya, Khasi and Jaintia farmers split bamboo into channels and lead spring water for hundreds of metres along the slope. At each fork the flow divides, until it reaches every plant as a slow drip. In Kikruma, a village in Nagaland, the Chakhesang people built the zabo. Forest is kept on the hilltop. Ponds below it catch the run-off. The water then passes through cattle yards and reaches the rice terraces carrying manure. In Ladakh, where it hardly rains, the engineer Chewang Norphel began in the late 1980s to freeze stream water on shaded slopes in winter. In the winter of 2013 to 2014 Sonam Wangchuk began building cones of ice called ice stupas."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "They measured Ladakh's artificial ice stores and found them useful for a village in spring. But the stores are too small to replace the shrinking natural glaciers that feed them. They studied Ladakh's 'artificial glaciers' and warned against calling such ice stores a cure for climate change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The old idea is being built into new cities. Tamil Nadu has required every building to harvest rain since 2003. Bengaluru requires it for larger plots. Singapore, an island with no large river, collects rain from about two-thirds of its land. In China, the landscape designer Yu Kongjian argued that cities should stop fighting water with concrete drains. From about 2014 China began building 'sponge cities', with wetland parks, ponds and paving that lets water through. The aim is to soak up most of a storm where it lands. Engineers still test how well this works in the very heaviest rain. The idea is the one that built the johad and the eri: slow the water down."
+  },
+  {
+   "op": "set",
+   "path": "terms.46.example",
+   "value": "China began building sponge cities from about 2014."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Zhengzhou had spent heavily on sponge features, and nearly a year's worth of rain fell in about three days. The city flooded badly. They conclude that sponge design handles ordinary storms well and that extreme storms still need large drains and flood channels."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.14",
+   "value": "Comanns, P. and colleagues (2017). Adsorption and movement of water by skin of the Australian thorny devil. Royal Society Open Science 4."
+  }
+ ]
+}

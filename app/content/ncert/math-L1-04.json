@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Making 10",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 4 (pages 33–47)",
-  "summary": "Your child sees small numbers in dot patterns without counting one by one, meets zero through the story of Gola's vanishing buttons, finds all the pairs that make 5 and 10, and counts on from ten to twenty using groups of ten and ones. They play a make-10 card game and make bead strings and ten frames. The big ideas: zero is a number, ten is a group we choose, and numbers can be seen at a glance when the dots are in a pattern.",
+  "summary": "The book teaches seeing small numbers in dot patterns, meeting zero through a story of vanishing buttons, finding pairs that make 5 and 10, and counting from ten up to twenty in groups of ten and ones. It uses stories, a make-10 card game, bead strings and ten frames.",
   "goals": [
     "By the end your child can say how many dots there are in a pattern up to 6 without counting one by one.",
     "By the end your child can say that zero means none, and give examples of zero.",
@@ -87,6 +87,44 @@
         "beans, tamarind seeds or buttons",
         "a plate and a cloth",
         "paper and pencil"
+      ],
+      "pages": "Pages 33–34",
+      "book": "The book uses a ladybug story and dot patterns so children see small numbers without counting one by one.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Flash the dots",
+          "mins": 5,
+          "need": "A plate, beans, a cloth",
+          "why": "Your child learns to see 3 or 4 at a glance, which makes counting faster.",
+          "steps": [
+            "Put 1 to 5 beans in a pattern on a plate and cover them with a cloth.",
+            "Lift the cloth for two seconds and ask: \"How many?\"",
+            "Try different numbers. Ask: \"Did you count, or did you just see it?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes dot patterns and sees how many there are without counting one by one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think dice have dots in patterns and not just any place?\"",
+          "why": "Your child learns that patterns help us see a number fast. People who play ludo every day see 5 or 6 in a flash.",
+          "good": "\"So we can see the number quickly.\"",
+          "next": "Ask: \"Which number can you see at once, and which do you need to count?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a pulli kolam made of dots or lines? How many dots in 3 rows of 3?\"",
+          "why": "Your child sees an Indian art made on a dot grid, where counting rows shows 9 faster than counting dots one by one.",
+          "good": "\"Nine, because 3 rows of 3.\""
+        }
       ]
     },
     {
@@ -124,6 +162,45 @@
         "Textbook pages 34–35",
         "a dice and 2 crayons",
         "4 or 5 buttons and a cloth"
+      ],
+      "pages": "Pages 34–36",
+      "book": "The book plays a dice colouring game and tells of Gola the monkey, whose buttons vanish one by one until none are left.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dice and colouring boxes",
+          "mins": 8,
+          "need": "A dice, paper boxes, two colours",
+          "why": "Your child counts dots on a dice and compares two totals by matching one box to one box.",
+          "steps": [
+            "Take turns rolling a dice and colour as many boxes as the dots.",
+            "Use a different colour for each player. Play 5 turns each.",
+            "Count each colour. Ask: \"Who has more? How many more?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts down to zero by taking one away at a time, and learns that zero means none."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many elephants are in our kitchen? How many suns can you see at night?\"",
+          "why": "Your child uses zero for real situations, so they see that zero answers the question how many.",
+          "good": "\"Zero.\"",
+          "next": "If they say the Moon can be seen in the day, they are right. Say it was a tricky question."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is an empty plate the same as no plate?\"",
+          "why": "Your child learns that zero does not mean nothing is there. An empty plate has zero beans but is still a plate.",
+          "next": "Try it with a real plate.",
+          "open": true
+        }
       ]
     },
     {
@@ -163,6 +240,50 @@
         "Textbook page 36",
         "paper and pencil",
         "a blank card and a card with 1 dot (for the bee idea)"
+      ],
+      "pages": "Page 36",
+      "book": "The book asks children to write 0 for none and to think about suns at night.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write zero",
+          "mins": 5,
+          "need": "Paper, pencil",
+          "why": "Your child learns to write 0 for none, which is how zero shows up on paper.",
+          "steps": [
+            "Write 0 in the air first.",
+            "Draw a tree and some birds. Where no bird sits, write 0.",
+            "If they write it as a letter O, that is fine. Say: \"Zero looks like a round O and means empty.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Zero stands for nothing, yet it is a number we use. Is there something in your home that has zero in it, like zero stars on a cloudy night? Is nothing a thing?\"",
+          "why": "Your child thinks about how zero works as a number. Brahmagupta, a mathematician in Rajasthan, wrote the first rules we have in writing for using zero as a number, in 628 CE. A number plus zero is the number, and a number times zero is zero.",
+          "next": "You may say the Sanskrit word for empty, shunya, became our word zero by way of the Arabic word sifr.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Was zero found, or did people make it?\"",
+          "why": "Some thinkers say zero was always waiting to be noticed. Others say people made it, as they make words. Babylon and the Maya also had their own signs for an empty place, and nobody can test the question.",
+          "next": "Do not give an answer. Both views are fair.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child hears that honeybees treat an empty card as fewer than one, and learns that scientists still argue about what this means."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -200,6 +321,40 @@
         {
           "task": "Collect 20 beads, buttons or large seeds",
           "when": "morning"
+        }
+      ],
+      "pages": "Pages 37–38",
+      "book": "The book tells Aastha's tenth birthday story and makes ten with a bead string and a ten frame.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How old was Aastha last year? How old is she after one more year? How many diyas will she light?\"",
+          "why": "Your child links ten to one more than nine, and to something real.",
+          "good": "\"Nine, then ten.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sees ten as a full row of beads or a full ten frame and learns how many more fill it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think we count in tens? What do we have ten of?\"",
+          "why": "Your child learns that people chose a size for their groups. Some counted twelve using the joints of one hand, and the Maya counted in twenties. Ten is the one most of the world uses now.",
+          "good": "\"Ten fingers.\"",
+          "next": "Ask: \"Would it have been hard to count if we had chosen a different group?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would twelve be a better bundle than ten?\"",
+          "why": "Twelve can be shared equally among 2, 3, 4 or 6 people, but ten only among 2 or 5. Changing would mean everyone learning numbers again. Your child weighs both sides.",
+          "next": "Do not give an answer. Let them give reasons.",
+          "open": true
         }
       ]
     },
@@ -239,6 +394,49 @@
         "Textbook pages 39–41",
         "number cards 0 to 10",
         "paper and pencil"
+      ],
+      "pages": "Pages 39–41",
+      "book": "The book finds pairs that make 5 and 10 with fingers and plays a card game.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds all the pairs that make 10 and sees that when one part goes up, the other goes down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The handy five",
+          "mins": 6,
+          "why": "Your child learns pairs that make 5 with fingers.",
+          "steps": [
+            "Show 3 fingers. Ask: \"How many more to make 5?\"",
+            "Go through 1 and 4, 2 and 3, 3 and 2, 4 and 1, 5 and 0."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child practises partners of 10 in a game, so they come to know them quickly."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the partner of 3 to make 10? Of 6? Of 10? Of 5?\"",
+          "why": "Your child answers quickly about pairs that make 10.",
+          "good": "\"Seven, four, zero, five.\"",
+          "next": "Ask: \"Why is 5 the only number whose partner is the same as itself?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cup hides some of 10 beans. You can see 6. How do you know how many are hiding?\"",
+          "why": "Your child learns that when you know the whole and one part, you know the other part too, without looking.",
+          "good": "\"Four, because 6 and 4 make 10.\"",
+          "next": "Ask: \"What could make you wrong?\""
+        }
       ]
     },
     {
@@ -277,6 +475,61 @@
         "Textbook pages 41–43",
         "a cup, 20 beans or seeds",
         "pencil"
+      ],
+      "pages": "Pages 41–43",
+      "book": "The book packs oranges in tens and counts from eleven to twenty.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ten and some more",
+          "mins": 8,
+          "need": "A cup and 20 beans",
+          "why": "Your child sees that eleven is ten and one, twelve is ten and two, and so on up to twenty.",
+          "steps": [
+            "Put 10 beans in a cup. This is a full box of oranges.",
+            "Add one bean at a time on the table. Say: \"Ten and one is eleven.\"",
+            "Go on to twenty. Pause at each number and ask your child to say the next."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child guesses a number, then groups by tens and counts, which builds a sense of how many."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write 11 to 20",
+          "mins": 6,
+          "need": "Paper, pencil",
+          "why": "Your child writes the numbers from 11 to 20 in order and finds the missing ones.",
+          "steps": [
+            "Write 11 to 20 in order, saying each number.",
+            "Leave out some numbers and ask what is missing."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you tie ten sticks, do you now have one thing or ten things?\"",
+          "why": "Your child sees that both are true: one bundle and ten sticks. The 1 in 12 means one whole bundle, not one stick.",
+          "next": "Ask: \"How many bundles? How many sticks?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can we not have twelve loose ones? What do we do as soon as we have ten?\"",
+          "why": "Your child learns that ten loose ones are tied into a bundle, which is why numbers are written as tens and ones.",
+          "good": "\"We tie them into a bundle.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -313,6 +566,61 @@
         "Textbook pages 44–47",
         "blocks or cups for towers (optional)",
         "old cardboard and pencil"
+      ],
+      "pages": "Pages 44–47",
+      "book": "The book counts and writes numbers to 20, compares and orders them, and finds groups of ten.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the tallest tower the one with the most blocks? How do you know?\"",
+          "why": "Your child learns that the tallest tower may not have the most blocks if the blocks are different sizes, so you have to count.",
+          "good": "\"No, the blocks may be bigger.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which number is bigger, 14 or 17? How do you know?\"",
+          "why": "Your child learns that a number is bigger when it comes later in counting and has more ones.",
+          "good": "\"Seventeen comes later and has more.\"",
+          "next": "Ask them to put a few numbers in order from biggest to smallest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 5 more than 10? What is 3 more than 15?\"",
+          "why": "Your child counts on from ten and fifteen.",
+          "good": "\"Fifteen and eighteen.\"",
+          "next": "Let them count on fingers. Praise any method."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Groups of ten at home",
+          "mins": 8,
+          "why": "Your child sees where tens appear in real life.",
+          "steps": [
+            "Find things at home that come in tens: a pack of 10 bindis, a sheet of 10 stickers, your fingers.",
+            "Ask: \"Why do shopkeepers pack things in groups?\" Counting is faster.",
+            "Make number cards 10 to 20 on old cardboard if they like."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would go wrong if we had no zero and wrote forty as just 4? Is the soap 4 rupees or 40 rupees?\"",
+          "why": "Your child sees that the zero holds a place, so 4 and 40 are very different.",
+          "good": "\"It would be confusing, 4 and 40 look alike.\"",
+          "next": "Think of a price tag."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who first wrote numbers with a zero and places? Can we find out who?\"",
+          "why": "People in India were using this way of writing by about 600 CE, but the names of the people who first worked it out were not recorded. Your child learns that many thinkers are never named.",
+          "open": true,
+          "next": "Do not give a name. Nobody knows."
+        }
       ]
     },
     {
@@ -350,6 +658,42 @@
         "Textbook pages 33–47",
         "number cards 0 to 20",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review of dot patterns, zero, pairs of 10 and numbers to 20.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick fire",
+          "mins": 6,
+          "why": "Your child practises counting, seeing dots at a glance and partners of 10.",
+          "steps": [
+            "Ask them to count from zero to 20.",
+            "Show a dot pattern for two seconds and ask how many.",
+            "Say a number and ask for its partner to make 10."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach the soft toy: what is zero? What makes ten? What comes after nineteen?\"",
+          "why": "Teaching a toy shows what your child really understands about zero, ten and numbers to 20.",
+          "good": "\"Zero is none. Ten and ten is twenty.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is zero a number, or is it nothing?\"",
+          "why": "Your child thinks about an old question. We count zero as a number today because it does every job a number does: it answers how many, and we can add it and take it away.",
+          "next": "Listen. Say that people argued about this for a long time.",
+          "open": true
+        }
       ]
     }
   ],

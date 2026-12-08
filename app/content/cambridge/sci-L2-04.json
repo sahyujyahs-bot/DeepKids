@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Humans and animals grow",
   "source": "Cambridge Primary Science Learner's Book 2 (2nd edition), Unit 4 'Humans and animals grow' (pages 88–122)",
-  "summary": "Your child compares animals and finds out what makes a mammal or a bird, counts the legs of small animals, and learns how young animals and humans change as they grow into adults. They discover that we inherit characteristics from both parents, study their own fingerprints, and learn how to keep healthy through a balanced diet, exercise, washing away germs and caring for their three kinds of teeth.",
+  "summary": "The book teaches how to compare animals and what makes a mammal or a bird, how young animals and humans grow, and that young animals inherit characteristics from both parents. It also covers fingerprints, and healthy eating, exercise, cleanliness, germs and teeth. Children count legs, measure height with bottles, take fingerprints, sort foods and make model teeth.",
   "goals": [
     "By the end your child can compare animals, say how they look similar and different, and explain that mammals have hair or fur and birds have feathers.",
     "By the end your child can ask their own questions about animals and find answers by observing or by using a book, video or the internet.",
@@ -16,19 +16,58 @@
     "By the end your child can name incisors, canines and molars and their jobs, and say how to look after teeth."
   ],
   "words": [
-    ["mammal", "an animal with hair or fur that feeds its babies on milk, like a cow, a dog, an elephant or a human"],
-    ["bird", "an animal with feathers, two legs, wings and a beak, which lays eggs"],
-    ["young", "the babies of an animal, such as a calf, a chick or a cub"],
-    ["adult", "a fully grown animal or person"],
-    ["growth", "the changes as a young animal grows older and bigger"],
-    ["pictogram", "a graph that uses small pictures instead of blocks"],
-    ["inherit", "to get characteristics from your parents, such as eye colour or hair type"],
-    ["identical", "exactly the same; identical twins look the same because they have the same characteristics from their parents"],
-    ["fingerprint", "the pattern of tiny ridges on the tip of each finger; every person's is different"],
-    ["diet", "all the food we usually eat"],
-    ["germs", "living things too small to see; some can make us ill"],
-    ["exercise", "using our muscles to move our bodies, such as running, swimming or skipping"],
-    ["incisors, canines, molars", "front cutting teeth, pointed tearing teeth, and wide bumpy grinding teeth at the back"]
+    [
+      "mammal",
+      "an animal with hair or fur that feeds its babies on milk, like a cow, a dog, an elephant or a human"
+    ],
+    [
+      "bird",
+      "an animal with feathers, two legs, wings and a beak, which lays eggs"
+    ],
+    [
+      "young",
+      "the babies of an animal, such as a calf, a chick or a cub"
+    ],
+    [
+      "adult",
+      "a fully grown animal or person"
+    ],
+    [
+      "growth",
+      "the changes as a young animal grows older and bigger"
+    ],
+    [
+      "pictogram",
+      "a graph that uses small pictures instead of blocks"
+    ],
+    [
+      "inherit",
+      "to get characteristics from your parents, such as eye colour or hair type"
+    ],
+    [
+      "identical",
+      "exactly the same; identical twins look the same because they have the same characteristics from their parents"
+    ],
+    [
+      "fingerprint",
+      "the pattern of tiny ridges on the tip of each finger; every person's is different"
+    ],
+    [
+      "diet",
+      "all the food we usually eat"
+    ],
+    [
+      "germs",
+      "living things too small to see; some can make us ill"
+    ],
+    [
+      "exercise",
+      "using our muscles to move our bodies, such as running, swimming or skipping"
+    ],
+    [
+      "incisors, canines, molars",
+      "front cutting teeth, pointed tearing teeth, and wide bumpy grinding teeth at the back"
+    ]
   ],
   "day_mins": 35,
   "days": [
@@ -62,8 +101,67 @@
           "do": "Call out animals quickly; your child shows one finger for mammal and two for bird, and says the clue: cow (mammal, hair), peacock (bird, feathers), bat (mammal: it flies but has fur and feeds its babies milk!), hen, elephant, sparrow, dolphin (mammal: very few hairs, but it breathes air and feeds its babies on milk), ostrich (bird: it cannot fly but has feathers), monkey, owl, human. Ask: 'Which surprised you?' Explain that we decide the group by things like fur or feathers, not by whether an animal flies or swims."
         }
       ],
-      "need": ["Learner's Book pages 88–90", "a feather if you can find one (optional)", "soap for handwashing"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 88–90",
+        "a feather if you can find one (optional)",
+        "soap for handwashing"
+      ],
+      "prep": [],
+      "pages": "Pages 88–90",
+      "book": "The book compares animals, such as a giraffe and a zebra, and says that animals with hair or fur are mammals and birds have feathers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of two animals you see near home, such as a street dog and a crow. How are they different? How are they similar?\"",
+          "why": "Your child practises comparing animals, which is how scientists put them into groups.",
+          "good": "Different: fur and four legs, or feathers, wings and a beak. Similar: eyes, mouth, tail, they eat and breathe and have babies."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Feel the tiny hairs on your arm. What group of animals have hair or fur? Are you in that group?\"",
+          "why": "Your child learns that animals with hair or fur are mammals, and that humans are mammals too.",
+          "good": "\"Mammals. Yes, I am a mammal.\"",
+          "next": "Mention that mammal mothers feed their babies on milk, like a cow and her calf."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does a bird look different from a human? Think of as many ways as you can.\"",
+          "why": "Your child learns to look closely and name many differences, such as feathers, wings, a beak and no teeth.",
+          "good": "Feathers, wings, a beak, claws, scaly legs, tail feathers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mammal or bird?",
+          "mins": 10,
+          "why": "Your child decides the group by looking at features, not by whether an animal flies or swims.",
+          "steps": [
+            "Call out animals quickly: cow, peacock, bat, hen, elephant, sparrow, dolphin, ostrich, monkey, owl, human.",
+            "Your child shows one finger for mammal and two for bird, and says the clue.",
+            "Surprises: a bat flies but has fur and feeds milk, so it is a mammal. A dolphin swims and has very few hairs but breathes air and feeds milk. An ostrich cannot fly but has feathers.",
+            "Ask: \"Which surprised you?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We are animals too. Why do we sometimes say 'animals' as if people were not one?\"",
+          "open": true,
+          "why": "Humans are mammals, but people often talk as if animals are always someone else. Your child thinks about where humans fit among living beings.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Ask what we share with other mammals."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bat flies like a bird but is a mammal. What does that tell you about sorting animals by how they look?\"",
+          "why": "Looks can fool us. Your child learns that scientists look at several features, not only one, when they group animals.",
+          "good": "\"You need to check more than one thing.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -90,8 +188,56 @@
           "do": "Read 'Observing small animals' at the bottom of page 91: Sofia asks 'How many legs do very small animals have?' Ask: 'How could Sofia find out the answer?' (Look closely at real small animals with a magnifying glass, or look in a book.) 'Which way is better for very small animals near us?' (Observing real ones, because they are easy to find.) Ask your child to guess how many legs an ant, a spider, a snail, an earthworm and a woodlouse have, and write the guesses. Tell them you will check tomorrow outside."
         }
       ],
-      "need": ["Learner's Book page 91", "a children's animal book or a phone/tablet with internet", "paper and pencils"],
-      "prep": []
+      "need": [
+        "Learner's Book page 91",
+        "a children's animal book or a phone/tablet with internet",
+        "paper and pencils"
+      ],
+      "prep": [],
+      "pages": "Page 91",
+      "book": "The book shows how to find out answers to questions about animals using a book, a video or the internet, and asks how many legs small animals have.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child writes their own questions about animals and decides whether to find answers by watching or by looking them up."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do elephants have hair? How could you find out if you do not have an elephant to look at?\"",
+          "why": "Your child learns that we can find out by using a book, a video or the internet when we cannot watch an animal.",
+          "good": "A book, a video or an internet search.",
+          "next": "Look for a close-up photo of an elephant's skin. Show the bristly hairs on its head, chin and tail."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we find out how many legs very small animals have? Which way is better for animals near us?\"",
+          "why": "Your child learns that for small animals nearby, watching with a magnifying glass is easy and best.",
+          "good": "\"Look closely at real ones.\"",
+          "next": "Ask them to guess how many legs an ant, spider, snail, earthworm and woodlouse have. Write the guesses to check later."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is a question about animals that nobody knows the answer to?\"",
+          "open": true,
+          "why": "Many questions about animals have not been answered yet. Your child learns that good scientists ask questions nobody has answered.",
+          "good": "Any real question, such as \"do snakes dream?\"",
+          "next": "Do not give an answer. Praise the question."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who knows most about the animals near our home: a scientist, or someone who has lived here all their life, like a farmer or a grandmother? Why?\"",
+          "open": true,
+          "why": "People who live near animals watch them for years and know things that books may not. Your child learns that knowledge comes from many kinds of people.",
+          "good": "A reason that values both.",
+          "next": "Do not give an answer. Ask them to ask one such person a question."
+        }
+      ]
     },
     {
       "n": 3,
@@ -118,8 +264,68 @@
           "do": "At home your child makes a block graph like Sofia's on squared paper: columns '0 legs', '6 legs', '8 legs', 'more than 8', one coloured square for each animal found. Ask: 'Which number of legs was most common?' (Usually 6, because insects such as ants are everywhere.) Do 'How am I doing?' on page 93: if you and your child counted a different number of legs on the same animal, count again. Read the green box: Sofia asks 'Are there any animals with 5 legs?' Talk about it: starfish have five arms. Tick the 'Look what I can do!' list on page 93."
         }
       ],
-      "need": ["Learner's Book pages 92–93", "a magnifying glass", "a clipboard or notebook", "squared paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 92–93",
+        "a magnifying glass",
+        "a clipboard or notebook",
+        "squared paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 92–93",
+      "book": "The book shows how to count the legs of very small animals and draw a block graph.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child counts the legs of small animals outdoors and sorts them by number of legs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make our block graph",
+          "mins": 10,
+          "need": "Squared paper, coloured pencils",
+          "why": "Your child turns a tally into a block graph and reads it.",
+          "steps": [
+            "Make columns for \"0 legs\", \"6 legs\", \"8 legs\" and \"more than 8\".",
+            "Colour one square for each animal found.",
+            "Ask: \"Which number of legs was most common?\" (usually 6, because insects are everywhere)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you and I counted a different number of legs on the same animal, what should we do?\"",
+          "why": "Your child learns to check a measurement by counting again.",
+          "good": "\"Count again.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are there any animals with 5 legs?\"",
+          "open": true,
+          "why": "Starfish have five arms. Your child learns that animals come in many shapes and that counting parts helps us group them.",
+          "good": "\"Starfish have five arms.\"",
+          "next": "Do not give a single answer. Talk about whether arms and legs are the same."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Insects have 6 legs and spiders have 8. Spiders are not insects. Why do you think scientists put them in different groups?\"",
+          "why": "Insects and spiders have different numbers of legs and body parts. Your child learns that legs are a quick clue for grouping small animals.",
+          "good": "\"Different number of legs and body parts.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do small animals matter? What would happen if all the ants in our garden went away?\"",
+          "open": true,
+          "why": "Ants and other small animals clean up, feed birds and lizards and move soil. Your child thinks about how small animals matter to everyone.",
+          "good": "A reason, such as \"birds would have less to eat\".",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 4,
@@ -152,8 +358,59 @@
           "do": "Quick quiz: 'A young cow is a… (calf). A young dog? (puppy) A young cat? (kitten) A young hen? (chick) A young goat? (kid) A young tiger or lion? (cub) A young frog? (tadpole) A young butterfly? (caterpillar).' Ask: 'Which one changes the most as it grows?' (The caterpillar or tadpole: they change their whole body shape.)"
         }
       ],
-      "need": ["Learner's Book pages 94–96", "paper, colours, and pictures of animals (optional)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 94–96",
+        "paper, colours, and pictures of animals (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 94–96",
+      "book": "The book shows that all animals have young that change as they grow, and that some young look like the adults and some do not.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which babies look like their parents, and which look different? Think about a calf, a puppy, a chick and a kitten.\"",
+          "why": "Your child compares young animals with adults near them.",
+          "good": "A calf and cow look similar. A caterpillar and butterfly look different."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The elephant calf looks like the adult. How is it different? The penguin chick looks very different from the adult. How is it similar?\"",
+          "why": "Your child compares in both directions: young that look like adults and young that do not.",
+          "good": "Calf: smaller, no tusks yet. Chick: same shape of beak, feet and body, has feathers too."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws a young animal and its adult and shows how it changes as it grows."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A young cow is a calf. What is a young dog, cat, hen, goat, tiger and frog? Which changes the most as it grows?\"",
+          "why": "Your child learns names for young animals and sees that some change their whole body shape.",
+          "good": "Puppy, kitten, chick, kid, cub, tadpole. The tadpole or caterpillar changes the most."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A caterpillar and a butterfly look completely different. Do you think they are the same animal? How would you know?\"",
+          "why": "A caterpillar changes into a butterfly. Your child learns that being young and grown can look very different.",
+          "good": "\"Yes, the caterpillar grows into a butterfly.\"",
+          "next": "Ask how we could check this by watching."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who looks after baby animals: the mother only, or sometimes the father or the whole herd? Think of elephants, hens, and monkeys.\"",
+          "open": true,
+          "why": "Different animals care for their young in different ways. Elephant calves are looked after by many females in the herd. Your child learns that animal families are very varied.",
+          "good": "Any example they know.",
+          "next": "Do not give a single answer. Look one up together."
+        }
+      ]
     },
     {
       "n": 5,
@@ -186,8 +443,67 @@
           "do": "Ask: 'Apart from getting taller, what else changes as you grow?' (feet get bigger so we need new chappals, baby teeth fall out and adult teeth grow, we can do more things: talk, read, ride a cycle.) Measure your child's foot against yours on a sheet of paper and draw both outlines."
         }
       ],
-      "need": ["Learner's Book pages 97–99", "2–3 baby and toddler photos of your child", "paper, glue, colours"],
-      "prep": [{"task": "Find baby and toddler photos of your child (print or keep them ready on the phone)", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 97–99",
+        "2–3 baby and toddler photos of your child",
+        "paper, glue, colours"
+      ],
+      "prep": [
+        {
+          "task": "Find baby and toddler photos of your child (print or keep them ready on the phone)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 97–99",
+      "book": "The book compares a baby photo with the child now, shows the stages of human life, and reads a pictogram of heights.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child compares photos of themselves as a baby and now and names three changes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name someone in our family at each stage: baby, toddler, child, teenager, adult, old age.\"",
+          "why": "Your child links the stages of human life to people they know.",
+          "good": "A real person for each.",
+          "next": "Ask: \"Do people keep getting taller forever?\" (No, we stop in our late teens or early twenties.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The pictogram shows a child aged 10 was 6 bottles tall and an adult aged 30 was 7. What is the pattern?\"",
+          "why": "Your child reads a pictogram and finds the pattern: older people are taller, but growth slows down.",
+          "good": "\"Older people were taller, but between 5 and 10 they grew a lot, and between 10 and 30 only a little.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Apart from getting taller, what else changes as you grow?\"",
+          "why": "Your child learns that growing is more than getting taller.",
+          "good": "Feet get bigger, baby teeth fall out, they can do more things.",
+          "next": "Draw outlines of your foot and theirs on paper and compare."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ask Dadi or Nana: what did you look like at my age? What could you do then? What do you do differently now?\"",
+          "why": "Your child learns about growth from someone older and hears a real story.",
+          "good": "A memory from the grandparent.",
+          "next": "Write down one thing they said."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in different places and families grow at different speeds and are different heights. Is it fair to say that someone is too short or too tall?\"",
+          "open": true,
+          "why": "Heights vary because of what we inherit, what we eat, and how we live. Your child learns not to judge people by their height.",
+          "good": "A reason with kindness.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 6,
@@ -214,8 +530,69 @@
           "do": "Do 'How am I doing?' on page 100: you measure one person again yourself while your child watches and checks: 'Have you counted the right number of bottles? Did the bottles touch end to end without gaps?' Ask: 'What would happen if we left gaps?' (The person would seem taller than they are.) Tick the 'Look what I can do!' list on page 100."
         }
       ],
-      "need": ["Learner's Book page 100", "two identical 1-litre plastic bottles", "a younger child and an adult to measure", "squared paper and colours"],
-      "prep": [{"task": "Ask a younger child (sibling, cousin or neighbour) and an adult to be measured", "when": "morning"}]
+      "need": [
+        "Learner's Book page 100",
+        "two identical 1-litre plastic bottles",
+        "a younger child and an adult to measure",
+        "squared paper and colours"
+      ],
+      "prep": [
+        {
+          "task": "Ask a younger child (sibling, cousin or neighbour) and an adult to be measured",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 100",
+      "book": "The book measures height using bottles, then records and compares the results.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures a younger child, themselves and an adult with bottles and records each age and height."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Block graph and pattern",
+          "mins": 10,
+          "need": "Squared paper",
+          "why": "Your child turns the measurements into a graph and finds the pattern.",
+          "steps": [
+            "Draw a block graph or a pictogram with little bottle pictures: one column for each person, labelled with name and age, one square for each bottle.",
+            "Ask: \"Who is tallest? Who is shortest? What is the pattern?\"",
+            "Ask: \"Would a 60-year-old grandparent be taller than Papa?\" (Not necessarily: adults stop growing.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if we left gaps between the bottles?\"",
+          "why": "Your child learns that a careful measurement has no gaps, and that gaps make a person seem taller than they are.",
+          "good": "\"The person would seem taller.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I measured again. Did I count the right number of bottles? Did the bottles touch end to end?\"",
+          "why": "Your child learns to check someone else's measurement.",
+          "good": "A careful count and a check for gaps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We measure with bottles. People in India once measured with a hand, a foot or a arm length. Why do we need the same measure each time?\"",
+          "why": "If the measure changes, the numbers cannot be compared. Your child learns why people agreed on standard units.",
+          "good": "\"So everyone gets the same answer.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we grow fast as babies, slower as children, fast again as teenagers and then stop?\"",
+          "why": "Our bones get longer through growing zones near their ends, which close in the late teens or early twenties. Your child learns that growth follows a pattern in the body.",
+          "good": "\"Our bones grow and then stop.\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -248,8 +625,75 @@
           "do": "Make a quick chart with three columns: 'Me', 'Mummy', 'Papa' (or any two relatives). Rows: hair (straight/wavy/curly), hair colour, eye colour, dimples (yes/no), and height (short/medium/tall for their age). Fill it in together using a mirror and family photos. Ask: 'Which characteristics did you inherit from one parent, and which from the other? Is anything different from both?' This shows the page 102 idea: some from one parent and some from the other."
         }
       ],
-      "need": ["Learner's Book pages 101–103", "a pea pod or a handful of green peas", "a mirror", "family photos (optional)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 101–103",
+        "a pea pod or a handful of green peas",
+        "a mirror",
+        "family photos (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 101–103",
+      "book": "The book says that animals inherit characteristics from both parents, so they look similar but not identical, and that fingerprints are different for each person.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you look exactly like Mummy or Papa? Which parts of you look like whom?\"",
+          "why": "Your child links inheriting to their own family.",
+          "good": "\"My curly hair is like Papa's.\" \"My eyes are like Mummy's.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Family likeness chart",
+          "mins": 8,
+          "need": "Paper, mirror, family photos",
+          "why": "Your child sees that some characteristics come from one parent and some from the other.",
+          "steps": [
+            "Make a chart with columns \"Me\", \"Mummy\", \"Papa\" (or any two relatives).",
+            "Rows: hair (straight, wavy, curly), hair colour, eye colour, dimples, height.",
+            "Fill it in with a mirror and family photos.",
+            "Ask: \"Which characteristics came from one parent, and which from the other? Is anything different from both?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do all the sheep in the picture look different? Why do identical twins look the same?\"",
+          "why": "Your child learns that animals inherit different mixes of characteristics, and that identical twins inherit the same ones.",
+          "good": "\"They have different parents.\" \"Twins have the same characteristics from their parents.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Every tiger has different stripes. Forest officers in Ranthambore and Corbett recognise each tiger from its stripes. How can that help protect tigers?\"",
+          "why": "Your child links an inherited characteristic to real work with wildlife.",
+          "good": "\"They can count tigers and know each one.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Gregor Mendel and his pea plants",
+          "mins": 12,
+          "need": "A pea pod or some matar, if you have it",
+          "why": "Your child learns how counting thousands of plants showed the pattern of inheritance.",
+          "steps": [
+            "Tell your child: Gregor Mendel was a monk who grew thousands of pea plants in his monastery garden between about 1856 and 1863.",
+            "He counted characteristics such as tall or short plants and smooth or wrinkled peas.",
+            "He found that a characteristic could vanish in one generation and come back in the next.",
+            "Ask: \"Have you heard someone say a baby has Dadaji's nose but not Papa's?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Mendel counted thousands of peas instead of just a few. Why would counting a lot help him see a pattern? What might go wrong if he had only grown ten plants?\"",
+          "open": true,
+          "why": "A small count can be confusing by chance. Your child learns why scientists count large numbers.",
+          "good": "\"With only ten, a few odd ones could fool him.\"",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 8,
@@ -277,8 +721,71 @@
           "ref": "e3"
         }
       ],
-      "need": ["Learner's Book pages 103–105", "a mirror", "2–3 balloons", "a washable marker or a stamp pad", "paper", "wet wipes or soap"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 103–105",
+        "a mirror",
+        "2–3 balloons",
+        "a washable marker or a stamp pad",
+        "paper",
+        "wet wipes or soap"
+      ],
+      "prep": [],
+      "pages": "Pages 103–105",
+      "book": "The book asks children to compare characteristics such as tongue rolling and earlobes, and to sort fingerprints into loops, whorls and arches.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How are you different?",
+          "mins": 10,
+          "need": "Mirror, paper",
+          "why": "Your child compares characteristics with other people and makes groups from the results.",
+          "steps": [
+            "With a mirror, each family member checks: freckles, free or fixed earlobes, left- or right-handed, tongue rolling, straight or curly hair.",
+            "Make a table with one row per person.",
+            "Make groups: everyone who can roll their tongue, everyone with free earlobes.",
+            "Ask: \"Does anyone have all the same characteristics as you?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child makes an enlarged fingerprint on a balloon and sorts prints into loops, whorls and arches."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can you use to make fingerprints look larger?\"",
+          "why": "Your child thinks of ways to see small things better.",
+          "good": "A magnifying glass, a phone camera zoom, or enlarging a print."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Identical twins inherit the same characteristics. If one twin can roll their tongue and the other can't, what does that tell you? What else, apart from what we inherit, can change what we can do?\"",
+          "open": true,
+          "why": "About 80 years ago a scientist said tongue rolling was inherited in a very simple way, and it was taught in school books. Later, twin studies and people learning the skill showed that it is not so simple. Your child learns that science corrects itself, even in textbooks.",
+          "good": "\"It cannot be only about what we inherit\", \"practice can change it\".",
+          "next": "Do not give an answer. Say scientists are glad when mistakes are found."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Even identical twins have different fingerprints. Why do you think they are different if the twins inherit the same things?\"",
+          "why": "Fingerprints form before birth and are shaped by tiny differences in how each baby grows, as well as by what they inherit. Your child learns that growing matters, as well as inheriting.",
+          "good": "\"Something else besides what they inherit shapes them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Fingerprints can tell one person from millions. What are the good things about this, and what could go wrong?\"",
+          "open": true,
+          "why": "Fingerprints help police and keep people's phones safe, but they can also be used to track people. Your child weighs both sides.",
+          "good": "A good side and a worry.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 9,
@@ -307,8 +814,64 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 105 and 114", "yesterday's fingerprints and a magnifying glass", "2 halves of a clean egg shell", "2 clear glasses and 2 saucers", "a cup of cola or another sugary drink", "printed or on-screen ws1"],
-      "prep": [{"task": "Save and rinse an egg shell, broken into two halves; buy a small bottle of cola or a sugary drink", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 105 and 114",
+        "yesterday's fingerprints and a magnifying glass",
+        "2 halves of a clean egg shell",
+        "2 clear glasses and 2 saucers",
+        "a cup of cola or another sugary drink",
+        "printed or on-screen ws1"
+      ],
+      "prep": [
+        {
+          "task": "Save and rinse an egg shell, broken into two halves; buy a small bottle of cola or a sugary drink",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 105 and 114",
+      "book": "The book adds a green box about looking at fingerprints another way, and starts a test on what sugar does to egg shell (to link to teeth).",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child tests what a sugary drink does to egg shell, which has a hard calcium material like teeth, and starts a week-long test."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we had a thousand fingerprints, how could we find one person's quickly?\"",
+          "why": "Your child invents a way to sort a large number, which is how fingerprint files work.",
+          "good": "\"Sort into loops, whorls and arches first, then into smaller groups.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Azizul Haque and Hem Chandra Bose",
+          "mins": 10,
+          "why": "Your child hears how two Indian police officers helped make one of the first fingerprint sorting systems in the world.",
+          "steps": [
+            "Tell your child: in the 1890s the Bengal Police in Kolkata wanted to use fingerprints to identify people, but could not find one card among thousands.",
+            "Azizul Haque, a police officer good at mathematics, worked out a way to sort fingerprints into groups by their patterns (loops, whorls, arches) and ridge counts. Hem Chandra Bose helped improve it.",
+            "A fingerprint bureau was set up in Kolkata in 1897, one of the first fingerprint bureaus in the world.",
+            "Their boss, Edward Henry, got most of the credit at first."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Haque and Bose did important work but their boss got the credit. How do scientists today try to make sure everyone who did the work gets credit? Why does it matter?\"",
+          "open": true,
+          "why": "Your child thinks about fairness: the people who do the work should be named.",
+          "good": "\"Put everyone's name on it\", \"because it is fair\".",
+          "next": "Do not give an answer. Ask if they have seen a time when someone else got credit."
+        }
+      ]
     },
     {
       "n": 10,
@@ -341,8 +904,61 @@
           "do": "Ask your child to list everything they ate yesterday. Put a tick next to each 'eat lots' food, and a star next to each 'eat a little' food. Ask: 'Was it a healthy day? What could you add or change tomorrow?' Be kind; the aim is noticing, not blaming."
         }
       ],
-      "need": ["Learner's Book pages 106–108", "real foods or packets from the kitchen", "3 label cards", "a paper plate and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 106–108",
+        "real foods or packets from the kitchen",
+        "3 label cards",
+        "a paper plate and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 106–108",
+      "book": "The book shows a food triangle and asks the child to sort foods into eat lots, eat some and eat a little.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Bimla's friends gave her advice: 'Eat chocolate, sugar gives energy.' 'Eat food that tastes good.' 'Drink milk.' 'Eat fruit and vegetables.' Which are good advice and which are only partly right?\"",
+          "why": "Your child learns that advice can be partly true: sugar gives energy but too much is bad, and tasty food is not always healthy.",
+          "good": "Milk and fruit and vegetables are good advice. The first two are partly right."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name an Indian food for each layer of the food triangle.\"",
+          "why": "Your child links the food triangle to the food they eat.",
+          "good": "Sabzi and fruit; roti, rice, poha; dal, paneer, eggs, curd, fish; jalebi, ladoo, chips."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sorts real foods into eat lots, eat some and eat a little, then plans a healthy thali."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you eat yesterday? Put a tick next to each 'eat lots' food and a star next to each 'eat a little' food.\"",
+          "why": "Your child notices what they eat without feeling blamed.",
+          "good": "An honest list.",
+          "next": "Be kind. The aim is to notice. Ask what to add tomorrow."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In different parts of India people eat different healthy foods: ragi in Karnataka, fish in Bengal, millets in Rajasthan. Why do people eat different foods and still stay healthy?\"",
+          "why": "Healthy diets look different in different places because people use what grows nearby. Your child learns that there is not only one healthy diet.",
+          "good": "\"They eat what grows near them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Not every family can buy all the food they would like. Who makes sure everyone has healthy food?\"",
+          "open": true,
+          "why": "Healthy eating depends on money, farms, shops and school meals, not only on choices. Your child thinks about food as something we share.",
+          "good": "Any answer that goes beyond one person.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 11,
@@ -376,8 +992,81 @@
           "do": "Fill a spray bottle with water (or use a wet hand) and gently mist towards a mirror from arm's length to show how far a sneeze can spray. Then practise: sneeze or cough into the elbow, not the hand, and into a tissue, then put the tissue in the bin and wash hands. Ask: 'Why the elbow and not the hand?' (We touch things with our hands, so germs on hands spread; we don't touch things with our elbows.)"
         }
       ],
-      "need": ["Learner's Book pages 108–109", "a little cooking oil", "glitter or haldi powder", "soap and water", "a spray bottle (optional)", "tissues"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 108–109",
+        "a little cooking oil",
+        "glitter or haldi powder",
+        "soap and water",
+        "a spray bottle (optional)",
+        "tissues"
+      ],
+      "prep": [],
+      "pages": "Pages 108–109",
+      "book": "The book explains that germs are living things too small to see that can make us ill, and how to stop them spreading.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you had an illness? How did you feel?\"",
+          "why": "Your child connects being ill to their own experience.",
+          "good": "Their own account."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees how \"germs\" spread from hands to things and how soap and 20 seconds of rubbing wash them off."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sneeze into your elbow",
+          "mins": 5,
+          "need": "Spray bottle, mirror",
+          "why": "Your child sees how far a sneeze can spray and learns to cover coughs and sneezes.",
+          "steps": [
+            "Mist water towards a mirror from arm's length to show how far a sneeze can spray.",
+            "Practise sneezing or coughing into the elbow, or into a tissue that goes in the bin, then wash hands.",
+            "Ask: \"Why the elbow and not the hand?\" (We touch things with our hands, so germs spread. We do not touch things with our elbows.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When should we wash our hands?\"",
+          "why": "Your child learns the key times: after the toilet and before eating.",
+          "good": "After the toilet, before eating, after coughing or sneezing."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Ignaz Semmelweis, the handwashing doctor",
+          "mins": 10,
+          "why": "Your child hears how a doctor saved lives by asking for handwashing, though many would not believe him.",
+          "steps": [
+            "Tell your child: in 1847 Dr Ignaz Semmelweis worked in the maternity wards of the Vienna General Hospital. Many new mothers died of a fever.",
+            "Far more died in the ward run by doctors and medical students than in the ward run by midwives. He noticed the doctors often came straight from examining dead bodies.",
+            "He ordered them to wash their hands in a chlorine solution, and deaths fell sharply.",
+            "Nobody could see germs then, and many doctors did not believe him."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Semmelweis had strong numbers showing handwashing saved lives, but he could not explain why. Should doctors have tried his idea anyway? When should we act on evidence before we fully understand the reason?\"",
+          "open": true,
+          "why": "Your child weighs acting on good evidence against waiting to understand. Both sides have a good reason.",
+          "good": "A reason either way.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did the doctors not believe him? Why is it hard to hear that we have been causing harm?\"",
+          "why": "Your child thinks about why people resist good ideas that make them feel blamed.",
+          "good": "\"They did not want to feel bad\", \"they could not see anything\"."
+        }
+      ]
     },
     {
       "n": 12,
@@ -405,8 +1094,61 @@
           "ref": "e5"
         }
       ],
-      "need": ["Learner's Book pages 110–111", "a timer or phone stopwatch", "paper for results", "space to exercise", "a glass of water"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 110–111",
+        "a timer or phone stopwatch",
+        "paper for results",
+        "space to exercise",
+        "a glass of water"
+      ],
+      "prep": [],
+      "pages": "Pages 110–111",
+      "book": "The book says that exercise makes muscles and the heart stronger, and that keeping clean is another way to stay healthy.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child measures how heartbeat, breathing and warmth change after exercise."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these is exercise: running, reading, swimming, playing football, sleeping? Which parts of the body get stronger?\"",
+          "why": "Your child learns that exercise uses muscles and makes muscles and the heart stronger.",
+          "good": "Running, swimming and football. Muscles and the heart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me three ways to keep healthy.\"",
+          "why": "Your child brings together the three ways: a healthy diet, exercise and keeping clean.",
+          "good": "Eat many different foods, exercise most days, wash hands, bathe, brush teeth."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it good to wash your hands before eating? Why drink clean, boiled or filtered water?\"",
+          "why": "Your child links cleanliness to stopping germs from going into the mouth.",
+          "good": "\"So we do not swallow germs.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Make a fist. Your heart is about that size and squeezes all day and night to push blood round your body. What do you think happens to it when you run?\"",
+          "why": "Your child meets the heart as a muscle that works harder during exercise.",
+          "good": "\"It beats faster.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people in India do yoga, play kabaddi or walk every day. Which is exercise? What else do they do for the body or mind?\"",
+          "open": true,
+          "why": "Yoga, kabaddi and walking are exercise in different ways, and each has its own history and ideas about health. Your child compares different ways of looking after the body.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Try one together."
+        }
+      ]
     },
     {
       "n": 13,
@@ -439,8 +1181,72 @@
           "ref": "e5"
         }
       ],
-      "need": ["Learner's Book pages 112–114", "paper and pencil", "your child's toothbrush and fluoride toothpaste", "a timer", "the e5 glasses"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 112–114",
+        "paper and pencil",
+        "your child's toothbrush and fluoride toothpaste",
+        "a timer",
+        "the e5 glasses"
+      ],
+      "prep": [],
+      "pages": "Pages 112–114",
+      "book": "The book explains how to look after teeth: a healthy diet with calcium, little sugar, brushing twice a day with fluoride toothpaste and visiting the dentist.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw your teeth and label what you know. Have you lost any teeth? What grew in its place?\"",
+          "why": "Your child starts from what they already know about their own teeth.",
+          "good": "Sharp front teeth, flat back teeth, gums, a gap where a tooth fell out."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What three things can you do to look after your teeth? How much toothpaste should you use?\"",
+          "why": "Your child learns the key habits: healthy food with little sugar, brushing twice a day with fluoride toothpaste, and visiting the dentist. A pea-sized blob is enough.",
+          "good": "Eat healthy food, brush, see the dentist. A pea-sized blob."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods in our kitchen have calcium, which helps make teeth strong?\"",
+          "why": "Your child learns that calcium in everyday foods helps make teeth strong, so they can choose those foods.",
+          "good": "Milk, curd, paneer, ragi, rajma, til (sesame)."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two-minute brushing practice",
+          "mins": 12,
+          "need": "Timer, toothbrush, fluoride toothpaste",
+          "why": "Your child learns how long and how to brush, and finds that two minutes is longer than they thought.",
+          "steps": [
+            "Put a pea-sized blob of fluoride toothpaste on the brush.",
+            "Show small circles on the outsides, the insides and back and forth on the tops of the back teeth, and gently along the gums.",
+            "Set a timer for 2 minutes.",
+            "Do not swallow the toothpaste. Spit it out.",
+            "Ask: \"Did you reach the very back teeth?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in India have used neem twigs and other plants to clean teeth for a very long time. Why do you think they worked? What can a toothbrush do that a twig cannot?\"",
+          "open": true,
+          "why": "Neem twigs were a traditional tool, and brushing removes food and bacteria. Your child compares old and new ways of caring for teeth.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who can go to a dentist twice a year, and who cannot? What could we do about that?\"",
+          "open": true,
+          "why": "Not all families can reach or pay for a dentist. Your child thinks about fairness in health care.",
+          "good": "A thoughtful answer.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 14,
@@ -473,8 +1279,62 @@
           "do": "Read the 'Look what I can do!' list on page 117 and tick each one your child can do: describe the three types of teeth and what they do, explain how to look after teeth, say if predictions were correct, make model teeth, stay safe in an investigation."
         }
       ],
-      "need": ["Learner's Book pages 115–117", "a mirror", "apple or carrot slices, a piece of roti, roasted chana or peanuts", "white and pink/red clay or atta dough (add a little haldi or beetroot juice for colour)", "paper for labels", "soap"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 115–117",
+        "a mirror",
+        "apple or carrot slices, a piece of roti, roasted chana or peanuts",
+        "white and pink/red clay or atta dough (add a little haldi or beetroot juice for colour)",
+        "paper for labels",
+        "soap"
+      ],
+      "prep": [],
+      "pages": "Pages 115–117",
+      "book": "The book names three types of teeth, incisors, canines and molars, with their jobs, and asks the child to make model teeth.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do adults have more teeth than children?\"",
+          "why": "Your child learns that children have 20 baby teeth and adults have 32, because adult jaws are bigger and have room for more molars.",
+          "good": "\"Their jaws are bigger.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bite, tear, grind test",
+          "mins": 8,
+          "need": "Apple or carrot, roti, roasted chana or peanuts",
+          "why": "Your child feels which teeth do which job.",
+          "steps": [
+            "Bite an apple or carrot with the front teeth (incisors).",
+            "Tear a roti with the pointed teeth at the corners (canines).",
+            "Chew roasted chana with the back teeth (molars).",
+            "Ask: \"Could you grind chana with your front teeth?\" Let them try."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child counts their teeth and makes a model showing incisors, canines and molars."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cat and a dog have long pointed canines. A cow has wide flat molars. What does that tell you about what each one eats?\"",
+          "why": "An animal's teeth show what it eats. Your child links body parts to how an animal lives.",
+          "good": "\"Pointed teeth tear meat, flat teeth grind grass.\"",
+          "next": "Look at photos of their teeth together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Scientists often make and use models. What did you learn from making your model teeth that you did not learn from looking?\"",
+          "why": "Your child learns that making a model shows things we might not notice by looking.",
+          "good": "Any real answer.",
+          "next": "Ask what the model leaves out."
+        }
+      ]
     },
     {
       "n": 15,
@@ -502,8 +1362,63 @@
           "ref": "a6"
         }
       ],
-      "need": ["Learner's Book pages 114 and 117–119", "the e5 glasses", "a spoon and tissues", "a big sheet of paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 114 and 117–119",
+        "the e5 glasses",
+        "a spoon and tissues",
+        "a big sheet of paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 114 and 117–119",
+      "book": "The book shows what a sugary drink does to egg shell, and a project about people who use science in their jobs.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you find at the end of the egg shell test? Explain what too much sugar can do to teeth.\"",
+          "why": "Your child links the egg shell to teeth: acid in sugary drinks and acid made by bacteria feeding on sugar can eat into hard calcium material.",
+          "good": "\"The shell in the sugary drink was stained and softer. Sugar can harm teeth.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of your predictions were correct and which were not?\"",
+          "why": "Your child checks their prediction honestly, which is part of being a scientist.",
+          "good": "An honest answer.",
+          "next": "Say that a wrong prediction teaches us something."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child makes a poster about a job that uses science and asks a real person how they use science."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which grown-ups you know use science in their work?\"",
+          "why": "Your child sees that science is part of many jobs, not only those of scientists.",
+          "good": "A doctor, nurse, pharmacist, farmer, cook, electrician, vet, teacher."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A farmer, a village healer, a potter and a weaver all know a great deal about the world. Do they use science? What do you think?\"",
+          "open": true,
+          "why": "People have studied the world in many ways for a long time. Your child thinks about who counts as knowing something.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which jobs that use science are done mostly by men or by women in our area? Do you think anyone could do any of them?\"",
+          "open": true,
+          "why": "Your child questions who is expected to do which job, and sees that anyone can be a scientist.",
+          "good": "A thoughtful reason.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 16,
@@ -537,8 +1452,62 @@
           "do": "Your child becomes the teacher. Using the leg-count block graph, the height pictogram, the balloon fingerprint, the food sorting and the model teeth, they explain to a family member: what makes a mammal and a bird; how a young animal changes as it grows; why children look like their parents but not exactly; three ways to keep healthy; and the three kinds of teeth and their jobs. The listener asks two 'why' questions. End by asking: 'What is one healthy thing you will do every day from now on?'"
         }
       ],
-      "need": ["Learner's Book pages 120–122", "printed or on-screen ws2 and ws3", "graphs, fingerprints and the model teeth from earlier days"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 120–122",
+        "printed or on-screen ws2 and ws3",
+        "graphs, fingerprints and the model teeth from earlier days"
+      ],
+      "prep": [],
+      "pages": "Pages 120–122",
+      "book": "The book asks questions to check what the child has learnt, such as comparing animals, naming adults and young, healthy foods, exercise and teeth.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods are healthy: pineapple, fish, rice, vegetables, milk, cola, chips, jam? Which are exercise: cycling, skipping, running, reading, lying on the grass?\"",
+          "why": "Your child checks they can tell healthy foods and exercise from the rest.",
+          "good": "Healthy: pineapple, fish, rice, vegetables, milk. Exercise: cycling, skipping, running."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What three things can Zara do to look after her teeth?\"",
+          "why": "Your child recalls the three habits that keep teeth healthy and explains why each one matters.",
+          "good": "Brush twice a day for two minutes with fluoride toothpaste, eat little sugar and plenty of calcium, visit the dentist."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 9,
+          "need": "Leg-count graph, height pictogram, balloon fingerprint, food sorting, model teeth",
+          "why": "Your child learns best by explaining. Teaching someone else shows what they truly understand.",
+          "steps": [
+            "Your child teaches a family member: what makes a mammal and a bird; how a young animal changes as it grows; why children look like their parents but not exactly; three ways to keep healthy; the three kinds of teeth and their jobs.",
+            "The listener asks two \"why\" questions.",
+            "End by asking: \"What is one healthy thing you will do every day from now on?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is one thing about your body or other animals that you still wonder about?\"",
+          "open": true,
+          "why": "Your child learns that good scientists end with new questions.",
+          "good": "Any real question.",
+          "next": "Write it down and look it up together."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -548,21 +1517,131 @@
       "title": "Animals, growing and inheriting",
       "day": 9,
       "sections": [
-        ["A. Comparing animals", [
-          {"t": "sort", "p": "Mammal or bird?", "items": ["cow", "peacock", "elephant", "sparrow", "human", "hen", "dog", "parrot"], "cats": ["Mammal (hair or fur)", "Bird (feathers)"]},
-          {"t": "fill", "p": "Animals that have hair or fur are called ____.", "a": ["mammals", "mammal"]},
-          {"t": "mcq", "p": "How does a bird look similar to a human?", "opts": ["Both have two legs", "Both have feathers", "Both have fur", "Both have beaks"], "a": 0}
-        ]],
-        ["B. Growing", [
-          {"t": "match", "p": "Match each adult to its young.", "pairs": [["cow", "calf"], ["hen", "chick"], ["tiger", "cub"], ["goat", "kid"], ["frog", "tadpole"]]},
-          {"t": "table", "p": "Sofia measured people with bottles. Fill in her results from page 99.", "cols": ["Person", "Number of bottles tall"], "rows": 3, "prefill": ["Toddler aged 5", "Child aged 10", "Adult aged 30"]},
-          {"t": "mcq", "p": "A girl measures children of different ages: a 2-year-old is 85 cm, a 6-year-old is 115 cm, a 9-year-old is 132 cm and a 12-year-old is 150 cm. What is the pattern?", "opts": ["Older people were taller", "Younger people were taller", "Everyone was the same height", "There is no pattern"], "a": 0}
-        ]],
-        ["C. Inheriting", [
-          {"t": "fill", "p": "Young animals get characteristics from their parents. We say they ____ them.", "a": ["inherit"]},
-          {"t": "mcq", "p": "Why does a tiger cub look similar to its parents but not identical?", "opts": ["It inherits some characteristics from each parent", "It copies its parents", "It eats the same food", "All tigers are identical"], "a": 0},
-          {"t": "draw", "p": "Draw your own fingerprint and write whether it is a loop, a whorl or an arch."}
-        ]]
+        [
+          "A. Comparing animals",
+          [
+            {
+              "t": "sort",
+              "p": "Mammal or bird?",
+              "items": [
+                "cow",
+                "peacock",
+                "elephant",
+                "sparrow",
+                "human",
+                "hen",
+                "dog",
+                "parrot"
+              ],
+              "cats": [
+                "Mammal (hair or fur)",
+                "Bird (feathers)"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Animals that have hair or fur are called ____.",
+              "a": [
+                "mammals",
+                "mammal"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How does a bird look similar to a human?",
+              "opts": [
+                "Both have two legs",
+                "Both have feathers",
+                "Both have fur",
+                "Both have beaks"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Growing",
+          [
+            {
+              "t": "match",
+              "p": "Match each adult to its young.",
+              "pairs": [
+                [
+                  "cow",
+                  "calf"
+                ],
+                [
+                  "hen",
+                  "chick"
+                ],
+                [
+                  "tiger",
+                  "cub"
+                ],
+                [
+                  "goat",
+                  "kid"
+                ],
+                [
+                  "frog",
+                  "tadpole"
+                ]
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Sofia measured people with bottles. Fill in her results from page 99.",
+              "cols": [
+                "Person",
+                "Number of bottles tall"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Toddler aged 5",
+                "Child aged 10",
+                "Adult aged 30"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A girl measures children of different ages: a 2-year-old is 85 cm, a 6-year-old is 115 cm, a 9-year-old is 132 cm and a 12-year-old is 150 cm. What is the pattern?",
+              "opts": [
+                "Older people were taller",
+                "Younger people were taller",
+                "Everyone was the same height",
+                "There is no pattern"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Inheriting",
+          [
+            {
+              "t": "fill",
+              "p": "Young animals get characteristics from their parents. We say they ____ them.",
+              "a": [
+                "inherit"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why does a tiger cub look similar to its parents but not identical?",
+              "opts": [
+                "It inherits some characteristics from each parent",
+                "It copies its parents",
+                "It eats the same food",
+                "All tigers are identical"
+              ],
+              "a": 0
+            },
+            {
+              "t": "draw",
+              "p": "Draw your own fingerprint and write whether it is a loop, a whorl or an arch."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -571,19 +1650,102 @@
       "title": "Healthy bodies and new animals",
       "day": 16,
       "sections": [
-        ["A. New animals", [
-          {"t": "mcq", "p": "A bat flies like a bird, but it has fur and feeds its babies on milk. A bat is a:", "opts": ["mammal", "bird", "insect", "fish"], "a": 0},
-          {"t": "write", "p": "A caterpillar and a butterfly look very different. How do you know they are the same kind of animal at different ages?", "lines": 3}
-        ]],
-        ["B. Keeping healthy", [
-          {"t": "sort", "p": "Sort these foods using the food triangle.", "items": ["spinach", "roti", "dal", "jalebi", "banana", "paneer", "chips", "rice"], "cats": ["Eat lots", "Eat some", "Eat a little"]},
-          {"t": "write", "p": "Arjun says 'I don't need to wash my hands. They look clean.' What would you tell him?", "lines": 3},
-          {"t": "table", "p": "Write what happened in your exercise test.", "cols": ["", "At rest", "After exercise"], "rows": 3, "prefill": ["Heartbeats in 15 seconds", "Breaths in 15 seconds", "Skin: cool or warm?"]}
-        ]],
-        ["C. Teeth", [
-          {"t": "match", "p": "Match each tooth to its job.", "pairs": [["Incisors", "biting food"], ["Canines", "gripping and tearing food"], ["Molars", "chewing and grinding food"]]},
-          {"t": "fill", "p": "Children have ____ baby teeth and adults have 32 teeth.", "a": ["20", "twenty"]}
-        ]]
+        [
+          "A. New animals",
+          [
+            {
+              "t": "mcq",
+              "p": "A bat flies like a bird, but it has fur and feeds its babies on milk. A bat is a:",
+              "opts": [
+                "mammal",
+                "bird",
+                "insect",
+                "fish"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "A caterpillar and a butterfly look very different. How do you know they are the same kind of animal at different ages?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Keeping healthy",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these foods using the food triangle.",
+              "items": [
+                "spinach",
+                "roti",
+                "dal",
+                "jalebi",
+                "banana",
+                "paneer",
+                "chips",
+                "rice"
+              ],
+              "cats": [
+                "Eat lots",
+                "Eat some",
+                "Eat a little"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Arjun says 'I don't need to wash my hands. They look clean.' What would you tell him?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Write what happened in your exercise test.",
+              "cols": [
+                "",
+                "At rest",
+                "After exercise"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Heartbeats in 15 seconds",
+                "Breaths in 15 seconds",
+                "Skin: cool or warm?"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Teeth",
+          [
+            {
+              "t": "match",
+              "p": "Match each tooth to its job.",
+              "pairs": [
+                [
+                  "Incisors",
+                  "biting food"
+                ],
+                [
+                  "Canines",
+                  "gripping and tearing food"
+                ],
+                [
+                  "Molars",
+                  "chewing and grinding food"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Children have ____ baby teeth and adults have 32 teeth.",
+              "a": [
+                "20",
+                "twenty"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -592,18 +1754,57 @@
       "title": "Thinking like a scientist",
       "day": 16,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if humans had only molars and no incisors? What foods would be hard to eat? How would we have to change the way we eat?", "lines": 3},
-          {"t": "write", "p": "Identical twins inherit the same characteristics from their parents, but their fingerprints are still not exactly the same. What does that tell you about whether everything about us is inherited?", "lines": 3}
-        ]],
-        ["B. Puzzles", [
-          {"t": "mcq", "p": "In Sofia's leg survey, most small animals had 6 legs. What is the best reason?", "opts": ["Insects such as ants are the most common small animals", "All small animals have 6 legs", "She counted wrongly", "Snails have 6 legs"], "a": 0},
-          {"t": "write", "p": "In the egg shell test, why did we put one shell in plain water as well as one in the sugary drink?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Long ago, a doctor saw that far more mothers died in a ward where doctors came straight from other work without washing their hands. When he made them wash, fewer died. Yet many doctors laughed at him. Why do you think they still did not believe him?", "lines": 4},
-          {"t": "write", "p": "Your book says some people can roll their tongues and some cannot. Scientists once said this was simply inherited, but then found identical twins who were different. What would you need to see to believe a characteristic is inherited?", "lines": 4}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if humans had only molars and no incisors? What foods would be hard to eat? How would we have to change the way we eat?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Identical twins inherit the same characteristics from their parents, but their fingerprints are still not exactly the same. What does that tell you about whether everything about us is inherited?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "In Sofia's leg survey, most small animals had 6 legs. What is the best reason?",
+              "opts": [
+                "Insects such as ants are the most common small animals",
+                "All small animals have 6 legs",
+                "She counted wrongly",
+                "Snails have 6 legs"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "In the egg shell test, why did we put one shell in plain water as well as one in the sugary drink?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Long ago, a doctor saw that far more mothers died in a ward where doctors came straight from other work without washing their hands. When he made them wash, fewer died. Yet many doctors laughed at him. Why do you think they still did not believe him?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Your book says some people can roll their tongues and some cannot. Scientists once said this was simply inherited, but then found identical twins who were different. What would you need to see to believe a characteristic is inherited?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -613,7 +1814,11 @@
       "title": "How many legs do small animals have?",
       "day": 3,
       "question": "How many legs do the small animals near our home have, and which number is most common?",
-      "need": ["a magnifying glass", "a clipboard or notebook", "squared paper and colours"],
+      "need": [
+        "a magnifying glass",
+        "a clipboard or notebook",
+        "squared paper and colours"
+      ],
       "steps": [
         "Choose an outdoor habitat: a garden, park or flowerpots.",
         "Look under stones and pots, on leaves and walls.",
@@ -633,7 +1838,11 @@
       "title": "Measuring height with bottles",
       "day": 6,
       "question": "How tall are people of different ages, and is there a pattern?",
-      "need": ["two identical 1-litre plastic bottles", "a younger child, your child and an adult", "squared paper"],
+      "need": [
+        "two identical 1-litre plastic bottles",
+        "a younger child, your child and an adult",
+        "squared paper"
+      ],
       "steps": [
         "Each person lies flat on the floor with their feet touching a wall.",
         "Put the first bottle on its side against the wall at their feet.",
@@ -654,7 +1863,12 @@
       "title": "Balloon fingerprints",
       "day": 8,
       "question": "What type of fingerprint do I have, and are everyone's the same?",
-      "need": ["un-blown balloons", "a washable marker or a stamp pad", "paper", "wet wipes"],
+      "need": [
+        "un-blown balloons",
+        "a washable marker or a stamp pad",
+        "paper",
+        "wet wipes"
+      ],
       "steps": [
         "Scribble hard with the marker to make an ink patch on paper, or use a stamp pad.",
         "Press one fingertip on the ink patch, then press it firmly onto an un-blown balloon.",
@@ -674,7 +1888,12 @@
       "title": "Glitter germs",
       "day": 11,
       "question": "How easily do germs spread, and what is the best way to wash them off?",
-      "need": ["a little cooking oil", "glitter or haldi (turmeric) powder", "soap", "water"],
+      "need": [
+        "a little cooking oil",
+        "glitter or haldi (turmeric) powder",
+        "soap",
+        "water"
+      ],
       "steps": [
         "Rub a few drops of oil on your child's hands and sprinkle on glitter or haldi: these are pretend germs.",
         "Your child shakes hands with you and touches a door handle, a toy and a cup.",
@@ -694,7 +1913,13 @@
       "title": "What does a sugary drink do to egg shell?",
       "day": 9,
       "question": "What happens to egg shell, which is similar to teeth, when it sits in a sugary drink?",
-      "need": ["2 halves of a clean egg shell", "2 clear glasses and 2 saucers", "water", "cola or another sugary fizzy drink", "a spoon and tissues"],
+      "need": [
+        "2 halves of a clean egg shell",
+        "2 clear glasses and 2 saucers",
+        "water",
+        "cola or another sugary fizzy drink",
+        "a spoon and tissues"
+      ],
       "steps": [
         "Rinse the egg shell halves and put one in each glass.",
         "Label the glasses 'water' and 'sugary drink'.",
@@ -714,7 +1939,12 @@
       "title": "What happens when we exercise?",
       "day": 12,
       "question": "How do our heart, breathing and skin change when we exercise?",
-      "need": ["a timer or phone stopwatch", "paper and pencil", "space to exercise", "a glass of water"],
+      "need": [
+        "a timer or phone stopwatch",
+        "paper and pencil",
+        "space to exercise",
+        "a glass of water"
+      ],
       "steps": [
         "Sit still for two minutes.",
         "Count heartbeats for 15 seconds with a hand on the chest or a finger on the wrist pulse.",
@@ -732,12 +1962,114 @@
     }
   ],
   "activities": [
-    {"id": "a1", "title": "My animal questions", "day": 2, "mins": 20, "need": ["a children's animal book or internet access", "paper and pencils"], "steps": ["Write three questions about animals.", "Decide for each: can we observe it, or do we need a book, video or website?", "Find the answers.", "Write each answer in one sentence and draw a picture."], "outcome": "Three questions about animals with answers and the source used."},
-    {"id": "a2", "title": "How do baby animals change?", "day": 4, "mins": 15, "need": ["paper and colours", "pictures of animals (optional)"], "steps": ["Choose an animal and its young.", "Draw or paste the young and the adult side by side.", "Add notes and arrows to show how the young changes as it grows.", "Choose a second animal whose young looks very different."], "outcome": "Labelled pictures showing how young animals change into adults."},
-    {"id": "a3", "title": "A younger me", "day": 5, "mins": 13, "need": ["baby and toddler photos", "paper, glue, colours"], "steps": ["Look at your baby photos.", "Paste or draw 'Me as a baby' and 'Me now' side by side.", "Write your age then and now.", "Label three ways you have changed."], "outcome": "A before-and-now page showing how your child has grown."},
-    {"id": "a4", "title": "Sorting food", "day": 10, "mins": 15, "need": ["real foods or packets", "3 labels: Eat lots, Eat some, Eat a little", "a paper plate and colours"], "steps": ["Lay out the three labels.", "Place each food under a label using the food triangle on page 107.", "Say why for each.", "Draw a healthy lunch thali on a paper plate."], "outcome": "Foods sorted by the food triangle and a plan for a healthy thali."},
-    {"id": "a5", "title": "Model teeth", "day": 14, "mins": 16, "need": ["a mirror", "white and pink clay or coloured atta dough", "paper flags for labels", "soap"], "steps": ["Wash hands.", "Look at and count your teeth in a mirror; feel each type.", "Make a pink gum shape.", "Add incisors at the front, canines at the corners and molars at the back.", "Label each type.", "Wash hands again."], "outcome": "A labelled clay model of your child's own teeth."},
-    {"id": "a6", "title": "People who use science poster", "day": 15, "mins": 17, "need": ["a big sheet of paper", "colours"], "steps": ["Choose a job that uses science.", "Write the job name as a heading.", "Draw the person at work.", "List 'Uses science to…' with at least three things.", "If possible, ask a real person in that job one question and add the answer."], "outcome": "A poster showing how one job uses science."}
+    {
+      "id": "a1",
+      "title": "My animal questions",
+      "day": 2,
+      "mins": 20,
+      "need": [
+        "a children's animal book or internet access",
+        "paper and pencils"
+      ],
+      "steps": [
+        "Write three questions about animals.",
+        "Decide for each: can we observe it, or do we need a book, video or website?",
+        "Find the answers.",
+        "Write each answer in one sentence and draw a picture."
+      ],
+      "outcome": "Three questions about animals with answers and the source used."
+    },
+    {
+      "id": "a2",
+      "title": "How do baby animals change?",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "paper and colours",
+        "pictures of animals (optional)"
+      ],
+      "steps": [
+        "Choose an animal and its young.",
+        "Draw or paste the young and the adult side by side.",
+        "Add notes and arrows to show how the young changes as it grows.",
+        "Choose a second animal whose young looks very different."
+      ],
+      "outcome": "Labelled pictures showing how young animals change into adults."
+    },
+    {
+      "id": "a3",
+      "title": "A younger me",
+      "day": 5,
+      "mins": 13,
+      "need": [
+        "baby and toddler photos",
+        "paper, glue, colours"
+      ],
+      "steps": [
+        "Look at your baby photos.",
+        "Paste or draw 'Me as a baby' and 'Me now' side by side.",
+        "Write your age then and now.",
+        "Label three ways you have changed."
+      ],
+      "outcome": "A before-and-now page showing how your child has grown."
+    },
+    {
+      "id": "a4",
+      "title": "Sorting food",
+      "day": 10,
+      "mins": 15,
+      "need": [
+        "real foods or packets",
+        "3 labels: Eat lots, Eat some, Eat a little",
+        "a paper plate and colours"
+      ],
+      "steps": [
+        "Lay out the three labels.",
+        "Place each food under a label using the food triangle on page 107.",
+        "Say why for each.",
+        "Draw a healthy lunch thali on a paper plate."
+      ],
+      "outcome": "Foods sorted by the food triangle and a plan for a healthy thali."
+    },
+    {
+      "id": "a5",
+      "title": "Model teeth",
+      "day": 14,
+      "mins": 16,
+      "need": [
+        "a mirror",
+        "white and pink clay or coloured atta dough",
+        "paper flags for labels",
+        "soap"
+      ],
+      "steps": [
+        "Wash hands.",
+        "Look at and count your teeth in a mirror; feel each type.",
+        "Make a pink gum shape.",
+        "Add incisors at the front, canines at the corners and molars at the back.",
+        "Label each type.",
+        "Wash hands again."
+      ],
+      "outcome": "A labelled clay model of your child's own teeth."
+    },
+    {
+      "id": "a6",
+      "title": "People who use science poster",
+      "day": 15,
+      "mins": 17,
+      "need": [
+        "a big sheet of paper",
+        "colours"
+      ],
+      "steps": [
+        "Choose a job that uses science.",
+        "Write the job name as a heading.",
+        "Draw the person at work.",
+        "List 'Uses science to…' with at least three things.",
+        "If possible, ask a real person in that job one question and add the answer."
+      ],
+      "outcome": "A poster showing how one job uses science."
+    }
   ],
   "voices": [
     {
@@ -782,13 +2114,37 @@
     }
   ],
   "check": [
-    {"q": "What makes an animal a mammal? Give two examples.", "a": "It has hair or fur (and feeds its babies on milk), for example a cow, a dog, an elephant or a human."},
-    {"q": "How is a bird different from a mammal?", "a": "A bird has feathers instead of fur or hair (and wings, a beak, two legs and lays eggs)."},
-    {"q": "What do we call a baby elephant and a baby penguin, and how does each change as it grows?", "a": "A calf, which grows bigger; a chick, which grows different coloured feathers."},
-    {"q": "Why do young animals look similar to their parents but not identical?", "a": "They inherit some characteristics from one parent and some from the other."},
-    {"q": "Name three ways to keep healthy.", "a": "Eat a healthy diet with lots of different foods, exercise most days, keep clean such as washing hands."},
-    {"q": "How do germs make us ill, and how can we stop them?", "a": "Germs get inside us and our body cannot kill them; wash hands before eating and after the toilet, do not eat dirty food or drink dirty water, cover coughs and sneezes."},
-    {"q": "What happened to your heart and breathing after exercise?", "a": "They both got faster (and the skin got warm and sweaty)."},
-    {"q": "Name the three types of teeth and their jobs.", "a": "Incisors bite, canines grip and tear, molars chew and grind."}
+    {
+      "q": "What makes an animal a mammal? Give two examples.",
+      "a": "It has hair or fur (and feeds its babies on milk), for example a cow, a dog, an elephant or a human."
+    },
+    {
+      "q": "How is a bird different from a mammal?",
+      "a": "A bird has feathers instead of fur or hair (and wings, a beak, two legs and lays eggs)."
+    },
+    {
+      "q": "What do we call a baby elephant and a baby penguin, and how does each change as it grows?",
+      "a": "A calf, which grows bigger; a chick, which grows different coloured feathers."
+    },
+    {
+      "q": "Why do young animals look similar to their parents but not identical?",
+      "a": "They inherit some characteristics from one parent and some from the other."
+    },
+    {
+      "q": "Name three ways to keep healthy.",
+      "a": "Eat a healthy diet with lots of different foods, exercise most days, keep clean such as washing hands."
+    },
+    {
+      "q": "How do germs make us ill, and how can we stop them?",
+      "a": "Germs get inside us and our body cannot kill them; wash hands before eating and after the toilet, do not eat dirty food or drink dirty water, cover coughs and sneezes."
+    },
+    {
+      "q": "What happened to your heart and breathing after exercise?",
+      "a": "They both got faster (and the skin got warm and sweaty)."
+    },
+    {
+      "q": "Name the three types of teeth and their jobs.",
+      "a": "Incisors bite, canines grip and tear, molars chew and grind."
+    }
   ]
 }

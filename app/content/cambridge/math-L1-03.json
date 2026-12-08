@@ -1,933 +1,1293 @@
 {
- "key": "cambridge|math|1|3",
- "board": "cambridge",
- "subj": "math",
- "level": 1,
- "n": 3,
- "title": "Unit 1C: Measuring length, Measuring capacity, Estimating capacity",
- "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 1C core activities 3.1 to 10.2 (pages 10-31). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child measures length with hands, feet and cubes, compares things directly, uses a balance, measures and estimates capacity, meets rupee coins in a class café and reads o'clock and half-past times. The big ideas: we measure by counting equal units, we agree on units so that everyone means the same, and many living things compare sizes and keep time too.",
- "goals": [
-  "By the end your child can measure length with equal units and no gaps",
-  "can compare length, weight and capacity and use the words longer, heavier, holds more",
-  "can estimate and then measure capacity",
-  "can add coins up to ₹10",
-  "can read o'clock and half past on a clock"
- ],
- "words": [
-  [
-   "measure",
-   "find out how long, heavy or full by counting units"
+  "key": "cambridge|math|1|3",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 1,
+  "n": 3,
+  "title": "Unit 1C: Measuring length, Measuring capacity, Estimating capacity",
+  "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 1C core activities 3.1 to 10.2 (pages 10-31). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book teaches your child to measure length by counting equal units, to compare length, weight and capacity, to estimate and measure how much a container holds, to add rupee coins up to 10, and to read o'clock and half past on a clock. It uses cubes, paper clips, a bucket balance, cups, a class café scene and clock faces.",
+  "goals": [
+    "By the end your child can measure length with equal units and no gaps",
+    "can compare length, weight and capacity and use the words longer, heavier, holds more",
+    "can estimate and then measure capacity",
+    "can add coins up to ₹10",
+    "can read o'clock and half past on a clock"
   ],
-  [
-   "unit",
-   "one equal piece we count, like a cube or a cup"
+  "words": [
+    [
+      "measure",
+      "find out how long, heavy or full by counting units"
+    ],
+    [
+      "unit",
+      "one equal piece we count, like a cube or a cup"
+    ],
+    [
+      "capacity",
+      "how much a container holds"
+    ],
+    [
+      "balance",
+      "a seesaw for weighing; the heavier side goes down"
+    ],
+    [
+      "estimate",
+      "a sensible guess"
+    ],
+    [
+      "coin",
+      "a small round piece of money"
+    ],
+    [
+      "o'clock",
+      "when the long hand is on 12"
+    ],
+    [
+      "half past",
+      "when the long hand is on 6"
+    ]
   ],
-  [
-   "capacity",
-   "how much a container holds"
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "How long is it?",
+      "goal": "Measure length with hands, feet and cubes, and see why we count units.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How long is the table?",
+          "mins": 6,
+          "do": "Ask 'How could we say how long our table is without a ruler?' Let your child try their hand span: put the hand down again and again along the edge, counting each span. Write the number. Now measure with your own hand span. Ask 'Why is your number different from mine?' Good answer: 'My hand is smaller.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 3.1",
+          "mins": 12,
+          "do": "Open the book at Core activity 3.1 Measuring length. Find the pages whose footer says '3.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Measure the things on the page using the units the book gives (cubes, paper clips or hand spans). Start at the very end of the thing and leave no gaps."
+        },
+        {
+          "kind": "do",
+          "title": "Measure with feet",
+          "mins": 8,
+          "do": "Walk heel to toe across the room and count the foot-lengths. Do it twice. Ask 'Did you get the same?' Say 'Small differences are normal; we measure again to check.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Which unit is best?",
+          "mins": 4,
+          "do": "Ask 'If we want to tell grandma how long the table is, can we say 8 hand spans?' Listen. Say 'She would need to know whose hand span. That is why people agreed on a ruler: everyone's centimetre is the same.'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 3.1)",
+        "a table",
+        "paper clips or cubes",
+        "paper and pencil"
+      ],
+      "pages": "Pages 10-13",
+      "book": "Your child measures length with cubes, paper clips or hand spans, starting at the end and leaving no gaps.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we say how long our table is without a ruler?\"",
+          "when": "Then put a hand down again and again along the edge, counting each hand span.",
+          "why": "Your child learns that to measure length we count equal units laid end to end.",
+          "good": "\"Count my hands.\"",
+          "next": "Write the number. Now measure with your own hand span and ask why the numbers are different."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure with feet",
+          "mins": 8,
+          "why": "Your child measures with a different unit and learns that small differences are normal and we measure again to check.",
+          "steps": [
+            "Walk heel to toe across the room and count the foot-lengths.",
+            "Do it twice.",
+            "Ask: \"Did you get the same?\"",
+            "Say: \"Small differences are normal. We measure again to check.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can we tell Grandma the table is 8 hand spans long?\"",
+          "why": "Your child finds out that a hand span is different for each person, so the number means nothing unless we know whose hand. This is why people agreed on one ruler, where everyone's centimetre is the same.",
+          "good": "\"Her hand may be bigger or smaller than mine.\"",
+          "next": "Say: \"People agreed on a ruler so that everyone means the same thing.\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Same unit, fair measure",
+      "goal": "Measure carefully with a fixed unit and compare lengths.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many paper clips?",
+          "mins": 5,
+          "do": "Ask your child to guess how many paper clips long a pencil is, then check by laying clips end to end with no gaps. Ask 'What if there is a gap? What if the clips overlap?' Say 'We must start at the end, leave no gaps, and not overlap.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 3.1: more",
+          "mins": 10,
+          "do": "Open the book at Core activity 3.1 Measuring length. Find the pages whose footer says '3.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Do the next measuring tasks. Ask your child to say 'It is about ___ long', because the end rarely falls exactly on a unit."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: measuring cloth",
+          "mins": 10,
+          "do": "Do Activity a1. Use a piece of string or ribbon to measure things at home: the door, the window, a bookshelf. Cut the string and compare with a hand span. Say 'Tailors and carpenters use units like this every day.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "think",
+          "title": "Same length, different units",
+          "mins": 5,
+          "do": "Measure a book with cubes and then with paper clips. Ask 'Why are the numbers different?' Good answer: 'The cubes are bigger so fewer are needed.' Say 'The bigger the unit, the fewer we need.'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 3.1)",
+        "string or ribbon",
+        "cubes and paper clips"
+      ],
+      "pages": "Pages 14-17",
+      "book": "Your child measures carefully with a fixed unit and says \"about\" when the end falls between units.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many paper clips?",
+          "mins": 5,
+          "need": "Paper clips and a pencil",
+          "why": "Your child learns to measure without gaps or overlaps.",
+          "steps": [
+            "Ask your child to guess how many paper clips long a pencil is.",
+            "Lay clips end to end with no gaps to check.",
+            "Ask: \"What if there is a gap? What if the clips overlap?\"",
+            "Say: \"We start at the end, leave no gaps and do not overlap.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child measures door, window and shelf with string, the way tailors and carpenters do, and compares the string with a hand span."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The end is not exactly on a unit. What can we say?\"",
+          "why": "Your child learns to say \"about\" when a measure falls between units.",
+          "good": "\"It is about 5 long.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"I measured the book with cubes and then with paper clips. Why are the numbers different?\"",
+          "why": "Your child learns that the same thing gives a different count with a different unit: the bigger the unit, the fewer we need.",
+          "good": "\"The cubes are bigger so fewer are needed.\"",
+          "next": "Ask them to guess before measuring with a third unit, such as a coin."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Which is longer, heavier, holds more?",
+      "goal": "Compare two things directly.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Taller or shorter?",
+          "mins": 5,
+          "do": "Stand back to back with your child. Ask 'Who is taller?' Say 'We put things side by side to compare directly.' Do with two pencils: line up one end. Ask 'Which is longer?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 10.1",
+          "mins": 12,
+          "do": "Open the book at Core activity 10.1 Direct comparison. Find the pages whose footer says '10.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use the words longer, shorter, taller, heavier, lighter. Ask 'How do you know?' each time."
+        },
+        {
+          "kind": "do",
+          "title": "Compare and order three things",
+          "mins": 8,
+          "do": "Pick three things from a drawer (a spoon, a pencil, a book). Put them in a row from the shortest to the longest. Then feel which is heaviest in your hands. Ask 'Is the longest also the heaviest?' (Not always: a long ribbon is light.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: who is bigger?",
+          "mins": 5,
+          "do": "Do Activity a5. Look at two small creatures or pictures of them and say which is bigger. Tell your child that scientists found small rock ants choose a bigger nest space over a smaller one, so they compare sizes too.",
+          "ref": "a5"
+        }
+      ],
+      "need": [
+        "the book (Core activity 10.1)",
+        "a spoon, a pencil, a book",
+        "a tall thin glass and a wide bowl"
+      ],
+      "pages": "Pages 28-29",
+      "book": "Your child compares two things directly using longer, shorter, taller, heavier and lighter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Taller or shorter?",
+          "mins": 5,
+          "why": "Your child learns to compare directly by putting things side by side.",
+          "steps": [
+            "Stand back to back with your child. Ask: \"Who is taller?\"",
+            "Say: \"We put things side by side to compare directly.\"",
+            "Do the same with two pencils, lining up one end. Ask: \"Which is longer?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare and order three things",
+          "mins": 8,
+          "need": "A spoon, a pencil, a book",
+          "why": "Your child puts things in order of length and learns that length and weight are different things.",
+          "steps": [
+            "Put the three things in a row from the shortest to the longest.",
+            "Feel in your hands which is heaviest.",
+            "Ask: \"Is the longest also the heaviest?\" (Not always: a long ribbon is light.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child sees that small living beings, such as rock ants, compare sizes too when choosing a nest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do you know?\"",
+          "when": "Ask this each time your child says something is longer, taller or heavier.",
+          "why": "Your child learns to give a reason for a comparison rather than just guess.",
+          "next": "Accept any clear reason, such as \"I put them side by side\"."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The bucket balance",
+      "goal": "Compare weights with a balance.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Seesaw",
+          "mins": 5,
+          "do": "Ask 'On a seesaw, what happens when a heavy child sits on one end and a light child on the other?' Show with your arms: one arm down, one arm up. Say 'The heavy end goes down.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: our own balance",
+          "mins": 15,
+          "do": "Do Experiment e1. Make a balance from a coat hanger and two bags and use it to compare things.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 10.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 10.2 Using a bucket balance. Find the pages whose footer says '10.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Predict before each weighing: 'Which will go down?' Then check with the balance, or look at the book's picture of it."
+        }
+      ],
+      "need": [
+        "the book (Core activity 10.2)",
+        "a coat hanger, 2 small bags, string",
+        "small things to weigh: a pencil, an apple, a spoon, beans"
+      ],
+      "prep": [
+        {
+          "task": "Gather two small bags, a coat hanger and string.",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 30-31",
+      "book": "Your child predicts and checks which side of a bucket balance goes down.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"On a seesaw, what happens when a heavy child sits on one end and a light child on the other?\"",
+          "why": "Your child links the balance to something they know, and learns that the heavier end goes down.",
+          "next": "Show it with your arms: one arm down, one arm up."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes their own balance and compares things, and sees that counting how many beans balance something is a way of measuring weight."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which will go down?\"",
+          "when": "Ask this before each weighing.",
+          "why": "Your child makes a prediction, then checks it, which is how scientists work.",
+          "next": "Say it is good to be wrong sometimes, because then we learn something."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Capacity: how much does it hold?",
+      "goal": "Measure how much a container holds using cups and spoons.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Pour and see",
+          "mins": 6,
+          "do": "Put a cup, a bowl and a bottle on the tray. Ask 'Which holds the most water?' Let your child guess. Say 'How much a container holds is called its capacity.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 8.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 8.1 Measuring capacity. Find the pages whose footer says '8.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Fill with a small cup again and again and count how many cups fill the container. Say 'The count is the measure.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: cooking with cups",
+          "mins": 10,
+          "do": "Do Activity a2. Use a cup to measure rice or water for a real cooking job, such as a cup of rice into the pot.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 4,
+          "do": "Do the first section of Worksheet 1 (core) now and finish it on the next day.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "the book (Core activity 8.1)",
+        "a cup, a bowl, a bottle",
+        "rice or water",
+        "a tray"
+      ],
+      "pages": "Pages 18-21",
+      "book": "Your child measures capacity by filling a small cup again and again and counting.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pour and see",
+          "mins": 6,
+          "need": "A cup, a bowl, a bottle, a tray, water",
+          "why": "Your child learns what capacity is by guessing and checking.",
+          "steps": [
+            "Put a cup, a bowl and a bottle on the tray.",
+            "Ask: \"Which holds the most water?\" Let your child guess.",
+            "Say: \"How much a container holds is called its capacity.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child measures rice or water with a cup for real cooking and sees that counting the cups is the measure."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If my cup is bigger than yours, will we get the same number of cups to fill a pot?\"",
+          "why": "Your child learns that a measure only means something if we use the same cup, and links this back to hand spans.",
+          "good": "\"No, the bigger cup will need fewer.\"",
+          "next": "Try it and check."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Estimating capacity",
+      "goal": "Guess how much a container holds, then check.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess the cups",
+          "mins": 5,
+          "do": "Show a jug and ask 'How many cups will it fill?' Write the guess. Let your child pour and count. Ask 'Was your guess near?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 8.2",
+          "mins": 8,
+          "do": "Open the book at Core activity 8.2 Estimating capacity. Find the pages whose footer says '8.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask for a guess before each pour."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: tall and thin or short and wide?",
+          "mins": 12,
+          "do": "Do Experiment e2. Compare a tall thin glass with a short wide bowl. Guess which holds more, then pour and count.",
+          "ref": "e2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: finish",
+          "mins": 5,
+          "do": "Finish Worksheet 1 (core), reading each question aloud. Let your child use the cup and bowl to check the capacity questions.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "the book (Core activity 8.2)",
+        "a tall thin glass and a short wide bowl",
+        "a small cup",
+        "water"
+      ],
+      "pages": "Pages 22-23",
+      "book": "Your child guesses how much a container holds before pouring.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess the cups",
+          "mins": 5,
+          "need": "A jug, a cup, water",
+          "why": "Your child makes a guess and then checks it with real pouring.",
+          "steps": [
+            "Show a jug and ask: \"How many cups will it fill?\" Write the guess.",
+            "Let your child pour and count.",
+            "Ask: \"Was your guess near?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child compares a tall thin glass with a short wide bowl and learns that height alone does not decide how much a container holds."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which holds more, a tall thin glass or a short wide bowl? Why do you think so?\"",
+          "why": "Your child learns to give a reason for a guess, and finds that width counts as well as height.",
+          "next": "Do not give the answer. Let them pour and count with the same small cup so the test is fair.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "The class café",
+      "goal": "Role-play a café and meet rupee coins.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Whose coin is it?",
+          "mins": 5,
+          "do": "Put a ₹1, ₹2, ₹5 and ₹10 coin on the table. Ask 'Which coin is worth the most? How can we tell?' Say 'The number on the coin says its value, not its size.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 9.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 9.1 Welcome to the class café. Find the pages whose footer says '9.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Follow the book's café scene and decide what each person is doing. Name the foods using local examples if different: idli, chai, banana."
+        },
+        {
+          "kind": "act",
+          "title": "Play: our café",
+          "mins": 10,
+          "do": "Do Activity a3. Set up a play café with price tags (₹1 to ₹10). One of you is the customer, one is the shopkeeper.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "What is money for?",
+          "mins": 5,
+          "do": "Ask 'Why do we use coins and notes? What did people do before?' Listen. Say 'People used to swap things, like rice for cloth, and people also used cowrie shells.' Ask 'Why is money useful?' Good answer: 'You don't have to find someone who wants your thing.'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 9.1)",
+        "play coins or real ₹1, ₹2, ₹5, ₹10 coins",
+        "paper price tags",
+        "pretend food"
+      ],
+      "pages": "Pages 24-26",
+      "book": "Your child plays a class café and meets rupee coins.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which coin is worth the most? How can we tell?\"",
+          "when": "Put a 1, 2, 5 and 10 rupee coin on the table.",
+          "why": "Your child learns that the number on a coin says its value, not its size.",
+          "good": "\"The number on it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plays customer and shopkeeper with price tags from 1 to 10 rupees and uses coins in a real situation."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we use coins and notes? What did people do before?\"",
+          "why": "Your child learns that people used to swap things, such as rice for cloth, and used cowrie shells too. Money lets you sell what you have without finding someone who wants exactly that.",
+          "good": "\"You do not have to find someone who wants your thing.\"",
+          "next": "Ask: \"What could go wrong when swapping rice for cloth?\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Money: paying and adding coins",
+      "goal": "Add coins and pay for things up to ₹10.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the coins",
+          "mins": 5,
+          "do": "Put out ₹5, ₹2 and ₹1. Ask 'How much altogether?' (₹8). Try ₹5 and ₹5 (₹10)."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 9.2",
+          "mins": 12,
+          "do": "Open the book at Core activity 9.2 Money. Find the pages whose footer says '9.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to pay for items with coins and say how much altogether."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 8,
+          "do": "Do Worksheet 2 (stretch) one question at a time. Use real or play coins to check each answer, and ask 'How do you know?'",
+          "ref": "ws2"
+        },
+        {
+          "kind": "think",
+          "title": "Different ways to pay ₹10",
+          "mins": 5,
+          "do": "Ask 'How many ways can you pay ₹10 with coins?' Let your child lay coins out. Some ways: one ₹10 coin; ₹5 and ₹5; ₹5, ₹2, ₹2 and ₹1; ten ₹1 coins. Write each way down."
+        }
+      ],
+      "need": [
+        "the book (Core activity 9.2)",
+        "play coins or real coins",
+        "paper and pencil"
+      ],
+      "pages": "Pages 26-27",
+      "book": "Your child pays for things with coins up to 10 rupees and says how much altogether.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the coins",
+          "mins": 5,
+          "need": "Coins of 1, 2 and 5 rupees",
+          "why": "Your child adds coin values to find a total.",
+          "steps": [
+            "Put out 5, 2 and 1 rupees. Ask: \"How much altogether?\" (8)",
+            "Try two 5-rupee coins (10)."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Different ways to pay 10 rupees",
+          "mins": 5,
+          "need": "Coins, paper",
+          "why": "Your child finds that there are many ways to make the same total and learns to look for more than one answer.",
+          "steps": [
+            "Ask: \"How many ways can you pay 10 rupees with coins?\"",
+            "Let your child lay coins out. Some ways: one 10 coin; 5 and 5; 5, 2, 2 and 1; ten 1 coins.",
+            "Write each way down."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Telling the time: o'clock",
+      "goal": "Read o'clock times from the clock.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Our day",
+          "mins": 5,
+          "do": "Ask 'What do you do at 7 o'clock? At 12? At 8 at night?' Say 'Times of day help us plan.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 9.3",
+          "mins": 10,
+          "do": "Open the book at Core activity 9.3 Telling the time (1). Find the pages whose footer says '9.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Show each time on a real or paper clock."
+        },
+        {
+          "kind": "act",
+          "title": "Make a clock",
+          "mins": 10,
+          "do": "Do Activity a4. Make a paper-plate clock with a short hand (hours) and a long hand (minutes). Set it to 3 o'clock, 6 o'clock, 9 o'clock. Say 'At o'clock, the long hand points to 12.'",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Everyone does maths: animal clocks",
+          "mins": 5,
+          "do": "Ask 'How do you know it is morning? What about the birds?' Say 'Many living things keep time: roosters crow at first light and flowers open at certain times of day. Scientists have found that plants and animals have a body clock inside.' Ask 'What do you do at the same time each day?'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 9.3)",
+        "a paper plate, card, a split pin or pin",
+        "pencil"
+      ],
+      "pages": "Pages 27-29",
+      "book": "Your child reads o'clock times on a clock.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you do at 7 o'clock? At 12? At 8 at night?\"",
+          "why": "Your child links clock times to their own day.",
+          "next": "Say: \"Times of day help us plan.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a clock and sets o'clock times, learning that at o'clock the long hand points to 12."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do you know it is morning? What about the birds? What do you do at the same time each day?\"",
+          "why": "Many living things keep time: roosters crow at first light and flowers open at certain times of day. Scientists have found that plants and animals have a body clock inside. Your child learns that keeping time is not only for people.",
+          "next": "Let them tell you what they notice about the animals and plants near your home.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Telling the time: half past",
+      "goal": "Read half-past times.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "O'clock again",
+          "mins": 5,
+          "do": "Set the paper clock to 4 o'clock, 8 o'clock and 12 o'clock. Ask your child to say each."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 9.4",
+          "mins": 12,
+          "do": "Open the book at Core activity 9.4 Telling the time (2). Find the pages whose footer says '9.4'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use 'half past' when the long hand is on 6. Ask 'Where is the short hand? Between which numbers?'"
+        },
+        {
+          "kind": "do",
+          "title": "Half past on our clock",
+          "mins": 8,
+          "do": "Set 'half past 2': the long hand points to 6, and the short hand is halfway between 2 and 3. Do half past 5 and half past 10. Say 'Half an hour is 30 minutes.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why is the clock round?",
+          "mins": 5,
+          "do": "Ask 'Why do you think clocks are round and not square?' Listen. Say 'Hands go round in a circle, and the day comes back round.' We chose to split the day into 24 hours; other peoples have chosen otherwise."
+        }
+      ],
+      "need": [
+        "the book (Core activity 9.4)",
+        "the paper clock",
+        "pencil"
+      ],
+      "pages": "Pages 29-31",
+      "book": "Your child reads half-past times when the long hand is on 6.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me 4 o'clock, 8 o'clock and 12 o'clock on the clock.\"",
+          "why": "Your child revises o'clock before moving on to half past.",
+          "next": "Use the paper-plate clock."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half past on our clock",
+          "mins": 8,
+          "need": "Paper clock",
+          "why": "Your child learns where each hand goes at half past.",
+          "steps": [
+            "Set \"half past 2\": the long hand points to 6 and the short hand is halfway between 2 and 3.",
+            "Do half past 5 and half past 10.",
+            "Say: \"Half an hour is 30 minutes.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think clocks are round and not square?\"",
+          "why": "Your child thinks about why hands go round in a circle and the day comes back round. People chose to split the day into 24 hours, and other peoples have chosen differently.",
+          "next": "Do not give an answer. Let them guess.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Review and teach it back",
+      "goal": "Review length, weight, capacity, money and time.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 7,
+          "do": "Ask 'Is a pencil longer than a pen? Which is heavier, a book or a feather? Which holds more, a bucket or a cup? What is ₹5 and ₹3? Show half past 3.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Ask for the reason for each answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "talk",
+          "title": "Long ago in the Indus cities",
+          "mins": 5,
+          "do": "Read Voice v1 in your own words (people long ago agreed on weights) and ask the question at the end. Listen without correcting.",
+          "ref": "v1"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy: 'How do we measure how long something is? How do we compare weights? How do we tell o'clock?' Then ask 'What if everyone used different units?' Listen, and ask them to draw the thing they measured best."
+        }
+      ],
+      "need": [
+        "a soft toy",
+        "the paper clock",
+        "pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "Your child reviews length, weight, capacity, money and time.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a pencil longer than a pen? Which is heavier, a book or a feather? Which holds more, a bucket or a cup? What is 5 rupees and 3 rupees? Show half past 3.\"",
+          "why": "Your child brings together everything they have learnt in one set of quick questions.",
+          "next": "Say the questions one at a time."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people in the Indus cities wanted everyone to use the same weights? What could go wrong if every trader had a different weight?\"",
+          "why": "The people of Mohenjo-daro and Harappa (about 2600 to 1900 BCE) used stone weights made in a regular series (1, 2, 4, 8 and so on) and bricks in a regular size ratio. Your child learns that agreeing on units is an old idea, and that it makes trade fair.",
+          "next": "Listen without correcting. Tell the story in your own words.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if everyone used different units?\"",
+          "when": "After your child has taught a soft toy how we measure length, compare weights and tell o'clock.",
+          "why": "Your child ends by seeing why we agree on units, in their own words.",
+          "next": "Ask them to draw the thing they measured best.",
+          "open": true
+        }
+      ]
+    }
   ],
-  [
-   "balance",
-   "a seesaw for weighing; the heavier side goes down"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Length, weight and capacity",
+      "day": 6,
+      "sections": [
+        [
+          "A. Length and weight",
+          [
+            {
+              "t": "mcq",
+              "p": "To measure with paper clips, you should:",
+              "opts": [
+                "leave gaps",
+                "put them end to end with no gaps",
+                "stack them",
+                "use different sizes"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Two pencils are put side by side. This is called:",
+              "opts": [
+                "estimating",
+                "direct comparison",
+                "counting",
+                "adding"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "On a balance, the heavier end:",
+              "opts": [
+                "goes up",
+                "goes down",
+                "stays still"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A book is 8 cubes long. A bigger unit would need ____ (more or fewer) of them.",
+              "a": [
+                "fewer"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Capacity",
+          [
+            {
+              "t": "mcq",
+              "p": "Capacity means:",
+              "opts": [
+                "how long",
+                "how much a container holds",
+                "how heavy",
+                "how old"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A cup and a bucket. Which has the larger capacity?",
+              "opts": [
+                "cup",
+                "bucket"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A pot takes 5 cups of water and a jar takes 3 cups. Together they take ____ cups.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Which holds more, a tall thin glass or a short wide bowl? How could you find out?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Money",
+      "day": 8,
+      "sections": [
+        [
+          "A. Coins",
+          [
+            {
+              "t": "fill",
+              "p": "₹5 and ₹2 make ₹____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "₹10 take away ₹4 leaves ₹____.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which two coins make ₹7?",
+              "opts": [
+                "₹5 and ₹2",
+                "₹2 and ₹2",
+                "₹5 and ₹5",
+                "₹1 and ₹1"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the coins to the total.",
+              "pairs": [
+                [
+                  "₹5 + ₹5",
+                  "₹10"
+                ],
+                [
+                  "₹2 + ₹2",
+                  "₹4"
+                ],
+                [
+                  "₹5 + ₹1",
+                  "₹6"
+                ],
+                [
+                  "₹10 + ₹5",
+                  "₹15"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. In the café",
+          [
+            {
+              "t": "mcq",
+              "p": "Chai costs ₹6 and a biscuit costs ₹3. Together they cost:",
+              "opts": [
+                "₹3",
+                "₹8",
+                "₹9",
+                "₹10"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A banana costs ₹4. You pay with ₹5. How much is left?",
+              "opts": [
+                "₹1",
+                "₹2",
+                "₹4",
+                "₹9"
+              ],
+              "a": 0
+            },
+            {
+              "t": "table",
+              "p": "Write three things in our café and what each costs.",
+              "cols": [
+                "Thing",
+                "Price in ₹"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "write",
+              "p": "Why is a ₹10 coin worth more than a ₹5 coin even if it is not bigger?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Time and thinking",
+      "day": 11,
+      "sections": [
+        [
+          "A. Time",
+          [
+            {
+              "t": "mcq",
+              "p": "The long hand is on 12 and the short hand is on 4. The time is:",
+              "opts": [
+                "4 o'clock",
+                "12 o'clock",
+                "half past 4",
+                "half past 12"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "The long hand is on 6 and the short hand is between 7 and 8. The time is:",
+              "opts": [
+                "half past 7",
+                "7 o'clock",
+                "8 o'clock",
+                "half past 8"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Half an hour is ____ minutes.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the time to what we might do.",
+              "pairs": [
+                [
+                  "7 o'clock in the morning",
+                  "wake up"
+                ],
+                [
+                  "half past 12",
+                  "lunch"
+                ],
+                [
+                  "9 o'clock at night",
+                  "sleep"
+                ],
+                [
+                  "4 o'clock",
+                  "play"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "fill",
+              "p": "A rope is 6 hand spans long. My hand span is smaller than yours, so your count will be ____ than 6 (more or fewer).",
+              "a": [
+                "fewer"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the best unit to measure a room?",
+              "opts": [
+                "a paper clip",
+                "a foot",
+                "a rice grain"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do we need the same units, like centimetres, for everyone?",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw a clock showing half past 5."
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "estimate",
-   "a sensible guess"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Our own balance",
+      "day": 4,
+      "question": "Which of two things is heavier, and can we show it without feeling?",
+      "need": [
+        "a coat hanger",
+        "2 small bags",
+        "string",
+        "small things: pencil, apple, spoon, beans"
+      ],
+      "steps": [
+        "Hang one bag from each end of a coat hanger and hang the hanger from a hook or a doorknob.",
+        "Put a spoon in one bag and an apple in the other.",
+        "Watch which side goes down.",
+        "Try other pairs. Write 'heavier' on the one that goes down.",
+        "Add beans to the lighter side one at a time until it balances."
+      ],
+      "predict": "Ask: 'Which side will go down?' Write the guess.",
+      "observe": "The heavier side goes down. When the two are the same weight the hanger stays level.",
+      "why": "A balance compares weights directly. How many beans balance a thing is a way of measuring its weight, like counting units for length.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Tall and thin or short and wide?",
+      "day": 6,
+      "question": "Does the taller glass always hold more?",
+      "need": [
+        "a tall thin glass",
+        "a short wide bowl",
+        "a small cup",
+        "water"
+      ],
+      "steps": [
+        "Guess which holds more. Write your guess.",
+        "Use a small cup to fill the tall glass; count the cups.",
+        "Do the same for the bowl.",
+        "Compare the counts."
+      ],
+      "predict": "Ask: 'Which holds more?' Write the guess.",
+      "observe": "The counts may surprise us: the wide bowl often holds more even though it is shorter.",
+      "why": "Height is not the only thing that decides capacity; width counts too. We must measure with the same unit (the small cup) to be fair.",
+      "safety": "",
+      "time": "15 minutes"
+    }
   ],
-  [
-   "coin",
-   "a small round piece of money"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: measuring cloth",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "string or ribbon",
+        "scissors"
+      ],
+      "steps": [
+        "Measure the door with the string and cut it.",
+        "Use a hand span to count how many hand spans the string is.",
+        "Measure a window and a table the same way.",
+        "Which is longest?"
+      ],
+      "outcome": "A list of things and how many hand spans each is."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: cooking with cups",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "a cup",
+        "rice",
+        "a pot"
+      ],
+      "steps": [
+        "Measure 2 cups of rice into a bowl as you cook.",
+        "Count aloud each cup.",
+        "Pour 4 cups of water into the pot.",
+        "Ask: how many cups of water for each cup of rice?"
+      ],
+      "outcome": "A real meal made with counted cups."
+    },
+    {
+      "id": "a3",
+      "title": "Our café",
+      "day": 7,
+      "mins": 10,
+      "need": [
+        "play coins",
+        "paper price tags",
+        "pretend food"
+      ],
+      "steps": [
+        "Make price tags between ₹1 and ₹10.",
+        "One plays the customer, the other the shopkeeper.",
+        "The customer asks the price and pays with coins.",
+        "Swap roles and try again with new prices."
+      ],
+      "outcome": "A play café and practice paying with coins."
+    },
+    {
+      "id": "a4",
+      "title": "Make a clock",
+      "day": 9,
+      "mins": 10,
+      "need": [
+        "a paper plate",
+        "card for hands",
+        "a split pin or pin"
+      ],
+      "steps": [
+        "Write 1 to 12 around the plate.",
+        "Cut a short hand and a long hand.",
+        "Join them at the middle.",
+        "Show 3 o'clock, 6 o'clock and 9 o'clock."
+      ],
+      "outcome": "A paper clock to use again."
+    },
+    {
+      "id": "a5",
+      "title": "Everyone does maths: who is bigger?",
+      "day": 3,
+      "mins": 5,
+      "need": [
+        "a book on ants or a picture",
+        "(or) a walk outside"
+      ],
+      "steps": [
+        "Look at two ants or two beetles of different sizes. Which is bigger?",
+        "Scientists found that small rock ants choose a bigger nest space over a smaller one, which means they compare sizes.",
+        "Ask: how do you think an ant compares sizes without a ruler?"
+      ],
+      "outcome": "A child who sees that comparing is something other beings do too."
+    }
   ],
-  [
-   "o'clock",
-   "when the long hand is on 12"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Harappans of the Indus cities (about 2600 to 1900 BCE)",
+      "idea": "The people of the Indus cities, such as Mohenjo-daro and Harappa, used stone weights made in a regular series (1, 2, 4, 8 and so on) and bricks in a regular size ratio. Everyone could use the same weights.",
+      "then": "We do not know the names of the people who made them, and their writing has not been read yet.",
+      "now": "Archaeologists have found the weights and bricks in many places, and they show that traders and builders across a wide area agreed on units. What they weighed and why is still being studied.",
+      "status": "accepted",
+      "ask": "Why do you think they wanted everyone to use the same weights? What could go wrong if every trader had a different weight?",
+      "day": 11
+    }
   ],
-  [
-   "half past",
-   "when the long hand is on 6"
+  "check": [
+    {
+      "q": "How do we measure with paper clips?",
+      "a": "End to end, with no gaps and no overlap."
+    },
+    {
+      "q": "Which end of a balance goes down?",
+      "a": "The heavier end."
+    },
+    {
+      "q": "What is capacity?",
+      "a": "How much a container holds."
+    },
+    {
+      "q": "What is ₹5 and ₹3 together?",
+      "a": "₹8."
+    },
+    {
+      "q": "Where is the long hand at 3 o'clock?",
+      "a": "On 12."
+    },
+    {
+      "q": "What time is it when the long hand is on 6?",
+      "a": "Half past."
+    },
+    {
+      "q": "Why do people use the same units?",
+      "a": "So that everyone's measure means the same thing."
+    }
   ]
- ],
- "day_mins": 30,
- "days": [
-  {
-   "n": 1,
-   "title": "How long is it?",
-   "goal": "Measure length with hands, feet and cubes, and see why we count units.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How long is the table?",
-     "mins": 6,
-     "do": "Ask 'How could we say how long our table is without a ruler?' Let your child try their hand span: put the hand down again and again along the edge, counting each span. Write the number. Now measure with your own hand span. Ask 'Why is your number different from mine?' Good answer: 'My hand is smaller.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 3.1",
-     "mins": 12,
-     "do": "Open the book at Core activity 3.1 Measuring length. Find the pages whose footer says '3.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Measure the things on the page using the units the book gives (cubes, paper clips or hand spans). Start at the very end of the thing and leave no gaps."
-    },
-    {
-     "kind": "do",
-     "title": "Measure with feet",
-     "mins": 8,
-     "do": "Walk heel to toe across the room and count the foot-lengths. Do it twice. Ask 'Did you get the same?' Say 'Small differences are normal; we measure again to check.'"
-    },
-    {
-     "kind": "talk",
-     "title": "Which unit is best?",
-     "mins": 4,
-     "do": "Ask 'If we want to tell grandma how long the table is, can we say 8 hand spans?' Listen. Say 'She would need to know whose hand span. That is why people agreed on a ruler: everyone's centimetre is the same.'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 3.1)",
-    "a table",
-    "paper clips or cubes",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Same unit, fair measure",
-   "goal": "Measure carefully with a fixed unit and compare lengths.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many paper clips?",
-     "mins": 5,
-     "do": "Ask your child to guess how many paper clips long a pencil is, then check by laying clips end to end with no gaps. Ask 'What if there is a gap? What if the clips overlap?' Say 'We must start at the end, leave no gaps, and not overlap.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 3.1: more",
-     "mins": 10,
-     "do": "Open the book at Core activity 3.1 Measuring length. Find the pages whose footer says '3.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Do the next measuring tasks. Ask your child to say 'It is about ___ long', because the end rarely falls exactly on a unit."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: measuring cloth",
-     "mins": 10,
-     "do": "Do Activity a1. Use a piece of string or ribbon to measure things at home: the door, the window, a bookshelf. Cut the string and compare with a hand span. Say 'Tailors and carpenters use units like this every day.'",
-     "ref": "a1"
-    },
-    {
-     "kind": "think",
-     "title": "Same length, different units",
-     "mins": 5,
-     "do": "Measure a book with cubes and then with paper clips. Ask 'Why are the numbers different?' Good answer: 'The cubes are bigger so fewer are needed.' Say 'The bigger the unit, the fewer we need.'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 3.1)",
-    "string or ribbon",
-    "cubes and paper clips"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Which is longer, heavier, holds more?",
-   "goal": "Compare two things directly.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Taller or shorter?",
-     "mins": 5,
-     "do": "Stand back to back with your child. Ask 'Who is taller?' Say 'We put things side by side to compare directly.' Do with two pencils: line up one end. Ask 'Which is longer?'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 10.1",
-     "mins": 12,
-     "do": "Open the book at Core activity 10.1 Direct comparison. Find the pages whose footer says '10.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use the words longer, shorter, taller, heavier, lighter. Ask 'How do you know?' each time."
-    },
-    {
-     "kind": "do",
-     "title": "Compare and order three things",
-     "mins": 8,
-     "do": "Pick three things from a drawer (a spoon, a pencil, a book). Put them in a row from the shortest to the longest. Then feel which is heaviest in your hands. Ask 'Is the longest also the heaviest?' (Not always: a long ribbon is light.)"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: who is bigger?",
-     "mins": 5,
-     "do": "Do Activity a5. Look at two small creatures or pictures of them and say which is bigger. Tell your child that scientists found small rock ants choose a bigger nest space over a smaller one, so they compare sizes too.",
-     "ref": "a5"
-    }
-   ],
-   "need": [
-    "the book (Core activity 10.1)",
-    "a spoon, a pencil, a book",
-    "a tall thin glass and a wide bowl"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "The bucket balance",
-   "goal": "Compare weights with a balance.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Seesaw",
-     "mins": 5,
-     "do": "Ask 'On a seesaw, what happens when a heavy child sits on one end and a light child on the other?' Show with your arms: one arm down, one arm up. Say 'The heavy end goes down.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: our own balance",
-     "mins": 15,
-     "do": "Do Experiment e1. Make a balance from a coat hanger and two bags and use it to compare things.",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 10.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 10.2 Using a bucket balance. Find the pages whose footer says '10.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Predict before each weighing: 'Which will go down?' Then check with the balance, or look at the book's picture of it."
-    }
-   ],
-   "need": [
-    "the book (Core activity 10.2)",
-    "a coat hanger, 2 small bags, string",
-    "small things to weigh: a pencil, an apple, a spoon, beans"
-   ],
-   "prep": [
-    {
-     "task": "Gather two small bags, a coat hanger and string.",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Capacity: how much does it hold?",
-   "goal": "Measure how much a container holds using cups and spoons.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Pour and see",
-     "mins": 6,
-     "do": "Put a cup, a bowl and a bottle on the tray. Ask 'Which holds the most water?' Let your child guess. Say 'How much a container holds is called its capacity.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 8.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 8.1 Measuring capacity. Find the pages whose footer says '8.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Fill with a small cup again and again and count how many cups fill the container. Say 'The count is the measure.'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: cooking with cups",
-     "mins": 10,
-     "do": "Do Activity a2. Use a cup to measure rice or water for a real cooking job, such as a cup of rice into the pot.",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: core",
-     "mins": 4,
-     "do": "Do the first section of Worksheet 1 (core) now and finish it on the next day.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "the book (Core activity 8.1)",
-    "a cup, a bowl, a bottle",
-    "rice or water",
-    "a tray"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Estimating capacity",
-   "goal": "Guess how much a container holds, then check.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Guess the cups",
-     "mins": 5,
-     "do": "Show a jug and ask 'How many cups will it fill?' Write the guess. Let your child pour and count. Ask 'Was your guess near?'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 8.2",
-     "mins": 8,
-     "do": "Open the book at Core activity 8.2 Estimating capacity. Find the pages whose footer says '8.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask for a guess before each pour."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: tall and thin or short and wide?",
-     "mins": 12,
-     "do": "Do Experiment e2. Compare a tall thin glass with a short wide bowl. Guess which holds more, then pour and count.",
-     "ref": "e2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: finish",
-     "mins": 5,
-     "do": "Finish Worksheet 1 (core), reading each question aloud. Let your child use the cup and bowl to check the capacity questions.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "the book (Core activity 8.2)",
-    "a tall thin glass and a short wide bowl",
-    "a small cup",
-    "water"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "The class café",
-   "goal": "Role-play a café and meet rupee coins.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Whose coin is it?",
-     "mins": 5,
-     "do": "Put a ₹1, ₹2, ₹5 and ₹10 coin on the table. Ask 'Which coin is worth the most? How can we tell?' Say 'The number on the coin says its value, not its size.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 9.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 9.1 Welcome to the class café. Find the pages whose footer says '9.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Follow the book's café scene and decide what each person is doing. Name the foods using local examples if different: idli, chai, banana."
-    },
-    {
-     "kind": "act",
-     "title": "Play: our café",
-     "mins": 10,
-     "do": "Do Activity a3. Set up a play café with price tags (₹1 to ₹10). One of you is the customer, one is the shopkeeper.",
-     "ref": "a3"
-    },
-    {
-     "kind": "talk",
-     "title": "What is money for?",
-     "mins": 5,
-     "do": "Ask 'Why do we use coins and notes? What did people do before?' Listen. Say 'People used to swap things, like rice for cloth, and people also used cowrie shells.' Ask 'Why is money useful?' Good answer: 'You don't have to find someone who wants your thing.'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 9.1)",
-    "play coins or real ₹1, ₹2, ₹5, ₹10 coins",
-    "paper price tags",
-    "pretend food"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Money: paying and adding coins",
-   "goal": "Add coins and pay for things up to ₹10.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count the coins",
-     "mins": 5,
-     "do": "Put out ₹5, ₹2 and ₹1. Ask 'How much altogether?' (₹8). Try ₹5 and ₹5 (₹10)."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 9.2",
-     "mins": 12,
-     "do": "Open the book at Core activity 9.2 Money. Find the pages whose footer says '9.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to pay for items with coins and say how much altogether."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: stretch",
-     "mins": 8,
-     "do": "Do Worksheet 2 (stretch) one question at a time. Use real or play coins to check each answer, and ask 'How do you know?'",
-     "ref": "ws2"
-    },
-    {
-     "kind": "think",
-     "title": "Different ways to pay ₹10",
-     "mins": 5,
-     "do": "Ask 'How many ways can you pay ₹10 with coins?' Let your child lay coins out. Some ways: one ₹10 coin; ₹5 and ₹5; ₹5, ₹2, ₹2 and ₹1; ten ₹1 coins. Write each way down."
-    }
-   ],
-   "need": [
-    "the book (Core activity 9.2)",
-    "play coins or real coins",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Telling the time: o'clock",
-   "goal": "Read o'clock times from the clock.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Our day",
-     "mins": 5,
-     "do": "Ask 'What do you do at 7 o'clock? At 12? At 8 at night?' Say 'Times of day help us plan.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 9.3",
-     "mins": 10,
-     "do": "Open the book at Core activity 9.3 Telling the time (1). Find the pages whose footer says '9.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Show each time on a real or paper clock."
-    },
-    {
-     "kind": "act",
-     "title": "Make a clock",
-     "mins": 10,
-     "do": "Do Activity a4. Make a paper-plate clock with a short hand (hours) and a long hand (minutes). Set it to 3 o'clock, 6 o'clock, 9 o'clock. Say 'At o'clock, the long hand points to 12.'",
-     "ref": "a4"
-    },
-    {
-     "kind": "talk",
-     "title": "Everyone does maths: animal clocks",
-     "mins": 5,
-     "do": "Ask 'How do you know it is morning? What about the birds?' Say 'Many living things keep time: roosters crow at first light and flowers open at certain times of day. Scientists have found that plants and animals have a body clock inside.' Ask 'What do you do at the same time each day?'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 9.3)",
-    "a paper plate, card, a split pin or pin",
-    "pencil"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Telling the time: half past",
-   "goal": "Read half-past times.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "O'clock again",
-     "mins": 5,
-     "do": "Set the paper clock to 4 o'clock, 8 o'clock and 12 o'clock. Ask your child to say each."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 9.4",
-     "mins": 12,
-     "do": "Open the book at Core activity 9.4 Telling the time (2). Find the pages whose footer says '9.4'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use 'half past' when the long hand is on 6. Ask 'Where is the short hand? Between which numbers?'"
-    },
-    {
-     "kind": "do",
-     "title": "Half past on our clock",
-     "mins": 8,
-     "do": "Set 'half past 2': the long hand points to 6, and the short hand is halfway between 2 and 3. Do half past 5 and half past 10. Say 'Half an hour is 30 minutes.'"
-    },
-    {
-     "kind": "talk",
-     "title": "Why is the clock round?",
-     "mins": 5,
-     "do": "Ask 'Why do you think clocks are round and not square?' Listen. Say 'Hands go round in a circle, and the day comes back round.' We chose to split the day into 24 hours; other peoples have chosen otherwise."
-    }
-   ],
-   "need": [
-    "the book (Core activity 9.4)",
-    "the paper clock",
-    "pencil"
-   ]
-  },
-  {
-   "n": 11,
-   "title": "Review and teach it back",
-   "goal": "Review length, weight, capacity, money and time.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 7,
-     "do": "Ask 'Is a pencil longer than a pen? Which is heavier, a book or a feather? Which holds more, a bucket or a cup? What is ₹5 and ₹3? Show half past 3.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: challenge",
-     "mins": 10,
-     "do": "Do Worksheet 3 (challenge). Ask for the reason for each answer.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "talk",
-     "title": "Long ago in the Indus cities",
-     "mins": 5,
-     "do": "Read Voice v1 in your own words (people long ago agreed on weights) and ask the question at the end. Listen without correcting.",
-     "ref": "v1"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 8,
-     "do": "Ask your child to teach a soft toy: 'How do we measure how long something is? How do we compare weights? How do we tell o'clock?' Then ask 'What if everyone used different units?' Listen, and ask them to draw the thing they measured best."
-    }
-   ],
-   "need": [
-    "a soft toy",
-    "the paper clock",
-    "pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Length, weight and capacity",
-   "day": 6,
-   "sections": [
-    [
-     "A. Length and weight",
-     [
-      {
-       "t": "mcq",
-       "p": "To measure with paper clips, you should:",
-       "opts": [
-        "leave gaps",
-        "put them end to end with no gaps",
-        "stack them",
-        "use different sizes"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Two pencils are put side by side. This is called:",
-       "opts": [
-        "estimating",
-        "direct comparison",
-        "counting",
-        "adding"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "On a balance, the heavier end:",
-       "opts": [
-        "goes up",
-        "goes down",
-        "stays still"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A book is 8 cubes long. A bigger unit would need ____ (more or fewer) of them.",
-       "a": [
-        "fewer"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Capacity",
-     [
-      {
-       "t": "mcq",
-       "p": "Capacity means:",
-       "opts": [
-        "how long",
-        "how much a container holds",
-        "how heavy",
-        "how old"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "A cup and a bucket. Which has the larger capacity?",
-       "opts": [
-        "cup",
-        "bucket"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A pot takes 5 cups of water and a jar takes 3 cups. Together they take ____ cups.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Which holds more, a tall thin glass or a short wide bowl? How could you find out?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Money",
-   "day": 8,
-   "sections": [
-    [
-     "A. Coins",
-     [
-      {
-       "t": "fill",
-       "p": "₹5 and ₹2 make ₹____.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "₹10 take away ₹4 leaves ₹____.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which two coins make ₹7?",
-       "opts": [
-        "₹5 and ₹2",
-        "₹2 and ₹2",
-        "₹5 and ₹5",
-        "₹1 and ₹1"
-       ],
-       "a": 0
-      },
-      {
-       "t": "match",
-       "p": "Match the coins to the total.",
-       "pairs": [
-        [
-         "₹5 + ₹5",
-         "₹10"
-        ],
-        [
-         "₹2 + ₹2",
-         "₹4"
-        ],
-        [
-         "₹5 + ₹1",
-         "₹6"
-        ],
-        [
-         "₹10 + ₹5",
-         "₹15"
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. In the café",
-     [
-      {
-       "t": "mcq",
-       "p": "Chai costs ₹6 and a biscuit costs ₹3. Together they cost:",
-       "opts": [
-        "₹3",
-        "₹8",
-        "₹9",
-        "₹10"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A banana costs ₹4. You pay with ₹5. How much is left?",
-       "opts": [
-        "₹1",
-        "₹2",
-        "₹4",
-        "₹9"
-       ],
-       "a": 0
-      },
-      {
-       "t": "table",
-       "p": "Write three things in our café and what each costs.",
-       "cols": [
-        "Thing",
-        "Price in ₹"
-       ],
-       "rows": 3
-      },
-      {
-       "t": "write",
-       "p": "Why is a ₹10 coin worth more than a ₹5 coin even if it is not bigger?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Time and thinking",
-   "day": 11,
-   "sections": [
-    [
-     "A. Time",
-     [
-      {
-       "t": "mcq",
-       "p": "The long hand is on 12 and the short hand is on 4. The time is:",
-       "opts": [
-        "4 o'clock",
-        "12 o'clock",
-        "half past 4",
-        "half past 12"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "The long hand is on 6 and the short hand is between 7 and 8. The time is:",
-       "opts": [
-        "half past 7",
-        "7 o'clock",
-        "8 o'clock",
-        "half past 8"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Half an hour is ____ minutes.",
-       "a": [
-        "30"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match the time to what we might do.",
-       "pairs": [
-        [
-         "7 o'clock in the morning",
-         "wake up"
-        ],
-        [
-         "half past 12",
-         "lunch"
-        ],
-        [
-         "9 o'clock at night",
-         "sleep"
-        ],
-        [
-         "4 o'clock",
-         "play"
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Think",
-     [
-      {
-       "t": "fill",
-       "p": "A rope is 6 hand spans long. My hand span is smaller than yours, so your count will be ____ than 6 (more or fewer).",
-       "a": [
-        "fewer"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is the best unit to measure a room?",
-       "opts": [
-        "a paper clip",
-        "a foot",
-        "a rice grain"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "Why do we need the same units, like centimetres, for everyone?",
-       "lines": 2
-      },
-      {
-       "t": "draw",
-       "p": "Draw a clock showing half past 5."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Our own balance",
-   "day": 4,
-   "question": "Which of two things is heavier, and can we show it without feeling?",
-   "need": [
-    "a coat hanger",
-    "2 small bags",
-    "string",
-    "small things: pencil, apple, spoon, beans"
-   ],
-   "steps": [
-    "Hang one bag from each end of a coat hanger and hang the hanger from a hook or a doorknob.",
-    "Put a spoon in one bag and an apple in the other.",
-    "Watch which side goes down.",
-    "Try other pairs. Write 'heavier' on the one that goes down.",
-    "Add beans to the lighter side one at a time until it balances."
-   ],
-   "predict": "Ask: 'Which side will go down?' Write the guess.",
-   "observe": "The heavier side goes down. When the two are the same weight the hanger stays level.",
-   "why": "A balance compares weights directly. How many beans balance a thing is a way of measuring its weight, like counting units for length.",
-   "safety": "",
-   "time": "20 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Tall and thin or short and wide?",
-   "day": 6,
-   "question": "Does the taller glass always hold more?",
-   "need": [
-    "a tall thin glass",
-    "a short wide bowl",
-    "a small cup",
-    "water"
-   ],
-   "steps": [
-    "Guess which holds more. Write your guess.",
-    "Use a small cup to fill the tall glass; count the cups.",
-    "Do the same for the bowl.",
-    "Compare the counts."
-   ],
-   "predict": "Ask: 'Which holds more?' Write the guess.",
-   "observe": "The counts may surprise us: the wide bowl often holds more even though it is shorter.",
-   "why": "Height is not the only thing that decides capacity; width counts too. We must measure with the same unit (the small cup) to be fair.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: measuring cloth",
-   "day": 2,
-   "mins": 10,
-   "need": [
-    "string or ribbon",
-    "scissors"
-   ],
-   "steps": [
-    "Measure the door with the string and cut it.",
-    "Use a hand span to count how many hand spans the string is.",
-    "Measure a window and a table the same way.",
-    "Which is longest?"
-   ],
-   "outcome": "A list of things and how many hand spans each is."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: cooking with cups",
-   "day": 5,
-   "mins": 10,
-   "need": [
-    "a cup",
-    "rice",
-    "a pot"
-   ],
-   "steps": [
-    "Measure 2 cups of rice into a bowl as you cook.",
-    "Count aloud each cup.",
-    "Pour 4 cups of water into the pot.",
-    "Ask: how many cups of water for each cup of rice?"
-   ],
-   "outcome": "A real meal made with counted cups."
-  },
-  {
-   "id": "a3",
-   "title": "Our café",
-   "day": 7,
-   "mins": 10,
-   "need": [
-    "play coins",
-    "paper price tags",
-    "pretend food"
-   ],
-   "steps": [
-    "Make price tags between ₹1 and ₹10.",
-    "One plays the customer, the other the shopkeeper.",
-    "The customer asks the price and pays with coins.",
-    "Swap roles and try again with new prices."
-   ],
-   "outcome": "A play café and practice paying with coins."
-  },
-  {
-   "id": "a4",
-   "title": "Make a clock",
-   "day": 9,
-   "mins": 10,
-   "need": [
-    "a paper plate",
-    "card for hands",
-    "a split pin or pin"
-   ],
-   "steps": [
-    "Write 1 to 12 around the plate.",
-    "Cut a short hand and a long hand.",
-    "Join them at the middle.",
-    "Show 3 o'clock, 6 o'clock and 9 o'clock."
-   ],
-   "outcome": "A paper clock to use again."
-  },
-  {
-   "id": "a5",
-   "title": "Everyone does maths: who is bigger?",
-   "day": 3,
-   "mins": 5,
-   "need": [
-    "a book on ants or a picture",
-    "(or) a walk outside"
-   ],
-   "steps": [
-    "Look at two ants or two beetles of different sizes. Which is bigger?",
-    "Scientists found that small rock ants choose a bigger nest space over a smaller one, which means they compare sizes.",
-    "Ask: how do you think an ant compares sizes without a ruler?"
-   ],
-   "outcome": "A child who sees that comparing is something other beings do too."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The Harappans of the Indus cities (about 2600 to 1900 BCE)",
-   "idea": "The people of the Indus cities, such as Mohenjo-daro and Harappa, used stone weights made in a regular series (1, 2, 4, 8 and so on) and bricks in a regular size ratio. Everyone could use the same weights.",
-   "then": "We do not know the names of the people who made them, and their writing has not been read yet.",
-   "now": "Archaeologists have found the weights and bricks in many places, and they show that traders and builders across a wide area agreed on units. What they weighed and why is still being studied.",
-   "status": "accepted",
-   "ask": "Why do you think they wanted everyone to use the same weights? What could go wrong if every trader had a different weight?",
-   "day": 11
-  }
- ],
- "check": [
-  {
-   "q": "How do we measure with paper clips?",
-   "a": "End to end, with no gaps and no overlap."
-  },
-  {
-   "q": "Which end of a balance goes down?",
-   "a": "The heavier end."
-  },
-  {
-   "q": "What is capacity?",
-   "a": "How much a container holds."
-  },
-  {
-   "q": "What is ₹5 and ₹3 together?",
-   "a": "₹8."
-  },
-  {
-   "q": "Where is the long hand at 3 o'clock?",
-   "a": "On 12."
-  },
-  {
-   "q": "What time is it when the long hand is on 6?",
-   "a": "Half past."
-  },
-  {
-   "q": "Why do people use the same units?",
-   "a": "So that everyone's measure means the same thing."
-  }
- ]
 }

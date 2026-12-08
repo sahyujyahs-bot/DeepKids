@@ -1,0 +1,15 @@
+{
+ "unit": "sci.water.rainwater-harvesting.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "Chennai's Pallikaranai marsh, once soaked up flood water like a sponge. By one common estimate it has shrunk from about 5,500 hectares long ago to roughly 600, as buildings spread over it. A hectare is a square with sides of 100 metres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Chand Baori, at Abhaneri in Rajasthan, has about 3,500 narrow steps on 13 levels. It was built about the 8th or 9th century CE, though the date is not certain."
+  }
+ ]
+}

@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Happy and Healthy Living",
   "source": "NCERT Our Wondrous World, Class 4, Chapter 6 (pages 85–101), Reprint 2026-27",
-  "summary": "The chapter follows a grain of rice or wheat on its long journey from the farm to our plate and asks children to thank everyone (soil, water, sunlight, earthworms, cattle, farmers, sellers and cooks) who makes it possible. It then teaches mindful eating, not wasting food, regular play and yoga, enough sleep, and how to tell a safe touch from an unsafe one and speak up to a trusted adult.",
+  "summary": "The chapter follows a grain of rice or wheat from the farm to our plate and asks children to thank everyone who makes it possible: soil, water, sunlight, earthworms, cattle, farmers, sellers and cooks. It then teaches mindful eating, not wasting food, play and yoga, enough sleep, and how to tell a safe touch from an unsafe one and tell a trusted adult. The activities are a grain-growing test, a thank-you chain, a food record, a sleep diary and a safety hand.",
   "goals": [
     "By the end your child can tell the journey of a grain from sowing to the plate in the right order and say what soil, water, sunlight, earthworms, cattle, farmers, shopkeepers and cooks each contribute.",
     "By the end your child can eat a small piece of food mindfully and explain what the tongue, teeth, saliva and nose each do, including why chewed rice or roti starts to taste sweet.",
@@ -112,6 +112,52 @@
           "task": "Buy or set aside a handful of whole wheat grains and find a little garden soil and 5 small cups",
           "when": "night before"
         }
+      ],
+      "pages": "Page 85",
+      "book": "Children think about what makes them happy and match foods to their ingredients.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do you feel happy? Tell me at least four times.\"",
+          "why": "Your child starts from their own life and learns that happiness comes from food, play and people.",
+          "good": "Specific answers, such as \"when Nani tells stories\" or \"when I win at carrom\".",
+          "next": "Write the answers in bubbles as on page 85."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food and its ingredients",
+          "mins": 13,
+          "need": "Small bowls of atta, rice, urad dal, whole wheat, milk, sugar, poha, a potato",
+          "why": "Your child sees that every dish is made from simple things that come from plants and animals.",
+          "steps": [
+            "Draw lines connecting each food to its ingredients, as in Activity 1 on page 85.",
+            "Put out the real ingredients in bowls.",
+            "Name three dishes your family eats often and your child picks out the ingredients of each, for example roti (atta, water, a little oil)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tests what a grain needs to grow by taking something away from each cup and watching what happens."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of the rice you ate today. Who did we buy it from? Where did they get it? Who grew it? What did the plant need?\"",
+          "why": "Your child traces a meal back as far as they can, from plate to cook to shop to truck to mill to farmer to field.",
+          "next": "Write the chain with arrows and do not correct the order yet. Tomorrow the book shows the real journey."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where does the food on our plate really come from, if not from the shop?\"",
+          "why": "Your child learns that the shop is only the last step of a long journey. Many children, and many grown-ups in cities, think food comes from the shop.",
+          "open": true,
+          "next": "Do not give an answer yet. Come back to it after the journey of the grain."
+        }
       ]
     },
     {
@@ -160,7 +206,61 @@
         "a tea strainer",
         "a tawa (optional)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 86–88",
+      "book": "Twelve pictures show a grain's journey from the field to the plate.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is happening in this picture? Who is working? What else is helping: animals, water, sun, a machine?\"",
+          "why": "Your child tells the whole story of the grain in order, noticing every helper, not only people.",
+          "good": "They name the plough, the bullocks, the water and the sun along with the farmer.",
+          "next": "Do this for each of the 12 pictures on pages 86 and 87."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child feels how much work it takes to turn grain into flour, and sees the bran, the grain's outer coat."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What helps the grain?",
+          "mins": 8,
+          "why": "Your child decides which living things and which things in nature help a grain on its journey.",
+          "steps": [
+            "Do Activity 2 on page 88. Tick soil, farmer, earthworm, air, water, insect and bat.",
+            "Talk about the less direct ones such as stone, wood, tiger, hills and fire.",
+            "Say that bees pollinate many crops, though wheat and rice are mostly pollinated by the wind, and some bats eat pests."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Earthworm was on the list. What do you think she does for the grain?\"",
+          "why": "Your child learns that earthworms loosen the soil so roots and water can get in, and their droppings, called castings, make the soil rich.",
+          "good": "\"The worm makes the soil soft.\"",
+          "next": "Tell them Charles Darwin spent about forty years studying earthworms."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Darwin could not watch one worm make a field. He measured small changes over many years. What small thing could you measure every day to show that something slow is happening?\"",
+          "why": "Your child learns that slow changes can be shown by careful, small measurements, and that patience is part of science.",
+          "open": true,
+          "next": "Do not give an answer. Suggest a bean shoot, the moon's shape or a candle's height."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We say the farmer grows the grain. Who else is part of it?\"",
+          "why": "Your child begins to see that the soil, water, earthworms and sunlight are not tools but partners, and that credit goes to more than one being.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 3,
@@ -207,7 +307,55 @@
         "chart paper and colours",
         "soap for washing hands"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 88–90",
+      "book": "The children list each helper's role and thank everyone who brings food to the plate.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which cups have sprouted? Has the dark cup sprouted? Has the cup with cotton and no soil sprouted?\"",
+          "why": "Your child checks the grain test and learns that a grain uses its own stored food to start, so even without soil or light it can sprout at first.",
+          "good": "\"Yes, but the dark one looks weak.\"",
+          "next": "Water the cups that need water and write 'sprouted' or 'not yet' for each."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you say what each helper does: soil, water, farmer, cattle, sunlight?\"",
+          "why": "Your child says in their own words what each helper gives: soil holds the roots and gives minerals, water lets the seed sprout, sunlight lets the plant make food.",
+          "good": "One line for each helper.",
+          "next": "Add the miller, the shopkeeper and the cook."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Earthworm hunt",
+          "mins": 10,
+          "need": "A spoon, damp soil",
+          "why": "Your child meets the living beings that make soil, and learns to handle them gently.",
+          "steps": [
+            "Dig gently two fingers deep in a garden bed or pot after watering.",
+            "Look for earthworms, their tunnels and their castings (little curly piles of fine soil).",
+            "Let your child hold a worm on a wet palm for a few seconds and look at the rings. Put her back in the same soil.",
+            "Ask: \"Is the soil near the worm loose or hard?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child says thank you in words and pictures to each helper in the grain's journey."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"M.S. Swaminathan helped bring new wheat to Indian farms in the 1960s. It fed millions, but too many chemicals later harmed the soil and water in some places. How could a farmer grow more food and still look after the soil, water and earthworms?\"",
+          "why": "Your child hears both halves of the story. India did not have enough food and had to bring grain by ship, and later fertiliser, pesticide and too much groundwater use damaged some places. Swaminathan himself spoke about it.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 4,
@@ -271,6 +419,58 @@
           "task": "Buy a small packet of bread and zip-lock bags; check for any peanut allergy",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 91–92 and 97",
+      "book": "A class eats one peanut slowly with their eyes closed and learns to pay attention.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the teacher ask the students to close their eyes?\"",
+          "why": "Your child learns that closing the eyes helps them notice touch, smell and taste without distraction.",
+          "good": "\"So we can feel and smell it better.\"",
+          "next": "Do the peanut steps on page 92 together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mindful eating, our way",
+          "mins": 10,
+          "need": "One peanut, or a raisin, jaggery or roasted chana if there is any doubt about allergy",
+          "why": "Your child practises slowing down to notice how food feels, smells and tastes.",
+          "steps": [
+            "Check for peanut allergy first. Wash hands with soap.",
+            "Your child closes their eyes and you place one peanut on their palm.",
+            "Read the six steps from page 92 slowly: feel it, put it in the mouth, feel it with the tongue, chew slowly, notice the taste, swallow.",
+            "Ask what they noticed."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds that chewing starch breaks it into sugar, which is why a chewed roti slowly tastes sweet."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees why we wash hands before we eat, because germs on hands grow on food."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child begins a sleep diary with a ruler-catch test, so they can see their own sleep and reaction time."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Charaka Samhita, a text about 2,000 years old, said to eat with attention, not too fast and not too slowly. If you wanted to test 'eat slowly and you feel full with less food', how would you do it?\"",
+          "why": "Your child hears that an Indian text called food, sleep and a well-controlled way of living the three supports of life, and then thinks of how to test an old idea fairly.",
+          "open": true,
+          "next": "Do not give an answer. Suggest the same meal eaten fast one day and slowly another, and a note of how full they feel."
+        }
       ]
     },
     {
@@ -320,7 +520,53 @@
         "notebook and pencil",
         "slips of paper"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 93",
+      "book": "The book says every grain is precious and asks children to keep a food record.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you throw away half a roti, whose work is thrown away?\"",
+          "why": "Your child links wasting food to everyone who helped it reach the plate: the farmer, cattle, earthworms, water, sunlight, miller, shopkeeper and cook.",
+          "good": "A long list of helpers.",
+          "next": "Ask how we can take only what we can eat."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child keeps a week of food records and a leftover bowl, to see how much the family really wastes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Food left in the pot is not waste yet. What do Indian kitchens make from leftovers?\"",
+          "why": "Your child learns that leftovers can become new dishes, such as lemon rice from rice, churi from stale roti and dal paratha from dal.",
+          "good": "Their own family's leftover dishes.",
+          "next": "Choose one to cook this week."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the bread bags and grain cups. What has changed since yesterday?\"",
+          "why": "Your child notices slow changes by looking carefully, measuring the shoots with a ruler and noting spots on the bread.",
+          "next": "Do not open the bags."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do some children in India not get enough food, when so much food is wasted?\"",
+          "why": "Your child begins to see that wasting food and going hungry can happen in the same country, because food does not always reach those who need it.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 6,
@@ -373,6 +619,46 @@
           "task": "Clear a space for skipping and yoga; plan the session at least an hour after a meal",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 94–96",
+      "book": "Children name the games and activities in a picture and learn five easy yoga poses.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which physical activities do you do every day? How do you feel on a day when you play a lot?\"",
+          "why": "Your child notices that walking, climbing stairs, skipping and sweeping count as exercise, and how play makes them feel.",
+          "good": "\"Tired but happy, and hungry.\"",
+          "next": "Name every activity in the big picture on page 94."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child measures their own pulse and breathing before and after skipping, to see that working muscles need more oxygen."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child practises five yoga poses, Tadasana, Vrikshasana, Bhujangasana, Balasana and Shavasana, holding each for five slow breaths."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"From the skipping test, what did your heart do when your muscles worked hard? What happens to your breathing?\"",
+          "why": "Your child links the numbers they counted to how the body works.",
+          "good": "\"My heart beat faster and I breathed faster.\"",
+          "next": "Mention that Khel Yoga is the NCERT book on physical education for their class."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most tiredness during exercise might be made by the brain, not by the muscle. Do you think that is true?\"",
+          "why": "Some scientists, such as the South African sports scientist Tim Noakes, argue that people can often speed up at the end of a race, so the muscles were not truly empty. Others disagree. Your child sees that scientists are still working out what tiredness is.",
+          "open": true,
+          "next": "Do not give an answer. Ask when they have felt a burst of energy near the end of a race."
+        }
       ]
     },
     {
@@ -422,7 +708,53 @@
         "a ruler",
         "worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 97",
+      "book": "The book asks what happens if we do not sleep well, and shows a table to record sleep.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if you did not sleep well after a day of lots of play?\"",
+          "why": "Your child learns that sleep takes away tiredness and helps us focus, and that without it we feel tired, sleepy and cross.",
+          "good": "\"I would be tired and cranky.\"",
+          "next": "Ask: \"What do you think your body does while you sleep?\" (Muscles and bones grow and mend, and the brain rests.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child copies three nights from their diary into the page 97 table and works out how long they slept, using the clock face."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which cup looks healthiest now? Is the dark cup still yellow?\"",
+          "why": "Your child measures the tallest shoot in each cup and links the result to what a plant needs.",
+          "next": "Measure and write it down."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is sleep a time of doing nothing? Your body lies still for ten hours every night.\"",
+          "why": "Your child learns that while we sleep we grow, dream and remember, so sleep is a time of work.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to think about which of growing, dreaming and remembering happens in sleep."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you wanted to find out whether it is a screen's light or an exciting game that keeps you awake, what two things would you compare, and what would you keep the same?\"",
+          "why": "Scientists agree that screens near bedtime tend to push sleep later, but they still argue about why. Your child practises a fair test: change one thing and keep the rest the same.",
+          "open": true,
+          "next": "Do not give an answer. Help them design a test in words, such as same bedtime for a week with a different activity before bed."
+        }
+      ]
     },
     {
       "n": 8,
@@ -473,6 +805,59 @@
           "task": "Decide with your family who your child's trusted adults are, so you can suggest names",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 98–99",
+      "book": "Children learn the difference between a safe and an unsafe touch and to say no.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where in your body do you feel it when you are scared? When you are happy?\"",
+          "why": "Your child learns that the uh-oh feeling inside is useful, because it is their body's way of saying something is not right.",
+          "good": "\"Butterflies in my tummy\" or \"my heart beats fast\".",
+          "next": "Say first: \"You are not in trouble for anything you say.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Comfortable or uncomfortable?",
+          "mins": 10,
+          "why": "Your child learns to name how a touch feels, and that a touch from someone they know can still feel wrong.",
+          "steps": [
+            "Look at each picture in Activity 7 on page 98 together.",
+            "For each, your child puts a tick if the child would feel comfortable and a cross if not, and says why.",
+            "Ask: \"How do you think the child feels? What could they do?\"",
+            "Say: \"What matters is how it makes the child feel.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a safe touch and what is an unsafe touch?\"",
+          "why": "Your child learns that a safe touch is a comforting hug that makes them happy, and an unsafe touch makes them uneasy, scared or confused, even from someone they know.",
+          "next": "Say calmly: the parts covered by underwear or a swimming costume are private. No one should touch, look at or photograph them, except a doctor with a parent there, or a grown-up helping you wash when you are ill. No one should ask you to touch theirs. There are no secret touches: if someone says \"don't tell anyone\", that is exactly when you must tell."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child names the trusted adults they would tell, and practises saying no firmly and going to one of them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would you do if someone's touch made you feel uncomfortable? Who would you tell? If the first person did not listen, who would you tell next?\"",
+          "why": "Your child knows exactly what to do: say no, move away, and tell, and keep telling until someone listens.",
+          "good": "\"Say no, go away, tell Mummy, then Dadi.\"",
+          "next": "Finish by saying: \"If anything ever happens, it is never your fault, and I will always believe you and help you.\" Childline 1098 is a free 24-hour helpline for children in India."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the bread bags. Which slice has the most mould? Did soap make a difference?\"",
+          "why": "Your child ends with something light and sees the result of the hand-washing test.",
+          "next": "Do not open the bags. Water the grain cups."
+        }
       ]
     },
     {
@@ -516,7 +901,58 @@
         "colour pencils",
         "worksheet ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 100",
+      "book": "Children answer questions about what a grain needs and plan balanced plates.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Grain test results",
+          "mins": 10,
+          "why": "Your child answers the book's question from their own evidence: what happens to a grain if soil, water or sunlight is missing.",
+          "steps": [
+            "Fill in a table: cup, sprouted yes or no, tallest shoot in cm, colour, how strong it looks.",
+            "Compare. Typically the cup with soil, water and sun is tall and green. The cup with no water did not sprout. The dark cup is tall, thin and yellow. The cup without soil sprouted but droops as its stored food runs out.",
+            "Ask: \"What did the grain need most?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which bread slice has the most mould? The least?\"",
+          "why": "Your child sees that the unwashed hands left the most germs and soap made the slice nearly as clean as one nobody touched.",
+          "good": "\"Dirty hands was the worst.\"",
+          "next": "Read the why of the test. Throw the bags away sealed and wash hands."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a7",
+          "why": "Your child draws a breakfast, lunch and dinner with energy, body-building and protective foods and water."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Scientists say they can find the cause of a food illness by comparing who ate what. 8 of 14 people who ate the chutney fell ill and 1 of 8 who did not. Does that prove the chutney did it?\"",
+          "why": "Your child learns that a link is a strong clue but not proof, and asks what else to find out, such as what else people ate and whether the chutney was kept warm.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there one best diet for everyone?\"",
+          "why": "Your child learns that very different traditional diets have kept people healthy, so a balanced plate looks different in different places.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 10,
@@ -556,7 +992,59 @@
         "the thank-you chain poster, pulse table, sleep diary and plate drawings",
         "a sheet of paper for the league score sheet"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 101 and whole chapter",
+      "book": "The chapter ends with questions on page 101 and a table of daily habits.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"At which meal did we waste the most? Was your guess right? What is one change we can make?\"",
+          "why": "Your child reads their own record and decides on a real change, such as smaller first helpings or saving pot leftovers for the next meal.",
+          "good": "A specific change the family can keep.",
+          "next": "Ask which activities they enjoyed during the fortnight."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My daily habit plan",
+          "mins": 9,
+          "why": "Your child turns the book's habits into a plan with real times and numbers.",
+          "steps": [
+            "Fill in the page 101 table: wake up early, yoga and exercise, balanced diet on time, play, less TV and mobile, read, sleep peacefully.",
+            "Write a real plan for each, such as \"wake up at 6:30\" or \"no screen after 8:30 pm\" or \"lights off at 9:15\".",
+            "Stick it where the family can see it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chapter check and teach it back",
+          "mins": 27,
+          "why": "Your child shows they understand by teaching the family, with real things from the fortnight.",
+          "steps": [
+            "Ask the 8 check questions aloud, without the book. Tick the ones answered well.",
+            "For a missed one, open the page for one minute and ask again in different words.",
+            "Your child teaches in 5 to 7 minutes using the grain cups, the thank-you chain, the pulse table, the sleep diary and a balanced plate drawing."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How can a person who feels perfectly well behave during an outbreak, if they could still pass on germs?\"",
+          "why": "Your child thinks about a hard question: you can pass on germs before you feel ill, so a person who feels well cannot know for sure that they are safe for others.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they know for sure about their own body today, and what they cannot know."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A medicine exists and a family cannot afford it. Whose problem is that to solve?\"",
+          "why": "Your child weighs the family, the maker, the government and everyone, and learns that patents reward research but can raise prices.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [

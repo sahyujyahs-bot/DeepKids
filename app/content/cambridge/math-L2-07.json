@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Time",
   "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 7 'Time' (pages 109-114). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
-  "summary": "Your child puts the events of a day in order, finds how long a minute is by trying it, learns the days of the week and months of the year, reads a calendar and counts days and weeks. They make a sundial and meet the giant sundial at Jaipur. The big ideas: days and years come from the sky, but weeks and sixty-minute hours are human choices, and plants keep time too.",
+  "summary": "The book teaches time in order: the events of a day, how long a minute is, the days of the week, the months, and how to read a calendar and count days and weeks. It uses pictures, talking, a calendar and short investigations.",
   "goals": [
     "By the end your child can put events in order using before, after, first and last.",
     "By the end your child can say the days of the week and months of the year in order.",
@@ -86,6 +86,44 @@
         "a clock or phone with seconds",
         "paper strips",
         "pencil"
+      ],
+      "pages": "Pages 109–110",
+      "book": "The book opens Unit 7 with pictures of a day and talking boxes about what happens first and last.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me five things you did today, starting from when you woke up.\"",
+          "why": "Your child practises putting events in order and using the words first, next, then, before, after and last.",
+          "next": "Write each on a strip of paper, shuffle them, and let your child put them back in order."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you do before breakfast? What came after?\"",
+          "why": "Your child uses before and after about their own day.",
+          "good": "A sentence that uses \"before\" or \"after\" correctly."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out by trying how long a minute is, and learns that a minute has 60 seconds."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you do yesterday? What will you do tomorrow?\"",
+          "why": "Your child learns that yesterday is the day before today and tomorrow is the day after, and that they change each night at midnight."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Was a minute longer or shorter than you thought? Why does waiting feel slow and playing feel fast?\"",
+          "why": "Our bodies do not feel time evenly, so people agreed on a clock to measure it. Your child learns that the measure of time is agreed, not felt.",
+          "open": true,
+          "next": "Do not give an answer. Let them tell a story of a time that felt very long or very short."
+        }
       ]
     },
     {
@@ -123,6 +161,37 @@
         "Textbook pages 111–112",
         "big sheet of paper",
         "coloured pens"
+      ],
+      "pages": "Pages 111–112",
+      "book": "The book teaches the days of the week in order and asks \"what day is after\" questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Say the days of the week. Now say them backwards.\"",
+          "why": "Your child learns the seven days in order, forwards and backwards.",
+          "next": "If stuck, say the days in a row starting from Monday."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the day before Thursday? The day after Saturday?\"",
+          "why": "Your child uses the order of the days to answer before and after questions."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a real timetable of the family week and counts days, such as how many days are lesson days."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a week have 7 days, not 6 or 10?\"",
+          "why": "Days and years come from the sky, but a week is a human choice. People in Babylon, and in other places, used 7 days, perhaps because of the seven bright lights they saw moving in the sky. Your child learns that some units of time are chosen by people.",
+          "open": true,
+          "next": "Listen first. Then say what people in Babylon may have seen, and that nobody is certain."
+        }
       ]
     },
     {
@@ -160,6 +229,43 @@
         "Textbook page 113",
         "wall calendar",
         "Worksheet 1"
+      ],
+      "pages": "Pages 113–114",
+      "book": "The book teaches the months of the year and how to read a calendar.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Say the months from January to December. Which month is your birthday in? Which comes before it? Which after?\"",
+          "why": "Your child learns the order of the months and uses before and after with them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read a wall calendar",
+          "mins": 12,
+          "need": "A real wall calendar",
+          "why": "Your child learns to find today's date, the day a month starts on, and how many days are in a month.",
+          "steps": [
+            "Ask: \"What day is today? How many days are in this month? On which day does the month start?\"",
+            "Show that a month fits in about 5 rows of 7.",
+            "Teach the knuckle trick: make a fist. Each knuckle is a month with 31 days and each dip is a shorter month (30 days, or February).",
+            "Ask: \"How many months have 31 days?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where does the month in our calendar come from? What do you see in the sky that comes round about once a month?\"",
+          "why": "The Moon goes through its shapes in about a month, so the idea of a month comes from the sky. Your child starts to see that calendars were made by watching the sky.",
+          "open": true,
+          "next": "Let them watch the Moon over the next few evenings and say what changes."
+        }
       ]
     },
     {
@@ -202,6 +308,43 @@
         {
           "task": "Find a plant with folding leaves, such as a touch-me-not, to look at",
           "when": "night before"
+        }
+      ],
+      "pages": "Page 114 and the end of the unit",
+      "book": "The book ends the unit with a last page of questions that your child answers by talking.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is it like now? Hot, rainy or cool? Which month are we in?\"",
+          "why": "Your child links the months of the year to the weather they feel around them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many seasons do you feel in a year?\"",
+          "why": "Traditionally in India the year has six seasons: Vasanta (spring), Grishma (summer), Varsha (the rains), Sharad (early autumn), Hemanta (late autumn) and Shishira (winter). In the south many people notice fewer clear seasons, such as hot, rainy and a cooler time. Your child learns that different places notice different seasons and that both ways are real.",
+          "open": true,
+          "next": "Do not say who is right. Ask what the people near you call the seasons."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees that plants keep a daily rhythm with their own inner timing, and that no one knows all the details yet."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which festivals happen in which month or season? How do we know when?\"",
+          "why": "Some festivals follow the Moon, so their dates change on the English calendar. Your child learns that there is more than one way to count time.",
+          "next": "Look at the calendar and find a festival your family keeps."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you learn in this unit that is not on the page?\"",
+          "why": "Your child puts into their own words what they have learned about time."
         }
       ]
     },
@@ -248,6 +391,48 @@
           "task": "Put out the sundial sheet in a sunny spot",
           "when": "morning"
         }
+      ],
+      "pages": "Whole chapter",
+      "book": "The book practises counting days and weeks on the calendar.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many days until your birthday? How many weeks?\"",
+          "why": "Your child counts on a calendar by weeks first and then by days.",
+          "next": "Say that a week is 7 days, so 2 weeks is 14 days."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sees the Sun's shadow move through the day, and starts to see how people told time before clocks."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which way is the shadow going? Why is it longer in the morning?\"",
+          "why": "The Sun is lower in the sky in the morning, so shadows are longer. Your child links the shadow to the Sun's path across the sky.",
+          "good": "\"The Sun is low.\" or \"The Sun is moving.\"",
+          "next": "Come back later in the day and look again."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Calendar sums",
+          "mins": 9,
+          "why": "Your child uses weeks of 7 days to work out dates and days.",
+          "steps": [
+            "Ask: \"The 5th is a Monday. What is the date of the next Monday?\" (The 12th.)",
+            "Ask: \"What day will the 20th be?\" Count by weeks: the 5th, 12th and 19th are Mondays, so the 20th is a Tuesday.",
+            "Try three more of your own. If stuck, count one week at a time along the row."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -286,6 +471,43 @@
         "sundial from Day 5",
         "wall calendar",
         "Worksheet 3"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book gives time puzzles that use the calendar.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where is the shadow now? How has it moved from the first mark?\"",
+          "why": "Your child checks the sundial they made and sees that the shadow moves as time passes.",
+          "next": "Measure the shadow's length if you like and ask: \"Can we tell the time from it?\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child meets Sawai Jai Singh II, who built huge stone instruments in India to measure time and watch the sky."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a ruler build a sundial as tall as a house?\"",
+          "why": "A bigger sundial has bigger marks, so the time can be read more exactly. Your child compares it with their small sundial.",
+          "good": "\"So the marks are bigger and easier to read.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people in Babylon liked counting in sixties?\"",
+          "why": "The idea that an hour has 60 minutes and a minute has 60 seconds comes from the sixties that people in Babylon counted in. Sixty can be shared into many equal parts: 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30. We count in tens but tell time in sixties, so both are choices.",
+          "open": true,
+          "next": "Let them try sharing 60 into equal groups with counters."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
       ]
     },
     {
@@ -321,6 +543,44 @@
       "need": [
         "Check questions",
         "wall calendar"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions on the whole unit.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Say the days in order. Say the months in order. How many days in a week? How many months in a year?\"",
+          "why": "Your child recalls the main facts of the unit quickly."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which month is before April? What is the day after Friday? How many seconds are in a minute?\"",
+          "why": "Your child uses the order of days and months and the fact that a minute has 60 seconds."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me, or a toy, how to find the date of next Monday on a calendar.\"",
+          "why": "Teaching someone else shows what your child understands and helps them remember it.",
+          "next": "Note any step they miss and go back to it later."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if the calendar was lost? How could you work out the day?\"",
+          "why": "Your child has to reason from the order of days and the 7-day week instead of reading an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some countries have tried a ten-day week and gone back. Why do you think the seven-day week lasted?\"",
+          "why": "People still argue about the best way to count time. Your child learns that a week is a choice and that it can be changed or kept.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their reasons."
+        }
       ]
     }
   ],

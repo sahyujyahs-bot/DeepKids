@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Our Basic Needs",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 7 (pages 92–99), 2016",
-  "summary": "Some things we cannot live without: air, water and food. Two more, clothing and shelter, protect us and keep us well. Your child finds out what is in air that we need (oxygen) and what we breathe out (carbon dioxide), why our body is mostly water, how food gives us energy, why cotton keeps us cool and wool keeps us warm, and what makes a good, healthy house, along with how to keep each of these needs clean and safe.",
+  "summary": "The book teaches that air, water and food are what we cannot live without, and that clothes and a house keep us safe and well. It covers oxygen and carbon dioxide, why the body is two-thirds water, food as energy, cotton and wool, and what makes a good house. It uses breath counting, lime water, a water diary, a warm-bottle test and a roof model.",
   "goals": [
     "By the end your child can name the five basic needs (air, water, food, clothing, shelter) and explain which three we cannot survive without at all, and why.",
     "By the end your child can explain that we breathe in air for its oxygen, that blood carries oxygen and food to every part of the body, and that we breathe out carbon dioxide, and can show carbon dioxide in their own breath with lime water.",
@@ -16,18 +16,54 @@
     "By the end your child can tell a need from a want and discuss whether people's needs really come in a fixed order."
   ],
   "words": [
-    ["basic needs", "the things every person must have to live and stay well: air, water, food, clothing and shelter"],
-    ["oxygen", "the gas in air that our body needs to live; the book calls it 'pran vayu' (Sanskrit for 'the air of life')"],
-    ["carbon dioxide", "the waste gas our body makes and we breathe out"],
-    ["lungs", "the two soft, spongy bags in the chest that fill with air when we breathe in"],
-    ["blood", "the red liquid, mostly water, that flows all round the body carrying oxygen and food and taking away waste"],
-    ["energy", "the power our body gets from food (with the help of oxygen) to move, think, grow and work"],
-    ["ventilation", "fresh air coming in and stale air going out of a room through windows, doors and vents"],
-    ["potable water", "water that is clean and safe to drink"],
-    ["stagnant water", "water that stays still in one place, like in a pot, tyre or cooler, where mosquitoes lay eggs"],
-    ["fibre", "a very thin thread; cloth is woven or knitted from fibres of cotton, wool, silk or polyester"],
-    ["drainage", "pipes and channels that carry used and dirty water away from a house"],
-    ["shelter", "a house or any place that protects us from heat, cold, rain, wind and wild animals"]
+    [
+      "basic needs",
+      "the things every person must have to live and stay well: air, water, food, clothing and shelter"
+    ],
+    [
+      "oxygen",
+      "the gas in air that our body needs to live; the book calls it 'pran vayu' (Sanskrit for 'the air of life')"
+    ],
+    [
+      "carbon dioxide",
+      "the waste gas our body makes and we breathe out"
+    ],
+    [
+      "lungs",
+      "the two soft, spongy bags in the chest that fill with air when we breathe in"
+    ],
+    [
+      "blood",
+      "the red liquid, mostly water, that flows all round the body carrying oxygen and food and taking away waste"
+    ],
+    [
+      "energy",
+      "the power our body gets from food (with the help of oxygen) to move, think, grow and work"
+    ],
+    [
+      "ventilation",
+      "fresh air coming in and stale air going out of a room through windows, doors and vents"
+    ],
+    [
+      "potable water",
+      "water that is clean and safe to drink"
+    ],
+    [
+      "stagnant water",
+      "water that stays still in one place, like in a pot, tyre or cooler, where mosquitoes lay eggs"
+    ],
+    [
+      "fibre",
+      "a very thin thread; cloth is woven or knitted from fibres of cotton, wool, silk or polyester"
+    ],
+    [
+      "drainage",
+      "pipes and channels that carry used and dirty water away from a house"
+    ],
+    [
+      "shelter",
+      "a house or any place that protects us from heat, cold, rain, wind and wild animals"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -69,8 +105,80 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook page 92", "15 small paper slips and a pencil", "a large sheet of paper for the wall", "a notebook", "a bucket and a 1-litre bottle"],
-      "prep": [{"task": "Write the 15 need-or-want slips and check how many litres your bucket holds", "when": "morning"}]
+      "need": [
+        "Textbook page 92",
+        "15 small paper slips and a pencil",
+        "a large sheet of paper for the wall",
+        "a notebook",
+        "a bucket and a 1-litre bottle"
+      ],
+      "prep": [
+        {
+          "task": "Write the 15 need-or-want slips and check how many litres your bucket holds",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 92",
+      "book": "Names the five basic needs: air, water, food, clothing and shelter, and says we cannot live without the first three.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Imagine you will live on an empty island for one month and can take only five things. What will you take? Would you die without each one, or would life just be less fun?\"",
+          "why": "Your child begins to tell the things we truly need to live from the things we like.",
+          "good": "Any list is welcome. Many children say a phone, a toy or a snack.",
+          "next": "Write the list down without comment. If they are stuck, ask: \"What do you do every minute without thinking?\" (Breathe.) Come back to the list at the end."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which three things can we not survive without at all?\"",
+          "why": "Your child learns that air, water and food are needed to stay alive, and that clothes and a house protect us from heat, cold, cyclones and dust storms.",
+          "good": "\"Air, water and food.\"",
+          "next": "Write the five needs in big letters and stick them on the wall."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sorts needs from wants, gives a reason for each, and sees that the line can depend on the place."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Basic needs treasure hunt",
+          "mins": 8,
+          "why": "Your child finds an example of each basic need at home and says how it helps us live.",
+          "steps": [
+            "Give 5 minutes. Bring or point to something for each need: a window, fan or plant for air; a matka, bottle or tap for water; a banana or dal for food; a piece of clothing; the roof, wall or door.",
+            "For each, ask: \"How does this help us live?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child measures how much water the family really uses in a day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A fan or a sweater is a need in some places and a want in others. Is anything a need everywhere, for everyone?\"",
+          "why": "Your child sees that some needs depend on the place, like a sweater in Shimla and not in Chennai, while air and water are needed by every living being.",
+          "good": "\"Air and water, for everyone and everything alive.\"",
+          "next": "Ask: \"Is there any person, animal or plant who does not need them?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is love a basic need, like water? How could anyone find out?\"",
+          "why": "Babies who have food but no one to care for them often grow and learn less well, but people argue about how to compare needs of the body and needs of the mind. Your child thinks about evidence for an idea we cannot easily measure.",
+          "good": "\"Babies cry when no one comes.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -111,8 +219,86 @@
           "do": "The book says our house should be well ventilated and we must not sleep in fully closed rooms. Go room by room with your child. In each room ask: 'Where can fresh air come in? Where can stale air go out?' (Windows, doors, a vent above the door, an exhaust fan, jaali.) Hold a strip of tissue or a thread near a slightly open window to watch it flutter. Your child draws a quick map of the house and marks each window and vent with an arrow. Ask: 'Which room has the least fresh air? What could we do about it?' Also remind them to fill in the water diary (Activity a1) today."
         }
       ],
-      "need": ["Textbook page 93", "a clock or phone timer", "clear lime water (see prep)", "2 clear glasses and a straw", "a bicycle pump or empty plastic bottle", "a tissue strip or thread", "paper for a house map"],
-      "prep": [{"task": "Make lime water: stir half a teaspoon of edible chuna into a glass of water, cover, and leave overnight to settle; next day pour off only the clear top part", "when": "night before"}]
+      "need": [
+        "Textbook page 93",
+        "a clock or phone timer",
+        "clear lime water (see prep)",
+        "2 clear glasses and a straw",
+        "a bicycle pump or empty plastic bottle",
+        "a tissue strip or thread",
+        "paper for a house map"
+      ],
+      "prep": [
+        {
+          "task": "Make lime water: stir half a teaspoon of edible chuna into a glass of water, cover, and leave overnight to settle; next day pour off only the clear top part",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 93",
+      "book": "Explains that we breathe in oxygen, breathe out carbon dioxide, and should keep our homes airy.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that breathing speeds up when muscles work harder, because they need more oxygen."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Trace the path of air in your body. What is the special gas we need? What carries it to your toes?\"",
+          "why": "Your child follows air from nose to windpipe to lungs, then oxygen into the blood, which carries it round the body and brings carbon dioxide back to be breathed out.",
+          "good": "\"Oxygen. Blood carries it.\"",
+          "next": "If they think we breathe out no air, say our out-breath is still mostly air with less oxygen and more carbon dioxide."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that their own breath turns lime water milky, which shows more carbon dioxide in it than in room air."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ventilation check at home",
+          "mins": 8,
+          "why": "Your child learns where fresh air comes in and stale air goes out, and why we should not sleep in fully closed rooms.",
+          "steps": [
+            "Go room by room. Ask: \"Where can fresh air come in? Where can stale air go out?\" (Windows, doors, vents, an exhaust fan, a jaali.)",
+            "Hold a tissue strip near a slightly open window to watch it flutter.",
+            "Your child draws a map of the house and marks each window and vent with an arrow.",
+            "Ask: \"Which room has the least fresh air? What can we do?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does an AC room have fresh air?\"",
+          "why": "Most home ACs cool the same room air again and again. With the windows shut, the carbon dioxide from everyone's breath builds up, so opening a window for a while lets fresh air in.",
+          "good": "\"Not always, it just cools the old air.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Priestley and the mouse in the jar",
+          "mins": 7,
+          "why": "Your child learns that two scientists saw the same experiments and explained them differently, and that a careful measurement settled it. In 1774 Joseph Priestley heated a red powder and collected a gas in which a candle burned brightly and a mouse lived longer. He called it 'dephlogisticated air'. Antoine Lavoisier weighed things carefully, showed that burning takes something out of the air and named it oxygen. The Swedish chemist Carl Scheele had also made the gas earlier but published later.",
+          "steps": [
+            "Tell the story. Add that in 1771 Priestley had found that a sprig of mint could make air good again after a candle burned it out.",
+            "Ask: \"What kind of measurement helped decide who was right?\"",
+            "Ask: \"Can a famous scientist be wrong about his own discovery?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You can store food in your body as fat, and some water, but almost no air. Why do you think the body cannot store up air?\"",
+          "why": "Your child thinks about how quickly we need oxygen and how much space a gas takes up.",
+          "good": "\"Because we need it every few seconds.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +338,94 @@
           "ref": "v2"
         }
       ],
-      "need": ["Textbook pages 93–94", "a 1-litre bottle and a marker", "a bathroom scale if you have one", "the water diary", "paper and pencil for a map"],
-      "prep": []
+      "need": [
+        "Textbook pages 93–94",
+        "a 1-litre bottle and a marker",
+        "a bathroom scale if you have one",
+        "the water diary",
+        "paper and pencil for a map"
+      ],
+      "prep": [],
+      "pages": "Pages 93–94",
+      "book": "Says the body is two-thirds water, and explains keeping water clean and stopping mosquitoes breeding.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does water do inside your body?\"",
+          "why": "Your child learns that most of our blood is water so it can flow, and that water carries wastes out as urine and sweat. Animals and plants need it too.",
+          "good": "\"It makes blood flow and carries wastes out.\"",
+          "next": "Tell them the book says 8 to 10 glasses a day; for a child of 8, about 6 to 8 is usual, more on hot days. Also, in India most electricity is made by burning coal; only a smaller part comes from dams."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much of you is water?",
+          "mins": 6,
+          "why": "Your child pictures that about two-thirds of their body is water.",
+          "steps": [
+            "Mark a 1-litre bottle in three equal parts and fill it to the second mark.",
+            "Say: \"If you were this bottle, this much of you would be water.\"",
+            "If you have a scale, weigh your child; about two-thirds of that is the kilograms of water in them (for 24 kg, about 16 litres).",
+            "Ask: \"Then why don't we slosh when we walk?\" (The water is held in tiny cells and in blood.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add up the water diary",
+          "mins": 8,
+          "why": "Your child turns the diary into numbers, compares it with their guess, and chooses ways to save.",
+          "steps": [
+            "Add up the buckets in the diary and multiply by the litres in one bucket (help with the sums).",
+            "Compare with the guess you wrote.",
+            "Ask: \"Which use took the most water? Which use is the only one we must have to stay alive?\" (Drinking, and some for cooking.)",
+            "Choose two ways to save water this week and write them on the diary."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Stagnant water patrol",
+          "mins": 9,
+          "why": "Your child learns where mosquitoes breed and how to stop them. Mosquitoes lay eggs on still water, and in about a week the eggs become new mosquitoes. Some spread dengue and malaria.",
+          "steps": [
+            "Walk round the house, balcony, roof and compound looking for still water: cooler tray, flower-pot saucers, old tyres, coconut shells, uncovered buckets, the fridge tray, a blocked drain.",
+            "Count each one found. Empty or cover what is safe (the adult handles cooler water and drains).",
+            "Check: is drinking water covered? Is the matka or filter tap clean?"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "John Snow and the Broad Street pump",
+          "mins": 9,
+          "why": "Your child learns how a map and careful counting traced a disease to its cause when most doctors blamed 'bad air'. In 1854 in London, John Snow marked cholera deaths on a map and found they clustered around one street pump, and officials removed its handle. He also compared households supplied by two water companies and found more deaths where the water was dirtier.",
+          "steps": [
+            "Draw a quick map: a cross for the pump, dots for houses with sick people mostly around it.",
+            "Ask: \"What does the map tell you?\"",
+            "Ask: \"Snow could not see the cholera germ. What evidence did he use instead? Would a map alone convince you, or would you want something more?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The water you drank this morning is already leaving you through your skin and breath. Is the water inside you part of you, or just passing through?\"",
+          "why": "Water leaves us all the time, even when we do not sweat, so we need it every day. Your child thinks about what is 'us' and what is passing through.",
+          "good": "\"Just passing through, but it is also us while it is here.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people in the world do not have safe drinking water. What would it take for everyone to have it?\"",
+          "why": "Your child thinks about wells, pipes, filters, money and who decides. Many Indian cities already run short of water in summer.",
+          "good": "\"Clean wells and pipes for everyone.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -192,8 +464,71 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 94–95", "paper and crayons", "soap, a bowl of water and some vegetables", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 94–95",
+        "paper and crayons",
+        "soap, a bowl of water and some vegetables",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 94–95",
+      "book": "Explains that food gives us energy for physical and mental work, and how to keep food clean.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of a day you missed breakfast. How did you feel?\"",
+          "why": "Your child feels why food is needed: hunger makes us tired and cranky and hard to think. The saying 'bhookhe bhajan na hoye Gopala' means it is hard to do anything well when hungry.",
+          "good": "\"Tired, cranky, tummy hurt.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We do two kinds of work. What are they? Where does the energy for both come from?\"",
+          "why": "Your child learns that food gives energy for physical work like running and mental work like thinking, and that the body also needs oxygen to get the energy out of food, a little like a fire needs both wood and air.",
+          "good": "\"Running and thinking. From food.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My energy day",
+          "mins": 8,
+          "why": "Your child links meals to energy through a day.",
+          "steps": [
+            "Draw a long line for yesterday, from waking up to bedtime.",
+            "Above it draw each meal and snack. Below it draw what you did.",
+            "Ask: \"When did you have the most energy? Did it come after a meal?\"",
+            "Mark one physical job and one mental job. Keep the page."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clean-cooking helper",
+          "mins": 9,
+          "why": "Your child practises the habits that keep food safe.",
+          "steps": [
+            "Your child washes their hands with soap for 20 seconds (sing 'Happy Birthday' twice).",
+            "Wash vegetables such as tomatoes, potatoes or palak before cutting.",
+            "Ask: \"Why wash before cutting and not after?\" (Cutting first spreads dirt and germs onto the cut pieces.)",
+            "Check the kitchen for stale or mouldy food and covered cooked food. The adult decides what to throw out."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should everyone drink exactly 8 glasses of water a day?\"",
+          "why": "Advice on posters says so, but how much a person needs depends on size, weather and activity, and rice, fruit, curd and rasam give water too. Your child learns that rules can be only partly true.",
+          "good": "\"No, it depends.\"",
+          "next": "Ask them to say when they would drink more.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -234,8 +569,66 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 95–96", "3 identical bottles and a jug of warm water", "a woollen sweater or shawl, a thin cotton cloth, rubber bands", "a kitchen thermometer if you have one", "6–8 clothes with labels", "a cotton and a polyester handkerchief", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 95–96",
+        "3 identical bottles and a jug of warm water",
+        "a woollen sweater or shawl, a thin cotton cloth, rubber bands",
+        "a kitchen thermometer if you have one",
+        "6–8 clothes with labels",
+        "a cotton and a polyester handkerchief",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 95–96",
+      "book": "Explains why we wear clothes and what cotton, wool and polyester are good for.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests whether wool really keeps heat in, instead of just being told."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are cotton clothes good in summer? How does wool keep us warm?\"",
+          "why": "Your child learns that air passes through cotton and it soaks up sweat, while air is trapped between woollen fibres and stops body heat escaping.",
+          "good": "\"Cotton lets air through. Wool traps air.\"",
+          "next": "Wool does not make heat; it only stops our body's own heat escaping."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Wardrobe fabric hunt",
+          "mins": 9,
+          "why": "Your child reads labels and links the cloth to its job.",
+          "steps": [
+            "Find the label on 6 to 8 clothes and read the fibre: cotton, wool, silk, polyester or a mix.",
+            "Sort them into piles.",
+            "Crush test: scrunch a cotton handkerchief and a polyester one tightly for 30 seconds. Ask which stayed wrinkled.",
+            "Ask: \"Which would you wear for cricket in May, and which in a Delhi winter? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does a sweater make heat?\"",
+          "why": "Your child ties the bottle result to a general idea: a sweater traps air so our own heat stays.",
+          "good": "\"No, it traps air.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A quilt (razai) is warm. Is it warm the same way as a sweater?\"",
+          "why": "Both trap still air, which is very bad at carrying heat. Your child sees one idea at work in many places.",
+          "good": "\"Yes, the cotton or wool inside holds air.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -276,8 +669,92 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 96–97", "2 small boxes and 2 pieces of card", "a spoonful of salt, sugar or atta", "a clipboard or notebook", "worksheets ws2 and ws3"],
-      "prep": [{"task": "Find two small boxes of similar size (toothpaste or tea boxes) and some card", "when": "night before"}]
+      "need": [
+        "Textbook pages 96–97",
+        "2 small boxes and 2 pieces of card",
+        "a spoonful of salt, sugar or atta",
+        "a clipboard or notebook",
+        "worksheets ws2 and ws3"
+      ],
+      "prep": [
+        {
+          "task": "Find two small boxes of similar size (toothpaste or tea boxes) and some card",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 96–97",
+      "book": "Explains how houses developed, why they differ across India, and what makes a good house.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees why houses in snowy places have sloping roofs, by testing a model."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the first people live? What do houses protect us from?\"",
+          "why": "Your child learns that people lived in caves and then on machans built in trees, and that houses protect us from rain, heat, cold, storms, cyclones, snow and wild animals.",
+          "good": "\"Caves and trees. Rain, heat, cold, storms.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our house survey",
+          "mins": 9,
+          "need": "A clipboard",
+          "why": "Your child checks how healthy their own home is, using the book's list.",
+          "steps": [
+            "Answer yes, no or partly for each: Is the house airy? Is there a drain carrying used water away? Does the kitchen have a window, chimney or exhaust fan? Is the house clean? Is garbage in a covered bin and given to the collector?",
+            "Ask: \"Why is kitchen smoke harmful?\" (It hurts the eyes and lungs.)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Laurie Baker's breathing walls",
+          "mins": 8,
+          "why": "Your child learns how a house can suit the local climate. Laurie Baker came to India from England in 1945, stayed for life, mostly in Kerala, and built cheap, cool houses from local brick, with jaali walls that let in air and light, and walls with a hollow gap inside, called rat-trap bond, which use fewer bricks and keep rooms cooler.",
+          "steps": [
+            "Show a jaali or a brick wall with gaps if you can.",
+            "Ask: \"How is a hollow wall like a woollen sweater?\" (Both trap air, which slows heat.)",
+            "Ask: \"How could you test that a hollow wall keeps a room cooler with two cardboard boxes and a sunny window?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the 2001 Kutch earthquake many new buildings fell while many old mud houses (bhungas) stood. Are concrete houses always safer than mud houses?\"",
+          "why": "A badly built concrete house with a heavy roof can be more dangerous than a well-built mud one. Architects now build mud houses on purpose, because mud is cheap and cool in summer.",
+          "good": "\"No, it depends how they are built.\"",
+          "next": "Do not give a final answer. Ask what each house is made for.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bird, an ant and a person all build shelters. Is a nest a home in the same way a house is?\"",
+          "why": "Your child thinks about what each shelter is for: sleeping, keeping young safe, storing food and being together.",
+          "good": "\"Yes, it does the same jobs.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If everyone builds with concrete and glass, will all cities look the same? Does that matter?\"",
+          "why": "Your child thinks about how Chennai and Shimla have very different weather and may need different houses.",
+          "good": "\"They should not be the same.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -316,8 +793,76 @@
           "do": "Your child is the teacher and you (or a grandparent or sibling) are the student. In 5 minutes they teach the five basic needs, using real things: a glass of lime water, a water bottle, a snack, a sweater and the roof models. For each need they must say why we need it and one way to keep it clean or safe (open windows, cover drinking water, wash vegetables, wear clean clothes, put garbage in the bin). Ask two 'student' questions: 'Why does my breath turn lime water milky?' and 'Does a sweater make heat?' End by putting the family's two water-saving promises from the diary on the fridge."
         }
       ],
-      "need": ["Textbook pages 97–99", "things from the week: lime-water glass, two-thirds bottle, wrapped bottles, roof models, energy-day page"],
-      "prep": []
+      "need": [
+        "Textbook pages 97–99",
+        "things from the week: lime-water glass, two-thirds bottle, wrapped bottles, roof models, energy-day page"
+      ],
+      "prep": [],
+      "pages": "Pages 97–99",
+      "book": "Revises the lesson with a summary and exercises.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you understand by basic needs? Why is air necessary? How do warm clothes protect us from cold?\"",
+          "why": "Your child puts the whole chapter into their own words: needs are what we need to live and stay well, air has the oxygen the body needs to get energy from food, and warm clothes trap air.",
+          "good": "\"Air, water, food, clothes and a house. Oxygen. Clothes trap air.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hold up the proof",
+          "mins": 6,
+          "why": "Your child links each idea to something they did this week.",
+          "steps": [
+            "Read the 'Let's Revise' list on pages 97–98, one line at a time.",
+            "After each line your child holds up something from the week: the lime-water glass, the two-thirds bottle, the energy-day page, the wrapped bottles, the roof models.",
+            "If they cannot, ask them to explain the line in their own words."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 11,
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and you, a grandparent or a sibling is the student. In 5 minutes they teach the five basic needs with real things.",
+            "For each need they say why we need it and one way to keep it clean or safe.",
+            "Ask two student questions: \"Why does my breath turn lime water milky?\" and \"Does a sweater make heat?\"",
+            "End by putting the family's two water-saving promises on the fridge."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Do needs come in a fixed order?",
+          "mins": 7,
+          "why": "Your child weighs an idea that is debated. In 1943 the psychologist Abraham Maslow suggested that needs come in levels: body needs, then safety, then love, then respect, then becoming your best self. Large surveys in many countries found that poor or hungry people can still feel loved and respected. Maslow himself did not draw the famous pyramid.",
+          "steps": [
+            "Draw it as a ladder.",
+            "Ask: \"Can a hungry child still love their family and make friends?\" (Yes.)",
+            "Ask: \"Must the bottom step always come first? What would you need to find out about many people to decide?\"",
+            "Do not give an answer. Let them argue both sides."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ants come for our sugar. Whose food is it?\"",
+          "why": "Your child thinks about who made, bought and needs the sugar. Ants come wherever there is food and water, even to clean homes, because their colony needs food.",
+          "good": "\"Ours, but ants need it too.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Look back at your island list. Which of your five things were needs?\"",
+          "why": "Your child sees how their idea of a need has changed over the week.",
+          "good": "\"Water and food, not the phone.\""
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -327,21 +872,122 @@
       "title": "Our five basic needs",
       "day": 4,
       "sections": [
-        ["A. The five needs", [
-          {"t": "fill", "p": "Our five basic needs are air, water, food, clothing and ____.", "a": ["shelter", "house", "a house"]},
-          {"t": "mcq", "p": "Which three things can we NOT survive without at all?", "opts": ["Air, water, food", "Food, clothes, house", "Water, clothes, TV", "Air, house, toys"], "a": 0},
-          {"t": "sort", "p": "Sort these into needs and wants.", "items": ["Drinking water", "Chocolate", "A roof", "A mobile phone", "Rice or roti", "Toys", "A blanket in winter", "A video game"], "cats": ["Need", "Want"]}
-        ]],
-        ["B. Air and water in the body", [
-          {"t": "fill", "p": "The gas in air that we need to live is ____, also called 'pran vayu'.", "a": ["oxygen"]},
-          {"t": "fill", "p": "When we breathe out, our body gets rid of ____ ____.", "a": ["carbon dioxide"]},
-          {"t": "mcq", "p": "About how much of our body is water?", "opts": ["One-tenth", "Half", "Two-thirds", "All of it"], "a": 2},
-          {"t": "match", "p": "Match each thing to its job.", "pairs": [["Lungs", "Fill with air when we breathe in"], ["Blood", "Carries oxygen and food to every part of the body"], ["Sweat and urine", "Carry waste out of the body"], ["Food", "Gives us energy to work"]]}
-        ]],
-        ["C. Keeping needs clean and safe", [
-          {"t": "mcq", "p": "Why should we not leave water standing in an old tyre or cooler?", "opts": ["It will turn into ice", "Mosquitoes breed in it and spread disease", "It makes the house cold", "It is too heavy"], "a": 1},
-          {"t": "write", "p": "Write two things the book says we should do while cooking and eating to stay healthy.", "lines": 2}
-        ]]
+        [
+          "A. The five needs",
+          [
+            {
+              "t": "fill",
+              "p": "Our five basic needs are air, water, food, clothing and ____.",
+              "a": [
+                "shelter",
+                "house",
+                "a house"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which three things can we NOT survive without at all?",
+              "opts": [
+                "Air, water, food",
+                "Food, clothes, house",
+                "Water, clothes, TV",
+                "Air, house, toys"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into needs and wants.",
+              "items": [
+                "Drinking water",
+                "Chocolate",
+                "A roof",
+                "A mobile phone",
+                "Rice or roti",
+                "Toys",
+                "A blanket in winter",
+                "A video game"
+              ],
+              "cats": [
+                "Need",
+                "Want"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Air and water in the body",
+          [
+            {
+              "t": "fill",
+              "p": "The gas in air that we need to live is ____, also called 'pran vayu'.",
+              "a": [
+                "oxygen"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "When we breathe out, our body gets rid of ____ ____.",
+              "a": [
+                "carbon dioxide"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "About how much of our body is water?",
+              "opts": [
+                "One-tenth",
+                "Half",
+                "Two-thirds",
+                "All of it"
+              ],
+              "a": 2
+            },
+            {
+              "t": "match",
+              "p": "Match each thing to its job.",
+              "pairs": [
+                [
+                  "Lungs",
+                  "Fill with air when we breathe in"
+                ],
+                [
+                  "Blood",
+                  "Carries oxygen and food to every part of the body"
+                ],
+                [
+                  "Sweat and urine",
+                  "Carry waste out of the body"
+                ],
+                [
+                  "Food",
+                  "Gives us energy to work"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Keeping needs clean and safe",
+          [
+            {
+              "t": "mcq",
+              "p": "Why should we not leave water standing in an old tyre or cooler?",
+              "opts": [
+                "It will turn into ice",
+                "Mosquitoes breed in it and spread disease",
+                "It makes the house cold",
+                "It is too heavy"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write two things the book says we should do while cooking and eating to stay healthy.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -350,20 +996,113 @@
       "title": "Needs in new places",
       "day": 5,
       "sections": [
-        ["A. What to wear", [
-          {"t": "match", "p": "Match each place and season to the best clothes.", "pairs": [["Chennai in May", "Loose cotton clothes"], ["Leh in January", "Woollen sweater, cap and socks"], ["A wedding in Kanchipuram", "A silk saree"], ["A long train trip where clothes get crushed", "Polyester clothes"]]},
-          {"t": "mcq", "p": "A thick razai (quilt) stuffed with cotton keeps you warm at night. How?", "opts": ["The cotton makes heat", "Lots of air is trapped in the fluffy cotton and stops your body heat escaping", "It is heavy", "It is a bright colour"], "a": 1},
-          {"t": "write", "p": "Two shirts look the same, but one feels cool and one feels sweaty on a hot day. What could the difference be? How could you find out from the shirt itself?", "lines": 3}
-        ]],
-        ["B. Air and water", [
-          {"t": "write", "p": "Your cousin sleeps in a small room with every window and the door shut, and a coal angithi (stove) burning for warmth. Why is this dangerous, and what should they do?", "lines": 3},
-          {"t": "table", "p": "Your family water diary: fill in the three biggest water uses.", "cols": ["Use", "Buckets", "Litres", "One way to save"], "rows": 3},
-          {"t": "mcq", "p": "After running, you breathe faster because:", "opts": ["Your nose is blocked", "Your muscles need more oxygen to get energy from food", "You are cold", "Air is heavier outside"], "a": 1}
-        ]],
-        ["C. Houses", [
-          {"t": "match", "p": "Match the house to the reason it is built that way.", "pairs": [["Sloping roof in a snowy place", "So snow slides off and does not pile up"], ["Small doors and low ceiling in the hills", "To keep out cold winds"], ["Earthquake-proof building", "So it does not fall when the ground shakes"], ["Kitchen with a chimney or exhaust fan", "So smoke does not stay in the kitchen"]]},
-          {"t": "write", "p": "A family throws its garbage into the lane behind the house. Write two problems this causes and what they should do instead.", "lines": 3}
-        ]]
+        [
+          "A. What to wear",
+          [
+            {
+              "t": "match",
+              "p": "Match each place and season to the best clothes.",
+              "pairs": [
+                [
+                  "Chennai in May",
+                  "Loose cotton clothes"
+                ],
+                [
+                  "Leh in January",
+                  "Woollen sweater, cap and socks"
+                ],
+                [
+                  "A wedding in Kanchipuram",
+                  "A silk saree"
+                ],
+                [
+                  "A long train trip where clothes get crushed",
+                  "Polyester clothes"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A thick razai (quilt) stuffed with cotton keeps you warm at night. How?",
+              "opts": [
+                "The cotton makes heat",
+                "Lots of air is trapped in the fluffy cotton and stops your body heat escaping",
+                "It is heavy",
+                "It is a bright colour"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Two shirts look the same, but one feels cool and one feels sweaty on a hot day. What could the difference be? How could you find out from the shirt itself?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Air and water",
+          [
+            {
+              "t": "write",
+              "p": "Your cousin sleeps in a small room with every window and the door shut, and a coal angithi (stove) burning for warmth. Why is this dangerous, and what should they do?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Your family water diary: fill in the three biggest water uses.",
+              "cols": [
+                "Use",
+                "Buckets",
+                "Litres",
+                "One way to save"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "mcq",
+              "p": "After running, you breathe faster because:",
+              "opts": [
+                "Your nose is blocked",
+                "Your muscles need more oxygen to get energy from food",
+                "You are cold",
+                "Air is heavier outside"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Houses",
+          [
+            {
+              "t": "match",
+              "p": "Match the house to the reason it is built that way.",
+              "pairs": [
+                [
+                  "Sloping roof in a snowy place",
+                  "So snow slides off and does not pile up"
+                ],
+                [
+                  "Small doors and low ceiling in the hills",
+                  "To keep out cold winds"
+                ],
+                [
+                  "Earthquake-proof building",
+                  "So it does not fall when the ground shakes"
+                ],
+                [
+                  "Kitchen with a chimney or exhaust fan",
+                  "So smoke does not stay in the kitchen"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A family throws its garbage into the lane behind the house. Write two problems this causes and what they should do instead.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -372,19 +1111,70 @@
       "title": "Thinking puzzles about needs",
       "day": 6,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "mcq", "p": "In our bottle test, the bare bottle cooled fastest and the wool-wrapped bottle stayed warmest. What would happen to a bottle of ice-cold water wrapped in wool?", "opts": ["It would warm up faster", "It would stay cold longer, because the trapped air slows heat moving in too", "It would freeze", "Nothing; wool only works on warm things"], "a": 1},
-          {"t": "write", "p": "Our breath turned lime water milky but room air did not. What does that tell you about the air coming out of our lungs compared with the air going in?", "lines": 3},
-          {"t": "fill", "p": "A candle in a closed jar goes out. A mouse in a closed jar would also be in danger. Both use up the ____ in the air.", "a": ["oxygen"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a city had plenty of food but its only well became dirty? Say what might happen, and how you would find out which water source was the problem.", "lines": 4},
-          {"t": "write", "p": "What if you had to build a house in a very hot desert like the Thar? Think about walls, windows, roof and colour. Draw or write your plan.", "lines": 4}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Maslow said people need food and safety before they can care about friends and learning. Think of a story or a person you know who cared for others even when they were hungry or poor. Does it support Maslow or not?", "lines": 4},
-          {"t": "mcq", "p": "Priestley thought his new gas was 'air with the phlogiston taken out'. Lavoisier said it was a new element, oxygen. Which evidence helped Lavoisier most?", "opts": ["Careful weighing showed things that burn gain weight by taking something from the air", "Priestley was older", "Lavoisier lived in France", "The gas had a nice smell"], "a": 0}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "In our bottle test, the bare bottle cooled fastest and the wool-wrapped bottle stayed warmest. What would happen to a bottle of ice-cold water wrapped in wool?",
+              "opts": [
+                "It would warm up faster",
+                "It would stay cold longer, because the trapped air slows heat moving in too",
+                "It would freeze",
+                "Nothing; wool only works on warm things"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Our breath turned lime water milky but room air did not. What does that tell you about the air coming out of our lungs compared with the air going in?",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "A candle in a closed jar goes out. A mouse in a closed jar would also be in danger. Both use up the ____ in the air.",
+              "a": [
+                "oxygen"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a city had plenty of food but its only well became dirty? Say what might happen, and how you would find out which water source was the problem.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if you had to build a house in a very hot desert like the Thar? Think about walls, windows, roof and colour. Draw or write your plan.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Maslow said people need food and safety before they can care about friends and learning. Think of a story or a person you know who cared for others even when they were hungry or poor. Does it support Maslow or not?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Priestley thought his new gas was 'air with the phlogiston taken out'. Lavoisier said it was a new element, oxygen. Which evidence helped Lavoisier most?",
+              "opts": [
+                "Careful weighing showed things that burn gain weight by taking something from the air",
+                "Priestley was older",
+                "Lavoisier lived in France",
+                "The gas had a nice smell"
+              ],
+              "a": 0
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -394,7 +1184,11 @@
       "title": "Count your breaths",
       "day": 2,
       "question": "Does our body need more air when it works harder?",
-      "need": ["a clock or phone timer", "a notebook", "space to jump or a staircase"],
+      "need": [
+        "a clock or phone timer",
+        "a notebook",
+        "space to jump or a staircase"
+      ],
       "steps": [
         "Your child sits still for 2 minutes to rest.",
         "Count their breaths for one minute by watching the chest or tummy rise and fall (one rise and fall is one breath). Write the number.",
@@ -414,7 +1208,13 @@
       "title": "Lime water: carbon dioxide in our breath",
       "day": 2,
       "question": "Is there more carbon dioxide in the air we breathe out than in the air around us?",
-      "need": ["half a teaspoon of edible chuna (slaked lime paste for paan)", "a covered jar of water", "2 clear glasses", "a straw", "a bicycle pump or an empty plastic bottle"],
+      "need": [
+        "half a teaspoon of edible chuna (slaked lime paste for paan)",
+        "a covered jar of water",
+        "2 clear glasses",
+        "a straw",
+        "a bicycle pump or an empty plastic bottle"
+      ],
       "steps": [
         "Night before (adult only): stir half a teaspoon of chuna into a glass or jar of water, cover it and leave it to settle overnight.",
         "Next day, carefully pour only the clear liquid from the top into two clean glasses, about a quarter full each. This is lime water.",
@@ -433,7 +1233,15 @@
       "title": "Does wool keep things warm?",
       "day": 5,
       "question": "Which keeps a warm bottle warm longest: wool, cotton or nothing?",
-      "need": ["3 identical steel or glass bottles", "a jug of warm water", "a woollen sweater or shawl", "a thin cotton dupatta or handkerchief", "rubber bands", "a kitchen thermometer if you have one", "a clock"],
+      "need": [
+        "3 identical steel or glass bottles",
+        "a jug of warm water",
+        "a woollen sweater or shawl",
+        "a thin cotton dupatta or handkerchief",
+        "rubber bands",
+        "a kitchen thermometer if you have one",
+        "a clock"
+      ],
       "steps": [
         "Fill all three bottles with warm water from the same jug, to the same level. Close the lids.",
         "Wrap bottle 1 in the woollen sweater, bottle 2 in the thin cotton cloth, and leave bottle 3 bare. Tie with rubber bands.",
@@ -454,7 +1262,11 @@
       "title": "Family water diary",
       "day": 1,
       "mins": 17,
-      "need": ["a notebook page stuck on the fridge", "a pencil on a string", "a bucket and a 1-litre bottle to measure it"],
+      "need": [
+        "a notebook page stuck on the fridge",
+        "a pencil on a string",
+        "a bucket and a 1-litre bottle to measure it"
+      ],
       "steps": [
         "Find out how many litres your bucket holds (read the number on it, or fill it with a 1-litre bottle and count).",
         "Draw a table: Use, How many buckets or mugs, Who.",
@@ -470,7 +1282,12 @@
       "title": "Snow on the roof: flat or sloping?",
       "day": 6,
       "mins": 9,
-      "need": ["2 small boxes of similar size", "2 pieces of card", "tape", "a spoonful of salt, sugar or atta"],
+      "need": [
+        "2 small boxes of similar size",
+        "2 pieces of card",
+        "tape",
+        "a spoonful of salt, sugar or atta"
+      ],
       "steps": [
         "Tape a flat piece of card on top of one box for a flat roof.",
         "Fold the other card in half and tape it on the second box like a tent, for a sloping roof.",
@@ -486,7 +1303,10 @@
       "title": "Needs or wants sort",
       "day": 1,
       "mins": 9,
-      "need": ["15 small paper slips", "a pencil"],
+      "need": [
+        "15 small paper slips",
+        "a pencil"
+      ],
       "steps": [
         "Write one thing on each slip: air, drinking water, roti or rice, TV, shirt, sweater in winter, roof, bicycle, chocolate, bath, mobile phone, blanket, fan, toys, fruit.",
         "Make two piles: Need and Want.",
@@ -540,12 +1360,33 @@
     }
   ],
   "check": [
-    {"q": "What are our five basic needs? Which three can we not live without at all?", "a": "Air, water, food, clothing and shelter. We cannot survive without air, water and food."},
-    {"q": "Why do we need air? What do we breathe out?", "a": "Air contains oxygen (pran vayu). Blood carries oxygen and food to every part of the body, where they give us energy. We breathe out carbon dioxide."},
-    {"q": "About how much of our body is water, and name two jobs water does in our body.", "a": "About two-thirds. Most of our blood is water so it flows easily, and water carries wastes out as urine and sweat."},
-    {"q": "Name three ways to keep water clean and safe at home.", "a": "Keep drinking water in covered pots, keep filth away from water sources, do not let water stand near the house (mosquitoes breed in it), and do not waste water."},
-    {"q": "Why do cotton clothes feel cool and woollen clothes keep us warm?", "a": "Air passes easily through cotton, so we feel cooler. Wool traps air between its fibres, which stops the body's heat escaping."},
-    {"q": "What makes a good house?", "a": "It is airy and lets in light, has proper drainage, a well-ventilated kitchen so smoke does not stay inside, is kept clean, and its garbage is put in the proper place."},
-    {"q": "Why do houses in snowy places have sloping roofs?", "a": "So snow slides off instead of piling up and becoming heavy; they also have low ceilings and small doors to keep out cold winds."}
+    {
+      "q": "What are our five basic needs? Which three can we not live without at all?",
+      "a": "Air, water, food, clothing and shelter. We cannot survive without air, water and food."
+    },
+    {
+      "q": "Why do we need air? What do we breathe out?",
+      "a": "Air contains oxygen (pran vayu). Blood carries oxygen and food to every part of the body, where they give us energy. We breathe out carbon dioxide."
+    },
+    {
+      "q": "About how much of our body is water, and name two jobs water does in our body.",
+      "a": "About two-thirds. Most of our blood is water so it flows easily, and water carries wastes out as urine and sweat."
+    },
+    {
+      "q": "Name three ways to keep water clean and safe at home.",
+      "a": "Keep drinking water in covered pots, keep filth away from water sources, do not let water stand near the house (mosquitoes breed in it), and do not waste water."
+    },
+    {
+      "q": "Why do cotton clothes feel cool and woollen clothes keep us warm?",
+      "a": "Air passes easily through cotton, so we feel cooler. Wool traps air between its fibres, which stops the body's heat escaping."
+    },
+    {
+      "q": "What makes a good house?",
+      "a": "It is airy and lets in light, has proper drainage, a well-ventilated kitchen so smoke does not stay inside, is kept clean, and its garbage is put in the proper place."
+    },
+    {
+      "q": "Why do houses in snowy places have sloping roofs?",
+      "a": "So snow slides off instead of piling up and becoming heavy; they also have low ceilings and small doors to keep out cold winds."
+    }
   ]
 }

@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Energy",
   "source": "Cambridge Primary Science Learner's Book 4 (2nd edition, 2021), Unit 2 'Energy' (pages 31–48)",
-  "summary": "Your child learns that energy is in everything and is needed for any movement or change, that energy can be transferred from one object to another (shown as an energy chain) and can change form, for example from electrical to movement and sound in a fan, and that energy is never used up, made or destroyed but spreads into the surroundings. They find out that living things get energy from food, that plants are producers using sunlight, and draw food chains showing energy passing from producers to consumers, ending with a project on how electricity reaches their home.",
+  "summary": "The book teaches that energy is in everything and makes things move and change. Energy can be transferred from one thing to another and can change form, but it is never made or destroyed. Children flick balls, watch heat travel up a spoon, make a spiral that turns above a lamp, then learn that plants are producers and draw food chains. The book ends with a project on how electricity reaches home.",
   "goals": [
     "By the end your child can give examples of energy around them (movement, heat, light, sound, electrical, energy stored in food) and explain that energy is what causes movement and change.",
     "By the end your child can make a prediction, test it, and say whether the results support it.",
@@ -16,19 +16,58 @@
     "By the end your child can classify living things as producers and consumers (herbivore, carnivore, omnivore, predator, prey) and draw food chains with arrows showing the direction energy moves."
   ],
   "words": [
-    ["energy", "anything that can cause movement or make something happen or change; we cannot see it but we can see what it does"],
-    ["predict", "to say what you think will happen, using what you already know, before you test it"],
-    ["energy transfer", "when energy moves from one object to another, like heat moving from hot chai into the steel tumbler"],
-    ["energy chain", "a way of writing an energy transfer with arrows, for example: hot water → spoon → surrounding air"],
-    ["conclusion", "what you found out from an investigation, written as an answer to your question"],
-    ["fair test", "an investigation where you change only one thing and keep everything else the same, so you know what caused the result"],
-    ["electrical energy", "the energy carried by electricity, which appliances like fans, mixers and bulbs change into other forms"],
-    ["destroy", "to end something so that it no longer exists; energy can never be destroyed"],
-    ["producer", "a living thing that makes its own food; green plants use the Sun's light energy to do this"],
-    ["consumer", "a living thing that gets energy by eating plants or other animals"],
-    ["herbivore, carnivore, omnivore", "an animal that eats only plants (cow), only other animals (tiger), or both (crow, most humans)"],
-    ["predator and prey", "a predator is an animal that hunts and eats other animals; the animals it eats are its prey"],
-    ["food chain", "a drawing with arrows that shows what eats what, and so the direction in which energy moves: grass → deer → tiger"]
+    [
+      "energy",
+      "anything that can cause movement or make something happen or change; we cannot see it but we can see what it does"
+    ],
+    [
+      "predict",
+      "to say what you think will happen, using what you already know, before you test it"
+    ],
+    [
+      "energy transfer",
+      "when energy moves from one object to another, like heat moving from hot chai into the steel tumbler"
+    ],
+    [
+      "energy chain",
+      "a way of writing an energy transfer with arrows, for example: hot water → spoon → surrounding air"
+    ],
+    [
+      "conclusion",
+      "what you found out from an investigation, written as an answer to your question"
+    ],
+    [
+      "fair test",
+      "an investigation where you change only one thing and keep everything else the same, so you know what caused the result"
+    ],
+    [
+      "electrical energy",
+      "the energy carried by electricity, which appliances like fans, mixers and bulbs change into other forms"
+    ],
+    [
+      "destroy",
+      "to end something so that it no longer exists; energy can never be destroyed"
+    ],
+    [
+      "producer",
+      "a living thing that makes its own food; green plants use the Sun's light energy to do this"
+    ],
+    [
+      "consumer",
+      "a living thing that gets energy by eating plants or other animals"
+    ],
+    [
+      "herbivore, carnivore, omnivore",
+      "an animal that eats only plants (cow), only other animals (tiger), or both (crow, most humans)"
+    ],
+    [
+      "predator and prey",
+      "a predator is an animal that hunts and eats other animals; the animals it eats are its prey"
+    ],
+    [
+      "food chain",
+      "a drawing with arrows that shows what eats what, and so the direction in which energy moves: grass → deer → tiger"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +107,60 @@
           "do": "Ask: 'Does a still cricket ball on the floor have energy?' (Not movement energy now; but if you lift it up and let go, it will move.) 'Does a packet of biscuits have energy?' (Yes, stored in the food; our body gets it out when we eat.) 'Does an unlit matchstick have energy?' (Yes, stored; it comes out as heat and light when struck.) Tell them that energy can be stored and waiting, like the energy in food, fuels such as LPG and petrol, and batteries. Your child writes one sentence: 'Energy is ...' using the page 32 definition in their own words."
         }
       ],
-      "need": ["Learner's Book pages 31–32", "science notebook and pencil", "a cricket ball or any ball"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 31–32",
+        "science notebook and pencil",
+        "a cricket ball or any ball"
+      ],
+      "prep": [],
+      "pages": "Pages 31–32",
+      "book": "The book introduces energy around us: movement, heat, light, sound, and the energy in food.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do you feel most full of energy: before breakfast, after a big lunch, or after playing for two hours? Where does that energy come from?\"",
+          "when": "After 20 jumping jacks and a minute sitting still.",
+          "why": "Your child links the word energy to their own body and to food.",
+          "good": "\"From food.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Energy spotting walk",
+          "mins": 15,
+          "need": "Notebook",
+          "why": "Your child learns to find energy by what it does: moving, heating, shining or making sound.",
+          "steps": [
+            "Make a table: What I saw, Form of energy, How I know. Aim for 10 rows.",
+            "Walk through the house and outside. For example: ceiling fan (movement), pressure cooker whistle (sound and heat), tubelight (light), sunshine on the floor (light and heat), auto-rickshaw (movement and sound), phone charging (electrical).",
+            "If they are stuck, ask: \"Is anything moving? Hot? Bright? Making noise?\" Each yes means energy."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What makes the blades of a wind turbine turn?\"",
+          "why": "Your child learns that moving air has energy. India has thousands of wind turbines, especially in Tamil Nadu, Gujarat and Rajasthan.",
+          "good": "\"The energy in moving air.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does a still cricket ball have energy? A packet of biscuits? An unlit matchstick?\"",
+          "why": "Your child learns that energy can be stored and waiting. A biscuit holds energy that our body gets out when we eat it, and a matchstick gives out heat and light when struck. Fuels like LPG and petrol and batteries store energy too.",
+          "good": "\"The biscuits and the matchstick have stored energy. The still ball has little unless it is lifted up.\"",
+          "next": "Write: Energy is ... in their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you see energy? How do you know it is there?\"",
+          "why": "Your child learns that we cannot always see energy but we can see what it does: it makes things move and change.",
+          "open": true,
+          "good": "\"I can see what it does.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +200,59 @@
           "do": "Do the 'How am I doing?' table on page 33: 'How well can I name three examples of energy around us? Describe how I use energy to make a ball move?' Your child answers Very well, Quite well or I need help, then proves it by naming three examples and describing the flick in one sentence. Read the 'Look what I can do!' list on page 34 and tick."
         }
       ],
-      "need": ["Learner's Book pages 33–34", "a ping-pong ball or crumpled paper ball", "chalk or bindis to mark stopping points", "a drinking straw", "square paper (15 cm), a pin, a pencil with an eraser or a straw", "a table fan"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 33–34",
+        "a ping-pong ball or crumpled paper ball",
+        "chalk or bindis to mark stopping points",
+        "a drinking straw",
+        "square paper (15 cm), a pin, a pencil with an eraser or a straw",
+        "a table fan"
+      ],
+      "prep": [],
+      "pages": "Pages 33–34",
+      "book": "The book has your child flick a ball to show that energy makes things move, and practise predicting.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I drop a feather and a coin together, which lands first, and why?\"",
+          "why": "Your child learns that a prediction is what we think will happen, based on what we already know. A guess without a reason is not a prediction.",
+          "next": "Test it afterwards."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees energy move from a finger into a ball, and checks whether the results support their prediction."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the ball move? Use the word energy. What happened when you flicked harder?\"",
+          "why": "Your child describes energy moving from the finger to the ball. A harder flick gives more energy, so the ball goes faster and further.",
+          "good": "\"Energy from my finger went into the ball. More energy made it go further.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could you show that moving air has energy?\"",
+          "why": "Your child plans their own way to show it, such as blowing on a ball through a straw.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a paper pinwheel and finds that faster air has more energy, so it spins faster."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A wind turbine is like a giant pinwheel. What does it do with the energy of the wind?\"",
+          "why": "Your child links the pinwheel to wind turbines, which change the energy of the wind into electricity.",
+          "good": "\"It changes it into electricity.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -149,8 +291,61 @@
           "do": "Read the top of page 37: the Sun gives off heat and light energy, which travels through space to the Earth. Ask your child to sit in a sunny patch for one minute and then in shade. Ask: 'Draw an energy chain for the Sun warming your arm.' (Sun → space → my arm.) Then: 'Draw one for papad drying on the terrace in the sun.' (Sun → papad; the heat dries the water out.) Ask: 'There is no air in space. So does energy need air to travel?' (No; light and heat from the Sun cross empty space.)"
         }
       ],
-      "need": ["Learner's Book pages 35–37", "a steel tumbler and hot chai or water", "a long steel spoon", "Vaseline or a little ghee", "a small bead or black peppercorn", "a kettle or pan to boil water", "a clock or phone timer"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 35–37",
+        "a steel tumbler and hot chai or water",
+        "a long steel spoon",
+        "Vaseline or a little ghee",
+        "a small bead or black peppercorn",
+        "a kettle or pan to boil water",
+        "a clock or phone timer"
+      ],
+      "prep": [],
+      "pages": "Pages 35–37",
+      "book": "The book explains that energy can be transferred from one object to another and is shown as an energy chain.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the steel tumbler get hot on the outside?\"",
+          "when": "After pouring hot chai or water into it.",
+          "why": "Your child learns that heat energy moved from the hot water to the tumbler, which is an energy transfer. Later both get colder, but the heat is not lost: it moves into the surroundings.",
+          "good": "\"The heat moved from the water into the steel.\"",
+          "next": "Draw the chain: water → cup → surroundings."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child watches heat travel up a metal spoon and melt Vaseline, and draws the energy chain."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write a question and a conclusion",
+          "mins": 7,
+          "why": "Your child learns that a conclusion answers the question using what they saw, not what they hoped.",
+          "steps": [
+            "Write a question, such as \"Does heat energy move from hot water along a metal spoon?\"",
+            "Write a conclusion that answers it: \"Heat energy moved from the hot water up the metal spoon to the Vaseline, which melted. So heat energy can be transferred from one object to another.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw an energy chain for the Sun warming your arm, and for papad drying on the terrace.\"",
+          "when": "After sitting in a sunny patch, then in shade.",
+          "why": "Your child practises chains with the Sun as the source.",
+          "good": "Sun → space → my arm. Sun → papad (heat dries the water)."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"There is no air in space. So does energy need air to travel?\"",
+          "why": "Your child learns that light and heat from the Sun cross empty space to reach us, so energy does not need air to travel.",
+          "good": "\"No, the Sun's energy reaches us through space.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -190,8 +385,62 @@
           "do": "Your child writes a conclusion in one or two sentences, for example: 'Heat energy travelled along the steel spoon much faster than along the plastic or wooden spoons.' Then they add one sentence of everyday use: 'That is why kadhai handles and pressure cooker handles are made of plastic or wood.'"
         }
       ],
-      "need": ["Learner's Book page 37", "3 spoons of similar length: steel, plastic, wooden", "3 beads or peppercorns and Vaseline", "a wide steel bowl", "a kettle or pan to boil water", "a timer"],
-      "prep": [{"task": "Find a steel, a plastic and a wooden spoon of about the same length", "when": "night before"}]
+      "need": [
+        "Learner's Book page 37",
+        "3 spoons of similar length: steel, plastic, wooden",
+        "3 beads or peppercorns and Vaseline",
+        "a wide steel bowl",
+        "a kettle or pan to boil water",
+        "a timer"
+      ],
+      "prep": [
+        {
+          "task": "Find a steel, a plastic and a wooden spoon of about the same length",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 37",
+      "book": "The book asks your child to plan a fair test on whether different spoon materials carry heat equally.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Zara noticed that a metal teaspoon in her tea gets hot but a plastic one does not. What question could we investigate?\"",
+          "why": "Your child turns an observation into a testable question.",
+          "good": "\"Does the material of a spoon change how quickly heat travels along it?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What will we change? What will we keep the same? What will we measure?\"",
+          "when": "Before the test.",
+          "why": "Your child plans a fair test. Change only the spoon material. Keep the same spoon length, Vaseline, bead, water and starting time. Measure the time until each bead falls.",
+          "good": "\"Change the spoon. Keep the rest the same. Measure the time.\"",
+          "next": "Ask: \"What are the dangers, and how can we work safely?\" Hot water can scald, so an adult pours, the tumbler sits steady and faces stay back."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests steel, plastic and wooden spoons with hot water and finds that metals pass on heat much faster."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are kadhai and pressure cooker handles made of plastic or wood?\"",
+          "why": "Your child links their result to real life. Metals pass on heat quickly and plastic and wood do not, so a handle stays cool enough to hold.",
+          "good": "\"So our hands do not get burnt.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you rub your hands together fast they get warm. Where did that heat come from, if heat is a fluid stored inside things?\"",
+          "why": "In the 1780s many leading scientists, including Lavoisier, thought heat was a weightless fluid called caloric. In 1798 Count Rumford saw that boring cannons made heat for as long as the horses kept turning the drill, with no end. Your child learns that heat is a form of energy, and that an idea that explains some things can still be wrong.",
+          "open": true,
+          "good": "\"From the movement of my hands.\"",
+          "next": "Ask: \"The caloric idea explained why hot chai cools down. Why was that not enough to prove it true?\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -225,8 +474,57 @@
           "do": "Ask the reflection questions on page 38: 'How do you feel about today's lesson? How did the practical work help you to learn?' Then read the 'Look what I can do!' list on page 38 aloud. Pick the item 'I can suggest how we can know if results are true' and discuss it: 'How could we be sure our steel spoon result is true?' (Repeat the test, get similar results each time, ask someone else to do it and see if they get the same.) Tick the items they can do."
         }
       ],
-      "need": ["Learner's Book page 38", "Worksheet ws1", "red, yellow, blue and green pencils"],
-      "prep": [{"task": "Print or copy Worksheet ws1", "when": "night before"}]
+      "need": [
+        "Learner's Book page 38",
+        "Worksheet ws1",
+        "red, yellow, blue and green pencils"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws1",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 38",
+      "book": "The book has your child fill in a table of energy transfers from photos.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Identify energy transfers",
+          "mins": 10,
+          "why": "Your child names what energy moves, where it starts and where it goes.",
+          "steps": [
+            "Copy the table: Type of energy transferred, Where it comes from, Where it is transferred to.",
+            "Fill it for the four photos: a girl kicking a football (movement, leg to ball), a man ironing (heat, iron to clothes), a girl with headphones (sound, headphones to ears), a girl flying a kite (movement, wind to kite)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds six energy transfers at home and draws them as colour-coded arrow chains."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we be sure our steel spoon result is true?\"",
+          "why": "Your child learns how scientists check results: repeat the test, get similar results each time, and ask someone else to try it.",
+          "good": "\"Do it again and ask someone else to do it too.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did the practical work help you understand that reading would not?\"",
+          "why": "Your child reflects on how doing and feeling things helps learning.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 6,
@@ -264,8 +562,64 @@
           "do": "Ask: 'Why are LED bulbs better than old yellow filament bulbs?' (Filament bulbs change most of the electrical energy into heat instead of light; LEDs change more of it into light, so they need less electricity for the same brightness and the bill is lower.) Ask your child to touch, carefully, an LED bulb that has been on (only slightly warm) and say what that tells them."
         }
       ],
-      "need": ["Learner's Book pages 39–40", "a steel thali and spoon, or a dholak", "matchbox (adult only), an eraser and paper", "household appliances (adult supervising)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 39–40",
+        "a steel thali and spoon, or a dholak",
+        "matchbox (adult only), an eraser and paper",
+        "household appliances (adult supervising)"
+      ],
+      "prep": [],
+      "pages": "Pages 39–40",
+      "book": "The book shows that energy changes form, such as a drum or a fan, and that some always escapes into the surroundings.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Describe the energy transfer that makes the bicycle move.\"",
+          "when": "After riding fast or running up and down the stairs.",
+          "why": "Your child follows energy from food through the body to the bicycle. Riding also makes heat, sweat and sound.",
+          "good": "\"Food → my leg muscles → pedals → chain → wheels.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Drum and thali",
+          "mins": 6,
+          "need": "A steel thali and a spoon, or a dholak",
+          "why": "Your child feels movement energy changing into sound energy.",
+          "steps": [
+            "Beat the thali with a spoon while resting a finger lightly on it. It buzzes.",
+            "Ask: \"What changed into what?\" Movement energy changed into sound energy."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Appliance energy changes",
+          "mins": 15,
+          "why": "Your child learns that appliances change electrical energy into useful and wasted forms.",
+          "steps": [
+            "Go round the kitchen and house. For each appliance write: electrical energy → useful form + wasted form.",
+            "Mixer-grinder: movement (useful) plus sound and heat (wasted). Tubelight or LED: light plus a little heat. Iron: heat. TV: light and sound plus heat. Phone charger: stored energy in the battery plus heat. Ceiling fan: movement plus sound and heat.",
+            "Ask: \"How do you know some energy escapes as heat?\" The mixer motor feels warm after use. Touch only after switching off."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What energy changes happen without electricity: striking a match, clapping, rubbing an eraser on paper, a diya?\"",
+          "why": "Your child finds energy changes outside appliances. A match turns stored energy into heat and light, clapping turns movement into sound, and rubbing turns movement into heat.",
+          "good": "\"In each one, some energy goes into the air as heat or sound.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are LED bulbs better than old filament bulbs?\"",
+          "why": "Your child learns that filament bulbs change most of the electrical energy into heat instead of light. LEDs change more into light, so they need less electricity and the bill is lower.",
+          "good": "\"LEDs waste less as heat.\"",
+          "next": "Carefully touch an LED bulb that has been on. It is only slightly warm."
+        }
+      ]
     },
     {
       "n": 7,
@@ -305,8 +659,53 @@
           "do": "Your child draws the lamp-and-spiral setup with arrows showing: electrical energy → lamp → light and heat → warm air rising → spiral turning. They write the word 'transfer' over arrows where energy moves between objects and 'change' where it becomes a different form."
         }
       ],
-      "need": ["Learner's Book page 41", "a sheet of paper, scissors, a pencil", "thin thread or string", "a lamp with a filament or halogen bulb, or a steel vessel of just-boiled water"],
-      "prep": []
+      "need": [
+        "Learner's Book page 41",
+        "a sheet of paper, scissors, a pencil",
+        "thin thread or string",
+        "a lamp with a filament or halogen bulb, or a steel vessel of just-boiled water"
+      ],
+      "prep": [],
+      "pages": "Page 41",
+      "book": "The book has your child make a paper spiral that turns above a lamp.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees heat energy turn into movement as warm air rises and turns a paper spiral."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A lamp gives off light. What other energy does it give off? What energy did you see in the spiral?\"",
+          "why": "Your child names the energies. The lamp gives off heat, and the spiral showed movement energy.",
+          "good": "\"Heat. Movement.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which arrows in your picture are a transfer and which are a change?\"",
+          "when": "After drawing: electrical energy → lamp → light and heat → warm air rising → spiral turning.",
+          "why": "Your child learns the difference. Transfer is energy moving between objects, and change is energy becoming a different form.",
+          "good": "Transfer: lamp to air. Change: electrical to light and heat, heat to movement."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Julius Robert Mayer was a ship's doctor. He saw the blood of sailors in hot Java was brighter red than in Europe. Was one observation enough to prove that energy changes form but is never lost? What other evidence would you want to see?\"",
+          "why": "Mayer reasoned that in a hot place the body burns less food to keep warm, which led him to the idea that heat and movement are forms of one thing. He published it in 1842. Your child learns that big ideas can start from one surprise and still need more evidence.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Mayer was a doctor, not a physicist. Should that matter when we judge his idea?\" What matters is whether it can be tested."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name two appliances and the energy changes in each, including the energy that escapes.\"",
+          "why": "Your child applies the ideas to new examples.",
+          "good": "Toaster: electrical → heat, with some light escaping. Speaker: electrical → sound, with some heat escaping."
+        }
+      ]
     },
     {
       "n": 8,
@@ -346,8 +745,70 @@
           "do": "Ask the questions on page 42: 'What did you learn about energy changes? What did you find difficult? What would you like to know more about?' Write down their 'want to know' question and look for the answer together this week. Read and tick the 'Look what I can do!' list on page 42."
         }
       ],
-      "need": ["Learner's Book page 42", "a rubber or tennis ball", "a strip of paper, tape and a marker", "a metre ruler or measuring tape", "a cup of hot chai or water", "Worksheet ws2"],
-      "prep": [{"task": "Print or copy Worksheet ws2", "when": "night before"}]
+      "need": [
+        "Learner's Book page 42",
+        "a rubber or tennis ball",
+        "a strip of paper, tape and a marker",
+        "a metre ruler or measuring tape",
+        "a cup of hot chai or water",
+        "Worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws2",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 42",
+      "book": "The book explains that energy is not used up or made, only transferred and changed, using a cup of tea cooling.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child drops a ball and finds that each bounce is lower, then asks where the energy went."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does it sometimes seem that energy is used up? Where does it go instead?\"",
+          "why": "Your child learns that we cannot always see where energy goes, like a bouncing ball stopping or chai going cold. It spreads into the surroundings, mostly as heat and sound.",
+          "good": "\"Into the air and floor as heat and sound.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chai cooling check",
+          "mins": 5,
+          "need": "A cup of hot chai or water and an empty cup",
+          "why": "Your child follows heat from a cup into the room.",
+          "steps": [
+            "Every 2 minutes touch the outside of each cup and the air just above, and say very hot, warm or cool.",
+            "Ask: \"Did the room get warmer?\" Yes, a tiny bit, but the heat spread through so much air that we cannot feel it.",
+            "Ask: \"Is the cooling chai's heat destroyed?\" No, it is in the room now."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If energy is never destroyed, why do we say we 'use up' energy and 'save' electricity?\"",
+          "why": "Your child learns that we use up useful energy, such as energy in fuel or food, which then spreads out as heat that is hard to use again.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to follow the energy in a bulb that is on."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you learn about energy changes? What did you find difficult? What would you like to know more about?\"",
+          "why": "Your child reflects and picks a question to follow up.",
+          "next": "Write their question down and look for the answer together this week."
+        }
+      ]
     },
     {
       "n": 9,
@@ -386,8 +847,59 @@
           "do": "Write 16 living things on slips: mango tree, grass, rice plant, cow, goat, caterpillar, elephant, tiger, snake, eagle, kingfisher, frog, crow, bear, human, sparrow. Your child sorts them into Producer, Herbivore, Carnivore, Omnivore. Then pick out pairs and ask 'predator or prey?' (snake and frog: snake is predator; frog and insect: frog is predator). Point out that one animal can be both. Discuss sparrow (eats grains and insects: omnivore) and vegetarian people (herbivore by choice, but human bodies can digest both). Keep the slips for tomorrow."
         }
       ],
-      "need": ["Learner's Book pages 43–44", "16 paper slips and a pen"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 43–44",
+        "16 paper slips and a pen"
+      ],
+      "prep": [],
+      "pages": "Pages 43–44",
+      "book": "The book explains that living things need energy, with plants as producers and animals as consumers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do our bodies need energy? Do all living things need it? Where do they get it?\"",
+          "why": "Your child learns that every living being needs energy to move, grow, breathe, keep warm and heal. Animals get it from food and plants from sunlight.",
+          "good": "\"Yes. Animals from food, plants from sunlight.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are plants called producers? Why are animals called consumers?\"",
+          "why": "Your child learns that plants make their own food using light energy from the Sun, while animals must eat plants or other animals.",
+          "good": "\"Plants make their own food. Animals have to eat.\"",
+          "next": "Tell them honestly that algae and some tiny bacteria also make food from sunlight."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Consumer sort game",
+          "mins": 12,
+          "need": "16 paper slips",
+          "why": "Your child sorts living things into producers, herbivores, carnivores and omnivores, and sees that one animal can be both predator and prey.",
+          "steps": [
+            "Write on slips: mango tree, grass, rice plant, cow, goat, caterpillar, elephant, tiger, snake, eagle, kingfisher, frog, crow, bear, human, sparrow.",
+            "Sort into Producer, Herbivore, Carnivore and Omnivore.",
+            "Pick pairs and ask: predator or prey? A frog is a predator of insects and prey of snakes.",
+            "Keep the slips."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a herbivore be a predator? How are predators and prey similar?\"",
+          "why": "Your child learns that a predator kills and eats animals, so a herbivore cannot be one. Both predator and prey are animals that need energy from food.",
+          "good": "\"No. Both need energy from food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it important to judge a scientist by their evidence, not by who they are?\"",
+          "why": "Kamala Sohonie found in the late 1930s that every plant cell she studied has a substance that helps release energy from food, which showed that plants use the same kind of energy machinery as animals. In 1939 she became the first Indian woman to earn a science PhD. Later she showed that the palm sap neera is rich in vitamins. Your child learns that people can be told they cannot do science, and be proved wrong by results.",
+          "open": true,
+          "next": "Ask: \"She found the same energy helper in every plant cell. What does this tell us about plants and animals?\" They use very similar chemistry, so living things are related."
+        }
+      ]
     },
     {
       "n": 10,
@@ -427,8 +939,57 @@
           "ref": "a3"
         }
       ],
-      "need": ["Learner's Book pages 45–46", "coloured paper strips (about 2 cm by 20 cm), glue or tape", "colour pencils", "the slips from Day 9"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 45–46",
+        "coloured paper strips (about 2 cm by 20 cm), glue or tape",
+        "colour pencils",
+        "the slips from Day 9"
+      ],
+      "prep": [],
+      "pages": "Pages 45–46",
+      "book": "The book shows food chains as arrows that show the direction energy moves from producers to consumers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In corn → hen → boy, why does the arrow point to the hen and not to the corn?\"",
+          "why": "Your child learns that the arrow points from what is eaten to what eats it, showing the direction energy moves. Most children draw it the wrong way at first.",
+          "good": "\"The energy goes from the corn into the hen.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tiger, palm tree, snail, crocodile, rice plant, cow, person. Which are producers, herbivores, carnivores? Which is an omnivore and why?\"",
+          "why": "Your child sorts living things by how they get energy.",
+          "good": "Producers: palm tree, rice plant. Herbivores: snail, cow. Carnivores: tiger, crocodile. Omnivore: the person, who eats plants and animals."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw food chains",
+          "mins": 10,
+          "why": "Your child draws chains that always start with a producer and describes how energy moves along them.",
+          "steps": [
+            "Draw: tomato → bird → cat, and rice plant → grasshopper → frog → snake.",
+            "Draw one with a person as the second consumer, such as grass → goat → person.",
+            "Describe the energy transfers: the Sun's energy is stored in the grass, the goat eats it and gets the energy, and the person eats the goat and gets the energy."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child builds a paper chain of an Indian food chain and thinks about what happens if one link goes missing."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If only a small part of the energy passes to each next link, why are there far fewer tigers than deer in a forest?\"",
+          "why": "Raymond Lindeman studied a small lake in Minnesota in the 1940s and found that only a small part of the energy at each link passes to the next, and most is used for living and given off as heat. Your child learns that a tiger needs to eat many deer, so a forest can hold only a few tigers.",
+          "good": "\"The deer use most of their energy to live, so only a little is left for tigers.\"",
+          "next": "Ask: \"Reviewers said Lindeman had too little data. When is it right to say we need more evidence, and when might it stop a good idea?\""
+        }
+      ]
     },
     {
       "n": 11,
@@ -461,8 +1022,63 @@
           "do": "Your child starts a poster titled 'How electricity reaches our home', with a drawn energy chain from the source to the fan in their room, and three tips to save electricity. They can finish colouring it later. Put it up near the main switchboard."
         }
       ],
-      "need": ["Learner's Book page 47", "your latest electricity bill", "chart paper and colour pens", "phone or computer to look up your electricity company (with an adult)"],
-      "prep": [{"task": "Find the latest electricity bill and, if possible, arrange a call with someone who works in power or has rooftop solar", "when": "2 days before"}]
+      "need": [
+        "Learner's Book page 47",
+        "your latest electricity bill",
+        "chart paper and colour pens",
+        "phone or computer to look up your electricity company (with an adult)"
+      ],
+      "prep": [
+        {
+          "task": "Find the latest electricity bill and, if possible, arrange a call with someone who works in power or has rooftop solar",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 47",
+      "book": "The book has a project on how the electricity that reaches your home is made.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What source of energy is used to make our electricity? How does the energy change?\"",
+          "why": "Your child follows the energy chain. Coal: stored energy → heat → steam → turning turbine → electrical. Solar panel: light → electrical. Dam: moving water → turbine → electrical.",
+          "good": "A chain with a source and each change."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child reads the family's electricity bill and finds out where the power comes from and how it reaches home."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What steps does electricity take from the power station to our fan?\"",
+          "why": "Your child learns the path: power station, high-voltage pylons, substation, poles or underground cables, meter, switchboard.",
+          "good": "Pylons, substation, poles, meter, switchboard."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does making electricity help and how does it harm the environment? What can our family do?\"",
+          "why": "Your child weighs both sides. Electricity runs lights, hospitals and farm pumps. Burning coal dirties the air and adds carbon dioxide that warms the Earth, mining digs up forests, big dams flood villages and forests, and solar parks use lots of land. In India most electricity still comes from coal, with a growing share from the Sun (Bhadla in Rajasthan), wind, dams and nuclear power.",
+          "open": true,
+          "next": "Check the bill: if we save 10 units a month, how much money do we save?"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make the poster",
+          "mins": 8,
+          "need": "Paper and colours",
+          "why": "Your child turns what they have learned into something the family can use.",
+          "steps": [
+            "Title it How electricity reaches our home.",
+            "Draw an energy chain from the source to the fan in their room.",
+            "Add three tips to save electricity, such as switching off fans and lights when leaving, using LED bulbs and drying clothes in the sun. Put it up near the main switchboard."
+          ]
+        }
+      ]
     },
     {
       "n": 12,
@@ -495,8 +1111,68 @@
           "do": "Your child is the teacher. In 6 minutes, using the firki, the spoon, the spiral, the bouncing ball and the food chain paper chain, they teach you: what energy is and its forms; one transfer and one change, with energy chains; why energy is never used up; and a food chain with producer and consumers. Ask two 'student' questions: 'When the fan is switched off and stops, where did its movement energy go?' and 'Where did the energy in your breakfast roti first come from?' (The Sun.)"
         }
       ],
-      "need": ["Learner's Book page 48", "Worksheet ws3", "the firki, spoon, spiral, ball and paper chain from earlier days"],
-      "prep": [{"task": "Print or copy Worksheet ws3", "when": "night before"}]
+      "need": [
+        "Learner's Book page 48",
+        "Worksheet ws3",
+        "the firki, spoon, spiral, ball and paper chain from earlier days"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws3",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 48",
+      "book": "The book ends with Check your progress questions on matching words, energy changes in pictures and food chains.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What energy changes happen in a girl playing a stringed instrument, a phone, and a hot-air balloon?\"",
+          "why": "Your child applies energy ideas to new pictures.",
+          "good": "Instrument: movement → sound. Phone: stored electrical → light and sound. Balloon: heat warms the air, which rises and lifts the balloon."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When the fan is switched off and stops, where did its movement energy go?\"",
+          "why": "Your child uses the idea that energy is never destroyed.",
+          "good": "\"Into the air and the fan as sound and heat.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the energy in your breakfast roti first come from?\"",
+          "why": "Your child follows food energy back to its start.",
+          "good": "\"From the Sun, through the wheat.\"",
+          "next": "Make a chain: Sun → wheat → roti → me."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "The pinwheel, spoon, spiral, bouncing ball and paper chain",
+          "why": "Teaching someone else is the best way to make ideas stay.",
+          "steps": [
+            "Your child is the teacher for about 6 minutes.",
+            "They teach what energy is and its forms, one transfer and one change as energy chains, why energy is never used up, and a food chain with a producer and consumers."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Heat was once thought to be a fluid, and Mayer and Rumford each saw something that did not fit. What is something you have noticed that did not fit what people say?\"",
+          "why": "Your child sees that science often moves forward when someone notices a thing that does not fit.",
+          "open": true,
+          "next": "Do not give an answer. Let them describe something they noticed."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -506,22 +1182,124 @@
       "title": "Energy around us and energy transfers",
       "day": 5,
       "sections": [
-        ["A. Forms of energy", [
-          {"t": "match", "p": "Match each thing to the main form of energy it gives out.", "pairs": [["The Sun", "Light and heat"], ["A ringing temple bell", "Sound"], ["A spinning top", "Movement"], ["A hot iron", "Heat"]]},
-          {"t": "fill", "p": "Energy is anything that can cause ____ or carry out an action.", "a": ["movement", "motion"]},
-          {"t": "mcq", "p": "Where do we get our energy from?", "opts": ["From sleeping", "From the food we eat", "From the air only", "From water only"], "a": 1}
-        ]],
-        ["B. Transfers and energy chains", [
-          {"t": "fill", "p": "When energy moves from one object to another we call it an energy ____.", "a": ["transfer"]},
-          {"t": "write", "p": "Write an energy chain for hot dal making a steel bowl warm.", "lines": 2},
-          {"t": "mcq", "p": "A cup of hot chai left on the table goes cold. What happened to the heat energy?", "opts": ["It was used up", "It was destroyed", "It moved into the cup and the surrounding air", "It turned into chai"], "a": 2},
-          {"t": "table", "p": "Fill in the table.", "cols": ["Picture", "Type of energy transferred", "Comes from", "Transferred to"], "rows": 3, "prefill": ["Batsman hits a ball", "Gas flame heats a pan", "Whistle of pressure cooker"]}
-        ]],
-        ["C. Fair test", [
-          {"t": "mcq", "p": "In the spoon test, which thing should we CHANGE?", "opts": ["The amount of hot water", "The material of the spoon", "The size of the bead", "Everything"], "a": 1},
-          {"t": "write", "p": "Name two things we kept the same in the spoon test, and say why.", "lines": 3},
-          {"t": "fill", "p": "A ____ is what you found out in an investigation.", "a": ["conclusion"]}
-        ]]
+        [
+          "A. Forms of energy",
+          [
+            {
+              "t": "match",
+              "p": "Match each thing to the main form of energy it gives out.",
+              "pairs": [
+                [
+                  "The Sun",
+                  "Light and heat"
+                ],
+                [
+                  "A ringing temple bell",
+                  "Sound"
+                ],
+                [
+                  "A spinning top",
+                  "Movement"
+                ],
+                [
+                  "A hot iron",
+                  "Heat"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Energy is anything that can cause ____ or carry out an action.",
+              "a": [
+                "movement",
+                "motion"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Where do we get our energy from?",
+              "opts": [
+                "From sleeping",
+                "From the food we eat",
+                "From the air only",
+                "From water only"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Transfers and energy chains",
+          [
+            {
+              "t": "fill",
+              "p": "When energy moves from one object to another we call it an energy ____.",
+              "a": [
+                "transfer"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write an energy chain for hot dal making a steel bowl warm.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A cup of hot chai left on the table goes cold. What happened to the heat energy?",
+              "opts": [
+                "It was used up",
+                "It was destroyed",
+                "It moved into the cup and the surrounding air",
+                "It turned into chai"
+              ],
+              "a": 2
+            },
+            {
+              "t": "table",
+              "p": "Fill in the table.",
+              "cols": [
+                "Picture",
+                "Type of energy transferred",
+                "Comes from",
+                "Transferred to"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Batsman hits a ball",
+                "Gas flame heats a pan",
+                "Whistle of pressure cooker"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Fair test",
+          [
+            {
+              "t": "mcq",
+              "p": "In the spoon test, which thing should we CHANGE?",
+              "opts": [
+                "The amount of hot water",
+                "The material of the spoon",
+                "The size of the bead",
+                "Everything"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Name two things we kept the same in the spoon test, and say why.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "A ____ is what you found out in an investigation.",
+              "a": [
+                "conclusion"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -530,19 +1308,90 @@
       "title": "Changes, wasted energy and new cases",
       "day": 8,
       "sections": [
-        ["A. Energy changes in appliances", [
-          {"t": "table", "p": "For each appliance, write the useful energy and the wasted energy.", "cols": ["Appliance", "Energy in", "Useful energy out", "Wasted energy out"], "rows": 4, "prefill": ["Mixer-grinder", "Ceiling fan", "Television", "Phone charger"]},
-          {"t": "mcq", "p": "An old filament bulb gets very hot. An LED bulb is only slightly warm. Which is better at changing electrical energy into light?", "opts": ["The filament bulb", "The LED bulb", "They are the same", "Neither gives light"], "a": 1}
-        ]],
-        ["B. Where did it go?", [
-          {"t": "write", "p": "Priya spins a top. After a while it slows and falls. She says 'Its energy is finished.' Is she right? Where did the energy go?", "lines": 3},
-          {"t": "sort", "p": "Sort these into energy transfer (energy moves, same form) or energy change (energy becomes a different form).", "items": ["Hot water warms a spoon", "A fan turns when switched on", "Sunlight warms your arm", "A drum makes a sound when hit", "A solar panel lights a lamp", "Rubbing hands makes them warm"], "cats": ["Transfer", "Change"]}
-        ]],
-        ["C. Plan a fair test", [
-          {"t": "write", "p": "Kabir thinks a steel tumbler of hot water cools faster than a clay kulhad of hot water. Write the question he should test.", "lines": 2},
-          {"t": "table", "p": "Plan his fair test.", "cols": ["What I will change", "What I will keep the same", "What I will measure"], "rows": 1},
-          {"t": "write", "p": "Name one danger in his test and how to stay safe.", "lines": 2}
-        ]]
+        [
+          "A. Energy changes in appliances",
+          [
+            {
+              "t": "table",
+              "p": "For each appliance, write the useful energy and the wasted energy.",
+              "cols": [
+                "Appliance",
+                "Energy in",
+                "Useful energy out",
+                "Wasted energy out"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Mixer-grinder",
+                "Ceiling fan",
+                "Television",
+                "Phone charger"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "An old filament bulb gets very hot. An LED bulb is only slightly warm. Which is better at changing electrical energy into light?",
+              "opts": [
+                "The filament bulb",
+                "The LED bulb",
+                "They are the same",
+                "Neither gives light"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Where did it go?",
+          [
+            {
+              "t": "write",
+              "p": "Priya spins a top. After a while it slows and falls. She says 'Its energy is finished.' Is she right? Where did the energy go?",
+              "lines": 3
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into energy transfer (energy moves, same form) or energy change (energy becomes a different form).",
+              "items": [
+                "Hot water warms a spoon",
+                "A fan turns when switched on",
+                "Sunlight warms your arm",
+                "A drum makes a sound when hit",
+                "A solar panel lights a lamp",
+                "Rubbing hands makes them warm"
+              ],
+              "cats": [
+                "Transfer",
+                "Change"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Plan a fair test",
+          [
+            {
+              "t": "write",
+              "p": "Kabir thinks a steel tumbler of hot water cools faster than a clay kulhad of hot water. Write the question he should test.",
+              "lines": 2
+            },
+            {
+              "t": "table",
+              "p": "Plan his fair test.",
+              "cols": [
+                "What I will change",
+                "What I will keep the same",
+                "What I will measure"
+              ],
+              "rows": 1
+            },
+            {
+              "t": "write",
+              "p": "Name one danger in his test and how to stay safe.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -551,19 +1400,62 @@
       "title": "Energy puzzles and comparing ideas",
       "day": 12,
       "sections": [
-        ["A. Food chain puzzles", [
-          {"t": "write", "p": "Put these in order to make a food chain and draw the arrows: snake, grass, eagle, grasshopper, frog.", "lines": 2},
-          {"t": "write", "p": "In a pond, fish eat water insects and water insects eat algae. All the fish are caught. What might happen to the insects and then to the algae? Explain.", "lines": 4},
-          {"t": "mcq", "p": "Why are there fewer tigers than deer in a forest?", "opts": ["Tigers are lazy", "Most of the energy in a deer is used for living and lost as heat, so little passes on to tigers", "Deer eat tigers", "Tigers don't need energy"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if energy could be destroyed? What would happen to the Sun's energy reaching Earth over millions of years? Would there still be food chains?", "lines": 4},
-          {"t": "write", "p": "Trace the energy in a bowl of curd all the way back to where it started. Use at least four arrows.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Scientists once thought heat was an invisible fluid stored inside things. When you rub two things together, they keep getting warmer for as long as you rub. How does this argue against the fluid idea?", "lines": 3},
-          {"t": "write", "p": "Sometimes a new idea in science is ignored or laughed at at first. Why might that happen, and what can make other scientists take it seriously?", "lines": 4}
-        ]]
+        [
+          "A. Food chain puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Put these in order to make a food chain and draw the arrows: snake, grass, eagle, grasshopper, frog.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "In a pond, fish eat water insects and water insects eat algae. All the fish are caught. What might happen to the insects and then to the algae? Explain.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Why are there fewer tigers than deer in a forest?",
+              "opts": [
+                "Tigers are lazy",
+                "Most of the energy in a deer is used for living and lost as heat, so little passes on to tigers",
+                "Deer eat tigers",
+                "Tigers don't need energy"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if energy could be destroyed? What would happen to the Sun's energy reaching Earth over millions of years? Would there still be food chains?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Trace the energy in a bowl of curd all the way back to where it started. Use at least four arrows.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Scientists once thought heat was an invisible fluid stored inside things. When you rub two things together, they keep getting warmer for as long as you rub. How does this argue against the fluid idea?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Sometimes a new idea in science is ignored or laughed at at first. Why might that happen, and what can make other scientists take it seriously?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -573,7 +1465,11 @@
       "title": "Flick the ball (Book activity, page 33)",
       "day": 2,
       "question": "What happens to a ball when we give it more energy?",
-      "need": ["a ping-pong ball or a ball of crumpled paper", "a smooth floor or long table", "chalk or bindis to mark positions"],
+      "need": [
+        "a ping-pong ball or a ball of crumpled paper",
+        "a smooth floor or long table",
+        "chalk or bindis to mark positions"
+      ],
       "steps": [
         "Place the ball on a start line.",
         "Flick it gently with one finger and mark where it stops.",
@@ -592,7 +1488,14 @@
       "title": "The falling bead (Book activity, page 36)",
       "day": 3,
       "question": "Can heat energy travel from hot water along a metal spoon?",
-      "need": ["a long steel spoon", "a small bead or black peppercorn", "Vaseline or a little ghee", "a steel tumbler", "just-boiled water (adult pours)", "a timer"],
+      "need": [
+        "a long steel spoon",
+        "a small bead or black peppercorn",
+        "Vaseline or a little ghee",
+        "a steel tumbler",
+        "just-boiled water (adult pours)",
+        "a timer"
+      ],
       "steps": [
         "Put a small dab of Vaseline near the end of the spoon handle and press the bead into it.",
         "The adult pours just-boiled water into the tumbler.",
@@ -611,7 +1514,15 @@
       "title": "Zara's spoon fair test (Book 'Think like a scientist 2', page 37)",
       "day": 4,
       "question": "Does the material of a spoon change how quickly heat travels along it?",
-      "need": ["steel, plastic and wooden spoons of similar length", "3 beads or peppercorns", "Vaseline", "a wide steel bowl", "just-boiled water (adult pours)", "a timer", "paper for a results table"],
+      "need": [
+        "steel, plastic and wooden spoons of similar length",
+        "3 beads or peppercorns",
+        "Vaseline",
+        "a wide steel bowl",
+        "just-boiled water (adult pours)",
+        "a timer",
+        "paper for a results table"
+      ],
       "steps": [
         "Stick a bead to each spoon with the same-sized dab of Vaseline at the same distance from the end.",
         "Stand all three spoons in the empty bowl, beads at the top, leaning evenly on the rim.",
@@ -630,7 +1541,12 @@
       "title": "The spinning spiral (Book activity, page 41)",
       "day": 7,
       "question": "Can heat from a lamp make something move?",
-      "need": ["a paper spiral cut from a 15 cm circle", "thin string", "a pencil", "a lamp with a filament or halogen bulb turned upwards, or a steel vessel of just-boiled water"],
+      "need": [
+        "a paper spiral cut from a 15 cm circle",
+        "thin string",
+        "a pencil",
+        "a lamp with a filament or halogen bulb turned upwards, or a steel vessel of just-boiled water"
+      ],
       "steps": [
         "Make a hole in the centre of the spiral, thread the string through and knot it.",
         "Tie the other end of the string to a pencil.",
@@ -649,7 +1565,11 @@
       "title": "The shrinking bounce",
       "day": 8,
       "question": "If energy is never used up, why does a bouncing ball bounce lower each time?",
-      "need": ["a rubber or tennis ball", "a strip of paper taped to the wall marked every 10 cm up to 1 metre", "a pencil and notebook"],
+      "need": [
+        "a rubber or tennis ball",
+        "a strip of paper taped to the wall marked every 10 cm up to 1 metre",
+        "a pencil and notebook"
+      ],
       "steps": [
         "Hold the ball at the 1-metre mark and let go without pushing.",
         "An adult watches at eye level and calls out the height of the first bounce.",
@@ -669,7 +1589,12 @@
       "title": "Paper firki (pinwheel)",
       "day": 2,
       "mins": 16,
-      "need": ["a 15 cm square of stiff paper", "a pin", "a pencil with an eraser, or a straw", "a table fan"],
+      "need": [
+        "a 15 cm square of stiff paper",
+        "a pin",
+        "a pencil with an eraser, or a straw",
+        "a table fan"
+      ],
       "steps": [
         "Draw both diagonals on the square. Cut along each diagonal from the corner towards the centre, stopping about 2 cm from the centre.",
         "Bend every other corner point into the centre without creasing (four points).",
@@ -684,7 +1609,10 @@
       "title": "Home energy transfer hunt (Book activity, page 38, extended)",
       "day": 5,
       "mins": 12,
-      "need": ["notebook", "red, yellow, blue and green pencils"],
+      "need": [
+        "notebook",
+        "red, yellow, blue and green pencils"
+      ],
       "steps": [
         "Find six energy transfers at home (an adult watches near anything hot or electrical).",
         "For each, write an energy chain with arrows.",
@@ -698,7 +1626,11 @@
       "title": "Food chain paper chain",
       "day": 10,
       "mins": 12,
-      "need": ["paper strips about 2 cm by 20 cm in different colours", "glue or tape", "colour pencils"],
+      "need": [
+        "paper strips about 2 cm by 20 cm in different colours",
+        "glue or tape",
+        "colour pencils"
+      ],
       "steps": [
         "On a yellow strip draw the Sun. On a green strip draw grass.",
         "On more strips draw grasshopper, frog, snake and eagle.",
@@ -713,7 +1645,12 @@
       "title": "How electricity reaches our home (Book project, page 47)",
       "day": 11,
       "mins": 20,
-      "need": ["your electricity bill", "an adult to help search or a person to interview", "notebook", "chart paper and colour pens"],
+      "need": [
+        "your electricity bill",
+        "an adult to help search or a person to interview",
+        "notebook",
+        "chart paper and colour pens"
+      ],
       "steps": [
         "Find the electricity company name, units used and amount on the bill.",
         "Find out the main energy source for your state's electricity.",
@@ -768,12 +1705,33 @@
     }
   ],
   "check": [
-    {"q": "What is energy? Name four forms of energy.", "a": "Energy is anything that can cause movement or carry out an action or change. Forms include movement, heat, light, sound and electrical energy (and energy stored in food and fuels)."},
-    {"q": "What is an energy transfer? Give an example as an energy chain.", "a": "When energy moves from one object to another. Example: hot water → steel spoon → surrounding air, or Sun → clothes on the line."},
-    {"q": "You want to find out which spoon material carries heat fastest. What will you change, what will you keep the same, and what will you measure?", "a": "Change: only the spoon material. Keep the same: spoon length, the bead and the blob of Vaseline holding it, how hot the water is and how much, and when you start the clock. Measure: the time for each bead to fall."},
-    {"q": "Describe the energy changes in a ceiling fan.", "a": "Electrical energy changes into movement energy of the blades (useful), and some changes into sound and heat that go into the surroundings."},
-    {"q": "A cup of hot chai goes cold. Has its energy been used up? Explain.", "a": "No. Energy cannot be used up, made or destroyed. The heat has been transferred from the chai to the cup and into the surrounding air, where it is spread out so thinly that we do not notice it."},
-    {"q": "Why are plants called producers and animals called consumers?", "a": "Plants make their own food using light energy from the Sun. Animals cannot make food; they must eat (consume) plants or other animals to get energy."},
-    {"q": "Draw a food chain with four living things and say what the arrows show.", "a": "For example rice plant → grasshopper → frog → snake. It starts with a producer, and the arrows point from the eaten to the eater, showing the direction in which energy is transferred."}
+    {
+      "q": "What is energy? Name four forms of energy.",
+      "a": "Energy is anything that can cause movement or carry out an action or change. Forms include movement, heat, light, sound and electrical energy (and energy stored in food and fuels)."
+    },
+    {
+      "q": "What is an energy transfer? Give an example as an energy chain.",
+      "a": "When energy moves from one object to another. Example: hot water → steel spoon → surrounding air, or Sun → clothes on the line."
+    },
+    {
+      "q": "You want to find out which spoon material carries heat fastest. What will you change, what will you keep the same, and what will you measure?",
+      "a": "Change: only the spoon material. Keep the same: spoon length, the bead and the blob of Vaseline holding it, how hot the water is and how much, and when you start the clock. Measure: the time for each bead to fall."
+    },
+    {
+      "q": "Describe the energy changes in a ceiling fan.",
+      "a": "Electrical energy changes into movement energy of the blades (useful), and some changes into sound and heat that go into the surroundings."
+    },
+    {
+      "q": "A cup of hot chai goes cold. Has its energy been used up? Explain.",
+      "a": "No. Energy cannot be used up, made or destroyed. The heat has been transferred from the chai to the cup and into the surrounding air, where it is spread out so thinly that we do not notice it."
+    },
+    {
+      "q": "Why are plants called producers and animals called consumers?",
+      "a": "Plants make their own food using light energy from the Sun. Animals cannot make food; they must eat (consume) plants or other animals to get energy."
+    },
+    {
+      "q": "Draw a food chain with four living things and say what the arrows show.",
+      "a": "For example rice plant → grasshopper → frog → snake. It starts with a producer, and the arrows point from the eaten to the eater, showing the direction in which energy is transferred."
+    }
   ]
 }

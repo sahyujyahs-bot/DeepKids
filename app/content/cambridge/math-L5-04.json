@@ -1,684 +1,1027 @@
 {
- "key": "cambridge|math|5|4",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 4,
- "title": "Averages",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 4 'Averages' (pages 49-56)",
- "summary": "Your child collects real data from their own street and kitchen, and learns two ways of saying what is typical: the mode, the value that comes up most, and the median, the value in the middle once the list is in order. They test both with dice, see how each can mislead, and decide which one answers which question. The big ideas: an 'average' is a choice of how to summarise many numbers by one, and different choices can tell different stories about the same data.",
- "goals": [
-  "By the end your child can find the mode of a set of numbers or things, including a set with two modes.",
-  "By the end your child can find the median of an odd-sized set by putting the values in order and taking the middle one.",
-  "By the end your child can say which of the mode or the median describes a set of data better for a given question, and explain why.",
-  "By the end your child can collect their own data, record it in order and report its mode and median.",
-  "By the end your child can say that an average hides some information, such as how spread out the numbers are."
- ],
- "words": [
-  [
-   "average",
-   "one number chosen to describe what is typical in a set of data"
+  "key": "cambridge|math|5|4",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 4,
+  "title": "Averages",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 4 'Averages' (pages 49-56)",
+  "summary": "The book teaches two ways to say what is typical: the mode (the value that comes up most) and the median (the middle value once the list is in order). Children collect their own data, test both with dice, and decide which one suits which question.",
+  "goals": [
+    "By the end your child can find the mode of a set of numbers or things, including a set with two modes.",
+    "By the end your child can find the median of an odd-sized set by putting the values in order and taking the middle one.",
+    "By the end your child can say which of the mode or the median describes a set of data better for a given question, and explain why.",
+    "By the end your child can collect their own data, record it in order and report its mode and median.",
+    "By the end your child can say that an average hides some information, such as how spread out the numbers are."
   ],
-  [
-   "data",
-   "facts or numbers collected to find something out"
+  "words": [
+    [
+      "average",
+      "one number chosen to describe what is typical in a set of data"
+    ],
+    [
+      "data",
+      "facts or numbers collected to find something out"
+    ],
+    [
+      "mode",
+      "the value that occurs most often in a set"
+    ],
+    [
+      "median",
+      "the middle value when the numbers are in order from smallest to largest"
+    ],
+    [
+      "set",
+      "a collection of numbers or things taken together"
+    ],
+    [
+      "typical",
+      "ordinary or what you would expect"
+    ],
+    [
+      "order",
+      "to arrange from smallest to greatest"
+    ],
+    [
+      "frequency",
+      "how many times a value occurs"
+    ]
   ],
-  [
-   "mode",
-   "the value that occurs most often in a set"
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "What is typical?",
+      "goal": "Open with the question 'what is a typical number?' and start collecting real data (pages 49-50).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "The middle pencil",
+          "mins": 8,
+          "do": "Put five pencils of different lengths in a jumble. Ask your child to put them in a line from shortest to longest and point to the one 'in the middle'. Ask 'How do you know it is the middle one?' Good answer: 'two are shorter and two are longer'. Say 'Today we begin to ask what is typical, and the middle is one answer.'"
+        },
+        {
+          "kind": "do",
+          "title": "Getting started (pages 49-50)",
+          "mins": 15,
+          "do": "Let your child try questions 1 to 4 on pages 49 and 50 aloud. q1: which pencil is in the middle? q2: put the numbers in order (3, 7, 9, 4, 1, 5, 8 becomes 1, 3, 4, 5, 7, 8, 9; and 14, 401, 114, 414, 41, 144, 104 becomes 14, 41, 104, 114, 144, 401, 414). q3: which shape is most likely to be taken from the bag? (the one with most copies). q4: which number appears most often in the set of numbers on page 50? Do not teach; note which parts need help."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our street's data (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1: ask 11 families you know (neighbours, relatives, friends on the phone) how many people live in their home, and record the numbers. You will use this data on the next days. Ask 'What do you think the typical home looks like?' and write the guess.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Seed packets (page 50)",
+          "mins": 7,
+          "do": "Read the end of page 50 about seed packets that tell the 'average height' of the flowers. Ask 'Which packet do you think holds the tall flowers?' Good answer: 'the one that says 3 m'. Ask 'Does it mean every flower will be exactly 3 m?' (No.) Say 'An average is one number that stands for many.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 49-50",
+        "5 pencils of different lengths",
+        "paper and pencil",
+        "a phone to call neighbours if you wish"
+      ],
+      "prep": [
+        {
+          "task": "Think of 11 families to ask about how many people live in their home",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 49–50",
+      "book": "The book asks what a typical number is and gets your child ordering numbers and spotting the most common one.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The middle pencil",
+          "mins": 8,
+          "need": "Five pencils of different lengths",
+          "why": "Your child sees that the middle is found by putting things in order first.",
+          "steps": [
+            "Jumble five pencils.",
+            "Ask your child to line them up from shortest to longest and point to the middle one.",
+            "Ask: \"How do you know it is the middle one?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know it is the middle one?\"",
+          "why": "Your child explains the middle in their own words: as many on one side as on the other.",
+          "good": "\"Two are shorter and two are longer.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child collects real numbers from people they know, and uses them again later in this chapter."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you think a typical home looks like? How many people live in it?\"",
+          "why": "Your child makes a guess before collecting data, so they can test it later.",
+          "when": "Before you add up the answers. Write the guess down.",
+          "next": "Keep the guess for Part 5."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A seed packet says the flowers grow 3 m tall on average. Will every flower be exactly 3 m? What does the 3 m mean?\"",
+          "why": "Your child learns that an average is one number standing for many different ones, so no single flower needs to match it.",
+          "good": "\"No. Some are shorter and some taller.\"",
+          "next": "Say: an average is one number that stands for many."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The mode: what comes up most",
+      "goal": "Learn that the mode is the most frequent value and find it in several sets (pages 51-52).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Film scores (page 51)",
+          "mins": 8,
+          "do": "Read page 51: a film's average score is 6 out of 10, but not everyone gave 6. Ask 'Would you watch the film? What do you want to know besides the 6?' Good answers: 'how many people gave it a 1 or a 10', 'who said it'. Say 'An average gives you the picture in one number, but it hides the rest.'"
+        },
+        {
+          "kind": "do",
+          "title": "Mode of your data and the Tip (page 52)",
+          "mins": 12,
+          "do": "Read the Tip on page 52: the value that occurs most often is the mode; the cat, cat, mouse, rabbit example gives 'cat'. Then turn to your own data from Activity a1: tally the household sizes. Ask 'Which number appears most often? That is the mode.' Ask 'Could there be two modes?' Say 'Yes: if two values tie, both are modes.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 4.1 questions 1 and 2 (page 52)",
+          "mins": 15,
+          "do": "Let your child do q1: find the mode of the sets a, b, c, d on page 52. Look for 'I tallied' or 'I crossed out matching pairs'. Check q1d: if two values tie, say both. q2: bunches of bananas 6, 4, 5, 6, 7, 4, 4, 5, 6, 5, 7, 5. Tally: 4 comes 3 times, 5 comes 4 times, 6 comes 3 times, 7 comes 2 times; so the mode is 5. If your child miscounts, ask them to cross out each value as they count it."
+        },
+        {
+          "kind": "think",
+          "title": "Mode of things that are not numbers",
+          "mins": 10,
+          "do": "Ask your child to find the mode of something that is not a number: the favourite fruit of the family (for example mango, banana, mango, guava, mango). Ask 'Can you find a middle fruit?' (No, because fruits cannot be put in order.) Say 'The mode works for words as well as numbers; the median needs an order. That is a big difference between them.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 51-52",
+        "paper and pencil",
+        "data from Activity a1"
+      ],
+      "pages": "Pages 51–52",
+      "book": "The book defines the mode and gives sets of numbers to find it in.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A film's average score is 6 out of 10. Would you watch it? What else would you want to know?\"",
+          "why": "Your child sees that one average number hides things, such as how many people loved it or hated it.",
+          "good": "\"How many gave it a 1 or a 10?\" or \"Who gave the scores?\"",
+          "next": "Say that an average gives one picture and hides the rest."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tally your own data",
+          "mins": 12,
+          "why": "Your child finds the mode of numbers they collected themselves, and learns that two values can tie.",
+          "steps": [
+            "Take the household sizes from the street activity and tally each number.",
+            "Ask: \"Which number appears most often? That is the mode.\"",
+            "Ask: \"Could there be two modes?\" If two values tie, both are modes."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Banana bunches",
+          "mins": 10,
+          "why": "Your child practises tallying to find the mode and learns to avoid miscounting.",
+          "steps": [
+            "Give this set of bananas per bunch: 6, 4, 5, 6, 7, 4, 4, 5, 6, 5, 7, 5.",
+            "Your child tallies each value or crosses out each one as they count it.",
+            "Check: 4 comes 3 times, 5 comes 4 times, 6 comes 3 times, 7 comes 2 times. The mode is 5."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mode of sets, including ties",
+          "mins": 8,
+          "why": "Your child practises finding the mode, including a set where two values tie.",
+          "steps": [
+            "Make up 3 short sets of numbers, one with a tie.",
+            "Your child finds the mode of each.",
+            "If it is a tie, they say both values."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is the favourite fruit in our family: mango, banana, mango, guava, mango? Can you find a middle fruit?\"",
+          "why": "Your child learns that the mode also works for things that are not numbers, but the median needs an order, so fruits have no middle.",
+          "good": "\"Mango is the mode. There is no middle fruit because fruits cannot be put in order.\"",
+          "open": false
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The median: the middle of the line",
+      "goal": "Learn to find the median by putting values in order and crossing out from both ends (pages 52-53).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Worked example 1 (page 52)",
+          "mins": 8,
+          "do": "Read Worked example 1: the heights 133, 137, 134, 131 and 132 cm. First write them in order: 131, 132, 133, 134, 137. Then cross out the first and last, then the next first and last, until one is left: 133. The median is 133 cm. Ask 'Why do you have to put them in order first?' Good answer: 'otherwise the middle of the list is not the middle value'. Do the same with five cards."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment e1: dice sums",
+          "mins": 25,
+          "do": "Do Experiment e1: roll two dice 21 times and add the numbers each time. Find the mode and median of your sums. Predict first.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 4.1 questions 3 and 4 (page 53)",
+          "mins": 12,
+          "do": "Let your child do q3 (sets already in order) and q4 (sets not in order). Answers: q3 a 3, b 8, c 308; q4 a 5, b 13, c 453. For q4 ask them to write the set in order first. If they make a mistake, ask 'Is your list in order? Are all your numbers still there?' Tip: an odd-sized set has exactly one middle value."
+        }
+      ],
+      "need": [
+        "Textbook pages 52-53",
+        "two dice",
+        "paper and pencil"
+      ],
+      "pages": "Pages 52–53",
+      "book": "The book shows how to find the median by putting values in order and crossing out from both ends.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the median with cards",
+          "mins": 8,
+          "need": "Five cards or slips of paper",
+          "why": "Your child learns to find the median by putting the numbers in order first and crossing out from both ends.",
+          "steps": [
+            "Write 133, 137, 134, 131, 132 on five cards.",
+            "Put them in order: 131, 132, 133, 134, 137.",
+            "Take away the smallest and the largest, again and again, until one is left. That is the median: 133."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you have to put the numbers in order first?\"",
+          "why": "Your child understands that the median is the middle value, not the middle of a jumbled list.",
+          "good": "\"Otherwise the middle of the list is not the middle value.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds the mode and median of numbers they made by rolling dice, and tests a prediction."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Medians with mistakes to catch",
+          "mins": 12,
+          "why": "Your child practises writing a set in order before finding the median, and learns to check their own list.",
+          "steps": [
+            "Give sets such as 8, 3, 5, 9, 4 and 450, 453, 449, 460, 455, 440, 453.",
+            "Your child writes each set in order first and finds the middle.",
+            "If it is wrong, ask: \"Is your list in order? Are all your numbers still there?\"",
+            "Notice that a set with an odd number of values has exactly one middle."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In two dice rolls, which sum do you think comes up most? Why?\"",
+          "why": "Your child begins to see that some sums can be made in more ways than others, which prepares them for probability.",
+          "when": "Before rolling, and again after.",
+          "good": "\"7, because there are many ways to make 7.\"",
+          "next": "List the ways to make 7 and 2 together."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Mode or median? Which one fits the question",
+      "goal": "Find both averages together and choose between them (pages 53-54).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Exercise 4.1 questions 5 and 6 (page 53)",
+          "mins": 13,
+          "do": "Let your child do q5: the median mass of the bags, 670 g, 855 g, 1 kg, 722 g, 595 g, 998 g, 789 g. Tip: change 1 kg into 1000 g first. In order: 595, 670, 722, 789, 855, 998, 1000, so the median is 789 g. q6: mode and median of four sets. Answers: a 6 and 5; b 11 and 11; c 3 and 4; d 2 and 3. Ask them to say each in a sentence: 'The mode is ___ and the median is ___.'"
+        },
+        {
+          "kind": "think",
+          "title": "Think like a mathematician: mode 3, median 3 (page 53)",
+          "mins": 12,
+          "do": "Read the problem on page 53: find a set of five numbers with mode 3 and median 3 (for example 1, 2, 3, 3, 4). Ask your child to write two more sets, swap with you and check. Ask 'How do you check the median? How do you check the mode?' Then fill in the two sentences from the book: 'I check that the mode is 3 by ...' and 'I check that the median is 3 by ...'. Ask 'Why is there more than one answer?'"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 7 and 8: which one tells the story? (page 54)",
+          "mins": 15,
+          "do": "q7: a glove shop sells sizes 1, 2, 3, 4, 1, 4, 4, 2, 4. The mode is 4 and the median is 3. The shopkeeper can buy only one size: ask 'Which average should they use?' Good answer: the mode, because 4 is the size that sold most. q8: rainfall 7, 6, 14, 13, 5, 0, 4, 4, 0, 0, 3 mm in 11 months. The mode is 0 and the median is 4. Ask 'Which one describes a typical month better?' Good answer: the median; the mode says 'no rain' but only 3 months had none."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 5,
+          "do": "Start Worksheet 1 (core): do sections A and B as far as you get; finish tomorrow if you need.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 53-54",
+        "paper and pencil",
+        "calculator (optional)",
+        "Worksheet 1"
+      ],
+      "pages": "Pages 53–54",
+      "book": "The book asks your child to find both averages and choose which one answers the question.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Median mass of bags",
+          "mins": 8,
+          "why": "Your child practises finding a median when the units differ, by changing 1 kg into 1000 g first.",
+          "steps": [
+            "Give bag masses: 670 g, 855 g, 1 kg, 722 g, 595 g, 998 g, 789 g.",
+            "Change 1 kg to 1000 g.",
+            "Put them in order and find the middle: 789 g."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say both averages in a sentence",
+          "mins": 6,
+          "why": "Your child learns to say mode and median in words, which helps them understand each one.",
+          "steps": [
+            "Use sets such as 6, 4, 6, 5, 6, 3 and 2, 2, 3, 1, 5.",
+            "Your child finds the mode and median of each.",
+            "They say: \"The mode is ___ and the median is ___.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five numbers with mode 3 and median 3",
+          "mins": 12,
+          "why": "Your child checks both averages in a set they build themselves and sees that there can be many right answers.",
+          "steps": [
+            "Find one set, for example 1, 2, 3, 3, 4.",
+            "Write two more sets, then swap with you and check each other's.",
+            "Ask: \"How do you check the mode? How do you check the median?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A glove shop sold sizes 1, 2, 3, 4, 1, 4, 4, 2, 4. The mode is 4 and the median is 3. The shopkeeper can only buy one size. Which average should they use?\"",
+          "why": "Your child learns that the mode is the right choice when the question is about what sells most.",
+          "good": "\"The mode, because size 4 sold most.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"It rained 7, 6, 14, 13, 5, 0, 4, 4, 0, 0, 3 mm in 11 months. The mode is 0 and the median is 4. Which describes a typical month better?\"",
+          "why": "Your child sees that the mode can mislead: it says no rain, yet only 3 of the 11 months were dry.",
+          "good": "\"The median, because most months had some rain. But the mode is true too: it was dry more often than any other amount.\"",
+          "next": "Ask: could the other answer tell a true story too?",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Everyone does maths: the bees vote",
+      "goal": "See how honeybees choose by the most popular option, and test mode and median on your own data (pages 54).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the swarm decides (Activity a2)",
+          "mins": 20,
+          "do": "Do Activity a2: play the 'nest-site vote' of honeybee scouts with beans and cups, and notice how the choice that gets the most support wins. Say that the bees are not using the mode exactly, but they get to something very like it.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Your own data: mode, median and the guess",
+          "mins": 15,
+          "do": "Take the household-size data from Activity a1. Write the 11 numbers in order and find the median. Find the mode. Compare with your guess from Day 1. Ask 'Which average would you use to say how many people live in a typical home near us? Why?' Now change the biggest number in your list to 20, a very big joint family. Ask 'Does the mode change? Does the median?' (Neither does, as long as the biggest number was already above the middle. The median does not care how big the biggest value is.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: a statistician with a lamp",
+          "mins": 10,
+          "do": "Read Voice v1 aloud, the story of Florence Nightingale and her pictures of numbers. Ask your child the voice's question.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 49-56",
+        "4 cups, 10 beans",
+        "data from Activity a1",
+        "paper, pencil"
+      ],
+      "pages": "Page 54",
+      "book": "The book shows how honeybees choose a home by following the most popular option.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees honeybees choose by what gets the most support, which is close to a mode, and that animals do maths too."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Your own data: mode, median and your guess",
+          "mins": 15,
+          "why": "Your child uses the household numbers they collected to find both averages and compare them with their guess.",
+          "steps": [
+            "Write the 11 household sizes in order and find the median.",
+            "Find the mode.",
+            "Compare both with your guess from earlier.",
+            "Ask: \"Which average would you use to say how many people live in a typical home near us? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we change the biggest number in our list to 20, a very large joint family, does the mode change? Does the median?\"",
+          "why": "Your child learns that the mode and median do not change when one number gets very large, which is why they are useful.",
+          "good": "\"No, neither changes, if the biggest number was already above the middle.\"",
+          "next": "Ask what would happen to the total if we added everything up."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Florence Nightingale showed soldiers' deaths as a picture, not a table. How can the way we show an average change what people believe? What would you choose?\"",
+          "why": "Nightingale (England, 1820 to 1910) is remembered as a nurse, but she was also a pioneer of statistics. In 1858 she used a new coloured diagram to show that more soldiers died of disease than of wounds, and she became the first woman fellow of the Royal Statistical Society. Your child thinks about how the way numbers are shown changes what we believe.",
+          "next": "Do not give an answer. Let them choose and say why.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Check your progress",
+      "goal": "Show what you know and work on real questions (pages 55-56).",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Check your progress questions 1 to 3 (page 55)",
+          "mins": 15,
+          "do": "Let your child do q1 to q3 alone. q1: shoe prices $30, $19.99, $18.50, $18.50, $25.45: the mode is $18.50. q2: ribbon lengths 5, 3, 4, 4, 2, 2, 1 m: in order 1, 2, 2, 3, 4, 4, 5 so the median is 3 m. q3: a mode 106, median 104; b mode 7, median 5; c mode 32, median 30; d mode 2, median 2. Ask them to explain any wrong answer using the cross-out method."
+        },
+        {
+          "kind": "do",
+          "title": "Questions 4 and 5 (page 56)",
+          "mins": 15,
+          "do": "q4: money raised $9, $7, $6, $5, $9; the mode is $9 and the median is $7. Ask 'Which is better for the average amount raised?' Good answer: the median, since only two people raised $9 and the rest raised less. q5: restaurant group sizes 3, 2, 4, 4, 1, 5, 4, 2, 2, 4, 1; the mode is 4 and the median is 3. Ask 'To decide which table size to buy, which is better?' Good answer: the mode, because most groups are of 4. Ask them to explain why in a sentence."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 10,
+          "do": "Do Worksheet 2. Ask your child to explain each written answer aloud first.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: counting a whole country",
+          "mins": 5,
+          "do": "Read Voice v2 aloud, the story of P. C. Mahalanobis, and ask the question.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 55-56",
+        "Worksheet 2",
+        "paper and pencil"
+      ],
+      "pages": "Pages 55–56",
+      "book": "The book checks both averages and asks which one better answers real questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shoes, ribbons and sets",
+          "mins": 15,
+          "why": "Your child tests mode and median alone, and explains any mistake with the cross-out method.",
+          "steps": [
+            "Shoe prices: $30, $19.99, $18.50, $18.50, $25.45. Find the mode.",
+            "Ribbon lengths 5, 3, 4, 4, 2, 2, 1 m. Put them in order and find the median.",
+            "Ask them to explain any wrong answer using the cross-out method."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Five children raised $9, $7, $6, $5 and $9. The mode is $9 and the median is $7. Which is better for the average amount raised?\"",
+          "why": "Your child decides which average is fairer: the mode says $9, but only two children raised that much.",
+          "good": "\"The median is fairer, because most raised less than $9. The mode is true too: more children raised $9 than any other amount.\"",
+          "next": "Ask them to say why in a sentence.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Restaurant groups were 3, 2, 4, 4, 1, 5, 4, 2, 2, 4, 1. The mode is 4 and the median is 3. To decide which table size to buy, which is better?\"",
+          "why": "Your child chooses the average that fits the question: the mode shows the most common group size.",
+          "good": "\"The mode, because most groups are of 4.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When we collect data about a typical family, who answers? Who might not be asked? How could that change the average?\"",
+          "why": "P. C. Mahalanobis (Bengal, 1893 to 1972) founded the Indian Statistical Institute in 1931 and designed the National Sample Survey that began in 1950, asking careful samples instead of everyone. Your child thinks about who gets counted and how that changes the answer.",
+          "next": "Do not give an answer. Let them think of who might be missed.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review both averages and think about what an average leaves out.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 15,
+          "do": "Do Worksheet 3. Say 'convince me' after each answer. There are no tricks, just reasons.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 7,
+          "do": "Ask: 'What is the mode of 2, 3, 3, 5, 3, 9? What is the median? Which would you use to say how many roti a person eats?' Let your child answer with cards or a quick sketch in hand."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child write each set in order before answering. If an answer is wrong ask 'Cross out from both ends. What is left?'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 13,
+          "do": "Ask your child to teach a soft toy: 'What is the mode? What is the median? How do I find each? When would you choose mode and when median?' Then ask the big question: 'If a newspaper says the average family has 4 members, does every family have 4? Who is the average family?' Listen. Say 'There may be no family exactly like that. An average is a made-up summary. Whoever writes it decides which summary to use and what to leave out.'"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "a soft toy",
+        "paper"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review and a chance to teach both averages.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the mode of 2, 3, 3, 5, 3, 9? What is the median?\"",
+          "why": "Your child practises both averages quickly from memory.",
+          "good": "Mode 3, median 3."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which would you use to say how many roti a person eats: mode or median? Why?\"",
+          "why": "Your child chooses the average that fits a real question and explains why.",
+          "good": "Either, with a reason about the most common amount or the middle amount.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it to a soft toy",
+          "mins": 13,
+          "why": "Your child explains both averages in their own words, which shows what they understand.",
+          "steps": [
+            "Your child teaches a soft toy: what is the mode, what is the median, how to find each, and when to choose each.",
+            "If an answer is wrong, ask: \"Cross out from both ends. What is left?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A newspaper says the average family has 4 members. Does every family have 4? Who is the average family?\"",
+          "why": "Your child learns that an average is a made-up summary, and that whoever writes it chooses what to include and what to leave out.",
+          "good": "\"No. There may be no family exactly like that.\"",
+          "next": "Say that whoever writes the average decides which summary to use.",
+          "open": true
+        }
+      ]
+    }
   ],
-  [
-   "median",
-   "the middle value when the numbers are in order from smallest to largest"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Mode and median",
+      "day": 4,
+      "sections": [
+        [
+          "A. Find them",
+          [
+            {
+              "t": "fill",
+              "p": "The mode of 3, 5, 5, 7, 5, 2 is ____.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The median of 2, 9, 4, 7, 5 is ____.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The median of 12, 15, 11, 18, 14 is:",
+              "opts": [
+                "12",
+                "14",
+                "15",
+                "16"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The mode of cat, dog, dog, hen, dog, cat is ____.",
+              "a": [
+                "dog"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "For 4, 6, 6, 7, 9, 9, 6 the mode is ____ and the median is ____.",
+              "a": [
+                "6",
+                "6"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Use them",
+          [
+            {
+              "t": "fill",
+              "p": "For 8, 3, 5, 3, 9, 7, 3 the mode is ____ and the median is ____.",
+              "a": [
+                "3",
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A shop sells shoes of sizes 5, 6, 6, 7, 8, 6, 9. To choose the size to stock most of, use the:",
+              "opts": [
+                "mode",
+                "median",
+                "neither"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which average can you find for words, such as favourite fruits?",
+              "opts": [
+                "mode",
+                "median",
+                "both",
+                "neither"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort each set by what you can find.",
+              "items": [
+                "Favourite colour of 10 friends",
+                "Heights of 7 pupils",
+                "Pet kept at home",
+                "Marks out of 10"
+              ],
+              "cats": [
+                "Mode only",
+                "Mode and median"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why must we put the numbers in order before finding the median?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Which average fits?",
+      "day": 6,
+      "sections": [
+        [
+          "A. Choose and check",
+          [
+            {
+              "t": "mcq",
+              "p": "Monthly rain in mm: 0, 0, 0, 3, 4, 4, 5, 6, 7, 13, 14. The mode is 0 and the median is 4. Which describes a typical month better?",
+              "opts": [
+                "the mode, 0",
+                "the median, 4",
+                "neither"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which set has mode 3 and median 3?",
+              "opts": [
+                "1, 2, 3, 3, 4",
+                "3, 3, 4, 5, 6",
+                "2, 3, 5, 5, 5",
+                "1, 1, 2, 3, 3"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Group sizes at a tea stall: 2, 4, 3, 4, 1, 2, 4, 5, 4, 3, 2. The mode is ____ and the median is ____.",
+              "a": [
+                "4",
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A stall owner wants to know which size of table to put most of. Group sizes are 2, 4, 3, 4, 1, 2, 4, 5, 4, 3, 2. Which average should they use?",
+              "opts": [
+                "the mode",
+                "the median",
+                "either one is the same"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "fill",
+              "p": "In a sorted list of 15 numbers, the median is the ____th number.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The ages of five people in a flat are 7, 8, 9, 10 and 60. The median age is ____.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In the flat, what would the 60 do to the median if it became 90? What does that tell you about the median?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Convince me",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "Seven numbers are in order. The median is 10. The 4th number is ____.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which set has a mode of 2 and a median of 5?",
+              "opts": [
+                "2, 2, 5, 8, 9",
+                "2, 5, 5, 8, 9",
+                "1, 2, 5, 6, 8",
+                "2, 3, 5, 5, 7"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "The numbers 3, 8, x, 5, 8 have median 5 and mode 8. Which number could x be?",
+              "opts": [
+                "1",
+                "6",
+                "9",
+                "10"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which statement is true?",
+              "opts": [
+                "The median of an odd-sized set is always one of the numbers in the set",
+                "A set always has exactly one mode",
+                "The median is the middle number as the list is first written",
+                "The mode is always the biggest number"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Can five whole numbers have a median of 5, a mode of 6 and a largest number of 9? Convince me.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "B. What is typical?",
+          [
+            {
+              "t": "write",
+              "p": "A batter's scores in 7 matches are 0, 0, 2, 3, 5, 6, 95. The mode is 0 and the median is 3. Which one would you report as the 'usual' score? What would you also tell?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A newspaper writes about 'the average family'. Whose family is left out? Name two kinds of family that do not look like it.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "set",
-   "a collection of numbers or things taken together"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Dice sums",
+      "day": 3,
+      "question": "When we roll two dice and add them, which sum comes up most often?",
+      "need": [
+        "2 dice",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a table with the sums 2 to 12 down the side and room for tally marks.",
+        "Roll both dice 21 times. Each time, add the two numbers and make a tally mark next to the sum.",
+        "Count each row. Which sum has most tally marks? That is the mode.",
+        "Write the 21 sums in order from smallest to biggest. Find the 11th number. That is the median.",
+        "Compare your mode and median with another person's, or with your own second set of 21 rolls.",
+        "Think: why might 7 appear more than 2 or 12?"
+      ],
+      "predict": "Before rolling ask: 'Which sum will come up most often? Will it be 2, 7 or 12? Why?' Write the guess.",
+      "observe": "The sums near the middle, 6, 7 and 8, are usually the most common, and 2 and 12 are rare. With only 21 rolls, the mode may be 6 or 8, not 7, and different people get different modes. The median is usually near 7.",
+      "why": "There are 36 ways two dice can land. A sum of 7 can be made in 6 ways (1+6, 2+5, 3+4, 4+3, 5+2, 6+1), but a sum of 2 can be made in only 1 way (1+1). So 7 is the most likely sum, but each person's rolls vary, which is why the mode of a small set can differ from the true most likely value. You will meet this idea again in the probability unit.",
+      "safety": "",
+      "time": "25 minutes"
+    }
   ],
-  [
-   "typical",
-   "ordinary or what you would expect"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: how many people live in a home?",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "paper and pencil",
+        "a phone or a visit to neighbours"
+      ],
+      "steps": [
+        "Choose 11 homes you know: neighbours, relatives, friends. Ask: how many people live here?",
+        "Write each answer in a list as it comes. Do not put them in order yet.",
+        "Before you look: guess the mode and the median.",
+        "Make a tally chart: how many homes have 1, 2, 3, 4, 5 ... people?",
+        "Keep the list for Days 2, 3 and 5."
+      ],
+      "outcome": "A real set of data, collected by your child, to use as the example for the rest of the unit."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the swarm decides",
+      "day": 5,
+      "mins": 20,
+      "need": [
+        "4 cups labelled A, B, C and D (the nest sites)",
+        "10 beans (the scouts)",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Read: when a honeybee colony outgrows its home, about half the bees leave with the old queen and hang in a swarm. Scout bees fly off to look for a new home. When a scout returns she dances to tell the others where her site is. The better her site, the longer she dances.",
+        "Play: each bean is a scout. Round 1: put each bean in one cup at random (roll a dice: 1-2 for A, 3 for B, 4 for C, 5-6 for D).",
+        "Round 2: each scout looks at the cups and, with a coin toss, either keeps her cup or moves to the cup with the most beans.",
+        "Repeat 3 more rounds. Which cup wins? What is the mode of the choices?",
+        "Talk: Thomas Seeley, a biologist who studies honeybees, found that scouts do not vote with a ruler or a boss; the swarm acts when a dozen or so scouts are at one site. This is something like picking the mode. Our game is a simple model, not what the bees do exactly."
+      ],
+      "outcome": "A model in which many small choices add up to one decision, like finding the mode, and a first meeting with how another being decides."
+    }
   ],
-  [
-   "order",
-   "to arrange from smallest to greatest"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820 to 1910), England",
+      "idea": "Florence Nightingale is remembered as a nurse, but she was also a pioneer of statistics. After the Crimean War she collected hospital numbers and found that many more British soldiers died of disease than of wounds. In 1858 she used a new kind of coloured diagram, the polar area diagram, to show this clearly to officials who did not read tables. The same year she became the first woman to be a fellow of the Royal Statistical Society.",
+      "then": "Officials found it easier to read a picture than pages of figures. Her work helped lead to changes in hospitals and army camps. Some historians point out that the fall in deaths was also helped by sanitary changes made by others, so credit is shared.",
+      "now": "She is honoured for showing how a picture of data can change minds. Today we use graphs in the same way.",
+      "status": "accepted",
+      "ask": "Nightingale chose the way to show the numbers: a picture, not a table. How can the way we show an average change what people believe? What would you choose?",
+      "day": 5
+    },
+    {
+      "id": "v2",
+      "who": "Prasanta Chandra Mahalanobis (1893 to 1972), Bengal, India",
+      "idea": "Mahalanobis founded the Indian Statistical Institute in Kolkata in 1931. He believed a country can learn about millions of people by asking carefully chosen samples, not everyone. He designed large sample surveys of crops and households, and the National Sample Survey that began in 1950, which helped India plan after independence.",
+      "then": "Many people doubted that a small sample could speak for a very large and varied country. Surveys had to be planned to reach villages, women and poor households, not only the people easiest to ask.",
+      "now": "Sample surveys are used all over the world, and the Mahalanobis name is on a distance used in data analysis. Statisticians still argue about whose voices survey samples hear and whose they miss.",
+      "status": "accepted",
+      "ask": "When we collect data about 'a typical family', who answers? Who might not be asked? How could that change the average?",
+      "day": 6
+    }
   ],
-  [
-   "frequency",
-   "how many times a value occurs"
+  "check": [
+    {
+      "q": "What is the mode of 4, 7, 4, 9, 4, 7?",
+      "a": "4, because it occurs three times."
+    },
+    {
+      "q": "What is the median of 9, 3, 7, 1, 5?",
+      "a": "5. In order the numbers are 1, 3, 5, 7, 9 and 5 is in the middle."
+    },
+    {
+      "q": "Why do you put the numbers in order before finding the median?",
+      "a": "The median is the middle value of the ordered list. In an unordered list the middle number is just chance."
+    },
+    {
+      "q": "Can a set have two modes? Give an example.",
+      "a": "Yes. In 2, 2, 5, 5, 7 both 2 and 5 occur most often."
+    },
+    {
+      "q": "A shop wants to stock one size of shoe. Should it use the mode or the median? Why?",
+      "a": "The mode: it is the size most customers wear."
+    },
+    {
+      "q": "Rain in 11 months was mostly 0 mm, but a few months were very wet. Which average is more fair, mode or median?",
+      "a": "The median usually. The mode can be 0 even when most months had some rain."
+    },
+    {
+      "q": "Can you find the median of favourite colours? Why or why not?",
+      "a": "No, colours cannot be put in order. You can only find the mode."
+    }
   ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "What is typical?",
-   "goal": "Open with the question 'what is a typical number?' and start collecting real data (pages 49-50).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "The middle pencil",
-     "mins": 8,
-     "do": "Put five pencils of different lengths in a jumble. Ask your child to put them in a line from shortest to longest and point to the one 'in the middle'. Ask 'How do you know it is the middle one?' Good answer: 'two are shorter and two are longer'. Say 'Today we begin to ask what is typical, and the middle is one answer.'"
-    },
-    {
-     "kind": "do",
-     "title": "Getting started (pages 49-50)",
-     "mins": 15,
-     "do": "Let your child try questions 1 to 4 on pages 49 and 50 aloud. q1: which pencil is in the middle? q2: put the numbers in order (3, 7, 9, 4, 1, 5, 8 becomes 1, 3, 4, 5, 7, 8, 9; and 14, 401, 114, 414, 41, 144, 104 becomes 14, 41, 104, 114, 144, 401, 414). q3: which shape is most likely to be taken from the bag? (the one with most copies). q4: which number appears most often in the set of numbers on page 50? Do not teach; note which parts need help."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: our street's data (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1: ask 11 families you know (neighbours, relatives, friends on the phone) how many people live in their home, and record the numbers. You will use this data on the next days. Ask 'What do you think the typical home looks like?' and write the guess.",
-     "ref": "a1"
-    },
-    {
-     "kind": "read",
-     "title": "Seed packets (page 50)",
-     "mins": 7,
-     "do": "Read the end of page 50 about seed packets that tell the 'average height' of the flowers. Ask 'Which packet do you think holds the tall flowers?' Good answer: 'the one that says 3 m'. Ask 'Does it mean every flower will be exactly 3 m?' (No.) Say 'An average is one number that stands for many.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 49-50",
-    "5 pencils of different lengths",
-    "paper and pencil",
-    "a phone to call neighbours if you wish"
-   ],
-   "prep": [
-    {
-     "task": "Think of 11 families to ask about how many people live in their home",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "title": "The mode: what comes up most",
-   "goal": "Learn that the mode is the most frequent value and find it in several sets (pages 51-52).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Film scores (page 51)",
-     "mins": 8,
-     "do": "Read page 51: a film's average score is 6 out of 10, but not everyone gave 6. Ask 'Would you watch the film? What do you want to know besides the 6?' Good answers: 'how many people gave it a 1 or a 10', 'who said it'. Say 'An average gives you the picture in one number, but it hides the rest.'"
-    },
-    {
-     "kind": "do",
-     "title": "Mode of your data and the Tip (page 52)",
-     "mins": 12,
-     "do": "Read the Tip on page 52: the value that occurs most often is the mode; the cat, cat, mouse, rabbit example gives 'cat'. Then turn to your own data from Activity a1: tally the household sizes. Ask 'Which number appears most often? That is the mode.' Ask 'Could there be two modes?' Say 'Yes: if two values tie, both are modes.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 4.1 questions 1 and 2 (page 52)",
-     "mins": 15,
-     "do": "Let your child do q1: find the mode of the sets a, b, c, d on page 52. Look for 'I tallied' or 'I crossed out matching pairs'. Check q1d: if two values tie, say both. q2: bunches of bananas 6, 4, 5, 6, 7, 4, 4, 5, 6, 5, 7, 5. Tally: 4 comes 3 times, 5 comes 4 times, 6 comes 3 times, 7 comes 2 times; so the mode is 5. If your child miscounts, ask them to cross out each value as they count it."
-    },
-    {
-     "kind": "think",
-     "title": "Mode of things that are not numbers",
-     "mins": 10,
-     "do": "Ask your child to find the mode of something that is not a number: the favourite fruit of the family (for example mango, banana, mango, guava, mango). Ask 'Can you find a middle fruit?' (No, because fruits cannot be put in order.) Say 'The mode works for words as well as numbers; the median needs an order. That is a big difference between them.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 51-52",
-    "paper and pencil",
-    "data from Activity a1"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "The median: the middle of the line",
-   "goal": "Learn to find the median by putting values in order and crossing out from both ends (pages 52-53).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Worked example 1 (page 52)",
-     "mins": 8,
-     "do": "Read Worked example 1: the heights 133, 137, 134, 131 and 132 cm. First write them in order: 131, 132, 133, 134, 137. Then cross out the first and last, then the next first and last, until one is left: 133. The median is 133 cm. Ask 'Why do you have to put them in order first?' Good answer: 'otherwise the middle of the list is not the middle value'. Do the same with five cards."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment e1: dice sums",
-     "mins": 25,
-     "do": "Do Experiment e1: roll two dice 21 times and add the numbers each time. Find the mode and median of your sums. Predict first.",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 4.1 questions 3 and 4 (page 53)",
-     "mins": 12,
-     "do": "Let your child do q3 (sets already in order) and q4 (sets not in order). Answers: q3 a 3, b 8, c 308; q4 a 5, b 13, c 453. For q4 ask them to write the set in order first. If they make a mistake, ask 'Is your list in order? Are all your numbers still there?' Tip: an odd-sized set has exactly one middle value."
-    }
-   ],
-   "need": [
-    "Textbook pages 52-53",
-    "two dice",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Mode or median? Which one fits the question",
-   "goal": "Find both averages together and choose between them (pages 53-54).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Exercise 4.1 questions 5 and 6 (page 53)",
-     "mins": 13,
-     "do": "Let your child do q5: the median mass of the bags, 670 g, 855 g, 1 kg, 722 g, 595 g, 998 g, 789 g. Tip: change 1 kg into 1000 g first. In order: 595, 670, 722, 789, 855, 998, 1000, so the median is 789 g. q6: mode and median of four sets. Answers: a 6 and 5; b 11 and 11; c 3 and 4; d 2 and 3. Ask them to say each in a sentence: 'The mode is ___ and the median is ___.'"
-    },
-    {
-     "kind": "think",
-     "title": "Think like a mathematician: mode 3, median 3 (page 53)",
-     "mins": 12,
-     "do": "Read the problem on page 53: find a set of five numbers with mode 3 and median 3 (for example 1, 2, 3, 3, 4). Ask your child to write two more sets, swap with you and check. Ask 'How do you check the median? How do you check the mode?' Then fill in the two sentences from the book: 'I check that the mode is 3 by ...' and 'I check that the median is 3 by ...'. Ask 'Why is there more than one answer?'"
-    },
-    {
-     "kind": "do",
-     "title": "Questions 7 and 8: which one tells the story? (page 54)",
-     "mins": 15,
-     "do": "q7: a glove shop sells sizes 1, 2, 3, 4, 1, 4, 4, 2, 4. The mode is 4 and the median is 3. The shopkeeper can buy only one size: ask 'Which average should they use?' Good answer: the mode, because 4 is the size that sold most. q8: rainfall 7, 6, 14, 13, 5, 0, 4, 4, 0, 0, 3 mm in 11 months. The mode is 0 and the median is 4. Ask 'Which one describes a typical month better?' Good answer: the median; the mode says 'no rain' but only 3 months had none."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 5,
-     "do": "Start Worksheet 1 (core): do sections A and B as far as you get; finish tomorrow if you need.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 53-54",
-    "paper and pencil",
-    "calculator (optional)",
-    "Worksheet 1"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Everyone does maths: the bees vote",
-   "goal": "See how honeybees choose by the most popular option, and test mode and median on your own data (pages 54).",
-   "steps": [
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the swarm decides (Activity a2)",
-     "mins": 20,
-     "do": "Do Activity a2: play the 'nest-site vote' of honeybee scouts with beans and cups, and notice how the choice that gets the most support wins. Say that the bees are not using the mode exactly, but they get to something very like it.",
-     "ref": "a2"
-    },
-    {
-     "kind": "do",
-     "title": "Your own data: mode, median and the guess",
-     "mins": 15,
-     "do": "Take the household-size data from Activity a1. Write the 11 numbers in order and find the median. Find the mode. Compare with your guess from Day 1. Ask 'Which average would you use to say how many people live in a typical home near us? Why?' Now change the biggest number in your list to 20, a very big joint family. Ask 'Does the mode change? Does the median?' (Neither does, as long as the biggest number was already above the middle. The median does not care how big the biggest value is.)"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: a statistician with a lamp",
-     "mins": 10,
-     "do": "Read Voice v1 aloud, the story of Florence Nightingale and her pictures of numbers. Ask your child the voice's question.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook pages 49-56",
-    "4 cups, 10 beans",
-    "data from Activity a1",
-    "paper, pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Check your progress",
-   "goal": "Show what you know and work on real questions (pages 55-56).",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Check your progress questions 1 to 3 (page 55)",
-     "mins": 15,
-     "do": "Let your child do q1 to q3 alone. q1: shoe prices $30, $19.99, $18.50, $18.50, $25.45: the mode is $18.50. q2: ribbon lengths 5, 3, 4, 4, 2, 2, 1 m: in order 1, 2, 2, 3, 4, 4, 5 so the median is 3 m. q3: a mode 106, median 104; b mode 7, median 5; c mode 32, median 30; d mode 2, median 2. Ask them to explain any wrong answer using the cross-out method."
-    },
-    {
-     "kind": "do",
-     "title": "Questions 4 and 5 (page 56)",
-     "mins": 15,
-     "do": "q4: money raised $9, $7, $6, $5, $9; the mode is $9 and the median is $7. Ask 'Which is better for the average amount raised?' Good answer: the median, since only two people raised $9 and the rest raised less. q5: restaurant group sizes 3, 2, 4, 4, 1, 5, 4, 2, 2, 4, 1; the mode is 4 and the median is 3. Ask 'To decide which table size to buy, which is better?' Good answer: the mode, because most groups are of 4. Ask them to explain why in a sentence."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 10,
-     "do": "Do Worksheet 2. Ask your child to explain each written answer aloud first.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: counting a whole country",
-     "mins": 5,
-     "do": "Read Voice v2 aloud, the story of P. C. Mahalanobis, and ask the question.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Textbook pages 55-56",
-    "Worksheet 2",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Review and teach it back",
-   "goal": "Review both averages and think about what an average leaves out.",
-   "steps": [
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 15,
-     "do": "Do Worksheet 3. Say 'convince me' after each answer. There are no tricks, just reasons.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 7,
-     "do": "Ask: 'What is the mode of 2, 3, 3, 5, 3, 9? What is the median? Which would you use to say how many roti a person eats?' Let your child answer with cards or a quick sketch in hand."
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Let your child write each set in order before answering. If an answer is wrong ask 'Cross out from both ends. What is left?'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 13,
-     "do": "Ask your child to teach a soft toy: 'What is the mode? What is the median? How do I find each? When would you choose mode and when median?' Then ask the big question: 'If a newspaper says the average family has 4 members, does every family have 4? Who is the average family?' Listen. Say 'There may be no family exactly like that. An average is a made-up summary. Whoever writes it decides which summary to use and what to leave out.'"
-    }
-   ],
-   "need": [
-    "Worksheet 3",
-    "a soft toy",
-    "paper"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Mode and median",
-   "day": 4,
-   "sections": [
-    [
-     "A. Find them",
-     [
-      {
-       "t": "fill",
-       "p": "The mode of 3, 5, 5, 7, 5, 2 is ____.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The median of 2, 9, 4, 7, 5 is ____.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "The median of 12, 15, 11, 18, 14 is:",
-       "opts": [
-        "12",
-        "14",
-        "15",
-        "16"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "The mode of cat, dog, dog, hen, dog, cat is ____.",
-       "a": [
-        "dog"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "For 4, 6, 6, 7, 9, 9, 6 the mode is ____ and the median is ____.",
-       "a": [
-        "6",
-        "6"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Use them",
-     [
-      {
-       "t": "fill",
-       "p": "For 8, 3, 5, 3, 9, 7, 3 the mode is ____ and the median is ____.",
-       "a": [
-        "3",
-        "5"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A shop sells shoes of sizes 5, 6, 6, 7, 8, 6, 9. To choose the size to stock most of, use the:",
-       "opts": [
-        "mode",
-        "median",
-        "neither"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which average can you find for words, such as favourite fruits?",
-       "opts": [
-        "mode",
-        "median",
-        "both",
-        "neither"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Sort each set by what you can find.",
-       "items": [
-        "Favourite colour of 10 friends",
-        "Heights of 7 pupils",
-        "Pet kept at home",
-        "Marks out of 10"
-       ],
-       "cats": [
-        "Mode only",
-        "Mode and median"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why must we put the numbers in order before finding the median?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Which average fits?",
-   "day": 6,
-   "sections": [
-    [
-     "A. Choose and check",
-     [
-      {
-       "t": "mcq",
-       "p": "Monthly rain in mm: 0, 0, 0, 3, 4, 4, 5, 6, 7, 13, 14. The mode is 0 and the median is 4. Which describes a typical month better?",
-       "opts": [
-        "the mode, 0",
-        "the median, 4",
-        "neither"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Which set has mode 3 and median 3?",
-       "opts": [
-        "1, 2, 3, 3, 4",
-        "3, 3, 4, 5, 6",
-        "2, 3, 5, 5, 5",
-        "1, 1, 2, 3, 3"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Group sizes at a tea stall: 2, 4, 3, 4, 1, 2, 4, 5, 4, 3, 2. The mode is ____ and the median is ____.",
-       "a": [
-        "4",
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A stall owner wants to know which size of table to put most of. Group sizes are 2, 4, 3, 4, 1, 2, 4, 5, 4, 3, 2. Which average should they use?",
-       "opts": [
-        "the mode",
-        "the median",
-        "either one is the same"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Think",
-     [
-      {
-       "t": "fill",
-       "p": "In a sorted list of 15 numbers, the median is the ____th number.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The ages of five people in a flat are 7, 8, 9, 10 and 60. The median age is ____.",
-       "a": [
-        "9"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "In the flat, what would the 60 do to the median if it became 90? What does that tell you about the median?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Convince me",
-   "day": 7,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "Seven numbers are in order. The median is 10. The 4th number is ____.",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which set has a mode of 2 and a median of 5?",
-       "opts": [
-        "2, 2, 5, 8, 9",
-        "2, 5, 5, 8, 9",
-        "1, 2, 5, 6, 8",
-        "2, 3, 5, 5, 7"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "The numbers 3, 8, x, 5, 8 have median 5 and mode 8. Which number could x be?",
-       "opts": [
-        "1",
-        "6",
-        "9",
-        "10"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which statement is true?",
-       "opts": [
-        "The median of an odd-sized set is always one of the numbers in the set",
-        "A set always has exactly one mode",
-        "The median is the middle number as the list is first written",
-        "The mode is always the biggest number"
-       ],
-       "a": 0
-      },
-      {
-       "t": "write",
-       "p": "Can five whole numbers have a median of 5, a mode of 6 and a largest number of 9? Convince me.",
-       "lines": 4
-      }
-     ]
-    ],
-    [
-     "B. What is typical?",
-     [
-      {
-       "t": "write",
-       "p": "A batter's scores in 7 matches are 0, 0, 2, 3, 5, 6, 95. The mode is 0 and the median is 3. Which one would you report as the 'usual' score? What would you also tell?",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "A newspaper writes about 'the average family'. Whose family is left out? Name two kinds of family that do not look like it.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Dice sums",
-   "day": 3,
-   "question": "When we roll two dice and add them, which sum comes up most often?",
-   "need": [
-    "2 dice",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make a table with the sums 2 to 12 down the side and room for tally marks.",
-    "Roll both dice 21 times. Each time, add the two numbers and make a tally mark next to the sum.",
-    "Count each row. Which sum has most tally marks? That is the mode.",
-    "Write the 21 sums in order from smallest to biggest. Find the 11th number. That is the median.",
-    "Compare your mode and median with another person's, or with your own second set of 21 rolls.",
-    "Think: why might 7 appear more than 2 or 12?"
-   ],
-   "predict": "Before rolling ask: 'Which sum will come up most often? Will it be 2, 7 or 12? Why?' Write the guess.",
-   "observe": "The sums near the middle, 6, 7 and 8, are usually the most common, and 2 and 12 are rare. With only 21 rolls, the mode may be 6 or 8, not 7, and different people get different modes. The median is usually near 7.",
-   "why": "There are 36 ways two dice can land. A sum of 7 can be made in 6 ways (1+6, 2+5, 3+4, 4+3, 5+2, 6+1), but a sum of 2 can be made in only 1 way (1+1). So 7 is the most likely sum, but each person's rolls vary, which is why the mode of a small set can differ from the true most likely value. You will meet this idea again in the probability unit.",
-   "safety": "",
-   "time": "25 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: how many people live in a home?",
-   "day": 1,
-   "mins": 15,
-   "need": [
-    "paper and pencil",
-    "a phone or a visit to neighbours"
-   ],
-   "steps": [
-    "Choose 11 homes you know: neighbours, relatives, friends. Ask: how many people live here?",
-    "Write each answer in a list as it comes. Do not put them in order yet.",
-    "Before you look: guess the mode and the median.",
-    "Make a tally chart: how many homes have 1, 2, 3, 4, 5 ... people?",
-    "Keep the list for Days 2, 3 and 5."
-   ],
-   "outcome": "A real set of data, collected by your child, to use as the example for the rest of the unit."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: the swarm decides",
-   "day": 5,
-   "mins": 20,
-   "need": [
-    "4 cups labelled A, B, C and D (the nest sites)",
-    "10 beans (the scouts)",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Read: when a honeybee colony outgrows its home, about half the bees leave with the old queen and hang in a swarm. Scout bees fly off to look for a new home. When a scout returns she dances to tell the others where her site is. The better her site, the longer she dances.",
-    "Play: each bean is a scout. Round 1: put each bean in one cup at random (roll a dice: 1-2 for A, 3 for B, 4 for C, 5-6 for D).",
-    "Round 2: each scout looks at the cups and, with a coin toss, either keeps her cup or moves to the cup with the most beans.",
-    "Repeat 3 more rounds. Which cup wins? What is the mode of the choices?",
-    "Talk: Thomas Seeley, a biologist who studies honeybees, found that scouts do not vote with a ruler or a boss; the swarm acts when a dozen or so scouts are at one site. This is something like picking the mode. Our game is a simple model, not what the bees do exactly."
-   ],
-   "outcome": "A model in which many small choices add up to one decision, like finding the mode, and a first meeting with how another being decides."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Florence Nightingale (1820 to 1910), England",
-   "idea": "Florence Nightingale is remembered as a nurse, but she was also a pioneer of statistics. After the Crimean War she collected hospital numbers and found that many more British soldiers died of disease than of wounds. In 1858 she used a new kind of coloured diagram, the polar area diagram, to show this clearly to officials who did not read tables. The same year she became the first woman to be a fellow of the Royal Statistical Society.",
-   "then": "Officials found it easier to read a picture than pages of figures. Her work helped lead to changes in hospitals and army camps. Some historians point out that the fall in deaths was also helped by sanitary changes made by others, so credit is shared.",
-   "now": "She is honoured for showing how a picture of data can change minds. Today we use graphs in the same way.",
-   "status": "accepted",
-   "ask": "Nightingale chose the way to show the numbers: a picture, not a table. How can the way we show an average change what people believe? What would you choose?",
-   "day": 5
-  },
-  {
-   "id": "v2",
-   "who": "Prasanta Chandra Mahalanobis (1893 to 1972), Bengal, India",
-   "idea": "Mahalanobis founded the Indian Statistical Institute in Kolkata in 1931. He believed a country can learn about millions of people by asking carefully chosen samples, not everyone. He designed large sample surveys of crops and households, and the National Sample Survey that began in 1950, which helped India plan after independence.",
-   "then": "Many people doubted that a small sample could speak for a very large and varied country. Surveys had to be planned to reach villages, women and poor households, not only the people easiest to ask.",
-   "now": "Sample surveys are used all over the world, and the Mahalanobis name is on a distance used in data analysis. Statisticians still argue about whose voices survey samples hear and whose they miss.",
-   "status": "accepted",
-   "ask": "When we collect data about 'a typical family', who answers? Who might not be asked? How could that change the average?",
-   "day": 6
-  }
- ],
- "check": [
-  {
-   "q": "What is the mode of 4, 7, 4, 9, 4, 7?",
-   "a": "4, because it occurs three times."
-  },
-  {
-   "q": "What is the median of 9, 3, 7, 1, 5?",
-   "a": "5. In order the numbers are 1, 3, 5, 7, 9 and 5 is in the middle."
-  },
-  {
-   "q": "Why do you put the numbers in order before finding the median?",
-   "a": "The median is the middle value of the ordered list. In an unordered list the middle number is just chance."
-  },
-  {
-   "q": "Can a set have two modes? Give an example.",
-   "a": "Yes. In 2, 2, 5, 5, 7 both 2 and 5 occur most often."
-  },
-  {
-   "q": "A shop wants to stock one size of shoe. Should it use the mode or the median? Why?",
-   "a": "The mode: it is the size most customers wear."
-  },
-  {
-   "q": "Rain in 11 months was mostly 0 mm, but a few months were very wet. Which average is more fair, mode or median?",
-   "a": "The median usually. The mode can be 0 even when most months had some rain."
-  },
-  {
-   "q": "Can you find the median of favourite colours? Why or why not?",
-   "a": "No, colours cannot be put in order. You can only find the mode."
-  }
- ]
 }

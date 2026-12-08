@@ -6,7 +6,7 @@
   "n": 8,
   "title": "How Things are Made",
   "source": "NCERT Our Wondrous World, Class 4, Unit 4 'Things Around Us', Chapter 8 (pages 117–127), Reprint 2026-27",
-  "summary": "Pihu notices that recycling paper can save trees and learns from her mother that paper is made from trees. Your child makes recycled paper from old newspaper and methi seeds, colours it with natural dyes in a fair test, makes a greeting card, compares different kinds of paper and their uses, learns about palm-leaf manuscripts and Braille, and practises the 5Rs of waste management: Refuse, Reduce, Reuse, Repurpose and Recycle.",
+  "summary": "The book shows that paper is made from trees and that old paper can be made into new paper. Your child makes recycled paper from newspaper and methi seeds, colours it with kitchen dyes in a fair test, compares kinds of paper, learns about Braille, and sorts everyday actions into the 5Rs: Refuse, Reduce, Reuse, Repurpose and Recycle.",
   "goals": [
     "By the end your child can explain that most paper is made from plant fibres, usually wood pulp, and describe the steps of making paper by hand and in a mill.",
     "By the end your child can make a sheet of recycled paper from newspaper and say what each step (tearing, soaking, mashing, spreading, drying) does.",
@@ -16,18 +16,54 @@
     "By the end your child can tell how people wrote before paper (palm leaves, birch bark, cloth) and how Braille lets blind people read by touch."
   ],
   "words": [
-    ["fibre", "a very thin thread; paper is a flat mat of millions of tiny plant fibres stuck together"],
-    ["pulp", "a soft, wet mush of fibres made by soaking and mashing wood or old paper"],
-    ["recycle", "to break down a used thing into its material and make something new from it, like old newspaper into new paper"],
-    ["binding material", "something sticky that helps fibres hold together; in our paper, soaked methi seeds do this"],
-    ["dye", "a colouring substance that soaks into a material; natural dyes come from plants, artificial dyes are made in factories"],
-    ["absorb", "to soak up a liquid, the way tissue paper soaks up spilt water"],
-    ["talapatra", "dried palm leaves that people in India wrote on before paper became common"],
-    ["Braille", "a system of raised dots that blind people read by touching them with their fingertips"],
-    ["refuse", "to say no to things that create waste, like a single-use paper cup"],
-    ["reduce", "to use less, for example by writing on both sides of a page"],
-    ["reuse", "to use the same thing again, like a gift bag"],
-    ["repurpose", "to use an old thing in a new way, like an old bottle as a flower vase"]
+    [
+      "fibre",
+      "a very thin thread; paper is a flat mat of millions of tiny plant fibres stuck together"
+    ],
+    [
+      "pulp",
+      "a soft, wet mush of fibres made by soaking and mashing wood or old paper"
+    ],
+    [
+      "recycle",
+      "to break down a used thing into its material and make something new from it, like old newspaper into new paper"
+    ],
+    [
+      "binding material",
+      "something sticky that helps fibres hold together; in our paper, soaked methi seeds do this"
+    ],
+    [
+      "dye",
+      "a colouring substance that soaks into a material; natural dyes come from plants, artificial dyes are made in factories"
+    ],
+    [
+      "absorb",
+      "to soak up a liquid, the way tissue paper soaks up spilt water"
+    ],
+    [
+      "talapatra",
+      "dried palm leaves that people in India wrote on before paper became common"
+    ],
+    [
+      "Braille",
+      "a system of raised dots that blind people read by touching them with their fingertips"
+    ],
+    [
+      "refuse",
+      "to say no to things that create waste, like a single-use paper cup"
+    ],
+    [
+      "reduce",
+      "to use less, for example by writing on both sides of a page"
+    ],
+    [
+      "reuse",
+      "to use the same thing again, like a gift bag"
+    ],
+    [
+      "repurpose",
+      "to use an old thing in a new way, like an old bottle as a flower vase"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,80 @@
           "do": "Ask: 'If paper is a mat of plant fibres, which other plants might give fibres?' Show a cotton ball, a piece of jute (a gunny bag or jute rope) and a coconut husk if you have them. Tell your child that page 122 will tell us that paper can also be made from banana fibre, and that some Indian paper mills use bagasse, the dry crushed stalks left after juice is squeezed from sugarcane. Ask: 'Why might that be good for trees?'"
         }
       ],
-      "need": ["Textbook pages 117–119", "different kinds of paper from around the house", "a magnifying glass if available", "an egg tray or recycled-paper packaging if available", "4 double sheets of old newspaper", "a bucket or large steel vessel", "2 teaspoons methi (fenugreek) seeds", "a cotton ball, jute rope or gunny bag"],
-      "prep": []
+      "need": [
+        "Textbook pages 117–119",
+        "different kinds of paper from around the house",
+        "a magnifying glass if available",
+        "an egg tray or recycled-paper packaging if available",
+        "4 double sheets of old newspaper",
+        "a bucket or large steel vessel",
+        "2 teaspoons methi (fenugreek) seeds",
+        "a cotton ball, jute rope or gunny bag"
+      ],
+      "prep": [],
+      "pages": "Pages 117–119",
+      "book": "Pihu learns that paper is made from trees, and the book starts the recycled-paper experiment.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look around the house. How many different kinds of paper can you find? Which is thinnest, thickest, softest? Which would tear first?\"",
+          "when": "Give 4 minutes to lay them all on the floor.",
+          "why": "Your child notices that paper comes in many kinds with different feel and strength, which prepares them for the paper tests later.",
+          "next": "Ask \"What do you think all of these are made from?\" and write the answer down without correcting it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely at a torn edge",
+          "mins": 10,
+          "need": "Newspaper, tissue, cardboard, a magnifying glass if you have one",
+          "why": "Your child sees with their own eyes that paper is a flat mat of tiny plant fibres.",
+          "steps": [
+            "Tear a strip of newspaper slowly and hold the torn edge up to a window.",
+            "Ask: \"What do you see along the edge?\" (Tiny hairs or threads.) Say these are plant fibres.",
+            "Tear a tissue and a piece of cardboard too, and compare the edges.",
+            "If you have an egg tray or brown recycled packaging, let your child feel it next to a notebook page and say how it is different."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes paper from old paper, so they learn what each step (tearing, soaking, mashing, spreading, drying) does. Tonight they only tear and soak, and the rest comes after."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What will the paper and the methi seeds look and feel like tomorrow morning?\"",
+          "when": "After setting the newspaper and methi to soak.",
+          "why": "Your child makes a prediction and later checks it against what happens.",
+          "next": "Write the guess on a slip and stick it on the bucket."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we use old paper to make new paper, what happens to the trees?\"",
+          "why": "Your child links recycling to saving trees.",
+          "good": "\"Fewer trees need to be cut.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If paper is a mat of plant fibres, which other plants could give us fibres?\"",
+          "when": "Show cotton, jute or coconut husk if you have them.",
+          "why": "Your child learns that paper does not have to come only from trees. Banana fibre and sugarcane stalks (bagasse) are also used in India.",
+          "good": "\"Cotton, jute, banana, grass.\"",
+          "next": "Ask \"Why might using sugarcane waste be good for trees?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A page of your notebook is said to be a mat of plant fibres. How could you check that?\"",
+          "why": "Your child learns to test a claim by looking and trying, instead of just believing it.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -104,8 +212,79 @@
           "do": "Without the book, your child tells you the five steps of making recycled paper in order, using their hands to show each one: collect, tear and soak with methi, mash into pulp, spread and roll out, dry. For each step, ask 'Why?' Good answers: 'Tearing and soaking loosen the fibres', 'Mashing separates them into a mush', 'Methi slime helps them stick', 'Spreading on the net lets the water run out and leaves a thin even layer', 'Drying lets the fibres stick tightly to each other.' Write the five steps on a card with a small drawing beside each."
         }
       ],
-      "need": ["Textbook page 119", "the soaked newspaper and methi from Day 1", "a mixie or a potato masher", "a wide tub", "a frame: photo frame or rulers with mosquito net or an old dupatta, or a steel jali", "2 old cotton cloths or towels", "a rolling pin", "a closed box for leftover pulp"],
-      "prep": [{"task": "Make the netting frame and find two old cloths", "when": "night before"}]
+      "need": [
+        "Textbook page 119",
+        "the soaked newspaper and methi from Day 1",
+        "a mixie or a potato masher",
+        "a wide tub",
+        "a frame: photo frame or rulers with mosquito net or an old dupatta, or a steel jali",
+        "2 old cotton cloths or towels",
+        "a rolling pin",
+        "a closed box for leftover pulp"
+      ],
+      "prep": [
+        {
+          "task": "Make the netting frame and find two old cloths",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 119",
+      "book": "The book gives the steps for pulping, spreading and drying the paper.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Was your guess right? How does the soaked paper feel now? And the methi water?\"",
+          "when": "Looking into the bucket the next morning.",
+          "why": "Your child sees that soaking makes the paper soft and that methi makes the water slimy, which helps the fibres stick.",
+          "good": "\"Soft and floppy. The water is slippery.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we squeeze the water out of the sheets?\"",
+          "when": "While pressing each sheet with the rolling pin.",
+          "why": "Your child understands that pressing brings the fibres close so they stick and dry faster.",
+          "good": "\"So the fibres press together and dry faster.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tell the five steps without the book",
+          "mins": 8,
+          "need": "A card and a pencil",
+          "why": "Your child explains the order of making paper and the reason for each step, which makes it stay in mind.",
+          "steps": [
+            "Your child tells you the steps in order with hand actions: collect, tear and soak with methi, mash into pulp, spread and roll out, dry.",
+            "For each step ask \"Why?\" (Tearing and soaking loosen the fibres. Mashing separates them. Methi slime helps them stick. Spreading on the net lets water run out. Drying lets the fibres stick tightly.)",
+            "Write the five steps on a card with a small drawing beside each."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Cai Lun in China made paper from old rags and fishing nets. How is that like what we did?\"",
+          "why": "Your child connects their own recycling to how paper was first made from waste.",
+          "good": "\"We also used old things to make new paper.\"",
+          "next": "Tell them Cai Lun showed this method to the emperor in 105 CE, but older paper has been found in China, so he probably improved paper rather than invented it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Old books said Cai Lun invented paper. Then older paper was dug up. What kind of evidence changed the story? Should we still remember him?\"",
+          "why": "Your child sees that history changes when new evidence is found, and that a person can still matter even when they were not first.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue both sides."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who first made paper, and where?\"",
+          "why": "The oldest scraps found so far are from China, from before 100 BCE, but paper rots, so the very first sheets may never be found and nobody knows the names of the makers. Your child learns that some questions in history stay open.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 3,
@@ -139,8 +318,83 @@
           "do": "Look for natural colours already in your home: a turmeric stain on a kitchen cloth, haldi in dal, the red of beetroot in a raita, henna on a relative's hands, a block-printed cotton dupatta or bedsheet (some use natural dyes such as indigo, a blue dye from the leaves of the indigo plant). Ask: 'Which colour from our test lasted best when you rubbed it with a wet finger?' Test each dried paper piece with one wet finger rub and add a column to the table: 'Rubs off? yes/no'. Put the strongest-coloured paper on a sunny windowsill and keep one in a drawer, to check on Day 8 which fades."
         }
       ],
-      "need": ["Textbook pages 120–121", "the dry recycled paper (or thick chart paper)", "scissors and ruler", "1 teaspoon each of turmeric, crushed spinach, grated beetroot, henna powder", "a pinch of baking soda in water", "4 small bowls and a paintbrush", "glue for pasting samples"],
-      "prep": [{"task": "Buy a little henna powder, a beetroot and a few spinach leaves", "when": "night before"}]
+      "need": [
+        "Textbook pages 120–121",
+        "the dry recycled paper (or thick chart paper)",
+        "scissors and ruler",
+        "1 teaspoon each of turmeric, crushed spinach, grated beetroot, henna powder",
+        "a pinch of baking soda in water",
+        "4 small bowls and a paintbrush",
+        "glue for pasting samples"
+      ],
+      "prep": [
+        {
+          "task": "Buy a little henna powder, a beetroot and a few spinach leaves",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 120–121",
+      "book": "The book does a natural colour experiment and explains natural and artificial dyes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Is our paper dry?",
+          "mins": 5,
+          "why": "Your child compares their sheet with a notebook page and sees how recycled paper differs.",
+          "steps": [
+            "Peel one dry sheet gently off the cloth.",
+            "Ask: \"Which is thicker? Rougher? Easier to tear? Can you see bits of print?\"",
+            "If the sheets are still damp, do this later and use thick chart paper for the colour test."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child runs a fair test: same paper size and same amount of each dye, so the dye is the only thing that changes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did we use the same size of paper and the same amount of each ingredient?\"",
+          "why": "Your child learns why a fair test changes only one thing.",
+          "good": "\"So only the dye is different.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which colour lasts?",
+          "mins": 10,
+          "why": "Your child tests and records which natural colours rub off or fade.",
+          "steps": [
+            "Rub each dried paper piece once with a wet finger.",
+            "Add a column to the table: Rubs off? yes or no.",
+            "Put the strongest-coloured piece on a sunny windowsill and one in a drawer. Check later which fades."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which plant part did each of our dyes come from?\"",
+          "why": "Your child learns that colours come from leaves, roots and other plant parts.",
+          "good": "Turmeric from an underground stem, spinach from a leaf, beetroot from a root, henna from a leaf."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says natural dyes are safe. Is everything natural safe? How would we decide if a dye is safe?\"",
+          "why": "Many kitchen dyes are safe, but some plants are poisonous, and \"black henna\" sold for tattoos often has a chemical that can burn skin. Your child learns that \"natural\" does not always mean \"safe\", and that we check what is really in a thing.",
+          "good": "\"Find out what is in it and how it has been tested.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do you see natural colours at home? A turmeric stain, beetroot in raita, henna on hands, a block-printed dupatta?\"",
+          "why": "Your child sees that people in India have coloured cloth and food with plants for a very long time. Indigo, for example, is a blue dye from the leaves of the indigo plant.",
+          "next": "Try a pinch of baking soda solution on the turmeric piece and watch it turn reddish-brown."
+        }
+      ]
     },
     {
       "n": 4,
@@ -151,8 +405,8 @@
           "kind": "act",
           "title": "Book Activity 3: A special gift (page 121)",
           "mins": 15,
-          "do": "Read the 'A Special Gift' story on page 121: Pihu gives her mother a greeting card made from recycled paper. Do Activity a1: your child makes a greeting card, a bookmark or a small paper mask from their recycled paper, decorated with the natural colours from Day 3, pressed flowers or leaves, and a message inside. Ask them to choose who it is for and why. Let them present it this evening."
-          ,"ref": "a1"
+          "do": "Read the 'A Special Gift' story on page 121: Pihu gives her mother a greeting card made from recycled paper. Do Activity a1: your child makes a greeting card, a bookmark or a small paper mask from their recycled paper, decorated with the natural colours from Day 3, pressed flowers or leaves, and a message inside. Ask them to choose who it is for and why. Let them present it this evening.",
+          "ref": "a1"
         },
         {
           "kind": "read",
@@ -181,8 +435,78 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 121–122", "the recycled paper sheets and dyed samples", "glue, pressed flowers or leaves, sketch pens", "slips of paper for the Factory Line game", "a dried palm leaf or bhojpatra if available", "an empty cardboard box"],
-      "prep": []
+      "need": [
+        "Textbook pages 121–122",
+        "the recycled paper sheets and dyed samples",
+        "glue, pressed flowers or leaves, sketch pens",
+        "slips of paper for the Factory Line game",
+        "a dried palm leaf or bhojpatra if available",
+        "an empty cardboard box"
+      ],
+      "prep": [],
+      "pages": "Pages 121–122",
+      "book": "The book gives a greeting-card activity, explains how mills make paper from wood pulp, and asks whether we waste paper.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes something useful from their own paper and chooses who it is for."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the mill's steps did we also do? Which did we skip?\"",
+          "when": "After telling the mill steps: strip bark, chip logs, cook to free fibres, wash and bleach, spread on moving mesh, press, dry on hot rollers.",
+          "why": "Your child compares hand-made paper with mill paper.",
+          "good": "We soaked, mashed, spread, pressed and dried. We skipped cutting trees, cooking with chemicals and bleaching.",
+          "next": "Ask \"Why is book paper smoother and whiter?\" (Finer fibres, bleaching, heavy pressing, a coating.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Factory line: put the steps in order",
+          "mins": 8,
+          "need": "Paper slips",
+          "why": "Your child sees the long line of steps for tree paper and the shorter line for recycled paper, and which uses fewer trees.",
+          "steps": [
+            "Write on slips and shuffle: tree grown, tree cut, bark removed, logs chipped, chips cooked into pulp, pulp washed and bleached, pulp spread on wire mesh, water pressed out, paper dried, paper cut and sent to printer.",
+            "Make a second set: old newspaper collected, torn, soaked with methi, mashed, spread on a net, pressed, dried, made into a card.",
+            "Time your child putting each in order, then you try.",
+            "Ask: \"Which line uses fewer trees and less water?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts how much paper the family throws away, so their ideas about waste come from real numbers."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you think we waste paper?\"",
+          "when": "Before starting the paper-waste box.",
+          "why": "Your child makes a guess that they can check later against the box.",
+          "next": "Write their guess down."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People wrote on palm leaves, birch bark and cloth before paper. Why do you think they chose them?\"",
+          "when": "Show a dried palm leaf or bhojpatra if you have one.",
+          "why": "Your child learns that India had writing materials long before paper, such as talapatra (palm leaf).",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A maths book on birch bark, the Bakhshali manuscript, uses a dot for zero. Radiocarbon dating tells when the tree was alive, not when someone wrote on the bark. Why does that matter? What other clues could tell when it was written?\"",
+          "why": "The manuscript was found in 1881 in a village now in Pakistan, and in 2017 Oxford scientists dated three samples to very different ages. Your child learns that a single test can be argued over and that scientists look for more clues.",
+          "open": true,
+          "next": "Do not give an answer. Let them list clues like the writing style, the language and the ink."
+        }
+      ]
     },
     {
       "n": 5,
@@ -216,8 +540,75 @@
           "do": "Read the paragraph at the top of page 124 aloud: tissue paper is used for cleaning because it is very thin, soft and absorbs water; cardboard is thick and hard, so it is used for boxes. Ask: 'Did our tests agree with the book?' Then ask two 'what if' questions: 'What if a notebook were made of tissue paper?' (The ink would spread and it would tear.) 'What if a shoebox were made of newspaper?' (It would collapse.) Look at a piece of corrugated cardboard edge-on and show the wavy middle layer: 'The waves make it stiff and light at the same time, like a bridge.'"
         }
       ],
-      "need": ["Textbook pages 123–124", "writing paper, newspaper, art paper, cardboard, tissue paper, our recycled paper", "glue and scissors", "a ruler, tape, 2 glasses and a tray", "food colour or ink", "a small polythene bag or paper clip", "20 one-rupee coins", "a phone timer"],
-      "prep": []
+      "need": [
+        "Textbook pages 123–124",
+        "writing paper, newspaper, art paper, cardboard, tissue paper, our recycled paper",
+        "glue and scissors",
+        "a ruler, tape, 2 glasses and a tray",
+        "food colour or ink",
+        "a small polythene bag or paper clip",
+        "20 one-rupee coins",
+        "a phone timer"
+      ],
+      "prep": [],
+      "pages": "Pages 123–124",
+      "book": "The book pastes five kinds of paper and writes their uses, and explains why tissue and cardboard suit their jobs.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Types of paper and their uses",
+          "mins": 10,
+          "need": "Writing paper, newspaper, chart paper, cardboard, tissue",
+          "why": "Your child matches each paper to a job and says why it suits that job.",
+          "steps": [
+            "Paste a small piece of each of the five papers into a box and write a use beside it.",
+            "Uses to listen for: writing paper for notebooks, newspaper for printing and wrapping, art paper for drawing, cardboard for boxes, tissue for wiping.",
+            "Ask: \"What about this paper makes it good for that job?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds out which paper soaks up the most water and why tissue is used for wiping and writing paper for writing."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child tests how strong each paper is and finds out whether their own recycled paper is stronger or weaker than newspaper."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What if a notebook were made of tissue paper? What if a shoebox were made of newspaper?\"",
+          "why": "Your child uses what they found in the tests to explain why a paper suits its job.",
+          "good": "\"The ink would spread and it would tear.\" \"It would collapse.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the edge of corrugated cardboard. Why is there a wavy layer in the middle?\"",
+          "why": "Your child sees that the wavy middle makes cardboard stiff and light at the same time, like a bridge."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A newspaper is read for one day and a school notebook is kept for a year. Should both be made from the same kind of fibre?\"",
+          "why": "Your child thinks about what each paper needs to do, for how long, and what it costs.",
+          "open": true,
+          "next": "Ask them to list what each one needs to do first."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A paper bag is better for the Earth than a plastic bag. Always?\"",
+          "why": "For: paper comes from plants and rots in weeks, while thin plastic lasts very long and can choke cows, turtles and birds. Against: a 2011 study for the Environment Agency of England found a paper bag must be used at least three times to do as little harm to the climate as a thin plastic bag used once, and paper bags tear when wet. Your child learns that kind-looking choices need checking.",
+          "open": true,
+          "next": "Do not give an answer. Ask what each side would need to know."
+        }
+      ]
     },
     {
       "n": 6,
@@ -252,8 +643,60 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook page 124", "thick paper or our recycled paper", "a folded towel", "a blunt pencil or empty ballpoint refill", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook page 124",
+        "thick paper or our recycled paper",
+        "a folded towel",
+        "a blunt pencil or empty ballpoint refill",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Page 124",
+      "book": "The book explains Braille for visually challenged readers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must Braille paper be thick and strong?\"",
+          "why": "Your child links a paper's properties to a need: the bumps must keep their shape when touched again and again.",
+          "good": "\"So the bumps do not flatten or tear.\"",
+          "next": "Find Braille on a lift button, medicine strip or currency note and feel it with eyes closed."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child writes their own name in Braille and feels how a blind reader reads."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How long would it take to read a whole book by touch?\"",
+          "why": "Your child starts to understand how much practice blind readers have.",
+          "good": "Blind readers practise until they can read very fast."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the sighted teachers preferred raised normal letters to Braille's dots?\"",
+          "why": "Louis Braille lost his sight at age 3 and made his six-dot system by about age 15. His school did not officially use it until two years after he died. Your child learns that a tool made by the people who use it can be ignored by people who do not.",
+          "open": true,
+          "next": "Tell them India uses Bharati Braille, the same six-dot cells for Hindi, Tamil, Bengali and other languages."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whose opinion should matter most when deciding if a tool for blind people works? How would you test which system reads faster?\"",
+          "why": "Your child thinks about who knows a tool best and how to test it fairly.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -288,8 +731,85 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 124–126", "6–8 sheets of old newspaper", "glue (or flour-and-water paste), scissors, ruler", "a strip of cardboard", "a 250 g packet of dal", "the paper-waste box"],
-      "prep": [{"task": "Make flour paste (2 spoons atta in half a cup of water, heated and stirred until thick) or keep glue ready", "when": "morning"}]
+      "need": [
+        "Textbook pages 124–126",
+        "6–8 sheets of old newspaper",
+        "glue (or flour-and-water paste), scissors, ruler",
+        "a strip of cardboard",
+        "a 250 g packet of dal",
+        "the paper-waste box"
+      ],
+      "prep": [
+        {
+          "task": "Make flour paste (2 spoons atta in half a cup of water, heated and stirred until thick) or keep glue ready",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 124–126",
+      "book": "The book teaches the 5Rs, asks which R each situation is, and shows toys and decorations from old newspaper.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act out the 5Rs",
+          "mins": 10,
+          "why": "Your child gives a home example for each R, so the words mean something real.",
+          "steps": [
+            "Refuse (hand up like stop): say no to things that make waste, such as a plastic bag at the sabzi shop.",
+            "Reduce (hands squeezing together): use both sides of a page.",
+            "Reuse (hands turning a circle): reuse an envelope or a gift bag.",
+            "Repurpose (hands changing shape): an old shirt becomes a dusting cloth.",
+            "Recycle (both hands circling): newspapers go to the raddiwala to become paper again.",
+            "Ask your child for one example of their own for each."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sorts real situations into the 5Rs, including the difference between repurpose and recycle."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between repurpose and recycle?\"",
+          "why": "Your child understands that repurposing uses a thing as it is in a new way, while recycling breaks it down to make something new.",
+          "good": "\"Repurpose keeps the thing. Recycle breaks it into material.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child makes a useful bag and envelope from newspaper and tests how strong it is."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the paper-waste box",
+          "mins": 5,
+          "why": "Your child looks at what the family has thrown away and sees what could have been refused, reduced or reused.",
+          "steps": [
+            "Look in the box: \"What is in it so far?\"",
+            "Ask: \"Which pieces could have been refused, reduced or reused?\"",
+            "Take out clean-sided paper into a rough-paper pile.",
+            "Keep collecting."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If recycling paper is good, why is refusing even better?\"",
+          "why": "Recycling still uses water, energy and collecting. Refusing means no waste is ever made. Your child learns that the 5Rs are in order of how little they lose.",
+          "good": "\"Refuse and reduce come first because then the waste is never made.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Waste pickers and raddiwalas collect our paper. Whose names do you know, and who should be thanked?\"",
+          "why": "Farmers, mill workers, paper makers and waste pickers all handle the fibre in a notebook, but only a brand name is printed on it. Your child thinks about the people whose work is not seen.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -324,8 +844,77 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 122 and 127", "the leftover pulp from Day 2", "flour paste", "a small steel katori and cling film or a damp cloth", "the paper-waste box", "the dyed paper samples from the window and the drawer", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 122 and 127",
+        "the leftover pulp from Day 2",
+        "flour paste",
+        "a small steel katori and cling film or a damp cloth",
+        "the paper-waste box",
+        "the dyed paper samples from the window and the drawer",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Page 127",
+      "book": "The book asks what can be made with paper pulp and asks your child to plan their own 5R steps.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child uses leftover pulp to make a bowl, so the paper they made becomes another useful thing."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can be made from paper pulp? Ask a grandparent for one more idea.\"",
+          "why": "Your child thinks of uses for pulp such as bowls, pen stands, masks, egg trays and lamps.",
+          "next": "Mention that many families now use paper-pulp Ganesh idols that dissolve safely in water instead of plaster of Paris."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort the paper-waste box",
+          "mins": 10,
+          "why": "Your child turns the five days of paper into a count and a chart, and uses it to answer how the family can waste less paper.",
+          "steps": [
+            "Tip out the box and sort into piles: could have refused, could have reduced, could reuse, repurpose or recycle, cannot recycle (used tissues, oily wrappers).",
+            "Count each pile and draw a quick bar chart.",
+            "Answer: \"How can we reduce wastage of paper?\" using the biggest pile.",
+            "Check the dyed paper: did the sunny-window piece fade more than the drawer piece?"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our 5R plan",
+          "mins": 8,
+          "why": "Your child makes one real, checkable promise for each R and sticks it where the family sees it.",
+          "steps": [
+            "Write one step for each R, for example: Refuse, say no to paper napkins and use a cloth one. Reduce, write on both sides of rough pages. Reuse, keep gift bags for the next birthday. Repurpose, make bookmarks from old cards. Recycle, give newspapers to the raddiwala every month.",
+            "Stick the plan on the fridge."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is reading on a screen better for the Earth than reading on paper?\"",
+          "why": "For: a device uses no trees and holds thousands of books. Against: a device is made from mined metals, needs energy, and is usually replaced within a few years, while a paper book can be passed from reader to reader for decades. Studies differ, depending on how many books are read on one device.",
+          "open": true,
+          "next": "Do not give an answer. Ask what you would need to count."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If paper costs trees, water and energy, which sheets you used today were worth that cost?\"",
+          "why": "Your child thinks about what is worth making and what is not, and who gets to decide.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -336,8 +925,8 @@
           "kind": "ws",
           "title": "Challenge worksheet",
           "mins": 15,
-          "do": "Do Worksheet ws3 (challenge). It has puzzles, 'what if' questions and a section comparing views. Your child can answer the write items aloud while you scribe. There is no single right answer for section C; praise reasons that use evidence ('because our recycled paper held fewer coins...')."
-          ,"ref": "ws3"
+          "do": "Do Worksheet ws3 (challenge). It has puzzles, 'what if' questions and a section comparing views. Your child can answer the write items aloud while you scribe. There is no single right answer for section C; praise reasons that use evidence ('because our recycled paper held fewer coins...').",
+          "ref": "ws3"
         },
         {
           "kind": "check",
@@ -352,8 +941,73 @@
           "do": "Your child is now the teacher, and you (or a grandparent or sibling) are the student. In 5–7 minutes, using the real things they made (a sheet of recycled paper, the dye samples, the greeting card, the Braille name card, the newspaper bag and the pulp bowl), they must teach: what paper is made of and how we made it; how a paper mill does it differently; why different papers suit different jobs; and the 5Rs, with one example each. As the student, ask two tricky questions: 'If recycling paper is good, why is refusing even better?' (Recycling still uses water, energy and collecting; refusing means no waste at all.) and 'Why is our paper rougher than a notebook?' (Shorter, mixed fibres from old paper, no bleaching, less pressing.) End by giving the Pihu-style greeting card to its chosen person."
         }
       ],
-      "need": ["worksheet ws3", "recycled paper, dye samples, greeting card, Braille card, newspaper bag, pulp bowl"],
-      "prep": []
+      "need": [
+        "worksheet ws3",
+        "recycled paper, dye samples, greeting card, Braille card, newspaper bag, pulp bowl"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with questions for the whole chapter. This part is for checking and teaching back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 17,
+          "need": "The sheet, dye samples, card, Braille card, newspaper bag and pulp bowl",
+          "why": "Teaching someone else shows what your child really understands and what is still unclear.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent are the student.",
+            "In 5 to 7 minutes they show what paper is made of, how we made it, how a mill does it differently, why different papers suit different jobs, and the 5Rs with one example each.",
+            "As the student, ask: \"Why is our paper rougher than a notebook?\" (Shorter, mixed fibres, no bleaching, less pressing.)",
+            "End by giving the greeting card to the person it is for."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is paper made? Why do different papers suit different jobs? What are the 5Rs?\"",
+          "when": "Ask without the book, one at a time.",
+          "why": "Your child answers from memory, so you can see what stayed and what needs another look.",
+          "next": "If an answer is missed, go back to that step or test and ask again in different words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your sheet held together with no glue, and newspaper falls apart in water. So what is really holding a page together?\"",
+          "why": "Your child thinks about what is there in a dry sheet and missing in a wet one. Scientists still cannot agree exactly which attractions between fibres hold them together and how much each adds.",
+          "open": true,
+          "next": "Do not give an answer. Ask what is present in a dry sheet and missing in a wet one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many times can one fibre be recycled?\"",
+          "why": "Mills say paper fibres wear out after five to seven rounds. In 2021 researchers in Graz, Austria, recycled carton board 25 times in a laboratory and reported it had not lost strength. Others reply that a careful laboratory is gentler than a real mill. Your child learns that this is still being studied.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A palm leaf is a plant part people write on. Paper is plant fibre taken apart and put together again. Where would you draw the line for the word paper?\"",
+          "why": "Your child tries two rules, one about how the sheet is made and one about what it is used for, and sees which things each rule lets in.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a tree trunk alive, or only the thin layer under the bark?\"",
+          "why": "Your child decides what \"alive\" means first, and then tests the meaning on hair, a dry seed and a sheet of paper. A tree is a living being, and paper is one stage of its fibres.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -363,20 +1017,142 @@
       "title": "Making paper",
       "day": 6,
       "sections": [
-        ["A. From tree to paper", [
-          {"t": "fill", "p": "Most paper is made from ____ pulp.", "a": ["wood"]},
-          {"t": "fill", "p": "In our recycled paper, the methi seeds worked as a ____ material.", "a": ["binding"]},
-          {"t": "sort", "p": "Which steps did we do at home, and which happen only in a big paper mill?", "items": ["Tearing old newspaper", "Cutting down trees", "Soaking with methi", "Bleaching the pulp white", "Mashing into pulp", "Drying on hot rollers", "Spreading on a net and pressing"], "cats": ["Our home paper", "Only in the mill"]}
-        ]],
-        ["B. Colours and kinds of paper", [
-          {"t": "match", "p": "Match each natural dye to the plant part it comes from.", "pairs": [["Spinach", "Leaf"], ["Beetroot", "Root"], ["Henna", "Leaf"], ["Turmeric", "Underground stem (rhizome)"]]},
-          {"t": "mcq", "p": "In the colour test, why did we use paper pieces of the same size and the same amount of each ingredient?", "opts": ["To save paper", "So that only the dye is different and the test is fair", "Because the book is small", "To make it quicker"], "a": 1},
-          {"t": "match", "p": "Match each paper to its best use.", "pairs": [["Tissue paper", "Wiping spills"], ["Cardboard", "Packing boxes"], ["Newspaper", "Printing the news"], ["Art paper", "Drawing and projects"], ["Braille paper", "Reading by touch"]]}
-        ]],
-        ["C. The 5Rs", [
-          {"t": "match", "p": "Match each action to its R.", "pairs": [["Saying no to a paper cup", "Refuse"], ["Writing on both sides of a page", "Reduce"], ["Using a gift bag again", "Reuse"], ["Making a vase from an old bottle", "Repurpose"], ["Turning old newspaper into handmade paper", "Recycle"]]},
-          {"t": "write", "p": "Before paper was common, people wrote on things from plants and animals around them. Name two things that could work, and say why.", "lines": 2}
-        ]]
+        [
+          "A. From tree to paper",
+          [
+            {
+              "t": "fill",
+              "p": "Most paper is made from ____ pulp.",
+              "a": [
+                "wood"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In our recycled paper, the methi seeds worked as a ____ material.",
+              "a": [
+                "binding"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which steps did we do at home, and which happen only in a big paper mill?",
+              "items": [
+                "Tearing old newspaper",
+                "Cutting down trees",
+                "Soaking with methi",
+                "Bleaching the pulp white",
+                "Mashing into pulp",
+                "Drying on hot rollers",
+                "Spreading on a net and pressing"
+              ],
+              "cats": [
+                "Our home paper",
+                "Only in the mill"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Colours and kinds of paper",
+          [
+            {
+              "t": "match",
+              "p": "Match each natural dye to the plant part it comes from.",
+              "pairs": [
+                [
+                  "Spinach",
+                  "Leaf"
+                ],
+                [
+                  "Beetroot",
+                  "Root"
+                ],
+                [
+                  "Henna",
+                  "Leaf"
+                ],
+                [
+                  "Turmeric",
+                  "Underground stem (rhizome)"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In the colour test, why did we use paper pieces of the same size and the same amount of each ingredient?",
+              "opts": [
+                "To save paper",
+                "So that only the dye is different and the test is fair",
+                "Because the book is small",
+                "To make it quicker"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match each paper to its best use.",
+              "pairs": [
+                [
+                  "Tissue paper",
+                  "Wiping spills"
+                ],
+                [
+                  "Cardboard",
+                  "Packing boxes"
+                ],
+                [
+                  "Newspaper",
+                  "Printing the news"
+                ],
+                [
+                  "Art paper",
+                  "Drawing and projects"
+                ],
+                [
+                  "Braille paper",
+                  "Reading by touch"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. The 5Rs",
+          [
+            {
+              "t": "match",
+              "p": "Match each action to its R.",
+              "pairs": [
+                [
+                  "Saying no to a paper cup",
+                  "Refuse"
+                ],
+                [
+                  "Writing on both sides of a page",
+                  "Reduce"
+                ],
+                [
+                  "Using a gift bag again",
+                  "Reuse"
+                ],
+                [
+                  "Making a vase from an old bottle",
+                  "Repurpose"
+                ],
+                [
+                  "Turning old newspaper into handmade paper",
+                  "Recycle"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Before paper was common, people wrote on things from plants and animals around them. Name two things that could work, and say why.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -385,20 +1161,99 @@
       "title": "Paper in new places",
       "day": 8,
       "sections": [
-        ["A. Use your test results", [
-          {"t": "table", "p": "Copy your results from the soaking and strength tests.", "cols": ["Paper", "Height water climbed (cm)", "Coins held before tearing"], "rows": 6, "prefill": ["Tissue", "Newspaper", "Writing paper", "Art paper", "Cardboard layer", "Our recycled paper"]},
-          {"t": "write", "p": "A paper cup holds hot tea without going soggy. What do you think has been done to its paper? Why?", "lines": 2},
-          {"t": "mcq", "p": "Which paper would be best for a kitchen towel roll?", "opts": ["Shiny magazine paper", "Thick, soft paper that soaks up water fast", "Thin writing paper", "Cardboard"], "a": 1}
-        ]],
-        ["B. Which R?", [
-          {"t": "sort", "p": "Sort these actions into the 5Rs.", "items": ["Asking the shop not to give a bill printout", "Using an old calendar's back for drawing", "Wrapping a gift in last year's gift paper", "Making a pen stand from a toilet-roll tube", "Selling newspapers to the raddiwala for recycling"], "cats": ["Refuse", "Reduce", "Reuse", "Repurpose", "Recycle"]},
-          {"t": "write", "p": "A shopkeeper folds old newspapers into envelopes. Why is this repurposing and not recycling?", "lines": 2}
-        ]],
-        ["C. Think it through", [
-          {"t": "write", "p": "Our recycled paper was rougher and weaker than a notebook page. Give two reasons.", "lines": 3},
-          {"t": "mcq", "p": "Some Indian paper mills use bagasse. What is it?", "opts": ["A kind of tree", "The crushed stalks left after sugarcane juice is squeezed out", "A chemical for bleaching", "Old cloth"], "a": 1},
-          {"t": "write", "p": "Which of our natural dyes faded most in sunlight? What would you use to colour a card that has to stay on a sunny window?", "lines": 2}
-        ]]
+        [
+          "A. Use your test results",
+          [
+            {
+              "t": "table",
+              "p": "Copy your results from the soaking and strength tests.",
+              "cols": [
+                "Paper",
+                "Height water climbed (cm)",
+                "Coins held before tearing"
+              ],
+              "rows": 6,
+              "prefill": [
+                "Tissue",
+                "Newspaper",
+                "Writing paper",
+                "Art paper",
+                "Cardboard layer",
+                "Our recycled paper"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A paper cup holds hot tea without going soggy. What do you think has been done to its paper? Why?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which paper would be best for a kitchen towel roll?",
+              "opts": [
+                "Shiny magazine paper",
+                "Thick, soft paper that soaks up water fast",
+                "Thin writing paper",
+                "Cardboard"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Which R?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these actions into the 5Rs.",
+              "items": [
+                "Asking the shop not to give a bill printout",
+                "Using an old calendar's back for drawing",
+                "Wrapping a gift in last year's gift paper",
+                "Making a pen stand from a toilet-roll tube",
+                "Selling newspapers to the raddiwala for recycling"
+              ],
+              "cats": [
+                "Refuse",
+                "Reduce",
+                "Reuse",
+                "Repurpose",
+                "Recycle"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A shopkeeper folds old newspapers into envelopes. Why is this repurposing and not recycling?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Think it through",
+          [
+            {
+              "t": "write",
+              "p": "Our recycled paper was rougher and weaker than a notebook page. Give two reasons.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Some Indian paper mills use bagasse. What is it?",
+              "opts": [
+                "A kind of tree",
+                "The crushed stalks left after sugarcane juice is squeezed out",
+                "A chemical for bleaching",
+                "Old cloth"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Which of our natural dyes faded most in sunlight? What would you use to colour a card that has to stay on a sunny window?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -407,20 +1262,67 @@
       "title": "Paper puzzles and arguments about history",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Paper fibres get shorter every time paper is recycled. What do you think happens if the same paper is recycled again and again? Why must some new fibre be added?", "lines": 3},
-          {"t": "write", "p": "When you tore newspaper in two directions, one tear was straighter. What does this tell you about how the fibres lie in mill paper?", "lines": 2},
-          {"t": "mcq", "p": "To write the letter 'a' (dot 1) so it can be felt on the front, where do you press on the back of the card?", "opts": ["Top left", "Top right", "Bottom left", "Middle"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all paper suddenly disappeared tomorrow? List five things in your home or school that would change.", "lines": 3},
-          {"t": "write", "p": "What if we had used no methi seeds in our pulp? Plan a fair test to find out whether the methi really helps.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Cai Lun is often called the inventor of paper, but older paper has been found. Was he an inventor or an improver? Give your reason.", "lines": 3},
-          {"t": "write", "p": "Scientists dated three parts of the Bakhshali manuscript and got very different ages. Some experts say the whole book was written by one person at one time. How could both be true? What would you check?", "lines": 3},
-          {"t": "write", "p": "A new idea, like an alphabet of raised dots for blind readers, is sometimes refused for years. Why do you think good ideas are sometimes rejected? What could help people change their minds?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Paper fibres get shorter every time paper is recycled. What do you think happens if the same paper is recycled again and again? Why must some new fibre be added?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "When you tore newspaper in two directions, one tear was straighter. What does this tell you about how the fibres lie in mill paper?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "To write the letter 'a' (dot 1) so it can be felt on the front, where do you press on the back of the card?",
+              "opts": [
+                "Top left",
+                "Top right",
+                "Bottom left",
+                "Middle"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all paper suddenly disappeared tomorrow? List five things in your home or school that would change.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if we had used no methi seeds in our pulp? Plan a fair test to find out whether the methi really helps.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Cai Lun is often called the inventor of paper, but older paper has been found. Was he an inventor or an improver? Give your reason.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Scientists dated three parts of the Bakhshali manuscript and got very different ages. Some experts say the whole book was written by one person at one time. How could both be true? What would you check?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A new idea, like an alphabet of raised dots for blind readers, is sometimes refused for years. Why do you think good ideas are sometimes rejected? What could help people change their minds?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -430,7 +1332,16 @@
       "title": "Make recycled paper (page 119)",
       "day": 1,
       "question": "Can we make new paper from old newspaper, and what does each step do?",
-      "need": ["4 double sheets of old newspaper", "2 teaspoons methi seeds", "a bucket and water", "a mixie (adult) or potato masher", "a wide tub", "a frame with mosquito net or an old dupatta stretched over it, or a steel jali", "2 old cotton cloths", "a rolling pin"],
+      "need": [
+        "4 double sheets of old newspaper",
+        "2 teaspoons methi seeds",
+        "a bucket and water",
+        "a mixie (adult) or potato masher",
+        "a wide tub",
+        "a frame with mosquito net or an old dupatta stretched over it, or a steel jali",
+        "2 old cotton cloths",
+        "a rolling pin"
+      ],
       "steps": [
         "Tear the newspaper into small pieces and soak in water with the methi seeds overnight.",
         "Next day, blend (adult) or mash the soaked paper, methi and some water into a thick porridge-like pulp.",
@@ -451,7 +1362,14 @@
       "title": "Natural Colour Experiment (page 120)",
       "day": 3,
       "question": "Which kitchen plants give the brightest colour to paper, when we test them fairly?",
-      "need": ["5 equal pieces of recycled paper (5 cm × 5 cm)", "1 teaspoon each of turmeric powder, crushed spinach, grated beetroot, henna powder", "water and 4 small bowls", "a paintbrush", "baking soda", "glue"],
+      "need": [
+        "5 equal pieces of recycled paper (5 cm × 5 cm)",
+        "1 teaspoon each of turmeric powder, crushed spinach, grated beetroot, henna powder",
+        "water and 4 small bowls",
+        "a paintbrush",
+        "baking soda",
+        "glue"
+      ],
       "steps": [
         "Mix each ingredient with exactly 2 teaspoons of water.",
         "Keep one paper piece undyed to compare.",
@@ -472,7 +1390,13 @@
       "title": "Which paper soaks up most water?",
       "day": 5,
       "question": "Do different types of paper soak up water differently, and does that explain how we use them?",
-      "need": ["strips 2 cm × 15 cm of tissue, newspaper, writing paper, art paper, recycled paper and a cardboard layer", "a ruler, tape, 2 glasses", "a tray of water with a few drops of food colour or ink", "a dropper or spoon", "a phone timer"],
+      "need": [
+        "strips 2 cm × 15 cm of tissue, newspaper, writing paper, art paper, recycled paper and a cardboard layer",
+        "a ruler, tape, 2 glasses",
+        "a tray of water with a few drops of food colour or ink",
+        "a dropper or spoon",
+        "a phone timer"
+      ],
       "steps": [
         "Mark a pencil line 1 cm from the bottom of each strip.",
         "Tape the tops of all strips to a ruler laid across two glasses.",
@@ -492,7 +1416,13 @@
       "title": "Which paper is strongest?",
       "day": 5,
       "question": "How much weight can a strip of each type of paper hold before it tears?",
-      "need": ["strips 3 cm × 20 cm of each type of paper", "tape", "a small polythene bag or a paper-clip hook", "20 one-rupee coins", "a table edge"],
+      "need": [
+        "strips 3 cm × 20 cm of each type of paper",
+        "tape",
+        "a small polythene bag or a paper-clip hook",
+        "20 one-rupee coins",
+        "a table edge"
+      ],
       "steps": [
         "Tape one end of a strip firmly to the table edge so it hangs down.",
         "Tape the bag to the bottom end.",
@@ -514,7 +1444,12 @@
       "title": "A special gift: recycled-paper card (Book Activity 3, page 121)",
       "day": 4,
       "mins": 15,
-      "need": ["a sheet of our recycled paper", "dyed paper samples", "pressed flowers or leaves", "glue and sketch pens"],
+      "need": [
+        "a sheet of our recycled paper",
+        "dyed paper samples",
+        "pressed flowers or leaves",
+        "glue and sketch pens"
+      ],
       "steps": [
         "Fold the recycled sheet in half to make a card (or cut a mask or bookmark shape).",
         "Decorate the front with natural-dyed paper shapes, pressed leaves or flowers.",
@@ -528,7 +1463,10 @@
       "title": "Five-day paper-waste audit (page 122)",
       "day": 4,
       "mins": 10,
-      "need": ["an empty cardboard box labelled 'Paper waste'", "paper for a bar chart"],
+      "need": [
+        "an empty cardboard box labelled 'Paper waste'",
+        "paper for a bar chart"
+      ],
       "steps": [
         "Put the box next to the dustbin; for five days all thrown-away paper goes in it.",
         "On Day 8, tip it out and sort into: could have refused, could have reduced, could reuse, repurpose or recycle, cannot recycle.",
@@ -542,7 +1480,12 @@
       "title": "My name in Braille",
       "day": 6,
       "mins": 15,
-      "need": ["thick paper or card", "a folded towel", "a blunt pencil or empty ballpoint refill", "the Braille alphabet below"],
+      "need": [
+        "thick paper or card",
+        "a folded towel",
+        "a blunt pencil or empty ballpoint refill",
+        "the Braille alphabet below"
+      ],
       "steps": [
         "A Braille cell has 6 dots: 1, 2, 3 down the left column and 4, 5, 6 down the right.",
         "Letters: a 1; b 1-2; c 1-4; d 1-4-5; e 1-5; f 1-2-4; g 1-2-4-5; h 1-2-5; i 2-4; j 2-4-5; k 1-3; l 1-2-3; m 1-3-4; n 1-3-4-5; o 1-3-5; p 1-2-3-4; q 1-2-3-4-5; r 1-2-3-5; s 2-3-4; t 2-3-4-5; u 1-3-6; v 1-2-3-6; w 2-4-5-6; x 1-3-4-6; y 1-3-4-5-6; z 1-3-5-6.",
@@ -558,7 +1501,10 @@
       "title": "Which R is it? (Book Activity 5, page 125)",
       "day": 7,
       "mins": 12,
-      "need": ["Textbook page 125", "pencil"],
+      "need": [
+        "Textbook page 125",
+        "pencil"
+      ],
       "steps": [
         "Read each situation in the page 125 table aloud.",
         "Decide which of the 5Rs it belongs to and write it.",
@@ -572,7 +1518,13 @@
       "title": "Newspaper bag and envelope (page 126)",
       "day": 7,
       "mins": 18,
-      "need": ["old newspaper", "glue or flour paste", "scissors and ruler", "a strip of cardboard", "string or paper strips for handles"],
+      "need": [
+        "old newspaper",
+        "glue or flour paste",
+        "scissors and ruler",
+        "a strip of cardboard",
+        "string or paper strips for handles"
+      ],
       "steps": [
         "Bag: fold a double sheet of newspaper in half, then fold the long edges in by 2 cm and glue them so you have a tube.",
         "Fold up the bottom 5 cm, open it into a flat diamond, fold the top and bottom points to the middle and glue, to make a flat base.",
@@ -588,7 +1540,13 @@
       "title": "Paper pulp bowl (page 127, Question 1)",
       "day": 8,
       "mins": 12,
-      "need": ["about 1 cup leftover pulp from Day 2", "2 spoons flour paste", "a small steel katori", "cling film or a damp cloth", "natural colours for painting"],
+      "need": [
+        "about 1 cup leftover pulp from Day 2",
+        "2 spoons flour paste",
+        "a small steel katori",
+        "cling film or a damp cloth",
+        "natural colours for painting"
+      ],
       "steps": [
         "Squeeze as much water as possible out of the pulp.",
         "Mix in the flour paste.",
@@ -633,13 +1591,37 @@
     }
   ],
   "check": [
-    {"q": "What is paper made from, and what is it made of if you look very closely?", "a": "Most paper is made from wood pulp from trees (and some from old paper, bagasse, banana fibre or cotton rags). Close up, it is a flat mat of millions of tiny plant fibres stuck together."},
-    {"q": "Tell the steps of making recycled paper and why we added methi.", "a": "Tear old newspaper, soak it overnight with methi seeds, mash it into pulp, spread it in a thin layer on a net or flat base and roll out the water, then dry it. The methi makes a slimy gum that helps bind the fibres."},
-    {"q": "Why does recycled paper feel rougher than a drawing book page?", "a": "It is made from old paper whose fibres are shorter and mixed, it is not bleached or pressed as hard, and it has no smooth coating."},
-    {"q": "In the natural colour test, what did you keep the same, and why?", "a": "The size of the paper pieces and the amount of each ingredient, so that only the dye was different and the test was fair."},
-    {"q": "Why is tissue paper used for wiping and cardboard for boxes?", "a": "Tissue is thin, soft and soaks up water quickly. Cardboard is thick, stiff and strong, so it protects things inside a box."},
-    {"q": "Before paper was common, people wrote on things they found around them. What makes a material good to write on? And how can a person who cannot see read?", "a": "It should be flat, thin, strong and last a long time, and hold ink or scratches, like dried palm leaves, birch bark or cloth. A person who cannot see can read with their fingertips, using patterns of raised dots called Braille."},
-    {"q": "Name the 5Rs and give one example of each.", "a": "Refuse (say no to a paper cup), Reduce (write on both sides), Reuse (use a gift bag again), Repurpose (make a vase from an old bottle), Recycle (turn old newspaper into new paper)."},
-    {"q": "A test can tell how old the bark or leaf of an old book is. Does that always tell you when the writing was done? Why or why not?", "a": "No. The bark or leaf could be older than the writing, because people may have kept blank leaves for years before writing on them. So experts can argue about the age of such a book even after a test."}
+    {
+      "q": "What is paper made from, and what is it made of if you look very closely?",
+      "a": "Most paper is made from wood pulp from trees (and some from old paper, bagasse, banana fibre or cotton rags). Close up, it is a flat mat of millions of tiny plant fibres stuck together."
+    },
+    {
+      "q": "Tell the steps of making recycled paper and why we added methi.",
+      "a": "Tear old newspaper, soak it overnight with methi seeds, mash it into pulp, spread it in a thin layer on a net or flat base and roll out the water, then dry it. The methi makes a slimy gum that helps bind the fibres."
+    },
+    {
+      "q": "Why does recycled paper feel rougher than a drawing book page?",
+      "a": "It is made from old paper whose fibres are shorter and mixed, it is not bleached or pressed as hard, and it has no smooth coating."
+    },
+    {
+      "q": "In the natural colour test, what did you keep the same, and why?",
+      "a": "The size of the paper pieces and the amount of each ingredient, so that only the dye was different and the test was fair."
+    },
+    {
+      "q": "Why is tissue paper used for wiping and cardboard for boxes?",
+      "a": "Tissue is thin, soft and soaks up water quickly. Cardboard is thick, stiff and strong, so it protects things inside a box."
+    },
+    {
+      "q": "Before paper was common, people wrote on things they found around them. What makes a material good to write on? And how can a person who cannot see read?",
+      "a": "It should be flat, thin, strong and last a long time, and hold ink or scratches, like dried palm leaves, birch bark or cloth. A person who cannot see can read with their fingertips, using patterns of raised dots called Braille."
+    },
+    {
+      "q": "Name the 5Rs and give one example of each.",
+      "a": "Refuse (say no to a paper cup), Reduce (write on both sides), Reuse (use a gift bag again), Repurpose (make a vase from an old bottle), Recycle (turn old newspaper into new paper)."
+    },
+    {
+      "q": "A test can tell how old the bark or leaf of an old book is. Does that always tell you when the writing was done? Why or why not?",
+      "a": "No. The bark or leaf could be older than the writing, because people may have kept blank leaves for years before writing on them. So experts can argue about the age of such a book even after a test."
+    }
   ]
 }

@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Investigating materials",
   "source": "Cambridge Primary Science Learner's Book 3 (Board and Cross, 1st edition, 2014), Unit 5 'Investigating materials' (pages 46–57)",
-  "summary": "Your child learns that a property describes what a material is like (strong or weak, flexible or rigid, waterproof or absorbent, hard or soft, dull or shiny), and uses properties to sort materials and build a branching tree database. They explain why things are made of the materials they are, run fair tests to find the best material for an umbrella, the strongest paper for a bag and the most absorbent paper towel, and discover which materials are magnetic, including the surprise that not all metals are.",
+  "summary": "The book teaches that a property describes what a material is like, such as strong, flexible, waterproof, absorbent, hard or shiny. Children sort materials, use and build a branching tree of yes/no questions, choose sensible materials for objects, run fair tests on umbrellas, paper bags and paper towels, and find out which materials are magnetic.",
   "goals": [
     "By the end your child can describe materials using property words: strong, weak, flexible, rigid, waterproof, absorbent, hard, soft, dull, shiny, transparent.",
     "By the end your child can sort the same objects in different ways and use and build a branching tree database of yes/no questions to identify an object.",
@@ -15,18 +15,54 @@
     "By the end your child can test which materials are magnetic, see the pattern (only some metals, such as iron and steel, are attracted), and give uses of magnets."
   ],
   "words": [
-    ["material", "what an object is made of, such as wood, plastic, metal, glass, paper, cotton, rubber or stone"],
-    ["property", "a word that describes what a material is like, such as hard, flexible or waterproof"],
-    ["flexible", "can be bent without breaking, like rubber or a cloth"],
-    ["rigid", "stiff; keeps its shape and does not bend, like stone or a steel tumbler"],
-    ["waterproof", "does not let water through, like plastic or a raincoat"],
-    ["absorbent", "soaks up liquid, like cotton, a sponge or a tissue"],
-    ["transparent", "lets light through so you can see clearly through it, like glass or clear plastic"],
-    ["branching tree database", "a chart of yes/no questions that splits into branches and helps you identify something"],
-    ["observation", "something you notice carefully, by looking, feeling or measuring, and write down"],
-    ["magnetic", "attracted (pulled) by a magnet, like iron and most steel"],
-    ["non-magnetic", "not attracted by a magnet, like wood, plastic, paper, glass, aluminium and copper"],
-    ["pattern", "something that keeps happening in your results, like 'all the magnetic things were made of iron or steel'"]
+    [
+      "material",
+      "what an object is made of, such as wood, plastic, metal, glass, paper, cotton, rubber or stone"
+    ],
+    [
+      "property",
+      "a word that describes what a material is like, such as hard, flexible or waterproof"
+    ],
+    [
+      "flexible",
+      "can be bent without breaking, like rubber or a cloth"
+    ],
+    [
+      "rigid",
+      "stiff; keeps its shape and does not bend, like stone or a steel tumbler"
+    ],
+    [
+      "waterproof",
+      "does not let water through, like plastic or a raincoat"
+    ],
+    [
+      "absorbent",
+      "soaks up liquid, like cotton, a sponge or a tissue"
+    ],
+    [
+      "transparent",
+      "lets light through so you can see clearly through it, like glass or clear plastic"
+    ],
+    [
+      "branching tree database",
+      "a chart of yes/no questions that splits into branches and helps you identify something"
+    ],
+    [
+      "observation",
+      "something you notice carefully, by looking, feeling or measuring, and write down"
+    ],
+    [
+      "magnetic",
+      "attracted (pulled) by a magnet, like iron and most steel"
+    ],
+    [
+      "non-magnetic",
+      "not attracted by a magnet, like wood, plastic, paper, glass, aluminium and copper"
+    ],
+    [
+      "pattern",
+      "something that keeps happening in your results, like 'all the magnetic things were made of iron or steel'"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -73,7 +109,59 @@
         "a plastic bag, a cotton handkerchief, a bowl, water",
         "a glass, a steel tumbler, a cotton ball, a piece of brick, a clay diya, a plastic bottle, a steel tiffin"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 46–47",
+      "book": "The book introduces properties of materials with picture pairs: strong and weak, flexible and rigid, waterproof and absorbent.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is this tawa made of? Why not make it of plastic?\"",
+          "when": "In the kitchen, holding a tawa or kadhai.",
+          "why": "Your child sees that things are made of a material chosen for what it is like. Plastic would melt on the gas.",
+          "good": "\"Plastic would melt.\"",
+          "next": "Ask the same of the pressure cooker handle (a metal handle would get too hot), the glass dal jar (you can see inside) and a cotton towel (it soaks up water)."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel the property pairs",
+          "mins": 14,
+          "need": "Steel spoon, newspaper, rubber band or chappal, stone, plastic bag, cotton handkerchief, bowl of water, a glass and a steel tumbler, cotton ball, brick piece, clay diya",
+          "why": "Your child learns the property words by feeling them in real things.",
+          "steps": [
+            "Try to bend and tear a steel spoon and a sheet of newspaper. Which is strong and which is weak?",
+            "Bend a rubber band and a stone. Which is flexible and which is rigid?",
+            "Drip a spoon of water on a plastic bag and on a cotton handkerchief held over a bowl. Which is waterproof and which is absorbent?",
+            "Add three more pairs: transparent or opaque (glass and steel tumbler), soft or hard (cotton ball and brick piece), shiny or dull (steel spoon and clay diya).",
+            "Your child writes each pair in the notebook with the property word under each."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me everything you can about this water bottle. What is it like?\"",
+          "when": "Hold up a plastic water bottle, then a steel tiffin box.",
+          "why": "Your child learns that one material has many properties at once, and that we pick the ones that matter for the job.",
+          "good": "Smooth, light, waterproof, transparent, a bit flexible, does not break when dropped.",
+          "next": "Ask: \"Which property matters most for a water bottle?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Paper is weak. Can you think of a time when weak paper is the right thing to use?\"",
+          "why": "Your child learns that no property is good or bad by itself. Tissue paper tears easily so a gift is easy to open, and a flexible chair would collapse.",
+          "good": "Gift wrap, tissue, or anything meant to tear or break up in water.",
+          "next": "Ask: \"Is a flexible material always better?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I say a property, you tell me its opposite and a material for each. Strong? Flexible? Waterproof? Hard? Shiny? Transparent?\"",
+          "why": "Your child practises all the property words as opposite pairs, each with a real material.",
+          "good": "Weak (paper), rigid (stone), absorbent (cotton), soft (wool), dull (brick), opaque (wood)."
+        }
+      ]
     },
     {
       "n": 2,
@@ -117,7 +205,57 @@
         "notebook for the materials table",
         "paper and coloured pencils"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 47",
+      "book": "The book has your child hunt for materials at home and describe their properties, and asks which materials make a space suit.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child names at least 8 materials around the home and describes each with at least three property words."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Describe it, guess it",
+          "mins": 6,
+          "why": "Your child learns to describe a material using only property words, which is how scientists think about materials.",
+          "steps": [
+            "Take turns describing a material without naming it. For example: \"It is hard, rigid, transparent and can break into sharp pieces.\" The other person guesses (glass).",
+            "If your child says \"it is used for...\", remind them to use properties first.",
+            "Play 4 rounds each."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which material is silver, shiny and strong? Which is transparent, smooth, rigid and weak?\"",
+          "why": "Your child matches a set of properties to a material.",
+          "good": "Metal such as steel. Glass, which breaks easily."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Design a space suit",
+          "mins": 10,
+          "need": "Paper and pencil",
+          "why": "Your child chooses materials for a hard job and says which property makes each one right.",
+          "steps": [
+            "Say: Yuri Gagarin wore the first space suit in space in 1961, and Rakesh Sharma became the first Indian in space in 1984.",
+            "List what a suit must do: keep air in, bend at the arms and fingers, protect from heat and cold and tiny fast dust, let the wearer see, and not tear.",
+            "Your child draws a suit and labels each part with a material and its property, such as rubber-coated cloth to hold air in, many layers of strong fabric, a shiny outer layer to reflect sunlight, and a clear strong plastic visor."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you think of a place where there is no air, no warm and cold weather and nothing to hold on to? What would people need to survive there?\"",
+          "why": "Your child thinks about what a living body needs and how materials can stand in for the Earth's air and weather in space.",
+          "open": true,
+          "next": "Do not give a right answer. Let them list needs and match each to a material property."
+        }
+      ]
     },
     {
       "n": 3,
@@ -161,6 +299,39 @@
           "task": "Collect about 12 small objects each made from just one material",
           "when": "night before"
         }
+      ],
+      "pages": "Page 48",
+      "book": "The book sorts the same objects into hard and soft, then dull and shiny.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is the brick in the hard group the first time and in the dull group the second time?\"",
+          "why": "Your child learns that the same object can go into different groups, because it has more than one property.",
+          "good": "\"The brick is both hard and dull. It depends which property we sort by.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sorts 12 objects in three or more different ways, then uses a branching tree of yes/no questions to identify them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What should a scientist do when something does not fit neatly into one group, like a candle that is hard but you can scratch it?\"",
+          "why": "Your child learns that real things are often in between. Scientists can make a middle group, test more carefully, or agree on a clear rule such as: if a fingernail leaves a mark, it is soft.",
+          "open": true,
+          "next": "Agree a scratch-test rule together and try it on the candle and the plastic cup."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do people sort materials in real life? Why does the kabadiwala pay different prices for paper, plastic, glass and metal?\"",
+          "why": "Your child links sorting to the real work of recycling. Each material is recycled in its own way and some, like metal, are worth more. Many people in India earn their living by sorting waste.",
+          "good": "Kabadiwala, the wet and dry waste bins, shops putting like things together.",
+          "next": "Sort the clean dry waste at home into paper, plastic, metal and glass with gloves on."
+        }
       ]
     },
     {
@@ -200,7 +371,66 @@
         "8 objects from Day 3, a big sheet of paper, markers",
         "a soft pencil (2B or darker) and sticky tape"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 49",
+      "book": "The book shows a branching tree database that identifies a brick, a balloon, paper and ice, and introduces graphene.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Follow and play the branching tree",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child learns to follow yes/no questions to a single answer.",
+          "steps": [
+            "Draw the tree: \"Is it hard?\" Yes leads to \"Is it shiny?\" (yes: ice, no: brick). No leads to \"Is it waterproof?\" (yes: balloon, no: paper).",
+            "Your child secretly chooses one of the four objects and you follow the tree with their yes and no answers to find it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Build your own tree",
+          "mins": 12,
+          "need": "A big sheet of paper and 8 objects from the sorting game",
+          "why": "Your child learns to ask questions that split things into groups, with an answer that is the same whoever answers.",
+          "steps": [
+            "Start with one question that splits the objects roughly in half, such as \"Is it made of metal?\"",
+            "Add a question on each branch until every object is alone at the end of a branch.",
+            "Good questions have only a yes or no answer, and the same answer whoever you ask. \"Is it shiny?\" is fine and \"Is it pretty?\" is not.",
+            "A family member secretly picks an object and follows your tree."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three waterproof materials. Now tell me everything you can about plastic.\"",
+          "why": "Your child practises property words on one familiar material.",
+          "good": "Waterproof: plastic, rubber, glass, metal, wax. Plastic is light, strong, easy to shape, does not rust or rot.",
+          "next": "Add honestly: plastic does not rot, which is useful, but plastic rubbish lasts for hundreds of years."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Make graphite flakes with sticky tape",
+          "mins": 8,
+          "need": "Soft pencil, paper, sticky tape",
+          "why": "Your child does the first step of how graphene was made, and sees that big discoveries can start with simple things.",
+          "steps": [
+            "Scribble hard with a soft pencil on paper.",
+            "Press sticky tape on it and peel. The grey on the tape is graphite, made of stacked layers.",
+            "Say: graphene is just one of those layers. In 2004 two scientists, Andre Geim and Konstantin Novoselov in Manchester, peeled graphite again and again with tape until the layer was one atom thick."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Scientists had argued that a sheet one atom thick was impossible, until someone tried it with sticky tape. Why is it important to test an idea, even if experts say it cannot work?\"",
+          "why": "Your child learns that experts can be wrong and that trying something can beat arguing. Graphene is very strong for its weight and very thin, and scientists are working on light sports equipment, bendable screens, better batteries and filters for sea water.",
+          "open": true,
+          "next": "Ask what they would use graphene for."
+        }
+      ]
     },
     {
       "n": 5,
@@ -238,7 +468,54 @@
         "paper, coloured pencils",
         "an old rusty nail or a rusty object to look at"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 50",
+      "book": "The book explains that properties make a material good for some objects but not others, with sensible and silly materials.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you find something at home made of wood, something of plastic and something of metal, and tell me why each is made of that?\"",
+          "why": "Your child connects the book's examples to everyday things: wood is hard and strong, plastic is waterproof and easy to shape, and metal is strong and does not burn.",
+          "good": "Chair (wood), bucket (plastic), pan (metal), with a property as the reason."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if a pan was made of wood? A table made of chocolate? A bike made of rubber?\"",
+          "why": "Your child explains why a material would be a silly choice, using its properties. Wood burns, chocolate melts, and a rubber frame would bend and flop.",
+          "next": "Ask for three more silly objects, such as a paper umbrella, a glass football or a steel pillow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a silly invention",
+          "mins": 10,
+          "need": "Paper and pencil",
+          "why": "Your child practises giving a reason using properties, in a way that is fun.",
+          "steps": [
+            "Draw a cartoon of a silly object with a speech bubble from the poor person using it.",
+            "Write: \"This is silly because [material] is [property].\"",
+            "Write: \"A sensible material would be [material], because it is [property].\" For example, a paper raincoat is silly because paper is absorbent and weak. Plastic would be sensible because it is waterproof and flexible."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you were a scientist, how would you find out why the iron pillar in Delhi does not rust?\"",
+          "when": "Show them an old rusty nail or gate first. Tell them about the iron pillar by the Qutub Minar in Delhi, about 7 metres tall and about 1,600 years old, which has hardly rusted.",
+          "why": "Your child learns that iron usually rusts when wet because it joins with oxygen from the air, and that a question like this needs tests, not just looking.",
+          "open": true,
+          "next": "After they answer, share what scientists found: R. Balasubramaniam of IIT Kanpur showed the iron has unusually much phosphorus, which helps a thin tight layer form on the surface and stops rust going deeper."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People once said the pillar's secret was magic. What kind of evidence would you need to replace magic with a real explanation? Why do scientists test samples instead of just looking?\"",
+          "why": "Your child learns how scientists turn a mystery into knowledge. Indian metalworkers 1,600 years ago made something that still puzzles and teaches us today.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -277,7 +554,52 @@
         "a large sheet of paper, markers",
         "6 single-material objects from around the home"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 51",
+      "book": "The book asks why objects are made of certain materials and how sunglasses and metal armour use properties.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds at least 6 single-material objects at home and gives real reasons why each material was chosen."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is a clay matka good for keeping water cool?\"",
+          "why": "Your child learns that clay is a little absorbent, so water seeps to the outside and evaporates there, which cools the water inside. Traditional Indian things are often chosen for their properties.",
+          "good": "\"The water seeps out and dries, and that cools it.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which material would be good for sunglasses? Why?\"",
+          "why": "Your child uses properties to choose: transparent so you can see through, tinted to block strong light, and plastic is light and does not shatter.",
+          "good": "Tinted plastic or glass because it is transparent and blocks light."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Knights wore metal armour a long time ago. Why is metal not used for clothes today?\"",
+          "why": "Your child explains why a material that is strong is not always right: metal is heavy and rigid, it cannot absorb sweat, and it gets very hot or cold.",
+          "good": "Heavy, does not bend, too hot or cold.",
+          "next": "Ask what soldiers wear today to stop bullets. A special strong fabric is coming up in this chapter."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a car made of ice a silly idea? Is there any property of ice that is good for a car?\"",
+          "why": "Your child uses properties to argue: ice melts in warm weather, is brittle and slippery. Ice is transparent, like a windscreen.",
+          "good": "It would melt. It would crack. It is slippery. But it is transparent.",
+          "next": "Ask: \"Where in the world might an ice car last longer?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -321,6 +643,53 @@
         {
           "task": "Cut 15 cm squares of the six materials; find a funnel or cut the top off a plastic bottle; find a measuring jug or medicine cup",
           "when": "night before"
+        }
+      ],
+      "pages": "Page 52",
+      "book": "The book tests which material is best for an umbrella by pouring water through a piece of each into a measuring cylinder.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which material do you think will be the most waterproof? Why?\"",
+          "when": "Before the test.",
+          "why": "Your child makes a prediction and gives a reason, which is the start of a scientific test.",
+          "good": "A guess with a property as the reason."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What will we keep the same to make this test fair? What will we measure?\"",
+          "why": "Your child learns that only one thing changes in a fair test. Keep the same size of material, the same funnel, the same 50 ml of water and the same one minute. Measure the ml that drip through.",
+          "good": "The same size, water and time. Measure the water that comes through.",
+          "next": "Ask: \"Why not just look and say a little or a lot?\" Numbers can be compared fairly."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child runs a fair test on six materials and records how much water comes through each."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely: why is it not waterproof?",
+          "mins": 8,
+          "need": "Magnifying glass, cotton cloth, newspaper, plastic, foil",
+          "why": "Your child sees why some materials let water through: tiny gaps.",
+          "steps": [
+            "Hold the cotton cloth and newspaper up to the window and look with a magnifying glass. You can see gaps between threads and fibres.",
+            "Look at the plastic and foil. There are no gaps.",
+            "Ask: \"Which material would you choose for an umbrella? Why not foil, which was also waterproof?\" Foil tears and crumples, so a coated fabric or plastic is better because it is also flexible and strong."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cotton shirt is not waterproof, but a cotton umbrella can be if it is coated. How can you change a material's properties?\"",
+          "why": "Your child learns that people can change a material by adding a coating or mixing materials, so a good umbrella has more than one material.",
+          "open": true,
+          "next": "Look at a real umbrella together and find what it is made of."
         }
       ]
     },
@@ -368,6 +737,45 @@
           "task": "Cut paper strips all the same size; collect ten small packets of the same mass or 100 coins of the same kind",
           "when": "night before"
         }
+      ],
+      "pages": "Page 53",
+      "book": "The book tests which paper makes the strongest bag by hanging masses from strips of paper.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did the table from the umbrella test show? What is the best material for an umbrella and why?\"",
+          "why": "Your child writes a conclusion with a reason from their own results, and compares it with their prediction.",
+          "good": "\"The most waterproof were ..., but the best is ... because it is waterproof and also ...\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests five papers fairly to find the strongest by adding masses until each tears."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do the pieces of paper have to be the same size?\"",
+          "why": "Your child understands that a wider or thicker strip would hold more just because it is bigger, so the test would not be fair.",
+          "good": "\"A bigger piece has more fibres and holds more even if the paper is not stronger.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is paper a good material for a bag? What is good and what is bad about it?\"",
+          "why": "Your child weighs good and bad properties. Strong brown paper is light, cheap and rots away or can be recycled, but it is not waterproof, so a wet bag tears. Many Indian shops now use paper or cloth bags instead of thin plastic.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Kwolek's liquid looked wrong, so most people would have thrown it away. When an experiment gives a strange result, should you throw it away or test it? How do you decide?\"",
+          "why": "In 1965 the chemist Stephanie Kwolek made a thin, cloudy liquid and asked a technician to spin it into fibre. It became Kevlar, a very strong light fibre now used in bulletproof vests, helmets and ropes. Your child learns that strange results can hold a discovery, and that a woman in a lab can notice what others skip.",
+          "open": true,
+          "next": "Ask why a strong but light fabric is better than steel for a police vest. Steel is heavy and rigid."
+        }
       ]
     },
     {
@@ -402,7 +810,44 @@
         "strips of kitchen towel, paper napkin, tissue, newspaper and a cotton hanky",
         "5 glasses, water, food colouring or haldi, 5 pencils, a ruler, a timer"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 53",
+      "book": "The book asks how you could investigate which paper towel is the most absorbent.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which paper should a sweet shop use for its bags, from our strength results? Can you show it as a bar chart?\"",
+          "why": "Your child turns the results into a bar chart (papers along the bottom, masses held up the side) and uses it to answer a real question.",
+          "good": "The paper that held the most masses."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we find out which paper towel is the most absorbent? What will we change, keep the same and measure?\"",
+          "when": "Let them plan before you show any steps.",
+          "why": "Your child plans their own fair test. They change the material, keep the strip size, water and time the same, and measure how high the water climbs or how fast a spoon of water is soaked up.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests five materials for absorbency and measures how high coloured water climbs in five minutes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can water climb up a paper strip, even against gravity?\"",
+          "why": "Your child learns that water clings to the fibres and to itself in the tiny spaces between them, so it is pulled upwards. This is called capillary action, and it also helps plants move water up their stems.",
+          "next": "Ask them to remember the coloured water in celery."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 10,
@@ -444,6 +889,46 @@
         {
           "task": "Buy a small bar or horseshoe magnet from a stationery or toy shop (or use a strong fridge magnet)",
           "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 54–55",
+      "book": "The book introduces magnets and magnetic and non-magnetic materials, and asks why Sunil's magnet fell off the cupboard.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Sunil's fridge magnet keeps falling off the cupboard door. Why do you think that is?\"",
+          "why": "Your child guesses and uses their ideas to test the cause: some materials are attracted to magnets and some are not.",
+          "good": "\"The door is not made of something a magnet sticks to.\"",
+          "next": "Try the fridge magnet on a wooden door, then on the fridge."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child predicts and tests 15 objects with a magnet and records which are magnetic."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at your results. Can you see a pattern? Are some materials always non-magnetic?\"",
+          "why": "Your child finds a pattern in their own results: all the non-metals were non-magnetic, and only some metals were magnetic.",
+          "good": "\"Plastic, wood, paper, glass and cotton never stuck. Iron and steel did, but aluminium and copper did not.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is every metal magnetic? Why did some steel things stick and others not?\"",
+          "why": "Your child learns that 'all metals are magnetic' is wrong. Magnets attract iron and most steel. Some stainless steels are made with other metals mixed in that stop them being magnetic, which is why a steel katori may not stick while a steel almirah does.",
+          "good": "\"No, only some metals are.\"",
+          "next": "Check the steel spoons and katoris at home to see which stick."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a magnetic material. Name three that are not magnetic.\"",
+          "why": "Your child recalls what they found by testing.",
+          "good": "Magnetic: iron, or steel. Not magnetic: wood, plastic, glass, paper, aluminium, copper."
         }
       ]
     },
@@ -487,7 +972,60 @@
         "paper, cardboard, a plastic plate, a wooden ruler, cloth, a steel thali, a glass of water",
         "a compass or a phone compass app"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 55, and beyond",
+      "book": "The book asks what else we could use magnets for.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child plays a model recycling plant with a magnet and sees how magnets separate magnetic from non-magnetic materials."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Does magnetism pass through materials?",
+          "mins": 8,
+          "need": "Magnet, paper clips, paper, cardboard, plastic plate, wooden ruler, cotton cloth, steel thali, glass of water",
+          "why": "Your child tests whether a magnet's pull passes through other things, and finds that it passes through most but not through iron-containing steel.",
+          "steps": [
+            "Put a paper clip on a sheet of paper and hold the magnet underneath. Move it and the clip follows.",
+            "Repeat with cardboard, a plastic plate, a wooden ruler, a cotton cloth, a steel thali and a clip in a glass of water with the magnet outside the glass.",
+            "Record: passes through or not.",
+            "Stack sheets of paper until the clip stops moving. This compares the strength of two magnets fairly."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What else could we use magnets for?\"",
+          "why": "Your child links magnets to real things at home: fridge magnets, cupboard catches, compasses, speakers, motors in fans and mixers, and toys.",
+          "good": "Any real use, such as a catch on a cupboard door or a magnet on a string to pick up pins."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sailors once said that garlic could stop a compass from working. How would you design a fair test of this at home?\"",
+          "why": "In 1600 the English doctor William Gilbert tested this belief instead of arguing about it, and found it false. Your child learns that old beliefs can be tested.",
+          "open": true,
+          "next": "They need two compasses or a magnet and clip, garlic and no garlic, and the same everything else."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A compass points north wherever you stand. Why do you think that is?\"",
+          "when": "Show a compass or a phone compass app.",
+          "why": "Gilbert made a ball-shaped magnet and showed that a compass needle behaves near it as it does on Earth, so he said the Earth itself is a giant magnet. Your child thinks about a huge magnet they live on.",
+          "open": true,
+          "next": "Do not give an answer first. Let them guess, then share Gilbert's idea."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "n": 12,
@@ -524,7 +1062,56 @@
         "the branching tree, results tables, magnet and test objects from this unit",
         "small paper labels"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 56–57",
+      "book": "The book ends with Check your progress questions on properties, sorting, magnets and a table of magnetic objects.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me three properties of plastic, metal, glass, paper and stone.\"",
+          "why": "Your child recalls property words for five everyday materials.",
+          "good": "Metal: strong, shiny, hard. Glass: transparent, rigid, breaks easily. Paper: weak, flexible, absorbent. Stone: hard, rigid, heavy."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a metal can magnetic? A pair of scissors? A drinks can made of aluminium?\"",
+          "why": "Your child uses what they learned about magnets and metals. A steel can is magnetic, scissors usually are, and an aluminium can is not.",
+          "good": "\"It depends on the metal.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "Your tables and test objects",
+          "why": "Teaching someone else is the best way to make ideas stay.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent are the student for about 5 minutes. They use the real things: property pairs, the branching tree, the results tables, the magnet.",
+            "Ask two student questions: \"Is every metal magnetic?\" and \"Why did you use the same amount of water for every material?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Label an object with its materials",
+          "mins": 3,
+          "need": "Paper label and tape",
+          "why": "Your child practises giving a reason for every material in a real object.",
+          "steps": [
+            "Pick one object at home, such as the pressure cooker.",
+            "Stick on a label of its materials and why each was chosen. For example: steel body, strong and does not burn; plastic handle, does not get hot; rubber ring, flexible and seals in steam."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which material would you choose for something that has not been invented yet? What properties would you want?\"",
+          "why": "Your child uses properties to imagine new things, as scientists do with new materials like graphene and Kevlar.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -534,21 +1121,124 @@
       "title": "Properties, sorting and uses",
       "day": 6,
       "sections": [
-        ["A. Property words", [
-          {"t": "match", "p": "Match each property to its meaning.", "pairs": [["Flexible", "Can be bent"], ["Rigid", "Keeps its shape"], ["Waterproof", "Water cannot get through it"], ["Absorbent", "Soaks up liquid"], ["Transparent", "You can see through it"]]},
-          {"t": "fill", "p": "A property describes what a ____ is like.", "a": ["material"]},
-          {"t": "mcq", "p": "Which material is transparent, smooth, rigid and weak?", "opts": ["Wood", "Glass", "Rubber", "Wool"], "a": 1}
-        ]],
-        ["B. Sorting", [
-          {"t": "sort", "p": "Sort these objects by property.", "items": ["brick", "cotton ball", "steel spoon", "woollen sock", "ice cube", "tissue"], "cats": ["Hard", "Soft"]},
-          {"t": "sort", "p": "Now sort the same objects a different way.", "items": ["brick", "cotton ball", "steel spoon", "woollen sock", "ice cube", "tissue"], "cats": ["Shiny", "Dull"]},
-          {"t": "draw", "p": "Draw a branching tree database for a balloon, a brick, paper and ice. Start with 'Is it hard?'"}
-        ]],
-        ["C. Sensible or silly?", [
-          {"t": "mcq", "p": "Why is metal a sensible material for a cooking pan?", "opts": ["It is soft", "It is strong and does not burn", "It is absorbent", "It is transparent"], "a": 1},
-          {"t": "write", "p": "Why would a chocolate table be a silly idea?", "lines": 2},
-          {"t": "fill", "p": "A clay matka keeps water cool because clay is slightly ____ and lets water seep out and evaporate.", "a": ["absorbent"]}
-        ]]
+        [
+          "A. Property words",
+          [
+            {
+              "t": "match",
+              "p": "Match each property to its meaning.",
+              "pairs": [
+                [
+                  "Flexible",
+                  "Can be bent"
+                ],
+                [
+                  "Rigid",
+                  "Keeps its shape"
+                ],
+                [
+                  "Waterproof",
+                  "Water cannot get through it"
+                ],
+                [
+                  "Absorbent",
+                  "Soaks up liquid"
+                ],
+                [
+                  "Transparent",
+                  "You can see through it"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A property describes what a ____ is like.",
+              "a": [
+                "material"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which material is transparent, smooth, rigid and weak?",
+              "opts": [
+                "Wood",
+                "Glass",
+                "Rubber",
+                "Wool"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Sorting",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these objects by property.",
+              "items": [
+                "brick",
+                "cotton ball",
+                "steel spoon",
+                "woollen sock",
+                "ice cube",
+                "tissue"
+              ],
+              "cats": [
+                "Hard",
+                "Soft"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Now sort the same objects a different way.",
+              "items": [
+                "brick",
+                "cotton ball",
+                "steel spoon",
+                "woollen sock",
+                "ice cube",
+                "tissue"
+              ],
+              "cats": [
+                "Shiny",
+                "Dull"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a branching tree database for a balloon, a brick, paper and ice. Start with 'Is it hard?'"
+            }
+          ]
+        ],
+        [
+          "C. Sensible or silly?",
+          [
+            {
+              "t": "mcq",
+              "p": "Why is metal a sensible material for a cooking pan?",
+              "opts": [
+                "It is soft",
+                "It is strong and does not burn",
+                "It is absorbent",
+                "It is transparent"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why would a chocolate table be a silly idea?",
+              "lines": 2
+            },
+            {
+              "t": "fill",
+              "p": "A clay matka keeps water cool because clay is slightly ____ and lets water seep out and evaporate.",
+              "a": [
+                "absorbent"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -557,19 +1247,94 @@
       "title": "Choosing and testing materials",
       "day": 9,
       "sections": [
-        ["A. Choose the material", [
-          {"t": "table", "p": "Choose the best material for each object and give the property that makes it right.", "cols": ["Object", "Best material", "Useful property"], "rows": 5, "prefill": ["Window", "Bucket", "Kitchen towel", "Cricket bat", "Raincoat"]},
-          {"t": "write", "p": "Arjun says 'plastic is the best material for everything because it is waterproof and strong'. Give two objects where plastic would be a bad choice and say why.", "lines": 3}
-        ]],
-        ["B. Fair tests", [
-          {"t": "mcq", "p": "In the umbrella test, which thing should change?", "opts": ["The amount of water", "The material", "The size of the funnel", "The time"], "a": 1},
-          {"t": "write", "p": "Meera tested a big piece of newspaper and a small strip of brown paper in the paper bag test. The newspaper held more. Can she say newspaper is stronger? Why not?", "lines": 3},
-          {"t": "table", "p": "Write your absorbent paper results from Day 9, in order.", "cols": ["Material", "Height water climbed (cm)", "Order (1 = most absorbent)"], "rows": 5}
-        ]],
-        ["C. Magnets", [
-          {"t": "sort", "p": "Sort these objects.", "items": ["iron nail", "aluminium foil", "safety pin", "copper wire", "glass bangle", "steel paper clip", "plastic ruler", "brass key"], "cats": ["Magnetic", "Non-magnetic"]},
-          {"t": "fill", "p": "Magnets attract iron and most ____.", "a": ["steel"]}
-        ]]
+        [
+          "A. Choose the material",
+          [
+            {
+              "t": "table",
+              "p": "Choose the best material for each object and give the property that makes it right.",
+              "cols": [
+                "Object",
+                "Best material",
+                "Useful property"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Window",
+                "Bucket",
+                "Kitchen towel",
+                "Cricket bat",
+                "Raincoat"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Arjun says 'plastic is the best material for everything because it is waterproof and strong'. Give two objects where plastic would be a bad choice and say why.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Fair tests",
+          [
+            {
+              "t": "mcq",
+              "p": "In the umbrella test, which thing should change?",
+              "opts": [
+                "The amount of water",
+                "The material",
+                "The size of the funnel",
+                "The time"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Meera tested a big piece of newspaper and a small strip of brown paper in the paper bag test. The newspaper held more. Can she say newspaper is stronger? Why not?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Write your absorbent paper results from Day 9, in order.",
+              "cols": [
+                "Material",
+                "Height water climbed (cm)",
+                "Order (1 = most absorbent)"
+              ],
+              "rows": 5
+            }
+          ]
+        ],
+        [
+          "C. Magnets",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these objects.",
+              "items": [
+                "iron nail",
+                "aluminium foil",
+                "safety pin",
+                "copper wire",
+                "glass bangle",
+                "steel paper clip",
+                "plastic ruler",
+                "brass key"
+              ],
+              "cats": [
+                "Magnetic",
+                "Non-magnetic"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Magnets attract iron and most ____.",
+              "a": [
+                "steel"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -578,19 +1343,73 @@
       "title": "Puzzles and big ideas about materials",
       "day": 11,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Priya's steel katori did not stick to the magnet, but the steel almirah did. Both are 'steel'. How can this be?", "lines": 3},
-          {"t": "write", "p": "Design a branching tree database for these 6 objects: steel spoon, glass bangle, cotton hanky, rubber band, wooden ruler, aluminium foil. Use only yes/no questions.", "lines": 5}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all the iron in the world suddenly became non-magnetic? Name three things in your home that would stop working or need changing.", "lines": 3},
-          {"t": "write", "p": "An umbrella material must be waterproof. Write two other properties it needs, and plan a test for one of them.", "lines": 4}
-        ]],
-        ["C. Comparing ideas and scientists", [
-          {"t": "match", "p": "Match each person to their work.", "pairs": [["William Gilbert (1600)", "Showed the Earth is a giant magnet and tested the garlic myth"], ["Stephanie Kwolek (1965)", "Invented Kevlar, a fibre stronger than steel for its weight"], ["Andre Geim and Konstantin Novoselov (2004)", "Made graphene using sticky tape"], ["R. Balasubramaniam", "Studied why the Delhi iron pillar resists rust"]]},
-          {"t": "write", "p": "Sailors once believed garlic stopped a compass from working. Gilbert tested it and it was false. Why is it important to test beliefs even when many people hold them?", "lines": 3},
-          {"t": "write", "p": "Kwolek's liquid looked cloudy and 'wrong', but she tested it anyway. What can scientists learn from results that look strange?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Priya's steel katori did not stick to the magnet, but the steel almirah did. Both are 'steel'. How can this be?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Design a branching tree database for these 6 objects: steel spoon, glass bangle, cotton hanky, rubber band, wooden ruler, aluminium foil. Use only yes/no questions.",
+              "lines": 5
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the iron in the world suddenly became non-magnetic? Name three things in your home that would stop working or need changing.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "An umbrella material must be waterproof. Write two other properties it needs, and plan a test for one of them.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing ideas and scientists",
+          [
+            {
+              "t": "match",
+              "p": "Match each person to their work.",
+              "pairs": [
+                [
+                  "William Gilbert (1600)",
+                  "Showed the Earth is a giant magnet and tested the garlic myth"
+                ],
+                [
+                  "Stephanie Kwolek (1965)",
+                  "Invented Kevlar, a fibre stronger than steel for its weight"
+                ],
+                [
+                  "Andre Geim and Konstantin Novoselov (2004)",
+                  "Made graphene using sticky tape"
+                ],
+                [
+                  "R. Balasubramaniam",
+                  "Studied why the Delhi iron pillar resists rust"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Sailors once believed garlic stopped a compass from working. Gilbert tested it and it was false. Why is it important to test beliefs even when many people hold them?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Kwolek's liquid looked cloudy and 'wrong', but she tested it anyway. What can scientists learn from results that look strange?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -600,7 +1419,15 @@
       "title": "Which material is best for an umbrella? (Activity 5.4a)",
       "day": 7,
       "question": "Which materials are waterproof, and which would make the best umbrella?",
-      "need": ["a small funnel or the top third of a plastic bottle", "a glass", "a measuring jug or medicine cup with ml marks", "15 cm squares of cotton cloth, plastic bag or old raincoat, newspaper, aluminium foil, woollen cloth, kitchen tissue", "water", "a phone timer", "a magnifying glass if you have one"],
+      "need": [
+        "a small funnel or the top third of a plastic bottle",
+        "a glass",
+        "a measuring jug or medicine cup with ml marks",
+        "15 cm squares of cotton cloth, plastic bag or old raincoat, newspaper, aluminium foil, woollen cloth, kitchen tissue",
+        "water",
+        "a phone timer",
+        "a magnifying glass if you have one"
+      ],
       "steps": [
         "Stand the funnel in a glass so that water that comes through can be collected and measured.",
         "Push the first material square into the funnel so it lines it.",
@@ -620,7 +1447,13 @@
       "title": "Which paper would make the strongest paper bag? (Activity 5.4b)",
       "day": 8,
       "question": "Which type of paper can hold the most weight before it tears?",
-      "need": ["strips 3 cm by 20 cm of newspaper, notebook paper, tissue, brown paper and a magazine page", "sticky tape", "a table edge or a heavy book", "a strong plastic bag with handles", "masses: ten 50 g packets or coins counted in tens"],
+      "need": [
+        "strips 3 cm by 20 cm of newspaper, notebook paper, tissue, brown paper and a magazine page",
+        "sticky tape",
+        "a table edge or a heavy book",
+        "a strong plastic bag with handles",
+        "masses: ten 50 g packets or coins counted in tens"
+      ],
       "steps": [
         "Cut all the strips exactly the same size.",
         "Tape the top of one strip firmly to the edge of a table (or trap it under a heavy book).",
@@ -640,7 +1473,15 @@
       "title": "Which paper towel is the most absorbent?",
       "day": 9,
       "question": "Which paper (or cloth) soaks up water best?",
-      "need": ["strips 2 cm by 15 cm of kitchen towel, paper napkin, tissue, newspaper and cotton hanky", "5 glasses", "water with a drop of food colouring or haldi", "5 pencils", "a ruler", "a timer", "10 cm squares of each material, a plate, a spoon"],
+      "need": [
+        "strips 2 cm by 15 cm of kitchen towel, paper napkin, tissue, newspaper and cotton hanky",
+        "5 glasses",
+        "water with a drop of food colouring or haldi",
+        "5 pencils",
+        "a ruler",
+        "a timer",
+        "10 cm squares of each material, a plate, a spoon"
+      ],
       "steps": [
         "Pour the same amount of coloured water (2 cm deep) into each glass.",
         "Hang one strip in each glass from a pencil laid across the top, so exactly 1 cm of each strip dips into the water.",
@@ -660,7 +1501,12 @@
       "title": "Which materials are magnetic? (Activity 5.5)",
       "day": 10,
       "question": "Which materials are attracted by a magnet, and is there a pattern?",
-      "need": ["a magnet", "15 objects: iron nail, safety pin, steel paper clip, steel spoon, steel glass or katori, aluminium foil, copper wire or vessel, brass key or diya, several coins, plastic ruler, pencil, eraser, glass bangle, cotton thread", "the fridge door and steel almirah", "a results table"],
+      "need": [
+        "a magnet",
+        "15 objects: iron nail, safety pin, steel paper clip, steel spoon, steel glass or katori, aluminium foil, copper wire or vessel, brass key or diya, several coins, plastic ruler, pencil, eraser, glass bangle, cotton thread",
+        "the fridge door and steel almirah",
+        "a results table"
+      ],
       "steps": [
         "Copy the table from page 55: Object, Material, Magnetic, Non-magnetic.",
         "For each object, write its material and predict magnetic or not.",
@@ -682,7 +1528,10 @@
       "title": "A materials hunt (Activity 5.1)",
       "day": 2,
       "mins": 16,
-      "need": ["notebook", "pencil"],
+      "need": [
+        "notebook",
+        "pencil"
+      ],
       "steps": [
         "Copy the table from page 47: Material, Properties.",
         "Walk round the home and find at least 8 different materials.",
@@ -697,7 +1546,12 @@
       "title": "Sorting materials and a branching tree database (Activity 5.2)",
       "day": 3,
       "mins": 17,
-      "need": ["about 12 objects each made of one material", "paper labels", "a big sheet of paper", "markers"],
+      "need": [
+        "about 12 objects each made of one material",
+        "paper labels",
+        "a big sheet of paper",
+        "markers"
+      ],
       "steps": [
         "Sort the objects into hard and soft.",
         "Choose another property and sort them again into two groups. Repeat with at least three properties.",
@@ -712,7 +1566,11 @@
       "title": "Why is that material useful? (Activity 5.3)",
       "day": 6,
       "mins": 15,
-      "need": ["a large sheet of paper", "markers", "6 single-material objects from home"],
+      "need": [
+        "a large sheet of paper",
+        "markers",
+        "6 single-material objects from home"
+      ],
       "steps": [
         "Draw the table from page 51: Object, Material, Useful properties of that material.",
         "Find at least 6 objects made of only one material.",
@@ -726,7 +1584,13 @@
       "title": "Model recycling plant",
       "day": 11,
       "mins": 10,
-      "need": ["a magnet", "a tray", "steel paper clips and safety pins", "bits of paper, bottle caps, foil balls, rubber bands, a few rice grains", "two bowls"],
+      "need": [
+        "a magnet",
+        "a tray",
+        "steel paper clips and safety pins",
+        "bits of paper, bottle caps, foil balls, rubber bands, a few rice grains",
+        "two bowls"
+      ],
       "steps": [
         "Mix all the bits together in a tray to make a 'rubbish heap'.",
         "Move the magnet just above the heap.",
@@ -779,12 +1643,33 @@
     }
   ],
   "check": [
-    {"q": "What is a property? Give four property words.", "a": "A word describing what a material is like, such as strong, weak, flexible, rigid, waterproof, absorbent, hard, soft, shiny, dull, transparent."},
-    {"q": "Give a material that is flexible and one that is rigid, and one that is waterproof and one that is absorbent.", "a": "Flexible: rubber; rigid: stone. Waterproof: plastic; absorbent: cotton."},
-    {"q": "What is a branching tree database and how do you use it?", "a": "A chart of yes/no questions that branches; you answer each question about an object and follow the branches until you reach its name."},
-    {"q": "Why is a cooking pan made of metal and not wood?", "a": "Metal is strong and does not burn; a wooden pan would burn or catch fire."},
-    {"q": "You want to test which material makes the best umbrella. What will you keep the same, and what will you change?", "a": "Keep the same: size of material, amount of water, the funnel, the time. Change: only the material."},
-    {"q": "Why are cloth and paper not waterproof?", "a": "They have tiny gaps between their threads or fibres that water can pass through, and they soak water up."},
-    {"q": "Are all metals magnetic? Which materials are attracted by a magnet?", "a": "No. Iron and most steel are magnetic; aluminium, copper, brass and some stainless steel are not, and non-metals like wood, plastic and glass are never magnetic."}
+    {
+      "q": "What is a property? Give four property words.",
+      "a": "A word describing what a material is like, such as strong, weak, flexible, rigid, waterproof, absorbent, hard, soft, shiny, dull, transparent."
+    },
+    {
+      "q": "Give a material that is flexible and one that is rigid, and one that is waterproof and one that is absorbent.",
+      "a": "Flexible: rubber; rigid: stone. Waterproof: plastic; absorbent: cotton."
+    },
+    {
+      "q": "What is a branching tree database and how do you use it?",
+      "a": "A chart of yes/no questions that branches; you answer each question about an object and follow the branches until you reach its name."
+    },
+    {
+      "q": "Why is a cooking pan made of metal and not wood?",
+      "a": "Metal is strong and does not burn; a wooden pan would burn or catch fire."
+    },
+    {
+      "q": "You want to test which material makes the best umbrella. What will you keep the same, and what will you change?",
+      "a": "Keep the same: size of material, amount of water, the funnel, the time. Change: only the material."
+    },
+    {
+      "q": "Why are cloth and paper not waterproof?",
+      "a": "They have tiny gaps between their threads or fibres that water can pass through, and they soak water up."
+    },
+    {
+      "q": "Are all metals magnetic? Which materials are attracted by a magnet?",
+      "a": "No. Iron and most steel are magnetic; aluminium, copper, brass and some stainless steel are not, and non-metals like wood, plastic and glass are never magnetic."
+    }
   ]
 }

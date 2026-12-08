@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Our Community and Public Administration",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 6 (lesson pages 94–109)",
-  "summary": "India is a democracy: government of the people, by the people and for the people, resting on every adult's vote. Your child learns how the Constitution divides power between the legislature (Parliament: Lok Sabha and Rajya Sabha), the executive (President, Prime Minister, ministers and officials) and the judiciary (the Supreme Court and other courts); how power is shared between the Centre and the states; and how villages (gram sabha, gram panchayat, block and district panchayats) and towns (councils, municipalities and corporations) govern themselves. They run family votes and a mock gram sabha, play a shared-resource game, and find out who their own representatives are.",
+  "summary": "The book explains how India is governed as a democracy: the three parts of government (law-makers, the administration and the courts), Parliament, the Centre and the states, then village panchayats and the gram sabha, and town and city councils. It uses a family vote, a government chart, a mock gram sabha, a shared-pasture game and a letter to a local representative.",
   "goals": [
     "By the end your child can explain what democracy means, why every vote matters, and who can vote in India and how.",
     "By the end your child can name the three organs of government and say what each does, with an example from real life.",
@@ -16,18 +16,54 @@
     "By the end your child can name the local body that runs their own town or village, find their ward or panchayat and their representatives, and suggest how a citizen can get a local problem solved."
   ],
   "words": [
-    ["democracy", "government of the people, by the people, for the people, where citizens choose their rulers by voting"],
-    ["constitution", "the basic book of rules for how a country is governed; India's came into force on 26 January 1950"],
-    ["franchise", "the right to vote"],
-    ["legislature", "the body that makes laws; at the Centre it is Parliament (Lok Sabha and Rajya Sabha)"],
-    ["executive", "the part of government that carries out laws and runs the country: the President, Prime Minister, ministers and officials"],
-    ["judiciary", "the courts, which settle disputes, explain the laws and protect the Constitution and citizens' rights"],
-    ["coalition", "a government formed by several parties together when no single party has a majority"],
-    ["federal", "a system where power is shared between a central government and state governments"],
-    ["local self-government", "local people running their own village or town through elected bodies such as panchayats and municipalities"],
-    ["gram sabha", "the meeting of all adult voters of a village panchayat area"],
-    ["ward", "one part of a town or city that elects one member to the local council"],
-    ["quorum", "the smallest number of members who must be present for a meeting's decisions to count"]
+    [
+      "democracy",
+      "government of the people, by the people, for the people, where citizens choose their rulers by voting"
+    ],
+    [
+      "constitution",
+      "the basic book of rules for how a country is governed; India's came into force on 26 January 1950"
+    ],
+    [
+      "franchise",
+      "the right to vote"
+    ],
+    [
+      "legislature",
+      "the body that makes laws; at the Centre it is Parliament (Lok Sabha and Rajya Sabha)"
+    ],
+    [
+      "executive",
+      "the part of government that carries out laws and runs the country: the President, Prime Minister, ministers and officials"
+    ],
+    [
+      "judiciary",
+      "the courts, which settle disputes, explain the laws and protect the Constitution and citizens' rights"
+    ],
+    [
+      "coalition",
+      "a government formed by several parties together when no single party has a majority"
+    ],
+    [
+      "federal",
+      "a system where power is shared between a central government and state governments"
+    ],
+    [
+      "local self-government",
+      "local people running their own village or town through elected bodies such as panchayats and municipalities"
+    ],
+    [
+      "gram sabha",
+      "the meeting of all adult voters of a village panchayat area"
+    ],
+    [
+      "ward",
+      "one part of a town or city that elects one member to the local council"
+    ],
+    [
+      "quorum",
+      "the smallest number of members who must be present for a meeting's decisions to count"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +105,62 @@
           "do": "Read the paragraph on states and single citizenship. Ask: 'If your cousin moves from Bihar to Karnataka, does she need a new citizenship?' (No; we are all citizens of India, with the same rights in every state.) Then ask your child to repeat the meaning of democracy in their own words."
         }
       ],
-      "need": ["Lesson pages 94–95", "paper slips for voting", "a box or bowl as a ballot box", "a party symbol on a poster or online (optional)"],
-      "prep": []
+      "need": [
+        "Lesson pages 94–95",
+        "paper slips for voting",
+        "a box or bowl as a ballot box",
+        "a party symbol on a poster or online (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 94–95",
+      "book": "The book says our daily services are run by elected governments, explains democracy, and says every adult can vote.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If the streetlight, the road or the water tap breaks, who should fix it? Who pays for it?\"",
+          "when": "Standing at your gate or window, pointing to five things someone in government looks after.",
+          "why": "Your child sees that many everyday things are run and paid for by government, and starts to ask who decides.",
+          "next": "Accept any guess, then say you will find out exactly who."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that the rules of a vote can change who wins."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is 26 January our Republic Day but 15 August our Independence Day?\"",
+          "why": "Your child learns that on 15 August 1947 India became free, and on 26 January 1950 our own Constitution came into force and India became a republic with an elected head of state.",
+          "good": "\"We became free in 1947 and our own Constitution started in 1950.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If your cousin moves from Bihar to Karnataka, does she need a new citizenship?\"",
+          "why": "Your child learns that all Indians share one citizenship and the same rights in every state.",
+          "good": "\"No, we are all citizens of India.\"",
+          "next": "Ask them to say what democracy means in their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People who doubted universal voting said voters must be able to read to choose wisely. What evidence from India's elections would you use to answer them? What does a voter really need to know to vote well?\"",
+          "why": "The Constitution gave every adult the right to vote from the first election in 1951–52, rich or poor, man or woman, able to read or not. Sukumar Sen, the first Chief Election Commissioner, organised it for about 17 crore voters, most of whom could not read, using picture symbols and a separate ballot box for each candidate. Your child learns that trust in ordinary people was a bold choice.",
+          "next": "Show a party symbol and ask why symbols were used.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If three of us want different dinners, is 'most votes wins' always fair?\"",
+          "why": "Every voting method has some weakness, which is why the rules of an election are agreed in advance and are the same for everyone. Your child learns that fairness depends on the rules as well as the voters.",
+          "next": "Do not give an answer. Tell them that about two-thirds of voters voted in the 2019 and 2024 Lok Sabha elections, and ask why some people still do not vote.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +199,69 @@
           "do": "Quick quiz: 'Elected directly by people?' (Lok.) 'Elected by MLAs?' (Rajya.) 'Five-year term for the whole house?' (Lok.) 'Never dissolved?' (Rajya.) 'Has 12 nominated members?' (Rajya.) 'The party with a majority here forms the government?' (Lok.)"
         }
       ],
-      "need": ["Lesson pages 95–96", "54 beans or buttons", "chart paper and sketch pens", "phone or newspaper to look up current office-holders"],
-      "prep": []
+      "need": [
+        "Lesson pages 95–96",
+        "54 beans or buttons",
+        "chart paper and sketch pens",
+        "phone or newspaper to look up current office-holders"
+      ],
+      "prep": [],
+      "pages": "Pages 95–96",
+      "book": "The book describes the Lok Sabha and the Rajya Sabha, how laws are passed, and how a Prime Minister and government are formed.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should no more than six months pass between two sessions of Parliament?\"",
+          "why": "Your child learns that the government must keep answering to the people's representatives.",
+          "good": "\"So the government always has to answer to the elected members.\"",
+          "next": "Tell them there are now 543 elected Lok Sabha seats. The book's 545 included 2 nominated members, which ended in 2020."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The magic number",
+          "mins": 9,
+          "need": "54 buttons or beans",
+          "why": "Your child learns what a majority is and how a coalition works.",
+          "steps": [
+            "Ask: \"If there are 543 seats, how many does a party need for a majority?\" It is 272.",
+            "Use 54 beans as a mini Lok Sabha, with 1 bean for 10 seats. Make three parties: A gets 24 beans, B gets 18, C gets 12.",
+            "Ask: \"Does any party have more than half, which is more than 27?\" No. Ask which two could join to form a coalition: A and B, A and C, or B and C all work.",
+            "Ask: \"Why is a strong opposition good for democracy?\" It questions the government and gives voters a choice."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which house is elected directly by the people? Which is elected by MLAs? Which is never dissolved? Which has 12 nominated members?\"",
+          "why": "Your child tells the Lok Sabha and the Rajya Sabha apart.",
+          "good": "\"The Lok Sabha, the Rajya Sabha, the Rajya Sabha, the Rajya Sabha.\"",
+          "next": "The Lok Sabha has a five-year term. In the Rajya Sabha one-third of members retire every two years and each serves six years."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws the structure of government as a tree and adds real names, from the Constitution down to their own street."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why have a house that never ends all at once, like the Rajya Sabha?\"",
+          "why": "It keeps experience and continuity and gives the states a voice. Your child thinks about why a country might want both fresh elections and steady members.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should the party that wins the most votes always get to govern? What about a coalition?\"",
+          "why": "Your child sees that a government needs a majority of seats, so parties sometimes join together, and that people can disagree about whether that is fair.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -150,8 +301,65 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 96–98", "the government chart", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Lesson pages 96–98",
+        "the government chart",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 96–97",
+      "book": "The book describes the executive, the judiciary, and how power is shared between the Centre and the states.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If the President signs everything, why do we say the Prime Minister has the real power?\"",
+          "why": "Your child learns that the President acts on the advice of the Prime Minister and the cabinet, who answer to the elected Lok Sabha.",
+          "good": "\"The President follows the Prime Minister's advice, and the Prime Minister answers to the people's representatives.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should judges be independent of the government?\"",
+          "why": "Your child learns that courts protect everyone's rights, so judges must be free to rule fairly even when the government itself is wrong.",
+          "good": "\"So they can be fair even when the government is wrong.\"",
+          "next": "Tell them the Supreme Court's 1996 Taj Mahal judgment ordered factories to change fuel."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Centre and state chart",
+          "mins": 9,
+          "need": "Paper and pen",
+          "why": "Your child learns who does what at the Centre and in the state.",
+          "steps": [
+            "Make two columns. Centre: President, Prime Minister, Parliament, Supreme Court. State: Governor, Chief Minister, Vidhan Sabha, High Court.",
+            "Explain: only the Centre handles defence, railways, currency and foreign affairs. Only states handle police, state roads, local government and public health. Both handle education and forests.",
+            "Ask: \"Who runs our police, the Centre or our state?\" It is the state."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a law says every child has a right to school, but a village has no teacher, does the right still exist?\"",
+          "why": "A right needs people to do the work, such as teachers. Your child learns that a law is only the start and that someone has to make it real.",
+          "next": "Do not give an answer. Ask what is missing.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Government things like school books and lunches are said to be free. Who paid for them?\"",
+          "why": "They are paid for with public money, most of which comes from tax that almost every family pays when it shops, because GST is in the price of most things. Your child learns that nobody pays at the gate, but everyone has paid already.",
+          "next": "Ask them to find the GST on a shop bill.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -185,8 +393,67 @@
           "ref": "v2"
         }
       ],
-      "need": ["Lesson pages 98–100", "a notebook for minutes", "pretend money (paper notes)", "family members or neighbours"],
-      "prep": [{"task": "Ask family members (and a neighbour, if possible) to attend a 15-minute mock gram sabha", "when": "morning"}]
+      "need": [
+        "Lesson pages 98–100",
+        "a notebook for minutes",
+        "pretend money (paper notes)",
+        "family members or neighbours"
+      ],
+      "prep": [
+        {
+          "task": "Ask family members (and a neighbour, if possible) to attend a 15-minute mock gram sabha",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 98–100",
+      "book": "The book explains local self-government in villages: the gram sabha, the gram panchayat, the panches and the sarpanch.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the three levels of the panchayat? Who belongs to the gram sabha?\"",
+          "why": "Your child learns the gram panchayat, the panchayat samiti (block) and the zila parishad (district), and that every adult voter of the village belongs to the gram sabha.",
+          "good": "\"Village, block, district. All adult voters of the village.\"",
+          "next": "Tell them India has about 2.5 lakh gram panchayats."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why have a gram sabha of everyone, not just the elected panches?\"",
+          "why": "Your child learns that ordinary villagers can question the panchayat and check how money is spent.",
+          "good": "\"So everyone can question and check.\"",
+          "next": "Tell them that in many states the gram sabha meets at least four times a year, on days such as 26 January, 1 May, 15 August and 2 October."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child runs a pretend gram sabha at home, with a quorum, a small budget and a vote."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who can become a sarpanch or a panch? How long do they serve?\"",
+          "why": "Your child learns that panches and the sarpanch are elected by all voters for five years, a candidate must be at least 21, and one-third of seats, and in many states half, are reserved for women.",
+          "good": "\"Anyone 21 or older who is elected, for five years.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Gandhiji trusted the village. Dr Ambedkar feared the strong would rule the weak there. In our mock gram sabha, who spoke most? What rules could make sure everyone, including the quietest, gets a fair say?\"",
+          "why": "Gandhiji believed in gram swaraj, where each village runs its own affairs. Dr B.R. Ambedkar worried that in villages the strong could rule the weak. Your child sees that both have a point.",
+          "next": "Do not give an answer. Ask what rules would help the quietest voice be heard.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think seats are reserved for women and for SC and ST members?\"",
+          "why": "Your child learns that fair rules may need to give a place to people who were left out.",
+          "next": "Do not give an answer. Ask who might never be heard without reserved seats.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -234,8 +501,71 @@
           "ref": "v4"
         }
       ],
-      "need": ["Lesson pages 100–102", "a bowl and about 60 beans or chickpeas", "3–4 players", "the government chart"],
-      "prep": []
+      "need": [
+        "Lesson pages 100–102",
+        "a bowl and about 60 beans or chickpeas",
+        "3–4 players",
+        "the government chart"
+      ],
+      "prep": [],
+      "pages": "Pages 100–102",
+      "book": "The book lists the duties of the gram panchayat and describes the block and district panchayats.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these does our panchayat or municipality do for us?\"",
+          "when": "Reading the duties: lights and cleanliness, clean drinking water, health services, registering births and deaths, pensions, land and trees, fairs and festivals.",
+          "why": "Your child links the duties of local government to things they see around them.",
+          "good": "\"Streetlights, water, cleaning the drains.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child plays a game about sharing a pasture and sees what happens with and without agreed rules."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In the pasture game, what made the second round work better? What would happen if one player secretly broke the rule?\"",
+          "when": "After playing both rounds.",
+          "why": "Your child learns that a shared resource lasts when people talk, agree fair limits and watch each other.",
+          "good": "\"We made rules and kept to them. If someone cheats, the pasture is gone sooner.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does a block panchayat do, and what does a district panchayat do?\"",
+          "why": "Your child learns that many village panchayats make a block, and the zila parishad plans development for the whole district.",
+          "good": "\"A block panchayat looks after many villages. The district one plans for the whole district.\"",
+          "next": "Add these as the local level on the government chart."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Garrett Hardin said a shared pasture will always be ruined. Elinor Ostrom found people who shared one for generations. Who is right?\"",
+          "why": "In 1968 Garrett Hardin argued that anything shared by everyone is always over-used. Elinor Ostrom won the 2009 Nobel Prize in Economics for studying communities that kept shared resources going with rules they made themselves. Your child sees that both views have evidence.",
+          "next": "Do not give an answer. Ask whether it could depend on whether people can talk to each other.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some sarpanch posts are reserved for women and chosen by lottery. Why did choosing by lottery make a study fair? What might go wrong if researchers compared villages that chose a woman with villages that did not?\"",
+          "why": "Researchers Raghabendra Chattopadhyay and Esther Duflo found that women-led panchayats in West Bengal and Rajasthan invested more in things women had asked for, especially drinking water. Your child learns how a fair comparison works.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who owns the village pond or forest?\"",
+          "why": "Your child thinks about land and water that belong to everyone and no one, and who has the right to use and protect it.",
+          "next": "Do not give an answer. Ask who in your area uses a shared place.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -270,8 +600,66 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 102–104", "a voter ID card, or a municipal tax or electricity bill", "phone or computer", "paper or email for the letter", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Lesson pages 102–104",
+        "a voter ID card, or a municipal tax or electricity bill",
+        "phone or computer",
+        "paper or email for the letter",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 102–103",
+      "book": "The book explains how towns and cities are governed by councils and corporations, and how wards elect councillors.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which kind of body runs our town or city?\"",
+          "why": "Your child learns that small towns have a nagar panchayat, middle-sized towns a municipal council, and big cities a municipal corporation led by a Mayor.",
+          "good": "\"Our town has a municipal council.\"",
+          "next": "The rules differ from state to state. Each town is divided into wards and each ward elects one councillor."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds their own ward, councillor or sarpanch, MLA and MP, so the chart reaches their own street."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child writes a polite letter about a real problem on their street, which shows how a citizen can reach the right person."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does a town's money come from?\"",
+          "why": "Your child learns that local bodies collect property tax, water charges and other fees, and get grants from the state.",
+          "good": "\"From taxes, fees and grants.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should children have a say in how their school is run?\"",
+          "why": "The Right to Education Act asks every government school to have a School Management Committee of parents and teachers. Your child thinks about who is missing from it.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Public records said payments were made to workers who were never paid. Why did a list of names read aloud in a village catch cheating that officers in offices missed?\"",
+          "why": "Public hearings in Rajasthan in the 1990s found records of payments to workers who were never paid, and of works never built. Your child learns that the people who did the work know best, so open records help.",
+          "next": "Ask: \"Who knows best how many days a worker worked?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -305,8 +693,74 @@
           "ref": "a2"
         }
       ],
-      "need": ["Lesson pages 104–107", "worksheets ws2 and ws3", "the government chart", "the bean Lok Sabha", "a copy of the letter"],
-      "prep": []
+      "need": [
+        "Lesson pages 104–107",
+        "worksheets ws2 and ws3",
+        "the government chart",
+        "the bean Lok Sabha",
+        "a copy of the letter"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book revises with a list of key points and an exercise on the government of India.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back with the chart",
+          "mins": 13,
+          "need": "The government chart, the bean Lok Sabha, the letter",
+          "why": "Your child teaches you, which shows what they know and where they are unsure.",
+          "steps": [
+            "Your child is the teacher. In five minutes they explain how a law is made, how a Prime Minister is chosen, what courts do, and how our street's problem can reach the right person.",
+            "Ask two student questions: \"If I don't vote, does it matter?\" and \"Who should I complain to about a pothole on my street: the Prime Minister?\" The local councillor or municipality.",
+            "Praise reasons that consider fairness and more than one view."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between the legislature, the executive and the judiciary?\"",
+          "why": "Your child states the three parts of government in their own words.",
+          "good": "\"The legislature makes laws, the executive carries them out, and the judiciary interprets them and protects the Constitution.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the voting age in India? What was it before?\"",
+          "why": "Your child learns that the voting age is 18, and that it was 21 until the 61st Amendment of 1988.",
+          "good": "\"18. It used to be 21.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If almost everyone pays tax, who should decide how it is spent? Is voting once every five years enough, or should people be able to ask questions in between?\"",
+          "why": "Your child learns that people can ask for records and answers between elections, and thinks about how much say citizens should have.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"GST charges everyone the same rate, so it takes a bigger share of a poor family's money. What is the fairest way to collect tax?\"",
+          "why": "People disagree about how to balance this with income tax, which only people with higher incomes pay. Your child thinks about fairness.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it better to buy a cheaper thing from far away, or a costlier one made by someone in your own town?\"",
+          "why": "Trade makes many things cheaper, but some people lose their work when cheaper goods come from far away. Your child weighs the price, the maker, the fuel and what they would want to know.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -316,21 +770,125 @@
       "title": "How India is governed",
       "day": 3,
       "sections": [
-        ["A. Democracy and voting", [
-          {"t": "fill", "p": "Democracy is government of the people, by the people and ____ the people.", "a": ["for"]},
-          {"t": "fill", "p": "In India, every citizen aged ____ or above whose name is on the voters' list can vote.", "a": ["18", "eighteen"]},
-          {"t": "mcq", "p": "Why does a country need a constitution?", "opts": ["It sets the rules for how the country is run and protects people's rights", "It lists all the cities", "It tells people what to eat", "It chooses the cricket team"], "a": 0}
-        ]],
-        ["B. Three organs", [
-          {"t": "match", "p": "Match each organ to its job.", "pairs": [["Legislature", "Makes laws"], ["Executive", "Carries out laws and runs the country"], ["Judiciary", "Explains laws and protects the Constitution"]]},
-          {"t": "sort", "p": "Sort these into the organ they belong to.", "items": ["Lok Sabha", "Rajya Sabha", "Prime Minister", "District collector", "Supreme Court", "High Court"], "cats": ["Legislature", "Executive", "Judiciary"]}
-        ]],
-        ["C. Parliament and states", [
-          {"t": "match", "p": "Match each to its term.", "pairs": [["Lok Sabha", "5 years"], ["Rajya Sabha member", "6 years"], ["Governor (usually)", "5 years"]]},
-          {"t": "mcq", "p": "Rajya Sabha members are elected by the state assemblies. Why might this be a good idea?", "opts": ["The voters choose nobody", "Each state gets a voice in making the country's laws", "It makes voting faster", "It lets the Supreme Court decide"], "a": 1},
-          {"t": "fill", "p": "In a state, the head of the government who leads the ministers is the Chief ____.", "a": ["Minister"]},
-          {"t": "fill", "p": "If no party has a majority, several parties may form a ____ government.", "a": ["coalition"]}
-        ]]
+        [
+          "A. Democracy and voting",
+          [
+            {
+              "t": "fill",
+              "p": "Democracy is government of the people, by the people and ____ the people.",
+              "a": [
+                "for"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In India, every citizen aged ____ or above whose name is on the voters' list can vote.",
+              "a": [
+                "18",
+                "eighteen"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why does a country need a constitution?",
+              "opts": [
+                "It sets the rules for how the country is run and protects people's rights",
+                "It lists all the cities",
+                "It tells people what to eat",
+                "It chooses the cricket team"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Three organs",
+          [
+            {
+              "t": "match",
+              "p": "Match each organ to its job.",
+              "pairs": [
+                [
+                  "Legislature",
+                  "Makes laws"
+                ],
+                [
+                  "Executive",
+                  "Carries out laws and runs the country"
+                ],
+                [
+                  "Judiciary",
+                  "Explains laws and protects the Constitution"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into the organ they belong to.",
+              "items": [
+                "Lok Sabha",
+                "Rajya Sabha",
+                "Prime Minister",
+                "District collector",
+                "Supreme Court",
+                "High Court"
+              ],
+              "cats": [
+                "Legislature",
+                "Executive",
+                "Judiciary"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Parliament and states",
+          [
+            {
+              "t": "match",
+              "p": "Match each to its term.",
+              "pairs": [
+                [
+                  "Lok Sabha",
+                  "5 years"
+                ],
+                [
+                  "Rajya Sabha member",
+                  "6 years"
+                ],
+                [
+                  "Governor (usually)",
+                  "5 years"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Rajya Sabha members are elected by the state assemblies. Why might this be a good idea?",
+              "opts": [
+                "The voters choose nobody",
+                "Each state gets a voice in making the country's laws",
+                "It makes voting faster",
+                "It lets the Supreme Court decide"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "In a state, the head of the government who leads the ministers is the Chief ____.",
+              "a": [
+                "Minister"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If no party has a majority, several parties may form a ____ government.",
+              "a": [
+                "coalition"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -339,18 +897,81 @@
       "title": "Local government in action",
       "day": 6,
       "sections": [
-        ["A. Who does what?", [
-          {"t": "sort", "p": "Who would you contact first for each problem?", "items": ["A broken streetlight in a city", "A village hand-pump not working", "A new national law on the internet", "Police not taking a complaint", "Registering a baby's birth in a village", "Garbage not collected in a town"], "cats": ["Municipality or councillor", "Gram panchayat", "Parliament or MP", "State government"]},
-          {"t": "mcq", "p": "A gram sabha has 600 members. With a quorum of 10%, at least how many must attend for its decisions to count?", "opts": ["6", "60", "100", "300"], "a": 1}
-        ]],
-        ["B. Numbers", [
-          {"t": "write", "p": "The Lok Sabha has 543 elected seats. Party P wins 240 and Party Q wins 60 who agree to support P. Can they form a government? Show your working.", "lines": 3},
-          {"t": "table", "p": "Fill in your own representatives.", "cols": ["Level", "Body", "Name of my representative"], "rows": 4, "prefill": ["Local (ward or panchayat)", "State", "Centre (Lok Sabha)", "Head of state government"]}
-        ]],
-        ["C. Explain", [
-          {"t": "write", "p": "Five friends vote on a picnic place. No place gets more than half the votes. They drop the least-liked place and vote again. Could the winner change? What does this tell you about voting rules?", "lines": 3},
-          {"t": "write", "p": "In the pasture game, what happened without rules, and what changed with rules? Which panchayat duty is like this game?", "lines": 3}
-        ]]
+        [
+          "A. Who does what?",
+          [
+            {
+              "t": "sort",
+              "p": "Who would you contact first for each problem?",
+              "items": [
+                "A broken streetlight in a city",
+                "A village hand-pump not working",
+                "A new national law on the internet",
+                "Police not taking a complaint",
+                "Registering a baby's birth in a village",
+                "Garbage not collected in a town"
+              ],
+              "cats": [
+                "Municipality or councillor",
+                "Gram panchayat",
+                "Parliament or MP",
+                "State government"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A gram sabha has 600 members. With a quorum of 10%, at least how many must attend for its decisions to count?",
+              "opts": [
+                "6",
+                "60",
+                "100",
+                "300"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Numbers",
+          [
+            {
+              "t": "write",
+              "p": "The Lok Sabha has 543 elected seats. Party P wins 240 and Party Q wins 60 who agree to support P. Can they form a government? Show your working.",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Fill in your own representatives.",
+              "cols": [
+                "Level",
+                "Body",
+                "Name of my representative"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Local (ward or panchayat)",
+                "State",
+                "Centre (Lok Sabha)",
+                "Head of state government"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Explain",
+          [
+            {
+              "t": "write",
+              "p": "Five friends vote on a picnic place. No place gets more than half the votes. They drop the least-liked place and vote again. Could the winner change? What does this tell you about voting rules?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "In the pasture game, what happened without rules, and what changed with rules? Which panchayat duty is like this game?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -359,17 +980,52 @@
       "title": "Thinking about democracy",
       "day": 7,
       "sections": [
-        ["A. Different views", [
-          {"t": "write", "p": "Gandhiji wanted villages to govern themselves; Dr Ambedkar worried that powerful groups in a village could treat others unfairly. Write one point for each, and say how the reservation of panchayat seats tries to answer Ambedkar's worry.", "lines": 5},
-          {"t": "write", "p": "In 1951 some people said India's adults could not vote wisely because most could not read. Using the lesson, write how India answered this, and whether you think they were right.", "lines": 4}
-        ]],
-        ["B. Puzzles", [
-          {"t": "mcq", "p": "In a ward election, A gets 400 votes, B gets 350 and C gets 300. A wins. Which is true?", "opts": ["A won more than half of all votes", "A won, though most voters chose someone else", "B should win", "There was no winner"], "a": 1},
-          {"t": "write", "p": "Why do you think the Constitution says the President is elected but acts on the advice of the Prime Minister and cabinet? What could go wrong if the President could do anything alone?", "lines": 3}
-        ]],
-        ["C. Your view", [
-          {"t": "write", "p": "Should the voting age be lowered to 16? Give one argument for and one against, then your view.", "lines": 4}
-        ]]
+        [
+          "A. Different views",
+          [
+            {
+              "t": "write",
+              "p": "Gandhiji wanted villages to govern themselves; Dr Ambedkar worried that powerful groups in a village could treat others unfairly. Write one point for each, and say how the reservation of panchayat seats tries to answer Ambedkar's worry.",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "In 1951 some people said India's adults could not vote wisely because most could not read. Using the lesson, write how India answered this, and whether you think they were right.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "In a ward election, A gets 400 votes, B gets 350 and C gets 300. A wins. Which is true?",
+              "opts": [
+                "A won more than half of all votes",
+                "A won, though most voters chose someone else",
+                "B should win",
+                "There was no winner"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do you think the Constitution says the President is elected but acts on the advice of the Prime Minister and cabinet? What could go wrong if the President could do anything alone?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Your view",
+          [
+            {
+              "t": "write",
+              "p": "Should the voting age be lowered to 16? Give one argument for and one against, then your view.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -379,7 +1035,12 @@
       "title": "Does the voting rule change the winner?",
       "day": 1,
       "question": "With the same voters and the same choices, can different voting rules give different winners?",
-      "need": ["paper slips", "a box or bowl (ballot box)", "at least 5 voters (family, neighbours, or let soft toys 'vote' using cards you pre-write)", "a pencil and paper"],
+      "need": [
+        "paper slips",
+        "a box or bowl (ballot box)",
+        "at least 5 voters (family, neighbours, or let soft toys 'vote' using cards you pre-write)",
+        "a pencil and paper"
+      ],
       "steps": [
         "Agree on 3 or 4 choices for Sunday dinner, for example dosa, rajma-chawal, pulao, pav bhaji.",
         "Round 1, 'most votes wins': each voter secretly writes one choice and drops it in the box. Your child counts aloud and records the votes.",
@@ -398,7 +1059,12 @@
       "title": "The village pasture game",
       "day": 5,
       "question": "When a shared resource (a pasture, a pond, a forest) belongs to everyone, does it get used up? Do rules made by the users themselves help?",
-      "need": ["a bowl", "about 60 beans, chickpeas or buttons", "3–4 players", "paper to record"],
+      "need": [
+        "a bowl",
+        "about 60 beans, chickpeas or buttons",
+        "3–4 players",
+        "paper to record"
+      ],
       "steps": [
         "Put 20 beans in the bowl: this is the village pasture. Each bean is grass for one cow for a season.",
         "Rules of nature: after each round, the grass left in the bowl grows back: add as many beans as are left (it doubles), up to a maximum of 20.",
@@ -419,7 +1085,12 @@
       "title": "Mock gram sabha",
       "day": 4,
       "mins": 17,
-      "need": ["family members (and a neighbour's family if possible)", "a notebook for minutes", "₹500 of paper 'money'", "a written agenda"],
+      "need": [
+        "family members (and a neighbour's family if possible)",
+        "a notebook for minutes",
+        "₹500 of paper 'money'",
+        "a written agenda"
+      ],
       "steps": [
         "Your child is sarpanch; another person is secretary (writes minutes).",
         "Count members present. Is the quorum met? (Agree it must be at least half, since your group is small.)",
@@ -435,7 +1106,11 @@
       "title": "From the Constitution to our street: government chart",
       "day": 2,
       "mins": 14,
-      "need": ["large chart paper", "sketch pens", "phone or newspaper to look up names"],
+      "need": [
+        "large chart paper",
+        "sketch pens",
+        "phone or newspaper to look up names"
+      ],
       "steps": [
         "Draw a tree with 'The Constitution' as the trunk.",
         "Day 2: legislature branch: Lok Sabha and Rajya Sabha, with numbers and terms; your state's Vidhan Sabha.",
@@ -450,7 +1125,10 @@
       "title": "Who represents us?",
       "day": 6,
       "mins": 14,
-      "need": ["a family voter ID card, property tax or electricity bill", "the State Election Commission or municipal website, or an elder or neighbour"],
+      "need": [
+        "a family voter ID card, property tax or electricity bill",
+        "the State Election Commission or municipal website, or an elder or neighbour"
+      ],
       "steps": [
         "Find your polling station and assembly and Lok Sabha constituency (printed on or linked from the voter ID).",
         "Find your ward or panchayat name and number.",
@@ -465,7 +1143,11 @@
       "title": "Letter to our councillor or sarpanch",
       "day": 6,
       "mins": 11,
-      "need": ["a photo of a local problem", "paper or email", "the representative's contact from Activity a3"],
+      "need": [
+        "a photo of a local problem",
+        "paper or email",
+        "the representative's contact from Activity a3"
+      ],
       "steps": [
         "Choose one real local problem from the Day 1 walk.",
         "Write: Dear (name), I live in (ward or village). The (problem) at (exact place) has been (broken or blocked) since (date).",
@@ -519,13 +1201,37 @@
     }
   ],
   "check": [
-    {"q": "What is democracy, and who can vote in India?", "a": "Government of the people, by the people, for the people. Every Indian citizen aged 18 or over whose name is on the voters' list."},
-    {"q": "Name the three organs of government and what each does.", "a": "Legislature makes laws; executive carries them out and runs the administration; judiciary explains laws, settles disputes and protects the Constitution and rights."},
-    {"q": "Why does India have two houses of Parliament, one elected directly by voters and one elected by the state assemblies?", "a": "The Lok Sabha speaks for the voters directly, and the government is formed from it. The Rajya Sabha gives the states a voice, and because it is never dissolved, it keeps steady and takes a second careful look at laws."},
-    {"q": "How does someone become Prime Minister, and what is a coalition government?", "a": "The leader of the party or group with a majority (at least 272 of 543) in the Lok Sabha becomes Prime Minister. When no party has a majority, several parties join to form a coalition government."},
-    {"q": "Who is the head of a state's government, and who represents the President in a state?", "a": "The Chief Minister heads the state government; the Governor, appointed by the President, is the constitutional head of the state."},
-    {"q": "What is a gram sabha, and when must it meet?", "a": "The meeting of all adult voters of a panchayat area; it must meet at least four times a year, on 26 January, 1 May, 15 August and 2 October."},
-    {"q": "Name the three levels of panchayat and three duties of a village panchayat.", "a": "Gram panchayat (village), panchayat samiti (block), zila parishad (district). Duties: clean drinking water, street lights and cleanliness, registering births and deaths, pensions, fair price shops, tree planting, pastures."},
-    {"q": "Which bodies run towns and cities, and how do they get money?", "a": "Nagar panchayats or town councils, municipal councils and municipal corporations (headed by a Mayor). They collect taxes and fees, such as property tax, and get grants from the state government."}
+    {
+      "q": "What is democracy, and who can vote in India?",
+      "a": "Government of the people, by the people, for the people. Every Indian citizen aged 18 or over whose name is on the voters' list."
+    },
+    {
+      "q": "Name the three organs of government and what each does.",
+      "a": "Legislature makes laws; executive carries them out and runs the administration; judiciary explains laws, settles disputes and protects the Constitution and rights."
+    },
+    {
+      "q": "Why does India have two houses of Parliament, one elected directly by voters and one elected by the state assemblies?",
+      "a": "The Lok Sabha speaks for the voters directly, and the government is formed from it. The Rajya Sabha gives the states a voice, and because it is never dissolved, it keeps steady and takes a second careful look at laws."
+    },
+    {
+      "q": "How does someone become Prime Minister, and what is a coalition government?",
+      "a": "The leader of the party or group with a majority (at least 272 of 543) in the Lok Sabha becomes Prime Minister. When no party has a majority, several parties join to form a coalition government."
+    },
+    {
+      "q": "Who is the head of a state's government, and who represents the President in a state?",
+      "a": "The Chief Minister heads the state government; the Governor, appointed by the President, is the constitutional head of the state."
+    },
+    {
+      "q": "What is a gram sabha, and when must it meet?",
+      "a": "The meeting of all adult voters of a panchayat area; it must meet at least four times a year, on 26 January, 1 May, 15 August and 2 October."
+    },
+    {
+      "q": "Name the three levels of panchayat and three duties of a village panchayat.",
+      "a": "Gram panchayat (village), panchayat samiti (block), zila parishad (district). Duties: clean drinking water, street lights and cleanliness, registering births and deaths, pensions, fair price shops, tree planting, pastures."
+    },
+    {
+      "q": "Which bodies run towns and cities, and how do they get money?",
+      "a": "Nagar panchayats or town councils, municipal councils and municipal corporations (headed by a Mayor). They collect taxes and fees, such as property tax, and get grants from the state government."
+    }
   ]
 }

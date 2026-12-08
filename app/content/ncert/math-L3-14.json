@@ -6,7 +6,7 @@
   "n": 14,
   "title": "The Surajkund Fair",
   "source": "NCERT Maths Mela, Class 3, Chapter 14 (pages 177–191)",
-  "summary": "Your child looks for things that look the same on both sides at a fair, makes symmetrical malas, traces and folds rangolis, makes masks, plays the mirror game, tiles a path with no gaps and reads a map of the fair. The big ideas: symmetry means one half is the mirror of the other; patterns of kolam and rangoli carry real mathematics; and many living things are nearly symmetrical too.",
+  "summary": "The book takes your child through the Surajkund fair to spot things that look the same on both sides. They make symmetrical malas, complete rangolis, make masks, play a mirror game, tile paths with shapes and read a map of the fair.",
   "goals": [
     "By the end your child can say that a shape is symmetrical when one half is the mirror image of the other.",
     "By the end your child can test a shape for a line of symmetry by folding or with a mirror.",
@@ -86,6 +86,52 @@
         "paper, scissors",
         "a small mirror",
         "pencil"
+      ],
+      "pages": "Page 177",
+      "book": "The book opens with a picture of the Surajkund fair and asks your child to spot things that look the same on the left and right.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold a butterfly",
+          "mins": 8,
+          "need": "Paper, scissors, pencil",
+          "why": "Your child sees that a fold line works like a mirror: what is on one side is copied exactly on the other.",
+          "steps": [
+            "Fold a sheet of paper and draw half a butterfly against the fold.",
+            "Cut it out through both layers and open it.",
+            "Ask: \"Why do the two wings match?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the fair picture. What do you see that looks the same on the left and the right?\"",
+          "why": "Your child begins to notice symmetry in the world around them.",
+          "good": "The stalls, the gate, the pots, the tile floor.",
+          "next": "If stuck, point at the tent roof or an arch and ask \"If I draw a line down the middle, are the two sides alike?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you been to a fair, a festival or a temple? What did you see that looked the same on both sides?\"",
+          "why": "Your child finds symmetry in places they know, such as a gopuram, a wedding stage, a door or a pot.",
+          "next": "Tell them the word for this is symmetry, and they will learn it by doing."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Symmetry walk at home",
+          "mins": 10,
+          "need": "A small mirror",
+          "why": "Your child tests everyday things with a mirror and learns that some things are symmetrical and some are not.",
+          "steps": [
+            "Walk through the house and find 6 things that look the same on both sides: a door, a plate, a leaf, a window, a rangoli, a face.",
+            "For each, ask: \"If I put a mirror down the middle, would it look the same?\"",
+            "Find 2 things that do not, such as a hand, a cycle seat or the letter F.",
+            "Write both lists."
+          ]
+        }
       ]
     },
     {
@@ -124,6 +170,43 @@
         "8 beads in two colours, or paper bits",
         "string or pipe cleaner",
         "coloured pencils"
+      ],
+      "pages": "Pages 178–179",
+      "book": "The book has your child colour malas of 8 beads and check which are symmetrical.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A mala is a string of beads. How many different malas could we make with 8 beads, 4 of one colour and 4 of another?\"",
+          "why": "Your child begins a counting problem by trying and listing possibilities.",
+          "next": "Let them guess first, then try with real beads."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make malas",
+          "mins": 10,
+          "need": "8 beads or paper bits in two colours, string",
+          "why": "Your child makes malas and says each one as colours in order, then checks which look the same from both ends.",
+          "steps": [
+            "Make malas with 4 beads of each colour and colour them on the book's strings.",
+            "Say each one in order, such as red-red-blue-blue-blue-blue-red-red.",
+            "Ask: \"Which of yours look the same from the left end and the right end?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child checks malas by the mirror idea and counts how many symmetrical ones can be made."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can we not make a symmetrical mala with 3 red and 5 blue?\"",
+          "why": "In a symmetrical string laid out in a row, the beads match in pairs. Your child learns that an odd number of one colour cannot be paired, so maths can show what cannot be done.",
+          "good": "\"Each bead needs a partner on the other side.\""
+        }
       ]
     },
     {
@@ -164,6 +247,62 @@
         "tracing paper or thin paper",
         "the dot grid from the back of the book",
         "coloured pencils or rice flour (optional)"
+      ],
+      "pages": "Pages 180–181",
+      "book": "The book visits the Tamil Nadu stall where a kolam is drawn, and has your child complete a Pookalam and an Aipan.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Have you seen a kolam outside a house in the morning? Who draws it?\"",
+          "why": "Many kolams are drawn by women early in the day with rice flour, and the skill is passed down in the family. Your child sees that this is knowledge worth honouring.",
+          "next": "Tell them kolam is drawn with great care and often washed away the next day."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child learns that Indian mathematicians studied the rules of kolam, and asks why their names are not better known."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Who were the first mathematicians of the kolam? Why were their names not written in books?\"",
+          "why": "The women who drew kolams for generations knew its patterns by heart, and their names are rarely written down. Your child thinks about whose knowledge gets credited.",
+          "next": "Do not give an answer. Let them think."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests a rangoli for symmetry by folding and learns what a line of symmetry is."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are all rangolis symmetrical? Which are not?\"",
+          "why": "Your child learns that some patterns have a line of symmetry and some do not.",
+          "good": "They name a pattern that does not match when folded."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Complete the rangolis",
+          "mins": 8,
+          "why": "Your child draws the missing half of the Pookalam from Kerala and the Aipan from Uttarakhand as if a mirror stood on the dotted line.",
+          "steps": [
+            "Draw the other half of each pattern as if a mirror is on the dotted line.",
+            "Then draw some of your own in the notebook.",
+            "Ask: \"What strategies did you use?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a symmetrical dot kolam and finds more than one line of symmetry."
+        }
       ]
     },
     {
@@ -202,6 +341,43 @@
         "Textbook pages 182–183",
         "paper, scissors, string or elastic",
         "a small mirror"
+      ],
+      "pages": "Pages 182–183",
+      "book": "The book has your child make cat masks and reads a painter's story.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Soni's mask is symmetrical and Avi's is not, and he can see with only one eye. Why?\"",
+          "why": "Your child links symmetry to a real use: folding and cutting through both layers makes matching eyes.",
+          "good": "\"Soni cut both eyes at once; Avi cut one side only.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes one symmetrical mask and one that is not, and sees how the fold line is the line of symmetry."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"The painter drew half of Soni's picture and said the other half is only the mirror. Soni said then the money is also half, so put a mirror next to the note. Why is her answer clever?\"",
+          "why": "Your child enjoys a story where a mirror image is the same shape but not the same thing, so a mirror cannot give real money.",
+          "next": "Let them laugh and explain it in their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What could the painter draw where a mirror cannot give the other half?\"",
+          "why": "Your child learns that a mirror copies the shape, but not everything about it, such as a mole on a face, the time on a clock or a word.",
+          "good": "A face with a mole, a clock, a word, a person writing."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -240,6 +416,49 @@
         "counters in 2 colours",
         "a mirror",
         "paper and pencil"
+      ],
+      "pages": "Pages 184–185",
+      "book": "The book has your child play a mirror game with counters and solve puzzles about mirror images.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child places counters as a mirror image about a line and sees that each counter has a partner at the same distance."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Odd one out and red-blue boxes",
+          "mins": 14,
+          "why": "Your child gives reasons for an odd one out and works out how many ways a row can be a mirror image.",
+          "steps": [
+            "Do the odd-one-out puzzles on page 185. Accept any logical reason; there can be more than one.",
+            "For the boxes, make 7 boxes in a row, 4 red and 3 blue, as a mirror image.",
+            "Ask: \"Why must the middle box be blue?\" (4 red can be paired, 3 blue cannot.)",
+            "There are 3 ways to do it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Move three balls",
+          "mins": 6,
+          "need": "Counters",
+          "why": "Your child compares two sides and finds what must move to make them match.",
+          "steps": [
+            "Count the balls on each side first.",
+            "Ask which ones are in the wrong place.",
+            "Move only three so Micy's side matches Catty's."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Write your name and hold it to a mirror. What do you see? Which letters look the same and which look turned round?\"",
+          "why": "Your child sees that a mirror image is the same shape flipped. Letters like A and H look the same, while F and R do not.",
+          "good": "A and H look the same; F and R look reversed."
+        }
       ]
     },
     {
@@ -279,6 +498,57 @@
         "paper shapes cut out, scissors",
         "leaf or flower",
         "a butterfly picture"
+      ],
+      "pages": "Pages 185–187",
+      "book": "The book has your child fill shapes with tiles with no gaps or overlaps and make their own tiles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Dada ji's foot got stuck in a gap between the tiles. Why should tiles on a path have no gaps and no overlaps?\"",
+          "why": "Your child links tiling to real life: feet do not get caught and the path is flat.",
+          "good": "\"So feet do not get caught, and the path is flat.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the shapes with tiles",
+          "mins": 12,
+          "need": "The book's shapes or cut-out paper",
+          "why": "Your child learns which shapes fit together with no gaps.",
+          "steps": [
+            "Use the shapes from the book or cut-out paper to fill the outlined shapes without gaps or overlaps.",
+            "Ask: \"Which shapes fit together with no gaps?\" (Squares, rectangles, triangles, hexagons.)",
+            "Look at a real tiled floor at home."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests which shapes cover a sheet with no gaps and sees that a circle always leaves gaps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a circle leave gaps, but a square or a hexagon does not?\"",
+          "why": "Corners of the tiles must meet and make a full turn. Circles have no corners, so curved gaps are left.",
+          "next": "Let them guess and test again with the cut-outs."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child looks at leaves and butterflies and finds that living things are often nearly symmetrical, but never exactly."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Why are so many living things nearly symmetrical but not exactly?\"",
+          "why": "Biologists have ideas, such as how bodies move and grow, but they are still working out the whole story. Your child learns that this question is not yet fully answered.",
+          "next": "Do not give an answer. Say honestly that scientists are still working it out."
+        }
       ]
     },
     {
@@ -317,6 +587,48 @@
         "Textbook page 188",
         "counters or a coin",
         "paper and pencil"
+      ],
+      "pages": "Pages 188–189",
+      "book": "The book has your child describe a stall using clues and play a guessing game about places.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Soni and Avi found a stall by clues: near the kulfi cart, the second stall from there, in front of the yellow roof. How did they work it out?\"",
+          "why": "Your child sees that each clue rules out places until only one is left.",
+          "good": "\"Each clue narrows down the places.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child plays a yes-or-no guessing game and learns that the best question cuts the choices in half."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"With 16 places, why are 4 well-chosen yes-or-no questions enough?\"",
+          "why": "Each good question halves the choices: 16, then 8, 4, 2, 1. Your child learns that a clever question is worth more than many guesses.",
+          "good": "\"Each question halves the places.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Position words",
+          "mins": 8,
+          "need": "A coin and a few objects",
+          "why": "Your child uses left, right, in front of, behind, near and between to give directions.",
+          "steps": [
+            "Place objects on a table and say where each is.",
+            "Hide a coin and give directions: \"take 2 steps to your right, then 1 step forward\".",
+            "Swap, and let your child give you directions."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -353,6 +665,50 @@
         "Textbook pages 189–191",
         "pencil and paper",
         "coloured pencils"
+      ],
+      "pages": "Pages 189–191",
+      "book": "The book has your child read a map of the fair and find the way out of a maze.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the small pictures on the map stand for? Why does a map use signs?\"",
+          "why": "Your child learns that signs on a map let everyone read it, whatever language they speak.",
+          "good": "\"Signs show the same thing to everyone.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the map",
+          "mins": 12,
+          "why": "Your child follows a path on the map using lanes, left and right.",
+          "steps": [
+            "Tell what place each sign shows, circle the play area and count the exits.",
+            "Follow the path: the blue lane, turn right on the green lane, pass the restaurant on your right, first left to the golden lane, past the stalls to the chaupal.",
+            "Ask: \"Where did you end up?\"",
+            "Then tell an uncle the way from the chaupal to the ATM using left, right and lanes."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The fair has a maze and a straight way out. Which is shorter? Which is more fun?\"",
+          "why": "Your child follows a maze with a pencil and sees that to find the way we remember the turns.",
+          "next": "Write what you found on the way."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a map of our home",
+          "mins": 10,
+          "need": "Paper, pencil",
+          "why": "Your child makes their own map and gives directions with turns and steps.",
+          "steps": [
+            "Draw the gate, rooms and shops nearby using signs.",
+            "Give directions from the gate to the kitchen: \"turn left\", \"turn right\", \"take 5 steps\".",
+            "Let a family member follow them with their eyes closed while you guide for safety."
+          ]
+        }
       ]
     },
     {
@@ -390,6 +746,41 @@
         "Textbook pages 177–191",
         "paper and a mirror",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions on symmetry, mirrors, tiles and maps.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does symmetrical mean? How do you test it? Can a shape have more than one line of symmetry? What shapes fill a floor with no gaps?\"",
+          "why": "Your child recalls the main ideas of the chapter in their own words.",
+          "next": "Let them show it with paper folding and a mirror."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "why": "Your child explains how to make a symmetrical mala or rangoli and test a shape, which shows what they really understand.",
+          "steps": [
+            "Ask your child to teach a soft toy or a sibling how to make a symmetrical mala or rangoli.",
+            "Then teach how to test whether a shape is symmetrical."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Is a rangoli with a small mistake in it less beautiful? Is everything beautiful symmetrical?\"",
+          "why": "There are many views. Many people feel a small difference makes a hand-made thing special, while others like a perfect pattern. Your child learns that beauty can be judged in more than one way.",
+          "next": "Do not give an answer. Listen to their view."
+        }
       ]
     }
   ],

@@ -1,0 +1,117 @@
+{
+ "unit": "sci.genetics.albinism.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In albinism the melanocytes are all present and alive. They have a changed instruction, so they cannot finish making melanin. The skin and hair are then white or very pale, and the eyes are pale too. Changes in at least seven different genes are known to do this in people. One of those genes carries the instruction for tyrosinase. Albinism is found in every country and in people of every community. Estimates often put it at about 1 in every 17,000 to 20,000 people across the world, and it is more common in some places than in others. It is also found in other animals with backbones: rabbits, mice, snakes, fish, frogs, birds and gorillas. A broken step in the same recipe gives a similar result in all of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "In Tanzania, studies estimate that about 1 person in 1,400 has albinism, far more than the world average."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In albinism the melanocytes are present from birth and cannot make melanin. In vitiligo the melanocytes were working well and then disappear from some patches. Most researchers think the body's own defence cells attack the melanocytes by mistake. Why they do so is not fully known. Studies find that about 1 person in every 100 has vitiligo, though the figure differs from study to study, so you have probably met someone who does. The eyesight is not affected the way it is in albinism. In India the white patches are often wrongly confused with leprosy, which is a quite different illness caused by bacteria. Vitiligo cannot spread by touch, by sharing food or by sitting together. It usually does not hurt. The hardest part is usually how others behave."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Roughly one in every seven to ten cells in the bottom layer of the outer skin is a melanocyte, in people of every shade."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "King Pandu, whose name means 'pale', is said to have been born pale because his mother Ambalika turned pale when she saw the sage Vyasa. The story gives a mother's reaction as the cause. Genetics has found no way for a feeling to change a child's melanin genes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.2.who",
+   "value": "The Book of Enoch, chapter 106 in most editions, a Jewish text from the last centuries BCE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.3.explanation",
+   "value": "Albinism is unusually common among the Guna. By tradition, children with albinism are called children of the Moon. In many accounts the difference brought them a special place, though they have not always been treated kindly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Look at a photograph of a white tiger. The stripes are dark, and the eyes are blue. A tiger with albinism would have no dark stripes. In 2013 a team led by Shu-Jin Luo at Peking University found the cause. It is one changed letter in one gene, which stops the orange pigment and leaves the black. White tigers were seen in the forests of central India for centuries. In 1951 the Maharaja of Rewa had a white cub caught in the forests of his region, in today's Madhya Pradesh, and named him Mohan. Nearly every white tiger in zoos today descends from him. To get more white cubs, zoos mated close relatives. Many of those tigers were born with crossed eyes and weak bones. Whether the colour gene itself plays any part in this harm is still being studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "We say 'a person with albinism', because the person comes first. Three difficulties are real. Without melanin the skin burns quickly, and years of sunburn can lead to skin cancer. Eyesight is weaker. And many people stare, tease or keep away. In India, some children with albinism are teased or called names at school. Some families are told that the child is a punishment, which is false. In parts of East Africa, people with albinism have been attacked because of false beliefs about their bodies. Here are the facts. Albinism cannot spread from one person to another. It is nobody's fault. Full sleeves, a hat, sunscreen, spectacles and a fair chance at school are what is needed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "He was shunned as a child because of his colouring. He became one of Africa's best-known musicians and set up a foundation that gives sunscreen, hats and care to people with albinism."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "For a plant, the green pigment is not a coat of paint. Chlorophyll is how the plant feeds. Every seed carries a packed lunch for the young plant. In a maize seed this store lasts only a short while. A typical seedling uses the store to raise green leaves, and then feeds on sunlight. An albino seedling comes up white or cream. They grow well at first, because the store is feeding them. Then the store runs out. With no chlorophyll, they cannot make sugar, and they die. Compare this with an animal with albinism, who eats food made by others. Losing melanin makes life harder. Losing chlorophyll, for a plant living alone, ends her life."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Farmers who sow thousands of maize or rice seeds sometimes see a few white seedlings in the nursery bed. Those seedlings are gone within a few weeks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "A white seedling is alive and growing. They can sense light without chlorophyll, and usually bend towards it like their green sisters and brothers."
+  },
+  {
+   "op": "set",
+   "path": "terms.24.example",
+   "value": "A maize seed's store lasts only a short while."
+  },
+  {
+   "op": "set",
+   "path": "terms.25.example",
+   "value": "In a nursery tray of green maize seedlings, a few white ones come up and are gone within a few weeks."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.16.b",
+   "value": "Clue: She grows well for a short while on the seed store, and then the store runs out. Answer: Cause 5."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.why",
+   "value": "False. Sunlight does not help without chlorophyll. She uses up her seed store in a short while, and then she dies."
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.p",
+   "value": "White maize seedlings appear in a nursery tray. What happens after a few weeks?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.why",
+   "value": "Without chlorophyll they cannot make sugar. The seed store feeds them for only a short while. If you chose more water, water does not give them chlorophyll."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "White strawberries, grown in Chile for centuries and now in other countries too, are ripe when white."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Fruit sold as 'white jamun' in India is often the wax jambu, a related tree. Its fruit is ripe and healthy while pale."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "In deep caves and underground water there is no light at all. Fish, shrimps and insects who live there are often pale, and many have no working eyes. In wells around Kottayam in Kerala lives a small blind catfish with no skin pigment. In Mexico, one kind of small river fish has cousins in caves who are white. In 2006 Meredith Protas and her colleagues found that these cave fish carry a changed gene. It is the same gene that causes one kind of albinism in people. In the dark, nobody sees colour and no sun burns. So losing melanin does no harm there. But is 'no harm' the whole reason?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

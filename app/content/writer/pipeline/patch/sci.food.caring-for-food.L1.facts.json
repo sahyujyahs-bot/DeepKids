@@ -1,0 +1,35 @@
+{
+ "unit": "sci.food.caring-for-food.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "What people say they throw away is often less than what is found in their bins."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "From 1973, William Rathje and his students in Tucson, in the United States, sorted and weighed household rubbish by hand. In many cases, what families said did not match their bins, and the bins held more wasted food than they had reported."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, people who studied food waste simply asked families how much they threw away. Most families said 'very little', and that was believable, because nobody remembers each spoonful. In 1973 William Rathje, a scientist who studied old ruins, tried something new in the city of Tucson in the United States. He and his students collected household rubbish, with permission, and sorted it by hand. They weighed the food in it. The bins often held more wasted food than the same neighbourhoods had reported. People were not lying. They did not know. After that, careful counts weighed real rubbish. In 2011 Jenny Gustavsson and her team in Sweden gathered such counts from many countries for the United Nations. They estimated that about one-third of the food grown for people is lost or wasted. Later teams have counted in other ways and found other numbers, and the counting still goes on."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.why",
+   "value": "False. When scientists weighed real rubbish, they often found more food than people had said. People were not lying. They did not notice every spoon."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Several of Brian Wansink's papers were withdrawn after other scientists found errors in the numbers. Newer tests find the effect of plate size is small or mixed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "They say the sourness may slow some harmful microbes. They also say the pot and the water must be clean, and the rice should be eaten the next morning and not kept longer."
+  }
+ ]
+}

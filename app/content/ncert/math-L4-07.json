@@ -6,7 +6,7 @@
   "n": 7,
   "title": "The Cleanest Village",
   "source": "NCERT Maths Mela, Class 4, Chapter 7 (pages 95–114)",
-  "summary": "Your child follows a school trip to the village of Mawlynnong in Meghalaya, using a price list to find costs, the balance on a bill, and the cost of the trip. They add and subtract three-digit numbers by regrouping tens and hundreds, estimate answers first, and solve word problems about pages, mangoes and train passengers. The big ideas: regrouping makes ten of one place into one of the next, an estimate checks an answer, and money is an agreement people make.",
+  "summary": "The book follows a school trip to Mawlynnong, a village in Meghalaya. Children use a price list to find costs and the balance, estimate first, and add and subtract two- and three-digit numbers by regrouping. They draw what is happening in word problems about mangoes, dolls, books and a train, and use bundles, tokens and play money.",
   "goals": [
     "By the end your child can add costs from a price list and find the balance in different ways.",
     "By the end your child can estimate an answer before working it out.",
@@ -89,6 +89,62 @@
         "Textbook pages 95–97",
         "play money",
         "paper and pencil"
+      ],
+      "pages": "Pages 95–97",
+      "book": "A trip poster and a vegetable and fruit price list. Children work out costs by adding.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If our family went on a day trip, what would we buy first? What would we carry? How would we know how much money to take?\"",
+          "why": "Your child sees that planning a trip means adding up prices.",
+          "good": "\"Add up all the prices.\"",
+          "next": "Write the list together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the trip poster",
+          "mins": 10,
+          "why": "Your child finds facts on a poster and works with them: the trip is to Mawlynnong, about 80 km from Shillong, Rs 500 per child, leaving at 7 am and returning at 4 pm.",
+          "steps": [
+            "Ask: \"How many hours will the children be away?\" (9)",
+            "Ask: \"What would it cost for 3 children?\" (Rs 1500. Show it on a number line in jumps of 500.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Costs from the price list",
+          "mins": 15,
+          "need": "Play money or a number line",
+          "why": "Your child adds prices in different ways, such as counting on or splitting 37 into 30 and 7.",
+          "steps": [
+            "1 kg radish (Rs 23) + 1 kg yam (Rs 45) = Rs 68.",
+            "2 kg radish + 2 kg papaya (Rs 65 a kg) = Rs 46 + Rs 130 = Rs 176.",
+            "1 kg onion (Rs 32) + 1 kg potato (Rs 37) = Rs 69. Then 2 kg of each = Rs 138.",
+            "Ask: \"What do you notice about these two costs?\" (Double the amount costs double.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides the price of a kilo of onions? Is it the same everywhere, every day?\"",
+          "why": "Your child learns that prices are chosen by sellers and change with the day and the place. The list shows one day's prices at one cart.",
+          "open": true,
+          "next": "Ask what changes the price of tomatoes in your market."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The living root bridge",
+          "mins": 5,
+          "why": "Your child learns that the Khasi people of Meghalaya grow living root bridges from the roots of rubber fig trees. The village of Mawlynnong in the East Khasi Hills is known for its cleanliness.",
+          "steps": [
+            "Find Meghalaya on a map.",
+            "Ask: \"Why would people grow a bridge instead of building one?\""
+          ]
+        }
       ]
     },
     {
@@ -127,6 +183,50 @@
         "Textbook pages 96–97",
         "play money, paper",
         "a price list you make"
+      ],
+      "pages": "Pages 96–97",
+      "book": "Find more than one way to spend Rs 163, and set up a play shop.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spending Rs 163",
+          "mins": 12,
+          "why": "Your child finds many answers to one question and learns that maths often has many right answers.",
+          "steps": [
+            "Mother spends Rs 163. Find at least three combinations from the price list. For example, 2 kg sapota Rs 140 + 1 kg radish Rs 23.",
+            "Ask: \"How did you find it? By trying, or by working backwards?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child runs a shop, adds the cost and gives the balance."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan a snack budget",
+          "mins": 5,
+          "why": "Your child adds prices and finds what is left from a set amount.",
+          "steps": [
+            "Plan a snack for four: 1 kg banana Rs 55 and 1 kg custard apple Rs 45. The cost is Rs 100.",
+            "Ask: \"If we have Rs 150, what is the balance?\" (Rs 50)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "A coin called the rupee",
+          "mins": 8,
+          "need": "A Rs 1 or Rs 10 coin and a note",
+          "why": "Your child learns that Sher Shah Suri, who ruled much of northern India from 1540 to 1545, had a silver coin called the rupiya made with a fixed weight and purity. The word rupee comes from the Sanskrit rupya, meaning silver.",
+          "steps": [
+            "Show the coin and the note.",
+            "Ask: \"A coin or note is worth something only because people agree it is. What would happen if shopkeepers stopped agreeing?\""
+          ]
+        }
       ]
     },
     {
@@ -164,6 +264,61 @@
         "Textbook pages 97–98",
         "play money",
         "paper and pencil"
+      ],
+      "pages": "Pages 97–98",
+      "book": "Find the balance by counting on from the cost, as shopkeepers do.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two ways to find the balance",
+          "mins": 10,
+          "why": "Your child finds the balance by subtracting and by counting on, and sees that shopkeepers count on as they hand over the change.",
+          "steps": [
+            "Cost Rs 113, paid Rs 150.",
+            "Subtract: 150 - 113 = 37.",
+            "Count on: 113 to 120 is 7, 120 to 150 is 30. Total 37.",
+            "Ask: \"Which was easier?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child gives change by counting up from the cost to the money paid."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Missing numbers in the balance boxes",
+          "mins": 12,
+          "why": "Your child learns that cost + balance = paid, and paid - balance = cost.",
+          "steps": [
+            "Paid Rs 200, balance Rs 75. What was the cost? (125)",
+            "Cost Rs 580, balance Rs 120. What was paid? (700)",
+            "Ask: \"How did you find the missing number? Which operation?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three kilos of bananas",
+          "mins": 8,
+          "need": "Play money",
+          "why": "Your child adds repeated prices and sees that there is more than one way to pay.",
+          "steps": [
+            "3 kg bananas at Rs 55 a kg: 55 + 55 + 55 = Rs 165.",
+            "Find different notes and coins that pay enough.",
+            "Ask: \"If they pay Rs 200, what is the balance?\" (Rs 35)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do shopkeepers often count on instead of subtracting?\"",
+          "why": "Your child sees that counting on is how change is physically handed over.",
+          "open": true
+        }
       ]
     },
     {
@@ -202,6 +357,48 @@
         "paper slips numbered 1 to 6",
         "play money",
         "pencil"
+      ],
+      "pages": "Pages 99–100",
+      "book": "Find the balance each of four children gets, and solve a triangle number puzzle.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Four kids and the oranges",
+          "mins": 14,
+          "why": "Your child finds that the cost is the same for all, but the balance depends on what each paid.",
+          "steps": [
+            "Each child buys two oranges at Rs 21 each: Rs 42.",
+            "Krishna pays Rs 50, Sudama Rs 100, Mala Rs 200, Neela Rs 500.",
+            "Find each balance: Rs 8, Rs 58, Rs 158, Rs 458.",
+            "Ask: \"What is the same for all four? What is different?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tries things out, looks for a system, and learns that a puzzle can have no answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can the sides never add to 13?\"",
+          "why": "Your child learns that showing something is impossible is as useful as finding an answer. The corners are counted twice, so the big numbers go on the corners.",
+          "next": "The biggest sum possible is 12."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write your own change puzzle",
+          "mins": 5,
+          "why": "Your child makes up a problem and checks someone else's.",
+          "steps": [
+            "Write: \"I buy two items for Rs X each. I pay with Rs Y. What is my balance?\"",
+            "Swap and check.",
+            "Ask: \"Can you make a puzzle where the balance is zero?\""
+          ]
+        }
       ]
     },
     {
@@ -245,6 +442,52 @@
           "task": "Make bundles of 10 ice-cream sticks with rubber bands (10 bundles) and keep 30 loose",
           "when": "night before"
         }
+      ],
+      "pages": "Page 101",
+      "book": "Add two-digit numbers by regrouping ones into a ten, with teachers going on the bus.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add with bundles of ten",
+          "mins": 15,
+          "need": "Ice-cream sticks and bands",
+          "why": "Your child sees why 12 ones are written as 1 ten and 2 ones when adding.",
+          "steps": [
+            "Make 24 with 2 bundles and 4 sticks, and 28 with 2 bundles and 8 sticks.",
+            "Join them: 4 bundles and 12 loose sticks.",
+            "Swap 10 loose sticks for a new bundle: 5 bundles and 2 loose, so 52.",
+            "Write the sum in a column.",
+            "Ask: \"Why does the 1 go up to the tens column?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate first, then draw",
+          "mins": 8,
+          "why": "Your child learns to draw the problem as a picture rather than look for key words, and to estimate before adding.",
+          "steps": [
+            "Estimate 24 + 28 as about 20 + 30 = 50.",
+            "Draw the bus problem as a picture.",
+            "Try 36 + 27, 49 + 25 and 58 + 34. (63, 74, 92)",
+            "Ask: \"Did you need to regroup?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child learns that scientists trained honeybees to add one and take one away, and that how bees do it is still discussed."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If bees can do small sums, do they need number words?\"",
+          "why": "Your child thinks about what it means to count without words.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -282,6 +525,52 @@
         "Textbook pages 102–104",
         "cups, beans, paper tokens",
         "paper and pencil"
+      ],
+      "pages": "Pages 102–104",
+      "book": "Add three-digit numbers, regrouping tens into a hundred.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Children going to the village",
+          "mins": 12,
+          "need": "Beans, cups, bags",
+          "why": "Your child learns that ten ones make one ten and ten tens make one hundred when adding.",
+          "steps": [
+            "438 children + 476 children. Estimate 400 + 500 = 900.",
+            "Ones: 8 + 6 = 14, so 1 ten and 4 ones.",
+            "Tens: 3 + 7 + 1 = 11, so 1 hundred and 1 ten.",
+            "Hundreds: 4 + 4 + 1 = 9. Answer 914.",
+            "Use 10 beans in a cup as a ten and 10 cups as a hundred."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pusaw and the piggy bank",
+          "mins": 23,
+          "need": "Tokens or play money",
+          "why": "Your child practises adding with regrouping and compares each answer with the estimate.",
+          "steps": [
+            "Pusaw, a traditional Khasi snack, costs Rs 38 and Rs 16. Estimate 40 + 20 = 60. Add: Rs 54.",
+            "Piggy bank Rs 185 + Rs 125. Estimate 200 + 100 = 300. Add: Rs 310.",
+            "Ask: \"Why is the estimate not the same as the answer? Is it close?\"",
+            "Ask: \"Where did the new ten and the new hundred come from?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child learns that an estimate tells the size of an answer and helps catch mistakes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say 'regroup' instead of 'carry'?\"",
+          "why": "Your child understands that ten of one place are swapped for one of the next, and nothing is moved or lost.",
+          "good": "\"Ten ones become a ten.\""
+        }
       ]
     },
     {
@@ -319,6 +608,52 @@
         "Textbook page 105",
         "play money, tokens",
         "paper and pencil"
+      ],
+      "pages": "Page 105",
+      "book": "Add in a table about a music school, and solve a word problem.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The music school",
+          "mins": 15,
+          "why": "Your child adds across and down a table and checks that both ways agree.",
+          "steps": [
+            "Boys play tabla 78 and sing 532. Girls play tabla 95 and sing 346.",
+            "Find the totals: boys 610, girls 441, tabla 173, singers 878.",
+            "Check: 610 + 441 = 1051 and 173 + 878 = 1051."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add by aligning",
+          "mins": 10,
+          "why": "Your child learns to line up ones, tens and hundreds in columns.",
+          "steps": [
+            "Align and add: 32 + 47, 654 + 95, 286 + 123, 476 + 324, 700 + 289, 534 + 483.",
+            "Ask: \"Where did you regroup? Which sum went above 1000?\" (534 + 483 = 1017)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Preeti's school has 423 children, which is 178 fewer than her cousin's school. Does her cousin's school have more or fewer? Do we add or subtract?\"",
+          "why": "Your child learns that words like 'fewer' can trick us, and that drawing two bars shows what is happening.",
+          "good": "\"More. We add: 601.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do some word problems use 'less' when we must add?\"",
+          "why": "Your child learns to read a problem by picturing it, not by guessing from one word.",
+          "open": true
+        }
       ]
     },
     {
@@ -357,6 +692,60 @@
         "ice-cream sticks and bundles",
         "play money",
         "paper and pencil"
+      ],
+      "pages": "Pages 106–107",
+      "book": "Take away with regrouping a ten or a hundred.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who bought more pusaw?",
+          "mins": 12,
+          "need": "Sticks and bundles",
+          "why": "Your child learns to regroup a ten as ten ones when subtracting.",
+          "steps": [
+            "83 - 46. Estimate 80 - 50 = 30.",
+            "Ones: 3 - 6 cannot be done. Take apart one bundle: 83 is 7 tens and 13 ones.",
+            "13 - 6 = 7 and 7 - 4 = 3. Answer 37.",
+            "Ask: \"Does the number change when we regroup?\" (No, only the way we write it.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "438 - 215 and 310 - 179",
+          "mins": 15,
+          "why": "Your child subtracts with and without regrouping, including across a zero.",
+          "steps": [
+            "438 - 215 = 223. No regrouping.",
+            "310 - 179: take 1 ten to make 10 ones, then 1 hundred to make 10 tens.",
+            "Subtract: Rs 131.",
+            "Check: 131 + 179 = 310."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check by adding back",
+          "mins": 8,
+          "why": "Your child learns that subtraction undoes addition, so adding back checks an answer.",
+          "steps": [
+            "83 - 46 = 37, and 37 + 46 = 83.",
+            "438 - 215 = 223, and 223 + 215 = 438.",
+            "Ask: \"Why does this check work?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Lilavati, the book of sums",
+          "mins": 10,
+          "why": "Your child learns that Bhaskara II, a mathematician and astronomer of the Deccan born in 1114 CE, wrote the Lilavati in 1150 CE as part of his Siddhanta Shiromani. It is a book of problems in verse about adding, subtracting, fractions, money and measures.",
+          "steps": [
+            "Ask: \"Why do you think problems were written in verse?\"",
+            "Ask your child to make up a short rhyme for a money problem."
+          ]
+        }
       ]
     },
     {
@@ -393,6 +782,54 @@
         "Textbook pages 108–110",
         "tokens",
         "paper and pencil"
+      ],
+      "pages": "Pages 108–110",
+      "book": "Subtract in problems about mangoes, dolls and library books.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mangoes and dolls",
+          "mins": 12,
+          "need": "Tokens",
+          "why": "Your child decides when regrouping is needed.",
+          "steps": [
+            "Ram Chacha had 264 mangoes last year and 527 this year. How many more? (263)",
+            "Ranganna made 639 dolls for the Gombe Habba display in Karnataka and sold 531. How many left? (108)",
+            "Ask: \"Which needed regrouping?\" (527 - 264, in the tens.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Subtract by aligning",
+          "mins": 10,
+          "why": "Your child practises subtraction including across zeros.",
+          "steps": [
+            "Align and subtract: 83 - 29, 345 - 123, 763 - 437, 803 - 350, 900 - 328. (54, 222, 326, 453, 572)",
+            "Ask: \"How did you do 900 - 328?\" (900 is 8 hundreds, 9 tens and 10 ones.)",
+            "Check each by adding back."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The community library",
+          "mins": 15,
+          "why": "Your child adds, then subtracts, to solve a multi-step problem about pages.",
+          "steps": [
+            "Panchatantra Tales has 236 pages. Akbar Birbal 96, Karadi Tales 30 and Blue Umbrella 90 make 216 together. Who read more, and by how much? (Rami, by 20)",
+            "Sumi has read 23 of 128 pages of Feluda. How many left? (105)",
+            "All six books total 759 pages. Finished 325. Left: 434."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Make up a story with 'more' or 'fewer' in it. Which number is bigger?\"",
+          "why": "Your child learns that a story word can hint at the sum, but drawing the problem checks it.",
+          "open": true
+        }
       ]
     },
     {
@@ -430,6 +867,61 @@
         "Textbook pages 110–112",
         "tokens",
         "paper and pencil"
+      ],
+      "pages": "Pages 110–112",
+      "book": "A train problem, quick ways to add and subtract, and writing your own problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The Delhi to Aligarh train",
+          "mins": 14,
+          "why": "Your child organises information in a table and then adds and subtracts to answer questions.",
+          "steps": [
+            "Make a table: stop, boarded, alighted, on the train.",
+            "Read the counts from the picture.",
+            "Find how many are on the train when it leaves Dadri, and how many travelled in all."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick ways",
+          "mins": 12,
+          "why": "Your child learns to work in jumps rather than always in columns.",
+          "steps": [
+            "326 + 25: add 20 then 5.",
+            "811 + 99: add 100, then take 1 away. (910)",
+            "945 - 19: take 20 and put 1 back. (926)",
+            "Ask your child to invent a trick for numbers ending in 9."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write two problems",
+          "mins": 12,
+          "why": "Your child learns that a sum can have many answers.",
+          "steps": [
+            "Find two numbers that add to 856.",
+            "Find two numbers whose difference is 563.",
+            "Write a story for each.",
+            "Ask: \"Is there only one pair?\" (No.)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it fair that a train ride can cost very different amounts for different people?\"",
+          "why": "Your child thinks about who pays what and why prices differ, which is a real choice made by people.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -468,6 +960,59 @@
         "tokens",
         "play money",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Hunt for number pairs and fill in missing digits, then review and teach it back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number pair hunt",
+          "mins": 12,
+          "why": "Your child finds the greatest and smallest sums and differences from a grid, and thinks about a faster way to search.",
+          "steps": [
+            "A pair is two numbers next to each other.",
+            "Find the greatest sum (225 + 190 = 415) and the smallest (68 + 54 = 122).",
+            "Find the greatest difference (321 - 48 = 273) and the smallest (68 - 54 = 14).",
+            "Ask: \"Should we check every pair? Is there a faster way?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Missing digits",
+          "mins": 10,
+          "why": "Your child works from the ones place to find missing digits.",
+          "steps": [
+            "35 + 4_ = 83: the ones 5 + ? must end in 3, so ? is 8. Check the tens: 3 + 4 + 1 = 8.",
+            "Try 23 + 489, 105 + 295, 962 - 268 and 706 - 209."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "A soft toy",
+          "why": "Your child explains finding the balance and regrouping in their own words.",
+          "steps": [
+            "Ask them to teach the toy: How do we find the balance when we pay? What is regrouping when we add? When we subtract?",
+            "If an answer is wrong, ask: \"Show me with the tokens.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would happen if there were no money? What else could we use?\"",
+          "why": "Your child learns that people have used grain, cattle, shells and coins, and that money works because we all agree to trust it.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     }
   ],

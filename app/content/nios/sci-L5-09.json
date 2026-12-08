@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Conservation of Soil and Forests",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 9 (lesson pages 136–146)",
-  "summary": "The fertile top layer of soil is a farmer's wealth, and rain and wind can carry it away. Your child sees soil erosion happen in trays at home, learns how farmers stop it with field boundaries (dolbandi), embankments, terraces, check dams, drainage and, above all, trees and grass whose roots hold the soil. They then find out how polythene, glass, pesticides, too much chemical fertiliser and factory waste pollute soil, and how compost and other organic manures keep it healthy, including where scientists still argue.",
+  "summary": "The book explains that topsoil is a farmer's wealth and that rain and wind can wear it away. It lists the harm from erosion and six ways to prevent it, why forests must be protected, and how polythene, glass, pesticides, too much chemical fertiliser and factory waste pollute soil. It teaches compost and other organic manures. It uses rain trays, a wind test, a hill model with terraces, a buried-objects test and a compost pot.",
   "goals": [
     "By the end your child can explain what soil erosion is and show, with a home model, how fast-flowing water and strong wind carry away loose topsoil.",
     "By the end your child can list at least five harmful effects of soil erosion, from lower crop yield to blocked canals and floods.",
@@ -16,18 +16,54 @@
     "By the end your child can weigh the debate about organic and chemical farming, and say what evidence would help decide it."
   ],
   "words": [
-    ["topsoil", "the dark, crumbly top layer of soil, usually only a hand's depth or so, which holds most of the humus and food for plants; it is the most fertile layer"],
-    ["soil erosion", "the wearing away and carrying off of soil from its place by fast-flowing water or strong wind; the book also calls it de-layering or degradation of soil"],
-    ["gully", "a narrow channel cut into the ground by rainwater rushing along the same path again and again; big gullies can grow into ravines"],
-    ["ravine", "a deep, narrow valley with steep sides cut by water over many years, like the Chambal ravines"],
-    ["dolbandi", "a raised earth boundary (bund) built around all four sides of a field so the topsoil and manure are not washed away"],
-    ["embankment", "a raised bank of earth across a sloping field that slows down water, with an outlet so extra water can flow out"],
-    ["terrace farming", "cutting a steep hillside into a series of flat steps, each higher than the one before, so water cannot rush down and carry the soil away"],
-    ["check dam", "a small low wall built across a stream or drain to slow the water; the soil settles behind it and water seeps into the ground"],
-    ["saline", "salty; land where water stands for too long can become saline as water evaporates and leaves salt behind, and few crops grow in it"],
-    ["soil pollution", "damage to the soil when poisonous or harmful things such as plastic, glass, pesticides or factory waste mix into it"],
-    ["pesticide", "a chemical used to kill insects and other pests that eat crops; used carelessly, it also harms soil life, water, animals and people"],
-    ["organic manure", "plant food made from once-living things, such as compost, cow-dung manure, vermicompost (made by earthworms), khali (oilseed cake such as neem cake) and green manure"]
+    [
+      "topsoil",
+      "the dark, crumbly top layer of soil, usually only a hand's depth or so, which holds most of the humus and food for plants; it is the most fertile layer"
+    ],
+    [
+      "soil erosion",
+      "the wearing away and carrying off of soil from its place by fast-flowing water or strong wind; the book also calls it de-layering or degradation of soil"
+    ],
+    [
+      "gully",
+      "a narrow channel cut into the ground by rainwater rushing along the same path again and again; big gullies can grow into ravines"
+    ],
+    [
+      "ravine",
+      "a deep, narrow valley with steep sides cut by water over many years, like the Chambal ravines"
+    ],
+    [
+      "dolbandi",
+      "a raised earth boundary (bund) built around all four sides of a field so the topsoil and manure are not washed away"
+    ],
+    [
+      "embankment",
+      "a raised bank of earth across a sloping field that slows down water, with an outlet so extra water can flow out"
+    ],
+    [
+      "terrace farming",
+      "cutting a steep hillside into a series of flat steps, each higher than the one before, so water cannot rush down and carry the soil away"
+    ],
+    [
+      "check dam",
+      "a small low wall built across a stream or drain to slow the water; the soil settles behind it and water seeps into the ground"
+    ],
+    [
+      "saline",
+      "salty; land where water stands for too long can become saline as water evaporates and leaves salt behind, and few crops grow in it"
+    ],
+    [
+      "soil pollution",
+      "damage to the soil when poisonous or harmful things such as plastic, glass, pesticides or factory waste mix into it"
+    ],
+    [
+      "pesticide",
+      "a chemical used to kill insects and other pests that eat crops; used carelessly, it also harms soil life, water, animals and people"
+    ],
+    [
+      "organic manure",
+      "plant food made from once-living things, such as compost, cow-dung manure, vermicompost (made by earthworms), khali (oilseed cake such as neem cake) and green manure"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,91 @@
           "do": "Ask: 'Name everything on today's lunch plate. Which of these grew in soil?' Go through it: rice or wheat roti (grass grown in soil), dal (seed of a soil-grown plant), sabzi, even milk and paneer (the cow ate grass grown in soil). Ask: 'So if the topsoil of India's farms washed away, what would happen to our plates?' Write your child's answer in the notebook under the heading 'Why soil matters'."
         }
       ],
-      "need": ["NIOS Environmental Studies Level B, Lesson 9 (lesson pages 136–137)", "a spoon or small trowel", "white paper, magnifying glass (if available)", "a pot or bucket of damp garden soil", "banana peel, newspaper scrap, polythene piece, cotton thread, a small piece of broken glass bangle", "5 ice-cream sticks and a marker", "notebook"],
-      "prep": [{"task": "Find a pot or bucket and fill it with garden soil; collect the five test items", "when": "night before"}]
+      "need": [
+        "NIOS Environmental Studies Level B, Lesson 9 (lesson pages 136–137)",
+        "a spoon or small trowel",
+        "white paper, magnifying glass (if available)",
+        "a pot or bucket of damp garden soil",
+        "banana peel, newspaper scrap, polythene piece, cotton thread, a small piece of broken glass bangle",
+        "5 ice-cream sticks and a marker",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Find a pot or bucket and fill it with garden soil; collect the five test items",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 136–137",
+      "book": "The book calls soil a farmer's wealth, says the top layer is the most valuable, and defines soil erosion.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"After heavy rain, why is the water running down the road brown? In summer, what settles on the windowsill after a dust storm?\"",
+          "why": "Your child sees that rain and wind carry soil away, and starts to ask where it comes from and where it goes.",
+          "good": "\"The water is carrying soil. The dust is soil carried by wind.\"",
+          "next": "Let them guess where the soil is going."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book call soil a farmer's wealth? Which layer is most valuable? What happens to crops if it is destroyed?\"",
+          "why": "Your child learns that crops grow in the top layer, and that if it is lost the yield falls sharply.",
+          "good": "\"Crops grow in it. The top layer. The yield falls.\"",
+          "next": "The book says wearing away of soil is called soil erosion, and its two causes are rainwater and wind."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dig and look: topsoil and the soil below",
+          "mins": 12,
+          "need": "A spoon or trowel, white paper, a magnifying glass if you have one",
+          "why": "Your child sees the difference between topsoil and the soil below it.",
+          "steps": [
+            "Dig a small hole about a hand deep in a flower bed or large pot, and look at the side together.",
+            "Ask: \"Is the top the same colour as the bottom?\" The top is darker and crumbly with bits of leaves and roots. Lower down it is lighter and harder.",
+            "Say that the dark colour comes from humus, rotted leaves and roots that feed plants, and nature takes hundreds of years to make just a few centimetres.",
+            "Compare a spoonful of each on white paper: colour, smell, roots, tiny creatures. Fill the hole back in."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees which things soil can break down and which stay for hundreds of years."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we bury all the things in the same soil at the same depth?\"",
+          "why": "Your child learns that a fair test changes only one thing, so any difference comes from the material.",
+          "good": "\"So only the material is different.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name everything on today's lunch plate. Which of these grew in soil? If the topsoil of India's farms washed away, what would happen to our plates?\"",
+          "why": "Your child follows food back to soil, including milk and paneer, because the cow ate grass grown in soil.",
+          "good": "\"Almost all of it. We would have little to eat.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Soil takes hundreds of years to form and one storm to lose. If a field loses a little each year, too little to see, how would anyone find out in time?\"",
+          "why": "Your child thinks about what could be marked or measured today, and who would have to read it later.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who looks after the soil when nobody is looking?\"",
+          "why": "Soil is the same ground we walk on. Your child thinks about who looks after it and who should.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -110,8 +229,80 @@
           "ref": "e3"
         }
       ],
-      "need": ["Lesson page 137", "3 trays or cut milk or juice cartons", "garden soil", "dry leaves", "a small patch of grass with roots, or seedlings", "3 cups or glasses", "a watering can or bottle with holes in the cap", "books to prop the trays", "fine soil or sand, 3 plates, a spray bottle, small stones, a hand fan or hairdryer", "old newspaper"],
-      "prep": [{"task": "If you have no grass patch, sow a thick layer of moong or methi in a tray of soil so it has sprouted by today", "when": "1 week before"}]
+      "need": [
+        "Lesson page 137",
+        "3 trays or cut milk or juice cartons",
+        "garden soil",
+        "dry leaves",
+        "a small patch of grass with roots, or seedlings",
+        "3 cups or glasses",
+        "a watering can or bottle with holes in the cap",
+        "books to prop the trays",
+        "fine soil or sand, 3 plates, a spray bottle, small stones, a hand fan or hairdryer",
+        "old newspaper"
+      ],
+      "prep": [
+        {
+          "task": "If you have no grass patch, sow a thick layer of moong or methi in a tray of soil so it has sprouted by today",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Page 137",
+      "book": "The book explains soil erosion by rainfall and by wind, with gullies and dry areas.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is gully erosion? Where is wind erosion more common?\"",
+          "why": "Your child learns that water rushing again and again down narrow channels cuts gullies, and that dry, loose soil is blown away by wind most in dry places.",
+          "good": "\"Water cuts little channels that grow into ravines. Wind erosion is common in dry places like the Thar desert.\"",
+          "next": "Tell them about the Chambal ravines in Madhya Pradesh, Rajasthan and Uttar Pradesh, where a huge area of farmland has been lost to gullies."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees how plant cover on a slope keeps soil in place when rain falls."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees why dry, bare soil is blown away most easily and why cover and damp protect it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did the leaves and grass do in both tests?\"",
+          "why": "Your child finishes the sentences \"Water carries soil away when...\" and \"Wind carries soil away when...\" in their own words.",
+          "good": "\"They covered the soil and held it.\"",
+          "next": "Write down two sentences: water carries soil when it flows fast down a slope over bare soil, and wind carries soil when it is dry, loose and has no plants on it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A farmer's field has a fence and an owner. The soil moves downhill past the fence, and the water moves under it. What does it mean to own land?\"",
+          "why": "Your child thinks about what stays inside the fence over a hundred years and what does not.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If rain hits bare ground, where does the soil go? Who might find it, and who might lose it?\"",
+          "why": "Your child follows soil downhill to canals, rivers and other farms, and sees that one person's loss can be another's burden.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Chambal ravines were cut by water over many years. Is a ravine a ruined field, or a new landscape?\"",
+          "why": "Your child thinks about how the same change can be a loss for a farmer and a home for other living beings.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +343,75 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 137–139 and 145", "a large tray or basin", "damp soil", "a handful of pebbles", "a bottle with holes in the cap", "a mug of water", "Worksheet ws1"],
-      "prep": [{"task": "Keep a bucket of soil slightly damp so it holds a hill shape", "when": "morning"}]
+      "need": [
+        "Lesson pages 137–139 and 145",
+        "a large tray or basin",
+        "damp soil",
+        "a handful of pebbles",
+        "a bottle with holes in the cap",
+        "a mug of water",
+        "Worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Keep a bucket of soil slightly damp so it holds a hill shape",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 137–139",
+      "book": "The book lists the harm from soil erosion and six ways to prevent it: a boundary, an embankment, terraces, forests, check dams and drains.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What harm does soil erosion do? Which of these could reach us in the city?\"",
+          "why": "Your child learns that crops grow poorly, wells go down, canals and drains get blocked, rivers get shallower and floods more likely, pastures lose grass, and farmers lose income.",
+          "good": "\"Floods, costlier vegetables and blocked drains.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does each method stop the soil going: a boundary, an embankment, terraces, forests, check dams and drains?\"",
+          "why": "Your child learns that a boundary and an embankment hold back water and soil, terraces turn a steep slope into flat steps, roots hold soil, check dams slow the water so the soil settles, and drains take extra water away so the land does not turn salty.",
+          "good": "\"Each one slows the water or holds the soil.\"",
+          "next": "Tell them terraced fields are common in the hills of Uttarakhand, Himachal, Sikkim, the North-East and the Nilgiris tea gardens."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds a hill with terraces and a check dam and sees why each stops soil from running off."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Hugh Bennett warned people in 1928 that soil erosion was a national danger, and many thought he was exaggerating. What evidence could he have shown that might have convinced people earlier? Think of our rain-tray test.\"",
+          "why": "Hugh Hammond Bennett, an American soil scientist, co-wrote a report called Soil Erosion: A National Menace. Then the dust storms of the 1930s blew away the soil of whole farm regions, and a huge dust storm reached Washington while he spoke to lawmakers. Your child learns that good evidence is often ignored until a disaster comes.",
+          "next": "Let them answer fully before you share your own view.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why don't farmers on hills just plough the slope?\"",
+          "why": "Your child uses the model hill to see that a smooth slope lets water rush and cut gullies, so many hill farmers make flat steps instead.",
+          "next": "Do not give an answer. Look at the model together.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Terraced fields have been made on hills in India for a very long time. Who do you think first thought of them?\"",
+          "why": "Your child learns that farming knowledge, like terraces, was built by many people over many generations and is often not credited to anyone.",
+          "next": "Do not give an answer. Ask an elder from a hill family if they know.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -193,8 +451,79 @@
           "do": "Gently pull out one small weed or grass clump with its roots from a pot or the park (with permission) and shake it. Show your child how many fine roots there are and how the soil clings to them. Then hold a spoonful of loose soil with no roots on your palm and blow gently on both. Ask: 'Which soil stays put?' Write in the notebook: 'Roots hold soil like a net.'"
         }
       ],
-      "need": ["Lesson pages 136, 138 and 144", "a park, ground or empty plot with grassy and bare patches", "a bucket of water (if it has not rained)", "notebook and pencil", "a small weed or grass clump"],
-      "prep": []
+      "need": [
+        "Lesson pages 136, 138 and 144",
+        "a park, ground or empty plot with grassy and bare patches",
+        "a bucket of water (if it has not rained)",
+        "notebook and pencil",
+        "a small weed or grass clump"
+      ],
+      "prep": [],
+      "pages": "Pages 136, 138 and 144",
+      "book": "The book says forests are our natural inheritance and tells us to protect them and to plant grass, shrubs and trees on empty land.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What two things happen when trees are cut and uprooted? What does the book tell us to do with vacant land?\"",
+          "why": "Your child learns that cutting trees increases erosion and takes away homes of plants and animals, and that empty land should be planted with grass, shrubs and trees.",
+          "good": "\"Soil erosion goes up and animals lose homes. Sow grass, shrubs and trees.\"",
+          "next": "Add that forests slow rain so it soaks in and fills wells and springs, give shade, fruit, wood, honey, medicines and fodder, and take in carbon dioxide."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Grassy patch and bare patch",
+          "mins": 15,
+          "need": "A park or empty plot, a bucket of water if it has not rained, a notebook",
+          "why": "Your child sees real erosion and plant cover in the world around them.",
+          "steps": [
+            "Go to a park or empty plot, best after rain. If it has not rained, pour a bucket of water on a bare patch and on a grassy patch on a slope.",
+            "Look for little channels, soil washed off, mud at the bottom of a slope, and soil splashed up on walls.",
+            "Draw two quick sketches: a grassy patch and a bare patch.",
+            "Ask: \"Why is there this difference?\" Grass covers the soil and its roots hold it.",
+            "Look under a big tree for exposed roots where soil has gone."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Root power test",
+          "mins": 6,
+          "need": "A small weed or grass clump with roots (with permission)",
+          "why": "Your child sees how roots hold soil like a net.",
+          "steps": [
+            "Gently pull out one small weed or grass clump and shake it. Look at the fine roots and how the soil clings to them.",
+            "Hold a spoonful of loose soil with no roots on your palm and blow gently on both.",
+            "Ask: \"Which soil stays put?\" Write: \"Roots hold soil like a net.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would village women care so much about a forest?\"",
+          "why": "In March 1974 in Reni village, Uttarakhand, while the men were away, Gaura Devi led the village women into the forest and stood guard, hugging the trees so the loggers could not cut them. The movement was called Chipko, which means to hug. Your child learns that the forest gave them firewood, fodder and water from springs, and held their hills so landslides and floods did not come.",
+          "next": "Ask: \"The women knew from daily life that their forest held the hills together. Scientists know it from measurements. How could a scientist test what the women knew?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Jadav Payeng planted trees on a bare sandbar in the Brahmaputra for decades until a forest grew. What would the river do to a bare sandbar in a flood? What changed when the trees grew?\"",
+          "why": "Jadav 'Molai' Payeng began planting bamboo and trees on an eroding sandbar near Majuli around 1979, mostly alone. Your child sees what one person's patience can do, and that Majuli island is still losing land to the river, which needs many people and governments.",
+          "good": "\"The flood would wash the sand away. The roots held the ground and animals came.\"",
+          "next": "Ask what one person can do and what needs many people.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Keeping all people and animals out of a forest or park: is that always the best way to protect it?\"",
+          "why": "At Keoladeo the wetland grew over with grass once the buffaloes were sent out, and the women of Chipko protected their forest while living in it. Your child sees that people can be part of protecting a place.",
+          "next": "Do not give an answer. Ask whether the park should belong to the birds, the buffaloes or the people, or to all of them.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -235,8 +564,77 @@
           "ref": "v4"
         }
       ],
-      "need": ["Lesson pages 139–141", "the buried-objects pot from Day 1", "old newspaper, a spoon or gloves", "a bucket or pot with holes", "dry leaves, fruit and vegetable peels, garden soil, water, a cloth or lid"],
-      "prep": [{"task": "Save the day's fruit and vegetable peels in a bowl", "when": "morning"}]
+      "need": [
+        "Lesson pages 139–141",
+        "the buried-objects pot from Day 1",
+        "old newspaper, a spoon or gloves",
+        "a bucket or pot with holes",
+        "dry leaves, fruit and vegetable peels, garden soil, water, a cloth or lid"
+      ],
+      "prep": [
+        {
+          "task": "Save the day's fruit and vegetable peels in a bowl",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 139–141",
+      "book": "The book describes how waste, pesticides, too much fertiliser and factory waste pollute soil, and how organic manure keeps it healthy.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the four causes of soil pollution? Why does the book say we are all responsible?\"",
+          "why": "Your child learns that waste with polythene, glass and iron, careless pesticides, too much chemical fertiliser and factory waste all pollute soil, and that we all throw waste and buy crops grown this way.",
+          "good": "\"Waste, pesticides, too much fertiliser and factory waste. We all throw waste and buy crops.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of your guesses was right? What would happen if a farm got a little polythene and glass every year for twenty years?\"",
+          "when": "After digging up the buried objects.",
+          "why": "Your child reads the result: peel, paper and cotton break down, while polythene and glass look exactly the same, because soil microbes cannot eat them.",
+          "good": "\"It would build up, block roots and water, and never go away.\"",
+          "next": "You handle the glass and wrap it safely. Wash hands."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we prevent soil pollution?\"",
+          "why": "Your child learns to segregate polythene, glass and iron, keep factories from dumping poison, and use organic manure such as compost, cow-dung manure, vermicompost, khali and green manure.",
+          "good": "\"Separate plastic, glass and metal waste, and use compost.\"",
+          "next": "Be honest that neem cake and neem sprays really do repel many pests, but some other sprays on the list have much weaker evidence. Dhatura and tobacco are poisonous and children must never handle them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a compost pot and learns who turns kitchen waste into manure."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sikkim changed to all organic farming over about ten years, and Sri Lanka banned chemical fertilisers almost overnight in 2021 and its rice and tea harvests fell. If you were in charge of farming for a country, what would you want to measure before deciding?\"",
+          "why": "In 2016 Sikkim became India's first fully organic state after a slow switch with training for farmers. Organic manure builds humus and soil life, and chemical fertiliser gives a quick, large dose of plant food, but too much of it harms soil and water. Your child sees that how much and how carefully may matter more than organic or chemical.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A T-shirt costs less because the dye water went into a river uncleaned. Who paid the rest of the price?\"",
+          "why": "Your child lists everyone downstream, including those who are not people.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it possible to live without polluting at all?\"",
+          "why": "Your child thinks about a forest, where every being's waste is used by another, and about amounts.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -276,8 +674,70 @@
           "do": "Your child becomes the teacher for a family member. In 5 minutes, using the rain trays, the model hill and the dug-up objects, they must teach: what topsoil is and why it is precious; how water and wind cause erosion; three ways to stop it; and two causes of soil pollution. The 'student' asks: 'Why don't farmers on hills just plough the slope?' and 'Why can't we bury polythene to get rid of it?'. End by agreeing one family action: segregate dry waste (plastic, glass, metal) from wet waste at home from today, and stir the compost pot every Sunday."
         }
       ],
-      "need": ["Lesson pages 142–144", "Worksheets ws2 and ws3", "the rain trays, model hill and dug-up objects (or photos of them)"],
-      "prep": []
+      "need": [
+        "Lesson pages 142–144",
+        "Worksheets ws2 and ws3",
+        "the rain trays, model hill and dug-up objects (or photos of them)"
+      ],
+      "prep": [],
+      "pages": "Pages 142–145",
+      "book": "The book revises the lesson with a list of key points and an exercise on erosion, forests and soil pollution.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "The rain trays, the model hill, the dug-up objects",
+          "why": "Your child teaches you, which shows what they know and where they are unsure.",
+          "steps": [
+            "Your child teaches a family member in 5 minutes: what topsoil is and why it is precious, how water and wind cause erosion, three ways to stop it, and two causes of soil pollution.",
+            "The student asks: \"Why don't farmers on hills just plough the slope?\" and \"Why can't we bury polythene to get rid of it?\"",
+            "End by agreeing one family action: separate dry waste (plastic, glass, metal) from wet waste at home, and stir the compost pot every Sunday."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"For each point in the book's list of key points, which test or model showed it?\"",
+          "why": "Your child ties every idea to something they did.",
+          "good": "\"The rain trays showed erosion. The model hill showed terraces.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dye works gives a thousand people jobs and makes a river salty for farmers downstream. Who should decide if it stays open?\"",
+          "why": "Your child thinks about who gains, who loses, and what a third choice might look like.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it easier to get people to pick up litter on a beach than to stop a sewage pipe that nobody can see?\"",
+          "why": "Your child compares what each job needs: hands, money, rules and the power to act.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How fast can lost topsoil be rebuilt by people?\"",
+          "why": "Natural soil formation is very slow, yet farmers using compost, cover crops and trees report centimetres of dark soil within years. Scientists are still working out how much of this is new soil and how much is added material.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -287,25 +747,103 @@
       "title": "Soil erosion and how to prevent it",
       "day": 3,
       "sections": [
-        ["A. What is soil erosion?", [
-          {"t": "fill", "p": "The wearing away of soil from its place is called soil ____.", "a": ["erosion"]},
-          {"t": "fill", "p": "The two causes of soil erosion are rainwater and ____.", "a": ["wind"]},
-          {"t": "mcq", "p": "Which layer of soil is most fertile?", "opts": ["The deepest rock layer", "The top layer", "The middle layer", "All layers are the same"], "a": 1},
-          {"t": "fill", "p": "Rapid flow of water in narrow channels creates small ____.", "a": ["gullies", "gullys", "gully"]},
-          {"t": "mcq", "p": "Wind erosion is most common in:", "opts": ["Wet, forested hills", "Dry, arid areas", "Rice fields full of water", "Snowy mountains"], "a": 1}
-        ]],
-        ["B. Stopping erosion", [
-          {"t": "match", "p": "Match each method to how it works.", "pairs": [
-            ["Dolbandi (boundary)", "A raised wall of earth on all four sides of the field"],
-            ["Terrace farming", "Steps cut into a steep slope"],
-            ["Check dam", "A low wall across a stream that slows the water"],
-            ["Planting trees and grass", "Roots hold the soil"],
-            ["Drainage", "Lets extra water out so the land does not turn salty"]
-          ]},
-          {"t": "fill", "p": "Making a boundary around a field is also called ____.", "a": ["dolbandi"]},
-          {"t": "write", "p": "Write two harmful effects of soil erosion.", "lines": 3},
-          {"t": "draw", "p": "Draw a hillside with terrace farming. Show where the water goes."}
-        ]]
+        [
+          "A. What is soil erosion?",
+          [
+            {
+              "t": "fill",
+              "p": "The wearing away of soil from its place is called soil ____.",
+              "a": [
+                "erosion"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The two causes of soil erosion are rainwater and ____.",
+              "a": [
+                "wind"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which layer of soil is most fertile?",
+              "opts": [
+                "The deepest rock layer",
+                "The top layer",
+                "The middle layer",
+                "All layers are the same"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Rapid flow of water in narrow channels creates small ____.",
+              "a": [
+                "gullies",
+                "gullys",
+                "gully"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Wind erosion is most common in:",
+              "opts": [
+                "Wet, forested hills",
+                "Dry, arid areas",
+                "Rice fields full of water",
+                "Snowy mountains"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Stopping erosion",
+          [
+            {
+              "t": "match",
+              "p": "Match each method to how it works.",
+              "pairs": [
+                [
+                  "Dolbandi (boundary)",
+                  "A raised wall of earth on all four sides of the field"
+                ],
+                [
+                  "Terrace farming",
+                  "Steps cut into a steep slope"
+                ],
+                [
+                  "Check dam",
+                  "A low wall across a stream that slows the water"
+                ],
+                [
+                  "Planting trees and grass",
+                  "Roots hold the soil"
+                ],
+                [
+                  "Drainage",
+                  "Lets extra water out so the land does not turn salty"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Making a boundary around a field is also called ____.",
+              "a": [
+                "dolbandi"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write two harmful effects of soil erosion.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a hillside with terrace farming. Show where the water goes."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -314,22 +852,99 @@
       "title": "Soil in new places",
       "day": 6,
       "sections": [
-        ["A. Which method for which place?", [
-          {"t": "mcq", "p": "Pema's family grows cardamom on a steep hillside in Sikkim. Rain washes the soil down. What should they do first?", "opts": ["Make terraces", "Use more chemical fertiliser", "Cut the trees for more space", "Leave the soil bare"], "a": 0},
-          {"t": "mcq", "p": "Water stands for many weeks in Ramesh's field and a white crust appears on the soil. What is happening and what will help?", "opts": ["The soil is becoming saline; dig proper drains", "The soil is too dry; build a check dam", "Wind erosion; plant trees", "Nothing is wrong"], "a": 0},
-          {"t": "mcq", "p": "A village in Rajasthan has dry, loose sandy fields and strong summer winds. Which helps most?", "opts": ["Rows of trees and shrubs as windbreaks, and keeping grass and stubble on the soil", "Ploughing the fields many times in summer", "Burning the grass", "Removing all stones"], "a": 0},
-          {"t": "write", "p": "A small stream near Leela's village floods every monsoon and carries mud. Suggest one method and explain how it helps.", "lines": 3}
-        ]],
-        ["B. Soil pollution", [
-          {"t": "sort", "p": "Sort these by what they do in soil.", "items": ["Banana peel", "Polythene bag", "Glass bottle piece", "Dry leaves", "Cotton cloth", "Iron nail", "Vegetable peels", "Plastic straw"], "cats": ["Rots and becomes part of soil", "Stays and harms soil"]},
-          {"t": "match", "p": "Match the organic manure to what it is made from.", "pairs": [
-            ["Compost", "Rotted leaves and kitchen peels"],
-            ["Vermicompost", "Waste eaten and turned into manure by earthworms"],
-            ["Neem khali", "The cake left after pressing oil from neem seeds"],
-            ["Green manure", "A crop grown and ploughed back into the field"]
-          ]},
-          {"t": "write", "p": "Your neighbour throws waste with polythene into the manure pit. What would you tell them, and why?", "lines": 3}
-        ]]
+        [
+          "A. Which method for which place?",
+          [
+            {
+              "t": "mcq",
+              "p": "Pema's family grows cardamom on a steep hillside in Sikkim. Rain washes the soil down. What should they do first?",
+              "opts": [
+                "Make terraces",
+                "Use more chemical fertiliser",
+                "Cut the trees for more space",
+                "Leave the soil bare"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Water stands for many weeks in Ramesh's field and a white crust appears on the soil. What is happening and what will help?",
+              "opts": [
+                "The soil is becoming saline; dig proper drains",
+                "The soil is too dry; build a check dam",
+                "Wind erosion; plant trees",
+                "Nothing is wrong"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A village in Rajasthan has dry, loose sandy fields and strong summer winds. Which helps most?",
+              "opts": [
+                "Rows of trees and shrubs as windbreaks, and keeping grass and stubble on the soil",
+                "Ploughing the fields many times in summer",
+                "Burning the grass",
+                "Removing all stones"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "A small stream near Leela's village floods every monsoon and carries mud. Suggest one method and explain how it helps.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Soil pollution",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these by what they do in soil.",
+              "items": [
+                "Banana peel",
+                "Polythene bag",
+                "Glass bottle piece",
+                "Dry leaves",
+                "Cotton cloth",
+                "Iron nail",
+                "Vegetable peels",
+                "Plastic straw"
+              ],
+              "cats": [
+                "Rots and becomes part of soil",
+                "Stays and harms soil"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the organic manure to what it is made from.",
+              "pairs": [
+                [
+                  "Compost",
+                  "Rotted leaves and kitchen peels"
+                ],
+                [
+                  "Vermicompost",
+                  "Waste eaten and turned into manure by earthworms"
+                ],
+                [
+                  "Neem khali",
+                  "The cake left after pressing oil from neem seeds"
+                ],
+                [
+                  "Green manure",
+                  "A crop grown and ploughed back into the field"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Your neighbour throws waste with polythene into the manure pit. What would you tell them, and why?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -338,17 +953,67 @@
       "title": "Thinking like a soil scientist",
       "day": 6,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if every tree on a hill above a village was cut down in one year? Write what would happen to the hill, the village and its wells over the next five monsoons.", "lines": 5},
-          {"t": "write", "p": "Nature takes hundreds of years to make a few centimetres of topsoil, but one heavy monsoon can wash some away from a bare field. Why does this make soil conservation so important?", "lines": 4},
-          {"t": "table", "p": "Design a fair test to find out whether grass or dry leaves protect soil better from rain. Fill in the plan.", "cols": ["Question", "Answer"], "rows": 4, "prefill": ["What will I change?", "What will I keep the same?", "What will I measure?", "What do I predict?"]}
-        ]],
-        ["B. Weighing the voices", [
-          {"t": "write", "p": "Hugh Bennett was called an alarmist before the Dust Bowl. How can we tell the difference between a warning that is true and one that is exaggerated?", "lines": 4},
-          {"t": "write", "p": "Sikkim went fully organic; Sri Lanka's sudden ban on chemical fertiliser cut its harvests. List one reason each experience might have turned out so differently.", "lines": 4},
-          {"t": "mcq", "p": "Which of these is the strongest kind of evidence that a pest spray works?", "opts": ["An advertisement says so", "A farmer's grandfather used it", "Many fields with and without the spray are compared over several seasons", "It smells strong"], "a": 2},
-          {"t": "write", "p": "Some village women with no power or money hugged the trees in their forest to stop them being cut, and the cutting stopped. Why do you think a protest like this can work?", "lines": 3}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if every tree on a hill above a village was cut down in one year? Write what would happen to the hill, the village and its wells over the next five monsoons.",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "Nature takes hundreds of years to make a few centimetres of topsoil, but one heavy monsoon can wash some away from a bare field. Why does this make soil conservation so important?",
+              "lines": 4
+            },
+            {
+              "t": "table",
+              "p": "Design a fair test to find out whether grass or dry leaves protect soil better from rain. Fill in the plan.",
+              "cols": [
+                "Question",
+                "Answer"
+              ],
+              "rows": 4,
+              "prefill": [
+                "What will I change?",
+                "What will I keep the same?",
+                "What will I measure?",
+                "What do I predict?"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Weighing the voices",
+          [
+            {
+              "t": "write",
+              "p": "Hugh Bennett was called an alarmist before the Dust Bowl. How can we tell the difference between a warning that is true and one that is exaggerated?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Sikkim went fully organic; Sri Lanka's sudden ban on chemical fertiliser cut its harvests. List one reason each experience might have turned out so differently.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is the strongest kind of evidence that a pest spray works?",
+              "opts": [
+                "An advertisement says so",
+                "A farmer's grandfather used it",
+                "Many fields with and without the spray are compared over several seasons",
+                "It smells strong"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Some village women with no power or money hugged the trees in their forest to stop them being cut, and the cutting stopped. Why do you think a protest like this can work?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -358,7 +1023,16 @@
       "title": "Rain on three trays",
       "day": 2,
       "question": "Does covering soil with leaves or growing plants protect it from being washed away by rain?",
-      "need": ["3 trays or cut milk or juice cartons", "equal amounts of garden soil", "dry leaves", "a patch of grass with roots, or sprouted seedlings", "3 clear cups or glasses", "a watering can or a bottle with holes in the cap", "books to prop the trays at the same slope", "a mug for measuring water"],
+      "need": [
+        "3 trays or cut milk or juice cartons",
+        "equal amounts of garden soil",
+        "dry leaves",
+        "a patch of grass with roots, or sprouted seedlings",
+        "3 clear cups or glasses",
+        "a watering can or a bottle with holes in the cap",
+        "books to prop the trays at the same slope",
+        "a mug for measuring water"
+      ],
       "steps": [
         "Fill all three trays with the same amount of soil and press it down the same way.",
         "Leave tray 1 bare, cover tray 2 with dry leaves, and use grass or seedlings with roots in tray 3.",
@@ -377,7 +1051,15 @@
       "title": "Wind on dry, damp and covered soil",
       "day": 2,
       "question": "Which soil does wind carry away most easily: dry, damp or covered?",
-      "need": ["fine dry soil or sand", "3 plates", "a spray bottle of water", "a few small stones and some dry grass", "a hand fan or a hairdryer on the cool setting", "a sheet of paper as a backdrop", "old newspaper"],
+      "need": [
+        "fine dry soil or sand",
+        "3 plates",
+        "a spray bottle of water",
+        "a few small stones and some dry grass",
+        "a hand fan or a hairdryer on the cool setting",
+        "a sheet of paper as a backdrop",
+        "old newspaper"
+      ],
       "steps": [
         "Make three equal heaps of fine soil on three plates.",
         "Spray heap 2 until it is damp all through. Cover heap 3 with a few stones and dry grass. Leave heap 1 dry and bare.",
@@ -396,7 +1078,17 @@
       "title": "What rots in soil and what stays?",
       "day": 1,
       "question": "Which kinds of waste break down in soil, and which stay and pollute it?",
-      "need": ["a pot or bucket of damp garden soil", "a piece of banana peel", "a scrap of newspaper", "a piece of polythene bag", "a cotton thread", "a small piece of broken glass bangle (parent handles it)", "5 ice-cream sticks and a marker", "gloves or a spoon", "old newspaper"],
+      "need": [
+        "a pot or bucket of damp garden soil",
+        "a piece of banana peel",
+        "a scrap of newspaper",
+        "a piece of polythene bag",
+        "a cotton thread",
+        "a small piece of broken glass bangle (parent handles it)",
+        "5 ice-cream sticks and a marker",
+        "gloves or a spoon",
+        "old newspaper"
+      ],
       "steps": [
         "Bury each item about 5 cm deep in the soil, a hand's width apart.",
         "Mark each with a labelled ice-cream stick.",
@@ -417,7 +1109,14 @@
       "title": "Model hill with terraces and a check dam",
       "day": 3,
       "mins": 16,
-      "need": ["a large tray or basin", "damp soil", "a handful of pebbles", "a bottle with holes punched in the cap", "a mug of water", "phone or paper to record"],
+      "need": [
+        "a large tray or basin",
+        "damp soil",
+        "a handful of pebbles",
+        "a bottle with holes punched in the cap",
+        "a mug of water",
+        "phone or paper to record"
+      ],
       "steps": [
         "Heap the damp soil into a steep hill in the tray.",
         "On one side, press the slope into 4–5 flat steps with tiny raised edges (terraces). Leave the other side smooth.",
@@ -433,7 +1132,15 @@
       "title": "A kitchen compost pot",
       "day": 5,
       "mins": 10,
-      "need": ["a bucket or large pot with a few holes in the bottom", "dry leaves", "raw fruit and vegetable peels", "a handful of garden soil", "water", "a cloth or lid", "a stick for stirring"],
+      "need": [
+        "a bucket or large pot with a few holes in the bottom",
+        "dry leaves",
+        "raw fruit and vegetable peels",
+        "a handful of garden soil",
+        "water",
+        "a cloth or lid",
+        "a stick for stirring"
+      ],
       "steps": [
         "Put a layer of dry leaves at the bottom.",
         "Add a layer of raw peels (no oil, meat, dairy or cooked food, which smell and attract pests).",
@@ -488,12 +1195,33 @@
     }
   ],
   "check": [
-    {"q": "What is soil erosion, and what are its two main causes?", "a": "The wearing away and carrying off of soil from its place. It is caused mainly by fast-flowing rainwater and by strong wind."},
-    {"q": "Why is losing the top layer of soil so harmful?", "a": "The top layer is the most fertile; without it crops grow poorly and yields fall, the field soaks less water so wells go down, and the farmer loses income."},
-    {"q": "What is gully erosion?", "a": "When rainwater rushes again and again through narrow channels, it cuts small gullies; over time they can become streams and deep ravines."},
-    {"q": "How does terrace farming prevent erosion on steep slopes?", "a": "It cuts the slope into flat steps, so water cannot rush downhill; it stays on each step, soaks in and flows slowly, leaving the soil in place."},
-    {"q": "Name three other ways of preventing soil erosion.", "a": "Any three: a boundary around the field (dolbandi), embankments with an outlet, planting trees, grass and shrubs, check dams on streams, and proper drainage."},
-    {"q": "How do forests help stop soil erosion?", "a": "Leaves break the force of rain, and roots hold the soil like a net so water and wind cannot carry it away; forests also let rain soak into the ground."},
-    {"q": "Give two causes of soil pollution and two ways to prevent it.", "a": "Causes: polythene, glass and iron in waste; careless use of pesticides; too much chemical fertiliser; factory poison in rivers. Prevention: segregate and recycle dry waste, use compost and other organic manure, use pesticides carefully or neem-based ones, stop factories dumping waste."}
+    {
+      "q": "What is soil erosion, and what are its two main causes?",
+      "a": "The wearing away and carrying off of soil from its place. It is caused mainly by fast-flowing rainwater and by strong wind."
+    },
+    {
+      "q": "Why is losing the top layer of soil so harmful?",
+      "a": "The top layer is the most fertile; without it crops grow poorly and yields fall, the field soaks less water so wells go down, and the farmer loses income."
+    },
+    {
+      "q": "What is gully erosion?",
+      "a": "When rainwater rushes again and again through narrow channels, it cuts small gullies; over time they can become streams and deep ravines."
+    },
+    {
+      "q": "How does terrace farming prevent erosion on steep slopes?",
+      "a": "It cuts the slope into flat steps, so water cannot rush downhill; it stays on each step, soaks in and flows slowly, leaving the soil in place."
+    },
+    {
+      "q": "Name three other ways of preventing soil erosion.",
+      "a": "Any three: a boundary around the field (dolbandi), embankments with an outlet, planting trees, grass and shrubs, check dams on streams, and proper drainage."
+    },
+    {
+      "q": "How do forests help stop soil erosion?",
+      "a": "Leaves break the force of rain, and roots hold the soil like a net so water and wind cannot carry it away; forests also let rain soak into the ground."
+    },
+    {
+      "q": "Give two causes of soil pollution and two ways to prevent it.",
+      "a": "Causes: polythene, glass and iron in waste; careless use of pesticides; too much chemical fertiliser; factory poison in rivers. Prevention: segregate and recycle dry waste, use compost and other organic manure, use pesticides carefully or neem-based ones, stop factories dumping waste."
+    }
   ]
 }

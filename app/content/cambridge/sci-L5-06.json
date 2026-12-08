@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Seasons and adaptations of plants and animals",
   "source": "Cambridge Primary Science Learner's Book 5 (2nd edition), Unit 6 'Seasons and adaptations of plants and animals' (contents pages 142–173; the printed page numbers in this copy run 136–167): 6.1 The Earth moves around the sun (printed pages 136–141), 6.2 Seasonal changes (pages 142–148), 6.3 Plants and animals are adapted to different environments (pages 149–154), 6.4 Adaptations of predators and prey (pages 155–164), Project: Animals at risk (page 165), Check your progress (pages 166–167)",
-  "summary": "Your child models the Earth's orbit and tilted axis with a torch and a ball to find out why we have seasons, and why it is summer in Australia when it is winter in Kashmir. They calculate the length of day from sunrise and sunset times, collect their own sunrise and sunset data and draw line graphs, and learn how trees, hibernating animals and migrating birds deal with the seasons. Then they explore how cacti and camels, lotuses and fish, firs and bears are adapted to hot, wet and cold places, and how predators and prey are adapted to catch or escape, ending with a project on an Indian animal at risk.",
+  "summary": "The book teaches that the Earth spins once a day and travels round the Sun once a year, and that its tilted axis, not its distance from the Sun, causes the seasons. It then shows how trees, hibernating animals and migrating birds cope with the seasons, how plants and animals are adapted to hot, wet and cold places, and how predators and prey are adapted. Children model the orbit with a lamp and a globe, calculate day length from sunrise and sunset times, draw line graphs and research an Indian animal at risk.",
   "goals": [
     "By the end your child can describe the Earth's orbit around the Sun (a slight ellipse, 365¼ days, anticlockwise) and say why we add a leap day every four years.",
     "By the end your child can explain that seasons are caused by the Earth's tilted axis as it orbits the Sun, not by its distance from the Sun, and say why the two hemispheres have opposite seasons.",
@@ -16,18 +16,54 @@
     "By the end your child can list adaptations of predators and of prey, group animals by them, and explain how human actions put an Indian animal at risk."
   ],
   "words": [
-    ["orbit", "the path a body takes as it moves around another body; the Earth's orbit around the Sun takes 365¼ days"],
-    ["revolve / rotate", "revolve means to travel round something (the Earth revolves round the Sun in a year); rotate means to spin on an axis (the Earth rotates once in a day)"],
-    ["slight ellipse", "a shape like a slightly squashed circle; the Earth's orbit is very nearly a circle"],
-    ["axis and tilt", "the imaginary line through the North and South Poles that the Earth spins around; it is tilted (leaning) by about 23.5 degrees"],
-    ["hemisphere", "half of the Earth; the northern hemisphere is north of the Equator (India is here) and the southern hemisphere is south of it"],
-    ["season", "a part of the year with its own weather and length of day, caused by the tilt of the Earth as it orbits the Sun"],
-    ["chlorophyll", "the green substance in leaves that helps the plant make food using sunlight"],
-    ["dormant", "resting or 'sleeping', like a leafless tree in winter, alive but not growing"],
-    ["hibernate", "to go into a deep sleep through a cold season, with slow heartbeat and breathing and a lower body temperature"],
-    ["migrate", "to travel a long way every year to a place with more food or better weather, and back again"],
-    ["adaptation", "a feature that helps a plant or animal survive in its environment, such as a camel's wide feet or a lotus's floating leaves"],
-    ["predator / prey / camouflage", "a predator hunts and eats other animals; prey are the animals it eats; camouflage is colouring that lets an animal blend in with its surroundings"]
+    [
+      "orbit",
+      "the path a body takes as it moves around another body; the Earth's orbit around the Sun takes 365¼ days"
+    ],
+    [
+      "revolve / rotate",
+      "revolve means to travel round something (the Earth revolves round the Sun in a year); rotate means to spin on an axis (the Earth rotates once in a day)"
+    ],
+    [
+      "slight ellipse",
+      "a shape like a slightly squashed circle; the Earth's orbit is very nearly a circle"
+    ],
+    [
+      "axis and tilt",
+      "the imaginary line through the North and South Poles that the Earth spins around; it is tilted (leaning) by about 23.5 degrees"
+    ],
+    [
+      "hemisphere",
+      "half of the Earth; the northern hemisphere is north of the Equator (India is here) and the southern hemisphere is south of it"
+    ],
+    [
+      "season",
+      "a part of the year with its own weather and length of day, caused by the tilt of the Earth as it orbits the Sun"
+    ],
+    [
+      "chlorophyll",
+      "the green substance in leaves that helps the plant make food using sunlight"
+    ],
+    [
+      "dormant",
+      "resting or 'sleeping', like a leafless tree in winter, alive but not growing"
+    ],
+    [
+      "hibernate",
+      "to go into a deep sleep through a cold season, with slow heartbeat and breathing and a lower body temperature"
+    ],
+    [
+      "migrate",
+      "to travel a long way every year to a place with more food or better weather, and back again"
+    ],
+    [
+      "adaptation",
+      "a feature that helps a plant or animal survive in its environment, such as a camel's wide feet or a lotus's floating leaves"
+    ],
+    [
+      "predator / prey / camouflage",
+      "a predator hunts and eats other animals; prey are the animals it eats; camouflage is colouring that lets an animal blend in with its surroundings"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,71 @@
           "do": "Answer Think like a scientist on pages 137–138. 1: The diagram is a good model because it shows the Sun in the middle, the Earth's path, its direction and the tilted axis. 2: It is not a good model because the sizes and distances are wrong (the Sun is about 109 times wider than the Earth, and much further away), and the orbit looks more stretched than it really is. 3: 'Slight ellipse' because it is almost a circle, only a tiny bit squashed. 4: Gravity keeps the Earth in its orbit. 5: The Earth is also rotating on its axis. 6: Research the ¼ day: every four years we add an extra day, 29 February, to make a leap year, so the calendar keeps up with the Earth. Ask: 'When is the next leap year?' (2028.)"
         }
       ],
-      "need": ["Learner's Book pages 136–138", "a globe, or a ball with a pencil or knitting needle through it", "a torch or a lamp without its shade", "a stool", "chalk or paper markers"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 136–138",
+        "a globe, or a ball with a pencil or knitting needle through it",
+        "a torch or a lamp without its shade",
+        "a stool",
+        "chalk or paper markers"
+      ],
+      "prep": [],
+      "pages": "Pages 136–138",
+      "book": "Children remember why we have day and night and model the Earth's year-long orbit around the Sun.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our seasons, and a first guess",
+          "mins": 7,
+          "why": "Your child tells what they already think about seasons, so they can test it later.",
+          "steps": [
+            "Ask: \"What are the seasons where we live? What do you wear, eat and do in each?\" India's main seasons are summer (March to May), monsoon (June to September), post-monsoon (October to November) and winter (December to February).",
+            "Ask: \"Is winter the same in Chennai as in Delhi or Srinagar?\" (No. Chennai hardly gets cold and Srinagar gets snow.)",
+            "Write at the top of a page: \"Why do we have seasons?\" and your child's first answer. Many children say the Earth goes nearer and further from the Sun. Keep it. You will test it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Day and night with a torch and globe",
+          "mins": 7,
+          "why": "Your child sees that day and night happen because the Earth spins.",
+          "steps": [
+            "Use a globe, or a ball with a pencil pushed through it as the axis.",
+            "In a dark room, shine a torch on the globe and slowly spin it anticlockwise as seen from above the North Pole.",
+            "Watch India move into the light (sunrise) and out of it (sunset).",
+            "Say: one spin takes 24 hours, and the half facing the Sun has day."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How far is 150 million km, the Earth's average distance from the Sun? If a car drove at 100 km an hour without stopping, how long would it take?\"",
+          "why": "Your child gets a feel for the huge distance between the Earth and the Sun.",
+          "good": "\"About 170 years.\"",
+          "next": "Say the Earth orbits the Sun anticlockwise in 365¼ days, about 940 million km."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child walks a model of the Earth's orbit, spinning once a day and going round once a year."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The diagram of the Earth's orbit is a model. What does it show well, and what does it get wrong?\"",
+          "why": "Your child learns that every model leaves something out.",
+          "good": "It shows the Sun in the middle, the path, its direction and the tilt. The sizes and distances are wrong. The Sun is about 109 times wider than the Earth and the orbit is much closer to a circle."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The extra quarter day each year adds up. What do we do about it? When is the next leap year?\"",
+          "why": "Your child learns that the calendar adds an extra day, 29 February, every four years so it keeps up with the Earth.",
+          "good": "\"We add a leap day. The next one is 2028.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -103,8 +202,61 @@
           "ref": "v1"
         }
       ],
-      "need": ["Learner's Book pages 138–139", "the globe and the lamp", "the chalk marks from Day 1", "2 paper flags and tape", "a torch, squared paper, a ruler"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 138–139",
+        "the globe and the lamp",
+        "the chalk marks from Day 1",
+        "2 paper flags and tape",
+        "a torch, squared paper, a ruler"
+      ],
+      "prep": [],
+      "pages": "Pages 138–139",
+      "book": "Children find out how the Earth's tilted axis causes the seasons and why the two halves of the Earth have opposite seasons.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees how a tilted Earth leans towards the Sun in one half of the year and away in the other, and why a slanting light spreads thinner."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If your cousin lives in Sydney, what will she be wearing on Christmas Day?\"",
+          "why": "Your child uses the tilt idea to work out that the seasons in Australia are opposite to ours.",
+          "good": "\"Summer clothes, because the southern half is tilted towards the Sun in December.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What two things cause the seasons?\"",
+          "why": "Your child names the Earth's orbit around the Sun and the tilt of its axis.",
+          "good": "\"The orbit and the tilt.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"At the March and September positions, what are day and night like?\"",
+          "why": "Your child learns that when neither half is tilted towards the Sun, day and night are equal.",
+          "good": "\"About the same length. It is autumn in one half and spring in the other.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it summer because we are closer to the Sun?\"",
+          "why": "The Earth is actually closest to the Sun in early January (about 147 million km) and furthest in early July (about 152 million km). Your child uses this evidence to reject their first guess and sees that distance cannot explain why both halves have opposite seasons at the same moment.",
+          "good": "\"No. In January India is closest but it is winter.\"",
+          "next": "Go back to their first answer in the notebook and talk about how scientists change their minds when the evidence says so."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People said birds could not find their nests if the Earth spun. Why is that argument wrong? How do we know today that the Earth spins?\"",
+          "why": "In 499 CE, aged 23, Aryabhata in India wrote that the Earth rotates and that the stars only seem to move westward, like a person in a moving boat who sees the riverbank moving backwards. He also explained eclipses as shadows, not as the work of demons. Your child sees that India had a very early voice for an idea that was hard to believe.",
+          "next": "Do not give an answer straight away. Ask what they could see from space or on a globe.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -143,8 +295,67 @@
           "do": "Read the 'Look what I can do' list on page 141 and ask your child to explain one item aloud for each tick: the orbit, the tilt and the seasons, why a diagram is a model, and one thing they found out from the internet or a book (the leap year). Then answer the reflection on page 140: 'Do the diagrams help you understand how seasons occur?' and ask which helped more, the diagram or walking round the lamp with the globe."
         }
       ],
-      "need": ["Learner's Book pages 140–141", "the globe and lamp", "a world map or atlas", "notebook"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 140–141",
+        "the globe and lamp",
+        "a world map or atlas",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 140–141",
+      "book": "Children use diagrams to find day length in different places, learn about the midnight sun and the Equator, and see how the idea of a Sun-centred system arose.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In December, which half of the Earth is having summer? Which has 24 hours of darkness?\"",
+          "why": "Your child reads a diagram to find the seasons and day length in different places.",
+          "good": "\"The southern half has summer. The area round the North Pole has 24 hours of darkness.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is there no real hot-and-cold season on the Equator?\"",
+          "why": "Your child learns that the Sun is high all year at the Equator and the days are about 12 hours long all year, though there can be wet and dry seasons.",
+          "good": "\"The days and the Sun stay about the same.\"",
+          "next": "India has research stations in Antarctica, called Maitri and Bharati, where scientists live through months of daylight and darkness."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seasons world map",
+          "mins": 13,
+          "why": "Your child finds places on a world map and compares their seasons and day length.",
+          "steps": [
+            "Find and label: India, the Equator, Sri Lanka, Singapore, Australia, South Africa (Cape Town), Norway and Antarctica.",
+            "Make a table: Place, Hemisphere, Season in December, Season in June, Day length in December (long, medium or short).",
+            "Ask: \"Why is Singapore's weather nearly the same all year?\" (It is almost on the Equator.)",
+            "Ask: \"Why is Ladakh colder than Kerala in winter?\" (Further north and very high up.) Say that height above sea level makes places colder, which is why Shimla is cooler than Delhi in summer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which helped you more, the diagram or walking round the lamp with the globe?\"",
+          "why": "Your child thinks about how different models help different learners.",
+          "next": "Ask them to explain one idea aloud: the orbit, the tilt or the leap year."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Copernicus, in 1543, said the Sun is near the centre and the Earth goes round it. You cannot feel the Earth moving. What would you need to see to believe it?\"",
+          "why": "For most of history people believed the Sun went around the Earth. It took more than a hundred years, telescopes and much argument before the Sun-centred idea was accepted. Aristarchus of Samos, who lived about 310 to 230 BCE, had suggested a similar idea, but it was not accepted. Your child thinks about what counts as evidence for something you cannot feel.",
+          "next": "Do not give an answer. Remind them that every diagram in the book shows the Sun in the middle, which was once a shocking idea.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might people who lived near the Poles or in Ladakh see the year differently from people in Kerala?\"",
+          "why": "Your child sees that the seasons shape how people live, farm, celebrate and tell time in different places.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -177,8 +388,64 @@
           "do": "Use the globe and lamp again for 3 minutes: at the June position, spin the globe and count how much of India's circle is in the light (more than half: long day); at December (less than half: short day). Then ask your child to predict: 'In our city, is the day longer in June or in December? By about how much?' Write the prediction; you will check with real data on Day 5. Tell them: in Delhi the longest day (around 21 June) is about 14 hours and the shortest (around 22 December) about 10 hours; in Chennai, closer to the Equator, the difference is much smaller, only about 1½ to 2 hours."
         }
       ],
-      "need": ["Learner's Book pages 142–144", "the globe and lamp", "a newspaper weather box or a phone weather app", "notebook and a ruler"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 142–144",
+        "the globe and lamp",
+        "a newspaper weather box or a phone weather app",
+        "notebook and a ruler"
+      ],
+      "prep": [],
+      "pages": "Pages 142–144",
+      "book": "Children calculate length of day from sunrise and sunset times, describe the pattern for Cape Town and start collecting their own data.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the Sun rise and set from our home? Which window gets the morning Sun?\"",
+          "why": "Your child finds east and west from where they live and sees that the Sun's rising and setting are really the Earth's spinning.",
+          "good": "\"It rises in the east and sets in the west. The Earth is the one that moves.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Work out the length of day",
+          "mins": 20,
+          "why": "Your child learns to subtract clock times and finds out how day length changes through the year.",
+          "steps": [
+            "Say: length of day = sunset time minus sunrise time.",
+            "Example for 1 February: sunrise 06:08 and sunset 19:51. From 06:08 to 19:08 is 13 hours, then 43 minutes more, so 13 h 43 min.",
+            "Your child checks two more rows of the Cape Town table.",
+            "Ask: \"Are the days getting shorter or longer? By how much?\"",
+            "Ask: \"February is summer and March is autumn in Cape Town. Why?\" (It is in the southern half of the Earth.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child collects real sunrise and sunset times for their own city and works out the length of day."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Why do the days get longer and shorter?",
+          "mins": 8,
+          "why": "Your child uses the globe and lamp to see why India has long days in June and short days in December.",
+          "steps": [
+            "At the June position, spin the globe and see how much of India's circle is in the light (more than half: a long day).",
+            "At the December position (less than half: a short day).",
+            "Ask: \"In our city, is the day longer in June or December? By about how much?\" Write the prediction.",
+            "Say: in Delhi the longest day is about 14 hours and the shortest about 10. In Chennai, nearer the Equator, the difference is only about 1½ to 2 hours."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is the difference between the longest and shortest day smaller in Chennai than in Delhi?\"",
+          "why": "Your child links day length to how far a place is from the Equator.",
+          "good": "\"Chennai is closer to the Equator, where the days are nearly equal all year.\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -211,8 +478,65 @@
           "do": "Go out to the nearest trees and look for signs of the season: new leaves (light green or reddish), old yellow leaves, bare branches, flowers, fruits, seeds. Your child chooses one deciduous tree (one that drops its leaves) and one evergreen tree, draws a leaf from each and writes the date. Ask: 'Why might it be useful for a tree to drop its leaves in the dry season?' (Leaves lose water through tiny holes; with no leaves, the tree saves water.)"
         }
       ],
-      "need": ["Learner's Book pages 144–145", "your sunrise and sunset table", "a phone or computer to look up monthly sunrise and sunset times", "squared paper, ruler"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 144–145",
+        "your sunrise and sunset table",
+        "a phone or computer to look up monthly sunrise and sunset times",
+        "squared paper, ruler"
+      ],
+      "prep": [],
+      "pages": "Pages 144–145",
+      "book": "Children draw a line graph of day length, compare it with Cape Town, and learn how trees are adapted to the seasons.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a line graph of day length",
+          "mins": 18,
+          "why": "Your child turns numbers into a graph and finds the pattern for the year.",
+          "steps": [
+            "Look up your city's sunrise and sunset on the 21st of each month on a website such as timeanddate.com (you help) and work out the length of day.",
+            "Draw a line graph: months along the bottom, hours up the side (from 9 to 15, in half hours), a dot for each month joined with straight lines.",
+            "Compare with Cape Town: our days get longer in February and March while Cape Town's get shorter. Ask why.",
+            "Write: \"In the northern hemisphere the days are longest in June and shortest in December, because of the tilt of the Earth.\"",
+            "Check yesterday's prediction."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do leaves change colour and fall in autumn?\"",
+          "why": "Your child learns that in autumn there is less sunlight, so the leaves can no longer make food. The green chlorophyll breaks down, leaving the yellow and orange that were hidden (some trees also make new red colours), and then brown, and the leaves fall.",
+          "good": "\"The days get shorter, the chlorophyll breaks down, and the leaves change colour and fall.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tree check",
+          "mins": 9,
+          "why": "Your child looks at real trees and finds signs of the season.",
+          "steps": [
+            "Go out to the nearest trees. Look for new leaves, old yellow leaves, bare branches, flowers and fruits.",
+            "Your child chooses one deciduous tree (drops its leaves) and one evergreen, draws a leaf from each and writes the date.",
+            "Ask: \"Why might it help a tree to drop its leaves in the dry season?\" (Leaves lose water through tiny holes. With no leaves, the tree saves water.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In much of India, trees go bare in the dry season, not the cold. Can you name some trees that do?\"",
+          "why": "Your child learns that for many Indian trees, scarce water, not cold, is the reason, such as teak, palash, semal and the Indian coral tree. The peepal sheds its leaves and grows pink-red new ones in spring. The chinar of Kashmir turns red and gold in autumn.",
+          "good": "Teak, palash, semal, peepal.",
+          "next": "Say that in the USA autumn is called fall because the leaves fall."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our books mostly describe four seasons, but India has more, such as monsoon. Why might a season have a different name in different places?\"",
+          "why": "Your child sees that people name seasons by what matters in their own lives, such as rain, harvest or heat, and that the four-season idea came from places with cold winters.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -252,8 +576,60 @@
           "ref": "v3"
         }
       ],
-      "need": ["Learner's Book pages 146–148", "a bird book or trusted website", "a world map", "A4 paper, coloured pens"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 146–148",
+        "a bird book or trusted website",
+        "a world map",
+        "A4 paper, coloured pens"
+      ],
+      "prep": [],
+      "pages": "Pages 146–148",
+      "book": "Children learn how animals survive hard seasons by hibernating or migrating, and read the story of the grey whale.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is hibernation? Which Indian animal hibernates?\"",
+          "why": "Your child learns that in hibernation the body goes into a deep sleep with a slow heart rate and breathing and a cooler body.",
+          "good": "\"A long deep sleep through winter. The Himalayan brown bear, the Asiatic black bear or the Himalayan marmot.\"",
+          "next": "Many frogs in hot, dry places bury themselves in mud and rest through the dry season until the monsoon. This summer rest is called aestivation."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do grey whales travel to the Arctic in summer, to Mexico in winter and back? Why do they put on so much weight first?\"",
+          "why": "Your child follows a whale's yearly journey: summer feeding where food is plentiful, then warm water to have babies, since they eat very little on the long journey.",
+          "good": "\"They feed in the Arctic, leave when it freezes, have their babies in warm water and return in spring.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child researches a bird that comes to India and draws its journey on a map."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Siberian cranes used to fly every winter to Keoladeo National Park in Bharatpur, Rajasthan. That flock has not been seen since about 2002 and the species is now critically endangered. What might have gone wrong along the way?\"",
+          "why": "Your child learns that a migrating animal depends on many places along its route, so danger anywhere can end the journey. Other birds still come, such as demoiselle cranes to Khichan village in Rajasthan, bar-headed geese, flamingos and Amur falcons in Nagaland.",
+          "next": "Do not give a single answer. Ask who is responsible for something that crosses many countries.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Before rings and satellite tags, people saw birds arrive in winter but could not be sure where they came from. Why is a numbered ring better evidence than just seeing a bird arrive?\"",
+          "why": "Salim Ali, India's \"birdman\", and the Bombay Natural History Society led bird-ringing from the late 1950s. When a ringed bird was caught again in another country, it proved the route and distance. Your child sees the difference between a guess and proof.",
+          "good": "\"The ring proves it is the same bird.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Birds from Siberia, China and Central Asia visit India every winter. Do they belong to one country?\"",
+          "why": "Your child begins to see that wild animals cross borders and that many countries must care for them together.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -292,8 +668,67 @@
           "do": "Look at any aloe vera, money plant, cactus or succulent pot in your home or neighbourhood. Your child feels the thick, waxy leaf of aloe and breaks a small piece to see the water-storing gel inside. Ask: 'Which desert adaptations does the aloe have?' (Thick fleshy leaves that store water, a waxy skin, spines along the edge.)"
         }
       ],
-      "need": ["Learner's Book pages 149–151", "a kitchen sponge or 3 cloth pieces, scissors", "rubber bands, cling film or Vaseline", "a kitchen scale", "a sunny spot or a fan", "an aloe vera or succulent plant if available"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 149–151",
+        "a kitchen sponge or 3 cloth pieces, scissors",
+        "rubber bands, cling film or Vaseline",
+        "a kitchen scale",
+        "a sunny spot or a fan",
+        "an aloe vera or succulent plant if available"
+      ],
+      "prep": [],
+      "pages": "Pages 149–151",
+      "book": "Children learn what an adaptation is, describe the adaptations of plants and animals in hot, dry places, and test how a waxy coat and a small surface save water.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at a photo of a thick green forest and one of a snowy hill. What lives in each and what does it eat? Where in India are places like these?\"",
+          "why": "Your child links a place to the living beings in it and to the food they eat.",
+          "good": "The forest is like the Western Ghats or the north-east. The snowy hill is like the high Himalayas of Ladakh and Spiti."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Desert adaptations",
+          "mins": 8,
+          "why": "Your child learns that an adaptation is a feature that helps a plant or animal live in its environment.",
+          "steps": [
+            "A cactus has thorns instead of leaves (loses less water), a waxy coating (stops water escaping), a fat stem (stores water) and wide, shallow roots (soak up rain fast).",
+            "A camel has long eyelashes (keep sand out), thick lips (eat thorny plants), humps that store fat for energy, and wide tough feet for hot sand.",
+            "Small animals such as rats and lizards dig burrows and come out at night when it is cooler.",
+            "In India: the one-humped camel in the Thar Desert, the two-humped camel in Ladakh's Nubra Valley, the khejri tree with very deep roots, the desert fox and the spiny-tailed lizard."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests how shape and a waxy coat help a cactus save water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which desert adaptations does an aloe vera plant have?\"",
+          "why": "Your child spots adaptations in a plant at home.",
+          "good": "\"Thick fleshy leaves that store water, a waxy skin and spines along the edge.\"",
+          "next": "Let them feel the thick leaf and break a small piece to see the gel inside."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which other animals live in hot, dry places in India?\"",
+          "why": "Your child lists animals and their adaptations beyond the book.",
+          "good": "The blackbuck, the chinkara (Indian gazelle), the Indian desert jird, scorpions and the great Indian bustard."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in the Thar Desert have lived there for thousands of years. What have they learned from the plants and animals that live there?\"",
+          "why": "Your child thinks about how people also adapt to dry places, with knowledge of khejri trees, camels, tanks and houses built to stay cool.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -332,8 +767,78 @@
           "do": "Ask: 'Why can't we drink seawater, but seabirds can?' Explain: our kidneys cannot remove that much salt, so drinking seawater makes us more thirsty. Seabirds like gulls and terns have salt glands above their eyes that remove extra salt from their blood; the salty liquid drips out of their nostrils. This is an adaptation to a salty wet environment."
         }
       ],
-      "need": ["Learner's Book pages 152–153", "the e2 sponges and kitchen scale", "a lotus leaf or arbi (colocasia) leaf, a paper towel, a steel plate", "a piece of kamal kakdi (lotus stem) and a bowl of water", "a book or website for research"],
-      "prep": [{"task": "Buy a piece of lotus stem (kamal kakdi) and find a lotus or arbi leaf", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 152–153",
+        "the e2 sponges and kitchen scale",
+        "a lotus leaf or arbi (colocasia) leaf, a paper towel, a steel plate",
+        "a piece of kamal kakdi (lotus stem) and a bowl of water",
+        "a book or website for research"
+      ],
+      "prep": [
+        {
+          "task": "Buy a piece of lotus stem (kamal kakdi) and find a lotus or arbi leaf",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 152–153",
+      "book": "Children describe the adaptations of plants and animals in wet places, investigate a lotus leaf and research an Indian wetland plant and animal.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did the sponge test show? Which shape and coat kept the most water?\"",
+          "why": "Your child reads the result of the water-saving test and writes a conclusion.",
+          "good": "\"The wrapped, rolled sponge lost the least. A fat shape and a waxy coat help a cactus keep its water.\"",
+          "next": "Weigh the three models again and work out how many grams each lost."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The lotus leaf test",
+          "mins": 12,
+          "why": "Your child sees how a lotus leaf stays dry and clean, and how its stem floats.",
+          "steps": [
+            "Use a lotus leaf from a flower seller near a temple, or a colocasia (arbi) leaf.",
+            "Put drops of water on it and tilt it. They roll off as round beads, carrying dust. Compare with a paper towel and a steel plate.",
+            "Ask: \"Why is it useful to stay dry on top?\" (The upper surface has the tiny openings for air and staying clean and dry keeps them open.)",
+            "Cut across a lotus stem (kamal kakdi) and look at the big air holes. Float it in a bowl of water."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is a flamingo built for wet places? A duck? A fish?\"",
+          "why": "Your child matches each animal's body to its life in water.",
+          "good": "Flamingos have long thin legs and flexible necks. Ducks have webbed feet. Fish have gills and fins.",
+          "next": "Flamingos come in huge flocks to the Rann of Kutch in Gujarat and the Sewri mudflats in Mumbai."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Research a plant and animal of a wet place in India",
+          "mins": 15,
+          "why": "Your child finds adaptations in a living being from an Indian wetland and presents them.",
+          "steps": [
+            "Choose a pair: mangroves and the fishing cat of the Sundarbans; the lotus and the bronze-winged jacana of a village pond; the Gangetic river dolphin and the gharial of the Ganga and Chambal; or the water hyacinth and the Indian pond heron.",
+            "Find pictures, describe the place and list all the adaptations.",
+            "Present it to a parent."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can't we drink seawater, but seabirds can?\"",
+          "why": "Our kidneys cannot remove that much salt, so seawater makes us more thirsty. Seabirds have salt glands above their eyes that remove extra salt from their blood and drip it out of their nostrils. Your child sees an adaptation that solves a very particular problem.",
+          "good": "\"Their bodies can get rid of the extra salt.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Gangetic river dolphin is nearly blind and finds food by sound. How is that an adaptation to a muddy river?\"",
+          "why": "Your child reasons that in murky water eyes are not much use, so a different sense does the job.",
+          "good": "\"It uses echoes because it cannot see far.\""
+        }
+      ]
     },
     {
       "n": 9,
@@ -367,8 +872,71 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 153–154", "a big bowl, ice and water", "4 zip-lock bags, about 4 tablespoons of ghee or vanaspati", "a timer", "2 cups of warm water, an old woollen sock or shawl, a thermometer", "worksheet ws1"],
-      "prep": [{"task": "Make a lot of ice", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 153–154",
+        "a big bowl, ice and water",
+        "4 zip-lock bags, about 4 tablespoons of ghee or vanaspati",
+        "a timer",
+        "2 cups of warm water, an old woollen sock or shawl, a thermometer",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Make a lot of ice",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 153–154",
+      "book": "Children describe the adaptations of plants and animals in cold places and match the fir tree's features to their reasons.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child feels how a layer of fat and a layer of fur keep animals warm in the cold."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is a fir tree adapted to a cold place? Match each feature: shallow roots, waxy needles, sloping branches, thick bark with resin.\"",
+          "why": "Your child links each feature to its job: shallow roots because only the top layer of soil thaws, waxy needles to stop water loss, sloping branches so snow slides off, and thick bark with resin to keep the trunk warm.",
+          "good": "Each feature matched to its reason."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does a snow leopard or a yak stay warm in Ladakh?\"",
+          "why": "Your child links animals to adaptations in India's own mountains.",
+          "good": "\"Thick fur. The snow leopard wraps its long bushy tail around its face and the yak has long shaggy hair.\"",
+          "next": "The chir pine and deodar of the Himalayas ooze sticky resin from their bark."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do brown bears, squirrels and moose do in winter?\"",
+          "why": "Your child links cold-place animals to hibernation, resting, moving to sheltered places and migration.",
+          "good": "\"Bears hibernate, squirrels rest in nests on stored food, and moose may move to lower ground.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in Ladakh and Spiti also live through harsh winters. How do they stay warm and fed?\"",
+          "why": "Your child sees that people also adapt to cold with thick clothes, houses with thick walls, stored food and animals like yaks.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Neither fur nor fat makes heat. What do they do?\"",
+          "why": "Fat slows the flow of heat out of the body, and fur traps still air, which is a very good insulator. Your child learns that they keep in the heat the body already makes.",
+          "good": "\"They keep the heat in.\""
+        }
+      ]
     },
     {
       "n": 10,
@@ -407,8 +975,70 @@
           "do": "Make a quick test of the 'eyes in front' adaptation. Your child closes one eye and tries to touch the tips of two pencils together, one in each hand, at arm's length; then tries with both eyes open. With one eye it is much harder. Explain: two forward-facing eyes see the same thing from slightly different angles, which lets the brain judge distance; that is why predators like cats, owls and eagles have eyes at the front. Tomorrow you will see why many prey animals have eyes at the sides."
         }
       ],
-      "need": ["Learner's Book pages 155–160", "2 pencils", "notebook with the page 160 table", "a book or website for the predator research"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 155–160",
+        "2 pencils",
+        "notebook with the page 160 table",
+        "a book or website for the predator research"
+      ],
+      "prep": [],
+      "pages": "Pages 155–160",
+      "book": "Children match predators with prey, describe the adaptations of predators and group predators by their adaptations.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Match a hawk with a lizard, a spider with a fly, a cheetah with an antelope and a polar bear with a seal. Which is the predator in each pair? Can an animal be both predator and prey?\"",
+          "why": "Your child learns that a predator hunts and prey is hunted, and that one animal can be both.",
+          "good": "\"Yes. A lizard eats flies but is eaten by hawks.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Predator adaptations",
+          "mins": 10,
+          "why": "Your child learns the features that help a predator catch food.",
+          "steps": [
+            "Speed (a cheetah runs at 112 km/h), streamlined shape, camouflage, venom, trapping, very good eyesight, a good sense of smell, sharp teeth, sharp claws, teamwork, good hearing.",
+            "The chameleon has a long fast tongue and camouflage. A cobra has venom. Eagles spot prey from 3 km away.",
+            "Wild dogs hunt in packs and have a very good sense of smell. India has its own pack-hunting wild dog, the dhole.",
+            "India has three crocodilians: the mugger, the saltwater crocodile of Bhitarkanika and the Sundarbans, and the fish-eating gharial."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sorts predators by their adaptations and picks a new one to study."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Eyes in front or at the side?",
+          "mins": 7,
+          "why": "Your child finds out for themselves why predators have forward-facing eyes.",
+          "steps": [
+            "Close one eye and try to touch the tips of two pencils together, one in each hand, at arm's length.",
+            "Try again with both eyes open.",
+            "Say: two forward-facing eyes see the same thing from slightly different angles, which lets the brain judge distance. That is why cats, owls and eagles have eyes at the front."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The snake in the book's photo is a spitting cobra from Africa. India's spectacled cobra does not spit. Why might snakes in different places have different tricks?\"",
+          "why": "Your child sees that adaptations depend on where an animal lives, what it eats and what hunts it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Predators are often called cruel. Is a predator doing anything wrong?\"",
+          "why": "Your child thinks about the idea that predators are part of a balance, and that tigers, owls and snakes keep other populations in check and depend on the same forest as their prey.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 11,
@@ -449,8 +1079,74 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 161–164", "coloured paper or wool (green, brown, red, yellow), scissors", "a patch of grass or soil, or a patterned bedsheet", "a timer", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 161–164",
+        "coloured paper or wool (green, brown, red, yellow), scissors",
+        "a patch of grass or soil, or a patterned bedsheet",
+        "a timer",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 161–164",
+      "book": "Children learn the defences and attacks prey animals use, play a camouflage game and think about animals that copy each other.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Prey adaptations",
+          "mins": 10,
+          "why": "Your child learns the ways that prey escape or fight back.",
+          "steps": [
+            "Hiding: a chameleon, a moth and a fish use camouflage.",
+            "Staying in a group: zebras, antelope and wildebeest in herds with some on look-out duty; sardines in shoals; bees that give off an alarm smell.",
+            "Protection: a tortoise pulls its head into a hard shell. A hedgehog rolls into a spiky ball.",
+            "Seeing sideways: lizards, antelopes and fish have eyes at the sides to see predators on both sides.",
+            "Getting away fast: an octopus shoots out ink and swims off.",
+            "Attack: bees and wasps sting, rhinos and buffalo use horns, a porcupine stabs with quills."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child plays the bird and finds which colours survive best, and why camouflage works."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen over many generations if birds kept eating the bright worms?\"",
+          "why": "Your child learns that the better-hidden worms survive and have young, so the population becomes better camouflaged.",
+          "good": "\"The hidden ones survive and have babies, so there would be more of them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which Indian prey animals work in groups? What do the chital and the langur do together?\"",
+          "why": "Your child sees that animals can help each other: chital give alarm calls and langurs watch from the trees.",
+          "good": "\"They warn each other when a tiger or leopard comes.\"",
+          "next": "Other Indian prey: the Indian rhino in Kaziranga, the Indian crested porcupine and the Indian star tortoise."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some harmless butterflies look almost exactly like poisonous ones. How could you test whether birds avoid a look-alike because of its colours? What would you keep the same?\"",
+          "why": "After eleven years in the Amazon, Henry Walter Bates explained in 1862 that birds learn to avoid bad-tasting butterflies, so harmless ones that look like them are eaten less and pass on their looks. This is called Batesian mimicry. In India the female common mormon can look like the poisonous common rose. Your child thinks about how to test an idea in nature.",
+          "next": "Do not give an answer. Ask what they would compare.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Camouflage works because predators can't see the animal. Does this also work against predators that hunt by smell or sound?\"",
+          "why": "Your child learns that every defence has limits and that predators develop new ways to find prey.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 12,
@@ -477,8 +1173,58 @@
           "do": "Your child makes a poster or 4–5 cards for a three-minute presentation: picture and name; where it lives and its adaptations; predators and prey; the danger; what can be done. Practise once with a timer. Help them use science to support each point, as the book's code 5SIC.03 asks: not just 'pollution is bad' but 'plastic bags look like jellyfish to turtles, which swallow them and cannot digest them'. They will present on the last day."
         }
       ],
-      "need": ["Learner's Book page 165", "a library book, encyclopaedia or trusted websites", "chart paper or cards, coloured pens", "a timer"],
-      "prep": []
+      "need": [
+        "Learner's Book page 165",
+        "a library book, encyclopaedia or trusted websites",
+        "chart paper or cards, coloured pens",
+        "a timer"
+      ],
+      "prep": [],
+      "pages": "Page 165",
+      "book": "Children research an Indian animal at risk because of human actions and prepare a three-minute presentation.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which Indian animal would you like to know more about? Why is it at risk?\"",
+          "why": "Your child chooses an animal and starts thinking about what people are doing that puts it at risk.",
+          "good": "Examples: the great Indian bustard, the Gangetic river dolphin, the olive ridley turtle, the red panda, the lion-tailed macaque, the Asian elephant, the pangolin, the vulture or the gharial."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child researches an animal at risk and writes real evidence for each point."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Prepare the three-minute talk",
+          "mins": 15,
+          "why": "Your child learns to use science to support a point, not just to say something is bad.",
+          "steps": [
+            "Make a poster or 4–5 cards: picture and name; where it lives and its adaptations; predators and prey; the danger; what can be done.",
+            "Practise once with a timer.",
+            "Use science for each point. Not just \"pollution is bad\" but \"plastic bags look like jellyfish to turtles, which swallow them and cannot digest them.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Indian vulture numbers fell by more than 95% between the 1990s and the mid-2000s. Scientists found that a painkiller called diclofenac, given to cattle, poisoned vultures that ate their dead bodies. India banned it for animals in 2006. Why do you think it took scientists to find out?\"",
+          "why": "Your child sees how careful research tracked down a hidden cause, and that an action meant to help cattle harmed another living being. Vultures clean up dead animals, so losing them affects everyone.",
+          "next": "Do not give an answer. Ask who else was affected.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The great Indian bustard has fewer than about 150 left, and power lines in Rajasthan and Gujarat kill them. Who should decide between electricity and a bird?\"",
+          "why": "Your child sees that saving an animal can mean hard choices between people's needs and an animal's life, and that there is rarely one right answer.",
+          "next": "Do not give an answer. Ask for a solution that helps both.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 13,
@@ -512,8 +1258,70 @@
           "ref": "a6"
         }
       ],
-      "need": ["Learner's Book pages 166–167", "worksheets ws2 and ws3", "the globe and lamp", "the project poster or cards"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 166–167",
+        "worksheets ws2 and ws3",
+        "the globe and lamp",
+        "the project poster or cards"
+      ],
+      "prep": [],
+      "pages": "Pages 166–167",
+      "book": "Children review the unit with Check your progress, present their project and teach the unit back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between the Earth rotating and revolving? How long does each take?\"",
+          "why": "Your child separates the two movements and the length of a day and a year.",
+          "good": "\"Rotating is spinning on its axis, once in 24 hours. Revolving is going round the Sun, once in 365¼ days.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In Jamaica, day lengths in January are slowly getting longer. What season is it? When will it be summer there?\"",
+          "why": "Your child applies the day-length pattern to a new place in the northern half of the Earth.",
+          "good": "\"It is winter. It will be summer in about six months, in July, when that half tilts towards the Sun.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The pygmy slow loris has big eyes and long grasping hands. What does that tell you about its life?\"",
+          "why": "Your child reasons from the body of an animal to where and how it lives.",
+          "good": "\"It lives in a hot, wet forest, hangs from trees and hunts at night.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Present and teach it back",
+          "mins": 17,
+          "why": "Teaching shows your child what they understand and what to look at again.",
+          "steps": [
+            "Your child gives their three-minute \"Animals at risk\" talk and answers one question from each listener.",
+            "With the globe and lamp, they show in 5 minutes why India has summer when Australia has winter.",
+            "They explain one adaptation each of a desert, a wetland and a mountain animal, and one predator and one prey adaptation.",
+            "Ask two student questions: \"Is it summer because we are closer to the Sun?\" and \"Why do chinar leaves turn red in autumn?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Earth is closest to the Sun in January, which is our winter. What does that tell us about the distance idea?\"",
+          "why": "Your child uses evidence to reject a common idea and builds on it.",
+          "good": "\"The distance cannot cause the seasons.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which person in this chapter would you like to meet: Aryabhata, Copernicus, Salim Ali or Henry Bates? What would you ask?\"",
+          "why": "Your child remembers the people whose careful looking and thinking explained the seasons, bird journeys and animals that copy each other.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -523,20 +1331,113 @@
       "title": "Seasons and environments",
       "day": 9,
       "sections": [
-        ["A. The Earth and the Sun", [
-          {"t": "match", "p": "Match each movement to how long it takes.", "pairs": [["The Earth rotates once on its axis", "24 hours (one day)"], ["The Earth revolves once around the Sun", "365¼ days (one year)"]]},
-          {"t": "fill", "p": "The path of the Earth around the Sun is called its ____.", "a": ["orbit"]},
-          {"t": "mcq", "p": "Seasons are caused by:", "opts": ["The Earth getting closer to and further from the Sun", "The tilt of the Earth's axis as it orbits the Sun", "Clouds blocking the Sun", "The Moon"], "a": 1},
-          {"t": "mcq", "p": "When it is summer in India, in Australia it is:", "opts": ["Summer", "Winter", "Always spring", "There are no seasons"], "a": 1}
-        ]],
-        ["B. Seasonal changes", [
-          {"t": "fill", "p": "Leaves are green because they contain ____.", "a": ["chlorophyll"]},
-          {"t": "match", "p": "Match each word to its meaning.", "pairs": [["Hibernate", "Sleep deeply through a cold season"], ["Migrate", "Travel far each year to find food or warmth"], ["Dormant", "Resting, alive but not growing"]]},
-          {"t": "write", "p": "Sunrise is 06:10 and sunset is 18:40. What is the length of the day? Show how you worked it out.", "lines": 2}
-        ]],
-        ["C. Environments", [
-          {"t": "sort", "p": "Which environment is each adaptation for?", "items": ["Thorns instead of leaves", "Large floating leaves", "Thick fur", "Wide feet for sand", "Webbed feet", "Resin on the bark", "Gills", "Burrowing in the day"], "cats": ["Hot and dry", "Wet", "Cold"]}
-        ]]
+        [
+          "A. The Earth and the Sun",
+          [
+            {
+              "t": "match",
+              "p": "Match each movement to how long it takes.",
+              "pairs": [
+                [
+                  "The Earth rotates once on its axis",
+                  "24 hours (one day)"
+                ],
+                [
+                  "The Earth revolves once around the Sun",
+                  "365¼ days (one year)"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The path of the Earth around the Sun is called its ____.",
+              "a": [
+                "orbit"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Seasons are caused by:",
+              "opts": [
+                "The Earth getting closer to and further from the Sun",
+                "The tilt of the Earth's axis as it orbits the Sun",
+                "Clouds blocking the Sun",
+                "The Moon"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "When it is summer in India, in Australia it is:",
+              "opts": [
+                "Summer",
+                "Winter",
+                "Always spring",
+                "There are no seasons"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Seasonal changes",
+          [
+            {
+              "t": "fill",
+              "p": "Leaves are green because they contain ____.",
+              "a": [
+                "chlorophyll"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "Hibernate",
+                  "Sleep deeply through a cold season"
+                ],
+                [
+                  "Migrate",
+                  "Travel far each year to find food or warmth"
+                ],
+                [
+                  "Dormant",
+                  "Resting, alive but not growing"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Sunrise is 06:10 and sunset is 18:40. What is the length of the day? Show how you worked it out.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Environments",
+          [
+            {
+              "t": "sort",
+              "p": "Which environment is each adaptation for?",
+              "items": [
+                "Thorns instead of leaves",
+                "Large floating leaves",
+                "Thick fur",
+                "Wide feet for sand",
+                "Webbed feet",
+                "Resin on the bark",
+                "Gills",
+                "Burrowing in the day"
+              ],
+              "cats": [
+                "Hot and dry",
+                "Wet",
+                "Cold"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -545,19 +1446,81 @@
       "title": "Adaptations in new places",
       "day": 11,
       "sections": [
-        ["A. Predators and prey", [
-          {"t": "sort", "p": "Is each a predator adaptation or a prey adaptation?", "items": ["Eyes at the sides of the head", "Eyes facing forward", "Sharp talons", "A hard shell", "Ink cloud", "A web", "Living in a herd", "Hunting in a pack"], "cats": ["Mostly predator", "Mostly prey"]},
-          {"t": "write", "p": "A tiger has orange and black stripes. How can such bright colours be camouflage in the long grass of Ranthambore?", "lines": 3}
-        ]],
-        ["B. Explain it", [
-          {"t": "write", "p": "Why do many trees in central India lose their leaves in April and May rather than in winter?", "lines": 3},
-          {"t": "write", "p": "Amur falcons fly from China to southern Africa, stopping in Nagaland. Why do you think they fly so far instead of staying in one place?", "lines": 3},
-          {"t": "mcq", "p": "A lotus stem has big air spaces so that:", "opts": ["The plant is heavier", "The plant floats and its leaves reach the light", "Fish can live inside", "It stores salt"], "a": 1}
-        ]],
-        ["C. Day length data", [
-          {"t": "table", "p": "Copy your own city's data for one week.", "cols": ["Date", "Sunrise", "Sunset", "Length of day"], "rows": 7},
-          {"t": "write", "p": "Describe the pattern in your data and explain it using the tilt of the Earth.", "lines": 3}
-        ]]
+        [
+          "A. Predators and prey",
+          [
+            {
+              "t": "sort",
+              "p": "Is each a predator adaptation or a prey adaptation?",
+              "items": [
+                "Eyes at the sides of the head",
+                "Eyes facing forward",
+                "Sharp talons",
+                "A hard shell",
+                "Ink cloud",
+                "A web",
+                "Living in a herd",
+                "Hunting in a pack"
+              ],
+              "cats": [
+                "Mostly predator",
+                "Mostly prey"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A tiger has orange and black stripes. How can such bright colours be camouflage in the long grass of Ranthambore?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Explain it",
+          [
+            {
+              "t": "write",
+              "p": "Why do many trees in central India lose their leaves in April and May rather than in winter?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Amur falcons fly from China to southern Africa, stopping in Nagaland. Why do you think they fly so far instead of staying in one place?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A lotus stem has big air spaces so that:",
+              "opts": [
+                "The plant is heavier",
+                "The plant floats and its leaves reach the light",
+                "Fish can live inside",
+                "It stores salt"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Day length data",
+          [
+            {
+              "t": "table",
+              "p": "Copy your own city's data for one week.",
+              "cols": [
+                "Date",
+                "Sunrise",
+                "Sunset",
+                "Length of day"
+              ],
+              "rows": 7
+            },
+            {
+              "t": "write",
+              "p": "Describe the pattern in your data and explain it using the tilt of the Earth.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -566,19 +1529,61 @@
       "title": "Thinking like a naturalist",
       "day": 13,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "The Earth is closest to the Sun in early January. Use this fact to argue that distance from the Sun does NOT cause the seasons.", "lines": 4},
-          {"t": "write", "p": "What would the seasons be like if the Earth's axis were not tilted at all? Explain.", "lines": 3},
-          {"t": "mcq", "p": "Where in the world would you find the smallest change in day length through the year?", "opts": ["Norway", "At the Equator, such as Singapore", "Kashmir", "Antarctica"], "a": 1}
-        ]],
-        ["B. Design an animal", [
-          {"t": "draw", "p": "Invent an animal that lives in the cold desert of Ladakh: very cold, very dry, windy, with little food in winter. Label at least five adaptations."},
-          {"t": "write", "p": "Your animal is prey. Describe two ways it avoids predators and say why each would work.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Copernicus said the Earth goes round the Sun. Many people refused to believe it for a long time because they could not feel the Earth moving. What evidence would you use today to convince them?", "lines": 4},
-          {"t": "write", "p": "A new highway would help farmers reach markets but cut through a forest where elephants travel. Suggest a plan that helps both people and elephants.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "The Earth is closest to the Sun in early January. Use this fact to argue that distance from the Sun does NOT cause the seasons.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What would the seasons be like if the Earth's axis were not tilted at all? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Where in the world would you find the smallest change in day length through the year?",
+              "opts": [
+                "Norway",
+                "At the Equator, such as Singapore",
+                "Kashmir",
+                "Antarctica"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Design an animal",
+          [
+            {
+              "t": "draw",
+              "p": "Invent an animal that lives in the cold desert of Ladakh: very cold, very dry, windy, with little food in winter. Label at least five adaptations."
+            },
+            {
+              "t": "write",
+              "p": "Your animal is prey. Describe two ways it avoids predators and say why each would work.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Copernicus said the Earth goes round the Sun. Many people refused to believe it for a long time because they could not feel the Earth moving. What evidence would you use today to convince them?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A new highway would help farmers reach markets but cut through a forest where elephants travel. Suggest a plan that helps both people and elephants.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -588,7 +1593,14 @@
       "title": "Torch and globe: why tilt makes seasons",
       "day": 2,
       "question": "How does the tilt of the Earth's axis cause the seasons?",
-      "need": ["a globe, or a ball with a pencil through it", "a lamp without a shade (the Sun)", "2 small paper flags and tape", "a torch", "squared paper and a pencil", "the chalk marks from Day 1"],
+      "need": [
+        "a globe, or a ball with a pencil through it",
+        "a lamp without a shade (the Sun)",
+        "2 small paper flags and tape",
+        "a torch",
+        "squared paper and a pencil",
+        "the chalk marks from Day 1"
+      ],
       "steps": [
         "Stick one flag on India and one on Australia.",
         "Place the globe at the June mark, axis tilted, with the North Pole leaning towards the 'North Star' wall.",
@@ -608,7 +1620,14 @@
       "title": "Cactus models: how a desert plant saves water",
       "day": 7,
       "question": "Does a fat shape and a waxy coat help a plant keep its water?",
-      "need": ["a kitchen sponge cut into 3 equal strips (or 3 equal pieces of cloth)", "water", "2 rubber bands", "cling film or Vaseline", "a kitchen scale", "a sunny spot or a fan"],
+      "need": [
+        "a kitchen sponge cut into 3 equal strips (or 3 equal pieces of cloth)",
+        "water",
+        "2 rubber bands",
+        "cling film or Vaseline",
+        "a kitchen scale",
+        "a sunny spot or a fan"
+      ],
       "steps": [
         "Soak the three strips in water and squeeze each the same way so they hold similar amounts.",
         "Leave strip 1 flat and open: a thin leaf.",
@@ -629,7 +1648,15 @@
       "title": "Blubber glove and fur test",
       "day": 9,
       "question": "How do fat and fur keep animals warm in cold places?",
-      "need": ["a big bowl of ice water", "4 zip-lock bags", "about 4 tablespoons of ghee or vanaspati", "a timer", "2 cups of warm water", "an old woollen sock or shawl", "a thermometer"],
+      "need": [
+        "a big bowl of ice water",
+        "4 zip-lock bags",
+        "about 4 tablespoons of ghee or vanaspati",
+        "a timer",
+        "2 cups of warm water",
+        "an old woollen sock or shawl",
+        "a thermometer"
+      ],
       "steps": [
         "Spoon the ghee into one zip-lock bag. Put a second bag inside it and squish the ghee so it lines the space evenly. Tape the tops together.",
         "Make an 'empty glove' from the other two bags with nothing between them.",
@@ -651,7 +1678,11 @@
       "title": "Walk the Earth's orbit",
       "day": 1,
       "mins": 13,
-      "need": ["a lamp or upright torch on a stool", "a globe or ball on a pencil", "chalk or paper markers"],
+      "need": [
+        "a lamp or upright torch on a stool",
+        "a globe or ball on a pencil",
+        "chalk or paper markers"
+      ],
       "steps": [
         "Put the lamp in the middle of the room as the Sun.",
         "Walk anticlockwise round it in a big, slightly oval path, holding the globe.",
@@ -667,7 +1698,11 @@
       "title": "Our own length-of-day graph (Think like a scientist, page 144, questions 5–8)",
       "day": 4,
       "mins": 10,
-      "need": ["a newspaper weather box or phone weather app", "a table in the notebook", "squared paper and a ruler"],
+      "need": [
+        "a newspaper weather box or phone weather app",
+        "a table in the notebook",
+        "squared paper and a ruler"
+      ],
       "steps": [
         "Each day for a week, write your city's sunrise and sunset times.",
         "Calculate the length of day by subtracting sunrise from sunset.",
@@ -683,7 +1718,11 @@
       "title": "Migrating bird poster (Activity 2, question 3, page 148)",
       "day": 6,
       "mins": 15,
-      "need": ["a bird book or trusted website", "a world map outline", "A4 paper, coloured pens"],
+      "need": [
+        "a bird book or trusted website",
+        "a world map outline",
+        "A4 paper, coloured pens"
+      ],
       "steps": [
         "Choose a bird that migrates to India (Amur falcon, bar-headed goose, demoiselle crane, flamingo, rosy starling).",
         "Find out where it breeds and where it spends the winter.",
@@ -699,7 +1738,10 @@
       "title": "Predator adaptations table (Think like a scientist, pages 159–160)",
       "day": 10,
       "mins": 15,
-      "need": ["the table on page 160 copied into the notebook", "a book or website for extra research"],
+      "need": [
+        "the table on page 160 copied into the notebook",
+        "a book or website for extra research"
+      ],
       "steps": [
         "Copy the table: eight predators across, nine adaptations down.",
         "For each predator, tick every adaptation it has, discussing each one.",
@@ -715,7 +1757,11 @@
       "title": "Camouflage worm hunt",
       "day": 11,
       "mins": 13,
-      "need": ["20 paper or wool 'worms' (5 each of green, brown, red, yellow)", "a patch of grass or soil, or a patterned bedsheet", "a timer"],
+      "need": [
+        "20 paper or wool 'worms' (5 each of green, brown, red, yellow)",
+        "a patch of grass or soil, or a patterned bedsheet",
+        "a timer"
+      ],
       "steps": [
         "Scatter the worms on the grass while the 'bird' is not looking.",
         "The bird has 30 seconds to collect as many as possible.",
@@ -731,7 +1777,11 @@
       "title": "Animals at risk presentation (Project, page 165)",
       "day": 12,
       "mins": 25,
-      "need": ["a library book, encyclopaedia or trusted websites", "chart paper or cards, coloured pens", "a timer"],
+      "need": [
+        "a library book, encyclopaedia or trusted websites",
+        "chart paper or cards, coloured pens",
+        "a timer"
+      ],
       "steps": [
         "Choose an Indian animal at risk.",
         "Describe its natural environment and adaptations.",
@@ -786,13 +1836,37 @@
     }
   ],
   "check": [
-    {"q": "What are the two movements of the Earth and how long does each take?", "a": "It rotates on its axis once every 24 hours (a day) and revolves around the Sun once every 365¼ days (a year)."},
-    {"q": "What causes the seasons?", "a": "The Earth orbiting the Sun with its axis tilted: when our hemisphere is tilted towards the Sun we get more direct sunlight and longer days (summer); when it is tilted away we get winter. It is not the distance from the Sun."},
-    {"q": "Why is it summer in Australia when it is winter in India?", "a": "Australia is in the southern hemisphere. In December the southern hemisphere is tilted towards the Sun while the northern hemisphere, where India is, is tilted away."},
-    {"q": "How do you work out the length of a day? In our city, when are days longest?", "a": "Subtract the sunrise time from the sunset time. Days are longest around June (21 June) and shortest around December (22 December)."},
-    {"q": "Why do the leaves of trees like the chinar change colour and fall in autumn?", "a": "Days get shorter with less sunlight, so the leaves cannot make enough food; the green chlorophyll breaks down, leaving yellow and red colours, and the leaves fall. The tree stays dormant through winter."},
-    {"q": "What is the difference between hibernation and migration? Give an example of each.", "a": "Hibernation is staying in one place in a deep sleep through winter, like the Himalayan brown bear; migration is travelling far to a place with food or warmth, like Amur falcons or bar-headed geese coming through India."},
-    {"q": "Give two adaptations of a cactus and two of a camel for hot, dry places.", "a": "Cactus: spines instead of leaves, a waxy coat, a fat water-storing stem, deep roots. Camel: humps storing fat, long eyelashes, wide feet for sand, thick lips for thorny plants, surviving a long time without water."},
-    {"q": "Name two adaptations of predators and two of prey, with an example animal for each.", "a": "Predators: speed (cheetah), eyes at the front (eagle), venom (cobra), teamwork (dhole), traps (spider). Prey: camouflage (moth), living in a herd (chital), a hard shell (tortoise), eyes at the side (antelope), quills (porcupine)."}
+    {
+      "q": "What are the two movements of the Earth and how long does each take?",
+      "a": "It rotates on its axis once every 24 hours (a day) and revolves around the Sun once every 365¼ days (a year)."
+    },
+    {
+      "q": "What causes the seasons?",
+      "a": "The Earth orbiting the Sun with its axis tilted: when our hemisphere is tilted towards the Sun we get more direct sunlight and longer days (summer); when it is tilted away we get winter. It is not the distance from the Sun."
+    },
+    {
+      "q": "Why is it summer in Australia when it is winter in India?",
+      "a": "Australia is in the southern hemisphere. In December the southern hemisphere is tilted towards the Sun while the northern hemisphere, where India is, is tilted away."
+    },
+    {
+      "q": "How do you work out the length of a day? In our city, when are days longest?",
+      "a": "Subtract the sunrise time from the sunset time. Days are longest around June (21 June) and shortest around December (22 December)."
+    },
+    {
+      "q": "Why do the leaves of trees like the chinar change colour and fall in autumn?",
+      "a": "Days get shorter with less sunlight, so the leaves cannot make enough food; the green chlorophyll breaks down, leaving yellow and red colours, and the leaves fall. The tree stays dormant through winter."
+    },
+    {
+      "q": "What is the difference between hibernation and migration? Give an example of each.",
+      "a": "Hibernation is staying in one place in a deep sleep through winter, like the Himalayan brown bear; migration is travelling far to a place with food or warmth, like Amur falcons or bar-headed geese coming through India."
+    },
+    {
+      "q": "Give two adaptations of a cactus and two of a camel for hot, dry places.",
+      "a": "Cactus: spines instead of leaves, a waxy coat, a fat water-storing stem, deep roots. Camel: humps storing fat, long eyelashes, wide feet for sand, thick lips for thorny plants, surviving a long time without water."
+    },
+    {
+      "q": "Name two adaptations of predators and two of prey, with an example animal for each.",
+      "a": "Predators: speed (cheetah), eyes at the front (eagle), venom (cobra), teamwork (dhole), traps (spider). Prey: camouflage (moth), living in a herd (chital), a hard shell (tortoise), eyes at the side (antelope), quills (porcupine)."
+    }
   ]
 }

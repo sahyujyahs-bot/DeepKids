@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Unit 1C: Tally charts and bar charts, Pictograms, Carroll diagrams (1)",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 1C core activities 7.1 to 8.2 (pages 34-41). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child plans a survey, collects answers in a tally chart, and shows them in a bar chart and a pictogram, choosing scales and keys. They sort things in Carroll and Venn diagrams and learn to ask who is missing from a survey. The big ideas: the way we ask a question and draw a chart is a human choice that shapes what the data seems to say, and different diagrams suit different jobs.",
+  "summary": "The book teaches how to plan a survey, collect answers in a tally chart, and show them in a bar chart and a pictogram with a scale or key. It then teaches sorting things into Carroll and Venn diagrams. It uses short written exercises and worked examples.",
   "goals": [
     "By the end your child can plan a survey question with clear choices and collect the answers in a tally chart.",
     "By the end your child can draw a bar chart with a title, labels and a sensible scale, and read it.",
@@ -86,7 +86,62 @@
         "a chart stuck on the fridge",
         "book (core activity 7.1)"
       ],
-      "n": 1
+      "n": 1,
+      "pages": "Pages 34–41",
+      "book": "The book shows tally charts and how to total them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ask five people what they like to eat. Is that a good survey question? What answers would you get?\"",
+          "why": "Your child learns that an open question gets many different answers that are hard to count.",
+          "good": "\"Everyone would say something different.\"",
+          "next": "Now ask \"Which of these four snacks do you like best?\" and ask why it is easier to count."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a list of choices easier to count than a free answer?\"",
+          "why": "Your child learns that a good survey question has a fixed list of choices that are easy to tally.",
+          "good": "\"Because everyone picks from the same list, so we can match the answers.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a chart with a title and a column of choices, and uses it for real counting at home."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does each column hold: the choice, the tally, the total? What is the frequency?\"",
+          "why": "Your child learns what each part of a tally chart is for. Frequency means how many times each choice was picked.",
+          "good": "\"The frequency is the number of times a choice was picked, the total in the last column.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count in fives",
+          "mins": 5,
+          "why": "Your child practises writing tallies in groups of five and counting them back quickly.",
+          "steps": [
+            "Ask your child to write tallies for 7, 13 and 24.",
+            "Ask them to count each one back in fives."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Class survey",
+          "mins": 9,
+          "why": "Your child collects real answers and checks that the totals match the number of people asked.",
+          "steps": [
+            "Ask your child to ask eight people (family, neighbours, a video call): \"Which of these snacks do you like best: sundal, banana chips, murukku, peanuts?\"",
+            "Tally each answer.",
+            "Count each total and check that the totals add up to the number of people asked."
+          ]
+        }
+      ]
     },
     {
       "title": "Bar charts",
@@ -117,7 +172,59 @@
         "the snack survey tallies",
         "book (core activity 7.1)"
       ],
-      "n": 2
+      "n": 2,
+      "pages": "Pages 34–41",
+      "book": "The book turns a tally chart into a bar chart with a title, axis labels and a scale.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does one gridline stand for? Does the scale go up in ones, twos or fives?\"",
+          "why": "Your child learns to read the scale before reading the bars.",
+          "good": "\"Each line is 2, so the scale goes up in twos.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you read the height of a bar that stops between two lines?\"",
+          "why": "Your child learns to read a value that falls between two gridlines.",
+          "good": "\"Halfway between 6 and 8 is 7.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the snack bar chart",
+          "mins": 16,
+          "need": "Squared paper, the snack survey",
+          "why": "Your child learns to draw a bar chart with a sensible scale, labels and a title.",
+          "steps": [
+            "Choose a scale that fits the largest number, for example up in 2s to 10.",
+            "Draw and label the axes on squared paper.",
+            "Draw bars of the same width with equal gaps.",
+            "Give the chart a title.",
+            "Ask \"Why did you choose that scale? What would happen if the scale went up in 100s?\" (All the bars would be tiny.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the chart back",
+          "mins": 15,
+          "why": "Your child practises answering questions from a chart and explaining how they found each answer.",
+          "steps": [
+            "Ask \"Which snack is most popular? Which is least?\"",
+            "Ask \"How many more chose the most than the least? How many people altogether?\"",
+            "Let your child say how they found each answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is one question this chart cannot answer?\"",
+          "why": "Your child learns that a chart only shows what we chose to ask, and that some questions stay hidden.",
+          "good": "\"Why they chose it\", or \"what they would pick if there were other snacks.\""
+        }
+      ]
     },
     {
       "title": "Bar charts and the lady with the lamp",
@@ -155,7 +262,55 @@
         "coloured pencils",
         "book (core activity 7.1)"
       ],
-      "n": 3
+      "n": 3,
+      "pages": "Pages 34–41",
+      "book": "The book shows how to choose a scale for different numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The numbers are 20, 35, 40 and 55. What scale would you choose: up in 1s, 5s or 100s?\"",
+          "why": "Your child learns to pick a scale that fits the numbers.",
+          "good": "\"5s or 10s.\"",
+          "next": "Now try 4, 6, 8, 5 and ask again. A scale of 1s or 2s fits. Say \"The scale is a choice. A good scale makes the chart easy to read.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "A chart that starts at 20",
+          "mins": 10,
+          "need": "Paper and pencil",
+          "why": "Your child sees that the same two numbers can look very different when a scale starts somewhere else. This helps them spot charts that mislead.",
+          "steps": [
+            "Draw two bar charts of the same data: A = 22 and B = 24.",
+            "On the first, start the scale at 0. The bars look nearly equal.",
+            "On the second, start the scale at 20. B looks twice as tall as A.",
+            "Ask \"Which chart is more honest? Who would want to draw the second?\"",
+            "Say \"Always check where the scale starts.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Florence Nightingale nursed soldiers in the Crimean War and was also very good with numbers. She counted that more soldiers died of disease in dirty hospitals than of wounds, and drew a circular chart so officials who would not read long tables could see it. Why might a chart persuade people better than a table of numbers?\"",
+          "why": "Your child learns that a picture of numbers can change minds, and meets a woman who used it to save lives.",
+          "good": "\"You can see the answer at once without reading.\"",
+          "next": "Say it in your own words, not by reading it out."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who might not have wanted that data to be shown?\"",
+          "why": "Your child learns that people with power may not want some facts to be seen, so a chart can be a way to speak up.",
+          "open": true,
+          "next": "Listen to their reasons. Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "title": "Pictograms",
@@ -192,7 +347,49 @@
         "coloured pencils",
         "book (core activity 7.2)"
       ],
-      "n": 4
+      "n": 4,
+      "pages": "Pages 34–41",
+      "book": "The book shows how to read and make a pictogram with a key.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"6 flowers are drawn. If each flower stands for 5 children, how many children? If each stands for 10?\"",
+          "why": "Your child sees that the same picture can mean different numbers, and that the key tells us which.",
+          "good": "\"30, then 60. The key tells us.\"",
+          "next": "Count in fives and tens along the row."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many does one symbol stand for? What does half a symbol stand for?\"",
+          "why": "Your child learns to read a key and to use half symbols.",
+          "good": "\"Half of the key.\"",
+          "next": "Practise: if 1 symbol is 4 children and a row has 2 and a half symbols, the row shows 10."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Snack pictogram",
+          "mins": 14,
+          "need": "The snack survey, paper",
+          "why": "Your child makes a pictogram, chooses a key and sees how the key changes how easy it is to draw and read.",
+          "steps": [
+            "Choose a key: 1 symbol = 2, or 1 symbol = 5.",
+            "Draw each row with the right number of symbols and half symbols.",
+            "Write the key and a title.",
+            "Ask \"Which key made it easier to draw? Which was easier to read?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Here are a bar chart and a pictogram of the same data. Which shows the exact number better? Which is quicker to draw? Which is more fun to look at?\"",
+          "why": "Your child learns that different charts suit different jobs, and that a person chooses which to use.",
+          "open": true,
+          "next": "Say \"Different charts suit different jobs. A person chooses.\""
+        }
+      ]
     },
     {
       "title": "Surveys: who is asked, how is it asked?",
@@ -224,7 +421,52 @@
         "coloured pencils",
         "squared paper"
       ],
-      "n": 5
+      "n": 5,
+      "pages": "Pages 34–41",
+      "book": "The book asks your child to plan and finish a survey and show it in charts.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child sees that the way a question is worded and the choices given can change the answers."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees that bees count votes too, and compares how a swarm decides with how people do a survey."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Honeybee scouts dance to say where a good new home is, and the swarm flies to the place that more and more scouts dance for. How is this like a tally? How is it different from a survey?\"",
+          "why": "Your child links counting to how other living beings decide together. The biologist Thomas Seeley studied this.",
+          "open": true,
+          "next": "Accept any reasoned answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the survey charts",
+          "mins": 16,
+          "need": "Squared paper",
+          "why": "Your child brings the survey together as a bar chart and a pictogram, each with a title and a key.",
+          "steps": [
+            "Use the snack survey or the family breakfast tally.",
+            "Make a bar chart and a pictogram of the data.",
+            "Give each a title, and the pictogram a key."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who was not asked? Would a younger or older group answer differently?\"",
+          "why": "Your child learns to ask who is missing from a set of data before trusting what it says.",
+          "open": true,
+          "next": "Do not give an answer. Ask who else you could ask next time."
+        }
+      ]
     },
     {
       "title": "Carroll diagrams (1)",
@@ -263,7 +505,64 @@
         "paper and pencil",
         "book (core activity 8.1)"
       ],
-      "n": 6
+      "n": 6,
+      "pages": "Pages 34–41",
+      "book": "The book introduces the Carroll diagram for sorting by two yes/no rules.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Four boxes",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child sorts numbers by two rules at once and meets the Carroll diagram.",
+          "steps": [
+            "Draw a big box split into four.",
+            "Write \"Even\" and \"Odd\" down the side, and \"Multiple of 3\" and \"Not a multiple of 3\" across the top.",
+            "Ask \"Where would 6 go? Where would 7 go?\" (6: even and multiple of 3. 7: odd and not a multiple.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the top left box hold? Which box holds things that fit neither rule?\"",
+          "why": "Your child learns to read the labels on rows and columns.",
+          "good": "\"The bottom right box.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a number be in two boxes? Why not?\"",
+          "why": "Your child learns that each thing fits exactly one box because the rules cannot both be yes and no.",
+          "good": "\"Each thing fits exactly one box.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sorts real objects from the house by two yes/no rules."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Lewis Carroll wrote the Alice books and also taught maths at Oxford. In 1896 he published a book on logic with a square split into boxes to sort things by yes/no rules. Why might someone who loves puzzles also love stories where things are not what they seem?\"",
+          "why": "Your child meets a person who put storytelling and logic together, and sees that puzzles and play and maths belong together.",
+          "open": true,
+          "next": "Tell it in your own words."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "A Carroll puzzle about our family",
+          "mins": 8,
+          "why": "Your child makes up their own puzzle, which shows they understand the rules.",
+          "steps": [
+            "Ask your child to make a Carroll puzzle about your own family.",
+            "For example, \"has a cycle / does not\" down the side and \"is a child / is a grown-up\" across.",
+            "Swap and solve each other's."
+          ]
+        }
+      ]
     },
     {
       "title": "Venn diagrams (1)",
@@ -302,7 +601,47 @@
         "ropes or paper for circles",
         "book (core activity 8.2)"
       ],
-      "n": 7
+      "n": 7,
+      "pages": "Pages 34–41",
+      "book": "The book introduces the Venn diagram and sets.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is in the overlap? What is outside both circles but in the box?\"",
+          "why": "Your child learns the parts of a Venn diagram. The circles are called sets, and the overlap holds things in both.",
+          "good": "\"The overlap holds things in both sets. Outside holds things in neither.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sorts the numbers 1 to 12 into two sets and sees why some belong in both."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are 6 and 12 in both circles?\"",
+          "why": "Your child links the overlap to numbers that are both even and multiples of 3.",
+          "good": "\"They are even and they are in the 3 times table.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Carroll or Venn?",
+          "mins": 8,
+          "why": "Your child compares two ways of sorting the same numbers and sees what each shows best.",
+          "steps": [
+            "Sort the same numbers 1 to 12 in a Carroll diagram.",
+            "Ask \"What is the same? What is different?\" (Same: the same four groups. The Venn shows the overlap. The Carroll shows the \"not\" boxes clearly.)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "title": "Review and check",
@@ -338,7 +677,38 @@
         "worksheets",
         "check questions"
       ],
-      "n": 8
+      "n": 8,
+      "pages": "Whole chapter",
+      "book": "The book ends with a review and check.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who is missing from this data? How is this like what we counted?\"",
+          "why": "Your child practises asking who is left out of a set of numbers.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to choose a scale for a bar chart, or how a Carroll diagram differs from a Venn diagram. Use an example you made up.\"",
+          "why": "Teaching it back shows what your child really understands and what needs more practice.",
+          "good": "They give reasons, not only steps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides what to count? Who decides how to draw the chart? Who gets left out?\"",
+          "why": "Your child learns that every chart was made by a person who chose the question, the people and the picture, so numbers are not facts that no one made.",
+          "open": true,
+          "next": "Do not give an answer. Listen to what they notice."
+        }
+      ]
     }
   ],
   "worksheets": [

@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Unit 3B: Finding and drawing right angles, Lines of symmetry, Identifying symmetrical shapes",
   "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 3B core activities 26.1 to 28.2 (pages 110-119). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child finds and draws right angles, finds lines of symmetry by folding and with a mirror, and spots symmetry in shapes, letters, kolams and butterflies. They slide, turn and flip shapes, give directions with quarter turns, and plot points with coordinates on a grid. The big ideas: a right angle is a quarter of a full turn, symmetry is everywhere but never quite perfect in nature, and coordinates are a rule people agreed on.",
+  "summary": "The book teaches finding and drawing right angles, finding lines of symmetry by folding and with a mirror, and deciding which shapes are symmetrical. It then covers sliding, turning and flipping shapes, giving directions with quarter turns, and plotting points on a grid. It uses paper folding, mirrors, squared paper and games.",
   "goals": [
     "By the end your child can find and draw right angles and say a right angle is a quarter turn.",
     "By the end your child can find lines of symmetry by folding or with a mirror.",
@@ -86,7 +86,46 @@
         "pencil",
         "book (core activity 26.1)"
       ],
-      "n": 1
+      "n": 1,
+      "pages": "Pages 110-111",
+      "book": "The book shows how to find right angles in shapes and corners.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a right-angle checker",
+          "mins": 8,
+          "need": "A torn scrap of paper",
+          "why": "Your child makes their own tool for checking right angles, and learns a right angle is a quarter of a full turn.",
+          "steps": [
+            "Fold the paper in half, then fold it again so the first fold lines up with itself.",
+            "The corner you made is a right angle. Say: \"This corner is a quarter of a full turn.\"",
+            "Keep it for the day."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds right angles around the house and learns to check them with the checker, not by looking."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these corners are right angles? How can you tell?\"",
+          "when": "Use any corners at home or in a book.",
+          "why": "Your child learns to test a corner with the checker, because looking can fool us.",
+          "good": "\"I fitted the checker and it matched exactly.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think this angle is special? What happens if the corner of a table is a little less than a right angle?\"",
+          "why": "Plates slip and things do not fit together if corners are off. Your child learns that a right angle is a standard people agreed to use, a quarter of a full turn.",
+          "good": "\"Things would not fit, or would slide off.\"",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Drawing right angles and turns",
@@ -124,7 +163,63 @@
         "ruler and a book",
         "book (core activity 26.1)"
       ],
-      "n": 2
+      "n": 2,
+      "pages": "Pages 112-113",
+      "book": "The book draws right angles and links them to quarter turns.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a right angle",
+          "mins": 12,
+          "need": "Ruler, a book or the checker",
+          "why": "Your child draws a right angle and sees that squares and rectangles have four of them.",
+          "steps": [
+            "Draw a line along a ruler.",
+            "Place the corner of a book at one end and draw a line up the other edge.",
+            "Make squares and rectangles this way. Ask: \"How many right angles does your rectangle have?\" (4.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quarter turns with your body",
+          "mins": 10,
+          "why": "Your child learns that four quarter turns make a full turn, and two make a half turn.",
+          "steps": [
+            "Stand your child facing a door. Say: \"Turn a quarter turn to the right.\" Then another.",
+            "After four they face the door again. Ask: \"How many quarter turns make a full turn? How many right angles are in a full turn?\" (Four.)",
+            "Try a half turn: two quarter turns."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Builders in India long ago made right angles on the ground with knotted rope. Your child learns that useful maths came from workers and builders."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a builder choose a rope with knots instead of a ruler? Is a rule more true or less true depending on who wrote it down first?\"",
+          "why": "A rope is easy to carry and can be as long as a building plot, while a ruler is short. Your child thinks about who gets credit for an idea. Do not give an answer.",
+          "good": "\"A rope is long and easy to carry.\"",
+          "next": "Tell them the Sulba Sutras, with Baudhayana, wrote the rule down in India about 2,500 years ago, and scholars disagree on the exact dates.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Right angles for tailors and builders",
+          "mins": 10,
+          "why": "Your child sees why tailors and builders need right angles.",
+          "steps": [
+            "Ask: \"Where do tailors and builders need right angles? How would a mason check a corner of a wall?\"",
+            "Fold a cloth corner, or show a set square.",
+            "Tie 12 equal knots on a string and hold it as a triangle with sides 3, 4, 5. Check the corner opposite the long side with the checker."
+          ]
+        }
+      ]
     },
     {
       "title": "Lines of symmetry",
@@ -158,7 +253,43 @@
         "dots on paper or chalk and a courtyard",
         "book (core activity 27.1)"
       ],
-      "n": 3
+      "n": 3,
+      "pages": "Pages 114-116",
+      "book": "The book finds lines of symmetry by folding and checks them with a mirror.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that a line of symmetry is a mirror line, and finds how many lines each shape has."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check with a mirror",
+          "mins": 10,
+          "need": "A small mirror",
+          "why": "Your child learns to test a line of symmetry with a mirror.",
+          "steps": [
+            "Stand the mirror on the line you think is a line of symmetry.",
+            "If the shape looks complete, it is a line of symmetry."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child finds symmetry in kolams, rangoli and alpana, made at home every morning, mostly by women. It is a living maths tradition passed from one generation to the next."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think kolams are so often symmetrical?\"",
+          "why": "Kolams are pleasing to look at, and they are made by repeating one rule. Your child learns that patterns come from simple rules.",
+          "good": "\"They look nice, and you repeat the same steps.\"",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Identifying symmetrical shapes",
@@ -197,7 +328,46 @@
         "a picture of a butterfly (or a real, fallen one) and paint",
         "book (core activity 27.2)"
       ],
-      "n": 4
+      "n": 4,
+      "pages": "Pages 117-118",
+      "book": "The book decides which shapes are symmetrical and how many lines they have.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is this shape symmetrical? How many lines of symmetry does it have? Check with the mirror.\"",
+          "when": "Ask for a square, a rectangle that is not a square, an equilateral triangle and a circle.",
+          "why": "Your child learns that a square has 4 lines, a rectangle 2, an equilateral triangle 3, a circle as many as you like. A shape can also have none, such as a parallelogram that is not a rectangle.",
+          "good": "\"Square 4, rectangle 2, triangle 3.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Letters and symmetry",
+          "mins": 10,
+          "need": "Cards with capital letters A, B, C, D, E, F, H, X, Z",
+          "why": "Your child sorts letters by how many lines of symmetry they have.",
+          "steps": [
+            "Sort the cards: no lines, one line, two or more lines. Use a plain font.",
+            "Ask: \"Where is the line in A? In B?\" (A: up and down. B: across the middle.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child sees that living bodies are nearly symmetrical but never perfectly so. A starfish has five arms in a ring, a different kind of symmetry."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most animals that move forward are nearly the same on the left and the right. Why might that be?\"",
+          "why": "Your child thinks about why living beings often have matching sides. There is no single answer, and they should say what they think.",
+          "good": "Any idea with a reason.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Completing and making symmetrical patterns",
@@ -235,7 +405,57 @@
         "mirror",
         "coloured pencils"
       ],
-      "n": 5
+      "n": 5,
+      "pages": "Pages 118-119",
+      "book": "The book completes symmetrical pictures and makes symmetrical patterns.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the other half",
+          "mins": 12,
+          "need": "Squared paper, a mirror",
+          "why": "Your child learns that matching points are the same distance from the line of symmetry.",
+          "steps": [
+            "Draw half a pattern on squared paper with a bold line of symmetry.",
+            "Your child completes the other half as a mirror image, counting squares from the line.",
+            "Check with the mirror. Ask: \"How far is each corner from the line? Is it the same on both sides?\" (Yes.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a symmetrical design",
+          "mins": 12,
+          "need": "Paper, scissors",
+          "why": "Your child makes symmetry by folding and cutting, as in paper garlands.",
+          "steps": [
+            "Fold a paper in half and cut shapes along the fold. Open it and look.",
+            "Try two folds for a pattern with two lines of symmetry.",
+            "Ask: \"What happens when I cut the fold edge?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Emmy Noether, a German mathematician, proved in 1918 that symmetry goes together with things that stay the same. Your child hears about a woman whose maths changed physics."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is the same about a butterfly's two wings? What things in your life are the same today as yesterday?\"",
+          "why": "Your child links symmetry to things that stay the same, in butterflies and in their own day.",
+          "good": "Any answer with a reason.",
+          "next": "Listen. Do not correct their ideas.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Moving and turning",
@@ -266,7 +486,39 @@
         "squared paper",
         "a compass (or a phone)"
       ],
-      "n": 6
+      "n": 6,
+      "pages": "Pages 119-120",
+      "book": "The book slides, turns and flips shapes, and uses clockwise and anticlockwise.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Slide, turn, flip",
+          "mins": 14,
+          "need": "A paper L shape, squared paper",
+          "why": "Your child learns that slides, turns and flips change position but not shape or size.",
+          "steps": [
+            "Put the L on squared paper. Slide it 3 squares right. Draw it.",
+            "Turn it a quarter turn clockwise around one corner. Draw it.",
+            "Flip it over. Draw it.",
+            "Ask: \"Which moves change how the shape looks? Which keep it the same?\" (All keep the shape and size.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Face north. Turn a quarter turn clockwise. Which way do you face? What is a half turn from south?\"",
+          "when": "Show clockwise as the way a clock hand goes, and anticlockwise as the other way.",
+          "why": "Your child practises clockwise and anticlockwise turns with directions.",
+          "good": "\"East. North.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child learns how a honeybee tells other bees where flowers are, with a dance that has an angle. Karl von Frisch worked this out and won a Nobel Prize in 1973."
+        }
+      ]
     },
     {
       "title": "Directions and turns",
@@ -297,7 +549,49 @@
         "squared paper",
         "pencil"
       ],
-      "n": 7
+      "n": 7,
+      "pages": "Page 120",
+      "book": "The book gives and follows directions with turns and steps.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Robot game",
+          "mins": 16,
+          "why": "Your child gives and follows exact directions with steps and quarter turns, the way programmers do.",
+          "steps": [
+            "One person is the robot. The other says: \"forward 3 steps, quarter turn left, forward 2\".",
+            "Guide the robot to a treasure around furniture. Swap.",
+            "Write the commands on paper and test them.",
+            "Ask: \"What happens if we mix up left and right? What if the robot starts facing a different way?\" (It ends up elsewhere.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the path",
+          "mins": 10,
+          "need": "Squared paper",
+          "why": "Your child turns a path into drawn lines and written commands.",
+          "steps": [
+            "Draw a map of the room on squared paper.",
+            "Draw the robot's path and write the commands for the turns.",
+            "Check by following your own commands."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why must the robot know which way it starts facing?\"",
+          "why": "Your child learns that directions only mean something from a starting point and a way of facing.",
+          "good": "\"Because 'turn left' ends up in a different place.\""
+        }
+      ]
     },
     {
       "title": "Coordinates",
@@ -329,7 +623,56 @@
         "pencil",
         "book (core activity 28.2)"
       ],
-      "n": 8
+      "n": 8,
+      "pages": "Pages 121-122",
+      "book": "The book names a place on a grid with two numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Battleship in the room",
+          "mins": 8,
+          "need": "Tape",
+          "why": "Your child learns that two things name a place on a grid: one across and one up.",
+          "steps": [
+            "Mark squares on the floor: columns A to E and rows 1 to 5.",
+            "Ask your child to stand on C3.",
+            "Ask: \"Why do we need two things, a letter and a number?\" (One tells across, the other up.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plot (2, 3)",
+          "mins": 14,
+          "need": "Squared paper",
+          "why": "Your child plots a point with two numbers and sees why the order matters.",
+          "steps": [
+            "Draw a grid with 0 to 6 across and up. Plot (2, 3): 2 across, then 3 up.",
+            "Ask: \"Is (3, 2) the same place?\" (No.)",
+            "Ask: \"Why does the order matter?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child plots clues on a grid and sees that the points can make a shape."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say across first, then up? Could people have agreed on up first?\"",
+          "why": "Across first, then up is a rule people agreed on, and it could have been the other way. Your child learns that this order is a choice made so that everyone reads a point the same way.",
+          "good": "\"Yes, it was agreed, so everyone matches.\"",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "title": "Review and check",
@@ -367,7 +710,39 @@
         "mirror",
         "squared paper"
       ],
-      "n": 9
+      "n": 9,
+      "pages": "Whole chapter",
+      "book": "The book reviews right angles, symmetry, turning and coordinates.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you teach me how to plot a point, and how to find a line of symmetry? Please draw it.\"",
+          "why": "Teaching shows whether your child understands the reasons, not only the answers.",
+          "good": "\"Across first, then up. Fold or use a mirror.\"",
+          "next": "Listen for the reasons."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is your face exactly symmetrical? Is a butterfly? Is a circle drawn in chalk?\"",
+          "why": "Perfect symmetry lives in maths, and real things are close. Your child learns the difference between an idea and the real thing.",
+          "good": "\"No, they are close but not exact.\"",
+          "next": "Look at a photo of a face with a mirror down the middle.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find your own",
+          "mins": 8,
+          "why": "Your child uses the unit's ideas in real life.",
+          "steps": [
+            "Find one right angle, one line of symmetry and one place with two-number directions at home.",
+            "Say how you know each."
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [

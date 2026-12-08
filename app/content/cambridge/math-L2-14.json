@@ -1,854 +1,1185 @@
 {
- "key": "cambridge|math|2|14",
- "board": "cambridge",
- "subj": "math",
- "level": 2,
- "n": 14,
- "title": "Pattern and probability",
- "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 14 'Pattern and probability' (pages 211–221). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (211–221) alongside it.",
- "summary": "Your child finds patterns in kolams, garlands and numbers, describes them by their rule, and builds a growing pattern with sticks. They meet flowers whose petals follow the sequence 1, 2, 3, 5, 8, and the Indian poets who found it, then use certain, likely, unlikely and impossible to talk about chance and test it with coins. The big ideas: patterns can be predicted from a rule, and chance does not give exact answers in a few tries.",
- "goals": [
-  "By the end your child can find the part that repeats in a pattern and continue it.",
-  "By the end your child can continue a number pattern and say its rule.",
-  "By the end your child can build and extend a growing pattern of sticks.",
-  "By the end your child can use certain, likely, unlikely and impossible to describe chance.",
-  "By the end your child can say that a few tosses do not always match what we expect."
- ],
- "words": [
-  [
-   "pattern",
-   "something that repeats or grows in a way we can predict"
+  "key": "cambridge|math|2|14",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 14,
+  "title": "Pattern and probability",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 14 'Pattern and probability' (pages 211–221). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (211–221) alongside it.",
+  "summary": "The book teaches your child to find the part that repeats in a pattern, continue number patterns by their rule, build growing patterns with sticks, and use the words certain, likely, unlikely and impossible for chance. Your child draws a kolam border, makes a garland, builds sticks and squares, and tosses coins.",
+  "goals": [
+    "By the end your child can find the part that repeats in a pattern and continue it.",
+    "By the end your child can continue a number pattern and say its rule.",
+    "By the end your child can build and extend a growing pattern of sticks.",
+    "By the end your child can use certain, likely, unlikely and impossible to describe chance.",
+    "By the end your child can say that a few tosses do not always match what we expect."
   ],
-  [
-   "repeat",
-   "the part of a pattern that comes again and again"
-  ],
-  [
-   "rule",
-   "what we do each time to get the next number or shape"
-  ],
-  [
-   "growing pattern",
-   "a pattern in which each step adds more"
-  ],
-  [
-   "certain",
-   "sure to happen"
-  ],
-  [
-   "likely",
-   "probably will happen"
-  ],
-  [
-   "unlikely",
-   "probably will not happen"
-  ],
-  [
-   "impossible",
-   "cannot happen"
-  ],
-  [
-   "chance",
-   "how likely something is to happen"
-  ]
- ],
- "day_mins": 35,
- "days": [
-  {
-   "n": 1,
-   "title": "What comes next?",
-   "goal": "Notice patterns in the child's own home, in a kolam and in a garland, and say what comes next.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Patterns at home",
-     "mins": 6,
-     "do": "Walk around the house with your child and look for things that repeat: a tile floor, a sari border, a window grille, the stripes on a cloth. Ask 'What repeats? What comes next if the pattern went on?' Listen for 'red, white, red, white' or 'two big, one small'. Say 'A pattern is something that repeats in a way you can predict.'"
-    },
-    {
-     "kind": "act",
-     "title": "A kolam pattern (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1: draw a simple kolam or rangoli border with dots and repeating shapes, using squared paper. Ask 'What is the part that repeats? How many times does it repeat across the page?'",
-     "ref": "a1"
-    },
-    {
-     "kind": "read",
-     "title": "Open the unit (start at page 211)",
-     "mins": 8,
-     "do": "Open the book at page 211 (the unit runs to page 221; the pages are a scan, so look at the pictures together). Ask 'What patterns do you see? Is it colours, shapes, numbers or sounds?' Let your child name two."
-    },
-    {
-     "kind": "think",
-     "title": "Who makes patterns?",
-     "mins": 6,
-     "do": "Ask 'Who made the pattern in our tiles? Who makes patterns in a spider's web or a snake's skin?' Listen. Say 'Some patterns are made by people on purpose. Others grow by themselves. We will look at both.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "squared paper, pencil, colours"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Repeating patterns",
-   "goal": "Find the part that repeats (the core), continue patterns and make new ones.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Clap and stamp",
-     "mins": 5,
-     "do": "Make a sound pattern: clap, clap, stamp. Repeat it. Your child joins in. Ask 'What is next after clap, clap, stamp, clap?' (clap). Change the pattern and let your child lead."
-    },
-    {
-     "kind": "exp",
-     "title": "Find the part that repeats (Experiment e1)",
-     "mins": 15,
-     "do": "Do Experiment e1: make a garland pattern of beads or paper flowers and find the part that repeats. Ask 'How many in the part that repeats? What is the 10th flower?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Repeating patterns in the book",
-     "mins": 8,
-     "do": "Look at the book's repeating patterns. For each ask 'What is the part that repeats? What comes next? What would the 12th be?' Good answers: 'the repeat is three long, and 12 is a multiple of 3, so it is the last of the repeat'."
-    },
-    {
-     "kind": "do",
-     "title": "Invent and swap",
-     "mins": 7,
-     "do": "Each of you makes a pattern strip of 8 shapes or colours and swaps. The other person adds 4 more and says the repeating part. Ask 'Was it easy to continue? What made it clear?'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "coloured beads or paper flowers, string",
-    "paper and colours"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Number patterns",
-   "goal": "Continue and describe number patterns by their rule.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count in steps",
-     "mins": 5,
-     "do": "Count by 2s to 20, by 5s to 50 and by 10s to 100. Then backwards by 10s from 100. Ask 'What do you notice about the last digit in the 5s pattern?' (0 or 5)."
-    },
-    {
-     "kind": "do",
-     "title": "What is the rule?",
-     "mins": 14,
-     "do": "Write 3, 6, 9, 12, ... and ask 'What comes next? What is the rule?' (add 3). Write 20, 18, 16, 14, ... (take away 2). Write 1, 4, 7, 10, ... (add 3). Give three patterns and ask your child to find the rule and the next two numbers. Then ask them to make a pattern for you. Say 'Check your rule on every pair of neighbours, not just the first.'"
-    },
-    {
-     "kind": "read",
-     "title": "Number patterns in the book",
-     "mins": 9,
-     "do": "Look at the book's number patterns. Ask 'Is the number getting bigger or smaller? By how much each time?' Let your child say the rule in a sentence, such as 'add 5 each time'."
-    },
-    {
-     "kind": "game",
-     "title": "Pattern chain",
-     "mins": 7,
-     "do": "Play a game: say a starting number and a rule, 'start at 4 and add 6'. Take turns saying the next number round the table, to 40. Ask 'Who said 28? How did you know it was coming?'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "paper and pencil",
-    "a number square 1 to 100 if you have one"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Growing patterns",
-   "goal": "Build a pattern of sticks that grows and find how it grows.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many sticks?",
-     "mins": 5,
-     "do": "Make one square from four sticks. Ask 'How many sticks?' (4). Add another square next to it sharing a side. Ask 'How many sticks now?' (7). Say 'It did not add 4. Why?' Good: 'they share a side'."
-    },
-    {
-     "kind": "exp",
-     "title": "Sticks and squares (Experiment e2)",
-     "mins": 15,
-     "do": "Do Experiment e2: build a row of 1, 2, 3, 4 and 5 squares from sticks and write how many sticks each uses. Ask 'What is the rule? How many sticks for 10 squares?'",
-     "ref": "e2"
-    },
-    {
-     "kind": "read",
-     "title": "Growing patterns in the book",
-     "mins": 8,
-     "do": "Look at the book's growing patterns with shapes or objects. Ask 'What is added each time? What would come next?' Let your child draw the next one."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 7,
-     "do": "Do Worksheet 1 (core). Let your child say each answer aloud before writing.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "30 ice-cream sticks or lolly sticks",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Patterns in nature",
-   "goal": "Find number patterns in flowers and meet the Indian scholars of poetry who found the sequence 1, 2, 3, 5, 8.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count petals",
-     "mins": 5,
-     "do": "Show a flower (hibiscus has 5 petals; some have more). Ask 'How many petals? Is it the same on the next flower?' Count petals on three flowers. Say 'Many flowers have 3, 5, 8 or 13 petals, but not all. We will see why these numbers are special.'"
-    },
-    {
-     "kind": "outdoor",
-     "title": "Everyone does maths: petals and spirals (Activity a2)",
-     "mins": 15,
-     "do": "Do Activity a2: look for number patterns in plants (petals, spirals in a sunflower or pine cone, leaves round a stem), and draw them. Ask 'Which numbers did you find? Are they the same each time?'",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "The poets who counted (Voice v1)",
-     "mins": 8,
-     "do": "Read Voice v1 aloud. Ask the question at the end. Write the numbers 1, 2, 3, 5, 8, 13 and ask 'What is the rule?' (add the two before). Let your child continue to 21 and 34.",
-     "ref": "v1"
-    },
-    {
-     "kind": "do",
-     "title": "Make the sequence",
-     "mins": 7,
-     "do": "Draw squares of sides 1, 1, 2, 3, 5 next to each other to make a growing spiral of rectangles. Ask 'How does each new square grow?' Say 'This pattern turns up in many places, but not everywhere. Scientists are still finding out why.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "flowers, leaves or pictures of them",
-    "squared paper, ruler, colours"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Certain, likely, unlikely, impossible",
-   "goal": "Meet the language of chance and sort events into certain, likely, unlikely and impossible.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Will it happen?",
-     "mins": 6,
-     "do": "Ask 'Will the sun rise tomorrow? Will you grow wings today? Will it be hot in May where we live? Will we see a tiger in our street?' Let your child answer in their words. Say 'Some things must happen, some cannot, some might. Chance is the maths of might.'"
-    },
-    {
-     "kind": "do",
-     "title": "The four boxes",
-     "mins": 14,
-     "do": "Make four cards: certain, likely, unlikely, impossible. Write 10 events on slips: 'The sun will rise', 'It will rain in monsoon', 'A cow will fly', 'You will see a crow today', 'You will meet an elephant on the way home'. Your child places each in a box and says why. Ask 'Do we all agree? Does it depend on where you live?' Say 'An elephant is likely in some places and unlikely in others. Chance depends on the situation.'"
-    },
-    {
-     "kind": "read",
-     "title": "Chance in the book",
-     "mins": 9,
-     "do": "Look at the book's pages with chance words. Ask for each 'Which word fits? Why?' If your child says 'never' for impossible, praise it and say that the two words mean the same."
-    },
-    {
-     "kind": "do",
-     "title": "Bag of balls",
-     "mins": 6,
-     "do": "Put 5 red counters in a bag. Ask 'Will I pick red? (certain) Will I pick blue? (impossible)'. Add 1 blue. Ask 'Now? (likely red; unlikely blue)'. Draw and check by picking twenty times, putting back each time."
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "cards and slips of paper",
-    "a bag, 5 red and 5 blue counters"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Testing chance",
-   "goal": "Toss, spin and count to see what really happens, and play a game with cowrie shells.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Predict",
-     "mins": 5,
-     "do": "Ask 'If I toss a coin 10 times, how many heads will I get?' Write the guess (many say 5). Say 'We will test it.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Toss and tally (Experiment e3)",
-     "mins": 15,
-     "do": "Do Experiment e3: toss a coin 20 times and tally heads and tails; then toss a bottle cap 20 times. Ask 'Are the results the same? Is the cap fair?'",
-     "ref": "e3"
-    },
-    {
-     "kind": "act",
-     "title": "Pachisi and cowries (Activity a3)",
-     "mins": 10,
-     "do": "Do Activity a3: learn about the old Indian game of pachisi, in which cowrie shells were thrown instead of dice, and throw some cowries to see how they land. Ask 'Are all the faces equally likely?'",
-     "ref": "a3"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 5,
-     "do": "Start Worksheet 2 (stretch): do the chance questions now. Let your child read each aloud and say the chance word.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "a coin, a bottle cap",
-    "cowrie shells (or tamarind seeds) if you have them",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Review and teach it back",
-   "goal": "Review patterns and chance, then teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask rapid questions: 'What is the next number in 5, 10, 15? What is the rule in 20, 18, 16? Name something certain and something impossible. What are the chances of heads with a fair coin?' Accept answers with objects."
-    },
-    {
-     "kind": "ws",
-     "title": "Finish Worksheet 2 and Worksheet 3",
-     "mins": 16,
-     "do": "Finish Worksheet 2 (stretch), then do Worksheet 3 (challenge). Let your child explain every written answer aloud first. For the last questions, say there is no single right answer; the reason is what matters.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 6,
-     "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with sticks or coins.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 7,
-     "do": "Ask your child to teach a soft toy about patterns and chance. Then ask 'Do patterns in a flower mean someone planned them? Or can a pattern come without a planner?' Listen. Say 'People have given different answers for centuries. Scientists who study plants have found many patterns that come from how the plant grows. It is an open and interesting question.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 211–221",
-    "sticks, coin, soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Patterns",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Repeating patterns",
-     [
-      {
-       "t": "mcq",
-       "p": "Red, blue, blue, red, blue, blue, red, ... What comes next?",
-       "opts": [
-        "red",
-        "blue"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Clap, stamp, clap, stamp, clap, ... What comes next?",
-       "opts": [
-        "clap",
-        "stamp"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Circle, square, triangle, circle, square, ____",
-       "a": [
-        "triangle"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Big, big, small, big, big, small. How many are in the part that repeats? ____",
-       "a": [
-        "3"
-       ]
-      }
-     ]
+      "pattern",
+      "something that repeats or grows in a way we can predict"
     ],
     [
-     "B. Number and growing patterns",
-     [
-      {
-       "t": "fill",
-       "p": "2, 4, 6, 8, ____",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "5, 10, 15, 20, ____",
-       "a": [
-        "25"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "30, 27, 24, 21, ____",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "1, 4, 7, 10, ____",
-       "a": [
-        "13"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "What is the rule for 3, 6, 9, 12?",
-       "opts": [
-        "add 2",
-        "add 3",
-        "add 4",
-        "take away 3"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "1 square of sticks uses 4 sticks, 2 squares in a row use 7, 3 use 10. 4 squares use ____ sticks.",
-       "a": [
-        "13"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match each pattern to its rule.",
-       "pairs": [
+      "repeat",
+      "the part of a pattern that comes again and again"
+    ],
+    [
+      "rule",
+      "what we do each time to get the next number or shape"
+    ],
+    [
+      "growing pattern",
+      "a pattern in which each step adds more"
+    ],
+    [
+      "certain",
+      "sure to happen"
+    ],
+    [
+      "likely",
+      "probably will happen"
+    ],
+    [
+      "unlikely",
+      "probably will not happen"
+    ],
+    [
+      "impossible",
+      "cannot happen"
+    ],
+    [
+      "chance",
+      "how likely something is to happen"
+    ]
+  ],
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "What comes next?",
+      "goal": "Notice patterns in the child's own home, in a kolam and in a garland, and say what comes next.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Patterns at home",
+          "mins": 6,
+          "do": "Walk around the house with your child and look for things that repeat: a tile floor, a sari border, a window grille, the stripes on a cloth. Ask 'What repeats? What comes next if the pattern went on?' Listen for 'red, white, red, white' or 'two big, one small'. Say 'A pattern is something that repeats in a way you can predict.'"
+        },
+        {
+          "kind": "act",
+          "title": "A kolam pattern (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1: draw a simple kolam or rangoli border with dots and repeating shapes, using squared paper. Ask 'What is the part that repeats? How many times does it repeat across the page?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Open the unit (start at page 211)",
+          "mins": 8,
+          "do": "Open the book at page 211 (the unit runs to page 221; the pages are a scan, so look at the pictures together). Ask 'What patterns do you see? Is it colours, shapes, numbers or sounds?' Let your child name two."
+        },
+        {
+          "kind": "think",
+          "title": "Who makes patterns?",
+          "mins": 6,
+          "do": "Ask 'Who made the pattern in our tiles? Who makes patterns in a spider's web or a snake's skin?' Listen. Say 'Some patterns are made by people on purpose. Others grow by themselves. We will look at both.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "squared paper, pencil, colours"
+      ],
+      "pages": "Page 211",
+      "book": "The book opens the unit with pictures of patterns in colours, shapes, numbers and sounds.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look around the house. What repeats? What comes next if the pattern went on?\"",
+          "why": "Your child finds patterns in tiles, sari borders, grilles and cloth, and learns that a pattern repeats in a way you can predict.",
+          "good": "\"Red, white, red, white\" or \"two big, one small\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child draws a kolam or rangoli border and finds the part that repeats."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the part that repeats? How many times does it repeat across the page?\"",
+          "why": "Your child names the repeating part and counts how many times it appears.",
+          "next": "Let them point to one repeat with a finger."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who made the pattern in our tiles? Who makes the pattern in a spider's web or a snake's skin?\"",
+          "why": "Some patterns are made by people on purpose, and others grow by themselves in living beings. Your child starts to see two kinds of pattern.",
+          "next": "Do not give an answer. Listen and ask how they think a web pattern happens.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Repeating patterns",
+      "goal": "Find the part that repeats (the core), continue patterns and make new ones.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Clap and stamp",
+          "mins": 5,
+          "do": "Make a sound pattern: clap, clap, stamp. Repeat it. Your child joins in. Ask 'What is next after clap, clap, stamp, clap?' (clap). Change the pattern and let your child lead."
+        },
+        {
+          "kind": "exp",
+          "title": "Find the part that repeats (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1: make a garland pattern of beads or paper flowers and find the part that repeats. Ask 'How many in the part that repeats? What is the 10th flower?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Repeating patterns in the book",
+          "mins": 8,
+          "do": "Look at the book's repeating patterns. For each ask 'What is the part that repeats? What comes next? What would the 12th be?' Good answers: 'the repeat is three long, and 12 is a multiple of 3, so it is the last of the repeat'."
+        },
+        {
+          "kind": "do",
+          "title": "Invent and swap",
+          "mins": 7,
+          "do": "Each of you makes a pattern strip of 8 shapes or colours and swaps. The other person adds 4 more and says the repeating part. Ask 'Was it easy to continue? What made it clear?'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "coloured beads or paper flowers, string",
+        "paper and colours"
+      ],
+      "pages": "The repeating pattern pages",
+      "book": "The book shows repeating patterns and asks what comes next.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clap and stamp",
+          "mins": 5,
+          "why": "Your child continues a sound pattern and leads one of their own.",
+          "steps": [
+            "Make a pattern: clap, clap, stamp. Repeat it and let your child join in.",
+            "Ask what comes after clap, clap, stamp, clap.",
+            "Change the pattern and let your child lead."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child builds a garland and finds the part that repeats, so they can say what the 10th flower is."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would the 12th one be? How do you know?\"",
+          "why": "Your child uses the length of the repeating part to predict a far-away place in a pattern.",
+          "good": "\"The repeat is three long, and 12 is a multiple of 3, so it is the last of the repeat.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Invent and swap",
+          "mins": 7,
+          "why": "Your child makes a pattern and continues one made by someone else.",
+          "steps": [
+            "Each of you makes a strip of 8 shapes or colours and swaps.",
+            "Add 4 more and say the repeating part.",
+            "Ask what made it easy or hard to continue."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Number patterns",
+      "goal": "Continue and describe number patterns by their rule.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count in steps",
+          "mins": 5,
+          "do": "Count by 2s to 20, by 5s to 50 and by 10s to 100. Then backwards by 10s from 100. Ask 'What do you notice about the last digit in the 5s pattern?' (0 or 5)."
+        },
+        {
+          "kind": "do",
+          "title": "What is the rule?",
+          "mins": 14,
+          "do": "Write 3, 6, 9, 12, ... and ask 'What comes next? What is the rule?' (add 3). Write 20, 18, 16, 14, ... (take away 2). Write 1, 4, 7, 10, ... (add 3). Give three patterns and ask your child to find the rule and the next two numbers. Then ask them to make a pattern for you. Say 'Check your rule on every pair of neighbours, not just the first.'"
+        },
+        {
+          "kind": "read",
+          "title": "Number patterns in the book",
+          "mins": 9,
+          "do": "Look at the book's number patterns. Ask 'Is the number getting bigger or smaller? By how much each time?' Let your child say the rule in a sentence, such as 'add 5 each time'."
+        },
+        {
+          "kind": "game",
+          "title": "Pattern chain",
+          "mins": 7,
+          "do": "Play a game: say a starting number and a rule, 'start at 4 and add 6'. Take turns saying the next number round the table, to 40. Ask 'Who said 28? How did you know it was coming?'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "paper and pencil",
+        "a number square 1 to 100 if you have one"
+      ],
+      "pages": "The number pattern pages",
+      "book": "The book shows number patterns and asks whether they get bigger or smaller.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count by 5s. What do you notice about the last digit?\"",
+          "why": "Your child counts in steps of 2, 5 and 10 and notices the pattern in the digits.",
+          "good": "\"It is always 0 or 5.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What is the rule?",
+          "mins": 14,
+          "why": "Your child finds the rule of a number pattern and the next numbers.",
+          "steps": [
+            "Write 3, 6, 9, 12 and ask for the rule and the next number (add 3).",
+            "Write 20, 18, 16, 14 (take away 2) and 1, 4, 7, 10 (add 3).",
+            "Ask them to make a pattern for you.",
+            "Say to check the rule on every pair of neighbours, not just the first."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the number getting bigger or smaller? By how much each time?\"",
+          "why": "Your child describes a rule in a full sentence, such as \"add 5 each time\".",
+          "next": "Let them say it in a sentence."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pattern chain",
+          "mins": 7,
+          "why": "Your child counts in steps in a game and sees the numbers coming before they are said.",
+          "steps": [
+            "Say a starting number and a rule, such as start at 4 and add 6.",
+            "Take turns saying the next number round the table, up to 40.",
+            "Ask who said 28 and how they knew it was coming."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Growing patterns",
+      "goal": "Build a pattern of sticks that grows and find how it grows.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many sticks?",
+          "mins": 5,
+          "do": "Make one square from four sticks. Ask 'How many sticks?' (4). Add another square next to it sharing a side. Ask 'How many sticks now?' (7). Say 'It did not add 4. Why?' Good: 'they share a side'."
+        },
+        {
+          "kind": "exp",
+          "title": "Sticks and squares (Experiment e2)",
+          "mins": 15,
+          "do": "Do Experiment e2: build a row of 1, 2, 3, 4 and 5 squares from sticks and write how many sticks each uses. Ask 'What is the rule? How many sticks for 10 squares?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "read",
+          "title": "Growing patterns in the book",
+          "mins": 8,
+          "do": "Look at the book's growing patterns with shapes or objects. Ask 'What is added each time? What would come next?' Let your child draw the next one."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 7,
+          "do": "Do Worksheet 1 (core). Let your child say each answer aloud before writing.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "30 ice-cream sticks or lolly sticks",
+        "paper and pencil"
+      ],
+      "pages": "The growing pattern pages",
+      "book": "The book shows growing patterns with shapes and asks what is added each time.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One square is 4 sticks. Add a square that shares a side. How many sticks now? Why not 8?\"",
+          "why": "Your child finds that a new square shares a side, so it only needs 3 new sticks.",
+          "good": "\"7, because they share a side.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child builds sticks and squares and finds a rule to get the number of sticks for any number of squares."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many sticks for 10 squares, without building them?\"",
+          "why": "Your child uses the rule to find any term without building every square.",
+          "good": "\"3 for each square, plus 1, so 31.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is added each time? Can you draw the next one?\"",
+          "why": "Your child sees how a growing pattern changes from one step to the next.",
+          "next": "Let them draw it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Patterns in nature",
+      "goal": "Find number patterns in flowers and meet the Indian scholars of poetry who found the sequence 1, 2, 3, 5, 8.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count petals",
+          "mins": 5,
+          "do": "Show a flower (hibiscus has 5 petals; some have more). Ask 'How many petals? Is it the same on the next flower?' Count petals on three flowers. Say 'Many flowers have 3, 5, 8 or 13 petals, but not all. We will see why these numbers are special.'"
+        },
+        {
+          "kind": "outdoor",
+          "title": "Everyone does maths: petals and spirals (Activity a2)",
+          "mins": 15,
+          "do": "Do Activity a2: look for number patterns in plants (petals, spirals in a sunflower or pine cone, leaves round a stem), and draw them. Ask 'Which numbers did you find? Are they the same each time?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "The poets who counted (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1 aloud. Ask the question at the end. Write the numbers 1, 2, 3, 5, 8, 13 and ask 'What is the rule?' (add the two before). Let your child continue to 21 and 34.",
+          "ref": "v1"
+        },
+        {
+          "kind": "do",
+          "title": "Make the sequence",
+          "mins": 7,
+          "do": "Draw squares of sides 1, 1, 2, 3, 5 next to each other to make a growing spiral of rectangles. Ask 'How does each new square grow?' Say 'This pattern turns up in many places, but not everywhere. Scientists are still finding out why.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "flowers, leaves or pictures of them",
+        "squared paper, ruler, colours"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book looks at number patterns beyond the textbook examples.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child looks for numbers in petals, spirals and leaves of real plants and draws what they find."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are the petals the same on every flower? Which numbers did you find?\"",
+          "why": "Many flowers have 3, 5, 8 or 13 petals but not all. Your child learns that nature often follows number patterns, though not always.",
+          "next": "Do not explain why yet. Say that how a plant grows makes many of these numbers, and you can look it up together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Indian scholars of poetry counted how many ways short and long beats can fill a line and found 1, 2, 3, 5, 8, 13. Why do you think poetry led to a number pattern?\"",
+          "why": "Virahanka, around 700 CE, and Hemachandra, in the 12th century, found each number is the sum of the two before. Your child sees that an Indian poetry puzzle led to a pattern now found in many places.",
+          "good": "Any idea about beats is fine.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who should the sequence be named after, and why?\"",
+          "why": "Your child thinks about who gets credit and why, since the pattern is often named after a European.",
+          "next": "Do not give an answer. Say the dates are not certain.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Here are 1, 2, 3, 5, 8, 13. What is the rule? What are the next two?\"",
+          "why": "Your child finds that each number is the two before added, and continues it to 21 and 34.",
+          "good": "\"Add the two before. 21 and 34.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Make the sequence",
+          "mins": 7,
+          "need": "Squared paper",
+          "why": "Your child draws squares that grow into a spiral of rectangles and sees the pattern appear in a drawing.",
+          "steps": [
+            "Draw squares of sides 1, 1, 2, 3 and 5 next to each other.",
+            "Ask how each new square grows.",
+            "Say this pattern turns up in many places but not everywhere."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Certain, likely, unlikely, impossible",
+      "goal": "Meet the language of chance and sort events into certain, likely, unlikely and impossible.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Will it happen?",
+          "mins": 6,
+          "do": "Ask 'Will the sun rise tomorrow? Will you grow wings today? Will it be hot in May where we live? Will we see a tiger in our street?' Let your child answer in their words. Say 'Some things must happen, some cannot, some might. Chance is the maths of might.'"
+        },
+        {
+          "kind": "do",
+          "title": "The four boxes",
+          "mins": 14,
+          "do": "Make four cards: certain, likely, unlikely, impossible. Write 10 events on slips: 'The sun will rise', 'It will rain in monsoon', 'A cow will fly', 'You will see a crow today', 'You will meet an elephant on the way home'. Your child places each in a box and says why. Ask 'Do we all agree? Does it depend on where you live?' Say 'An elephant is likely in some places and unlikely in others. Chance depends on the situation.'"
+        },
+        {
+          "kind": "read",
+          "title": "Chance in the book",
+          "mins": 9,
+          "do": "Look at the book's pages with chance words. Ask for each 'Which word fits? Why?' If your child says 'never' for impossible, praise it and say that the two words mean the same."
+        },
+        {
+          "kind": "do",
+          "title": "Bag of balls",
+          "mins": 6,
+          "do": "Put 5 red counters in a bag. Ask 'Will I pick red? (certain) Will I pick blue? (impossible)'. Add 1 blue. Ask 'Now? (likely red; unlikely blue)'. Draw and check by picking twenty times, putting back each time."
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "cards and slips of paper",
+        "a bag, 5 red and 5 blue counters"
+      ],
+      "pages": "The pages on chance words",
+      "book": "The book shows events and asks which chance word fits.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will the sun rise tomorrow? Will you grow wings today? Will it be hot in May where we live?\"",
+          "why": "Your child meets the idea that some things must happen, some cannot and some might.",
+          "next": "Let them answer in their own words."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The four boxes",
+          "mins": 14,
+          "need": "Four cards and ten slips",
+          "why": "Your child sorts events into certain, likely, unlikely and impossible and gives reasons.",
+          "steps": [
+            "Make four cards: certain, likely, unlikely, impossible.",
+            "Write events on slips: The sun will rise, It will rain in monsoon, A cow will fly, You will see a crow today, You will meet an elephant on the way home.",
+            "Your child places each in a box and says why."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is meeting an elephant on the way home likely or unlikely? Does it depend on where you live?\"",
+          "why": "An elephant is likely in some places and unlikely in others. Your child learns that chance depends on the situation.",
+          "next": "Ask for another example that changes with the place.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which chance word fits? Why? Does 'never' mean the same as impossible?\"",
+          "why": "Your child links the chance words to everyday words such as never.",
+          "next": "Praise 'never' for impossible and say they mean the same."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bag of balls",
+          "mins": 6,
+          "need": "A bag, 5 red counters and 1 blue",
+          "why": "Your child sees how chance changes when something is added to the bag.",
+          "steps": [
+            "Put 5 red counters in the bag. Ask if you will pick red (certain) or blue (impossible).",
+            "Add 1 blue. Ask again (likely red, unlikely blue).",
+            "Pick twenty times, putting each back, and check."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Testing chance",
+      "goal": "Toss, spin and count to see what really happens, and play a game with cowrie shells.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Predict",
+          "mins": 5,
+          "do": "Ask 'If I toss a coin 10 times, how many heads will I get?' Write the guess (many say 5). Say 'We will test it.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Toss and tally (Experiment e3)",
+          "mins": 15,
+          "do": "Do Experiment e3: toss a coin 20 times and tally heads and tails; then toss a bottle cap 20 times. Ask 'Are the results the same? Is the cap fair?'",
+          "ref": "e3"
+        },
+        {
+          "kind": "act",
+          "title": "Pachisi and cowries (Activity a3)",
+          "mins": 10,
+          "do": "Do Activity a3: learn about the old Indian game of pachisi, in which cowrie shells were thrown instead of dice, and throw some cowries to see how they land. Ask 'Are all the faces equally likely?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 5,
+          "do": "Start Worksheet 2 (stretch): do the chance questions now. Let your child read each aloud and say the chance word.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "a coin, a bottle cap",
+        "cowrie shells (or tamarind seeds) if you have them",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has questions on chance and patterns.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I toss a coin 10 times, how many heads will I get?\"",
+          "why": "Your child makes a guess and then tests it, so they see what really happens.",
+          "next": "Write the guess; many say 5."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e3",
+          "why": "Your child tosses a coin and a bottle cap and finds that a few tosses do not always match what we expect."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are the coin results and the cap results the same? Is the cap fair?\"",
+          "why": "A bottle cap is shaped unevenly, so it is not a fair chance. Your child learns that counting many tosses is how we find out.",
+          "good": "\"The cap lands one way more often.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child throws cowrie shells as in the old Indian game of pachisi and sees whether all the faces are equally likely."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are all the faces of a cowrie equally likely?\"",
+          "why": "Cowries are not the same on both sides, so some faces come up more often. Your child sees that chance can come from a shape.",
+          "next": "Throw many times and tally.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review patterns and chance, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask rapid questions: 'What is the next number in 5, 10, 15? What is the rule in 20, 18, 16? Name something certain and something impossible. What are the chances of heads with a fair coin?' Accept answers with objects."
+        },
+        {
+          "kind": "ws",
+          "title": "Finish Worksheet 2 and Worksheet 3",
+          "mins": 16,
+          "do": "Finish Worksheet 2 (stretch), then do Worksheet 3 (challenge). Let your child explain every written answer aloud first. For the last questions, say there is no single right answer; the reason is what matters.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 6,
+          "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with sticks or coins.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach a soft toy about patterns and chance. Then ask 'Do patterns in a flower mean someone planned them? Or can a pattern come without a planner?' Listen. Say 'People have given different answers for centuries. Scientists who study plants have found many patterns that come from how the plant grows. It is an open and interesting question.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 211–221",
+        "sticks, coin, soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review questions and puzzles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is next in 5, 10, 15? What is the rule in 20, 18, 16? Name something certain and something impossible.\"",
+          "why": "Your child recalls patterns and chance words quickly.",
+          "next": "Accept answers with objects."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach your soft toy about patterns and chance.\"",
+          "why": "Explaining to someone else shows what your child really understands.",
+          "next": "If an answer is wrong, ask them to show you with sticks or coins."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do patterns in a flower mean someone planned them? Or can a pattern come without a planner?\"",
+          "why": "People have given different answers for centuries. Scientists who study plants have found many patterns that come from how the plant grows. Your child sees an open and interesting question.",
+          "next": "Do not give an answer. Listen and ask why.",
+          "open": true
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Patterns",
+      "day": 4,
+      "sections": [
         [
-         "2, 4, 6, 8",
-         "add 2"
+          "A. Repeating patterns",
+          [
+            {
+              "t": "mcq",
+              "p": "Red, blue, blue, red, blue, blue, red, ... What comes next?",
+              "opts": [
+                "red",
+                "blue"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Clap, stamp, clap, stamp, clap, ... What comes next?",
+              "opts": [
+                "clap",
+                "stamp"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Circle, square, triangle, circle, square, ____",
+              "a": [
+                "triangle"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Big, big, small, big, big, small. How many are in the part that repeats? ____",
+              "a": [
+                "3"
+              ]
+            }
+          ]
         ],
         [
-         "10, 20, 30, 40",
-         "add 10"
-        ],
-        [
-         "20, 18, 16, 14",
-         "take away 2"
-        ],
-        [
-         "1, 2, 4, 8",
-         "double each time"
+          "B. Number and growing patterns",
+          [
+            {
+              "t": "fill",
+              "p": "2, 4, 6, 8, ____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5, 10, 15, 20, ____",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "30, 27, 24, 21, ____",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1, 4, 7, 10, ____",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is the rule for 3, 6, 9, 12?",
+              "opts": [
+                "add 2",
+                "add 3",
+                "add 4",
+                "take away 3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "1 square of sticks uses 4 sticks, 2 squares in a row use 7, 3 use 10. 4 squares use ____ sticks.",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each pattern to its rule.",
+              "pairs": [
+                [
+                  "2, 4, 6, 8",
+                  "add 2"
+                ],
+                [
+                  "10, 20, 30, 40",
+                  "add 10"
+                ],
+                [
+                  "20, 18, 16, 14",
+                  "take away 2"
+                ],
+                [
+                  "1, 2, 4, 8",
+                  "double each time"
+                ]
+              ]
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Patterns and chance",
-   "day": 7,
-   "sections": [
-    [
-     "A. Chance words",
-     [
-      {
-       "t": "sort",
-       "p": "Is each one certain, likely, unlikely or impossible where you live?",
-       "items": [
-        "The sun will rise tomorrow",
-        "It will be hot in May",
-        "You will meet a tiger on your street",
-        "A cow will fly like a bird"
-       ],
-       "cats": [
-        "Certain",
-        "Likely",
-        "Unlikely",
-        "Impossible"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A bag has only red balls. Picking red is:",
-       "opts": [
-        "impossible",
-        "unlikely",
-        "certain",
-        "equal chance"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A bag has only red balls. Picking blue is:",
-       "opts": [
-        "impossible",
-        "unlikely",
-        "likely",
-        "certain"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "A bag has 9 red balls and 1 blue. Picking red is:",
-       "opts": [
-        "likely",
-        "unlikely",
-        "impossible",
-        "equal chance"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "A bag has 9 red balls and 1 blue. Picking blue is:",
-       "opts": [
-        "certain",
-        "likely",
-        "unlikely",
-        "impossible"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A bag has 5 red and 5 blue balls. Which is true?",
-       "opts": [
-        "Red is more likely",
-        "Blue is more likely",
-        "They are equally likely",
-        "Neither can happen"
-       ],
-       "a": 2
-      }
-     ]
-    ],
-    [
-     "B. More patterns",
-     [
-      {
-       "t": "fill",
-       "p": "100, 90, 80, ____",
-       "a": [
-        "70"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "1, 1, 2, 3, 5, 8, ____",
-       "a": [
-        "13"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "5 squares in a row of sticks use ____ sticks.",
-       "a": [
-        "16"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A fair coin has landed heads 5 times in a row. The next toss is:",
-       "opts": [
-        "more likely tails",
-        "equally likely heads or tails",
-        "impossible to be heads"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "You toss a coin 10 times and get 7 heads. Is something wrong with the coin? Why or why not?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Pattern and chance puzzles",
-   "day": 8,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "2, 3, 5, 8, 12, ____ (the difference grows by 1 each time)",
-       "a": [
-        "17"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Start at 4 and add 6 each time. The 5th number is ____.",
-       "a": [
-        "28"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Spot the mistake: 5, 10, 15, 25, 30. Which number should be changed?",
-       "opts": [
-        "10",
-        "15",
-        "25",
-        "30"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A pattern repeats red, green, blue. What colour is the 10th?",
-       "opts": [
-        "red",
-        "green",
-        "blue"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "The same pattern repeats red, green, blue. The 12th colour is ____.",
-       "a": [
-        "blue"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A bag has 3 red and 1 blue ball. Picking blue is:",
-       "opts": [
-        "more likely than red",
-        "less likely than red",
-        "equally likely as red",
-        "impossible"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Thinking",
-     [
-      {
-       "t": "write",
-       "p": "Design a fair game for two players using one coin. Say why it is fair.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "The forecast said rain was very likely, and it did not rain. Was the forecast wrong? Why or why not?",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "A flower has 5 petals, as many flowers do. Does the flower know the pattern, or did someone plan it, or neither? Give a reason for your view.",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Find the part that repeats",
-   "day": 2,
-   "question": "Can we find the repeating part of a pattern and use it to say what comes next?",
-   "need": [
-    "coloured beads or paper flowers",
-    "string",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make a garland of 12 beads using this pattern: red, yellow, yellow, red, yellow, yellow.",
-    "Draw a line around the part that repeats.",
-    "Count how many are in the part that repeats.",
-    "Without counting, say the colour of the 9th and 10th bead.",
-    "Make another garland with a different repeat of 4 beads."
-   ],
-   "predict": "Ask: 'What colour will the 9th bead be?' Write the guess.",
-   "observe": "The part that repeats is red, yellow, yellow (3 beads). The 9th is yellow, since 9 is a multiple of 3 and the repeat ends in yellow. The 10th is red.",
-   "why": "A repeating pattern is a short part (the core) repeated. If a number is a multiple of the core's length, the bead is the last of the core. This is a first idea of how patterns can be predicted.",
-   "safety": "",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Sticks and squares",
-   "day": 4,
-   "question": "How many sticks do we need for a row of squares?",
-   "need": [
-    "30 ice-cream sticks or lolly sticks",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make one square from 4 sticks. Write 1 square, 4 sticks.",
-    "Add a second square beside it, sharing a side. Count the sticks and write them.",
-    "Do the same for 3, 4 and 5 squares.",
-    "Look at the list of numbers: what do you notice? What is the rule?",
-    "Use the rule to say how many sticks for 10 squares, then check by building if you have enough."
-   ],
-   "predict": "Ask: 'Will 2 squares need 8 sticks? How many do you think?' Write the guess.",
-   "observe": "The sticks are 4, 7, 10, 13, 16. Each new square adds 3 sticks. 10 squares need 31 sticks.",
-   "why": "Each new square shares one side with the last, so only 3 new sticks are needed. The rule is: 3 sticks for each square, plus 1 extra. This is a growing pattern, and the rule helps us find any term without building all the squares.",
-   "safety": "",
-   "time": "20 minutes"
-  },
-  {
-   "id": "e3",
-   "title": "Toss and tally",
-   "day": 7,
-   "question": "Do all things we toss land the same way equally often?",
-   "need": [
-    "a coin",
-    "a bottle cap",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Draw a tally table for the coin: heads and tails.",
-    "Toss the coin 20 times and make a tally mark each time.",
-    "Now do the same with the bottle cap: write 'top' and 'bottom'.",
-    "Count the totals and compare.",
-    "Repeat the coin and the cap and see whether the totals change."
-   ],
-   "predict": "Ask: 'How many heads will we get in 20? Is the bottle cap fair?' Write the guesses.",
-   "observe": "The coin gives about 10 heads, but it is rarely exactly 10 and changes each time you do 20 tosses. The cap often lands on one side more often.",
-   "why": "Chance does not give exact answers in a few tries. A fair coin has equal chances, but small counts wander. A bottle cap is shaped unevenly, so it is not a fair chance. Counting many tosses is how we find out.",
-   "safety": "",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: a kolam border",
-   "day": 1,
-   "mins": 15,
-   "need": [
-    "squared paper",
-    "pencil and colours"
-   ],
-   "steps": [
-    "Draw a row of dots, 5 across and 3 rows down.",
-    "Join dots with curves or lines to make a shape that repeats.",
-    "Repeat the shape across to make a border.",
-    "Mark the part that repeats and count how many times it repeats.",
-    "Ask: which part would you change to make a new pattern?"
-   ],
-   "outcome": "A kolam border with a repeating part, drawn by your child, and a feel that patterns are made from repeats."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: petals and spirals",
-   "day": 5,
-   "mins": 15,
-   "need": [
-    "flowers, leaves or pictures of them",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Count the petals of three flowers and write the numbers.",
-    "Look at the leaves on a stem: do they go round in a spiral? Mark each leaf with a dot.",
-    "Look at a sunflower or a pine cone picture. Count the spirals going one way and the other.",
-    "Learn that the numbers 3, 5, 8 and 13 turn up often in plants, but not always.",
-    "Ask: what would you need to see to decide if plants 'know' the pattern?"
-   ],
-   "outcome": "A page of counted petals and spirals, and the honest idea that many but not all plants follow these numbers."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: pachisi and cowries",
-   "day": 7,
-   "mins": 10,
-   "need": [
-    "cowrie shells or tamarind seeds",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Learn that pachisi is an old game from India played on a cross-shaped board, in which players throw cowrie shells and move pieces by how many land with their openings up.",
-    "Throw 6 cowries (or seeds) 10 times and tally how many land with the opening up.",
-    "Write the counts for each throw.",
-    "Ask: is it equally likely for a shell to land open side up or down?",
-    "Ask: how could a game stay fair if the shells are uneven?"
-   ],
-   "outcome": "A tally of real throws and the idea that shapes decide chances."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Indian scholars of poetry: Virahanka (about 700) and Hemachandra (1089 to 1172)",
-   "idea": "Scholars of Sanskrit and Prakrit poetry counted how many ways short and long beats can fill a line. They found that the counts grew as 1, 2, 3, 5, 8, 13 and that each is the sum of the two before. Virahanka wrote about it around 700 CE (dates are not certain), and Hemachandra explained it clearly in the 12th century.",
-   "then": "In Europe the sequence is named after Fibonacci (Leonardo of Pisa), who wrote about rabbits in 1202. For a long time the Indian scholars' earlier work was not well known outside India.",
-   "now": "Historians now credit the Indian poets with finding the sequence centuries earlier. It is still called the Fibonacci sequence, which shows how names can hide who first did the work.",
-   "status": "accepted",
-   "ask": "Why do you think poetry led to a number pattern? Who should the sequence be named after, and why?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "What is a repeating pattern? How do you find the part that repeats?",
-   "a": "A pattern that repeats a short part; find the shortest part that makes the whole pattern when repeated."
-  },
-  {
-   "q": "What is the rule for 5, 10, 15, 20?",
-   "a": "Add 5 each time."
-  },
-  {
-   "q": "A row of 3 squares uses 10 sticks and 4 squares use 13. How many for 5 squares?",
-   "a": "16, because each new square adds 3."
-  },
-  {
-   "q": "Name something that is certain and something that is impossible.",
-   "a": "For example the sun rising is certain; a cow flying is impossible."
-  },
-  {
-   "q": "A bag has 9 red and 1 blue ball. What is likely?",
-   "a": "Picking red is likely and picking blue is unlikely."
-  },
-  {
-   "q": "After 5 heads in a row with a fair coin, what is the next toss?",
-   "a": "Equally likely heads or tails."
-  },
-  {
-   "q": "Who found the 1, 2, 3, 5, 8 pattern before Fibonacci?",
-   "a": "Indian scholars of poetry such as Virahanka and Hemachandra."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Patterns and chance",
+      "day": 7,
+      "sections": [
+        [
+          "A. Chance words",
+          [
+            {
+              "t": "sort",
+              "p": "Is each one certain, likely, unlikely or impossible where you live?",
+              "items": [
+                "The sun will rise tomorrow",
+                "It will be hot in May",
+                "You will meet a tiger on your street",
+                "A cow will fly like a bird"
+              ],
+              "cats": [
+                "Certain",
+                "Likely",
+                "Unlikely",
+                "Impossible"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A bag has only red balls. Picking red is:",
+              "opts": [
+                "impossible",
+                "unlikely",
+                "certain",
+                "equal chance"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A bag has only red balls. Picking blue is:",
+              "opts": [
+                "impossible",
+                "unlikely",
+                "likely",
+                "certain"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A bag has 9 red balls and 1 blue. Picking red is:",
+              "opts": [
+                "likely",
+                "unlikely",
+                "impossible",
+                "equal chance"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A bag has 9 red balls and 1 blue. Picking blue is:",
+              "opts": [
+                "certain",
+                "likely",
+                "unlikely",
+                "impossible"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A bag has 5 red and 5 blue balls. Which is true?",
+              "opts": [
+                "Red is more likely",
+                "Blue is more likely",
+                "They are equally likely",
+                "Neither can happen"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. More patterns",
+          [
+            {
+              "t": "fill",
+              "p": "100, 90, 80, ____",
+              "a": [
+                "70"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1, 1, 2, 3, 5, 8, ____",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5 squares in a row of sticks use ____ sticks.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A fair coin has landed heads 5 times in a row. The next toss is:",
+              "opts": [
+                "more likely tails",
+                "equally likely heads or tails",
+                "impossible to be heads"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "You toss a coin 10 times and get 7 heads. Is something wrong with the coin? Why or why not?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Pattern and chance puzzles",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "2, 3, 5, 8, 12, ____ (the difference grows by 1 each time)",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Start at 4 and add 6 each time. The 5th number is ____.",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Spot the mistake: 5, 10, 15, 25, 30. Which number should be changed?",
+              "opts": [
+                "10",
+                "15",
+                "25",
+                "30"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A pattern repeats red, green, blue. What colour is the 10th?",
+              "opts": [
+                "red",
+                "green",
+                "blue"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The same pattern repeats red, green, blue. The 12th colour is ____.",
+              "a": [
+                "blue"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A bag has 3 red and 1 blue ball. Picking blue is:",
+              "opts": [
+                "more likely than red",
+                "less likely than red",
+                "equally likely as red",
+                "impossible"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Thinking",
+          [
+            {
+              "t": "write",
+              "p": "Design a fair game for two players using one coin. Say why it is fair.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "The forecast said rain was very likely, and it did not rain. Was the forecast wrong? Why or why not?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A flower has 5 petals, as many flowers do. Does the flower know the pattern, or did someone plan it, or neither? Give a reason for your view.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Find the part that repeats",
+      "day": 2,
+      "question": "Can we find the repeating part of a pattern and use it to say what comes next?",
+      "need": [
+        "coloured beads or paper flowers",
+        "string",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a garland of 12 beads using this pattern: red, yellow, yellow, red, yellow, yellow.",
+        "Draw a line around the part that repeats.",
+        "Count how many are in the part that repeats.",
+        "Without counting, say the colour of the 9th and 10th bead.",
+        "Make another garland with a different repeat of 4 beads."
+      ],
+      "predict": "Ask: 'What colour will the 9th bead be?' Write the guess.",
+      "observe": "The part that repeats is red, yellow, yellow (3 beads). The 9th is yellow, since 9 is a multiple of 3 and the repeat ends in yellow. The 10th is red.",
+      "why": "A repeating pattern is a short part (the core) repeated. If a number is a multiple of the core's length, the bead is the last of the core. This is a first idea of how patterns can be predicted.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Sticks and squares",
+      "day": 4,
+      "question": "How many sticks do we need for a row of squares?",
+      "need": [
+        "30 ice-cream sticks or lolly sticks",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make one square from 4 sticks. Write 1 square, 4 sticks.",
+        "Add a second square beside it, sharing a side. Count the sticks and write them.",
+        "Do the same for 3, 4 and 5 squares.",
+        "Look at the list of numbers: what do you notice? What is the rule?",
+        "Use the rule to say how many sticks for 10 squares, then check by building if you have enough."
+      ],
+      "predict": "Ask: 'Will 2 squares need 8 sticks? How many do you think?' Write the guess.",
+      "observe": "The sticks are 4, 7, 10, 13, 16. Each new square adds 3 sticks. 10 squares need 31 sticks.",
+      "why": "Each new square shares one side with the last, so only 3 new sticks are needed. The rule is: 3 sticks for each square, plus 1 extra. This is a growing pattern, and the rule helps us find any term without building all the squares.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "Toss and tally",
+      "day": 7,
+      "question": "Do all things we toss land the same way equally often?",
+      "need": [
+        "a coin",
+        "a bottle cap",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Draw a tally table for the coin: heads and tails.",
+        "Toss the coin 20 times and make a tally mark each time.",
+        "Now do the same with the bottle cap: write 'top' and 'bottom'.",
+        "Count the totals and compare.",
+        "Repeat the coin and the cap and see whether the totals change."
+      ],
+      "predict": "Ask: 'How many heads will we get in 20? Is the bottle cap fair?' Write the guesses.",
+      "observe": "The coin gives about 10 heads, but it is rarely exactly 10 and changes each time you do 20 tosses. The cap often lands on one side more often.",
+      "why": "Chance does not give exact answers in a few tries. A fair coin has equal chances, but small counts wander. A bottle cap is shaped unevenly, so it is not a fair chance. Counting many tosses is how we find out.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: a kolam border",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "squared paper",
+        "pencil and colours"
+      ],
+      "steps": [
+        "Draw a row of dots, 5 across and 3 rows down.",
+        "Join dots with curves or lines to make a shape that repeats.",
+        "Repeat the shape across to make a border.",
+        "Mark the part that repeats and count how many times it repeats.",
+        "Ask: which part would you change to make a new pattern?"
+      ],
+      "outcome": "A kolam border with a repeating part, drawn by your child, and a feel that patterns are made from repeats."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: petals and spirals",
+      "day": 5,
+      "mins": 15,
+      "need": [
+        "flowers, leaves or pictures of them",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count the petals of three flowers and write the numbers.",
+        "Look at the leaves on a stem: do they go round in a spiral? Mark each leaf with a dot.",
+        "Look at a sunflower or a pine cone picture. Count the spirals going one way and the other.",
+        "Learn that the numbers 3, 5, 8 and 13 turn up often in plants, but not always.",
+        "Ask: what would you need to see to decide if plants 'know' the pattern?"
+      ],
+      "outcome": "A page of counted petals and spirals, and the honest idea that many but not all plants follow these numbers."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: pachisi and cowries",
+      "day": 7,
+      "mins": 10,
+      "need": [
+        "cowrie shells or tamarind seeds",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Learn that pachisi is an old game from India played on a cross-shaped board, in which players throw cowrie shells and move pieces by how many land with their openings up.",
+        "Throw 6 cowries (or seeds) 10 times and tally how many land with the opening up.",
+        "Write the counts for each throw.",
+        "Ask: is it equally likely for a shell to land open side up or down?",
+        "Ask: how could a game stay fair if the shells are uneven?"
+      ],
+      "outcome": "A tally of real throws and the idea that shapes decide chances."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian scholars of poetry: Virahanka (about 700) and Hemachandra (1089 to 1172)",
+      "idea": "Scholars of Sanskrit and Prakrit poetry counted how many ways short and long beats can fill a line. They found that the counts grew as 1, 2, 3, 5, 8, 13 and that each is the sum of the two before. Virahanka wrote about it around 700 CE (dates are not certain), and Hemachandra explained it clearly in the 12th century.",
+      "then": "In Europe the sequence is named after Fibonacci (Leonardo of Pisa), who wrote about rabbits in 1202. For a long time the Indian scholars' earlier work was not well known outside India.",
+      "now": "Historians now credit the Indian poets with finding the sequence centuries earlier. It is still called the Fibonacci sequence, which shows how names can hide who first did the work.",
+      "status": "accepted",
+      "ask": "Why do you think poetry led to a number pattern? Who should the sequence be named after, and why?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a repeating pattern? How do you find the part that repeats?",
+      "a": "A pattern that repeats a short part; find the shortest part that makes the whole pattern when repeated."
+    },
+    {
+      "q": "What is the rule for 5, 10, 15, 20?",
+      "a": "Add 5 each time."
+    },
+    {
+      "q": "A row of 3 squares uses 10 sticks and 4 squares use 13. How many for 5 squares?",
+      "a": "16, because each new square adds 3."
+    },
+    {
+      "q": "Name something that is certain and something that is impossible.",
+      "a": "For example the sun rising is certain; a cow flying is impossible."
+    },
+    {
+      "q": "A bag has 9 red and 1 blue ball. What is likely?",
+      "a": "Picking red is likely and picking blue is unlikely."
+    },
+    {
+      "q": "After 5 heads in a row with a fair coin, what is the next toss?",
+      "a": "Equally likely heads or tails."
+    },
+    {
+      "q": "Who found the 1, 2, 3, 5, 8 pattern before Fibonacci?",
+      "a": "Indian scholars of poetry such as Virahanka and Hemachandra."
+    }
+  ]
 }

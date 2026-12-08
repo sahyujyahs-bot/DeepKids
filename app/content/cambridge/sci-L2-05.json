@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Light",
   "source": "Cambridge Primary Science Learner's Book 2 (2nd edition), Unit 5 'Light' (pages 123–145)",
-  "summary": "Your child learns that light sources make light, while other things like the Moon, mirrors and foil only reflect it, and that without light it is dark and we cannot see. They test which torch is brightest, explore darkness with a dark box, and track how the Sun appears to move across the sky during the day, drawing diagrams and finding patterns. Along the way they meet scientists from India, the Islamic world and Europe who worked out what light is and why the Sun seems to move.",
+  "summary": "The book teaches that a light source makes its own light, while the Moon, mirrors and foil only reflect it, and that we cannot see without light. Children sort objects, test which torch is brightest by counting sheets of paper, use a dark box, and track how the Sun seems to move across the sky with a drawing. They also meet Ibn al-Haytham, Aryabhata and Isaac Newton.",
   "goals": [
     "By the end your child can name light sources (the Sun, flames, electric lights, screens), say which are powered by electricity, and explain that the Moon, mirrors and shiny things reflect light but do not make it.",
     "By the end your child can sort objects into 'light source' and 'not a light source' and record observations in a table.",
@@ -16,18 +16,54 @@
     "By the end your child can always remember the safety rule: never look straight at the Sun or very bright lights."
   ],
   "words": [
-    ["light source", "something that makes its own light, like the Sun, a flame, a bulb or a screen"],
-    ["shine", "to give out light onto things"],
-    ["reflect", "to bounce light back; mirrors, foil and the Moon reflect light but do not make it"],
-    ["bright", "giving out or reflecting a lot of light"],
-    ["Moon", "the ball of rock that goes round the Earth; it shines only because it reflects sunlight"],
-    ["flashlight (torch)", "a small electric light you can carry, powered by batteries"],
-    ["dark", "when there is little or no light"],
-    ["night time", "when our side of the Earth faces away from the Sun, so we get no sunlight"],
-    ["star", "a huge, very hot ball of glowing gas; the Sun is our nearest star"],
-    ["daylight", "the hours when the Sun gives us light"],
-    ["position", "where something is, such as low in the sky or high in the sky"],
-    ["sundial", "a tool that tells the time from the shadow made by the Sun"]
+    [
+      "light source",
+      "something that makes its own light, like the Sun, a flame, a bulb or a screen"
+    ],
+    [
+      "shine",
+      "to give out light onto things"
+    ],
+    [
+      "reflect",
+      "to bounce light back; mirrors, foil and the Moon reflect light but do not make it"
+    ],
+    [
+      "bright",
+      "giving out or reflecting a lot of light"
+    ],
+    [
+      "Moon",
+      "the ball of rock that goes round the Earth; it shines only because it reflects sunlight"
+    ],
+    [
+      "flashlight (torch)",
+      "a small electric light you can carry, powered by batteries"
+    ],
+    [
+      "dark",
+      "when there is little or no light"
+    ],
+    [
+      "night time",
+      "when our side of the Earth faces away from the Sun, so we get no sunlight"
+    ],
+    [
+      "star",
+      "a huge, very hot ball of glowing gas; the Sun is our nearest star"
+    ],
+    [
+      "daylight",
+      "the hours when the Sun gives us light"
+    ],
+    [
+      "position",
+      "where something is, such as low in the sky or high in the sky"
+    ],
+    [
+      "sundial",
+      "a tool that tells the time from the shadow made by the Sun"
+    ]
   ],
   "day_mins": 35,
   "days": [
@@ -61,8 +97,61 @@
           "do": "Ask: 'Is the Sun a light source? How do you know?' (Yes, it makes its own light; everything is bright in the day even when no lights are on.) 'Where does a solar lamp's light come from at night?' (Its battery was charged by sunlight in the day, then it turns that into light.) Remind them again: 'We never look straight at the Sun, not even with sunglasses.'"
         }
       ],
-      "need": ["Learner's Book pages 123–124", "a notebook and pencil", "a torch"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 123–124",
+        "a notebook and pencil",
+        "a torch"
+      ],
+      "prep": [],
+      "pages": "Pages 123–124",
+      "book": "Introduces light sources, the Sun as our main one, and the rule never to look at the Sun.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of Diwali or a wedding night. What things made light?\"",
+          "why": "Your child learns that light comes from many different things: diyas, fairy lights, sparklers, fireworks and street lights.",
+          "good": "Names several, such as diyas, lights, fireworks.",
+          "next": "Ask which of them is still there in the day."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you see a book in a totally dark room? Why not?\"",
+          "why": "Your child understands that we see things only when light shines on them.",
+          "good": "\"No, because no light is shining on it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Light source hunt at home",
+          "mins": 15,
+          "need": "A notebook and pencil",
+          "why": "Your child practises spotting things that make their own light and sorting them into electric and flame.",
+          "steps": [
+            "Walk round the home with your child.",
+            "In each room, find things that make their own light: tube light, TV, phone, Wi-Fi light, gas flame, diya, torch, fridge light.",
+            "Draw each one and write 'electric' or 'flame'.",
+            "Ask: \"Which gives the most light? Which gives the least?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the Sun a light source? How do you know?\"",
+          "why": "Your child learns that the Sun makes its own light, which is why everything is bright in the day even with no lights on.",
+          "good": "\"Yes, it makes its own light.\"",
+          "next": "Ask where a solar lamp gets its light at night. The answer is that sunlight charged it in the day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why must we never look straight at the Sun, even with sunglasses?\"",
+          "why": "The Sun's light is so strong that it can permanently damage the back of the eye, even when it does not hurt at once. Your child learns a safety rule and the reason for it.",
+          "good": "\"It can hurt my eyes for good.\"",
+          "next": "Ask how we can tell where the Sun is without looking: by shadows, by warmth on one side of the face."
+        }
+      ]
     },
     {
       "n": 2,
@@ -96,8 +185,63 @@
           "ref": "a1"
         }
       ],
-      "need": ["Learner's Book pages 124–126", "a steel plate, a small mirror, foil, a reflective strip", "a torch", "a room you can darken", "paper and pencils"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 124–126",
+        "a steel plate, a small mirror, foil, a reflective strip",
+        "a torch",
+        "a room you can darken",
+        "paper and pencils"
+      ],
+      "prep": [],
+      "pages": "Pages 124–126",
+      "book": "Explains that some things reflect light without making it, including the Moon, and sorts light sources from non-sources.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dark room test: source or reflector?",
+          "mins": 10,
+          "need": "A steel plate, mirror, foil, a reflective strip and a torch",
+          "why": "Your child sees for themselves that shiny things only look bright when light is shone on them, while a torch makes its own light.",
+          "steps": [
+            "Make a room dark by closing curtains and switching off lights.",
+            "Ask: \"Can you see the steel plate shining now?\"",
+            "Switch on the torch and point it at each object. They suddenly look bright.",
+            "Ask: \"Does the plate make its own light?\" (No, it reflects the torch's light.)",
+            "Switch the torch off and on, looking at the bulb but not straight into it. The torch makes light by itself."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child practises telling a light source from something that only reflects light, using foil, a screen, a candle and a mirror."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do the foil and the mirror look so bright in the photos?\"",
+          "why": "Your child explains that shiny things reflect light from a source and do not make light themselves.",
+          "good": "\"They bounce light back.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If our eyes sent out invisible rays to touch things, could we see in a totally dark room?\"",
+          "when": "Tell the story first: some Greek thinkers, including Euclid and Ptolemy, taught that our eyes send out rays. About a thousand years ago Ibn al-Haytham, working in Cairo, argued the opposite: light bounces off objects and travels into our eyes.",
+          "why": "Your child sees how a scientist tested an old idea with dark rooms and careful observation. If eyes sent out rays we could see in the dark, and we cannot, so Ibn al-Haytham's idea fits better.",
+          "good": "\"We would see in the dark, but we can't, so the rays idea is wrong.\"",
+          "next": "Ask: \"Why does a very bright light hurt our eyes?\" Too much light is going in."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did our dark box test show? Which idea about seeing does it support?\"",
+          "why": "Your child links their own test to the old argument about how we see, and learns that experiments can settle a question.",
+          "open": true,
+          "next": "Come back to this after the dark box activity in Part 6."
+        }
+      ]
     },
     {
       "n": 3,
@@ -124,8 +268,59 @@
           "do": "Do the 'How am I doing?' task on page 129. Your child folds a paper in half. On one side they draw a light source not powered by electricity (a diya, a candle, a campfire, a lantern, the Sun, a firefly). On the other side they draw one that is powered by electricity (a bulb, a torch, a TV, a traffic light). You do the same. Then each of you shows one picture and the other says: 'Is it powered by electricity or not?' Read the green box on page 129: 'When you record your results, how does this help you learn?' (We can look back at them, compare, and spot patterns.)"
         }
       ],
-      "need": ["Learner's Book pages 127 and 129", "paper for a table", "a diya and matches (adult only), a phone torch"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 127 and 129",
+        "paper for a table",
+        "a diya and matches (adult only), a phone torch"
+      ],
+      "prep": [],
+      "pages": "Pages 127–129",
+      "book": "Records light sources in a table, finds which are powered by electricity, and compares brightness.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child practises recording what they find in a table and sorting objects at home into light sources and not."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is brightest: a candle, a set of small lights or a big bulb? Which is least bright?\"",
+          "why": "Your child compares how bright different light sources are and puts them in order.",
+          "good": "The bulb is brightest and the candle least.",
+          "next": "In the evening with lights off, put a diya, a phone torch and a tube light in order from least to brightest."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Electric or not?",
+          "mins": 13,
+          "need": "Paper and pencils",
+          "why": "Your child practises telling light sources powered by electricity from those that are not.",
+          "steps": [
+            "Fold a paper in half.",
+            "On one side draw a light source not powered by electricity: a diya, candle, lantern, the Sun or a firefly.",
+            "On the other side draw one that is powered by electricity: a bulb, torch, TV or traffic light.",
+            "You do the same. Show one picture each and ask: \"Is it powered by electricity or not?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A firefly makes light and so does a diya. How is a firefly's light different from a bulb's?\"",
+          "why": "Your child learns that living beings can make their own light too, with no electricity and no flame. Fireflies are real light sources.",
+          "good": "\"A firefly makes light in its own body.\"",
+          "next": "Do not worry about the how. Just notice that light sources come in many kinds."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you write down what you find, how does it help you learn?\"",
+          "why": "Your child learns that a record lets us look back, compare, and spot patterns.",
+          "good": "\"I can look back and compare.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -152,8 +347,61 @@
           "do": "Read the 'Look what I can do!' list on page 129 and tick each item: talk about light sources including the Sun, record observations on a table, sort objects into groups, find light sources powered by electricity. Ask your child for one example of each."
         }
       ],
-      "need": ["Learner's Book pages 128–129", "3 different torches (or a phone torch)", "15–20 sheets of plain A4 paper", "a dim room"],
-      "prep": [{"task": "Check that the torches have working batteries", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 128–129",
+        "3 different torches (or a phone torch)",
+        "15–20 sheets of plain A4 paper",
+        "a dim room"
+      ],
+      "prep": [
+        {
+          "task": "Check that the torches have working batteries",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 128–129",
+      "book": "Tests which torch is brightest by counting sheets of paper.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns to run a fair test, keeping the paper and distance the same, and to explain what the count means."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which torch was the brightest? How do you know?\"",
+          "why": "Your child reads their result: the torch that needed the most sheets before no light came through is brightest.",
+          "good": "\"The one that needed the most sheets.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are some torches brighter than others?\"",
+          "why": "Your child thinks about what makes a light stronger: a bigger or more powerful bulb, fresh batteries, and a shiny reflector.",
+          "good": "Bigger bulb, stronger batteries, shiny reflector.",
+          "next": "Carefully open the front of a torch and show the shiny curved reflector. Ask why it is shiny."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did we use the same paper and the same distance for every torch?\"",
+          "why": "Your child learns what a fair test is: change only one thing, so the result means something.",
+          "good": "\"So the only difference is the torch.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach someone your test",
+          "mins": 5,
+          "why": "Your child explains what they did to another family member, which shows how well they understood it.",
+          "steps": [
+            "Your child shows another family member the torches and the paper.",
+            "They explain what they did and what they found."
+          ]
+        }
+      ]
     },
     {
       "n": 5,
@@ -186,8 +434,44 @@
           "do": "Ask: 'Hafeez said I can see in the dark. Could he see if there was no light at all?' (No.) 'Can cats or owls see in total darkness?' (No: they can see in very dim light much better than we can, but they also need some light.) Explain: 'Nobody, not people or animals, can see with no light at all.'"
         }
       ],
-      "need": ["Learner's Book pages 130–132", "paper and pencils", "access to cupboards, an almirah, a bathroom"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 130–132",
+        "paper and pencils",
+        "access to cupboards, an almirah, a bathroom"
+      ],
+      "prep": [],
+      "pages": "Pages 130–132",
+      "book": "Shows that with no light it is dark and we cannot see, and looks for dark places.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the darkest place you have ever been? What was it like?\"",
+          "why": "Your child links darkness to their own life and finds words to describe it.",
+          "next": "Ask them to write three words about it, like 'black, quiet, scary'."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Hafeez said 'I can see in the dark!' Could he see if there was no light at all?\"",
+          "why": "Your child learns that we always need some light to see, even if only a little through a gap in the curtains.",
+          "good": "\"No. There was a little light from the street light or Moon.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child practises comparing places by how dark they are, and explains why a closed almirah is darkest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can cats or owls see in total darkness?\"",
+          "why": "Many animals see in much dimmer light than we do, but nobody, human or animal, can see with no light at all. Your child learns that animals have their own ways of living with the dark.",
+          "good": "\"They see better in dim light but they still need some.\"",
+          "next": "Mention the Borra Caves in Andhra Pradesh, where lights are put in so visitors can see."
+        }
+      ]
     },
     {
       "n": 6,
@@ -221,8 +505,58 @@
           "do": "Your child makes a safety tag for their school bag: cut a card shape, cover it with silver foil or a piece of reflective tape, punch a hole and tie a string. Test it in a dark room with a torch from across the room. Ask: 'Is the tag a light source?' (No, it only reflects the torch light.)"
         }
       ],
-      "need": ["Learner's Book pages 133–134", "a shoebox with a lid", "scissors and tape (adult helps)", "dark and light coloured small objects", "card, foil or reflective tape, string", "a torch"],
-      "prep": [{"task": "Find a shoebox with a lid and small objects in black, white and bright colours", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 133–134",
+        "a shoebox with a lid",
+        "scissors and tape (adult helps)",
+        "dark and light coloured small objects",
+        "card, foil or reflective tape, string",
+        "a torch"
+      ],
+      "prep": [
+        {
+          "task": "Find a shoebox with a lid and small objects in black, white and bright colours",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 133–134",
+      "book": "Uses a dark box and learns how people who work in the dark stay safe.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child builds the dark box they will use for the test, making sure no light leaks in."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests with dark and light things in the box and finds which is easier to see in little light."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who in our town works at night or in the dark? How do they stay safe?\"",
+          "why": "Your child thinks about the people whose work we depend on: traffic police, night nurses, watchmen, railway workers, sanitation workers and truck drivers.",
+          "good": "Names several, and mentions lights or reflective clothes.",
+          "next": "Shine a torch on a reflective strip on a school bag in a dim room to see it glow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Reflective safety tag",
+          "mins": 7,
+          "need": "Card, silver foil or reflective tape, string",
+          "why": "Your child makes something useful and sees that it reflects light and does not make it.",
+          "steps": [
+            "Cut a card shape and cover it with foil or reflective tape.",
+            "Punch a hole and tie a string.",
+            "Test it in a dark room with a torch from across the room.",
+            "Ask: \"Is the tag a light source?\" (No, it only reflects.)"
+          ]
+        }
+      ]
     },
     {
       "n": 7,
@@ -249,8 +583,52 @@
           "do": "Do the 'How am I doing?' on page 136: 'During the daytime, where would you find a dark place? Put one finger up for every place you can say.' (inside a cupboard, under the bed, a cave, deep in a forest, inside a closed box, under a thick blanket.) Read the green box: 'When you learn science at school, do you think about it after school?' Ask where they noticed light or darkness this week outside lessons. Tick the 'Look what I can do!' list on page 136."
         }
       ],
-      "need": ["Learner's Book pages 134–136", "the dark box from Day 6", "5 small objects of different colours", "paper for a table"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 134–136",
+        "the dark box from Day 6",
+        "5 small objects of different colours",
+        "paper for a table"
+      ],
+      "prep": [],
+      "pages": "Pages 134–136",
+      "book": "Finds the pattern between how much light there is and how easily we see colours.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which colours are easier to see in dim light? Why?\"",
+          "why": "Your child explains that light colours reflect more of the light that comes in, so more light reaches our eyes.",
+          "good": "\"White and yellow, because they bounce back more light.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Were your predictions right? Is there a pattern in the results?\"",
+          "why": "Your child learns to look for a pattern: the more light, the easier it is to see, and light colours show up best in dim light.",
+          "good": "\"The more light we let in, the easier everything was to see.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What colour should a school raincoat or a traffic police jacket be?\"",
+          "why": "Your child uses what they found to decide something real: bright or light colours with reflective strips are seen more easily.",
+          "good": "\"Bright colours, with shiny strips.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In the daytime, where can you find a dark place? Put up a finger for each one.\"",
+          "why": "Your child understands that darkness is about missing light, not about night.",
+          "good": "Inside a cupboard, under a blanket, in a cave, deep in a forest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where did you notice light or darkness this week outside lessons?\"",
+          "why": "Your child begins to see that science is something we notice all the time, at home and outdoors, and not only in school.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -284,8 +662,65 @@
           "do": "Read the red line on page 139 together: 'Never look at the Sun, it will damage your eyes.' Ask: 'How can we find where the Sun is without looking at it?' (Look at shadows; feel which side of your face is warm; look at which side of the building is bright.) Tell them that the Sun's light is so strong that looking at it can permanently damage the back of the eye, even if it doesn't hurt at once."
         }
       ],
-      "need": ["Learner's Book pages 137–139", "a pencil or straight stick and a lump of clay", "a big sheet of paper and 4 stones", "a clock or phone", "a torch and a ball", "a swivel chair (optional)"],
-      "prep": [{"task": "Pick a sunny spot that gets sun from morning to afternoon, and check the weather forecast for a clear day", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 137–139",
+        "a pencil or straight stick and a lump of clay",
+        "a big sheet of paper and 4 stones",
+        "a clock or phone",
+        "a torch and a ball",
+        "a swivel chair (optional)"
+      ],
+      "prep": [
+        {
+          "task": "Pick a sunny spot that gets sun from morning to afternoon, and check the weather forecast for a clear day",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 137–139",
+      "book": "Shows that the Sun, our nearest star, seems to move, and starts tracking its shadow.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"It is the end of the day. What will the sky look like in an hour?\"",
+          "why": "Your child predicts what happens as the Sun goes down, using what they have seen themselves.",
+          "good": "Dark, lights on, maybe the Moon and stars."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child records where a shadow falls through the day and sees that it shortens towards midday."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Aryabhata: does the Sun move, or the Earth?",
+          "mins": 10,
+          "need": "A spinning chair, a ball, a torch",
+          "why": "About 1,500 years ago the Indian astronomer Aryabhata wrote that the Earth spins and the stars only seem to move, like trees seeming to go backwards when we ride in a boat. Your child feels this idea in their own body.",
+          "steps": [
+            "Your child sits on a spinning chair, or turns slowly on the spot, holding a ball out in front.",
+            "You hold a torch still as the 'Sun'.",
+            "Ask: \"Did the torch move? Why did it seem to go past you?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We can't feel the Earth spinning. Have you been on a train where you couldn't tell if your train or the one next to it was moving? What clue would tell you?\"",
+          "why": "Your child sees why Aryabhata's idea was hard to prove: movement can be hard to feel. They practise looking for clues.",
+          "open": true,
+          "next": "Do not give the answer. Let them guess clues such as the ground, the bumps, or the view out of the far window."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we find where the Sun is without looking at it?\"",
+          "why": "Your child learns safe ways to track the Sun: shadows, warmth on one side of the face, or which wall is bright.",
+          "good": "\"Look at my shadow.\""
+        }
+      ]
     },
     {
       "n": 9,
@@ -319,8 +754,53 @@
           "do": "Show your child a picture of the Samrat Yantra at Jantar Mantar in Jaipur, a giant sundial built in the early 1700s by Maharaja Sawai Jai Singh II. Explain: the shadow of its huge triangular wall moves across a curved scale as the Sun appears to move, and people could read the time from it. Ask: 'Why did people make sundials before clocks?' (The Sun's apparent movement is regular, so its shadow can tell the time.)"
         }
       ],
-      "need": ["Learner's Book pages 139–140", "paper and a yellow crayon", "a clock or phone", "the e3 shadow stick paper", "a picture of Jantar Mantar (book or internet)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 139–140",
+        "paper and a yellow crayon",
+        "a clock or phone",
+        "the e3 shadow stick paper",
+        "a picture of Jantar Mantar (book or internet)"
+      ],
+      "prep": [],
+      "pages": "Pages 139–140",
+      "book": "Reads the Sun's-path diagram and has the child observe and draw the Sun's position at different times.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where would the Sun appear at 3 o'clock in the afternoon? When is it highest?\"",
+          "why": "Your child reads a diagram and works out the pattern: low in the morning, highest at midday, low in the evening.",
+          "good": "\"Between the 2 o'clock and 4 o'clock places. Highest at midday.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child observes the Sun's position at several times and draws a labelled diagram of what they find."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When was the shadow shortest? Why?\"",
+          "why": "Your child links the shadow paper to the Sun diagram: the shadow is shortest when the Sun is highest, around midday.",
+          "good": "\"At midday, when the Sun was highest.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What does our diagram show that a photo of the sky would not?\"",
+          "why": "Your child learns why scientists draw diagrams: they carry extra information such as times and arrows.",
+          "good": "\"The times and arrows.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did people make sundials before clocks?\"",
+          "when": "Show a picture of the Samrat Yantra at Jantar Mantar in Jaipur, built by Maharaja Sawai Jai Singh II in the early 1700s.",
+          "why": "The Sun's apparent movement is regular, so a shadow can tell the time. Your child sees how Indian astronomers turned that pattern into a giant instrument.",
+          "good": "\"The shadow moves in the same way every day.\""
+        }
+      ]
     },
     {
       "n": 10,
@@ -348,8 +828,51 @@
           "do": "Read the green box on page 142: 'In this topic we use pictures and a diagram. A diagram has extra information on it. How does this help us to learn science?' Look at the sunset photo on page 142 and ask: 'Is this the morning or the evening Sun? How could you tell from a diagram?' Tick the 'Look what I can do!' list on page 142."
         }
       ],
-      "need": ["Learner's Book pages 139–142", "thin card", "yellow paper", "a steel paper clip", "a magnet (fridge magnets are often too weak; a toy horseshoe magnet works best)", "sticky tape and crayons", "printed or on-screen ws1"],
-      "prep": [{"task": "Find a strong magnet and test that it can pull a paper clip through thin card", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 139–142",
+        "thin card",
+        "yellow paper",
+        "a steel paper clip",
+        "a magnet (fridge magnets are often too weak; a toy horseshoe magnet works best)",
+        "sticky tape and crayons",
+        "printed or on-screen ws1"
+      ],
+      "prep": [
+        {
+          "task": "Find a strong magnet and test that it can pull a paper clip through thin card",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 141–142",
+      "book": "Makes a moving model of the Sun's path and reviews diagrams.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child builds a model that shows the Sun rising low, climbing to midday, and setting low."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is this sunset photo the morning or the evening Sun? How could a diagram tell you?\"",
+          "why": "Your child learns that a diagram with times and labels can answer questions a photo cannot.",
+          "good": "\"A diagram would show the time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the Sun only seems to move, what is really moving?\"",
+          "why": "Your child links the model to the real cause: the Earth turns once a day, carrying us round, so the Sun seems to rise, cross the sky and set.",
+          "good": "\"The Earth turns.\"",
+          "next": "Show them with the spinning-chair idea from Part 8."
+        }
+      ]
     },
     {
       "n": 11,
@@ -377,8 +900,52 @@
           "ref": "a7"
         }
       ],
-      "need": ["Learner's Book page 143", "a clear glass of water or an old CD", "white paper", "sunlight or a bright torch", "3 sheets of A4, a stapler, colours"],
-      "prep": []
+      "need": [
+        "Learner's Book page 143",
+        "a clear glass of water or an old CD",
+        "white paper",
+        "sunlight or a bright torch",
+        "3 sheets of A4, a stapler, colours"
+      ],
+      "prep": [],
+      "pages": "Page 143",
+      "book": "Tells how Isaac Newton studied light and starts the child's own book of light.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Newton's rainbow",
+          "mins": 10,
+          "need": "A clear glass of water, white paper, sunlight or a bright torch, or an old CD",
+          "why": "Newton found that white light is a mixture of all the rainbow colours, and a glass prism spreads them out. Your child sees a rainbow band appear from plain light.",
+          "steps": [
+            "Put a glass of water on a sunny windowsill with white paper below, or shine a torch through it in a dark room, or tilt an old CD.",
+            "Move the paper until a little rainbow band appears.",
+            "Ask: \"Where do we see this in nature?\" (A rainbow after rain, when sunlight passes through raindrops.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Newton used a second prism to check his idea. Why was that second test important? What would you have thought from only the first prism?\"",
+          "why": "With only the first prism we might think the glass makes the colours. Newton showed that one colour cannot be split further and that the colours mix back to white, so the colours were already in the light. Your child sees why a scientist checks an idea a second way.",
+          "open": true,
+          "next": "Do not give the answer straight away. Let them guess first."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Long ago people did not understand light. What would you have wondered about it?\"",
+          "why": "Your child sees that ideas about light changed over time, and that we still use some of Newton's ideas while knowing much more now.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a7",
+          "why": "Your child records what they learned in their own small book, which helps it stay in their mind."
+        }
+      ]
     },
     {
       "n": 12,
@@ -406,8 +973,47 @@
           "do": "Ask: 'If the Moon has no light of its own, why can we see it at night?' (Sunlight is shining on it and it reflects that light to us.) 'Why is it sometimes a thin crescent?' (We only see the part that is lit by the Sun; tell them they will learn more about this later.) If the Moon is up tonight, look at it together."
         }
       ],
-      "need": ["the a7 book and colours", "printed or on-screen ws2"],
-      "prep": []
+      "need": [
+        "the a7 book and colours",
+        "printed or on-screen ws2"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Finishes the book of light and applies the ideas to new situations.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish my book of light",
+          "mins": 15,
+          "why": "Your child finishes the book with darkness, uses of light and one favourite activity, then reads it aloud, which shows what they understood.",
+          "steps": [
+            "Finish the last pages: darkness and the dark box results, ways we use light (reading, traffic lights, lighthouses, cameras, diyas at Diwali), and one activity they enjoyed.",
+            "On the back cover write: 'Never look at the Sun!'",
+            "Your child reads the whole book aloud to you."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If the Moon has no light of its own, why can we see it at night?\"",
+          "why": "Your child applies what they know about reflecting light to the Moon. Aryabhata also wrote, 1,500 years ago, that the Moon shines by sunlight.",
+          "good": "\"Sunlight shines on it and it reflects the light to us.\"",
+          "next": "If the Moon is out tonight, look at it together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is the Moon sometimes a thin crescent?\"",
+          "why": "We only see the part of the Moon that the Sun is lighting. Your child gets a first idea that will grow later.",
+          "next": "Let them guess first. There is no need to explain it fully."
+        }
+      ]
     },
     {
       "n": 13,
@@ -434,8 +1040,57 @@
           "do": "Your child becomes the teacher. Using their book of light, the dark box, the shadow stick paper and the magnet Sun model, they explain to a family member: what a light source is, with three examples; why the Moon is not a light source; how they tested which torch is brightest; why we can't see in total darkness and why light colours are easier to see in dim light; and how the Sun appears to move during the day and why. The listener asks two 'why' questions. End with: 'What is the one safety rule about the Sun?'"
         }
       ],
-      "need": ["Learner's Book pages 144–145", "printed or on-screen ws3", "the book of light, dark box, shadow paper and Sun model"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 144–145",
+        "printed or on-screen ws3",
+        "the book of light, dark box, shadow paper and Sun model"
+      ],
+      "prep": [],
+      "pages": "Pages 144–145 and whole chapter",
+      "book": "Asks the book's progress questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these is a light source: the Moon, a mirror, a candle, the Sun, a cupcake?\"",
+          "why": "Your child checks that they can tell what makes light from what only reflects it.",
+          "good": "The candle and the Sun."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A girl has lost her ball in a dark room. Why can't she find it? What could help?\"",
+          "why": "Your child applies the idea that we need light to see.",
+          "good": "\"It is too dark. She could use a torch.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where would the Sun appear to be at 1 pm?\"",
+          "why": "Your child uses the Sun's path pattern to place it in the sky.",
+          "good": "High up, a little past midday."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "Their book of light, dark box, shadow paper and magnet Sun",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child explains to a family member what a light source is, with three examples, and why the Moon is not one.",
+            "They explain how they tested the torches, and why we cannot see in total darkness.",
+            "They explain how the Sun seems to move and why.",
+            "The listener asks two 'why' questions.",
+            "End with: \"What is the one safety rule about the Sun?\""
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -445,21 +1100,108 @@
       "title": "Light sources, darkness and the Sun",
       "day": 10,
       "sections": [
-        ["A. Light source or not?", [
-          {"t": "sort", "p": "Is it a light source?", "items": ["the Sun", "a mirror", "a candle", "the Moon", "a TV screen", "foil", "a torch", "a steel plate"], "cats": ["Light source", "Not a light source"]},
-          {"t": "fill", "p": "The Moon does not make light. It ____ light from the Sun.", "a": ["reflects", "reflect"]},
-          {"t": "mcq", "p": "Which light source is NOT powered by electricity?", "opts": ["a diya", "a tube light", "a phone screen", "a torch"], "a": 0}
-        ]],
-        ["B. Darkness", [
-          {"t": "mcq", "p": "Why can't we see anything in a totally dark room?", "opts": ["There is no light to shine on things and reach our eyes", "Our eyes are closed", "Things disappear in the dark", "It is too cold"], "a": 0},
-          {"t": "mcq", "p": "In the dark box, which object is easiest to see when the flap is open a little?", "opts": ["a white hanky", "a black sock", "a dark blue pen", "a brown stone"], "a": 0},
-          {"t": "draw", "p": "Draw three dark places in your home and label them dark, darker and darkest."}
-        ]],
-        ["C. The Sun", [
-          {"t": "fill", "p": "Our nearest star is the ____.", "a": ["Sun", "sun"]},
-          {"t": "mcq", "p": "When is the Sun highest in the sky?", "opts": ["around midday", "early morning", "late evening", "at night"], "a": 0},
-          {"t": "write", "p": "Write the safety rule about the Sun.", "lines": 1}
-        ]]
+        [
+          "A. Light source or not?",
+          [
+            {
+              "t": "sort",
+              "p": "Is it a light source?",
+              "items": [
+                "the Sun",
+                "a mirror",
+                "a candle",
+                "the Moon",
+                "a TV screen",
+                "foil",
+                "a torch",
+                "a steel plate"
+              ],
+              "cats": [
+                "Light source",
+                "Not a light source"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The Moon does not make light. It ____ light from the Sun.",
+              "a": [
+                "reflects",
+                "reflect"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which light source is NOT powered by electricity?",
+              "opts": [
+                "a diya",
+                "a tube light",
+                "a phone screen",
+                "a torch"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Darkness",
+          [
+            {
+              "t": "mcq",
+              "p": "Why can't we see anything in a totally dark room?",
+              "opts": [
+                "There is no light to shine on things and reach our eyes",
+                "Our eyes are closed",
+                "Things disappear in the dark",
+                "It is too cold"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "In the dark box, which object is easiest to see when the flap is open a little?",
+              "opts": [
+                "a white hanky",
+                "a black sock",
+                "a dark blue pen",
+                "a brown stone"
+              ],
+              "a": 0
+            },
+            {
+              "t": "draw",
+              "p": "Draw three dark places in your home and label them dark, darker and darkest."
+            }
+          ]
+        ],
+        [
+          "C. The Sun",
+          [
+            {
+              "t": "fill",
+              "p": "Our nearest star is the ____.",
+              "a": [
+                "Sun",
+                "sun"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When is the Sun highest in the sky?",
+              "opts": [
+                "around midday",
+                "early morning",
+                "late evening",
+                "at night"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Write the safety rule about the Sun.",
+              "lines": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -468,20 +1210,105 @@
       "title": "Light in new places",
       "day": 12,
       "sections": [
-        ["A. Source or reflector?", [
-          {"t": "mcq", "p": "A road sign glows brightly when car headlights shine on it at night. The sign is:", "opts": ["reflecting the headlights' light", "a light source", "powered by electricity", "on fire"], "a": 0},
-          {"t": "mcq", "p": "A firefly (jugnu) glows in the dark. It is:", "opts": ["a light source that is not powered by electricity", "reflecting moonlight", "a mirror", "not a light source"], "a": 0},
-          {"t": "write", "p": "Your cousin says 'The Moon is a light source because it shines at night.' What would you tell her?", "lines": 3}
-        ]],
-        ["B. Fair tests", [
-          {"t": "table", "p": "Raju tested torches with sheets of paper. Fill in which is brightest.", "cols": ["Torch", "Sheets to stop the light", "Brightest?"], "rows": 3, "prefill": ["Big torch: 9", "Keychain torch: 3", "Phone torch: 6"]},
-          {"t": "mcq", "p": "To make the torch test fair, Raju should:", "opts": ["use the same kind of paper and the same distance for every torch", "use thicker paper for the brightest torch", "test one torch outdoors and one indoors", "change the batteries halfway"], "a": 0}
-        ]],
-        ["C. The Sun's path", [
-          {"t": "match", "p": "Match each time to where the Sun appears.", "pairs": [["8 o'clock in the morning", "low in the sky on one side"], ["12 noon", "highest in the sky"], ["5 o'clock in the evening", "low in the sky on the other side"]]},
-          {"t": "fill", "p": "At midday, when the Sun is highest, a stick's shadow is ____.", "a": ["shortest", "short", "the shortest"]},
-          {"t": "draw", "p": "Draw a diagram of the Sun's path over your home, with the Sun at 9 am, 12 noon and 3 pm. Label each time and add arrows."}
-        ]]
+        [
+          "A. Source or reflector?",
+          [
+            {
+              "t": "mcq",
+              "p": "A road sign glows brightly when car headlights shine on it at night. The sign is:",
+              "opts": [
+                "reflecting the headlights' light",
+                "a light source",
+                "powered by electricity",
+                "on fire"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A firefly (jugnu) glows in the dark. It is:",
+              "opts": [
+                "a light source that is not powered by electricity",
+                "reflecting moonlight",
+                "a mirror",
+                "not a light source"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Your cousin says 'The Moon is a light source because it shines at night.' What would you tell her?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Fair tests",
+          [
+            {
+              "t": "table",
+              "p": "Raju tested torches with sheets of paper. Fill in which is brightest.",
+              "cols": [
+                "Torch",
+                "Sheets to stop the light",
+                "Brightest?"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Big torch: 9",
+                "Keychain torch: 3",
+                "Phone torch: 6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "To make the torch test fair, Raju should:",
+              "opts": [
+                "use the same kind of paper and the same distance for every torch",
+                "use thicker paper for the brightest torch",
+                "test one torch outdoors and one indoors",
+                "change the batteries halfway"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. The Sun's path",
+          [
+            {
+              "t": "match",
+              "p": "Match each time to where the Sun appears.",
+              "pairs": [
+                [
+                  "8 o'clock in the morning",
+                  "low in the sky on one side"
+                ],
+                [
+                  "12 noon",
+                  "highest in the sky"
+                ],
+                [
+                  "5 o'clock in the evening",
+                  "low in the sky on the other side"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "At midday, when the Sun is highest, a stick's shadow is ____.",
+              "a": [
+                "shortest",
+                "short",
+                "the shortest"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a diagram of the Sun's path over your home, with the Sun at 9 am, 12 noon and 3 pm. Label each time and add arrows."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -490,18 +1317,57 @@
       "title": "Thinking harder about light",
       "day": 13,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if the Sun stopped shining? Write three things that would happen on Earth.", "lines": 4},
-          {"t": "write", "p": "What if you were inside a cave with no light at all, but you had a white ball and a black ball? Could you tell them apart? Why?", "lines": 3}
-        ]],
-        ["B. Puzzles", [
-          {"t": "mcq", "p": "The Sun seems to move across the sky each day. What is really happening?", "opts": ["The Earth is spinning", "The Sun is going round the Earth every day", "The clouds push the Sun", "The Sun gets smaller"], "a": 0},
-          {"t": "write", "p": "Your shadow stick shadow pointed one way in the morning and the other way in the afternoon. Explain why.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some ancient thinkers said our eyes send out rays to see. Ibn al-Haytham said light comes from sources into our eyes. Describe one test that helps decide who was right.", "lines": 4},
-          {"t": "write", "p": "Aryabhata said the Earth spins, but many astronomers after him disagreed because they could not feel it moving. Why can't we feel the Earth spinning? What would convince you that it does?", "lines": 4}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the Sun stopped shining? Write three things that would happen on Earth.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if you were inside a cave with no light at all, but you had a white ball and a black ball? Could you tell them apart? Why?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "The Sun seems to move across the sky each day. What is really happening?",
+              "opts": [
+                "The Earth is spinning",
+                "The Sun is going round the Earth every day",
+                "The clouds push the Sun",
+                "The Sun gets smaller"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Your shadow stick shadow pointed one way in the morning and the other way in the afternoon. Explain why.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some ancient thinkers said our eyes send out rays to see. Ibn al-Haytham said light comes from sources into our eyes. Describe one test that helps decide who was right.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Aryabhata said the Earth spins, but many astronomers after him disagreed because they could not feel it moving. Why can't we feel the Earth spinning? What would convince you that it does?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -511,7 +1377,12 @@
       "title": "Which flashlight is brighter?",
       "day": 4,
       "question": "Which of our torches gives the most light?",
-      "need": ["3 different torches (or a phone torch)", "15–20 sheets of the same plain A4 paper", "a dim room", "a results table"],
+      "need": [
+        "3 different torches (or a phone torch)",
+        "15–20 sheets of the same plain A4 paper",
+        "a dim room",
+        "a results table"
+      ],
       "steps": [
         "Darken the room a little.",
         "Hold one sheet of paper close in front of the first torch and switch it on.",
@@ -531,7 +1402,11 @@
       "title": "The dark box: how much light do I need to see?",
       "day": 6,
       "question": "How does the amount of light change what we can see, and are some colours easier to see?",
-      "need": ["a shoebox with a lid, an eye-hole in one end and a flap in the lid", "small objects: white, yellow, red, dark blue, black", "a results table"],
+      "need": [
+        "a shoebox with a lid, an eye-hole in one end and a flap in the lid",
+        "small objects: white, yellow, red, dark blue, black",
+        "a results table"
+      ],
       "steps": [
         "Put one object inside the box and close the lid and the flap.",
         "Predict whether it will be easy or hard to see.",
@@ -551,7 +1426,14 @@
       "title": "Shadow stick tracking",
       "day": 8,
       "question": "How does the Sun's position appear to change during the day, as shown by a shadow?",
-      "need": ["a pencil or straight stick", "a lump of clay", "a big sheet of paper", "4 stones", "a clock", "a sunny spot that gets sun all day"],
+      "need": [
+        "a pencil or straight stick",
+        "a lump of clay",
+        "a big sheet of paper",
+        "4 stones",
+        "a clock",
+        "a sunny spot that gets sun all day"
+      ],
       "steps": [
         "Stand the stick upright in the clay in the middle of the paper and weigh the paper's corners down.",
         "Mark which way the paper faces (for example, draw an arrow towards your building) so it can be put back the same way if moved.",
@@ -567,13 +1449,132 @@
     }
   ],
   "activities": [
-    {"id": "a1", "title": "Is it a light source? sort", "day": 2, "mins": 7, "need": ["paper and pencils"], "steps": ["Draw two big circles labelled 'light sources' and 'not light sources'.", "Put the four objects from page 126 in the right circles.", "Add three objects from home.", "Say why the foil and mirror look bright."], "outcome": "A sorting diagram of light sources and objects that only reflect light."},
-    {"id": "a2", "title": "So many light sources table", "day": 3, "mins": 15, "need": ["paper for a table", "pencil"], "steps": ["Copy the table: object, light source yes, no.", "Add at least ten objects from your home and building.", "Star every light source powered by electricity.", "Answer: are most light sources at home electric? Why?"], "outcome": "A table of household objects showing which are light sources and which use electricity."},
-    {"id": "a3", "title": "Dark, darker, darkest", "day": 5, "mins": 15, "need": ["paper and pencils"], "steps": ["Find dark places at home: inside a cupboard, under a table, under the bed, in a closed bathroom.", "Compare how dark each is.", "Draw three places.", "Label them dark, darker and darkest."], "outcome": "Three labelled drawings showing places with less and less light."},
-    {"id": "a4", "title": "Make a dark box", "day": 6, "mins": 8, "need": ["a shoebox with a lid", "scissors (adult)", "tape", "colours"], "steps": ["Cut a 1 cm eye-hole in one short end.", "Cut a hinged flap about 5 cm square in the lid.", "Tape gaps so no light leaks in.", "Decorate the outside."], "outcome": "A dark box for testing how much light we need to see."},
-    {"id": "a5", "title": "Sun position diagram", "day": 9, "mins": 15, "need": ["paper", "yellow crayon", "a clock"], "steps": ["Stand in the same spot at three or four times of day.", "Without looking at the Sun, point to where it is (use the shadow to help).", "Draw your building or a tree at the bottom.", "Draw the Sun at each time, write the time and join with arrows."], "outcome": "A labelled diagram showing how the Sun appeared to move during one day."},
-    {"id": "a6", "title": "Magnet Sun model", "day": 10, "mins": 18, "need": ["thin card", "yellow paper", "a steel paper clip", "a strong magnet", "tape and crayons"], "steps": ["Draw a skyline along the bottom of the card.", "Tape a paper Sun to a paper clip.", "Hold the magnet behind the card to move the Sun.", "Show it rising, reaching its highest point at midday and setting.", "Draw the path with times."], "outcome": "A working model of the Sun's apparent path across the sky."},
-    {"id": "a7", "title": "My book of light", "day": 11, "mins": 34, "need": ["3 sheets of A4", "a stapler", "colours"], "steps": ["Make an 8-page book.", "Write about Isaac Newton, light sources, things that are not light sources, darkness and ways we use light.", "Add results from one activity.", "Write 'Never look at the Sun!' on the back.", "Read it aloud."], "outcome": "A small illustrated book summarising the unit."}
+    {
+      "id": "a1",
+      "title": "Is it a light source? sort",
+      "day": 2,
+      "mins": 7,
+      "need": [
+        "paper and pencils"
+      ],
+      "steps": [
+        "Draw two big circles labelled 'light sources' and 'not light sources'.",
+        "Put the four objects from page 126 in the right circles.",
+        "Add three objects from home.",
+        "Say why the foil and mirror look bright."
+      ],
+      "outcome": "A sorting diagram of light sources and objects that only reflect light."
+    },
+    {
+      "id": "a2",
+      "title": "So many light sources table",
+      "day": 3,
+      "mins": 15,
+      "need": [
+        "paper for a table",
+        "pencil"
+      ],
+      "steps": [
+        "Copy the table: object, light source yes, no.",
+        "Add at least ten objects from your home and building.",
+        "Star every light source powered by electricity.",
+        "Answer: are most light sources at home electric? Why?"
+      ],
+      "outcome": "A table of household objects showing which are light sources and which use electricity."
+    },
+    {
+      "id": "a3",
+      "title": "Dark, darker, darkest",
+      "day": 5,
+      "mins": 15,
+      "need": [
+        "paper and pencils"
+      ],
+      "steps": [
+        "Find dark places at home: inside a cupboard, under a table, under the bed, in a closed bathroom.",
+        "Compare how dark each is.",
+        "Draw three places.",
+        "Label them dark, darker and darkest."
+      ],
+      "outcome": "Three labelled drawings showing places with less and less light."
+    },
+    {
+      "id": "a4",
+      "title": "Make a dark box",
+      "day": 6,
+      "mins": 8,
+      "need": [
+        "a shoebox with a lid",
+        "scissors (adult)",
+        "tape",
+        "colours"
+      ],
+      "steps": [
+        "Cut a 1 cm eye-hole in one short end.",
+        "Cut a hinged flap about 5 cm square in the lid.",
+        "Tape gaps so no light leaks in.",
+        "Decorate the outside."
+      ],
+      "outcome": "A dark box for testing how much light we need to see."
+    },
+    {
+      "id": "a5",
+      "title": "Sun position diagram",
+      "day": 9,
+      "mins": 15,
+      "need": [
+        "paper",
+        "yellow crayon",
+        "a clock"
+      ],
+      "steps": [
+        "Stand in the same spot at three or four times of day.",
+        "Without looking at the Sun, point to where it is (use the shadow to help).",
+        "Draw your building or a tree at the bottom.",
+        "Draw the Sun at each time, write the time and join with arrows."
+      ],
+      "outcome": "A labelled diagram showing how the Sun appeared to move during one day."
+    },
+    {
+      "id": "a6",
+      "title": "Magnet Sun model",
+      "day": 10,
+      "mins": 18,
+      "need": [
+        "thin card",
+        "yellow paper",
+        "a steel paper clip",
+        "a strong magnet",
+        "tape and crayons"
+      ],
+      "steps": [
+        "Draw a skyline along the bottom of the card.",
+        "Tape a paper Sun to a paper clip.",
+        "Hold the magnet behind the card to move the Sun.",
+        "Show it rising, reaching its highest point at midday and setting.",
+        "Draw the path with times."
+      ],
+      "outcome": "A working model of the Sun's apparent path across the sky."
+    },
+    {
+      "id": "a7",
+      "title": "My book of light",
+      "day": 11,
+      "mins": 34,
+      "need": [
+        "3 sheets of A4",
+        "a stapler",
+        "colours"
+      ],
+      "steps": [
+        "Make an 8-page book.",
+        "Write about Isaac Newton, light sources, things that are not light sources, darkness and ways we use light.",
+        "Add results from one activity.",
+        "Write 'Never look at the Sun!' on the back.",
+        "Read it aloud."
+      ],
+      "outcome": "A small illustrated book summarising the unit."
+    }
   ],
   "voices": [
     {
@@ -608,13 +1609,37 @@
     }
   ],
   "check": [
-    {"q": "What is a light source? Give three examples.", "a": "Something that makes its own light, such as the Sun, a candle or diya flame, a bulb, a torch or a TV screen."},
-    {"q": "Is the Moon a light source? Explain.", "a": "No. It reflects light from the Sun; it does not make its own light."},
-    {"q": "How could you find out which of three torches is brightest, using sheets of paper?", "a": "Shine each torch through sheets of paper, adding one sheet at a time, until its light no longer shows through. The brightest torch needs the most sheets. Use the same paper and the same distance for every torch."},
-    {"q": "Why can't we see anything in a completely dark room?", "a": "There is no light to shine on things and bounce into our eyes; we need light to see."},
-    {"q": "Which colours are easiest to see in dim light, and why?", "a": "White and light colours, because they reflect more light into our eyes."},
-    {"q": "Why do people who work at night wear clothes with reflective strips?", "a": "So that lights such as car headlights reflect off them and others can see them."},
-    {"q": "Describe how the Sun appears to move during the day.", "a": "It appears low in the morning, rises highest around midday, and is low again in the evening before it sets."},
-    {"q": "Why does the Sun seem to move across the sky?", "a": "Because the Earth spins round once a day; the Sun itself is not going round us."}
+    {
+      "q": "What is a light source? Give three examples.",
+      "a": "Something that makes its own light, such as the Sun, a candle or diya flame, a bulb, a torch or a TV screen."
+    },
+    {
+      "q": "Is the Moon a light source? Explain.",
+      "a": "No. It reflects light from the Sun; it does not make its own light."
+    },
+    {
+      "q": "How could you find out which of three torches is brightest, using sheets of paper?",
+      "a": "Shine each torch through sheets of paper, adding one sheet at a time, until its light no longer shows through. The brightest torch needs the most sheets. Use the same paper and the same distance for every torch."
+    },
+    {
+      "q": "Why can't we see anything in a completely dark room?",
+      "a": "There is no light to shine on things and bounce into our eyes; we need light to see."
+    },
+    {
+      "q": "Which colours are easiest to see in dim light, and why?",
+      "a": "White and light colours, because they reflect more light into our eyes."
+    },
+    {
+      "q": "Why do people who work at night wear clothes with reflective strips?",
+      "a": "So that lights such as car headlights reflect off them and others can see them."
+    },
+    {
+      "q": "Describe how the Sun appears to move during the day.",
+      "a": "It appears low in the morning, rises highest around midday, and is low again in the evening before it sets."
+    },
+    {
+      "q": "Why does the Sun seem to move across the sky?",
+      "a": "Because the Earth spins round once a day; the Sun itself is not going round us."
+    }
   ]
 }

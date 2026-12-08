@@ -6,7 +6,7 @@
   "n": 4,
   "title": "The digestive system",
   "source": "Cambridge Primary Science Learner's Book 5 (2nd edition), Unit 4 'The digestive system' (contents pages 94–109; the printed page numbers in this copy run 88–103): 4.1 Parts and functions of the digestive system (printed pages 88–94), 4.2 Balanced diets (pages 95–99), Project: Vitamins (pages 100–101), Check your progress (pages 102–103)",
-  "summary": "Your child follows a mouthful of food through the body: mouth, oesophagus, stomach, small intestine, large intestine and anus, and learns what each part does. They squash a banana and biscuit through a pair of tights to model digestion, build their own model from waste materials, use iodine to show that saliva starts breaking down starch, and compare a cat's and a rabbit's insides with ours. Then they look at what we eat: the food groups, water, fibre, vitamins and minerals, what makes an Indian meal balanced, how to read a food label, and how a ship's doctor's fair test in 1747 led to vitamin C.",
+  "summary": "The book follows a mouthful of food through the mouth, oesophagus, stomach, small intestine, large intestine and anus, and explains what each part does. It then looks at what we eat: the food groups, water, fibre, vitamins and minerals, and what makes a meal balanced. Children model digestion with a banana and tights, build a model from waste materials, test for starch with iodine, compare animals' insides, read a food label and study how James Lind tested scurvy cures.",
   "goals": [
     "By the end your child can name the organs of the digestive system in order and say the job of each.",
     "By the end your child can explain why food must be digested and how digested food reaches every part of the body.",
@@ -16,18 +16,54 @@
     "By the end your child can describe James Lind's scurvy investigation and say why it was a fair test."
   ],
   "words": [
-    ["digestion", "breaking food down into particles small enough to pass into the blood and be used by the body"],
-    ["digestive system", "the long tube and organs that digest food, from the mouth to the anus"],
-    ["saliva", "the watery juice in the mouth that makes food moist and starts to digest starch"],
-    ["oesophagus", "the food pipe: a muscly tube that squeezes swallowed food down from the throat to the stomach"],
-    ["stomach", "a stretchy bag of muscle where food is churned with strong digestive juices into a thick, porridge-like liquid"],
-    ["small intestine", "a long, coiled tube where food is broken down further and the tiny digested particles pass into the blood"],
-    ["large intestine", "the wider tube where water is taken back into the blood and undigested waste is made solid"],
-    ["anus", "the opening at the end of the large intestine where solid waste (faeces) leaves the body"],
-    ["starch", "a carbohydrate found in rice, wheat, potatoes and other plant foods; it turns iodine blue-black"],
-    ["balanced diet", "eating the right kinds of food in the right amounts: carbohydrates, proteins, a little fat, plenty of fruit and vegetables, plus water and fibre"],
-    ["fibre", "the parts of plant food our body cannot fully digest; it helps food move through the intestines"],
-    ["vitamins and minerals", "substances in food needed in small amounts to keep the body working well, such as vitamin C, calcium and iron"]
+    [
+      "digestion",
+      "breaking food down into particles small enough to pass into the blood and be used by the body"
+    ],
+    [
+      "digestive system",
+      "the long tube and organs that digest food, from the mouth to the anus"
+    ],
+    [
+      "saliva",
+      "the watery juice in the mouth that makes food moist and starts to digest starch"
+    ],
+    [
+      "oesophagus",
+      "the food pipe: a muscly tube that squeezes swallowed food down from the throat to the stomach"
+    ],
+    [
+      "stomach",
+      "a stretchy bag of muscle where food is churned with strong digestive juices into a thick, porridge-like liquid"
+    ],
+    [
+      "small intestine",
+      "a long, coiled tube where food is broken down further and the tiny digested particles pass into the blood"
+    ],
+    [
+      "large intestine",
+      "the wider tube where water is taken back into the blood and undigested waste is made solid"
+    ],
+    [
+      "anus",
+      "the opening at the end of the large intestine where solid waste (faeces) leaves the body"
+    ],
+    [
+      "starch",
+      "a carbohydrate found in rice, wheat, potatoes and other plant foods; it turns iodine blue-black"
+    ],
+    [
+      "balanced diet",
+      "eating the right kinds of food in the right amounts: carbohydrates, proteins, a little fat, plenty of fruit and vegetables, plus water and fibre"
+    ],
+    [
+      "fibre",
+      "the parts of plant food our body cannot fully digest; it helps food move through the intestines"
+    ],
+    [
+      "vitamins and minerals",
+      "substances in food needed in small amounts to keep the body working well, such as vitamin C, calcium and iron"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -67,8 +103,93 @@
           "do": "Ask your child: 'Does food just fall down to your stomach?' Then have them lie on their tummy on the bed with their head hanging slightly over the edge, lower than their stomach, and take one small sip of water through a straw and swallow (stay beside them). The water still reaches the stomach, going 'uphill'. Explain: the muscles of the oesophagus squeeze in a wave behind the food, like squeezing toothpaste along a tube; that is how astronauts can eat in space. Ask: 'Which word on page 89 describes this?' (The muscles contract to squeeze and push the food.)"
         }
       ],
-      "need": ["Learner's Book pages 88–89", "a piece of roti or biscuit", "chart paper or newspapers taped together, a marker", "string or wool about 9 metres long", "a straw and a cup of water"],
-      "prep": [{"task": "Tape together enough newspaper or chart paper for a body outline", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 88–89",
+        "a piece of roti or biscuit",
+        "chart paper or newspapers taped together, a marker",
+        "string or wool about 9 metres long",
+        "a straw and a cup of water"
+      ],
+      "prep": [
+        {
+          "task": "Tape together enough newspaper or chart paper for a body outline",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 88–89",
+      "book": "Children draw the organs they know, then follow the path of food through the digestive system.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The journey of a roti",
+          "mins": 6,
+          "why": "Your child notices what happens to food in the mouth and starts wondering where it goes next.",
+          "steps": [
+            "Give your child a small piece of roti or a biscuit to eat very slowly.",
+            "They say aloud what happens: \"My teeth are cutting and grinding it... it's getting wet... my tongue is rolling it into a ball... I swallowed.\"",
+            "Ask: \"Where is it now? Where will it be tonight? And where does the bit our body doesn't use go?\" Accept any answer."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Organs on a body outline",
+          "mins": 10,
+          "why": "Your child shows what they already know about the organs inside them and then adds the ones they missed.",
+          "steps": [
+            "Your child lies on chart paper (or newspapers taped together) and you draw round their body.",
+            "They draw in the organs they know and write their names: heart, lungs, brain, stomach, intestines, liver, kidneys.",
+            "For each, they say what it does.",
+            "Keep the outline. You will add the digestive system to it later."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Follow the food, organ by organ",
+          "mins": 12,
+          "why": "Your child learns the order of the organs and the job of each, so they can say how food becomes tiny particles the blood can carry.",
+          "steps": [
+            "Say: your body cannot use food as it is. The digestive system breaks it into tiny particles. This is digestion.",
+            "Mouth: teeth chop food, saliva makes it moist and starts to digest it.",
+            "Oesophagus: the swallowed food is pushed down this tube by muscles.",
+            "Stomach: food mixes with digestive juices into a thick liquid like porridge.",
+            "Small intestine: food is broken down until the particles are small enough to move into the blood.",
+            "Large intestine: undigested bits move here and it takes water back into the blood.",
+            "Anus: solid waste is pushed out.",
+            "After each, ask: \"What happens here?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How long is the tube?",
+          "mins": 10,
+          "why": "Your child sees why a long, folded tube gives food more time and more surface to pass into the blood.",
+          "steps": [
+            "Cut a string or wool about 7 metres long (an adult's small intestine) and another about 1.5 metres (the large intestine).",
+            "Stretch them along the corridor.",
+            "Ask: \"How can 7 metres fit inside a tummy?\" Coil the string loosely in a small bowl.",
+            "Say: the inner wall is covered with millions of tiny finger-like bumps, called villi, that make the surface even bigger."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does food just fall down to your stomach?\"",
+          "why": "Muscles in the oesophagus squeeze in a wave behind the food, like squeezing toothpaste along a tube. That is why you can swallow lying down and why astronauts can eat in space. Your child sees that the body works without gravity.",
+          "good": "\"No, the muscles push it.\"",
+          "next": "Let them lie on their tummy with the head slightly lower than the stomach and take a small sip of water through a straw. An adult stays beside them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think your body needs the food to be broken into tiny pieces first?\"",
+          "why": "Your child thinks about why big pieces cannot pass into the blood and builds the idea behind digestion.",
+          "good": "\"Because the pieces must be small enough to get through the walls into the blood.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -95,8 +216,67 @@
           "do": "Ask questions 1–7 on page 91 aloud. 1: We need food to grow, repair our body and get energy. 2: It must be digested because the body cannot use big pieces; they must be small enough to pass into the blood. 3: The mouth chews food into smaller pieces, and saliva moistens it and starts digestion. 4: The oesophagus. 5: The stomach mixes food with digestive juices and churns it into a thick liquid. 6: The large intestine and the anus. 7: Digested food particles pass from the small intestine into the blood, which carries them to every part of the body. Your child writes the answers to 2 and 7 in full sentences."
         }
       ],
-      "need": ["Learner's Book pages 89–91", "a cracker biscuit and half a banana", "a zip-lock or sealable plastic bag", "water and a little orange juice", "one leg of an old pair of tights or stockings, scissors", "an old squeezy ketchup bottle with the base cut off", "a tray and newspaper"],
-      "prep": [{"task": "Cut the base off an empty squeezy bottle and find old tights or stockings", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 89–91",
+        "a cracker biscuit and half a banana",
+        "a zip-lock or sealable plastic bag",
+        "water and a little orange juice",
+        "one leg of an old pair of tights or stockings, scissors",
+        "an old squeezy ketchup bottle with the base cut off",
+        "a tray and newspaper"
+      ],
+      "prep": [
+        {
+          "task": "Cut the base off an empty squeezy bottle and find old tights or stockings",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 89–91",
+      "book": "Children model digestion in a bag with a banana, a biscuit and old tights, and match each step to a real organ.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child squashes, squeezes and filters food in a model to see why digestion makes tiny particles that can pass into the blood."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In our model, what does the water stand for? The orange juice? The plastic bag? The tights? The tray? The squeezy bottle? The nozzle?\"",
+          "why": "Your child matches each part of the model to a real organ or substance.",
+          "good": "Water: saliva. Orange juice: stomach juices. Bag: stomach. Tights: small intestine. Tray: blood. Bottle: large intestine. Nozzle: anus."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is our model different from a real digestive system?\"",
+          "why": "Your child learns that every model leaves things out, and that knowing what it leaves out is part of understanding it.",
+          "good": "Real intestines are much longer, real juices are chemicals that break food down, food moves by muscles, and the large intestine takes water back."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must food be digested before the body can use it?\"",
+          "why": "Your child explains that food must be small enough to pass into the blood.",
+          "good": "\"The body cannot use big pieces. They must be small enough to pass into the blood.\"",
+          "next": "Your child writes the answer in a full sentence."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do digested food particles get to every part of the body?\"",
+          "why": "Your child links digestion to the blood carrying food everywhere.",
+          "good": "\"They pass from the small intestine into the blood, which carries them everywhere.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our model uses hands to squeeze. In your body, who squeezes?\"",
+          "why": "Muscles in the walls of the gut do the squeezing without us thinking about it, day and night. Your child sees that much of what keeps us alive happens without us deciding.",
+          "good": "\"The muscles in our stomach and intestines.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -123,8 +303,66 @@
           "do": "Your child uses the finished model to explain to you, step by step, how a mouthful of dal-chawal is digested, pointing to each part. Ask: 'Why did you choose that material for the small intestine?' and 'What does your model NOT show?' (Good answers: the liver and pancreas that make digestive juices, the length, the muscle squeezing, how food passes into the blood.) Take a photo for the teach-back on the last day."
         }
       ],
-      "need": ["Learner's Book page 91", "waste materials: plastic bottles, tubing, plastic bags, balloons, string, paper cups, cardboard tubes, an old cycle inner tube or old tights", "scissors, elastic bands, tape, glue or sticky putty", "a large piece of cardboard", "the body outline from Day 1"],
-      "prep": [{"task": "Collect waste materials for the model over the past week", "when": "1 week before"}]
+      "need": [
+        "Learner's Book page 91",
+        "waste materials: plastic bottles, tubing, plastic bags, balloons, string, paper cups, cardboard tubes, an old cycle inner tube or old tights",
+        "scissors, elastic bands, tape, glue or sticky putty",
+        "a large piece of cardboard",
+        "the body outline from Day 1"
+      ],
+      "prep": [
+        {
+          "task": "Collect waste materials for the model over the past week",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Page 91",
+      "book": "Children plan and build a model of the whole digestive system from waste materials.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan: structure fits the job",
+          "mins": 8,
+          "why": "Your child learns that each organ's shape suits its job, and chooses materials for that reason.",
+          "steps": [
+            "Make a two-column plan: \"Part and its job\" and \"What I will use and why\".",
+            "Oesophagus: a long narrow muscly tube (plastic tubing or a long thin balloon).",
+            "Stomach: a stretchy bag (a balloon or small plastic bag).",
+            "Small intestine: a very long, narrow, coiled tube (a long piece of tights or paper tubes joined).",
+            "Large intestine: wider and shorter (a cardboard tube or cut bottle).",
+            "Anus: an opening that can close (a rubber band round the end)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child builds a working picture of the whole digestive system, in the right order."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did you choose that material for the small intestine? What does your model not show?\"",
+          "why": "Your child explains their design choices and finds what is missing from their model.",
+          "good": "Liver and pancreas, which make digestive juices; the length; the muscle squeezing; how food passes into the blood.",
+          "next": "Take a photo for the review at the end."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Use your model to tell me how a mouthful of dal-chawal gets digested.\"",
+          "why": "Your child explains the full journey step by step.",
+          "good": "A story that goes mouth, oesophagus, stomach, small intestine, large intestine, anus."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is the small intestine long and thin while the stomach is a stretchy bag? What would happen if they were swapped?\"",
+          "why": "Your child sees that in living bodies, shape and job fit together, and tries to reason from structure to function.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -158,8 +396,65 @@
           "do": "Start the 'Getting started' task from page 95 now, because it needs two days. Rule a page into columns: Day, Meal (breakfast, lunch, snack, dinner), What I ate and drank, Amount. Your child fills in everything they ate yesterday (help them remember: poha and milk? roti-sabzi and dahi? the biscuits after school?) and keeps filling it in through today and tomorrow, including water and snacks. Tell them not to change what they eat because they are writing it down: scientists record honestly."
         }
       ],
-      "need": ["Learner's Book pages 91–92 and 95", "tincture of iodine or povidone-iodine (Betadine), a dropper", "2 small pieces of white bread or plain cooked rice", "2 saucers and a spoon", "an old shirt or apron", "notebook for the food diary"],
-      "prep": [{"task": "Buy a small bottle of tincture of iodine or povidone-iodine from a chemist", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 91–92 and 95",
+        "tincture of iodine or povidone-iodine (Betadine), a dropper",
+        "2 small pieces of white bread or plain cooked rice",
+        "2 saucers and a spoon",
+        "an old shirt or apron",
+        "notebook for the food diary"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small bottle of tincture of iodine or povidone-iodine from a chemist",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 91–92 and 95",
+      "book": "Children test bread for starch with iodine to show that saliva begins digestion, and start a food diary.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child shows that chewing changes starch, so digestion begins in the mouth.",
+          "need": "An adult handles the iodine. Iodine stains and is harmful if swallowed."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the chewed bread go less blue with iodine?\"",
+          "why": "Your child explains that saliva broke some of the starch into sugar.",
+          "good": "\"Saliva broke down the starch into sugar.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Start a food diary",
+          "mins": 10,
+          "why": "Your child records what they really eat, which they will use later to judge whether their diet is balanced.",
+          "steps": [
+            "Rule a page into columns: Day, Meal (breakfast, lunch, snack, dinner), What I ate and drank, Amount.",
+            "Your child fills in everything they ate yesterday, including water and snacks, and keeps going through today and tomorrow.",
+            "Tell them not to change what they eat because they are writing it down. Scientists record honestly."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For a long time doctors said stomach ulcers came from stress and spicy food, and that no germ could live in stomach acid. In the early 1980s Robin Warren and Barry Marshall in Australia found a bacterium that causes most ulcers, and Marshall drank it to prove it. Was that a good way to do science? What other evidence would convince doctors?\"",
+          "why": "Many doctors did not believe them at first, and Marshall made himself ill to get evidence. Your child thinks about when one person's risk is a fair way to find the truth, and what other tests could be used.",
+          "next": "Do not give an answer. Say the stomach juices really are a strong acid, which is why vomit tastes sour.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If two people disagree and the old idea has been believed for a hundred years, how should we decide who is right?\"",
+          "why": "Your child learns that old ideas can be wrong and that evidence, not age or fame, should decide.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -199,8 +494,72 @@
           "do": "Your child adds today's breakfast and lunch to the food diary started on Day 4. Remind them to write water and snacks too, and how much (one katori, two rotis, one glass)."
         }
       ],
-      "need": ["Learner's Book pages 93–94", "worksheet ws1", "a book or reliable website for the appendix research", "the food diary"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 93–94",
+        "worksheet ws1",
+        "a book or reliable website for the appendix research",
+        "the food diary"
+      ],
+      "prep": [],
+      "pages": "Pages 93–94",
+      "book": "Children compare the digestive systems of a cat and a rabbit with ours, and look into the appendix.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at a cat and a rabbit's digestive systems. What parts are the same as ours? What is different?\"",
+          "why": "Your child compares and sees that many animals have the same main parts, with different sizes.",
+          "good": "The cat's stomach is bigger. The rabbit's small intestine is much longer, and its large intestine and appendix are longer too.",
+          "next": "Ask why a cat eats meat (easy to digest) and a rabbit plants (full of tough fibre)."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a cow need so much more help to digest its food than a cat?\"",
+          "why": "Your child learns that grass is full of fibre that is very hard to break down, and that a cow has a stomach with four parts where tiny microbes help.",
+          "good": "\"Grass is hard to digest.\"",
+          "next": "Next time you see a cow lying down chewing with nothing in its mouth, it is chewing the cud (jugaali)."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the appendix, and what does it do in different animals?\"",
+          "why": "Your child finds out with you, from a book or a reliable website: it is a small pouch where the small and large intestines meet. In rabbits the large pouch it hangs from is full of microbes that help digest plants. In humans it is small, and if it gets infected it can swell and must often be removed.",
+          "next": "Do not give a final answer for humans yet."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food diary check",
+          "mins": 5,
+          "why": "Your child keeps the record complete, including water, snacks and how much.",
+          "steps": [
+            "Add today's breakfast and lunch to the food diary.",
+            "Remind them to write water, snacks and amounts (one katori, two rotis, one glass)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People without an appendix seem healthy. Does that prove it is useless? What would you need to compare to find out?\"",
+          "why": "Scientists disagree. In 1871 Charles Darwin suggested it is a shrunken leftover of a pouch our plant-eating ancestors used. In 2007 William Parker and colleagues proposed it may be a safe house for helpful gut bacteria that refill the gut after illness.",
+          "next": "Do not give an answer. Ask what groups of people they would compare.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many of the microbes in our gut and in a cow's stomach help with digestion. Are they part of us or separate living beings?\"",
+          "why": "Your child learns that digestion is done with the help of countless tiny living beings, and thinks about where a body ends.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -238,8 +597,83 @@
           "do": "Ask questions 1–5 on page 97 using the pyramid on page 96 and your Indian pyramid. 1: Name one food from each group that you like. 2: We should eat most of fruit and vegetables (and carbohydrates). 3: Least of fats, oils and sugar. 4: Proteins build our muscles and help us grow. 5: Your child suggests a healthy school tiffin with foods from three groups, for example: a vegetable paratha with dahi and a guava; or idli with sambar and a banana; or a sprouts chaat with a whole-wheat sandwich. Write the best one down and pack it for tomorrow."
         }
       ],
-      "need": ["Learner's Book pages 95–97", "the completed food diary", "chart paper and coloured pencils for the Indian food pyramid"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 95–97",
+        "the completed food diary",
+        "chart paper and coloured pencils for the Indian food pyramid"
+      ],
+      "prep": [],
+      "pages": "Pages 95–97",
+      "book": "Children look back at their food diary and learn the food groups, good and less healthy carbohydrates, water, fibre, vitamins and minerals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at your food diary. Which foods did you eat most of? How many fruits and vegetables did you eat? Any foods you think are not so healthy?\"",
+          "why": "Your child reviews their own diet before learning what a balanced one is.",
+          "good": "Often rice or roti the most. Chips, biscuits, cold drinks or mithai as less healthy.",
+          "next": "A parent or sibling shares their own diary too."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make an Indian food pyramid",
+          "mins": 10,
+          "why": "Your child learns the food groups and what each does, using food from their own kitchen.",
+          "steps": [
+            "Draw a big triangle with layers.",
+            "Bottom: fruit and vegetables (vitamins and minerals): sabzi, fruit, salad. Eat lots.",
+            "Next: carbohydrates (energy): rice, roti, poha, idli, ragi.",
+            "Next: proteins (build the body and help us grow): dal, rajma, chana, paneer, dahi, eggs, fish, chicken, soya.",
+            "Top: fats, oils and sugar (store energy, but too much is harmful): ghee, oil, butter, sugar, jaggery, mithai. Eat least."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is closer to whole grain: a phulka from atta or a maida naan?\"",
+          "why": "Your child learns that whole grains keep the outer layer that has fibre, vitamins and minerals, and release energy slowly, while white flour and polished rice have lost much of it.",
+          "good": "\"The atta phulka.\"",
+          "next": "Millets such as ragi, jowar and bajra are whole grains too."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Water, fibre, vitamins and minerals",
+          "mins": 10,
+          "why": "Your child learns what each does and finds the Indian foods that have it.",
+          "steps": [
+            "Water carries substances round the body in the blood, helps digestion, cools us as sweat and carries wastes out.",
+            "Fibre comes from plants. We cannot fully digest it, but it helps food pass through the gut: vegetables, fruit, beans, lentils, brown rice, whole-wheat bread.",
+            "Calcium makes bones and teeth strong: milk, dahi, ragi, paneer, sesame.",
+            "Iron is needed for healthy blood: palak, methi, jaggery, dates, eggs, dals.",
+            "Sodium is in salt. Too much is unhealthy: papad, pickles, chips and namkeen are very salty."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would you pack for a healthy school tiffin with foods from three groups?\"",
+          "why": "Your child applies the food groups to a real meal.",
+          "good": "A vegetable paratha with dahi and a guava, or idli with sambar and a banana, or sprouts chaat with a whole-wheat sandwich.",
+          "next": "Write down the best one and pack it for tomorrow."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the best food the same for every family in India?\"",
+          "why": "Foods differ across India and across families, such as rice in the south and east, wheat in the north, millets in dry regions, and some families who cannot afford many kinds of food. Your child sees that a balanced diet looks different in different places, and that not everyone can choose.",
+          "next": "Do not give an answer. Ask what a balanced meal could look like in a place they have visited.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might sugary drinks and snacks be advertised more than sabzi and dal?\"",
+          "why": "Your child begins to notice that people who sell food want us to buy it, which is not always the same as what is good for us.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -273,8 +707,65 @@
           "ref": "v3"
         }
       ],
-      "need": ["Learner's Book pages 98–99", "the food diary", "an empty packet of instant noodles, biscuits or chips with a nutrition label", "squared paper, ruler", "iodine and a dropper", "a white plate, small pieces of 8–10 foods (potato, rice, roti, apple, banana, paneer, egg, cucumber, sugar, salt)"],
-      "prep": [{"task": "Keep aside an empty snack packet with its nutrition label; boil one egg", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 98–99",
+        "the food diary",
+        "an empty packet of instant noodles, biscuits or chips with a nutrition label",
+        "squared paper, ruler",
+        "iodine and a dropper",
+        "a white plate, small pieces of 8–10 foods (potato, rice, roti, apple, banana, paneer, egg, cucumber, sugar, salt)"
+      ],
+      "prep": [
+        {
+          "task": "Keep aside an empty snack packet with its nutrition label; boil one egg",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 98–99",
+      "book": "Children judge their own diet, read a packet's nutrition label and draw a bar chart, and ask their own question about starch in foods.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In our food diary, which food groups did each meal have? Is there fibre? How much water did you drink?\"",
+          "why": "Your child judges their own diet, with one thing to eat more of and one to eat less of.",
+          "good": "Dal: protein and carbohydrate. Aloo paratha: carbohydrate and fat. About 6–8 glasses of water for a child, more in hot weather."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bar chart from a food label",
+          "mins": 13,
+          "why": "Your child reads a nutrition label and draws a bar chart to judge whether a packaged food is balanced.",
+          "steps": [
+            "Find the \"Nutritional information\" table on a packet of instant noodles, biscuits or chips. It gives grams per 100 g.",
+            "Draw a bar chart with food groups along the bottom and grams up the side.",
+            "Ask: \"Is this a balanced meal?\" Good answer: \"No. It is mostly carbohydrate and fat, with little protein, fibre, vitamins or minerals, and lots of salt.\"",
+            "Find the sodium figure. Ask what could be added: vegetables, an egg or paneer."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child plans a fair test to find which foods have starch."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the starch test, why did sugar stay brown even though sugar is a carbohydrate?\"",
+          "why": "Starch is made of very long chains and iodine turns blue-black inside them. Sugar is made of small units, so iodine has nothing to coil inside. Your child learns that \"carbohydrate\" includes both starch and sugars.",
+          "good": "\"Sugar is small pieces, not a long chain.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Kamala Sohonie had to fight to be allowed into India's top science institute because she was a woman. In 1939 she became the first Indian woman to earn a PhD in a science subject, and later studied the nutrition in neera, a drink from palm sap, to help poor and undernourished children. Why might a local food be better for a community than an expensive imported pill?\"",
+          "why": "Kamala Sohonie studied the proteins in Indian pulses, and found that neera has useful amounts of vitamin C and other nutrients. Your child learns about a woman scientist who was kept out and still did work that served ordinary families, and thinks about local food.",
+          "next": "Do not give an answer. Ask what local foods are cheap and healthy where you live.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -308,8 +799,65 @@
           "ref": "a3"
         }
       ],
-      "need": ["Learner's Book pages 100–101", "a children's encyclopaedia or trusted website", "chart paper, coloured pens, pictures from old magazines or food packets", "an amla or guava to show"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 100–101",
+        "a children's encyclopaedia or trusted website",
+        "chart paper, coloured pens, pictures from old magazines or food packets",
+        "an amla or guava to show"
+      ],
+      "prep": [],
+      "pages": "Pages 100–101",
+      "book": "Children read how James Lind tested six treatments for scurvy, discuss why his test was fair and make a chart of vitamins in Indian foods.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "James Lind's six treatments",
+          "mins": 10,
+          "why": "Your child hears about a real fair test that found a cure for scurvy, a disease that killed many sailors.",
+          "steps": [
+            "Say: sailors on long voyages got scurvy, with sores, bleeding gums and teeth falling out. No one knew why. Lind thought scurvy came from the body rotting, and that acids might cure it.",
+            "In 1747 James Lind, a Scottish ship's doctor, tested 6 treatments on 12 sailors with scurvy: two each got an apple drink, seawater, a mix of garlic, mustard and dried radish root, vinegar, weak sulfuric acid, or oranges and lemons.",
+            "The oranges and lemons pair improved fastest: after six days one was fit for duty and the other was well enough to nurse the sick. The apple drink pair improved a little.",
+            "He did not know why. Only in the twentieth century did scientists identify the substance, vitamin C."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What made Lind's test fair? What could have made it better?\"",
+          "why": "Your child names what a fair test needs and what would make a result more trustworthy.",
+          "good": "All the sailors had scurvy, ate the same ship's food, and only the treatment changed. It would be better with more than two sailors per group so the result is not luck."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the apple drink group get a little better?\"",
+          "why": "Your child reasons from the result: the apple drink probably has a little of the same substance, vitamin C.",
+          "good": "\"Apples have a little vitamin C.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child researches which Indian foods have which vitamins and makes a chart others can use."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Lind published his result in 1753, but the British navy gave all its sailors lemon juice only more than forty years later. Why can one good experiment fail to change people's minds? What would you do to convince them?\"",
+          "why": "Your child learns that a good result is not enough, because people also need to trust it, afford it and be willing to change.",
+          "next": "Do not give an answer. Ask who gained or lost from the change.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Amla and guava have far more vitamin C than oranges. Why did people in India not need ships' doctors to tell them that?\"",
+          "why": "Many Indian foods and traditions have long used amla, lemon and other fruit, though not every community wrote the knowledge down in books. Your child sees that useful knowledge exists in many places.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -350,8 +898,73 @@
           "ref": "a2"
         }
       ],
-      "need": ["Learner's Book pages 102–103", "worksheets ws2 and ws3", "the model digestive system, body outline, food pyramid and vitamin chart"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 102–103",
+        "worksheets ws2 and ws3",
+        "the model digestive system, body outline, food pyramid and vitamin chart"
+      ],
+      "prep": [],
+      "pages": "Pages 102–103",
+      "book": "Children review the unit with Check your progress and teach the digestive system back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put these in the right order: mouth, oesophagus, stomach, small intestine, large intestine. What does each do?\"",
+          "why": "Your child tells the whole path of food in order.",
+          "good": "Mouth, oesophagus, stomach, small intestine, large intestine."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Arun's lunch is chicken, noodles, an orange and a cola. What does each give him? What would you change?\"",
+          "why": "Your child applies the food groups to a meal.",
+          "good": "Chicken helps him grow, noodles give energy, the orange gives vitamins and minerals. Change the cola to water or nimbu pani and add vegetables or swap the noodles for whole-wheat roti."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"True or false: fibre gives us lots of energy. Juice and cola are better than water.\"",
+          "why": "Your child corrects common mix-ups about what fibre does and why water is better than sugary drinks.",
+          "good": "False: fibre helps food move through the gut. False: we need water, and juice and cola have a lot of sugar."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 11,
+          "why": "Teaching shows your child what they understand and what to look at again.",
+          "steps": [
+            "Using the model digestive system, the body outline, the Indian food pyramid and the vitamin chart, your child teaches you in 6 minutes: the journey of a roti from mouth to anus, what each organ does, how food gets into the blood and what a balanced meal looks like.",
+            "Ask two student questions: \"Why did the chewed bread go less blue with iodine?\" and \"Why did Lind's oranges work?\"",
+            "Plan one balanced family dinner for tomorrow together."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a long intestine helps an animal that eats plants?\"",
+          "why": "Your child reasons that more time and more surface give more chance for food particles to pass into the blood.",
+          "good": "\"More time and more surface for food particles to pass into the blood.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which person in this chapter would you want to meet, and what would you ask them?\"",
+          "why": "Your child remembers the people behind the science: Lind, Warren and Marshall, Sohonie, Darwin and Parker. Some were laughed at or kept out, and each learned something new.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -361,20 +974,110 @@
       "title": "The digestive system",
       "day": 5,
       "sections": [
-        ["A. Parts in order", [
-          {"t": "table", "p": "Write the parts of the digestive system in order, and one job of each.", "cols": ["Order", "Part", "Job"], "rows": 6, "prefill": ["1", "2", "3", "4", "5", "6"]},
-          {"t": "match", "p": "Match each part to its job.", "pairs": [["Mouth", "Teeth chop food; saliva moistens it"], ["Oesophagus", "Muscles squeeze food down to the stomach"], ["Stomach", "Mixes food with juices into a thick liquid"], ["Small intestine", "Digested particles pass into the blood"], ["Large intestine", "Takes water back into the blood"]]}
-        ]],
-        ["B. Digestion facts", [
-          {"t": "fill", "p": "Breaking food into tiny particles the body can use is called ____.", "a": ["digestion"]},
-          {"t": "fill", "p": "Digested food is carried to every part of the body in the ____.", "a": ["blood"]},
-          {"t": "mcq", "p": "When iodine is dropped on bread it turns blue-black. This shows the bread contains:", "opts": ["Protein", "Fat", "Starch", "Water"], "a": 2},
-          {"t": "mcq", "p": "Iodine turns starch blue-black. Bread that has been chewed for a while turns less blue-black than unchewed bread. Why?", "opts": ["The bread got wet", "Saliva broke down some of the starch into sugar", "The iodine was old", "Chewing adds starch"], "a": 1}
-        ]],
-        ["C. Other animals", [
-          {"t": "write", "p": "A rabbit's small intestine is much longer than a cat's. Why?", "lines": 3},
-          {"t": "draw", "p": "Draw and label the human digestive system."}
-        ]]
+        [
+          "A. Parts in order",
+          [
+            {
+              "t": "table",
+              "p": "Write the parts of the digestive system in order, and one job of each.",
+              "cols": [
+                "Order",
+                "Part",
+                "Job"
+              ],
+              "rows": 6,
+              "prefill": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each part to its job.",
+              "pairs": [
+                [
+                  "Mouth",
+                  "Teeth chop food; saliva moistens it"
+                ],
+                [
+                  "Oesophagus",
+                  "Muscles squeeze food down to the stomach"
+                ],
+                [
+                  "Stomach",
+                  "Mixes food with juices into a thick liquid"
+                ],
+                [
+                  "Small intestine",
+                  "Digested particles pass into the blood"
+                ],
+                [
+                  "Large intestine",
+                  "Takes water back into the blood"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Digestion facts",
+          [
+            {
+              "t": "fill",
+              "p": "Breaking food into tiny particles the body can use is called ____.",
+              "a": [
+                "digestion"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Digested food is carried to every part of the body in the ____.",
+              "a": [
+                "blood"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When iodine is dropped on bread it turns blue-black. This shows the bread contains:",
+              "opts": [
+                "Protein",
+                "Fat",
+                "Starch",
+                "Water"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Iodine turns starch blue-black. Bread that has been chewed for a while turns less blue-black than unchewed bread. Why?",
+              "opts": [
+                "The bread got wet",
+                "Saliva broke down some of the starch into sugar",
+                "The iodine was old",
+                "Chewing adds starch"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Other animals",
+          [
+            {
+              "t": "write",
+              "p": "A rabbit's small intestine is much longer than a cat's. Why?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw and label the human digestive system."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -383,18 +1086,85 @@
       "title": "Food and digestion in real life",
       "day": 9,
       "sections": [
-        ["A. Food groups", [
-          {"t": "sort", "p": "Sort these foods by their MAIN food group.", "items": ["Rice", "Moong dal", "Ghee", "Guava", "Paneer", "Ragi roti", "Palak", "Jalebi", "Egg", "Potato"], "cats": ["Carbohydrate", "Protein", "Fat or sugar", "Fruit and vegetables"]},
-          {"t": "mcq", "p": "Which food is the best source of fibre?", "opts": ["A maida biscuit", "Rajma", "A cold drink", "Butter"], "a": 1}
-        ]],
-        ["B. Plan a thali", [
-          {"t": "draw", "p": "Draw a balanced lunch thali for a 10-year-old. Label each item with its food group."},
-          {"t": "write", "p": "Rohan eats chips, a samosa and a cola after school every day. Suggest two changes and explain why using the words fibre, sugar and salt.", "lines": 4}
-        ]],
-        ["C. Read a label", [
-          {"t": "table", "p": "Copy the nutrition label from a packet at home.", "cols": ["Nutrient", "Grams per 100 g"], "rows": 6, "prefill": ["Carbohydrate", "of which sugar", "Protein", "Fat", "Fibre", "Sodium"]},
-          {"t": "write", "p": "Is this packet food healthy to eat every day? Give two reasons from the label.", "lines": 3}
-        ]]
+        [
+          "A. Food groups",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these foods by their MAIN food group.",
+              "items": [
+                "Rice",
+                "Moong dal",
+                "Ghee",
+                "Guava",
+                "Paneer",
+                "Ragi roti",
+                "Palak",
+                "Jalebi",
+                "Egg",
+                "Potato"
+              ],
+              "cats": [
+                "Carbohydrate",
+                "Protein",
+                "Fat or sugar",
+                "Fruit and vegetables"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which food is the best source of fibre?",
+              "opts": [
+                "A maida biscuit",
+                "Rajma",
+                "A cold drink",
+                "Butter"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Plan a thali",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a balanced lunch thali for a 10-year-old. Label each item with its food group."
+            },
+            {
+              "t": "write",
+              "p": "Rohan eats chips, a samosa and a cola after school every day. Suggest two changes and explain why using the words fibre, sugar and salt.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Read a label",
+          [
+            {
+              "t": "table",
+              "p": "Copy the nutrition label from a packet at home.",
+              "cols": [
+                "Nutrient",
+                "Grams per 100 g"
+              ],
+              "rows": 6,
+              "prefill": [
+                "Carbohydrate",
+                "of which sugar",
+                "Protein",
+                "Fat",
+                "Fibre",
+                "Sodium"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Is this packet food healthy to eat every day? Give two reasons from the label.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -403,19 +1173,62 @@
       "title": "Thinking like a doctor",
       "day": 9,
       "sections": [
-        ["A. Explain it", [
-          {"t": "write", "p": "The small intestine is about 7 metres long but fits in your tummy. Why is it useful for it to be so long?", "lines": 3},
-          {"t": "write", "p": "Astronauts can swallow food in space where nothing 'falls'. How?", "lines": 2},
-          {"t": "mcq", "p": "Most of the water from our food is taken back into the blood in the:", "opts": ["Mouth", "Oesophagus", "Large intestine", "Anus"], "a": 2}
-        ]],
-        ["B. Design a fair test", [
-          {"t": "write", "p": "Plan a fair test to find out whether a ripe banana or an unripe (green) banana has more starch. What will you change, observe and keep the same? What do you predict, and why?", "lines": 5},
-          {"t": "write", "p": "Lind used only two sailors per treatment. Why would twenty per group have been better? Why might it have been hard to do?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Doctors once said stomach ulcers were caused by stress. Two scientists thought a germ caused them. What evidence would change doctors' minds? Why would drinking the germ yourself be a risky way to get evidence?", "lines": 4},
-          {"t": "write", "p": "Some scientists say the human appendix is useless; others say it stores helpful gut microbes. What would you need to measure to find out who is right?", "lines": 3}
-        ]]
+        [
+          "A. Explain it",
+          [
+            {
+              "t": "write",
+              "p": "The small intestine is about 7 metres long but fits in your tummy. Why is it useful for it to be so long?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Astronauts can swallow food in space where nothing 'falls'. How?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Most of the water from our food is taken back into the blood in the:",
+              "opts": [
+                "Mouth",
+                "Oesophagus",
+                "Large intestine",
+                "Anus"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Design a fair test",
+          [
+            {
+              "t": "write",
+              "p": "Plan a fair test to find out whether a ripe banana or an unripe (green) banana has more starch. What will you change, observe and keep the same? What do you predict, and why?",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "Lind used only two sailors per treatment. Why would twenty per group have been better? Why might it have been hard to do?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Doctors once said stomach ulcers were caused by stress. Two scientists thought a germ caused them. What evidence would change doctors' minds? Why would drinking the germ yourself be a risky way to get evidence?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some scientists say the human appendix is useless; others say it stores helpful gut microbes. What would you need to measure to find out who is right?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -425,7 +1238,14 @@
       "title": "Investigate digestion in the mouth (Think like a scientist 2, page 92)",
       "day": 4,
       "question": "Does saliva change the starch in bread?",
-      "need": ["tincture of iodine or povidone-iodine (Betadine), slightly diluted", "a dropper", "2 small pieces of white bread or plain cooked rice", "2 white saucers", "a spoon", "an apron or old shirt"],
+      "need": [
+        "tincture of iodine or povidone-iodine (Betadine), slightly diluted",
+        "a dropper",
+        "2 small pieces of white bread or plain cooked rice",
+        "2 white saucers",
+        "a spoon",
+        "an apron or old shirt"
+      ],
       "steps": [
         "Put a small piece of bread on the first saucer.",
         "The adult adds one drop of iodine. Observe the colour and record it.",
@@ -445,7 +1265,13 @@
       "title": "Which foods contain starch? (Think like a scientist 2, page 99)",
       "day": 7,
       "question": "Which of the foods in our kitchen contain starch?",
-      "need": ["iodine and a dropper", "a large white plate or several saucers", "pea-sized pieces of: raw potato, cooked rice, roti, apple, ripe banana, unripe banana if available, paneer, boiled egg white, cucumber, a pinch of sugar, a pinch of salt", "labels", "a results table"],
+      "need": [
+        "iodine and a dropper",
+        "a large white plate or several saucers",
+        "pea-sized pieces of: raw potato, cooked rice, roti, apple, ripe banana, unripe banana if available, paneer, boiled egg white, cucumber, a pinch of sugar, a pinch of salt",
+        "labels",
+        "a results table"
+      ],
       "steps": [
         "Write the question and your prediction for each food.",
         "Put pea-sized pieces of each food on the plate, well apart, and label them.",
@@ -467,7 +1293,14 @@
       "title": "Digestion in a bag (Activity 1, pages 89–90)",
       "day": 2,
       "mins": 22,
-      "need": ["a cracker biscuit and half a banana", "a sealable plastic bag", "half a cup of water and a splash of orange juice", "one leg of old tights with the foot cut open", "a squeezy bottle with its base cut off", "a tray, newspaper"],
+      "need": [
+        "a cracker biscuit and half a banana",
+        "a sealable plastic bag",
+        "half a cup of water and a splash of orange juice",
+        "one leg of old tights with the foot cut open",
+        "a squeezy bottle with its base cut off",
+        "a tray, newspaper"
+      ],
       "steps": [
         "Put the biscuit and banana into the plastic bag.",
         "Add the water and orange juice.",
@@ -484,7 +1317,16 @@
       "title": "Waste-material model digestive system (Think like a scientist 1, page 91)",
       "day": 3,
       "mins": 27,
-      "need": ["a large piece of cardboard", "plastic tubing or a long balloon", "a balloon or small plastic bag", "old tights, string or many paper tubes", "a cardboard tube or cut bottle", "a paper cup", "elastic bands, tape, glue or sticky putty", "scissors, paper for labels"],
+      "need": [
+        "a large piece of cardboard",
+        "plastic tubing or a long balloon",
+        "a balloon or small plastic bag",
+        "old tights, string or many paper tubes",
+        "a cardboard tube or cut bottle",
+        "a paper cup",
+        "elastic bands, tape, glue or sticky putty",
+        "scissors, paper for labels"
+      ],
       "steps": [
         "Make a plan: each part, its job, and the material that suits it.",
         "Fix the paper cup (mouth) at the top of the cardboard.",
@@ -501,7 +1343,12 @@
       "title": "Indian foods vitamin chart (Project Part 2, page 101)",
       "day": 8,
       "mins": 16,
-      "need": ["a children's encyclopaedia or trusted website", "chart paper", "coloured pens", "pictures cut from food packets or magazines"],
+      "need": [
+        "a children's encyclopaedia or trusted website",
+        "chart paper",
+        "coloured pens",
+        "pictures cut from food packets or magazines"
+      ],
       "steps": [
         "Make six boxes: vitamins A, B group, C, D, E and K.",
         "Research two or three Indian foods rich in each and what each vitamin does.",
@@ -556,13 +1403,37 @@
     }
   ],
   "check": [
-    {"q": "Name the parts of the digestive system in order, starting with the mouth.", "a": "Mouth, oesophagus, stomach, small intestine, large intestine, anus."},
-    {"q": "Why does our food need to be digested?", "a": "Because the body cannot use large pieces of food; it must be broken down into particles small enough to pass into the blood and be carried to every part of the body."},
-    {"q": "What happens to food in the mouth and in the stomach?", "a": "In the mouth, teeth chop it and saliva moistens it and starts digesting starch. In the stomach, it is churned with digestive juices into a thick, porridge-like liquid."},
-    {"q": "Where does digested food pass into the blood, and what does the large intestine do?", "a": "In the small intestine. The large intestine takes water back into the blood and pushes solid undigested waste out through the anus."},
-    {"q": "How do you test a food for starch, and how do you stay safe?", "a": "Add a drop of iodine solution; it turns from yellow-brown to blue-black if starch is present. Do not swallow or taste iodine, and keep it off clothes; an adult handles it."},
-    {"q": "Why is a rabbit's digestive system different from a cat's?", "a": "A rabbit eats plants full of tough fibre, so it needs a longer intestine and a large appendix and takes longer to digest; a cat eats meat, which is easier to digest."},
-    {"q": "What is a balanced diet? Give an Indian meal that is balanced.", "a": "Eating the right kinds of food in the right amounts: plenty of fruit and vegetables and whole-grain carbohydrates, some protein, only a little fat and sugar, plus water and fibre. For example: whole-wheat roti, dal, a green sabzi, dahi and a fruit."},
-    {"q": "Some sailors are all sick with scurvy. How could you fairly test which food cures them?", "a": "Give the same ordinary food to all of them, and give each pair a different extra treatment. Only the treatment changes. James Lind did this, and the pair given oranges and lemons got better."}
+    {
+      "q": "Name the parts of the digestive system in order, starting with the mouth.",
+      "a": "Mouth, oesophagus, stomach, small intestine, large intestine, anus."
+    },
+    {
+      "q": "Why does our food need to be digested?",
+      "a": "Because the body cannot use large pieces of food; it must be broken down into particles small enough to pass into the blood and be carried to every part of the body."
+    },
+    {
+      "q": "What happens to food in the mouth and in the stomach?",
+      "a": "In the mouth, teeth chop it and saliva moistens it and starts digesting starch. In the stomach, it is churned with digestive juices into a thick, porridge-like liquid."
+    },
+    {
+      "q": "Where does digested food pass into the blood, and what does the large intestine do?",
+      "a": "In the small intestine. The large intestine takes water back into the blood and pushes solid undigested waste out through the anus."
+    },
+    {
+      "q": "How do you test a food for starch, and how do you stay safe?",
+      "a": "Add a drop of iodine solution; it turns from yellow-brown to blue-black if starch is present. Do not swallow or taste iodine, and keep it off clothes; an adult handles it."
+    },
+    {
+      "q": "Why is a rabbit's digestive system different from a cat's?",
+      "a": "A rabbit eats plants full of tough fibre, so it needs a longer intestine and a large appendix and takes longer to digest; a cat eats meat, which is easier to digest."
+    },
+    {
+      "q": "What is a balanced diet? Give an Indian meal that is balanced.",
+      "a": "Eating the right kinds of food in the right amounts: plenty of fruit and vegetables and whole-grain carbohydrates, some protein, only a little fat and sugar, plus water and fibre. For example: whole-wheat roti, dal, a green sabzi, dahi and a fruit."
+    },
+    {
+      "q": "Some sailors are all sick with scurvy. How could you fairly test which food cures them?",
+      "a": "Give the same ordinary food to all of them, and give each pair a different extra treatment. Only the treatment changes. James Lind did this, and the pair given oranges and lemons got better."
+    }
   ]
 }

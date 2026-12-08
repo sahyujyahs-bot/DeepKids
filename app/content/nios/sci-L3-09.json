@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Care and cleanliness of external organs",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 9 (pages 114–123), 2016",
-  "summary": "Our external organs (hair, eyes, ears, nose, mouth and teeth, hands, feet, skin and private parts) each do their own job and work together. Your child learns what each one does and how to care for it: washing and combing hair, protecting eyes and ears, using a handkerchief, brushing and rinsing teeth, washing hands with soap, cutting nails, bathing, and keeping private parts clean and private. Experiments with bread, eggshells, our noses and our eyes show why these habits matter.",
+  "summary": "The book names the external organs of the head and body and teaches how to care for hair, eyes, ears, nose, mouth and teeth, hands, feet, skin and private parts. It also says that private parts are private. It uses a bread test for dirty and clean hands, a pupil test, a taste test with the nose pinched, an eggshell and vinegar test, and a life-size body map.",
   "goals": [
     "By the end your child can name the external organs of the head and the trunk, say what each does, and explain that the organs work together.",
     "By the end your child can describe at least two care rules each for hair, eyes, ears, nose, mouth, hands and feet, skin and private parts, and give the reason for each rule.",
@@ -16,18 +16,54 @@
     "By the end your child can discuss how ideas about cleanliness have changed, from Semmelweis's handwashing to the question of whether we can be 'too clean'."
   ],
   "words": [
-    ["external organ", "a body part on or near the outside of the body that we can see, like the eyes, ears, nose, hands and skin"],
-    ["internal organ", "a body part inside the body that we cannot see, like the heart, lungs and stomach"],
-    ["trunk", "the main part of the body below the head, from which the arms and legs come out"],
-    ["hygiene", "habits that keep our body and surroundings clean so that we stay healthy"],
-    ["lice", "tiny insects that live in hair, bite the scalp and lay eggs (nits) stuck to the hair"],
-    ["eardrum", "a thin skin stretched inside the ear that shakes when sound reaches it; it tears easily if poked"],
-    ["pupil", "the black hole in the middle of the eye that lets light in; it gets bigger in dim light and smaller in bright light"],
-    ["enamel", "the hard, shiny outer layer of a tooth; acids from food and germs can wear it away"],
-    ["datoon", "a twig, often of neem or babool, chewed at one end to make a brush for cleaning teeth"],
-    ["private parts", "the parts of the body we keep covered, which we use to pass urine and stool; they are private and belong only to us"],
-    ["pores", "tiny openings in the skin through which sweat comes out"],
-    ["ubtan", "a paste of gram flour (besan), turmeric and other natural things rubbed on the skin to clean it"]
+    [
+      "external organ",
+      "a body part on or near the outside of the body that we can see, like the eyes, ears, nose, hands and skin"
+    ],
+    [
+      "internal organ",
+      "a body part inside the body that we cannot see, like the heart, lungs and stomach"
+    ],
+    [
+      "trunk",
+      "the main part of the body below the head, from which the arms and legs come out"
+    ],
+    [
+      "hygiene",
+      "habits that keep our body and surroundings clean so that we stay healthy"
+    ],
+    [
+      "lice",
+      "tiny insects that live in hair, bite the scalp and lay eggs (nits) stuck to the hair"
+    ],
+    [
+      "eardrum",
+      "a thin skin stretched inside the ear that shakes when sound reaches it; it tears easily if poked"
+    ],
+    [
+      "pupil",
+      "the black hole in the middle of the eye that lets light in; it gets bigger in dim light and smaller in bright light"
+    ],
+    [
+      "enamel",
+      "the hard, shiny outer layer of a tooth; acids from food and germs can wear it away"
+    ],
+    [
+      "datoon",
+      "a twig, often of neem or babool, chewed at one end to make a brush for cleaning teeth"
+    ],
+    [
+      "private parts",
+      "the parts of the body we keep covered, which we use to pass urine and stool; they are private and belong only to us"
+    ],
+    [
+      "pores",
+      "tiny openings in the skin through which sweat comes out"
+    ],
+    [
+      "ubtan",
+      "a paste of gram flour (besan), turmeric and other natural things rubbed on the skin to clean it"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -69,8 +105,89 @@
           "do": "Read the paragraph about private parts on page 115 in simple words: the parts we always keep covered, which we use to pass urine and stool, are called private parts. Teach the correct names calmly (penis and testicles for boys, vulva for girls, bottom or anus for both); correct names help children explain clearly if something is wrong. Then teach the safety rule plainly: 'Your private parts belong to you. No one should touch them, look at them or ask you to touch theirs, except a parent helping you wash or a doctor checking you with a parent present. If anyone tries, say No, get away, and tell me or another trusted grown-up, even if they said it is a secret. You will never be in trouble for telling.' Ask your child to name two trusted adults. Keep the tone matter-of-fact, the same as for any other safety rule."
         }
       ],
-      "need": ["Textbook pages 114–115", "4 slices of bread (no preservatives if possible)", "4 zip bags or dabbas with lids, labels, a spoon", "soap", "a large sheet of chart paper or taped newspaper, markers"],
-      "prep": [{"task": "Buy a fresh packet of bread (bakery bread without preservatives grows mould fastest) and keep 4 zip bags or dabbas ready", "when": "night before"}]
+      "need": [
+        "Textbook pages 114–115",
+        "4 slices of bread (no preservatives if possible)",
+        "4 zip bags or dabbas with lids, labels, a spoon",
+        "soap",
+        "a large sheet of chart paper or taped newspaper, markers"
+      ],
+      "prep": [
+        {
+          "task": "Buy a fresh packet of bread (bakery bread without preservatives grows mould fastest) and keep 4 zip bags or dabbas ready",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 114–115",
+      "book": "Names the external organs of the head and trunk and what each does, and says what private parts are.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of the oldest person you know who is still strong and active. What can they still do? What do you think they did every day for so many years?\"",
+          "why": "Your child links a healthy old age to daily care of the body.",
+          "good": "\"Walk, read the newspaper, hear well.\"",
+          "next": "Read the opening of the lesson: some people are healthy at 70 or 75 because they care for their body."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees with their own bread test what unwashed hands, water-only and soap do."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is an external organ? Which organs are in the head, and which in the trunk? Which one covers the whole body?\"",
+          "why": "Your child learns that external organs are parts on or near the surface. The head holds hair, eyes, ears, nose, mouth and teeth; the trunk holds hands, legs, feet and private parts; skin covers all of them.",
+          "good": "\"Eyes, ears, nose, mouth. Hands, legs. The skin.\"",
+          "next": "Ask: \"How would our body look without skin?\" Say skin is the body's raincoat, wall and air-conditioner in one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child draws a body map and uses it all week to add care rules for each organ."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which organs are you using right now to draw this map?\"",
+          "why": "Your child sees that organs work together, which the book calls coordination.",
+          "good": "\"Eyes, hands, skin, ears.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Private parts are private",
+          "mins": 8,
+          "why": "Your child learns the correct names of their body parts and a clear safety rule, so they can speak up if something is wrong.",
+          "steps": [
+            "Say plainly that the parts we always keep covered, which we use to pass urine and stool, are called private parts.",
+            "Teach the correct names calmly: penis and testicles for boys, vulva for girls, bottom or anus for both.",
+            "Say: \"Your private parts belong to you. No one should touch them, look at them or ask you to touch theirs, except a parent helping you wash or a doctor checking you with a parent present. If anyone tries, say No, get away, and tell me or another trusted grown-up, even if they said it is a secret. You will never be in trouble for telling.\"",
+            "Ask your child to name two trusted adults. Keep the tone matter-of-fact, like talking about any other body part."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides who can touch your body?\"",
+          "why": "Your child learns that their body is theirs, even when they are small, and thinks about when help from a grown-up is fine and when it is not.",
+          "good": "\"I do.\"",
+          "next": "Say you will always listen.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your skin is replaced every month or two. Are you the same person you were last year?\"",
+          "why": "Your child thinks about what stays the same when the cells change.",
+          "good": "\"Yes, I remember.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -118,8 +235,78 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 116–117 and 123", "the bread bags", "a comb, a hand mirror and a second mirror", "a dim room, a bright lamp or a window with curtains", "markers for the body map"],
-      "prep": []
+      "need": [
+        "Textbook pages 116–117 and 123",
+        "the bread bags",
+        "a comb, a hand mirror and a second mirror",
+        "a dim room, a bright lamp or a window with curtains",
+        "markers for the body map"
+      ],
+      "prep": [],
+      "pages": "Pages 116–117",
+      "book": "Explains how to care for hair and eyes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How often should hair be washed, and why comb every day? Why should each person have their own comb?\"",
+          "why": "Your child learns to wash twice a week, comb daily from the ends upward so knots do not pull, and not share combs. Lice spread when heads touch or combs, caps and pillows are shared, and live happily on clean hair too. The book says lice grow in dirty hair, which is not right.",
+          "good": "\"Twice a week. To stop lice passing.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Comb and scalp check",
+          "mins": 6,
+          "why": "Your child learns what a healthy scalp looks like and how to spot dandruff or nits.",
+          "steps": [
+            "Sit your child in good light. Part the hair in a few places and look at the scalp with a hand mirror and a second mirror.",
+            "Look for dandruff flakes, tiny white nits stuck near the roots (nits do not brush off easily), or small red bumps.",
+            "Add 'Hair: wash twice a week, comb daily, own comb' to the body map."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we do if dust gets into our eye? Why never put medicine in the eyes without a doctor?\"",
+          "why": "Your child learns not to rub (the dust can scratch the eye), to blink and wash with clean water, and to see a doctor if it stays. The wrong drops can harm the eye.",
+          "good": "\"Don't rub, wash with clean water.\"",
+          "next": "Also teach: rest the eyes from phone or TV every 20 minutes by looking far away, and never look straight at the Sun, even in an eclipse."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child watches their own pupils change in light, and sees why very bright light is harmful."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Eye-care rules and eye-wash",
+          "mins": 4,
+          "why": "Your child writes two eye rules on the body map and practises washing an eye.",
+          "steps": [
+            "Write: \"Don't rub, wash with clean water\" and \"No eye drops without a doctor\".",
+            "Teach the eye-wash: cup clean water in your hands, lower the open eye into it and blink several times. Your child practises once."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does reading in dim light ruin your eyes for good?\"",
+          "why": "Eye doctors say dim light makes eyes tired but does not cause lasting harm. Studies suggest children who spend more time outdoors are less likely to become short-sighted.",
+          "good": "\"It makes them tired, not ruined.\"",
+          "next": "Ask: \"Where do you play outside?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does cutting hair make it grow back thicker and darker?\"",
+          "why": "Cutting only removes the dead part; the living root under the skin does not change. An American scientist, Mildred Trotter, tested this. Your child learns to test a belief instead of repeating it.",
+          "good": "\"No.\"",
+          "next": "Ask: \"How could we test it?\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -160,8 +347,89 @@
           "ref": "v1"
         }
       ],
-      "need": ["Textbook pages 117–118", "a spray bottle, water, food colour, newspaper, a handkerchief", "a raw apple, a raw potato and an onion or cucumber, a knife (adult)", "2 eggshells (or 2 raw eggs), 2 glasses, white vinegar"],
-      "prep": [{"task": "Save 2 clean eggshells (rinse them) or keep 2 raw eggs, and buy white vinegar", "when": "night before"}]
+      "need": [
+        "Textbook pages 117–118",
+        "a spray bottle, water, food colour, newspaper, a handkerchief",
+        "a raw apple, a raw potato and an onion or cucumber, a knife (adult)",
+        "2 eggshells (or 2 raw eggs), 2 glasses, white vinegar"
+      ],
+      "prep": [
+        {
+          "task": "Save 2 clean eggshells (rinse them) or keep 2 raw eggs, and buy white vinegar",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 117–118",
+      "book": "Explains how to care for ears and nose.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should we never put a matchstick, pin or broom straw into the ear? If something gets stuck, what do we do?\"",
+          "why": "Your child learns that poking can tear the eardrum or push things deeper. We clean only the outer ear with a soft cloth, and see a doctor for stuck objects, pain or pus, not a quack.",
+          "good": "\"It can hurt the eardrum. Go to a doctor.\"",
+          "next": "Earwax is not dirt: it traps dust and moves out by itself."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book say to avoid loud noises?\"",
+          "why": "Very loud sounds, like crackers close by or loud music in earphones, can damage hearing for ever.",
+          "good": "\"They can hurt our hearing.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we do when we sneeze? Why a clean hanky?\"",
+          "why": "Your child learns to cover the nose with a clean handkerchief, or the bend of the elbow if there is no hanky, so germs do not spread by hand to door handles and food.",
+          "good": "\"Cover the nose with a clean hanky.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sneeze spray demo",
+          "mins": 5,
+          "why": "Your child sees how far a sneeze travels, and how much a hanky stops.",
+          "steps": [
+            "Fill a plant spray bottle with water and a few drops of food colour.",
+            "Hold a sheet of newspaper on the floor in front of you and give one quick spray from nose height.",
+            "Spray again with a hanky held over the nozzle.",
+            "Ask: \"How far did the sneeze go without the hanky? With it?\" Add 'Nose: hanky or elbow when you sneeze' to the body map."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child discovers that the nose is part of tasting, which shows organs working together."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e4",
+          "why": "Your child sees what acid does to an eggshell, a model for what sour and sugary food do to teeth. Set it up tonight."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Sushruta and the new nose",
+          "mins": 9,
+          "why": "Your child learns that Indian doctors worked out surgery long ago. The Sushruta Samhita, an ancient Sanskrit text named after the surgeon Sushruta and compiled over several centuries, with its age still debated by historians, describes rebuilding a cut-off nose using a flap of skin from the cheek, kept attached at one end so it stays alive. In 1794 a London magazine reported a nose rebuilt in a similar way in Pune, and English surgeons learned the method.",
+          "steps": [
+            "Tell the story. Ask your child to touch their cheek and forehead skin and nose.",
+            "Ask: \"We know about ancient operations from old writings and from a report in 1794. How can historians check whether an old text really describes something people did?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a body make earwax and mucus, which look like dirt?\"",
+          "why": "They catch dust and germs before they go deeper. Your child sees that things that look like dirt can be helpers.",
+          "good": "\"To trap dust.\"",
+          "next": "Ask: \"What would happen to dust if nothing stopped it?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -196,8 +464,66 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook page 118", "the eggshell glasses", "toothbrush, fluoride toothpaste, mirror, dental floss if you have it", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook page 118",
+        "the eggshell glasses",
+        "toothbrush, fluoride toothpaste, mirror, dental floss if you have it",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 118, 120",
+      "book": "Explains the parts of the mouth and how to care for teeth and gums.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is inside the mouth? How often should we brush? What do we do after every meal?\"",
+          "why": "Your child learns tongue, teeth, gums and palate; brush morning and before bed; rinse with water after every meal.",
+          "good": "\"Twice a day. Rinse after meals.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must we never chew paan, gutka or tobacco? Why not clean teeth with coal, ash or sand?\"",
+          "why": "Your child learns that paan, gutka and tobacco stain and damage teeth, make wounds in the mouth and can cause mouth cancer, and that coal, ash and sand scratch away enamel.",
+          "good": "\"They harm the mouth and cause cancer. They scratch the teeth.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Brush like a dentist",
+          "mins": 9,
+          "why": "Your child learns to brush properly and to rinse after meals.",
+          "steps": [
+            "Your child brushes with a pea-sized amount of fluoride toothpaste in front of a mirror.",
+            "Hold the brush at a slant towards the gums; small gentle circles, a few teeth at a time; outer, inner and chewing sides; then gently brush the tongue from back to front.",
+            "Time it with a 2-minute song. Then run the tongue over the teeth: are they smooth?",
+            "Show rinsing after a meal: swish water hard for 10 seconds and spit. Show floss between two front teeth if you have it.",
+            "Add 'Mouth: brush 2 times, rinse after eating, no paan or gutka' to the body map."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do acids in the mouth come from?\"",
+          "why": "Your child links the eggshell test to teeth: sour and sugary food, fizzy drinks, and germs that eat sugar left on the teeth and make acid.",
+          "good": "\"Sour food, fizzy drinks, and sugar left on teeth.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Old Indian ways of cleaning teeth used neem twigs and a tongue scraper. Are they just old habits?\"",
+          "why": "Fluoride toothpaste is very well tested. Ancient books such as the Charaka Samhita describe cleaning teeth with twigs and scraping the tongue, and some studies found twigs helpful. Your child sees that old and new ways can both be tested.",
+          "good": "\"Maybe both work.\"",
+          "next": "Do not give a final answer. Ask what they would test.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -244,8 +570,91 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 118–119", "the 4 bread bags", "nail cutter, a toothpick, white paper, an old toothbrush, soap", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 118–119",
+        "the 4 bread bags",
+        "nail cutter, a toothpick, white paper, an old toothbrush, soap",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 118–119",
+      "book": "Explains how to care for hands, feet and private parts.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does dirt come into the house? How does it come into our body? When must we wash hands with soap?\"",
+          "why": "Your child learns that dirt comes in on feet and footwear and gets into the body on dirty hands and food. Hands need soap before eating or cooking and after the toilet. Outdoor slippers carry mud and droppings.",
+          "good": "\"On shoes. On dirty hands. Before eating and after the toilet.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nail-cutting time",
+          "mins": 7,
+          "why": "Your child sees what hides under long nails and learns to cut and clean them.",
+          "steps": [
+            "Let your child scrape a toothpick under one long nail and look at what comes out on white paper.",
+            "Cut fingernails in a gentle curve and toenails straight across.",
+            "Wash hands and scrub under the nails with an old toothbrush and soap.",
+            "Add 'Hands: soap before eating and after toilet; short nails. Feet: separate home chappals' to the body map."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Keeping private parts clean",
+          "mins": 6,
+          "why": "Your child learns how to keep private parts clean, and hears again that they are private.",
+          "steps": [
+            "Teach: wash carefully while bathing; use clean water after passing stool; after urine, wash and dry with a clean dry cloth or tissue.",
+            "Teach girls to wash and wipe from front to back, so germs from the bottom do not reach the place urine comes out.",
+            "If your child asks about periods, say simply that when girls grow older their body has a few days of bleeding each month, which is normal and healthy, and they then use clean pads or cloth.",
+            "Remind them: private parts are private."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Semmelweis: the doctor who said 'wash your hands'",
+          "mins": 8,
+          "why": "Your child learns how counting deaths proved something nobody could see yet. In Vienna in 1847 Dr Ignaz Semmelweis noticed that many more new mothers died in the ward run by doctors, who came straight from cutting dead bodies, than in the ward run by midwives. He made doctors wash their hands in chlorine water and deaths dropped sharply, yet many doctors refused to believe him.",
+          "steps": [
+            "Tell the story, and say the midwives' ward made the comparison possible.",
+            "Ask: \"Semmelweis had numbers but no way to see germs. Is good evidence enough if you cannot explain why it works? What else could he have done to convince people?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Hot water kills germs on your hands, so it must be hot to work. True?\"",
+          "why": "Water hot enough to kill germs would burn your skin. In a 2017 study in America warm and cold water removed germs equally well. The soap and the rubbing do the work.",
+          "good": "\"No, the soap and rubbing do it.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you cannot see germs, how can you know they are there?\"",
+          "why": "We can see what germs leave behind: mould on bread, or counts of how many mothers died before and after hand-washing.",
+          "good": "\"The bread showed it.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Doctors were offended when Semmelweis said their hands carried illness. Why is it so hard to accept that you might be causing harm?\"",
+          "why": "Your child thinks about a time they found out they were wrong, and how it felt.",
+          "good": "\"Because it feels bad.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -286,8 +695,80 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 119–122", "a clean plastic bag and a rubber band", "a magnifying glass if you have one", "paper for a 7-day habit chart", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 119–122",
+        "a clean plastic bag and a rubber band",
+        "a magnifying glass if you have one",
+        "paper for a 7-day habit chart",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Page 119, 121–122",
+      "book": "Explains what skin does and how to care for it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does skin protect us from? What comes out through the pores? Why not bathe with washing soap or detergent?\"",
+          "why": "Your child learns that skin protects from heat, cold, dust and dirt and covers the inner organs, that sweat carries waste and cools us, and that detergent is made for clothes and is too strong for skin. Ubtan is a paste of besan, turmeric and other natural things.",
+          "good": "\"Dirt, heat and cold. Sweat. Detergent dries skin.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Catch your sweat",
+          "mins": 8,
+          "why": "Your child sees that skin lets out water all the time, even when we do not feel sweaty.",
+          "steps": [
+            "Put a clean dry plastic bag over your child's hand and tie it loosely at the wrist (never tight, never over the face).",
+            "Guess: \"Will anything appear inside the bag in 10 minutes?\"",
+            "Meanwhile, look at the palm and back of the hand with a magnifying glass: lines, tiny hairs, tiny dots that are pores.",
+            "After 10 minutes the bag is misty. Ask: \"Where did the water come from?\" Add 'Skin: daily bath, clean towel, no detergent' to the body map."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child checks their own habits honestly and chooses what to do daily."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you had no sense of touch, what would be dangerous?\"",
+          "why": "Your child thinks about a hot tava or a sharp stone in a shoe, and how skin warns us.",
+          "good": "\"We would not feel burns.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you are cold or scared you get goosebumps. Why would your skin do that when you have almost no fur?\"",
+          "why": "Skin still does what it did for our furry ancestors, who fluffed up their fur. Your child sees that we are related to other animals.",
+          "good": "\"It is an old habit from when we had fur.\"",
+          "next": "Watch a cat or dog who is cold or scared."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Can we be too clean?",
+          "mins": 8,
+          "why": "Your child learns about an idea scientists still debate. In 1989 the British scientist David Strachan reported that children with more older brothers and sisters got hay fever and eczema less often, and wondered whether meeting more germs early trains the body's defences. This is not a reason to stop washing hands: handwashing before food and after the toilet is still essential. Many scientists now think other changes may matter too.",
+          "steps": [
+            "Tell the story.",
+            "Ask: \"If children from big families get fewer allergies, is it definitely because of germs? What else is different in a big family?\"",
+            "Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where exactly do you end and the world begin? At your skin? At the air you breathe out?\"",
+          "why": "You leave fingerprints and skin flakes everywhere you go. Your child thinks about where a living being ends.",
+          "good": "\"At the skin, maybe not.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -327,8 +808,77 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 120–121 and 123", "the body map", "soap, toothbrush and toothpaste for the demo", "the habit chart", "worksheet ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 120–121 and 123",
+        "the body map",
+        "soap, toothbrush and toothpaste for the demo",
+        "the habit chart",
+        "worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Pages 120–121",
+      "book": "Revises the lesson with a summary and exercises.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens if something gets into the ear? Why might long nails be a problem? What are the parts of the mouth?\"",
+          "why": "Your child recalls care rules: go to a doctor for a stuck object, long nails collect dirt, and the mouth has teeth, gums, tongue and palate.",
+          "good": "\"Go to a doctor. They collect dirt. Teeth, gums, tongue, palate.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name two jobs of the skin.\"",
+          "why": "Your child names that skin protects the inside organs from heat, cold, dust and dirt, and removes waste as sweat, and also lets us feel touch, heat and pain.",
+          "good": "\"It protects, and it lets sweat out.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 11,
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Standing by the body map, your child goes from head to toe: name each external organ, say its job, and one care rule with the reason.",
+            "They show handwashing and toothbrushing for real and tell the story of the bread slices.",
+            "Ask two student questions: \"Can I clean my ear with a hairpin?\" and \"Is rinsing hands with water enough?\"",
+            "End by ticking today's habits on the chart."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a person who cannot see or hear any less a whole person?\"",
+          "why": "Your child thinks about what people do when one sense is missing, and about the many ways of sensing the world.",
+          "good": "\"No, they find other ways.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who keeps your town clean today, and how are they treated?\"",
+          "why": "In the past some people were made to clean toilets and drains for everyone else, and were treated unfairly. Your child thinks about the people who sweep their street and whether they know their names.",
+          "good": "\"The sweepers. Not always kindly.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can a place be too clean for living things?\"",
+          "why": "Children who grow up on farms with animals tend to have fewer allergies, and many harmless microbes live on skin and in soil. Your child learns that soap mostly lifts germs and does not need to kill every living thing.",
+          "good": "\"Maybe, but we still wash for food and toilets.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -338,20 +888,119 @@
       "title": "External organs and their care",
       "day": 4,
       "sections": [
-        ["A. Organs and jobs", [
-          {"t": "sort", "p": "Sort these external organs: are they in the head or the trunk?", "items": ["Hair", "Eyes", "Hands", "Ears", "Feet", "Nose", "Legs", "Teeth"], "cats": ["Head", "Trunk"]},
-          {"t": "match", "p": "Match each organ to its job.", "pairs": [["Eyes", "See"], ["Ears", "Hear"], ["Nose", "Smell and breathe"], ["Tongue", "Taste"], ["Teeth", "Cut and chew food"], ["Skin", "Covers and protects the whole body"]]},
-          {"t": "fill", "p": "The external organ that covers the whole body is the ____.", "a": ["skin"]}
-        ]],
-        ["B. Care rules", [
-          {"t": "mcq", "p": "Dust has gone into your eye. What should you do?", "opts": ["Rub it hard", "Put any eye drops you find", "Don't rub; wash with clean water, and see a doctor if it stays", "Ignore it"], "a": 2},
-          {"t": "mcq", "p": "Which of these is safe for cleaning your ear?", "opts": ["A matchstick", "A hairpin", "A soft cloth on the outer ear only", "A seenkh (broom straw)"], "a": 2},
-          {"t": "fill", "p": "While sneezing, cover your nose with a ____.", "a": ["handkerchief", "hanky", "clean handkerchief"]},
-          {"t": "fill", "p": "We should brush our teeth ____ times a day.", "a": ["two", "2"]}
-        ]],
-        ["C. Draw it", [
-          {"t": "draw", "p": "Draw a face and label: hair, eyes, ears, nose, mouth, teeth. Next to each, write one care rule."}
-        ]]
+        [
+          "A. Organs and jobs",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these external organs: are they in the head or the trunk?",
+              "items": [
+                "Hair",
+                "Eyes",
+                "Hands",
+                "Ears",
+                "Feet",
+                "Nose",
+                "Legs",
+                "Teeth"
+              ],
+              "cats": [
+                "Head",
+                "Trunk"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each organ to its job.",
+              "pairs": [
+                [
+                  "Eyes",
+                  "See"
+                ],
+                [
+                  "Ears",
+                  "Hear"
+                ],
+                [
+                  "Nose",
+                  "Smell and breathe"
+                ],
+                [
+                  "Tongue",
+                  "Taste"
+                ],
+                [
+                  "Teeth",
+                  "Cut and chew food"
+                ],
+                [
+                  "Skin",
+                  "Covers and protects the whole body"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The external organ that covers the whole body is the ____.",
+              "a": [
+                "skin"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Care rules",
+          [
+            {
+              "t": "mcq",
+              "p": "Dust has gone into your eye. What should you do?",
+              "opts": [
+                "Rub it hard",
+                "Put any eye drops you find",
+                "Don't rub; wash with clean water, and see a doctor if it stays",
+                "Ignore it"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is safe for cleaning your ear?",
+              "opts": [
+                "A matchstick",
+                "A hairpin",
+                "A soft cloth on the outer ear only",
+                "A seenkh (broom straw)"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "While sneezing, cover your nose with a ____.",
+              "a": [
+                "handkerchief",
+                "hanky",
+                "clean handkerchief"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "We should brush our teeth ____ times a day.",
+              "a": [
+                "two",
+                "2"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Draw it",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a face and label: hair, eyes, ears, nose, mouth, teeth. Next to each, write one care rule."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -360,19 +1009,83 @@
       "title": "What would you do?",
       "day": 5,
       "sections": [
-        ["A. Situations", [
-          {"t": "write", "p": "Your friend at school has lice and wants to borrow your comb. What do you say and why?", "lines": 2},
-          {"t": "write", "p": "A bead has gone into your little brother's nose. He wants to push it out with a pencil. What should you do?", "lines": 2},
-          {"t": "write", "p": "An uncle offers you a packet of gutka or sweet supari. What will you say, and why?", "lines": 2}
-        ]],
-        ["B. Why the rule?", [
-          {"t": "match", "p": "Match each rule to its reason.", "pairs": [["Wash hands with soap before eating", "Germs on hands go into the mouth with food"], ["Keep separate chappals at home", "Outdoor slippers carry dirt from the road"], ["Cut nails often", "Dirt and germs collect under long nails"], ["Don't bathe with detergent", "It is too strong and dries the skin"], ["Rinse your mouth after eating", "So bits of food don't stay between teeth"]]},
-          {"t": "mcq", "p": "In our bread test, which slice usually grew the most mould?", "opts": ["Not touched", "Touched with dirty hands", "Touched after washing with soap", "All the same"], "a": 1}
-        ]],
-        ["C. Body thinking", [
-          {"t": "write", "p": "When you have a cold and a blocked nose, food tastes boring. Use our nose-pinch test to explain why.", "lines": 3},
-          {"t": "write", "p": "The plastic bag on your hand got misty inside even though you did not feel hot. What does this tell you about skin?", "lines": 2}
-        ]]
+        [
+          "A. Situations",
+          [
+            {
+              "t": "write",
+              "p": "Your friend at school has lice and wants to borrow your comb. What do you say and why?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "A bead has gone into your little brother's nose. He wants to push it out with a pencil. What should you do?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "An uncle offers you a packet of gutka or sweet supari. What will you say, and why?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Why the rule?",
+          [
+            {
+              "t": "match",
+              "p": "Match each rule to its reason.",
+              "pairs": [
+                [
+                  "Wash hands with soap before eating",
+                  "Germs on hands go into the mouth with food"
+                ],
+                [
+                  "Keep separate chappals at home",
+                  "Outdoor slippers carry dirt from the road"
+                ],
+                [
+                  "Cut nails often",
+                  "Dirt and germs collect under long nails"
+                ],
+                [
+                  "Don't bathe with detergent",
+                  "It is too strong and dries the skin"
+                ],
+                [
+                  "Rinse your mouth after eating",
+                  "So bits of food don't stay between teeth"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In our bread test, which slice usually grew the most mould?",
+              "opts": [
+                "Not touched",
+                "Touched with dirty hands",
+                "Touched after washing with soap",
+                "All the same"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Body thinking",
+          [
+            {
+              "t": "write",
+              "p": "When you have a cold and a blocked nose, food tastes boring. Use our nose-pinch test to explain why.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "The plastic bag on your hand got misty inside even though you did not feel hot. What does this tell you about skin?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -381,20 +1094,77 @@
       "title": "Puzzles about keeping clean",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "The eggshell went soft in vinegar. A child drinks a fizzy cola every day and never rinses. What might happen to their teeth, and why?", "lines": 3},
-          {"t": "mcq", "p": "Your pupils get smaller in bright light. What is the best reason?", "opts": ["To look nice", "To let less light in and protect the inside of the eye", "Because the eye is tired", "To see colours better"], "a": 1},
-          {"t": "fill", "p": "Earwax is not dirt; it ____ dust and slowly moves out of the ear by itself.", "a": ["traps", "catches", "stops"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if we had no skin? Write three problems our body would have.", "lines": 3},
-          {"t": "write", "p": "In our bread test, what would you change to make it fairer? (Think about the bread, the hands and where the bags were kept.)", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "A doctor says doctors' hands carry something that makes mothers ill. Other doctors say illness comes from 'bad air'. What evidence would show who is right? Why might the others not believe him?", "lines": 4},
-          {"t": "write", "p": "Some scientists say children who meet more germs when small get fewer allergies. Does that mean we should stop washing our hands? Explain what you think.", "lines": 3},
-          {"t": "mcq", "p": "Old Indian texts describe rebuilding a nose with a flap of skin. Why did surgeons use skin from the person's own cheek or forehead?", "opts": ["It was the prettiest skin", "Skin from your own body is accepted by your body and stays alive", "It was the thickest skin", "It was easiest to see"], "a": 1}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "The eggshell went soft in vinegar. A child drinks a fizzy cola every day and never rinses. What might happen to their teeth, and why?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Your pupils get smaller in bright light. What is the best reason?",
+              "opts": [
+                "To look nice",
+                "To let less light in and protect the inside of the eye",
+                "Because the eye is tired",
+                "To see colours better"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Earwax is not dirt; it ____ dust and slowly moves out of the ear by itself.",
+              "a": [
+                "traps",
+                "catches",
+                "stops"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if we had no skin? Write three problems our body would have.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "In our bread test, what would you change to make it fairer? (Think about the bread, the hands and where the bags were kept.)",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "A doctor says doctors' hands carry something that makes mothers ill. Other doctors say illness comes from 'bad air'. What evidence would show who is right? Why might the others not believe him?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some scientists say children who meet more germs when small get fewer allergies. Does that mean we should stop washing our hands? Explain what you think.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Old Indian texts describe rebuilding a nose with a flap of skin. Why did surgeons use skin from the person's own cheek or forehead?",
+              "opts": [
+                "It was the prettiest skin",
+                "Skin from your own body is accepted by your body and stays alive",
+                "It was the thickest skin",
+                "It was easiest to see"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -404,7 +1174,13 @@
       "title": "Dirty hands, clean hands: the bread test",
       "day": 1,
       "question": "Does washing with soap remove more germs from our hands than washing with water alone?",
-      "need": ["4 slices of fresh bread (bakery bread without preservatives works fastest)", "4 zip bags or dabbas with lids", "labels and a marker", "a clean spoon", "soap and water"],
+      "need": [
+        "4 slices of fresh bread (bakery bread without preservatives works fastest)",
+        "4 zip bags or dabbas with lids",
+        "labels and a marker",
+        "a clean spoon",
+        "soap and water"
+      ],
       "steps": [
         "Label the bags: Not touched, Dirty hands, Water only, Soap.",
         "Using a clean spoon, put slice 1 into its bag without touching it.",
@@ -425,7 +1201,11 @@
       "title": "Watch your pupils change",
       "day": 2,
       "question": "What does the eye do when the light gets brighter?",
-      "need": ["a mirror", "a dim room", "a bright lamp, or a window with curtains to open"],
+      "need": [
+        "a mirror",
+        "a dim room",
+        "a bright lamp, or a window with curtains to open"
+      ],
       "steps": [
         "Sit in a dim room for 1 minute. Look closely at the black pupil of one eye in the mirror.",
         "Ask an adult to switch on a bright light to one side of you, or open the curtains. Do not look straight into the light.",
@@ -444,7 +1224,11 @@
       "title": "Can you taste without your nose?",
       "day": 3,
       "question": "Do we taste food with our tongue alone, or does the nose help?",
-      "need": ["small cubes of raw apple, raw potato and raw onion or cucumber, all the same size", "a knife and plate (adult use)", "a glass of water"],
+      "need": [
+        "small cubes of raw apple, raw potato and raw onion or cucumber, all the same size",
+        "a knife and plate (adult use)",
+        "a glass of water"
+      ],
       "steps": [
         "Your child closes their eyes and pinches their nose shut.",
         "Place one cube on their tongue. They chew and guess what it is, still pinching.",
@@ -464,7 +1248,12 @@
       "title": "What does acid do to a shell?",
       "day": 3,
       "question": "What happens to a hard, chalky shell (a bit like tooth enamel) when it sits in acid?",
-      "need": ["2 clean eggshells or 2 raw eggs", "2 glasses", "white vinegar", "water"],
+      "need": [
+        "2 clean eggshells or 2 raw eggs",
+        "2 glasses",
+        "white vinegar",
+        "water"
+      ],
       "steps": [
         "Put one eggshell (or whole raw egg) into a glass and cover it with vinegar.",
         "Put the other into a glass of plain water.",
@@ -485,7 +1274,11 @@
       "title": "Life-size body map of care rules",
       "day": 1,
       "mins": 12,
-      "need": ["a large sheet of chart paper or newspapers taped together", "markers and crayons", "tape"],
+      "need": [
+        "a large sheet of chart paper or newspapers taped together",
+        "markers and crayons",
+        "tape"
+      ],
       "steps": [
         "Your child lies on the paper and an adult traces round them.",
         "Draw in and label the external organs: hair, eyes, ears, nose, mouth, teeth, hands, legs, feet, skin.",
@@ -501,7 +1294,11 @@
       "title": "Habit check and 7-day chart (book's 'Let's do and learn', pages 121–122)",
       "day": 6,
       "mins": 8,
-      "need": ["the book's 11 questions on pages 121–122", "paper and pencil", "a magnet or tape for the fridge"],
+      "need": [
+        "the book's 11 questions on pages 121–122",
+        "paper and pencil",
+        "a magnet or tape for the fridge"
+      ],
       "steps": [
         "Read each of the book's questions aloud and answer honestly Yes or No.",
         "Count the Yes answers and read the book's scale.",
@@ -545,12 +1342,33 @@
     }
   ],
   "check": [
-    {"q": "What is an external organ? Name three in the head and three in the trunk.", "a": "A body part on or near the surface of the body. Head: hair, eyes, ears, nose, mouth, teeth. Trunk: hands, legs, feet, private parts. Skin covers the whole body."},
-    {"q": "What should you do if something gets into your eye? Into your ear?", "a": "Eye: don't rub; wash with clean water; see a doctor if it stays. Ear: don't poke with fingers or anything; go to a doctor."},
-    {"q": "Why should we never clean our ears with a matchstick or pin?", "a": "It can tear the eardrum and damage hearing. We clean only the outer ear with a soft cloth; earwax moves out by itself."},
-    {"q": "How should we look after our teeth, and why not chew paan, gutka or tobacco?", "a": "Brush twice a day, clean the tongue and rinse after every meal. Paan, gutka and tobacco stain teeth, cause mouth wounds and can cause mouth cancer."},
-    {"q": "Slices of bread are touched by dirty hands, by hands washed with water only, and by hands washed with soap. Which would grow the most mould, and what does that show about handwashing?", "a": "Bread touched with dirty hands would grow the most mould, water-only less, and soap-washed least. Washing with soap removes many more germs than water alone."},
-    {"q": "Give two jobs of the skin and two ways to care for it.", "a": "It protects the inner organs from heat, cold, dust and dirt, and removes waste as sweat (and feels touch). Bathe daily with clean water, dry with a clean towel, don't use detergent or rough scrubbers."},
-    {"q": "What are private parts, how do we keep them clean, and what is the safety rule?", "a": "The parts we keep covered, used to pass urine and stool. Wash them while bathing and after the toilet with clean water, then wash hands with soap. They are private: no one should touch or look at them except a parent helping or a doctor with a parent present; if anyone tries, say no and tell a trusted adult."}
+    {
+      "q": "What is an external organ? Name three in the head and three in the trunk.",
+      "a": "A body part on or near the surface of the body. Head: hair, eyes, ears, nose, mouth, teeth. Trunk: hands, legs, feet, private parts. Skin covers the whole body."
+    },
+    {
+      "q": "What should you do if something gets into your eye? Into your ear?",
+      "a": "Eye: don't rub; wash with clean water; see a doctor if it stays. Ear: don't poke with fingers or anything; go to a doctor."
+    },
+    {
+      "q": "Why should we never clean our ears with a matchstick or pin?",
+      "a": "It can tear the eardrum and damage hearing. We clean only the outer ear with a soft cloth; earwax moves out by itself."
+    },
+    {
+      "q": "How should we look after our teeth, and why not chew paan, gutka or tobacco?",
+      "a": "Brush twice a day, clean the tongue and rinse after every meal. Paan, gutka and tobacco stain teeth, cause mouth wounds and can cause mouth cancer."
+    },
+    {
+      "q": "Slices of bread are touched by dirty hands, by hands washed with water only, and by hands washed with soap. Which would grow the most mould, and what does that show about handwashing?",
+      "a": "Bread touched with dirty hands would grow the most mould, water-only less, and soap-washed least. Washing with soap removes many more germs than water alone."
+    },
+    {
+      "q": "Give two jobs of the skin and two ways to care for it.",
+      "a": "It protects the inner organs from heat, cold, dust and dirt, and removes waste as sweat (and feels touch). Bathe daily with clean water, dry with a clean towel, don't use detergent or rough scrubbers."
+    },
+    {
+      "q": "What are private parts, how do we keep them clean, and what is the safety rule?",
+      "a": "The parts we keep covered, used to pass urine and stool. Wash them while bathing and after the toilet with clean water, then wash hands with soap. They are private: no one should touch or look at them except a parent helping or a doctor with a parent present; if anyone tries, say no and tell a trusted adult."
+    }
   ]
 }

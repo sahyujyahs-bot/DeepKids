@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Hearing sounds",
   "source": "Cambridge Primary Science Learner's Book 1 (Cambridge University Press, 2014), Unit 6 'Hearing sounds' (pages 52–59)",
-  "summary": "Your child learns that people, animals and things make sounds, and that anything that makes a sound is a sound source. They find out that sounds are made when something vibrates (shakes quickly), that we hear when sound goes into our ears, how to protect our ears from loud sounds and catch quiet ones, and that sound gets quieter as it travels away from its source. They make a string telephone, a cup megaphone and a rubber-band veena, and test how far loud and quiet sounds travel.",
+  "summary": "The book teaches that people, animals and things make sounds, that sounds are made by vibrating, and that we hear with our ears. It also teaches how to protect our ears and that sound gets quieter as it travels. Children spot sound sources in pictures, listen with eyes closed, and make a string telephone, a megaphone and a rubber-band veena.",
   "goals": [
     "By the end your child can name many sound sources at home and on the street, including their own voice.",
     "By the end your child can show that sounds are made when something vibrates, using a ruler, a rubber band or their own throat.",
@@ -101,7 +101,56 @@
         "a steel box or katori",
         "a small notebook"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 52",
+      "book": "The book shows a busy picture and asks the child to find the sound sources.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Close your eyes with me for one minute and stay silent. What did you hear?\"",
+          "when": "Anywhere at home, before or after the book.",
+          "why": "Your child learns to notice the many sounds around them that they normally ignore.",
+          "good": "Fan, cooker whistle, scooter horn, crow, vegetable seller, fridge, their own breathing.",
+          "next": "Write each sound in a list. Ask: \"Were there more sounds than you expected?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which sound around us is the loudest? Which is the quietest?\"",
+          "why": "Your child practises comparing sounds, which they will use later when they test how far sounds travel.",
+          "good": "Any sound they can explain, such as \"the horn is loud, the fridge is quiet\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child feels and sees that something shaking very fast is what makes a sound."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts sounds by loud or quiet and by who makes them, and keeps noticing sounds for days."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is your voice a sound source? What is shaking when you talk?\"",
+          "why": "People often think only things like bells and drums make sound. Your child finds that their own body makes sound by vibrating, just like a ruler or a string.",
+          "good": "\"My throat shakes when I hum.\"",
+          "next": "Let them hum with fingers on their throat again, then stop and start."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think animals and plants make sounds we cannot hear? How could we find out?\"",
+          "open": true,
+          "why": "Our ears only catch some sounds. Your child starts to wonder what is going on beyond what people can hear, which is something scientists still study.",
+          "good": "Any idea, such as \"a dog whistle\" or \"special microphones\".",
+          "next": "Do not give an answer. Say you will come back to this later."
+        }
+      ]
     },
     {
       "n": 2,
@@ -140,7 +189,54 @@
         "a steel bell or a spoon and glass, a packet, a coin and a steel plate",
         "the sound diary"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 53",
+      "book": "The book shows a boy listening to sounds and asks what he can hear, then the child listens with eyes closed.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child learns to tell where a sound comes from and what made it, and sees that two ears help with direction."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sound walk",
+          "mins": 10,
+          "why": "Your child hears that sounds can tell us things, and adds new sources to their sound diary.",
+          "steps": [
+            "Walk down your street, to the market or to a park.",
+            "Every few minutes stop, close your eyes for 20 seconds and name every sound.",
+            "Mark each one in the sound diary: loud or quiet, and made by a person, an animal or a thing.",
+            "Find sounds that tell us something: a horn, a cooker whistle, a doorbell, a temple or church bell, a siren."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Give me one sound made by a person, one by an animal and one by a thing.\"",
+          "why": "Your child shows they can sort sound sources into groups.",
+          "good": "For example: \"my voice, a cow mooing, a bicycle bell\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A horn, a whistle and a bell all tell us something. What does each one tell us? Who decided what it means?\"",
+          "why": "Your child sees that sounds can be signals, and that people agree together what a signal means.",
+          "good": "\"The horn says move\", \"the whistle says the dal is ready\"; and that people agreed on the meaning.",
+          "next": "Ask for a sound in your own family that has a special meaning."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you could only use sound, how would you tell your friend across the road that you are here?\"",
+          "open": true,
+          "why": "Your child thinks about how sound carries messages, as people have done long before phones.",
+          "good": "Whistle, clap, call a name, use a bell.",
+          "next": "Try two of their ideas and see which one works best."
+        }
+      ]
     },
     {
       "n": 3,
@@ -177,7 +273,61 @@
         "a steel plate and spoon",
         "a tabla, dholak or any drum (optional)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book does not cover instruments in this part. These items add to it.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sees that thin, tight bands make higher sounds and thick, loose bands make lower sounds, and that sound stops when the shaking stops."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dancing rice on a drum",
+          "mins": 7,
+          "need": "Bowl, cling film, rice grains, steel plate, spoon",
+          "why": "Your child sees that sound can make something far away shake without touching it.",
+          "steps": [
+            "Stretch cling film tightly over a bowl.",
+            "Sprinkle a few grains of rice on top.",
+            "Hold a steel plate near the bowl without touching it and bang it with a spoon, or shout \"AAAH!\" close to it.",
+            "Ask first: \"Will the rice move?\" Then ask: \"What made it jump if nothing touched it?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to the sound if I press my finger on a band while it is sounding?\"",
+          "why": "Your child links stopping the shaking with stopping the sound.",
+          "good": "\"The sound stops because it stops shaking.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "C.V. Raman and the drum",
+          "mins": 10,
+          "need": "A tabla, dholak or any drum, if you have one",
+          "why": "Your child meets an Indian scientist who studied why some drums give a clear note while most drums just thud.",
+          "steps": [
+            "Tell your child: C.V. Raman, a physicist in Kolkata, studied the mridangam and tabla and published his study in 1920.",
+            "Most drums give a thud because the skin shakes in a jumble of ways.",
+            "Raman showed that the black patch in the middle of the skin makes the skin shake so it gives a clear musical note.",
+            "If you have a drum, tap the middle and then the edge and listen to the difference."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Raman found the black patch makes a tabla sound musical. How could you test this with a bowl and a balloon? What would you add and what would you keep the same?\"",
+          "open": true,
+          "why": "Your child practises designing a fair test: change one thing and keep everything else the same.",
+          "good": "\"Make two drums, put a patch on one, and tap both the same way.\"",
+          "next": "Try their idea if you can. Do not tell them the right way first."
+        }
+      ]
     },
     {
       "n": 4,
@@ -210,7 +360,62 @@
         "2 sheets of chart paper or newspaper and tape",
         "a quiet room"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 54",
+      "book": "The book says we hear with our ears and shows people cupping their ears, wearing ear defenders and wearing headphones.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out that cupped hands or paper cones collect more sound and help us hear quiet sounds."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look at an ear",
+          "mins": 8,
+          "need": "Torch, mirror",
+          "why": "Your child learns that the ear collects sound and that the eardrum shakes when sound arrives.",
+          "steps": [
+            "Hold a torch to the side and look at your child's outer ear. Never shine it into the ear hole.",
+            "Let them look at yours in a mirror.",
+            "Point out the curly folds that collect sound and the ear hole.",
+            "Say: sound goes in and makes a thin skin called the eardrum shake, tiny bones pass it on, and the brain tells you what you heard."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should we never put a pencil or a hairpin in our ears?\"",
+          "why": "Your child learns to protect the eardrum, which helps us hear.",
+          "good": "\"It can hurt the eardrum.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ear defenders keep sound out and headphones put sound in. How are they different?\"",
+          "why": "Your child compares two things that both cover the ears but do opposite jobs.",
+          "good": "\"One blocks sound, the other brings sound close.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think an elephant or a rabbit has such big ears?\"",
+          "why": "Big ears collect more sound, and elephants also use their ears to stay cool. Your child sees that one body part can do more than one job.",
+          "good": "\"To hear better\" or \"to stay cool\".",
+          "next": "Ask what an owl or a deer does with its ears."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Hearing is one of our senses. Do you think we only have five?\"",
+          "open": true,
+          "why": "We can also sense balance, heat, pain and where our body is. Your child learns that the old idea of five senses is too simple.",
+          "good": "\"We also know when we are hot\" or \"when we are spinning\".",
+          "next": "Do not give a number. Let them find more together."
+        }
+      ]
     },
     {
       "n": 5,
@@ -244,7 +449,60 @@
         "a steel dabba or shoebox",
         "newspaper, towel, sweater, foil, pillow or bubble wrap"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 55",
+      "book": "The book shows Ume covering her ears to stop loud sound and Tamu cupping her ears to hear soft sound.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sees that covering the ears stops some sound and cupping them catches quiet sound."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child learns that soft, thick materials block sound best, which is why ear defenders are padded."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which loud sounds do we hear in India?\"",
+          "why": "Your child connects the idea of loud sound to their own life and to things that can harm hearing.",
+          "good": "Firecrackers at Diwali, wedding speakers, horns, drilling at building sites."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three family rules for our ears",
+          "mins": 5,
+          "why": "Your child understands that very loud sounds, or loud earphones for a long time, can damage the tiny hair cells deep in the ear, and that these do not grow back.",
+          "steps": [
+            "Agree on three rules together.",
+            "For example: cover your ears or move away from firecrackers and loudspeakers.",
+            "Keep earphone volume low. If you cannot hear someone talking next to you, it is too loud.",
+            "Never put things inside ears."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides how loud is too loud at a wedding or a festival? Should anyone decide?\"",
+          "open": true,
+          "why": "Some people love loud music and fireworks. Others, including babies, old people, and animals, suffer from them. Your child practises weighing what is good for everyone.",
+          "good": "A reason that thinks of others, such as dogs, babies, or neighbours.",
+          "next": "Do not give an answer. Ask what a fair rule would sound like."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do you think a dog feels when firecrackers go off? Why do some animals hide?\"",
+          "why": "Many animals hear sounds that are too faint or too high for us, so loud noise can hurt them even more. Your child learns to think about how other living beings feel.",
+          "good": "\"Their ears are more sensitive.\"",
+          "next": "Ask how your family could help neighbourhood animals during festivals."
+        }
+      ]
     },
     {
       "n": 6,
@@ -278,7 +536,46 @@
         "2 spoons, a steel plate, a whistle",
         "chart paper and tape"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 56–57",
+      "book": "The book shows a man nobody can hear, tests how far loud and quiet sounds go, and shows how a megaphone helps.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The man in the boat is shouting but nobody hears him. Why not? What could he do to be heard?\"",
+          "why": "Your child uses what they know about distance and loudness to solve a problem.",
+          "good": "He is far away, the woman wears headphones, the waves are loud. He could shout louder, blow a whistle or use a megaphone."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child tests a fair question: which sounds can be heard from furthest away?"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child sees that a cone sends more of the voice in one direction, so it is clearer far away."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people shout through a cone at a cricket match or a rally?\"",
+          "why": "Your child links the megaphone to everyday life and sees that spreading sound weakens it, while sending it one way helps it travel.",
+          "good": "\"So more people can hear\" or \"it keeps the sound together\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Long ago, before phones, how did people far apart send messages by sound?\"",
+          "open": true,
+          "why": "Drums, horns, conch shells and bells have been used across many cultures and places to send messages. Your child thinks about how sound helped people long before electricity.",
+          "good": "Drums, conch, bugles, bells, calling across a valley.",
+          "next": "Ask them to name one sound signal you can still hear in your own town."
+        }
+      ]
     },
     {
       "n": 7,
@@ -312,7 +609,68 @@
         "2 matchsticks",
         "a wooden or steel table"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book does not cover this part. These items add to it.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child finds that a tight string carries sound and that pinching it stops the shaking."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ear on the table",
+          "mins": 6,
+          "need": "Wooden or steel table",
+          "why": "Your child hears that sound can travel through solid things, often better than through air.",
+          "steps": [
+            "Your child puts one ear flat on the table and covers the other ear.",
+            "Scratch very gently at the far end of the table with a fingernail.",
+            "Ask them to lift their head and listen again as you scratch the same way.",
+            "Ask: \"When did you hear it better?\" Then say: that is why you can hear neighbours through a wall."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you think sound needs to travel?\"",
+          "why": "Your child begins to see that sound needs something to move through, such as air, water, string or wood.",
+          "good": "\"Air\" or \"something to go through\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there air in space? Could an astronaut hear an explosion outside the spaceship?\"",
+          "why": "There is almost no air in space, so sound has nothing to travel through. Your child uses what they learnt to answer a surprising question.",
+          "good": "\"No, because there is no air.\"",
+          "next": "Let them think of how astronauts talk to each other (radio waves, not sound)."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Boyle and the ticking watch",
+          "mins": 12,
+          "why": "Your child meets the 1600s scientists who tested if sound needs air, and sees that different people reached different answers.",
+          "steps": [
+            "Tell your child: around 1650 in Rome a bell was hung in a tube with much of the air drawn out, and it could still be heard.",
+            "The German scholar Athanasius Kircher took this to mean sound does not need air.",
+            "In 1660 Robert Boyle, with a better air pump built with Robert Hooke, put a ticking watch in a glass jar and pumped out the air.",
+            "The ticking got fainter as the air went, and louder when air came back."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Kircher's test still had some air and solid parts touching the bell. Why must we remove everything else that could carry sound before deciding? How would you design a fair test?\"",
+          "open": true,
+          "why": "Your child learns that a test only proves something if you remove every other cause.",
+          "good": "\"Take out all the air\" or \"hang the bell with nothing touching it\".",
+          "next": "Do not give an answer. Ask how they would check their own test."
+        }
+      ]
     },
     {
       "n": 8,
@@ -351,7 +709,64 @@
         "a hall, stairwell or large wall for an echo, or a steel bucket",
         "Worksheets ws1 and ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book does not cover this part. These items add to it, then the worksheets practise the chapter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Echo hunt",
+          "mins": 5,
+          "need": "A big empty hall, stairwell, well, tunnel or a tall wall about 20 metres away",
+          "why": "Your child hears that sound can bounce back off a hard surface, which is called an echo.",
+          "steps": [
+            "Stand facing the wall and clap once loudly.",
+            "Ask: \"Did you hear the clap twice?\"",
+            "If you cannot find an echo, shout into an empty steel bucket and listen to how the sound changes."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bats and dolphins make clicks and listen for the echoes. How could that help them find insects or fish in the dark?\"",
+          "why": "Bats and dolphins send out sounds and listen for the echo to find what is near. Your child learns that other animals use sound in ways people do not.",
+          "good": "\"The echo tells them something is there.\"",
+          "next": "Ask if they know of any person who uses clicks to find their way."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Can plants make sounds?",
+          "mins": 8,
+          "why": "Your child hears about a recent study that is still being debated, and learns that scientists are still finding things out.",
+          "steps": [
+            "Tell your child: in 2023 scientists at Tel Aviv University in Israel put tomato and tobacco plants in soundproof boxes with special microphones.",
+            "They reported that thirsty plants and plants with cut stems gave off short clicks too high for people to hear. Healthy plants were mostly quiet.",
+            "Ask: \"Why can't we hear them?\" (The sounds are too high for human ears. Bats, mice and some insects can hear high sounds.)",
+            "Say that scientists are still testing if any animal listens to these sounds."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a thirsty plant clicks, does that mean it is crying for help? What is the difference between making a sound and sending a message?\"",
+          "open": true,
+          "why": "A sound can be a by-product (like a stomach rumble) or a message meant for someone. Your child practises asking whether something is on purpose.",
+          "good": "A thought about the difference between \"making\" and \"sending\".",
+          "next": "Do not give an answer. Ask: \"What experiment would show that a moth listens to the clicks?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 9,
@@ -390,7 +805,59 @@
         "the ruler, veena, cones and string telephone",
         "the sound diary"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 58–59",
+      "book": "The book asks questions to check what the child has learnt, such as which things make sounds and how to protect ears.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should the girl with very loud earphones turn the sound down?\"",
+          "why": "Your child uses what they learnt about protecting hearing in a real situation.",
+          "good": "\"Loud sound can hurt her ears.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ben cannot hear the music. What can he do?\"",
+          "why": "Your child applies what they know about distance and cupped ears to solve a problem.",
+          "good": "Move closer, turn up the volume, or cup his hands behind his ears."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does a balloon make a sound by itself? When does it?\"",
+          "why": "Your child learns that many things only make sound when something makes them vibrate.",
+          "good": "When it bursts or when you rub it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "Ruler, rubber-band veena, paper cones, string telephone",
+          "why": "Your child learns best by explaining. Teaching an adult shows what they truly understand.",
+          "steps": [
+            "Your child is the teacher. In 5 minutes they teach you or a grandparent: what a sound source is, that sounds come from vibrating, that we hear with our ears and how to protect them, and that sound gets quieter as it travels.",
+            "Ask two student questions: \"Why do I cover my ears near firecrackers?\" and \"Why do people shout through a cone?\"",
+            "End by reading one page of their sound diary aloud."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is one thing about sound that you still wonder about?\"",
+          "open": true,
+          "why": "Your child learns that good scientists end with new questions, not only answers.",
+          "good": "Any real question, such as \"why do some sounds scare me?\"",
+          "next": "Write it down and look for the answer together later."
+        }
+      ]
     }
   ],
   "worksheets": [

@@ -1,0 +1,55 @@
+{
+ "unit": "sci.how-we-know.fair-tests.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, a remedy was judged by stories. A sick person took it and got better, and a respected doctor wrote that it worked. This was believable, because many sick people do get better, whatever they take. About 1025 CE the Persian physician Ibn Sina set out rules for testing a medicine in his Canon of Medicine. One rule was to try it on a simple illness. Another was to see the effect many times. In 1747 James Lind, a ship's surgeon on HMS Salisbury, took twelve sailors with scurvy. He kept their food the same and gave each pair a different addition. The two who got oranges and lemons did best, and one was fit for duty again after about six days. The British navy took until 1795 to issue lemon juice. In the 1920s Ronald Fisher showed that chance should decide which plot gets which treatment. In Kolkata from the 1930s, Prasanta Chandra Mahalanobis built methods for measuring a whole crop from a sample chosen by chance. In 1948 a British trial of the medicine streptomycin, led by Austin Bradford Hill, used chance and hidden labels together."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "About 1025 CE to 1948"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Mahalanobis used chance to choose which fields to measure across Bengal. A small sample of fields could then stand for a whole crop. He added a second idea. Separate teams survey sub-samples drawn from the same area, and then he compared whether their answers agreed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "Around 1983 Khobragade noticed a paddy plant in his field whose grains looked different from the rest. He saved its seeds and grew them apart for several seasons. The fine rice he bred from them, known as HMT, spread across central India. For many years his part in breeding it was little known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.who",
+   "value": "Anna Mani, the physicist who worked from 1948 on weather instruments at the India Meteorological Department"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "Mani worked to have India's weather instruments made in India and checked to common standards. A measurement is only as good as the instrument. Records from two stations can be compared only if both instruments read alike."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "When plans are fixed in advance, researchers cannot quietly drop the measurements that went the wrong way. In one study of large heart-disease trials, about 57 in 100 reported a benefit before plans had to be registered and only about 8 in 100 after, though other causes may play a part."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "A commission of experts watched Hans in 1904 and found no trick. Only a blind test showed what was happening. Later studies found similar effects in trained researchers scoring animal behaviour and reading medical tests."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Some studies have found that people remember decorated charts better than plain ones. Designers such as Nigel Holmes argue that a chart nobody remembers has also failed."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "A king has several people who were born blind brought to an elephant. One touches the ear, one the tusk, one the leg, one the tuft of the tail. Each then describes the elephant, as a winnowing basket, a ploughshare, a pillar, a broom. They quarrel, each sure the others are wrong."
+  }
+ ]
+}

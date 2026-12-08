@@ -6,7 +6,7 @@
   "n": 13,
   "title": "Time Goes On",
   "source": "NCERT Maths Mela, Class 3, Chapter 13 (pages 165–176)",
-  "summary": "Your child builds the July calendar, compares calendars of different years, works out ages and a birth certificate, and learns to read an analog clock and think about how long things take. They make a sand clock. The big ideas: the week is a repeating pattern of seven days; the day and the year come from the sky but the week, the hour and the minute were chosen by people; and festivals follow different calendars.",
+  "summary": "The book has your child build the July calendar, compare calendars of different years, work out ages from dates, read a birth certificate and learn the analog clock. They also think about how long things take and make a sand clock.",
   "goals": [
     "By the end your child can fill in a calendar for a month and say how many Sundays it has.",
     "By the end your child can find the date and weekday a few days after a given date.",
@@ -87,6 +87,54 @@
         "a calendar",
         "ruler and pencil",
         "paper"
+      ],
+      "pages": "Pages 165–166",
+      "book": "The book opens with a poem about a missing July and has your child fill in the July table and answer questions about it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is today's date, and what day of the week is it? How do you know?\"",
+          "when": "Beside the family calendar.",
+          "why": "Your child learns that a calendar is a table that helps us count days.",
+          "next": "Ask \"How many days until your next birthday? How could we find out?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would July look the same as January?\"",
+          "why": "Your child sees that in 2024 both months start on a Monday and have 31 days, so the tables match. This is not true in every year.",
+          "good": "\"They start on the same day and have the same number of days.\"",
+          "next": "Say that in other years they look different."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child fills a month table by hand and sees that a week is 7 days, so 7 days later is the same weekday."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the 8th go? Why under Monday again?\"",
+          "why": "Your child understands that a week repeats every 7 days.",
+          "good": "\"A week is 7 days, so 7 days later is the same weekday.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count the Sundays in July. Now list the Thursdays. What day is three days after July 22?\"",
+          "why": "Your child practises finding weekdays and dates on a calendar.",
+          "good": "4 Sundays (7, 14, 21, 28), Thursdays on 4, 11, 18, 25, and July 25 is a Thursday."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"A school closes on July 7 for 15 days. Is July 7 the first closed day or not? When does school open?\"",
+          "why": "The question can be read two ways. If July 7 is the first closed day, school opens on July 22. If the 8th is the first closed day, it opens on the 23rd. Your child learns that counting days needs a clear starting point.",
+          "next": "Let them count on the calendar and say which they chose and why. Do not give one right answer."
+        }
       ]
     },
     {
@@ -125,6 +173,55 @@
         "Textbook page 167",
         "calendars for two different years",
         "a big sheet of paper and colours"
+      ],
+      "pages": "Page 167",
+      "book": "The book has your child compare two years' calendars and fill in a table of festival dates.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two calendars side by side",
+          "mins": 14,
+          "need": "Calendars for this year and last year",
+          "why": "Your child sees what stays the same (month names, 7 days, 12 months) and what changes (the weekday of 1 January, the number of Sundays, February in a leap year).",
+          "steps": [
+            "Put this year's and last year's calendars side by side.",
+            "Compare the names of months, days in a month, days in a week, Sundays and weeks in a year.",
+            "Tick \"same\" or \"changes\" for each."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Festival dates",
+          "mins": 12,
+          "why": "Your child learns that some festival dates stay the same each year and some move.",
+          "steps": [
+            "Fill in the book's festival table for two years: Deepawali, Ganesh Chaturthi, Eid-ul-Fitr, Dussehra, Buddha Purnima, Christmas, Makar Sankranti, Mahavir Jayanti, Independence Day, Gurupurab, Republic Day and your birthday.",
+            "Circle the dates that are the same in both years.",
+            "The same ones: Independence Day (15 August), Republic Day (26 January), Christmas (25 December) and your birthday."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears that India has many calendars, and many communities count months by the Moon while the wall calendar follows the Sun."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"If Diwali follows the Moon and Independence Day follows the Sun's year, what would you do to plan when to visit family?\"",
+          "why": "Your child thinks about why festival dates move and how people plan around two kinds of calendar.",
+          "next": "Let them make a plan. There is no single right answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child marks fixed and moving dates in two colours and sees the two kinds of calendar in the family's own life."
+        }
       ]
     },
     {
@@ -162,6 +259,50 @@
         "Textbook pages 167–168",
         "calendars",
         "paper and pencil"
+      ],
+      "pages": "Pages 167–168",
+      "book": "The book has your child name the months, count the weeks in a year and solve puzzles about ages.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Knuckle chart of months",
+          "mins": 8,
+          "why": "Your child learns which months have 31 days and which have 30 or fewer, and that February is the only month with fewer than 30.",
+          "steps": [
+            "Make a fist and name the months along the knuckles and dips.",
+            "Knuckles are 31 days; dips are 30 or fewer.",
+            "Say how many days are in a year: 365, or 366 in a leap year."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds that 52 weeks is only 364 days, so a year is 52 whole weeks and a day or two."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a year is 52 weeks and one extra day, what happens to the weekday of 1 January next year?\"",
+          "why": "Your child connects the left-over day to why the weekday of 1 January moves by one each year, and by two in a leap year.",
+          "good": "\"It moves forward by one day.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How old are you? How old is your mother today? How old was she when you were born? How old was her mother when she was born?\"",
+          "why": "Your child uses subtraction to work out ages and gaps in years.",
+          "next": "Use a number line. Then ask \"Who is the oldest in the family? How much older than you?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Hetal is twice as old as her brother and also 10 years older. Can you guess the ages?\"",
+          "why": "Your child tries pairs and checks two rules at once: one is double the other, and the gap is 10.",
+          "good": "Brother 10 and Hetal 20.",
+          "next": "Let them try pairs like 8 and 16 or 9 and 18 and see which gap is wrong."
+        }
       ]
     },
     {
@@ -200,6 +341,50 @@
         "a real birth certificate if you have one",
         "calendars",
         "pencil"
+      ],
+      "pages": "Pages 169–170",
+      "book": "The book shows Bincy's birth certificate from Kottayam in Kerala and has your child fill in their own.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do governments keep a record of births? Why does a certificate have a date on it?\"",
+          "why": "Your child learns that a record of birth proves who you are and how old you are, for school and later life.",
+          "good": "\"To prove who you are and your age.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dates on Bincy's certificate",
+          "mins": 12,
+          "why": "Your child uses a calendar to find weekdays, ages and gaps from real dates.",
+          "steps": [
+            "Bincy was born on 2 May 2015 and the certificate was made on 18 May 2015.",
+            "Ask: \"On which weekday was she born?\" (A Saturday.)",
+            "Ask: \"What day was her eighth birthday?\" (2 May 2023.)",
+            "Ask: \"How many months old was she on 2 August 2015?\" (3 months.)",
+            "Ask: \"After how many days of her birth was the certificate made?\" (16 days.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make your own certificate",
+          "mins": 12,
+          "why": "Your child writes their own birth details and works out their age today.",
+          "steps": [
+            "Fill in your own date of birth, place of birth, parents' names and today's date.",
+            "Work out your age today.",
+            "If you have the real certificate at home, look at it together.",
+            "Write the dates you joined school, Class 1 and Class 3.",
+            "Keep it private in the family notebook."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -237,6 +422,47 @@
         "an analog clock",
         "a paper plate, card and a pin (adult uses the pin)",
         "pencil"
+      ],
+      "pages": "Page 171",
+      "book": "The book has your child look at a clock face and set the hands for quarter past and half past.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you see on this clock? How many numbers? How many hands? Which hand is longer? Which hand moves faster?\"",
+          "when": "Hold a working analog clock or watch.",
+          "why": "Your child notices that the short hand shows the hour and the long hand shows the minutes.",
+          "next": "Let them watch the clock for a minute."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When the long hand goes round once, how far does the short hand go?\"",
+          "why": "Your child learns that one full turn of the long hand is one hour.",
+          "good": "\"From one number to the next.\"",
+          "next": "Count the 60 small marks, 5 for each number, in fives up to 60."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Hetal starts breakfast at 7 o'clock. Look at the second clock. How many minutes did she take? How do you know?\"",
+          "why": "Your child counts minutes in fives as the long hand moves.",
+          "next": "Then draw the hands for quarter past 8 (long hand on 3) and half past 8 (long hand on 6)."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Paper plate clock",
+          "mins": 12,
+          "need": "Paper plate, two paper hands, a pin",
+          "why": "Your child makes a clock they can move to show times.",
+          "steps": [
+            "Write the numbers 1 to 12 round the plate.",
+            "Join two hands with a pin through the centre.",
+            "Call out times: 3 o'clock, half past 4, quarter past 7.",
+            "Ask: \"What does the long hand tell? The short hand?\""
+          ]
+        }
       ]
     },
     {
@@ -274,6 +500,51 @@
         "Textbook pages 172–173",
         "a paper plate clock",
         "paper and pencil"
+      ],
+      "pages": "Pages 172–173",
+      "book": "The book follows Hetal's day on the clock and has your child fill in a table of how long things take.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the minute hand point at an o'clock time?\"",
+          "when": "While matching Hetal's day with the clocks.",
+          "why": "Your child learns that at every o'clock time the minute hand is on 12.",
+          "good": "\"On the 12.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do you wake up? Eat? Play? Sleep? Which part of your day is the longest?\"",
+          "why": "Your child describes their own day with times and compares how long parts take.",
+          "next": "Write it as a list. Say \"We all share the same hours, but we fill them differently.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How long does it take?",
+          "mins": 10,
+          "why": "Your child sorts events by how long they take: months, weeks, days, hours or minutes.",
+          "steps": [
+            "Fill in the book's table with events from your life.",
+            "Ask for two more examples in each column.",
+            "Read the speech bubbles: radish takes 2 to 3 weeks, and cabbage and carrot take 2 to 3 months."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child learns that plants and bees seem to keep time without a clock, and that scientists are still working out how."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"How might a plant or a bee know the time?\"",
+          "why": "Living beings have inner clocks, and scientists are still working out how they work. Your child gets to wonder about a question that is not yet answered.",
+          "next": "Say honestly that nobody knows the whole answer yet."
+        }
       ]
     },
     {
@@ -313,6 +584,51 @@
         "a clock with a minute hand",
         "paper plate clock",
         "pencil"
+      ],
+      "pages": "Pages 174–175",
+      "book": "The book has your child write down how many minutes everyday things take and what they can do in 5 to 60 minutes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Minutes taken",
+          "mins": 10,
+          "why": "Your child estimates minutes for everyday things and then checks one with a real clock.",
+          "steps": [
+            "Write the minutes for a school period or lesson, lunch, play, dinner and brushing teeth.",
+            "Time brushing teeth: start the clock, brush, stop and read it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child finds that how long a minute feels is not the same as how long the clock says."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Was it too short or too long? Does a minute always feel the same?\"",
+          "why": "Your child notices that time feels longer when they are bored and shorter when they are busy, which is why we use clocks so everyone agrees.",
+          "next": "Results differ from person to person. There is no right pattern."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What can I do in 5 minutes?",
+          "mins": 8,
+          "why": "Your child connects minutes to things they really do.",
+          "steps": [
+            "Write what you can do in 5, 10, 15, 20, 25, 30, 45 and 60 minutes.",
+            "Examples: 5 minutes to tie shoelaces and drink water, 30 minutes for a short walk.",
+            "Say \"Time is the same for everyone, but we fill it differently.\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -356,6 +672,44 @@
           "task": "Collect two small clean plastic bottles with caps",
           "when": "night before"
         }
+      ],
+      "pages": "Page 176",
+      "book": "The book compares digital and analog clocks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen digital clocks? Which is on your school wall? What is the difference between the two? Which is easier to read, and why?\"",
+          "why": "Your child learns that a digital clock shows time in digits and an analog clock shows it with hands.",
+          "good": "\"One shows numbers, one shows the position of hands.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the same time two ways",
+          "mins": 8,
+          "need": "Paper plate clock, a digital watch",
+          "why": "Your child moves between hands and digits for the same time.",
+          "steps": [
+            "Set the paper clock to 4:25 and write what a digital clock would show.",
+            "Show 4:25 on a digital watch and ask your child to set the paper clock.",
+            "Practise 5 times.",
+            "Ask: \"How many minutes past 4 is it? How many to 5?\" (25; 35.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a clock out of sand and times a game with it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Before clocks, how did people tell the time? What happens with the Sun?\"",
+          "why": "People measured time for thousands of years by the Sun, the Moon and water, and in more recent times by sand. Your child learns that a day and a year come from the sky, but a minute and an hour are human choices.",
+          "next": "Let them tell about shadows."
+        }
       ]
     },
     {
@@ -394,6 +748,41 @@
         "a calendar",
         "a clock",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions on calendars, ages and clocks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many days in a week? Months in a year? Days in a year? What is three days after Thursday? What is a quarter past 5? Half past 7? How many minutes in an hour?\"",
+          "why": "Your child recalls the main facts of the chapter.",
+          "next": "Let them use the calendar and the paper clock."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "why": "Your child explains how to find a weekday and tell the time, which shows what they really understand.",
+          "steps": [
+            "Ask your child to teach a soft toy or a sibling how to find the weekday three days after a date on a calendar.",
+            "Then teach how to tell the time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Who decided there are 7 days in a week and 60 minutes in an hour? Could it be different?\"",
+          "why": "Your child thinks about which parts of time come from the sky (day and year) and which were chosen by people (week and hour).",
+          "next": "Listen. Then say \"Day and year come from the sky; week and hour were chosen by people.\""
+        }
       ]
     }
   ],

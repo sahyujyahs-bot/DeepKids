@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Fair Share",
   "source": "NCERT Maths Mela, Class 3, Chapter 8 (pages 107–116)",
-  "summary": "Your child folds paper, chapati and chikki to find halves and quarters and learns the test of equal: put one on top of the other. They explore half and double with marbles, and ask whether sharing equally is always fair, through the story of Amit and Bala. The big ideas: equal means the same size, not the same shape; four quarters make a whole; and fair is a question people must decide.",
+  "summary": "The book teaches how to tell if two shares are equal by folding and stacking, then halves, quarters, and half and double. Your child folds paper, shares chikki, mangoes and marbles, and thinks about whether equal sharing is always fair through the story of Amit and Bala.",
   "goals": [
     "By the end your child can check whether two parts are equal by folding or stacking.",
     "By the end your child can say that two halves make one whole and four quarters make one whole.",
@@ -85,6 +85,49 @@
         "a chapati or paper",
         "scissors",
         "a plate to trace"
+      ],
+      "pages": "Pages 107–108",
+      "book": "Shabnam and Mukta share a chocolate and a paratha, and the book asks how we know two shares are equal.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When we share one roti, dosa or chocolate with a brother, sister or friend, how do you make sure it is fair?\"",
+          "why": "Your child starts from their own life and meets the idea that sharing fairly needs a way to check.",
+          "good": "\"One cuts, the other chooses\", \"fold it\", or \"measure it\".",
+          "next": "Say that people did fair sharing long before they wrote numbers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold and check",
+          "mins": 12,
+          "need": "Paper circle (trace a plate), paper rectangle, scissors",
+          "why": "Your child learns the test for equal: if one piece sits exactly on the other, they are equal.",
+          "steps": [
+            "Ask your child to cut the circle into two pieces any way they like, then do the same with the rectangle.",
+            "Put one piece on top of the other. Ask: \"Are they exactly equal? How do you know?\"",
+            "Do it three times, once with a wobbly cut.",
+            "Say: \"If they match everywhere when you put one on the other, they are equal.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Mukta got a bigger part. Is that fair? Is it always unfair?\"",
+          "why": "Your child sees that \"equal\" can be checked, but \"fair\" is something people decide together.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their reasons."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should a baby and a father get equal parts of the rice?\"",
+          "why": "Fair can mean the same amount, or it can mean what each person needs. Your child practises thinking about both.",
+          "open": true,
+          "good": "Any answer with a reason, such as \"the father works hard\" or \"the baby is small\".",
+          "next": "Let them argue. There is no single right answer."
+        }
       ]
     },
     {
@@ -123,6 +166,59 @@
         "4 paper circles",
         "paper and scissors",
         "a banana or idli, a knife (you cut)"
+      ],
+      "pages": "Pages 108–109",
+      "book": "The book names a half, asks your child to tick equally cut parathas, and shades halves of shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold a circle into halves",
+          "mins": 6,
+          "need": "4 paper circles",
+          "why": "Your child makes a half with their own hands and checks that the two parts are equal.",
+          "steps": [
+            "Ask your child to fold one circle so it makes two equal parts.",
+            "Open it. Ask: \"How many parts? Are they equal?\"",
+            "Keep this folded circle. It is your first half."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many halves make one whole?\"",
+          "why": "Your child learns that two halves make one whole.",
+          "good": "\"Two.\"",
+          "next": "Check by putting two paper halves together. Say \"one half\", not \"1 out of 2\"."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these are cut into two equal pieces? How do you know?\"",
+          "when": "Use a drawing, or cut four parathas from paper, only some into equal pieces.",
+          "why": "Your child learns that a shape in two parts is not always halves. The parts must be equal.",
+          "good": "\"They match when I put one on the other.\"",
+          "next": "If the parts are unequal, say: \"These parts are not equal, so none of them is a half.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count shaded boxes to find a half",
+          "mins": 8,
+          "need": "A drawn shape with 4 or 6 equal boxes, a pencil",
+          "why": "Your child can tell if exactly half of a shape is shaded by comparing the shaded boxes with the empty ones.",
+          "steps": [
+            "Draw a shape with 4 or 6 equal boxes and shade some.",
+            "Ask your child to count the shaded and the not shaded boxes.",
+            "Equal numbers mean a half. Then ask them to draw a line showing one half of another shape."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds halves in the kitchen and explains how they know the two parts are equal."
+        }
       ]
     },
     {
@@ -161,6 +257,58 @@
         "several rectangle and square sheets of paper",
         "coloured pencils",
         "scissors"
+      ],
+      "pages": "Pages 109–110",
+      "book": "The book has chikki puzzles and a Let us Explore on folding a rectangle and a square into halves.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chikki: less than half, more than half or half?",
+          "mins": 10,
+          "need": "A square of paper, scissors",
+          "why": "Your child learns to check a half by stacking rather than guessing by eye.",
+          "steps": [
+            "Make a chikki from a square of paper. Cut a strip off three sides.",
+            "Fold a second square in half.",
+            "Ask: \"How can we know without guessing?\" Put the left-over on top of the half to compare."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you find another line that still cuts this into two equal parts?\"",
+          "why": "Your child learns that a half can be made in many ways.",
+          "good": "A different line that still makes two parts that match.",
+          "next": "Say: \"The two halves can look different, as long as they are the same size.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour a half, complete a picture",
+          "mins": 8,
+          "need": "Pencil, colours, a picture or paper",
+          "why": "Your child practises seeing half of a shape that has been partly eaten, and drawing the other half to make a whole.",
+          "steps": [
+            "Draw a chikki eaten from 2 sides. Ask your child to colour half of it.",
+            "Ask them to draw lines for different ways of making a half.",
+            "Draw half of a picture and ask them to draw the other half."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Every straight cut through the middle of a square gives two equal halves, so there are endlessly many ways. Your child sees that halves are equal in size, not always in look."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many different folds did you find? Is there a last one?\"",
+          "why": "Your child meets an idea with no end: there is always another way to cut a half.",
+          "open": true,
+          "next": "Do not give an answer. Let them look for a last one."
+        }
       ]
     },
     {
@@ -199,6 +347,46 @@
         "8 beans or seeds",
         "a plate of idlis, chapatis or laddoos",
         "clay"
+      ],
+      "pages": "Page 110",
+      "book": "The story of Amit and Bala, who share a mango tree, a solar lamp and a blanket, and a drawing of mangoes to share.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Amit keeps the fruits and Bala keeps the tree. Amit has the lamp at night and Bala in the day. Amit has the blanket in winter and Bala in summer. Is this fair? Who gets the better deal?\"",
+          "why": "The halves are equal in time but not equal in use. Your child learns that equal is not always fair.",
+          "good": "The fruits are worth more than shade, a lamp is useless in the day, and a blanket is useful in winter.",
+          "next": "Ask: \"What did Bala do wrong when he agreed?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How could Amit and Bala share these things fairly?\"",
+          "why": "Your child makes a plan and sees that there can be more than one fair way to share.",
+          "open": true,
+          "good": "Swap the lamp each week, share the fruit, take turns with the blanket each winter.",
+          "next": "Say: \"Fair does not always mean the same size.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Share the beans",
+          "mins": 8,
+          "need": "15 beans, a small piece of clay",
+          "why": "Your child sees that some numbers cannot be shared equally by 2 without cutting.",
+          "steps": [
+            "Share 8 beans equally between two people.",
+            "Now share 7 beans. Ask: \"What happens?\" There are 3 each and 1 left.",
+            "Cut a bean-sized piece of clay in two to share the last one."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child plans a fair share with a family member and hears that some animals notice unfairness too. Scientists argue about what the monkey study shows."
+        }
       ]
     },
     {
@@ -236,6 +424,51 @@
         "Textbook pages 111–112",
         "20 beans or marbles",
         "paper and pencil"
+      ],
+      "pages": "Pages 111–112",
+      "book": "Marbles show half and double with a number line, and Guess who am I puzzles.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half and double with beans",
+          "mins": 6,
+          "need": "6 beans",
+          "why": "Your child sees that half and double are two sides of one idea.",
+          "steps": [
+            "Put 3 beans in a row and 6 beans below them.",
+            "Say: \"Three is half of six. Six is double of three.\" Say it three times.",
+            "Ask for the double of 2 and the half of 8."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How far is a number from its double?\"",
+          "when": "Draw jumps on a number line from 3 to 6.",
+          "why": "Your child learns that a number is as far from its double as the number itself.",
+          "good": "\"As far as the number itself.\"",
+          "next": "Draw the jump back from 6 to 3."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess who am I?",
+          "mins": 10,
+          "need": "Beans, paper",
+          "why": "Your child uses half and double to narrow down an answer.",
+          "steps": [
+            "Say: \"I am less than double of 3 and more than half of 8. Who am I?\"",
+            "Model: double of 3 is 6, half of 8 is 4, so I am between 4 and 6. I am 5.",
+            "Ask your child to make up a riddle with beans for you."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child practises half and double quickly and checks by matching beans in two rows."
+        }
       ]
     },
     {
@@ -274,6 +507,59 @@
         "paper circles and squares",
         "16 beans",
         "an idli or chapati, a knife (you cut)"
+      ],
+      "pages": "Pages 112–114",
+      "book": "Chikki is shared among four, and the book asks for quarters and for half or quarter of 16 flowers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half of a half",
+          "mins": 6,
+          "need": "A paper circle",
+          "why": "Your child finds a quarter by folding a half in half.",
+          "steps": [
+            "Fold the circle in half, then in half again, and open it.",
+            "Ask: \"How many equal parts? What do you think each is called?\"",
+            "Say: \"A quarter. It is half of a half.\" You can also say \"one fourth\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many quarters make a whole?\"",
+          "when": "After folding the circle.",
+          "why": "Your child learns that four quarters make one whole.",
+          "good": "\"Four.\"",
+          "next": "Always ask: \"Are all four parts equal?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half or quarter of 16",
+          "mins": 10,
+          "need": "16 beans",
+          "why": "Your child finds half and a quarter of a group, and sees that half is double a quarter.",
+          "steps": [
+            "Split 16 beans into 2 equal rows. Ask: \"How many in half?\" (8)",
+            "Split each row into 2. Ask: \"How many in a quarter?\" (4)",
+            "Ask: \"Which is double the other?\" (8 is double 4.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child learns that quarters must be the same size, but the shape can change."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do all quarters have to look the same?\"",
+          "why": "Your child learns that one idea can look different in different shapes.",
+          "good": "\"No. They must be the same size.\"",
+          "next": "Show a square cut into 4 squares, 4 strips and 4 triangles."
+        }
       ]
     },
     {
@@ -313,6 +599,51 @@
         "fraction puzzle pieces from the back of the book",
         "scissors and glue",
         "coloured pencils"
+      ],
+      "pages": "Pages 114–116",
+      "book": "One to four quarters on a strip, shading tasks, and cut-out fraction puzzle pieces.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour the quarters",
+          "mins": 8,
+          "need": "A paper circle, colours",
+          "why": "Your child learns that 2 quarters make a half and 3 quarters leave 1 quarter.",
+          "steps": [
+            "Fold a circle into quarters and colour them one at a time.",
+            "When 2 quarters are coloured, ask: \"What other name is there for that?\" (A half)",
+            "When 3 are coloured, ask: \"What is left?\" (1 quarter)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In this rectangle, is there more than one way to make quarters or halves?\"",
+          "when": "Draw a grid of boxes.",
+          "why": "Your child learns that equal parts can be arranged in different ways.",
+          "good": "Rows, columns, or an L-shape, as long as the parts are equal."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child builds one whole from puzzle pieces and sees that 2 quarter pieces cover one half piece."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which words does your family use for a half or a quarter?\"",
+          "why": "Many Indian languages have everyday words like aadha (half), paun (a quarter less), sava (a quarter more), derh (one and a half) and dhai (two and a half). Your child sees that people have named parts in many ways.",
+          "good": "Words from your own language.",
+          "next": "Ask: \"Why might different languages have different words for the same part?\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears how parts have been named in Indian languages in the market and at home."
+        }
       ]
     },
     {
@@ -352,6 +683,34 @@
         "paper circles",
         "12 beans",
         "pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has no practice here, so these worksheets let your child practise halves, quarters, double and fair sharing.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many halves in a whole? How many quarters? Is a quarter more or less than a half? Half of 12? Double of 7?\"",
+          "why": "Your child recalls the main facts quickly.",
+          "next": "Let them check each answer with folded paper."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which item was hardest? Explain it to me.\"",
+          "why": "Explaining a hard item helps your child understand it.",
+          "next": "If they got it wrong, say: \"Let us find out why\", and use paper to check."
+        }
       ]
     },
     {
@@ -390,6 +749,51 @@
         "paper circles",
         "a soft toy",
         "a pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions, which your child can answer by showing with paper or beans.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold review",
+          "mins": 8,
+          "need": "A paper square",
+          "why": "Your child shows a half, a quarter and three quarters with their own hands.",
+          "steps": [
+            "Ask your child to fold the square to show a half, then a quarter, then three quarters, then a different half.",
+            "Each time ask: \"How do you know each part is equal?\"",
+            "Say the words one half and one quarter."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to share one chapati equally among two people, and then among four. How can you be sure the parts are equal?\"",
+          "why": "Teaching it back shows what your child really understands.",
+          "next": "They can teach a soft toy or a sibling instead."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is equal the same as fair?\"",
+          "why": "Mathematics can tell you if parts are equal, but not if equal is fair. Your child thinks about who decides what is fair.",
+          "open": true,
+          "next": "Do not give an answer. Say: \"People still talk about this one.\" Praise their thinking."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ten guavas are big and small. Is a fair half 5 guavas each, or the same weight each?\"",
+          "why": "Both are equal, but measured in two ways. Your child sees that people must choose how to measure.",
+          "open": true,
+          "next": "Do not give an answer. Ask who should decide."
+        }
       ]
     }
   ],

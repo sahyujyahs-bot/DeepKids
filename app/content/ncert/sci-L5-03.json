@@ -6,7 +6,7 @@
   "n": 3,
   "title": "The Mystery of Food",
   "source": "NCERT Our Wondrous World, Class 5, Unit 2 'Health and Well-being', Chapter 3 (pages 40–54), Reprint 2026-27",
-  "summary": "Detective Disha finds a forgotten uttapam covered in coloured patches and sets out to solve the mystery of food. With her Anna, Amma, Appa, Paati and Thatha she discovers microbes, what they need to grow, and the Indian ways of stopping them: drying, pickling in oil, salting, cooling, ghee-making and canning. She learns that good microbes make idli batter rise and curd set, picks fresh seasonal food at the market, and follows food into the mouth to see how teeth, saliva and careful chewing begin digestion.",
+  "summary": "The book follows Detective Disha as she finds a mouldy uttapam and learns what microbes are, what they need to grow, and how Indian homes stop spoilage by drying, oil, salt, sugar, cold, ghee and cans. It also covers good microbes in idli and curd, choosing fresh food, and how teeth and saliva start digestion. It uses stories, think and write boxes, five activities and a family case diary.",
   "goals": [
     "By the end your child can explain what microbes are, where they are found, and that some spoil food while others help us make curd and idli and digest food.",
     "By the end your child can name what microbes need to grow (moisture, air for most of them, a warm temperature, and food) and run a fair test on bread to show it.",
@@ -16,18 +16,54 @@
     "By the end your child can weigh evidence about microbes, from Pasteur's flasks to today's debate about whether probiotic foods really change our gut."
   ],
   "words": [
-    ["microbe", "a living thing so tiny that we need a microscope to see it, such as bacteria, yeast and moulds"],
-    ["microscope", "an instrument with lenses that makes tiny things look many times bigger"],
-    ["mould", "a fuzzy, coloured patch on old food; it is a colony of thousands of tiny fungus microbes"],
-    ["spoilage", "when food goes bad, changing its smell, taste, colour or texture, usually because microbes grow on it"],
-    ["preservation", "ways of keeping food safe to eat for a longer time, such as drying, pickling, cooling and canning"],
-    ["dehydration", "removing the water from something, as when chillies or papads are dried in the sun"],
-    ["fermentation", "a change made by good microbes, such as yeast and bacteria, that turns milk into curd or makes idli batter rise and turn sour"],
-    ["airtight", "closed so well that no air can get in or out"],
-    ["saliva", "the watery juice in the mouth that wets food and starts breaking it down"],
-    ["digestion", "the breaking down of food in the body into tiny parts that the body can take in and use"],
-    ["incisors, canines, premolars, molars", "the four kinds of teeth: incisors cut, canines tear, premolars crush and molars grind"],
-    ["cavity", "a hole in a tooth, made when bacteria in the mouth turn sugar into acid that eats away the tooth"]
+    [
+      "microbe",
+      "a living thing so tiny that we need a microscope to see it, such as bacteria, yeast and moulds"
+    ],
+    [
+      "microscope",
+      "an instrument with lenses that makes tiny things look many times bigger"
+    ],
+    [
+      "mould",
+      "a fuzzy, coloured patch on old food; it is a colony of thousands of tiny fungus microbes"
+    ],
+    [
+      "spoilage",
+      "when food goes bad, changing its smell, taste, colour or texture, usually because microbes grow on it"
+    ],
+    [
+      "preservation",
+      "ways of keeping food safe to eat for a longer time, such as drying, pickling, cooling and canning"
+    ],
+    [
+      "dehydration",
+      "removing the water from something, as when chillies or papads are dried in the sun"
+    ],
+    [
+      "fermentation",
+      "a change made by good microbes, such as yeast and bacteria, that turns milk into curd or makes idli batter rise and turn sour"
+    ],
+    [
+      "airtight",
+      "closed so well that no air can get in or out"
+    ],
+    [
+      "saliva",
+      "the watery juice in the mouth that wets food and starts breaking it down"
+    ],
+    [
+      "digestion",
+      "the breaking down of food in the body into tiny parts that the body can take in and use"
+    ],
+    [
+      "incisors, canines, premolars, molars",
+      "the four kinds of teeth: incisors cut, canines tear, premolars crush and molars grind"
+    ],
+    [
+      "cavity",
+      "a hole in a tooth, made when bacteria in the mouth turn sugar into acid that eats away the tooth"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -74,8 +110,75 @@
           "do": "Ask your child to write three questions they want to answer this week in the notebook, like detective clues. Help them include: 'What do microbes need to grow?', 'How did people keep food without a fridge?' and 'Are there good microbes?' Read the caption on page 41: India is the largest producer of millets in the world. Ask: 'Which millet foods do we eat at home?' (Ragi dosa, bajra roti, jowar bhakri.)"
         }
       ],
-      "need": ["Textbook pages 40–42", "a notebook for the Food Detective Notebook", "4 slices of bread or 4 pieces of plain roti", "4 zip-lock bags, a marker", "water, salt, a toaster or tawa", "space in a warm cupboard and in the fridge"],
-      "prep": [{"task": "Buy a small packet of bread without preservatives if possible, and 4 zip-lock bags", "when": "night before"}]
+      "need": [
+        "Textbook pages 40–42",
+        "a notebook for the Food Detective Notebook",
+        "4 slices of bread or 4 pieces of plain roti",
+        "4 zip-lock bags, a marker",
+        "water, salt, a toaster or tawa",
+        "space in a warm cupboard and in the fridge"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small packet of bread without preservatives if possible, and 4 zip-lock bags",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 40–42",
+      "book": "Disha finds a mouldy uttapam, meets microbes, and learns that microbes live everywhere.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you ever found a forgotten tiffin or a bread packet that went bad? What did it look like and smell like?\"",
+          "why": "Your child describes spoiled food with their own senses, which gives them a starting point for the whole chapter.",
+          "good": "Fuzzy green or black spots, a sour smell, slimy or sticky food.",
+          "next": "Say: \"Our case is: what makes food go bad?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you ever had an upset stomach? What do you think caused it, and what did you do to get better?\"",
+          "why": "Your child links spoiled food to how it can make a body ill, and remembers a home remedy that helped.",
+          "good": "Old food, food left out, or unclean water; rest, ORS, khichdi or curd rice helped.",
+          "next": "If they are not sure, ask what the food looked or smelled like before they ate it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child starts a week-long fair test and sees for themselves which conditions let mould grow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Detective plan",
+          "mins": 5,
+          "why": "Your child learns to start an investigation by writing down what they want to find out.",
+          "steps": [
+            "Your child writes three questions in the notebook, like detective clues.",
+            "Help them include: What do microbes need to grow? How did people keep food without a fridge? Are there good microbes?",
+            "Ask: \"Which millet foods do we eat at home?\" (ragi dosa, bajra roti, jowar roti)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Microbes are living beings too, and they are everywhere: in soil, water, air and inside you. Do you think they are living in this room right now?\"",
+          "why": "Your child learns that tiny living beings share every space with us, even where we cannot see them. This widens their idea of who lives around them.",
+          "good": "\"Yes, on my hands, on the table, in the air.\"",
+          "next": "Tell them that a Dutch cloth seller, Antonie van Leeuwenhoek, ground his own tiny lenses in the 1670s and was among the first people to see microbes, in pond water."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"To a mould, an old lemon is dinner and a home. To us it is spoiled. Who decides what 'spoiled' means?\"",
+          "why": "The word 'spoiled' depends on who is using the food. Your child learns that the same lemon is a meal for one being and a loss for another.",
+          "good": "\"Spoiled is only spoiled for us.\"",
+          "next": "There is no single answer. Let them think about it without correcting them.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -116,8 +219,71 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 42–43", "the four bread bags", "notebook", "8 small cards for Food Detective clues"],
-      "prep": [{"task": "Write the four Food Detective case cards", "when": "morning"}]
+      "need": [
+        "Textbook pages 42–43",
+        "the four bread bags",
+        "notebook",
+        "8 small cards for Food Detective clues"
+      ],
+      "prep": [
+        {
+          "task": "Write the four Food Detective case cards",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 42–43",
+      "book": "Disha sees that bread goes mouldy in two days while Paati's pickle lasts months, and Anna says microbes need moisture, air and warmth.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you think food gets spoiled?\"",
+          "when": "Before you tell them what the book says.",
+          "why": "Your child makes their own guess first, so the explanation that follows has something to attach to.",
+          "good": "Any reasoning is fine: it was left out, it was wet, it got warm.",
+          "next": "Then tell them: microbes need water, some air and warmth, and food to grow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen survey: fast or slow to spoil?",
+          "mins": 12,
+          "why": "Your child sorts real foods into those that spoil fast and those that last, and starts to see a pattern.",
+          "steps": [
+            "Walk through the kitchen together.",
+            "In the notebook, make two columns: spoils in a day or two, lasts for weeks or months.",
+            "Find at least six foods for each column. Fast: milk, cooked rice, dal, curd, bread, cut fruit. Slow: grains, atta, sugar, salt, pickle, papad, ghee, honey, jaggery.",
+            "Ask: \"What do the slow foods have in common?\" (Mostly dry, salty, sugary or oily.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child uses clues to work out what happened to food, which practises thinking from evidence."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The swan-necked flask",
+          "mins": 10,
+          "why": "Your child learns that for a long time many people believed maggots and spoiling appeared all by themselves out of food, and that one careful experiment changed this.",
+          "steps": [
+            "Tell the story of Louis Pasteur in your own words: he boiled broth in flasks with long, bent necks like a swan's.",
+            "Air could get in, but dust and microbes were trapped in the bend, and the broth stayed fresh. When the neck was broken, it spoiled.",
+            "Your child draws the flask and says what the bend does.",
+            "Ask: \"What would a person who believed food spoils by itself say to this?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People used to believe maggots and mould appeared out of nothing. What would you need to see to change your mind?\"",
+          "why": "Your child learns that people change their mind when someone shows careful evidence, and that old beliefs can be wrong.",
+          "good": "\"I would want to test it by blocking the air or dust.\"",
+          "next": "Say that tests like Pasteur's, done carefully, are how science changes its mind."
+        }
+      ]
     },
     {
       "n": 3,
@@ -157,8 +323,72 @@
           "do": "Put side by side: a fresh grape and a raisin, a fresh green chilli and a dried red chilli, fresh methi and kasuri methi, or a fresh date and a dried one. Your child touches, smells and (if safe) tastes each pair and writes three differences. Ask: 'Which one is lighter? Where did its water go?' (It evaporated in the sun.) 'Why is the raisin sweeter?' (The same sugar is packed into less water, and that much sugar also makes it hard for microbes to grow.)"
         }
       ],
-      "need": ["Textbook pages 43–45", "the bread bags and a magnifying glass if available", "2 tomatoes and a knife (adult use)", "a steel tray, a thin cloth, a plate", "pairs of fresh and dried foods (grape and raisin, green and red chilli, fresh and dried methi)", "kitchen scale if available"],
-      "prep": []
+      "need": [
+        "Textbook pages 43–45",
+        "the bread bags and a magnifying glass if available",
+        "2 tomatoes and a knife (adult use)",
+        "a steel tray, a thin cloth, a plate",
+        "pairs of fresh and dried foods (grape and raisin, green and red chilli, fresh and dried methi)",
+        "kitchen scale if available"
+      ],
+      "prep": [],
+      "pages": "Pages 43–45",
+      "book": "Amma and Appa dry chillies in the sun; the book explains that drying removes moisture, and Activity 2 dries a tomato.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that sun-dried slices beat microbes while slices left in the shade do not."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the three things microbes need does drying take away?\"",
+          "why": "Your child ties the idea of drying to what microbes need, instead of memorising it as a fact.",
+          "good": "\"Moisture\", or \"water\".",
+          "next": "If they are stuck, ask where the water in a wet chilli goes in the sun."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What foods do we dry at home so they last all year?\"",
+          "why": "Your child finds Indian examples of drying in their own kitchen and neighbourhood.",
+          "good": "Papad, vadi, sabudana papad, dried fish, kasuri methi, raisins, amchur, saunth, kokum, haldi, grains.",
+          "next": "Ask which of these their family makes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel the difference: dry and fresh",
+          "mins": 10,
+          "need": "A grape and a raisin, a green and a dried red chilli, or fresh methi and kasuri methi.",
+          "why": "Your child learns by touch and smell what drying changes in food.",
+          "steps": [
+            "Put each fresh and dried pair side by side.",
+            "Your child touches and smells each, and tastes them if safe, then writes three differences.",
+            "Ask: \"Which one is lighter? Where did its water go?\" (It dried out in the sun.)",
+            "Ask: \"Why is the raisin sweeter?\" (The same sugar is left in less water.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A fresh grape is wet and a raisin is dry. If you wet a raisin, is it a grape again?\"",
+          "why": "Your child thinks about what drying takes away and what stays, and sees that water is the thing microbes could not live without.",
+          "good": "\"It gets softer, but it is not the same grape.\"",
+          "next": "Let them soak a raisin and compare it with a grape."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Honey feels wet to your finger, but most microbes cannot live in it. So is honey wet or dry?\"",
+          "why": "Thick sugar or salt can hold water so tightly that microbes cannot use it. Your child learns that 'wet' can mean water that is there, or water that living things can use.",
+          "good": "\"It feels wet but has no free water.\"",
+          "next": "There is no need to give a final answer. Ask them what 'wet' is measuring.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -199,8 +429,71 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 45–46", "2–3 tablespoons of white or salted butter", "a small steel pan, stove, spoon, tea strainer, a dry katori (adult at the stove)", "the bread bags and tomato slices", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 45–46",
+        "2–3 tablespoons of white or salted butter",
+        "a small steel pan, stove, spoon, tea strainer, a dry katori (adult at the stove)",
+        "the bread bags and tomato slices",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 45–46",
+      "book": "Paati pours oil over pickle, the fridge and freezer are explained, and the book asks why butter needs a fridge but ghee does not.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees the water boil out of butter and understands why ghee lasts without a fridge."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen to Paati's pickle if no oil had been added?\"",
+          "why": "Your child uses what they learned about air and microbes to predict what happens, and sees the oil as a barrier.",
+          "good": "Mould could grow on top, especially if a wet spoon is used.",
+          "next": "Ask why Paati never puts a wet spoon in the pickle jar."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of our foods use lots of salt? Which use lots of sugar?\"",
+          "why": "Your child finds that salt and sugar keep food from spoiling by drawing water away from microbes.",
+          "good": "Salt: pickles, dried fish, papad. Sugar: murabba, jam, aam papad, gulkand.",
+          "next": "Ask which one their family eats most."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ask an elder at home today: how did your family keep food before there were fridges?\"",
+          "when": "Today or tomorrow, by phone or in person.",
+          "why": "Your child gathers a real piece of family knowledge, which they will share later in the week.",
+          "good": "Drying vadis and papads on the terrace, salting mangoes and lemons, storing grain with neem leaves.",
+          "next": "Your child writes who told them."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A fridge keeps food fresh for longer. Does it kill the microbes?\"",
+          "why": "Cold slows microbes down but does not kill most of them. Your child learns that food from the fridge can still spoil, which is why leftovers should be eaten within two or three days.",
+          "good": "\"No, it only slows them.\"",
+          "next": "Remind them that the same cold made the bread bag mould later."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in hotter countries use more spices. Do you think spices stop food spoiling?\"",
+          "why": "Two American biologists, Jennifer Billing and Paul Sherman, studied recipes from 36 countries in 1998 and found hotter places used more spices. Other scientists later questioned how strong this link is. Your child sees that a good idea can still be argued about.",
+          "good": "\"Maybe, but we would need to test it.\"",
+          "next": "Do not give an answer. Say that scientists are still weighing the evidence.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -241,8 +534,74 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 46–47 and 53", "1 cup of milk, half a teaspoon of curd, 3 small steel bowls", "freshly ground idli batter, 2 clear glasses, rubber bands", "a clean glass jar, 1 carrot (black or red), salt, rai, a cloth and band", "notebook"],
-      "prep": [{"task": "Soak 1 cup idli rice and 1/4 cup urad dal separately for 6 hours, then grind into batter with salt", "when": "morning"}]
+      "need": [
+        "Textbook pages 46–47 and 53",
+        "1 cup of milk, half a teaspoon of curd, 3 small steel bowls",
+        "freshly ground idli batter, 2 clear glasses, rubber bands",
+        "a clean glass jar, 1 carrot (black or red), salt, rai, a cloth and band",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Soak 1 cup idli rice and 1/4 cup urad dal separately for 6 hours, then grind into batter with salt",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 46–48",
+      "book": "Disha asks elders how they preserved food, learns about cans and the hunting wasp, and reads how idli batter is made.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did an elder tell you about keeping food without a fridge? Who told you?\"",
+          "why": "Your child shares real family knowledge and learns that elders know ways of keeping food that are worth writing down.",
+          "good": "A practice from their family, with the person's name.",
+          "next": "Write it in the notebook with who told it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a sealed tin or packet keep food from spoiling?\"",
+          "why": "Your child links cans to what microbes need, since a sealed tin keeps microbes and air out.",
+          "good": "\"Microbes cannot get in.\"",
+          "next": "Ask what happens once the tin is opened."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees that warmth and a spoon of curd are what turn milk into curd."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child sees that the idli batter needs warmth to rise because living microbes are at work in it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child watches good microbes turn carrots, salt and water into kanji over several days and keeps a log."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you set curd, are you stopping life, or choosing which life?\"",
+          "why": "A spoon of curd helps one kind of microbe so that others cannot grow. Your child thinks about the difference between killing all microbes and choosing the helpful ones.",
+          "good": "\"We choose which microbes live.\"",
+          "next": "There is no single right answer. Let them think about it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think Vasco da Gama sailed across oceans for black pepper?\"",
+          "why": "The book mentions that pepper drew traders to India. Your child learns that Indian spices were so valuable that people crossed oceans for them, and that these spices were also used for keeping and flavouring food.",
+          "good": "\"Because it was valuable and grew in India.\"",
+          "next": "Ask them to find pepper in your kitchen."
+        }
+      ]
     },
     {
       "n": 6,
@@ -285,8 +644,60 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 47–48", "the curd bowls and idli batter jars", "an idli steamer (optional)", "1 apple, a lemon, a bowl of water, a small box", "the kanji jar and a clean dry spoon"],
-      "prep": []
+      "need": [
+        "Textbook pages 47–48",
+        "the curd bowls and idli batter jars",
+        "an idli steamer (optional)",
+        "1 apple, a lemon, a bowl of water, a small box",
+        "the kanji jar and a clean dry spoon"
+      ],
+      "prep": [],
+      "pages": "Pages 47–48",
+      "book": "The idli batter and curd tests are read as results, and the book explains that microbes help batter rise.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What made the difference between the warm curd bowl and the fridge bowl? And between the warm bowl and the one with no curd?\"",
+          "why": "Your child separates the effect of temperature from the effect of the starter, which is how a fair test works.",
+          "good": "Temperature; and the spoon of curd, which carried the good bacteria.",
+          "next": "Ask what they would try next."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must the spoon for the kanji be clean and dry?\"",
+          "why": "A wet or dirty spoon can bring in the wrong microbes. Your child understands why food hygiene matters.",
+          "good": "\"A wet spoon can carry in microbes that spoil it.\"",
+          "next": "Connect it to Paati's pickle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns that not every change in food is spoiling, and that a cut apple going brown is a different change."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Kamala Sohonie and neera",
+          "mins": 10,
+          "why": "Your child hears about an Indian woman scientist who was turned away from a research place because she was a woman, and went on to study a fermenting drink and its food value.",
+          "steps": [
+            "Tell the story in your own words: in 1933 Kamala Sohonie applied to work at the Indian Institute of Science in Bengaluru and was first refused because she was a woman.",
+            "She was admitted on strict conditions, proved herself, and became the first Indian woman to earn a PhD in science. Later she studied neera, the sweet palm sap, which ferments quickly in the sun.",
+            "Ask: \"Why do you think she was not allowed in at first? What would the world have missed if she had given up?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Neera ferments in the sun if nobody stops it. Is fermenting good or bad?\"",
+          "why": "The same process that spoils neera also makes curd and idli. Your child learns that the same change can be good or bad depending on what people want.",
+          "good": "\"It depends on what you want to eat.\"",
+          "next": "Do not give an answer. Ask for one example of each."
+        }
+      ]
     },
     {
       "n": 7,
@@ -327,8 +738,68 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 48–49", "worksheet ws2", "the kanji jar and the bread bags", "notebook"],
-      "prep": [{"task": "Plan a trip to a vegetable market or sabzi mandi with your child for tomorrow", "when": "night before"}]
+      "need": [
+        "Textbook pages 48–49",
+        "worksheet ws2",
+        "the kanji jar and the bread bags",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Plan a trip to a vegetable market or sabzi mandi with your child for tomorrow",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 48–49",
+      "book": "Aditya Anna has an upset stomach, Disha reads about home remedies, and the book says curd microbes help digestion.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What home remedy was given to you the last time you had an upset stomach?\"",
+          "why": "Your child connects what they learn to the care they get at home, and sees the reason behind it.",
+          "good": "Curd rice, buttermilk, banana, khichdi, ORS, jeera water, rest.",
+          "next": "Ask: \"What are habits that can keep our stomach safe?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My Food, My Pride page",
+          "mins": 8,
+          "why": "Your child records a family food tradition and how it is kept, and values it as knowledge.",
+          "steps": [
+            "Your child picks one dish your family makes for a festival or season.",
+            "They write who taught it, the ingredients, and one way it is kept or preserved.",
+            "Add a drawing if they like."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Do curd microbes stay in us?",
+          "mins": 10,
+          "why": "Your child learns that over a hundred years ago Élie Metchnikoff thought soured milk helped people live longer, and that scientists today still argue about whether the microbes in curd settle in our gut.",
+          "steps": [
+            "Tell the story in your own words: in 1907 Metchnikoff thought lactic acid bacteria in soured milk pushed out harmful microbes in the gut.",
+            "Today, scientists agree that our gut holds trillions of helpful microbes, but they do not agree on whether the ones in curd settle there.",
+            "Ask: \"How would you test it?\"",
+            "Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you eat lunch, who is being fed: only you?\"",
+          "why": "Our gut microbes eat the fibre we cannot digest and in turn help our gut. Your child sees a plate of food as feeding many living beings.",
+          "good": "\"Me, and the microbes in my stomach.\"",
+          "next": "Ask them to count everyone who gets something from one plate of rice and dal."
+        }
+      ]
     },
     {
       "n": 8,
@@ -361,8 +832,57 @@
           "ref": "e1"
         }
       ],
-      "need": ["Textbook pages 49–50", "a cloth bag, ₹100 or so for the market", "notebook and pencil", "the four bread bags"],
-      "prep": []
+      "need": [
+        "Textbook pages 49–50",
+        "a cloth bag, ₹100 or so for the market",
+        "notebook and pencil",
+        "the four bread bags"
+      ],
+      "prep": [],
+      "pages": "Pages 49–50",
+      "book": "Thatha picks fresh fruit and vegetables, Appa brings seasonal lychees, and Activity 4 asks the child to watch how elders choose.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The market trip",
+          "mins": 25,
+          "need": "A small budget, for example ₹100.",
+          "why": "Your child learns how to judge fresh food using sight, touch and smell.",
+          "steps": [
+            "Before you go, ask: \"How do you think Thatha tells if a tomato is fresh?\" Write down their ideas.",
+            "At the sabzi market, show how you choose: press a tomato (firm, not squashy), snap a bhindi tip, check palak for wilting, smell a mango or guava.",
+            "Let your child pick two items using what you showed.",
+            "Back home, check their ideas against what they saw."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three fruits or vegetables that are in season where we live, and the season for each.\"",
+          "why": "Your child learns to link food to the season and place, such as amla and gajar in winter or mango and jamun in summer.",
+          "good": "Amla, gajar, sarson in winter; mango, jamun in summer; lychee in the rains.",
+          "next": "Ask why local food in season may be fresher."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If food travels a long way, who gains and who loses?\"",
+          "why": "Your child thinks about farmers, sellers and eaters, and about how far food travels before it reaches them. They see that local food connects them to people in their own area.",
+          "good": "\"The farmer, the seller and I all gain if it is local.\"",
+          "next": "Ask who grew the vegetables you bought today.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"About a third of the food grown in the world is lost or wasted. Is food that microbes eat wasted?\"",
+          "why": "Your child thinks about who needed the food and what happens to it in the soil. This pushes them to see microbes as living beings that also need to eat.",
+          "good": "\"It is wasted for us, but not for the microbes.\"",
+          "next": "There is no single answer. Ask them what we could do to waste less.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -403,8 +923,68 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 50–53", "a mirror", "a piece of carrot or apple", "a small piece of plain roti or a spoon of plain rice", "worksheet ws3", "the kanji jar, a strainer and a cup"],
-      "prep": []
+      "need": [
+        "Textbook pages 50–53",
+        "a mirror",
+        "a piece of carrot or apple",
+        "a small piece of plain roti or a spoon of plain rice",
+        "worksheet ws3",
+        "the kanji jar, a strainer and a cup"
+      ],
+      "prep": [],
+      "pages": "Pages 50–52",
+      "book": "Disha opens her mouth and names the teeth, learns saliva begins digestion, and hears about cavities and choking.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teeth in the mirror",
+          "mins": 9,
+          "need": "A mirror, a piece of carrot or apple.",
+          "why": "Your child learns the four kinds of teeth and what each one does.",
+          "steps": [
+            "Your child says \"Aaaaah\" in front of the mirror and counts their teeth.",
+            "Say: incisors cut, canines tear, premolars crush, molars grind.",
+            "Give them carrot or apple. Ask which teeth bite off a piece and which grind it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child tastes how saliva turns starch sweet and sees that digestion begins in the mouth."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we brush at night and rinse after sweets?\"",
+          "why": "Bacteria on teeth eat the sugar left in the mouth and make acid, which slowly dissolves the tooth. Your child understands why the habit protects teeth.",
+          "good": "\"So bacteria cannot eat the sugar and make acid.\"",
+          "next": "Remind them about choking: sit down to eat and do not talk with a full mouth."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Old Indian ways of cleaning teeth used neem twigs and a tongue scraper. Are they just old habits?\"",
+          "why": "Many people think only toothpaste and brushes work, while others say old methods have value. Your child learns to ask for evidence instead of picking a side.",
+          "good": "\"We would have to test them.\"",
+          "next": "Do not give an answer. Ask what test they would do.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your mouth is home to many microbes. Are they all enemies?\"",
+          "why": "Some bacteria in the mouth cause cavities and others do not. Your child sees that a body is home to many living beings and that most do no harm.",
+          "good": "\"No, some are harmless and some cause trouble.\"",
+          "next": "Ask how brushing helps."
+        }
+      ]
     },
     {
       "n": 10,
@@ -436,8 +1016,74 @@
           "do": "Ask your child to write three kitchen rules for your family from this chapter and stick them on the fridge, for example: 'Cover cooked food', 'Use a dry spoon in the pickle', 'If in doubt, throw it out'."
         }
       ],
-      "need": ["Textbook pages 53–54", "the Food Detective Notebook, dried tomato slices, the ghee, the Lab Log", "paper for the fridge rules"],
-      "prep": []
+      "need": [
+        "Textbook pages 53–54",
+        "the Food Detective Notebook, dried tomato slices, the ghee, the Lab Log",
+        "paper for the fridge rules"
+      ],
+      "prep": [],
+      "pages": "Pages 53–54",
+      "book": "The chapter closes with reflection questions on why some foods last, and how to keep food safe on a two-day trip.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do some foods last for weeks and others spoil in days?\"",
+          "why": "Your child pulls together the main idea of the chapter: dry, salty, sugary, oily or sealed foods give microbes no water or air.",
+          "good": "Dry, salty, sugary or sealed foods keep; wet soft foods kept warm spoil fast.",
+          "next": "If they miss, go back to the bread bags and ask which bag grew mould first."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You are going on a two-day trip. Which five foods would you carry, and how would you keep them safe?\"",
+          "why": "Your child applies what they learned to a real problem.",
+          "good": "Theplas or parathas, roasted chana, peanuts, dry sweets, fruit in a closed box.",
+          "next": "Ask what they would leave behind and why."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: detective's case report",
+          "mins": 15,
+          "why": "Your child shows what they understand by explaining it to someone else.",
+          "steps": [
+            "Your child is Detective Disha and you are the police chief.",
+            "In six to eight minutes, using the notebook and the bread bags photo, they explain who spoiled the uttapam and what microbes need.",
+            "They name five ways to stop microbes and name one good microbe at work.",
+            "Ask one question at the end."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Family food rules",
+          "mins": 3,
+          "why": "Your child turns the chapter into habits that the whole family can follow.",
+          "steps": [
+            "Your child writes three kitchen rules, such as: cover cooked food; use a dry spoon in the pickle; if in doubt, throw it out.",
+            "Stick them on the fridge."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cook throws away 30 kilograms of dal that might have been safe. Is that waste, or care?\"",
+          "why": "Your child weighs the cost of being wrong in both directions: someone gets ill, or food is lost. This shows that safe choices have a price too.",
+          "good": "\"It depends on who might get sick.\"",
+          "next": "Do not give an answer. Ask who pays in each case.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do bacteria on food signal to each other before they spoil it?\"",
+          "why": "Scientists know that many bacteria release chemical signals and act differently when crowded, but they are still studying whether this sets off spoiling in real food. Your child sees that science still has open questions about everyday food.",
+          "good": "\"Nobody knows yet.\"",
+          "next": "Ask how they would find out.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -447,19 +1093,108 @@
       "title": "Microbes and how we stop them",
       "day": 4,
       "sections": [
-        ["A. Microbes", [
-          {"t": "fill", "p": "Tiny living things that can only be seen with a microscope are called ____.", "a": ["microbes", "microbe", "microorganisms"]},
-          {"t": "mcq", "p": "Why can we see mould on bread even though microbes are tiny?", "opts": ["The bread makes them bigger", "Mould is a colony of thousands of microbes together", "Mould is a kind of insect", "It is only dust"], "a": 1},
-          {"t": "mcq", "p": "Where are microbes found?", "opts": ["Only in dustbins", "Only in hospitals", "In soil, water, air, plants, animals and inside us", "Only on old food"], "a": 2}
-        ]],
-        ["B. What microbes need", [
-          {"t": "fill", "p": "Microbes need moisture, air and the right ____ to grow.", "a": ["temperature", "warmth"]},
-          {"t": "match", "p": "Match the method to what it takes away from microbes.", "pairs": [["Drying chillies in the sun", "Water"], ["Pouring oil on pickle", "Air"], ["Keeping milk in the fridge", "Warmth"], ["Making ghee from butter", "Water"]]}
-        ]],
-        ["C. Preserved foods", [
-          {"t": "sort", "p": "How is each food kept from spoiling?", "items": ["Papad", "Mango pickle", "Chilli powder", "Ice cream", "Canned juice", "Murabba", "Dried fish", "Ghee"], "cats": ["Drying", "Oil, salt or sugar", "Cold", "Sealed can or packet", "Heating to remove water"]},
-          {"t": "write", "p": "Why does butter need a fridge but ghee does not?", "lines": 3}
-        ]]
+        [
+          "A. Microbes",
+          [
+            {
+              "t": "fill",
+              "p": "Tiny living things that can only be seen with a microscope are called ____.",
+              "a": [
+                "microbes",
+                "microbe",
+                "microorganisms"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why can we see mould on bread even though microbes are tiny?",
+              "opts": [
+                "The bread makes them bigger",
+                "Mould is a colony of thousands of microbes together",
+                "Mould is a kind of insect",
+                "It is only dust"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Where are microbes found?",
+              "opts": [
+                "Only in dustbins",
+                "Only in hospitals",
+                "In soil, water, air, plants, animals and inside us",
+                "Only on old food"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. What microbes need",
+          [
+            {
+              "t": "fill",
+              "p": "Microbes need moisture, air and the right ____ to grow.",
+              "a": [
+                "temperature",
+                "warmth"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the method to what it takes away from microbes.",
+              "pairs": [
+                [
+                  "Drying chillies in the sun",
+                  "Water"
+                ],
+                [
+                  "Pouring oil on pickle",
+                  "Air"
+                ],
+                [
+                  "Keeping milk in the fridge",
+                  "Warmth"
+                ],
+                [
+                  "Making ghee from butter",
+                  "Water"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Preserved foods",
+          [
+            {
+              "t": "sort",
+              "p": "How is each food kept from spoiling?",
+              "items": [
+                "Papad",
+                "Mango pickle",
+                "Chilli powder",
+                "Ice cream",
+                "Canned juice",
+                "Murabba",
+                "Dried fish",
+                "Ghee"
+              ],
+              "cats": [
+                "Drying",
+                "Oil, salt or sugar",
+                "Cold",
+                "Sealed can or packet",
+                "Heating to remove water"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why does butter need a fridge but ghee does not?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -468,19 +1203,107 @@
       "title": "New food detective cases",
       "day": 7,
       "sections": [
-        ["A. Solve the case", [
-          {"t": "write", "p": "Case: Rohan's bread in a sealed packet grew mould in 4 days in July but lasted 7 days in December. What clue does the month give you?", "lines": 3},
-          {"t": "mcq", "p": "Case: Paati always uses a dry spoon to take pickle out. What would a wet spoon do?", "opts": ["Make it spicier", "Add water, which helps microbes grow", "Make the oil thicker", "Nothing at all"], "a": 1},
-          {"t": "mcq", "p": "Case: Curd set in 6 hours in summer but took all night in winter. Why?", "opts": ["The milk was different", "Curd bacteria work faster when it is warm", "Winter milk has no bacteria", "The bowl was bigger"], "a": 1}
-        ]],
-        ["B. Spoiling or not?", [
-          {"t": "sort", "p": "Is each change caused by microbes?", "items": ["Green fuzz on bread", "Cut apple turning brown in 10 minutes", "Milk turning into curd", "Ice cream melting", "Idli batter rising", "Dal smelling sour after 2 days outside"], "cats": ["Caused by microbes", "Not caused by microbes"]},
-          {"t": "write", "p": "How could you test whether a cut apple turns brown because of microbes or because of the air?", "lines": 2}
-        ]],
-        ["C. Plan it", [
-          {"t": "table", "p": "Plan how to keep these foods safe in summer without a fridge.", "cols": ["Food", "What could spoil it", "How I would keep it safe"], "rows": 4, "prefill": ["Boiled milk", "Cooked rice", "Raw mangoes", "Fresh coriander"]},
-          {"t": "match", "p": "Match each tooth to its job.", "pairs": [["Incisor", "Cuts"], ["Canine", "Tears"], ["Premolar", "Crushes"], ["Molar", "Grinds"]]}
-        ]]
+        [
+          "A. Solve the case",
+          [
+            {
+              "t": "write",
+              "p": "Case: Rohan's bread in a sealed packet grew mould in 4 days in July but lasted 7 days in December. What clue does the month give you?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Case: Paati always uses a dry spoon to take pickle out. What would a wet spoon do?",
+              "opts": [
+                "Make it spicier",
+                "Add water, which helps microbes grow",
+                "Make the oil thicker",
+                "Nothing at all"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Case: Curd set in 6 hours in summer but took all night in winter. Why?",
+              "opts": [
+                "The milk was different",
+                "Curd bacteria work faster when it is warm",
+                "Winter milk has no bacteria",
+                "The bowl was bigger"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Spoiling or not?",
+          [
+            {
+              "t": "sort",
+              "p": "Is each change caused by microbes?",
+              "items": [
+                "Green fuzz on bread",
+                "Cut apple turning brown in 10 minutes",
+                "Milk turning into curd",
+                "Ice cream melting",
+                "Idli batter rising",
+                "Dal smelling sour after 2 days outside"
+              ],
+              "cats": [
+                "Caused by microbes",
+                "Not caused by microbes"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "How could you test whether a cut apple turns brown because of microbes or because of the air?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Plan it",
+          [
+            {
+              "t": "table",
+              "p": "Plan how to keep these foods safe in summer without a fridge.",
+              "cols": [
+                "Food",
+                "What could spoil it",
+                "How I would keep it safe"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Boiled milk",
+                "Cooked rice",
+                "Raw mangoes",
+                "Fresh coriander"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each tooth to its job.",
+              "pairs": [
+                [
+                  "Incisor",
+                  "Cuts"
+                ],
+                [
+                  "Canine",
+                  "Tears"
+                ],
+                [
+                  "Premolar",
+                  "Crushes"
+                ],
+                [
+                  "Molar",
+                  "Grinds"
+                ]
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -489,20 +1312,75 @@
       "title": "Microbe puzzles and scientists who disagreed",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Honey and jaggery are wet and sweet, yet they last for months. Microbes need water. How can that be? (Hint: think about how a raisin or salt pulls water.)", "lines": 3},
-          {"t": "mcq", "p": "A sealed tin of food is very safe, yet a bulging, swollen tin should be thrown away. Why?", "opts": ["The tin is too old-looking", "Some microbes can grow without air and make gas inside", "It is too heavy", "The label fell off"], "a": 1},
-          {"t": "fill", "p": "Chewed roti turns sweet because saliva breaks down ____ into sugar.", "a": ["starch"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if there were no microbes at all on Earth? Write two good things and two bad things that would happen. (Think of curd, idli, rotting leaves and spoiled food.)", "lines": 4},
-          {"t": "write", "p": "What if people had no teeth and no saliva? How would eating and digestion change?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Long ago some people believed spoiling happened all by itself, with no microbes. Pasteur's swan-necked flask stayed fresh until its neck was broken. Explain how this result goes against the old idea.", "lines": 4},
-          {"t": "mcq", "p": "A company says its probiotic drink makes children healthier. What evidence would convince a careful scientist?", "opts": ["A famous person likes it", "A fair test where some children drink it and others drink a look-alike without microbes, and doctors compare their health without knowing who had which", "The bottle is colourful", "It tastes nice"], "a": 1},
-          {"t": "write", "p": "Kamala Sohonie was refused a place to do research because she was a woman, and later proved herself. Why is it bad for science when some people are kept out?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Honey and jaggery are wet and sweet, yet they last for months. Microbes need water. How can that be? (Hint: think about how a raisin or salt pulls water.)",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A sealed tin of food is very safe, yet a bulging, swollen tin should be thrown away. Why?",
+              "opts": [
+                "The tin is too old-looking",
+                "Some microbes can grow without air and make gas inside",
+                "It is too heavy",
+                "The label fell off"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Chewed roti turns sweet because saliva breaks down ____ into sugar.",
+              "a": [
+                "starch"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if there were no microbes at all on Earth? Write two good things and two bad things that would happen. (Think of curd, idli, rotting leaves and spoiled food.)",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if people had no teeth and no saliva? How would eating and digestion change?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Long ago some people believed spoiling happened all by itself, with no microbes. Pasteur's swan-necked flask stayed fresh until its neck was broken. Explain how this result goes against the old idea.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "A company says its probiotic drink makes children healthier. What evidence would convince a careful scientist?",
+              "opts": [
+                "A famous person likes it",
+                "A fair test where some children drink it and others drink a look-alike without microbes, and doctors compare their health without knowing who had which",
+                "The bottle is colourful",
+                "It tastes nice"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Kamala Sohonie was refused a place to do research because she was a woman, and later proved herself. Why is it bad for science when some people are kept out?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -512,7 +1390,15 @@
       "title": "The four-bag bread test",
       "day": 1,
       "question": "What do moulds need to grow: moisture, warmth, or no salt?",
-      "need": ["4 slices of bread or 4 pieces of plain roti", "4 zip-lock bags and a marker", "water and a dropper or spoon", "a toaster or tawa", "salt", "a warm cupboard and space in the fridge", "a magnifying glass if available"],
+      "need": [
+        "4 slices of bread or 4 pieces of plain roti",
+        "4 zip-lock bags and a marker",
+        "water and a dropper or spoon",
+        "a toaster or tawa",
+        "salt",
+        "a warm cupboard and space in the fridge",
+        "a magnifying glass if available"
+      ],
       "steps": [
         "Label the bags: 1 'Damp and warm', 2 'Dry and warm', 3 'Damp and cold', 4 'Damp with lots of salt'.",
         "Sprinkle a few drops of water on slices 1, 3 and 4.",
@@ -533,7 +1419,14 @@
       "title": "Dry a tomato (Book Activity 2, page 45)",
       "day": 3,
       "question": "Does sun-drying keep tomato slices from spoiling compared to slices left wet in the shade?",
-      "need": ["2 tomatoes", "a knife (adult use)", "a steel tray and a thin cloth", "a plate", "a sunny window or balcony", "kitchen scale if available"],
+      "need": [
+        "2 tomatoes",
+        "a knife (adult use)",
+        "a steel tray and a thin cloth",
+        "a plate",
+        "a sunny window or balcony",
+        "kitchen scale if available"
+      ],
       "steps": [
         "An adult slices the tomatoes thinly.",
         "Put half the slices on the tray, cover with a thin cloth, and place in strong sunlight.",
@@ -553,7 +1446,14 @@
       "title": "From butter to ghee (page 46)",
       "day": 4,
       "question": "What changes when butter is heated into ghee, and why does ghee last so much longer?",
-      "need": ["2–3 tablespoons of butter (white or salted)", "a small steel pan", "a stove (adult only)", "a spoon", "a tea strainer", "a dry katori"],
+      "need": [
+        "2–3 tablespoons of butter (white or salted)",
+        "a small steel pan",
+        "a stove (adult only)",
+        "a spoon",
+        "a tea strainer",
+        "a dry katori"
+      ],
       "steps": [
         "An adult melts the butter on low heat.",
         "Watch and listen: bubbling and crackling begin.",
@@ -572,7 +1472,13 @@
       "title": "Milk to curd: warm, cold and no starter",
       "day": 5,
       "question": "What does milk need to turn into curd: a starter, warmth, or both?",
-      "need": ["1 cup milk", "half a teaspoon of curd as starter", "3 small steel bowls with covers", "a warm place (closed cupboard or a towel)", "the fridge"],
+      "need": [
+        "1 cup milk",
+        "half a teaspoon of curd as starter",
+        "3 small steel bowls with covers",
+        "a warm place (closed cupboard or a towel)",
+        "the fridge"
+      ],
       "steps": [
         "Warm the milk until it feels just warm on your wrist, not hot.",
         "Pour it into three bowls: A, B and C.",
@@ -591,7 +1497,12 @@
       "title": "Does idli batter rise in the cold?",
       "day": 5,
       "question": "Does idli batter need warmth to ferment and rise?",
-      "need": ["freshly ground idli batter (rice and urad dal with salt)", "2 identical clear glasses or jars", "2 rubber bands or tape", "a warm place and the fridge"],
+      "need": [
+        "freshly ground idli batter (rice and urad dal with salt)",
+        "2 identical clear glasses or jars",
+        "2 rubber bands or tape",
+        "a warm place and the fridge"
+      ],
       "steps": [
         "Pour equal amounts of fresh batter into the two glasses.",
         "Mark the top of the batter on each glass with a rubber band.",
@@ -609,7 +1520,10 @@
       "title": "Does chewed roti turn sweet?",
       "day": 9,
       "question": "Does saliva change food while we chew it?",
-      "need": ["a small piece of plain roti (no ghee or salt) or a spoon of plain boiled rice", "a clock or phone timer"],
+      "need": [
+        "a small piece of plain roti (no ghee or salt) or a spoon of plain boiled rice",
+        "a clock or phone timer"
+      ],
       "steps": [
         "Take a small bite and start the timer.",
         "Chew slowly without swallowing for 2 minutes.",
@@ -630,7 +1544,14 @@
       "title": "The brown apple mystery",
       "day": 6,
       "mins": 12,
-      "need": ["1 apple, banana or potato", "a knife (adult use)", "half a lemon", "a bowl of water", "a small box with a lid", "a plate"],
+      "need": [
+        "1 apple, banana or potato",
+        "a knife (adult use)",
+        "half a lemon",
+        "a bowl of water",
+        "a small box with a lid",
+        "a plate"
+      ],
       "steps": [
         "Cut the apple into 4 pieces.",
         "Leave piece 1 on the plate, rub piece 2 with lemon juice, sink piece 3 in water, and put piece 4 in a closed box in the fridge.",
@@ -645,7 +1566,10 @@
       "title": "Food Detective card game",
       "day": 2,
       "mins": 12,
-      "need": ["8–12 small cards", "a pen"],
+      "need": [
+        "8–12 small cards",
+        "a pen"
+      ],
       "steps": [
         "Write a case on each card as a list of 4 clues, from vague to obvious.",
         "Read one clue at a time.",
@@ -660,7 +1584,15 @@
       "title": "Fermentation Lab: kanji and a lab log",
       "day": 5,
       "mins": 10,
-      "need": ["a clean glass jar", "1 black or red carrot (and a small piece of beetroot, optional)", "1 teaspoon salt", "half a teaspoon crushed rai (mustard seed)", "3 cups water", "a cloth and a rubber band", "a Lab Log page"],
+      "need": [
+        "a clean glass jar",
+        "1 black or red carrot (and a small piece of beetroot, optional)",
+        "1 teaspoon salt",
+        "half a teaspoon crushed rai (mustard seed)",
+        "3 cups water",
+        "a cloth and a rubber band",
+        "a Lab Log page"
+      ],
       "steps": [
         "Cut the carrot into sticks and put them in the jar with salt, rai and water.",
         "Stir with a clean, dry spoon. Cover with a cloth and band.",
@@ -705,13 +1637,37 @@
     }
   ],
   "check": [
-    {"q": "What are microbes? Name one way they harm food and one way they help us.", "a": "Tiny living things seen only with a microscope. They spoil food (mould on bread, sour dal); they help make curd and idli batter and help digest food."},
-    {"q": "What do microbes need to grow?", "a": "Moisture (water), the right warm temperature, food, and for many of them, air. Take one away and they slow down or stop."},
-    {"q": "Why do sun-dried chillies and papads last all year?", "a": "Drying removes the water, and without water microbes cannot grow."},
-    {"q": "Why do we put oil on pickle and keep milk in the fridge?", "a": "Oil keeps air out so microbes cannot grow on the pickle; the cold of the fridge slows microbes down."},
-    {"q": "Why does butter need a fridge but ghee does not?", "a": "Making ghee boils off the water in butter and removes milk solids, leaving almost pure fat with no water for microbes."},
-    {"q": "What makes idli batter rise and curd set?", "a": "Good microbes (bacteria and yeasts) ferment them; in batter they give out carbon dioxide gas that makes it rise, and in milk they make acid that thickens it. Warmth helps them work."},
-    {"q": "Name the four kinds of teeth and their jobs.", "a": "Incisors cut, canines tear, premolars crush and molars grind."},
-    {"q": "Why does chewing well help, and how can we avoid choking?", "a": "Chewing breaks food into small pieces and mixes it with saliva, which starts digestion. Take small bites, chew well, and do not talk, laugh or run with food in the mouth."}
+    {
+      "q": "What are microbes? Name one way they harm food and one way they help us.",
+      "a": "Tiny living things seen only with a microscope. They spoil food (mould on bread, sour dal); they help make curd and idli batter and help digest food."
+    },
+    {
+      "q": "What do microbes need to grow?",
+      "a": "Moisture (water), the right warm temperature, food, and for many of them, air. Take one away and they slow down or stop."
+    },
+    {
+      "q": "Why do sun-dried chillies and papads last all year?",
+      "a": "Drying removes the water, and without water microbes cannot grow."
+    },
+    {
+      "q": "Why do we put oil on pickle and keep milk in the fridge?",
+      "a": "Oil keeps air out so microbes cannot grow on the pickle; the cold of the fridge slows microbes down."
+    },
+    {
+      "q": "Why does butter need a fridge but ghee does not?",
+      "a": "Making ghee boils off the water in butter and removes milk solids, leaving almost pure fat with no water for microbes."
+    },
+    {
+      "q": "What makes idli batter rise and curd set?",
+      "a": "Good microbes (bacteria and yeasts) ferment them; in batter they give out carbon dioxide gas that makes it rise, and in milk they make acid that thickens it. Warmth helps them work."
+    },
+    {
+      "q": "Name the four kinds of teeth and their jobs.",
+      "a": "Incisors cut, canines tear, premolars crush and molars grind."
+    },
+    {
+      "q": "Why does chewing well help, and how can we avoid choking?",
+      "a": "Chewing breaks food into small pieces and mixes it with saliva, which starts digestion. Take small bites, chew well, and do not talk, laugh or run with food in the mouth."
+    }
   ]
 }

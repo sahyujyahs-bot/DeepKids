@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Journey of a River",
   "source": "NCERT Our Wondrous World, Class 5, Unit 1 'Life Around Us', Chapter 2 (pages 21–37), Reprint 2026-27",
-  "summary": "The river Godavari tells its own story: it starts as a stream at Trimbakeshwar in the Western Ghats, grows with its tributaries, flows 1,465 km across five states and spreads into a delta at the Coringa mangroves on the Bay of Bengal. Your child learns how a river supports forests, farms, towns and festivals, what dams give and take away, how waste, soapy water and fertilisers pollute a river, why rivers flood and why they sometimes run dry, and what each of us can do to help.",
+  "summary": "The river Godavari tells her own story in the book, from a small stream at Trimbakeshwar in the Western Ghats to the delta at the Coringa mangroves on the Bay of Bengal. The book shows how she supports farms, towns and festivals, what dams give and take away, how waste and fertiliser pollute a river, why rivers flood and run dry, and what each person can do. The activities use maps, small experiments, role-play, a river model and a board game.",
   "goals": [
     "By the end your child can trace a river from its source through its tributaries to its delta and mouth, using the Godavari map, and explain perennial and seasonal rivers.",
     "By the end your child can list at least five ways a river supports people and wildlife, and explain why towns and cities grew up beside rivers.",
@@ -16,18 +16,54 @@
     "By the end your child can suggest sensible rules to keep a river clean and have enough water for everyone, and weigh two sides of a real debate about big dams."
   ],
   "words": [
-    ["source", "the place where a river begins, such as a spring, a glacier or a lake in the hills"],
-    ["tributary", "a smaller river or stream that joins a bigger river and adds its water to it"],
-    ["perennial river", "a river that flows all year round, like the Godavari"],
-    ["seasonal river", "a river that flows only in the rainy season and dries up in other months"],
-    ["delta", "the fan-shaped land at a river's mouth where it splits into many small streams and drops the soil it carried"],
-    ["mouth", "the place where a river ends by flowing into a sea, a lake or another river"],
-    ["mangrove", "trees that grow in salty, muddy water where rivers meet the sea; their roots stick up out of the mud to breathe"],
-    ["dam", "a strong wall built across a river to hold back its water"],
-    ["reservoir", "the big lake of water that collects behind a dam"],
-    ["dissolve", "to mix into water so completely that the pieces can no longer be seen, like sugar in tea"],
-    ["pollution", "harmful waste, such as plastic, dirty water or chemicals, that gets into water, air or soil"],
-    ["flood", "when a river overflows its banks and water covers land that is usually dry"]
+    [
+      "source",
+      "the place where a river begins, such as a spring, a glacier or a lake in the hills"
+    ],
+    [
+      "tributary",
+      "a smaller river or stream that joins a bigger river and adds its water to it"
+    ],
+    [
+      "perennial river",
+      "a river that flows all year round, like the Godavari"
+    ],
+    [
+      "seasonal river",
+      "a river that flows only in the rainy season and dries up in other months"
+    ],
+    [
+      "delta",
+      "the fan-shaped land at a river's mouth where it splits into many small streams and drops the soil it carried"
+    ],
+    [
+      "mouth",
+      "the place where a river ends by flowing into a sea, a lake or another river"
+    ],
+    [
+      "mangrove",
+      "trees that grow in salty, muddy water where rivers meet the sea; their roots stick up out of the mud to breathe"
+    ],
+    [
+      "dam",
+      "a strong wall built across a river to hold back its water"
+    ],
+    [
+      "reservoir",
+      "the big lake of water that collects behind a dam"
+    ],
+    [
+      "dissolve",
+      "to mix into water so completely that the pieces can no longer be seen, like sugar in tea"
+    ],
+    [
+      "pollution",
+      "harmful waste, such as plastic, dirty water or chemicals, that gets into water, air or soil"
+    ],
+    [
+      "flood",
+      "when a river overflows its banks and water covers land that is usually dry"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +105,73 @@
           "do": "Ask: 'Which river is nearest to our home? Where does it start and where does it end?' Look it up together on the chapter 1 map (page 12) or a phone map. Write its name in the notebook with three facts: where it starts, one city on it, and the sea or river it flows into. Ask a grandparent to tell one story or festival about it by Day 5 (Let us reflect question 2, page 37), and to remember what it was like when they were young (question 3)."
         }
       ],
-      "need": ["Textbook pages 21–22, and the map on page 12", "notebook and coloured pencils", "2 identical clear jars or bottles", "pond, aquarium or green-saucer water (or tap water and a spoon of soil)", "a small pinch of plant fertiliser", "labels or masking tape"],
-      "prep": [{"task": "Collect 2 jars of pond, aquarium or green flower-pot water and buy a small packet of plant fertiliser", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 21–22, and the map on page 12",
+        "notebook and coloured pencils",
+        "2 identical clear jars or bottles",
+        "pond, aquarium or green-saucer water (or tap water and a spoon of soil)",
+        "a small pinch of plant fertiliser",
+        "labels or masking tape"
+      ],
+      "prep": [
+        {
+          "task": "Collect 2 jars of pond, aquarium or green flower-pot water and buy a small packet of plant fertiliser",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 21–22",
+      "book": "The Godavari speaks as a riddle and then tells where she begins. The book asks your child to trace her on a map.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you ever seen a river? Which one, and where?\"",
+          "why": "Your child starts from a real river, canal, nala or stream they have seen.",
+          "next": "If not, ask about a canal, a nala or a stream after rain."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does a small stream become a big river? What do we call the streams that join it?\"",
+          "why": "Your child learns that rain and other streams, called tributaries, join a river and make her bigger.",
+          "good": "\"Rainwater and other streams join it. They are called tributaries.\"",
+          "next": "The Godavari begins at Trimbakeshwar in the Western Ghats, is 1,465 km long and ends in the Bay of Bengal. She is India's second longest river after the Ganga."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child traces the Godavari on the map from the hills to the sea and names the states, a dam, a wildlife area and tributaries."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In which direction does the Godavari flow? Why? Remember the mustard seeds in Chapter 1.\"",
+          "why": "Your child links the direction of a river to the slope of the land.",
+          "good": "\"From west to east, because the land slopes down from the Western Ghats towards the east.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child starts two jars side by side, one with fertiliser, to see over a week or two what fertiliser does to water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which river is nearest to our home? Where does it start and where does it end?\"",
+          "why": "Your child learns about their own river and writes three facts about it.",
+          "next": "Ask a grandparent to tell one story or festival about it, and to remember what it was like when they were young."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A river's water is replaced within weeks. The banks shift over years. So what is it that stays the same and keeps the name?\"",
+          "why": "Your child thinks about what makes a river one river, even though her water is never the same.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 2,
@@ -103,8 +204,71 @@
           "do": "Your child draws the stream tray from above in the notebook and labels it with the chapter's words: source (where the drip started), tributary, channel, bend (meander), delta and mouth (where it reached the 'sea'). Then they write one sentence comparing it to the Godavari: 'Like Godavari, my river started high, was joined by a tributary, and spread out into a delta at the end.'"
         }
       ],
-      "need": ["Textbook pages 23–24", "a large tray or tub lid", "sand and a little soil, slightly damp", "2–3 books to prop the tray", "a plastic bottle with a small hole in the cap", "old newspaper or a towel under the tray"],
-      "prep": [{"task": "Get a bucket of sand (building site, garden shop) and let it stay slightly damp", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 23–24",
+        "a large tray or tub lid",
+        "sand and a little soil, slightly damp",
+        "2–3 books to prop the tray",
+        "a plastic bottle with a small hole in the cap",
+        "old newspaper or a towel under the tray"
+      ],
+      "prep": [
+        {
+          "task": "Get a bucket of sand (building site, garden shop) and let it stay slightly damp",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 23–24",
+      "book": "The book explains perennial and seasonal rivers, the delta, and the stories and festivals of the Godavari.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is the Godavari called a perennial river? What is a seasonal river? Why do you think the Godavari never dries?\"",
+          "why": "Your child learns that a perennial river flows all year, while a seasonal river flows only in the rainy season.",
+          "good": "\"She has many tributaries and groundwater keeps feeding her.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes a river in a tray and sees how water carves a channel, bends and builds a delta."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which slope cut a deeper, straighter channel? Which made more bends?\"",
+          "why": "Your child learns that steep land makes water faster, straighter and deeper cutting, like a mountain stream, while gentle land makes slow water with more bends and a wider delta, like a river near the sea.",
+          "good": "\"Steep: faster, straighter. Gentle: slower, more bends.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Label the stream tray",
+          "mins": 8,
+          "why": "Your child uses the chapter's words by drawing and labelling their own river.",
+          "steps": [
+            "Draw the stream tray from above and label: source, tributary, channel, bend (meander), delta and mouth.",
+            "Write one sentence comparing it with the Godavari: \"Like Godavari, my river started high, was joined by a tributary, and spread out into a delta at the end.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think so many festivals happen at rivers?\"",
+          "when": "After reading about the Godavari Pushkaram, held once every 12 years, and the Kumbh Mela at Nashik. In stories she is called Dakshina Ganga, the Ganga of the south.",
+          "why": "Your child thinks about why people honour rivers as sacred and thank them for water, food and life.",
+          "good": "\"Rivers gave people water, food and life, so people were thankful.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Godavari and Krishna deltas are rich farmland, built from soil carried down from the Deccan over thousands of years. Where did that soil come from?\"",
+          "why": "Your child learns that a river carries soil and builds new land, so rich farmland is a gift of the river over thousands of years. A dam traps much of this soil in its reservoir.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -144,8 +308,66 @@
           "do": "Read the last line of page 24: 'My water is carried in pipes and canals, and shared by many.' Ask: 'If a town upstream takes a lot of water, who feels it?' (Towns, farmers and animals downstream.) 'If a factory upstream dumps waste, who feels it?' (Everyone downstream.) Say: 'This is why rivers belong to everyone along them. Next time we will see what happens when we build a wall across a river.'"
         }
       ],
-      "need": ["Textbook pages 24–26", "a big sheet of chart paper (or 2 A4 sheets), sketch pens or crayons", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 24–26",
+        "a big sheet of chart paper (or 2 A4 sheets), sketch pens or crayons",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 24–26",
+      "book": "The book explains why people live near rivers, how the Godavari supports their lives and jobs, and asks your child to draw a poster.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Since ancient times, people have built their homes near rivers or water bodies. Can you guess why?\"",
+          "why": "Your child lists at least four reasons before the book gives them.",
+          "good": "Drinking and cooking water, water for fields, fish to eat, rich soft soil left by floods, boats for travel and trade, washing and bathing.",
+          "next": "Tell them that the earliest cities of India, like Harappa and Mohenjo-daro, grew up near the Indus river and its tributaries."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three ways people depend on the Godavari. Which jobs are done near the river? Which crops grow near her?\"",
+          "why": "Your child learns how many lives a river holds up.",
+          "good": "Drinking and household water, irrigation, factories, fishing, boats and electricity. Farmers, fisherfolk, boat-makers, boatmen, pilgrims and priests at the ghats, factory workers. Rice in the delta, and sugarcane, cotton, turmeric, banana and coconut in parts."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which crops grow in our region? Where does the irrigation water come from?\"",
+          "why": "Your child links the chapter to the place where they live.",
+          "good": "From rain, a canal, a well, a borewell or a tank."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws a river from hills to sea and shows at least eight ways she helps people and other beings."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a town upstream takes a lot of water, who feels it? If a factory upstream dumps waste, who feels it?\"",
+          "why": "Your child learns that rivers belong to everyone along them, so what happens upstream reaches everyone downstream.",
+          "good": "\"Towns, farmers and animals downstream.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A river is used by farmers, fisherfolk, boatmen, factories, towns, tigers, barking deer and the beings in the delta mangroves. Who should decide how her water is shared?\"",
+          "why": "Your child thinks about fairness, and about the beings who live in the river and cannot speak for themselves.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whose names would you put on a river's story: the engineers, the boatmen, the fisherfolk or the farmers?\"",
+          "why": "Your child thinks about the many people who live with a river every day but are not named in books.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -186,8 +408,74 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 26–27 and 31", "the stream tray, damp sand and a dripping bottle", "a lump of clay, plasticine or wet soil", "small stones or toy animals", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 26–27 and 31",
+        "the stream tray, damp sand and a dripping bottle",
+        "a lump of clay, plasticine or wet soil",
+        "small stones or toy animals",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 26–27",
+      "book": "The book explains dams and reservoirs, and asks your child to write about problems after a dam is built.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a reservoir? What is the stored water used for? What happens to the forests, animals and people near a dam?\"",
+          "why": "Your child learns what a dam does, including what is lost. Many dams store the Godavari's water.",
+          "good": "A reservoir is the big water body behind the dam. It is used for drinking water, crops and electricity. The reservoir floods the land, animals lose their homes and many people must move."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Build a dam in the stream tray",
+          "mins": 12,
+          "need": "The stream tray, clay or wet soil, small stones or toy animals",
+          "why": "Your child sees what a dam does to the land above and below it.",
+          "steps": [
+            "Rebuild the slope. Build a small clay wall across the channel halfway down.",
+            "Ask: \"What will happen above the wall? Below it?\"",
+            "Drip water for 3 minutes. A reservoir fills behind the wall and puts the toy villages under water, while below it the channel gets little water and the delta stops growing.",
+            "Cut a small notch in the dam and watch a gentle stream flow out.",
+            "Ask: \"Who gains from this dam, and who loses?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Problems after a dam, and fixes",
+          "mins": 6,
+          "why": "Your child thinks of at least three problems and how each could be solved.",
+          "steps": [
+            "People lose homes and land. Fix: give them fair new land, houses and jobs before the flooding.",
+            "Forests and animals are drowned. Fix: protect other forests and make corridors.",
+            "Fish like hilsa cannot swim upstream to lay eggs. Fix: build fish ladders.",
+            "Less water and silt reach the delta. Fix: release some water all year."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dam helps millions of people in one place and forces thousands to leave their homes in another. What would you need to know to decide if it is fair? Who should get a say?\"",
+          "why": "The Sardar Sarovar Dam on the Narmada gives drinking water, irrigation and electricity, but it flooded the villages, fields and forests of many tens of thousands of families, many of them Adivasi. Medha Patkar and the Narmada Bachao Andolan marched and fasted for years to ask for fair land and homes for them. People still disagree. Your child gives one reason on each side before choosing.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should India's rivers be joined by canals, so water from rivers with plenty can be sent to rivers with too little?\"",
+          "why": "Supporters, including the engineer and minister K. L. Rao who proposed a Ganga to Kaveri link in 1972 and India's National Water Development Agency, say it would help with shortages and floods. Others worry about cost and harm to rivers and the beings and people who depend on them. Your child sees that a big plan has gains and costs.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 5,
@@ -227,8 +515,85 @@
           "ref": "e2"
         }
       ],
-      "need": ["Textbook pages 27–30", "6 clear glasses, a spoon", "sugar, cooking oil, salt, sand, haldi, liquid soap", "a phone to call an elder", "notebook"],
-      "prep": [{"task": "Ask a grandparent or elder if they can talk with your child about rivers when they were young", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 27–30",
+        "6 clear glasses, a spoon",
+        "sugar, cooking oil, salt, sand, haldi, liquid soap",
+        "a phone to call an elder",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Ask a grandparent or elder if they can talk with your child about rivers when they were young",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 27–30",
+      "book": "The book explains what pollutes a river, asks your child to talk to an elder, look at the home bin, and test what dissolves in water.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What three kinds of things pollute a river? Why is it dangerous even if people still use the water? What is the best way to help?\"",
+          "why": "Your child learns that waste, plastic and dirty water from homes and factories pollute a river and can make people sick, and that making less waste is the best help.",
+          "good": "\"Waste, plastic and dirty water. It can make people sick. Make less waste in the first place.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do the plastic wrappers and bags we litter end up? Where does soapy water go after the drain?\"",
+          "when": "Read the labels on the soap, shampoo, dishwash and floor cleaner.",
+          "why": "Your child follows litter and soapy water from home to the river.",
+          "good": "Plastic goes into drains, then rivers and the sea, where animals swallow it or get tangled. Soapy water goes to a sewer, a septic tank or a nala that runs to a river or lake."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What was the river, lake or pond near your home like when you were my age? Could you swim in it or drink from it? What is it like now?\"",
+          "when": "Ask a grandparent or older neighbour by phone or in person.",
+          "why": "Your child learns from an elder how a river changed and writes three things that changed and one reason the elder gives."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our bin and the river",
+          "mins": 8,
+          "why": "Your child thinks about how each thing in the bin would harm life if it reached a river.",
+          "steps": [
+            "List what is in today's bin: peels, a chips packet, a milk pouch, a battery, old medicine, a broken toy, paper.",
+            "For each, write how it would harm a river: peels rot and use up oxygen fish need, plastic chokes turtles and fish, batteries and medicines leak poison, paper clogs drains.",
+            "Ask: \"Which could we stop using or throw away in a better way?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests which things dissolve in water and learns why clear river water may still not be safe."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you tell by looking whether water is safe to drink?\"",
+          "why": "Your child learns that clear is not the same as clean, because dissolved things and germs cannot be seen.",
+          "good": "\"No. Sugar and salt are in clear water, and chemicals and germs can be too.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A river or the sea is so big that it can take any amount of waste. Is that true?\"",
+          "why": "Rivers do clean themselves a little, because microbes eat natural waste and flowing water brings fresh oxygen. But a river is not unlimited, and many engineers in the 1900s who said the solution to pollution is dilution found otherwise. Your child learns that some waste does not go away.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Boiling makes any water safe to drink. Is that true?\"",
+          "why": "Boiling kills germs such as those that cause cholera and typhoid, but it does not remove dissolved chemicals such as salt or poisons. Your child learns that safe water depends on what is in it, not only on whether it is boiled.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -269,8 +634,78 @@
           "do": "Read the 'Do you know?' box on page 31 about the Namami Gange programme for cleaning the Ganga. Then do the Write box on page 31: 'Can you list three things you can do to protect the water bodies near you?' Push for specific, doable answers: 'never throw plastic or puja flowers into the river or lake; put them in a compost pit or a collection bin', 'use less soap and detergent and choose phosphate-free', 'pick up litter at the lake with an adult on a Sunday', 'do not let used cooking oil go down the drain'."
         }
       ],
-      "need": ["Textbook pages 30–31 and 37", "the two green-blanket jars", "a plastic bottle and scissors (adult use)", "cotton or cloth, a few pieces of charcoal, fine sand, coarse sand, small pebbles", "soil, leaves, haldi and sugar for 'river water'"],
-      "prep": [{"task": "Wash sand and pebbles, and crush a few pieces of charcoal wrapped in an old cloth", "when": "night before"}]
+      "need": [
+        "Textbook pages 30–31 and 37",
+        "the two green-blanket jars",
+        "a plastic bottle and scissors (adult use)",
+        "cotton or cloth, a few pieces of charcoal, fine sand, coarse sand, small pebbles",
+        "soil, leaves, haldi and sugar for 'river water'"
+      ],
+      "prep": [
+        {
+          "task": "Wash sand and pebbles, and crush a few pieces of charcoal wrapped in an old cloth",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 30–31, 37",
+      "book": "The book shows a clear river and a river covered by a green blanket, and asks your child to build a filter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which river looks healthy and why? How do so many plants grow in water? What happens when too many plants grow?\"",
+          "when": "Looking at the two pictures in Activity 4.",
+          "why": "Your child learns that fertiliser from fields washes into the river, plants and tiny living things grow very fast and cover the surface, and this slowly chokes the life inside.",
+          "good": "\"The clear one. Light reaches the bottom and the water moves freely.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We only changed one thing between the jars. What was it? So what caused the extra green?\"",
+          "when": "When you look at the green blanket jars.",
+          "why": "Your child sees why a fair test changes only one thing, and why the fish do not die from the green plants themselves. When the huge crop of algae dies and rots, the rotting uses up the oxygen in the water.",
+          "good": "\"The fertiliser.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child builds a filter and sees how much it cleans, and what it cannot clean."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will the water come out clean? Will it be safe to drink? Taste test? No. Why not?\"",
+          "why": "Your child learns that the filter removes mud and bits, but dissolved things like sugar, salt and chemicals, and invisible germs, can pass through.",
+          "good": "\"The filter cannot remove dissolved things or germs.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three things I can do for a water body near me",
+          "mins": 7,
+          "why": "Your child makes real, doable promises to protect water near them.",
+          "steps": [
+            "Write three things, for example: never throw plastic or puja flowers into the river or lake, put them in a compost pit or a collection bin; use less soap and choose phosphate-free detergent; pick up litter at the lake with an adult on a Sunday; do not let used cooking oil go down the drain.",
+            "Read the box about the Namami Gange programme for cleaning the Ganga."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why was a plastic curtain across one lake a better test than comparing two different lakes? What could be different between two lakes that might fool you?\"",
+          "why": "In 1973 David Schindler in Canada split Lake 226 with a plastic curtain and added phosphorus to one half only. Within weeks that half turned bright green and the other stayed clear. Your child learns how to settle an argument about causes with a fair test, and links it to the phosphate in many detergents.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Green water is always dirty and bad. Is that true?\"",
+          "why": "Thick green lakes near cities often smell and fish die in them. But some algae are a good sign, because they feed the animals of a healthy pond and make oxygen. Your child learns that the amount matters.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -310,8 +745,71 @@
           "do": "Read the flood safety chart on page 33 in its three columns: before, during and after. Your child says each tip in their own words and why. Ask: 'Why should we not walk or drive in flood water?' (It can be deeper and faster than it looks, can hide open drains and manholes, and may carry electricity from fallen wires.) 'Why disconnect electricity and gas?' (To stop shocks and fires.) 'Why clean and disinfect after?' (Flood water carries sewage and germs.) Then ask your child to pick the 3 tips that matter most for your own home and write them on a card for the fridge."
         }
       ],
-      "need": ["Textbook pages 31–33", "2 identical trays or 2 large plastic bottles cut lengthwise", "soil, grass sods or moss or many leaves and small plants", "2 cups to catch water, a strainer or a bottle with holes", "a card and pen"],
-      "prep": [{"task": "Dig up two small squares of grass or collect a bag of leaves and moss for the runoff test", "when": "night before"}]
+      "need": [
+        "Textbook pages 31–33",
+        "2 identical trays or 2 large plastic bottles cut lengthwise",
+        "soil, grass sods or moss or many leaves and small plants",
+        "2 cups to catch water, a strainer or a bottle with holes",
+        "a card and pen"
+      ],
+      "prep": [
+        {
+          "task": "Dig up two small squares of grass or collect a bag of leaves and moss for the runoff test",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 31–33",
+      "book": "The book explains why rivers flood, matches flood problems and gives flood safety tips.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to the river when there is too much rain? What does a flood damage?\"",
+          "why": "Your child learns that a river becomes faster, deeper and bigger and overflows her banks, damaging houses, fields and roads, and that people and animals must leave their homes.",
+          "good": "\"She overflows her banks. Houses, fields and roads are damaged.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child compares water running off a tray of plants and a bare tray, and sees how trees slow rain and help soil soak it up."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Flood problems match",
+          "mins": 7,
+          "why": "Your child links flood problems to what they affect, and sees that one problem can affect more than one thing.",
+          "steps": [
+            "Match: dirty water to safe drinking and health; broken roads to travel; lost crops to food supply; no electricity to lights, fans and phones; spread of diseases to health; damaged homes to shelter; schools shut to learning.",
+            "Ask: \"Which problem lasts longest after the water goes down?\" (Disease, lost crops, and rebuilding homes.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should we not walk or drive in flood water? Why disconnect electricity and gas? Why clean and disinfect after?\"",
+          "when": "Reading the flood safety chart on page 33.",
+          "why": "Your child understands the reason behind each flood safety tip.",
+          "good": "Flood water can be deeper and faster than it looks, can hide open drains and manholes, and may carry electricity from fallen wires. Cutting power and gas stops shocks and fires. Flood water carries sewage and germs.",
+          "next": "Pick the 3 tips that matter most for your own home and write them on a card for the fridge."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you found that places with fewer trees had more floods, what else could explain it besides the trees? How would you design a fairer comparison?\"",
+          "why": "Everyone agrees forests help rain soak in and slow runoff, as in the tray test. But scientists still argue about whether forests can stop the biggest floods. In 2007 Corey Bradshaw and colleagues compared flood records and reported that countries that lost more natural forest had more floods. Your child learns to look for other causes before blaming one thing.",
+          "open": true,
+          "next": "Both can be partly right: forests help a lot for most rain, but in a giant flood even a forest's soil fills up. Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who suffers most in a flood, and who has the least say in how a river is managed?\"",
+          "why": "Your child thinks about people who live on river banks and floodplains, and about fairness.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -350,8 +848,87 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 34–36", "a bag and items for an emergency kit (torch, water, dry food, first-aid, ORS, whistle, rope, document copies)", "a bucket and a 1-litre bottle", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 34–36",
+        "a bag and items for an emergency kit (torch, water, dry food, first-aid, ORS, whistle, rope, document copies)",
+        "a bucket and a 1-litre bottle",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 34–36",
+      "book": "The book asks your child to act as a Sarpanch, pack a kit, and think about a river running dry.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sarpanch or Corporator role-play",
+          "mins": 14,
+          "why": "Your child plans for a flood as a leader and hears the worries of different people.",
+          "steps": [
+            "Your child is the Sarpanch of your village or the Municipal Corporator of your ward. You and family are villagers who come with worries.",
+            "They announce what they will do to prevent flooding (clean drains before the monsoon, stop building on lake beds and river banks, plant trees, keep open soil), prevent damage (warnings by loudspeaker and phone, sandbags, raised platforms), keep elderly people and people with disabilities safe (a list of who needs help, volunteers, ramps and boats ready), and keep animals safe (untie cattle, move them to higher ground with fodder).",
+            "Play a worried grandmother who cannot walk fast, and a farmer with three cows."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pack an emergency kit",
+          "mins": 8,
+          "why": "Your child learns what to keep ready for a flood or other disaster.",
+          "steps": [
+            "Put in a bag or on a checklist: torch with batteries, power bank, drinking water, dry food (chana, biscuits), basic medicines and first-aid kit, copies of important papers in a plastic bag, whistle, small rope, change of clothes, ORS packets, a list of emergency numbers (112 is India's emergency number).",
+            "Agree on where the bag will be kept."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would you do if you had no water in your home for an entire day? What if there was no water for a week?\"",
+          "why": "Your child imagines how they would bathe, drink, cook and clean, and where they would go.",
+          "next": "Tell them that in 2019 Chennai's reservoirs dried up and water came by train, while in 2022 heavy rain flooded parts of Bengaluru. Ask: \"Can one country have too little water and too much at the same time?\" (Yes. It depends on where and when rain falls and how well we store it.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could a dam affect the hilsa fish that swim from the sea into rivers to lay eggs?\"",
+          "why": "Your child links a dam to the lives of the fish who travel along a river.",
+          "good": "\"They cannot swim upstream past a dam.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Every drop counts",
+          "mins": 5,
+          "need": "A bucket and a 1-litre bottle",
+          "why": "Your child measures how much water runs while brushing teeth.",
+          "steps": [
+            "Let the tap run into a bucket for the time it takes to brush teeth.",
+            "Measure with the bottle. It is usually several litres.",
+            "Ask: \"How much is that for our whole family in a year?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"River water that reaches the sea is wasted. Is that true?\"",
+          "why": "For: much of India is short of water part of the year, and water that flows to sea in the monsoon could be stored. Against: river water carries soil and food to the delta and feeds the beings who live there, including the mangroves of Coringa. Your child learns that planners and river communities see this differently.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Planting trees always increases a region's water supply. Is that true?\"",
+          "why": "For: forest soil is spongy and lets rain soak in, and springs often dry up after a hill is cleared. Against: trees also use water, so the answer depends on the place and the tree. Your child learns that a good idea can still need checking.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -380,8 +957,54 @@
           "ref": "ws3"
         }
       ],
-      "need": ["chart paper, sketch pens, a die and buttons", "a tray or cardboard, clay or atta dough or wet sand", "blue paper, twigs, toothpicks and paper for flags", "worksheet ws3"],
-      "prep": [{"task": "Draw the 30-square River Run board, or let your child draw it the evening before", "when": "night before"}]
+      "need": [
+        "chart paper, sketch pens, a die and buttons",
+        "a tray or cardboard, clay or atta dough or wet sand",
+        "blue paper, twigs, toothpicks and paper for flags",
+        "worksheet ws3"
+      ],
+      "prep": [
+        {
+          "task": "Draw the 30-square River Run board, or let your child draw it the evening before",
+          "when": "night before"
+        }
+      ],
+      "pages": "Whole chapter",
+      "book": "The book does not have a game. This part recaps the whole river's journey with a board game and a model.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plays through a river's journey, meeting tributaries, dams, pollution and floods, and says what a delta is to win."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child builds a labelled river model and writes a profile card of their nearest river."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A river and a dam: who should speak for a river who cannot speak?\"",
+          "why": "Your child thinks about who speaks for rivers and for the beings who live in them when people decide about dams, mines and waste.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you open a tap, it is hard to imagine the journey the water has taken and the sacrifices made so you could have it. Whose sacrifices?\"",
+          "why": "The book ends its dam section on this line. Your child thinks about the families who left their homes, the workers who built the dam and the beings whose homes were flooded.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 10,
@@ -413,8 +1036,65 @@
           "do": "Ask your child to write one promise for the river near you (for example 'I will not throw puja flowers or plastic into the lake; we will put them in compost') and stick it beside the water promise from Chapter 1. Look at the green blanket jars one last time and then pour them out onto garden soil, not down a drain."
         }
       ],
-      "need": ["Textbook page 37", "the river model and profile card", "notebook, a phone for a photo"],
-      "prep": []
+      "need": [
+        "Textbook page 37",
+        "the river model and profile card",
+        "notebook, a phone for a photo"
+      ],
+      "prep": [],
+      "pages": "Page 37 and the whole chapter",
+      "book": "The book ends with Let us reflect questions. This part checks the chapter and has your child teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did people build houses near rivers? Are rivers still as important?\"",
+          "when": "Let us reflect question 4.",
+          "why": "Your child links old reasons to what rivers still give us today.",
+          "good": "Water, food, fertile soil and transport. They still matter for water, farms and electricity, though we now carry water in pipes far away."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you were planning a new city by a river, how would you keep it clean, prevent floods and make sure there is enough water?\"",
+          "when": "Let us reflect question 8.",
+          "why": "Your child pulls together everything in the chapter into one plan.",
+          "good": "Treat all sewage before it reaches the river, do not build on the floodplain, keep lakes, wetlands and trees, harvest rain on every roof, store water in tanks and recharge the ground."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "need": "The river model",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child tells the river's journey in the first person: \"I am the ... river. I begin at ... My tributaries are ... I am used for ... A dam stores my water but ... I get polluted when ... When it rains too much I ... Please help me by ...\"",
+            "As the student ask: \"My river water looks clear. Can I drink it?\" and \"Why does a dam help a city but upset a village?\"",
+            "End with applause and a photo of the model."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A river promise",
+          "mins": 5,
+          "why": "Your child makes one real promise for the river near them.",
+          "steps": [
+            "Write a promise, for example: \"I will not throw puja flowers or plastic into the lake. We will put them in compost.\"",
+            "Stick it beside the water promise from Chapter 1.",
+            "Pour the green blanket jars out onto garden soil, not down a drain."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What does a river want?\"",
+          "why": "Your child imagines a river as a living being with a voice, as the book does, and thinks about what we owe her.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -424,20 +1104,109 @@
       "title": "The journey of the Godavari",
       "day": 4,
       "sections": [
-        ["A. From source to sea", [
-          {"t": "fill", "p": "Most big rivers begin high up in the ____, where rain and melting snow run downhill into streams.", "a": ["hills", "mountains"]},
-          {"t": "fill", "p": "Small streams that join a bigger river are called ____.", "a": ["tributaries", "tributary"]},
-          {"t": "mcq", "p": "A river starts in the hills near India's west coast, and the land slopes down towards the east. Where will it most likely end?", "opts": ["The Arabian Sea", "The Bay of Bengal", "The Rann of Kutch", "The Ganga"], "a": 1},
-          {"t": "match", "p": "Match the word to its meaning.", "pairs": [["Perennial river", "Flows all year round"], ["Seasonal river", "Flows only in the rainy season"], ["Delta", "Fan of small streams where a river meets the sea"], ["Mangrove", "Trees that grow where river water meets salty sea"]]}
-        ]],
-        ["B. How the river helps", [
-          {"t": "write", "p": "Write four ways the Godavari supports people.", "lines": 3},
-          {"t": "mcq", "p": "Why did people in the past build their homes near rivers?", "opts": ["Rivers are noisy", "For water, food, fertile soil and travel", "Because there were no hills", "To be far from forests"], "a": 1}
-        ]],
-        ["C. Dams", [
-          {"t": "fill", "p": "The big lake of water stored behind a dam is called a ____.", "a": ["reservoir"]},
-          {"t": "sort", "p": "Sort these into what a dam gives and what it can cost.", "items": ["Water in dry seasons", "Electricity", "Villages flooded", "Water for crops", "Forests drowned", "Fish cannot swim upstream"], "cats": ["Gives", "Costs"]}
-        ]]
+        [
+          "A. From source to sea",
+          [
+            {
+              "t": "fill",
+              "p": "Most big rivers begin high up in the ____, where rain and melting snow run downhill into streams.",
+              "a": [
+                "hills",
+                "mountains"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Small streams that join a bigger river are called ____.",
+              "a": [
+                "tributaries",
+                "tributary"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A river starts in the hills near India's west coast, and the land slopes down towards the east. Where will it most likely end?",
+              "opts": [
+                "The Arabian Sea",
+                "The Bay of Bengal",
+                "The Rann of Kutch",
+                "The Ganga"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the word to its meaning.",
+              "pairs": [
+                [
+                  "Perennial river",
+                  "Flows all year round"
+                ],
+                [
+                  "Seasonal river",
+                  "Flows only in the rainy season"
+                ],
+                [
+                  "Delta",
+                  "Fan of small streams where a river meets the sea"
+                ],
+                [
+                  "Mangrove",
+                  "Trees that grow where river water meets salty sea"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. How the river helps",
+          [
+            {
+              "t": "write",
+              "p": "Write four ways the Godavari supports people.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Why did people in the past build their homes near rivers?",
+              "opts": [
+                "Rivers are noisy",
+                "For water, food, fertile soil and travel",
+                "Because there were no hills",
+                "To be far from forests"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Dams",
+          [
+            {
+              "t": "fill",
+              "p": "The big lake of water stored behind a dam is called a ____.",
+              "a": [
+                "reservoir"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into what a dam gives and what it can cost.",
+              "items": [
+                "Water in dry seasons",
+                "Electricity",
+                "Villages flooded",
+                "Water for crops",
+                "Forests drowned",
+                "Fish cannot swim upstream"
+              ],
+              "cats": [
+                "Gives",
+                "Costs"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -446,19 +1215,94 @@
       "title": "Rivers in new cases",
       "day": 8,
       "sections": [
-        ["A. Read the river", [
-          {"t": "mcq", "p": "A stream in the mountains is narrow and fast and cuts a deep valley. Near the sea the same river is wide and slow. Why?", "opts": ["The sea pulls it", "The land is steep in the mountains and nearly flat near the sea", "It is colder near the sea", "Fish slow it down"], "a": 1},
-          {"t": "write", "p": "A river in Rajasthan flows only from July to September. Is it perennial or seasonal? Give one reason why it might dry up.", "lines": 2},
-          {"t": "write", "p": "In your stream tray, the water dropped sand at the bottom in a fan. Why does a river drop its soil when it reaches the sea?", "lines": 3}
-        ]],
-        ["B. Clean or not?", [
-          {"t": "sort", "p": "Will it dissolve in water?", "items": ["Sugar", "Salt", "Cooking oil", "Sand", "Detergent", "Plastic wrapper"], "cats": ["Dissolves", "Does not dissolve"]},
-          {"t": "write", "p": "A glass of lake water looks perfectly clear. Your friend wants to drink it. What would you tell them, and why?", "lines": 3}
-        ]],
-        ["C. Floods and droughts", [
-          {"t": "match", "p": "Match the flood problem to what it affects.", "pairs": [["Dirty water", "Safe drinking"], ["Broken roads", "Travel and transport"], ["Lost crops", "Food supply"], ["Schools shut", "Learning"], ["No electricity", "Lights, fans and phones"]]},
-          {"t": "write", "p": "Chennai is next to the sea and gets heavy rain, yet its reservoirs dried up in 2019. Give two reasons a city can run short of water even when it gets rain.", "lines": 3}
-        ]]
+        [
+          "A. Read the river",
+          [
+            {
+              "t": "mcq",
+              "p": "A stream in the mountains is narrow and fast and cuts a deep valley. Near the sea the same river is wide and slow. Why?",
+              "opts": [
+                "The sea pulls it",
+                "The land is steep in the mountains and nearly flat near the sea",
+                "It is colder near the sea",
+                "Fish slow it down"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A river in Rajasthan flows only from July to September. Is it perennial or seasonal? Give one reason why it might dry up.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "In your stream tray, the water dropped sand at the bottom in a fan. Why does a river drop its soil when it reaches the sea?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Clean or not?",
+          [
+            {
+              "t": "sort",
+              "p": "Will it dissolve in water?",
+              "items": [
+                "Sugar",
+                "Salt",
+                "Cooking oil",
+                "Sand",
+                "Detergent",
+                "Plastic wrapper"
+              ],
+              "cats": [
+                "Dissolves",
+                "Does not dissolve"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A glass of lake water looks perfectly clear. Your friend wants to drink it. What would you tell them, and why?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Floods and droughts",
+          [
+            {
+              "t": "match",
+              "p": "Match the flood problem to what it affects.",
+              "pairs": [
+                [
+                  "Dirty water",
+                  "Safe drinking"
+                ],
+                [
+                  "Broken roads",
+                  "Travel and transport"
+                ],
+                [
+                  "Lost crops",
+                  "Food supply"
+                ],
+                [
+                  "Schools shut",
+                  "Learning"
+                ],
+                [
+                  "No electricity",
+                  "Lights, fans and phones"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Chennai is next to the sea and gets heavy rain, yet its reservoirs dried up in 2019. Give two reasons a city can run short of water even when it gets rain.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -467,20 +1311,78 @@
       "title": "River puzzles and hard choices",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "The fertiliser jar went green, but fish in a green-blanket river die mostly at night and after the algae die. Explain why. (Hint: what do rotting things use up?)", "lines": 3},
-          {"t": "mcq", "p": "Our sand-and-charcoal filter made muddy water clear. What can still get through?", "opts": ["Leaves", "Pebbles", "Dissolved salt, sugar and germs", "Sand"], "a": 2},
-          {"t": "fill", "p": "A river dolphin lives in muddy water where it can hardly see. It makes clicks and finds fish by listening for the ____ that bounce back.", "a": ["echoes", "echo", "sound", "sounds"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a big dam stopped all the silt (soil) from reaching the Godavari delta? What might happen to the delta and the farms there over many years?", "lines": 3},
-          {"t": "write", "p": "What if every house in your city sent its rooftop rainwater into the ground? What would change in the monsoon, and in summer?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "A farmer in Gujarat says the Sardar Sarovar dam saved her crops. A family from a drowned village in Madhya Pradesh says they lost everything. Write what each would want, and one fair solution.", "lines": 4},
-          {"t": "mcq", "p": "Scientists argue about whether forests can stop the BIGGEST floods. Which evidence would help most?", "opts": ["One photo of a flood", "Records of floods over many years in similar valleys, some with forests and some without, after the same rain", "Asking one person", "Counting trees in a park"], "a": 1},
-          {"t": "write", "p": "Schindler split a lake with a curtain. Why was it better to use one lake split in two than two different lakes?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "The fertiliser jar went green, but fish in a green-blanket river die mostly at night and after the algae die. Explain why. (Hint: what do rotting things use up?)",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Our sand-and-charcoal filter made muddy water clear. What can still get through?",
+              "opts": [
+                "Leaves",
+                "Pebbles",
+                "Dissolved salt, sugar and germs",
+                "Sand"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A river dolphin lives in muddy water where it can hardly see. It makes clicks and finds fish by listening for the ____ that bounce back.",
+              "a": [
+                "echoes",
+                "echo",
+                "sound",
+                "sounds"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a big dam stopped all the silt (soil) from reaching the Godavari delta? What might happen to the delta and the farms there over many years?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if every house in your city sent its rooftop rainwater into the ground? What would change in the monsoon, and in summer?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "A farmer in Gujarat says the Sardar Sarovar dam saved her crops. A family from a drowned village in Madhya Pradesh says they lost everything. Write what each would want, and one fair solution.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Scientists argue about whether forests can stop the BIGGEST floods. Which evidence would help most?",
+              "opts": [
+                "One photo of a flood",
+                "Records of floods over many years in similar valleys, some with forests and some without, after the same rain",
+                "Asking one person",
+                "Counting trees in a park"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Schindler split a lake with a curtain. Why was it better to use one lake split in two than two different lakes?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -490,7 +1392,14 @@
       "title": "Stream tray: watch a river carve its path",
       "day": 2,
       "question": "How does flowing water make channels, bends and a delta, and does the steepness of the land change this?",
-      "need": ["a large tray or plastic lid", "damp sand mixed with a little soil", "2–3 books", "a plastic bottle with a small hole in the cap", "water", "newspaper or a towel underneath"],
+      "need": [
+        "a large tray or plastic lid",
+        "damp sand mixed with a little soil",
+        "2–3 books",
+        "a plastic bottle with a small hole in the cap",
+        "water",
+        "newspaper or a towel underneath"
+      ],
       "steps": [
         "Pack damp sand into a smooth slope in the tray, high end on one book.",
         "Let water drip steadily from the bottle at the top for 5 minutes.",
@@ -510,7 +1419,11 @@
       "title": "What dissolves? (from Book Activity 3, page 29)",
       "day": 5,
       "question": "Which things dissolve in water and disappear from sight, and which do not?",
-      "need": ["6 clear glasses of water", "a spoon", "sugar, salt, cooking oil, sand, haldi, liquid soap"],
+      "need": [
+        "6 clear glasses of water",
+        "a spoon",
+        "sugar, salt, cooking oil, sand, haldi, liquid soap"
+      ],
       "steps": [
         "Write a table: substance, my guess, what happened.",
         "Add one spoon of each substance to its own glass.",
@@ -529,7 +1442,14 @@
       "title": "The green blanket jars",
       "day": 1,
       "question": "What happens to water life when fertiliser washes into it?",
-      "need": ["2 identical clear jars or bottles", "pond, aquarium or green flower-pot water (or tap water with a spoon of garden soil)", "a small pinch of plant fertiliser (urea, NPK or liquid plant food)", "labels", "a sunny windowsill", "white paper"],
+      "need": [
+        "2 identical clear jars or bottles",
+        "pond, aquarium or green flower-pot water (or tap water with a spoon of garden soil)",
+        "a small pinch of plant fertiliser (urea, NPK or liquid plant food)",
+        "labels",
+        "a sunny windowsill",
+        "white paper"
+      ],
       "steps": [
         "Fill both jars with the same water to the same level.",
         "Label them 'Plain' and 'Fertiliser' with the date.",
@@ -549,7 +1469,15 @@
       "title": "Build a water filter (Let us reflect question 7, page 37)",
       "day": 6,
       "question": "Can layers of sand, pebbles and charcoal clean dirty water, and is cleaned-looking water safe to drink?",
-      "need": ["a plastic bottle cut in half (adult use)", "cotton or a cloth", "a few pieces of charcoal, crushed in a cloth", "fine sand and coarse sand, washed", "small pebbles", "soil, leaves, a pinch of haldi and a pinch of sugar", "2 glasses"],
+      "need": [
+        "a plastic bottle cut in half (adult use)",
+        "cotton or a cloth",
+        "a few pieces of charcoal, crushed in a cloth",
+        "fine sand and coarse sand, washed",
+        "small pebbles",
+        "soil, leaves, a pinch of haldi and a pinch of sugar",
+        "2 glasses"
+      ],
       "steps": [
         "Turn the top half of the bottle upside down into the bottom half.",
         "Layer inside it, from the cap upward: cotton or cloth, charcoal, fine sand, coarse sand, pebbles.",
@@ -569,7 +1497,15 @@
       "title": "Trees or bare land? The runoff test (page 32)",
       "day": 7,
       "question": "Does land covered with plants send less rain running off than bare land?",
-      "need": ["2 identical trays or large plastic bottles cut lengthwise", "the same soil for both", "grass sods, moss or a thick layer of leaves and small plants", "2 cups to catch water", "a strainer or a bottle with holes for 'rain'", "4 cups of water", "books to prop the trays"],
+      "need": [
+        "2 identical trays or large plastic bottles cut lengthwise",
+        "the same soil for both",
+        "grass sods, moss or a thick layer of leaves and small plants",
+        "2 cups to catch water",
+        "a strainer or a bottle with holes for 'rain'",
+        "4 cups of water",
+        "books to prop the trays"
+      ],
       "steps": [
         "Fill both trays with the same amount of soil and pat it flat.",
         "Cover one tray fully with grass sods, moss or packed leaves and plants. Leave the other bare.",
@@ -590,7 +1526,11 @@
       "title": "Trace a river on the map",
       "day": 1,
       "mins": 14,
-      "need": ["the map on page 22", "the India map on page 12", "notebook and coloured pencils"],
+      "need": [
+        "the map on page 22",
+        "the India map on page 12",
+        "notebook and coloured pencils"
+      ],
       "steps": [
         "Put a finger on the source and trace the river slowly to its mouth.",
         "Say each state, tributary, dam and wildlife area as you pass it.",
@@ -605,7 +1545,10 @@
       "title": "The river helps us poster (Book Activity 1, page 26)",
       "day": 3,
       "mins": 20,
-      "need": ["chart paper or 2 A4 sheets taped together", "sketch pens or crayons"],
+      "need": [
+        "chart paper or 2 A4 sheets taped together",
+        "sketch pens or crayons"
+      ],
       "steps": [
         "Draw a river winding from hills at the top to the sea at the bottom.",
         "Draw at least 8 ways it helps people and wildlife along its banks.",
@@ -620,7 +1563,12 @@
       "title": "River Run board game",
       "day": 9,
       "mins": 15,
-      "need": ["chart paper", "sketch pens", "a die", "a button for each player"],
+      "need": [
+        "chart paper",
+        "sketch pens",
+        "a die",
+        "a button for each player"
+      ],
       "steps": [
         "Draw 30 squares in a winding path from 'Source' to 'Delta'.",
         "Mark 4 tributary squares (forward 3), 3 dam squares (miss a turn), 3 pollution squares (back 3) and 3 flood squares (roll an even number to pass).",
@@ -635,7 +1583,13 @@
       "title": "River model and river profile",
       "day": 9,
       "mins": 18,
-      "need": ["a tray or cardboard sheet", "clay, atta dough or wet sand", "blue paper", "twigs, toothpicks and paper for flags", "an A4 sheet for the profile"],
+      "need": [
+        "a tray or cardboard sheet",
+        "clay, atta dough or wet sand",
+        "blue paper",
+        "twigs, toothpicks and paper for flags",
+        "an A4 sheet for the profile"
+      ],
       "steps": [
         "Shape hills at one end and a sea at the other.",
         "Press in a winding river with two tributaries and a delta.",
@@ -680,13 +1634,37 @@
     }
   ],
   "check": [
-    {"q": "A river starts high in the hills and ends at the sea. Why does it flow that way, and what changes along the way?", "a": "Water flows downhill, so the river runs from the high hills down to the low sea. Near its start it is small and fast. Streams join it, so it grows bigger and slower as it reaches flatter land."},
-    {"q": "What is a tributary? Why does a river get bigger as it flows?", "a": "A smaller river or stream that joins a bigger one. Each tributary adds its water, so the main river carries more and more water as it flows."},
-    {"q": "What is the difference between a perennial and a seasonal river?", "a": "A perennial river flows all year round; a seasonal river flows only in the rainy season."},
-    {"q": "What is a delta and how does it form?", "a": "The fan-shaped land at a river's mouth where it splits into many small streams. It forms when the river slows down near the sea and drops the soil it carried."},
-    {"q": "Give one benefit and one problem of a dam.", "a": "Benefit: it stores water for drinking, crops and electricity, even in dry seasons. Problem: the reservoir floods land, forests and villages, and people and animals must leave their homes."},
-    {"q": "Why can river water be unsafe even if it looks clear?", "a": "Harmful chemicals and soapy water can be dissolved in it and invisible, like sugar in water, and germs are too small to see."},
-    {"q": "How do fertilisers harm a river?", "a": "They feed algae and water plants so they grow into a 'green blanket' that blocks light; when these die and rot, the oxygen in the water is used up and fish cannot breathe."},
-    {"q": "Why do trees help reduce flooding? Give two flood safety tips.", "a": "Leaves and roots slow rainwater and help the soil soak it up, so less rushes into the river. Tips: move to higher ground, do not walk or drive through flood water, switch off electricity and gas, keep an emergency bag ready."}
+    {
+      "q": "A river starts high in the hills and ends at the sea. Why does it flow that way, and what changes along the way?",
+      "a": "Water flows downhill, so the river runs from the high hills down to the low sea. Near its start it is small and fast. Streams join it, so it grows bigger and slower as it reaches flatter land."
+    },
+    {
+      "q": "What is a tributary? Why does a river get bigger as it flows?",
+      "a": "A smaller river or stream that joins a bigger one. Each tributary adds its water, so the main river carries more and more water as it flows."
+    },
+    {
+      "q": "What is the difference between a perennial and a seasonal river?",
+      "a": "A perennial river flows all year round; a seasonal river flows only in the rainy season."
+    },
+    {
+      "q": "What is a delta and how does it form?",
+      "a": "The fan-shaped land at a river's mouth where it splits into many small streams. It forms when the river slows down near the sea and drops the soil it carried."
+    },
+    {
+      "q": "Give one benefit and one problem of a dam.",
+      "a": "Benefit: it stores water for drinking, crops and electricity, even in dry seasons. Problem: the reservoir floods land, forests and villages, and people and animals must leave their homes."
+    },
+    {
+      "q": "Why can river water be unsafe even if it looks clear?",
+      "a": "Harmful chemicals and soapy water can be dissolved in it and invisible, like sugar in water, and germs are too small to see."
+    },
+    {
+      "q": "How do fertilisers harm a river?",
+      "a": "They feed algae and water plants so they grow into a 'green blanket' that blocks light; when these die and rot, the oxygen in the water is used up and fish cannot breathe."
+    },
+    {
+      "q": "Why do trees help reduce flooding? Give two flood safety tips.",
+      "a": "Leaves and roots slow rainwater and help the soil soak it up, so less rushes into the river. Tips: move to higher ground, do not walk or drive through flood water, switch off electricity and gas, keep an emergency bag ready."
+    }
   ]
 }

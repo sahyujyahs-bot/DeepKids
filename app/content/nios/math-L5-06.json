@@ -1,850 +1,1330 @@
 {
- "key": "nios|math|5|6",
- "board": "nios",
- "subj": "math",
- "level": 5,
- "n": 6,
- "title": "Geometry",
- "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 6 Geometry (pages 164 to 185)",
- "summary": "Your child looks at flat and curved surfaces and finds lines of symmetry in kolams and leaves. They tell a segment, a ray and a line apart, measure and draw angles with a protractor, draw circles and learn radius, diameter and circumference, and spot parallel and perpendicular lines. The big ideas: the straight path is the shortest on a flat page, the angles of a triangle add to 180 degrees on a flat page, and on a ball the rules change.",
- "goals": [
-  "By the end your child can find lines of symmetry in a figure and say what symmetry means.",
-  "By the end your child can tell a segment, a ray and a line, and a straight line from a curved one.",
-  "By the end your child can name acute, right and obtuse angles, and measure and draw an angle with a protractor.",
-  "By the end your child can draw a circle with a compass and say what radius, diameter, chord and circumference mean.",
-  "By the end your child can find parallel and perpendicular lines in the world around them."
- ],
- "words": [
-  [
-   "symmetry",
-   "a figure has symmetry when a line can divide it into two parts that match exactly"
+  "key": "nios|math|5|6",
+  "board": "nios",
+  "subj": "math",
+  "level": 5,
+  "n": 6,
+  "title": "Geometry",
+  "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 6 Geometry (pages 164 to 185)",
+  "summary": "The book looks at flat and curved things at home, then teaches symmetry, segment, ray and line, angles with a protractor, circles with a compass, and parallel and perpendicular lines. It uses kolams, paper folding, a protractor, a compass and drawing.",
+  "goals": [
+    "By the end your child can find lines of symmetry in a figure and say what symmetry means.",
+    "By the end your child can tell a segment, a ray and a line, and a straight line from a curved one.",
+    "By the end your child can name acute, right and obtuse angles, and measure and draw an angle with a protractor.",
+    "By the end your child can draw a circle with a compass and say what radius, diameter, chord and circumference mean.",
+    "By the end your child can find parallel and perpendicular lines in the world around them."
   ],
-  [
-   "line of symmetry",
-   "the line that divides a symmetric figure into two matching parts"
-  ],
-  [
-   "segment",
-   "part of a straight line with two end points"
-  ],
-  [
-   "ray",
-   "a straight line with one end point that goes on forever one way"
-  ],
-  [
-   "angle",
-   "the opening between two rays that start at the same point"
-  ],
-  [
-   "right angle",
-   "an angle of 90 degrees, a quarter turn"
-  ],
-  [
-   "radius",
-   "the distance from the centre of a circle to its edge"
-  ],
-  [
-   "diameter",
-   "a line through the centre of a circle from edge to edge; twice the radius"
-  ],
-  [
-   "parallel",
-   "lines that stay the same distance apart and never meet"
-  ],
-  [
-   "perpendicular",
-   "lines that meet at a right angle"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Shapes at home: flat and curved",
-   "goal": "Look at the things around us as shapes, and tell flat surfaces from curved ones (pages 164 to 165).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "A shape walk",
-     "mins": 8,
-     "do": "Walk through the house with your child and pick up five things: a book, a steel katori, a coin, a coconut, a postcard. Ask 'Which of these has a flat side? Which has a curved side? Which has both?' Listen for 'the book is flat, the coconut is curved, the katori has a flat bottom and a curved side'. Say 'Today we begin looking at the world as shapes.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 164 to 165: what are the objects made of?",
-     "mins": 12,
-     "do": "Read pages 164 and 165. The page talks about objects that are long or wide, round or four-sided, and with or without corners. Ask your child to say it with their own things: 'Which of our five things has corners? Which has no corners?' Look at the pictures on page 165 and ask 'Which are flat and which are curved?' The book lists box, tabletop, postcard and a book's top as flat, and lamp, strainer and tawa as curved."
-    },
-    {
-     "kind": "do",
-     "title": "Book 7.1 (page 165)",
-     "mins": 15,
-     "do": "Do 'Let us see what you have learnt 7.1' on page 165. Your child answers the three questions aloud and then draws three flat things and three curved things from your house on paper. Ask 'Is there anything that is both flat and curved?' Good answers: 'A katori has a flat bottom and a curved side.' 'A cylinder, a tin.' If stuck, put a tin on the table and run a finger over the top and then round the side."
-    },
-    {
-     "kind": "think",
-     "title": "Does the shape matter?",
-     "mins": 10,
-     "do": "Ask 'Why are tabletops flat and wheels round? What would happen if a wheel were square?' Listen for 'it would bump'. Ask 'Why do pots have curved sides?' Listen for 'they hold more' or 'easier to stir'. Say 'Shapes are chosen for a reason. Every day this week we will find the reason behind a shape.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 164 to 165",
-    "a book, a steel katori, a coin, a coconut, a postcard",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Symmetry: two halves that match",
-   "goal": "Find lines of symmetry in figures and in kolams (pages 165 to 168).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Fold the leaf",
-     "mins": 6,
-     "do": "Hold up a leaf (a mango or pipal leaf) or a paper cut in the shape of a heart. Ask 'If I fold it down the middle, will the two halves match exactly?' Let your child fold and check. Ask 'Where is the fold?' Say 'That line is called a line of symmetry.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 165 to 168: symmetry",
-     "mins": 12,
-     "do": "Read pages 165 to 168. The book says symmetrical figures can be divided into two parts that fit exactly one on the other; the dividing line is the line of symmetry. Figures like the leaf blade can have more than one line. Ask 'Can a figure have no line of symmetry?' Good answer: 'Yes, like a hand.' Ask 'How many lines does a rectangle that is not a square have? A square?' Good answers: 'Two, and four.' Draw and fold paper to check. Note for you: page 166 says 'symmetry means same shape'; a good simple meaning is 'two matching halves'."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: kolam symmetry (Activity a1)",
-     "mins": 17,
-     "do": "Do Activity a1. Your child draws a simple pulli kolam and finds its lines of symmetry by folding or by a small mirror. Ask 'Why do you think the pattern looks balanced?'",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Book 7.2 (page 168)",
-     "mins": 10,
-     "do": "Do 'Let us see what you have learnt 7.2' on page 168 aloud: your child says which of the pictured figures can be folded into two matching halves (cap, fire, carrom board, triangle, spoon). Ask them to check by drawing each and folding a paper copy. Ask 'Is every triangle symmetric?' Good answer: 'No, only some: an equilateral and an isosceles triangle.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 165 to 168",
-    "a leaf, paper, a small mirror, scissors",
-    "a plate of rice flour or chalk and a slate for the kolam"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Segment, ray and line",
-   "goal": "See that a straight line segment is the shortest path, and tell a segment, a ray and a line apart (pages 168 to 170).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "The shortest way",
-     "mins": 7,
-     "do": "Place two stones 2 m apart on the floor. Ask your child to walk from one to the other in the shortest way and then in a wiggly way. Ask 'Which was shorter? How do you know?' Good answer: 'Straight is shortest.' Say 'The shortest path between two points is the straight one. That path has a name.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 168 to 169: segment, ray, line",
-     "mins": 13,
-     "do": "Read pages 168 and 169. The rat and bread picture shows three routes; the straight one is the shortest. A segment has two end points; a ray has one end point and goes on forever one way; a line goes on both ways. Draw all three on paper with a ruler and label A and B. Ask 'Which of these can you measure with a ruler? Which can you not?' Good answer: 'Only the segment, because the others never end.' Ask 'Is a line ever really drawn in full?' Good answer: 'No, we only draw a part with arrows.'"
-    },
-    {
-     "kind": "do",
-     "title": "Book 7.3 and straight and curved lines (page 170)",
-     "mins": 15,
-     "do": "Do the matching in 7.3 on page 170: ray, segment, straight line, curved line. Then ask your child to draw one of each on a piece of paper using string, a ruler and a pencil. Ask 'Where do you see a ray in real life?' Good answers: 'a beam of torchlight', 'sunlight through a window'. Ask 'Where do you see a segment?' (a stick, an edge of the table.)"
-    },
-    {
-     "kind": "think",
-     "title": "Is the straight line always shortest?",
-     "mins": 10,
-     "do": "Say 'Take a ball or an orange. Put two pins in it and run a string between them to find the shortest way along the surface.' Let your child try. Say 'On a flat paper the shortest path is straight. On a ball it curves; on the Earth, aeroplanes fly along curved routes for that reason. We will meet this idea again on Day 7.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 168 to 170",
-    "two stones, paper, pencil and ruler",
-    "an orange or ball, two pins, string"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Angles: corners and turns",
-   "goal": "Learn what an angle is, and find acute, right and obtuse angles at home (pages 170 to 171).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Open the scissors",
-     "mins": 6,
-     "do": "Give your child a pair of scissors and ask them to open it a little and a lot. Ask 'What changes between the two blades?' Listen for 'how much they open'. Say 'The opening between two lines that meet at a point is called an angle. A door, a compass, the hands of a clock and your two fingers can all make angles.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 170 to 171: angle, vertex, arms",
-     "mins": 12,
-     "do": "Read pages 170 and 171. An angle is made of two rays from the same point; the point is the vertex and the rays are the arms. The book writes ∠ABC with the vertex in the middle. Introduce degrees: a protractor has marks from 0 to 180, each small mark one degree. Read the three kinds: right angle 90°; acute (less than 90°); obtuse (more than 90° but less than 180°). Ask 'Is a right angle bigger or smaller than an acute angle?' (Bigger.) Ask 'How can I show a right angle with my arm?' (Arm up, elbow stays straight, the other hand at the side.)"
-    },
-    {
-     "kind": "exp",
-     "title": "Fold a right angle (Experiment e1)",
-     "mins": 15,
-     "do": "Do Experiment e1. Your child makes a right angle by folding a torn piece of paper, then halves it to find 45°. Ask them to predict how big it will be before measuring.",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Angle hunt",
-     "mins": 12,
-     "do": "Go round the house with your child and find five angles: the corner of a book (right), the hands of a clock at 2 o'clock (acute), the open door (obtuse), a fan blade, a roof ridge in a picture. For each, ask 'Is it smaller or bigger than a right angle?' and let them check with their paper right angle from e1. Write down which are acute, right or obtuse."
-    }
-   ],
-   "need": [
-    "Textbook pages 170 to 171",
-    "scissors, paper",
-    "a clock"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Measuring and drawing angles, and what a triangle's angles add to",
-   "goal": "Use a protractor to measure and draw angles, and discover the angle sum of a triangle.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Guess the angle",
-     "mins": 5,
-     "do": "Open the scissors to different angles and ask 'Is this more or less than a right angle? About how many degrees?' Let your child guess and note the guess. Say 'Today we measure to see how close the guess was.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 170 to 172: using the protractor",
-     "mins": 10,
-     "do": "Read pages 170 to 172. Show with a real protractor: put the middle point on the vertex; put the base line along one arm; read the number where the other arm crosses, starting from the 0 that is on the arm. Draw an angle and measure it together. Ask 'Which of the two scales do we read?' Good answer: 'The one that starts with 0 on the arm.' Then read how to draw 30° on page 172."
-    },
-    {
-     "kind": "do",
-     "title": "Book 7.4 (page 172)",
-     "mins": 10,
-     "do": "Do question 3 on page 172: draw angles of 30°, 45°, 60°, 90° and 145°. Then question 4: 69° is acute, 90° is right, 170° is obtuse. Then question 2: measure the three angles pictured, or any three angles you draw, and write their sizes. Ask 'Check one with your paper right angle.'"
-    },
-    {
-     "kind": "act",
-     "title": "Three corners of a triangle",
-     "mins": 10,
-     "do": "Ask your child to draw a big triangle on paper and cut it out. Tear off the three corners and place them side by side with their points together. Ask 'What shape do the three corners make?' Good answer: 'A straight line.' Say 'A straight line is 180°. On a flat paper, the three angles of any triangle always add to 180°.' Then ask them to measure the angles of the triangle with the protractor and add them (they may get 178° or 182° because of small measuring errors, which is honest)."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 10,
-     "do": "Give your child Worksheet 1 and let them work alone. Go through it together; for any wrong answer ask 'Show me with the object or a drawing.'",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 170 to 172",
-    "a protractor and ruler",
-    "paper, scissors"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Circles and why they are special",
-   "goal": "Draw circles with a compass and without one, and learn radius, diameter, chord and circumference (pages 173 to 176).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Round things",
-     "mins": 5,
-     "do": "Gather round things: a bangle, a coin, a plate, a lid. Ask 'What is the same about all of them?' Good answer: 'They are round all the way, with no corners.' Ask 'If I put a pin in the middle, is every point on the edge the same distance from the pin?' Let your child check with a string. Say 'This is what makes a circle.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 173 to 176: compass, centre, radius, diameter",
-     "mins": 13,
-     "do": "Read pages 173 to 176. A circle is all the points at the same distance from one point (the centre). The distance is the radius. A chord joins two points on the circle; a chord through the centre is a diameter, and it is the longest chord. The distance round the circle is the circumference. The diameter is twice the radius. Draw a circle of radius 3 cm with a compass together, and measure the diameter (6 cm). Ask 'What is the radius of a circle with diameter 10 cm?' (5 cm.)"
-    },
-    {
-     "kind": "exp",
-     "title": "Round and across (Experiment e2)",
-     "mins": 15,
-     "do": "Do Experiment e2. Your child measures the distance round and the distance across three round objects with a string and a ruler, and divides. Ask them to guess how many times the diameter fits round the circle.",
-     "ref": "e2"
-    },
-    {
-     "kind": "talk",
-     "title": "How near is pi? (Voice v1)",
-     "mins": 12,
-     "do": "Read the Voice v1 card aloud about Aryabhata. Ask 'Aryabhata called his number approximate. Why would he say that?' Listen. Discuss the question on the card.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook pages 173 to 176",
-    "a bangle, a coin, a plate, a lid",
-    "a compass or a pin, pencil and string",
-    "a ruler"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Parallel and perpendicular lines, and other worlds of geometry",
-   "goal": "Spot parallel and perpendicular lines, and learn that a flat page is only one kind of geometry (pages 177 to 179).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Railway tracks",
-     "mins": 5,
-     "do": "Draw two railway rails on paper. Ask 'Will the rails ever meet? Why not?' Good answer: 'The distance stays the same all the way.' Say 'Lines that stay the same distance apart, and never meet, are parallel.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 177 to 179: parallel and perpendicular",
-     "mins": 15,
-     "do": "Read pages 177 to 179. Parallel lines (||) never meet and stay the same distance apart. Perpendicular lines (⊥) meet at a right angle (90°). Look at the railway tracks, the edges of a ruler, the walls and floor, the sides of a book. Ask 'Which are parallel? Which perpendicular?' Ask 'How do we check if a line is perpendicular?' Good answer: 'Put a corner of paper or a protractor at it.' Note for you: in 7.6 question 2 the book asks whether opposite sides of a kite are parallel; they are not. Check it by drawing a kite. Then do 7.6 question 2 and 7.7 question 1 aloud as true or false: railway tracks are parallel (true); the sides of a triangle are parallel (false, they meet); opposite sides of a square are parallel (so the statement that they are not is false); opposite sides of a kite are parallel (false); railway tracks are perpendicular to each other (false); opposite sides of a rectangle are parallel (true); the sides of a triangle are always perpendicular (false); the opposite edges of a book top are perpendicular (false, they are parallel). Ask for the reason each time."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 10,
-     "do": "Give your child Worksheet 2. Let them work alone and then go through it. For the question on checking parallel lines, let them try with a ruler and say what they did.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Geometry on a ball (Voice v2)",
-     "mins": 8,
-     "do": "Read the Voice v2 card about Maryam Mirzakhani. Take an orange and a marker. Draw a point at the top (the 'north pole'), two lines going down from it at a right angle to each other to the 'equator', and join the ends along the equator. Ask 'How many right angles does your triangle have?' (Three.) Say 'On a flat page the angles of a triangle add to 180°. On a ball they do not.'",
-     "ref": "v2"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: symmetry in living things (Activity a2)",
-     "mins": 7,
-     "do": "Do Activity a2 outdoors or with pictures: find the lines of symmetry in a leaf, a flower, a butterfly picture, a starfish picture. Ask 'Why do so many living things have matching halves?' Listen to any answer.",
-     "ref": "a2"
-    }
-   ],
-   "need": [
-    "Textbook pages 177 to 179",
-    "an orange, a marker",
-    "a ruler and a protractor",
-    "leaves, flowers or pictures of a butterfly and a starfish"
-   ],
-   "prep": [
-    {
-     "task": "Collect two leaves, a flower and any picture of a butterfly or starfish",
-     "when": "morning"
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Review and teach it back",
-   "goal": "Review all of geometry and show you can teach it.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask quick questions with objects in hand: 'Show me a right angle. Show me a line of symmetry. What is the radius if the diameter is 14 cm? Are the edges of a ruler parallel? What is a ray?' Praise any method. If wrong, ask 'Show me.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Give your child Worksheet 3. For the written answers, let your child explain aloud before writing; there is no single right answer.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Let your child use objects and paper. If an answer is wrong, ask 'Show me.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 15,
-     "do": "Ask your child to teach a soft toy: 'What is a line of symmetry? What is an angle? What is a radius? What are parallel lines?' Then ask the big question: 'On a flat page a triangle's angles add to 180 degrees. On a ball they can add to more. Which one is the real geometry?' Listen. Say 'Both are real; they are rules for different kinds of surfaces. Which rule is right depends on where you draw.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 164 to 185",
-    "paper, protractor, objects from earlier days",
-    "a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Surfaces, symmetry, lines and angles",
-   "day": 5,
-   "sections": [
+  "words": [
     [
-     "A. Surfaces and symmetry",
-     [
-      {
-       "t": "sort",
-       "p": "Sort each object by its surface.",
-       "items": [
-        "Box lid",
-        "Cricket ball",
-        "Slate",
-        "Bangle edge",
-        "Coconut",
-        "Book cover"
-       ],
-       "cats": [
-        "Flat surface",
-        "Curved surface"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A line of symmetry is a line that:",
-       "opts": [
-        "divides a figure into two parts that match exactly",
-        "joins two corners",
-        "is the longest side",
-        "is always vertical"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which letter has a line of symmetry?",
-       "opts": [
-        "F",
-        "G",
-        "A",
-        "R"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "A rectangle that is not a square has ____ lines of symmetry",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A square has ____ lines of symmetry",
-       "a": [
-        "4"
-       ]
-      }
-     ]
+      "symmetry",
+      "a figure has symmetry when a line can divide it into two parts that match exactly"
     ],
     [
-     "B. Lines and angles",
-     [
-      {
-       "t": "match",
-       "p": "Match each word to what it says.",
-       "pairs": [
+      "line of symmetry",
+      "the line that divides a symmetric figure into two matching parts"
+    ],
+    [
+      "segment",
+      "part of a straight line with two end points"
+    ],
+    [
+      "ray",
+      "a straight line with one end point that goes on forever one way"
+    ],
+    [
+      "angle",
+      "the opening between two rays that start at the same point"
+    ],
+    [
+      "right angle",
+      "an angle of 90 degrees, a quarter turn"
+    ],
+    [
+      "radius",
+      "the distance from the centre of a circle to its edge"
+    ],
+    [
+      "diameter",
+      "a line through the centre of a circle from edge to edge; twice the radius"
+    ],
+    [
+      "parallel",
+      "lines that stay the same distance apart and never meet"
+    ],
+    [
+      "perpendicular",
+      "lines that meet at a right angle"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Shapes at home: flat and curved",
+      "goal": "Look at the things around us as shapes, and tell flat surfaces from curved ones (pages 164 to 165).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A shape walk",
+          "mins": 8,
+          "do": "Walk through the house with your child and pick up five things: a book, a steel katori, a coin, a coconut, a postcard. Ask 'Which of these has a flat side? Which has a curved side? Which has both?' Listen for 'the book is flat, the coconut is curved, the katori has a flat bottom and a curved side'. Say 'Today we begin looking at the world as shapes.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 164 to 165: what are the objects made of?",
+          "mins": 12,
+          "do": "Read pages 164 and 165. The page talks about objects that are long or wide, round or four-sided, and with or without corners. Ask your child to say it with their own things: 'Which of our five things has corners? Which has no corners?' Look at the pictures on page 165 and ask 'Which are flat and which are curved?' The book lists box, tabletop, postcard and a book's top as flat, and lamp, strainer and tawa as curved."
+        },
+        {
+          "kind": "do",
+          "title": "Book 7.1 (page 165)",
+          "mins": 15,
+          "do": "Do 'Let us see what you have learnt 7.1' on page 165. Your child answers the three questions aloud and then draws three flat things and three curved things from your house on paper. Ask 'Is there anything that is both flat and curved?' Good answers: 'A katori has a flat bottom and a curved side.' 'A cylinder, a tin.' If stuck, put a tin on the table and run a finger over the top and then round the side."
+        },
+        {
+          "kind": "think",
+          "title": "Does the shape matter?",
+          "mins": 10,
+          "do": "Ask 'Why are tabletops flat and wheels round? What would happen if a wheel were square?' Listen for 'it would bump'. Ask 'Why do pots have curved sides?' Listen for 'they hold more' or 'easier to stir'. Say 'Shapes are chosen for a reason. Every day this week we will find the reason behind a shape.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 164 to 165",
+        "a book, a steel katori, a coin, a coconut, a postcard",
+        "paper and pencil"
+      ],
+      "pages": "Pages 164–165",
+      "book": "The book names objects as flat or curved, long or wide, with or without corners.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shape walk",
+          "mins": 8,
+          "need": "a book, a steel katori, a coin, a coconut, a postcard",
+          "why": "Your child learns to see everyday things as shapes, and to tell flat surfaces from curved ones.",
+          "steps": [
+            "Pick up the five things together.",
+            "Ask: \"Which has a flat side? Which has a curved side? Which has both?\"",
+            "Listen for: \"the book is flat, the coconut is curved, the katori has a flat bottom and a curved side.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of our five things have corners? Which have none?\"",
+          "why": "Your child practises describing a shape by its corners, using things they can hold.",
+          "good": "\"The book and postcard have corners. The coin and coconut have none.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there anything that is both flat and curved?\"",
+          "why": "Your child sees that one object can have flat and curved parts, so shapes are not always one or the other.",
+          "good": "\"A katori has a flat bottom and a curved side.\" Or a tin.",
+          "next": "Put a tin on the table. Run a finger over the top, then round the side."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw flat and curved things from home",
+          "mins": 8,
+          "why": "Your child practises sorting the things they know into flat and curved.",
+          "steps": [
+            "Ask your child to draw three flat things and three curved things from your house.",
+            "Ask them to say why each one is flat or curved."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are tabletops flat and wheels round? What would happen if a wheel were square?\"",
+          "why": "Your child learns that shapes are chosen for a reason, by thinking about what a shape does.",
+          "good": "\"A square wheel would bump.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do pots have curved sides?\"",
+          "why": "Your child links a shape to how we use it, in the kitchen they know.",
+          "good": "\"They hold more\", or \"easier to stir\".",
+          "next": "Say: \"Every day this week we will find the reason behind a shape.\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Symmetry: two halves that match",
+      "goal": "Find lines of symmetry in figures and in kolams (pages 165 to 168).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fold the leaf",
+          "mins": 6,
+          "do": "Hold up a leaf (a mango or pipal leaf) or a paper cut in the shape of a heart. Ask 'If I fold it down the middle, will the two halves match exactly?' Let your child fold and check. Ask 'Where is the fold?' Say 'That line is called a line of symmetry.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 165 to 168: symmetry",
+          "mins": 12,
+          "do": "Read pages 165 to 168. The book says symmetrical figures can be divided into two parts that fit exactly one on the other; the dividing line is the line of symmetry. Figures like the leaf blade can have more than one line. Ask 'Can a figure have no line of symmetry?' Good answer: 'Yes, like a hand.' Ask 'How many lines does a rectangle that is not a square have? A square?' Good answers: 'Two, and four.' Draw and fold paper to check. Note for you: page 166 says 'symmetry means same shape'; a good simple meaning is 'two matching halves'."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: kolam symmetry (Activity a1)",
+          "mins": 17,
+          "do": "Do Activity a1. Your child draws a simple pulli kolam and finds its lines of symmetry by folding or by a small mirror. Ask 'Why do you think the pattern looks balanced?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Book 7.2 (page 168)",
+          "mins": 10,
+          "do": "Do 'Let us see what you have learnt 7.2' on page 168 aloud: your child says which of the pictured figures can be folded into two matching halves (cap, fire, carrom board, triangle, spoon). Ask them to check by drawing each and folding a paper copy. Ask 'Is every triangle symmetric?' Good answer: 'No, only some: an equilateral and an isosceles triangle.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 165 to 168",
+        "a leaf, paper, a small mirror, scissors",
+        "a plate of rice flour or chalk and a slate for the kolam"
+      ],
+      "pages": "Pages 165–168",
+      "book": "The book says a figure with two parts that fit exactly one on the other has a line of symmetry.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold the leaf",
+          "mins": 6,
+          "need": "a mango or pipal leaf, or a paper heart",
+          "why": "Your child sees what a line of symmetry is by folding something and checking that both halves match.",
+          "steps": [
+            "Fold the leaf or heart down the middle.",
+            "Ask: \"Do the two halves match exactly? Where is the fold?\"",
+            "Say: \"That line is called a line of symmetry.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a figure have no line of symmetry?\"",
+          "why": "Your child learns that many shapes have none, so symmetry is something to look for and check.",
+          "good": "\"Yes, like a hand.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does a rectangle that is not a square have? And a square?\"",
+          "why": "Your child practises finding lines of symmetry by drawing and folding paper.",
+          "good": "Two, and four.",
+          "next": "Draw each one on paper and fold it to check."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds lines of symmetry in a pulli kolam, a pattern they may see at home."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which pictures can be folded into matching halves?",
+          "mins": 10,
+          "why": "Your child checks symmetry by drawing and folding instead of guessing.",
+          "steps": [
+            "Say the pictured things aloud: cap, fire, carrom board, triangle, spoon.",
+            "Ask your child to draw each one and fold a paper copy.",
+            "Ask: \"Is every triangle symmetric?\" A good answer is: \"No, only some, like an equilateral or isosceles triangle.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a kolam looks balanced?\"",
+          "why": "Your child connects symmetry to why a pattern feels balanced and pleasing, which is an idea artists and weavers use.",
+          "open": true,
+          "next": "Do not give an answer. Ask what changes if one side is different."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say symmetry means 'same shape'. Is that the best way to say it? What would you say?\"",
+          "why": "Your child learns that a definition can be improved. Two matching halves is a clearer way to say it.",
+          "good": "\"Two halves that match.\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Segment, ray and line",
+      "goal": "See that a straight line segment is the shortest path, and tell a segment, a ray and a line apart (pages 168 to 170).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "The shortest way",
+          "mins": 7,
+          "do": "Place two stones 2 m apart on the floor. Ask your child to walk from one to the other in the shortest way and then in a wiggly way. Ask 'Which was shorter? How do you know?' Good answer: 'Straight is shortest.' Say 'The shortest path between two points is the straight one. That path has a name.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 168 to 169: segment, ray, line",
+          "mins": 13,
+          "do": "Read pages 168 and 169. The rat and bread picture shows three routes; the straight one is the shortest. A segment has two end points; a ray has one end point and goes on forever one way; a line goes on both ways. Draw all three on paper with a ruler and label A and B. Ask 'Which of these can you measure with a ruler? Which can you not?' Good answer: 'Only the segment, because the others never end.' Ask 'Is a line ever really drawn in full?' Good answer: 'No, we only draw a part with arrows.'"
+        },
+        {
+          "kind": "do",
+          "title": "Book 7.3 and straight and curved lines (page 170)",
+          "mins": 15,
+          "do": "Do the matching in 7.3 on page 170: ray, segment, straight line, curved line. Then ask your child to draw one of each on a piece of paper using string, a ruler and a pencil. Ask 'Where do you see a ray in real life?' Good answers: 'a beam of torchlight', 'sunlight through a window'. Ask 'Where do you see a segment?' (a stick, an edge of the table.)"
+        },
+        {
+          "kind": "think",
+          "title": "Is the straight line always shortest?",
+          "mins": 10,
+          "do": "Say 'Take a ball or an orange. Put two pins in it and run a string between them to find the shortest way along the surface.' Let your child try. Say 'On a flat paper the shortest path is straight. On a ball it curves; on the Earth, aeroplanes fly along curved routes for that reason. We will meet this idea again on Day 7.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 168 to 170",
+        "two stones, paper, pencil and ruler",
+        "an orange or ball, two pins, string"
+      ],
+      "pages": "Pages 168–170",
+      "book": "The book shows a rat and bread with three routes, then names the segment, the ray and the line, and matches them in an exercise.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The shortest way",
+          "mins": 7,
+          "need": "two stones",
+          "why": "Your child discovers by walking that the straight path between two points is the shortest.",
+          "steps": [
+            "Put two stones about 2 m apart.",
+            "Ask your child to walk from one to the other the shortest way, then in a wiggly way.",
+            "Ask: \"Which was shorter? How do you know?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a segment, a ray and a line",
+          "mins": 10,
+          "need": "paper, ruler, pencil",
+          "why": "Your child learns the difference by drawing: a segment has two end points, a ray has one, a line has none.",
+          "steps": [
+            "Draw all three with a ruler and label points A and B.",
+            "Ask: \"Which can you measure with a ruler? Which can you not?\" A good answer is: \"Only the segment, because the others never end.\"",
+            "Ask: \"Is a line ever really drawn in full?\" A good answer is: \"No, we draw only a part, with arrows.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do you see a ray in real life? And a segment?\"",
+          "why": "Your child links these words to things they see every day.",
+          "good": "A ray: a beam of torchlight, sunlight through a window. A segment: a stick, the edge of the table."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Straight and curved lines",
+          "mins": 8,
+          "need": "string, ruler, pencil",
+          "why": "Your child practises telling a ray, a segment, a straight line and a curved line apart by drawing each one.",
+          "steps": [
+            "Ask your child to draw one of each on paper, using the string for the curved one.",
+            "Ask them to name each one."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Is the straight line always the shortest?",
+          "mins": 10,
+          "need": "an orange, two pins, string",
+          "why": "Your child finds out that the rule \"straight is shortest\" is true on flat paper but changes on a ball. This is the first step to geometry on curved surfaces.",
+          "steps": [
+            "Put two pins in the orange.",
+            "Run a string between them along the surface, to find the shortest way.",
+            "Say: \"On a flat paper the shortest path is straight. On a ball it curves. Aeroplanes fly along curved routes on the Earth for this reason.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the Earth is round, what does 'straight' mean on it?\"",
+          "why": "Your child begins to see that what counts as a straight path depends on the surface you are on.",
+          "open": true,
+          "next": "Do not give an answer. Let them try more strings on the orange."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Angles: corners and turns",
+      "goal": "Learn what an angle is, and find acute, right and obtuse angles at home (pages 170 to 171).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Open the scissors",
+          "mins": 6,
+          "do": "Give your child a pair of scissors and ask them to open it a little and a lot. Ask 'What changes between the two blades?' Listen for 'how much they open'. Say 'The opening between two lines that meet at a point is called an angle. A door, a compass, the hands of a clock and your two fingers can all make angles.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 170 to 171: angle, vertex, arms",
+          "mins": 12,
+          "do": "Read pages 170 and 171. An angle is made of two rays from the same point; the point is the vertex and the rays are the arms. The book writes ∠ABC with the vertex in the middle. Introduce degrees: a protractor has marks from 0 to 180, each small mark one degree. Read the three kinds: right angle 90°; acute (less than 90°); obtuse (more than 90° but less than 180°). Ask 'Is a right angle bigger or smaller than an acute angle?' (Bigger.) Ask 'How can I show a right angle with my arm?' (Arm up, elbow stays straight, the other hand at the side.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Fold a right angle (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Your child makes a right angle by folding a torn piece of paper, then halves it to find 45°. Ask them to predict how big it will be before measuring.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Angle hunt",
+          "mins": 12,
+          "do": "Go round the house with your child and find five angles: the corner of a book (right), the hands of a clock at 2 o'clock (acute), the open door (obtuse), a fan blade, a roof ridge in a picture. For each, ask 'Is it smaller or bigger than a right angle?' and let them check with their paper right angle from e1. Write down which are acute, right or obtuse."
+        }
+      ],
+      "need": [
+        "Textbook pages 170 to 171",
+        "scissors, paper",
+        "a clock"
+      ],
+      "pages": "Pages 170–171",
+      "book": "The book says an angle is made of two rays from one point, and names right, acute and obtuse angles.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Open the scissors",
+          "mins": 6,
+          "need": "a pair of scissors",
+          "why": "Your child feels what an angle is: how much two lines that meet at a point are opened.",
+          "steps": [
+            "Ask your child to open the scissors a little and then a lot.",
+            "Ask: \"What changes between the two blades?\" Listen for \"how much they open\".",
+            "Say: \"A door, a compass, the hands of a clock and your two fingers can all make angles.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a right angle bigger or smaller than an acute angle?\"",
+          "why": "Your child learns to compare angles with a right angle: acute is less than 90°, obtuse is more.",
+          "good": "Bigger.",
+          "next": "Ask them to show a right angle with their arm."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child builds a right angle and a 45° angle by folding paper, with no tools."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Angle hunt",
+          "mins": 12,
+          "need": "the paper right angle from the fold",
+          "why": "Your child finds and sorts angles in the home as acute, right or obtuse.",
+          "steps": [
+            "Find five angles: a book corner, clock hands at 2 o'clock, an open door, a fan blade, a roof ridge in a picture.",
+            "For each ask: \"Is it smaller or bigger than a right angle?\" Let them check with their paper right angle.",
+            "Write down which are acute, right or obtuse."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a full turn is divided into 360 degrees and not 100?\"",
+          "why": "Your child meets the question of where a measure comes from. People chose it, and the choice was not the only one possible.",
+          "open": true,
+          "next": "Do not give an answer. Ask what other number they would pick and why."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Measuring and drawing angles, and what a triangle's angles add to",
+      "goal": "Use a protractor to measure and draw angles, and discover the angle sum of a triangle.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess the angle",
+          "mins": 5,
+          "do": "Open the scissors to different angles and ask 'Is this more or less than a right angle? About how many degrees?' Let your child guess and note the guess. Say 'Today we measure to see how close the guess was.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 170 to 172: using the protractor",
+          "mins": 10,
+          "do": "Read pages 170 to 172. Show with a real protractor: put the middle point on the vertex; put the base line along one arm; read the number where the other arm crosses, starting from the 0 that is on the arm. Draw an angle and measure it together. Ask 'Which of the two scales do we read?' Good answer: 'The one that starts with 0 on the arm.' Then read how to draw 30° on page 172."
+        },
+        {
+          "kind": "do",
+          "title": "Book 7.4 (page 172)",
+          "mins": 10,
+          "do": "Do question 3 on page 172: draw angles of 30°, 45°, 60°, 90° and 145°. Then question 4: 69° is acute, 90° is right, 170° is obtuse. Then question 2: measure the three angles pictured, or any three angles you draw, and write their sizes. Ask 'Check one with your paper right angle.'"
+        },
+        {
+          "kind": "act",
+          "title": "Three corners of a triangle",
+          "mins": 10,
+          "do": "Ask your child to draw a big triangle on paper and cut it out. Tear off the three corners and place them side by side with their points together. Ask 'What shape do the three corners make?' Good answer: 'A straight line.' Say 'A straight line is 180°. On a flat paper, the three angles of any triangle always add to 180°.' Then ask them to measure the angles of the triangle with the protractor and add them (they may get 178° or 182° because of small measuring errors, which is honest)."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Give your child Worksheet 1 and let them work alone. Go through it together; for any wrong answer ask 'Show me with the object or a drawing.'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 170 to 172",
+        "a protractor and ruler",
+        "paper, scissors"
+      ],
+      "pages": "Pages 170–172",
+      "book": "The book shows how to measure and draw angles with a protractor, and then asks questions on angles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Open the scissors. Is this more or less than a right angle? About how many degrees?\"",
+          "why": "Your child practises estimating an angle before measuring it, so measuring becomes a check on their own guess.",
+          "next": "Write down the guess, then measure to see how close it was."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Use the protractor",
+          "mins": 10,
+          "need": "a protractor, paper",
+          "why": "Your child learns to read a protractor correctly.",
+          "steps": [
+            "Put the middle point of the protractor on the corner of the angle.",
+            "Put the base line along one arm.",
+            "Read the number where the other arm crosses, using the scale that starts with 0 on the arm.",
+            "Ask: \"Which of the two scales do we read?\" Good answer: \"The one with 0 on the arm.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw and sort angles",
+          "mins": 10,
+          "need": "protractor, paper",
+          "why": "Your child practises drawing angles of a given size and sorting them as acute, right or obtuse.",
+          "steps": [
+            "Draw angles of 30°, 45°, 60°, 90° and 145°.",
+            "Sort these: 69° is acute, 90° is right, 170° is obtuse.",
+            "Measure any three angles you draw and write their sizes.",
+            "Check one with the paper right angle."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Three corners of a triangle",
+          "mins": 10,
+          "need": "paper, scissors, protractor",
+          "why": "Your child discovers by tearing and measuring that the three angles of a triangle on a flat page make a straight line, which is 180°.",
+          "steps": [
+            "Draw a big triangle on paper and cut it out.",
+            "Tear off the three corners and put them side by side with their points together.",
+            "Ask: \"What shape do the three corners make?\" Good answer: \"A straight line.\"",
+            "Measure the three angles with the protractor and add them. They may get 178° or 182°, because measuring is never exact. That is honest."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our measurements came to 178° or 182°, not exactly 180°. Why? Is the triangle wrong, or the measuring?\"",
+          "why": "Your child learns that every measurement is a little rough, and that a rule can be true even when our tools are not exact.",
+          "open": true,
+          "next": "Do not give an answer. Ask how they could measure more carefully."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Circles and why they are special",
+      "goal": "Draw circles with a compass and without one, and learn radius, diameter, chord and circumference (pages 173 to 176).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Round things",
+          "mins": 5,
+          "do": "Gather round things: a bangle, a coin, a plate, a lid. Ask 'What is the same about all of them?' Good answer: 'They are round all the way, with no corners.' Ask 'If I put a pin in the middle, is every point on the edge the same distance from the pin?' Let your child check with a string. Say 'This is what makes a circle.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 173 to 176: compass, centre, radius, diameter",
+          "mins": 13,
+          "do": "Read pages 173 to 176. A circle is all the points at the same distance from one point (the centre). The distance is the radius. A chord joins two points on the circle; a chord through the centre is a diameter, and it is the longest chord. The distance round the circle is the circumference. The diameter is twice the radius. Draw a circle of radius 3 cm with a compass together, and measure the diameter (6 cm). Ask 'What is the radius of a circle with diameter 10 cm?' (5 cm.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Round and across (Experiment e2)",
+          "mins": 15,
+          "do": "Do Experiment e2. Your child measures the distance round and the distance across three round objects with a string and a ruler, and divides. Ask them to guess how many times the diameter fits round the circle.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "How near is pi? (Voice v1)",
+          "mins": 12,
+          "do": "Read the Voice v1 card aloud about Aryabhata. Ask 'Aryabhata called his number approximate. Why would he say that?' Listen. Discuss the question on the card.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 173 to 176",
+        "a bangle, a coin, a plate, a lid",
+        "a compass or a pin, pencil and string",
+        "a ruler"
+      ],
+      "pages": "Pages 173–176",
+      "book": "The book teaches the compass, centre, radius, diameter, chord and circumference, with a circle of radius 3 cm.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Round things",
+          "mins": 5,
+          "need": "a bangle, a coin, a plate, a lid, string",
+          "why": "Your child finds what makes a circle: every point on the edge is the same distance from the middle.",
+          "steps": [
+            "Ask: \"What is the same about all of these?\" Good answer: \"They are round all the way, with no corners.\"",
+            "Put a pin in the middle. Check with a string that every point on the edge is the same distance from the pin.",
+            "Say: \"This is what makes a circle.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a circle with a compass",
+          "mins": 10,
+          "need": "a compass, ruler, paper",
+          "why": "Your child learns radius and diameter by drawing a circle and measuring it.",
+          "steps": [
+            "Draw a circle of radius 3 cm.",
+            "Measure across through the centre. It is 6 cm, the diameter.",
+            "Ask: \"What is the radius of a circle with diameter 10 cm?\" Answer: 5 cm."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A line joins two points on the circle. Which one is the longest, and why?\"",
+          "why": "Your child learns that a chord through the centre is the diameter, the longest chord, and sees it by drawing different chords.",
+          "good": "\"The one through the centre.\"",
+          "next": "Draw three chords and measure them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures the distance round and across three round things and finds the same number each time."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aryabhata, in India in 499 CE, said that the distance round a circle is about 62,832 when the distance across is 20,000. He called his number asanna, 'near'. Why would he say that?\"",
+          "why": "Aryabhata's number is very close to the true value of pi, which is 3.14159 and never ends. He used the word 'near', which suggests he knew it was not exact. Your child learns that an Indian mathematician was honest about how exact his number was.",
+          "good": "\"Because it never ends exactly, so it can only be near.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When we measure with string, our answer is also near. How near do you need to be for a wheel? For a satellite?\"",
+          "why": "Your child learns that how exact a number must be depends on the job.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue for each."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Parallel and perpendicular lines, and other worlds of geometry",
+      "goal": "Spot parallel and perpendicular lines, and learn that a flat page is only one kind of geometry (pages 177 to 179).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Railway tracks",
+          "mins": 5,
+          "do": "Draw two railway rails on paper. Ask 'Will the rails ever meet? Why not?' Good answer: 'The distance stays the same all the way.' Say 'Lines that stay the same distance apart, and never meet, are parallel.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 177 to 179: parallel and perpendicular",
+          "mins": 15,
+          "do": "Read pages 177 to 179. Parallel lines (||) never meet and stay the same distance apart. Perpendicular lines (⊥) meet at a right angle (90°). Look at the railway tracks, the edges of a ruler, the walls and floor, the sides of a book. Ask 'Which are parallel? Which perpendicular?' Ask 'How do we check if a line is perpendicular?' Good answer: 'Put a corner of paper or a protractor at it.' Note for you: in 7.6 question 2 the book asks whether opposite sides of a kite are parallel; they are not. Check it by drawing a kite. Then do 7.6 question 2 and 7.7 question 1 aloud as true or false: railway tracks are parallel (true); the sides of a triangle are parallel (false, they meet); opposite sides of a square are parallel (so the statement that they are not is false); opposite sides of a kite are parallel (false); railway tracks are perpendicular to each other (false); opposite sides of a rectangle are parallel (true); the sides of a triangle are always perpendicular (false); the opposite edges of a book top are perpendicular (false, they are parallel). Ask for the reason each time."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 10,
+          "do": "Give your child Worksheet 2. Let them work alone and then go through it. For the question on checking parallel lines, let them try with a ruler and say what they did.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Geometry on a ball (Voice v2)",
+          "mins": 8,
+          "do": "Read the Voice v2 card about Maryam Mirzakhani. Take an orange and a marker. Draw a point at the top (the 'north pole'), two lines going down from it at a right angle to each other to the 'equator', and join the ends along the equator. Ask 'How many right angles does your triangle have?' (Three.) Say 'On a flat page the angles of a triangle add to 180°. On a ball they do not.'",
+          "ref": "v2"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: symmetry in living things (Activity a2)",
+          "mins": 7,
+          "do": "Do Activity a2 outdoors or with pictures: find the lines of symmetry in a leaf, a flower, a butterfly picture, a starfish picture. Ask 'Why do so many living things have matching halves?' Listen to any answer.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 177 to 179",
+        "an orange, a marker",
+        "a ruler and a protractor",
+        "leaves, flowers or pictures of a butterfly and a starfish"
+      ],
+      "prep": [
+        {
+          "task": "Collect two leaves, a flower and any picture of a butterfly or starfish",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 177–179",
+      "book": "The book teaches parallel lines (never meet) and perpendicular lines (meet at 90°), and asks true and false questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw two railway rails. Will they ever meet? Why not?\"",
+          "why": "Your child learns that parallel lines stay the same distance apart and never meet.",
+          "good": "\"The distance stays the same all the way.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we check if a line is perpendicular to another?\"",
+          "why": "Your child learns to check a right angle using a corner of paper or a protractor.",
+          "good": "\"Put a corner of paper or a protractor at it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "True or false, and why",
+          "mins": 12,
+          "why": "Your child practises giving a reason for each answer, not just true or false.",
+          "steps": [
+            "Ask for the answer and the reason each time.",
+            "Railway tracks are parallel (true).",
+            "The sides of a triangle are parallel (false, they meet).",
+            "Opposite sides of a square are not parallel (false, they are parallel).",
+            "Opposite sides of a kite are parallel (false). Check by drawing a kite.",
+            "Railway tracks are perpendicular to each other (false).",
+            "Opposite sides of a rectangle are parallel (true).",
+            "The sides of a triangle are always perpendicular (false).",
+            "The opposite edges of a book top are perpendicular (false, they are parallel)."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Geometry on an orange",
+          "mins": 8,
+          "need": "an orange, a marker",
+          "why": "Your child finds that on a ball a triangle can have three right angles, so the angles do not add to 180° as they do on a flat page.",
+          "steps": [
+            "Draw a point at the top, the 'north pole'.",
+            "Draw two lines going down from it at a right angle to each other, to the 'equator'.",
+            "Join the ends along the equator.",
+            "Ask: \"How many right angles does your triangle have?\" (Three.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"On a flat page a triangle's angles add to 180°. On a ball a triangle can have three right angles. Why might the shape of a surface change the rules of geometry?\"",
+          "why": "Maryam Mirzakhani, born in Tehran and later a professor at Stanford, studied the geometry of curved surfaces. In 2014 she was the first woman to win the Fields Medal, the highest prize in mathematics. Your child learns that geometry has more than one kind, and that a woman led one of its great advances.",
+          "open": true,
+          "next": "Do not give an answer. Let them try more triangles on the orange."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child looks for symmetry in living things, and asks why so many have matching halves."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review all of geometry and show you can teach it.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask quick questions with objects in hand: 'Show me a right angle. Show me a line of symmetry. What is the radius if the diameter is 14 cm? Are the edges of a ruler parallel? What is a ray?' Praise any method. If wrong, ask 'Show me.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Give your child Worksheet 3. For the written answers, let your child explain aloud before writing; there is no single right answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child use objects and paper. If an answer is wrong, ask 'Show me.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach a soft toy: 'What is a line of symmetry? What is an angle? What is a radius? What are parallel lines?' Then ask the big question: 'On a flat page a triangle's angles add to 180 degrees. On a ball they can add to more. Which one is the real geometry?' Listen. Say 'Both are real; they are rules for different kinds of surfaces. Which rule is right depends on where you draw.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 164 to 185",
+        "paper, protractor, objects from earlier days",
+        "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends the chapter with review questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me a right angle. Show me a line of symmetry. What is the radius if the diameter is 14 cm? Are the edges of a ruler parallel? What is a ray?\"",
+          "why": "Your child brings together the main ideas of geometry in short quick questions, using objects.",
+          "next": "Praise any method. If wrong, say: \"Show me.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach a soft toy",
+          "mins": 15,
+          "need": "a soft toy",
+          "why": "Your child understands an idea best when they can teach it, so this shows what has stuck.",
+          "steps": [
+            "Ask your child to teach a soft toy: \"What is a line of symmetry? What is an angle? What is a radius? What are parallel lines?\"",
+            "Let them use objects and paper.",
+            "If an answer is wrong, ask: \"Show me.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"On a flat page a triangle's angles add to 180 degrees. On a ball they can add to more. Which one is the real geometry?\"",
+          "why": "Your child meets the idea that both are true, because they are rules for different kinds of surfaces. Which rule is right depends on where you draw.",
+          "open": true,
+          "next": "Give a hint only after they have thought: both are real, for different surfaces."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Surfaces, symmetry, lines and angles",
+      "day": 5,
+      "sections": [
         [
-         "Segment",
-         "Two end points"
+          "A. Surfaces and symmetry",
+          [
+            {
+              "t": "sort",
+              "p": "Sort each object by its surface.",
+              "items": [
+                "Box lid",
+                "Cricket ball",
+                "Slate",
+                "Bangle edge",
+                "Coconut",
+                "Book cover"
+              ],
+              "cats": [
+                "Flat surface",
+                "Curved surface"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A line of symmetry is a line that:",
+              "opts": [
+                "divides a figure into two parts that match exactly",
+                "joins two corners",
+                "is the longest side",
+                "is always vertical"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which letter has a line of symmetry?",
+              "opts": [
+                "F",
+                "G",
+                "A",
+                "R"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle that is not a square has ____ lines of symmetry",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square has ____ lines of symmetry",
+              "a": [
+                "4"
+              ]
+            }
+          ]
         ],
         [
-         "Ray",
-         "One end point, goes on one way"
-        ],
-        [
-         "Line",
-         "Goes on both ways"
-        ],
-        [
-         "Curved line",
-         "Bends"
+          "B. Lines and angles",
+          [
+            {
+              "t": "match",
+              "p": "Match each word to what it says.",
+              "pairs": [
+                [
+                  "Segment",
+                  "Two end points"
+                ],
+                [
+                  "Ray",
+                  "One end point, goes on one way"
+                ],
+                [
+                  "Line",
+                  "Goes on both ways"
+                ],
+                [
+                  "Curved line",
+                  "Bends"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A right angle measures:",
+              "opts": [
+                "45°",
+                "90°",
+                "120°",
+                "180°"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "An angle of 135° is called an ____ angle",
+              "a": [
+                "obtuse"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort each angle.",
+              "items": [
+                "30°",
+                "90°",
+                "145°",
+                "75°",
+                "100°",
+                "89°"
+              ],
+              "cats": [
+                "Acute",
+                "Right",
+                "Obtuse"
+              ]
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A right angle measures:",
-       "opts": [
-        "45°",
-        "90°",
-        "120°",
-        "180°"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "An angle of 135° is called an ____ angle",
-       "a": [
-        "obtuse"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Sort each angle.",
-       "items": [
-        "30°",
-        "90°",
-        "145°",
-        "75°",
-        "100°",
-        "89°"
-       ],
-       "cats": [
-        "Acute",
-        "Right",
-        "Obtuse"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Circles, parallel and perpendicular",
-   "day": 7,
-   "sections": [
-    [
-     "A. Circles",
-     [
-      {
-       "t": "fill",
-       "p": "A circle has radius 5 cm. Its diameter is ____ cm",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A circle has diameter 8 cm. Its radius is ____ cm",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "The longest chord of a circle is:",
-       "opts": [
-        "the radius",
-        "the diameter",
-        "the circumference",
-        "a side"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A compass opened to 6 cm draws a circle with diameter ____ cm",
-       "a": [
-        "12"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Parallel and perpendicular",
-     [
-      {
-       "t": "sort",
-       "p": "Which are parallel and which are perpendicular?",
-       "items": [
-        "Railway tracks",
-        "Wall and floor",
-        "Opposite edges of a ruler",
-        "Adjacent sides of a book",
-        "Two sides of a ladder",
-        "A rung and a side of a ladder"
-       ],
-       "cats": [
-        "Parallel",
-        "Perpendicular"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Are the opposite sides of a kite parallel?",
-       "opts": [
-        "Yes",
-        "No"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Two lines that meet at 90° are ____",
-       "a": [
-        "perpendicular"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Parallel lines:",
-       "opts": [
-        "never meet and stay the same distance apart",
-        "meet at a right angle",
-        "meet at one point",
-        "are always vertical"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "C. Think",
-     [
-      {
-       "t": "write",
-       "p": "How could you check, using only a ruler, whether two lines on paper are parallel?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles and other geometries",
-   "day": 8,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "A triangle on a flat page has angles 60° and 70°. The third angle is ____°",
-       "a": [
-        "50"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A full turn is 360°. Five equal arms of a starfish around its centre leave ____° between neighbouring arms",
-       "a": [
-        "72"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A bangle has diameter 6 cm. Its radius is ____ cm",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "How many lines of symmetry does a circle have?",
-       "opts": [
-        "1",
-        "4",
-        "8",
-        "As many as you like"
-       ],
-       "a": 3
-      },
-      {
-       "t": "sort",
-       "p": "Which letters have a line of symmetry?",
-       "items": [
-        "A",
-        "B",
-        "H",
-        "N",
-        "S",
-        "O"
-       ],
-       "cats": [
-        "Has a line of symmetry",
-        "No line of symmetry"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Think and explain",
-     [
-      {
-       "t": "write",
-       "p": "A child measured an angle as 45° but it looks wider than a right angle. What did the child probably do wrong, and what is the real size?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Why are wheels circles and not squares? Say what a circle has that a square does not.",
-       "lines": 3
-      },
-      {
-       "t": "fill",
-       "p": "On a ball, a triangle can have three right angles. Its angles add to ____°",
-       "a": [
-        "270"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "On a flat page a triangle's angles add to 180°. On a ball they can add to more. Does that mean one of them is wrong? Explain.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "Everyone does maths: many spiders build webs with spokes from the middle. What do you think the angle between the spokes would be if there are 12 equal spokes, and why might equal spokes be useful?",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Fold a right angle",
-   "day": 4,
-   "question": "Can we make a right angle, and half of one, with only paper?",
-   "need": [
-    "a sheet of paper with a torn (not straight) edge",
-    "scissors",
-    "pencil"
-   ],
-   "steps": [
-    "Tear a piece of paper so that one edge is wiggly and the other is straight.",
-    "Fold the paper so that the straight edge lies along itself, making a crease. Fold again in the same way so the first crease lies along itself.",
-    "Open it. The two creases cross to make four equal angles. Each is a right angle: 90°.",
-    "Test it on the corner of a book. Does it fit?",
-    "Fold one of the right angles in half so one arm lies along the other. You have made an angle of 45°. Fold again to make 22 and a half degrees.",
-    "Use your paper angles to test the angle of the open door, the corner of the window, and a clock's hands at 2 o'clock."
-   ],
-   "predict": "Ask 'If you fold a right angle in half, how big do you think it will be?' Write the guess.",
-   "observe": "The four angles are equal and each is a right angle, 90°. The half is 45°, and the half of that 22.5°. Four right angles make a full turn, 360°.",
-   "why": "A fold that lies on itself makes a straight line, which is 180°; folding it in half gives two equal angles of 90°. Halving again gives 45°. We can build angles by halving without any tools, which is how builders and weavers did it for a long time.",
-   "safety": "Take care with scissors.",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Round and across",
-   "day": 6,
-   "question": "How does the distance round a circle compare with the distance across it?",
-   "need": [
-    "3 round objects of different sizes (a bangle, a katori, a lid)",
-    "string",
-    "ruler",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Take a round object. Wrap a string once round its edge and mark where it meets. Straighten the string and measure it with a ruler. This is the circumference.",
-    "Measure the distance straight across the circle through the centre. This is the diameter.",
-    "Write both in a table, then divide the circumference by the diameter with a calculator or by estimating.",
-    "Do the same for the other two objects.",
-    "Look at your three answers. What do you notice?"
-   ],
-   "predict": "Ask 'How many times do you think the diameter will fit round the edge? 2? 3? 4?' Write the guess.",
-   "observe": "For every circle the circumference is a little more than 3 times the diameter, about 3.1 or 3.2 with string, so the three answers are close to each other.",
-   "why": "For every circle, the distance round divided by the distance across is the same number, called pi. It is about 3.14, and its digits never end or repeat. Our measurements with string are a little rough, so the answers differ slightly.",
-   "safety": "",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: kolam symmetry",
-   "day": 2,
-   "mins": 17,
-   "need": [
-    "rice flour, chalk or coloured pencil and paper",
-    "a small mirror",
-    "dot paper or squared paper"
-   ],
-   "steps": [
-    "Draw a grid of dots, for example 5 dots by 5 dots, on a slate, the ground or paper.",
-    "Draw a kolam line that loops round the dots and comes back to where it started, like a simple sikku or neli kolam.",
-    "Use the mirror or fold the paper to find the lines of symmetry. Draw them on your kolam with a different colour.",
-    "Count: how many lines of symmetry does your kolam have? Draw one with no line of symmetry. Draw one with four.",
-    "Talk: why do you think people draw kolams with matching halves at the door? Ask an older person in the family if they know why."
-   ],
-   "outcome": "A kolam or two with their lines of symmetry drawn in, and a feeling for symmetry as an art."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: symmetry in living things",
-   "day": 7,
-   "mins": 10,
-   "need": [
-    "leaves and flowers or pictures of a butterfly and a starfish",
-    "a small mirror",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Look at a leaf, a flower and pictures. For each, decide with the mirror whether it has a line of symmetry (a butterfly's wings match left to right; a leaf is nearly symmetric).",
-    "Count the lines for a starfish: most sea stars have five arms, so five lines of symmetry. Ask your child: how big is the angle between neighbouring arms? (360 ÷ 5 = 72°.)",
-    "Tell that many spiders build webs with spokes from the middle; the spokes are roughly, not exactly, evenly spaced.",
-    "Note honestly: living things are never perfectly symmetric; if you look closely, the two halves differ a little, and this is true of your face too.",
-    "Ask: why do so many living things have matching halves? Do not rush to an answer; scientists say it is linked to how animals move and how bodies grow."
-   ],
-   "outcome": "A short list of living things with their lines of symmetry, and the idea that symmetry in nature is real but never perfect."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Aryabhata (born 476 CE, India)",
-   "idea": "In his book Aryabhatiya, written in 499 CE, Aryabhata gave the rule that for a circle with diameter 20,000 the circumference is about 62,832. That makes the ratio 3.1416, which is very close to the true value of pi (3.14159...). He used the word asanna, which means 'near' or 'approximate', which suggests he knew it was not exact.",
-   "then": "Some later Indian and Arab scholars used his value in their own books. Whether Aryabhata meant that pi can never be known exactly is still discussed by historians.",
-   "now": "We now know that pi cannot be written exactly as a fraction or as a decimal that ends or repeats. Madhava of Kerala later gave more digits.",
-   "status": "accepted",
-   "ask": "Aryabhata said his number was 'near'. When we measure with string, our answer is also near. How near do you need to be for a wheel? For a satellite?",
-   "day": 6
-  },
-  {
-   "id": "v2",
-   "who": "Maryam Mirzakhani (1977 to 2017), Iran and the United States",
-   "idea": "Maryam Mirzakhani was born in Tehran and became a professor of mathematics at Stanford University. She studied the geometry of curved surfaces, including how paths behave on surfaces with holes. In 2014 she became the first woman to win the Fields Medal, the highest prize in mathematics.",
-   "then": "As a girl she wanted to become a writer and was not at first sure of maths. She worked by drawing on large sheets of paper, and her young daughter used to say her mother was 'painting'.",
-   "now": "Her work is respected and is still being developed by other mathematicians. She died of cancer at the age of 40 in 2017.",
-   "status": "accepted",
-   "ask": "On a flat page a triangle's angles add to 180 degrees. On a ball a triangle can have three right angles. Why might a surface's shape change the rules of geometry?",
-   "day": 7
-  }
- ],
- "check": [
-  {
-   "q": "What is a line of symmetry? Give an example.",
-   "a": "A line that divides a figure into two parts that match exactly. A square has four; a leaf has one."
-  },
-  {
-   "q": "What is the difference between a segment, a ray and a line?",
-   "a": "A segment has two end points, a ray has one end point and goes on one way, and a line goes on both ways."
-  },
-  {
-   "q": "What is an angle, and what is a right angle?",
-   "a": "An angle is the opening between two rays from the same point. A right angle is 90 degrees, a quarter of a full turn."
-  },
-  {
-   "q": "What are acute and obtuse angles?",
-   "a": "Acute is less than 90 degrees; obtuse is more than 90 but less than 180 degrees."
-  },
-  {
-   "q": "How do you measure an angle with a protractor?",
-   "a": "Put the middle point of the protractor on the vertex and its base line along one arm, then read the number where the other arm crosses, starting from the 0 on the arm."
-  },
-  {
-   "q": "What are the radius, the diameter and a chord, and how are the radius and diameter linked?",
-   "a": "The radius is the distance from the centre to the circle; the diameter is a chord through the centre; the diameter is twice the radius."
-  },
-  {
-   "q": "What is the difference between parallel and perpendicular lines?",
-   "a": "Parallel lines never meet and stay the same distance apart. Perpendicular lines meet at a right angle."
-  },
-  {
-   "q": "How big is the angle between neighbouring arms of a starfish with five equal arms?",
-   "a": "72 degrees, because 360 divided by 5 is 72."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Circles, parallel and perpendicular",
+      "day": 7,
+      "sections": [
+        [
+          "A. Circles",
+          [
+            {
+              "t": "fill",
+              "p": "A circle has radius 5 cm. Its diameter is ____ cm",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A circle has diameter 8 cm. Its radius is ____ cm",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The longest chord of a circle is:",
+              "opts": [
+                "the radius",
+                "the diameter",
+                "the circumference",
+                "a side"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A compass opened to 6 cm draws a circle with diameter ____ cm",
+              "a": [
+                "12"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Parallel and perpendicular",
+          [
+            {
+              "t": "sort",
+              "p": "Which are parallel and which are perpendicular?",
+              "items": [
+                "Railway tracks",
+                "Wall and floor",
+                "Opposite edges of a ruler",
+                "Adjacent sides of a book",
+                "Two sides of a ladder",
+                "A rung and a side of a ladder"
+              ],
+              "cats": [
+                "Parallel",
+                "Perpendicular"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Are the opposite sides of a kite parallel?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Two lines that meet at 90° are ____",
+              "a": [
+                "perpendicular"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Parallel lines:",
+              "opts": [
+                "never meet and stay the same distance apart",
+                "meet at a right angle",
+                "meet at one point",
+                "are always vertical"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "How could you check, using only a ruler, whether two lines on paper are parallel?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and other geometries",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A triangle on a flat page has angles 60° and 70°. The third angle is ____°",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A full turn is 360°. Five equal arms of a starfish around its centre leave ____° between neighbouring arms",
+              "a": [
+                "72"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A bangle has diameter 6 cm. Its radius is ____ cm",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many lines of symmetry does a circle have?",
+              "opts": [
+                "1",
+                "4",
+                "8",
+                "As many as you like"
+              ],
+              "a": 3
+            },
+            {
+              "t": "sort",
+              "p": "Which letters have a line of symmetry?",
+              "items": [
+                "A",
+                "B",
+                "H",
+                "N",
+                "S",
+                "O"
+              ],
+              "cats": [
+                "Has a line of symmetry",
+                "No line of symmetry"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think and explain",
+          [
+            {
+              "t": "write",
+              "p": "A child measured an angle as 45° but it looks wider than a right angle. What did the child probably do wrong, and what is the real size?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why are wheels circles and not squares? Say what a circle has that a square does not.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "On a ball, a triangle can have three right angles. Its angles add to ____°",
+              "a": [
+                "270"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "On a flat page a triangle's angles add to 180°. On a ball they can add to more. Does that mean one of them is wrong? Explain.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Everyone does maths: many spiders build webs with spokes from the middle. What do you think the angle between the spokes would be if there are 12 equal spokes, and why might equal spokes be useful?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Fold a right angle",
+      "day": 4,
+      "question": "Can we make a right angle, and half of one, with only paper?",
+      "need": [
+        "a sheet of paper with a torn (not straight) edge",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Tear a piece of paper so that one edge is wiggly and the other is straight.",
+        "Fold the paper so that the straight edge lies along itself, making a crease. Fold again in the same way so the first crease lies along itself.",
+        "Open it. The two creases cross to make four equal angles. Each is a right angle: 90°.",
+        "Test it on the corner of a book. Does it fit?",
+        "Fold one of the right angles in half so one arm lies along the other. You have made an angle of 45°. Fold again to make 22 and a half degrees.",
+        "Use your paper angles to test the angle of the open door, the corner of the window, and a clock's hands at 2 o'clock."
+      ],
+      "predict": "Ask 'If you fold a right angle in half, how big do you think it will be?' Write the guess.",
+      "observe": "The four angles are equal and each is a right angle, 90°. The half is 45°, and the half of that 22.5°. Four right angles make a full turn, 360°.",
+      "why": "A fold that lies on itself makes a straight line, which is 180°; folding it in half gives two equal angles of 90°. Halving again gives 45°. We can build angles by halving without any tools, which is how builders and weavers did it for a long time.",
+      "safety": "Take care with scissors.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Round and across",
+      "day": 6,
+      "question": "How does the distance round a circle compare with the distance across it?",
+      "need": [
+        "3 round objects of different sizes (a bangle, a katori, a lid)",
+        "string",
+        "ruler",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take a round object. Wrap a string once round its edge and mark where it meets. Straighten the string and measure it with a ruler. This is the circumference.",
+        "Measure the distance straight across the circle through the centre. This is the diameter.",
+        "Write both in a table, then divide the circumference by the diameter with a calculator or by estimating.",
+        "Do the same for the other two objects.",
+        "Look at your three answers. What do you notice?"
+      ],
+      "predict": "Ask 'How many times do you think the diameter will fit round the edge? 2? 3? 4?' Write the guess.",
+      "observe": "For every circle the circumference is a little more than 3 times the diameter, about 3.1 or 3.2 with string, so the three answers are close to each other.",
+      "why": "For every circle, the distance round divided by the distance across is the same number, called pi. It is about 3.14, and its digits never end or repeat. Our measurements with string are a little rough, so the answers differ slightly.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: kolam symmetry",
+      "day": 2,
+      "mins": 17,
+      "need": [
+        "rice flour, chalk or coloured pencil and paper",
+        "a small mirror",
+        "dot paper or squared paper"
+      ],
+      "steps": [
+        "Draw a grid of dots, for example 5 dots by 5 dots, on a slate, the ground or paper.",
+        "Draw a kolam line that loops round the dots and comes back to where it started, like a simple sikku or neli kolam.",
+        "Use the mirror or fold the paper to find the lines of symmetry. Draw them on your kolam with a different colour.",
+        "Count: how many lines of symmetry does your kolam have? Draw one with no line of symmetry. Draw one with four.",
+        "Talk: why do you think people draw kolams with matching halves at the door? Ask an older person in the family if they know why."
+      ],
+      "outcome": "A kolam or two with their lines of symmetry drawn in, and a feeling for symmetry as an art."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: symmetry in living things",
+      "day": 7,
+      "mins": 10,
+      "need": [
+        "leaves and flowers or pictures of a butterfly and a starfish",
+        "a small mirror",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at a leaf, a flower and pictures. For each, decide with the mirror whether it has a line of symmetry (a butterfly's wings match left to right; a leaf is nearly symmetric).",
+        "Count the lines for a starfish: most sea stars have five arms, so five lines of symmetry. Ask your child: how big is the angle between neighbouring arms? (360 ÷ 5 = 72°.)",
+        "Tell that many spiders build webs with spokes from the middle; the spokes are roughly, not exactly, evenly spaced.",
+        "Note honestly: living things are never perfectly symmetric; if you look closely, the two halves differ a little, and this is true of your face too.",
+        "Ask: why do so many living things have matching halves? Do not rush to an answer; scientists say it is linked to how animals move and how bodies grow."
+      ],
+      "outcome": "A short list of living things with their lines of symmetry, and the idea that symmetry in nature is real but never perfect."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Aryabhata (born 476 CE, India)",
+      "idea": "In his book Aryabhatiya, written in 499 CE, Aryabhata gave the rule that for a circle with diameter 20,000 the circumference is about 62,832. That makes the ratio 3.1416, which is very close to the true value of pi (3.14159...). He used the word asanna, which means 'near' or 'approximate', which suggests he knew it was not exact.",
+      "then": "Some later Indian and Arab scholars used his value in their own books. Whether Aryabhata meant that pi can never be known exactly is still discussed by historians.",
+      "now": "We now know that pi cannot be written exactly as a fraction or as a decimal that ends or repeats. Madhava of Kerala later gave more digits.",
+      "status": "accepted",
+      "ask": "Aryabhata said his number was 'near'. When we measure with string, our answer is also near. How near do you need to be for a wheel? For a satellite?",
+      "day": 6
+    },
+    {
+      "id": "v2",
+      "who": "Maryam Mirzakhani (1977 to 2017), Iran and the United States",
+      "idea": "Maryam Mirzakhani was born in Tehran and became a professor of mathematics at Stanford University. She studied the geometry of curved surfaces, including how paths behave on surfaces with holes. In 2014 she became the first woman to win the Fields Medal, the highest prize in mathematics.",
+      "then": "As a girl she wanted to become a writer and was not at first sure of maths. She worked by drawing on large sheets of paper, and her young daughter used to say her mother was 'painting'.",
+      "now": "Her work is respected and is still being developed by other mathematicians. She died of cancer at the age of 40 in 2017.",
+      "status": "accepted",
+      "ask": "On a flat page a triangle's angles add to 180 degrees. On a ball a triangle can have three right angles. Why might a surface's shape change the rules of geometry?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a line of symmetry? Give an example.",
+      "a": "A line that divides a figure into two parts that match exactly. A square has four; a leaf has one."
+    },
+    {
+      "q": "What is the difference between a segment, a ray and a line?",
+      "a": "A segment has two end points, a ray has one end point and goes on one way, and a line goes on both ways."
+    },
+    {
+      "q": "What is an angle, and what is a right angle?",
+      "a": "An angle is the opening between two rays from the same point. A right angle is 90 degrees, a quarter of a full turn."
+    },
+    {
+      "q": "What are acute and obtuse angles?",
+      "a": "Acute is less than 90 degrees; obtuse is more than 90 but less than 180 degrees."
+    },
+    {
+      "q": "How do you measure an angle with a protractor?",
+      "a": "Put the middle point of the protractor on the vertex and its base line along one arm, then read the number where the other arm crosses, starting from the 0 on the arm."
+    },
+    {
+      "q": "What are the radius, the diameter and a chord, and how are the radius and diameter linked?",
+      "a": "The radius is the distance from the centre to the circle; the diameter is a chord through the centre; the diameter is twice the radius."
+    },
+    {
+      "q": "What is the difference between parallel and perpendicular lines?",
+      "a": "Parallel lines never meet and stay the same distance apart. Perpendicular lines meet at a right angle."
+    },
+    {
+      "q": "How big is the angle between neighbouring arms of a starfish with five equal arms?",
+      "a": "72 degrees, because 360 divided by 5 is 72."
+    }
+  ]
 }

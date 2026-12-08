@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Fun with Numbers",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 8 (pages 84-97)",
-  "summary": "Your child counts and writes numbers from 21 up to 100, packing things in tens to see how many tens and ones each number holds. They count forwards and backwards on a bead string and a number line, play a slide-and-ladder game and count in a Warli painting. They also learn that grouping in tens is a human choice, and where our number system came from.",
+  "summary": "The book teaches numbers from 21 to 100 by packing things in tens, reading and writing the number names, and counting forwards and backwards on a bead string and a number line. It uses a tens frame, a slide-and-ladder game and a Warli painting to count.",
   "goals": [
     "By the end your child can read, write and say the numbers from 21 to 100.",
     "By the end your child can say how many tens and ones are in a number up to 99, and show it with tens frames or beans packed in tens.",
@@ -94,7 +94,55 @@
         "10 small katoris, cups or a paper plate with 10 circles",
         "blank cards and a pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 84–85",
+      "book": "The book shows oranges packed in boxes of ten, and gives the names for 21 to 27.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many pegs?",
+          "mins": 5,
+          "need": "About 34 clothes-pegs, beans or bangles.",
+          "why": "Your child feels how hard it is to count a big pile one by one, which makes packing in tens make sense.",
+          "steps": [
+            "Tip the pile on the floor and ask: \"How many do you think there are? Guess first.\"",
+            "Let your child count one by one, touching each.",
+            "Ask: \"Was that easy? What could make it easier?\"",
+            "Do not teach yet."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pack your pile into tens",
+          "mins": 10,
+          "need": "Small katoris or cups, and the same pile.",
+          "why": "Your child sees that a number such as 34 is 3 tens and 4 ones, and that packing in tens is quicker than counting by ones.",
+          "steps": [
+            "Pack ten into one cup, then another ten, and so on.",
+            "Ask: \"How many full cups? How many left outside?\"",
+            "Say: \"3 tens and 4 ones is thirty four.\" Write 34 on a card and point to the 3 and the 4.",
+            "Do it again with 27.",
+            "Ask: \"Which was quicker?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Twenty is two tens. What is Twenty One?\"",
+          "why": "Your child learns that number names tell how many tens and ones there are.",
+          "good": "\"Two tens and one more.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does everyone count in tens? Why not in fives, or in twelves?\"",
+          "why": "Your child learns that ten is a choice people made, probably because we have ten fingers. The Maya of Central America counted in twenties, and the Babylonians in sixties, which we still use for the minutes in an hour.",
+          "open": true,
+          "next": "Do not give an answer first. Then ask: \"If people had chosen groups of five, how would we say 23?\" (Four fives and three more.)"
+        }
+      ]
     },
     {
       "n": 2,
@@ -138,6 +186,55 @@
           "task": "Make 40 number cards from old paper, 1 to 40, big digits",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 86–88",
+      "book": "The book reads the names from 21 to 40 and asks your child to write them.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count with claps",
+          "mins": 4,
+          "why": "Your child practises the number order and finds the next numbers without help.",
+          "steps": [
+            "Clap and count together from 1 to 20, then from 20 to 30.",
+            "Say a number from 15 to 25 and ask your child to clap the next three numbers.",
+            "If stuck, hold up fingers for the ones part."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"After Thirty Nine, what comes? What do 30 and 40 have in common?\"",
+          "why": "Your child notices that the tens end in zero.",
+          "good": "\"Forty. Both end in zero.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child puts number cards in order on a line, finds the number just before and just after, and counts forwards and backwards."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number detective",
+          "mins": 5,
+          "why": "Your child finds a number from a clue such as just after, just before and between.",
+          "steps": [
+            "Say one clue at a time and let your child point on the string: \"I come just after 27.\" \"I am between 34 and 36.\" \"I am one less than 40.\" \"I am Thirty plus two.\"",
+            "The answers are 28, 35, 39 and 32.",
+            "If stuck, put a finger on the starting number and move along."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do 30 and 40 have in common? Why do they say 'thirty' and 'forty' with no extra number?\"",
+          "why": "Your child sees the pattern in how number names are built from tens.",
+          "open": true,
+          "next": "Do not give an answer. Let them look for the pattern."
+        }
       ]
     },
     {
@@ -177,7 +274,52 @@
         "paper, pencil, 50 dried beans or seeds",
         "a matchbox and a bowl of tiny things (rice, mustard seeds, beads)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 88–90",
+      "book": "The book reads 41 to 50, fills tens frames and starts the matchbox project.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many tens are in 45? How many ones?\"",
+          "why": "Your child names the tens and ones in a number.",
+          "good": "\"4 tens and 5 ones.\"",
+          "next": "If unsure, show it with 4 groups of ten beans and 5 loose ones."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw tens frames",
+          "mins": 10,
+          "need": "Paper, dots or beans.",
+          "why": "Your child sees a number as full tens plus some ones, and learns that 29 is one less than 30.",
+          "steps": [
+            "Draw a tens frame: two rows of five boxes.",
+            "Show 29 with two full frames and 9 in a third.",
+            "Ask: \"How many more to fill the third frame?\" (1.)",
+            "Do 41 and 30, and count back from each number to check."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a guess and plans to check it, which is how a good count begins."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Farha says she packed more than fifty things in her matchbox. Can that be true? Why?\"",
+          "why": "Your child learns that very small things fit in large numbers in a small box, and that a number depends on the size of the thing counted.",
+          "open": true,
+          "next": "Do not give an answer. Let them guess, and then check by counting."
+        }
+      ]
     },
     {
       "n": 4,
@@ -210,7 +352,46 @@
         "a clock or timer",
         "cards, pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 91–92",
+      "book": "The book shows Ankita pasting mirrors on her house, and reads 51 to 80.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one more than 59? One more than 69? One more than 79?\"",
+          "why": "Your child learns that every number ending in 9 is followed by a new ten.",
+          "good": "\"60, 70 and 80.\"",
+          "next": "Say: \"When we reach a 9, the next number gets one more ten.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that counting in tens is quicker and easier to check than counting one by one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match each number to its name",
+          "mins": 8,
+          "need": "Cards with 53, 58, 61, 67, 70, 74, 79, 80, and cards with the names.",
+          "why": "Your child links each number to its name.",
+          "steps": [
+            "Spread out the cards and let your child pair them.",
+            "If stuck, say: \"Look at the first letter, and the number of tens.\"",
+            "Then say a number name aloud and ask your child to hold up the right card."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 47, what does the 4 count and what does the 7 count?\"",
+          "why": "Your child learns that in a written number each place has a meaning: the 4 is tens and the 7 is ones.",
+          "good": "\"4 tens and 7 ones.\"",
+          "next": "Ask: \"What if I wrote 7 and 4 the other way round?\" (74 is a different number.)"
+        }
+      ]
     },
     {
       "n": 5,
@@ -248,7 +429,56 @@
         "the ginladi string and cards from earlier days",
         "10 cups of 10 beans from Day 1 (or any ten groups)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 93, and page 94",
+      "book": "The book reads 81 to 100 and asks which numbers lie between two numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many tens make a hundred? What comes after 99?\"",
+          "why": "Your child sees that a hundred is ten tens.",
+          "good": "\"Ten tens. After 99 comes 100.\"",
+          "next": "Show it with ten cups of ten beans each."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which numbers lie between 62 and 66? Between 88 and 91?\"",
+          "why": "Your child practises finding the numbers between two numbers.",
+          "good": "\"63, 64, 65, and 89, 90.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count backwards",
+          "mins": 5,
+          "why": "Your child counts backwards from numbers that are not easy starts.",
+          "steps": [
+            "Say \"Count back from 20.\"",
+            "Then from 33 to 28, from 62 to 58, and from 90 to 85.",
+            "If they stumble, walk backwards along the string.",
+            "Count your steps from the front door to the gate, then walk back counting down to zero."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Without the zero, how would you tell 3 from 30? What do you think made someone want a mark for 'nothing here'?\"",
+          "when": "Hold the card for 30 and point to the zero.",
+          "why": "Our way of writing numbers, with ten digits and a place for each, grew in India over many centuries. Your child sees that the zero keeps a place empty.",
+          "open": true,
+          "next": "Tell them that the Indian mathematician Brahmagupta wrote clear rules for zero in the year 628, and that a manuscript found near Bakhshali has dots used for zero."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Saharan desert ants seem to count their steps to find their way home. Is that counting?\"",
+          "why": "Your child thinks about whether other living beings count. In a test in 2006, ants with longer legs walked too far and ants with shorter legs stopped short.",
+          "open": true,
+          "next": "Do not give an answer. Let them say what counting needs."
+        }
+      ]
     },
     {
       "n": 6,
@@ -287,7 +517,50 @@
         "chalk, dice, buttons",
         "worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 95",
+      "book": "The book has a slide-and-ladder board with numbers to fill in.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Skip count and clap",
+          "mins": 4,
+          "why": "Your child hears the patterns in counting in tens and in twos.",
+          "steps": [
+            "Count 10, 20, 30, 40, 50 while clapping.",
+            "Then count by twos to 20.",
+            "Ask: \"What do you notice?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the second row start at 20 and go back?\"",
+          "when": "Looking at the board on page 95.",
+          "why": "Your child reads a number grid that snakes, and sees that the numbers climb as you go up.",
+          "good": "\"So the path is one long snake with no gaps.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child says each number name as they land on it, and counts forwards and backwards on a game board."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What patterns do you see in the number grid?\"",
+          "why": "Your child looks for patterns in numbers, such as the tens ending in zero and every other number in twos.",
+          "open": true,
+          "next": "Do not give an answer. Let them find as many patterns as they can."
+        }
+      ]
     },
     {
       "n": 7,
@@ -320,7 +593,38 @@
         "dark paper and white chalk or pencil",
         "worksheet ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 96–97",
+      "book": "The book shows a Warli painting and asks your child to count what they see.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many houses are there? How many people? How many lines make the tree's leaves?\"",
+          "when": "Looking at the picture on page 96.",
+          "why": "Your child counts real things in a picture and counts big groups by tens.",
+          "next": "For the leaf lines, say: \"Do not count one by one. Mark each ten and say how many tens.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child counts and writes how many houses and people they drew."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Warli art is made of only a circle, a triangle and a square. Why do you think the artists used such simple shapes?\"",
+          "why": "Your child learns about Warli art, from the Warli community who live in the hills near Palghar and Thane in Maharashtra, and sees that simple shapes can show a whole village.",
+          "open": true,
+          "next": "Do not give an answer. Let them look at the picture and tell you."
+        }
+      ]
     },
     {
       "n": 8,
@@ -350,7 +654,53 @@
         "Textbook pages 84-97",
         "cards, beans, cups, ginladi string"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book has no single review. This is the part to check what your child has learned.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number walk",
+          "mins": 6,
+          "need": "Cards 1 to 100, or the string.",
+          "why": "Your child finds numbers and says their names.",
+          "steps": [
+            "Ask your child to find and say: 23, 38, 41, 50, 56, 67, 72, 85, 94, 100.",
+            "Ask: \"Which are closest to fifty?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 14,
+          "need": "Beans and cups.",
+          "why": "Your child shows what they understand by teaching: how to count 47 things quickly, what tens and ones mean, and what the zero in 40 is doing.",
+          "steps": [
+            "Ask your child to teach you with beans and cups.",
+            "Ask: \"What if I wrote 4 and 7 the other way round?\" (74, a different number.)",
+            "Ask: \"Is 100 a big step after 99?\" (It is only one more, but it is a new ten of tens.)",
+            "End with: \"What do you want to count at home next?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a biggest number? How could you be sure?\"",
+          "why": "Your child learns that you can always add one more, so counting never ends.",
+          "open": true,
+          "next": "Do not give an answer. Let them try to name the biggest and then add one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If people had only eight fingers, how big do you think a bundle would be?\"",
+          "why": "Your child sees that the size of our bundle is a human choice that came from our fingers.",
+          "open": true,
+          "next": "Do not give an answer. Nobody knows for sure."
+        }
+      ]
     }
   ],
   "worksheets": [

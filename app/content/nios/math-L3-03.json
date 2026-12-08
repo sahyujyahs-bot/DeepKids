@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Multiplication",
   "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 3 (pages 53 to 64)",
-  "summary": "Your child finds out that multiplication is a quick way to add equal groups, builds the tables of 2 to 10 from beans, sees that 3 × 5 and 5 × 3 are the same, and learns what happens with 0, 1, 10 and 100. They multiply two- and three-digit numbers by a single digit with carrying, solve market problems, count the legs of garden creatures, and meet the children of Babylon who wrote their tables on clay.",
+  "summary": "The book teaches multiplication as a quick way to add equal groups. It builds the tables of 2 to 10, shows what happens with 0, 1, 10 and 100, and multiplies two- and three-digit numbers by one digit with carrying, using market problems and exercises.",
   "goals": [
     "By the end your child can write repeated addition as multiplication and the other way round.",
     "By the end your child can say the tables of 2 to 10 and build any of them from adding.",
@@ -86,6 +86,45 @@
         "Textbook pages 53 and 54",
         "5 plates or paper circles, 20 beans",
         "paper and pencil"
+      ],
+      "pages": "Pages 53–54",
+      "book": "The book shows multiplication as repeated addition and teaches the sign and the names of the parts.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds out that adding the same number again and again can be done faster."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If one packet of turmeric costs ₹10, what do 5 packets cost? What about 100 packets?\"",
+          "why": "Your child sees why a quick way to add equal groups is needed, because adding 100 times would take very long.",
+          "good": "₹50 for five. For 100 packets they say it would take too long to add.",
+          "next": "Write 10 × 5 = 50 and say \"five tens\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Repeated addition to multiplication",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child learns to write repeated addition as multiplication and back.",
+          "steps": [
+            "Write 3 + 3 + 3 and show it as 3 × 3.",
+            "Ask your child to write 6 + 6 + 6 as a multiplication (6 × 3 = 18) and 5 + 5 + 5 + 5 (5 × 4 = 20).",
+            "Ask: \"Which number is how big each group is? Which is how many groups?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In 5 × 4 = 20, which is the group size, which is the number of groups, and which is the total?\"",
+          "why": "Your child learns the names multiplicand, multiplier and product, and the plain meanings group size, number of groups and total.",
+          "good": "5 is the group size, 4 is the number of groups, 20 is the total (the product).",
+          "next": "Ask: what is the product of 7 and 3?"
+        }
       ]
     },
     {
@@ -123,6 +162,69 @@
         "Textbook pages 55 and 56",
         "30 beans",
         "notebook and pencil"
+      ],
+      "pages": "Pages 55–56",
+      "book": "The book builds the tables of 2, 3, 4 and 5 by repeated addition.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Build the tables of 2 and 3",
+          "mins": 12,
+          "need": "Beans, notebook",
+          "why": "Your child builds each table from adding, so a table is something they can make for themselves.",
+          "steps": [
+            "Build the table of 2 with beans: one pair, two pairs, up to ten pairs.",
+            "Say it aloud: two ones are two, two twos are four, two threes are six.",
+            "Build the table of 3 the same way. Write each table with the addition on one side and the multiplication on the other."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you notice about the table of 2?\"",
+          "why": "Your child sees a pattern in the answers.",
+          "good": "\"All the answers are even.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child arranges beans in rows and columns and sees that 3 × 5 and 5 × 3 are the same."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Will 3 × 5 = 5 × 3 be true for every pair of numbers?\"",
+          "why": "A rectangle of beans has the same number of beans however you look at it, so rows times columns equals columns times rows for any whole numbers. It is a fact of numbers, not a rule we agreed.",
+          "next": "Try 4 rows of 6 and 6 rows of 4."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tables of 4 and 5",
+          "mins": 10,
+          "need": "Beans",
+          "why": "Your child uses the table of 2 to build the table of 4, and finds the pattern in the table of 5.",
+          "steps": [
+            "Build the table of 4 by doubling the table of 2. Ask: \"Why does that work?\"",
+            "Build the table of 5: 5, 10, 15, 20. Ask: \"What do the last digits do?\"",
+            "Ask: \"How many fingers on 7 hands?\" (35.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Table race",
+          "mins": 6,
+          "need": "Timer",
+          "why": "Your child practises tables for fun and sees which are easy to build.",
+          "steps": [
+            "Set a timer for two minutes.",
+            "Ask your child to say or write the tables of 2 and 5 as far as they can.",
+            "Ask: \"Which table is easiest? Why?\""
+          ]
+        }
       ]
     },
     {
@@ -162,6 +264,65 @@
         "30 beans",
         "a garden, balcony or window",
         "notebook and pencil"
+      ],
+      "pages": "Pages 56–57",
+      "book": "The book shows the tables of 6 to 10 and patterns in them.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tables of 6 and 7",
+          "mins": 10,
+          "need": "Beans",
+          "why": "Your child builds a new table fact from one they already know.",
+          "steps": [
+            "Build the table of 6 by adding 6 each time.",
+            "Ask: \"What is 6 × 7?\" Show the trick: 5 × 7 = 35, and one more 7 makes 42.",
+            "Ask them to use the same trick for 7 × 6 and 7 × 8."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tables of 8, 9 and 10",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child finds patterns in the tables that make them easier to remember.",
+          "steps": [
+            "Build the table of 8 by doubling the table of 4.",
+            "For the table of 9, add the digits of each answer: 18, 27, 36. Each sum is 9.",
+            "For the table of 10, ask: \"What do you notice?\" (A zero at the end.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does adding the digits of every answer in the table of 9 make 9?\"",
+          "why": "This is a pattern in numbers that works for 9 × 1 to 9 × 10. No one invented it. Your child learns that numbers hold patterns waiting to be found.",
+          "open": true,
+          "next": "Do not explain. Let them try it on other numbers."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child counts the legs of garden creatures and sees multiplication in their bodies."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many legs on 4 ants? On 3 spiders? What about birds, dogs and cows?\"",
+          "why": "Ants have 6 legs and spiders have 8. These animals did not learn a table; their bodies follow a pattern, and equal groups of legs make multiplication true.",
+          "good": "24 and 24. Birds have 2 legs and dogs and cows have 4."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in Babylon used 60 as their big number, and we use 10. Why might they have chosen 60? Why do you think we use 10?\"",
+          "why": "Children in Babylon, in what is now Iraq, wrote tables on clay about 1800 BCE, and many tablets look like school exercises copied again and again. The number 60 can be shared evenly into halves, thirds, quarters, fifths and sixths, while ten fingers may be why we use 10.",
+          "open": true,
+          "next": "Do not give an answer. Let them guess first."
+        }
       ]
     },
     {
@@ -199,6 +360,69 @@
         "Textbook pages 57 and 58",
         "beans and bowls",
         "pencil"
+      ],
+      "pages": "Pages 57–58",
+      "book": "The book shows what happens when we multiply by 1, 0, 10 and 100.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Special numbers",
+          "mins": 10,
+          "need": "Beans, plates",
+          "why": "Your child sees why multiplying by 1 and 0 gives the answers it does.",
+          "steps": [
+            "Show 7 groups of 1 is 7, and 4 groups of 0 is nothing.",
+            "Ask: \"What is 8 × 1? 1 × 10? 4 × 0? 0 × 8?\"",
+            "Write 5 × 3 = 15 and 3 × 5 = 15."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is anything times zero zero?\"",
+          "why": "Your child explains that no groups, or empty groups, hold nothing.",
+          "good": "\"No groups, or empty groups: nothing.\"",
+          "next": "Show it with a plate and beans."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Multiplying by 10 and 100",
+          "mins": 10,
+          "need": "Bowls of ten beans",
+          "why": "Your child sees why adding a zero works when multiplying by 10.",
+          "steps": [
+            "Show 10 × 4 = 40: 4 tens.",
+            "Do 100 × 3 = 300 and 10 × 25 = 250.",
+            "Ask: \"Why does adding a zero work?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We add a zero when we multiply by 10. Is that a trick or is there a reason?\"",
+          "why": "Each digit moves one place to the left, so 4 ones become 4 tens. Your child learns that a shortcut has a reason behind it.",
+          "good": "\"The digits move one place to the left.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say each fact first",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child practises writing repeated additions as multiplications and back, using the tables they built.",
+          "steps": [
+            "Give three repeated additions and ask for the multiplication, and three multiplications and ask for the repeated addition.",
+            "Ask your child to say each fact aloud first.",
+            "Ask: \"Which table fact was hardest? Let us build it with beans.\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -235,6 +459,57 @@
         "Textbook pages 58 and 59",
         "sticks and rubber bands",
         "pencil"
+      ],
+      "pages": "Pages 58–59",
+      "book": "The book teaches multiplying a two-digit number by one digit, with and without carrying.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bundles in groups",
+          "mins": 8,
+          "need": "Sticks, rubber bands",
+          "why": "Your child sees multiplying a two-digit number as multiplying the ones, then the tens.",
+          "steps": [
+            "Say: \"A shopkeeper sells 3 bundles of 21 sticks.\"",
+            "Show 3 groups of 2 tens and 1 stick. Count: 6 tens and 3 ones. Write 21 × 3 = 63."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which digit do we multiply first? How can we check 50 × 3?\"",
+          "why": "Your child multiplies the ones first and checks a product by repeated adding.",
+          "good": "The ones. Add 50 three times: 150."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Multiply with a carry",
+          "mins": 12,
+          "need": "Sticks, paper",
+          "why": "Your child sees that carrying in multiplication is the same carrying they used in adding.",
+          "steps": [
+            "Show 4 groups of 2 tens and 3 ones for 23 × 4. 12 ones make one ten and 2 ones.",
+            "Carry 1 ten. Then 4 × 2 tens = 8 tens, plus 1 = 9 tens. Answer 92.",
+            "Do 46 × 5 and 50 × 6."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we carry?\"",
+          "why": "Your child explains the carry in their own words.",
+          "good": "\"Ten ones make one ten.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"About how big do you think this answer is, before you work it out?\"",
+          "why": "Your child guesses the size of a product first, then checks it with the exact answer.",
+          "good": "\"About 50.\"",
+          "next": "If wrong, say: \"Show me with bundles.\""
+        }
       ]
     },
     {
@@ -274,6 +549,48 @@
         "beans and bowls",
         "pretend price tags",
         "pencil"
+      ],
+      "pages": "Pages 59–61",
+      "book": "The book teaches multiplying three-digit numbers by one digit and market problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three digits times one digit",
+          "mins": 10,
+          "need": "Beans, bowls, paper",
+          "why": "Your child sees how carries move from ones to tens to hundreds.",
+          "steps": [
+            "Make 3 groups of 2 hundreds, 3 tens and 8 ones for 238 × 3.",
+            "Ones: 24 is 2 tens and 4 ones. Tens: 3 × 3 = 9 + 2 = 11 tens, carry 1 hundred. Hundreds: 6 + 1 = 7. Answer 714.",
+            "Try 112 × 4 and 175 × 5."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child multiplies prices in a pretend market and swaps roles as shopkeeper and customer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one group? How many groups?\"",
+          "why": "Your child learns to write the multiplication before solving a word problem.",
+          "next": "Ask for the multiplication first, then the answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a week of 7 days times 52 weeks the same as a year?\"",
+          "why": "7 × 52 = 364 days, and a year has 365 days. One day is left over, so years do not match weeks exactly. Your child learns why calendars need care.",
+          "good": "\"364, so one day is left over.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -312,6 +629,44 @@
         "beans and bowls",
         "a soft toy",
         "pencil"
+      ],
+      "pages": "Pages 62–64",
+      "book": "The book revises the whole lesson with questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Give me an example of 6 × 4 and 4 × 6. What is 10 × 7?\"",
+          "why": "Your child shows with examples that the order does not change the product, and what multiplying by 10 does.",
+          "good": "Both are 24. 10 × 7 is 70."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me with beans: what is 6 × 7?\"",
+          "why": "Your child checks facts by building them, so they trust the table and their own work.",
+          "next": "If wrong, ask: \"Show me with beans.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy how 23 × 4 works, using bundles.\"",
+          "why": "Explaining to someone else shows what your child truly understands.",
+          "good": "12 ones make a ten and 2 ones; 8 tens plus 1 is 9 tens; answer 92."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a table something people made, or something that was always true?\"",
+          "why": "Facts such as 6 × 7 = 42 are true for everyone. The names, the signs and the way we write them are agreements. Both are part of maths.",
+          "open": true,
+          "next": "Do not give an answer. Listen first, then say both are true."
+        }
       ]
     }
   ],

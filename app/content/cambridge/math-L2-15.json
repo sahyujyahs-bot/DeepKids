@@ -1,823 +1,1110 @@
 {
- "key": "cambridge|math|2|15",
- "board": "cambridge",
- "subj": "math",
- "level": 2,
- "n": 15,
- "title": "Symmetry, position and movement",
- "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 15 'Symmetry, position and movement' (pages 222–230). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (222–230) alongside it.",
- "summary": "Your child makes a butterfly from folded paint, finds the lines of symmetry in shapes, kolam and living things, and meets the mathematician Gift Siromoney who studied kolam. They then name squares on a grid, give exact directions to a robot, and move shapes by slides, flips and turns. The big ideas: symmetry is a match across a line, real things are close to symmetrical but not perfect, and exact directions are a code anyone can follow.",
- "goals": [
-  "By the end your child can say what a line of symmetry is and find lines of symmetry by folding and by mirror.",
-  "By the end your child can complete a symmetrical picture on a grid.",
-  "By the end your child can name a square on a grid with a letter and a number and use left, right, up and down.",
-  "By the end your child can write and follow directions with moves and turns.",
-  "By the end your child can tell a slide, a flip and a turn apart."
- ],
- "words": [
-  [
-   "symmetry",
-   "two sides that are mirror pictures of each other"
+  "key": "cambridge|math|2|15",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 15,
+  "title": "Symmetry, position and movement",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 15 'Symmetry, position and movement' (pages 222–230). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (222–230) alongside it.",
+  "summary": "The book teaches your child what a line of symmetry is and how to find it by folding and with a mirror, then how to name a square on a grid and give exact directions, then slides, flips and turns. Your child paints a folded butterfly, draws a symmetrical kolam, plays a treasure map game and acts as a robot.",
+  "goals": [
+    "By the end your child can say what a line of symmetry is and find lines of symmetry by folding and by mirror.",
+    "By the end your child can complete a symmetrical picture on a grid.",
+    "By the end your child can name a square on a grid with a letter and a number and use left, right, up and down.",
+    "By the end your child can write and follow directions with moves and turns.",
+    "By the end your child can tell a slide, a flip and a turn apart."
   ],
-  [
-   "line of symmetry",
-   "a line where a shape can be folded so that the halves match exactly"
+  "words": [
+    [
+      "symmetry",
+      "two sides that are mirror pictures of each other"
+    ],
+    [
+      "line of symmetry",
+      "a line where a shape can be folded so that the halves match exactly"
+    ],
+    [
+      "mirror image",
+      "a picture reversed as in a mirror"
+    ],
+    [
+      "grid",
+      "squares in rows and columns"
+    ],
+    [
+      "position",
+      "where something is"
+    ],
+    [
+      "slide",
+      "a move that does not turn or flip the shape"
+    ],
+    [
+      "flip",
+      "a move that makes a mirror picture"
+    ],
+    [
+      "turn",
+      "a move around a point"
+    ],
+    [
+      "direction",
+      "the way to go, such as left, right, up, down"
+    ]
   ],
-  [
-   "mirror image",
-   "a picture reversed as in a mirror"
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Mirror, mirror",
+      "goal": "Open with a mirror and a folded painting and discover what symmetry is.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half a face",
+          "mins": 7,
+          "do": "Hold a small mirror upright along the middle of a picture of a face, a butterfly or a leaf in a magazine (or draw a half butterfly). Ask 'What do you see in the mirror? Does it look like the whole thing?' Say 'When the two sides are mirror pictures of each other, we call the thing symmetrical. The line where the mirror stood is the line of symmetry.' Let your child move the mirror to find where the picture looks right."
+        },
+        {
+          "kind": "exp",
+          "title": "Butterfly folding paint (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1: fold a paper, put blobs of paint on one side, press and open. Ask 'What did the fold do? Where is the line of symmetry?' Let your child say what they notice about colours and distances from the fold.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Open the unit (start at page 222)",
+          "mins": 8,
+          "do": "Open the book at page 222 (the unit runs to page 230; the pages are a scan, so look at the pictures together). Ask 'What shapes or pictures are being folded or mirrored? Which has a line down the middle?' Let your child name two."
+        },
+        {
+          "kind": "think",
+          "title": "Is a face really symmetrical?",
+          "mins": 5,
+          "do": "Ask 'Is your face the same on both sides? Look in a mirror. What is different? Is one eyebrow higher? Is one side of the smile bigger?' Say 'Faces and most living beings are close to symmetrical, not exactly. Real things are rarely perfect copies.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 222–230",
+        "a small mirror",
+        "paper, poster paint or ink, brush",
+        "a picture of a butterfly or a face"
+      ],
+      "prep": [
+        {
+          "task": "Cover the table with newspaper and prepare 2 or 3 colours of poster paint in small lids",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 222",
+      "book": "The book opens the unit with pictures being folded and mirrored.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half a face",
+          "mins": 7,
+          "need": "A small mirror and a picture of a face, butterfly or leaf",
+          "why": "Your child sees that when two sides are mirror pictures of each other the thing is symmetrical.",
+          "steps": [
+            "Stand the mirror upright along the middle of the picture.",
+            "Ask what they see and whether it looks like the whole thing.",
+            "Let them move the mirror to find where it looks right. Say the line where the mirror stood is the line of symmetry."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child folds and presses paint to make a butterfly and sees that both sides match across the fold."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did the fold do? Where is the line of symmetry?\"",
+          "why": "Your child finds that each blob is copied the same distance from the fold.",
+          "good": "\"The fold is the line, and each side is a mirror.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is your face the same on both sides? Look in a mirror. What is different?\"",
+          "why": "Faces and most living beings are close to symmetrical but not exactly. Your child learns that real things are rarely perfect copies.",
+          "next": "Ask if one eyebrow is higher or one side of the smile is bigger.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Lines of symmetry",
+      "goal": "Find lines of symmetry in shapes by folding and by mirror, and notice that a diagonal of a rectangle is not one.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fold in half",
+          "mins": 5,
+          "do": "Give your child a paper square. Ask 'Fold it so that the two halves match exactly.' Let them find a way and then another. Count: horizontal, vertical, two corners to corners. Say 'A fold where the halves match exactly shows a line of symmetry.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Fold and mirror test (Experiment e2)",
+          "mins": 12,
+          "do": "Do Experiment e2: test paper shapes by folding and by mirror to count lines of symmetry. Ask 'Which has the most? Which has none?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "outdoor",
+          "title": "Everyone does maths: symmetry in living things (Activity a2)",
+          "mins": 10,
+          "do": "Do Activity a2: look at leaves, flowers, butterflies, a crab or a starfish picture. Ask 'Where is the line of symmetry? How many lines?' Say 'A starfish has five arms and can be folded in five ways, a different kind of balance.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Symmetry in the book",
+          "mins": 8,
+          "do": "Look at the book's symmetry pages. Ask for each shape 'Is it a line of symmetry? Show me with a fold or the mirror.' Good: 'the halves must match exactly'. If wrong, let your child check by folding."
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 222–230",
+        "paper shapes: square, rectangle, triangle, circle (cut a plate), heart",
+        "a mirror, scissors, pencil",
+        "leaves or flowers or pictures"
+      ],
+      "pages": "The symmetry pages",
+      "book": "The book shows shapes and asks which fold or mirror line is a line of symmetry.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold in half",
+          "mins": 5,
+          "need": "A paper square",
+          "why": "Your child finds all the folds where the halves match exactly.",
+          "steps": [
+            "Ask them to fold the square so the two halves match exactly.",
+            "Ask them to find another way. Count: across, down and two corner to corner.",
+            "Say a fold where the halves match shows a line of symmetry."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests shapes by folding and by mirror to count how many lines of symmetry each has."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rectangle's corner-to-corner line cuts it into two matching triangles. Is it a line of symmetry? Test it.\"",
+          "why": "The two triangles are the same size but one is turned, not mirrored, so they do not match when folded. Your child learns what symmetry really needs.",
+          "good": "\"No, the halves do not match when folded.\"",
+          "next": "Let them fold a paper rectangle to check."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child looks at leaves, flowers, butterflies and other living beings and finds their lines of symmetry."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where is the line of symmetry? How many lines? A starfish can be folded in five ways. Is that the same kind of balance?\"",
+          "why": "A starfish has five arms and a different kind of balance from a butterfly. Your child sees that living beings have more than one kind of symmetry.",
+          "next": "Let them look at a picture of a starfish.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Symmetry in kolam and rangoli",
+      "goal": "Make a symmetrical kolam and meet the mathematician who studied kolam.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Name the shape",
+          "mins": 5,
+          "do": "Draw half of a simple shape (a heart or a house) next to a line on squared paper. Ask 'Can you draw the other half?' Let your child use a mirror to check. Say 'We copy each dot the same distance from the line on the other side.'"
+        },
+        {
+          "kind": "act",
+          "title": "Draw a symmetrical kolam (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1: draw half of a pulli kolam on a dot grid with a line down the middle, then complete the other half as a mirror. Ask 'How do you know where each dot goes? Are both sides the same distance from the line?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Gift Siromoney and the kolam (Voice v1)",
+          "mins": 7,
+          "do": "Read Voice v1 aloud. Ask the question at the end. Say 'The women who draw kolams every morning made this maths long before it was written down.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core). Let your child use the mirror or a fold to check each answer.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 222–230",
+        "squared or dotted paper, pencil, colours",
+        "a small mirror"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has symmetry questions on grids.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Here is half a heart on squared paper. Can you draw the other half?\"",
+          "why": "Your child completes a picture by copying each point the same distance on the other side of the line.",
+          "next": "Let them check with a mirror."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child draws half a kolam on a dot grid and completes the other half as a mirror picture."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know where each dot goes? Are both sides the same distance from the line?\"",
+          "why": "Your child explains the rule of mirror copying in their own words.",
+          "good": "\"Each dot is as far from the line as its partner.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Gift Siromoney, a mathematician in Chennai, studied kolam in the 1970s and showed that a few simple rules could make many of them. The women who draw kolam each morning know many rules without writing them down. Is knowing the rule different from writing it down? Who should get the credit?\"",
+          "why": "Women made this maths long before it was written down, and Siromoney's work helped a part of computer science about patterns made from rules. Your child thinks about who counts as a mathematician.",
+          "next": "Do not give an answer. Listen and ask why.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Where is it? Position on a grid",
+      "goal": "Describe position with left, right, above, below, and with a grid reference.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Left and right",
+          "mins": 5,
+          "do": "Play 'Simon says' with your child: touch your left ear, step to your right, put the book above the table, below the chair. Ask 'Which hand is your left?' Say 'Left and right depend on which way you face. If I face you, my left is on your right.' Let them find that out by turning."
+        },
+        {
+          "kind": "do",
+          "title": "Treasure map",
+          "mins": 15,
+          "do": "Draw a grid of 4 squares across and 4 squares up on paper. Label the columns A, B, C, D and the rows 1 to 4 from the bottom. Hide a small object picture in a square and give clues: 'It is in column C and row 2' (C2). Your child finds it and then hides one for you. Ask 'Why is it better to say the letter and the number than to say top right?' Good: 'it names one square exactly'."
+        },
+        {
+          "kind": "read",
+          "title": "Position in the book",
+          "mins": 8,
+          "do": "Look at the book's position pages. For each picture ask 'What is above? Below? Left? Right? Which square is it in?' Let your child answer in a sentence."
+        },
+        {
+          "kind": "game",
+          "title": "Hide the seed",
+          "mins": 7,
+          "do": "Play the grid game with a partner. Each hides 3 seeds on a private 4 by 4 grid (draw it on paper). Take turns calling a square, such as B3. The other says 'seed' or 'empty'. First to find all three wins. Ask 'What is the best way to guess?' Say 'You can use what you learned to shrink the places left.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 222–230",
+        "squared paper, pencil, colours",
+        "3 dry seeds or beans"
+      ],
+      "pages": "The position pages",
+      "book": "The book shows pictures and asks what is above, below, left and right and which square something is in.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Simon says",
+          "mins": 5,
+          "why": "Your child practises left, right, above and below with their body and objects.",
+          "steps": [
+            "Play Simon says: touch your left ear, step to your right, put the book above the table, below the chair.",
+            "Face them and ask which is my left.",
+            "Let them find that my left is on your right when I face you."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Treasure map",
+          "mins": 15,
+          "need": "Paper and a small object",
+          "why": "Your child names a square exactly with a letter and a number.",
+          "steps": [
+            "Draw a grid 4 across and 4 up. Label columns A to D and rows 1 to 4 from the bottom.",
+            "Hide a picture in a square and give clues such as column C and row 2 (C2).",
+            "Let them find it, then hide one for you."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it better to say a letter and a number than to say top right?\"",
+          "why": "Your child sees that a grid reference names one square exactly.",
+          "good": "\"It names one square only.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hide the seed",
+          "mins": 7,
+          "need": "Paper, 3 seeds each",
+          "why": "Your child uses a grid reference in a guessing game and learns to shrink the places left.",
+          "steps": [
+            "Each hides 3 seeds on a private 4 by 4 grid.",
+            "Take turns calling a square such as B3; the other says seed or empty.",
+            "First to find all three wins. Ask what the best way to guess is."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Moving on a grid",
+      "goal": "Give and follow exact directions for moving on a grid, and meet turns again.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Robot walk",
+          "mins": 5,
+          "do": "Mark a start with a chalk or tape on the floor. Say 'Robot, take 3 steps forward, quarter turn right, 2 steps.' Your child acts it. Ask 'Where did you end up?' Swap roles. Say 'A robot needs exact directions.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Robot on the floor (Experiment e3)",
+          "mins": 15,
+          "do": "Do Experiment e3: build a grid on the floor with tape or chalk, hide a toy, and write directions to get a robot (your child) there. Ask 'What happens if one step is missing?'",
+          "ref": "e3"
+        },
+        {
+          "kind": "read",
+          "title": "Movement in the book",
+          "mins": 8,
+          "do": "Look at the book's pages on moving along a path on a grid. Ask 'Where does it start? How many squares right? How many up?' Let your child follow a path with a finger and say where it ends."
+        },
+        {
+          "kind": "do",
+          "title": "Paths on paper",
+          "mins": 7,
+          "do": "Draw a 5 by 5 grid. Start at A1 and give four moves, such as right 3, up 2, left 1, up 1. Let your child draw the path and say where it ends (C4). Swap and make your own for them to follow."
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 222–230",
+        "masking tape or chalk",
+        "a small toy to hide",
+        "squared paper"
+      ],
+      "pages": "The movement pages",
+      "book": "The book shows paths on a grid and asks where they end.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Robot walk",
+          "mins": 5,
+          "need": "Tape or chalk",
+          "why": "Your child follows exact directions and sees that a robot needs every step.",
+          "steps": [
+            "Mark a start on the floor.",
+            "Say \"Robot, take 3 steps forward, quarter turn right, 2 steps.\"",
+            "Ask where they ended up, then swap roles."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e3",
+          "why": "Your child builds a floor grid and writes exact directions to get a robot to a hidden toy."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What happens if one step is missing?\"",
+          "why": "Exact directions are a code followed in order, which is how robots, computer programs and map apps work. Your child sees why every step counts.",
+          "good": "\"The robot ends up in the wrong place.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Paths on paper",
+          "mins": 7,
+          "need": "Squared paper",
+          "why": "Your child follows a written path on a grid and writes one for you.",
+          "steps": [
+            "Draw a 5 by 5 grid. Start at A1 and say: right 3, up 2, left 1, up 1.",
+            "Let them draw the path and say where it ends (C4).",
+            "Swap and let them make one for you."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Slides, flips and turns",
+      "goal": "Name three ways a shape can move and check each with a paper shape.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Move the card",
+          "mins": 5,
+          "do": "Hold a small card. Slide it to the right across the table. Flip it over like a pancake. Turn it a quarter turn. Ask 'Did the card change size? Did it change shape?' Good: 'no, only where it is and how it faces'. Say 'The three moves are slide, flip and turn.'"
+        },
+        {
+          "kind": "do",
+          "title": "Slide, flip, turn on squared paper",
+          "mins": 13,
+          "do": "Cut an L-shaped piece from squared paper. Place it on a grid and trace. Slide it 3 squares right and trace. Flip it over a line and trace (a mirror picture). Turn it a quarter turn around a corner and trace. Ask 'Which looks like a mirror picture? Which looks the same but moved? Which is turned?' Good answers match names to the picture. If stuck, use the mirror for the flip."
+        },
+        {
+          "kind": "act",
+          "title": "Dance on a grid (Activity a3)",
+          "mins": 10,
+          "do": "Do Activity a3: set a short dance on a floor grid for 4 people, using slides, turns and flips, and write the moves. Ask 'Who moves where? Is the pattern the same at the end?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 7,
+          "do": "Do Worksheet 2 (stretch), the position and movement questions. Let your child draw on the grid to check each answer.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 222–230",
+        "squared paper, scissors, pencil",
+        "a small mirror",
+        "floor grid from Day 5"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book shows shapes after a move and asks which move was used.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I slide the card, flip it and turn it. Did it change size or shape?\"",
+          "why": "Your child learns that a slide, a flip and a turn change only where a shape is and how it faces.",
+          "good": "\"No, only where it is and how it faces.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Slide, flip, turn on squared paper",
+          "mins": 13,
+          "need": "An L shape cut from squared paper",
+          "why": "Your child traces a shape after each of the three moves and names them.",
+          "steps": [
+            "Place the L on a grid and trace.",
+            "Slide it 3 squares right and trace.",
+            "Flip it over a line and trace, then turn it a quarter turn around a corner and trace.",
+            "Ask which looks like a mirror picture, which looks the same but moved, and which is turned.",
+            "If stuck, use the mirror for the flip."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sets a short dance on a floor grid using slides, turns and flips, and writes the moves."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who moves where? Is the pattern the same at the end?\"",
+          "why": "Your child follows written moves to predict where each person ends up.",
+          "next": "Let them check by dancing it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review symmetry, position and movement, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask rapid questions: 'How many lines of symmetry does a square have? Where is C2? What is the next move: slide, flip or turn? How can you check a line of symmetry?' Let your child use a mirror or a paper shape."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3 (challenge). Let your child explain each written answer aloud first. For the last questions say there is no single right answer; the reason is what matters.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with a fold or a mirror.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach a soft toy what a line of symmetry is, how to find a square on a grid and how to give directions to a robot. Then ask 'Why do people find symmetrical things beautiful? Do you? Is something that is not symmetrical less beautiful?' Listen. Say 'People disagree. Many cultures love symmetry, and many also love patterns that are a little off, so both are part of how we see.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 222–230",
+        "mirror, paper shapes, soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review questions and puzzles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does a square have? Where is C2? How can you check a line of symmetry?\"",
+          "why": "Your child recalls the main facts of the chapter quickly.",
+          "next": "Let them use a mirror or a paper shape."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach your soft toy what a line of symmetry is, how to find a square on a grid and how to give directions to a robot.\"",
+          "why": "Explaining to someone else shows what your child really understands.",
+          "next": "If an answer is wrong, ask them to show you with a fold or a mirror."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people find symmetrical things beautiful? Do you? Is something that is not symmetrical less beautiful?\"",
+          "why": "People disagree. Many cultures love symmetry, and many also love patterns that are a little off. Your child sees that beauty is a matter of views.",
+          "next": "Do not give an answer. Listen and ask why.",
+          "open": true
+        }
+      ]
+    }
   ],
-  [
-   "grid",
-   "squares in rows and columns"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Symmetry",
+      "day": 3,
+      "sections": [
+        [
+          "A. Lines of symmetry",
+          [
+            {
+              "t": "mcq",
+              "p": "How many lines of symmetry does a rectangle that is not a square have?",
+              "opts": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "How many lines of symmetry does a square have?",
+              "opts": [
+                "1",
+                "2",
+                "4",
+                "8"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A circle has:",
+              "opts": [
+                "1 line of symmetry",
+                "4 lines",
+                "8 lines",
+                "as many lines as you like"
+              ],
+              "a": 3
+            },
+            {
+              "t": "match",
+              "p": "Match the shape to its lines of symmetry.",
+              "pairs": [
+                [
+                  "Square",
+                  "4"
+                ],
+                [
+                  "Rectangle (not a square)",
+                  "2"
+                ],
+                [
+                  "Equilateral triangle (all sides equal)",
+                  "3"
+                ],
+                [
+                  "Circle",
+                  "as many as you like"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Does each capital letter have a line of symmetry?",
+              "items": [
+                "A",
+                "H",
+                "O",
+                "F",
+                "R",
+                "S"
+              ],
+              "cats": [
+                "Has a line of symmetry",
+                "No line of symmetry"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When you fold along a line of symmetry, the two halves:",
+              "opts": [
+                "match exactly",
+                "never match",
+                "are different sizes"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Completing and making",
+          [
+            {
+              "t": "mcq",
+              "p": "The left half of a pattern has 3 red dots 2 squares away from the line. The mirror half must have:",
+              "opts": [
+                "3 red dots 2 squares from the line on the other side",
+                "3 red dots on the same side",
+                "no dots"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A butterfly has ____ line of symmetry down the middle of its body.",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw the other half of this butterfly: left wing has two spots near the body and one spot near the edge."
+            },
+            {
+              "t": "draw",
+              "p": "Draw a shape that has exactly one line of symmetry. Draw the line."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Position and movement",
+      "day": 6,
+      "sections": [
+        [
+          "A. Grid squares",
+          [
+            {
+              "t": "mcq",
+              "p": "A robot starts at A1 and moves 2 squares right. Where is it?",
+              "opts": [
+                "A3",
+                "C1",
+                "B2",
+                "C3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Rows count up from 1 at the bottom. A robot at B2 moves up 1 square. Where is it?",
+              "opts": [
+                "B1",
+                "B3",
+                "C2",
+                "A2"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A robot at D4 moves left 3 squares. Where is it?",
+              "opts": [
+                "A4",
+                "D1",
+                "B4",
+                "C3"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "To go from A1 to C3 you move ____ squares right and ____ squares up.",
+              "a": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A robot faces north and makes a quarter turn clockwise, then moves 2 squares. It moves towards:",
+              "opts": [
+                "north",
+                "east",
+                "south",
+                "west"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Slides, flips and turns",
+          [
+            {
+              "t": "match",
+              "p": "Match the move to what it does.",
+              "pairs": [
+                [
+                  "Slide",
+                  "moves the shape without turning it"
+                ],
+                [
+                  "Flip",
+                  "makes a mirror picture of the shape"
+                ],
+                [
+                  "Turn",
+                  "spins the shape around a point"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Is each one a slide, a flip or a turn?",
+              "items": [
+                "A lift going up",
+                "Your mirror image",
+                "A spinning wheel",
+                "A pencil moved across the desk"
+              ],
+              "cats": [
+                "Slide",
+                "Flip",
+                "Turn"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Write a path for a friend: each move and the square they reach.",
+              "cols": [
+                "Move",
+                "Square"
+              ],
+              "rows": 4
+            },
+            {
+              "t": "write",
+              "p": "Why do maps use letters and numbers for squares instead of saying 'near the top'?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Symmetry and movement puzzles",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "The capital letter H has ____ lines of symmetry.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these has exactly 3 lines of symmetry?",
+              "opts": [
+                "Rectangle (not a square)",
+                "Equilateral triangle",
+                "Square",
+                "A shape with 5 sides that is lopsided"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A mirror is placed on the line of symmetry of a picture of half a butterfly. You see:",
+              "opts": [
+                "the whole butterfly",
+                "nothing",
+                "only half",
+                "a different animal"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Fold paper in half and cut a small triangle from the open edge (not the fold). When you unfold it, there are ____ triangle holes.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A robot starts at A1 and goes right 3, up 2, left 1, down 1. It ends at ____ (write like B3).",
+              "a": [
+                "C2"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Thinking",
+          [
+            {
+              "t": "write",
+              "p": "Spot the mistake: Leela says the diagonal of a rectangle that is not a square is a line of symmetry. Test it with a paper rectangle and say what you find.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Is your face perfectly symmetrical? How could you check using a photo and a mirror?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why might a pattern with a line of symmetry feel balanced? Is a pattern that is not symmetrical less beautiful?",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Design a kolam or rangoli with two lines of symmetry."
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "position",
-   "where something is"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Butterfly folding paint",
+      "day": 1,
+      "question": "What does a fold do to a picture?",
+      "need": [
+        "paper",
+        "poster paint or ink and a brush",
+        "newspaper to cover the table"
+      ],
+      "steps": [
+        "Fold a paper in half and open it flat. The crease is the fold line.",
+        "On one side only, put 3 or 4 blobs of paint of different colours, some near the fold and some far.",
+        "Fold the paper over and press gently with your hand.",
+        "Open it and look at the two sides.",
+        "Put a mirror along the fold and compare."
+      ],
+      "predict": "Ask: 'What will the other side look like?' Write the guess.",
+      "observe": "The paint is printed on the other side as a mirror picture. A blob close to the fold becomes a pair of blobs close to the fold, and a far one becomes a far pair. The fold is the line of symmetry.",
+      "why": "Pressing the paper reflects each blob across the fold at the same distance, so the two sides match as mirror images. This is what a line of symmetry is.",
+      "safety": "Use washable paint and cover the table.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Fold and mirror test",
+      "day": 2,
+      "question": "How many lines of symmetry do shapes have?",
+      "need": [
+        "paper shapes: square, rectangle, equilateral triangle, a lopsided triangle, a circle, a heart",
+        "a small mirror",
+        "pencil"
+      ],
+      "steps": [
+        "Take the rectangle. Fold it so the halves match exactly. Draw the fold line.",
+        "Try again with another fold. How many ways work?",
+        "Try folding along the diagonal: do the halves match?",
+        "Test the other shapes by folding and by mirror and record the number of lines.",
+        "Make a table: shape and lines."
+      ],
+      "predict": "Ask: 'Which shape will have the most? Which none?' Write the guess.",
+      "observe": "Rectangle 2, square 4, equilateral triangle 3, circle as many as you like, heart 1, lopsided triangle 0. The diagonal of a rectangle that is not a square does not work.",
+      "why": "A line of symmetry works only if the two halves match exactly as mirror pictures. A diagonal of a rectangle makes two triangles of the same size, but one is turned, not mirrored, so they do not match when folded.",
+      "safety": "Take care with scissors.",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e3",
+      "title": "Robot on the floor",
+      "day": 5,
+      "question": "Can we give exact directions to get to a hidden toy?",
+      "need": [
+        "masking tape or chalk",
+        "a small toy",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make a grid of 4 by 4 squares on the floor with tape or chalk. Label columns A to D and rows 1 to 4.",
+        "One person hides the toy in a square. The other stands at A1.",
+        "The first person writes directions such as 'right 2, up 3' on paper. The robot follows exactly.",
+        "Does the robot reach the toy? If not, find the mistake.",
+        "Swap roles. Try directions with turns: 'face north, forward 2, quarter turn right, forward 1'."
+      ],
+      "predict": "Ask: 'What does the robot need to know to get there?' Write the guess.",
+      "observe": "The robot needs a start, a direction, how many squares, and when to turn. If one count is wrong, it goes to a different square.",
+      "why": "Exact directions are a code that must be followed in order. This is how computer programs and robots work, and how maps and navigation apps share places.",
+      "safety": "",
+      "time": "20 minutes"
+    }
   ],
-  [
-   "slide",
-   "a move that does not turn or flip the shape"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: a symmetrical kolam",
+      "day": 3,
+      "mins": 15,
+      "need": [
+        "squared or dotted paper",
+        "pencil, colours",
+        "a small mirror"
+      ],
+      "steps": [
+        "Draw a grid of dots, 7 across and 5 down, and a line down the middle.",
+        "Draw a pattern of curves or lines on the left side only.",
+        "Draw the right side as a mirror image, copying each curve the same distance from the line.",
+        "Check with the mirror along the line.",
+        "Colour it and show someone."
+      ],
+      "outcome": "A kolam that is symmetrical, made in the same way that many are made every morning."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: symmetry in living things",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "leaves, flowers or pictures of animals",
+        "a small mirror"
+      ],
+      "steps": [
+        "Hold the mirror along a leaf's middle vein and see if it looks like the whole leaf.",
+        "Look at a butterfly or a bird picture: where is the line?",
+        "Look at a picture of a starfish. How many ways can you fold it?",
+        "Ask: is every living thing symmetrical?",
+        "Find one that is not and draw it (for example a snail shell spiral)."
+      ],
+      "outcome": "A page showing that many living beings are close to symmetrical, and some are not."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: dance on a grid",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "floor grid from Day 5",
+        "4 people or 4 toys",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Mark 4 starting squares on the floor grid for 4 dancers.",
+        "Choose 4 moves, such as slide right 2, turn a quarter, flip (face the other way), slide back.",
+        "Write the moves on paper in order.",
+        "Dance them and see where everyone ends up.",
+        "Ask: could someone else dance it from the paper alone?"
+      ],
+      "outcome": "A short written dance of slides and turns, and a feel for why a pattern can be passed on in code."
+    }
   ],
-  [
-   "flip",
-   "a move that makes a mirror picture"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Gift Siromoney (1932 to 1988), India",
+      "idea": "Gift Siromoney was a mathematician and statistician at Madras Christian College, Chennai. In the 1970s he and his colleagues studied kolam patterns, the dot and line designs drawn at doorways in Tamil Nadu, and showed that a few simple rules could make many of them. This work contributed to a part of computer science about patterns made from rules.",
+      "then": "Using a computer and formal rules to study a household art was an unusual idea at the time.",
+      "now": "Kolams are now studied by mathematicians, computer scientists and artists. The women who draw them carry a living knowledge of symmetry and repeat that is usually passed on by watching and doing.",
+      "status": "accepted",
+      "ask": "The women who draw kolams each morning know many rules without writing them down. Is knowing the rule different from writing it down? Who should get the credit?",
+      "day": 3
+    }
   ],
-  [
-   "turn",
-   "a move around a point"
-  ],
-  [
-   "direction",
-   "the way to go, such as left, right, up, down"
+  "check": [
+    {
+      "q": "What is a line of symmetry?",
+      "a": "A line where you can fold a shape so the two halves match exactly, like mirror pictures."
+    },
+    {
+      "q": "How many lines of symmetry does a square have?",
+      "a": "Four."
+    },
+    {
+      "q": "Is the diagonal of a rectangle (not a square) a line of symmetry?",
+      "a": "No. The halves do not match when folded."
+    },
+    {
+      "q": "How do you name a square on a grid?",
+      "a": "With a letter for the column and a number for the row, for example C2."
+    },
+    {
+      "q": "Name the three ways a shape can move.",
+      "a": "Slide, flip and turn."
+    },
+    {
+      "q": "A robot at A1 goes right 2 and up 3. Where does it end?",
+      "a": "C4."
+    },
+    {
+      "q": "Is a living thing like a butterfly perfectly symmetrical?",
+      "a": "Close, but not perfectly; real things are almost symmetrical."
+    }
   ]
- ],
- "day_mins": 35,
- "days": [
-  {
-   "n": 1,
-   "title": "Mirror, mirror",
-   "goal": "Open with a mirror and a folded painting and discover what symmetry is.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Half a face",
-     "mins": 7,
-     "do": "Hold a small mirror upright along the middle of a picture of a face, a butterfly or a leaf in a magazine (or draw a half butterfly). Ask 'What do you see in the mirror? Does it look like the whole thing?' Say 'When the two sides are mirror pictures of each other, we call the thing symmetrical. The line where the mirror stood is the line of symmetry.' Let your child move the mirror to find where the picture looks right."
-    },
-    {
-     "kind": "exp",
-     "title": "Butterfly folding paint (Experiment e1)",
-     "mins": 15,
-     "do": "Do Experiment e1: fold a paper, put blobs of paint on one side, press and open. Ask 'What did the fold do? Where is the line of symmetry?' Let your child say what they notice about colours and distances from the fold.",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Open the unit (start at page 222)",
-     "mins": 8,
-     "do": "Open the book at page 222 (the unit runs to page 230; the pages are a scan, so look at the pictures together). Ask 'What shapes or pictures are being folded or mirrored? Which has a line down the middle?' Let your child name two."
-    },
-    {
-     "kind": "think",
-     "title": "Is a face really symmetrical?",
-     "mins": 5,
-     "do": "Ask 'Is your face the same on both sides? Look in a mirror. What is different? Is one eyebrow higher? Is one side of the smile bigger?' Say 'Faces and most living beings are close to symmetrical, not exactly. Real things are rarely perfect copies.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 222–230",
-    "a small mirror",
-    "paper, poster paint or ink, brush",
-    "a picture of a butterfly or a face"
-   ],
-   "prep": [
-    {
-     "task": "Cover the table with newspaper and prepare 2 or 3 colours of poster paint in small lids",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Lines of symmetry",
-   "goal": "Find lines of symmetry in shapes by folding and by mirror, and notice that a diagonal of a rectangle is not one.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Fold in half",
-     "mins": 5,
-     "do": "Give your child a paper square. Ask 'Fold it so that the two halves match exactly.' Let them find a way and then another. Count: horizontal, vertical, two corners to corners. Say 'A fold where the halves match exactly shows a line of symmetry.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Fold and mirror test (Experiment e2)",
-     "mins": 12,
-     "do": "Do Experiment e2: test paper shapes by folding and by mirror to count lines of symmetry. Ask 'Which has the most? Which has none?'",
-     "ref": "e2"
-    },
-    {
-     "kind": "outdoor",
-     "title": "Everyone does maths: symmetry in living things (Activity a2)",
-     "mins": 10,
-     "do": "Do Activity a2: look at leaves, flowers, butterflies, a crab or a starfish picture. Ask 'Where is the line of symmetry? How many lines?' Say 'A starfish has five arms and can be folded in five ways, a different kind of balance.'",
-     "ref": "a2"
-    },
-    {
-     "kind": "read",
-     "title": "Symmetry in the book",
-     "mins": 8,
-     "do": "Look at the book's symmetry pages. Ask for each shape 'Is it a line of symmetry? Show me with a fold or the mirror.' Good: 'the halves must match exactly'. If wrong, let your child check by folding."
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 222–230",
-    "paper shapes: square, rectangle, triangle, circle (cut a plate), heart",
-    "a mirror, scissors, pencil",
-    "leaves or flowers or pictures"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Symmetry in kolam and rangoli",
-   "goal": "Make a symmetrical kolam and meet the mathematician who studied kolam.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Name the shape",
-     "mins": 5,
-     "do": "Draw half of a simple shape (a heart or a house) next to a line on squared paper. Ask 'Can you draw the other half?' Let your child use a mirror to check. Say 'We copy each dot the same distance from the line on the other side.'"
-    },
-    {
-     "kind": "act",
-     "title": "Draw a symmetrical kolam (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1: draw half of a pulli kolam on a dot grid with a line down the middle, then complete the other half as a mirror. Ask 'How do you know where each dot goes? Are both sides the same distance from the line?'",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Gift Siromoney and the kolam (Voice v1)",
-     "mins": 7,
-     "do": "Read Voice v1 aloud. Ask the question at the end. Say 'The women who draw kolams every morning made this maths long before it was written down.'",
-     "ref": "v1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 8,
-     "do": "Do Worksheet 1 (core). Let your child use the mirror or a fold to check each answer.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 222–230",
-    "squared or dotted paper, pencil, colours",
-    "a small mirror"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Where is it? Position on a grid",
-   "goal": "Describe position with left, right, above, below, and with a grid reference.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Left and right",
-     "mins": 5,
-     "do": "Play 'Simon says' with your child: touch your left ear, step to your right, put the book above the table, below the chair. Ask 'Which hand is your left?' Say 'Left and right depend on which way you face. If I face you, my left is on your right.' Let them find that out by turning."
-    },
-    {
-     "kind": "do",
-     "title": "Treasure map",
-     "mins": 15,
-     "do": "Draw a grid of 4 squares across and 4 squares up on paper. Label the columns A, B, C, D and the rows 1 to 4 from the bottom. Hide a small object picture in a square and give clues: 'It is in column C and row 2' (C2). Your child finds it and then hides one for you. Ask 'Why is it better to say the letter and the number than to say top right?' Good: 'it names one square exactly'."
-    },
-    {
-     "kind": "read",
-     "title": "Position in the book",
-     "mins": 8,
-     "do": "Look at the book's position pages. For each picture ask 'What is above? Below? Left? Right? Which square is it in?' Let your child answer in a sentence."
-    },
-    {
-     "kind": "game",
-     "title": "Hide the seed",
-     "mins": 7,
-     "do": "Play the grid game with a partner. Each hides 3 seeds on a private 4 by 4 grid (draw it on paper). Take turns calling a square, such as B3. The other says 'seed' or 'empty'. First to find all three wins. Ask 'What is the best way to guess?' Say 'You can use what you learned to shrink the places left.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 222–230",
-    "squared paper, pencil, colours",
-    "3 dry seeds or beans"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Moving on a grid",
-   "goal": "Give and follow exact directions for moving on a grid, and meet turns again.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Robot walk",
-     "mins": 5,
-     "do": "Mark a start with a chalk or tape on the floor. Say 'Robot, take 3 steps forward, quarter turn right, 2 steps.' Your child acts it. Ask 'Where did you end up?' Swap roles. Say 'A robot needs exact directions.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Robot on the floor (Experiment e3)",
-     "mins": 15,
-     "do": "Do Experiment e3: build a grid on the floor with tape or chalk, hide a toy, and write directions to get a robot (your child) there. Ask 'What happens if one step is missing?'",
-     "ref": "e3"
-    },
-    {
-     "kind": "read",
-     "title": "Movement in the book",
-     "mins": 8,
-     "do": "Look at the book's pages on moving along a path on a grid. Ask 'Where does it start? How many squares right? How many up?' Let your child follow a path with a finger and say where it ends."
-    },
-    {
-     "kind": "do",
-     "title": "Paths on paper",
-     "mins": 7,
-     "do": "Draw a 5 by 5 grid. Start at A1 and give four moves, such as right 3, up 2, left 1, up 1. Let your child draw the path and say where it ends (C4). Swap and make your own for them to follow."
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 222–230",
-    "masking tape or chalk",
-    "a small toy to hide",
-    "squared paper"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Slides, flips and turns",
-   "goal": "Name three ways a shape can move and check each with a paper shape.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Move the card",
-     "mins": 5,
-     "do": "Hold a small card. Slide it to the right across the table. Flip it over like a pancake. Turn it a quarter turn. Ask 'Did the card change size? Did it change shape?' Good: 'no, only where it is and how it faces'. Say 'The three moves are slide, flip and turn.'"
-    },
-    {
-     "kind": "do",
-     "title": "Slide, flip, turn on squared paper",
-     "mins": 13,
-     "do": "Cut an L-shaped piece from squared paper. Place it on a grid and trace. Slide it 3 squares right and trace. Flip it over a line and trace (a mirror picture). Turn it a quarter turn around a corner and trace. Ask 'Which looks like a mirror picture? Which looks the same but moved? Which is turned?' Good answers match names to the picture. If stuck, use the mirror for the flip."
-    },
-    {
-     "kind": "act",
-     "title": "Dance on a grid (Activity a3)",
-     "mins": 10,
-     "do": "Do Activity a3: set a short dance on a floor grid for 4 people, using slides, turns and flips, and write the moves. Ask 'Who moves where? Is the pattern the same at the end?'",
-     "ref": "a3"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 7,
-     "do": "Do Worksheet 2 (stretch), the position and movement questions. Let your child draw on the grid to check each answer.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 222–230",
-    "squared paper, scissors, pencil",
-    "a small mirror",
-    "floor grid from Day 5"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Review and teach it back",
-   "goal": "Review symmetry, position and movement, then teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask rapid questions: 'How many lines of symmetry does a square have? Where is C2? What is the next move: slide, flip or turn? How can you check a line of symmetry?' Let your child use a mirror or a paper shape."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Do Worksheet 3 (challenge). Let your child explain each written answer aloud first. For the last questions say there is no single right answer; the reason is what matters.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 8,
-     "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with a fold or a mirror.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 7,
-     "do": "Ask your child to teach a soft toy what a line of symmetry is, how to find a square on a grid and how to give directions to a robot. Then ask 'Why do people find symmetrical things beautiful? Do you? Is something that is not symmetrical less beautiful?' Listen. Say 'People disagree. Many cultures love symmetry, and many also love patterns that are a little off, so both are part of how we see.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 222–230",
-    "mirror, paper shapes, soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Symmetry",
-   "day": 3,
-   "sections": [
-    [
-     "A. Lines of symmetry",
-     [
-      {
-       "t": "mcq",
-       "p": "How many lines of symmetry does a rectangle that is not a square have?",
-       "opts": [
-        "1",
-        "2",
-        "3",
-        "4"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "How many lines of symmetry does a square have?",
-       "opts": [
-        "1",
-        "2",
-        "4",
-        "8"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A circle has:",
-       "opts": [
-        "1 line of symmetry",
-        "4 lines",
-        "8 lines",
-        "as many lines as you like"
-       ],
-       "a": 3
-      },
-      {
-       "t": "match",
-       "p": "Match the shape to its lines of symmetry.",
-       "pairs": [
-        [
-         "Square",
-         "4"
-        ],
-        [
-         "Rectangle (not a square)",
-         "2"
-        ],
-        [
-         "Equilateral triangle (all sides equal)",
-         "3"
-        ],
-        [
-         "Circle",
-         "as many as you like"
-        ]
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Does each capital letter have a line of symmetry?",
-       "items": [
-        "A",
-        "H",
-        "O",
-        "F",
-        "R",
-        "S"
-       ],
-       "cats": [
-        "Has a line of symmetry",
-        "No line of symmetry"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "When you fold along a line of symmetry, the two halves:",
-       "opts": [
-        "match exactly",
-        "never match",
-        "are different sizes"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Completing and making",
-     [
-      {
-       "t": "mcq",
-       "p": "The left half of a pattern has 3 red dots 2 squares away from the line. The mirror half must have:",
-       "opts": [
-        "3 red dots 2 squares from the line on the other side",
-        "3 red dots on the same side",
-        "no dots"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A butterfly has ____ line of symmetry down the middle of its body.",
-       "a": [
-        "1"
-       ]
-      },
-      {
-       "t": "draw",
-       "p": "Draw the other half of this butterfly: left wing has two spots near the body and one spot near the edge."
-      },
-      {
-       "t": "draw",
-       "p": "Draw a shape that has exactly one line of symmetry. Draw the line."
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Position and movement",
-   "day": 6,
-   "sections": [
-    [
-     "A. Grid squares",
-     [
-      {
-       "t": "mcq",
-       "p": "A robot starts at A1 and moves 2 squares right. Where is it?",
-       "opts": [
-        "A3",
-        "C1",
-        "B2",
-        "C3"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Rows count up from 1 at the bottom. A robot at B2 moves up 1 square. Where is it?",
-       "opts": [
-        "B1",
-        "B3",
-        "C2",
-        "A2"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "A robot at D4 moves left 3 squares. Where is it?",
-       "opts": [
-        "A4",
-        "D1",
-        "B4",
-        "C3"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "To go from A1 to C3 you move ____ squares right and ____ squares up.",
-       "a": [
-        "2",
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A robot faces north and makes a quarter turn clockwise, then moves 2 squares. It moves towards:",
-       "opts": [
-        "north",
-        "east",
-        "south",
-        "west"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Slides, flips and turns",
-     [
-      {
-       "t": "match",
-       "p": "Match the move to what it does.",
-       "pairs": [
-        [
-         "Slide",
-         "moves the shape without turning it"
-        ],
-        [
-         "Flip",
-         "makes a mirror picture of the shape"
-        ],
-        [
-         "Turn",
-         "spins the shape around a point"
-        ]
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Is each one a slide, a flip or a turn?",
-       "items": [
-        "A lift going up",
-        "Your mirror image",
-        "A spinning wheel",
-        "A pencil moved across the desk"
-       ],
-       "cats": [
-        "Slide",
-        "Flip",
-        "Turn"
-       ]
-      },
-      {
-       "t": "table",
-       "p": "Write a path for a friend: each move and the square they reach.",
-       "cols": [
-        "Move",
-        "Square"
-       ],
-       "rows": 4
-      },
-      {
-       "t": "write",
-       "p": "Why do maps use letters and numbers for squares instead of saying 'near the top'?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Symmetry and movement puzzles",
-   "day": 7,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "The capital letter H has ____ lines of symmetry.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these has exactly 3 lines of symmetry?",
-       "opts": [
-        "Rectangle (not a square)",
-        "Equilateral triangle",
-        "Square",
-        "A shape with 5 sides that is lopsided"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "A mirror is placed on the line of symmetry of a picture of half a butterfly. You see:",
-       "opts": [
-        "the whole butterfly",
-        "nothing",
-        "only half",
-        "a different animal"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Fold paper in half and cut a small triangle from the open edge (not the fold). When you unfold it, there are ____ triangle holes.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A robot starts at A1 and goes right 3, up 2, left 1, down 1. It ends at ____ (write like B3).",
-       "a": [
-        "C2"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Thinking",
-     [
-      {
-       "t": "write",
-       "p": "Spot the mistake: Leela says the diagonal of a rectangle that is not a square is a line of symmetry. Test it with a paper rectangle and say what you find.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "Is your face perfectly symmetrical? How could you check using a photo and a mirror?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Why might a pattern with a line of symmetry feel balanced? Is a pattern that is not symmetrical less beautiful?",
-       "lines": 4
-      },
-      {
-       "t": "draw",
-       "p": "Design a kolam or rangoli with two lines of symmetry."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Butterfly folding paint",
-   "day": 1,
-   "question": "What does a fold do to a picture?",
-   "need": [
-    "paper",
-    "poster paint or ink and a brush",
-    "newspaper to cover the table"
-   ],
-   "steps": [
-    "Fold a paper in half and open it flat. The crease is the fold line.",
-    "On one side only, put 3 or 4 blobs of paint of different colours, some near the fold and some far.",
-    "Fold the paper over and press gently with your hand.",
-    "Open it and look at the two sides.",
-    "Put a mirror along the fold and compare."
-   ],
-   "predict": "Ask: 'What will the other side look like?' Write the guess.",
-   "observe": "The paint is printed on the other side as a mirror picture. A blob close to the fold becomes a pair of blobs close to the fold, and a far one becomes a far pair. The fold is the line of symmetry.",
-   "why": "Pressing the paper reflects each blob across the fold at the same distance, so the two sides match as mirror images. This is what a line of symmetry is.",
-   "safety": "Use washable paint and cover the table.",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Fold and mirror test",
-   "day": 2,
-   "question": "How many lines of symmetry do shapes have?",
-   "need": [
-    "paper shapes: square, rectangle, equilateral triangle, a lopsided triangle, a circle, a heart",
-    "a small mirror",
-    "pencil"
-   ],
-   "steps": [
-    "Take the rectangle. Fold it so the halves match exactly. Draw the fold line.",
-    "Try again with another fold. How many ways work?",
-    "Try folding along the diagonal: do the halves match?",
-    "Test the other shapes by folding and by mirror and record the number of lines.",
-    "Make a table: shape and lines."
-   ],
-   "predict": "Ask: 'Which shape will have the most? Which none?' Write the guess.",
-   "observe": "Rectangle 2, square 4, equilateral triangle 3, circle as many as you like, heart 1, lopsided triangle 0. The diagonal of a rectangle that is not a square does not work.",
-   "why": "A line of symmetry works only if the two halves match exactly as mirror pictures. A diagonal of a rectangle makes two triangles of the same size, but one is turned, not mirrored, so they do not match when folded.",
-   "safety": "Take care with scissors.",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e3",
-   "title": "Robot on the floor",
-   "day": 5,
-   "question": "Can we give exact directions to get to a hidden toy?",
-   "need": [
-    "masking tape or chalk",
-    "a small toy",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make a grid of 4 by 4 squares on the floor with tape or chalk. Label columns A to D and rows 1 to 4.",
-    "One person hides the toy in a square. The other stands at A1.",
-    "The first person writes directions such as 'right 2, up 3' on paper. The robot follows exactly.",
-    "Does the robot reach the toy? If not, find the mistake.",
-    "Swap roles. Try directions with turns: 'face north, forward 2, quarter turn right, forward 1'."
-   ],
-   "predict": "Ask: 'What does the robot need to know to get there?' Write the guess.",
-   "observe": "The robot needs a start, a direction, how many squares, and when to turn. If one count is wrong, it goes to a different square.",
-   "why": "Exact directions are a code that must be followed in order. This is how computer programs and robots work, and how maps and navigation apps share places.",
-   "safety": "",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: a symmetrical kolam",
-   "day": 3,
-   "mins": 15,
-   "need": [
-    "squared or dotted paper",
-    "pencil, colours",
-    "a small mirror"
-   ],
-   "steps": [
-    "Draw a grid of dots, 7 across and 5 down, and a line down the middle.",
-    "Draw a pattern of curves or lines on the left side only.",
-    "Draw the right side as a mirror image, copying each curve the same distance from the line.",
-    "Check with the mirror along the line.",
-    "Colour it and show someone."
-   ],
-   "outcome": "A kolam that is symmetrical, made in the same way that many are made every morning."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: symmetry in living things",
-   "day": 2,
-   "mins": 10,
-   "need": [
-    "leaves, flowers or pictures of animals",
-    "a small mirror"
-   ],
-   "steps": [
-    "Hold the mirror along a leaf's middle vein and see if it looks like the whole leaf.",
-    "Look at a butterfly or a bird picture: where is the line?",
-    "Look at a picture of a starfish. How many ways can you fold it?",
-    "Ask: is every living thing symmetrical?",
-    "Find one that is not and draw it (for example a snail shell spiral)."
-   ],
-   "outcome": "A page showing that many living beings are close to symmetrical, and some are not."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: dance on a grid",
-   "day": 6,
-   "mins": 10,
-   "need": [
-    "floor grid from Day 5",
-    "4 people or 4 toys",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Mark 4 starting squares on the floor grid for 4 dancers.",
-    "Choose 4 moves, such as slide right 2, turn a quarter, flip (face the other way), slide back.",
-    "Write the moves on paper in order.",
-    "Dance them and see where everyone ends up.",
-    "Ask: could someone else dance it from the paper alone?"
-   ],
-   "outcome": "A short written dance of slides and turns, and a feel for why a pattern can be passed on in code."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Gift Siromoney (1932 to 1988), India",
-   "idea": "Gift Siromoney was a mathematician and statistician at Madras Christian College, Chennai. In the 1970s he and his colleagues studied kolam patterns, the dot and line designs drawn at doorways in Tamil Nadu, and showed that a few simple rules could make many of them. This work contributed to a part of computer science about patterns made from rules.",
-   "then": "Using a computer and formal rules to study a household art was an unusual idea at the time.",
-   "now": "Kolams are now studied by mathematicians, computer scientists and artists. The women who draw them carry a living knowledge of symmetry and repeat that is usually passed on by watching and doing.",
-   "status": "accepted",
-   "ask": "The women who draw kolams each morning know many rules without writing them down. Is knowing the rule different from writing it down? Who should get the credit?",
-   "day": 3
-  }
- ],
- "check": [
-  {
-   "q": "What is a line of symmetry?",
-   "a": "A line where you can fold a shape so the two halves match exactly, like mirror pictures."
-  },
-  {
-   "q": "How many lines of symmetry does a square have?",
-   "a": "Four."
-  },
-  {
-   "q": "Is the diagonal of a rectangle (not a square) a line of symmetry?",
-   "a": "No. The halves do not match when folded."
-  },
-  {
-   "q": "How do you name a square on a grid?",
-   "a": "With a letter for the column and a number for the row, for example C2."
-  },
-  {
-   "q": "Name the three ways a shape can move.",
-   "a": "Slide, flip and turn."
-  },
-  {
-   "q": "A robot at A1 goes right 2 and up 3. Where does it end?",
-   "a": "C4."
-  },
-  {
-   "q": "Is a living thing like a butterfly perfectly symmetrical?",
-   "a": "Close, but not perfectly; real things are almost symmetrical."
-  }
- ]
 }

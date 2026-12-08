@@ -830,15 +830,36 @@ document.addEventListener(
     if (!ob) return;
     const d = ob.d,
       t = e.target;
-    if (t.closest("[data-obtrack],[data-obb]")) obKeepName();
+    if (t.closest("[data-obtrack],[data-obb],[data-obint],[data-obintmore],[data-obintadd]")) obKeepName();
     const tr = t.closest("[data-obtrack]");
     if (tr) {
       e.preventDefault();
       e.stopPropagation();
+      d.unschool = false;
       d.boards = d.boards?.length ? d.boards : ["ncert"];
       d.board = d.boards[0];
       d.subjects = obBoardSubjects(d);
       render();
+      return;
+    }
+    const it = t.closest("[data-obint]");
+    if (it) {
+      e.preventDefault();
+      e.stopPropagation();
+      obToggleInterest(it.dataset.obint);
+      return;
+    }
+    if (t.closest("[data-obintmore]")) {
+      e.preventDefault();
+      e.stopPropagation();
+      ob.allInterests = !ob.allInterests;
+      render();
+      return;
+    }
+    if (t.closest("[data-obintadd]")) {
+      e.preventDefault();
+      e.stopPropagation();
+      obAddInterest();
       return;
     }
     const bb = t.closest("[data-obb]");

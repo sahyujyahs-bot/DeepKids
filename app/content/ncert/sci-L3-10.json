@@ -6,7 +6,7 @@
   "n": 10,
   "title": "This World of Things",
   "source": "NCERT Our Wondrous World, Class 3, Chapter 10 (pages 123–134), Unit 4 'Things Around Us' (unit pages 121–122), Reprint 2026-27",
-  "summary": "Khushi draws her sunny classroom and wonders where everything in it came from and what it is made of. Your child follows her questions: they spot wood, metals, glass and plastic around the home, sort materials into transparent, translucent and opaque, look at the world through coloured plastic, test materials by touch, sound, bending and water, group things into solids, liquids and gases, and tell natural things from artificial ones.",
+  "summary": "The book follows Khushi, who draws her classroom and asks what everything is made of and where it comes from. Your child looks for wood, metals, glass and plastic at home, tests materials with a torch, a magnet, taps, bending and water, groups things as solids, liquids and gases, and tells natural things from things people make.",
   "goals": [
     "By the end your child can name the material that common objects are made of (wood, metal, glass, plastic, cloth, clay, rubber) and say where each material comes from (trees, ores in rocks, sand, cotton plants, petroleum).",
     "By the end your child can sort materials into transparent, translucent and opaque by testing them with a torch, and describe how coloured see-through materials change the colours we see.",
@@ -16,20 +16,62 @@
     "By the end your child can tell natural things (living and non-living) from artificial things made by people, and say how scientists in India and abroad found out surprising facts about everyday materials."
   ],
   "words": [
-    ["material", "the stuff an object is made of, like wood, metal, glass, plastic, cloth or clay"],
-    ["metal", "a hard, usually shiny material such as iron, copper, aluminium, gold or silver that comes from rocks dug out of the earth"],
-    ["ore", "rock or soil dug from inside the earth that has a metal in it; the metal is taken out by heating and other careful steps"],
-    ["alloy", "a mixture of metals (sometimes with a little of something else), like steel, brass and bronze"],
-    ["transparent", "you can see through it clearly, like window glass or clean water"],
-    ["translucent", "light comes through but you cannot see clearly through it, like butter paper, a thin kurta cloth or a frosted bathroom window"],
-    ["opaque", "no light comes through and you cannot see through it at all, like wood, a steel plate or cardboard"],
-    ["rigid", "stiff and hard; it does not bend easily, like a wooden table"],
-    ["flexible", "it bends easily without breaking, like cloth, rubber or a plastic ruler"],
-    ["solid", "keeps its own shape, like a stone, a spoon or ice"],
-    ["liquid", "flows and takes the shape of its container, but stays in it, like water, ink or honey"],
-    ["gas", "flows and spreads out to fill any space, and does not stay in an open cup, like air, steam or smoke"],
-    ["natural", "found in nature, not made by people; it can be living (a tree, a bird) or non-living (a rock, water, air)"],
-    ["artificial", "made by people, like clothes, shoes, tables and plastic"]
+    [
+      "material",
+      "the stuff an object is made of, like wood, metal, glass, plastic, cloth or clay"
+    ],
+    [
+      "metal",
+      "a hard, usually shiny material such as iron, copper, aluminium, gold or silver that comes from rocks dug out of the earth"
+    ],
+    [
+      "ore",
+      "rock or soil dug from inside the earth that has a metal in it; the metal is taken out by heating and other careful steps"
+    ],
+    [
+      "alloy",
+      "a mixture of metals (sometimes with a little of something else), like steel, brass and bronze"
+    ],
+    [
+      "transparent",
+      "you can see through it clearly, like window glass or clean water"
+    ],
+    [
+      "translucent",
+      "light comes through but you cannot see clearly through it, like butter paper, a thin kurta cloth or a frosted bathroom window"
+    ],
+    [
+      "opaque",
+      "no light comes through and you cannot see through it at all, like wood, a steel plate or cardboard"
+    ],
+    [
+      "rigid",
+      "stiff and hard; it does not bend easily, like a wooden table"
+    ],
+    [
+      "flexible",
+      "it bends easily without breaking, like cloth, rubber or a plastic ruler"
+    ],
+    [
+      "solid",
+      "keeps its own shape, like a stone, a spoon or ice"
+    ],
+    [
+      "liquid",
+      "flows and takes the shape of its container, but stays in it, like water, ink or honey"
+    ],
+    [
+      "gas",
+      "flows and spreads out to fill any space, and does not stay in an open cup, like air, steam or smoke"
+    ],
+    [
+      "natural",
+      "found in nature, not made by people; it can be living (a tree, a bird) or non-living (a rock, water, air)"
+    ],
+    [
+      "artificial",
+      "made by people, like clothes, shoes, tables and plastic"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -70,8 +112,58 @@
           "do": "Ask your child to choose three things from their room drawing and guess, without help, where the material came from. Write their guesses on a sticky note: for example 'plastic bottle comes from ___', 'glass comes from ___', 'my cotton shirt comes from ___'. Stick the note inside the notebook cover. On Day 5 we will check these guesses against page 128."
         }
       ],
-      "need": ["Textbook pages 121–124", "notebook, pencil and colours", "a sticky note"],
-      "prep": []
+      "need": [
+        "Textbook pages 121–124",
+        "notebook, pencil and colours",
+        "a sticky note"
+      ],
+      "prep": [],
+      "pages": "Pages 121–124",
+      "book": "Khushi draws her classroom, names what is in it, and asks where things come from and what they are made of.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Close your eyes. How many things in this room can you name? Pick one: what is it made of, and where did that stuff come from?\"",
+          "why": "Your child starts noticing materials in their own room and says what they already think before learning more.",
+          "good": "Any honest guess, for example \"the almirah is metal\".",
+          "next": "Do not correct yet. Say \"Let's find out where things really come from.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Drawing and labelling their own room makes your child look closely at the materials around them, and gives them a drawing to correct as they learn."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does wood come from? Who made this door?\"",
+          "when": "Standing at a door, looking at the hinges, latch and screws.",
+          "why": "Your child sees that one ordinary door needs a tree, a metal factory and many people's work.",
+          "good": "\"From trees\", and a list of people: tree grower, woodcutter, carpenter, hinge factory.",
+          "next": "Count together how many people may have worked on this one door."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My first guesses",
+          "mins": 5,
+          "why": "Writing guesses now lets your child check later whether they were right, which is how real science works.",
+          "steps": [
+            "Your child picks three things from their room drawing.",
+            "They guess where each material came from (a plastic bottle, glass, a cotton shirt) and you write it on a sticky note.",
+            "Stick the note inside the notebook cover to check later."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who made the things in our room, and who do we never meet who helped?\"",
+          "why": "Your child begins to see that everything at home carries the work of many people, including workers they never see.",
+          "next": "Let them think. There is no one answer."
+        }
+      ]
     },
     {
       "n": 2,
@@ -112,8 +204,62 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 124–125", "metal things from around the home: iron nail, steel spoon and plate, aluminium foil, copper wire or lota, brass diya, coins, keys, safety pin", "a fridge magnet", "a few non-metal things (pencil, eraser, plastic lid)", "a rusty nail if available", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 124–125",
+        "metal things from around the home: iron nail, steel spoon and plate, aluminium foil, copper wire or lota, brass diya, coins, keys, safety pin",
+        "a fridge magnet",
+        "a few non-metal things (pencil, eraser, plastic lid)",
+        "a rusty nail if available",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 124–125",
+      "book": "Metals are dug from the earth as ore. Your child hunts for metals at home.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spot the metals",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child learns to recognise metals in everyday things and to name which metal it is.",
+          "steps": [
+            "Walk through the home for 8 minutes and list everything, or any part of anything, made of metal: tap, keys, gate, scissors, wires, coins, pressure cooker.",
+            "Write the metal's name next to each, or ask an elder.",
+            "Ask: \"Why is the switch plastic outside but metal inside?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child finds by testing that a magnet does not stick to every metal."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Metals come from rocks called ore, dug out of the earth. Iron ore is mined in Odisha, Chhattisgarh, Jharkhand and Karnataka. Can you find an iron thing and a copper thing at home?\"",
+          "why": "Your child links a metal object to the rock it came from and to places in India.",
+          "good": "A nail, tawa or gate for iron; a lota or wire for copper.",
+          "next": "Show steel, brass (copper and zinc) and bronze (copper and tin) and say they are mixtures of metals."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What happens to an iron nail left in the rain? Then why has the Iron Pillar of Delhi stood outside for about 1,600 years and hardly rusted?\"",
+          "why": "The pillar was made by Indian ironworkers around 400 CE. Your child sees that people once said \"magic\", and that scientist R. Balasubramaniam from IIT Kanpur studied it to find real reasons.",
+          "good": "\"Something about the iron or how it was made.\"",
+          "next": "Ask: \"What evidence would a scientist collect? Why is 'magic' not a useful answer?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many iron hills are in places where Adivasi communities have lived for generations. Who should decide whether a hill is dug up?\"",
+          "open": true,
+          "why": "Your child thinks about who gains from iron and who loses a forest. There is no single right answer.",
+          "next": "Do not give an answer. Ask who gains and who loses."
+        }
+      ]
     },
     {
       "n": 3,
@@ -153,8 +299,68 @@
           "do": "Call out things fast and your child shouts 'transparent', 'translucent' or 'opaque': spectacle glass (transparent), a brick (opaque), a polythene bag (transparent or translucent, depending how thick and clean it is; either is fine with a reason), milk in a glass (opaque), a lassi glass held to the light (translucent at the edges), a CD (opaque), a kite made of thin paper (translucent)."
         }
       ],
-      "need": ["Textbook pages 125–127", "a torch or table lamp (or a candle with adult help)", "10 things: clear glass, clear bottle, steel plate, notebook paper, butter paper, thin dupatta, towel, polythene bag, wooden ruler, cardboard", "a little cooking oil", "a sheet of paper and marker"],
-      "prep": []
+      "need": [
+        "Textbook pages 125–127",
+        "a torch or table lamp (or a candle with adult help)",
+        "10 things: clear glass, clear bottle, steel plate, notebook paper, butter paper, thin dupatta, towel, polythene bag, wooden ruler, cardboard",
+        "a little cooking oil",
+        "a sheet of paper and marker"
+      ],
+      "prep": [],
+      "pages": "Pages 125–127",
+      "book": "Khushi touches the glass without noticing it. The book introduces transparent, translucent and opaque.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sorts ten things by how much light passes through and learns the words transparent, translucent and opaque."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is the bathroom window often frosted glass? Why is a curtain opaque?\"",
+          "why": "Your child explains why a material is chosen for a job, using the new words.",
+          "good": "\"Light comes in but people can't see in\", \"for privacy\".",
+          "next": "Ask them to pick three things at home and say if each is transparent, translucent or opaque and why that helps."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Oil spot trick",
+          "mins": 4,
+          "need": "Cooking oil, notebook paper",
+          "why": "Your child sees paper change from opaque to translucent and starts to ask why.",
+          "steps": [
+            "Rub a drop of oil on notebook paper.",
+            "Hold it to the light.",
+            "Ask: \"What happened? Why do you think oil changed it?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A glass of water is see-through, yet you can still see it on the table. Why?\"",
+          "why": "Clear things are not invisible: a little light bounces off the surface and bends at the edges. This is why birds sometimes fly into very clean windows.",
+          "good": "\"Some light bounces off it.\"",
+          "next": "Look at a clear glass from the side together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When is it good to let people see through, and when is it good to hide? Think of homes, schools and governments.\"",
+          "open": true,
+          "why": "People say a fair government should be \"transparent\". Your child thinks about where seeing through helps and where privacy matters.",
+          "next": "Do not give an answer. Both sides can be right."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a leaf transparent, translucent or opaque? Hold one up to the sky and see. Is your hand opaque?\"",
+          "why": "Thin enough, many things let some light through, so the word depends on how thick it is and what light we mean.",
+          "next": "Try a torch behind your fingers in a dark room."
+        }
+      ]
     },
     {
       "n": 4,
@@ -189,8 +395,58 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook page 127", "2–3 coloured cellophane sheets, plastic folders or coloured bottles", "white paper and crayons", "a white bucket of water and a clear glass", "worksheet ws1"],
-      "prep": [{"task": "Find or buy 2–3 sheets of coloured cellophane (red, blue, yellow) from a stationery shop", "when": "2 days before"}]
+      "need": [
+        "Textbook page 127",
+        "2–3 coloured cellophane sheets, plastic folders or coloured bottles",
+        "white paper and crayons",
+        "a white bucket of water and a clear glass",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Find or buy 2–3 sheets of coloured cellophane (red, blue, yellow) from a stationery shop",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 127",
+      "book": "Your child looks through coloured see-through sheets and the book checks the first half of the chapter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child discovers that coloured see-through sheets change the colours we see."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you looked through anything coloured and see-through? Sunglasses, a coloured bottle, a red kandil at Diwali?\"",
+          "why": "Your child connects the coloured viewer test to things they have seen at home and festivals.",
+          "good": "\"The kandil makes the room glow red because it lets mostly red light through.\"",
+          "next": "Ask: \"Where did the other colours go?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people said the sea is blue because it reflects the sky. C.V. Raman doubted this. How could you check whether the water itself makes the colour?\"",
+          "open": true,
+          "why": "In 1921, sailing to Europe, Raman looked at the sea and doubted a famous scientist's explanation. He tested it on the ship with a simple prism device. Your child sees that a scientist can question a famous idea and then test it.",
+          "next": "Tell them 28 February, the day of Raman's discovery in 1928, is National Science Day in India."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sugar is white, but sugar water is clear. Where did the sugar go?\"",
+          "why": "Your child thinks about tiny things that no longer bounce light, so we cannot see them.",
+          "good": "\"It is still there, just too small to see.\"",
+          "next": "Taste the water to check the sugar is still there."
+        }
+      ]
     },
     {
       "n": 5,
@@ -223,8 +479,62 @@
           "do": "Read the bottom of page 129: 'Would you be able to recognise some material even with your eyes closed?' Blindfold your child with a dupatta and put things in their hand one by one: a steel spoon, a wooden spoon, a plastic spoon, a clay diya, a piece of cloth, a rubber eraser, a glass marble. They must say the material and how they knew. Then ask the page 129 questions about the steel spoon: 'Is it smooth or rough? Shiny or dull? Does it feel cold to the touch?' (Smooth, shiny, feels cold.) Ask: 'The wooden and steel spoons were in the same room, at the same temperature. Why did the steel one feel colder?' (Metal pulls heat away from our hand faster than wood does, so it feels colder.)"
         }
       ],
-      "need": ["Textbook pages 128–129", "a shoebox or tray with 8 sections", "small samples: wooden stick, coin, marble, bottle cap, cloth scrap, terracotta piece, eraser, paper", "card and pen for labels", "a phone to call a grandparent", "a dupatta for a blindfold", "steel, wooden and plastic spoons, a clay diya"],
-      "prep": []
+      "need": [
+        "Textbook pages 128–129",
+        "a shoebox or tray with 8 sections",
+        "small samples: wooden stick, coin, marble, bottle cap, cloth scrap, terracotta piece, eraser, paper",
+        "card and pen for labels",
+        "a phone to call a grandparent",
+        "a dupatta for a blindfold",
+        "steel, wooden and plastic spoons, a clay diya"
+      ],
+      "prep": [],
+      "pages": "Pages 128–129",
+      "book": "Khushi's chain game links objects to their materials and sources. Your child touches and guesses materials.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child builds a box of real samples and writes where each comes from, so they remember materials and their sources."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do these come from: wood, metal, glass, cotton, clay, rubber, plastic?\"",
+          "why": "Your child learns the sources: trees, ores, sand, the cotton plant, soil, rubber tree sap (or petroleum), and petroleum for plastic.",
+          "good": "\"Glass comes from sand. Plastic comes from petroleum.\"",
+          "next": "Check the sticky-note guesses from the first day."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Eyes closed: guess the material",
+          "mins": 10,
+          "need": "Dupatta, steel spoon, wooden spoon, plastic spoon, diya, cloth, eraser, marble",
+          "why": "Your child learns to describe materials by touch and temperature.",
+          "steps": [
+            "Blindfold your child with a dupatta.",
+            "Hand them one thing at a time and ask what it is made of and how they knew.",
+            "Ask: \"Why did the steel spoon feel colder than the wooden one in the same room?\" Metal pulls heat from your hand faster."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ask your grandparents: were things made of the same materials when you were young? Which are new? Which are gone?\"",
+          "why": "Your child learns that materials change over time and why: plastic is cheaper and lighter, but makes a lot of waste.",
+          "good": "\"Buckets were brass or iron, plates were kansa or leaf.\"",
+          "next": "Your child writes two answers and one reason."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Everything we make starts in nature, even plastic. Is any material we use truly not from nature?\"",
+          "why": "Your child sees that people change natural things, and that plastic comes from petroleum underground.",
+          "next": "Wait for their idea before answering."
+        }
+      ]
     },
     {
       "n": 6,
@@ -258,8 +568,70 @@
           "do": "Do the 'Odd Pairs' task on pages 130–131. Look at the example together: an umbrella made of paper won't work, because paper tears when it gets wet in the rain (which your raincoat test just showed). Your child fills in four more rows: an object, a material that would not suit it, and the reason. Help with ideas if they are stuck: a cooking pot made of plastic (it would melt on the flame), a window made of wood (no light would come in; wood is opaque), a pillow made of stone (rigid and hard), a kite made of steel (too heavy to fly), a hammer made of rubber (too soft to push a nail in), a mirror made of cloth (it does not shine). Ask your child to read their funniest odd pair aloud and explain it."
         }
       ],
-      "need": ["Textbook pages 130–131", "a steel plate, wooden board, plastic box, folded cloth, glass tumbler, clay pot and a metal spoon", "wooden ruler, plastic ruler, steel spoon, cloth strip, rubber band, pencil", "10 cm squares of newspaper, cotton cloth, polythene, aluminium foil, wool and raincoat or umbrella cloth", "6 tissues, a plate, a spoon and water", "the Material Museum box"],
-      "prep": [{"task": "Cut the six 10 cm squares of different materials for the raincoat test", "when": "night before"}]
+      "need": [
+        "Textbook pages 130–131",
+        "a steel plate, wooden board, plastic box, folded cloth, glass tumbler, clay pot and a metal spoon",
+        "wooden ruler, plastic ruler, steel spoon, cloth strip, rubber band, pencil",
+        "10 cm squares of newspaper, cotton cloth, polythene, aluminium foil, wool and raincoat or umbrella cloth",
+        "6 tissues, a plate, a spoon and water",
+        "the Material Museum box"
+      ],
+      "prep": [
+        {
+          "task": "Cut the six 10 cm squares of different materials for the raincoat test",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 130–131",
+      "book": "Your child compares materials by sound, bending and water, then plays Odd Pairs.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child hears that different materials make different sounds and learns to describe them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests which materials keep water out, and learns why a paper umbrella would not work."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Does it bend?",
+          "mins": 6,
+          "need": "Wooden ruler, plastic ruler, steel spoon, cloth strip, rubber band",
+          "why": "Your child sorts materials as rigid or flexible and sees why tables are hard and clothes are soft.",
+          "steps": [
+            "Gently bend each thing.",
+            "Sort them into rigid and flexible.",
+            "Ask: \"What if clothes were made of wood? What if a table was made of cloth?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Odd Pairs",
+          "mins": 12,
+          "why": "Your child explains why a material does not suit an object, using what they tested.",
+          "steps": [
+            "Example: a paper umbrella tears when wet.",
+            "Your child writes four more: an object, a material that would not suit it, and why.",
+            "Ideas if stuck: a plastic cooking pot, a wooden window, a steel kite, a rubber hammer.",
+            "Ask them to read their funniest one aloud."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plastic is cheap, light and does not break. It also makes huge waste. Should we use more of it or less? What could we use instead?\"",
+          "open": true,
+          "why": "Your child weighs good and bad sides of a material that fills their home.",
+          "next": "Do not give an answer. Ask what their grandparents used."
+        }
+      ]
     },
     {
       "n": 7,
@@ -300,8 +672,72 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 131–132", "a stone, a bowl, a plate and a glass of water", "an agarbatti or perfume", "a clear glass, a tissue, a bucket of water", "a cup of sand, a sponge, a lump of clay or atta dough", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 131–132",
+        "a stone, a bowl, a plate and a glass of water",
+        "an agarbatti or perfume",
+        "a clear glass, a tissue, a bucket of water",
+        "a cup of sand, a sponge, a lump of clay or atta dough",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 131–132",
+      "book": "Solids keep their shape, liquids flow, and gases spread out. Your child sorts objects with tray, bottle and balloon pictures.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child proves that air, which we cannot see, takes up space."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tray, bottle, balloon",
+          "mins": 10,
+          "why": "Your child groups things as solids, liquids and gases and thinks about confusing cases.",
+          "steps": [
+            "Write each object in the right picture: tray for solids, bottle for liquids, balloon for gases.",
+            "Ask: \"Ice and steam are both water. How can they be in different places?\"",
+            "Add three objects of their own to each picture.",
+            "Pour sand, squeeze a sponge, squash clay. Write at least three confusing objects and why they are confusing."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where does the smell go?",
+          "mins": 6,
+          "need": "Agarbatti or perfume",
+          "why": "Your child sees that gas spreads out to fill a room, unlike a solid or a liquid.",
+          "steps": [
+            "Put a stone in a bowl and then a plate: it keeps its shape.",
+            "Pour water into each: it changes shape.",
+            "Light an agarbatti in one corner. Your child stands in the other corner and says when they smell it."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say glass is a liquid that flows very slowly, because old church windows are thicker at the bottom. What other reason could there be? What would you look for?\"",
+          "why": "The idea is a popular myth. Old glass was made by spinning a blob into a disc, so it came out uneven. Measurements say glass would take far longer than the age of the universe to sag. Your child learns to test a popular idea.",
+          "good": "\"Maybe it was made uneven.\"",
+          "next": "Ask whether some old panes are thicker at the top."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Glass is stiff like a solid, but its atoms are in no neat order, like a liquid's. So what is glass?\"",
+          "open": true,
+          "why": "Scientists still study how glass forms and how it differs from a liquid. Your child sees that even an ordinary thing can be an open question.",
+          "next": "Do not give an answer. Say most scientists call glass an amorphous solid, and how it forms is still being studied."
+        }
+      ]
     },
     {
       "n": 8,
@@ -341,8 +777,60 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 132–133", "notebook", "a candle", "the Material Museum box and labels", "worksheets ws2 and ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 132–133",
+        "notebook",
+        "a candle",
+        "the Material Museum box and labels",
+        "worksheets ws2 and ws3"
+      ],
+      "prep": [],
+      "pages": "Page 133",
+      "book": "Khushi's mango tree leads to natural and artificial things, and to guessing the month of her picture.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Natural or artificial walk",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child learns to sort things as natural (living or not) or made by people.",
+          "steps": [
+            "Go outside for 6 minutes and list five natural and five artificial things.",
+            "Ask: \"Is a cement road natural? A potted plant? A wooden chair?\"",
+            "Write two tricky ones and your child's reason."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do we eat ripe mangoes? When does the mango tree flower? So was Khushi's picture drawn around January or June?\"",
+          "why": "Your child uses what they know about seasons to reason about a picture.",
+          "good": "\"Mangoes ripen in summer, so around June.\"",
+          "next": "Ask which month if the tree had only flowers."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bee makes wax for the honeycomb. A candle's wax may come from petroleum. Is candle wax natural or artificial?\"",
+          "open": true,
+          "why": "Beeswax is natural; most candle wax is made from petroleum. Your child sees that the line between natural and artificial is not always clear.",
+          "next": "Do not give an answer. Look at both candles if you can."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If something is made by people from a natural material, is it natural or artificial?\"",
+          "open": true,
+          "why": "A wooden chair is made by people from wood. Your child learns that people change nature, and a name can fit in more than one way.",
+          "next": "Let them argue it out."
+        }
+      ]
     },
     {
       "n": 9,
@@ -376,8 +864,55 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook page 134", "a steel spoon and a shiny plastic spoon", "a magnet and a torch", "the Material Museum box", "notebook and crayons"],
-      "prep": []
+      "need": [
+        "Textbook page 134",
+        "a steel spoon and a shiny plastic spoon",
+        "a magnet and a torch",
+        "the Material Museum box",
+        "notebook and crayons"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Your child answers reflection questions and the chapter check, then teaches the chapter back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Material museum tour",
+          "mins": 14,
+          "need": "The Material Museum box",
+          "why": "Teaching back shows what your child understands and what they still need to learn.",
+          "steps": [
+            "Your child is the museum guide. They show each material: what it is, where it comes from, natural or made by people, and its properties.",
+            "They show one experiment: the dry tissue in the upside-down glass, or the magnet test.",
+            "Ask: \"Why is a cooking pot metal, not plastic?\" and \"Is honey a solid or a liquid?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Match: glass in spectacles, a paper lampshade, a plate. Which is transparent, translucent, opaque?\"",
+          "why": "Your child checks they can use the three words correctly.",
+          "good": "\"Spectacles are transparent, lampshade is translucent, plate is opaque.\"",
+          "next": "Use a torch to show each one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You find a shining spoon. Is it metal, or something painted with shiny paint? How would you find out?\"",
+          "why": "Your child plans tests using tapping, how cold it feels, weight, a magnet and scratching. They learn that no one test is perfect: a magnet that does not stick could still be aluminium or brass.",
+          "good": "Any test with a reason.",
+          "next": "Ask: \"Which one test would you trust most? Why?\" Try them on a steel spoon and a shiny plastic one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A magnet can tell us 'this is not gold', but never 'this is gold'. What other tests only say no?\"",
+          "open": true,
+          "why": "Your child thinks about how a test can rule things out without proving them.",
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -387,20 +922,149 @@
       "title": "Materials, metals and see-through things",
       "day": 4,
       "sections": [
-        ["A. What is it made of?", [
-          {"t": "match", "p": "Match each object to the material it is usually made of.", "pairs": [["Door hinge", "Metal"], ["Windowpane", "Glass"], ["Electric switch", "Plastic"], ["Matka", "Clay"], ["Eraser", "Rubber"], ["Chair", "Wood"]]},
-          {"t": "match", "p": "Match each material to where it comes from.", "pairs": [["Wood", "Trees"], ["Metal", "Ores dug from the earth"], ["Glass", "Mostly sand"], ["Cotton cloth", "Cotton plant"], ["Plastic", "Petroleum from under the ground"]]},
-          {"t": "fill", "p": "A mixture of metals, like steel, brass or bronze, is called an ____.", "a": ["alloy"]}
-        ]],
-        ["B. Metals and magnets", [
-          {"t": "sort", "p": "Sort these by what happened in your magnet test (or what you think would happen).", "items": ["Iron nail", "Safety pin", "Aluminium foil", "Copper wire", "Brass diya", "Gold ring", "Paper clip"], "cats": ["Magnet sticks", "Magnet does not stick"]},
-          {"t": "mcq", "p": "Why is an electric switch plastic on the outside but metal inside?", "opts": ["Plastic is shinier", "Metal carries electricity; plastic does not, so it keeps our fingers safe", "Metal is cheaper", "Plastic makes the light brighter"], "a": 1}
-        ]],
-        ["C. Can you see through it?", [
-          {"t": "sort", "p": "Sort these materials.", "items": ["Window glass", "Clean water", "Butter paper", "Frosted bathroom glass", "Thin dupatta", "Wooden door", "Steel plate", "Cardboard"], "cats": ["Transparent", "Translucent", "Opaque"]},
-          {"t": "fill", "p": "Materials we cannot see through at all are called ____.", "a": ["opaque"]},
-          {"t": "mcq", "p": "Which is the safe rule about looking at the Sun?", "opts": ["Always look at the sun through glass", "Never look at the sun, directly or through any object", "Look at the sun only in the morning", "Look at the sun through coloured plastic"], "a": 1}
-        ]]
+        [
+          "A. What is it made of?",
+          [
+            {
+              "t": "match",
+              "p": "Match each object to the material it is usually made of.",
+              "pairs": [
+                [
+                  "Door hinge",
+                  "Metal"
+                ],
+                [
+                  "Windowpane",
+                  "Glass"
+                ],
+                [
+                  "Electric switch",
+                  "Plastic"
+                ],
+                [
+                  "Matka",
+                  "Clay"
+                ],
+                [
+                  "Eraser",
+                  "Rubber"
+                ],
+                [
+                  "Chair",
+                  "Wood"
+                ]
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each material to where it comes from.",
+              "pairs": [
+                [
+                  "Wood",
+                  "Trees"
+                ],
+                [
+                  "Metal",
+                  "Ores dug from the earth"
+                ],
+                [
+                  "Glass",
+                  "Mostly sand"
+                ],
+                [
+                  "Cotton cloth",
+                  "Cotton plant"
+                ],
+                [
+                  "Plastic",
+                  "Petroleum from under the ground"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A mixture of metals, like steel, brass or bronze, is called an ____.",
+              "a": [
+                "alloy"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Metals and magnets",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these by what happened in your magnet test (or what you think would happen).",
+              "items": [
+                "Iron nail",
+                "Safety pin",
+                "Aluminium foil",
+                "Copper wire",
+                "Brass diya",
+                "Gold ring",
+                "Paper clip"
+              ],
+              "cats": [
+                "Magnet sticks",
+                "Magnet does not stick"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why is an electric switch plastic on the outside but metal inside?",
+              "opts": [
+                "Plastic is shinier",
+                "Metal carries electricity; plastic does not, so it keeps our fingers safe",
+                "Metal is cheaper",
+                "Plastic makes the light brighter"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Can you see through it?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these materials.",
+              "items": [
+                "Window glass",
+                "Clean water",
+                "Butter paper",
+                "Frosted bathroom glass",
+                "Thin dupatta",
+                "Wooden door",
+                "Steel plate",
+                "Cardboard"
+              ],
+              "cats": [
+                "Transparent",
+                "Translucent",
+                "Opaque"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Materials we cannot see through at all are called ____.",
+              "a": [
+                "opaque"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the safe rule about looking at the Sun?",
+              "opts": [
+                "Always look at the sun through glass",
+                "Never look at the sun, directly or through any object",
+                "Look at the sun only in the morning",
+                "Look at the sun through coloured plastic"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -409,19 +1073,96 @@
       "title": "Choose the right material",
       "day": 7,
       "sections": [
-        ["A. Properties", [
-          {"t": "table", "p": "Fill in what you found for each material.", "cols": ["Material", "Rigid or flexible", "Waterproof?", "Sound when tapped", "Magnet sticks?"], "rows": 5, "prefill": ["Steel", "Wood", "Plastic", "Cotton cloth", "Glass"]},
-          {"t": "mcq", "p": "A steel spoon and a wooden spoon have been on the same table all day. The steel one feels colder. Why?", "opts": ["The steel spoon is really colder", "Metal takes heat away from our hand faster than wood, so it feels colder", "Wood is warm inside", "The steel spoon was in the fridge"], "a": 1}
-        ]],
-        ["B. Odd pairs and good pairs", [
-          {"t": "write", "p": "A cooking kadhai is made of iron. Write two reasons why plastic would be a bad choice.", "lines": 2},
-          {"t": "write", "p": "Why are raincoats made of plastic or rubber-coated cloth and not cotton? Use your raincoat test.", "lines": 2},
-          {"t": "mcq", "p": "A bathroom window should let light in, but people outside should not see in. Which glass is best?", "opts": ["Transparent glass", "Translucent (frosted) glass", "Opaque wood", "No window"], "a": 1}
-        ]],
-        ["C. Solid, liquid or gas?", [
-          {"t": "sort", "p": "Sort these.", "items": ["Ice", "Steam", "Honey", "Coconut oil on a hot day", "Smoke from an agarbatti", "A brick", "Milk", "Air in a balloon"], "cats": ["Solid", "Liquid", "Gas"]},
-          {"t": "write", "p": "Sand can be poured like water. Is it a liquid? Explain your answer.", "lines": 3}
-        ]]
+        [
+          "A. Properties",
+          [
+            {
+              "t": "table",
+              "p": "Fill in what you found for each material.",
+              "cols": [
+                "Material",
+                "Rigid or flexible",
+                "Waterproof?",
+                "Sound when tapped",
+                "Magnet sticks?"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Steel",
+                "Wood",
+                "Plastic",
+                "Cotton cloth",
+                "Glass"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A steel spoon and a wooden spoon have been on the same table all day. The steel one feels colder. Why?",
+              "opts": [
+                "The steel spoon is really colder",
+                "Metal takes heat away from our hand faster than wood, so it feels colder",
+                "Wood is warm inside",
+                "The steel spoon was in the fridge"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Odd pairs and good pairs",
+          [
+            {
+              "t": "write",
+              "p": "A cooking kadhai is made of iron. Write two reasons why plastic would be a bad choice.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Why are raincoats made of plastic or rubber-coated cloth and not cotton? Use your raincoat test.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A bathroom window should let light in, but people outside should not see in. Which glass is best?",
+              "opts": [
+                "Transparent glass",
+                "Translucent (frosted) glass",
+                "Opaque wood",
+                "No window"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Solid, liquid or gas?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "Ice",
+                "Steam",
+                "Honey",
+                "Coconut oil on a hot day",
+                "Smoke from an agarbatti",
+                "A brick",
+                "Milk",
+                "Air in a balloon"
+              ],
+              "cats": [
+                "Solid",
+                "Liquid",
+                "Gas"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Sand can be poured like water. Is it a liquid? Explain your answer.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -430,20 +1171,67 @@
       "title": "Material puzzles and surprising science",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Coconut oil is solid on a cold winter morning and liquid in summer. Is it a solid or a liquid? What does this tell you about solids and liquids?", "lines": 3},
-          {"t": "write", "p": "Your tissue stayed dry inside the upside-down glass pushed into water. Explain why, and say what would happen if you made a small hole in the bottom of the glass.", "lines": 3},
-          {"t": "mcq", "p": "A blue flower is looked at through red cellophane. It will probably look:", "opts": ["Bright blue", "Bright yellow", "Dark, almost black", "White"], "a": 2}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all glass in the world disappeared tonight? Name four things in your home that would change, and what you would use instead.", "lines": 3},
-          {"t": "write", "p": "What if plastic had never been invented? Redesign a water bottle, a raincoat and a toothbrush using other materials.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Lord Rayleigh thought the sea is blue mainly because it reflects the blue sky. C.V. Raman showed that water itself makes light blue. Write one observation that supports Raman.", "lines": 3},
-          {"t": "write", "p": "For many years people said glass is a liquid that flows very slowly, because old windows are thicker at the bottom. What other explanation is there? How would you test it?", "lines": 3},
-          {"t": "write", "p": "A wooden chair is made by people from a tree. Is it natural or artificial? Some people say everything is really natural, because all materials come from the earth. Do you agree? Give your reason.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Coconut oil is solid on a cold winter morning and liquid in summer. Is it a solid or a liquid? What does this tell you about solids and liquids?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Your tissue stayed dry inside the upside-down glass pushed into water. Explain why, and say what would happen if you made a small hole in the bottom of the glass.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A blue flower is looked at through red cellophane. It will probably look:",
+              "opts": [
+                "Bright blue",
+                "Bright yellow",
+                "Dark, almost black",
+                "White"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all glass in the world disappeared tonight? Name four things in your home that would change, and what you would use instead.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if plastic had never been invented? Redesign a water bottle, a raincoat and a toothbrush using other materials.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Lord Rayleigh thought the sea is blue mainly because it reflects the blue sky. C.V. Raman showed that water itself makes light blue. Write one observation that supports Raman.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "For many years people said glass is a liquid that flows very slowly, because old windows are thicker at the bottom. What other explanation is there? How would you test it?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A wooden chair is made by people from a tree. Is it natural or artificial? Some people say everything is really natural, because all materials come from the earth. Do you agree? Give your reason.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -453,7 +1241,20 @@
       "title": "Seeing through things (Book Activity 3, page 126)",
       "day": 3,
       "question": "Which materials let light pass through clearly, partly or not at all?",
-      "need": ["a torch, table lamp or a candle (with an adult)", "a clear glass", "a clear plastic bottle", "a steel plate", "notebook paper", "butter paper or tracing paper", "a thin cotton dupatta", "a thick towel", "a polythene bag", "a wooden ruler", "cardboard", "a drop of cooking oil"],
+      "need": [
+        "a torch, table lamp or a candle (with an adult)",
+        "a clear glass",
+        "a clear plastic bottle",
+        "a steel plate",
+        "notebook paper",
+        "butter paper or tracing paper",
+        "a thin cotton dupatta",
+        "a thick towel",
+        "a polythene bag",
+        "a wooden ruler",
+        "cardboard",
+        "a drop of cooking oil"
+      ],
       "steps": [
         "Switch on the torch or lamp in a slightly dark room. Never use the sun.",
         "Hold each object a hand's length in front of your eye, between you and the light.",
@@ -473,7 +1274,11 @@
       "title": "Coloured viewers (Book Activity 4, page 127)",
       "day": 4,
       "question": "How do coloured see-through materials change the colours we see?",
-      "need": ["2–3 coloured cellophane sheets, plastic folders or coloured bottles (red, blue, yellow)", "white paper", "red, blue, yellow and green crayons"],
+      "need": [
+        "2–3 coloured cellophane sheets, plastic folders or coloured bottles (red, blue, yellow)",
+        "white paper",
+        "red, blue, yellow and green crayons"
+      ],
       "steps": [
         "Look at a plain white sheet of paper through each coloured sheet. Write the colour you see.",
         "Draw four big blobs on white paper in red, blue, yellow and green.",
@@ -492,7 +1297,13 @@
       "title": "Raincoat test: which material keeps water out?",
       "day": 6,
       "question": "Which materials are waterproof, and which would make a good umbrella or raincoat?",
-      "need": ["10 cm squares of newspaper, cotton cloth, polythene, aluminium foil, woollen cloth and raincoat or umbrella cloth", "6 dry tissues", "a plate", "a spoon and a cup of water", "a clock"],
+      "need": [
+        "10 cm squares of newspaper, cotton cloth, polythene, aluminium foil, woollen cloth and raincoat or umbrella cloth",
+        "6 dry tissues",
+        "a plate",
+        "a spoon and a cup of water",
+        "a clock"
+      ],
       "steps": [
         "Put a dry tissue on the plate and lay the first square over it.",
         "Drip 10 spoonfuls of water slowly onto the middle of the square.",
@@ -512,7 +1323,19 @@
       "title": "Are all metals magnetic?",
       "day": 2,
       "question": "Does a magnet stick to every metal, and can it help us tell metals apart?",
-      "need": ["a fridge magnet or any magnet", "an iron nail", "a safety pin", "a paper clip", "a steel spoon and a steel plate", "aluminium foil", "copper wire or a copper lota", "a brass diya", "a few coins", "keys", "a pencil, an eraser and a plastic lid"],
+      "need": [
+        "a fridge magnet or any magnet",
+        "an iron nail",
+        "a safety pin",
+        "a paper clip",
+        "a steel spoon and a steel plate",
+        "aluminium foil",
+        "copper wire or a copper lota",
+        "a brass diya",
+        "a few coins",
+        "keys",
+        "a pencil, an eraser and a plastic lid"
+      ],
       "steps": [
         "Put all the objects on a table.",
         "Your child sorts them into two piles: 'magnet will stick' and 'magnet won't stick'.",
@@ -532,7 +1355,11 @@
       "title": "Does air take up space?",
       "day": 7,
       "question": "Air is invisible. Can we show that it is real and takes up space?",
-      "need": ["a clear glass tumbler", "a dry tissue", "a bucket or deep vessel full of water"],
+      "need": [
+        "a clear glass tumbler",
+        "a dry tissue",
+        "a bucket or deep vessel full of water"
+      ],
       "steps": [
         "Stuff a dry tissue firmly into the bottom of the glass so it stays when the glass is turned upside down.",
         "Turn the glass upside down and push it straight down into the water until it is fully under.",
@@ -554,7 +1381,10 @@
       "title": "Understand my room (Book Activity 1, page 124)",
       "day": 1,
       "mins": 13,
-      "need": ["notebook", "pencil and colours"],
+      "need": [
+        "notebook",
+        "pencil and colours"
+      ],
       "steps": [
         "Draw the room where you study, as Khushi drew her classroom.",
         "Draw at least 12 things in it and label each.",
@@ -570,7 +1400,15 @@
       "title": "Kitchen orchestra (Book Activity 5, page 130)",
       "day": 6,
       "mins": 10,
-      "need": ["a metal spoon", "a steel plate or katori", "a wooden board", "a plastic box", "a folded cloth", "a glass tumbler", "a clay pot"],
+      "need": [
+        "a metal spoon",
+        "a steel plate or katori",
+        "a wooden board",
+        "a plastic box",
+        "a folded cloth",
+        "a glass tumbler",
+        "a clay pot"
+      ],
       "steps": [
         "Line up the objects in a row.",
         "Tap each gently with the metal spoon and listen.",
@@ -586,7 +1424,12 @@
       "title": "Material Museum",
       "day": 5,
       "mins": 10,
-      "need": ["a shoebox or tray divided into 8 sections", "small samples of wood, metal, safe glass (a marble), plastic, cloth, clay, rubber and paper", "card and pen for labels", "glue or tape"],
+      "need": [
+        "a shoebox or tray divided into 8 sections",
+        "small samples of wood, metal, safe glass (a marble), plastic, cloth, clay, rubber and paper",
+        "card and pen for labels",
+        "glue or tape"
+      ],
       "steps": [
         "Collect one small sample of each material from around the home.",
         "Place each in its own section of the box.",
@@ -632,13 +1475,37 @@
     }
   ],
   "check": [
-    {"q": "Name four materials things around us are made of, and say where each comes from.", "a": "For example: wood from trees, metal from ores dug from the earth, glass mostly from sand, cotton cloth from the cotton plant, clay from soil, rubber from rubber-tree sap (or petroleum), plastic from petroleum."},
-    {"q": "Does a magnet stick to all metals? Give examples.", "a": "No. It sticks to iron and many kinds of steel (nails, safety pins, paper clips), but not to aluminium, copper, brass, gold or silver."},
-    {"q": "What do transparent, translucent and opaque mean? Give an example of each.", "a": "Transparent: you can see through clearly (window glass, spectacle glass, clean water). Translucent: some light comes through but not a clear picture (butter paper, paper lampshade, frosted glass). Opaque: you cannot see through at all (wood, a plate, cardboard)."},
-    {"q": "What happens to the colour of white paper when you look at it through blue plastic? Why?", "a": "It looks blue, because the blue plastic lets mostly blue light through and blocks the other colours."},
-    {"q": "Why are tables made of wood or metal and clothes made of cloth?", "a": "Wood and metal are hard and rigid, so a table keeps its shape and holds things; cloth is soft and flexible, so clothes bend and move with our body."},
-    {"q": "Why can't an umbrella be made of paper? Which materials kept the water out in our test?", "a": "Paper soaks up water, becomes soggy and tears. Polythene, foil and raincoat or umbrella cloth kept the tissue dry; they are waterproof."},
-    {"q": "What is the difference between a solid, a liquid and a gas? Put ice, honey and steam in the right group.", "a": "A solid keeps its shape; a liquid flows and takes the shape of its container but stays in it; a gas flows and spreads out to fill any space. Ice is a solid, honey is a liquid, steam is a gas."},
-    {"q": "What is the difference between natural and artificial things? Give two examples of each.", "a": "Natural things are found in nature, living (tree, bird) or non-living (rock, water, air). Artificial things are made by people (clothes, shoes, table, plastic bottle)."}
+    {
+      "q": "Name four materials things around us are made of, and say where each comes from.",
+      "a": "For example: wood from trees, metal from ores dug from the earth, glass mostly from sand, cotton cloth from the cotton plant, clay from soil, rubber from rubber-tree sap (or petroleum), plastic from petroleum."
+    },
+    {
+      "q": "Does a magnet stick to all metals? Give examples.",
+      "a": "No. It sticks to iron and many kinds of steel (nails, safety pins, paper clips), but not to aluminium, copper, brass, gold or silver."
+    },
+    {
+      "q": "What do transparent, translucent and opaque mean? Give an example of each.",
+      "a": "Transparent: you can see through clearly (window glass, spectacle glass, clean water). Translucent: some light comes through but not a clear picture (butter paper, paper lampshade, frosted glass). Opaque: you cannot see through at all (wood, a plate, cardboard)."
+    },
+    {
+      "q": "What happens to the colour of white paper when you look at it through blue plastic? Why?",
+      "a": "It looks blue, because the blue plastic lets mostly blue light through and blocks the other colours."
+    },
+    {
+      "q": "Why are tables made of wood or metal and clothes made of cloth?",
+      "a": "Wood and metal are hard and rigid, so a table keeps its shape and holds things; cloth is soft and flexible, so clothes bend and move with our body."
+    },
+    {
+      "q": "Why can't an umbrella be made of paper? Which materials kept the water out in our test?",
+      "a": "Paper soaks up water, becomes soggy and tears. Polythene, foil and raincoat or umbrella cloth kept the tissue dry; they are waterproof."
+    },
+    {
+      "q": "What is the difference between a solid, a liquid and a gas? Put ice, honey and steam in the right group.",
+      "a": "A solid keeps its shape; a liquid flows and takes the shape of its container but stays in it; a gas flows and spreads out to fill any space. Ice is a solid, honey is a liquid, steam is a gas."
+    },
+    {
+      "q": "What is the difference between natural and artificial things? Give two examples of each.",
+      "a": "Natural things are found in nature, living (tree, bird) or non-living (rock, water, air). Artificial things are made by people (clothes, shoes, table, plastic bottle)."
+    }
   ]
 }

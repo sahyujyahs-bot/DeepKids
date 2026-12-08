@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Addition and Subtraction of Numbers",
   "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 2 (pages 31 to 52)",
-  "summary": "Your child adds and subtracts one-, two- and three-digit numbers, with and without carrying and borrowing, using sticks, bundles of ten and bowls of beans to see why each step works. They solve rupee stories, check subtraction by adding back, learn to estimate, and find out that adding in any order gives the same answer while taking away does not. They meet chicks that seem to add and a famous mental calculator.",
+  "summary": "The book teaches adding and subtracting one-, two- and three-digit numbers, with and without carrying and borrowing. It uses rupee stories, columns, checking by adding back, estimating, and exercises after each section.",
   "goals": [
     "By the end your child can add two- and three-digit numbers with and without carrying.",
     "By the end your child can subtract two- and three-digit numbers with and without borrowing, including numbers with a zero in them.",
@@ -87,6 +87,51 @@
         "6 kitchen things with price tags ₹1 to ₹9",
         "beans or coins",
         "paper and pencil"
+      ],
+      "pages": "Pages 31–32",
+      "book": "The book opens with why we add and take away, and adds small numbers, including adding zero.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child adds small amounts in a pretend shop and sees that adding means putting together."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you do in your head to get the answer?\"",
+          "why": "Your child learns to say how they added, which shows you their method.",
+          "good": "\"I counted on from the bigger one\", or \"I put them together and counted.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did you see someone adding or taking away today?\"",
+          "why": "Your child links adding and taking away to everyday life.",
+          "good": "The vendor giving change, the bus conductor, someone counting eggs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Adding zero",
+          "mins": 10,
+          "need": "Beans, an empty bowl",
+          "why": "Your child sees that adding nothing changes nothing, and that the order does not matter here.",
+          "steps": [
+            "Show 5 beans and 3 more: 8 in all. Write it as a column sum.",
+            "Say: \"I have 7 beans and you give me none.\" Ask: \"What is 7 + 0? And 0 + 7?\"",
+            "Ask: \"Does the order matter here?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write 6 + 3 = 9. Is 9 = 6 + 3 also true? Tell me a story for 6 + 3.\"",
+          "why": "Your child learns that the equals sign means the same amount on both sides, and links a sum to a story.",
+          "good": "\"Yes, it is the same amount.\" A story such as 6 mangoes and 3 more.",
+          "next": "Ask them to point to the first number, the plus sign, the equals sign and the answer."
+        }
       ]
     },
     {
@@ -124,6 +169,69 @@
         "Textbook pages 32 to 34",
         "20 sticks in bundles of ten and loose, beans",
         "paper and pencil"
+      ],
+      "pages": "Pages 32–34",
+      "book": "The book teaches adding two-digit numbers by tens and ones, without carrying.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mental warm-up with tens",
+          "mins": 6,
+          "need": "Nothing",
+          "why": "Your child sees that tens add the same way ones do.",
+          "steps": [
+            "Ask: 4 + 5? 10 + 10? 20 + 30? 50 + 40?",
+            "Ask: \"What did you notice about 20 + 30?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tens and ones columns",
+          "mins": 12,
+          "need": "Sticks, rubber bands, paper",
+          "why": "Your child learns to line up ones under ones and tens under tens, so bundles are added to bundles.",
+          "steps": [
+            "Show 35 and 22 with bundles of ten sticks and loose ones.",
+            "Write them one under the other, ones under ones. Add the ones first, then the tens.",
+            "Try 28 + 11 and 15 + 10."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we line up the ones under the ones?\"",
+          "why": "Your child explains that bundles must be added to bundles and loose ones to loose ones.",
+          "good": "\"So that bundles are added to bundles.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child tests whether adding and taking away work in any order, and finds out that adding does but taking away does not."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We can swap the order of adding. Why can we not swap 9 - 4 into 4 - 9?\"",
+          "why": "Adding two groups gives the same total in either order, and that is true for any whole numbers. Nobody decided it. Taking away depends on order, because you cannot take 9 beans from 4. Later your child will meet negative numbers, which people made to write 4 - 9.",
+          "open": true,
+          "next": "Let them try with beans. Do not give the answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say the answer in words",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child practises sums and word problems, and decides whether a story is about putting together.",
+          "steps": [
+            "Give 38 = 35 + 3 style sums and ask your child to say each answer in words before writing.",
+            "For a word story, ask: \"Is this a putting together story?\"",
+            "If stuck, use sticks."
+          ]
+        }
       ]
     },
     {
@@ -161,6 +269,59 @@
         "Textbook pages 34 and 35",
         "paper and pencil",
         "beans"
+      ],
+      "pages": "Pages 34–35",
+      "book": "The book teaches adding three-digit numbers without carrying.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hundreds, tens and ones sum",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child adds three-digit numbers by column, starting with the ones.",
+          "steps": [
+            "Draw three columns, H, T and O.",
+            "Write 512 and 237 in them and add column by column, starting with the ones.",
+            "Try 312 + 25, 427 + 361 and 430 + 362."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the sum of 6 tens and 2 tens go in the tens column?\"",
+          "why": "Your child understands that the digits in each column are worth the same size, so they add together.",
+          "good": "\"It is a ten.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Before you work it out, about how big do you think the answer is?\"",
+          "why": "Your child guesses the size of an answer first, and can then spot a big mistake.",
+          "good": "\"About 900.\"",
+          "next": "Use this for cows and buffaloes problems: 207 and 312."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child hears how young chicks seem to add and take away, and thinks about how scientists could know."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How might the chicks have done it? What would you need to see to be sure they were adding and not just looking?\"",
+          "why": "Scientists still argue about how animals do this. Your child practises thinking about what counts as proof.",
+          "open": true,
+          "next": "Do not give an answer. Let them make up their own test."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 300 + 200 + 50? Which order did you add in? Is there an easier order?\"",
+          "why": "Your child learns that three numbers can be added in any order and picks the order that feels easiest.",
+          "good": "Hundreds first, or the 50 last. For 8 + 7 + 3, 7 + 3 = 10 first."
+        }
       ]
     },
     {
@@ -198,6 +359,62 @@
         "Textbook pages 35 and 36",
         "30 sticks and rubber bands",
         "paper, pencil"
+      ],
+      "pages": "Pages 35–37",
+      "book": "The book teaches carrying when the ones make ten or more.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bundling the ones",
+          "mins": 8,
+          "need": "Sticks, rubber band",
+          "why": "Your child sees carrying as ten ones becoming one ten.",
+          "steps": [
+            "Put 7 loose sticks on the table and add 5 more.",
+            "Ask: \"How many in all? Can I make a bundle?\"",
+            "Bundle ten with a rubber band: one ten and 2 ones. Write 7 + 5 = 12 and circle the ten."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add with a carry, two digits",
+          "mins": 12,
+          "need": "Sticks, paper",
+          "why": "Your child sees where the carried ten goes and why.",
+          "steps": [
+            "Work 75 + 18 with sticks: 7 tens and 5 ones plus 1 ten and 8 ones.",
+            "Ones: 5 + 8 = 13, make a new ten and 3 ones. Tens: 7 + 1 + 1 = 9. Answer 93.",
+            "Do 65 + 29 and 17 + 75 the same way."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the carried 1 go?\"",
+          "why": "Your child understands that a carried ten belongs in the tens column.",
+          "good": "\"In the tens column, because it is a ten.\"",
+          "next": "Go back to the bundles."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add with a carry, three digits",
+          "mins": 10,
+          "need": "Beans, bowls, paper",
+          "why": "Your child sees that a carry can happen twice in one sum.",
+          "steps": [
+            "Make 796 + 156 with beans and bowls.",
+            "Ones: 6 + 6 = 12, carry 1 ten. Tens: 9 + 5 + 1 = 15, carry 1 hundred. Hundreds: 7 + 1 + 1 = 9. Answer 952.",
+            "Ask: \"Why can the carry happen twice in one sum?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -235,6 +452,51 @@
         "Textbook pages 37 and 38",
         "a ₹10 note or coins, a real shopping bill",
         "paper and pencil"
+      ],
+      "pages": "Pages 37–38",
+      "book": "The book teaches adding rupee amounts and solving addition stories.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You have ₹40. Your friend gives you ₹25. How much do you have?\"",
+          "why": "Your child adds rupees in a real situation and says how they did it.",
+          "next": "Say that the sign ₹ before a number means rupees. Show a note and coins."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Oil costs ₹18 and flour ₹75. How do you know whether to add? About how much should it be?\"",
+          "why": "Your child decides whether a story needs adding, and uses a rough estimate of about ₹100 to check the answer.",
+          "good": "\"She wants the total.\" \"₹75 is nearly 80 and ₹18 is nearly 20, so about ₹100.\"",
+          "next": "Ask: is ₹93 a good answer? Why?"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child adds a bill with five items and then checks the total a different way."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How can we check the total on a bill?\"",
+          "why": "Your child learns that checking is the job of every shopkeeper and every customer, and that there is more than one way to check.",
+          "good": "\"Add in a different order\", or \"add the tens first then the ones.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sum, answer, unit",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child writes the sum, the answer and the unit (₹) for word problems, and checks the answer by estimating.",
+          "steps": [
+            "Give your child two rupee word problems and three plain sums.",
+            "Ask: \"Write the sum, then the answer, then the unit.\"",
+            "Ask: \"About how much should the answer be?\""
+          ]
+        }
       ]
     },
     {
@@ -271,6 +533,59 @@
         "Textbook pages 38 and 39",
         "beans, sticks",
         "paper and pencil"
+      ],
+      "pages": "Pages 38–40",
+      "book": "The book teaches taking away one- and two-digit numbers and the minus sign.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sparrows on a branch",
+          "mins": 8,
+          "need": "6 beans",
+          "why": "Your child links taking away to a story and learns the minus sign.",
+          "steps": [
+            "Say: 6 sparrows sit on a branch, 4 fly away. Act it out with 6 beans.",
+            "Write 6 - 4 = 2. The minus sign means take away. What is left is called the difference.",
+            "Ask: \"What if all 6 flew away?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 9 - 0? What is 5 - 5? What is 3 - 3?\"",
+          "why": "Your child sees what happens when you take away nothing and when you take away everything.",
+          "good": "9, 0, 0.",
+          "next": "Say: subtract the bottom number from the top number, never the other way round."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two-digit take away",
+          "mins": 12,
+          "need": "Sticks, paper",
+          "why": "Your child sees taking away as removing bundles and ones separately, and checks the answer by adding.",
+          "steps": [
+            "Show ₹25 in the pocket and ₹13 spent on groundnuts: 2 tens and 5 ones, take 1 ten and 3 ones.",
+            "Do 27 - 6, 35 - 2, 46 - 4, 45 - 15, 38 - 15.",
+            "Check with adding: 12 + 13 = 25."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Lakshmi has ₹45 and Karthik has ₹30. How much more does Lakshmi have? Is that adding or taking away?\"",
+          "why": "Finding how much more can be seen as taking away, or as counting up from 30 to 45. Both are true, and your child learns that adding and taking away are partners.",
+          "open": true,
+          "next": "Ask: how many more should Karthik get to have the same?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can we take 9 away from 4?\"",
+          "why": "With the numbers your child knows, no. Later they will meet numbers below zero, like a debt. Your child sees that numbers grow when people need them.",
+          "next": "Do not teach negative numbers now. Just say you will meet them later."
+        }
       ]
     },
     {
@@ -308,6 +623,61 @@
         "Textbook pages 40 and 41",
         "sticks and rubber bands, beans and bowls",
         "paper and pencil"
+      ],
+      "pages": "Pages 40–41",
+      "book": "The book teaches borrowing, by breaking one ten into ten ones.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Not enough ones",
+          "mins": 8,
+          "need": "Sticks, rubber bands",
+          "why": "Your child sees borrowing as opening a bundle of ten into ten ones.",
+          "steps": [
+            "Put 2 bundles and 5 loose sticks on the table. Ask: \"Can I take away 7?\"",
+            "Open one bundle: now 1 ten and 15 ones. Take away 7 ones: 8 ones left.",
+            "Ask: \"How many in all now?\" (18.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Subtract with borrowing, two digits",
+          "mins": 12,
+          "need": "Sticks, paper",
+          "why": "Your child learns when to break a ten and why the tens digit goes down by one.",
+          "steps": [
+            "Work 25 - 7, then 36 - 17, 54 - 18, 94 - 29 and 73 - 38 with sticks.",
+            "For each, ask: \"Do I have enough ones?\" If not, break one ten.",
+            "Check each by adding back: 18 + 7 = 25."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the tens digit go down by 1 when we borrow?\"",
+          "why": "Your child explains that one bundle was opened to make ten more ones.",
+          "good": "\"We opened one bundle.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three digits with borrowing",
+          "mins": 10,
+          "need": "Beans, bowls, paper",
+          "why": "Your child borrows from tens and hundreds and checks the answer by adding back.",
+          "steps": [
+            "Work 535 - 247: break a ten for the ones, then a hundred for the tens. Answer 288.",
+            "Check: 288 + 247 = 535.",
+            "Try 930 - 285."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -345,6 +715,51 @@
         "Textbook pages 41 and 42",
         "beans and bowls",
         "paper and pencil"
+      ],
+      "pages": "Pages 41–42",
+      "book": "The book teaches subtracting when the top number has a zero.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 100 - 1? 100 - 10? 1000 - 1? How many tens are in 100?\"",
+          "why": "Your child sees that a zero means we borrow from the next place, and that 100 is 10 tens.",
+          "good": "99, 90, 999, 10 tens."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Zero in the middle",
+          "mins": 12,
+          "need": "Beans, bowls, paper",
+          "why": "Your child learns to open a hundred into ten tens, then a ten into ten ones.",
+          "steps": [
+            "Make 605 with 6 hundreds and 5 ones. Ask: \"Can we take 8 from 5? Is there a ten to borrow?\"",
+            "Open one hundred into ten tens, then one ten into ten ones: 5 hundreds, 9 tens, 15 ones.",
+            "Take away 128: answer 477. Check by adding."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Zeros at ones and tens",
+          "mins": 10,
+          "need": "Beans, bowls",
+          "why": "Your child uses the same borrowing idea when both the ones and the tens are zero.",
+          "steps": [
+            "Show 500 as 5 bowls. Open one hundred into ten tens, then a ten into ten ones. 500 - 242 = 258.",
+            "Try 800 - 345, 700 - 229, 700 - 357, 900 - 275, 600 - 345.",
+            "Ask: \"What if we added 258 and 242?\" (500.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you do in your head to add 99 + 99? What trick works for you? Does it work for 199 + 199?\"",
+          "why": "Shakuntala Devi (1929 to 2013) from Bengaluru became famous as a human computer. On 18 June 1980 at Imperial College London she multiplied two 13-digit numbers in about 28 seconds, a record Guinness World Records listed. Your child finds their own mental tricks and tests them.",
+          "good": "\"100 + 100 minus 2\" gives 198.",
+          "open": true
+        }
       ]
     },
     {
@@ -383,6 +798,50 @@
         "sticks, beans, bowls",
         "a soft toy",
         "paper and pencil"
+      ],
+      "pages": "Pages 43–52",
+      "book": "The book reviews the whole lesson, with estimating and assessment questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate first",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child guesses an answer to the nearest ten before working it out, to catch big mistakes.",
+          "steps": [
+            "Write 48 + 31: 48 is near 50 and 31 is near 30, so about 80. The exact answer is 79.",
+            "Do 62 + 19, 99 - 41, 304 - 98.",
+            "Ask: \"Why is an estimate useful?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me how to add 478 + 256 with sticks or beans.\"",
+          "why": "Your child shows carrying twice to check they understand it.",
+          "next": "If an answer is wrong, say: \"Show me with the sticks.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy how to take 258 from 500.\"",
+          "why": "Explaining to someone else shows what your child truly understands about borrowing across zeros.",
+          "good": "Open a hundred into tens, then a ten into ones."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We carry and borrow because we write numbers in tens. If we counted in some other way, would adding change?\"",
+          "why": "The idea of putting together and taking away stays the same. The way we write it follows our choice of ten.",
+          "open": true,
+          "next": "Do not give an answer. Listen first, then say the idea is the same."
+        }
       ]
     }
   ],

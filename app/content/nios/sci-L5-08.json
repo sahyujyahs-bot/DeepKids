@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Soil and Crops",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 8 (lesson pages 123–136)",
-  "summary": "Soil is priceless: its fertile top layer, rich in humus, is the farmer's wealth. Your child tests soil themselves, learns the four soil types in the book (clay, sandy, alluvial and acidic) and which crops suit each, and follows a crop from start to finish: preparing the field at the right moisture, sowing on time, treating seeds, weeding and hoeing, irrigating, feeding the soil with compost and fertiliser after a soil test, protecting the crop, and harvesting and sorting. They learn the three crop seasons (rabi, kharif and zaid), sow their own seed bed as the book asks, start a compost, and weigh debates about the Green Revolution and organic farming, alongside the farmers' proverbs of Ghagh.",
+  "summary": "The book explains why soil matters, the four soil types, and the steps a farmer takes to grow a crop: sowing on time, preparing the field, treating seeds, weeding, watering, adding manure and compost, protecting crops and harvesting. It then teaches the rabi, kharif and zaid seasons. It uses a soil jar, a water-holding test, a moisture test, a seed bed, a compost pot and a crop calendar.",
   "goals": [
     "By the end your child can explain why topsoil and humus matter, and separate a soil sample into its parts with a jar test.",
     "By the end your child can describe clay, sandy, alluvial and acidic soil, test which holds water best, and match crops to soils.",
@@ -16,18 +16,54 @@
     "By the end your child can run a germination test, record how many seeds sprout, and suggest reasons for differences."
   ],
   "words": [
-    ["topsoil", "the upper, darkest layer of soil, richest in humus and plant food; the book calls it the farmer's wealth"],
-    ["humus", "dark, rotted plant and animal matter in soil that makes it soft, fertile and able to hold water"],
-    ["clay soil", "heavy soil of very fine particles that holds water a long time but lets little air in"],
-    ["sandy soil", "light soil with large particles and big gaps that drains quickly and dries out fast"],
-    ["alluvial soil", "soil laid down by rivers, between sandy and clay, good for most crops; also, a mixed soil like this is called loam"],
-    ["acidic soil", "soil made sour when heavy rain washes calcium and magnesium deep down; lime is added to correct it"],
-    ["tilling / ploughing", "breaking and turning the soil to loosen it, let air in and remove weeds"],
-    ["germination", "a seed waking up and sprouting its first root and shoot"],
-    ["weeding and hoeing", "removing unwanted plants and loosening the soil around crops"],
-    ["irrigation", "giving water to crops by canals, wells, pipes or drips instead of waiting for rain"],
-    ["compost / fertiliser", "compost is manure made from rotted plant waste and dung; fertiliser here means factory-made plant food such as urea"],
-    ["rabi / kharif / zaid", "winter crops / monsoon crops / short summer crops grown between rabi and kharif"]
+    [
+      "topsoil",
+      "the upper, darkest layer of soil, richest in humus and plant food; the book calls it the farmer's wealth"
+    ],
+    [
+      "humus",
+      "dark, rotted plant and animal matter in soil that makes it soft, fertile and able to hold water"
+    ],
+    [
+      "clay soil",
+      "heavy soil of very fine particles that holds water a long time but lets little air in"
+    ],
+    [
+      "sandy soil",
+      "light soil with large particles and big gaps that drains quickly and dries out fast"
+    ],
+    [
+      "alluvial soil",
+      "soil laid down by rivers, between sandy and clay, good for most crops; also, a mixed soil like this is called loam"
+    ],
+    [
+      "acidic soil",
+      "soil made sour when heavy rain washes calcium and magnesium deep down; lime is added to correct it"
+    ],
+    [
+      "tilling / ploughing",
+      "breaking and turning the soil to loosen it, let air in and remove weeds"
+    ],
+    [
+      "germination",
+      "a seed waking up and sprouting its first root and shoot"
+    ],
+    [
+      "weeding and hoeing",
+      "removing unwanted plants and loosening the soil around crops"
+    ],
+    [
+      "irrigation",
+      "giving water to crops by canals, wells, pipes or drips instead of waiting for rain"
+    ],
+    [
+      "compost / fertiliser",
+      "compost is manure made from rotted plant waste and dung; fertiliser here means factory-made plant food such as urea"
+    ],
+    [
+      "rabi / kharif / zaid",
+      "winter crops / monsoon crops / short summer crops grown between rabi and kharif"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,82 @@
           "do": "Do 'Let's see, what you have learnt 8.1' aloud. I: the top layer of soil. II: clay soil holds water the most. III: sandy soil gives the best groundnut. IV: by mixing in lime (the book also says gypsum). Ask your child to point to which of this morning's three handfuls matches each soil."
         }
       ],
-      "need": ["Lesson pages 123–125", "small handfuls of garden soil, sand and clay", "a tall clear jar or bottle with lid", "water and a pinch of salt", "a ruler"],
-      "prep": [{"task": "Collect garden soil, sand and some clay (pond edge, riverbank or potter's shop)", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 123–125",
+        "small handfuls of garden soil, sand and clay",
+        "a tall clear jar or bottle with lid",
+        "water and a pinch of salt",
+        "a ruler"
+      ],
+      "prep": [
+        {
+          "task": "Collect garden soil, sand and some clay (pond edge, riverbank or potter's shop)",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 123–125",
+      "book": "The book says soil is priceless, describes the top layer as the farmer's wealth, and describes clay, sandy, alluvial and acidic soils.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three soils in your hand",
+          "mins": 8,
+          "need": "Garden soil, sand, and sticky clay soil from a pond edge or a potter's shop",
+          "why": "Your child learns to tell soils apart by touch.",
+          "steps": [
+            "Your child rubs a pinch of each, slightly wet, between finger and thumb.",
+            "Ask: \"Which feels gritty? Which feels smooth and sticky? Which can you roll into a long sausage?\" Sand is gritty and falls apart. Clay is smooth, sticky and rolls into a sausage. Garden soil is in between.",
+            "Ask: \"What would we have to eat if there were no soil?\" Almost nothing."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book call the top layer of soil the farmer's wealth?\"",
+          "why": "Your child learns that the top layer has the most humus and plant food, so without it crops grow poorly.",
+          "good": "\"It has the most food for plants.\"",
+          "next": "Say that nature may take hundreds of years to make a few centimetres of topsoil, but heavy rain can wash it away in a few monsoons if the land is bare."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child separates soil into sand, silt, clay and floating plant bits, and sees what soil is made of."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the soils on our table would be best for rice, and which for groundnut?\"",
+          "why": "Your child links a soil type to a crop: clay holds water long and suits rice, cotton and sugarcane, while sandy soil drains fast and suits groundnut and potato.",
+          "good": "\"Clay for rice, sandy for groundnut.\"",
+          "next": "Mention that Indian scientists also name alluvial, black (regur), red, laterite, desert and mountain soils."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Soil takes hundreds of years to form and one storm to lose. Who should look after the soil: the farmer, everyone who eats, or someone else?\"",
+          "why": "Your child thinks about who eats the rice from a field and who will farm it in a hundred years.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your body is built from food grown in soil, and one day it will go back to soil. Is there a clear line between you and the soil?\"",
+          "why": "Your child follows the rice in their lunch back to the soil and sees that the ground under every crop is old rock and old life mixed together.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a handful of soil holds billions of living beings, where does the soil stop and the life begin?\"",
+          "why": "Most soil bacteria and fungi have never been grown or named in a laboratory, so scientists still find new ones every year.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -111,8 +221,84 @@
           "ref": "e3"
         }
       ],
-      "need": ["Lesson pages 126–127 and 135", "the Day 1 jar and a ruler", "3 plastic bottles cut into funnels, cotton wool, 3 cups", "sand, garden soil, clay", "a measuring cup and water", "a timer", "a garden bed or large tray of soil and some compost", "10 seeds each of wheat, peas, maize, sunflower, watermelon (and rice paddy if available)", "6 labels"],
-      "prep": [{"task": "Buy seeds (a seed shop or kirana: wheat grains, dried peas, maize kernels, sunflower and watermelon seeds)", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 126–127 and 135",
+        "the Day 1 jar and a ruler",
+        "3 plastic bottles cut into funnels, cotton wool, 3 cups",
+        "sand, garden soil, clay",
+        "a measuring cup and water",
+        "a timer",
+        "a garden bed or large tray of soil and some compost",
+        "10 seeds each of wheat, peas, maize, sunflower, watermelon (and rice paddy if available)",
+        "6 labels"
+      ],
+      "prep": [
+        {
+          "task": "Buy seeds (a seed shop or kirana: wheat grains, dried peas, maize kernels, sunflower and watermelon seeds)",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 126–127 and 135",
+      "book": "The book explains sowing on time and preparing the field, with the right moisture, called oat, for ploughing.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What layers can you see in the jar? How tall is each one?\"",
+          "why": "Your child measures the sand, silt, clay and floating humus and works out about what fraction of the soil each is.",
+          "good": "\"Sand at the bottom, then silt, then clay, with humus floating on top.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds which soil holds water best and links it to the crops grown on it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns how a farmer can tell by touch when soil is ready to plough."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must a farmer plough, hoe and level the field before sowing?\"",
+          "why": "Your child learns that this makes the soil crumbly, lets air in, helps water soak in, and kills weeds and insects.",
+          "good": "\"So the soil is loose and the seeds can grow.\"",
+          "next": "Say the saying of the farmer-poet Ghagh: \"Kacha khet na jote koi, nahi beej na ankur hoi\", which means do not plough a raw field."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sows six crops side by side in the same bed and sees which ones come up in this season."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A farmer's squeeze test and a laboratory's moisture meter both say whether a field is ready. Is one of them more scientific than the other?\"",
+          "why": "Your child thinks about what makes something science: the instrument, the testing, or something else.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Earthworms come up after rain. Why do you think they do?\"",
+          "why": "Some say they would drown in wet soil, but they can live for days in water that has air. Other scientists think wet ground is easy and safe to travel on. None of the ideas is proved for every kind of worm.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a weed a kind of plant, or a plant in the wrong place?\"",
+          "why": "Bathua grows unsown in a wheat field and is eaten as a green. Your child sees that 'weed' describes what a farmer wants, not what a plant is.",
+          "next": "Do not give an answer. Ask for an example from a pot, a roadside or a field.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -160,8 +346,83 @@
           "ref": "v1"
         }
       ],
-      "need": ["Lesson pages 127–129", "the seed bed", "a spade or trowel", "a bucket or old pot with holes punched in the bottom", "kitchen peels, dry leaves, a handful of garden soil", "water"],
-      "prep": [{"task": "Save vegetable and fruit peels for a day (no oil, dairy or meat) and collect dry leaves", "when": "night before"}]
+      "need": [
+        "Lesson pages 127–129",
+        "the seed bed",
+        "a spade or trowel",
+        "a bucket or old pot with holes punched in the bottom",
+        "kitchen peels, dry leaves, a handful of garden soil",
+        "water"
+      ],
+      "prep": [
+        {
+          "task": "Save vegetable and fruit peels for a day (no oil, dairy or meat) and collect dry leaves",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 127–128",
+      "book": "The book explains seed treatment, weeding and hoeing, irrigation, and organic manures such as compost and vermicompost.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do weeds often win against crops?\"",
+          "why": "Your child learns that weeds are wild plants suited to the place, so they grow fast and steal water, manure and light.",
+          "good": "\"They are wild plants that grow fast.\"",
+          "next": "Tell them hoeing loosens soil so air reaches roots and moisture stays longer. Treated seeds and pesticides are poisonous: children must never touch them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which needs more water, rice or bajra? What can happen if you give a crop too much water?\"",
+          "why": "Your child learns that every crop needs a different amount of water and too much is harmful.",
+          "good": "\"Rice. The roots can rot.\"",
+          "next": "Tell them water dripped through pipes right at the roots, called drip irrigation, saves a lot of water."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a compost pot and learns how kitchen waste becomes food for soil."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spadeful of worms",
+          "mins": 7,
+          "need": "A spade and moist garden soil",
+          "why": "Your child counts the worms in a spadeful of soil and meets the animals that make topsoil.",
+          "steps": [
+            "Dig a spadeful of moist garden soil and look for earthworms.",
+            "Count them and put them back gently.",
+            "Say that Charles Darwin studied earthworms for about 40 years and found that they mix, air and make soil."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Darwin studied worms patiently for about 40 years. What could he find out by watching for years that he could not learn in a week?\"",
+          "why": "Your child learns that some truths show up only through patient, long watching, and that earthworms swallow soil and dead leaves and leave rich castings.",
+          "next": "Ask how many worms were in your spadeful.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is a proverb different from a tested result? Can both be right?\"",
+          "why": "Albert Howard, later with Gabrielle Howard, worked in India from 1905, learned from Indian farmers' traditions of returning dung and waste to the soil, then tested them and developed the Indore method of making compost. Your child sees that old wisdom and testing can agree.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"An earthworm eats soil and what comes out is richer soil. Can an animal eat the place they live in and build it at the same time?\"",
+          "why": "Your child thinks about how living beings shape the ground they live on. In some northern forests of North America, though, worms brought from Europe and Asia eat the fallen leaves that other beings depend on, so even good helpers can cause harm in the wrong place.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -202,8 +463,76 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 128–130", "a fertiliser bag or its photo (optional)", "neem leaves (optional)", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Lesson pages 128–130",
+        "a fertiliser bag or its photo (optional)",
+        "neem leaves (optional)",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 128–130",
+      "book": "The book explains testing soil before adding fertiliser, protecting crops from pests, and harvesting, sorting and storing grain.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why not just add lots of every fertiliser to be safe?\"",
+          "why": "Your child learns that too much fertiliser wastes money, can burn crops, and washes into wells and rivers and pollutes them, so soil should be tested first.",
+          "good": "\"It wastes money and harms crops and water.\"",
+          "next": "Say that N, P and K on a fertiliser bag are nitrogen for leaves, phosphorus for roots and seeds, and potassium for stems and fruits."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we keep neem leaves in our grain dabba?\"",
+          "why": "Your child links a home habit to safe storage: neem helps keep insects away, and grain must be sun-dried or it gets mouldy.",
+          "good": "\"Neem keeps insects away.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens if a crop is harvested too early, and what if it is harvested too late?\"",
+          "why": "Your child learns that grain harvested too early spoils and ripe grain left too late drops and is lost.",
+          "good": "\"Too early it spoils. Too late it falls on the ground.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Green Revolution fed crores of hungry people but used up groundwater. How should we judge a solution that fixes one big problem but creates another? What would you want to measure?\"",
+          "why": "In 1963 M.S. Swaminathan brought Norman Borlaug's short, high-yielding wheat to India and, with Indian breeders, adapted it. Wheat rose from about 1.2 crore tonnes in 1964–65 to about 2 crore tonnes by 1970. But groundwater fell in Punjab and Haryana and soil health suffered. Your child lists the gains and the costs in two columns.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sikkim became fully organic over about ten years, and Sri Lanka banned fertilisers almost overnight. Why might the speed of change matter as much as the idea itself?\"",
+          "why": "In 2016 Sikkim became India's first fully organic state, after slowly phasing out chemicals with training for farmers. Your child learns that most experts suggest a balance: compost and organic manure to keep soil healthy, plus measured fertiliser where a soil test shows a shortage.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bt cotton was made to cut down the use of sprays, and spending on sprays rose again after some years. How would you find out if it worked?\"",
+          "why": "In the first years farmers sprayed less against the bollworm and harvests rose. In 2020 K. R. Kranthi and Glenn Davis Stone reviewed twenty years of records and found that the bollworm had become resistant and other insects had increased. Your child learns that a result can change over time.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A spray may save this year's crop and may also harm bees, frogs and the person spraying. Who should decide whether to spray?\"",
+          "why": "Your child thinks about who gains, who is harmed, and who has no voice in the decision.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -238,8 +567,67 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 130–132", "the seed bed and a notebook", "a large sheet of paper, a plate to trace a circle, colours", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Lesson pages 130–132",
+        "the seed bed and a notebook",
+        "a large sheet of paper, a plate to trace a circle, colours",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 130–131",
+      "book": "The book explains how each crop needs a certain temperature, and describes the rabi, kharif and zaid seasons.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which crop came up best in our seed bed? Which hasn't come up at all? Is it the season, the soil, the water, or the seed?\"",
+          "why": "Your child counts how many seeds came up out of ten in each row and reasons about why, as a real farmer would.",
+          "good": "\"Peas and wheat came up in the cold and watermelon did not.\"",
+          "next": "Keep watering and weeding the bed and watch it for some weeks."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which season is it right now? Which of our seed-bed crops should grow best now?\"",
+          "why": "Your child links the crops they sowed to the season: rabi crops such as wheat, gram, peas and mustard are sown as winter begins, kharif crops such as rice, maize, jowar and cotton with the monsoon, and zaid crops such as watermelon, cucumber and pumpkin in March and April.",
+          "good": "\"It is rabi season, so wheat and peas.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child draws the three crop seasons on a calendar wheel and marks harvest festivals."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most people in cities have never sown or harvested, yet they celebrate Pongal, Bihu and Baisakhi. What does a harvest festival mean to someone who has never seen a harvest?\"",
+          "why": "Your child thinks about why a festival lives on when the work behind it is far away.",
+          "next": "Ask what the festival would be for if it is no longer for their own crop.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How will changing monsoons shift the kharif and rabi seasons?\"",
+          "why": "Records show more heavy-rain days in many regions and the timing of rains is changing, but climate models disagree about the details for each district. Farmers and scientists cannot yet say what the crop calendar will be in fifty years.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Rice needs heavy rain, yet people grow rice in dry places with pumped water. Does a crop have a true home?\"",
+          "why": "Your child compares what the plant needs with where its ancestors grew and with what people can supply.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -273,8 +661,72 @@
           "ref": "a2"
         }
       ],
-      "need": ["Lesson pages 132–135", "worksheet ws3", "the seed bed, soil jar, water-test bottles, compost pot and crop calendar"],
-      "prep": []
+      "need": [
+        "Lesson pages 132–135",
+        "worksheet ws3",
+        "the seed bed, soil jar, water-test bottles, compost pot and crop calendar"
+      ],
+      "prep": [],
+      "pages": "Pages 132–135",
+      "book": "The book revises with a list of key points, farmers' sayings and an exercise on soil, field work and seasons.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back in the garden",
+          "mins": 13,
+          "need": "The seed bed, the jar, the water-test bottles, the compost pot, the crop calendar",
+          "why": "Your child teaches you, which shows what they know and where they are unsure.",
+          "steps": [
+            "Your child is the farmer-teacher. In five minutes they explain what soil is made of, which soil holds water, the steps of growing a crop in order, the three crop seasons, and why compost matters.",
+            "Ask two student questions: \"Why did some of your seeds not come up?\" and \"Why not just pour lots of urea on everything?\"",
+            "Agree who will water the seed bed and turn the compost each day, and check the compost in two weeks."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Ramcharitmanas says: 'Ka barsa jab krishi sukhane, samay chuke puni ka pachhitane.' What do you think it means for a farmer?\"",
+          "why": "Your child links the saying to the idea that a farmer must do every job on time.",
+          "good": "\"What use is rain when the crop has dried? Once the moment is missed, regret is useless.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do weeding and hoeing do for a crop?\"",
+          "why": "Your child learns that they remove weeds that steal food and water, let air into soil, keep moisture longer and help roots grow.",
+          "good": "\"They take away weeds, let air in and help roots grow.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Cash crops usually earn more than food crops. If every farmer grew only what pays best, who would grow the ragi and the dal?\"",
+          "why": "Your child follows what would happen to prices and then what farmers would do next.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does adding charcoal to soil make it fertile for hundreds of years?\"",
+          "why": "Indigenous peoples of the Amazon made deep, fertile black soils, called terra preta, from about 2,000 years ago by adding charcoal, broken pots, bones and waste. Modern trials of charcoal give mixed results: it helps most in poor, acid soils, and the Amazon soils were built with much more than charcoal.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A field has a fence and an owner. The soil moves downhill past the fence and the water moves under it. What does it mean to own land?\"",
+          "why": "Your child lists what stays inside the fence over a hundred years and what does not.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -284,20 +736,118 @@
       "title": "Soils and growing a crop",
       "day": 4,
       "sections": [
-        ["A. Soil", [
-          {"t": "fill", "p": "The rotted plant and animal matter that makes soil soft and fertile is called ____.", "a": ["humus"]},
-          {"t": "fill", "p": "The top layer of soil is called the farmer's ____.", "a": ["wealth"]},
-          {"t": "match", "p": "Match each soil to its description.", "pairs": [["Clay soil", "Fine particles, holds water a long time"], ["Sandy soil", "Large particles, water drains fast"], ["Alluvial soil", "Laid by rivers, good for most crops"], ["Acidic soil", "Sour soil, corrected by adding lime"]]},
-          {"t": "mcq", "p": "Which soil is best for groundnut and watermelon?", "opts": ["Clay", "Sandy", "Acidic", "Rocky"], "a": 1}
-        ]],
-        ["B. Steps of farming", [
-          {"t": "table", "p": "Put the jobs of growing a crop in order and write why each matters.", "cols": ["Step", "Why it matters"], "rows": 7, "prefill": ["Preparing the field", "Sowing on time", "Seed treatment", "Weeding and hoeing", "Irrigation", "Manure and fertiliser", "Harvesting and sorting"]},
-          {"t": "mcq", "p": "When is a field ready to plough?", "opts": ["When it is flooded", "When it is bone dry", "When a squeezed lump holds together but crumbles when pressed", "Only in winter"], "a": 2}
-        ]],
-        ["C. Feeding and protecting", [
-          {"t": "write", "p": "Why should a farmer test the soil before adding fertiliser?", "lines": 2},
-          {"t": "sort", "p": "Sort into organic manure and chemical fertiliser.", "items": ["Vermicompost", "Urea", "Cow-dung manure", "DAP", "Neem cake", "Green manure"], "cats": ["Organic manure", "Chemical fertiliser"]}
-        ]]
+        [
+          "A. Soil",
+          [
+            {
+              "t": "fill",
+              "p": "The rotted plant and animal matter that makes soil soft and fertile is called ____.",
+              "a": [
+                "humus"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The top layer of soil is called the farmer's ____.",
+              "a": [
+                "wealth"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each soil to its description.",
+              "pairs": [
+                [
+                  "Clay soil",
+                  "Fine particles, holds water a long time"
+                ],
+                [
+                  "Sandy soil",
+                  "Large particles, water drains fast"
+                ],
+                [
+                  "Alluvial soil",
+                  "Laid by rivers, good for most crops"
+                ],
+                [
+                  "Acidic soil",
+                  "Sour soil, corrected by adding lime"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which soil is best for groundnut and watermelon?",
+              "opts": [
+                "Clay",
+                "Sandy",
+                "Acidic",
+                "Rocky"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Steps of farming",
+          [
+            {
+              "t": "table",
+              "p": "Put the jobs of growing a crop in order and write why each matters.",
+              "cols": [
+                "Step",
+                "Why it matters"
+              ],
+              "rows": 7,
+              "prefill": [
+                "Preparing the field",
+                "Sowing on time",
+                "Seed treatment",
+                "Weeding and hoeing",
+                "Irrigation",
+                "Manure and fertiliser",
+                "Harvesting and sorting"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When is a field ready to plough?",
+              "opts": [
+                "When it is flooded",
+                "When it is bone dry",
+                "When a squeezed lump holds together but crumbles when pressed",
+                "Only in winter"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. Feeding and protecting",
+          [
+            {
+              "t": "write",
+              "p": "Why should a farmer test the soil before adding fertiliser?",
+              "lines": 2
+            },
+            {
+              "t": "sort",
+              "p": "Sort into organic manure and chemical fertiliser.",
+              "items": [
+                "Vermicompost",
+                "Urea",
+                "Cow-dung manure",
+                "DAP",
+                "Neem cake",
+                "Green manure"
+              ],
+              "cats": [
+                "Organic manure",
+                "Chemical fertiliser"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -306,18 +856,90 @@
       "title": "Seasons and your tests",
       "day": 5,
       "sections": [
-        ["A. Seasons", [
-          {"t": "sort", "p": "Sort these crops by season.", "items": ["Wheat", "Rice", "Watermelon", "Gram", "Cotton", "Cucumber", "Mustard", "Maize", "Bhindi"], "cats": ["Rabi", "Kharif", "Zaid"]},
-          {"t": "write", "p": "Why is wheat sown in winter and not in the monsoon? Use the temperatures it needs to sprout, grow and ripen.", "lines": 3}
-        ]],
-        ["B. Your experiments", [
-          {"t": "table", "p": "Water-holding test results.", "cols": ["Soil", "Water poured (ml)", "Water through in 5 min (ml)", "Water held (ml)"], "rows": 3, "prefill": ["Sand", "Garden soil", "Clay"]},
-          {"t": "table", "p": "Seed bed germination.", "cols": ["Crop", "Season it belongs to", "Seeds up out of 10", "My reason"], "rows": 5, "prefill": ["Wheat", "Peas", "Maize", "Sunflower", "Watermelon"]}
-        ]],
-        ["C. Apply it", [
-          {"t": "write", "p": "A farmer in Meghalaya, where it rains a lot, finds crops grow poorly. Which soil problem might she have, and what could she add?", "lines": 2},
-          {"t": "write", "p": "A farmer harvests his wheat two weeks late. What will he lose, and why?", "lines": 2}
-        ]]
+        [
+          "A. Seasons",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these crops by season.",
+              "items": [
+                "Wheat",
+                "Rice",
+                "Watermelon",
+                "Gram",
+                "Cotton",
+                "Cucumber",
+                "Mustard",
+                "Maize",
+                "Bhindi"
+              ],
+              "cats": [
+                "Rabi",
+                "Kharif",
+                "Zaid"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is wheat sown in winter and not in the monsoon? Use the temperatures it needs to sprout, grow and ripen.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Your experiments",
+          [
+            {
+              "t": "table",
+              "p": "Water-holding test results.",
+              "cols": [
+                "Soil",
+                "Water poured (ml)",
+                "Water through in 5 min (ml)",
+                "Water held (ml)"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Sand",
+                "Garden soil",
+                "Clay"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Seed bed germination.",
+              "cols": [
+                "Crop",
+                "Season it belongs to",
+                "Seeds up out of 10",
+                "My reason"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Wheat",
+                "Peas",
+                "Maize",
+                "Sunflower",
+                "Watermelon"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Apply it",
+          [
+            {
+              "t": "write",
+              "p": "A farmer in Meghalaya, where it rains a lot, finds crops grow poorly. Which soil problem might she have, and what could she add?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "A farmer harvests his wheat two weeks late. What will he lose, and why?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -326,17 +948,52 @@
       "title": "Thinking like a soil scientist",
       "day": 6,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Clay holds the most water, so why isn't pure clay the best soil for most crops? Use the words 'air' and 'roots'.", "lines": 3},
-          {"t": "mcq", "p": "A farmer keeps flooding his field even when the crop doesn't need it. Which is a likely result?", "opts": ["Bigger harvest every time", "Roots get too little air and may rot, and water and fertiliser are wasted", "The soil becomes sandy", "Weeds disappear"], "a": 1}
-        ]],
-        ["B. Weigh the evidence", [
-          {"t": "write", "p": "The Green Revolution fed crores of people but used lots of water and fertiliser. Write one gain and one cost, and suggest one way to keep the gain while reducing the cost.", "lines": 4},
-          {"t": "write", "p": "Studies show organic farms often give smaller harvests but healthier soil. If you were India's farm minister, would you ask all farmers to go organic at once? Give reasons. What could happen if every farm switched at once and harvests fell?", "lines": 5}
-        ]],
-        ["C. Design a test", [
-          {"t": "write", "p": "Design a fair test to find out whether compost helps methi seeds grow taller. Say what you will change, what you will keep the same, how many seeds, and what you will measure.", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Clay holds the most water, so why isn't pure clay the best soil for most crops? Use the words 'air' and 'roots'.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A farmer keeps flooding his field even when the crop doesn't need it. Which is a likely result?",
+              "opts": [
+                "Bigger harvest every time",
+                "Roots get too little air and may rot, and water and fertiliser are wasted",
+                "The soil becomes sandy",
+                "Weeds disappear"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weigh the evidence",
+          [
+            {
+              "t": "write",
+              "p": "The Green Revolution fed crores of people but used lots of water and fertiliser. Write one gain and one cost, and suggest one way to keep the gain while reducing the cost.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Studies show organic farms often give smaller harvests but healthier soil. If you were India's farm minister, would you ask all farmers to go organic at once? Give reasons. What could happen if every farm switched at once and harvests fell?",
+              "lines": 5
+            }
+          ]
+        ],
+        [
+          "C. Design a test",
+          [
+            {
+              "t": "write",
+              "p": "Design a fair test to find out whether compost helps methi seeds grow taller. Say what you will change, what you will keep the same, how many seeds, and what you will measure.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -346,7 +1003,14 @@
       "title": "The jar test: what is soil made of?",
       "day": 1,
       "question": "If we mix soil with water and let it settle, what parts will separate out, and in what order?",
-      "need": ["a tall clear jar or bottle with a lid", "garden soil (enough to fill one-third of the jar)", "water", "a pinch of salt (helps clay settle)", "a ruler", "a marker"],
+      "need": [
+        "a tall clear jar or bottle with a lid",
+        "garden soil (enough to fill one-third of the jar)",
+        "water",
+        "a pinch of salt (helps clay settle)",
+        "a ruler",
+        "a marker"
+      ],
       "steps": [
         "Fill the jar one-third with garden soil, breaking up lumps and removing stones.",
         "Add water until the jar is nearly full. Add a pinch of salt.",
@@ -365,7 +1029,15 @@
       "title": "Which soil holds water best?",
       "day": 2,
       "question": "If we pour the same amount of water on sand, garden soil and clay, which lets most water through and which holds most?",
-      "need": ["3 plastic bottles, tops cut off and turned upside down as funnels", "cotton wool or a piece of cloth for each neck", "3 cups or glasses to stand them in", "equal cups of sand, garden soil and crumbled dry clay", "a measuring cup", "water", "a timer"],
+      "need": [
+        "3 plastic bottles, tops cut off and turned upside down as funnels",
+        "cotton wool or a piece of cloth for each neck",
+        "3 cups or glasses to stand them in",
+        "equal cups of sand, garden soil and crumbled dry clay",
+        "a measuring cup",
+        "water",
+        "a timer"
+      ],
       "steps": [
         "Plug the neck of each funnel loosely with cotton wool and stand each in a cup.",
         "Put one cup of sand in funnel 1, garden soil in funnel 2, clay in funnel 3. Label them.",
@@ -385,7 +1057,14 @@
       "title": "The seed bed: which crops grow in this season? (Book's 'Come, let's do')",
       "day": 2,
       "question": "If we sow 10 seeds each of six crops at the same time, how many of each will sprout and grow well, and why?",
-      "need": ["a garden bed about 1 m by 1 m or a large tray or crate of soil", "compost", "10 seeds each of wheat, peas, maize, sunflower, watermelon, and rice paddy if available", "6 labels or ice-cream sticks", "a watering can or a bottle with holes in the cap", "a notebook"],
+      "need": [
+        "a garden bed about 1 m by 1 m or a large tray or crate of soil",
+        "compost",
+        "10 seeds each of wheat, peas, maize, sunflower, watermelon, and rice paddy if available",
+        "6 labels or ice-cream sticks",
+        "a watering can or a bottle with holes in the cap",
+        "a notebook"
+      ],
       "steps": [
         "Prepare the bed: break clods, remove stones and weeds, mix in compost, and check moisture with the ball test.",
         "Make six straight rows. Sow 10 seeds of one crop in each row, at a depth about twice the size of the seed, and label the row.",
@@ -407,7 +1086,10 @@
       "title": "The moisture-ball ('oat') test",
       "day": 2,
       "mins": 5,
-      "need": ["3 lumps of garden soil", "water"],
+      "need": [
+        "3 lumps of garden soil",
+        "water"
+      ],
       "steps": [
         "Soak one lump with water, dampen the second lightly, and leave the third dry.",
         "Squeeze each in your fist, then open your hand.",
@@ -422,7 +1104,15 @@
       "title": "Make a compost pot",
       "day": 3,
       "mins": 14,
-      "need": ["an old bucket or large pot with holes punched in the bottom and sides", "a tray to stand it on", "vegetable and fruit peels (no oil, dairy or meat)", "dry leaves or shredded newspaper", "2 handfuls of garden soil", "water", "a stick for stirring"],
+      "need": [
+        "an old bucket or large pot with holes punched in the bottom and sides",
+        "a tray to stand it on",
+        "vegetable and fruit peels (no oil, dairy or meat)",
+        "dry leaves or shredded newspaper",
+        "2 handfuls of garden soil",
+        "water",
+        "a stick for stirring"
+      ],
       "steps": [
         "Put a layer of dry leaves at the bottom.",
         "Add a layer of peels, then a handful of garden soil.",
@@ -438,7 +1128,11 @@
       "title": "Crop calendar wheel",
       "day": 5,
       "mins": 13,
-      "need": ["a large sheet of paper", "a big plate to trace a circle", "blue, green and yellow colours"],
+      "need": [
+        "a large sheet of paper",
+        "a big plate to trace a circle",
+        "blue, green and yellow colours"
+      ],
       "steps": [
         "Draw a big circle and divide it into 12 months like a clock, starting with January at the top.",
         "Colour the rabi band (October to April) blue, the kharif band (June to November) green, and the zaid band (March to June) yellow, in three rings so overlaps show.",
@@ -492,13 +1186,37 @@
     }
   ],
   "check": [
-    {"q": "What is humus, and why is the top layer of soil called the farmer's wealth?", "a": "Humus is rotted plant and animal matter that makes soil soft, fertile and able to hold water. The top layer has the most humus and plant food, so crops depend on it."},
-    {"q": "How are sandy soil and clay soil different, and which kind of crop suits each?", "a": "Sandy soil has big grains with big gaps, so water drains away fast; it suits crops like groundnut and watermelon that do not like wet roots. Clay soil has tiny grains and holds water; it suits crops like rice that need a lot of water."},
-    {"q": "In your water test, which soil held the most water and which the least? Why?", "a": "Clay held the most because its tiny particles have tiny gaps; sand held the least because its big particles have big gaps."},
-    {"q": "List the main jobs of growing a crop in order.", "a": "Prepare the field (plough at the right moisture), sow on time, treat seeds, weed and hoe, irrigate, add compost or fertiliser, protect the crop, harvest on time, then sort, dry and store."},
-    {"q": "Why should soil be tested before adding fertiliser?", "a": "To know which nutrients are missing, so the right amount is added; too much fertiliser wastes money, harms crops and soil, and pollutes water."},
-    {"q": "Name three kinds of organic manure.", "a": "Cow-dung manure, compost (nadep), vermicompost, neem cake (oil-cake compost), green manure."},
-    {"q": "What are rabi, kharif and zaid crops? Give two examples of each with their sowing months.", "a": "Rabi: sown in winter (October–December), e.g. wheat, gram, mustard, peas. Kharif: sown with the monsoon (June–August), e.g. rice, maize, cotton, jowar. Zaid: sown in March–April between the two, e.g. watermelon, cucumber, sunflower."},
-    {"q": "Why should a farmer not plough a field that is too wet, and why does timing matter in farming?", "a": "A field that is too wet turns to sticky lumps when ploughed; it will not hold seed well or let it sprout. Sowing, weeding, watering and harvesting must all be done at the right time, or the crop is lost to weather, weeds or pests."}
+    {
+      "q": "What is humus, and why is the top layer of soil called the farmer's wealth?",
+      "a": "Humus is rotted plant and animal matter that makes soil soft, fertile and able to hold water. The top layer has the most humus and plant food, so crops depend on it."
+    },
+    {
+      "q": "How are sandy soil and clay soil different, and which kind of crop suits each?",
+      "a": "Sandy soil has big grains with big gaps, so water drains away fast; it suits crops like groundnut and watermelon that do not like wet roots. Clay soil has tiny grains and holds water; it suits crops like rice that need a lot of water."
+    },
+    {
+      "q": "In your water test, which soil held the most water and which the least? Why?",
+      "a": "Clay held the most because its tiny particles have tiny gaps; sand held the least because its big particles have big gaps."
+    },
+    {
+      "q": "List the main jobs of growing a crop in order.",
+      "a": "Prepare the field (plough at the right moisture), sow on time, treat seeds, weed and hoe, irrigate, add compost or fertiliser, protect the crop, harvest on time, then sort, dry and store."
+    },
+    {
+      "q": "Why should soil be tested before adding fertiliser?",
+      "a": "To know which nutrients are missing, so the right amount is added; too much fertiliser wastes money, harms crops and soil, and pollutes water."
+    },
+    {
+      "q": "Name three kinds of organic manure.",
+      "a": "Cow-dung manure, compost (nadep), vermicompost, neem cake (oil-cake compost), green manure."
+    },
+    {
+      "q": "What are rabi, kharif and zaid crops? Give two examples of each with their sowing months.",
+      "a": "Rabi: sown in winter (October–December), e.g. wheat, gram, mustard, peas. Kharif: sown with the monsoon (June–August), e.g. rice, maize, cotton, jowar. Zaid: sown in March–April between the two, e.g. watermelon, cucumber, sunflower."
+    },
+    {
+      "q": "Why should a farmer not plough a field that is too wet, and why does timing matter in farming?",
+      "a": "A field that is too wet turns to sticky lumps when ploughed; it will not hold seed well or let it sprout. Sowing, weeding, watering and harvesting must all be done at the right time, or the crop is lost to weather, weeds or pests."
+    }
   ]
 }

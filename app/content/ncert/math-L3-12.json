@@ -6,7 +6,7 @@
   "n": 12,
   "title": "Give and Take",
   "source": "NCERT Maths Mela, Class 3, Chapter 12 (pages 150–164)",
-  "summary": "Your child adds and subtracts three-digit numbers with tiles, box diagrams and number lines, learns when to trade ten tens for a hundred and a ten for ten ones, and solves problems about Kishan's plant nursery and Peter uncle's money box. They meet rupee notes and coins, estimate, compare sums without calculating, and play a number-card game. The big ideas: trading changes the grouping, not the amount; adding and subtracting undo each other; and money is an agreement.",
+  "summary": "The book teaches adding and subtracting three-digit numbers with tiles, box diagrams and number lines, including trading ten tens for a hundred and a ten for ten ones. Your child solves problems about Kishan's plant nursery and Peter uncle's money box, learns about rupee notes and coins, estimates, and plays a number-card game.",
   "goals": [
     "By the end your child can add two 3-digit numbers with trading of ten tens for a hundred.",
     "By the end your child can subtract a 2-digit number from a 3-digit number when a ten or hundred must be traded.",
@@ -86,6 +86,46 @@
         "Textbook page 151",
         "beans or counters",
         "paper and pencil"
+      ],
+      "pages": "Page 151",
+      "book": "A chart of add and subtract steps opens the chapter, and Kishan's plant nursery begins.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You have 45 stickers and a friend gives you 9 more. How many now? How did you work it out?\"",
+          "why": "Your child explains their own way of adding, and hears that there is more than one good way to get the same answer.",
+          "good": "\"45 + 10, then take 1 away\", or \"45 + 5 is 50, then 4 more\".",
+          "next": "Say that all good ways are right."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns to add and subtract 9, 11 and 19 by changing a ten and then fixing the one."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 246 + 9? What is 246 − 9?\"",
+          "why": "Your child uses the trick: for 9, add 10 and take 1 back; for subtract 9, take away 10 and give 1 back.",
+          "good": "255 and 237.",
+          "next": "Check with beans in tens or a number line."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 364 saplings come and 52 more come, how could you guess the total?\"",
+          "why": "Your child makes a rough guess before calculating, so they can tell if an answer makes sense.",
+          "good": "\"About 410, because 360 and 50 make 410.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Have you seen a nursery? What plants are there, and who comes to take them?\"",
+          "why": "Your child links the story to plants and people near them, and to the idea that sums come from real work.",
+          "next": "Let them tell you about a nursery they know."
+        }
       ]
     },
     {
@@ -123,6 +163,55 @@
         "Textbook pages 151–152",
         "paper tiles (hundreds, tens, ones)",
         "paper and pencil"
+      ],
+      "pages": "Pages 151–152",
+      "book": "A box diagram, tiles and a number line show 364 + 52.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw a box for this story: you have 120 beads and get 35 more.\"",
+          "why": "A box diagram shows the parts and the whole. Your child learns to draw it before solving.",
+          "good": "A box with 120 and 35 as parts and a question mark for the whole."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes 364 and 52 with tiles and trades ten tens for a hundred."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number line jumps of ten",
+          "mins": 10,
+          "need": "Paper, pencil",
+          "why": "Your child adds by jumping in tens and then ones, and checks it against the tile answer.",
+          "steps": [
+            "Start at 364. Jump by tens: 374, 384, 394, 404, 414. Then add the last 2.",
+            "Ask: \"How many tens in 52? How many ones?\"",
+            "Check that it equals the tile answer, 416."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Try three more",
+          "mins": 8,
+          "need": "Tiles, paper",
+          "why": "Your child practises adding, and notices which sum needs a trade.",
+          "steps": [
+            "Solve 273 + 45, 428 + 31 and 150 + 60. (318, 459, 210)",
+            "Ask: \"Which one needed trading ten for a hundred? Why?\" (150 + 60: 5 tens and 6 tens make 11 tens.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When we trade ten tens for a hundred, is there more or less than before?\"",
+          "why": "The total stays the same; only the way it is grouped changes. Your child learns what a trade really is.",
+          "good": "\"The same.\""
+        }
       ]
     },
     {
@@ -160,6 +249,53 @@
         "Textbook pages 152–153",
         "paper tiles",
         "paper and pencil"
+      ],
+      "pages": "Pages 152–153",
+      "book": "Kishan has 230 saplings to pack and 75 are already in a box.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the whole? What is the part we know? What is the part we want to find?\"",
+          "why": "Your child learns to name the parts before choosing the sum.",
+          "good": "230, 75, and the part still to pack.",
+          "next": "Draw the box diagram together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child makes 230 with tiles and trades a hundred for ten tens and a ten for ten ones to take away 75."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we check that 155 is right for 230 − 75?\"",
+          "why": "Your child learns to check a subtraction by adding the part back.",
+          "good": "\"155 + 75 = 230.\"",
+          "next": "Try the same check for 340 − 60 = 280. Say that adding and subtracting undo each other."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count back on a number line",
+          "mins": 10,
+          "need": "Paper, pencil",
+          "why": "Your child subtracts by counting back in tens, which is another way to get 155.",
+          "steps": [
+            "Draw a number line from 150 to 230. Start at 230 and jump back 5, to 225.",
+            "Jump back 70 in tens: 215, 205, 195, 185, 175, 165, 155.",
+            "Ask: \"Which was easier, tiles or the number line? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there one best way to subtract?\"",
+          "why": "Your child learns that there is no single best way, only the one they understand.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -198,6 +334,51 @@
         "Textbook pages 154–155",
         "paper tiles",
         "paper and pencil"
+      ],
+      "pages": "Pages 154–155",
+      "book": "Word problems about Kishan's saplings, and box diagrams with only numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kishan's problems",
+          "mins": 14,
+          "need": "Paper, tiles or a number line",
+          "why": "Your child draws a box diagram, makes a rough guess, then solves a word problem.",
+          "steps": [
+            "456 saplings, 63 given away. (393)",
+            "309 saplings and 80 flowering ones come. (389)",
+            "270 herb saplings against his friend's 36: how many more? (234)",
+            "Each time, draw the box, guess, solve. Ask: \"Is your answer about what you guessed?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write a story for a box with 305, 210 and a question mark.\"",
+          "why": "Your child learns that the same box can be many stories, such as rice sacks, money or marbles.",
+          "good": "Any story where two parts make a whole.",
+          "next": "Do not give a rule such as \"more means add\". Read the story instead."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child hears that researchers in Australia and France taught honeybees to add or subtract one, and that scientists argue whether the bees do real arithmetic or something simpler."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a bee adding the way we add?\"",
+          "why": "Your child thinks about whether another living being can do what we call maths, and what \"doing maths\" means.",
+          "open": true,
+          "next": "Do not give an answer. Say that scientists still argue about this."
+        }
       ]
     },
     {
@@ -234,6 +415,48 @@
         "Textbook pages 155–156",
         "coloured pencils",
         "paper and pencil"
+      ],
+      "pages": "Pages 155–156",
+      "book": "A number grid from 451 to 530, add 100, 10 and 1 tables, and the story of Jadupur where people swap goods.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When I add 10 on a number grid, which way do I move?\"",
+          "why": "Your child sees that adding 10 moves one row and the ones digit stays the same.",
+          "good": "\"One row, and the ones digit stays.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What changes when you add 100? When you add 10? When you add 1?\"",
+          "why": "Your child learns that each one raises one digit by one.",
+          "good": "The hundreds digit, the tens digit, the ones digit.",
+          "next": "Ask: \"What happens when the ones digit is 9 and you add 1?\" (Ten ones trade for a ten.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people have to give different quantities for different things? What is hard about swapping?\"",
+          "why": "In Jadupur, 5 sacks of rice swap for 10 sacks of vegetables. Your child sees that things are worth different amounts to different people, and that swapping needs someone who wants what you have.",
+          "good": "\"Things are worth different amounts. You have to find someone who wants your thing.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are 5 sacks of onions for 2 sarees fair? Who decides?\"",
+          "why": "Money was a way to share a common measure of worth. Your child sees that fair prices are agreed, not found.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is something precious that has no price?\"",
+          "why": "Your child thinks about worth that money cannot count, such as air, a hug or the shade of a tree.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -272,6 +495,60 @@
         "Textbook pages 156–159",
         "play money made from paper",
         "6 items from home with price tags"
+      ],
+      "pages": "Pages 156–159",
+      "book": "Notes and coins, matching values, and ways to pay an amount.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name two things you can buy for the same ₹10 note.\"",
+          "why": "Your child links a note to what it buys, such as one hawa mithai or ten toffees.",
+          "good": "\"A hawa mithai, or ten toffees.\"",
+          "next": "Ask which costs more."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plays shopkeeper, pays with notes and coins, and works out change."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ways to pay",
+          "mins": 8,
+          "need": "Play money or paper",
+          "why": "Your child makes the same amount in more than one way with notes and coins.",
+          "steps": [
+            "Find at least two ways of giving ₹55, ₹30, ₹28 and ₹20.",
+            "Example for ₹28: ₹20 + ₹5 + ₹2 + ₹1, or ₹10 + ₹10 + ₹5 + ₹2 + ₹1.",
+            "Ask: \"Which way uses the fewest notes and coins?\" and \"How many ₹100 notes make ₹500?\" (5)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears that about 2500 years ago kingdoms in India made punch-marked silver coins, and that the word rupee comes from the rupiya of Sher Shah Suri in the 1540s."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think kings put marks on coins? What would you put on a coin to make everyone trust it?\"",
+          "why": "Your child sees that the worth of a coin depends on people agreeing to trust it, not only on the metal.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A ₹500 note and a ₹10 note are nearly the same paper. What makes one worth more?\"",
+          "why": "Your child learns that the worth is agreed by people, not inside the paper.",
+          "open": true,
+          "good": "\"Everyone agrees on it.\"",
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -308,6 +585,58 @@
         "Textbook pages 160–162",
         "play money",
         "paper and pencil"
+      ],
+      "pages": "Pages 160–162",
+      "book": "Money problems about Peter uncle's money box, savings and nearest hundreds.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Peter uncle had ₹465 in the morning and ₹756 by afternoon. About how much did he earn?\"",
+          "why": "Your child makes an estimate first, then finds the difference.",
+          "good": "About ₹300. The exact answer is ₹291.",
+          "next": "Check: 465 + 291 = 756."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sales and change",
+          "mins": 12,
+          "need": "Paper, play money",
+          "why": "Your child uses a box diagram to find a total and change.",
+          "steps": [
+            "Peter uncle earns some money one day and ₹250 more the next. Draw a box, estimate, solve.",
+            "Reena pays ₹500 for groceries that cost ₹285. Find the change. (₹215)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Savings problem",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child adds week by week and keeps a running total.",
+          "steps": [
+            "Shireen has ₹150 and adds ₹100 each week for four weeks.",
+            "Write the running total: 150, 250, 350, 450, 550."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 156 + 34 nearer 100, 200 or 300?\"",
+          "why": "Your child estimates to the nearest hundred before calculating to see if an answer makes sense.",
+          "good": "\"Nearer 200.\"",
+          "next": "Check by adding: 190."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a grown-up pays with a phone, no coin moves. Where is the money?\"",
+          "why": "Your child thinks about money as an agreement kept by people, not just coins.",
+          "open": true,
+          "next": "Do not give an answer. Ask what changes when the phone says paid."
+        }
       ]
     },
     {
@@ -344,6 +673,62 @@
       "need": [
         "Textbook page 163",
         "paper and pencil"
+      ],
+      "pages": "Page 163",
+      "book": "Tasks ask which sum is more, which pairs are equal, and fill-in jumps, without calculating.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is more, 373 + 23 or 373 + 40? Do not calculate. Think.\"",
+          "why": "Your child reasons that the same start with a bigger amount added gives a bigger total.",
+          "good": "\"The second, because we add more.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is more, 345 − 45 or 345 − 54? Why?\"",
+          "why": "Your child reasons that taking away more leaves less.",
+          "good": "\"The first, because we take away less.\"",
+          "next": "Check one by calculating to see if the reasoning worked."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Equal pairs",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child finds that adding and taking away the same amount are opposites.",
+          "steps": [
+            "Show 516 + 100 and 816 − 200: both are 616.",
+            "Let them find other equal pairs by reasoning, then check by calculating.",
+            "Make your own pair with 250 + 50 and 400 − 100."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the boxes",
+          "mins": 10,
+          "need": "Page 163 or paper",
+          "why": "Your child uses +3 and −3, and +7 and −7, and sees they undo each other.",
+          "steps": [
+            "Fill in the jumps around a number.",
+            "Ask them to choose a start and make their own with +20 and −20."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Two sums can look different and still give the same answer. Can you find another pair?\"",
+          "why": "Your child sees that one number can be reached in many ways.",
+          "open": true
+        }
       ]
     },
     {
@@ -375,6 +760,42 @@
         "Textbook page 164",
         "six digit cards",
         "paper and pencil"
+      ],
+      "pages": "Page 164",
+      "book": "A number-card game for the biggest sum and smallest difference, and mental sums.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child plays with six number cards and learns that the hundreds digit counts most."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mental sums",
+          "mins": 14,
+          "need": "Paper",
+          "why": "Your child uses tricks such as adding 10 and taking 1 away, or noticing that 825 and 175 make 1000.",
+          "steps": [
+            "Do 265 + 9, 405 + 56, 825 + 175, 600 − 82, 568 − 5, 653 − 356. (274, 461, 1000, 518, 563, 297)",
+            "Ask: \"How did you work it out?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of today's sums did you do in the most interesting way? Show me.\"",
+          "why": "Your child explains their own way and hears that other ways exist.",
+          "next": "Take something hard and ask: \"How else could it be done?\" Praise the thinking."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a big digit in the hundreds place make the biggest sum?\"",
+          "why": "The hundreds digit counts 100 times as much as the ones digit. Your child links place value to a real result.",
+          "good": "\"Because hundreds count most.\""
+        }
       ]
     },
     {
@@ -412,6 +833,44 @@
         "Textbook pages 150–164",
         "paper tiles",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Check questions let your child show answers with tiles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 246 + 9? 500 − 5? 364 + 52? 230 − 75? How many ₹100 notes make ₹500?\"",
+          "why": "Your child recalls the main skills of the chapter in their own words.",
+          "next": "Let them use tiles or a number line to check."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy or sibling how to solve 230 − 75 using tiles and trading, and how to check the answer.\"",
+          "why": "Teaching it back shows what your child really understands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did people invent money? What was difficult about swapping rice for onions?\"",
+          "why": "Money is an agreement, a way to count worth. Your child thinks about what swapping makes hard.",
+          "open": true,
+          "next": "Do not give an answer. Say that money is an agreement."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"5 idlis and 3 idlis. 5 crows and 3 crows. Why is the sum the same when the stories are so different?\"",
+          "why": "A sum keeps only how many, and whether they joined or left. It leaves out the colour, the taste and the names. Your child sees that a sum is a story with most things left out.",
+          "good": "\"The sum only counts how many.\"",
+          "next": "Ask what you cannot know if someone just says \"8\"."
+        }
       ]
     }
   ],

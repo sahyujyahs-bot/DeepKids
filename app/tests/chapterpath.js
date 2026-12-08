@@ -1,5 +1,5 @@
-/* A board-track chapter is one path: the next part is open with a Start button, a part shows its steps, Done moves the
-   path on to the next part, and the extras (worksheets…) open and come back. */
+/* A board-track chapter is one page: every part with its questions, activities and worksheets, no tabs, and the extras
+   (worksheets…) open and come back. */
 const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -29,19 +29,18 @@ const { chromium } = require("playwright");
     openSheet({ mode: "chapter", k });
   }, K);
   const on = (sel) => p.$(sel).then((x) => !!x);
-  if (!(await on(".cpn.now"))) bad.push("the path has no open next part");
+  if (!(await on(".cpart"))) bad.push("the chapter page shows no parts");
   if (await on("#sheetBody .seg")) bad.push("the chapter still shows a row of tabs");
-  await p.click(".cpn.now button");
-  if (!(await on(".cps"))) bad.push("Start Part 1 does not show the part's steps");
-  const before = await p.evaluate((k) => done(k), K);
-  await p.click('[data-act="partdone"]');
-  await p.waitForTimeout(400);
-  if ((await p.evaluate((k) => done(k), K)) !== before + 1) bad.push("Done with the part does not count a session");
-  if (!(await on(".cpn.now[data-n='2']"))) bad.push("after Part 1, Part 2 is not the open one");
+  if ((await p.$$(".cpi .cptag.deep")).length < 3) bad.push("the page has fewer than 3 go-deeper items");
+  if ((await p.$$(".cpi .cptag.stick")).length < 3) bad.push("the page has fewer than 3 make-it-stick items");
+  if (!(await on(".cpi .cpq"))) bad.push("no question is shown");
+  if (!(await on('.cpi [data-act="ws"]'))) bad.push("the worksheet has no open button");
+  await p.click(".cpi details.cpread summary");
+  if (!(await on(".cpi details[open] ol"))) bad.push("Steps does not open the steps");
   await p.click('.cpcard[data-t="ws"]');
   if (!(await on(".cpback"))) bad.push("an extra has no way back");
   await p.click(".cpback");
-  if (!(await on(".cppath"))) bad.push("back from an extra does not return to the path");
+  if (!(await on(".cpart"))) bad.push("back from an extra does not return to the chapter page");
   await p.evaluate(() => openSheet({ mode: "chapter", k: "ncert|sci|3|8" }));
   await p.click('.cpcard[data-t="vid"]');
   if (!(await on(".fxvid .fxb"))) bad.push("a chapter video has no Play here button");

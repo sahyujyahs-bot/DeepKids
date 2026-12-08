@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Getting materials right",
   "source": "Cambridge Primary Science Learner's Book 2 (2nd edition), Unit 3 'Getting materials right' (pages 59–87)",
-  "summary": "Everything around us is made of materials. Your child sorts natural materials (wood, sand, rock, water, rubber, oil, cotton) from materials people make from them (paper, glass, plastic), learns words for properties such as rigid, flexible, waterproof, absorbent, strong, weak, shiny and dull, and tests materials fairly to choose the right one for a job. Finally they see how heating and air can change materials, sometimes into new materials that cannot be changed back, and think about how our use of materials affects the Earth.",
+  "summary": "The book teaches that materials are natural or made by people, and uses words like rigid, flexible, waterproof and absorbent to describe them. It shows how to sort with a Venn diagram, choose the right material for a job, and test materials fairly. It finishes with heating and air changing materials into new ones, and how our choices affect the Earth.",
   "goals": [
     "By the end your child can name natural materials and made materials and say which natural material paper, glass and plastic are made from.",
     "By the end your child can describe materials using property words (rigid, flexible, waterproof, absorbent, strong, weak, smooth, rough, shiny, dull, transparent) and knows one material can have many properties.",
@@ -16,19 +16,58 @@
     "By the end your child can draw a labelled diagram and say how it is different from a picture, and suggest ways to use materials that harm the Earth less."
   ],
   "words": [
-    ["material", "what an object is made of, such as wood, metal, plastic or cotton"],
-    ["natural", "comes from the world around us: plants, animals, rocks or the ground"],
-    ["made material", "a material that people make from natural materials, like paper from wood or glass from sand"],
-    ["property (characteristic)", "what a material is like, for example hard, bendy, shiny or waterproof"],
-    ["rigid", "stiff; does not bend easily, like rock or a steel plate"],
-    ["flexible", "bends easily without breaking, like rubber or cloth"],
-    ["waterproof", "does not let water soak in or pass through"],
-    ["absorbent", "soaks up water, like a towel or a sponge"],
-    ["transparent", "you can see clearly through it, like window glass"],
-    ["Venn diagram", "two overlapping circles used to sort things; things with both properties go in the middle"],
-    ["block graph", "a chart where each block stands for one counter or brick, so we can compare results"],
-    ["melt", "to change from a solid to a liquid by heating, like ice or chocolate"],
-    ["mixture", "two or more materials mixed together"]
+    [
+      "material",
+      "what an object is made of, such as wood, metal, plastic or cotton"
+    ],
+    [
+      "natural",
+      "comes from the world around us: plants, animals, rocks or the ground"
+    ],
+    [
+      "made material",
+      "a material that people make from natural materials, like paper from wood or glass from sand"
+    ],
+    [
+      "property (characteristic)",
+      "what a material is like, for example hard, bendy, shiny or waterproof"
+    ],
+    [
+      "rigid",
+      "stiff; does not bend easily, like rock or a steel plate"
+    ],
+    [
+      "flexible",
+      "bends easily without breaking, like rubber or cloth"
+    ],
+    [
+      "waterproof",
+      "does not let water soak in or pass through"
+    ],
+    [
+      "absorbent",
+      "soaks up water, like a towel or a sponge"
+    ],
+    [
+      "transparent",
+      "you can see clearly through it, like window glass"
+    ],
+    [
+      "Venn diagram",
+      "two overlapping circles used to sort things; things with both properties go in the middle"
+    ],
+    [
+      "block graph",
+      "a chart where each block stands for one counter or brick, so we can compare results"
+    ],
+    [
+      "melt",
+      "to change from a solid to a liquid by heating, like ice or chocolate"
+    ],
+    [
+      "mixture",
+      "two or more materials mixed together"
+    ]
   ],
   "day_mins": 35,
   "days": [
@@ -62,8 +101,68 @@
           "do": "Ask questions 1–4 from page 61. 1. 'Where does wood come from?' (trees.) 2. 'Is rock a natural material or a made material?' (natural.) 3. 'Name a type of rock.' (granite, marble, slate, chalk, sandstone, from Unit 1.) 4. 'What else can we use rubber for?' (tyres, rubber bands, erasers, chappals, balloons, gloves, the seal in a pressure cooker lid.)"
         }
       ],
-      "need": ["Learner's Book pages 59–61", "a tiffin box, a steel spoon, a cloth napkin, a paper bag, a plastic bottle", "a cloth bag or tray", "a cotton ball, wool, salt or jaggery", "small paper tags and a pencil"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 59–61",
+        "a tiffin box, a steel spoon, a cloth napkin, a paper bag, a plastic bottle",
+        "a cloth bag or tray",
+        "a cotton ball, wool, salt or jaggery",
+        "small paper tags and a pencil"
+      ],
+      "prep": [],
+      "pages": "Pages 59–61",
+      "book": "The book shows a pile of rubbish and introduces natural materials such as wood, sand, rock, water, rubber and oil.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at this tiffin box, spoon, napkin, paper bag and bottle. What is each one made of?\"",
+          "why": "Your child starts to notice that every object is made of a material.",
+          "good": "Steel or metal, cotton cloth, paper, plastic."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which natural materials come from living things? Which come from the ground?\"",
+          "why": "Your child sorts natural materials by where they come from.",
+          "good": "Wood and rubber come from trees. Sand, rock and oil come from the ground."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Natural material collection",
+          "mins": 13,
+          "need": "Cloth bag or tray, paper tags",
+          "why": "Your child finds real natural materials and labels where each one came from.",
+          "steps": [
+            "Go outside and collect small samples: a twig, a pebble, a pinch of sand or soil, a leaf, a feather, a seed or pod, a bit of coir.",
+            "At home add a cotton ball, a woollen thread, jaggery or salt.",
+            "Lay them out and label each with a tag saying what it is and where it came from (tree, ground, sheep, cotton plant)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What else can we use rubber for?\"",
+          "why": "Your child learns that a natural material can have many uses.",
+          "good": "Tyres, rubber bands, erasers, chappals, balloons, gloves, the seal in a pressure cooker lid."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In Kerala, families tap rubber trees. They cut a thin slanting line in the bark and a milky liquid called latex drips into a cup. Why do you think they cut a thin line and do not cut the tree down?\"",
+          "why": "Tapping lets the tree keep living and give latex for years. Your child sees that some materials can be taken from living beings without harming them.",
+          "good": "\"So the tree stays alive and gives more.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do all materials have to be made? Is there anything around us that nobody made?\"",
+          "open": true,
+          "why": "Your child starts to think about the difference between what nature gives and what people make.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer yet. Come back to it after sorting materials."
+        }
+      ]
     },
     {
       "n": 2,
@@ -90,8 +189,55 @@
           "do": "Do the 'How am I doing?' task: you play the 'friend' and show your own (deliberately wrong) list, for example 'glass – natural', 'cotton – made', 'clay pot – made from plastic'. Your child must tell you whether you are right or wrong, and why. Talk through tricky ones: a clay matka is made by people but from a natural material (clay); a cotton T-shirt is made in a factory from a natural material (cotton). Explain: 'The material cotton is natural, even though the shirt was made.'"
         }
       ],
-      "need": ["Learner's Book page 61", "a piece of newspaper", "a magnifying glass", "a big sheet of paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book page 61",
+        "a piece of newspaper",
+        "a magnifying glass",
+        "a big sheet of paper and colours"
+      ],
+      "prep": [],
+      "pages": "Page 61",
+      "book": "The book says paper is made from wood, glass from sand and plastic from oil, and asks the child to sort materials into natural and made.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts ten materials at home into natural and made, and links each made material to the natural one it came from."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you see wood in a sheet of paper?\"",
+          "why": "Your child sees that a made material can look nothing like what it came from.",
+          "good": "\"Not easily.\"",
+          "next": "Tear a piece of newspaper slowly and look at the torn edge with a magnifying glass. The tiny hairs are fibres from wood."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I say: glass is natural, cotton is made, and a clay pot is made from plastic. Am I right?\"",
+          "why": "Your child explains why each claim is wrong, which shows they understand natural and made.",
+          "good": "Glass is made from sand. Cotton is natural. A clay pot is made from clay.",
+          "next": "Explain: a cotton T-shirt is made in a factory, but the material cotton is natural."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A clay matka is made by people, but clay is natural. Is a matka natural or made?\"",
+          "open": true,
+          "why": "Many things are in between: people make them from natural materials. Your child learns that the groups have blurry edges.",
+          "good": "\"Both\", or \"made from a natural material\".",
+          "next": "Do not insist on one answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In Firozabad in Uttar Pradesh, thousands of people make glass bangles by heating sand until it melts. Who do you think makes the things we use every day? Do we ever think about them?\"",
+          "why": "Your child thinks about the skill and work of the people who turn materials into things.",
+          "good": "A thoughtful answer about workers and craftspeople."
+        }
+      ]
     },
     {
       "n": 3,
@@ -119,8 +265,76 @@
           "ref": "v1"
         }
       ],
-      "need": ["Learner's Book pages 62–63", "a phone, tablet or library book about cotton", "a raw cotton ball (optional)", "paper and colours", "a steel spoon"],
-      "prep": [{"task": "Find a short child-friendly video or library book about how cotton becomes cloth", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 62–63",
+        "a phone, tablet or library book about cotton",
+        "a raw cotton ball (optional)",
+        "paper and colours",
+        "a steel spoon"
+      ],
+      "prep": [
+        {
+          "task": "Find a short child-friendly video or library book about how cotton becomes cloth",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 62–63",
+      "book": "The book asks the child to find out where materials come from, using the example of cotton.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "From plant to T-shirt",
+          "mins": 12,
+          "why": "Your child finds out how a natural material becomes something we use.",
+          "steps": [
+            "Together watch a short video (search \"cotton from field to fabric\" or \"cotton farming in India\") or read a children's library book.",
+            "If you have a raw cotton ball from a pooja shop, pull it into a thread by twisting it between your fingers."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws a three-step chain for a material, from where it comes to what it becomes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Steel is made from iron, which comes from rock in the ground. Is steel natural or made?\"",
+          "why": "Your child applies the idea that a made material comes from a natural one.",
+          "good": "\"Made, from a natural material.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of a different way to find out: is cotton fabric waterproof?\"",
+          "why": "Your child learns that we can answer a question by testing it.",
+          "good": "\"Drip water on it and watch.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Wootz, India's famous steel",
+          "mins": 10,
+          "why": "Your child learns about metalworkers in South India who made a famous steel.",
+          "steps": [
+            "Tell your child: long ago, metalworkers in South India made a special steel called wootz by heating iron with plant material in small sealed clay pots.",
+            "Archaeologists have found remains of this at several old sites in South India, some thought to be about 2,000 years old.",
+            "Swords made from it, later called Damascus swords, were famous for being both hard and able to bend without snapping.",
+            "India was also growing and weaving cotton thousands of years ago, in the Indus Valley."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A sword has to be hard to keep a sharp edge, and also flexible so it does not snap. Those sound like opposite properties. How could you test a metal spoon or a ruler to see if it is both?\"",
+          "open": true,
+          "why": "Your child designs a test for two properties that seem to pull against each other.",
+          "good": "\"Bend it a little and see if it springs back, and scratch it with something.\"",
+          "next": "Do not give an answer. Try their idea."
+        }
+      ]
     },
     {
       "n": 4,
@@ -152,8 +366,76 @@
           "do": "Hold up a plastic bottle. Ask your child to say as many properties as they can (waterproof, light, smooth, shiny, flexible, transparent, can be squashed). Then a wooden spoon (hard, rough or smooth, light, dull, absorbent, does not get hot). Ask: 'Why would a wooden spoon be better than a steel spoon for stirring hot dal?' (Wood does not get hot quickly, so it will not burn your hand.)"
         }
       ],
-      "need": ["Learner's Book pages 64–66", "a stone, a rubber band or rubber pipe", "a plastic mug and water", "a cotton hanky", "a cloth bag", "a steel spoon, a wooden ladle, a cotton sock, a plastic comb, a pebble", "a plastic bottle and a wooden spoon"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 64–66",
+        "a stone, a rubber band or rubber pipe",
+        "a plastic mug and water",
+        "a cotton hanky",
+        "a cloth bag",
+        "a steel spoon, a wooden ladle, a cotton sock, a plastic comb, a pebble",
+        "a plastic bottle and a wooden spoon"
+      ],
+      "prep": [],
+      "pages": "Pages 64–66",
+      "book": "The book introduces words that describe materials: rigid, flexible, waterproof, absorbent and strong.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many words can you think of to describe materials? Name a material for each.\"",
+          "why": "Your child builds a list of property words and links each to a material.",
+          "good": "Hard, soft, shiny, dull, bendy, stiff, rough, smooth, strong, weak, heavy, light, see-through."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feely bag",
+          "mins": 12,
+          "need": "Cloth bag, steel spoon, wooden ladle, rubber band, cotton sock, plastic comb, pebble",
+          "why": "Your child describes an object using property words without seeing it.",
+          "steps": [
+            "Put six objects in a bag without your child seeing.",
+            "They put a hand in, hold one object and describe it with at least two property words before guessing.",
+            "Swap turns so you describe and they guess. Count who used the most property words."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Try each property",
+          "mins": 8,
+          "need": "Stone, rubber band, plastic mug of water, cotton hanky",
+          "why": "Your child sees rigid, flexible, waterproof and absorbent with their own hands.",
+          "steps": [
+            "Try to bend a stone (rigid), then bend a rubber band (flexible).",
+            "Fill a plastic mug with water and see that it does not leak (waterproof).",
+            "Dip a corner of a cotton hanky in water (absorbent)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Say as many properties of a plastic bottle as you can. Why is a wooden spoon better than a steel one for stirring hot dal?\"",
+          "why": "Your child learns that one material has many properties and that a property can make it right for a job.",
+          "good": "Bottle: waterproof, light, smooth, flexible, see-through. Wood does not get hot quickly."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Metal is strong. What other properties does metal have?\"",
+          "why": "Your child learns that one material has many properties, not just one.",
+          "good": "Shiny, hard, rigid, cold to touch, heavy, rings when tapped, can be sharp."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can a material be both soft and strong? Think of a rope, a rubber band, a cotton sari.\"",
+          "open": true,
+          "why": "Soft and strong sound like opposites, but many materials are both. Your child learns that properties can combine in unexpected ways.",
+          "good": "A real example, with a reason.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 5,
@@ -180,8 +462,60 @@
           "do": "Do the 'How am I doing?' task on page 67: you fill in the same table yourself without looking. Then compare. 'Do you have the same answers? If not, test or observe the materials again.' Often you will disagree on 'strong or weak' for foil or the plastic bag. Ask: 'How could we make our test fairer, so we both get the same answer?' (Pull the same way, with the same strength, on the same-sized pieces.)"
         }
       ],
-      "need": ["Learner's Book pages 66–67", "a sheet of paper, a cotton cloth piece, a plastic bag, aluminium foil, an ice-cream stick, a rubber band", "a cup of water and a spoon", "paper for a table"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 66–67",
+        "a sheet of paper, a cotton cloth piece, a plastic bag, aluminium foil, an ice-cream stick, a rubber band",
+        "a cup of water and a spoon",
+        "paper for a table"
+      ],
+      "prep": [],
+      "pages": "Pages 66–67",
+      "book": "The book shows that we can answer questions about materials by testing or observing, and records answers in a table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns to choose between testing and observing to answer a question about a material."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is paper strong or weak? Do we find that out by testing or by observing? What about smooth or rough?\"",
+          "why": "Your child learns that some properties show up only when we do something to the material and others we can see or feel.",
+          "good": "Strong or weak: test by pulling. Smooth or rough: observe by looking and touching."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You and I filled in the same table. Do we have the same answers? If not, why?\"",
+          "why": "Your child learns to check their own results against someone else's.",
+          "good": "\"We tested differently.\" \"We pulled with different strength.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we make our test fairer, so we both get the same answer?\"",
+          "why": "Your child learns that a fair test uses the same sized pieces and the same way of pulling.",
+          "good": "\"Pull the same way, with the same strength, on same-sized pieces.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Paper is a mat of short wood fibres and cotton cloth is woven from long twisted threads. Why would cloth be harder to tear?\"",
+          "why": "A material's properties come from how its tiny parts are joined. Your child sees that structure explains strength.",
+          "good": "\"Long threads are harder to pull apart.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think 'strong' means the same thing for a rope and for a stone? Strong at what?\"",
+          "open": true,
+          "why": "A rope is strong when pulled but a stone is strong when squashed. Your child learns to ask 'strong in what way?' instead of using a word loosely.",
+          "good": "Different ways of being strong.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 6,
@@ -208,8 +542,63 @@
           "do": "Do the 'How am I doing?' task on page 68: you secretly move two objects into the wrong place. Your child looks at the Venn diagram and finds what is wrong and says why. Then read the green box on page 69: 'How is using a Venn diagram more useful than sorting things into two different groups?' (It has a place for things that have both properties, and for things that have neither.) Your child draws their final Venn diagram in the notebook. Tick the 'Look what I can do!' list on page 69."
         }
       ],
-      "need": ["Learner's Book pages 67–69", "2 dupattas, skipping ropes or chalk", "card for labels", "about 12 household objects of different materials", "notebook"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 67–69",
+        "2 dupattas, skipping ropes or chalk",
+        "card for labels",
+        "about 12 household objects of different materials",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 67–69",
+      "book": "The book shows how a Venn diagram sorts things by two properties, with an overlap for things that have both.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where should the glass bottle go in a Venn diagram of 'shiny' and 'flexible'? Where would a stone go?\"",
+          "why": "Your child learns to place things by two properties, including in neither circle.",
+          "good": "Glass: shiny only. Stone: outside both circles.",
+          "next": "Plastic bottle: both. Writing paper: flexible only."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sorts twelve objects with two properties on the floor and sees what goes in the overlap."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I moved two objects into the wrong place. Can you find what is wrong and say why?\"",
+          "why": "Your child checks a sorting against the properties.",
+          "good": "The two wrongly placed objects and the property that shows it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is a Venn diagram more useful than sorting into two groups?\"",
+          "why": "Your child learns that it has a place for things that have both properties, and things that have neither.",
+          "good": "\"There is a place for things with both or neither.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you think of something that belongs in the overlap of 'hard' and 'bendy'? What does that tell you about materials?\"",
+          "why": "Some materials have properties that do not fit neat boxes. Your child learns that a diagram can show this.",
+          "good": "A paperclip, a plastic ruler, a steel spoon.",
+          "next": "Ask how they could test if it is both."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you chose different properties, would the same object go in a different place? What does this tell us about how people sort things?\"",
+          "open": true,
+          "why": "There is more than one way to sort the same things. Your child learns that the groups depend on the question we ask.",
+          "good": "An example, such as \"a coin is shiny but not flexible\".",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 7,
@@ -236,8 +625,58 @@
           "ref": "a4"
         }
       ],
-      "need": ["Learner's Book pages 70–71", "drawing paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 70–71",
+        "drawing paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 70–71",
+      "book": "The book explains that a material's properties make it right for some objects and silly for others, such as a rubber bike.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are windows made of glass? What could we use instead?\"",
+          "why": "Your child links glass's properties (transparent, waterproof, rigid) to its use.",
+          "good": "Glass is see-through and keeps out wind and dust. Alternatives: clear plastic."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if a bike was made of rubber? What would happen to a table made of chocolate?\"",
+          "why": "Your child sees why a material can be silly for a job.",
+          "good": "The rubber bike would bend and flop. The chocolate table would melt and ants would eat it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part of a real bike is made of rubber, and why?\"",
+          "why": "Your child sees that the same material is sensible for one part and silly for another.",
+          "good": "Tyres and grips: flexible, grippy, cushion bumps."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child draws one object made of a silly material and of a sensible material, and labels the properties."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Old homes in Gujarat and Rajasthan had carved stone jali screens in the windows. What does a jali do that glass does not?\"",
+          "why": "A jali lets air and some light in, while keeping out the sun, which suits a hot place. Your child learns that people chose materials for their own climate.",
+          "good": "\"It lets air in\", \"it keeps the room cool\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is plastic always sensible? When is plastic a good choice and when might it be a poor choice?\"",
+          "open": true,
+          "why": "Plastic is cheap and waterproof but does not rot. Your child weighs a material's good and bad sides.",
+          "good": "A reason on both sides.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 8,
@@ -265,8 +704,58 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book page 72", "a plastic chair, a steel glass, a belan, a glass bottle, a cotton towel", "printed or on-screen ws1"],
-      "prep": []
+      "need": [
+        "Learner's Book page 72",
+        "a plastic chair, a steel glass, a belan, a glass bottle, a cotton towel",
+        "printed or on-screen ws1"
+      ],
+      "prep": [],
+      "pages": "Page 72",
+      "book": "The book asks the child to name the useful properties of an object's material and to spot a property that does not matter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child names the properties that make a material good for five everyday objects."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Sam says plastic is good for a chair because it is waterproof. Is Sam right?\"",
+          "why": "Your child learns that a property is useful only if the job needs it.",
+          "good": "\"No, an indoor chair does not need to be waterproof.\"",
+          "next": "Ask: \"When would a waterproof chair matter?\" (outside in the rain)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at your table. Are all the properties needed for the object? Cross out any that do not matter.\"",
+          "why": "Your child separates useful properties from properties that happen to be there.",
+          "good": "A steel glass being shiny is nice but not needed."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cotton towel is absorbent and soft. Would you want a raincoat made of a towel? Why not?\"",
+          "why": "The property that makes a towel good makes a raincoat bad. Your child learns that a property is only good or bad for a job.",
+          "good": "\"It would soak up the rain.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For hundreds of years people in India used banana leaves and leaf plates, clay cups and cloth bags. What were the good things about those materials? What changed?\"",
+          "open": true,
+          "why": "Many materials used for food and carrying were natural and could go back to the soil. Your child compares old and new choices.",
+          "good": "Any real example and a reason.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 9,
@@ -294,8 +783,68 @@
           "ref": "e3"
         }
       ],
-      "need": ["Learner's Book pages 73–75", "5 fabric pieces (cotton, raincoat, wool, nylon, plastic)", "a dropper or straw and water", "3 cushions or pillows", "a heavy object such as a steel lota of water", "a ruler", "Lego bricks or coins", "squared paper"],
-      "prep": [{"task": "Cut small squares from old fabrics: cotton, wool, nylon, raincoat and plastic", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 73–75",
+        "5 fabric pieces (cotton, raincoat, wool, nylon, plastic)",
+        "a dropper or straw and water",
+        "3 cushions or pillows",
+        "a heavy object such as a steel lota of water",
+        "a ruler",
+        "Lego bricks or coins",
+        "squared paper"
+      ],
+      "prep": [
+        {
+          "task": "Cut small squares from old fabrics: cotton, wool, nylon, raincoat and plastic",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 73–75",
+      "book": "The book tests fabrics to find the best for an umbrella and tests how soft cushions are using a block graph.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know if a fabric is waterproof? Is the fabric of your clothes waterproof? How could you find out?\"",
+          "why": "Your child learns that we test to find out a property.",
+          "good": "\"Drip water on it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests five fabrics to find out which is waterproof, after making a prediction."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child measures how soft cushions are with bricks and draws a block graph."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which cushion is the softest? Which is the hardest? How can you tell from the graph?\"",
+          "why": "Your child reads a block graph to find the highest and lowest.",
+          "good": "The one with the most bricks is the softest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"An umbrella made of cotton would be a silly choice. What do real umbrella makers use, and what do they add to the fabric?\"",
+          "why": "Umbrella and raincoat fabrics are usually plastic-like fibres with a waterproof coating that seals the gaps and makes water roll off as beads. Your child sees that people can change materials to suit a job.",
+          "good": "\"Nylon or plastic\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People have used materials to keep dry for thousands of years. What did people in India use before plastic raincoats?\"",
+          "open": true,
+          "why": "Your child thinks about traditional rain gear and what made it work, such as palm leaf hats and woven grass.",
+          "good": "Any real idea, such as the conical leaf hat in some villages.",
+          "next": "Do not give an answer. Look one up together."
+        }
+      ]
     },
     {
       "n": 10,
@@ -322,8 +871,61 @@
           "do": "Do the 'How am I doing?' on page 76: compare your results with another family member who tries one paper again. If they are not the same, test again. Read the green box on page 77: 'Sometimes it can be difficult to measure correctly. What can you do if you are not sure your measurement is correct?' (Do the test again two or three times and see which answer comes up most; make sure the band is pulled the same way each time.) Tick the 'Look what I can do!' list on page 77."
         }
       ],
-      "need": ["Learner's Book pages 76–77", "strips of newspaper, notebook paper, a brown paper bag and thin card, all the same size", "a paperclip", "a rubber band", "a pencil", "Lego bricks or counters", "squared paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 76–77",
+        "strips of newspaper, notebook paper, a brown paper bag and thin card, all the same size",
+        "a paperclip",
+        "a rubber band",
+        "a pencil",
+        "Lego bricks or counters",
+        "squared paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 76–77",
+      "book": "The book tests which paper makes the strongest bag using a rubber band and bricks, and shows how to check a measurement.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child tests the strength of four kinds of paper fairly and measures with bricks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Block graph and decision",
+          "mins": 8,
+          "need": "Squared paper, coloured pencils",
+          "why": "Your child turns results into a block graph and uses it to decide.",
+          "steps": [
+            "Draw a block graph of the results: one column per paper, one square per brick, each column in a colour.",
+            "Ask: \"Were your predictions correct? Which paper would make the strongest bag? Which of our papers would hold 1 kg of potatoes?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Sometimes it is hard to measure correctly. What can you do if you are not sure your measurement is right?\"",
+          "why": "Your child learns to repeat a test two or three times and see which answer comes up most.",
+          "good": "\"Do it again\", \"pull the same way each time\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sabziwalas and shops in India now often use paper or cloth bags instead of thin plastic ones. What are the good and bad sides of each?\"",
+          "open": true,
+          "why": "Paper is made from trees, cloth bags can be used many times, and thin plastic bags often end up as litter. Your child weighs different choices.",
+          "good": "A good and a bad side for each.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Brown paper bags have long, strong wood fibres. Newspaper is made of short recycled fibres. Why would recycled paper be weaker?\"",
+          "why": "Each time paper is recycled, the fibres get shorter. Your child links strength to the structure of the material.",
+          "good": "\"The fibres are shorter, so they come apart more easily.\""
+        }
+      ]
     },
     {
       "n": 11,
@@ -350,8 +952,61 @@
           "ref": "e5"
         }
       ],
-      "need": ["Learner's Book pages 78–80", "2 squares of chocolate or a spoon of solid ghee or coconut oil", "a steel katori and a bowl of hot water", "a plate", "1 egg and a small pan", "the stove (adult use only)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 78–80",
+        "2 squares of chocolate or a spoon of solid ghee or coconut oil",
+        "a steel katori and a bowl of hot water",
+        "a plate",
+        "1 egg and a small pan",
+        "the stove (adult use only)"
+      ],
+      "prep": [],
+      "pages": "Pages 78–80",
+      "book": "The book shows how heating changes materials, using a cake: chocolate melts and can set again, but egg turns into a new solid.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is burning wood being changed? How can ice be changed? Can you think of a way to change a material so it has different properties?\"",
+          "why": "Your child begins to see that heating, cooling, cooking and kneading change materials.",
+          "good": "Cook rice so it goes soft, dry clothes in the sun, freeze water into ice, knead atta."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child sees that melting chocolate can be undone but cooking egg cannot."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In the cake, which material changed from solid to liquid when heated? Which changed from liquid to solid?\"",
+          "why": "Your child names changes using the words solid and liquid.",
+          "good": "Chocolate and butter melt. Egg turns solid."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can we turn the cooked egg back into runny egg by putting it in the fridge?\"",
+          "why": "Your child learns that cooked egg is a new material that cannot change back.",
+          "good": "\"No.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which everyday things in our kitchen change in a way that cannot be undone? Which can be undone?\"",
+          "why": "Your child sorts changes into those that can be undone, like melting ghee, and those that make a new material, like frying a pakora.",
+          "good": "Cannot undo: roasting papad, boiling an egg, burning toast. Can undo: melting butter, freezing water.",
+          "next": "Ask: \"What do you think happens inside the material when it cannot go back?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Egg white has long, folded parts called proteins. Heat makes them unfold and tangle together like knotted wool. Why can cooling not untangle them?\"",
+          "why": "Your child learns a reason: once the parts are tangled, cooling cannot untangle them. It is an idea that scientists use to explain cooking.",
+          "good": "\"Knots cannot undo themselves.\""
+        }
+      ]
     },
     {
       "n": 12,
@@ -380,8 +1035,54 @@
           "ref": "e7"
         }
       ],
-      "need": ["Learner's Book pages 81–83", "2 slices of bread", "a toaster or tawa (adult use only)", "a magnifying glass", "an apple or banana", "5 small plates", "water, lemon juice, salt, cling film", "paper for diagrams"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 81–83",
+        "2 slices of bread",
+        "a toaster or tawa (adult use only)",
+        "a magnifying glass",
+        "an apple or banana",
+        "5 small plates",
+        "water, lemon juice, salt, cling film",
+        "paper for diagrams"
+      ],
+      "prep": [],
+      "pages": "Pages 81–83",
+      "book": "The book shows the difference between a picture and a labelled diagram, toasts bread, and starts a test on stopping cut fruit going brown.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child draws a diagram of bread before and after toasting and sees that heat made a new material."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e7",
+          "why": "Your child plans and starts their own test on stopping cut fruit going brown, then draws what they find."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a diagram often more useful than a picture?\"",
+          "why": "Your child learns that a diagram shows only the important parts, with labels, so it is clearer to compare.",
+          "good": "\"It shows what matters, with labels.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do cooks squeeze lemon on cut apples, and why do people keep cut potatoes in water?\"",
+          "why": "When fruit is cut, air reacts with chemicals in it and makes new brown substances. Lemon and water slow or stop that. Your child links kitchen habits to science.",
+          "good": "\"To stop them going brown.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Toast is not bread any more. Can you turn toast back into bread? Is burnt toast the same as toast? How do you know?\"",
+          "why": "Heat makes new materials: toast, then black carbon if it burns. Your child learns that heating can make more than one new material.",
+          "good": "\"No\", \"burnt toast is black and bitter\"."
+        }
+      ]
     },
     {
       "n": 13,
@@ -416,8 +1117,67 @@
           "ref": "a6"
         }
       ],
-      "need": ["Learner's Book pages 83–85", "the e7 fruit slices", "a candle, matches (adult only), a glass jar and a plate", "a big sheet of paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 83–85",
+        "the e7 fruit slices",
+        "a candle, matches (adult only), a glass jar and a plate",
+        "a big sheet of paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 83–85",
+      "book": "The book shows that making paper and plastic can damage the Earth, and asks the child to make a poster.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which slice of fruit went brownest? Which stayed palest? Did your test answer your question?\"",
+          "why": "Your child checks whether their test answered their question.",
+          "good": "The plain slice was brownest. Lemon juice or tight wrapping stayed palest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we use less paper and plastic, and what should we do with litter?\"",
+          "why": "Your child names ways to help, such as recycling and not dropping litter.",
+          "good": "Recycle paper, use both sides, carry a cloth bag, do not litter."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child makes a poster showing how people can help the Earth, with Indian ideas such as a cloth bag or giving old newspapers to the kabadiwala."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Trees are cut down to make paper, and getting oil out of the ground to make plastic causes pollution. Who lives in those forests? How do they feel?\"",
+          "why": "Cutting forests takes homes away from animals and plants. Your child learns that the things we use have an effect on other living beings.",
+          "good": "Animals and plants lose their homes."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Phlogiston, an idea about burning that was wrong",
+          "mins": 9,
+          "need": "Candle, glass jar, plate (an adult handles the flame)",
+          "why": "Your child hears how scientists believed something for a hundred years, until careful measuring showed it was wrong.",
+          "steps": [
+            "An adult lights a candle. Ask: \"What is the wax turning into?\"",
+            "Tell your child: in the 1700s many chemists believed that burning things give out an invisible substance called phlogiston.",
+            "Then Antoine Lavoisier in France weighed things carefully and found that some metals got heavier when burned, because they joined with a gas in the air called oxygen.",
+            "An adult turns a glass jar over the candle on a plate. Ask: \"Why did the flame go out?\" (The air left in the jar had too little oxygen to keep it burning.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The phlogiston idea seemed to explain burning, until someone weighed things very carefully. Can you think of a time a careful measurement showed you that your first idea was wrong?\"",
+          "open": true,
+          "why": "Your child learns that a clear-sounding idea can be wrong and that measuring can change minds.",
+          "good": "Any real example, even a small one.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 14,
@@ -446,8 +1206,58 @@
           "ref": "ws2"
         }
       ],
-      "need": ["plastic items from the kitchen", "the a6 poster and colours", "printed or on-screen ws2"],
-      "prep": []
+      "need": [
+        "plastic items from the kitchen",
+        "the a6 poster and colours",
+        "printed or on-screen ws2"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book says we can recycle plastic to make new plastic. This part looks at that claim, and the worksheet practises choosing materials.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Present the poster",
+          "mins": 10,
+          "why": "Your child explains their ideas to others, which helps them remember.",
+          "steps": [
+            "Your child finishes the poster and adds one idea from the talk about using less plastic.",
+            "They present it to the family like an advertisement, one sentence for each section.",
+            "Stick it on the fridge or front door."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the plastic in our kitchen. Which of it do we really need, and which could we do without?\"",
+          "why": "Your child makes real choices about using less.",
+          "good": "A reasoned sort."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A study in 2017 by Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic made since the 1950s. They estimated that only about 9 out of 100 parts of it had been recycled. If you learned that most plastic is not recycled, would you change what you do? What evidence would you want before deciding whether recycling or using less is better?\"",
+          "open": true,
+          "why": "Some people say we need better recycling and others say we must mostly use less plastic. Your child learns to weigh evidence on a debated question.",
+          "good": "A reason with a type of evidence.",
+          "next": "Do not give an answer. Say that people still disagree."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who should be responsible for plastic: people who buy it, companies who make it, or the government? Why?\"",
+          "open": true,
+          "why": "Your child considers more than one point of view about a real problem.",
+          "good": "A reason that names who and why.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 15,
@@ -474,8 +1284,64 @@
           "do": "Your child becomes the teacher. Using their natural/made chart, the Venn diagram, the fabric and paper results, the block graph and the toast diagrams, they teach a family member: the difference between natural and made materials with three examples; five property words with a material for each; how they tested which fabric is waterproof and which paper is strongest; and one change that can be undone and one that makes a new material. The listener asks two 'why' questions. End by asking your child: 'What material would you choose for a new school bag, and why?'"
         }
       ],
-      "need": ["Learner's Book pages 86–87", "printed or on-screen ws3", "charts, graphs and diagrams from earlier days"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 86–87",
+        "printed or on-screen ws3",
+        "charts, graphs and diagrams from earlier days"
+      ],
+      "prep": [],
+      "pages": "Pages 86–87",
+      "book": "The book asks questions to check what the child has learnt, such as natural and made materials, properties and changes by heating.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which are natural and which are made: rock, wood, cotton, paper, plastic, glass? What was each made one made from?\"",
+          "why": "Your child checks they can sort and name the natural material behind each.",
+          "good": "Paper from wood, plastic from oil, glass from sand."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which change makes a new material: burning wood or melting chocolate?\"",
+          "why": "Your child checks they know a change that cannot be undone from one that can.",
+          "good": "\"Burning wood.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to an egg, ice and bread when we heat them?\"",
+          "why": "Your child applies heating to three materials.",
+          "good": "Egg: liquid to new solid. Ice melts. Bread becomes toast, harder and browner."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "Natural and made chart, Venn diagram, test results, block graph, toast diagrams",
+          "why": "Your child learns best by explaining. Teaching someone else shows what they truly understand.",
+          "steps": [
+            "Your child teaches a family member: natural and made materials with three examples; five property words with a material for each; how they tested fabrics and papers; one change that can be undone and one that makes a new material.",
+            "The listener asks two \"why\" questions.",
+            "End by asking: \"What material would you choose for a new school bag, and why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you could invent a new material, what properties would it have? What would you use it for?\"",
+          "open": true,
+          "why": "Your child uses what they know about properties to imagine a material that solves a problem.",
+          "good": "Any idea with properties and a use.",
+          "next": "Do not give an answer. Ask if it would harm the Earth."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -485,21 +1351,113 @@
       "title": "Natural, made and properties",
       "day": 8,
       "sections": [
-        ["A. Natural or made?", [
-          {"t": "sort", "p": "Sort these materials.", "items": ["wood", "glass", "sand", "plastic", "rubber from a tree", "paper", "cotton", "rock"], "cats": ["Natural", "Made by people"]},
-          {"t": "match", "p": "Match each made material to the natural material it comes from.", "pairs": [["Paper", "wood"], ["Glass", "sand"], ["Plastic", "oil"]]}
-        ]],
-        ["B. Property words", [
-          {"t": "fill", "p": "A towel soaks up water. It is ____.", "a": ["absorbent"]},
-          {"t": "fill", "p": "We can see through window glass. It is ____.", "a": ["transparent"]},
-          {"t": "mcq", "p": "Rock does not bend. Rock is:", "opts": ["rigid", "flexible", "absorbent", "transparent"], "a": 0},
-          {"t": "mcq", "p": "Which material is waterproof?", "opts": ["plastic", "cotton cloth", "paper towel", "sponge"], "a": 0}
-        ]],
-        ["C. The right material", [
-          {"t": "mcq", "p": "Why is metal a sensible material for a bicycle frame?", "opts": ["It is strong and rigid", "It is soft and floppy", "It is absorbent", "It melts easily"], "a": 0},
-          {"t": "write", "p": "What would happen if a table was made of chocolate?", "lines": 2},
-          {"t": "draw", "p": "Draw a Venn diagram with circles 'shiny' and 'flexible'. Put in: a metal key, writing paper, a plastic bottle, a glass bottle."}
-        ]]
+        [
+          "A. Natural or made?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these materials.",
+              "items": [
+                "wood",
+                "glass",
+                "sand",
+                "plastic",
+                "rubber from a tree",
+                "paper",
+                "cotton",
+                "rock"
+              ],
+              "cats": [
+                "Natural",
+                "Made by people"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each made material to the natural material it comes from.",
+              "pairs": [
+                [
+                  "Paper",
+                  "wood"
+                ],
+                [
+                  "Glass",
+                  "sand"
+                ],
+                [
+                  "Plastic",
+                  "oil"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Property words",
+          [
+            {
+              "t": "fill",
+              "p": "A towel soaks up water. It is ____.",
+              "a": [
+                "absorbent"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "We can see through window glass. It is ____.",
+              "a": [
+                "transparent"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Rock does not bend. Rock is:",
+              "opts": [
+                "rigid",
+                "flexible",
+                "absorbent",
+                "transparent"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which material is waterproof?",
+              "opts": [
+                "plastic",
+                "cotton cloth",
+                "paper towel",
+                "sponge"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. The right material",
+          [
+            {
+              "t": "mcq",
+              "p": "Why is metal a sensible material for a bicycle frame?",
+              "opts": [
+                "It is strong and rigid",
+                "It is soft and floppy",
+                "It is absorbent",
+                "It melts easily"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "What would happen if a table was made of chocolate?",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw a Venn diagram with circles 'shiny' and 'flexible'. Put in: a metal key, writing paper, a plastic bottle, a glass bottle."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -508,19 +1466,110 @@
       "title": "Testing and choosing materials",
       "day": 14,
       "sections": [
-        ["A. Fair tests", [
-          {"t": "mcq", "p": "Meera tests fabrics for a raincoat. Which test is fair?", "opts": ["One drop of water on each fabric, same size pieces", "A bucket of water on one, a drop on another", "Only testing the fabric she likes", "Testing in the dark"], "a": 0},
-          {"t": "table", "p": "Kabir pulled paper strips until they tore. Make a block graph from his results (in bricks) and say which is strongest.", "cols": ["Paper", "Bricks long", "Strongest?"], "rows": 3, "prefill": ["Newspaper: 3", "Brown paper bag: 6", "Notebook paper: 4"]},
-          {"t": "write", "p": "You and a friend do the same test, but you get different numbers. What should you do?", "lines": 2}
-        ]],
-        ["B. Choose the material", [
-          {"t": "match", "p": "Match each object to the best material.", "pairs": [["Kadhai for cooking", "iron or steel"], ["Bath towel", "cotton"], ["Raincoat", "plastic or nylon"], ["Window", "glass"], ["Cricket bat", "wood"]]},
-          {"t": "write", "p": "Clay matkas keep water cool in summer because water seeps slowly through the clay. Is clay waterproof or a little absorbent? Explain how you know.", "lines": 3}
-        ]],
-        ["C. Changes", [
-          {"t": "sort", "p": "Can the change be undone, or is it a new material?", "items": ["melting ghee", "cooking an egg", "freezing water", "toasting bread", "burning paper", "melting chocolate"], "cats": ["Can be changed back", "New material"]},
-          {"t": "mcq", "p": "Why did the apple slice dipped in lemon juice stay paler?", "opts": ["The lemon juice slowed the change that air causes", "Lemon juice is brown", "The apple was cooked", "It had more air"], "a": 0}
-        ]]
+        [
+          "A. Fair tests",
+          [
+            {
+              "t": "mcq",
+              "p": "Meera tests fabrics for a raincoat. Which test is fair?",
+              "opts": [
+                "One drop of water on each fabric, same size pieces",
+                "A bucket of water on one, a drop on another",
+                "Only testing the fabric she likes",
+                "Testing in the dark"
+              ],
+              "a": 0
+            },
+            {
+              "t": "table",
+              "p": "Kabir pulled paper strips until they tore. Make a block graph from his results (in bricks) and say which is strongest.",
+              "cols": [
+                "Paper",
+                "Bricks long",
+                "Strongest?"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Newspaper: 3",
+                "Brown paper bag: 6",
+                "Notebook paper: 4"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You and a friend do the same test, but you get different numbers. What should you do?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Choose the material",
+          [
+            {
+              "t": "match",
+              "p": "Match each object to the best material.",
+              "pairs": [
+                [
+                  "Kadhai for cooking",
+                  "iron or steel"
+                ],
+                [
+                  "Bath towel",
+                  "cotton"
+                ],
+                [
+                  "Raincoat",
+                  "plastic or nylon"
+                ],
+                [
+                  "Window",
+                  "glass"
+                ],
+                [
+                  "Cricket bat",
+                  "wood"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Clay matkas keep water cool in summer because water seeps slowly through the clay. Is clay waterproof or a little absorbent? Explain how you know.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Changes",
+          [
+            {
+              "t": "sort",
+              "p": "Can the change be undone, or is it a new material?",
+              "items": [
+                "melting ghee",
+                "cooking an egg",
+                "freezing water",
+                "toasting bread",
+                "burning paper",
+                "melting chocolate"
+              ],
+              "cats": [
+                "Can be changed back",
+                "New material"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why did the apple slice dipped in lemon juice stay paler?",
+              "opts": [
+                "The lemon juice slowed the change that air causes",
+                "Lemon juice is brown",
+                "The apple was cooked",
+                "It had more air"
+              ],
+              "a": 0
+            }
+          ]
+        ]
       ]
     },
     {
@@ -529,18 +1578,57 @@
       "title": "Thinking harder about materials",
       "day": 15,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if glass were not transparent? Name two things in your home that would have to change, and what you might use instead.", "lines": 3},
-          {"t": "write", "p": "A plastic bottle is flexible, waterproof, light and shiny. Which of these properties matter for a water bottle, and which do not? Say why for each one.", "lines": 4}
-        ]],
-        ["B. Puzzles", [
-          {"t": "mcq", "p": "A cotton T-shirt is made in a factory. Is the material natural or made?", "opts": ["Natural: cotton grows on a plant", "Made: it came from a factory", "Neither", "It is a kind of plastic"], "a": 0},
-          {"t": "write", "p": "Design a test to find out which cloth bag can carry the most potatoes. What will you change, what will you keep the same, and what will you measure?", "lines": 4}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Long ago, some people thought burning wood gives something out into the air. Others thought burning takes something in from the air. What could you measure to help decide who is right?", "lines": 3},
-          {"t": "write", "p": "Ravi says 'Plastic is fine as long as we recycle it.' Anjali says 'We should mostly use less plastic.' Who do you agree with more? Give a reason.", "lines": 3}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if glass were not transparent? Name two things in your home that would have to change, and what you might use instead.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A plastic bottle is flexible, waterproof, light and shiny. Which of these properties matter for a water bottle, and which do not? Say why for each one.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "A cotton T-shirt is made in a factory. Is the material natural or made?",
+              "opts": [
+                "Natural: cotton grows on a plant",
+                "Made: it came from a factory",
+                "Neither",
+                "It is a kind of plastic"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Design a test to find out which cloth bag can carry the most potatoes. What will you change, what will you keep the same, and what will you measure?",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Long ago, some people thought burning wood gives something out into the air. Others thought burning takes something in from the air. What could you measure to help decide who is right?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Ravi says 'Plastic is fine as long as we recycle it.' Anjali says 'We should mostly use less plastic.' Who do you agree with more? Give a reason.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -550,7 +1638,16 @@
       "title": "Questions about materials: test or observe",
       "day": 5,
       "question": "Are these materials strong or weak, smooth or rough, and how can we find out?",
-      "need": ["a sheet of paper", "a piece of cotton cloth", "a plastic bag", "aluminium foil", "a wooden ice-cream stick", "a rubber band", "a cup of water and a spoon", "a results table"],
+      "need": [
+        "a sheet of paper",
+        "a piece of cotton cloth",
+        "a plastic bag",
+        "aluminium foil",
+        "a wooden ice-cream stick",
+        "a rubber band",
+        "a cup of water and a spoon",
+        "a results table"
+      ],
       "steps": [
         "Copy the page 67 table: Material; Is it strong or weak?; Is it smooth or rough?; plus one question of your own.",
         "For each question decide: will we find out by testing or by observing?",
@@ -571,7 +1668,12 @@
       "title": "Which fabric is best for an umbrella?",
       "day": 9,
       "question": "Which fabrics are waterproof and which are absorbent?",
-      "need": ["5 small squares of fabric: cotton, raincoat or umbrella cloth, wool, nylon or polyester, plastic", "a dropper or a straw", "a cup of water", "a results table with columns Waterproof and Absorbent"],
+      "need": [
+        "5 small squares of fabric: cotton, raincoat or umbrella cloth, wool, nylon or polyester, plastic",
+        "a dropper or a straw",
+        "a cup of water",
+        "a results table with columns Waterproof and Absorbent"
+      ],
       "steps": [
         "Lay the fabric squares flat on a plate or tray.",
         "Predict which will be the most waterproof.",
@@ -591,7 +1693,13 @@
       "title": "Which cushion is softest?",
       "day": 9,
       "question": "How can we measure and compare how soft cushions are?",
-      "need": ["3 different cushions or pillows", "a heavy object, the same for every cushion", "a ruler", "Lego bricks or coins", "squared paper"],
+      "need": [
+        "3 different cushions or pillows",
+        "a heavy object, the same for every cushion",
+        "a ruler",
+        "Lego bricks or coins",
+        "squared paper"
+      ],
       "steps": [
         "Put the heavy object in the middle of the first cushion.",
         "Lay a ruler across the cushion so it rests on the high edges.",
@@ -611,7 +1719,14 @@
       "title": "Which paper makes the strongest bag?",
       "day": 10,
       "question": "Which kind of paper needs the biggest pull to tear?",
-      "need": ["strips of 4 kinds of paper, all the same size (newspaper, notebook paper, brown paper bag, thin card)", "a paperclip", "a rubber band", "a pencil", "Lego bricks or counters", "squared paper"],
+      "need": [
+        "strips of 4 kinds of paper, all the same size (newspaper, notebook paper, brown paper bag, thin card)",
+        "a paperclip",
+        "a rubber band",
+        "a pencil",
+        "Lego bricks or counters",
+        "squared paper"
+      ],
       "steps": [
         "Cut each paper into a strip the same size and make a small hole near one end.",
         "Hook the rubber band through the hole with a paperclip.",
@@ -631,7 +1746,15 @@
       "title": "Chocolate and egg: can we change them back?",
       "day": 11,
       "question": "When we heat chocolate and egg, can we change them back again?",
-      "need": ["2 squares of chocolate (or solid ghee or coconut oil)", "a small steel katori", "a bowl of hot water", "a plate", "1 egg", "a small pan and the stove (adult use)", "a fridge"],
+      "need": [
+        "2 squares of chocolate (or solid ghee or coconut oil)",
+        "a small steel katori",
+        "a bowl of hot water",
+        "a plate",
+        "1 egg",
+        "a small pan and the stove (adult use)",
+        "a fridge"
+      ],
       "steps": [
         "Put the chocolate in the katori and stand it in the bowl of hot water.",
         "Watch it change from solid to liquid.",
@@ -652,7 +1775,12 @@
       "title": "Observing toast",
       "day": 12,
       "question": "How does heating change bread, and can it be changed back?",
-      "need": ["2 slices of bread", "a toaster or tawa (adult use)", "a magnifying glass", "paper and pencil for diagrams"],
+      "need": [
+        "2 slices of bread",
+        "a toaster or tawa (adult use)",
+        "a magnifying glass",
+        "paper and pencil for diagrams"
+      ],
       "steps": [
         "Look at a slice of bread with the magnifying glass; bend it gently to check if it is flexible.",
         "Draw a labelled diagram: crust, crumbs, small holes.",
@@ -672,7 +1800,13 @@
       "title": "Can you stop peeled fruit going brown?",
       "day": 12,
       "question": "Will water, lemon juice, salt water or a wrapping stop a cut apple going brown?",
-      "need": ["an apple or a banana", "a knife (adult use)", "5 small plates and labels", "water, lemon juice, salt", "cling film"],
+      "need": [
+        "an apple or a banana",
+        "a knife (adult use)",
+        "5 small plates and labels",
+        "water, lemon juice, salt",
+        "cling film"
+      ],
       "steps": [
         "Write your question: 'Will ____ stop my fruit from going brown?'",
         "The adult cuts the fruit into five equal slices.",
@@ -689,12 +1823,112 @@
     }
   ],
   "activities": [
-    {"id": "a1", "title": "Natural or made? home hunt", "day": 2, "mins": 18, "need": ["a big sheet of paper divided into 'Natural' and 'Made'", "colours"], "steps": ["Go room to room and find at least ten materials.", "Ask: where does it come from? Is it natural or made?", "Draw and label each in the right column.", "Draw an arrow from each made material to the natural material it came from."], "outcome": "A chart of ten or more household materials sorted into natural and made, showing where made materials come from."},
-    {"id": "a2", "title": "Material journey chain", "day": 3, "mins": 13, "need": ["paper and colours", "a book, video or website"], "steps": ["Copy the cotton chain from page 62: plant, factory, clothes.", "Choose rubber, plastic, glass or oil.", "Find out the three steps from where it comes from to what it becomes.", "Draw each step in a box with arrows between them and a label."], "outcome": "Two labelled picture chains showing how natural materials become things we use."},
-    {"id": "a3", "title": "Floor Venn diagram", "day": 6, "mins": 17, "need": ["2 dupattas or ropes", "label cards", "about 12 household objects"], "steps": ["Make two overlapping circles on the floor.", "Choose two properties and label the circles.", "Place each object in one circle, the overlap or outside, and say why.", "Change the labels and sort again.", "Draw the final diagram in your notebook."], "outcome": "A Venn diagram sorting household objects by two properties."},
-    {"id": "a4", "title": "Sensible and silly materials", "day": 7, "mins": 20, "need": ["drawing paper", "colours"], "steps": ["Choose an everyday object.", "Draw it made of a silly material on the left.", "Draw it made of a sensible material on the right.", "Label the properties that make each material silly or sensible.", "Explain both drawings aloud."], "outcome": "A labelled pair of drawings showing why material choice matters."},
-    {"id": "a5", "title": "Why is that material useful? table", "day": 8, "mins": 15, "need": ["five objects each made of one material", "paper for a table"], "steps": ["Copy the table: Object, Material, Useful properties.", "Fill in a row for each object.", "Write two or three useful properties for each.", "Cross out any property that is not really needed for that object."], "outcome": "A table explaining why each object is made of its material."},
-    {"id": "a6", "title": "I can help Earth poster", "day": 13, "mins": 24, "need": ["a big sheet of paper", "colours"], "steps": ["Draw the Earth in the middle with the words 'I can help Earth'.", "Divide the space around it into sections.", "In each section draw and write one way to help: save trees, make less pollution, do not litter, recycle, use less plastic.", "Add Indian ideas such as cloth thailas and the kabadiwala.", "Present the poster to your family and put it up."], "outcome": "A poster telling people how to save trees, reduce pollution and stop littering."}
+    {
+      "id": "a1",
+      "title": "Natural or made? home hunt",
+      "day": 2,
+      "mins": 18,
+      "need": [
+        "a big sheet of paper divided into 'Natural' and 'Made'",
+        "colours"
+      ],
+      "steps": [
+        "Go room to room and find at least ten materials.",
+        "Ask: where does it come from? Is it natural or made?",
+        "Draw and label each in the right column.",
+        "Draw an arrow from each made material to the natural material it came from."
+      ],
+      "outcome": "A chart of ten or more household materials sorted into natural and made, showing where made materials come from."
+    },
+    {
+      "id": "a2",
+      "title": "Material journey chain",
+      "day": 3,
+      "mins": 13,
+      "need": [
+        "paper and colours",
+        "a book, video or website"
+      ],
+      "steps": [
+        "Copy the cotton chain from page 62: plant, factory, clothes.",
+        "Choose rubber, plastic, glass or oil.",
+        "Find out the three steps from where it comes from to what it becomes.",
+        "Draw each step in a box with arrows between them and a label."
+      ],
+      "outcome": "Two labelled picture chains showing how natural materials become things we use."
+    },
+    {
+      "id": "a3",
+      "title": "Floor Venn diagram",
+      "day": 6,
+      "mins": 17,
+      "need": [
+        "2 dupattas or ropes",
+        "label cards",
+        "about 12 household objects"
+      ],
+      "steps": [
+        "Make two overlapping circles on the floor.",
+        "Choose two properties and label the circles.",
+        "Place each object in one circle, the overlap or outside, and say why.",
+        "Change the labels and sort again.",
+        "Draw the final diagram in your notebook."
+      ],
+      "outcome": "A Venn diagram sorting household objects by two properties."
+    },
+    {
+      "id": "a4",
+      "title": "Sensible and silly materials",
+      "day": 7,
+      "mins": 20,
+      "need": [
+        "drawing paper",
+        "colours"
+      ],
+      "steps": [
+        "Choose an everyday object.",
+        "Draw it made of a silly material on the left.",
+        "Draw it made of a sensible material on the right.",
+        "Label the properties that make each material silly or sensible.",
+        "Explain both drawings aloud."
+      ],
+      "outcome": "A labelled pair of drawings showing why material choice matters."
+    },
+    {
+      "id": "a5",
+      "title": "Why is that material useful? table",
+      "day": 8,
+      "mins": 15,
+      "need": [
+        "five objects each made of one material",
+        "paper for a table"
+      ],
+      "steps": [
+        "Copy the table: Object, Material, Useful properties.",
+        "Fill in a row for each object.",
+        "Write two or three useful properties for each.",
+        "Cross out any property that is not really needed for that object."
+      ],
+      "outcome": "A table explaining why each object is made of its material."
+    },
+    {
+      "id": "a6",
+      "title": "I can help Earth poster",
+      "day": 13,
+      "mins": 24,
+      "need": [
+        "a big sheet of paper",
+        "colours"
+      ],
+      "steps": [
+        "Draw the Earth in the middle with the words 'I can help Earth'.",
+        "Divide the space around it into sections.",
+        "In each section draw and write one way to help: save trees, make less pollution, do not litter, recycle, use less plastic.",
+        "Add Indian ideas such as cloth thailas and the kabadiwala.",
+        "Present the poster to your family and put it up."
+      ],
+      "outcome": "A poster telling people how to save trees, reduce pollution and stop littering."
+    }
   ],
   "voices": [
     {
@@ -729,13 +1963,37 @@
     }
   ],
   "check": [
-    {"q": "Name three natural materials and three made materials.", "a": "Natural: for example wood, sand, rock, water, rubber, cotton, oil. Made: for example paper, glass, plastic."},
-    {"q": "What are paper, glass and plastic made from?", "a": "Paper from wood, glass from sand, plastic from oil."},
-    {"q": "What is the difference between waterproof and absorbent?", "a": "Waterproof materials do not let water soak in or through; absorbent materials soak up water."},
-    {"q": "Why is glass good for a window?", "a": "It is transparent so we can see through it; it is also waterproof and rigid."},
-    {"q": "In a Venn diagram with 'shiny' and 'flexible', where does a plastic bottle go and why?", "a": "In the middle overlap, because it is both shiny and flexible."},
-    {"q": "How did we make the paper strength test fair?", "a": "Same-sized strips, the same rubber band, pulled the same way; only the kind of paper changed."},
-    {"q": "Which change makes a new material: melting chocolate or cooking an egg? How do you know?", "a": "Cooking an egg; it cannot be changed back to runny egg, but melted chocolate becomes solid again when cooled."},
-    {"q": "How is a diagram different from a picture?", "a": "A diagram shows only the important information, with labels; a picture shows everything."}
+    {
+      "q": "Name three natural materials and three made materials.",
+      "a": "Natural: for example wood, sand, rock, water, rubber, cotton, oil. Made: for example paper, glass, plastic."
+    },
+    {
+      "q": "What are paper, glass and plastic made from?",
+      "a": "Paper from wood, glass from sand, plastic from oil."
+    },
+    {
+      "q": "What is the difference between waterproof and absorbent?",
+      "a": "Waterproof materials do not let water soak in or through; absorbent materials soak up water."
+    },
+    {
+      "q": "Why is glass good for a window?",
+      "a": "It is transparent so we can see through it; it is also waterproof and rigid."
+    },
+    {
+      "q": "In a Venn diagram with 'shiny' and 'flexible', where does a plastic bottle go and why?",
+      "a": "In the middle overlap, because it is both shiny and flexible."
+    },
+    {
+      "q": "How did we make the paper strength test fair?",
+      "a": "Same-sized strips, the same rubber band, pulled the same way; only the kind of paper changed."
+    },
+    {
+      "q": "Which change makes a new material: melting chocolate or cooking an egg? How do you know?",
+      "a": "Cooking an egg; it cannot be changed back to runny egg, but melted chocolate becomes solid again when cooled."
+    },
+    {
+      "q": "How is a diagram different from a picture?",
+      "a": "A diagram shows only the important information, with labels; a picture shows everything."
+    }
   ]
 }

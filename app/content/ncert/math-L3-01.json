@@ -1,811 +1,1137 @@
 {
- "key": "ncert|math|3|1",
- "board": "ncert",
- "subj": "math",
- "level": 3,
- "n": 1,
- "title": "What's in a Name?",
- "source": "NCERT Maths Mela, Class 3, Chapter 1 (pages 1-8)",
- "summary": "Your child keeps track of many cows with marks on a wall and no number names, makes tally marks in bundles of five, and finds the longest and shortest names of animals, friends and numbers by counting letters. They sort the same things into groups in more than one way. The big ideas: matching one to one is the oldest way of counting, number names and groups are people's choices, and the same set of things can be grouped by many rules.",
- "goals": [
-  "By the end your child can keep track of a group, such as cows or children, using marks or pebbles and no number names.",
-  "By the end your child can make tally marks in bundles of five and read them.",
-  "By the end your child can count the letters in a name or number name and say which is longest and shortest.",
-  "By the end your child can write a number as a number name and count its letters.",
-  "By the end your child can sort the same things in two different ways and say the rule for each.",
-  "By the end your child can say that groups and number names are choices people make."
- ],
- "words": [
-  [
-   "tally mark",
-   "a mark we make for each thing we count, often with every fifth mark across four"
+  "key": "ncert|math|3|1",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 1,
+  "title": "What's in a Name?",
+  "source": "NCERT Maths Mela, Class 3, Chapter 1 (pages 1-8)",
+  "summary": "The book starts with two herders who keep track of their cows with marks on a wall and no number names. It then teaches tally marks in bundles of five, counts the letters in names of animals, friends, numbers and places, and sorts the same things in more than one way. Activities are being the herder, tallying traffic, number name cards and sorting in two ways.",
+  "goals": [
+    "By the end your child can keep track of a group, such as cows or children, using marks or pebbles and no number names.",
+    "By the end your child can make tally marks in bundles of five and read them.",
+    "By the end your child can count the letters in a name or number name and say which is longest and shortest.",
+    "By the end your child can write a number as a number name and count its letters.",
+    "By the end your child can sort the same things in two different ways and say the rule for each.",
+    "By the end your child can say that groups and number names are choices people make."
   ],
-  [
-   "match one to one",
-   "give each thing its own partner, one cow to one mark"
-  ],
-  [
-   "strike out",
-   "cross out a mark when its partner comes back"
-  ],
-  [
-   "number name",
-   "the words for a number, such as forty-three"
-  ],
-  [
-   "letter count",
-   "how many letters a word has"
-  ],
-  [
-   "longest",
-   "has the most; the biggest in length or letters"
-  ],
-  [
-   "shortest",
-   "has the fewest; the smallest in length or letters"
-  ],
-  [
-   "group",
-   "things put together because they share a rule"
-  ],
-  [
-   "rule",
-   "the idea we use to decide which group a thing goes in"
-  ]
- ],
- "day_mins": 40,
- "days": [
-  {
-   "n": 1,
-   "title": "Counting without number names",
-   "goal": "Meet the herders' wall of marks (pages 1-2) and see that you can keep track of a big group without saying a single number.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Whose chappals?",
-     "mins": 8,
-     "do": "Ask your child: 'When we all go out, how do we know nobody's chappals are left behind at the door, or that nobody has taken the wrong pair?' Listen. Then say 'Do not use numbers. Show me another way.' Good answers: look at each person's pair, match each person to a pair, call each name. Say 'Matching one thing to one thing is already a kind of maths. We just did it without saying a number.'"
-    },
-    {
-     "kind": "read",
-     "title": "The herders of Tarakeshwar (pages 1-2)",
-     "mins": 10,
-     "do": "Open page 1 and read the story of the two herders and their cows. Stop at 'What could Deba and Deep do?' and ask 'How can they know no cow is lost, if they cannot count?' Listen to all ideas, then read their friend's idea: one mark on the wall for each cow that leaves, one mark struck out for each cow that comes back. Ask 'What does it mean if every mark is struck out?' (All the cows are home.) Then read on to the part where two marks are left over and ask 'Why were Deba and Deep worried?' (Two cows had not come back.)"
-    },
-    {
-     "kind": "act",
-     "title": "Be the herder",
-     "mins": 14,
-     "do": "Do Activity a1. Use 10 pebbles or beans as 'cows' and draw a gate on paper. Your child makes a mark on a sheet for each 'cow' going out through the gate, and strikes one out for each coming back. Hide 2 pebbles in your hand when the 'cows' return, so that 2 marks stay. Ask 'How many cows are missing? Can you say it without a number name?' (Point to the 2 marks left: this many.) Swap roles: your child hides some pebbles and you find out how many are missing.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Why does this work?",
-     "mins": 8,
-     "do": "Ask 'The herders never said one, two, three. Why did the marks still tell them the truth?' Good answer: each cow has its own mark, and each cow that returns takes one mark away, so what is left is exactly the cows that are not back. Say 'This is called matching one to one. People did this for tens of thousands of years before they had number names.' Ask 'Where do we still do this?' (Giving each child one chapati or one chair.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 1-2",
-    "10 pebbles or beans",
-    "paper, pencil and a crayon"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Marks for many",
-   "goal": "Read the wall with many marks, keep two kinds of animals apart (page 2), and meet one of the oldest known records of marks.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "How many cows? (page 2)",
-     "mins": 10,
-     "do": "Open page 2 and look at the wall with many marks. Ask your child to find a way to count the marks without losing their place: touch and cross each one, or ring the marks in tens. Then do the sentence 'So they had __ cows' and ask 'How many cows reached home when two marks were still left?' (The total minus 2.) Let your child work it out in their own way; do not tell them to subtract. Ask 'How did you do it?' and accept any method."
-    },
-    {
-     "kind": "do",
-     "title": "Hemant's cows and sheep (page 2)",
-     "mins": 12,
-     "do": "Do the task at the bottom of page 2: Hemant has 36 cows and 23 sheep, and your child makes marks to keep track. Ask 'How can you keep the cows' marks and the sheep's marks from getting mixed up?' Good ideas: two rows, two colours, a line for the cows and a circle for the sheep. If your child draws 36 single lines, let them, then ask 'Is it easy to check?' and show how to draw the marks in bundles of five (four lines, then a fifth line across them) so they can be read quickly. Ask 'How many more cows than sheep?' and let them match marks to find out (13)."
-    },
-    {
-     "kind": "talk",
-     "title": "An old bone with marks",
-     "mins": 10,
-     "do": "Read Voice v1 in your own words. Show how people long ago made notches. Ask the ask-question. Say plainly that scientists disagree about what the marks mean, and that this is a fine thing to say: 'We do not know for sure.'",
-     "ref": "v1"
-    },
-    {
-     "kind": "game",
-     "title": "Pebble in the pot",
-     "mins": 8,
-     "do": "Sit with a clay pot or steel tumbler. Each family member who walks past drops in one pebble. At the end ask 'How many people passed by?' Tip the pebbles out and match them to people, one by one. Then ask 'Which is quicker, counting pebbles or making a tally on paper?' Either answer is fine; ask for a reason."
-    }
-   ],
-   "need": [
-    "Textbook page 2",
-    "paper, pencil, two coloured crayons",
-    "a small pot or tumbler and 10 pebbles"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Tally outside and the ants that count steps",
-   "goal": "Use tally marks in groups of five on something real, and hear how a desert ant keeps track of its steps.",
-   "steps": [
-    {
-     "kind": "exp",
-     "title": "Tally the traffic",
-     "mins": 15,
-     "do": "Do Experiment e1. Sit at a window or gate for 10 minutes. Your child makes a tally mark for each bicycle, scooter, car or bird that passes, in a separate column for each kind. Show them how to write every fifth mark across the four before it. Afterwards ask 'Which was most? Which was least?' and 'Which was easier to count, the marks, or the real things?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: ants that count steps",
-     "mins": 12,
-     "do": "Do Activity a2. Tell your child about the desert ants of the Sahara: they walk far from their nest to find food, and when they find it they walk back almost in a straight line, without a trail to follow. Scientists think they keep track of how many steps they have taken. Then try the walking game in the activity.",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "Marks and number names",
-     "mins": 8,
-     "do": "Ask 'The herders, the ants, and the tally all keep track without saying a number. So why do we need number names at all?' Good answers: so we can tell someone else, remember it, compare big groups, add. Say 'Marks are for keeping track. Numbers are for telling and comparing.'"
-    },
-    {
-     "kind": "review",
-     "title": "Draw your own counting wall",
-     "mins": 5,
-     "do": "Your child draws a wall with marks for 7 goats going out and crosses them off as 5 come back. Ask 'How many are missing? How do you know?' (2, two marks are left.)"
-    }
-   ],
-   "need": [
-    "Window or gate to sit at",
-    "paper and pencil",
-    "a stopwatch or phone timer",
-    "tape or chalk for a walking line"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Names and letters (pages 3-4)",
-   "goal": "Count letters in names, find the longest and shortest, and sort names by their first letter.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Captains of the animal teams (page 3)",
-     "mins": 12,
-     "do": "Open page 3. Read the rule: the longest name is one captain, the shortest name is the other. Your child counts the letters in each animal name by touching each letter, and writes the count. Ask 'Which animal is the first team's captain? The second's?' (The elephant with 8 letters; the ox with 2.) Then ask 'Do you know an animal with a longer name than the elephant?' Many answers are fine; try 'hippopotamus' and 'rhinoceros' and count them together."
-    },
-    {
-     "kind": "do",
-     "title": "Names of friends (page 4)",
-     "mins": 14,
-     "do": "Your child writes the names of 8 friends or cousins in the spaces on page 4. Go through questions a to f, one at a time: the longest and shortest names, the first letter of their own name, how many share it, which starting letter is used most, names with the same last letter, and letters that start no name. Say 'Use a tally for each letter.' If your child is stuck on f, write the alphabet on a strip of paper and cross off the letters that start a name."
-    },
-    {
-     "kind": "talk",
-     "title": "Whose name is longer?",
-     "mins": 6,
-     "do": "Ask about question 2 on page 3: 'Mahesh and Kartik each say their name is longer. Count the letters. Who is right?' (Mahesh has 6, Kartik has 6, so they are equal.) Say 'Sometimes the answer is: neither. Equal is also an answer.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 8,
-     "do": "Do Worksheet 1. Read each item aloud. For the tally items let your child draw marks on paper. For the letter items let them touch each letter once.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 3-4",
-    "paper and pencil",
-    "the names of 8 friends or cousins"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Number names have letters too (page 5)",
-   "goal": "Write numbers as names, count their letters, and find the numbers with the same letter count.",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Teji's roll number (page 5)",
-     "mins": 8,
-     "do": "Open page 5. Read how Teji makes 43 from the cards 'Forty' and 'Three' and counts the letters in 'Forty Three'. Ask 'How many letters is that?' (10.) Then ask your child to make 17 from 'Seventeen' and count (9). The cards are at the end of the book; if you cannot cut them out, write each name on a strip of paper."
-    },
-    {
-     "kind": "do",
-     "title": "My roll number and other numbers (page 5)",
-     "mins": 10,
-     "do": "Do tasks a and b. Your child picks any number (an age, a house number, a bus number), writes its name, counts the letters, and writes it in the notebook. Do five numbers. Ask 'Which of your numbers has the longest name?'"
-    },
-    {
-     "kind": "game",
-     "title": "Number name cards",
-     "mins": 12,
-     "do": "Do Activity a3. Make cards for the number names. Spread them face down. Each player turns up one card and says its number name aloud, then counts the letters. The player with more letters wins the pair of cards. Play to the end and count who has more cards. Ask 'Does a bigger number always have a longer name?' (No: Seventeen has 9 letters, but Eighty has 6. Let your child find a few examples.)",
-     "ref": "a3"
-    },
-    {
-     "kind": "talk",
-     "title": "Let us Think: eight letters",
-     "mins": 10,
-     "do": "Read 'Let Us Think' on page 5: Fifty-six has 8 letters. Ask for other numbers between 1 and 99 with 8 letters. Let your child try, then check together by counting letters. There are 13: 13, 14, 18, 19, 41, 42, 46, 51, 52, 56, 61, 62, 66. Ask 'Do you see something common?' (Many are in the forties, fifties and sixties, and in the teens.) Say 'Number names are made by people, in a language. In another language the letters would be different. The number is the same.'"
-    }
-   ],
-   "need": [
-    "Textbook page 5",
-    "number cards (made from paper)",
-    "paper and pencil"
-   ],
-   "prep": [
-    {
-     "task": "Cut the number name cards from the end of the book, or write them on paper strips",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Puzzles, long names and grouping (pages 6-8)",
-   "goal": "Make number-name puzzles, and see that one set of things can be grouped in more than one way.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Longest names and who am I? (page 6)",
-     "mins": 12,
-     "do": "Open page 6. Ask 'Which numbers between 1 and 99 have the longest name?' Let your child test: they will find that 73, 77 and 78 all have 12 letters. Then try the two puzzles (first word 6 letters and second word 5 letters, near 100; and the numbers from 63 to 78 with the shortest name, which is 70, seventy). Make one puzzle of your own for each other and swap."
-    },
-    {
-     "kind": "talk",
-     "title": "Long and short names of places",
-     "mins": 6,
-     "do": "Read the note on page 6 about the village with the longest name, Venkatanarasimharajuvaripeta in Andhra Pradesh, and the places with the shortest names, Ib in Odisha and Od in Gujarat. Ask 'Count the letters in each shortest name. How many?' (2 each.) Ask 'What is the longest name in your own family or street?'"
-    },
-    {
-     "kind": "act",
-     "title": "Sort in two ways",
-     "mins": 12,
-     "do": "Do Activity a4. Gather 10 things from the kitchen or room. Sort them one way (for example, things that go in the fridge and those that do not). Then sort the same things another way (steel and not steel, or things you eat and things you do not). Compare with the cards on pages 6-8. Ask 'Did every thing belong to exactly one group?'",
-     "ref": "a4"
-    },
-    {
-     "kind": "do",
-     "title": "Hair styles table (page 8)",
-     "mins": 5,
-     "do": "Do the Hair Styles table on page 8. Look at the people in your family or on your street and fill in the number for each style. Ask 'Which style do most people have?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 5,
-     "do": "Do Worksheet 2 together. Read each item aloud. For the number-name items, write the name and count the letters with a finger on each letter.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 6-8",
-    "10 things from the kitchen or room",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Review: count, mark, group, and teach it back",
-   "goal": "Pull the chapter together, do the challenge sheet, and teach it back.",
-   "steps": [
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 15,
-     "do": "Do Worksheet 3. Let your child work alone first. For the written 'why' items, ask them to say their idea aloud before writing it.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "review",
-     "title": "Tally game: remember the herders",
-     "mins": 8,
-     "do": "Play a quick game. Say 'I am a herder and 14 cows go out.' Your child makes 14 marks in bundles of five. Say 'Nine come back.' They strike out nine. Ask 'How many are still out?' (5.) Do three rounds with different numbers, and let your child be the herder next."
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud, one at a time. Accept answers in the child's words and use the answer line to see whether the idea is there. If an answer is missing, go back to the page named in the lesson."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 7,
-     "do": "Ask your child to teach the chapter to a toy or a sibling: 'How can you count a herd with no number names? Why do we group tally marks in fives? Can two people sort the same things in two different ways?' Listen. Do not correct small slips; ask 'Can you say that another way?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 1-8",
-    "paper and pencil",
-    "pebbles or beans"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Marks, tallies and names",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Marks and tallies",
-     [
-      {
-       "t": "mcq",
-       "p": "A herder makes one mark for each cow leaving. There are 9 marks on the wall. Cows come back and 7 marks are struck out. How many cows are still outside?",
-       "opts": [
-        "2",
-        "7",
-        "9",
-        "16"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "When every mark has been struck out, the number of cows still outside is ____.",
-       "a": [
-        "0"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Why does striking out one mark for each cow work without number names?",
-       "opts": [
-        "Each cow is matched to one mark",
-        "The cows are counted by size",
-        "The marks are the same as the number 10",
-        "It does not work"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Which ways of keeping track need no number names?",
-       "items": [
-        "Dropping a pebble in a pot for each person",
-        "Striking a mark for each cow",
-        "Saying 'thirty-six' aloud",
-        "Saying 'one, two, three...' while counting"
-       ],
-       "cats": [
-        "Needs no number names",
-        "Uses number names"
-       ]
-      },
-      {
-       "t": "draw",
-       "p": "Draw tally marks for 12 in bundles of five, so they are easy to read."
-      }
-     ]
+      "tally mark",
+      "a mark we make for each thing we count, often with every fifth mark across four"
     ],
     [
-     "B. Names and letters",
-     [
-      {
-       "t": "fill",
-       "p": "The word 'goat' has ____ letters.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which animal name has the most letters?",
-       "opts": [
-        "tiger",
-        "snake",
-        "elephant",
-        "monkey"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "Which animal name has the fewest letters?",
-       "opts": [
-        "dog",
-        "ox",
-        "rat",
-        "deer"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "'Fifty-six' (Fifty and Six) has ____ letters.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match each number name to its number of letters.",
-       "pairs": [
+      "match one to one",
+      "give each thing its own partner, one cow to one mark"
+    ],
+    [
+      "strike out",
+      "cross out a mark when its partner comes back"
+    ],
+    [
+      "number name",
+      "the words for a number, such as forty-three"
+    ],
+    [
+      "letter count",
+      "how many letters a word has"
+    ],
+    [
+      "longest",
+      "has the most; the biggest in length or letters"
+    ],
+    [
+      "shortest",
+      "has the fewest; the smallest in length or letters"
+    ],
+    [
+      "group",
+      "things put together because they share a rule"
+    ],
+    [
+      "rule",
+      "the idea we use to decide which group a thing goes in"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Counting without number names",
+      "goal": "Meet the herders' wall of marks (pages 1-2) and see that you can keep track of a big group without saying a single number.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Whose chappals?",
+          "mins": 8,
+          "do": "Ask your child: 'When we all go out, how do we know nobody's chappals are left behind at the door, or that nobody has taken the wrong pair?' Listen. Then say 'Do not use numbers. Show me another way.' Good answers: look at each person's pair, match each person to a pair, call each name. Say 'Matching one thing to one thing is already a kind of maths. We just did it without saying a number.'"
+        },
+        {
+          "kind": "read",
+          "title": "The herders of Tarakeshwar (pages 1-2)",
+          "mins": 10,
+          "do": "Open page 1 and read the story of the two herders and their cows. Stop at 'What could Deba and Deep do?' and ask 'How can they know no cow is lost, if they cannot count?' Listen to all ideas, then read their friend's idea: one mark on the wall for each cow that leaves, one mark struck out for each cow that comes back. Ask 'What does it mean if every mark is struck out?' (All the cows are home.) Then read on to the part where two marks are left over and ask 'Why were Deba and Deep worried?' (Two cows had not come back.)"
+        },
+        {
+          "kind": "act",
+          "title": "Be the herder",
+          "mins": 14,
+          "do": "Do Activity a1. Use 10 pebbles or beans as 'cows' and draw a gate on paper. Your child makes a mark on a sheet for each 'cow' going out through the gate, and strikes one out for each coming back. Hide 2 pebbles in your hand when the 'cows' return, so that 2 marks stay. Ask 'How many cows are missing? Can you say it without a number name?' (Point to the 2 marks left: this many.) Swap roles: your child hides some pebbles and you find out how many are missing.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why does this work?",
+          "mins": 8,
+          "do": "Ask 'The herders never said one, two, three. Why did the marks still tell them the truth?' Good answer: each cow has its own mark, and each cow that returns takes one mark away, so what is left is exactly the cows that are not back. Say 'This is called matching one to one. People did this for tens of thousands of years before they had number names.' Ask 'Where do we still do this?' (Giving each child one chapati or one chair.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 1-2",
+        "10 pebbles or beans",
+        "paper, pencil and a crayon"
+      ],
+      "pages": "Pages 1–2",
+      "book": "A story of two herders who keep track of their cows with marks on a wall.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When we all go out, how do we know nobody's chappals are left behind at the door? Do not use numbers. Show me another way.\"",
+          "why": "Your child finds that matching one thing to one thing is already maths, done without saying a number.",
+          "good": "Look at each person's pair, match each person to a pair, call each name.",
+          "next": "Say: \"Matching one thing to one thing is already a kind of maths.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can the herders know no cow is lost, if they cannot count? What does it mean if every mark is struck out? Why were Deba and Deep worried when two marks were left?\"",
+          "why": "Your child understands the friend's idea: one mark for each cow that leaves and one mark struck out for each that comes back.",
+          "good": "\"All the cows are home.\" \"Two cows had not come back.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child acts as the herder, with a mark for each pebble going out and a strike for each coming back, and finds how many are missing without a number name."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The herders never said one, two, three. Why did the marks still tell them the truth?\"",
+          "why": "Your child explains that each cow has its own mark, and each cow that returns takes one mark away, so what is left is exactly the cows that are not back.",
+          "next": "Say that people matched one to one for a very long time before they had number names. Ask: \"Where do we still do this?\" (Giving each child one chapati or one chair.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is matching a kind of maths even if nobody says a number?\"",
+          "open": true,
+          "why": "Your child thinks about what counts as maths. People kept track of cows long before they had number names, and some peoples still count in other ways.",
+          "next": "Do not give an answer. Let them say what they think."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Marks for many",
+      "goal": "Read the wall with many marks, keep two kinds of animals apart (page 2), and meet one of the oldest known records of marks.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "How many cows? (page 2)",
+          "mins": 10,
+          "do": "Open page 2 and look at the wall with many marks. Ask your child to find a way to count the marks without losing their place: touch and cross each one, or ring the marks in tens. Then do the sentence 'So they had __ cows' and ask 'How many cows reached home when two marks were still left?' (The total minus 2.) Let your child work it out in their own way; do not tell them to subtract. Ask 'How did you do it?' and accept any method."
+        },
+        {
+          "kind": "do",
+          "title": "Hemant's cows and sheep (page 2)",
+          "mins": 12,
+          "do": "Do the task at the bottom of page 2: Hemant has 36 cows and 23 sheep, and your child makes marks to keep track. Ask 'How can you keep the cows' marks and the sheep's marks from getting mixed up?' Good ideas: two rows, two colours, a line for the cows and a circle for the sheep. If your child draws 36 single lines, let them, then ask 'Is it easy to check?' and show how to draw the marks in bundles of five (four lines, then a fifth line across them) so they can be read quickly. Ask 'How many more cows than sheep?' and let them match marks to find out (13)."
+        },
+        {
+          "kind": "talk",
+          "title": "An old bone with marks",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Show how people long ago made notches. Ask the ask-question. Say plainly that scientists disagree about what the marks mean, and that this is a fine thing to say: 'We do not know for sure.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "game",
+          "title": "Pebble in the pot",
+          "mins": 8,
+          "do": "Sit with a clay pot or steel tumbler. Each family member who walks past drops in one pebble. At the end ask 'How many people passed by?' Tip the pebbles out and match them to people, one by one. Then ask 'Which is quicker, counting pebbles or making a tally on paper?' Either answer is fine; ask for a reason."
+        }
+      ],
+      "need": [
+        "Textbook page 2",
+        "paper, pencil, two coloured crayons",
+        "a small pot or tumbler and 10 pebbles"
+      ],
+      "pages": "Page 2",
+      "book": "A wall with many marks, and Hemant's cows and sheep to keep apart.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many cows?",
+          "mins": 10,
+          "why": "Your child counts many marks without losing their place and works out how many cows reached home.",
+          "steps": [
+            "Look at the wall with many marks on page 2.",
+            "Find a way to count the marks without losing your place: touch and cross each one, or ring them in tens.",
+            "Do the sentence: \"So they had __ cows.\"",
+            "Ask: how many cows reached home when two marks were still left? Do not tell them to subtract.",
+            "Ask: \"How did you do it?\" Accept any method."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hemant's cows and sheep",
+          "mins": 12,
+          "why": "Your child keeps two kinds of animals apart with marks and learns bundles of five make marks easy to read.",
+          "steps": [
+            "Hemant has 36 cows and 23 sheep. Ask your child to make marks to keep track.",
+            "Ask: \"How can you keep the cows' marks and the sheep's marks from getting mixed up?\" Good ideas: two rows, two colours.",
+            "If they draw 36 single lines, ask: \"Is it easy to check?\" Show bundles of five: four lines and a fifth across them.",
+            "Ask: \"How many more cows than sheep?\" Match marks to find out (13)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pebble in the pot",
+          "mins": 8,
+          "need": "A clay pot or steel tumbler and pebbles",
+          "why": "Your child counts people by matching a pebble to each person.",
+          "steps": [
+            "Each family member who walks past drops in one pebble.",
+            "At the end ask: \"How many people passed by?\"",
+            "Tip out the pebbles and match them to people, one by one.",
+            "Ask: \"Which is quicker, counting pebbles or making a tally on paper?\" Either answer is fine; ask for a reason."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a stranger found your tally of cows in 20,000 years, how could they know what it meant? What would you add to the bone to make it clear?\"",
+          "open": true,
+          "why": "A baboon's leg bone about 20,000 to 25,000 years old was found at Ishango, near Lake Edward in what is now the Democratic Republic of the Congo, by the Belgian geologist Jean de Heinzelin in 1950. It has rows of small cuts in groups, and is one of the oldest known objects with marks that may have been used to keep count. Scientists disagree about what the marks mean.",
+          "next": "Do not give an answer. Say plainly: \"We do not know for sure.\""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Tally outside and the ants that count steps",
+      "goal": "Use tally marks in groups of five on something real, and hear how a desert ant keeps track of its steps.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Tally the traffic",
+          "mins": 15,
+          "do": "Do Experiment e1. Sit at a window or gate for 10 minutes. Your child makes a tally mark for each bicycle, scooter, car or bird that passes, in a separate column for each kind. Show them how to write every fifth mark across the four before it. Afterwards ask 'Which was most? Which was least?' and 'Which was easier to count, the marks, or the real things?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: ants that count steps",
+          "mins": 12,
+          "do": "Do Activity a2. Tell your child about the desert ants of the Sahara: they walk far from their nest to find food, and when they find it they walk back almost in a straight line, without a trail to follow. Scientists think they keep track of how many steps they have taken. Then try the walking game in the activity.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Marks and number names",
+          "mins": 8,
+          "do": "Ask 'The herders, the ants, and the tally all keep track without saying a number. So why do we need number names at all?' Good answers: so we can tell someone else, remember it, compare big groups, add. Say 'Marks are for keeping track. Numbers are for telling and comparing.'"
+        },
+        {
+          "kind": "review",
+          "title": "Draw your own counting wall",
+          "mins": 5,
+          "do": "Your child draws a wall with marks for 7 goats going out and crosses them off as 5 come back. Ask 'How many are missing? How do you know?' (2, two marks are left.)"
+        }
+      ],
+      "need": [
+        "Window or gate to sit at",
+        "paper and pencil",
+        "a stopwatch or phone timer",
+        "tape or chalk for a walking line"
+      ],
+      "pages": "Whole chapter",
+      "book": "Tally marks in groups of five used on real traffic.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes tally marks for real traffic and sees that bundles of five turn a long count into a short one."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Desert ants of the Sahara walk far from their nest, then walk back almost straight without a trail. Scientists think they keep track of how many steps they have taken. Your child sees that other living beings also keep count."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The herders, the ants and the tally all keep track without saying a number. So why do we need number names at all?\"",
+          "open": true,
+          "why": "Your child sees that marks are for keeping track, and number names are for telling someone else, remembering, comparing big groups and adding.",
+          "good": "\"To tell someone else.\" \"To remember.\" \"To compare.\" \"To add.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw your own counting wall",
+          "mins": 5,
+          "why": "Your child uses marks to find how many are missing.",
+          "steps": [
+            "Draw a wall with marks for 7 goats going out.",
+            "Cross off 5 as they come back.",
+            "Ask: \"How many are missing? How do you know?\" (2, because two marks are left.)"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Names and letters (pages 3-4)",
+      "goal": "Count letters in names, find the longest and shortest, and sort names by their first letter.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Captains of the animal teams (page 3)",
+          "mins": 12,
+          "do": "Open page 3. Read the rule: the longest name is one captain, the shortest name is the other. Your child counts the letters in each animal name by touching each letter, and writes the count. Ask 'Which animal is the first team's captain? The second's?' (The elephant with 8 letters; the ox with 2.) Then ask 'Do you know an animal with a longer name than the elephant?' Many answers are fine; try 'hippopotamus' and 'rhinoceros' and count them together."
+        },
+        {
+          "kind": "do",
+          "title": "Names of friends (page 4)",
+          "mins": 14,
+          "do": "Your child writes the names of 8 friends or cousins in the spaces on page 4. Go through questions a to f, one at a time: the longest and shortest names, the first letter of their own name, how many share it, which starting letter is used most, names with the same last letter, and letters that start no name. Say 'Use a tally for each letter.' If your child is stuck on f, write the alphabet on a strip of paper and cross off the letters that start a name."
+        },
+        {
+          "kind": "talk",
+          "title": "Whose name is longer?",
+          "mins": 6,
+          "do": "Ask about question 2 on page 3: 'Mahesh and Kartik each say their name is longer. Count the letters. Who is right?' (Mahesh has 6, Kartik has 6, so they are equal.) Say 'Sometimes the answer is: neither. Equal is also an answer.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 8,
+          "do": "Do Worksheet 1. Read each item aloud. For the tally items let your child draw marks on paper. For the letter items let them touch each letter once.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 3-4",
+        "paper and pencil",
+        "the names of 8 friends or cousins"
+      ],
+      "pages": "Pages 3–4",
+      "book": "Counting the letters in animal names and friends' names to find the longest and shortest.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Captains of the animal teams",
+          "mins": 12,
+          "why": "Your child counts letters by touching each one and finds the longest and shortest names.",
+          "steps": [
+            "The longest name is one captain and the shortest is the other. Count the letters in each animal name on page 3.",
+            "Ask: which animal is the first team's captain? The second's? (The elephant with 8 letters; the ox with 2.)",
+            "Ask: \"Do you know an animal with a longer name than the elephant?\" Try hippopotamus and rhinoceros and count them together."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Names of friends",
+          "mins": 14,
+          "why": "Your child uses tally marks to find which letter starts the most names.",
+          "steps": [
+            "Write the names of 8 friends or cousins in the spaces on page 4.",
+            "Go through questions a to f one at a time: the longest and shortest names, the first letter of their own name, how many share it, which starting letter is used most, names with the same last letter, and letters that start no name.",
+            "Use a tally for each letter.",
+            "If stuck on f, write the alphabet on a strip of paper and cross off the letters that start a name."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Mahesh and Kartik each say their name is longer. Count the letters. Who is right?\"",
+          "why": "Your child learns that two names can have the same number of letters, and that equal is also an answer.",
+          "good": "\"Both have 6, so they are equal.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does a longer name mean a bigger person?\"",
+          "why": "Your child sees that the number of letters in a name says nothing about how big, old or important the person is.",
+          "good": "\"No, a name is just what people call you.\""
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Number names have letters too (page 5)",
+      "goal": "Write numbers as names, count their letters, and find the numbers with the same letter count.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Teji's roll number (page 5)",
+          "mins": 8,
+          "do": "Open page 5. Read how Teji makes 43 from the cards 'Forty' and 'Three' and counts the letters in 'Forty Three'. Ask 'How many letters is that?' (10.) Then ask your child to make 17 from 'Seventeen' and count (9). The cards are at the end of the book; if you cannot cut them out, write each name on a strip of paper."
+        },
+        {
+          "kind": "do",
+          "title": "My roll number and other numbers (page 5)",
+          "mins": 10,
+          "do": "Do tasks a and b. Your child picks any number (an age, a house number, a bus number), writes its name, counts the letters, and writes it in the notebook. Do five numbers. Ask 'Which of your numbers has the longest name?'"
+        },
+        {
+          "kind": "game",
+          "title": "Number name cards",
+          "mins": 12,
+          "do": "Do Activity a3. Make cards for the number names. Spread them face down. Each player turns up one card and says its number name aloud, then counts the letters. The player with more letters wins the pair of cards. Play to the end and count who has more cards. Ask 'Does a bigger number always have a longer name?' (No: Seventeen has 9 letters, but Eighty has 6. Let your child find a few examples.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Let us Think: eight letters",
+          "mins": 10,
+          "do": "Read 'Let Us Think' on page 5: Fifty-six has 8 letters. Ask for other numbers between 1 and 99 with 8 letters. Let your child try, then check together by counting letters. There are 13: 13, 14, 18, 19, 41, 42, 46, 51, 52, 56, 61, 62, 66. Ask 'Do you see something common?' (Many are in the forties, fifties and sixties, and in the teens.) Say 'Number names are made by people, in a language. In another language the letters would be different. The number is the same.'"
+        }
+      ],
+      "need": [
+        "Textbook page 5",
+        "number cards (made from paper)",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Cut the number name cards from the end of the book, or write them on paper strips",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 5",
+      "book": "Making number names from cards, counting their letters and finding numbers with the same letter count.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many letters are in Forty Three? Make 17 from Seventeen and count.\"",
+          "why": "Your child writes a number as a name and counts the letters. Forty Three has 10 and Seventeen has 9.",
+          "next": "The cards are at the end of the book. If you cannot cut them out, write each name on a strip of paper."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My roll number and other numbers",
+          "mins": 10,
+          "why": "Your child writes number names for their own numbers and counts the letters.",
+          "steps": [
+            "Pick any number, such as an age, a house number or a bus number.",
+            "Write its name, count the letters and write it in the notebook. Do five numbers.",
+            "Ask: \"Which of your numbers has the longest name?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plays cards with number names and finds that a bigger number does not always have a longer name."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Fifty-six has 8 letters. Can you find other numbers between 1 and 99 with 8 letters?\"",
+          "why": "Your child tests numbers by counting letters. The thirteen answers are 13, 14, 18, 19, 41, 42, 46, 51, 52, 56, 61, 62 and 66.",
+          "next": "Let them try, then check together. Ask: \"Do you see something common?\" (Many are in the teens, forties, fifties and sixties.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would the number have the same number of letters in another language?\"",
+          "why": "Number names are made by people, in a language. In another language the letters would be different, but the number is the same.",
+          "good": "\"No, the letters change but the number stays.\"",
+          "next": "Ask them to say a number in a home language and count its letters."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Puzzles, long names and grouping (pages 6-8)",
+      "goal": "Make number-name puzzles, and see that one set of things can be grouped in more than one way.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Longest names and who am I? (page 6)",
+          "mins": 12,
+          "do": "Open page 6. Ask 'Which numbers between 1 and 99 have the longest name?' Let your child test: they will find that 73, 77 and 78 all have 12 letters. Then try the two puzzles (first word 6 letters and second word 5 letters, near 100; and the numbers from 63 to 78 with the shortest name, which is 70, seventy). Make one puzzle of your own for each other and swap."
+        },
+        {
+          "kind": "talk",
+          "title": "Long and short names of places",
+          "mins": 6,
+          "do": "Read the note on page 6 about the village with the longest name, Venkatanarasimharajuvaripeta in Andhra Pradesh, and the places with the shortest names, Ib in Odisha and Od in Gujarat. Ask 'Count the letters in each shortest name. How many?' (2 each.) Ask 'What is the longest name in your own family or street?'"
+        },
+        {
+          "kind": "act",
+          "title": "Sort in two ways",
+          "mins": 12,
+          "do": "Do Activity a4. Gather 10 things from the kitchen or room. Sort them one way (for example, things that go in the fridge and those that do not). Then sort the same things another way (steel and not steel, or things you eat and things you do not). Compare with the cards on pages 6-8. Ask 'Did every thing belong to exactly one group?'",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Hair styles table (page 8)",
+          "mins": 5,
+          "do": "Do the Hair Styles table on page 8. Look at the people in your family or on your street and fill in the number for each style. Ask 'Which style do most people have?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 5,
+          "do": "Do Worksheet 2 together. Read each item aloud. For the number-name items, write the name and count the letters with a finger on each letter.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 6-8",
+        "10 things from the kitchen or room",
+        "paper and pencil"
+      ],
+      "pages": "Pages 6–8",
+      "book": "Number-name puzzles, places with long and short names, and grouping things in more than one way.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Longest names and who am I?",
+          "mins": 12,
+          "why": "Your child tests number names and makes a puzzle of their own.",
+          "steps": [
+            "Ask: \"Which numbers between 1 and 99 have the longest name?\" Let them test. 73, 77 and 78 have 12 letters.",
+            "Try the two puzzles on page 6: first word 6 letters and second word 5 letters, near 100; and the numbers from 63 to 78 with the shortest name, which is seventy.",
+            "Make one puzzle of your own for each other and swap."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count the letters in Ib and Od. How many? What is the longest name in your own family or street?\"",
+          "why": "Your child counts the letters of the shortest place names, Ib in Odisha and Od in Gujarat, which have 2 each. One very long place name is Venkatanarasimharajuvaripeta in Andhra Pradesh.",
+          "good": "\"2 each.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sorts the same things in two ways and sees that the rule decides the groups."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hair styles table",
+          "mins": 5,
+          "why": "Your child counts people in a table by hair style.",
+          "steps": [
+            "Look at the people in your family or on your street and fill in the number for each hair style on page 8.",
+            "Ask: \"Which style do most people have?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can a thing belong to two groups at once? Can you?\"",
+          "why": "Your child sees that a red spoon is in the group of red things and the group of spoons, and that they are in many groups themselves.",
+          "next": "Hint: a child, a cousin, a singer. Ask: \"Did every thing belong to exactly one group?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You sort a heap two ways and get different groups. Which sort is the right one? If you sort it ten different ways, will the number in all change?\"",
+          "open": true,
+          "why": "Each sort is right for a different question, and the same heap can be sorted by kind, colour, size or what it is made of. Nothing is added or taken away, so the number in all stays the same, and which group is biggest depends on the rule you pick.",
+          "next": "Do not give an answer. Ask: \"What did you want to find out each time?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are some groups made by nature, or do people make all the groups?\"",
+          "open": true,
+          "why": "Thinkers have argued about this for more than two thousand years. For one side, a crow's chicks are always crows and gold is gold wherever you find it. For the other side, even scientists often disagree about where one kind of living being ends and the next begins, and we still choose which likeness to sort by.",
+          "next": "Do not give an answer. Let your child say what they think."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review: count, mark, group, and teach it back",
+      "goal": "Pull the chapter together, do the challenge sheet, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 15,
+          "do": "Do Worksheet 3. Let your child work alone first. For the written 'why' items, ask them to say their idea aloud before writing it.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "review",
+          "title": "Tally game: remember the herders",
+          "mins": 8,
+          "do": "Play a quick game. Say 'I am a herder and 14 cows go out.' Your child makes 14 marks in bundles of five. Say 'Nine come back.' They strike out nine. Ask 'How many are still out?' (5.) Do three rounds with different numbers, and let your child be the herder next."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud, one at a time. Accept answers in the child's words and use the answer line to see whether the idea is there. If an answer is missing, go back to the page named in the lesson."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach the chapter to a toy or a sibling: 'How can you count a herd with no number names? Why do we group tally marks in fives? Can two people sort the same things in two different ways?' Listen. Do not correct small slips; ask 'Can you say that another way?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 1-8",
+        "paper and pencil",
+        "pebbles or beans"
+      ],
+      "pages": "Whole chapter",
+      "book": "A review of counting, marks and groups, with a challenge sheet.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Remember the herders",
+          "mins": 8,
+          "why": "Your child practises tally marks in bundles of five and finds how many are still out.",
+          "steps": [
+            "Say: \"I am a herder and 14 cows go out.\" Your child makes 14 marks in bundles of five.",
+            "Say: \"Nine come back.\" They strike out nine.",
+            "Ask: \"How many are still out?\" (5.)",
+            "Do three rounds with different numbers, then let your child be the herder."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you count a herd with no number names? Why do we group tally marks in fives? Can two people sort the same things in two different ways?\"",
+          "why": "Teaching a toy or a sibling shows what your child really understands.",
+          "next": "Do not correct small slips. Ask: \"Can you say that another way?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided that a tomato is a vegetable? Could it have been decided another way?\"",
+          "open": true,
+          "why": "Groups are made by people for a reason. A cook puts a tomato with vegetables, and a gardener who looks inside sees seeds like a fruit.",
+          "next": "Do not give an answer. Hint: ask a cook, then look inside a tomato for seeds."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Marks, tallies and names",
+      "day": 4,
+      "sections": [
         [
-         "Six",
-         "3"
+          "A. Marks and tallies",
+          [
+            {
+              "t": "mcq",
+              "p": "A herder makes one mark for each cow leaving. There are 9 marks on the wall. Cows come back and 7 marks are struck out. How many cows are still outside?",
+              "opts": [
+                "2",
+                "7",
+                "9",
+                "16"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "When every mark has been struck out, the number of cows still outside is ____.",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why does striking out one mark for each cow work without number names?",
+              "opts": [
+                "Each cow is matched to one mark",
+                "The cows are counted by size",
+                "The marks are the same as the number 10",
+                "It does not work"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Which ways of keeping track need no number names?",
+              "items": [
+                "Dropping a pebble in a pot for each person",
+                "Striking a mark for each cow",
+                "Saying 'thirty-six' aloud",
+                "Saying 'one, two, three...' while counting"
+              ],
+              "cats": [
+                "Needs no number names",
+                "Uses number names"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw tally marks for 12 in bundles of five, so they are easy to read."
+            }
+          ]
         ],
         [
-         "Forty",
-         "5"
-        ],
-        [
-         "Eighteen",
-         "8"
-        ],
-        [
-         "Seventeen",
-         "9"
+          "B. Names and letters",
+          [
+            {
+              "t": "fill",
+              "p": "The word 'goat' has ____ letters.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which animal name has the most letters?",
+              "opts": [
+                "tiger",
+                "snake",
+                "elephant",
+                "monkey"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which animal name has the fewest letters?",
+              "opts": [
+                "dog",
+                "ox",
+                "rat",
+                "deer"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "'Fifty-six' (Fifty and Six) has ____ letters.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each number name to its number of letters.",
+              "pairs": [
+                [
+                  "Six",
+                  "3"
+                ],
+                [
+                  "Forty",
+                  "5"
+                ],
+                [
+                  "Eighteen",
+                  "8"
+                ],
+                [
+                  "Seventeen",
+                  "9"
+                ]
+              ]
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Number-name puzzles and groups",
-   "day": 6,
-   "sections": [
-    [
-     "A. Number names",
-     [
-      {
-       "t": "fill",
-       "p": "'Sixty-four' (Sixty and Four) has ____ letters.",
-       "a": [
-        "9"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number name has the fewest letters?",
-       "opts": [
-        "Eleven",
-        "Nine",
-        "Twelve",
-        "Eight"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Which number name has 12 letters?",
-       "opts": [
-        "Seventy-seven",
-        "Sixty-six",
-        "Ninety-nine",
-        "Forty-two"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Among the numbers 63 to 78, the name with the fewest letters belongs to ____.",
-       "a": [
-        "70"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Sort the number names by their number of letters.",
-       "items": [
-        "One",
-        "Two",
-        "Three",
-        "Four",
-        "Five",
-        "Six",
-        "Seven",
-        "Eight",
-        "Nine",
-        "Ten"
-       ],
-       "cats": [
-        "3 letters",
-        "More than 3 letters"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Grouping",
-     [
-      {
-       "t": "sort",
-       "p": "Which things need electricity?",
-       "items": [
-        "Fan",
-        "Chair",
-        "TV",
-        "Pillow",
-        "Tube light",
-        "Bed"
-       ],
-       "cats": [
-        "Needs electricity",
-        "Does not need electricity"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "In a good grouping, every thing must belong to exactly one group. Which grouping is NOT good?",
-       "opts": [
-        "Things that can fly and things that cannot",
-        "Big things and blue things",
-        "Things with wheels and things without",
-        "Things that eat and things that do not"
-       ],
-       "a": 1
-      },
-      {
-       "t": "table",
-       "p": "Hair styles of the people you know.",
-       "cols": [
-        "Hair style",
-        "How many people"
-       ],
-       "rows": 4
-      },
-      {
-       "t": "write",
-       "p": "Group the people in your home in two different ways. Say what each group is.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Think about counting",
-   "day": 7,
-   "sections": [
-    [
-     "A. Tallies",
-     [
-      {
-       "t": "mcq",
-       "p": "A herder has 40 cows. All 40 marks were made when they left. After they come home, 3 marks are still on the wall. How many cows are home?",
-       "opts": [
-        "3",
-        "37",
-        "40",
-        "43"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A wall has 5 bundles of 5 marks. How many marks is that?",
-       "a": [
-        "25"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Why do people make tally marks in bundles of five?",
-       "opts": [
-        "Bundles are quick to count in fives",
-        "Five is the only number allowed",
-        "Marks cannot go past five",
-        "To use more chalk"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Number names",
-     [
-      {
-       "t": "fill",
-       "p": "'Six' has 3 letters and 'Four' has 4 letters. Together they have ____ letters.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number between 1 and 20 has the longest name?",
-       "opts": [
-        "Seventeen",
-        "Eighteen",
-        "Sixteen",
-        "Twelve"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "How many letters does 'Twenty-one' have?",
-       "opts": [
-        "8",
-        "9",
-        "10",
-        "11"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "C. Think",
-     [
-      {
-       "t": "write",
-       "p": "The herders counted cows long before people had number names. Why do we still use marks and tallies today?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Make a number-name puzzle of your own. Write the puzzle and its answer.",
-       "lines": 3
-      },
-      {
-       "t": "draw",
-       "p": "Draw a way for a shopkeeper to keep track of how many customers came today, without writing any numbers."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Tally the traffic",
-   "day": 3,
-   "question": "Can we count a busy road without losing count, and which things pass most?",
-   "need": [
-    "paper and pencil",
-    "a window or gate",
-    "a timer for 10 minutes"
-   ],
-   "steps": [
-    "Make a table with one column for each kind of thing: cycles, scooters, cars, birds.",
-    "Sit still for 10 minutes. Make one mark in the right column every time one passes.",
-    "Make every fifth mark across the four before it.",
-    "When the time is up, count each column by fives.",
-    "Write the total for each and compare."
-   ],
-   "predict": "Ask your child to guess which will be the most and which the least. Write the guess first.",
-   "observe": "The marks in each column and the totals. Was the guess right? Did marks in bundles of five make counting faster than counting loose marks?",
-   "why": "A tally keeps count by matching one mark to one thing, with no number names needed while you watch. Bundles of five turn a long count into a short one: you can count 5, 10, 15 by jumping. The result also depends on the choices we make: the time of day, the length of time and where we sit. If we sat for another 10 minutes, the numbers would change.",
-   "safety": "Sit on the pavement side of the gate, away from the road.",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: be the herder",
-   "day": 1,
-   "mins": 14,
-   "need": [
-    "10 pebbles or beans",
-    "paper and pencil",
-    "a crayon"
-   ],
-   "steps": [
-    "Draw a gate on a sheet of paper.",
-    "Your child makes one mark for each pebble 'cow' that goes out through the gate.",
-    "Bring the pebbles back one at a time and strike out one mark for each.",
-    "Hide two pebbles in your hand. How many marks are left? What does it mean?",
-    "Swap roles and let your child hide some pebbles."
-   ],
-   "outcome": "A child who has found, with their own hands, that marks and matching can tell what is missing without a number name."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: ants that count steps",
-   "day": 3,
-   "mins": 12,
-   "need": [
-    "tape or chalk",
-    "a long, clear floor",
-    "paper"
-   ],
-   "steps": [
-    "Tell your child about the Cataglyphis desert ants of the Sahara. They run a long way out from the nest on hot sand, and when they find food they run straight back, even though they have left no trail. Scientists (Matthias Wittlinger, Harald Wolf and Rüdiger Wehner, 2006) think they keep count of their steps.",
-    "The scientists made some ants' legs longer with tiny pig bristles and some shorter. Back at the nest, the long-legged ants went too far, and the short-legged ants stopped too soon. This fits with the ants counting steps.",
-    "Now your child walks from a start line to a hidden spot, counting their steps silently.",
-    "Walk back with eyes closed on a clear floor, with you beside them, and see if they stop at the start.",
-    "Ask: 'If the ant has no number names, how does it count?'"
-   ],
-   "outcome": "A talk about whether counting needs words. Say plainly that scientists are still working out how the ants do it."
-  },
-  {
-   "id": "a3",
-   "title": "Number name cards (page 5)",
-   "day": 5,
-   "mins": 12,
-   "need": [
-    "20 cards or paper slips",
-    "pencil"
-   ],
-   "steps": [
-    "Write the numbers 1 to 20 on cards, and the tens (20, 30, ... 90).",
-    "Mix them face down.",
-    "Each player turns up a card and says its name aloud and counts the letters.",
-    "The player with the most letters takes both cards.",
-    "The player with more cards at the end wins."
-   ],
-   "outcome": "A game that makes children read and count number names."
-  },
-  {
-   "id": "a4",
-   "title": "Sort the same things in two ways",
-   "day": 6,
-   "mins": 12,
-   "need": [
-    "10 things from the kitchen or room",
-    "two sheets of paper"
-   ],
-   "steps": [
-    "Put 10 different things on the table.",
-    "Make two groups with a rule, for example things that are steel and things that are not.",
-    "Put the things back, then make two groups with a different rule, for example things we eat and things we do not.",
-    "Ask a friend or sibling to guess each rule.",
-    "Ask: 'Is there one right way to group, or many?'"
-   ],
-   "outcome": "A child who sees that grouping is a choice of rule, and that the same things can be grouped many ways."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The Ishango bone, central Africa (found in 1950)",
-   "idea": "A baboon's leg bone, about 20,000 years old, was found at Ishango, near Lake Edward in what is now the Democratic Republic of the Congo, by the Belgian geologist Jean de Heinzelin. It has rows of small cuts in groups. It is one of the oldest known objects with marks that may have been used to keep count.",
-   "then": "When it was found, some thought the cuts were just a tool's decoration. Others, including the researcher Alexander Marshack, argued they might be a record of the moon's phases. Others said they might be a tally of something people counted.",
-   "now": "No one knows what the marks mean. Some scientists think it is a tally, some a calendar, some think there is no meaning at all beyond decoration. We do know that people were making marks in groups long before writing.",
-   "status": "debated",
-   "ask": "If a stranger found your tally of cows in 20,000 years, how could they know what it meant? What would you add to the bone to make it clear?",
-   "day": 2
-  }
- ],
- "check": [
-  {
-   "q": "A herder lets 12 cows out of the gate. What does he do to keep track?",
-   "a": "One mark on the wall for each cow, so 12 marks."
-  },
-  {
-   "q": "When the cows come home, 3 marks are still on the wall. What does that tell the herder?",
-   "a": "Three cows have not come back yet."
-  },
-  {
-   "q": "How could you keep track of the children entering a room without using numbers?",
-   "a": "Drop one pebble in a pot for each child, or make one mark for each child who comes in."
-  },
-  {
-   "q": "How many letters are in the number name 'Seventeen'?",
-   "a": "9."
-  },
-  {
-   "q": "Why do we make tally marks in bundles of five?",
-   "a": "A bundle is quick to read and count, in fives."
-  },
-  {
-   "q": "Show two different ways to group the same things from your kitchen.",
-   "a": "Any two valid rules, such as steel and not steel, or eaten and not eaten, where every thing is in exactly one group."
-  },
-  {
-   "q": "Are the groups we make found in nature, or do we choose them?",
-   "a": "We choose the rule. The same things can be grouped in many ways."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Number-name puzzles and groups",
+      "day": 6,
+      "sections": [
+        [
+          "A. Number names",
+          [
+            {
+              "t": "fill",
+              "p": "'Sixty-four' (Sixty and Four) has ____ letters.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number name has the fewest letters?",
+              "opts": [
+                "Eleven",
+                "Nine",
+                "Twelve",
+                "Eight"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which number name has 12 letters?",
+              "opts": [
+                "Seventy-seven",
+                "Sixty-six",
+                "Ninety-nine",
+                "Forty-two"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Among the numbers 63 to 78, the name with the fewest letters belongs to ____.",
+              "a": [
+                "70"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort the number names by their number of letters.",
+              "items": [
+                "One",
+                "Two",
+                "Three",
+                "Four",
+                "Five",
+                "Six",
+                "Seven",
+                "Eight",
+                "Nine",
+                "Ten"
+              ],
+              "cats": [
+                "3 letters",
+                "More than 3 letters"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Grouping",
+          [
+            {
+              "t": "sort",
+              "p": "Which things need electricity?",
+              "items": [
+                "Fan",
+                "Chair",
+                "TV",
+                "Pillow",
+                "Tube light",
+                "Bed"
+              ],
+              "cats": [
+                "Needs electricity",
+                "Does not need electricity"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In a good grouping, every thing must belong to exactly one group. Which grouping is NOT good?",
+              "opts": [
+                "Things that can fly and things that cannot",
+                "Big things and blue things",
+                "Things with wheels and things without",
+                "Things that eat and things that do not"
+              ],
+              "a": 1
+            },
+            {
+              "t": "table",
+              "p": "Hair styles of the people you know.",
+              "cols": [
+                "Hair style",
+                "How many people"
+              ],
+              "rows": 4
+            },
+            {
+              "t": "write",
+              "p": "Group the people in your home in two different ways. Say what each group is.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Think about counting",
+      "day": 7,
+      "sections": [
+        [
+          "A. Tallies",
+          [
+            {
+              "t": "mcq",
+              "p": "A herder has 40 cows. All 40 marks were made when they left. After they come home, 3 marks are still on the wall. How many cows are home?",
+              "opts": [
+                "3",
+                "37",
+                "40",
+                "43"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A wall has 5 bundles of 5 marks. How many marks is that?",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do people make tally marks in bundles of five?",
+              "opts": [
+                "Bundles are quick to count in fives",
+                "Five is the only number allowed",
+                "Marks cannot go past five",
+                "To use more chalk"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Number names",
+          [
+            {
+              "t": "fill",
+              "p": "'Six' has 3 letters and 'Four' has 4 letters. Together they have ____ letters.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number between 1 and 20 has the longest name?",
+              "opts": [
+                "Seventeen",
+                "Eighteen",
+                "Sixteen",
+                "Twelve"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many letters does 'Twenty-one' have?",
+              "opts": [
+                "8",
+                "9",
+                "10",
+                "11"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "The herders counted cows long before people had number names. Why do we still use marks and tallies today?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make a number-name puzzle of your own. Write the puzzle and its answer.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a way for a shopkeeper to keep track of how many customers came today, without writing any numbers."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Tally the traffic",
+      "day": 3,
+      "question": "Can we count a busy road without losing count, and which things pass most?",
+      "need": [
+        "paper and pencil",
+        "a window or gate",
+        "a timer for 10 minutes"
+      ],
+      "steps": [
+        "Make a table with one column for each kind of thing: cycles, scooters, cars, birds.",
+        "Sit still for 10 minutes. Make one mark in the right column every time one passes.",
+        "Make every fifth mark across the four before it.",
+        "When the time is up, count each column by fives.",
+        "Write the total for each and compare."
+      ],
+      "predict": "Ask your child to guess which will be the most and which the least. Write the guess first.",
+      "observe": "The marks in each column and the totals. Was the guess right? Did marks in bundles of five make counting faster than counting loose marks?",
+      "why": "A tally keeps count by matching one mark to one thing, with no number names needed while you watch. Bundles of five turn a long count into a short one: you can count 5, 10, 15 by jumping. The result also depends on the choices we make: the time of day, the length of time and where we sit. If we sat for another 10 minutes, the numbers would change.",
+      "safety": "Sit on the pavement side of the gate, away from the road.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: be the herder",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "10 pebbles or beans",
+        "paper and pencil",
+        "a crayon"
+      ],
+      "steps": [
+        "Draw a gate on a sheet of paper.",
+        "Your child makes one mark for each pebble 'cow' that goes out through the gate.",
+        "Bring the pebbles back one at a time and strike out one mark for each.",
+        "Hide two pebbles in your hand. How many marks are left? What does it mean?",
+        "Swap roles and let your child hide some pebbles."
+      ],
+      "outcome": "A child who has found, with their own hands, that marks and matching can tell what is missing without a number name."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: ants that count steps",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "tape or chalk",
+        "a long, clear floor",
+        "paper"
+      ],
+      "steps": [
+        "Tell your child about the Cataglyphis desert ants of the Sahara. They run a long way out from the nest on hot sand, and when they find food they run straight back, even though they have left no trail. Scientists (Matthias Wittlinger, Harald Wolf and Rüdiger Wehner, 2006) think they keep count of their steps.",
+        "The scientists made some ants' legs longer with tiny pig bristles and some shorter. Back at the nest, the long-legged ants went too far, and the short-legged ants stopped too soon. This fits with the ants counting steps.",
+        "Now your child walks from a start line to a hidden spot, counting their steps silently.",
+        "Walk back with eyes closed on a clear floor, with you beside them, and see if they stop at the start.",
+        "Ask: 'If the ant has no number names, how does it count?'"
+      ],
+      "outcome": "A talk about whether counting needs words. Say plainly that scientists are still working out how the ants do it."
+    },
+    {
+      "id": "a3",
+      "title": "Number name cards (page 5)",
+      "day": 5,
+      "mins": 12,
+      "need": [
+        "20 cards or paper slips",
+        "pencil"
+      ],
+      "steps": [
+        "Write the numbers 1 to 20 on cards, and the tens (20, 30, ... 90).",
+        "Mix them face down.",
+        "Each player turns up a card and says its name aloud and counts the letters.",
+        "The player with the most letters takes both cards.",
+        "The player with more cards at the end wins."
+      ],
+      "outcome": "A game that makes children read and count number names."
+    },
+    {
+      "id": "a4",
+      "title": "Sort the same things in two ways",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "10 things from the kitchen or room",
+        "two sheets of paper"
+      ],
+      "steps": [
+        "Put 10 different things on the table.",
+        "Make two groups with a rule, for example things that are steel and things that are not.",
+        "Put the things back, then make two groups with a different rule, for example things we eat and things we do not.",
+        "Ask a friend or sibling to guess each rule.",
+        "Ask: 'Is there one right way to group, or many?'"
+      ],
+      "outcome": "A child who sees that grouping is a choice of rule, and that the same things can be grouped many ways."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Ishango bone, central Africa (found in 1950)",
+      "idea": "A baboon's leg bone, about 20,000 years old, was found at Ishango, near Lake Edward in what is now the Democratic Republic of the Congo, by the Belgian geologist Jean de Heinzelin. It has rows of small cuts in groups. It is one of the oldest known objects with marks that may have been used to keep count.",
+      "then": "When it was found, some thought the cuts were just a tool's decoration. Others, including the researcher Alexander Marshack, argued they might be a record of the moon's phases. Others said they might be a tally of something people counted.",
+      "now": "No one knows what the marks mean. Some scientists think it is a tally, some a calendar, some think there is no meaning at all beyond decoration. We do know that people were making marks in groups long before writing.",
+      "status": "debated",
+      "ask": "If a stranger found your tally of cows in 20,000 years, how could they know what it meant? What would you add to the bone to make it clear?",
+      "day": 2
+    }
+  ],
+  "check": [
+    {
+      "q": "A herder lets 12 cows out of the gate. What does he do to keep track?",
+      "a": "One mark on the wall for each cow, so 12 marks."
+    },
+    {
+      "q": "When the cows come home, 3 marks are still on the wall. What does that tell the herder?",
+      "a": "Three cows have not come back yet."
+    },
+    {
+      "q": "How could you keep track of the children entering a room without using numbers?",
+      "a": "Drop one pebble in a pot for each child, or make one mark for each child who comes in."
+    },
+    {
+      "q": "How many letters are in the number name 'Seventeen'?",
+      "a": "9."
+    },
+    {
+      "q": "Why do we make tally marks in bundles of five?",
+      "a": "A bundle is quick to read and count, in fives."
+    },
+    {
+      "q": "Show two different ways to group the same things from your kitchen.",
+      "a": "Any two valid rules, such as steel and not steel, or eaten and not eaten, where every thing is in exactly one group."
+    },
+    {
+      "q": "Are the groups we make found in nature, or do we choose them?",
+      "a": "We choose the rule. The same things can be grouped in many ways."
+    }
+  ]
 }

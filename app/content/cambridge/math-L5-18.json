@@ -1,864 +1,1197 @@
 {
- "key": "cambridge|math|5|18",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 18,
- "title": "Position and direction",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 18 'Position and direction' (pages 192-199)",
- "summary": "Your child learns to name a position with a pair of coordinates, plot points and shapes on a grid, compare positions, find missing corners of rectangles and squares, and translate a shape by saying how far right or left and up or down it moves. They play the grid game on the floor, slide cut-out shapes, make a kolam border with translation, and meet the honeybee's dance as another way of describing position. The big ideas: the order of the numbers and the place we start from are agreements, and a translation changes position but not size or shape.",
- "goals": [
-  "By the end your child can read and write coordinates, giving the x number first and the y number second.",
-  "By the end your child can plot points and shapes on a grid with axes labelled.",
-  "By the end your child can say which point is closer to another and find the fourth corner of a rectangle or square.",
-  "By the end your child can describe and carry out a translation of a 2D shape on a grid.",
-  "By the end your child can say what stays the same when a shape is translated.",
-  "By the end your child can say that the order of coordinates and the starting point are agreements."
- ],
- "words": [
-  [
-   "coordinates",
-   "a pair of numbers that gives a position on a grid"
+  "key": "cambridge|math|5|18",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 18,
+  "title": "Position and direction",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 18 'Position and direction' (pages 192-199)",
+  "summary": "The book teaches how to name a position with a pair of coordinates, plot points and shapes on a grid, compare positions, find the missing corner of a rectangle or square, and translate a shape by saying how far it moves across and up or down. It uses grids, a map for a playground, cut-out shapes, a kolam pattern and the honeybee's dance.",
+  "goals": [
+    "By the end your child can read and write coordinates, giving the x number first and the y number second.",
+    "By the end your child can plot points and shapes on a grid with axes labelled.",
+    "By the end your child can say which point is closer to another and find the fourth corner of a rectangle or square.",
+    "By the end your child can describe and carry out a translation of a 2D shape on a grid.",
+    "By the end your child can say what stays the same when a shape is translated.",
+    "By the end your child can say that the order of coordinates and the starting point are agreements."
   ],
-  [
-   "x-axis",
-   "the line across the bottom of a coordinate grid"
-  ],
-  [
-   "y-axis",
-   "the line up the side of a coordinate grid"
-  ],
-  [
-   "origin",
-   "the point (0, 0) where the axes meet"
-  ],
-  [
-   "vertex",
-   "a corner of a shape (plural: vertices)"
-  ],
-  [
-   "translation",
-   "moving a shape without turning or flipping it"
-  ],
-  [
-   "horizontal",
-   "level, going left or right"
-  ],
-  [
-   "vertical",
-   "straight up or down"
-  ],
-  [
-   "grid",
-   "a pattern of squares with lines that cross"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Where is my seat?",
-   "goal": "Start with how we tell someone exactly where something is, and plot the first points.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Row and seat",
-     "mins": 8,
-     "do": "Ask your child 'If I buy two cinema tickets, how does the ticket say where we sit?' (a row and a seat number). Ask 'What if the ticket gave only a row? Or only a seat number?' Listen for 'you could not tell where we sit'. Then ask 'In a chess game, how do players say where a piece is?' (a letter and a number). Say 'Two numbers or symbols can name any spot. Today we do this with numbers on a grid.'"
-    },
-    {
-     "kind": "read",
-     "title": "Getting started (page 192)",
-     "mins": 12,
-     "do": "Question 1 shows a grid with points A to E: ask your child to read each as 'along then up' (for example, 'A is 3 along and 1 up'), and write them as pairs in brackets. Question 3 gives a grid of letters A to P in four rows of four and the moves: 3 right, 2 down, 1 left and 1 up, starting from A. The finishing letter is G (3 right takes you to D, 2 down to L, 1 left to K, 1 up to G). Let your child move a finger on the page. If stuck, draw the moves with arrows."
-    },
-    {
-     "kind": "do",
-     "title": "Plot points (page 192, question 2)",
-     "mins": 15,
-     "do": "Question 2 asks your child to draw a coordinate grid, label the x-axis and y-axis from 0 to 5, and mark A (1, 4), B (0, 5), C (3, 2), D (0, 0) and E (4, 0). Say 'Always go along the corridor first (the x number), then up the stairs (the y number).' Check each point together, and ask 'Which points are on an axis?' (B, D and E). Ask them to write the rule in their own words."
-    },
-    {
-     "kind": "talk",
-     "title": "The playground (page 193)",
-     "mins": 10,
-     "do": "Look at the map on page 193 with trees and a wall. The task is to choose where to build a playground, away from the wall and trees, and give coordinates of possible places and why. Ask your child to choose two or three places and write their coordinates. Accept any sensible answer with a reason, for example 'the middle gives most space', or 'near the wall for shade'. Say 'There is no single right answer. A good answer gives a position and a reason.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 192-193",
-    "squared paper",
-    "ruler, pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Along the corridor, then up the stairs",
-   "goal": "Use coordinates to name positions and find them, in a game on a real grid.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Name the spot",
-     "mins": 5,
-     "do": "Draw a 6 by 6 grid on paper. Put a counter on one spot and ask your child to say where it is as a pair of numbers. Then say a pair and ask them to put the counter there. Try (2, 4) and (4, 2). Ask 'Are these the same spot?' Listen for 'no, the order matters'."
-    },
-    {
-     "kind": "act",
-     "title": "Human grid game (Activity a1)",
-     "mins": 20,
-     "do": "Do Activity a1: make a big grid on the floor or the ground with chalk or tape. One person stands at the origin and is told coordinates; they walk along first, then up. Take turns to be the walker and the instructor. Add the rule 'No pointing, only numbers.'",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Make a shape from points",
-     "mins": 12,
-     "do": "On squared paper, plot (1, 1), (4, 1), (4, 3) and (1, 3), and join them in order. Ask what shape this is (a rectangle) and how long its sides are (3 and 2). Then give 3 corners of a square: (1, 1), (3, 1) and (3, 3), and ask for the fourth (1, 3). Ask 'How did you know?' Listen for 'the same along and the same up'."
-    },
-    {
-     "kind": "talk",
-     "title": "Why does the order matter?",
-     "mins": 8,
-     "do": "Ask 'Why do we say the x number first?' Say 'It is an agreement, like driving on the left in India. If everyone agreed to give the up number first, it would work too, as long as everyone did the same. Agreements let us understand each other.' Ask for another agreement that everyone follows (red for stop, writing left to right in English)."
-    }
-   ],
-   "need": [
-    "Textbook page 193",
-    "chalk or tape",
-    "counters",
-    "squared paper"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Translating shapes",
-   "goal": "Slide a shape on a grid and say exactly how far it has moved.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "The same, but moved",
-     "mins": 5,
-     "do": "Show a kolam border or a printed fabric border in which the same motif repeats along a line. Ask 'How is each copy related to the one before it?' Listen for 'it is the same, just moved along'. Say 'Moving a shape without turning or flipping it is called a translation.'"
-    },
-    {
-     "kind": "read",
-     "title": "The rabbits and the carrot (page 194)",
-     "mins": 12,
-     "do": "Read page 194: the introduction defines coordinates and translation, and the picture shows rabbits on a grid and a carrot. Ask your child to describe how each rabbit can move to reach the carrot, using numbers and directions: 'Rabbit 1 hops 3 squares right and 2 up'. Ask 'Is there only one way to hop there?' Listen for 'many ways, but the total move is the same'."
-    },
-    {
-     "kind": "read",
-     "title": "Worked example 1 (page 195)",
-     "mins": 8,
-     "do": "Read Worked example 1 on page 195: the book picks one corner (vertex) of the shaded shape, counts how many squares it moves across (2 right), then up or down (1 up), and checks with another corner. The translation is 2 squares right and 1 square up. Ask your child to say what 'check using another vertex' means (every corner moves the same way)."
-    },
-    {
-     "kind": "exp",
-     "title": "Slide a cut-out shape (Experiment e1)",
-     "mins": 15,
-     "do": "Do Experiment e1: cut out a shape, trace it, slide it by a chosen move, and write the coordinates of its corners before and after. Ask your child to predict the new coordinates before they slide it. Look for the pattern in the numbers.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "What stays the same?",
-     "mins": 5,
-     "do": "Ask 'After a slide, what has changed and what is the same?' Good answer: 'the place has changed; the size, shape and angles stay the same.' Say that this is why the book asks us to check using a second vertex."
-    }
-   ],
-   "need": [
-    "Textbook pages 194-195",
-    "squared paper",
-    "card and scissors",
-    "a printed border (kolam or fabric)"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Comparing positions",
-   "goal": "Use coordinates to say which point is closer to another, and estimate positions.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Closer or further?",
-     "mins": 5,
-     "do": "Draw a grid and mark (0, 0) and (4, 3). Ask 'Which is closer to the start, (4, 3) or (1, 1)?' Let your child count the grid steps (7 and 2). Say 'Closer means fewer steps from the start'."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 18.1, questions 1 and 2 (page 196)",
-     "mins": 20,
-     "do": "Question 1 asks them to draw a grid with x and y from 0 to 5, and for each pair of points write the one closer to (0, 0): (3, 0) is closer than (5, 0), (0, 2) than (0, 4) and also than (3, 0), (4, 1) than (3, 5) and (3, 1) than (2, 3). Let your child plot each pair and check by counting steps. Question 2: a tree is at (2, 4), Sarah at (1, 3) and Pasha at (3, 1). Sarah is closer to the tree. Ask 'How can you tell without counting every square?'"
-    },
-    {
-     "kind": "do",
-     "title": "Questions 3 and 4: unlabelled grids (page 196)",
-     "mins": 10,
-     "do": "Question 3 has a grid with no numbers but the cross is marked as (3, 5), so your child can work out where the other numbers go. Question 4 asks them to estimate the coordinates of the letter Z on a grid whose top right is (10, 10), and to convince a partner. Let your child say how they decided and how they could make the argument stronger, for example by drawing helping lines across and up."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 10,
-     "do": "Give your child Worksheet 1. They may draw a grid for any question.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook page 196",
-    "squared paper",
-    "ruler, pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Finding missing corners",
-   "goal": "Use coordinates to find the missing corner of a rectangle and all the possible squares.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "A rectangle needs four",
-     "mins": 5,
-     "do": "Draw 3 corners of a rectangle on a grid and ask your child to find the fourth by finger. Ask 'How do you know?' Listen for 'the sides must be straight and match across'."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 18.1, question 5 (page 197)",
-     "mins": 12,
-     "do": "Question 5: plot (1, 3), (1, 2) and (4, 2). They are three corners of a rectangle. Ask for the fourth corner, (4, 3). Let your child say why: the x number matches the corner above it, and the y number matches the corner beside it. Then ask them to try other sets of three corners of their own choosing and test them on a partner."
-    },
-    {
-     "kind": "do",
-     "title": "Question 6: all the squares (page 197)",
-     "mins": 18,
-     "do": "Question 6: (2, 4) and (4, 2) are two corners of a square. Ask 'What could the other corners be? There are three different squares.' Let your child plot the points and try. One square has the two points as opposite corners, with the other corners at (2, 2) and (4, 4). Another has them as neighbours, with the other corners at (4, 6) and (6, 4). The third has the other corners at (2, 0) and (0, 2). Let them find as many as they can before showing them. If stuck, ask 'Are the two points next to each other or opposite?'"
-    },
-    {
-     "kind": "think",
-     "title": "Looking for every solution",
-     "mins": 10,
-     "do": "Read the box after question 6 on page 197: 'There are three possible solutions... how can you remember to look for different solutions in future?' Ask your child which solution they found first and which came later. Ask 'What might help you remember to look for more than one?' Listen for 'try each way the two points could be placed'."
-    }
-   ],
-   "need": [
-    "Textbook page 197",
-    "squared paper (several sheets)",
-    "ruler"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Translation patterns and the kolam",
-   "goal": "Describe translations, and make patterns by repeating them.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Slide and say",
-     "mins": 3,
-     "do": "Ask your child to translate a point (2, 1) by 3 right and 2 up, in their head. Write the answer, (5, 3)."
-    },
-    {
-     "kind": "do",
-     "title": "Questions 7 and 8 (pages 197-198)",
-     "mins": 8,
-     "do": "Question 7 shows squares A and B on a grid and asks for which shape moved and how, for example 4 right, 3 down, 1 left and 2 up, 1 right and 1 up. Let your child match the description to the shapes. Question 8: copy a shape onto squared paper and translate it 3 squares right and 2 down. Check by counting and by comparing corners."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: the pulli kolam (Activity a2)",
-     "mins": 14,
-     "do": "Do Activity a2: draw a kolam on a grid of dots, describe it with coordinates, and use translation to make a border. This is also the 'Think like a mathematician' pattern task on page 198: challenge your partner to find the translation you used.",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 10,
-     "do": "Give your child Worksheet 2. Let them draw a grid for any item. When they finish, ask them to explain the last item about what a translation does.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Kolam and the mathematicians (Voice v2)",
-     "mins": 10,
-     "do": "Read Voice v2 in your own words. Ask the Ask question at the end.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Textbook pages 197-198",
-    "dot or squared paper",
-    "coloured pencils",
-    "rice flour (optional)"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Check your progress, the bee's dance, and the map",
-   "goal": "Review coordinates and translation, then see them in the world.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Check your progress (page 199)",
-     "mins": 12,
-     "do": "Question 1 asks for the flower closest to a tree at (5, 2). Question 2: write (4, 0), (2, 1), (3, 3) and (0, 5) in order of nearest to the y-axis: (0, 5), (2, 1), (3, 3), (4, 0). Question 3: (3, 4), (3, 7) and (6, 7) are three corners of a square, and the fourth is (6, 4). Question 4: describe the translation of A to B. Question 5: copy a shape and translate it 3 right and 2 up. Let your child do each on squared paper."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the bee's dance (Activity a3)",
-     "mins": 15,
-     "do": "Do Activity a3: a honeybee tells its sisters where food is by dancing. Your child plays the bee on the grid, giving a direction and a distance, and the others find the flower. Say honestly that the bee's way uses angle and distance, not x and y, so it is another way to name a position.",
-     "ref": "a3"
-    },
-    {
-     "kind": "talk",
-     "title": "Descartes and coordinates (Voice v1)",
-     "mins": 10,
-     "do": "Read Voice v1 in your own words. Ask the Ask question at the end.",
-     "ref": "v1"
-    },
-    {
-     "kind": "talk",
-     "title": "Positions on a ball",
-     "mins": 8,
-     "do": "Show a globe or a ball. Say 'On a globe we use latitude (how far north or south of the equator) and longitude (how far east or west of a zero line). Indian astronomers of old placed their zero line through Ujjain; today the world uses Greenwich.' Then say 'When we flatten the globe on a map, shapes must stretch: on many wall maps Greenland looks as big as Africa, but Africa is about 14 times larger. A grid works perfectly on a flat page but not on a ball.' Ask 'Why does a flat grid not fit a ball?'"
-    }
-   ],
-   "need": [
-    "Textbook page 199",
-    "squared paper",
-    "a globe or a ball"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Review and teach it back",
-   "goal": "Review coordinates and translation, check, and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask: 'What are the coordinates of 4 along and 2 up? Which axis is (0, 5) on? Move (2, 3) 3 right and 1 down: where do you land? What stays the same when we translate a shape?' (4, 2); the y-axis; (5, 2); size, shape and angles."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 12,
-     "do": "Give your child Worksheet 3. For the writing items, ask them to say their idea aloud before writing.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Let your child use squared paper. If an answer is wrong, ask 'Plot it and show me.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 17,
-     "do": "Ask your child to teach a soft toy or another person: how to read coordinates, why the order matters, how to translate a shape and how to check it. Then ask the big question: 'We chose to start at (0, 0) at the bottom left. Could the start be somewhere else? What would change?' Listen. Say 'The place we start from is a choice. The shapes and the distances stay the same. The numbers we use to name them change.' Then let them draw a simple map of your street with a grid on it."
-    }
-   ],
-   "need": [
-    "Textbook pages 192-199",
-    "squared paper",
-    "a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Reading, plotting and moving",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Coordinates",
-     [
-      {
-       "t": "mcq",
-       "p": "The point (3, 5) is:",
-       "opts": [
-        "3 along and 5 up",
-        "5 along and 3 up",
-        "3 down and 5 up",
-        "at (0, 0)"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "The point 4 along and 1 up is (____, ____).",
-       "a": [
-        "4",
-        "1"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which point is on the y-axis?",
-       "opts": [
-        "(4, 0)",
-        "(0, 3)",
-        "(2, 2)",
-        "(5, 5)"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Which point is on the x-axis?",
-       "opts": [
-        "(0, 2)",
-        "(3, 0)",
-        "(1, 1)",
-        "(2, 3)"
-       ],
-       "a": 1
-      },
-      {
-       "t": "sort",
-       "p": "Is each point on an axis or not?",
-       "items": [
-        "(0, 4)",
-        "(3, 0)",
-        "(2, 2)",
-        "(0, 0)",
-        "(5, 1)",
-        "(0, 1)"
-       ],
-       "cats": [
-        "On an axis",
-        "Not on an axis"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is closer to (0, 0): (3, 0) or (5, 0)?",
-       "opts": [
-        "(3, 0)",
-        "(5, 0)",
-        "They are the same",
-        "Cannot tell"
-       ],
-       "a": 0
-      }
-     ]
+      "coordinates",
+      "a pair of numbers that gives a position on a grid"
     ],
     [
-     "B. Moves",
-     [
-      {
-       "t": "fill",
-       "p": "Start at (1, 1). Move 3 right and 2 up. You are at (____, ____).",
-       "a": [
-        "4",
-        "3"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Start at (5, 4). Move 2 left and 3 down. You are at (____, ____).",
-       "a": [
-        "3",
-        "1"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Three corners of a rectangle are (1, 1), (5, 1) and (5, 3). The fourth is:",
-       "opts": [
-        "(1, 3)",
-        "(3, 1)",
-        "(1, 5)",
-        "(5, 5)"
-       ],
-       "a": 0
-      },
-      {
-       "t": "match",
-       "p": "Match each move to its name.",
-       "pairs": [
+      "x-axis",
+      "the line across the bottom of a coordinate grid"
+    ],
+    [
+      "y-axis",
+      "the line up the side of a coordinate grid"
+    ],
+    [
+      "origin",
+      "the point (0, 0) where the axes meet"
+    ],
+    [
+      "vertex",
+      "a corner of a shape (plural: vertices)"
+    ],
+    [
+      "translation",
+      "moving a shape without turning or flipping it"
+    ],
+    [
+      "horizontal",
+      "level, going left or right"
+    ],
+    [
+      "vertical",
+      "straight up or down"
+    ],
+    [
+      "grid",
+      "a pattern of squares with lines that cross"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Where is my seat?",
+      "goal": "Start with how we tell someone exactly where something is, and plot the first points.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Row and seat",
+          "mins": 8,
+          "do": "Ask your child 'If I buy two cinema tickets, how does the ticket say where we sit?' (a row and a seat number). Ask 'What if the ticket gave only a row? Or only a seat number?' Listen for 'you could not tell where we sit'. Then ask 'In a chess game, how do players say where a piece is?' (a letter and a number). Say 'Two numbers or symbols can name any spot. Today we do this with numbers on a grid.'"
+        },
+        {
+          "kind": "read",
+          "title": "Getting started (page 192)",
+          "mins": 12,
+          "do": "Question 1 shows a grid with points A to E: ask your child to read each as 'along then up' (for example, 'A is 3 along and 1 up'), and write them as pairs in brackets. Question 3 gives a grid of letters A to P in four rows of four and the moves: 3 right, 2 down, 1 left and 1 up, starting from A. The finishing letter is G (3 right takes you to D, 2 down to L, 1 left to K, 1 up to G). Let your child move a finger on the page. If stuck, draw the moves with arrows."
+        },
+        {
+          "kind": "do",
+          "title": "Plot points (page 192, question 2)",
+          "mins": 15,
+          "do": "Question 2 asks your child to draw a coordinate grid, label the x-axis and y-axis from 0 to 5, and mark A (1, 4), B (0, 5), C (3, 2), D (0, 0) and E (4, 0). Say 'Always go along the corridor first (the x number), then up the stairs (the y number).' Check each point together, and ask 'Which points are on an axis?' (B, D and E). Ask them to write the rule in their own words."
+        },
+        {
+          "kind": "talk",
+          "title": "The playground (page 193)",
+          "mins": 10,
+          "do": "Look at the map on page 193 with trees and a wall. The task is to choose where to build a playground, away from the wall and trees, and give coordinates of possible places and why. Ask your child to choose two or three places and write their coordinates. Accept any sensible answer with a reason, for example 'the middle gives most space', or 'near the wall for shade'. Say 'There is no single right answer. A good answer gives a position and a reason.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 192-193",
+        "squared paper",
+        "ruler, pencil"
+      ],
+      "pages": "Pages 192-193",
+      "book": "The book reads points on a grid as 'along then up', plots five points on axes from 0 to 5, follows moves on a letter grid, and asks where to build a playground on a map.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I buy two cinema tickets, how does the ticket say where we sit? What if it gave only a row? Or only a seat number? How do chess players say where a piece is?\"",
+          "why": "Your child sees that two numbers or symbols are needed to name any spot, which is the idea behind coordinates.",
+          "good": "\"A row and a seat number\", and \"a letter and a number\".",
+          "next": "Say: today we do this with numbers on a grid."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plot the points",
+          "mins": 15,
+          "need": "Squared paper",
+          "why": "Your child practises reading and plotting points, always along first and then up.",
+          "steps": [
+            "Draw a grid with the x-axis and y-axis labelled from 0 to 5.",
+            "Mark A (1, 4), B (0, 5), C (3, 2), D (0, 0) and E (4, 0).",
+            "Say: 'Always go along the corridor first (the x number), then up the stairs (the y number).'",
+            "Ask: \"Which points are on an axis?\" (B, D and E) and ask them to write the rule in their own words."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Start at A in a grid of letters in four rows of four. Move 3 right, 2 down, 1 left and 1 up. Which letter do you land on?\"",
+          "why": "Your child practises following moves on a grid.",
+          "good": "G.",
+          "next": "If stuck, draw the moves with arrows."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Where should the playground go on this map, away from the wall and the trees? Give two or three places with coordinates and a reason.\"",
+          "why": "Your child uses coordinates to say where something is and gives a reason for the choice.",
+          "good": "\"The middle, because it gives most space\", or \"near the wall for shade\".",
+          "next": "There is no single right answer. A good answer gives a position and a reason."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Along the corridor, then up the stairs",
+      "goal": "Use coordinates to name positions and find them, in a game on a real grid.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Name the spot",
+          "mins": 5,
+          "do": "Draw a 6 by 6 grid on paper. Put a counter on one spot and ask your child to say where it is as a pair of numbers. Then say a pair and ask them to put the counter there. Try (2, 4) and (4, 2). Ask 'Are these the same spot?' Listen for 'no, the order matters'."
+        },
+        {
+          "kind": "act",
+          "title": "Human grid game (Activity a1)",
+          "mins": 20,
+          "do": "Do Activity a1: make a big grid on the floor or the ground with chalk or tape. One person stands at the origin and is told coordinates; they walk along first, then up. Take turns to be the walker and the instructor. Add the rule 'No pointing, only numbers.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Make a shape from points",
+          "mins": 12,
+          "do": "On squared paper, plot (1, 1), (4, 1), (4, 3) and (1, 3), and join them in order. Ask what shape this is (a rectangle) and how long its sides are (3 and 2). Then give 3 corners of a square: (1, 1), (3, 1) and (3, 3), and ask for the fourth (1, 3). Ask 'How did you know?' Listen for 'the same along and the same up'."
+        },
+        {
+          "kind": "talk",
+          "title": "Why does the order matter?",
+          "mins": 8,
+          "do": "Ask 'Why do we say the x number first?' Say 'It is an agreement, like driving on the left in India. If everyone agreed to give the up number first, it would work too, as long as everyone did the same. Agreements let us understand each other.' Ask for another agreement that everyone follows (red for stop, writing left to right in English)."
+        }
+      ],
+      "need": [
+        "Textbook page 193",
+        "chalk or tape",
+        "counters",
+        "squared paper"
+      ],
+      "pages": "Page 192",
+      "book": "The book uses coordinates to name spots, and the grid game uses them to find places.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"On a 6 by 6 grid, put a counter on (2, 4). Now put it on (4, 2). Are these the same spot?\"",
+          "why": "Your child learns that the order of the two numbers matters.",
+          "good": "\"No, the order matters.\"",
+          "next": "Say a pair of numbers and ask them to put the counter there. Then swap roles."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child walks coordinates on a real grid on the floor, going along first and then up, which helps them remember the order."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a shape from points",
+          "mins": 12,
+          "need": "Squared paper",
+          "why": "Your child uses coordinates to build a rectangle and find the missing corner of a square.",
+          "steps": [
+            "Plot (1, 1), (4, 1), (4, 3) and (1, 3) and join them in order. It is a rectangle with sides 3 and 2.",
+            "Plot three corners of a square: (1, 1), (3, 1) and (3, 3). Ask for the fourth (1, 3).",
+            "Ask: \"How did you know?\" (The same along and the same up.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Why do we say the x number first? Can you think of another agreement that everyone follows?\"",
+          "why": "The order is an agreement, like driving on the left in India. If everyone agreed to give the up number first it would work too. Your child sees that agreements help us understand each other.",
+          "good": "Red for stop, or writing left to right in English.",
+          "next": "Do not give an answer. Listen to their ideas."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Translating shapes",
+      "goal": "Slide a shape on a grid and say exactly how far it has moved.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "The same, but moved",
+          "mins": 5,
+          "do": "Show a kolam border or a printed fabric border in which the same motif repeats along a line. Ask 'How is each copy related to the one before it?' Listen for 'it is the same, just moved along'. Say 'Moving a shape without turning or flipping it is called a translation.'"
+        },
+        {
+          "kind": "read",
+          "title": "The rabbits and the carrot (page 194)",
+          "mins": 12,
+          "do": "Read page 194: the introduction defines coordinates and translation, and the picture shows rabbits on a grid and a carrot. Ask your child to describe how each rabbit can move to reach the carrot, using numbers and directions: 'Rabbit 1 hops 3 squares right and 2 up'. Ask 'Is there only one way to hop there?' Listen for 'many ways, but the total move is the same'."
+        },
+        {
+          "kind": "read",
+          "title": "Worked example 1 (page 195)",
+          "mins": 8,
+          "do": "Read Worked example 1 on page 195: the book picks one corner (vertex) of the shaded shape, counts how many squares it moves across (2 right), then up or down (1 up), and checks with another corner. The translation is 2 squares right and 1 square up. Ask your child to say what 'check using another vertex' means (every corner moves the same way)."
+        },
+        {
+          "kind": "exp",
+          "title": "Slide a cut-out shape (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1: cut out a shape, trace it, slide it by a chosen move, and write the coordinates of its corners before and after. Ask your child to predict the new coordinates before they slide it. Look for the pattern in the numbers.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "What stays the same?",
+          "mins": 5,
+          "do": "Ask 'After a slide, what has changed and what is the same?' Good answer: 'the place has changed; the size, shape and angles stay the same.' Say that this is why the book asks us to check using a second vertex."
+        }
+      ],
+      "need": [
+        "Textbook pages 194-195",
+        "squared paper",
+        "card and scissors",
+        "a printed border (kolam or fabric)"
+      ],
+      "pages": "Pages 194-195",
+      "book": "The book defines translation, shows rabbits hopping to a carrot, and works an example of sliding a shape 2 squares right and 1 up.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at a kolam border or a printed fabric border where the same pattern repeats. How is each copy related to the one before it?\"",
+          "why": "Your child learns that moving a shape without turning or flipping it is called a translation.",
+          "good": "\"It is the same, just moved along.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can each rabbit reach the carrot? Use numbers and directions. Is there only one way to hop there?\"",
+          "why": "Your child describes a move with numbers, such as 3 squares right and 2 up, and sees that many routes give the same total move.",
+          "good": "\"Many ways, but the total move is the same.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does 'check using another vertex' mean?\"",
+          "why": "Your child learns that every corner of the shape moves the same way, so a second corner can prove the first count.",
+          "good": "\"Every corner moves the same way.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child slides a cut-out shape, writes the corner coordinates before and after, and sees that the same number is added to every x and the same to every y."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"After a slide, what has changed and what is the same?\"",
+          "why": "Your child sees that a translation changes the place but not the size, shape or angles, which is why the second-corner check works.",
+          "good": "\"The place changed. The size, shape and angles stay the same.\""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Comparing positions",
+      "goal": "Use coordinates to say which point is closer to another, and estimate positions.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Closer or further?",
+          "mins": 5,
+          "do": "Draw a grid and mark (0, 0) and (4, 3). Ask 'Which is closer to the start, (4, 3) or (1, 1)?' Let your child count the grid steps (7 and 2). Say 'Closer means fewer steps from the start'."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 18.1, questions 1 and 2 (page 196)",
+          "mins": 20,
+          "do": "Question 1 asks them to draw a grid with x and y from 0 to 5, and for each pair of points write the one closer to (0, 0): (3, 0) is closer than (5, 0), (0, 2) than (0, 4) and also than (3, 0), (4, 1) than (3, 5) and (3, 1) than (2, 3). Let your child plot each pair and check by counting steps. Question 2: a tree is at (2, 4), Sarah at (1, 3) and Pasha at (3, 1). Sarah is closer to the tree. Ask 'How can you tell without counting every square?'"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 3 and 4: unlabelled grids (page 196)",
+          "mins": 10,
+          "do": "Question 3 has a grid with no numbers but the cross is marked as (3, 5), so your child can work out where the other numbers go. Question 4 asks them to estimate the coordinates of the letter Z on a grid whose top right is (10, 10), and to convince a partner. Let your child say how they decided and how they could make the argument stronger, for example by drawing helping lines across and up."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Give your child Worksheet 1. They may draw a grid for any question.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook page 196",
+        "squared paper",
+        "ruler, pencil"
+      ],
+      "pages": "Page 196",
+      "book": "The book asks which point is closer to (0, 0), who is closer to a tree, a grid with no numbers, and an estimate of where the letter Z is.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is closer to the start, (4, 3) or (1, 1)?\"",
+          "why": "Your child learns that closer means fewer steps from the start.",
+          "good": "\"(1, 1), 2 steps instead of 7.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which is closer?",
+          "mins": 20,
+          "need": "Squared paper",
+          "why": "Your child plots pairs of points and checks by counting steps.",
+          "steps": [
+            "Draw a grid with x and y from 0 to 5. For each pair, write the one closer to (0, 0): (3, 0) or (5, 0); (0, 2) or (0, 4); (4, 1) or (3, 5); (3, 1) or (2, 3).",
+            "A tree is at (2, 4), Sarah at (1, 3) and Pasha at (3, 1). Sarah is closer to the tree.",
+            "Ask: \"How can you tell without counting every square?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"This grid has no numbers, but the cross is marked (3, 5). Where do the other numbers go?\"",
+          "why": "Your child works out a whole grid from one known point.",
+          "next": "Let them mark the axes themselves."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Estimate the coordinates of the letter Z on a grid whose top right is (10, 10). Now convince a partner. How could you make your argument stronger?\"",
+          "why": "Your child gives a reason for an estimate and learns that helping lines across and up can make an argument stronger.",
+          "next": "Accept any estimate with a reason."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Finding missing corners",
+      "goal": "Use coordinates to find the missing corner of a rectangle and all the possible squares.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A rectangle needs four",
+          "mins": 5,
+          "do": "Draw 3 corners of a rectangle on a grid and ask your child to find the fourth by finger. Ask 'How do you know?' Listen for 'the sides must be straight and match across'."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 18.1, question 5 (page 197)",
+          "mins": 12,
+          "do": "Question 5: plot (1, 3), (1, 2) and (4, 2). They are three corners of a rectangle. Ask for the fourth corner, (4, 3). Let your child say why: the x number matches the corner above it, and the y number matches the corner beside it. Then ask them to try other sets of three corners of their own choosing and test them on a partner."
+        },
+        {
+          "kind": "do",
+          "title": "Question 6: all the squares (page 197)",
+          "mins": 18,
+          "do": "Question 6: (2, 4) and (4, 2) are two corners of a square. Ask 'What could the other corners be? There are three different squares.' Let your child plot the points and try. One square has the two points as opposite corners, with the other corners at (2, 2) and (4, 4). Another has them as neighbours, with the other corners at (4, 6) and (6, 4). The third has the other corners at (2, 0) and (0, 2). Let them find as many as they can before showing them. If stuck, ask 'Are the two points next to each other or opposite?'"
+        },
+        {
+          "kind": "think",
+          "title": "Looking for every solution",
+          "mins": 10,
+          "do": "Read the box after question 6 on page 197: 'There are three possible solutions... how can you remember to look for different solutions in future?' Ask your child which solution they found first and which came later. Ask 'What might help you remember to look for more than one?' Listen for 'try each way the two points could be placed'."
+        }
+      ],
+      "need": [
+        "Textbook page 197",
+        "squared paper (several sheets)",
+        "ruler"
+      ],
+      "pages": "Page 197",
+      "book": "The book finds the fourth corner of a rectangle and then all the squares that two given points can make.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Here are three corners of a rectangle. Where is the fourth? How do you know?\"",
+          "why": "Your child uses coordinates to find the missing corner of a rectangle.",
+          "good": "\"The sides must be straight and match across.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The missing corner",
+          "mins": 12,
+          "need": "Squared paper",
+          "why": "Your child finds the fourth corner by matching numbers.",
+          "steps": [
+            "Plot (1, 3), (1, 2) and (4, 2). Find the fourth corner: (4, 3).",
+            "Say why: the x number matches the corner above it, and the y number matches the corner beside it.",
+            "Try other sets of three corners and test them on a partner."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "All the squares",
+          "mins": 18,
+          "need": "Squared paper",
+          "why": "Your child finds that two points can be corners of more than one square.",
+          "steps": [
+            "(2, 4) and (4, 2) are two corners of a square. Find the other corners. There are three different squares.",
+            "One has the points opposite, with corners (2, 2) and (4, 4). Another has them next to each other, with corners (4, 6) and (6, 4). The third has corners (2, 0) and (0, 2).",
+            "If stuck, ask: \"Are the two points next to each other or opposite?\"",
+            "Let them find as many as they can before showing them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Which solution did you find first and which came later? What might help you remember to look for more than one?\"",
+          "why": "Your child learns to look for every possible answer and not stop at the first.",
+          "good": "\"Try each way the two points could be placed.\"",
+          "next": "Do not give a rule. Let them find their own."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Translation patterns and the kolam",
+      "goal": "Describe translations, and make patterns by repeating them.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Slide and say",
+          "mins": 3,
+          "do": "Ask your child to translate a point (2, 1) by 3 right and 2 up, in their head. Write the answer, (5, 3)."
+        },
+        {
+          "kind": "do",
+          "title": "Questions 7 and 8 (pages 197-198)",
+          "mins": 8,
+          "do": "Question 7 shows squares A and B on a grid and asks for which shape moved and how, for example 4 right, 3 down, 1 left and 2 up, 1 right and 1 up. Let your child match the description to the shapes. Question 8: copy a shape onto squared paper and translate it 3 squares right and 2 down. Check by counting and by comparing corners."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the pulli kolam (Activity a2)",
+          "mins": 14,
+          "do": "Do Activity a2: draw a kolam on a grid of dots, describe it with coordinates, and use translation to make a border. This is also the 'Think like a mathematician' pattern task on page 198: challenge your partner to find the translation you used.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 10,
+          "do": "Give your child Worksheet 2. Let them draw a grid for any item. When they finish, ask them to explain the last item about what a translation does.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Kolam and the mathematicians (Voice v2)",
+          "mins": 10,
+          "do": "Read Voice v2 in your own words. Ask the Ask question at the end.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 197-198",
+        "dot or squared paper",
+        "coloured pencils",
+        "rice flour (optional)"
+      ],
+      "pages": "Pages 197-198",
+      "book": "The book matches descriptions to shapes that have moved, copies a shape and translates it, and shows a pattern made by repeating a translation.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Move the point (2, 1) 3 right and 2 up. Where does it land?\"",
+          "why": "Your child translates a point in their head by adding to each coordinate.",
+          "good": "(5, 3)."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Copy and translate a shape",
+          "mins": 8,
+          "need": "Squared paper",
+          "why": "Your child translates a shape and checks by counting squares and comparing corners.",
+          "steps": [
+            "Copy a shape onto squared paper and move it 3 squares right and 2 down.",
+            "Check by counting and by comparing corners.",
+            "Match descriptions such as 4 right and 3 down to shapes that have moved."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child draws a kolam on a grid of dots, describes it with coordinates and uses translation to make a border, then challenges a partner to find the move they used."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Who knew the rules of a kolam first, the women who draw them or the mathematicians who wrote them down? Is it fair to say the mathematicians discovered the maths? What do you think credit should look like?\"",
+          "why": "In the 1970s Gift Siromoney and Rani Siromoney at Madras Christian College in Chennai studied the pulli kolam of Tamil Nadu as mathematics. They described the rules for building a kolam as a kind of grammar using coordinates on dots, and showed that simple rules make many beautiful patterns. This helped start a field of computer science called array grammars. Your child thinks about who deserves credit for knowledge.",
+          "next": "Do not give an answer. Listen to all views."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Check your progress, the bee's dance, and the map",
+      "goal": "Review coordinates and translation, then see them in the world.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Check your progress (page 199)",
+          "mins": 12,
+          "do": "Question 1 asks for the flower closest to a tree at (5, 2). Question 2: write (4, 0), (2, 1), (3, 3) and (0, 5) in order of nearest to the y-axis: (0, 5), (2, 1), (3, 3), (4, 0). Question 3: (3, 4), (3, 7) and (6, 7) are three corners of a square, and the fourth is (6, 4). Question 4: describe the translation of A to B. Question 5: copy a shape and translate it 3 right and 2 up. Let your child do each on squared paper."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the bee's dance (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3: a honeybee tells its sisters where food is by dancing. Your child plays the bee on the grid, giving a direction and a distance, and the others find the flower. Say honestly that the bee's way uses angle and distance, not x and y, so it is another way to name a position.",
+          "ref": "a3"
+        },
+        {
+          "kind": "talk",
+          "title": "Descartes and coordinates (Voice v1)",
+          "mins": 10,
+          "do": "Read Voice v1 in your own words. Ask the Ask question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "talk",
+          "title": "Positions on a ball",
+          "mins": 8,
+          "do": "Show a globe or a ball. Say 'On a globe we use latitude (how far north or south of the equator) and longitude (how far east or west of a zero line). Indian astronomers of old placed their zero line through Ujjain; today the world uses Greenwich.' Then say 'When we flatten the globe on a map, shapes must stretch: on many wall maps Greenland looks as big as Africa, but Africa is about 14 times larger. A grid works perfectly on a flat page but not on a ball.' Ask 'Why does a flat grid not fit a ball?'"
+        }
+      ],
+      "need": [
+        "Textbook page 199",
+        "squared paper",
+        "a globe or a ball"
+      ],
+      "pages": "Page 199",
+      "book": "The book reviews coordinates and translation with five questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check your progress",
+          "mins": 12,
+          "need": "Squared paper",
+          "why": "Your child checks coordinates, distance and translation on squared paper.",
+          "steps": [
+            "Find the flower closest to a tree at (5, 2).",
+            "Write (4, 0), (2, 1), (3, 3) and (0, 5) in order of nearest to the y-axis: (0, 5), (2, 1), (3, 3), (4, 0).",
+            "(3, 4), (3, 7) and (6, 7) are three corners of a square. The fourth is (6, 4).",
+            "Describe a translation of A to B, and translate a shape 3 right and 2 up."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child plays the honeybee and gives a direction and a distance so others find the flower. This shows another way to name a position, using angle and distance and not x and y."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"The coordinate grid was made by many people over time. Who should get credit: the person who first wrote it, or those who made it work for everybody? What would you need to find out to decide?\"",
+          "why": "René Descartes published a way of describing shapes with numbers in 1637, and Pierre de Fermat found similar ideas at about the same time. A story that Descartes thought of it watching a fly is not supported by good evidence. Your child thinks about credit.",
+          "next": "Do not give an answer. Listen to the reasons."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Why does a flat grid not fit a ball?\"",
+          "when": "Show a globe or a ball.",
+          "why": "On a globe we use latitude and longitude. Indian astronomers of old placed their zero line through Ujjain and today the world uses Greenwich. When a globe is flattened on a map shapes must stretch: on many wall maps Greenland looks as big as Africa, but Africa is about 14 times larger. Your child sees that a grid works on a flat page but not perfectly on a ball.",
+          "next": "Let them think first, then share the idea."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review coordinates and translation, check, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask: 'What are the coordinates of 4 along and 2 up? Which axis is (0, 5) on? Move (2, 3) 3 right and 1 down: where do you land? What stays the same when we translate a shape?' (4, 2); the y-axis; (5, 2); size, shape and angles."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 12,
+          "do": "Give your child Worksheet 3. For the writing items, ask them to say their idea aloud before writing.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child use squared paper. If an answer is wrong, ask 'Plot it and show me.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 17,
+          "do": "Ask your child to teach a soft toy or another person: how to read coordinates, why the order matters, how to translate a shape and how to check it. Then ask the big question: 'We chose to start at (0, 0) at the bottom left. Could the start be somewhere else? What would change?' Listen. Say 'The place we start from is a choice. The shapes and the distances stay the same. The numbers we use to name them change.' Then let them draw a simple map of your street with a grid on it."
+        }
+      ],
+      "need": [
+        "Textbook pages 192-199",
+        "squared paper",
+        "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review and check questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the coordinates of 4 along and 2 up? Which axis is (0, 5) on? Move (2, 3) 3 right and 1 down: where do you land? What stays the same when we translate a shape?\"",
+          "why": "Your child checks the main ideas of the chapter in a quick round.",
+          "good": "(4, 2); the y-axis; (5, 2); size, shape and angles.",
+          "next": "If an answer is wrong, say: 'Plot it and show me.'"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back, and map your street",
+          "mins": 17,
+          "need": "Squared paper",
+          "why": "Your child teaches how to read coordinates, why the order matters, how to translate a shape and how to check it. Teaching shows what they understand.",
+          "steps": [
+            "Ask your child to teach a soft toy or another person.",
+            "Then let them draw a simple map of your street with a grid on it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"We chose to start at (0, 0) at the bottom left. Could the start be somewhere else? What would change?\"",
+          "why": "The place we start from is a choice. The shapes and distances stay the same but the numbers we use to name them change. Your child sees that the starting point is an agreement.",
+          "next": "Let them answer first, then share this idea."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Reading, plotting and moving",
+      "day": 4,
+      "sections": [
         [
-         "(2, 3) to (5, 3)",
-         "3 right"
+          "A. Coordinates",
+          [
+            {
+              "t": "mcq",
+              "p": "The point (3, 5) is:",
+              "opts": [
+                "3 along and 5 up",
+                "5 along and 3 up",
+                "3 down and 5 up",
+                "at (0, 0)"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The point 4 along and 1 up is (____, ____).",
+              "a": [
+                "4",
+                "1"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which point is on the y-axis?",
+              "opts": [
+                "(4, 0)",
+                "(0, 3)",
+                "(2, 2)",
+                "(5, 5)"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which point is on the x-axis?",
+              "opts": [
+                "(0, 2)",
+                "(3, 0)",
+                "(1, 1)",
+                "(2, 3)"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Is each point on an axis or not?",
+              "items": [
+                "(0, 4)",
+                "(3, 0)",
+                "(2, 2)",
+                "(0, 0)",
+                "(5, 1)",
+                "(0, 1)"
+              ],
+              "cats": [
+                "On an axis",
+                "Not on an axis"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is closer to (0, 0): (3, 0) or (5, 0)?",
+              "opts": [
+                "(3, 0)",
+                "(5, 0)",
+                "They are the same",
+                "Cannot tell"
+              ],
+              "a": 0
+            }
+          ]
         ],
         [
-         "(4, 1) to (4, 6)",
-         "5 up"
-        ],
-        [
-         "(6, 5) to (2, 5)",
-         "4 left"
-        ],
-        [
-         "(3, 4) to (3, 1)",
-         "3 down"
+          "B. Moves",
+          [
+            {
+              "t": "fill",
+              "p": "Start at (1, 1). Move 3 right and 2 up. You are at (____, ____).",
+              "a": [
+                "4",
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Start at (5, 4). Move 2 left and 3 down. You are at (____, ____).",
+              "a": [
+                "3",
+                "1"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Three corners of a rectangle are (1, 1), (5, 1) and (5, 3). The fourth is:",
+              "opts": [
+                "(1, 3)",
+                "(3, 1)",
+                "(1, 5)",
+                "(5, 5)"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match each move to its name.",
+              "pairs": [
+                [
+                  "(2, 3) to (5, 3)",
+                  "3 right"
+                ],
+                [
+                  "(4, 1) to (4, 6)",
+                  "5 up"
+                ],
+                [
+                  "(6, 5) to (2, 5)",
+                  "4 left"
+                ],
+                [
+                  "(3, 4) to (3, 1)",
+                  "3 down"
+                ]
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a grid from 0 to 5. Plot (1, 1), (3, 1), (3, 3) and (1, 3) and join them. Name the shape."
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "draw",
-       "p": "Draw a grid from 0 to 5. Plot (1, 1), (3, 1), (3, 3) and (1, 3) and join them. Name the shape."
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Translation and squares",
-   "day": 6,
-   "sections": [
-    [
-     "A. Translation",
-     [
-      {
-       "t": "fill",
-       "p": "A triangle has corners (1, 1), (3, 1) and (1, 4). It is translated 4 right and 1 up. The corner (1, 4) moves to (____, ____).",
-       "a": [
-        "5",
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "With the same translation, the corner (3, 1) moves to (____, ____).",
-       "a": [
-        "7",
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A shape moves 2 left and 3 down. A corner at (6, 5) moves to:",
-       "opts": [
-        "(4, 2)",
-        "(8, 8)",
-        "(4, 8)",
-        "(8, 2)"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "A point moves from (2, 2) to (5, 6). The translation is:",
-       "opts": [
-        "3 right, 4 up",
-        "4 right, 3 up",
-        "3 right, 4 down",
-        "5 right, 6 up"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "After a translation, what stays the same and what changes?",
-       "items": [
-        "Size",
-        "Shape",
-        "Coordinates of the corners",
-        "Length of the sides",
-        "Angles",
-        "Position on the grid"
-       ],
-       "cats": [
-        "Stays the same",
-        "Changes"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A shape is moved 3 right and then 2 left. This is the same as one move of:",
-       "opts": [
-        "1 right",
-        "5 right",
-        "1 left",
-        "3 right"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Squares and puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "(2, 4) and (4, 2) are opposite corners of a square. The other corners are (2, 2) and (____, ____).",
-       "a": [
-        "4",
-        "4"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "(1, 1) and (5, 3) are opposite corners of a rectangle with sides along the grid. The other corners are (1, 3) and:",
-       "opts": [
-        "(5, 1)",
-        "(3, 5)",
-        "(1, 5)",
-        "(3, 3)"
-       ],
-       "a": 0
-      },
-      {
-       "t": "write",
-       "p": "Is (3, 5) the same place as (5, 3)? Explain with a drawing.",
-       "lines": 2
-      },
-      {
-       "t": "write",
-       "p": "Make up a translation puzzle: draw a shape, translate it, and write the translation for a friend to find.",
-       "lines": 3
-      },
-      {
-       "t": "mcq",
-       "p": "Which is a true thing about a translation?",
-       "opts": [
-        "The shape turns",
-        "The shape flips",
-        "Every corner moves the same way",
-        "The shape gets bigger"
-       ],
-       "a": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles and reasons",
-   "day": 8,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "A square has two neighbouring corners (2, 1) and (5, 1) and lies above the x-axis. The other corners are (2, ____) and (5, ____).",
-       "a": [
-        "4",
-        "4"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A rectangle with corners (0, 0), (4, 0), (4, 3) and (0, 3) covers ____ squares.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which point is the same number of grid steps from (0, 0) as (3, 2)?",
-       "opts": [
-        "(5, 0)",
-        "(4, 4)",
-        "(2, 2)",
-        "(1, 1)"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "A bee flies from (0, 0) to a flower at (3, 4), but can only move along the grid lines, right and up. How many units is that?",
-       "opts": [
-        "7",
-        "5",
-        "12",
-        "1"
-       ],
-       "a": 0
-      },
-      {
-       "t": "table",
-       "p": "Move the point (1, 2) by each move and write where it lands.",
-       "cols": [
-        "Move",
-        "New point"
-       ],
-       "rows": 4,
-       "prefill": [
-        "3 right",
-        "2 up",
-        "2 right and 3 up",
-        "1 left and 1 down"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Reason it out",
-     [
-      {
-       "t": "write",
-       "p": "Draw a shape on a grid and write its corners. Translate it 4 right and 2 up and write the new corners. What do you notice about each pair of corners?",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "Why do we say 'along the corridor, then up the stairs'? What would go wrong if some people gave the up number first?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "A kolam has dots on a 5 by 5 grid. Choose two dots and describe how to go from one to the other as a translation.",
-       "lines": 3
-      },
-      {
-       "t": "draw",
-       "p": "Draw a pattern by translating a shape 3 times by the same move. Write the move."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Slide a cut-out shape",
-   "day": 3,
-   "question": "When a shape is translated, how do the coordinates of its corners change?",
-   "need": [
-    "squared paper",
-    "card and scissors",
-    "pencil"
-   ],
-   "steps": [
-    "Draw a grid with x and y from 0 to 10. Draw a triangle on it with corners at (1, 1), (3, 1) and (1, 3). Write the corners.",
-    "Trace the triangle on card and cut it out.",
-    "Slide the cut-out 4 squares right and 2 up, without turning it. Trace it in a new colour.",
-    "Write the coordinates of the new corners next to the old ones.",
-    "Slide the new triangle again, 2 left and 1 down, and trace it in a third colour. Write its corners and say the single move that takes the first triangle to the last (2 right and 1 up)."
-   ],
-   "predict": "Ask: 'If the shape moves 4 right and 2 up, what will happen to the numbers of each corner?'",
-   "observe": "The corners (1, 1), (3, 1) and (1, 3) become (5, 3), (7, 3) and (5, 5). Each x number goes up by 4 and each y number goes up by 2. The shape is exactly the same size and shape.",
-   "why": "A translation moves every point the same distance in the same direction, so the same number is added to every x coordinate and the same number to every y coordinate. Since nothing is stretched or turned, lengths and angles stay the same.",
-   "safety": "Use safe scissors.",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: the human grid game",
-   "day": 2,
-   "mins": 20,
-   "need": [
-    "chalk or masking tape",
-    "a few small objects",
-    "a pair of dice or paper slips"
-   ],
-   "steps": [
-    "Draw a grid on the ground with lines 1 big step apart, 5 lines each way. Label the lines 0 to 4 along the bottom and up the side.",
-    "One person is the walker, starting at (0, 0). The instructor says a pair such as (3, 2). The walker goes 3 steps along, then 2 steps up.",
-    "Hide a small object at a point. The seeker is told only the coordinates. Can they find it?",
-    "Play a treasure hunt: the instructor gives a list of moves, such as 'right 2, up 3, left 1, down 1'. Where does the walker land? Write it as coordinates.",
-    "Talk: what happens if the walker goes up first and then along? Do they get to the same place? (They do, but if the order of the numbers is swapped by mistake, they go to a different place.)"
-   ],
-   "outcome": "A grid played on the ground, and the habit of saying 'along then up'."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: the pulli kolam",
-   "day": 6,
-   "mins": 14,
-   "need": [
-    "dot paper or squared paper",
-    "coloured pencils",
-    "rice flour (optional)"
-   ],
-   "steps": [
-    "Draw a 5 by 5 grid of dots. Label the dots with coordinates from (0, 0) to (4, 4).",
-    "Draw a simple kolam: a curved line that goes round the dots. List which dots it passes between.",
-    "Draw a small motif, such as a diamond of 4 dots. Write the coordinates of its corners.",
-    "Make a border by sliding the motif 4 along, again and again. Write the translation. Check with the coordinates of the corners.",
-    "Challenge a partner: give them your pattern and ask them to find the translation."
-   ],
-   "outcome": "A kolam border made by translating a motif, with the translation written as numbers. In many Tamil homes, women draw a kolam at the doorstep each morning, often with rice flour that ants and birds can eat."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: the bee's dance",
-   "day": 7,
-   "mins": 15,
-   "need": [
-    "a big grid on the floor or squared paper",
-    "a small object as the hive",
-    "a small object as the flower"
-   ],
-   "steps": [
-    "Read: a honeybee that finds food flies back to the hive and dances on the honeycomb. In the waggle part of the dance, the angle of the bee's path from straight up shows the direction of the food compared with the sun, and the longer the waggle, the farther the food. Karl von Frisch worked this out and won a Nobel Prize in 1973.",
-    "Put the hive at (0, 0) and hide a flower at a spot like (3, 4). Your child 'dances' by walking along the line to the flower and back, waggling at the start.",
-    "Say the direction in words (up and a bit right) and the distance in steps (5). Show that (3, 4) is 5 steps away in a straight line (a 3-4-5 triangle).",
-    "The others use the dance to find the flower. Then try a new flower.",
-    "Say what is known and unknown: the dance is well studied, but scientists once argued about whether bees really follow it; radar tracking of bees in 2005 showed that they do."
-   ],
-   "outcome": "A model of the bee's dance, and another way of naming a position: by direction and distance."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "René Descartes (1596 to 1650), France, and Pierre de Fermat (1601 to 1665), France",
-   "idea": "Descartes published a way of describing shapes with numbers and letters in 1637, in an appendix to a famous book, La Géométrie. Fermat found similar ideas at about the same time. They showed that a point can be named by its distances from lines, and a curve by an equation. A story says Descartes thought of it when watching a fly on his ceiling, but this story is not supported by good evidence.",
-   "then": "Descartes's own pictures did not look like our grid. Fermat's work was shared in letters, and was not printed until after his death. The x-and-y plane we use took shape over the next decades, with the work of other mathematicians.",
-   "now": "Coordinate geometry joins geometry (shapes) and algebra (numbers and letters). It is used in maps, computer screens, games and design. Earlier thinkers had used similar ideas: Nicole Oresme in the 1300s drew a kind of graph, and Indian and Arabic astronomers named places on a sphere by latitude and longitude.",
-   "status": "accepted",
-   "ask": "The coordinate grid is a joint creation of many people over time. Who should get the credit: the person who first wrote it, or those who made it work for everybody? What would you need to find out to decide?",
-   "day": 7
-  },
-  {
-   "id": "v2",
-   "who": "Gift Siromoney (1932 to 1988) and Rani Siromoney, mathematicians at Madras Christian College in Chennai, India, and the women who draw kolams",
-   "idea": "In the 1970s the Siromoneys and their colleagues studied the pulli kolam, the dot-and-curve patterns drawn at doorsteps in Tamil Nadu, as mathematics. They described the rules for building a kolam as a kind of grammar, using coordinates on an array of dots, and they showed that some very simple rules can make many beautiful patterns. This work helped start a field of computer science called array grammars.",
-   "then": "The women who draw kolams had known and passed on the patterns for generations, and many do not think of them as maths. It took mathematicians who looked carefully to write the rules down.",
-   "now": "Kolam patterns are still studied in mathematics and computer science, and some teachers use them to teach symmetry and coordinates. Many experts say credit belongs first to the women who made and kept the tradition.",
-   "status": "accepted",
-   "ask": "Who knew the rules first, the women who drew kolams or the mathematicians who wrote them down? Is it fair to say the mathematicians discovered the maths? What do you think credit should look like?",
-   "day": 6
-  }
- ],
- "check": [
-  {
-   "q": "What do the numbers in (3, 5) tell you, and which comes first?",
-   "a": "3 along (the x number) comes first, then 5 up (the y number)."
-  },
-  {
-   "q": "Why does the order matter?",
-   "a": "(3, 5) and (5, 3) are two different places. We agree on the order so everyone finds the same place."
-  },
-  {
-   "q": "Which of (3, 0) and (5, 0) is closer to (0, 0)?",
-   "a": "(3, 0)."
-  },
-  {
-   "q": "Three corners of a rectangle are (1, 3), (1, 2) and (4, 2). What is the fourth?",
-   "a": "(4, 3)."
-  },
-  {
-   "q": "Two corners of a square are (2, 4) and (4, 2). Give one set of the other two corners.",
-   "a": "(2, 2) and (4, 4), or (4, 6) and (6, 4), or (2, 0) and (0, 2)."
-  },
-  {
-   "q": "A shape moves 3 squares right and 2 down. Where does the corner (1, 5) go?",
-   "a": "(4, 3)."
-  },
-  {
-   "q": "What stays the same when a shape is translated?",
-   "a": "The size, the shape, the side lengths and the angles. Only the position changes."
-  },
-  {
-   "q": "How can a bee tell sisters where food is?",
-   "a": "By a waggle dance. The angle shows the direction compared with the sun and the length of the waggle shows the distance."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Translation and squares",
+      "day": 6,
+      "sections": [
+        [
+          "A. Translation",
+          [
+            {
+              "t": "fill",
+              "p": "A triangle has corners (1, 1), (3, 1) and (1, 4). It is translated 4 right and 1 up. The corner (1, 4) moves to (____, ____).",
+              "a": [
+                "5",
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "With the same translation, the corner (3, 1) moves to (____, ____).",
+              "a": [
+                "7",
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A shape moves 2 left and 3 down. A corner at (6, 5) moves to:",
+              "opts": [
+                "(4, 2)",
+                "(8, 8)",
+                "(4, 8)",
+                "(8, 2)"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A point moves from (2, 2) to (5, 6). The translation is:",
+              "opts": [
+                "3 right, 4 up",
+                "4 right, 3 up",
+                "3 right, 4 down",
+                "5 right, 6 up"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "After a translation, what stays the same and what changes?",
+              "items": [
+                "Size",
+                "Shape",
+                "Coordinates of the corners",
+                "Length of the sides",
+                "Angles",
+                "Position on the grid"
+              ],
+              "cats": [
+                "Stays the same",
+                "Changes"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A shape is moved 3 right and then 2 left. This is the same as one move of:",
+              "opts": [
+                "1 right",
+                "5 right",
+                "1 left",
+                "3 right"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Squares and puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "(2, 4) and (4, 2) are opposite corners of a square. The other corners are (2, 2) and (____, ____).",
+              "a": [
+                "4",
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "(1, 1) and (5, 3) are opposite corners of a rectangle with sides along the grid. The other corners are (1, 3) and:",
+              "opts": [
+                "(5, 1)",
+                "(3, 5)",
+                "(1, 5)",
+                "(3, 3)"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Is (3, 5) the same place as (5, 3)? Explain with a drawing.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Make up a translation puzzle: draw a shape, translate it, and write the translation for a friend to find.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which is a true thing about a translation?",
+              "opts": [
+                "The shape turns",
+                "The shape flips",
+                "Every corner moves the same way",
+                "The shape gets bigger"
+              ],
+              "a": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A square has two neighbouring corners (2, 1) and (5, 1) and lies above the x-axis. The other corners are (2, ____) and (5, ____).",
+              "a": [
+                "4",
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle with corners (0, 0), (4, 0), (4, 3) and (0, 3) covers ____ squares.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which point is the same number of grid steps from (0, 0) as (3, 2)?",
+              "opts": [
+                "(5, 0)",
+                "(4, 4)",
+                "(2, 2)",
+                "(1, 1)"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A bee flies from (0, 0) to a flower at (3, 4), but can only move along the grid lines, right and up. How many units is that?",
+              "opts": [
+                "7",
+                "5",
+                "12",
+                "1"
+              ],
+              "a": 0
+            },
+            {
+              "t": "table",
+              "p": "Move the point (1, 2) by each move and write where it lands.",
+              "cols": [
+                "Move",
+                "New point"
+              ],
+              "rows": 4,
+              "prefill": [
+                "3 right",
+                "2 up",
+                "2 right and 3 up",
+                "1 left and 1 down"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reason it out",
+          [
+            {
+              "t": "write",
+              "p": "Draw a shape on a grid and write its corners. Translate it 4 right and 2 up and write the new corners. What do you notice about each pair of corners?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Why do we say 'along the corridor, then up the stairs'? What would go wrong if some people gave the up number first?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A kolam has dots on a 5 by 5 grid. Choose two dots and describe how to go from one to the other as a translation.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a pattern by translating a shape 3 times by the same move. Write the move."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Slide a cut-out shape",
+      "day": 3,
+      "question": "When a shape is translated, how do the coordinates of its corners change?",
+      "need": [
+        "squared paper",
+        "card and scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Draw a grid with x and y from 0 to 10. Draw a triangle on it with corners at (1, 1), (3, 1) and (1, 3). Write the corners.",
+        "Trace the triangle on card and cut it out.",
+        "Slide the cut-out 4 squares right and 2 up, without turning it. Trace it in a new colour.",
+        "Write the coordinates of the new corners next to the old ones.",
+        "Slide the new triangle again, 2 left and 1 down, and trace it in a third colour. Write its corners and say the single move that takes the first triangle to the last (2 right and 1 up)."
+      ],
+      "predict": "Ask: 'If the shape moves 4 right and 2 up, what will happen to the numbers of each corner?'",
+      "observe": "The corners (1, 1), (3, 1) and (1, 3) become (5, 3), (7, 3) and (5, 5). Each x number goes up by 4 and each y number goes up by 2. The shape is exactly the same size and shape.",
+      "why": "A translation moves every point the same distance in the same direction, so the same number is added to every x coordinate and the same number to every y coordinate. Since nothing is stretched or turned, lengths and angles stay the same.",
+      "safety": "Use safe scissors.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: the human grid game",
+      "day": 2,
+      "mins": 20,
+      "need": [
+        "chalk or masking tape",
+        "a few small objects",
+        "a pair of dice or paper slips"
+      ],
+      "steps": [
+        "Draw a grid on the ground with lines 1 big step apart, 5 lines each way. Label the lines 0 to 4 along the bottom and up the side.",
+        "One person is the walker, starting at (0, 0). The instructor says a pair such as (3, 2). The walker goes 3 steps along, then 2 steps up.",
+        "Hide a small object at a point. The seeker is told only the coordinates. Can they find it?",
+        "Play a treasure hunt: the instructor gives a list of moves, such as 'right 2, up 3, left 1, down 1'. Where does the walker land? Write it as coordinates.",
+        "Talk: what happens if the walker goes up first and then along? Do they get to the same place? (They do, but if the order of the numbers is swapped by mistake, they go to a different place.)"
+      ],
+      "outcome": "A grid played on the ground, and the habit of saying 'along then up'."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: the pulli kolam",
+      "day": 6,
+      "mins": 14,
+      "need": [
+        "dot paper or squared paper",
+        "coloured pencils",
+        "rice flour (optional)"
+      ],
+      "steps": [
+        "Draw a 5 by 5 grid of dots. Label the dots with coordinates from (0, 0) to (4, 4).",
+        "Draw a simple kolam: a curved line that goes round the dots. List which dots it passes between.",
+        "Draw a small motif, such as a diamond of 4 dots. Write the coordinates of its corners.",
+        "Make a border by sliding the motif 4 along, again and again. Write the translation. Check with the coordinates of the corners.",
+        "Challenge a partner: give them your pattern and ask them to find the translation."
+      ],
+      "outcome": "A kolam border made by translating a motif, with the translation written as numbers. In many Tamil homes, women draw a kolam at the doorstep each morning, often with rice flour that ants and birds can eat."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the bee's dance",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "a big grid on the floor or squared paper",
+        "a small object as the hive",
+        "a small object as the flower"
+      ],
+      "steps": [
+        "Read: a honeybee that finds food flies back to the hive and dances on the honeycomb. In the waggle part of the dance, the angle of the bee's path from straight up shows the direction of the food compared with the sun, and the longer the waggle, the farther the food. Karl von Frisch worked this out and won a Nobel Prize in 1973.",
+        "Put the hive at (0, 0) and hide a flower at a spot like (3, 4). Your child 'dances' by walking along the line to the flower and back, waggling at the start.",
+        "Say the direction in words (up and a bit right) and the distance in steps (5). Show that (3, 4) is 5 steps away in a straight line (a 3-4-5 triangle).",
+        "The others use the dance to find the flower. Then try a new flower.",
+        "Say what is known and unknown: the dance is well studied, but scientists once argued about whether bees really follow it; radar tracking of bees in 2005 showed that they do."
+      ],
+      "outcome": "A model of the bee's dance, and another way of naming a position: by direction and distance."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "René Descartes (1596 to 1650), France, and Pierre de Fermat (1601 to 1665), France",
+      "idea": "Descartes published a way of describing shapes with numbers and letters in 1637, in an appendix to a famous book, La Géométrie. Fermat found similar ideas at about the same time. They showed that a point can be named by its distances from lines, and a curve by an equation. A story says Descartes thought of it when watching a fly on his ceiling, but this story is not supported by good evidence.",
+      "then": "Descartes's own pictures did not look like our grid. Fermat's work was shared in letters, and was not printed until after his death. The x-and-y plane we use took shape over the next decades, with the work of other mathematicians.",
+      "now": "Coordinate geometry joins geometry (shapes) and algebra (numbers and letters). It is used in maps, computer screens, games and design. Earlier thinkers had used similar ideas: Nicole Oresme in the 1300s drew a kind of graph, and Indian and Arabic astronomers named places on a sphere by latitude and longitude.",
+      "status": "accepted",
+      "ask": "The coordinate grid is a joint creation of many people over time. Who should get the credit: the person who first wrote it, or those who made it work for everybody? What would you need to find out to decide?",
+      "day": 7
+    },
+    {
+      "id": "v2",
+      "who": "Gift Siromoney (1932 to 1988) and Rani Siromoney, mathematicians at Madras Christian College in Chennai, India, and the women who draw kolams",
+      "idea": "In the 1970s the Siromoneys and their colleagues studied the pulli kolam, the dot-and-curve patterns drawn at doorsteps in Tamil Nadu, as mathematics. They described the rules for building a kolam as a kind of grammar, using coordinates on an array of dots, and they showed that some very simple rules can make many beautiful patterns. This work helped start a field of computer science called array grammars.",
+      "then": "The women who draw kolams had known and passed on the patterns for generations, and many do not think of them as maths. It took mathematicians who looked carefully to write the rules down.",
+      "now": "Kolam patterns are still studied in mathematics and computer science, and some teachers use them to teach symmetry and coordinates. Many experts say credit belongs first to the women who made and kept the tradition.",
+      "status": "accepted",
+      "ask": "Who knew the rules first, the women who drew kolams or the mathematicians who wrote them down? Is it fair to say the mathematicians discovered the maths? What do you think credit should look like?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What do the numbers in (3, 5) tell you, and which comes first?",
+      "a": "3 along (the x number) comes first, then 5 up (the y number)."
+    },
+    {
+      "q": "Why does the order matter?",
+      "a": "(3, 5) and (5, 3) are two different places. We agree on the order so everyone finds the same place."
+    },
+    {
+      "q": "Which of (3, 0) and (5, 0) is closer to (0, 0)?",
+      "a": "(3, 0)."
+    },
+    {
+      "q": "Three corners of a rectangle are (1, 3), (1, 2) and (4, 2). What is the fourth?",
+      "a": "(4, 3)."
+    },
+    {
+      "q": "Two corners of a square are (2, 4) and (4, 2). Give one set of the other two corners.",
+      "a": "(2, 2) and (4, 4), or (4, 6) and (6, 4), or (2, 0) and (0, 2)."
+    },
+    {
+      "q": "A shape moves 3 squares right and 2 down. Where does the corner (1, 5) go?",
+      "a": "(4, 3)."
+    },
+    {
+      "q": "What stays the same when a shape is translated?",
+      "a": "The size, the shape, the side lengths and the angles. Only the position changes."
+    },
+    {
+      "q": "How can a bee tell sisters where food is?",
+      "a": "By a waggle dance. The angle shows the direction compared with the sun and the length of the waggle shows the distance."
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Weight and Capacity",
   "source": "NCERT Maths Mela, Class 5, Chapter 8 (pages 104–118)",
-  "summary": "Your child chooses sensible units for weights, reads pointer scales, converts between kg, g and mg, and compares weights, quintals and tonnes. They then add, subtract, multiply and divide weights and costs, and do the same for capacity in litres and millilitres, with petrol pumps, milk and water bottles. The big ideas: units are chosen to fit the size of the thing, one amount can have many names, and standard units let everyone agree.",
+  "summary": "The book teaches how to pick a sensible unit for weight (mg, g, kg, quintal, tonne) and for capacity (ml, l), how to read pointer scales, and how to change between units. It uses weighing at home, a shop bill, a scrap dealer, a petrol pump, and sums that add, subtract, multiply and divide weights and capacities.",
   "goals": [
     "By the end your child can choose a sensible unit (mg, g, kg, quintal or tonne) for different things.",
     "By the end your child can read a pointer scale and say the weight in kg and g.",
@@ -94,6 +94,65 @@
         "a kitchen scale",
         "1 kg and 500 g packets",
         "a lemon, a book, a school bag"
+      ],
+      "pages": "Page 104",
+      "book": "The book asks the child to choose sensible units for weights and to read six pointer scales.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hold and guess",
+          "mins": 8,
+          "need": "A 1 kg and a 500 g packet, a pencil, a banana, a water bottle, a school bag",
+          "why": "Your child learns to guess a weight by comparing with something they already know.",
+          "steps": [
+            "Put the 1 kg packet in one hand and the 500 g packet in the other. Ask: \"Which is heavier? How much heavier?\"",
+            "Give them a pencil, a banana, a full water bottle and a schoolbag, and ask for a guess of each before weighing.",
+            "Say: \"A good guess uses something you already know, like the 1 kg packet.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Anu wrote that a bed weighs 60 kg. Does that look right? Can you lift it?\"",
+          "why": "Your child checks whether a number and unit make sense, and spots where the unit is wrong, such as an almirah, a sofa or a refrigerator weighing only a few grams.",
+          "good": "\"A few grams is too little. It should be kg.\"",
+          "next": "Say: \"g is for small things, kg for bigger things.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child weighs real things at home and chooses grams or kilograms by the size of the thing."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the scales",
+          "mins": 12,
+          "why": "Your child learns to read a pointer scale by finding what each small mark stands for.",
+          "steps": [
+            "Read each of the six scales a to f on page 104.",
+            "For each ask: \"What do the big numbers show? How many small marks are between two big numbers? What does each small mark stand for?\"",
+            "If there are 3 small marks between 0 and 1 kg then each is 250 g (4 equal parts). Write each as kg and g.",
+            "Check where the pointer begins: the zero matters."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a bucket of water heavy? Who is asking?\"",
+          "why": "The word \"heavy\" always needs someone who lifts it. A bucket that is heavy for you is light for a grown-up. A balance gives one answer for everyone, but the feeling of heavy changes with the lifter.",
+          "next": "Do not give an answer. Think of yourself, a grown-up, an ant and an elephant.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a bigger thing always heavier?\"",
+          "why": "It is often true, but not always. A big empty bottle is lighter than a small potato, and a big bag of pori is lighter than a small block of jaggery. Your child sees that it holds only when both are made of the same stuff.",
+          "good": "\"No, it depends on what it is made of.\""
+        }
       ]
     },
     {
@@ -136,6 +195,69 @@
       "need": [
         "Textbook pages 105–106",
         "paper and pencil"
+      ],
+      "pages": "Pages 105–106",
+      "book": "The book matches weights in kg and g on two balances and converts with a double number line.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two balances",
+          "mins": 12,
+          "why": "Your child sees that kg and g are two names for the same weight, and that we multiply by 1,000 to go from kg to g.",
+          "steps": [
+            "Fill in the double number line: 1 kg = 1,000 g; 3 kg = 3,000 g; 8 kg = 8,000 g; 15,000 g = 15 kg; 20 kg = 20,000 g; 25,000 g = 25 kg.",
+            "Ask: \"What do we multiply by to go from kg to g?\" (1,000.)",
+            "Match the bags that have the same weight on the two balances and ask: \"How did you find the match?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shrenu's cake flour",
+          "mins": 12,
+          "why": "Your child changes kg and g into g, and sees what a zero holds in a number like 3,050.",
+          "steps": [
+            "Shrenu needs 3 kg 500 g of flour but her scale shows only grams. 3 kg = 3,000 g, plus 500 g = 3,500 g.",
+            "Ask them to do 2 kg 250 g (2,250 g).",
+            "Ask: \"Is it 3,050 g or 3,500 g?\" (3,500. The zero in 3,050 means the hundreds place is empty, so 3,050 means 50 g with the 3 kg.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Someone buys 5 kg 50 g of sugar. Shamim says 5,050 g and Rehan says 5,500 g. Who is right? Why?\"",
+          "why": "Your child finds the mistake in another person's thinking and learns not to confuse 50 g with 500 g.",
+          "good": "\"Shamim, because 5 kg is 5,000 g and then 50 g more. Rehan thought 50 g was 500 g.\"",
+          "next": "Ask: \"How many grams is 5 kg 5 g? 5 kg 500 g?\" (5,005; 5,500.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Conversions",
+          "mins": 8,
+          "why": "Your child changes between kg with g and g alone, and watches for zeros.",
+          "steps": [
+            "Do Q2 (a) to (f) on page 106 aloud. 7 kg 67 g = 7,067 g. 10,760 g = 10 kg 760 g.",
+            "Ask: \"Why do we split at the thousands place?\" (Every 1,000 g make a kg.)",
+            "Ask: \"Which one has a zero to watch?\" (8 kg 69 g = 8,069 g; 4,080 g = 4 kg 80 g.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a seed make a good weight? What do you need from a weight? Would you trust it for a gold ring?\"",
+          "why": "For hundreds of years, jewellers in India weighed gold and gems with the small red and black seeds of the gunja plant, called ratti. A ratti weighs around 0.1 g, and larger weights were the masha and the tola. Your child sees that a weight must always weigh the same.",
+          "good": "\"It must always weigh the same.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it a problem if a seller's 1 kg weighs more than a buyer's 1 kg? Who protects buyers and sellers from cheating?\"",
+          "why": "Your child sees why everyone needs the same standard unit, and why weights have to be checked.",
+          "open": true
+        }
       ]
     },
     {
@@ -175,6 +297,61 @@
         "a kitchen scale",
         "fruit or vegetables",
         "paper and pencil"
+      ],
+      "pages": "Page 107",
+      "book": "The book compares weights written in different ways.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The picnic fruits",
+          "mins": 12,
+          "why": "Your child compares weights in kg and g and puts them in order.",
+          "steps": [
+            "Watermelon 3 kg, pineapple 1 kg 750 g, apples 1 kg 250 g and mangoes 2 kg. Ask: \"Which is heaviest? Which is lightest?\"",
+            "Order them: watermelon, mangoes, pineapple, apples.",
+            "Ask: \"How did you compare 2 kg and 1 kg 750 g?\" (Change to g, or compare the kg first.)",
+            "Ask: \"How much heavier is the watermelon than the apples?\" (1 kg 750 g.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare with < = >",
+          "mins": 15,
+          "why": "Your child changes both sides into the same unit before comparing.",
+          "steps": [
+            "Do task 2 on page 107. Example: 1 kg 600 g and 1,700 g: 1,600 g is less than 1,700 g.",
+            "Ask for (c): why are 10 kg 35 g and 10,035 g equal?",
+            "Ask for (f): are 900 g + 7,000 g and 7 kg + 900 g equal? (Both are 7,900 g. We can compare without adding because both have the same pieces.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees real weighing and prices in a shop and compares cost per kg with cost in all."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A seller uses weights that are checked. Why do they need to be right?\"",
+          "why": "Your child sees that fair buying and selling depends on a weight that everyone can trust.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A small box and a big box hung level on a hanger, but in your hands the small box felt heavier. Which do you believe, your hands or the hanger?\"",
+          "why": "How heavy something feels comes from the thing and from you together. A balance compares only the two things. Scientists have known since 1891 that a small thing feels heavier than a big thing of the same weight, and they still argue about why.",
+          "next": "Do not give an answer. Let your child test with two things.",
+          "open": true
+        }
       ]
     },
     {
@@ -218,6 +395,66 @@
         "Textbook pages 108–109",
         "a medicine strip or vitamin bottle with mg on the label",
         "paper and pencil"
+      ],
+      "pages": "Pages 108–109",
+      "book": "The book introduces the milligram, quintal and tonne and asks the child to convert and compare.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do we see mg? Why would we measure a tablet in mg and not in g?\"",
+          "why": "Your child learns that 1 g is 1,000 mg, and sees mg on a medicine strip, a toothpaste tube or a vitamin tablet.",
+          "next": "Show them a label. Milli means thousandth."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Grams to milligrams",
+          "mins": 10,
+          "why": "Your child sees that changing g to mg uses the same multiplier as kg to g.",
+          "steps": [
+            "A 5 g sugar sachet is 5,000 mg. Fill the double number line: 1,000 mg = 1 g; 12,000 mg = 12 g; 20,000 mg = 20 g.",
+            "4 g 100 mg = 4,100 mg. Do 10 g 500 mg (10,500 mg).",
+            "Ask: \"Is it the same method as kg to g?\" (Yes: multiply by 1,000.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare grams and milligrams",
+          "mins": 8,
+          "why": "Your child changes both amounts into mg and compares.",
+          "steps": [
+            "Do Q5 on page 109 with <, = and >. For (a) 20 g is 20,000 mg, more than 200 mg.",
+            "For (f) 800 mg + 88 mg and 880 mg + 8 mg both make 888 mg, so equal.",
+            "Ask: \"Which pairs were close?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quintal, tonne and the king's weight",
+          "mins": 9,
+          "why": "Your child learns 100 kg = 1 quintal and 1,000 kg = 1 tonne, and uses division in a puzzle.",
+          "steps": [
+            "5,000 kg = 50 quintals = 5 tonnes; 9,000 kg = 90 quintals; 8 tonnes = 8,000 kg.",
+            "A king gives away 10 times his weight in wheat. If he gave 800 kg he weighs 80 kg. Last year 780 kg means 78 kg, so he gained 2 kg.",
+            "Ask: \"Which operation finds his weight?\" (Divide by 10.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child sees why smaller living beings are relatively stronger, using a rule that works well for similar shapes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some ants can lift 10 to 50 times their own weight. Could a child do that?\"",
+          "why": "A child of 30 kg would have to carry hundreds of kg. Your child sees that the ant is not doing sums. Size and strength just follow a rule that we can work out.",
+          "good": "\"No, children are too big for that.\""
+        }
       ]
     },
     {
@@ -257,6 +494,59 @@
         "1 kg of rice or dal",
         "bags",
         "paper and pencil"
+      ],
+      "pages": "Pages 110–111",
+      "book": "The book adds and subtracts weights in kg and g.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "From tiny to big",
+          "mins": 10,
+          "why": "Your child learns the chain of weights and adds weights in three ways.",
+          "steps": [
+            "Read the chart on page 110: 1,000 mg = 1 g, 1,000 g = 1 kg, 100 kg = 1 quintal, 10 quintals = 1 tonne.",
+            "Rathna buys 2 kg 500 g rice for daily use and 1 kg 750 g for Pongal. Add: 3 kg + 1,250 g = 4 kg 250 g; or 500 + 500 + 250; or 2,500 + 1,750 = 4,250 g.",
+            "Ask: \"Which would you do in your head?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Subtracting weights",
+          "mins": 8,
+          "why": "Your child subtracts in three ways and checks by adding back.",
+          "steps": [
+            "How much more rice for daily use than for Pongal? 2 kg 500 g − 1 kg 750 g.",
+            "Count up: 1 kg 750 g + 250 g = 2 kg, then + 500 g. Or regroup 1 kg into 1,000 g. Or change to grams. The answer is 750 g.",
+            "Ask: \"How can you check?\" (1 kg 750 g + 750 g = 2 kg 500 g.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child adds and subtracts real weights and checks with a scale."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let Us Do 1 to 7",
+          "mins": 12,
+          "why": "Your child decides whether each story asks to add, subtract or compare.",
+          "steps": [
+            "Do any five of tasks 1 to 7 on page 111. For example 5 kg 200 g + 8 kg 900 g + 12 kg 600 g = 26 kg 700 g; 10 kg − 4 kg 500 g = 5 kg 500 g; 14 kg 750 g − 10 kg 500 g = 4 kg 250 g.",
+            "Ask your child to draw a small picture or write the operation before solving.",
+            "When numbers are friendly like 250, 500, 750, calculate in your head."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a recipe says 2 kg 500 g and another says 2,500 g, are they the same? Which would you prefer to read?\"",
+          "why": "Your child sees that one amount can have many names, and that we choose the name that is easiest for the moment.",
+          "open": true
+        }
       ]
     },
     {
@@ -301,6 +591,64 @@
         "Textbook pages 112–113",
         "paper and pencil",
         "prices from a local shop, if you have them"
+      ],
+      "pages": "Pages 112–113",
+      "book": "The book multiplies and divides weights and works out costs on a shop bill, with double number lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sacks and boxes",
+          "mins": 8,
+          "why": "Your child multiplies and divides weights by splitting into kg and g, or by changing to grams.",
+          "steps": [
+            "Four sacks of potatoes of 10 kg 500 g each: 4 × 10 kg = 40 kg and 4 × 500 g = 2 kg, so 42 kg.",
+            "A box of nuts, 4 kg 800 g, shared into 4 smaller boxes: 1 kg 200 g each.",
+            "Ask: \"Could you do it all in grams?\" (10,500 × 4 = 42,000 g.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child works out costs from weights and prices and makes a bill."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Double number lines for cost",
+          "mins": 8,
+          "why": "Your child sees that when the weight doubles, the cost doubles too.",
+          "steps": [
+            "4 people need 500 g of rice, so 8 people need 1,000 g. 5 kg of tomatoes costs ₹73; 10 kg costs ₹146.",
+            "Draw the double number line and mark ×2 on both lines.",
+            "Ask: \"How much for 15 kg? For 1 kg?\" (Not a round number; about ₹14 or ₹15.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The scrap dealer",
+          "mins": 7,
+          "why": "Your child finds a total price from a price per kg in three kinds of problem.",
+          "steps": [
+            "16 kg of newspaper at ₹8 a kg is ₹128. 20 kg of iron at ₹200 per 10 kg is ₹400. 10 kg of plastic at ₹30 per 5 kg is ₹60.",
+            "Draw a double number line for the last two.",
+            "Ask: \"Which one needed finding the cost of 1 kg? Which did not?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Scrap dealers help recycle things. Whose work is it, and why does it matter?\"",
+          "why": "Your child sees that the people who buy and sort scrap are doing important work for everyone, even if it is not often spoken of.",
+          "open": true
+        }
       ]
     },
     {
@@ -345,6 +693,58 @@
         "a measuring jug",
         "a tea cup, a glass, a bottle and a small bucket",
         "water"
+      ],
+      "pages": "Pages 113–114",
+      "book": "The book measures capacity in litres and millilitres with tea cups, buckets and bottles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How much water and milk do we need for 2 cups of tea? Is 1 litre too much? Is 500 ml enough?\"",
+          "why": "Your child learns that capacity is how much a container holds, and that 1 l = 1,000 ml.",
+          "good": "\"500 ml is enough, with a bit extra.\"",
+          "next": "A tea cup holds about 150 to 200 ml."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A bucket holds at most 20 ml of water. Is that right?\"",
+          "why": "Your child checks whether a number and unit make sense.",
+          "good": "\"No. 20 ml is only a few spoonfuls. A bucket holds about 10 to 20 litres.\"",
+          "next": "Ask how many times they refill a 500 ml bottle in a day, and why 6 refills make 3 l."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child guesses and measures the capacity of cups, glasses, bottles and a bucket."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Containers and the milkman",
+          "mins": 10,
+          "why": "Your child adds amounts marked on containers and changes litres to ml.",
+          "steps": [
+            "Look at the containers on page 114 and add the amounts marked to find the total in l and ml.",
+            "Khayal chacha delivers 2 l of milk to a family whose vessel is marked only in ml. 2 l is 2,000 ml.",
+            "Fill the double number line: 8 l = 8,000 ml; 14 l = 14,000 ml; 12,000 ml = 12 l; 25,000 ml = 25 l. Ask: \"What is the multiplier?\" (1,000.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we have litres and millilitres? When is each useful?\"",
+          "why": "Your child sees that ml suits small amounts like medicine, and l suits water in a bucket.",
+          "good": "\"ml for small amounts and l for big ones.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do kg and g, and l and ml, both go in steps of 1,000? Could they have gone in steps of 12?\"",
+          "why": "Your child sees that the steps of 1,000 are a choice, which makes changing easy, and that other peoples used other steps.",
+          "open": true
+        }
       ]
     },
     {
@@ -387,6 +787,72 @@
       "need": [
         "Textbook pages 115–116",
         "paper and pencil"
+      ],
+      "pages": "Pages 115–116",
+      "book": "The book converts and compares litres and millilitres and works with a petrol pump's sales.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Milk and Mary's bottle",
+          "mins": 10,
+          "why": "Your child avoids a common mistake with zeros in capacity.",
+          "steps": [
+            "Dev's family needs 1 l of milk daily, and 500 ml more on Sunday: 1,000 + 500 = 1,500 ml.",
+            "Mary and Daisy fill a bottle with 1 l 400 ml. Is it 1,400 ml or 1,040 ml? (1,400 ml.)",
+            "Ask: \"Why is 1,040 wrong?\" (That would be 1 l 40 ml.) Make another pair, like 2 l 50 ml and 2,500 ml."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Conversions",
+          "mins": 8,
+          "why": "Your child sees that zeros keep each place when changing between l and ml.",
+          "steps": [
+            "Do Let Us Think 2 on page 115: 3 l 8 ml = 3,008 ml; 9 l 90 ml = 9,090 ml; 14,075 ml = 14 l 75 ml; 12,200 ml = 12 l 200 ml.",
+            "Ask: \"What do you notice about the zeros?\" (They keep each place.)",
+            "Ask: \"How do you write 2 l 5 ml in ml?\" (2,005.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The petrol pump",
+          "mins": 12,
+          "why": "Your child multiplies and adds capacities in a table and compares totals.",
+          "steps": [
+            "Fill the table on page 116: 3 trucks with 500 l (1,500 l), 6 buses with 300 l (1,800 l), 10 cars with 50 l (500 l), 12 autos with 8 l (96 l) and 25 two-wheelers with 5 l (125 l).",
+            "Ask: \"How much more did the buses take than the trucks?\" (300 l.) \"What was the total?\" (4,021 l.)",
+            "Ask: \"Which vehicles use the most fuel in all? Why?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare capacity",
+          "mins": 8,
+          "why": "Your child changes to ml first and compares.",
+          "steps": [
+            "Do Q3 on page 116 with <, = and >. For example 5 l 600 ml = 5,600 ml is more than 5,400 ml; 4 l 50 ml = 4,050 ml is less than 4 l 500 ml.",
+            "Ask: \"What mistake do people make with 4 l 50 ml?\" (They write 4,500.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For 130 years the kilogram was defined by one block of metal in a vault near Paris. Why is it better for a unit to be based on nature than on one object? What could go wrong with an object?\"",
+          "why": "All other kilograms in the world were copies of that one block, and in 2019 the kilogram was redefined from a constant of nature. Your child sees why a unit that can be worked out anywhere is safer than a single object that could be lost or change.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides what a kilogram is, and why should we trust them?\"",
+          "why": "Your child sees that standard units are agreed by people, and that trust comes from a shared way to check.",
+          "open": true
+        }
       ]
     },
     {
@@ -429,6 +895,57 @@
       "need": [
         "Textbook pages 116–118",
         "paper and pencil"
+      ],
+      "pages": "Pages 116–118",
+      "book": "The book adds and subtracts capacity with petrol and bottles and gives real problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sam and Tina's petrol",
+          "mins": 10,
+          "why": "Your child adds capacities and regroups 1,000 ml into a litre.",
+          "steps": [
+            "Tina bought 2 l 500 ml and Sam bought 2 l 800 ml more than Tina. Add 2 l 500 ml + 2 l 800 ml: 4 l + 1,300 ml = 5 l 300 ml. Or 2,500 + 2,800 = 5,300 ml.",
+            "Ask: \"Which way did you like?\" \"Why did we regroup 1,300 ml?\" (1,000 ml make a litre.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The fuel gauge",
+          "mins": 5,
+          "why": "Your child subtracts capacities and checks by adding back.",
+          "steps": [
+            "After refuelling Sam's gauge reads 9 l. He added 5 l 300 ml, so before he had 9 l − 5 l 300 ml = 3 l 700 ml.",
+            "Do it by regrouping 1 l into 1,000 ml, or 9,000 − 5,300 = 3,700. Ask: \"How can you check?\" (3 l 700 ml + 5 l 300 ml = 9 l.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let Us Solve 1 to 5",
+          "mins": 20,
+          "why": "Your child solves real problems with bottles, glasses and oil and decides which operation fits.",
+          "steps": [
+            "Do Let Us Solve 1 to 3 on page 118, then 4 and 5. Let your child solve first.",
+            "Answers: 1: Riya's bottles are 4 l, Aarav's 2,250 ml, so Riya filled 1 l 750 ml more. 2: the bottle was 3 l and costs ₹120 at ₹40 a litre. 3: 20 glasses, 2 l 500 ml left after 10, ₹500 from 20 glasses at ₹25.",
+            "4: 8,400 ÷ 7 = 1,200 ml, so 1 l 200 ml each. 5: 8 × 1,075 = 8,600 ml = 8 l 600 ml.",
+            "Ask: \"Could you use the double number line for these?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A family spends money on petrol each time. Who has to buy a lot of it, and who does not use it at all? What do you think of that?\"",
+          "why": "Your child links maths of capacity to real choices people make about fuel, and sees that different people use very different amounts.",
+          "open": true
+        }
       ]
     },
     {
@@ -464,6 +981,56 @@
       "need": [
         "Textbook pages 104–118",
         "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has no part here. This is for the family to look back and check.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which units did we use for weight? For capacity? Which is the smallest? The biggest?\"",
+          "why": "Your child names the units and puts them in order of size.",
+          "good": "\"mg, g, kg, quintal, tonne for weight; ml and l for capacity.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "why": "Your child shows they understand by teaching you how to change 4 kg 80 g into grams and how to add 2 kg 500 g and 1 kg 750 g.",
+          "steps": [
+            "Ask your child to be the teacher.",
+            "Ask one question as a student: \"Why did you write a zero there?\"",
+            "If they are stuck, say: \"How many small units make one big one?\" Thank them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Pick one task you did and show me how you solved it again.\"",
+          "why": "Your child goes back over one piece of work and explains the steps in their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we use mg, g, kg, quintal and tonne? Why not one unit?\"",
+          "why": "Your child sees that each unit fits a size of thing and that steps of 1,000 make changing easy. Once people used weights from nature, like seeds and stones, and now everyone uses the same units, so a kilo of rice is the same in any shop.",
+          "good": "\"Numbers would be too big or too small.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would you call a new unit for your own weight?\"",
+          "why": "Your child sees that every unit began as someone's choice, and that choosing one is a real act of making.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nothing pulled things down, would anything be heavy?\"",
+          "why": "Astronauts in a space station float, and so do their spoons. Scientists say the Earth still pulls on them and they are falling around the Earth all the time. Your child sees that weight comes from a pull.",
+          "open": true
+        }
       ]
     }
   ],

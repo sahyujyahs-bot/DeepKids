@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Looking after plants",
   "source": "Cambridge Primary Science Learner's Book 3 (Board and Cross, 1st edition, 2014), Unit 1 'Looking after plants' (pages 6–15)",
-  "summary": "Your child learns the four main parts of a plant (roots, stem, leaves, flowers) and what each does, and how to tell a healthy plant from an unhealthy one. Through real fair tests at home they find out that plants need light and water to stay healthy, that roots absorb water and the stem transports it (seen with a celery stalk turning blue), and that temperature changes how fast plants grow.",
+  "summary": "The book teaches the four main parts of a plant and what each does, and how to tell a healthy plant from an unhealthy one. Children run fair tests on light and water, see water climb a celery stem, and test how temperature changes growth, recording results in tables and a bar chart.",
   "goals": [
     "By the end your child can name and point to the roots, stem, leaves and flowers on a real plant and say the job of each.",
     "By the end your child can look at a plant and say whether it is healthy or unhealthy, giving reasons (yellow or spotted leaves, a floppy stem, crowded or damaged roots).",
@@ -16,18 +16,54 @@
     "By the end your child can say that plants grow more slowly in the cold, more quickly when it is warm, and die if they get too hot or too cold."
   ],
   "words": [
-    ["roots", "the parts of a plant, usually under the ground, that hold it firmly in the soil and absorb water"],
-    ["stem", "the part that holds the plant up and transports water from the roots to the leaves and flowers"],
-    ["leaves", "the flat, usually green parts of a plant that make food for the plant using light"],
-    ["flowers", "the parts of a plant that help it make seeds"],
-    ["transport", "to carry something from one place to another; the stem transports water"],
-    ["absorb", "to soak up, like a sponge soaking up water; roots absorb water from the soil"],
-    ["healthy", "growing well and strong; a healthy plant has firm green leaves, a firm stem and spread-out roots"],
-    ["unhealthy", "not growing well; for example yellow, spotted or dry leaves, or swollen, rotten or crowded roots"],
-    ["wilt", "when a plant droops and goes floppy because it has not had enough water (or light)"],
-    ["fair test", "an investigation where you change only one thing and keep everything else the same, so you know what caused the result"],
-    ["temperature", "how hot or cold something is, measured in degrees Celsius (°C) with a thermometer"],
-    ["conclusion", "what you have found out from your results, said in one or two sentences"]
+    [
+      "roots",
+      "the parts of a plant, usually under the ground, that hold it firmly in the soil and absorb water"
+    ],
+    [
+      "stem",
+      "the part that holds the plant up and transports water from the roots to the leaves and flowers"
+    ],
+    [
+      "leaves",
+      "the flat, usually green parts of a plant that make food for the plant using light"
+    ],
+    [
+      "flowers",
+      "the parts of a plant that help it make seeds"
+    ],
+    [
+      "transport",
+      "to carry something from one place to another; the stem transports water"
+    ],
+    [
+      "absorb",
+      "to soak up, like a sponge soaking up water; roots absorb water from the soil"
+    ],
+    [
+      "healthy",
+      "growing well and strong; a healthy plant has firm green leaves, a firm stem and spread-out roots"
+    ],
+    [
+      "unhealthy",
+      "not growing well; for example yellow, spotted or dry leaves, or swollen, rotten or crowded roots"
+    ],
+    [
+      "wilt",
+      "when a plant droops and goes floppy because it has not had enough water (or light)"
+    ],
+    [
+      "fair test",
+      "an investigation where you change only one thing and keep everything else the same, so you know what caused the result"
+    ],
+    [
+      "temperature",
+      "how hot or cold something is, measured in degrees Celsius (°C) with a thermometer"
+    ],
+    [
+      "conclusion",
+      "what you have found out from your results, said in one or two sentences"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -85,6 +121,51 @@
           "task": "Buy a coriander bunch with roots still on",
           "when": "morning"
         }
+      ],
+      "pages": "Page 6",
+      "book": "Introduces the four main parts of a plant: roots, stem, leaves and flowers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at a tulsi, a bunch of coriander and a neem tree. Are these all plants? How are they different?\"",
+          "why": "Your child learns that plants look very different in size, leaf shape, flowers and stem, yet all are plants.",
+          "good": "Different size, leaf shape, some have flowers, some have thick woody stems."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the parts on a real plant",
+          "mins": 10,
+          "need": "A coriander bunch with roots, or a small weed, and newspaper",
+          "why": "Your child sees the real roots, stem and leaves of a plant and learns what each part does.",
+          "steps": [
+            "Lay the plant on newspaper.",
+            "Your child points to and names the roots, stem and leaves, and a flower if there is one.",
+            "Ask: \"What would happen in the wind without roots?\" (The plant would blow over.)",
+            "Look at the fine hairy threads on the roots."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds a model plant and writes the job of each part on its label."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do roots eat soil?\"",
+          "why": "Many children think roots eat soil. Roots take up water with tiny amounts of minerals in it. The plant's food is made in the leaves. Your child learns to question a common idea.",
+          "good": "\"No, they take up water. The leaves make the food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you point to the roots, stem and leaves on one of our moong seedlings?\"",
+          "why": "Your child links the parts to the real seedlings they will use in the experiments.",
+          "good": "Points correctly."
+        }
       ]
     },
     {
@@ -129,7 +210,48 @@
         "the model plant from Day 1",
         "notebook, pencil, glue or tape"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 7",
+      "book": "Shows healthy and unhealthy roots, stems and leaves.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does each part of a plant do?\"",
+          "when": "Cover the labels on the model plant.",
+          "why": "Your child practises remembering the four jobs: roots hold the plant and take up water, the stem carries water, leaves make food, flowers help make seeds.",
+          "good": "All four jobs.",
+          "next": "If they say roots eat soil, gently say that roots take up water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell that leaves with orange spots are unhealthy?\"",
+          "why": "Your child learns to look for signs of an unhealthy plant: spots, yellow or brown edges, holes, white powder.",
+          "good": "\"They have orange spots, not green and firm.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child examines at least six real plants and gives a reason for calling each healthy or unhealthy."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why don't plants have flowers all year round?\"",
+          "why": "Plants flower at the time of year that suits them. In India, mango flowers in January to March, amaltas turns yellow in April and May, marigold is grown for Diwali, and mustard fields turn yellow in winter in Punjab. Your child sees that plants follow seasons.",
+          "good": "\"Each plant has its own time.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name four things most plants have. How are plants different from each other?\"",
+          "why": "Your child pulls together what is the same and what is different: size, leaf shape, flower colour, thick woody or thin green stem, where they grow.",
+          "good": "Roots, stem, leaves, flowers; at least three differences."
+        }
+      ]
     },
     {
       "n": 3,
@@ -187,6 +309,52 @@
           "task": "Find a cardboard box that fits over 3 cups and blocks all light; choose a bright windowsill with space for 15 cups",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 8–9",
+      "book": "Meets the words predict, investigation and fair test, and sets up the light and water tests.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is wrong with this droopy plant? Why might it look like this?\"",
+          "why": "Your child makes many guesses about what a plant needs: water, light, warmth, room for roots.",
+          "good": "No water, too hot, no light, pot too small.",
+          "next": "Say these are good guesses and today we will test two of them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we need to keep the same to make the test fair?\"",
+          "why": "Your child learns that in a fair test only one thing changes. The rest must stay the same: type and size of plant, cup, soil, water and room.",
+          "good": "Same plant, same soil, same water, same room. Only light is different.",
+          "next": "If they find it hard, use cricket: to compare two bats, you must use the same ball."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sets up a fair test of whether plants need light, with a prediction written before it starts."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sets up a fair test of whether plants need water, with three amounts of water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must the dark cups get exactly the same water as the light cups?\"",
+          "why": "Your child learns that if water were different too, we would not know which thing caused the result.",
+          "good": "\"So light is the only difference.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a plant looks unwell, how do you know what it needs?\"",
+          "why": "Your child sees that many different problems look alike, so we test one thing at a time.",
+          "open": true
+        }
       ]
     },
     {
@@ -237,6 +405,57 @@
         {
           "task": "Choose a pot-bound household plant and buy or borrow a slightly bigger pot and a small bag of potting soil",
           "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 10–11",
+      "book": "Shows that roots take up water and need room, and explains moving a crowded plant to a bigger pot.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely at roots",
+          "mins": 10,
+          "need": "A spare moong seedling cup, newspaper, a katori of water, a magnifying glass if you have one",
+          "why": "Your child sees the main root, the side roots and the very fine root hairs, which touch lots of soil to take up water.",
+          "steps": [
+            "Tip a seedling out gently over newspaper and wash the soil off in the katori.",
+            "Look with a magnifying glass.",
+            "Ask: \"How many roots can you see? Are they thick or thin?\"",
+            "Point out the long main root, the side roots and the fine fuzz, the root hairs."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sees real crowded roots and gives them room, just like the plant in the book."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do plants sometimes need to be moved to a bigger pot?\"",
+          "why": "Your child explains that as a plant grows, its roots fill the pot and get squashed, so they cannot take up water well.",
+          "good": "\"The roots get squashed. A bigger pot gives them room.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the light and water tests",
+          "mins": 5,
+          "why": "Your child keeps observing the tests and writes one line for each group.",
+          "steps": [
+            "Lift the box for one minute only and compare the two groups.",
+            "Water the cups that are due using the same spoon for every cup.",
+            "Write one line for each group.",
+            "Ask: \"Is the soil in the No water cups dry? Are any leaves drooping yet?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A tree can fall in a storm while a grass stays standing. Why might that be?\"",
+          "why": "Your child thinks about how roots hold plants, and how different plants have different roots. There can be more than one answer.",
+          "open": true
         }
       ]
     },
@@ -297,6 +516,58 @@
           "task": "Get a room thermometer (a digital one costs about ₹150–300), or borrow one",
           "when": "2 days before"
         }
+      ],
+      "pages": "Pages 9, 11–12",
+      "book": "Sets up the blue celery test and the temperature test, and asks whether plants could grow on the Moon.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we put celery in blue water, where do you think the colour will go?\"",
+          "why": "Your child makes a prediction before the test, and later checks it.",
+          "next": "Write the prediction down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees water travel up a stem by watching coloured water move up celery and a white flower."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sets up a test of how temperature changes growth. Plants grow slowly, so we start early."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could plants ever grow on the Moon? What does a plant need, and which of those does the Moon have?\"",
+          "why": "The Moon has sunlight, but no liquid water in the soil, no air, it is boiling hot by day and freezing at night, and its dust is different from garden soil. Your child uses what they know to judge a big question.",
+          "good": "Sunlight yes; water, air, mild warmth no.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 2022, scientists in Florida grew thale cress seeds in real Moon soil, in a lab on Earth with water, air and light given to them. Does that mean 'plants can grow on the Moon'? What would you need to see before you believed it?\"",
+          "why": "Nearly all the seeds sprouted, but the plants grew slower and smaller and looked stressed compared with plants grown in Earth soil. Your child learns to read a result carefully and ask what it really shows.",
+          "open": true,
+          "next": "Do not give an answer. Let them decide what evidence they would want."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Keep watching",
+          "mins": 3,
+          "why": "Your child keeps records going, because plants grow slowly.",
+          "steps": [
+            "Water the cups that are due.",
+            "Peek under the box for one minute.",
+            "Add one line to the record for each group.",
+            "Ask: \"Is anything different between the light and dark plants yet?\""
+          ]
+        }
       ]
     },
     {
@@ -344,7 +615,60 @@
         "a straw and a glass of juice or water",
         "ruler and thermometer"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 11–12",
+      "book": "Cuts open the coloured celery and answers questions about how water moves up a stem.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are these coloured dots in the cut celery?\"",
+          "why": "Your child sees that tiny tubes run all the way up the stem like drinking straws, and that water climbed up them.",
+          "good": "\"Tubes that carry the water.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do plants get water to their leaves?\"",
+          "why": "Your child explains the path: roots take up water, the stem carries it up, and it reaches the leaves.",
+          "good": "\"Roots absorb, the stem carries it up.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen to a plant with no roots? Why?\"",
+          "why": "Your child links roots to both holding the plant firm and taking up water.",
+          "good": "\"It would fall over and wilt.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do flower sellers keep stems standing in water, and cut the stem again?\"",
+          "why": "Your child links the stem tubes to real life: the stem keeps drinking, which keeps petals firm, and a fresh cut opens the tubes again.",
+          "good": "\"The stem keeps drinking water.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the temperature test",
+          "mins": 3,
+          "why": "Your child keeps measuring so they can compare growth later.",
+          "steps": [
+            "Measure the height of both plants and read the thermometer next to each.",
+            "Fill in the next row of the table.",
+            "Water both cups with the same number of spoons so warmth stays the only difference."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A coconut palm can be 20 metres tall. How does water get from the roots to the top leaves? Does something push it, or pull it?\"",
+          "when": "Tell the story: Jagadish Chandra Bose, the Kolkata scientist who showed that plants respond to light, touch and injury, argued in 1923 that living cells in the stem pump water upwards, like tiny hearts. Others, including Henry Dixon and John Joly in 1894, said that water is pulled up as it dries out of the leaves.",
+          "why": "Scientists disagreed about this for a long time. Strasburger killed the living cells in a stem and the water still climbed, which was strong evidence against the pumps idea. Your child sees how an idea is tested and can be rejected, even when it comes from a great scientist.",
+          "open": true,
+          "next": "Ask: \"What would Bose have needed to show to win the argument?\" Do not give an answer."
+        }
+      ]
     },
     {
       "n": 7,
@@ -384,7 +708,52 @@
         "the 15 test cups from e1 and e2",
         "ruler, newspaper, notebook"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 8–9",
+      "book": "Finishes the light and water tests and answers questions about what plants need.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child measures and compares the light and dark groups, and describes each in a sentence."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to the stem and leaves when a plant is in the dark?\"",
+          "why": "Your child explains that without light the plant cannot make its food. The stem stretches long and thin and the leaves stay small and pale, as if searching for light.",
+          "good": "\"Tall, thin, pale and floppy.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does a plant need to grow and stay healthy?\"",
+          "why": "Your child pulls their results together: light and water, and also air, warmth and minerals from the soil.",
+          "good": "Light and water at least."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A tiny seed becomes a huge mango tree. Where does all that wood come from?\"",
+          "why": "Most children say the soil. Leaves use light to join water from the roots with a gas from the air, carbon dioxide, to make food and wood. Your child learns an idea that surprises many adults.",
+          "open": true,
+          "next": "Let them guess first."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Van Helmont weighed a willow tree and its soil for five years and decided the tree's weight came from water alone. He weighed everything he could think of, but not the air. Why is it so easy to forget something invisible? How could you test whether a plant takes something from the air?\"",
+          "when": "Van Helmont planted a 5-pound willow shoot in 200 pounds of dried soil and gave it only rainwater. After five years the tree weighed about 169 pounds and the soil had lost only about 2 ounces.",
+          "why": "His careful measurements were right, but his conclusion was wrong because he missed the air. Your child learns that a careful test can still give the wrong conclusion.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 8,
@@ -430,7 +799,56 @@
         "a phone weather app or the newspaper weather box",
         "a cup of warm water"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 12–13",
+      "book": "Looks at how temperature changes plant growth, in places from rainforests to Antarctica.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the temperature test",
+          "mins": 4,
+          "why": "Your child records another row of results and compares the plants.",
+          "steps": [
+            "Measure both plants with the ruler and read each thermometer.",
+            "Fill in the next row of the table.",
+            "Ask: \"Which plant is taller now? Is the difference big or small?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there enough warmth for plants to grow where you live? When is the warmest time of year? The coldest? Can plants grow all year?\"",
+          "why": "Your child links the idea to their own place and weather. Compare Kerala and the Western Ghats, warm and wet all year, with Rajasthan in May, over 45 degrees, where plants like khejri live.",
+          "good": "Names the seasons and what grows in each.",
+          "next": "Look up today's temperature on a weather app."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read a thermometer like a scientist",
+          "mins": 8,
+          "need": "A room thermometer, a cup of warm water",
+          "why": "Your child practises reading a thermometer and thinks about where a seedling would grow fastest.",
+          "steps": [
+            "Read the temperature in four places: inside the room, by the window in the sun, inside the fridge (leave it for 5 minutes), and next to a cup of warm water.",
+            "Write each down.",
+            "Ask: \"Which is hottest? Which is coldest? Where would a moong seedling grow fastest?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plants grow in the rainforest and in Antarctica, and also in Ladakh. How can plants live in such different places?\"",
+          "why": "Your child learns that different plants have different ways of living with heat, cold and little water, and that no single place is best for every plant.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 9,
@@ -474,7 +892,58 @@
         "the e4 plants, ruler, thermometer",
         "squared paper (or draw squares with a ruler), coloured pencils"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 12–13",
+      "book": "Finishes the temperature test with a bar chart and a conclusion.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child takes the final measurements and works out how much each plant grew."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a bar chart",
+          "mins": 9,
+          "need": "Squared paper, ruler",
+          "why": "Your child practises showing results as a bar chart, which makes the difference easy to see.",
+          "steps": [
+            "Draw a line across the bottom and one up the side.",
+            "Write the names of the two plants under the bottom line.",
+            "Number the side line 0, 1, 2, 3 up to a bit more than the tallest, one square for each cm, and label it 'Height in cm'.",
+            "Draw one bar for each plant."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is your conclusion? At what temperatures do plants grow best?\"",
+          "why": "Your child writes a conclusion from their own evidence, starting 'We found that' and 'This shows that'.",
+          "good": "\"Plants grow best when it is warm but not too hot.\"",
+          "next": "If the result was surprising, say so honestly and ask why."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens when a plant gets too hot? How does temperature change growth?\"",
+          "why": "Your child explains that plants grow slowly in cold, faster in warmth, and wilt, scorch and can die if too hot, because they lose water quickly.",
+          "good": "\"They wilt and their leaves burn.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If our result surprised us, is the experiment wrong, or is our idea wrong?\"",
+          "why": "Your child learns that an unexpected result is worth looking into, because it may point to a mistake or to something new.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 10,
@@ -511,7 +980,49 @@
         "model plant, seedlings, bar chart from this unit",
         "a card and pen, a big pot or patch of soil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 14–15 and whole chapter",
+      "book": "Asks the book's progress questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you complete this: Plants have roots that hold the plant up and take up water. The water goes to the stem and then to the leaves and flowers.\"",
+          "why": "Your child checks they can name the parts and explain how water moves through a plant, without the book.",
+          "good": "Uses roots, stem, leaves, flowers and water correctly."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the plant in the box go yellow and tall?\"",
+          "why": "Your child uses their own experiment to explain that plants need light to make food and stay green.",
+          "good": "\"No light, so it could not make food.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "The model plant, a dark-test seedling, the bar chart",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child teaches for about 5 minutes: the four parts and their jobs, what a plant needs and how we tested it fairly, how water travels, and how temperature affects growth.",
+            "You ask two 'student' questions."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Plant care plan",
+          "mins": 5,
+          "why": "Your child uses all they learned to look after a real plant, and shares knowledge with the family.",
+          "steps": [
+            "Write a care card for one plant at home: where it stands, how often to water, when to check for a bigger pot, and how to spot if it is unhealthy.",
+            "Stick it near the plant.",
+            "Plant the healthy moong seedlings in a big pot or a patch of soil; they may flower and make pods in a few weeks."
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -521,26 +1032,117 @@
       "title": "Plant parts and what plants need",
       "day": 7,
       "sections": [
-        ["A. Parts and jobs", [
-          {"t": "draw", "p": "Draw a plant with a flower. Label the roots, stem, leaves and flower."},
-          {"t": "match", "p": "Match each part to its job.", "pairs": [
-            ["Roots", "Hold the plant in the soil and absorb water"],
-            ["Stem", "Holds the plant up and transports water"],
-            ["Leaves", "Make food for the plant"],
-            ["Flowers", "Help the plant to make seeds"]
-          ]},
-          {"t": "fill", "p": "The stem ____ water from the roots to the leaves and flowers.", "a": ["transports", "carries"]}
-        ]],
-        ["B. Healthy or unhealthy?", [
-          {"t": "sort", "p": "Sort these into signs of a healthy plant and signs of an unhealthy plant.", "items": ["firm green leaves", "orange spots on leaves", "swollen lumpy roots", "lots of fine spread-out roots", "drooping floppy stem", "firm upright stem"], "cats": ["Healthy", "Unhealthy"]},
-          {"t": "fill", "p": "When a plant does not get enough water it droops and goes floppy. This is called ____.", "a": ["wilting", "wilt"]}
-        ]],
-        ["C. Our tests", [
-          {"t": "mcq", "p": "Which two things does a plant need to grow?", "opts": ["Water and a plant pot", "Light and water", "Food and a plant pot", "Juice and light"], "a": 1},
-          {"t": "mcq", "p": "Our moong plants under the box grew:", "opts": ["Short, green and strong", "Tall, thin and pale yellow", "Exactly the same as the ones in the light", "Blue"], "a": 1},
-          {"t": "mcq", "p": "To make the light test a fair test, we:", "opts": ["Gave the dark plants more water", "Used different kinds of plants", "Kept everything the same except light", "Put the dark plants in the fridge"], "a": 2},
-          {"t": "write", "p": "What happened to the plants that had no water? Why?", "lines": 3}
-        ]]
+        [
+          "A. Parts and jobs",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a plant with a flower. Label the roots, stem, leaves and flower."
+            },
+            {
+              "t": "match",
+              "p": "Match each part to its job.",
+              "pairs": [
+                [
+                  "Roots",
+                  "Hold the plant in the soil and absorb water"
+                ],
+                [
+                  "Stem",
+                  "Holds the plant up and transports water"
+                ],
+                [
+                  "Leaves",
+                  "Make food for the plant"
+                ],
+                [
+                  "Flowers",
+                  "Help the plant to make seeds"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The stem ____ water from the roots to the leaves and flowers.",
+              "a": [
+                "transports",
+                "carries"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Healthy or unhealthy?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these into signs of a healthy plant and signs of an unhealthy plant.",
+              "items": [
+                "firm green leaves",
+                "orange spots on leaves",
+                "swollen lumpy roots",
+                "lots of fine spread-out roots",
+                "drooping floppy stem",
+                "firm upright stem"
+              ],
+              "cats": [
+                "Healthy",
+                "Unhealthy"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "When a plant does not get enough water it droops and goes floppy. This is called ____.",
+              "a": [
+                "wilting",
+                "wilt"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Our tests",
+          [
+            {
+              "t": "mcq",
+              "p": "Which two things does a plant need to grow?",
+              "opts": [
+                "Water and a plant pot",
+                "Light and water",
+                "Food and a plant pot",
+                "Juice and light"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Our moong plants under the box grew:",
+              "opts": [
+                "Short, green and strong",
+                "Tall, thin and pale yellow",
+                "Exactly the same as the ones in the light",
+                "Blue"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "To make the light test a fair test, we:",
+              "opts": [
+                "Gave the dark plants more water",
+                "Used different kinds of plants",
+                "Kept everything the same except light",
+                "Put the dark plants in the fridge"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "What happened to the plants that had no water? Why?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -549,20 +1151,94 @@
       "title": "Plant problems to solve",
       "day": 8,
       "sections": [
-        ["A. Plant doctor", [
-          {"t": "write", "p": "Priya's tulsi has been in a small pot for three years. Its roots come out of the hole at the bottom and its leaves are small and dry even though she waters it. What is wrong and what should she do?", "lines": 3},
-          {"t": "write", "p": "Arjun left his money plant in a dark store-room during a two-week holiday. When he came back the new leaves were pale and the stem was long and thin. Explain why.", "lines": 3},
-          {"t": "mcq", "p": "Dadi puts white tuberose (rajnigandha) stems in a vase of water with red food colouring. What will she see the next day?", "opts": ["Nothing changes", "Red streaks in the petals", "The water turns white", "New roots"], "a": 1}
-        ]],
-        ["B. Water's journey", [
-          {"t": "table", "p": "Write the steps of water's journey through a plant, in order.", "cols": ["Step", "Where the water is", "What is happening"], "rows": 4, "prefill": ["1", "2", "3", "4"]},
-          {"t": "fill", "p": "When we cut across the blue celery, we saw coloured dots. These are tiny ____ that carry water up the stem.", "a": ["tubes", "pipes", "straws"]}
-        ]],
-        ["C. Temperature", [
-          {"t": "sort", "p": "Where would a moong plant grow fastest, slowly, or not at all?", "items": ["a balcony in Bengaluru at 26 °C", "a freezer at −18 °C", "a closed car in the Delhi sun at 60 °C", "outdoors in Shimla in January at 5 °C"], "cats": ["Grows fast", "Grows slowly", "Dies"]},
-          {"t": "fill", "p": "We measure temperature with a ____.", "a": ["thermometer"]},
-          {"t": "write", "p": "Why do you think farmers in Ladakh can grow crops only in summer?", "lines": 2}
-        ]]
+        [
+          "A. Plant doctor",
+          [
+            {
+              "t": "write",
+              "p": "Priya's tulsi has been in a small pot for three years. Its roots come out of the hole at the bottom and its leaves are small and dry even though she waters it. What is wrong and what should she do?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Arjun left his money plant in a dark store-room during a two-week holiday. When he came back the new leaves were pale and the stem was long and thin. Explain why.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Dadi puts white tuberose (rajnigandha) stems in a vase of water with red food colouring. What will she see the next day?",
+              "opts": [
+                "Nothing changes",
+                "Red streaks in the petals",
+                "The water turns white",
+                "New roots"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Water's journey",
+          [
+            {
+              "t": "table",
+              "p": "Write the steps of water's journey through a plant, in order.",
+              "cols": [
+                "Step",
+                "Where the water is",
+                "What is happening"
+              ],
+              "rows": 4,
+              "prefill": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "When we cut across the blue celery, we saw coloured dots. These are tiny ____ that carry water up the stem.",
+              "a": [
+                "tubes",
+                "pipes",
+                "straws"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Temperature",
+          [
+            {
+              "t": "sort",
+              "p": "Where would a moong plant grow fastest, slowly, or not at all?",
+              "items": [
+                "a balcony in Bengaluru at 26 °C",
+                "a freezer at −18 °C",
+                "a closed car in the Delhi sun at 60 °C",
+                "outdoors in Shimla in January at 5 °C"
+              ],
+              "cats": [
+                "Grows fast",
+                "Grows slowly",
+                "Dies"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "We measure temperature with a ____.",
+              "a": [
+                "thermometer"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do you think farmers in Ladakh can grow crops only in summer?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -571,23 +1247,75 @@
       "title": "Fair tests, puzzles and old ideas",
       "day": 9,
       "sections": [
-        ["A. Spot the unfair test", [
-          {"t": "write", "p": "Meera wants to know if plants need light. She puts a big tomato plant on the sunny windowsill and a tiny chilli seedling in the cupboard. She waters only the tomato. Write two things that make this test unfair, and how to fix them.", "lines": 4},
-          {"t": "mcq", "p": "Rohan says: 'My dark plant grew taller, so plants grow better in the dark!' What is wrong with his idea?", "opts": ["Nothing, he is right", "Taller is not healthier: it was thin, pale and weak", "He measured wrongly", "Dark plants are always shorter"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a plant had leaves and a stem but its tubes were blocked? Predict what would happen to the leaves and explain why.", "lines": 3},
-          {"t": "write", "p": "Plants in a hot desert like the Thar often have tiny or spiny leaves and very long roots. Suggest why each of these helps them survive.", "lines": 3}
-        ]],
-        ["C. Comparing ideas", [
-          {"t": "match", "p": "Match each scientist to their idea.", "pairs": [
-            ["Van Helmont (1600s)", "A willow tree's extra weight came only from water"],
-            ["J.C. Bose (1920s)", "Living cells in the stem pump water upwards"],
-            ["Dixon and Joly (1890s)", "Water is pulled up as it dries out of the leaves"]
-          ]},
-          {"t": "write", "p": "Van Helmont's soil lost only about 2 ounces in five years, while the tree gained about 164 pounds. Today we know most of the tree's weight came from the air. What did he measure well, and what did he miss?", "lines": 4},
-          {"t": "write", "p": "Scientists grew plants in real Moon soil and they grew, but small and stressed. Would you call this 'plants can grow on the Moon'? What else would you want to test?", "lines": 3}
-        ]]
+        [
+          "A. Spot the unfair test",
+          [
+            {
+              "t": "write",
+              "p": "Meera wants to know if plants need light. She puts a big tomato plant on the sunny windowsill and a tiny chilli seedling in the cupboard. She waters only the tomato. Write two things that make this test unfair, and how to fix them.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Rohan says: 'My dark plant grew taller, so plants grow better in the dark!' What is wrong with his idea?",
+              "opts": [
+                "Nothing, he is right",
+                "Taller is not healthier: it was thin, pale and weak",
+                "He measured wrongly",
+                "Dark plants are always shorter"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a plant had leaves and a stem but its tubes were blocked? Predict what would happen to the leaves and explain why.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Plants in a hot desert like the Thar often have tiny or spiny leaves and very long roots. Suggest why each of these helps them survive.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing ideas",
+          [
+            {
+              "t": "match",
+              "p": "Match each scientist to their idea.",
+              "pairs": [
+                [
+                  "Van Helmont (1600s)",
+                  "A willow tree's extra weight came only from water"
+                ],
+                [
+                  "J.C. Bose (1920s)",
+                  "Living cells in the stem pump water upwards"
+                ],
+                [
+                  "Dixon and Joly (1890s)",
+                  "Water is pulled up as it dries out of the leaves"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Van Helmont's soil lost only about 2 ounces in five years, while the tree gained about 164 pounds. Today we know most of the tree's weight came from the air. What did he measure well, and what did he miss?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Scientists grew plants in real Moon soil and they grew, but small and stressed. Would you call this 'plants can grow on the Moon'? What else would you want to test?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -597,7 +1325,14 @@
       "title": "Do plants need light to grow? (Activity 1.2a)",
       "day": 3,
       "question": "What happens to a plant's leaves, stem and roots if it gets water but no light?",
-      "need": ["6 moong seedling cups of similar size", "a cardboard box that blocks all light", "a bright windowsill", "a ruler", "a spoon for measuring water", "labels and a record table"],
+      "need": [
+        "6 moong seedling cups of similar size",
+        "a cardboard box that blocks all light",
+        "a bright windowsill",
+        "a ruler",
+        "a spoon for measuring water",
+        "labels and a record table"
+      ],
       "steps": [
         "Choose 6 seedling cups that look the same size and are the same kind of plant.",
         "Measure the tallest seedling in each cup and write it in a table with the date.",
@@ -618,7 +1353,13 @@
       "title": "Do plants need water to grow? (Activity 1.2b)",
       "day": 3,
       "question": "How does the amount of water a plant gets change its leaves, stem and roots?",
-      "need": ["9 moong seedling cups of similar size", "a bright windowsill", "a spoon for measuring water", "a calendar chart for watering days", "a ruler and labels"],
+      "need": [
+        "9 moong seedling cups of similar size",
+        "a bright windowsill",
+        "a spoon for measuring water",
+        "a calendar chart for watering days",
+        "a ruler and labels"
+      ],
       "steps": [
         "Choose 9 seedling cups that look alike and put them side by side on the same windowsill.",
         "Label 3 cups 'Every day', 3 'Twice a week' and 3 'No water'.",
@@ -638,7 +1379,14 @@
       "title": "Making plants go blue (Activity 1.3)",
       "day": 5,
       "question": "Does water really travel up a stem to the leaves and flowers? Where does it go?",
-      "need": ["1–2 celery stalks with leaves (or pak choi stalks)", "1–2 white flowers (chrysanthemum, white rose or rajnigandha)", "2–3 glasses or jars", "blue or red food colouring", "a knife (adult use)", "a clock"],
+      "need": [
+        "1–2 celery stalks with leaves (or pak choi stalks)",
+        "1–2 white flowers (chrysanthemum, white rose or rajnigandha)",
+        "2–3 glasses or jars",
+        "blue or red food colouring",
+        "a knife (adult use)",
+        "a clock"
+      ],
       "steps": [
         "An adult cuts 2 cm off the bottom of each celery stalk and flower stem so the cut is fresh.",
         "Put 2–3 cm of water in two glasses. Add about 10 drops of food colouring to one glass and stir.",
@@ -658,7 +1406,13 @@
       "title": "At which temperatures do plants grow best? (Activity 1.4)",
       "day": 5,
       "question": "Does a plant grow faster when it is cold, warm or very hot?",
-      "need": ["2 moong (or bean) seedling cups of the same height", "a ruler", "a room thermometer", "a clear plastic jar or a cut 2-litre bottle (for hot weather)", "a results table"],
+      "need": [
+        "2 moong (or bean) seedling cups of the same height",
+        "a ruler",
+        "a room thermometer",
+        "a clear plastic jar or a cut 2-litre bottle (for hot weather)",
+        "a results table"
+      ],
       "steps": [
         "Choose two plants of the same kind and the same height, in the same size of cup with the same soil.",
         "Choose an option. Hot weather (most of India from March to June): put one plant indoors in a bright spot and one on a sunny terrace or balcony under an upturned clear jar or cut bottle, which traps heat. Cold weather (north Indian December–January): put one plant indoors and one outside on the balcony day and night.",
@@ -681,7 +1435,15 @@
       "title": "Make a model plant (Activity 1.1)",
       "day": 1,
       "mins": 15,
-      "need": ["2–3 straws", "string or wool", "coloured paper or card", "sticky tape", "glue", "scissors", "a pen"],
+      "need": [
+        "2–3 straws",
+        "string or wool",
+        "coloured paper or card",
+        "sticky tape",
+        "glue",
+        "scissors",
+        "a pen"
+      ],
       "steps": [
         "Tape 4–6 pieces of string or wool to the bottom of a straw for the roots.",
         "Cut 3–4 green paper leaves and tape them along the straw.",
@@ -697,7 +1459,11 @@
       "title": "Plant doctor walk",
       "day": 2,
       "mins": 15,
-      "need": ["notebook and pencil", "glue or tape", "a magnifying glass if you have one"],
+      "need": [
+        "notebook and pencil",
+        "glue or tape",
+        "a magnifying glass if you have one"
+      ],
       "steps": [
         "Make a small table in the notebook with columns: Plant, Leaves, Stem, Spots or insects?, Healthy or unhealthy?, Why?",
         "Walk around home, balcony or colony garden and examine at least 6 plants closely.",
@@ -712,7 +1478,14 @@
       "title": "Re-pot a crowded plant",
       "day": 4,
       "mins": 15,
-      "need": ["a pot-bound household plant", "a pot about 5 cm wider with a drainage hole", "fresh potting soil", "a handful of compost (optional)", "newspaper", "a watering can or mug"],
+      "need": [
+        "a pot-bound household plant",
+        "a pot about 5 cm wider with a drainage hole",
+        "fresh potting soil",
+        "a handful of compost (optional)",
+        "newspaper",
+        "a watering can or mug"
+      ],
       "steps": [
         "Water the plant an hour before so the root ball holds together.",
         "Lay down newspaper. Tip the pot on its side and gently ease the plant out, holding it at the base of the stem.",
@@ -757,12 +1530,33 @@
     }
   ],
   "check": [
-    {"q": "Name the four main parts of most plants and say the job of each.", "a": "Roots hold the plant in the soil and absorb water; the stem holds the plant up and transports water; leaves make food for the plant; flowers help the plant make seeds."},
-    {"q": "How can you tell if a plant is unhealthy?", "a": "Its leaves may be yellow, brown, spotted or dry; its stem may droop or be floppy; its roots may be crowded, swollen or rotten; it does not grow well."},
-    {"q": "What happened to our moong plants under the box, and why?", "a": "They grew tall, thin, weak and pale yellow, because without light the leaves cannot make food or their green colour, so the plant stretched while using up the seed's stored food."},
-    {"q": "What does 'wilt' mean, and what makes a plant wilt?", "a": "Wilting is when a plant droops and goes floppy. It happens when the plant does not get enough water (or light, or gets too hot)."},
-    {"q": "Why must we keep everything the same except one thing in a fair test?", "a": "So that we know the one thing we changed caused the result, and not something else like a different amount of water or a different plant."},
-    {"q": "Describe the journey of water through a plant. How did the celery prove it?", "a": "Roots absorb water from the soil, pass it to the stem, and the stem transports it through tiny tubes to the leaves and flowers. The coloured water showed up as dots in the cut stem and colour in the leaves and petals."},
-    {"q": "How does temperature affect plant growth?", "a": "Plants grow slowly when it is cold, more quickly when it is warm, and die if they get too hot or too cold."}
+    {
+      "q": "Name the four main parts of most plants and say the job of each.",
+      "a": "Roots hold the plant in the soil and absorb water; the stem holds the plant up and transports water; leaves make food for the plant; flowers help the plant make seeds."
+    },
+    {
+      "q": "How can you tell if a plant is unhealthy?",
+      "a": "Its leaves may be yellow, brown, spotted or dry; its stem may droop or be floppy; its roots may be crowded, swollen or rotten; it does not grow well."
+    },
+    {
+      "q": "What happened to our moong plants under the box, and why?",
+      "a": "They grew tall, thin, weak and pale yellow, because without light the leaves cannot make food or their green colour, so the plant stretched while using up the seed's stored food."
+    },
+    {
+      "q": "What does 'wilt' mean, and what makes a plant wilt?",
+      "a": "Wilting is when a plant droops and goes floppy. It happens when the plant does not get enough water (or light, or gets too hot)."
+    },
+    {
+      "q": "Why must we keep everything the same except one thing in a fair test?",
+      "a": "So that we know the one thing we changed caused the result, and not something else like a different amount of water or a different plant."
+    },
+    {
+      "q": "Describe the journey of water through a plant. How did the celery prove it?",
+      "a": "Roots absorb water from the soil, pass it to the stem, and the stem transports it through tiny tubes to the leaves and flowers. The coloured water showed up as dots in the cut stem and colour in the leaves and petals."
+    },
+    {
+      "q": "How does temperature affect plant growth?",
+      "a": "Plants grow slowly when it is cold, more quickly when it is warm, and die if they get too hot or too cold."
+    }
   ]
 }

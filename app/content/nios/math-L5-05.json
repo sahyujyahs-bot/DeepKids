@@ -1,787 +1,1072 @@
 {
- "key": "nios|math|5|5",
- "board": "nios",
- "subj": "math",
- "level": 5,
- "n": 5,
- "title": "Perimeter, Area and Volume",
- "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 5 Perimeter, Area and Volume (pages 148 to 163)",
- "summary": "Your child walks round shapes to find perimeter, counts squares to find area and counts cubes to find volume, and learns the formulas for rectangles, squares, triangles, cuboids and cubes. They discover that the same fence can enclose different amounts of land, work out the cost of tiling a floor, and learn that one cubic metre holds 1,000 litres. The big ideas: perimeter, area and volume are different measures, and honeybees use a shape that mathematicians have proved saves wax.",
- "goals": [
-  "By the end your child can say what perimeter is and find the perimeter of a rectangle, a square and a triangle.",
-  "By the end your child can say what area is and find the area of a rectangle and a square.",
-  "By the end your child can show that two shapes with the same perimeter can have different areas.",
-  "By the end your child can say what volume is and find the volume of a cuboid and a cube.",
-  "By the end your child can use area and volume in cost and capacity problems, and say which unit goes with each measure."
- ],
- "words": [
-  [
-   "perimeter",
-   "the distance all the way round a closed figure"
+  "key": "nios|math|5|5",
+  "board": "nios",
+  "subj": "math",
+  "level": 5,
+  "n": 5,
+  "title": "Perimeter, Area and Volume",
+  "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 5 Perimeter, Area and Volume (pages 148 to 163)",
+  "summary": "The book teaches perimeter as the distance around a shape, area as the squares inside it, and volume as the cubes a solid holds. It gives the formulas for rectangles, squares, triangles, cuboids and cubes, and uses cost and capacity problems, with 1 cubic metre as 1,000 litres.",
+  "goals": [
+    "By the end your child can say what perimeter is and find the perimeter of a rectangle, a square and a triangle.",
+    "By the end your child can say what area is and find the area of a rectangle and a square.",
+    "By the end your child can show that two shapes with the same perimeter can have different areas.",
+    "By the end your child can say what volume is and find the volume of a cuboid and a cube.",
+    "By the end your child can use area and volume in cost and capacity problems, and say which unit goes with each measure."
   ],
-  [
-   "area",
-   "the amount of flat surface a figure covers, measured in square units"
-  ],
-  [
-   "volume",
-   "the space a solid takes up, measured in cubic units"
-  ],
-  [
-   "capacity",
-   "how much liquid a container can hold, measured in litres"
-  ],
-  [
-   "cuboid",
-   "a solid like a brick, with length, breadth and height"
-  ],
-  [
-   "cube",
-   "a solid with all edges equal"
-  ],
-  [
-   "square unit",
-   "the area of a square with sides of one unit, such as a square metre"
-  ],
-  [
-   "cubic unit",
-   "the volume of a cube with edges of one unit, such as a cubic metre"
-  ],
-  [
-   "closed figure",
-   "a figure that ends where it began"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Walking around: what is perimeter?",
-   "goal": "Find out what perimeter means by walking around real shapes, and read pages 148 to 149.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "A walk around the room",
-     "mins": 8,
-     "do": "Ask your child to walk once all the way round the edge of a room (or a courtyard), touching the wall, and count their steps. Ask 'How far did you walk? How could we say it in metres?' Listen for 'measure the walls and add'. Say 'The distance all the way around is called the perimeter. Today we learn to find it without walking.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 148 to 149: open and closed figures, perimeter",
-     "mins": 12,
-     "do": "Read pages 148 and 149. Look at the open figure and the closed figures. Ask 'What is the difference between an open figure and a closed one?' Good answer: 'A closed figure ends where it started, an open one does not.' Read the box 'The measure of the total length around a figure is its perimeter.' Read the field example with six sides (33 m + 24 m + 18 m + 39 m + 9 m + 14 m = 137 m). Ask your child to add the six numbers and check that it makes 137 m."
-    },
-    {
-     "kind": "do",
-     "title": "Perimeter of shapes at home",
-     "mins": 15,
-     "do": "Give your child a tape or ruler and a piece of string. Ask them to find the perimeter of four things: a book, a thali (use the string and then measure it against the ruler), a mat and a tile. For each, ask 'Which sides did you add?' Let them write the sides and the total in a notebook. If the shape is curved, show how to lay the string round it and then straighten the string to measure it."
-    },
-    {
-     "kind": "talk",
-     "title": "Why does anyone need the perimeter?",
-     "mins": 10,
-     "do": "Ask 'When would a farmer or a mason need the perimeter? Who needs to know how long the fence will be?' Listen for 'fence a field', 'put a border on a saree', 'string lights round a pandal'. Say 'In your own home, where is a perimeter? The border of a rangoli, the edge of a rug, the frame of a photo.' Ask your child to name three of their own."
-    }
-   ],
-   "need": [
-    "Textbook pages 148 to 149",
-    "a measuring tape or ruler",
-    "string",
-    "a book, a thali, a mat, a tile",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Perimeter of a rectangle, a square and a triangle",
-   "goal": "Find the perimeter of a rectangle, a square and a triangle, with and without a formula.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Walk the garden",
-     "mins": 5,
-     "do": "Draw a rectangular garden 6 m long and 3 m wide. Ask 'If you walk round it once, how far do you walk?' Let them add 6 + 3 + 6 + 3 = 18 m. Ask 'Is there a shorter way to write that?' Good answer: '2 × 6 + 2 × 3' or '2 × (6 + 3)'."
-    },
-    {
-     "kind": "read",
-     "title": "Pages 150 to 151: the formulas",
-     "mins": 15,
-     "do": "Read pages 150 and 151. A rectangle has two lengths and two breadths, so perimeter = 2 × (length + breadth). A square has four equal sides, so perimeter = 4 × side. A triangle's perimeter is the sum of its three sides. Ask 'Why can we write 4 × 5 for a square but not for a rectangle?' Good answer: 'Because the square has all sides the same; the rectangle has two different lengths.' Ask 'Does the formula work for a triangle with sides 3, 4 and 5 cm?' (12 cm.)"
-    },
-    {
-     "kind": "do",
-     "title": "Book 6.1 questions 3 to 7 (pages 152 to 153)",
-     "mins": 15,
-     "do": "Do questions 3 to 7. Let your child draw each shape. Answers: Q3 a 10 m by 3 m rectangle has perimeter 26 m; Q4 a square of side 8 m has perimeter 32 m; Q5 a park 100 m by 60 m needs 320 m of wire to go round once; Q6 a square field of side 80 m is 320 m round, so four rounds is 1,280 m; Q7 a triangular park with sides 75 m, 65 m, 60 m has perimeter 200 m. Ask 'What is a good way to check Q6?' Good answer: '4 times 320.'"
-    },
-    {
-     "kind": "think",
-     "title": "Same perimeter, same shape?",
-     "mins": 10,
-     "do": "Ask 'Can you draw two different rectangles that both have perimeter 20 cm?' Let them try on paper: for example 9 by 1, 8 by 2, 7 by 3, 6 by 4, 5 by 5. Say 'You found many shapes with the same perimeter. Remember them; tomorrow we look at what is inside.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 150 to 153",
-    "paper, pencil and ruler"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Area: what is inside the edge?",
-   "goal": "Find out that two shapes with the same perimeter can cover different amounts of floor.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Two verandahs",
-     "mins": 5,
-     "do": "Say 'One verandah is 5 m long and 2 m wide, and another is 4 m long and 3 m wide. Both need a fence round them. Which needs more fencing?' Let your child work out both perimeters (14 m each). Ask 'Which do you think has more floor?' Let them guess. Say 'Today we find out.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 153 to 154: area",
-     "mins": 10,
-     "do": "Read pages 153 and 154. Look at the squares drawn in the two floors: 10 squares in the first and 12 in the second. Read the box: 'The surface covered by any body on a plane is called its area.' Ask 'Why is area measured in squares?' Good answer: 'Because squares of the same size fit with no gaps, so we can count them.' Read the units: 1 square cm, 1 square m, 1 square km."
-    },
-    {
-     "kind": "exp",
-     "title": "Same string, different area (Experiment e1)",
-     "mins": 20,
-     "do": "Do Experiment e1 on squared paper. Your child makes rectangles with the same perimeter of 20 squares and finds the area of each. Ask them to predict first which will cover most.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "What did you find?",
-     "mins": 10,
-     "do": "Ask 'Which rectangle had the largest area? Which the smallest? Is the square always the best?' Good answer: 'The square, 5 by 5, has the most.' Say 'For rectangles with a fixed perimeter, the square has the greatest area. It is a good thing to know for fencing.' Ask 'Would a farmer want a long thin field or a square one if he has a fixed length of fence?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 153 to 154",
-    "squared paper (1 cm), ruler, coloured pencils",
-    "string"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Area of rectangles and squares",
-   "goal": "Find the area of a rectangle and a square, and use it for tiles.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count the tiles",
-     "mins": 5,
-     "do": "Draw a rectangle 4 squares by 3 squares on paper. Ask 'How many squares?' Let your child count and then multiply (12). Ask 'What if there were 40 rows with 90 in each?' Good answer: '40 × 90, we do not need to count one by one.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 154 to 156: the formulas",
-     "mins": 12,
-     "do": "Read pages 154 to 156. Area of a rectangle = length × breadth (square units). Area of a square = side × side. Look at the squares of side 1 m, 2 m and 4 m: areas of 1, 4 and 16 square metres. Ask 'When the side doubled from 2 m to 4 m, did the area double too?' Good answer: 'No, it became four times as much.' Say 'Why? The length doubles and the breadth doubles too.'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: how many tiles? (Activity a1)",
-     "mins": 13,
-     "do": "Do Activity a1. Your child measures a floor at home, works out the area and the number of 30 cm tiles needed. Ask 'Is the tile count an exact number? What do we do about tiles that must be cut?'",
-     "ref": "a1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 15,
-     "do": "Give your child Worksheet 1. Let them work alone and then go through it. For wrong answers, ask 'Draw it on squared paper.'",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 154 to 156",
-    "a measuring tape",
-    "squared paper",
-    "Worksheet 1"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Area in problems, altars and honeycombs",
-   "goal": "Use area in rupee-and-rate problems and see how shape and area can change separately.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Cost of a floor",
-     "mins": 5,
-     "do": "Say 'To cement a floor costs ₹5 for every square metre. The floor is 10 m by 10 m. What does it cost?' Let your child work out the area (100 sq m) and then the cost (₹500). Ask 'What did we need to find first?' Good answer: 'The area.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 156 to 157: area problems",
-     "mins": 10,
-     "do": "Read the two worked examples on page 156: a square field of 10 m side at ₹5 per square metre (₹500) and a rectangular field 80 m by 60 m levelled at ₹2 per square metre (₹9,600). Ask 'What was the first step in each?' Good answer: 'Find the area.' Then do 6.2 questions 2 to 5 aloud: areas 16, 144 and 225 square metres; 150 and 160 square metres; a 6 m square platform tiled at ₹250 per square metre costs ₹9,000; a field 100 m by 60 m at ₹1.50 per square metre costs ₹9,000."
-    },
-    {
-     "kind": "talk",
-     "title": "Altars from rope (Voice v1)",
-     "mins": 12,
-     "do": "Read the Voice v1 card aloud about the Sulba Sutras. Ask 'If you must keep the area but change the shape, what changes? Which measures stay and which do not?' Discuss the question on the card.",
-     "ref": "v1"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the honeycomb (Activity a2)",
-     "mins": 18,
-     "do": "Do Activity a2. Your child draws a square cell and a six-sided cell with the same area and compares their perimeters. Then tell them what bees do and what a mathematician proved in 1999. Ask 'Why would a bee prefer a shape with less wall for the same room?'",
-     "ref": "a2"
-    }
-   ],
-   "need": [
-    "Textbook pages 156 to 157",
-    "paper, ruler, pencil",
-    "compass (optional)",
-    "a photograph or picture of a honeycomb, if you have one"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Volume and capacity",
-   "goal": "Find the space a solid takes up, and how many litres a tank can hold.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "A box of sugar cubes",
-     "mins": 5,
-     "do": "Show a box and ask 'How many sugar cubes (or small blocks) would fill this box?' Let your child guess, then count how many fit along the bottom, how many rows, how many layers. Say 'The space inside is the volume.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 157 to 159: volume and capacity",
-     "mins": 12,
-     "do": "Read pages 157 to 159. Volume is the space a solid occupies. A cuboid has length, breadth and height. Volume = length × breadth × height. A cube has all three equal, so volume = side × side × side. Read the example: 8 cm × 5 cm × 4 cm = 160 cubic cm; and a cube of side 10 cm has volume 1,000 cubic cm. Read about capacity: how much liquid a container holds; 1 cubic metre = 1,000 litres. Work the tank example: 2.5 m × 1.5 m × 1 m = 3.75 cubic metres = 3,750 litres."
-    },
-    {
-     "kind": "exp",
-     "title": "Counting cubes (Experiment e2)",
-     "mins": 15,
-     "do": "Do Experiment e2. Your child builds cuboids from 1 cm blocks (or dice), counts them and checks them against length × breadth × height. Ask them to predict before building.",
-     "ref": "e2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 13,
-     "do": "Give your child Worksheet 2. They may use blocks to check. Go through it together, and ask for the reason in the written item.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 157 to 159",
-    "30 small cubes (dice, sugar cubes, building blocks or 1 cm cubes)",
-    "a small box",
-    "Worksheet 2"
-   ],
-   "prep": [
-    {
-     "task": "Collect small cubes: dice, sugar cubes or toy blocks of the same size",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Review and teach it back",
-   "goal": "Review perimeter, area, volume and capacity, and show you can teach it.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask quick questions: 'Perimeter of a square of side 7 cm? Area of a rectangle 9 m by 4 m? Volume of a cube of side 3 cm? How many litres in a cubic metre? Which one is used to fence, to tile, to fill?' Praise any method. If wrong, ask 'Show me on squared paper.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Give your child Worksheet 3. Let them explain each written answer aloud before writing. For the honeycomb question, say there is no one right answer; the reason is what matters.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Let your child use paper and blocks. If an answer is wrong, ask 'Show me.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 15,
-     "do": "Ask your child to teach someone: 'What is perimeter? What is area? What is volume? Which units do we use for each?' Then ask the big question: 'Two fields can have the same fence and different amounts of land. Who would you ask if you were buying a field, the one who knows the fence length or the one who knows the area?' Listen. Say 'Both numbers matter; they tell different stories about the same field.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 148 to 163",
-    "squared paper, blocks, a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Perimeter, area and units",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Perimeter",
-     [
-      {
-       "t": "mcq",
-       "p": "Perimeter means:",
-       "opts": [
-        "the distance all the way round a figure",
-        "the space inside a figure",
-        "the space a solid occupies",
-        "the length of one side"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A rectangle 10 m long and 3 m wide has perimeter ____ m",
-       "a": [
-        "26"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A square of side 8 m has perimeter ____ m",
-       "a": [
-        "32"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A triangle with sides 75 m, 65 m and 60 m has perimeter ____ m",
-       "a": [
-        "200"
-       ]
-      }
-     ]
+      "perimeter",
+      "the distance all the way round a closed figure"
     ],
     [
-     "B. Area",
-     [
-      {
-       "t": "fill",
-       "p": "A square of side 12 m has area ____ square metres",
-       "a": [
-        "144"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A rectangle 15 m by 10 m has area ____ square metres",
-       "a": [
-        "150"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Area is measured in:",
-       "opts": [
-        "metres",
-        "square metres",
-        "cubic metres",
-        "litres"
-       ],
-       "a": 1
-      }
-     ]
+      "area",
+      "the amount of flat surface a figure covers, measured in square units"
     ],
     [
-     "C. Which measure?",
-     [
-      {
-       "t": "match",
-       "p": "Match each measure to its unit.",
-       "pairs": [
+      "volume",
+      "the space a solid takes up, measured in cubic units"
+    ],
+    [
+      "capacity",
+      "how much liquid a container can hold, measured in litres"
+    ],
+    [
+      "cuboid",
+      "a solid like a brick, with length, breadth and height"
+    ],
+    [
+      "cube",
+      "a solid with all edges equal"
+    ],
+    [
+      "square unit",
+      "the area of a square with sides of one unit, such as a square metre"
+    ],
+    [
+      "cubic unit",
+      "the volume of a cube with edges of one unit, such as a cubic metre"
+    ],
+    [
+      "closed figure",
+      "a figure that ends where it began"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Walking around: what is perimeter?",
+      "goal": "Find out what perimeter means by walking around real shapes, and read pages 148 to 149.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A walk around the room",
+          "mins": 8,
+          "do": "Ask your child to walk once all the way round the edge of a room (or a courtyard), touching the wall, and count their steps. Ask 'How far did you walk? How could we say it in metres?' Listen for 'measure the walls and add'. Say 'The distance all the way around is called the perimeter. Today we learn to find it without walking.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 148 to 149: open and closed figures, perimeter",
+          "mins": 12,
+          "do": "Read pages 148 and 149. Look at the open figure and the closed figures. Ask 'What is the difference between an open figure and a closed one?' Good answer: 'A closed figure ends where it started, an open one does not.' Read the box 'The measure of the total length around a figure is its perimeter.' Read the field example with six sides (33 m + 24 m + 18 m + 39 m + 9 m + 14 m = 137 m). Ask your child to add the six numbers and check that it makes 137 m."
+        },
+        {
+          "kind": "do",
+          "title": "Perimeter of shapes at home",
+          "mins": 15,
+          "do": "Give your child a tape or ruler and a piece of string. Ask them to find the perimeter of four things: a book, a thali (use the string and then measure it against the ruler), a mat and a tile. For each, ask 'Which sides did you add?' Let them write the sides and the total in a notebook. If the shape is curved, show how to lay the string round it and then straighten the string to measure it."
+        },
+        {
+          "kind": "talk",
+          "title": "Why does anyone need the perimeter?",
+          "mins": 10,
+          "do": "Ask 'When would a farmer or a mason need the perimeter? Who needs to know how long the fence will be?' Listen for 'fence a field', 'put a border on a saree', 'string lights round a pandal'. Say 'In your own home, where is a perimeter? The border of a rangoli, the edge of a rug, the frame of a photo.' Ask your child to name three of their own."
+        }
+      ],
+      "need": [
+        "Textbook pages 148 to 149",
+        "a measuring tape or ruler",
+        "string",
+        "a book, a thali, a mat, a tile",
+        "paper and pencil"
+      ],
+      "pages": "Pages 148–149",
+      "book": "The book shows open and closed figures and defines perimeter, with a six-sided field.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Walk round a room",
+          "mins": 8,
+          "why": "Your child feels what perimeter is by walking all the way round a real space.",
+          "steps": [
+            "Ask your child to walk once all the way round the edge of a room or courtyard, touching the wall, and count their steps.",
+            "Ask: \"How could we say it in metres?\" Measure the walls and add.",
+            "Say: the distance all the way around is called the perimeter."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between an open figure and a closed one?\"",
+          "why": "Your child learns that a perimeter belongs to a closed figure that ends where it started.",
+          "good": "\"A closed figure ends where it started, an open one does not.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Perimeter of things at home",
+          "mins": 15,
+          "need": "Tape or ruler, string",
+          "why": "Your child measures real perimeters, including a curved one.",
+          "steps": [
+            "Ask your child to find the perimeter of a book, a thali, a mat and a tile.",
+            "For each, ask: \"Which sides did you add?\" They write the sides and the total.",
+            "For a curved shape, lay the string round it and then straighten the string to measure it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When would a farmer or a mason need the perimeter? Where is a perimeter in our home?\"",
+          "why": "Your child connects perimeter to real work, such as fencing a field, putting a border on a saree or stringing lights round a pandal.",
+          "good": "\"The border of a rangoli, the edge of a rug, the frame of a photo.\"",
+          "next": "Ask your child to name three of their own."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Perimeter of a rectangle, a square and a triangle",
+      "goal": "Find the perimeter of a rectangle, a square and a triangle, with and without a formula.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Walk the garden",
+          "mins": 5,
+          "do": "Draw a rectangular garden 6 m long and 3 m wide. Ask 'If you walk round it once, how far do you walk?' Let them add 6 + 3 + 6 + 3 = 18 m. Ask 'Is there a shorter way to write that?' Good answer: '2 × 6 + 2 × 3' or '2 × (6 + 3)'."
+        },
+        {
+          "kind": "read",
+          "title": "Pages 150 to 151: the formulas",
+          "mins": 15,
+          "do": "Read pages 150 and 151. A rectangle has two lengths and two breadths, so perimeter = 2 × (length + breadth). A square has four equal sides, so perimeter = 4 × side. A triangle's perimeter is the sum of its three sides. Ask 'Why can we write 4 × 5 for a square but not for a rectangle?' Good answer: 'Because the square has all sides the same; the rectangle has two different lengths.' Ask 'Does the formula work for a triangle with sides 3, 4 and 5 cm?' (12 cm.)"
+        },
+        {
+          "kind": "do",
+          "title": "Book 6.1 questions 3 to 7 (pages 152 to 153)",
+          "mins": 15,
+          "do": "Do questions 3 to 7. Let your child draw each shape. Answers: Q3 a 10 m by 3 m rectangle has perimeter 26 m; Q4 a square of side 8 m has perimeter 32 m; Q5 a park 100 m by 60 m needs 320 m of wire to go round once; Q6 a square field of side 80 m is 320 m round, so four rounds is 1,280 m; Q7 a triangular park with sides 75 m, 65 m, 60 m has perimeter 200 m. Ask 'What is a good way to check Q6?' Good answer: '4 times 320.'"
+        },
+        {
+          "kind": "think",
+          "title": "Same perimeter, same shape?",
+          "mins": 10,
+          "do": "Ask 'Can you draw two different rectangles that both have perimeter 20 cm?' Let them try on paper: for example 9 by 1, 8 by 2, 7 by 3, 6 by 4, 5 by 5. Say 'You found many shapes with the same perimeter. Remember them; tomorrow we look at what is inside.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 150 to 153",
+        "paper, pencil and ruler"
+      ],
+      "pages": "Pages 150–153",
+      "book": "The book gives the perimeter formulas for a rectangle, a square and a triangle, and has exercise 6.1.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A garden is 6 m long and 3 m wide. How far do you walk if you go round once? Is there a shorter way to write the sum?\"",
+          "why": "Your child finds the rectangle formula from a real garden.",
+          "good": "\"6 + 3 + 6 + 3 = 18 m. 2 × (6 + 3).\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can we write 4 × 5 for the perimeter of a square, but not for a rectangle?\"",
+          "why": "Your child learns that a square has four equal sides and a rectangle has two different lengths.",
+          "good": "\"The square has all sides the same. The rectangle has two different lengths.\"",
+          "next": "Ask: \"What is the perimeter of a triangle with sides 3, 4 and 5 cm?\" 12 cm."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Perimeter problems",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child practises perimeter in real stories and draws each shape.",
+          "steps": [
+            "Ask: \"A rectangle 10 m by 3 m. Perimeter?\" 26 m.",
+            "Ask: \"A square of side 8 m.\" 32 m.",
+            "Ask: \"A park 100 m by 60 m, wire once round.\" 320 m.",
+            "Ask: \"A square field of side 80 m, four rounds.\" 1,280 m. Check: 4 × 320.",
+            "Ask: \"A triangular park with sides 75 m, 65 m, 60 m.\" 200 m."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you draw two different rectangles that both have perimeter 20 cm? How many can you find?\"",
+          "open": true,
+          "why": "Many different rectangles share one perimeter. Your child sees that the same edge length can make different shapes, which prepares them for area.",
+          "good": "\"9 by 1, 8 by 2, 7 by 3, 6 by 4, 5 by 5.\"",
+          "next": "Do not give an answer. Keep their drawings for the next part."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Area: what is inside the edge?",
+      "goal": "Find out that two shapes with the same perimeter can cover different amounts of floor.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Two verandahs",
+          "mins": 5,
+          "do": "Say 'One verandah is 5 m long and 2 m wide, and another is 4 m long and 3 m wide. Both need a fence round them. Which needs more fencing?' Let your child work out both perimeters (14 m each). Ask 'Which do you think has more floor?' Let them guess. Say 'Today we find out.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 153 to 154: area",
+          "mins": 10,
+          "do": "Read pages 153 and 154. Look at the squares drawn in the two floors: 10 squares in the first and 12 in the second. Read the box: 'The surface covered by any body on a plane is called its area.' Ask 'Why is area measured in squares?' Good answer: 'Because squares of the same size fit with no gaps, so we can count them.' Read the units: 1 square cm, 1 square m, 1 square km."
+        },
+        {
+          "kind": "exp",
+          "title": "Same string, different area (Experiment e1)",
+          "mins": 20,
+          "do": "Do Experiment e1 on squared paper. Your child makes rectangles with the same perimeter of 20 squares and finds the area of each. Ask them to predict first which will cover most.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "What did you find?",
+          "mins": 10,
+          "do": "Ask 'Which rectangle had the largest area? Which the smallest? Is the square always the best?' Good answer: 'The square, 5 by 5, has the most.' Say 'For rectangles with a fixed perimeter, the square has the greatest area. It is a good thing to know for fencing.' Ask 'Would a farmer want a long thin field or a square one if he has a fixed length of fence?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 153 to 154",
+        "squared paper (1 cm), ruler, coloured pencils",
+        "string"
+      ],
+      "pages": "Pages 153–154",
+      "book": "The book defines area and shows area by counting squares, with units in square cm, m and km.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One verandah is 5 m by 2 m, and another is 4 m by 3 m. Both need a fence. Which needs more fencing? Which has more floor?\"",
+          "why": "Your child finds that two shapes with the same perimeter, 14 m, can have different floors.",
+          "good": "\"They need the same fencing. I think the second has more floor.\"",
+          "next": "Do not give the answer. Say you will find out."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is area measured in squares?\"",
+          "why": "Your child learns that squares of the same size fit with no gaps, so we can count them.",
+          "good": "\"Squares of the same size fit with no gaps, so we can count them.\"",
+          "next": "Say the units: square cm, square m, square km."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes rectangles with the same perimeter and finds that their areas differ."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a farmer has a fixed length of fence, would he want a long thin field or a square one?\"",
+          "open": true,
+          "why": "For rectangles with a fixed perimeter, the square has the greatest area, and among all shapes a circle covers the most. Your child uses what they found to think about fields.",
+          "good": "\"The square has the most.\"",
+          "next": "Do not give an answer. Ask what else a farmer would think about, such as where the water is."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Area of rectangles and squares",
+      "goal": "Find the area of a rectangle and a square, and use it for tiles.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the tiles",
+          "mins": 5,
+          "do": "Draw a rectangle 4 squares by 3 squares on paper. Ask 'How many squares?' Let your child count and then multiply (12). Ask 'What if there were 40 rows with 90 in each?' Good answer: '40 × 90, we do not need to count one by one.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 154 to 156: the formulas",
+          "mins": 12,
+          "do": "Read pages 154 to 156. Area of a rectangle = length × breadth (square units). Area of a square = side × side. Look at the squares of side 1 m, 2 m and 4 m: areas of 1, 4 and 16 square metres. Ask 'When the side doubled from 2 m to 4 m, did the area double too?' Good answer: 'No, it became four times as much.' Say 'Why? The length doubles and the breadth doubles too.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: how many tiles? (Activity a1)",
+          "mins": 13,
+          "do": "Do Activity a1. Your child measures a floor at home, works out the area and the number of 30 cm tiles needed. Ask 'Is the tile count an exact number? What do we do about tiles that must be cut?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 15,
+          "do": "Give your child Worksheet 1. Let them work alone and then go through it. For wrong answers, ask 'Draw it on squared paper.'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 154 to 156",
+        "a measuring tape",
+        "squared paper",
+        "Worksheet 1"
+      ],
+      "pages": "Pages 154–156",
+      "book": "The book gives the area formulas for a rectangle and a square.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A rectangle is 4 squares by 3 squares. How many squares? What if there were 40 rows with 90 in each?\"",
+          "why": "Your child sees why length times breadth gives the area, so counting one by one is not needed.",
+          "good": "\"12. 40 × 90, we do not need to count one by one.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A square of side 2 m has area 4 square metres. When the side doubles to 4 m, does the area double too?\"",
+          "why": "Your child learns that when both length and breadth double, the area becomes four times as much.",
+          "good": "\"No, it became 16, four times as much. The length doubles and the breadth doubles too.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds how many tiles a real floor needs and thinks about tiles that must be cut."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the number of tiles you need an exact number? What do we do about tiles that must be cut?\"",
+          "why": "Your child learns that real jobs often need a little extra.",
+          "good": "\"We buy a few extra tiles.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Area in problems, altars and honeycombs",
+      "goal": "Use area in rupee-and-rate problems and see how shape and area can change separately.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Cost of a floor",
+          "mins": 5,
+          "do": "Say 'To cement a floor costs ₹5 for every square metre. The floor is 10 m by 10 m. What does it cost?' Let your child work out the area (100 sq m) and then the cost (₹500). Ask 'What did we need to find first?' Good answer: 'The area.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 156 to 157: area problems",
+          "mins": 10,
+          "do": "Read the two worked examples on page 156: a square field of 10 m side at ₹5 per square metre (₹500) and a rectangular field 80 m by 60 m levelled at ₹2 per square metre (₹9,600). Ask 'What was the first step in each?' Good answer: 'Find the area.' Then do 6.2 questions 2 to 5 aloud: areas 16, 144 and 225 square metres; 150 and 160 square metres; a 6 m square platform tiled at ₹250 per square metre costs ₹9,000; a field 100 m by 60 m at ₹1.50 per square metre costs ₹9,000."
+        },
+        {
+          "kind": "talk",
+          "title": "Altars from rope (Voice v1)",
+          "mins": 12,
+          "do": "Read the Voice v1 card aloud about the Sulba Sutras. Ask 'If you must keep the area but change the shape, what changes? Which measures stay and which do not?' Discuss the question on the card.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the honeycomb (Activity a2)",
+          "mins": 18,
+          "do": "Do Activity a2. Your child draws a square cell and a six-sided cell with the same area and compares their perimeters. Then tell them what bees do and what a mathematician proved in 1999. Ask 'Why would a bee prefer a shape with less wall for the same room?'",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 156 to 157",
+        "paper, ruler, pencil",
+        "compass (optional)",
+        "a photograph or picture of a honeycomb, if you have one"
+      ],
+      "pages": "Pages 156–157",
+      "book": "The book uses area in cost problems, such as levelling and cementing fields.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Cementing a floor costs ₹5 for every square metre. The floor is 10 m by 10 m. What does it cost? What did we need to find first?\"",
+          "why": "Your child learns that cost problems start by finding the area.",
+          "good": "\"₹500. The area, 100 square metres.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cost of a field",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child practises area in rupee-and-rate problems.",
+          "steps": [
+            "Ask: \"A field 80 m by 60 m is levelled at ₹2 per square metre.\" ₹9,600.",
+            "Ask: \"A 6 m square platform is tiled at ₹250 per square metre.\" ₹9,000.",
+            "Ask: \"A field 100 m by 60 m at ₹1.50 per square metre.\" ₹9,000."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The altar shapes changed but the area stayed the same. Why would it matter for a builder to keep the area fixed? Where in your life does the shape change but the amount stays the same?\"",
+          "open": true,
+          "why": "The Sulba Sutras are old Indian books of rules for building fire altars with ropes and pegs. They explain how to turn one shape into another of the same area, such as a square with the same area as a rectangle. Your child sees that Indian builders knew shape and area change separately.",
+          "next": "Do not give an answer. Give an example such as a ball of dough that is rolled out."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child draws a square and a six-sided cell with the same area and compares how much wall each needs."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a bee prefer a shape with less wall for the same room?\"",
+          "open": true,
+          "why": "Honeybees build six-sided cells, and a mathematician proved in 1999 that this shape uses the least wall for the same room. Your child sees that bees have found a clever answer to a perimeter and area problem. How bees come to build it is still being studied.",
+          "next": "Do not give an answer. Let them think about wax."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Volume and capacity",
+      "goal": "Find the space a solid takes up, and how many litres a tank can hold.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A box of sugar cubes",
+          "mins": 5,
+          "do": "Show a box and ask 'How many sugar cubes (or small blocks) would fill this box?' Let your child guess, then count how many fit along the bottom, how many rows, how many layers. Say 'The space inside is the volume.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 157 to 159: volume and capacity",
+          "mins": 12,
+          "do": "Read pages 157 to 159. Volume is the space a solid occupies. A cuboid has length, breadth and height. Volume = length × breadth × height. A cube has all three equal, so volume = side × side × side. Read the example: 8 cm × 5 cm × 4 cm = 160 cubic cm; and a cube of side 10 cm has volume 1,000 cubic cm. Read about capacity: how much liquid a container holds; 1 cubic metre = 1,000 litres. Work the tank example: 2.5 m × 1.5 m × 1 m = 3.75 cubic metres = 3,750 litres."
+        },
+        {
+          "kind": "exp",
+          "title": "Counting cubes (Experiment e2)",
+          "mins": 15,
+          "do": "Do Experiment e2. Your child builds cuboids from 1 cm blocks (or dice), counts them and checks them against length × breadth × height. Ask them to predict before building.",
+          "ref": "e2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 13,
+          "do": "Give your child Worksheet 2. They may use blocks to check. Go through it together, and ask for the reason in the written item.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 157 to 159",
+        "30 small cubes (dice, sugar cubes, building blocks or 1 cm cubes)",
+        "a small box",
+        "Worksheet 2"
+      ],
+      "prep": [
+        {
+          "task": "Collect small cubes: dice, sugar cubes or toy blocks of the same size",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 157–159",
+      "book": "The book defines volume for a cuboid and a cube, and capacity with 1 cubic metre as 1,000 litres.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many sugar cubes or small blocks would fill this box? How many fit along the bottom, how many rows, how many layers?\"",
+          "why": "Your child sees volume as the space inside a box, counted in cubes.",
+          "good": "\"Along the bottom, times the rows, times the layers.\"",
+          "next": "Say: the space inside is the volume."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child builds cuboids from blocks and sees why volume is length times breadth times height."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A tank is 2.5 m long, 1.5 m wide and 1 m high. What is its volume? How many litres does it hold?\"",
+          "why": "Your child links volume to capacity, with 1 cubic metre being 1,000 litres.",
+          "good": "\"3.75 cubic metres, which is 3,750 litres.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A cuboid is 8 cm by 5 cm by 4 cm. What is its volume? What is the volume of a cube of side 10 cm?\"",
+          "why": "Your child practises the volume formulas.",
+          "good": "\"160 cubic cm. 1,000 cubic cm.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Perimeter, area and volume are measured in different units. Why can't we use metres for all three?\"",
+          "open": true,
+          "why": "Perimeter is a length, area counts squares, and volume counts cubes. Your child learns that different measures need different units.",
+          "next": "Do not give an answer. Let them think about what a metre can count."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review perimeter, area, volume and capacity, and show you can teach it.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask quick questions: 'Perimeter of a square of side 7 cm? Area of a rectangle 9 m by 4 m? Volume of a cube of side 3 cm? How many litres in a cubic metre? Which one is used to fence, to tile, to fill?' Praise any method. If wrong, ask 'Show me on squared paper.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Give your child Worksheet 3. Let them explain each written answer aloud before writing. For the honeycomb question, say there is no one right answer; the reason is what matters.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child use paper and blocks. If an answer is wrong, ask 'Show me.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach someone: 'What is perimeter? What is area? What is volume? Which units do we use for each?' Then ask the big question: 'Two fields can have the same fence and different amounts of land. Who would you ask if you were buying a field, the one who knows the fence length or the one who knows the area?' Listen. Say 'Both numbers matter; they tell different stories about the same field.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 148 to 163",
+        "squared paper, blocks, a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has exercises on perimeter, area, volume and capacity.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the perimeter of a square of side 7 cm? The area of a rectangle 9 m by 4 m? The volume of a cube of side 3 cm? How many litres in a cubic metre?\"",
+          "why": "Your child recalls the key formulas quickly.",
+          "good": "\"28 cm. 36 square metres. 27 cubic cm. 1,000 litres.\"",
+          "next": "Ask which one is used to fence, which to tile and which to fill. If wrong, ask them to show you on squared paper."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "why": "Explaining to someone else shows what your child really understands.",
+          "steps": [
+            "Ask your child to teach someone what perimeter is, what area is and what volume is.",
+            "Then which unit goes with each."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Two fields can have the same fence and different amounts of land. If you were buying a field, who would you ask, the one who knows the fence length or the one who knows the area?\"",
+          "open": true,
+          "why": "Both numbers matter. They tell different stories about the same field. Your child learns that one measure never tells the whole story.",
+          "next": "Do not give an answer. Ask what else a buyer might want to know."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Perimeter, area and units",
+      "day": 4,
+      "sections": [
         [
-         "Perimeter",
-         "metres"
+          "A. Perimeter",
+          [
+            {
+              "t": "mcq",
+              "p": "Perimeter means:",
+              "opts": [
+                "the distance all the way round a figure",
+                "the space inside a figure",
+                "the space a solid occupies",
+                "the length of one side"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle 10 m long and 3 m wide has perimeter ____ m",
+              "a": [
+                "26"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square of side 8 m has perimeter ____ m",
+              "a": [
+                "32"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A triangle with sides 75 m, 65 m and 60 m has perimeter ____ m",
+              "a": [
+                "200"
+              ]
+            }
+          ]
         ],
         [
-         "Area",
-         "square metres"
+          "B. Area",
+          [
+            {
+              "t": "fill",
+              "p": "A square of side 12 m has area ____ square metres",
+              "a": [
+                "144"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle 15 m by 10 m has area ____ square metres",
+              "a": [
+                "150"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Area is measured in:",
+              "opts": [
+                "metres",
+                "square metres",
+                "cubic metres",
+                "litres"
+              ],
+              "a": 1
+            }
+          ]
         ],
         [
-         "Volume",
-         "cubic metres"
-        ],
-        [
-         "Capacity",
-         "litres"
+          "C. Which measure?",
+          [
+            {
+              "t": "match",
+              "p": "Match each measure to its unit.",
+              "pairs": [
+                [
+                  "Perimeter",
+                  "metres"
+                ],
+                [
+                  "Area",
+                  "square metres"
+                ],
+                [
+                  "Volume",
+                  "cubic metres"
+                ],
+                [
+                  "Capacity",
+                  "litres"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which do you need?",
+              "items": [
+                "Fencing a field",
+                "Tiling a floor",
+                "Filling a tank with water",
+                "A border round a rangoli",
+                "Painting a wall",
+                "Sand to fill a pit"
+              ],
+              "cats": [
+                "Perimeter",
+                "Area",
+                "Volume"
+              ]
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Which do you need?",
-       "items": [
-        "Fencing a field",
-        "Tiling a floor",
-        "Filling a tank with water",
-        "A border round a rangoli",
-        "Painting a wall",
-        "Sand to fill a pit"
-       ],
-       "cats": [
-        "Perimeter",
-        "Area",
-        "Volume"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Costs, volume and thinking",
-   "day": 6,
-   "sections": [
-    [
-     "A. Perimeter and area problems",
-     [
-      {
-       "t": "fill",
-       "p": "A square field has side 80 m. Four rounds along it cover ____ m",
-       "a": [
-        "1280",
-        "1,280"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A square field of side 10 m is dug at ₹5 per square metre. The cost is ₹____",
-       "a": [
-        "500"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A rectangular field 80 m by 60 m is levelled at ₹2 per square metre. The cost is ₹____",
-       "a": [
-        "9600",
-        "9,600"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Volume and capacity",
-     [
-      {
-       "t": "fill",
-       "p": "A cuboid 8 cm by 5 cm by 4 cm has volume ____ cubic cm",
-       "a": [
-        "160"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A cube of side 10 cm has volume ____ cubic cm",
-       "a": [
-        "1000",
-        "1,000"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "One cubic metre holds how many litres?",
-       "opts": [
-        "10",
-        "100",
-        "1,000",
-        "10,000"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "A tank 2.5 m by 1.5 m by 1 m holds ____ litres",
-       "a": [
-        "3750",
-        "3,750"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Think",
-     [
-      {
-       "t": "mcq",
-       "p": "Two floors have the same perimeter, 14 m: one is 5 m by 2 m, the other 4 m by 3 m. Which has more floor?",
-       "opts": [
-        "The 5 m by 2 m",
-        "The 4 m by 3 m",
-        "They are the same",
-        "Cannot tell"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "Can two rectangles have the same area but different perimeters? Give an example with numbers.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles and spot the mistake",
-   "day": 7,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "A square has perimeter 36 m. Its area is ____ square metres",
-       "a": [
-        "81"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A rectangle has area 48 sq cm and length 8 cm. Its breadth is ____ cm",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "If every side of a square is doubled, its area becomes how many times as big?",
-       "opts": [
-        "2",
-        "4",
-        "6",
-        "8"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "If every edge of a cube is doubled, its volume becomes how many times as big?",
-       "opts": [
-        "2",
-        "4",
-        "6",
-        "8"
-       ],
-       "a": 3
-      },
-      {
-       "t": "fill",
-       "p": "A cube of side 3 cm has volume ____ cubic cm",
-       "a": [
-        "27"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A tank 2 m by 1.5 m by 1 m holds ____ litres",
-       "a": [
-        "3000",
-        "3,000"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. A farmer has 40 m of fence",
-     [
-      {
-       "t": "table",
-       "p": "Make a rectangular field with 40 m of fence. Fill in the breadth, the perimeter and the area.",
-       "cols": [
-        "Length",
-        "Breadth",
-        "Perimeter",
-        "Area"
-       ],
-       "rows": 4,
-       "prefill": [
-        "18 m",
-        "15 m",
-        "12 m",
-        "10 m"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Which field in your table has the largest area? What do you notice about its shape?",
-       "lines": 3
-      }
-     ]
-    ],
-    [
-     "C. Reason",
-     [
-      {
-       "t": "write",
-       "p": "A child says: 'The area of a 6 cm by 4 cm rectangle is 6 + 4 + 6 + 4 = 20.' What is wrong, and what is the right answer?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Everyone does maths: honeybees build six-sided cells. Why might six-sided cells be a good choice for a hive? Is it certain that bees plan this?",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Same string, different area",
-   "day": 3,
-   "question": "Do rectangles with the same perimeter always cover the same area?",
-   "need": [
-    "squared paper with 1 cm squares",
-    "ruler",
-    "pencil",
-    "coloured pencils"
-   ],
-   "steps": [
-    "Imagine a loop of string 20 cm long. Rectangles made from it all have perimeter 20 cm, so length + breadth = 10 cm.",
-    "On squared paper draw a rectangle that is 1 cm wide and 9 cm long. Count its squares or multiply: area 9.",
-    "Draw one 2 by 8, one 3 by 7, one 4 by 6 and one 5 by 5. Find the area of each.",
-    "Write the results in a table: length, breadth, perimeter, area.",
-    "Look at the areas as the rectangle becomes more like a square."
-   ],
-   "predict": "Ask 'Do you think all these rectangles have the same area? Which will be the largest?' Write the guess.",
-   "observe": "The areas are 9, 16, 21, 24 and 25 square cm. The perimeter is 20 cm every time. The square, 5 by 5, has the largest area.",
-   "why": "Perimeter measures the edge and area measures the inside. They are different measures, so one can stay the same while the other changes. With a fixed perimeter, the more square the rectangle, the bigger the area. (Among all shapes with a given perimeter, a circle covers the most area.)",
-   "safety": "",
-   "time": "20 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Counting cubes",
-   "day": 6,
-   "question": "How can we find the volume of a box without filling it?",
-   "need": [
-    "30 small cubes of the same size (dice, sugar cubes or blocks)",
-    "a small box",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Build a cuboid 3 cubes long, 2 wide and 2 high. Count all the cubes. Write the number.",
-    "Check: length × breadth × height = 3 × 2 × 2. Is it the same?",
-    "Build a cube 3 by 3 by 3 (27 cubes). Count them and multiply 3 × 3 × 3.",
-    "Build a flat layer 5 by 4 and then add a second layer on top. How many cubes in 2 layers?",
-    "Try a box: how many cubes fill it? Estimate before you count."
-   ],
-   "predict": "Ask 'How many cubes do you think are in a cuboid that is 3 long, 2 wide and 2 high? Will multiplying give the same as counting?' Write the guess.",
-   "observe": "The cuboid has 12 cubes, 3 × 2 × 2 = 12. The cube has 27 cubes, 3 × 3 × 3 = 27. The two-layer cuboid 5 by 4 by 2 has 40 cubes.",
-   "why": "A layer has length × breadth cubes. Each layer adds the same number again, so the whole is the layer times the number of layers, which is length × breadth × height. The unit of volume is the cube.",
-   "safety": "Do not put cubes in your mouth.",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: how many tiles?",
-   "day": 4,
-   "mins": 13,
-   "need": [
-    "a measuring tape",
-    "paper and pencil",
-    "a calculator to check at the end (optional)"
-   ],
-   "steps": [
-    "Choose a room or a verandah at home. Measure its length and breadth in metres. For example 3 m by 2.4 m.",
-    "Find its area: 3 × 2.4 = 7.2 square metres.",
-    "A square tile with side 30 cm covers 0.3 m × 0.3 m = 0.09 square metres. Divide: 7.2 ÷ 0.09 = 80 tiles.",
-    "Ask: tiles are sold in boxes of 10. How many boxes? (8.) Then ask: if one tile costs ₹40, what does the floor cost? (₹3,200.)",
-    "Ask: if the shape of the room is not a rectangle, how could you still find the area? (Split it into rectangles and add.)"
-   ],
-   "outcome": "A measured floor, its area, the number of tiles and a cost, with the reasons written down."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: the honeycomb",
-   "day": 5,
-   "mins": 18,
-   "need": [
-    "plain paper",
-    "ruler and pencil",
-    "compass (optional)"
-   ],
-   "steps": [
-    "On paper draw a square cell with side 2 cm. Its area is 4 square cm and its perimeter is 8 cm.",
-    "Now draw a regular six-sided cell (hexagon) with sides of 1.25 cm. With a compass: draw a circle of radius 1.25 cm, then step the compass round the circle six times, and join the six points. Its area is about 4 square cm, and its perimeter is 6 × 1.25 = 7.5 cm.",
-    "Compare: with about the same area, the six-sided cell has less wall (7.5 cm against 8 cm).",
-    "An equilateral triangle cell of the same area needs about 9.1 cm of wall; it uses the most. Ask your child to think about why.",
-    "Tell: honeybees make cells in six-sided shapes, and in 1999 the mathematician Thomas Hales proved that no other way of dividing a flat surface into equal-sized cells uses less wall than six-sided cells.",
-    "Tell also that scientists still argue how bees get hexagons: some say the bees build them directly, others that the bees build round cells and the warm wax settles into six-sided shapes.",
-    "Ask: is a bee doing maths, or is the maths in what the wax does?"
-   ],
-   "outcome": "Three drawn cell shapes with their perimeters, and an honest question about who is doing the maths."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The Sulba Sutras, India (Baudhayana and others, about 800 to 500 BCE; the dates are uncertain)",
-   "idea": "The Sulba Sutras are old Indian books of rules for building fire altars using ropes and pegs ('sulba' means rope). They explain how to mark a rectangle or a square on the ground with a rope, and how to change one shape into another of the same area, for example making a square with the same area as a rectangle. Some altars were built in shapes such as a falcon, with the same area as a simpler basic altar.",
-   "then": "These rules were taught by memory in verse and handed down from teachers to students. They were first studied by European scholars in the 19th century, and the rules were found to give correct shapes.",
-   "now": "Scholars agree that these texts show practical geometry in India more than two thousand years ago; the exact dates and how the rules were found are still being discussed.",
-   "status": "accepted",
-   "ask": "The altar shapes changed but the area stayed the same. Why would it matter for a builder to keep the area fixed? Can you think of a case in your own life where the shape changes but the amount stays the same?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "What is perimeter, and how do you find the perimeter of a rectangle?",
-   "a": "The distance all the way round a figure. For a rectangle it is 2 × (length + breadth)."
-  },
-  {
-   "q": "What is the perimeter of a square of side 8 m, and of a triangle with sides 75, 65 and 60 m?",
-   "a": "32 m and 200 m."
-  },
-  {
-   "q": "What is area, and in which unit do we measure it?",
-   "a": "The surface a flat figure covers. We measure it in square units, such as square metres."
-  },
-  {
-   "q": "Find the area of a rectangle 15 m by 10 m and of a square of side 12 m.",
-   "a": "150 square metres and 144 square metres."
-  },
-  {
-   "q": "Can two shapes have the same perimeter but different areas? Give an example.",
-   "a": "Yes. A 5 m by 2 m floor and a 4 m by 3 m floor both have perimeter 14 m, but areas of 10 and 12 square metres."
-  },
-  {
-   "q": "How do you find the volume of a cuboid, and what is the volume of a cube of side 10 cm?",
-   "a": "Length × breadth × height. A cube of side 10 cm has volume 1,000 cubic cm."
-  },
-  {
-   "q": "How many litres does one cubic metre hold, and how many does a tank 2.5 m by 1.5 m by 1 m hold?",
-   "a": "1,000 litres, and 3,750 litres."
-  },
-  {
-   "q": "Why do honeybee cells have six sides?",
-   "a": "Six-sided cells use the least wall for rooms of equal size, which was proved by Thomas Hales in 1999. How the bees make them is still debated."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Costs, volume and thinking",
+      "day": 6,
+      "sections": [
+        [
+          "A. Perimeter and area problems",
+          [
+            {
+              "t": "fill",
+              "p": "A square field has side 80 m. Four rounds along it cover ____ m",
+              "a": [
+                "1280",
+                "1,280"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A square field of side 10 m is dug at ₹5 per square metre. The cost is ₹____",
+              "a": [
+                "500"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangular field 80 m by 60 m is levelled at ₹2 per square metre. The cost is ₹____",
+              "a": [
+                "9600",
+                "9,600"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Volume and capacity",
+          [
+            {
+              "t": "fill",
+              "p": "A cuboid 8 cm by 5 cm by 4 cm has volume ____ cubic cm",
+              "a": [
+                "160"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cube of side 10 cm has volume ____ cubic cm",
+              "a": [
+                "1000",
+                "1,000"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "One cubic metre holds how many litres?",
+              "opts": [
+                "10",
+                "100",
+                "1,000",
+                "10,000"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A tank 2.5 m by 1.5 m by 1 m holds ____ litres",
+              "a": [
+                "3750",
+                "3,750"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "Two floors have the same perimeter, 14 m: one is 5 m by 2 m, the other 4 m by 3 m. Which has more floor?",
+              "opts": [
+                "The 5 m by 2 m",
+                "The 4 m by 3 m",
+                "They are the same",
+                "Cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Can two rectangles have the same area but different perimeters? Give an example with numbers.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and spot the mistake",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A square has perimeter 36 m. Its area is ____ square metres",
+              "a": [
+                "81"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle has area 48 sq cm and length 8 cm. Its breadth is ____ cm",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "If every side of a square is doubled, its area becomes how many times as big?",
+              "opts": [
+                "2",
+                "4",
+                "6",
+                "8"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "If every edge of a cube is doubled, its volume becomes how many times as big?",
+              "opts": [
+                "2",
+                "4",
+                "6",
+                "8"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "A cube of side 3 cm has volume ____ cubic cm",
+              "a": [
+                "27"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A tank 2 m by 1.5 m by 1 m holds ____ litres",
+              "a": [
+                "3000",
+                "3,000"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. A farmer has 40 m of fence",
+          [
+            {
+              "t": "table",
+              "p": "Make a rectangular field with 40 m of fence. Fill in the breadth, the perimeter and the area.",
+              "cols": [
+                "Length",
+                "Breadth",
+                "Perimeter",
+                "Area"
+              ],
+              "rows": 4,
+              "prefill": [
+                "18 m",
+                "15 m",
+                "12 m",
+                "10 m"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Which field in your table has the largest area? What do you notice about its shape?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Reason",
+          [
+            {
+              "t": "write",
+              "p": "A child says: 'The area of a 6 cm by 4 cm rectangle is 6 + 4 + 6 + 4 = 20.' What is wrong, and what is the right answer?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Everyone does maths: honeybees build six-sided cells. Why might six-sided cells be a good choice for a hive? Is it certain that bees plan this?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Same string, different area",
+      "day": 3,
+      "question": "Do rectangles with the same perimeter always cover the same area?",
+      "need": [
+        "squared paper with 1 cm squares",
+        "ruler",
+        "pencil",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Imagine a loop of string 20 cm long. Rectangles made from it all have perimeter 20 cm, so length + breadth = 10 cm.",
+        "On squared paper draw a rectangle that is 1 cm wide and 9 cm long. Count its squares or multiply: area 9.",
+        "Draw one 2 by 8, one 3 by 7, one 4 by 6 and one 5 by 5. Find the area of each.",
+        "Write the results in a table: length, breadth, perimeter, area.",
+        "Look at the areas as the rectangle becomes more like a square."
+      ],
+      "predict": "Ask 'Do you think all these rectangles have the same area? Which will be the largest?' Write the guess.",
+      "observe": "The areas are 9, 16, 21, 24 and 25 square cm. The perimeter is 20 cm every time. The square, 5 by 5, has the largest area.",
+      "why": "Perimeter measures the edge and area measures the inside. They are different measures, so one can stay the same while the other changes. With a fixed perimeter, the more square the rectangle, the bigger the area. (Among all shapes with a given perimeter, a circle covers the most area.)",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Counting cubes",
+      "day": 6,
+      "question": "How can we find the volume of a box without filling it?",
+      "need": [
+        "30 small cubes of the same size (dice, sugar cubes or blocks)",
+        "a small box",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Build a cuboid 3 cubes long, 2 wide and 2 high. Count all the cubes. Write the number.",
+        "Check: length × breadth × height = 3 × 2 × 2. Is it the same?",
+        "Build a cube 3 by 3 by 3 (27 cubes). Count them and multiply 3 × 3 × 3.",
+        "Build a flat layer 5 by 4 and then add a second layer on top. How many cubes in 2 layers?",
+        "Try a box: how many cubes fill it? Estimate before you count."
+      ],
+      "predict": "Ask 'How many cubes do you think are in a cuboid that is 3 long, 2 wide and 2 high? Will multiplying give the same as counting?' Write the guess.",
+      "observe": "The cuboid has 12 cubes, 3 × 2 × 2 = 12. The cube has 27 cubes, 3 × 3 × 3 = 27. The two-layer cuboid 5 by 4 by 2 has 40 cubes.",
+      "why": "A layer has length × breadth cubes. Each layer adds the same number again, so the whole is the layer times the number of layers, which is length × breadth × height. The unit of volume is the cube.",
+      "safety": "Do not put cubes in your mouth.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: how many tiles?",
+      "day": 4,
+      "mins": 13,
+      "need": [
+        "a measuring tape",
+        "paper and pencil",
+        "a calculator to check at the end (optional)"
+      ],
+      "steps": [
+        "Choose a room or a verandah at home. Measure its length and breadth in metres. For example 3 m by 2.4 m.",
+        "Find its area: 3 × 2.4 = 7.2 square metres.",
+        "A square tile with side 30 cm covers 0.3 m × 0.3 m = 0.09 square metres. Divide: 7.2 ÷ 0.09 = 80 tiles.",
+        "Ask: tiles are sold in boxes of 10. How many boxes? (8.) Then ask: if one tile costs ₹40, what does the floor cost? (₹3,200.)",
+        "Ask: if the shape of the room is not a rectangle, how could you still find the area? (Split it into rectangles and add.)"
+      ],
+      "outcome": "A measured floor, its area, the number of tiles and a cost, with the reasons written down."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the honeycomb",
+      "day": 5,
+      "mins": 18,
+      "need": [
+        "plain paper",
+        "ruler and pencil",
+        "compass (optional)"
+      ],
+      "steps": [
+        "On paper draw a square cell with side 2 cm. Its area is 4 square cm and its perimeter is 8 cm.",
+        "Now draw a regular six-sided cell (hexagon) with sides of 1.25 cm. With a compass: draw a circle of radius 1.25 cm, then step the compass round the circle six times, and join the six points. Its area is about 4 square cm, and its perimeter is 6 × 1.25 = 7.5 cm.",
+        "Compare: with about the same area, the six-sided cell has less wall (7.5 cm against 8 cm).",
+        "An equilateral triangle cell of the same area needs about 9.1 cm of wall; it uses the most. Ask your child to think about why.",
+        "Tell: honeybees make cells in six-sided shapes, and in 1999 the mathematician Thomas Hales proved that no other way of dividing a flat surface into equal-sized cells uses less wall than six-sided cells.",
+        "Tell also that scientists still argue how bees get hexagons: some say the bees build them directly, others that the bees build round cells and the warm wax settles into six-sided shapes.",
+        "Ask: is a bee doing maths, or is the maths in what the wax does?"
+      ],
+      "outcome": "Three drawn cell shapes with their perimeters, and an honest question about who is doing the maths."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Sulba Sutras, India (Baudhayana and others, about 800 to 500 BCE; the dates are uncertain)",
+      "idea": "The Sulba Sutras are old Indian books of rules for building fire altars using ropes and pegs ('sulba' means rope). They explain how to mark a rectangle or a square on the ground with a rope, and how to change one shape into another of the same area, for example making a square with the same area as a rectangle. Some altars were built in shapes such as a falcon, with the same area as a simpler basic altar.",
+      "then": "These rules were taught by memory in verse and handed down from teachers to students. They were first studied by European scholars in the 19th century, and the rules were found to give correct shapes.",
+      "now": "Scholars agree that these texts show practical geometry in India more than two thousand years ago; the exact dates and how the rules were found are still being discussed.",
+      "status": "accepted",
+      "ask": "The altar shapes changed but the area stayed the same. Why would it matter for a builder to keep the area fixed? Can you think of a case in your own life where the shape changes but the amount stays the same?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "What is perimeter, and how do you find the perimeter of a rectangle?",
+      "a": "The distance all the way round a figure. For a rectangle it is 2 × (length + breadth)."
+    },
+    {
+      "q": "What is the perimeter of a square of side 8 m, and of a triangle with sides 75, 65 and 60 m?",
+      "a": "32 m and 200 m."
+    },
+    {
+      "q": "What is area, and in which unit do we measure it?",
+      "a": "The surface a flat figure covers. We measure it in square units, such as square metres."
+    },
+    {
+      "q": "Find the area of a rectangle 15 m by 10 m and of a square of side 12 m.",
+      "a": "150 square metres and 144 square metres."
+    },
+    {
+      "q": "Can two shapes have the same perimeter but different areas? Give an example.",
+      "a": "Yes. A 5 m by 2 m floor and a 4 m by 3 m floor both have perimeter 14 m, but areas of 10 and 12 square metres."
+    },
+    {
+      "q": "How do you find the volume of a cuboid, and what is the volume of a cube of side 10 cm?",
+      "a": "Length × breadth × height. A cube of side 10 cm has volume 1,000 cubic cm."
+    },
+    {
+      "q": "How many litres does one cubic metre hold, and how many does a tank 2.5 m by 1.5 m by 1 m hold?",
+      "a": "1,000 litres, and 3,750 litres."
+    },
+    {
+      "q": "Why do honeybee cells have six sides?",
+      "a": "Six-sided cells use the least wall for rooms of equal size, which was proved by Thomas Hales in 1999. How the bees make them is still debated."
+    }
+  ]
 }

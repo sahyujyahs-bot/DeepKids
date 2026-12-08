@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Shapes Around Us",
   "source": "NCERT Maths Mela, Class 4, Chapter 1 (pages 1–23)",
-  "summary": "Your child looks at solid shapes around the home, builds models of buildings, makes nets of boxes, and counts faces, corners and edges to discover a number that never changes. They then meet angles (right, acute and obtuse), find why triangles make strong frames, and study circles through radius and diameter. The big ideas: shapes can be sorted by rules people choose, and the same shapes appear in buildings, honeycombs and spider webs.",
+  "summary": "The book has your child look at solid shapes around the home, build a model of a building and open a box into its net. They count faces, corners and edges, then meet angles, why triangles are strong, and circles with radius and diameter. They use straws, clay, paper folding, a compass and puzzles.",
   "goals": [
     "By the end your child can name a cube, cuboid, prism, pyramid, cone, cylinder and sphere and say how many faces, corners and edges the common ones have.",
     "By the end your child can open a box into its net and say what makes a prism different from a pyramid.",
@@ -101,6 +101,45 @@
           "task": "Collect empty boxes, tins and bottles for building",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 1–2",
+      "book": "The book begins with Diksha making a model of a monument from blocks and asks what shapes the parts of a building are.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at these five things from the kitchen: a steel tumbler, a matchbox, a ball or orange, a cone-shaped cup, a biscuit box. Which can roll? Which can stand and stack? Which can do both?\"",
+          "when": "Collect the five things first.",
+          "why": "Your child sorts shapes by what they can do, not only by their names.",
+          "good": "\"The tumbler rolls and stands. The box stacks but does not roll. The ball only rolls.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child chooses the shapes for each part of a building they know and sees what happens when a piece is taken away."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which piece did you use for the roof and why? What would happen if we took one piece away? Does it still look like the building?\"",
+          "why": "Your child gives reasons for choosing a shape and sees which parts matter most.",
+          "next": "Ask questions only; do not help with the shapes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What shape would you use to model the Qutub Minar? How many such shapes?\"",
+          "why": "Your child sees a tall tapering tower as a few stacked cylinder-like pieces.",
+          "good": "A tall tapering cylinder-like shape, a few stacked pieces."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is common to all bricks? Why would a ball-shaped brick not work in a wall?\"",
+          "why": "Bricks have flat sides and corners and are the same size, so they stack without gaps. Your child learns that the shape of a thing decides what it can do.",
+          "good": "\"They have flat sides, they stack, and a ball would roll away.\""
+        }
       ]
     },
     {
@@ -145,6 +184,59 @@
         {
           "task": "Collect two empty boxes of different shapes",
           "when": "night before"
+        }
+      ],
+      "pages": "Page 3",
+      "book": "The book has your child make a paper-strip sphere, open a box into its net, and fill in blanks about prisms and pyramids.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Paper-strip sphere",
+          "mins": 12,
+          "need": "Six long paper strips, about 2 cm wide, a pin or stapler",
+          "why": "Your child makes a model of a ball and learns that a model is an approximation: the strips are straight, but a real sphere is curved everywhere.",
+          "steps": [
+            "Pile six strips of equal length and pin or staple them through the middle.",
+            "Spread them out evenly like the ribs of a ball and join the ends.",
+            "Ask: \"Is it a ball yet?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sees that a box opens flat into its net, and that one box has many different nets."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I open this box and flatten it, what flat shapes will I see? How many?\"",
+          "when": "Before cutting the box.",
+          "why": "Your child predicts the flat shapes that make a solid.",
+          "good": "6 rectangles for a cuboid box."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a prism and a pyramid",
+          "mins": 12,
+          "need": "The book's nets, or draw a triangle net: one triangle base and three triangles meeting at the top",
+          "why": "Your child learns what makes a prism different from a pyramid.",
+          "steps": [
+            "Make one prism and one pyramid and fill in the blanks on page 3.",
+            "All prisms have two matching end faces and rectangles on the sides.",
+            "All pyramids have triangles on the sides that meet at one point at the top."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Is a cube also a prism? What is the difference between a prism and a pyramid?\"",
+          "why": "A cube has two matching square ends joined by four rectangles that are also squares, so it fits the prism rule. Your child learns that shapes are sorted by rules people chose.",
+          "good": "\"A prism has two matching ends; a pyramid has one base and a point at the top.\"",
+          "next": "Let them argue before you say that the cube fits the prism rule."
         }
       ]
     },
@@ -191,6 +283,58 @@
           "task": "Make 30 small clay balls and cut 40 straws of equal length",
           "when": "night before"
         }
+      ],
+      "pages": "Page 4",
+      "book": "The book has your child build solids with straws and clay and fill a table of faces, corners and edges.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name the parts",
+          "mins": 7,
+          "need": "A matchbox",
+          "why": "Your child learns the words face, edge and corner (vertex) and makes a guess to check later.",
+          "steps": [
+            "Say: a flat side is a face, the line where two faces meet is an edge, the point where edges meet is a corner.",
+            "Ask your child to point to 2 faces, 2 edges and 2 corners.",
+            "Ask them to guess the number of faces, corners and edges. Write the guesses down."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child counts faces, corners and edges of five solids and discovers that faces plus corners minus edges is always 2."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Euler's rule worked for every solid you built. Does that prove it works for every solid? What would you need to check, or to see, to be sure?\"",
+          "why": "Your child meets the difference between a pattern that works so far and a proof that it always works.",
+          "next": "Do not give an answer. Say that Euler noticed the rule and then tried to prove it."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears how Euler noticed the number 2 by counting, and that the rule works only for solids with no holes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you think happens for a shape like a doughnut?\"",
+          "why": "For a ring shape the answer is 0, so the rule belongs to a particular kind of shape. Your child learns that a rule can depend on the shape.",
+          "next": "Say honestly that for a ring the answer is 0."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Can you build a 3D shape with only 3 flat faces?\"",
+          "why": "With only flat faces the fewest is 4, the triangular pyramid. A half-cylinder like a tunnel roof has 3 flat faces and one curved face. Your child learns that an answer depends on the rules we start with.",
+          "next": "Let them try with clay for three minutes before saying anything."
+        }
       ]
     },
     {
@@ -229,6 +373,62 @@
         "a die",
         "sugar cubes, dice or small boxes of equal size",
         "paper models of cube, cylinder, cone, sphere, cuboid and pyramid, or real objects"
+      ],
+      "pages": "Pages 5–7",
+      "book": "The book has your child look at dice, sort solids in circles and build cube towers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look at a die",
+          "mins": 10,
+          "need": "A real die from a ludo or snakes-and-ladders set",
+          "why": "Your child finds which faces are opposite and notices a pattern in their numbers.",
+          "steps": [
+            "Ask: \"What is opposite 1? 2? 3? 4?\" (6, 5, 4, 3.)",
+            "Ask: \"Add each pair. What do you notice?\" (Every pair adds to 7.)",
+            "Ask: \"Which faces touch the face with 1 along an edge?\" (2, 3, 4, 5.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Opposite faces on this die add to 7. Who decided that? Do all dice have to be made this way?\"",
+          "why": "Dice makers chose this rule, and some dice are made differently. Your child learns that many patterns in the world are choices.",
+          "next": "Let them check other dice at home."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort solids in circles",
+          "mins": 15,
+          "need": "Real solids or paper models",
+          "why": "Your child sorts solids by their faces and says the reason for every choice.",
+          "steps": [
+            "Do the sorting circles on pages 6 and 7.",
+            "For each solid ask why: \"all faces look the same\", \"curved\", \"flat\".",
+            "The triangular prism has both triangles and rectangles, so it goes in the overlap."
+          ],
+          "next": "If stuck ask: \"Does it have a triangle on it? Does it also have a rectangle?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cube towers",
+          "mins": 8,
+          "need": "Sugar cubes, dice or small boxes of equal size",
+          "why": "Your child counts cubes they can see and the hidden ones underneath.",
+          "steps": [
+            "Build models A, B, C and D from the picture.",
+            "For each tower, count the cubes you can see and then the hidden ones.",
+            "Ask: \"How can you be sure of the hidden ones?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -267,6 +467,59 @@
         "real solids or paper models",
         "paper, scissors, glue or tape",
         "a picture of a honeycomb (book or phone)"
+      ],
+      "pages": "Pages 8–9",
+      "book": "The book has riddles about solids, nets that fold into solids and a look at the honeybee's rooms.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who am I? Riddles",
+          "mins": 12,
+          "need": "Real solids to check",
+          "why": "Your child names a solid from clues about its faces, corners and edges.",
+          "steps": [
+            "Read the six riddles on page 8 one at a time and let your child name the shape.",
+            "Answers: a square pyramid (5 faces, 5 corners, 8 edges), a cone, a sphere, a cylinder, a triangular prism, and a cube or cuboid (6 faces, 12 edges, 8 corners).",
+            "Ask: \"The cube and cuboid have the same counts. How are they different?\" (A cube has all faces equal squares.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nets that fold",
+          "mins": 12,
+          "need": "Paper, scissors",
+          "why": "Your child decides which flat shapes fold into a solid and tests it.",
+          "steps": [
+            "For each net on page 9 ask: \"How many flat shapes? Which solid will it make?\"",
+            "Cut a similar net from paper and fold it to check.",
+            "Ask: \"Which nets will not fold into the solid?\" (Two squares would land on top of each other, or a face is missing.)",
+            "If you cannot see the book's nets clearly, draw nets of a cube, a triangular prism and a square pyramid."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees that bees live in hexagon rooms and waste no space, and that scientists still debate how they do it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Do the bees measure the six-sided rooms, or does the warm soft wax flow into six sides on its own? What would you say?\"",
+          "why": "Scientists still debate whether bees measure it or whether the soft warm wax flows into six-sided shapes on its own. Your child learns that this question is not yet settled.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a bee not want gaps between its rooms?\"",
+          "why": "Your child links shape to saving wax, which the bees make with their own bodies.",
+          "good": "\"Less wax to make, no wasted space, the walls are shared.\"",
+          "next": "Find shapes at home that fit with no gaps: tiles, bricks and the squares of a ludo board."
+        }
       ]
     },
     {
@@ -319,6 +572,70 @@
           "task": "Tie a string of 13 knots, with 12 equal gaps of about 10 cm each",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 10–13",
+      "book": "The book has your child make angles with straws, make a paper right-angle checker and name acute and obtuse angles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Open two straws a little, then wide, then like an L. Is the angle bigger or smaller when they are far apart? Where do you see angles at home?\"",
+          "why": "Your child learns that an angle is two lines that meet, and that it grows as they open.",
+          "good": "A door opening, scissors, a bent elbow, a roof."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Right angle checker",
+          "mins": 10,
+          "need": "A sheet of paper",
+          "why": "Your child makes a right angle by folding and uses it to check corners.",
+          "steps": [
+            "Fold a sheet in half, then fold it in half again across the first fold. The corner is a right angle.",
+            "Check a book corner, the window, the door and a table edge.",
+            "Do the dot-grid exercise and check each angle you circle.",
+            "Ask: \"Why would everyone want right angles in walls and tables?\" (Things stack and join without gaps.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child makes a right angle with a knotted rope and sees how builders use it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could builders use this rope to make the corner of a building square?\"",
+          "why": "Your child applies a 3, 4, 5 rope to make a right angle in real building.",
+          "next": "Try 4, 4, 4 and 2, 5, 5 to see they are not right angles."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Acute, right and obtuse",
+          "mins": 8,
+          "why": "Your child tells acute, right and obtuse angles apart in letters and shapes.",
+          "steps": [
+            "Acute is less than a right angle; obtuse is more than a right angle.",
+            "Say which angles each letter has: A has acute angles, L has a right angle, K has obtuse and acute.",
+            "Draw acute and obtuse angles and colour them red (acute), green (right) and blue (obtuse) as on page 13."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Your child hears that builders in India made altars with ropes long ago and wrote the rules down."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"The rule is used all over the world by people who never met each other. Is it fair to name it after one person? How would you decide who should be named?\"",
+          "why": "Your child thinks about credit: people in many places found the same rule, and only some names were remembered.",
+          "next": "Do not give an answer. Say that the exact dates of Baudhayana are not known."
+        }
       ]
     },
     {
@@ -361,6 +678,57 @@
         {
           "task": "Cut 30 straws of 10 cm and 10 straws of 15 cm",
           "when": "night before"
+        }
+      ],
+      "pages": "Pages 14–16",
+      "book": "The book has your child build shapes with straws and find which ones hold their form, then meet the circle as points at the same distance from a centre.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child pushes straw triangles and rectangles and finds that a triangle holds its shape and a rectangle does not."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do bridges and cycle frames have triangles in them?\"",
+          "why": "A triangle with fixed sides has only one possible shape, so it cannot change. Your child links a maths idea to things they see every day.",
+          "good": "\"Triangles do not bend, so the frame stays strong.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw shapes on the dot grid",
+          "mins": 10,
+          "why": "Your child finds how many right angles three-sided and four-sided shapes can have.",
+          "steps": [
+            "Draw as many three-sided and four-sided shapes as possible on the dot grid.",
+            "Circle the ones with a right angle.",
+            "Try to draw a four-sided shape with exactly 3 right angles. The fourth angle always comes out a right angle too."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is every square a rectangle? Is every rectangle a square?\"",
+          "why": "Your child learns that a square is a rectangle with all sides equal, but not every rectangle is a square.",
+          "good": "Yes, a square has four right angles. No, a rectangle can have unequal sides.",
+          "next": "Say that people chose the rule. Some people choose differently, and that is a good thing to argue about."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The pentagon and the circle",
+          "mins": 12,
+          "need": "Straws, ruler, paper",
+          "why": "Your child learns that a circle is all the points at the same distance from a centre.",
+          "steps": [
+            "Make a pentagon from 5 equal straws and push it. Ask: \"Are these right angles?\" (No.)",
+            "Mark a point A on paper, and use a ruler to mark many points at the same distance from A.",
+            "Join them freehand. A is the centre; the line from the centre to the edge is the radius.",
+            "Ask: \"Why does every point need the same distance from A?\""
+          ]
         }
       ]
     },
@@ -407,6 +775,56 @@
         "plate, katori, paper circles (cut out)",
         "thread, ruler",
         "a compass and pencil, scissors"
+      ],
+      "pages": "Pages 17–19",
+      "book": "The book has your child fold circles to find the diameter and radius and draw a flower design with a compass.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold and measure a circle",
+          "mins": 13,
+          "need": "A paper circle (trace a plate or katori), thread",
+          "why": "Your child finds that every diameter has the same length and that they all cross at the centre.",
+          "steps": [
+            "Fold the circle in half and crease. Measure the crease with thread.",
+            "Fold a different way and measure again, and a third time.",
+            "Ask: \"Are all the creases the same length? Where do they cross?\"",
+            "Measure from the centre to the edge. That is the radius."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there a relationship between the radius and the diameter? If the radius is 5 cm, what is the diameter? If the diameter is 14 cm, what is the radius?\"",
+          "why": "Your child learns that the diameter is double the radius.",
+          "good": "10 cm, and 7 cm."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child draws a flower design with a compass and sees that the radius stays fixed."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a compass make a better circle than my hand?\"",
+          "why": "The compass keeps every point at the same distance from the centre. Your child links the compass to the idea of a circle.",
+          "good": "\"The radius cannot change.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the wheels on page 19. Which has the longest radius? Which has the longest diameter? Why is it the same wheel?\"",
+          "why": "Your child uses the fact that the diameter is always double the radius.",
+          "good": "\"The diameter is always double the radius.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -445,6 +863,65 @@
         "straws and clay",
         "pencil and paper",
         "2D shape cards from the end of the book"
+      ],
+      "pages": "Pages 19–22",
+      "book": "The book has puzzles with shapes, a web to walk along, matchsticks and straw-and-clay models.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Puzzling shapes and cards",
+          "mins": 12,
+          "why": "Your child finds hidden shapes and sorts shapes by the number of sides.",
+          "steps": [
+            "Find the hidden shapes on pages 19 and 20.",
+            "Draw two lines to cut a triangle into one square and two triangles, and a square into three triangles.",
+            "Sort the shape cards into groups by number of sides and write why. If you do not have the cards, draw six shapes yourself."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which group has the most sides? Is there a shape with no sides?\"",
+          "why": "Your child learns that a circle has no straight sides, so counting sides does not work for every shape.",
+          "good": "\"A circle has no straight sides.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Can Squiggly start at A, walk along every wall once and finish at A?\"",
+          "why": "It works only if every corner has an even number of walls. Your child counts the walls at each corner and finds a rule by trying.",
+          "next": "Do not tell them the rule. Let them count the walls at each corner first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Matchstick puzzles",
+          "mins": 10,
+          "need": "Matchsticks",
+          "why": "Your child solves shape puzzles by moving and removing sticks.",
+          "steps": [
+            "Use 5 matchsticks to make 2 triangles that share a side.",
+            "Move two sticks to make 4 triangles.",
+            "Remove 4 sticks to leave 3 triangles."
+          ],
+          "next": "If stuck ask: \"Can two triangles share a side?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Model challenge",
+          "mins": 13,
+          "need": "Straws and clay balls",
+          "why": "Your child uses faces plus corners minus edges equals 2 to find a missing number for a solid.",
+          "steps": [
+            "Straws are edges and clay balls are corners.",
+            "12 straws and 8 balls: faces are 2 - 8 + 12 = 6.",
+            "9 straws and 6 balls: faces are 5. 15 straws and 10 balls: faces are 7. 10 straws and 6 balls: faces are 6.",
+            "Build at least two to check."
+          ]
+        }
       ]
     },
     {
@@ -482,6 +959,41 @@
         "Textbook pages 1–23",
         "solids, straws, clay, paper",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions on solids, angles and circles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a prism and a pyramid. How many faces does a cube have? What is the diameter if the radius is 4 cm? Show me a right angle with your arm. Which shape holds its form when pushed?\"",
+          "why": "Your child recalls the main ideas of the chapter.",
+          "next": "Let them check with a real solid."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "why": "Your child explains faces, edges, corners, strong triangles, right angles and radius to someone else, which shows what they understand.",
+          "steps": [
+            "Ask your child to teach a soft toy or another person: what is a face, an edge and a corner? Why is a triangle strong? What is a right angle? What is a radius?",
+            "If an answer is wrong, ask \"Show me with a solid.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Is a cube a prism, or is a cube just a cube? Who decided?\"",
+          "why": "People chose the rule that sorts a cube with the prisms, and it helps us see how shapes are related. Your child learns that names and groups are choices.",
+          "next": "Listen. Say that both are true."
+        }
       ]
     }
   ],

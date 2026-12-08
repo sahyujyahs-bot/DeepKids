@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Unit 3A: Comparing, ordering and rounding, Multiplying by 10, Fractions are numbers too",
   "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 3A core activities 21.1 to 25.3 (pages 88-109). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child compares, orders and rounds numbers, sees what happens when a number is multiplied by 10, and learns that fractions are numbers with a place on the number line. They double and halve, find pairs to 100, add and subtract in several ways, and multiply and divide with open arrays. The big ideas: our number rules are choices people made, sharing equally is division, and the same sum can mean different things in different stories.",
+  "summary": "The book teaches comparing, ordering and rounding three-digit numbers, multiplying by 10, fractions as numbers on a number line, and sharing as division. It then covers doubles and halves, pairs to 100, adding and subtracting in different ways, and open arrays for multiplying and dividing. It uses place-value cards, number lines, paper strips and story problems.",
   "goals": [
     "By the end your child can compare, order and round three-digit numbers.",
     "By the end your child can multiply a whole number by 10 and explain why the digits move.",
@@ -86,7 +86,55 @@
         "slips with prices",
         "book (core activity 21.1)"
       ],
-      "n": 1
+      "n": 1,
+      "pages": "Pages 88-91",
+      "book": "The book shows how to compare three-digit numbers with place value and the signs > and <.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which would you rather pay, ₹347, ₹374, ₹437 or ₹473? Which would you rather get? How did you know which is biggest?\"",
+          "when": "Write the four prices on slips first.",
+          "why": "Your child learns to compare numbers by looking at the hundreds first, then the tens, then the ones.",
+          "good": "\"Look at the hundreds first, then tens, then ones.\"",
+          "next": "If they say \"the biggest 7\", ask what that 7 is worth."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Build 508 and 580",
+          "mins": 10,
+          "need": "Place-value cards or paper, digit cards",
+          "why": "Your child sees that the same digits in a different place make a different amount.",
+          "steps": [
+            "Build 508 and 580 with digit cards on a hundreds, tens, ones grid.",
+            "Ask: \"Which digit changed place? What is each 5 worth?\"",
+            "Say the signs greater than (>) and less than (<). Draw the mouth that eats the bigger number."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Biggest wins, smallest wins",
+          "mins": 12,
+          "need": "Digit cards 0 to 9",
+          "why": "Your child practises putting digits in the right places to make the biggest or smallest number.",
+          "steps": [
+            "Each player draws three digit cards and makes the biggest 3-digit number they can. The bigger number wins a point.",
+            "Play again, making the smallest number.",
+            "Ask: \"Where do you put the biggest digit when you want the biggest number?\" (Hundreds.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People chose to write numbers with the biggest place first, and ten ones make a ten. Could we have chosen differently?\"",
+          "why": "Our way of writing numbers is a choice people made, and other cultures grouped in twelves or twenties. Your child learns that number rules were made by people, and they work well.",
+          "good": "\"Yes, people could have grouped differently.\"",
+          "next": "Do not give an answer. Tell them some cultures counted in twelves or twenties.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Ordering and rounding",
@@ -117,7 +165,58 @@
         "pencil",
         "book (core activity 21.1)"
       ],
-      "n": 2
+      "n": 2,
+      "pages": "Pages 92-95",
+      "book": "The book orders numbers and rounds them to the nearest 10 and 100 using number lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Washing line order",
+          "mins": 12,
+          "need": "String, pegs, paper",
+          "why": "Your child orders three-digit numbers and sees that many numbers fit between two others.",
+          "steps": [
+            "Write 280, 208, 802, 820, 82 and 288 on paper. Peg them in order, smallest to biggest.",
+            "Ask: \"How do you know where 288 goes?\"",
+            "Peg a new number between two. Ask: \"How many numbers could fit between 280 and 288?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rounding on a number line",
+          "mins": 14,
+          "why": "Your child learns to round to the nearest 10 and 100 by seeing which end is closer.",
+          "steps": [
+            "Draw a number line from 450 to 460 and mark 455.",
+            "Ask: \"Is 453 closer to 450 or 460?\" (450.)",
+            "Round 463 (460), 468 (470), 475 (480).",
+            "Round 650 and 640 to the nearest 100 (700 and 600)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We agreed that halfway rounds up. Who decided that? Could we have decided it the other way?\"",
+          "why": "Rounding halfway up is a rule people agreed on so everyone gets the same answer. Your child learns that some maths rules are agreements, not facts of nature.",
+          "good": "\"People agreed, so we all match.\"",
+          "next": "Say it works because everyone uses the same rule.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shopkeeper rounding",
+          "mins": 14,
+          "why": "Your child uses rounding to estimate a total in their head, as shopkeepers do.",
+          "steps": [
+            "Pretend to buy things priced ₹47, ₹82 and ₹165. Ask: \"About how much is each to the nearest ₹10?\" (50, 80, 170.)",
+            "Ask: \"Why might it help to round before adding prices in your head?\"",
+            "Let them estimate ₹47 + ₹82 (about ₹130; the exact answer is ₹129)."
+          ]
+        }
+      ]
     },
     {
       "title": "Multiplying by 10",
@@ -148,7 +247,47 @@
         "play money in tens and hundreds",
         "book (core activity 21.2)"
       ],
-      "n": 3
+      "n": 3,
+      "pages": "Pages 96-99",
+      "book": "The book shows what happens to a number when it is multiplied by 10.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that moving a digit one place left makes it worth ten times as much."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is 7 × 10 = 70?\"",
+          "why": "Your child learns that 7 groups of ten make 70, so the answer is not a trick.",
+          "good": "\"7 tens make 70.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say 'just add a nought' when multiplying by 10. Why is that not the real reason?\"",
+          "why": "The digits move one place to the left, and the zero only holds the empty ones place. Your child learns that a shortcut hides the idea. Also, 7.5 × 10 is 75, not 7.50 with a zero added.",
+          "good": "\"The digits move, and the zero keeps the place empty.\"",
+          "next": "Show it on the place-value grid.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rupee notes",
+          "mins": 13,
+          "need": "Play money or paper notes",
+          "why": "Your child uses multiplying by 10 with money they know.",
+          "steps": [
+            "Ask: \"How many ₹10 notes make ₹340?\" (34.)",
+            "Ask: \"How much is 12 ten-rupee notes?\" (₹120.)",
+            "Ask: \"How much is 10 hundred-rupee notes?\" (₹1000.)",
+            "Your child makes up three of their own."
+          ]
+        }
+      ]
     },
     {
       "title": "Fractions are numbers too",
@@ -186,7 +325,63 @@
         "coloured pencils",
         "book (core activity 22.1)"
       ],
-      "n": 4
+      "n": 4,
+      "pages": "Pages 100-102",
+      "book": "The book shows fractions as numbers with a place on the number line between 0 and 1.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half a roti",
+          "mins": 8,
+          "need": "A chapati or paper circle",
+          "why": "Your child learns that fraction parts must be equal.",
+          "steps": [
+            "Ask your child to fold the roti so both parts are exactly the same. Ask: \"What do we call each part?\" (A half.)",
+            "Fold again into quarters. Ask: \"Is it still the same amount in total?\" (Yes.)",
+            "Say: \"The parts must be equal. If they are not equal we cannot call them halves.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fractions on a line",
+          "mins": 14,
+          "why": "Your child learns that a fraction is a number with a place on the number line, not only a piece of a pizza.",
+          "steps": [
+            "Draw a line from 0 to 1. Mark 1/2, 1/4 and 3/4.",
+            "Ask: \"Where does 1/3 go?\" (Between 0 and 1/2, and not the same as 1/4.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fraction strips",
+          "mins": 12,
+          "need": "Paper strips of equal length, crayons",
+          "why": "Your child sees that the more parts a whole is cut into, the smaller each part is.",
+          "steps": [
+            "Fold one strip into halves, one into quarters, one into eighths.",
+            "Colour and label each part (1/2, 1/4, 1/8).",
+            "Ask: \"Which is the biggest part, 1/2 or 1/8? Why?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Early Indian mathematicians, including those of the Bakhshali manuscript and Brahmagupta, wrote fractions with one number over the other and no line between. Your child learns that the line is only a way of writing."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the line is only a way of writing and not the idea, what does a fraction really say? Can you show 3/4 without any line?\"",
+          "why": "Your child thinks about what the top and bottom numbers mean: the top says how many parts, the bottom says how many parts make the whole.",
+          "good": "\"3 parts out of 4 equal parts.\"",
+          "next": "Listen. Do not give an answer first.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Fractions and division",
@@ -217,7 +412,45 @@
         "scissors",
         "book (core activity 22.2)"
       ],
-      "n": 5
+      "n": 5,
+      "pages": "Pages 103-105",
+      "book": "The book links fair sharing to division and writes the share as a fraction.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds that sharing 3 rotis among 4 children gives each child 3/4, and that two different ways of sharing can both be fair."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 1 ÷ 2? And 1 ÷ 4? What is 6 ÷ 2, and is that a fraction?\"",
+          "why": "Your child learns that a division can have a fraction as its answer, and a whole number is also a fair share.",
+          "good": "\"1/2 and 1/4. 6 ÷ 2 is 3, a whole number.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Share mangoes",
+          "mins": 8,
+          "why": "Your child sees that different sharing stories can give the same share.",
+          "steps": [
+            "Say: \"Two children share one mango. Four children share two mangoes.\"",
+            "Ask: \"Is each child's share the same in both stories?\" (Yes: half a mango each.)",
+            "Draw both."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 3 ÷ 4 really the same as the fraction 3/4? Why can one idea be written two ways?\"",
+          "why": "Sharing 3 among 4 and the number 3/4 are the same idea seen two ways. Your child learns that maths often names one idea in more than one way.",
+          "good": "\"Because sharing 3 into 4 equal parts gives 3/4 each.\"",
+          "next": "Go back to the rotis and show it.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "More fractions: equal fractions",
@@ -248,7 +481,36 @@
         "book (core activity 22.3)",
         "paper and pencil"
       ],
-      "n": 6
+      "n": 6,
+      "pages": "Pages 106-107",
+      "book": "The book shows fractions that name the same amount and how to compare fractions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One half in many ways",
+          "mins": 14,
+          "need": "Your fraction strips",
+          "why": "Your child sees that different fractions can name the same amount.",
+          "steps": [
+            "Lay the 1/2 strip over the 2/4 strip and the 4/8 strip. Ask: \"What do you notice?\" (They are the same length, so 1/2 = 2/4 = 4/8.)",
+            "Say the word equivalent.",
+            "Ask: \"Is 3/4 equal to 6/8? Check with strips.\" (Yes.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 1/3 or 1/4? Why? Which is bigger, 2/4 or 3/4? When the bottom number is the same, which top number is bigger?\"",
+          "why": "Your child learns that cutting into fewer parts makes bigger parts, and that with the same bottom number the bigger top number is bigger.",
+          "good": "\"1/3 is bigger. The bigger top number.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "title": "More doubles and halves",
@@ -285,7 +547,49 @@
         "paper and pencil",
         "book (core activity 23.1)"
       ],
-      "n": 7
+      "n": 7,
+      "pages": "Pages 108-109",
+      "book": "The book doubles and halves two-digit numbers by splitting them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Double 6, 7, 8, 9. Now halve 10, 12, 14, 18. What do you notice about doubling and halving?\"",
+          "why": "Your child learns that doubling and halving undo each other.",
+          "good": "\"They undo each other.\"",
+          "next": "Call the numbers quickly."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Split and double",
+          "mins": 12,
+          "why": "Your child learns to double and halve a two-digit number by splitting it into tens and ones.",
+          "steps": [
+            "Show: double 35 is double 30 plus double 5, so 60 + 10 = 70.",
+            "Show: half of 76 is half of 70 plus half of 6, so 35 + 3 = 38.",
+            "Ask your child to do double 48 (96) and half of 94 (47)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a1",
+          "why": "Your child sees doubling happen in real life as bacteria in curd double in warm milk, which is why curd sets overnight."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The chessboard legend",
+          "mins": 8,
+          "why": "Your child sees how fast doubling grows, in a legend told in Ambalappuzha in Kerala. Chess itself began in India as chaturanga.",
+          "steps": [
+            "Tell the legend: a chess player asked for 1 grain of rice on the first square, 2 on the second, 4 on the third, and so on. The king agreed, then found it was far more than he could give. Say it is a legend.",
+            "Write 1, 2, 4, 8, 16, 32, 64, 128, 256, 512 for 10 squares.",
+            "Find the total of the first 10 (1023)."
+          ]
+        }
+      ]
     },
     {
       "title": "Complements to 100",
@@ -322,7 +626,58 @@
         "cards for pairs to 100",
         "book (core activity 24.1)"
       ],
-      "n": 8
+      "n": 8,
+      "pages": "Pages 110-111",
+      "book": "The book finds the number that makes 100, called the complement, using a 100 square.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much change?",
+          "mins": 8,
+          "need": "Play money",
+          "why": "Your child learns to find change by counting up from the price to 100.",
+          "steps": [
+            "Say: \"You hand over ₹100 for something that costs ₹40. How much change?\" Let them count up with coins.",
+            "Ask for ₹70, ₹85 and ₹58.",
+            "Say: \"We count on from the price up to the next ten, then up to 100.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Complement of 64",
+          "mins": 10,
+          "need": "A 100 square or bead string",
+          "why": "Your child learns that the complement is the number that completes a number to 100.",
+          "steps": [
+            "Show 64 + 36 on the 100 square.",
+            "Make a ten first: 64 + 6 = 70. Then 70 + 30 = 100.",
+            "So the complement is 6 + 30 = 36."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pairs to 100",
+          "mins": 12,
+          "need": "36 small cards",
+          "why": "Your child practises finding pairs that make 100 quickly.",
+          "steps": [
+            "Write 10, 15, 20 up to 95 on 18 cards, and the complements on another 18.",
+            "Shuffle and lay face down. Turn two at a time. If they add to 100 you keep them.",
+            "Ask: \"How do you know quickly?\" (Tens complement, then units.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we think of 100 as a special place? In the Indian number system, what comes after thousands?\"",
+          "why": "We count in tens, so 100 is ten tens. India names the places after that as thousands, lakhs and crores. Your child learns that each place has its own name and that number systems are made by people.",
+          "good": "\"Lakhs, then crores.\"",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Assorted addition and subtraction",
@@ -354,7 +709,51 @@
         "play money",
         "book (core activity 24.2)"
       ],
-      "n": 9
+      "n": 9,
+      "pages": "Pages 112-113",
+      "book": "The book adds and subtracts in more than one way and asks the child to choose.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three ways to add 347 + 285",
+          "mins": 14,
+          "why": "Your child sees that one sum can be done in different ways.",
+          "steps": [
+            "Partition: 300 + 200, 40 + 80, 7 + 5 = 500 + 120 + 12 = 632.",
+            "Number line: 347 + 200 = 547, + 80 = 627, + 5 = 632.",
+            "Round and adjust: 347 + 300 = 647, take away 15 = 632.",
+            "Ask: \"Which was quickest for you? Why?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pick your method",
+          "mins": 14,
+          "why": "Your child chooses the method that suits the numbers and checks with the opposite operation.",
+          "steps": [
+            "Give 98 + 47 (adjust: 100 + 47 − 2 = 145).",
+            "Give 503 − 267 (count up from 267: 33 to 300, 203 to 503, total 236).",
+            "Give 156 + 138 (294), 400 − 175 (225), 275 + 149 (424).",
+            "Ask: \"Which method did you choose and why?\" Check by doing the opposite operation."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child uses adding and change in a real shopping bill."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If there are three ways to get the same answer, is one of them the right way?\"",
+          "why": "Your child learns that there is often more than one good way in maths, and that choosing a method is part of thinking.",
+          "good": "\"No, the best one depends on the numbers.\"",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Sums and differences",
@@ -391,7 +790,47 @@
         "tape measure",
         "book (core activity 24.3)"
       ],
-      "n": 10
+      "n": 10,
+      "pages": "Pages 114-115",
+      "book": "The book teaches the words sum, total and difference, and finding a difference by counting up.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the sum of 40 and 25? What is the difference between 40 and 25? How much more is 70 than 45? How much less is 45 than 70?\"",
+          "why": "Your child learns that sum means add and difference means how far apart two numbers are.",
+          "good": "\"65. 15. 25 for both.\"",
+          "next": "Say that difference is also what you get by taking away."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count up for the difference",
+          "mins": 14,
+          "why": "Your child learns to find a difference by jumping up a number line.",
+          "steps": [
+            "Draw a number line from 45 to 70. Jump 45 to 50 (5), then 50 to 70 (20): total 25.",
+            "Ask your child to find the difference between 58 and 92 by counting up (2 to 60, 30 to 90, 2 to 92: 34)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Height and age differences",
+          "mins": 10,
+          "why": "Your child uses differences with real measures from family members.",
+          "steps": [
+            "Measure heights in cm, or compare ages.",
+            "Ask: \"What is the difference in height between you and your mother?\" Count up on a number line.",
+            "Ask: \"Is the difference the same whichever way round we ask?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "title": "Multiplication with open arrays",
@@ -427,7 +866,40 @@
         "squared paper",
         "book (core activity 25.1)"
       ],
-      "n": 11
+      "n": 11,
+      "pages": "Pages 116-117",
+      "book": "The book multiplies by splitting an array into easier pieces, called an open array.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do you see things in equal rows at home? Eggs in a tray, an idli plate, window panes, tiles? How many rows, how many in each row, how many altogether?\"",
+          "why": "Your child learns that an array is things in equal rows and columns, and that arrays are all around them.",
+          "good": "\"2 rows of 6 makes 12.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Open array for 13 × 4",
+          "mins": 12,
+          "why": "Your child multiplies by splitting a number into easier parts.",
+          "steps": [
+            "Draw a rectangle and split the 13 into 10 and 3.",
+            "10 × 4 = 40 and 3 × 4 = 12, and 40 + 12 = 52.",
+            "Draw open arrays for 14 × 3 (42), 27 × 3 (81) and 16 × 5 (80).",
+            "Ask: \"Could you split the number a different way?\" (Yes: 16 into 8 and 8.) Check by adding the same number repeatedly."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Look at a honeycomb. How many sides has each cell? Why might equal shapes be good for storing honey?\"",
+          "why": "Worker bees, who are all female, build the wax cells. They fit together in rows without gaps. Your child sees maths made by living beings, not only by people.",
+          "good": "\"Six sides. They fit with no gaps and no wasted space.\"",
+          "next": "Show a picture of a honeycomb.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Division with open arrays",
@@ -458,7 +930,42 @@
         "counters",
         "book (core activity 25.2)"
       ],
-      "n": 12
+      "n": 12,
+      "pages": "Pages 118-119",
+      "book": "The book divides by drawing an open array and undoing multiplication.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Divide 52 by 4",
+          "mins": 10,
+          "why": "Your child learns to divide by taking away easy chunks, then checks with multiplication.",
+          "steps": [
+            "Draw an array with 4 rows.",
+            "Take away 40 (4 rows of 10), leaving 12 (4 rows of 3). So 52 ÷ 4 = 10 + 3 = 13.",
+            "Ask: \"How can you check?\" (4 × 13 = 52.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Division you can check",
+          "mins": 14,
+          "why": "Your child practises dividing with open arrays and proves each answer.",
+          "steps": [
+            "Give 48 ÷ 4 (12), 75 ÷ 5 (15), 84 ÷ 6 (14), 63 ÷ 3 (21).",
+            "Your child draws an open array for each and checks by multiplying.",
+            "If stuck, ask: \"How many tens fit?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does multiplying undo dividing? Can you make up a division and show how multiplication checks it?\"",
+          "why": "Your child learns that multiplication and division are two sides of one idea, so each can check the other.",
+          "good": "\"Because 4 rows of 13 is 52.\""
+        }
+      ]
     },
     {
       "title": "Division stories",
@@ -495,7 +1002,43 @@
         "paper and pencil",
         "book (core activity 25.3)"
       ],
-      "n": 13
+      "n": 13,
+      "pages": "Pages 120-121",
+      "book": "The book makes and solves division stories, with sharing, grouping and remainders.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"12 laddoos are shared among 4 children. How many each? 12 laddoos go in boxes of 4. How many boxes? What is the difference between sharing and grouping?\"",
+          "why": "Your child learns that sharing and grouping are different stories that both give 12 ÷ 4 = 3.",
+          "good": "\"Sharing gives how many each; grouping gives how many boxes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"23 sweets are shared among 5 children. How many each, and how many are left? Now 23 children need rides in autos that carry 5. How many autos?\"",
+          "why": "The same sum, 23 ÷ 5, gives 4 each with 3 left over in the first story, but 5 autos in the second, because 3 children still need a ride. Your child learns that what to do with a remainder depends on the story.",
+          "good": "\"4 each, 3 left. 5 autos.\"",
+          "next": "Ask them to make a story where the remainder is thrown away."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Story swap",
+          "mins": 10,
+          "why": "Your child makes up division stories and tells sharing from grouping.",
+          "steps": [
+            "Your child writes a story for 36 ÷ 4. You write one for 30 ÷ 6.",
+            "Swap and solve. Say whether each is sharing or grouping.",
+            "Check by multiplying."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "title": "Review and check",
@@ -530,7 +1073,50 @@
         "worksheets",
         "check questions"
       ],
-      "n": 14
+      "n": 14,
+      "pages": "Whole chapter",
+      "book": "The book reviews the unit and asks check questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We said fractions are numbers too. What other numbers are there between 3 and 4?\"",
+          "why": "Your child thinks about how many numbers sit between two whole numbers. There are infinitely many.",
+          "good": "\"3 and a half, 3.1, 3 and a quarter, and many more.\"",
+          "next": "Listen first, then say there are infinitely many.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick fire",
+          "mins": 12,
+          "why": "Your child shows what has stuck and you see what needs more practice.",
+          "steps": [
+            "Ask: round 365 to the nearest 10 (370), 72 × 10 (720), double 45 (90), half of 120 (60), 100 − 37 (63), 3 ÷ 4 (3/4), is 1/3 more than 1/4? (yes).",
+            "Mark which need more practice."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "why": "Teaching an idea shows whether your child understands the reasons, not just the answers.",
+          "steps": [
+            "Your child picks one idea (fractions, open arrays or rounding) and teaches it to you or a soft toy, with a drawing.",
+            "Listen for the reasons, not just the answers."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which was the hardest part of this unit? Why?\"",
+          "why": "Your child learns to notice what is hard and to say why, which helps them learn.",
+          "next": "Revisit that part in the next few days.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [

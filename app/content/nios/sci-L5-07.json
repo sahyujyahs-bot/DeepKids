@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Life of Plants and Animals",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 7 (lesson pages 112–122)",
-  "summary": "Plants and animals depend on each other: green plants make food by photosynthesis and keep oxygen and carbon dioxide in balance; they give animals shelter; and animals pollinate flowers and carry seeds far away. Your child learns food chains and food webs (the book calls them 'food traps'), herbivores, carnivores, omnivores, scavengers and decomposers, how nature stays balanced and what happens when people upset it by hunting or cutting forests, and how communities like the Bishnois and the Chipko women, and laws, national parks and sanctuaries, protect forests and wildlife.",
+  "summary": "The book shows how plants and animals depend on each other: plants make food and oxygen by photosynthesis, animals pollinate flowers and carry seeds, and food chains and webs link them all. It explains natural balance and what happens when predators or forests disappear, and tells of the Bishnois and Chipko who protected trees. It uses a floating-leaf test, a sock walk, a rotting test, a yarn food web and a tree survey.",
   "goals": [
     "By the end your child can explain photosynthesis (what goes in, what comes out, and why light is needed) and how plants and animals together keep the air's oxygen and carbon dioxide balanced.",
     "By the end your child can describe three ways animals help plants (pollination, carrying seeds, enriching soil) and two ways plants help animals (food, shelter).",
@@ -120,6 +120,68 @@
           "task": "Buy a 10 ml syringe (no needle) from a chemist and fresh spinach",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 112–113",
+      "book": "The book says plants and animals need each other, and explains how plants make food and oxygen by photosynthesis.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who lives in this tree?",
+          "mins": 8,
+          "need": "A big tree near home",
+          "why": "Your child sees how many animals depend on one tree and what each uses it for.",
+          "steps": [
+            "Go to a big tree such as neem, peepal, banyan, mango or gulmohar. Watch quietly for 5 minutes.",
+            "List every animal you see: squirrels, crows, mynas, ants, spiders, caterpillars, bees, lizards, people in the shade.",
+            "For each, ask: \"What is it using the tree for: food, home, shade or a place to hunt?\"",
+            "Ask: \"Can you think of any place in nature with plants but no animals, or animals but no plants?\" Almost nowhere."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Animals breathe all day and night, so why doesn't the air run out of oxygen?\"",
+          "why": "Your child learns that plants on land, and tiny algae in the sea, keep making oxygen, so the air is refilled as living beings use it.",
+          "good": "\"Plants and algae make oxygen.\"",
+          "next": "Say that about half of the world's oxygen is made by tiny floating algae in the oceans. Plants breathe too, all day and night."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that leaves make oxygen in light, with a fair test that changes only the light."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Our light cup and our dark cup were the same in everything except light. Why did that matter?\"",
+          "why": "Your child learns that a fair test changes only one thing, so we know that one thing caused the difference.",
+          "good": "\"So we know light, and nothing else, made the difference.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Explain photosynthesis to me using the floating discs: what went in, what came out, and why did the dark discs stay down?\"",
+          "why": "Your child says the whole idea in their own words, with the experiment as evidence.",
+          "good": "\"Carbon dioxide and water go in, with light caught by the green chlorophyll. Sugar and oxygen come out. In the dark there was no light, so no oxygen bubbles.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some scientists could not repeat Priestley's results because they did not know light mattered. What does that tell us about why it is important to record everything about how an experiment was done?\"",
+          "why": "In 1771 Joseph Priestley found that a sprig of mint made air in a jar good again. In 1779 Jan Ingenhousz did over 500 experiments and showed that plants do this only in light and only with their green parts. Your child learns that a missing detail can make a result impossible to repeat.",
+          "next": "Do not give an answer. Ask what else they would write down.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your body is built again every day from the food you eat. How many kinds of living beings fed you today?\"",
+          "why": "Grains, dals, vegetables, fruit, spices, milk and oil in one day's meals come from many kinds, each growing in soil kept alive by many others. Your child sees that the variety of life is what they are made of.",
+          "next": "Ask them to guess first, then count them from today's meals.",
+          "open": true
+        }
       ]
     },
     {
@@ -174,6 +236,65 @@
           "task": "Find a weedy patch or vacant plot nearby for the sock walk",
           "when": "morning"
         }
+      ],
+      "pages": "Page 114",
+      "book": "The book says plants give animals homes and food, that animals carry pollen from flower to flower, and that animals spread seeds.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are so many flowers bright and sweet-smelling, but grass flowers small and green?\"",
+          "why": "Your child learns that bright, scented flowers attract insects, while grass is pollinated by wind and does not need to.",
+          "good": "\"Bright flowers call insects. Grass uses the wind.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look inside a flower",
+          "mins": 10,
+          "need": "A big flower such as a hibiscus (gudhal), and a cotton bud",
+          "why": "Your child sees the parts of a flower and does the job of a bee.",
+          "steps": [
+            "Show the petals, the long middle tube with yellow powdery tips (stamens, which carry pollen), and the sticky top (stigma, which receives pollen).",
+            "Your child touches a stamen with a cotton bud to pick up yellow pollen, then dabs it on the sticky stigma. Say: \"You have just done what a bee does.\"",
+            "Tell them that many foods such as mango, cucumber, pumpkin, cardamom and almond need animal pollinators, mostly bees."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out how many seeds one walk can carry and whether any of them grow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees what rots in soil and what does not, and learns who does the work."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the four things in the soil will disappear first? Which will not change at all?\"",
+          "why": "Your child makes a guess before a fair test.",
+          "next": "Write down the guesses and date the pot."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A plant cannot walk, so how does a plant send her seeds away from the parent?\"",
+          "why": "Plants need their young to be far enough away that they do not compete for light and water. Your child learns that seeds travel on fur, feathers and clothes, inside fruits, or in the wind.",
+          "next": "Do not give an answer. Look at the sock afterwards.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bee, a bat and a bird each visit a flower. Who is helping whom?\"",
+          "why": "Your child sees that insects and birds get nectar and flowers get pollen carried, so both gain.",
+          "next": "Do not give an answer. Ask whether the flower is paying the bee.",
+          "open": true
+        }
       ]
     },
     {
@@ -224,6 +345,64 @@
         {
           "task": "Write 12 cards: sun, grass, grain, leaves, grasshopper, caterpillar, mouse, rabbit, frog, snake, sparrow, eagle",
           "when": "night before"
+        }
+      ],
+      "pages": "Pages 114–116",
+      "book": "The book explains food chains, food webs, and the groups of animals: plant-eaters, meat-eaters, mixed-eaters and cleaners.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make food chains",
+          "mins": 8,
+          "need": "Paper and pen",
+          "why": "Your child learns that arrows show which way the food's energy goes.",
+          "steps": [
+            "Write the book's chain with arrows meaning \"is eaten by\": grass to deer to lion.",
+            "Your child makes three more from Indian places: a field (wheat, mouse, snake, eagle), a pond (algae, small fish, kingfisher) and a garden (leaf, caterpillar, myna).",
+            "Ask: \"What does every one of these chains start with?\" Something green, a plant or algae, which makes food from sunlight; everything else eats them or eats animals that ate them."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sees how a food web holds together, and what happens to everyone when one animal is removed."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would the forest look like if nothing ever rotted?\"",
+          "why": "Your child learns about decomposers, the bacteria and fungi, such as mushrooms and mould, that break dead things into soil.",
+          "good": "\"It would be piled with dead leaves and bodies, and there would be no food left for new plants.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort the animals",
+          "mins": 10,
+          "why": "Your child sorts animals by what they eat and finds that nature does not always fit our boxes.",
+          "steps": [
+            "Sort these 16: horse, buffalo, elephant, deer, tiger, leopard, lion, frog, cat, man, mouse, dog, fox, kite, vulture, jackal.",
+            "Plant-eaters: horse, buffalo, elephant, deer. Meat-eaters: tiger, leopard, lion, frog, cat. Mixed eaters: man, mouse, dog, fox. Cleaners who eat dead animals: kite, vulture, jackal.",
+            "Point out that some animals fit two groups: a jackal also hunts and a fox also eats fruit."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India's vultures fell by more than 95% in the 1990s and 2000s. Why did a painkiller given to cattle poison them, and why does it matter if vultures disappear?\"",
+          "why": "Vultures ate dead cattle treated with a painkiller called diclofenac, which poisoned them. It was banned for veterinary use in 2006 and vultures are now slowly being bred and protected. Your child sees how one link failing can hurt a whole web.",
+          "next": "Ask who cleans up dead animals if vultures are gone.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A species can lose nine of every ten members and still be on the list of species. So what exactly is lost when the last one dies that was not lost before?\"",
+          "why": "Your child thinks about the difference between something rare and something that can never come back.",
+          "next": "Do not give an answer.",
+          "open": true
         }
       ]
     },
@@ -280,7 +459,72 @@
         "paper and pencil",
         "worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 116–118",
+      "book": "The book explains natural balance, the cycle of nutrients with bacteria, and what happens when predators are removed or forests are cut.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the cycle",
+          "mins": 7,
+          "need": "Paper",
+          "why": "Your child learns that nutrients go round and round in nature.",
+          "steps": [
+            "Draw a circle: plants to plant-eaters to meat-eaters, then, when they die, to cleaners and bacteria, then to soil, and back to plants.",
+            "If your phone zooms well, look at mould on old bread together without touching or smelling it. Say: \"This is a fungus, another decomposer.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dig up the rotting test",
+          "mins": 7,
+          "why": "Your child compares what rotted with what they guessed and learns who does the work.",
+          "steps": [
+            "Dig up the four things from the soil pot with a spoon.",
+            "Compare with the guesses. The banana peel is usually brown and soft, the leaf a little softer, the newspaper soggy, and the plastic unchanged.",
+            "Explain: soil is full of bacteria, fungi, earthworms and tiny insects that eat dead things and feed new plants. Almost nothing can eat plastic, so it stays for hundreds of years.",
+            "Rebury them for a final check."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If all the meat-eaters disappeared, what would happen, step by step?\"",
+          "why": "Your child follows a chain of effects: more plant-eaters, plants over-eaten, plant-eaters starve, and everyone suffers.",
+          "good": "\"More deer, no plants left, then the deer starve.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would an animal that is eaten a lot need to have many babies?\"",
+          "why": "Your child learns that enough must survive to keep the group going.",
+          "good": "\"So enough survive.\"",
+          "next": "A rabbit has 6 to 8 babies at a time. A lioness often has 2 to 4 cubs."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Robert Paine kept removing a starfish from one stretch of shore and left another stretch alone. Why did he need the second stretch? What would his result mean without it?\"",
+          "why": "From 1963 the ecologist Robert Paine removed a starfish that eats mussels and watched what happened. Your child learns that a fair comparison needs something left alone, and that removing one predator can change a whole shore.",
+          "next": "Draw the chain, cross out the predator and let your child predict before you tell them. Compare with India: since Project Tiger began in 1973, tiger reserves protect whole forests, because a tiger needs a big healthy forest full of deer and plants.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Wolves were brought back to Yellowstone in 1995–96, and many things changed at the same time. How could scientists find out how much was due to the wolves alone? What would a fair comparison look like?\"",
+          "why": "William Ripple and Robert Beschta argued that wolves made elk avoid open riverbanks so trees grew back and beavers returned. Other scientists, such as Arthur Middleton and Matthew Kauffman, say other things changed too. Your child sees that a big story can be debated.",
+          "next": "Do not give an answer. Let them suggest two similar valleys, one with wolves and one without, measured over the same years.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -327,7 +571,70 @@
         "a phone with a plant identification app (optional)",
         "worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 118–119",
+      "book": "The book tells the story of the Bishnois, and explains how people can protect forests and animals with national parks and sanctuaries.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the Bishnois not allow the trees to be cut?\"",
+          "why": "Your child learns that the khejri tree gave shade, fodder, food and firewood in the desert, and the Bishnoi faith teaches them to protect living beings.",
+          "good": "\"The trees gave them everything in the desert, and their faith asked them to protect them.\"",
+          "next": "Tell it as a story of courage: in 1730 at Khejarli near Jodhpur, Amrita Devi hugged a tree and said a chopped head is cheaper than a felled tree, and the Bishnois stood with her until the Maharaja stopped the cutting."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between a wildlife sanctuary and a national park?\"",
+          "why": "Your child learns that a sanctuary protects animals but may allow some local use such as grazing, while a national park has stricter protection.",
+          "good": "\"A national park is stricter.\"",
+          "next": "Mention the Wildlife (Protection) Act of 1972 and Project Tiger, which began in 1973."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts and names the trees in their colony and finds which gives the most shade and food to animals."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The women of Reni said cutting the forest would bring floods. What evidence from your own experiments supports them? Why might local people notice such dangers before officials far away?\"",
+          "why": "In 1974 at Reni, Gaura Devi and about 27 women stood in front of loggers and refused to let them pass, saying the forest was like their mother's home. They were part of the Chipko movement, with leaders such as Chandi Prasad Bhatt and Sunderlal Bahuguna, and had seen landslides and floods such as the Alaknanda flood of 1970. Your child learns that people who live in a place often know it best.",
+          "next": "Chipko is often linked to the earlier Bishnoi story.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A forest family has lived among tigers for many generations, and a tigress needs quiet forest to raise cubs. Who should decide whether the family stays?\"",
+          "why": "Your child lists everyone who has something to lose: the family, the tigress, the deer, and children in the city. The Bishnoi and the village of Pangti protect animals beside their own homes, so keeping people away is not the only way.",
+          "next": "Do not give an answer. Ask who is in the room when the decision is made.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a species is of no use to any person, is there still a reason to protect them?\"",
+          "why": "Your child notices whether their reason is about people after all, or about the species.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"African cheetahs were brought to India from 2022 to replace the ones we lost. Is that a good idea?\"",
+          "why": "Some scientists say it brings attention to neglected grasslands. Others say the space at Kuno is too small and India's own cheetahs are gone. Your child sees that experts disagree.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -375,7 +682,72 @@
         "worksheets ws2 and ws3",
         "chart paper and colours for slogans"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 119–121",
+      "book": "The book revises with a list of key points and an exercise on food chains, balance and protecting forests and animals.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Final checks of the soil pot and the sock tray",
+          "mins": 6,
+          "why": "Your child records what happened over a week, and sees who planted the seedlings.",
+          "steps": [
+            "Dig up the rotting-test items one last time and record what is left.",
+            "Count the seedlings in the sock tray and note how many different kinds there seem to be. If nothing has come up, keep watering for another week.",
+            "Ask: \"Who planted these?\" Animals and people who carried seeds, just like us on the sock walk."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we kill all the snakes, won't the village be safer?\"",
+          "why": "Your child uses the food web to see that removing a predator can cause harm.",
+          "good": "\"No, the rats would multiply and eat the crops.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do plants need animals?\"",
+          "why": "Your child links pollination and seed travel to the plants' need for animals.",
+          "good": "\"Animals carry pollen and seeds, and their droppings and dead bodies feed the soil.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child writes two short slogans for protecting animals and forests."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your grandparents' generation may remember more birds and fish than you see. If everyone takes what they grew up with as normal, how would people ever notice a slow loss?\"",
+          "why": "Your child thinks about what kind of record would be needed to notice slow change, and who could keep it.",
+          "next": "Ask a grandparent what they remember seeing.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a field of one crop, kept steady by a farmer's constant work, less natural than a forest kept steady by its own many species? Where is the line?\"",
+          "why": "Your child compares a field, a sacred grove and a city park, and sees that natural and made are not always clear boxes.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Humans are one species among about 2 million named ones. Does one species have the right to decide which others live?\"",
+          "why": "People already decide, every time land is cleared or protected. Your child thinks about how to decide well.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [

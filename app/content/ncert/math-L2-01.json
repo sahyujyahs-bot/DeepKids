@@ -6,7 +6,7 @@
   "n": 1,
   "title": "A Day at the Beach",
   "source": "NCERT Joyful Mathematics, Class 2, Chapter 1 (pages 1–15)",
-  "summary": "Your child counts the things in a seashore picture by making groups instead of one by one, and learns that ten ones make a ten strip and ten tens make a hundred. They write numbers as tens and ones, compare numbers by looking at the tens first, make the largest and smallest numbers from digit cards, and use first, second and third in a boat race and a calendar. The big ideas: grouping in tens is a choice people made, place decides the value of a digit, and animals also tell more from less.",
+  "summary": "The book starts with a seashore picture and shows children that counting in groups is quicker than counting one by one. They pack chikoos in trays of ten, learn that ten tens make a hundred, and write numbers as tens and ones. They compare numbers by looking at the tens first, make the largest and smallest numbers from digit cards, and use first, second and third in a boat race and a calendar.",
   "goals": [
     "By the end your child can count a heap by making groups of ten and the ones left over.",
     "By the end your child can say how many tens and ones are in any number up to 99, and write it as 40 + 3.",
@@ -86,6 +86,71 @@
         "40 dried beans, lentils or tamarind seeds",
         "a plate",
         "pencil"
+      ],
+      "pages": "Pages 1–2",
+      "book": "Your child counts things in a seashore picture and fills in groups of ten shells, balloons and bananas.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many beans do you think are on this plate? Count them any way you like.\"",
+          "why": "Your child makes a guess, then counts in their own way, and sees which way is quick and which way loses count.",
+          "when": "Pour about 40 beans, lentils or tamarind seeds on a plate.",
+          "good": "\"I forgot where I was\" or \"it took long\".",
+          "next": "Do not correct how they count. Ask: \"Was that quick? Was it easy to lose count?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things in the picture were easy to count in bunches?\"",
+          "why": "Your child spots things already tied or packed together, such as bananas, necklaces and oranges in baskets, and counts the bunches first.",
+          "good": "Bunches of bananas, necklaces, baskets of oranges.",
+          "next": "If stuck, say: \"Look for things already tied or packed together, and count the bunches first.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the groups",
+          "mins": 10,
+          "why": "Your child counts groups of ten instead of one by one and sees that 3 groups of 10 make 30.",
+          "steps": [
+            "Look at the necklaces with 10 shells each. Touch each necklace once and say: \"ten, twenty, thirty.\"",
+            "Do the same with the groups of balloons and the bunches of bananas.",
+            "If your child counts 1, 2, 3 one by one, say: \"Now try counting only the necklaces.\"",
+            "Listen for: \"There are 3 groups of 10, so 30.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who else counts a lot of things? How does a banana seller count 100 bananas?\"",
+          "why": "Your child links grouping to real people who count many things, such as shopkeepers, bus conductors and farmers, and sees that grouping saves time and mistakes.",
+          "good": "\"In bunches\" or \"in dozens\".",
+          "next": "Say the tongue twister on page 2 three times fast, and laugh."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nobody had ever counted the stars, would there still be a number of stars?\"",
+          "why": "Some people say the number is there anyway. Others say a number needs someone to count. Your child thinks about whether numbers are found or made.",
+          "next": "Do not give an answer. Ask what they think and why.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a heap of rice one thing or many things? Who decides?\"",
+          "why": "Your child learns that what we call one, a heap or a grain, is a choice we make before we count.",
+          "good": "\"Both. It depends on what we count.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Put your chappals by the door. Count them one by one, then in pairs. Which answer is right?\"",
+          "why": "If there are eight chappals, they are eight single chappals and also four pairs, and both are right. Your child learns that before we count we choose what to call one.",
+          "good": "\"Both, because one chappal is one and one pair is one too.\""
+        }
       ]
     },
     {
@@ -130,6 +195,63 @@
           "task": "Collect 60 beans, pebbles or seeds, and an egg tray or paper cups",
           "when": "morning"
         }
+      ],
+      "pages": "Page 3",
+      "book": "Manoj helps his father pack chikoos in trays of ten; your child writes how many trays and loose chikoos.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you know that comes in a pack of ten?\"",
+          "why": "Your child finds tens in daily life, which makes ten feel like a natural group.",
+          "good": "A strip of 10 tablets, 10 bangles, a packet of 10 pencils, our ten fingers.",
+          "next": "Write three of them in the blanks A, B and C."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child packs full trays of ten first, then counts what is left, and writes numbers as trays and loose ones."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there a way to know the number of trays without packing them? Look at 43.\"",
+          "why": "Your child discovers that the first digit tells how many tens.",
+          "good": "\"Look at the first digit.\"",
+          "next": "If stuck, ask: \"Which digit tells the trays?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I have 9 chikoos, can I fill a tray? What about 10? What about 11?\"",
+          "why": "Your child sees that when ten ones are loose, we make a new tray of ten, which is the basic idea of how we write numbers.",
+          "good": "9: no, all loose. 10: one tray, none left. 11: one tray and one loose.",
+          "next": "Say: \"Whenever we reach ten loose ones, we make a new tray.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Chikoo is also called sapota. Where have you seen it grown or sold?\"",
+          "why": "Many farms in Karnataka and Tamil Nadu grow chikoo. Your child links maths to fruit they or their family may know.",
+          "next": "Let them talk about any fruit seller or farm they know."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you count the same beans twice and get two different numbers, what must have happened?\"",
+          "why": "Your child thinks about why counts can go wrong and how to fix them.",
+          "good": "\"A bean got two numbers, or got none.\"",
+          "next": "Count again, moving each bean to one side as you count."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people packed things in tens and not in nines?\"",
+          "why": "Your child begins to think about why ten became the common group. People probably chose ten because we have ten fingers, but no one can check.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -169,6 +291,60 @@
         "a plate",
         "graph paper or squared notebook (to draw strips)",
         "pencil"
+      ],
+      "pages": "Pages 4–5",
+      "book": "Your child joins numbers of chikoos to pictures of trays, learns the block stick and ten strip, and fills a table.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell 80 without counting every chikoo?\"",
+          "why": "Your child reads trays first and loose ones second, so large numbers can be read quickly.",
+          "good": "\"8 full trays and none loose.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many blocks are in one block stick? How many units in one ten strip?\"",
+          "why": "Your child learns that a ten strip is ten ones joined together.",
+          "good": "\"Ten for both.\"",
+          "next": "Say: \"A ten strip is like a necklace of 10 shells.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that guessing gets better with practice and that counting in tens makes an exact count quick."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the table of ten strips and units",
+          "mins": 8,
+          "need": "Beans",
+          "why": "Your child splits a number into ten strips and units and draws them.",
+          "steps": [
+            "Fill the table with 24, 36, 72, 69 and 46. The first row, 24 = 2 ten strips and 4 units, is done.",
+            "Draw ten strips as long rectangles and units as small squares in the margin.",
+            "Ask: \"Is 36 the same as 3 ten strips and 6 units?\" Yes. If stuck, make 36 with real beans."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you tie ten sticks, do you now have one thing or ten things?\"",
+          "why": "Your child learns that a bundle can be counted as one bundle or as ten sticks, and both are true. It depends on what we count.",
+          "good": "\"Both are true.\"",
+          "next": "Ask: \"How many bundles? How many sticks?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can you not have 12 loose ones in a two-digit number?\"",
+          "why": "Your child sees that as soon as there are ten loose ones, we tie them into a new bundle.",
+          "good": "\"We make a ten with them.\""
+        }
       ]
     },
     {
@@ -207,6 +383,55 @@
         {
           "task": "Cut 10 paper strips or bundle sticks in tens",
           "when": "morning"
+        }
+      ],
+      "pages": "Pages 6–7",
+      "book": "Your child sees a 100 grid as ten ten-strips and plays the banker game.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 7 strips are yellow, how many are red to make 100? Can you find another way two colours can make 100?\"",
+          "why": "Your child sees that ten tens make 100 and that there are many pairs of tens that make it.",
+          "good": "3 red. Also 4 and 6, or 5 and 5.",
+          "next": "Ask them to write it as, for example, 70 yellow units and 30 red units."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child swaps ten units for one ten strip again and again until they build a hundred."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You have 13 units. What can you swap?\"",
+          "why": "Your child practises seeing that 13 is one ten and 3 ones.",
+          "good": "\"10 for a strip, leaving 3.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we swap ten units for one strip?\"",
+          "why": "Your child understands that a group of ten is shorter to carry and easier to count.",
+          "good": "\"It is shorter to carry\" or \"easier to count\".",
+          "next": "Ask: \"What is ten ten-strips?\" It is 100."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it not ten strips of nine?\"",
+          "why": "Your child thinks about why we chose ten as our group. Other peoples chose other groups, for example the Maya counted in twenties.",
+          "next": "Listen. Say we agreed on ten, and any size works if everyone agrees.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would twelve be a better group than ten?\"",
+          "why": "Twelve can be shared equally among 2, 3, 4 or 6 people, but ten only among 2 or 5. Some people have argued for twelve. But changing would mean everyone in the world learning numbers again.",
+          "next": "Do not give an answer.",
+          "open": true
         }
       ]
     },
@@ -252,6 +477,59 @@
           "task": "Cut small paper cards: tens cards 10 to 90 and ones cards 1 to 9",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 7–9",
+      "book": "Your child learns tens and ones with shell cards and T and O columns, and makes numbers with cards.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the card way of counting do for the child with the shells?\"",
+          "why": "Your child sees that counting the groups of ten, then the extra ones, stops her from losing count.",
+          "good": "\"She counts the tens first, then the ones.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "T and O",
+          "mins": 10,
+          "why": "Your child learns that T is tens and O is ones, so 31 is 3 tens and 1 one, or 30 + 1.",
+          "steps": [
+            "Do the blanks on page 8. Draw tens and ones cards for 93, 75 and 29.",
+            "If they write the digits the wrong way round, such as 13 for 31, say: \"Which digit tells the tens?\" Look at the T and O columns."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child builds a number from a tens card and a ones card, and sees how 50 and 2 become 52."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We cannot name most of the people who gave us our digits. Who else made something we use every day, but is not remembered? Why do you think their names were not kept?\"",
+          "why": "Scholars in India worked out how to write every number with ten signs, 0 to 9, where place decides value. Around 825 CE al-Khwarizmi in Baghdad wrote a book explaining it, and it reached Europe in Latin, so the numbers are called Hindu-Arabic. Your child learns that many great ideas have makers we cannot name.",
+          "when": "Say the ten digits we write today began in India.",
+          "next": "Do not give an answer. Think of cooks, weavers and farmers.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who first wrote numbers with nine digits, a zero and places?\"",
+          "why": "This way of writing was in use in India by about 600 CE, but the names of the people who first worked it out were not recorded. Your child learns that history leaves out people.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would go wrong if we had no zero and wrote forty as just 4?\"",
+          "why": "Your child sees that zero holds a place, so that 4 and 40 are different amounts, like soap at 4 rupees or 40 rupees.",
+          "good": "\"We would not know if it is 4 or 40.\"",
+          "next": "Think of a price tag."
+        }
       ]
     },
     {
@@ -290,6 +568,63 @@
         "Textbook pages 9–11",
         "a few beans or paper strips",
         "pencil"
+      ],
+      "pages": "Pages 9–11",
+      "book": "Suraj sells oranges in trays; your child compares numbers by looking at tens first.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is more, 43 oranges or 34 oranges? Why?\"",
+          "why": "Your child learns to compare two-digit numbers by looking at tens first.",
+          "good": "\"43, because it has 4 tens and 34 has only 3 tens.\"",
+          "next": "Let them decide before you tell them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is less, 27 or 72? Why? What about 43 and 47?\"",
+          "why": "Your child learns that when the tens are the same, we look at the ones.",
+          "good": "\"27. For 43 and 47, both have 4 tens, so 47 is more.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "More or less sentences",
+          "mins": 8,
+          "why": "Your child finds numbers that fit a rule and gives a reason, since many answers are right.",
+          "steps": [
+            "Fill the blanks: 67 and 76 chikoos, 53 and 35 shells.",
+            "Do Let us Do A to H. Many answers are right. Ask: \"Why does yours work?\"",
+            "Example: \"ten is less than 41\". Any number below 41 is correct."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child learns that other beings also tell more from less, and that scientists are still finding out how."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 7 a big number or a small number?\"",
+          "why": "Your child learns that a number is big or small only next to another number. Seven dosas is a lot for breakfast, but seven grains of rice is very little.",
+          "good": "\"It depends what we compare it with.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you find out who has more without knowing any numbers? How?\"",
+          "why": "Your child learns that pairing things one to one shows which group has more, even with no number words.",
+          "good": "\"Put them side by side and see which has more left.\""
+        }
       ]
     },
     {
@@ -328,6 +663,73 @@
         "Textbook pages 12–13",
         "digit cards 0 to 9 (paper)",
         "pencil and crayons"
+      ],
+      "pages": "Pages 12–13",
+      "book": "Your child makes numbers from digit cards, swaps digits, follows a path of decreasing numbers and solves Who am I?",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Flash card game",
+          "mins": 10,
+          "need": "Cards for 0 to 9",
+          "why": "Your child makes numbers from digit cards and learns that the biggest digit goes in the tens place to make the largest number.",
+          "steps": [
+            "Make cards for 0 to 9.",
+            "Make a number greater than 50, one less than 30, and one between 47 and 59.",
+            "Make the smallest and the largest two-digit number. Ask why the largest is largest.",
+            "Ask: \"Can 0 be the tens digit? Is 07 a two-digit number?\" No, it is just 7."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child discovers that the place of a digit decides its value, which is why ten digits are enough for any number."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Path of decreasing numbers",
+          "mins": 6,
+          "why": "Your child orders numbers from the largest to the smallest.",
+          "steps": [
+            "Start from the largest number in the picture and reach the smallest, passing every number in decreasing order.",
+            "Use a finger or coloured pencil.",
+            "If stuck, ask: \"Which is the biggest? What is the next biggest?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who am I?",
+          "mins": 6,
+          "why": "Your child uses clues about tens and ones to find a number, then writes their own riddles.",
+          "steps": [
+            "Do Who am I? A to F on page 13. The answers are 99, 98, 10, 11, 30, 92.",
+            "Ask your child to write two riddles of their own in the lines."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a biggest number? How could you be sure?\"",
+          "why": "Your child learns that you can always add one more, so numbers never end.",
+          "good": "\"No, because I can always add one.\"",
+          "next": "Say the biggest number you know and add one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"31 and 13 use the same digits. Why do they mean different amounts?\"",
+          "why": "Your child sees that the place decides the value of a digit, the same mark means different things in different places.",
+          "good": "\"The 3 is tens in 31, but ones in 13.\""
+        }
       ]
     },
     {
@@ -366,6 +768,67 @@
         "the school or home wall calendar",
         "pencil",
         "paper"
+      ],
+      "pages": "Pages 14–15",
+      "book": "Your child reads about the vallam kali boat race, uses first, second and third, and reads the August calendar.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If four boats are in the race, how many boats are ahead of the third boat?\"",
+          "why": "Your child learns that first, second and third tell the order, not how many.",
+          "good": "\"Two.\"",
+          "next": "Say: \"First, second and third tell the order, not how many.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the August calendar",
+          "mins": 8,
+          "why": "Your child reads dates and weekdays, and counts seven days on to find the next same weekday.",
+          "steps": [
+            "Find the date of Onam, Independence Day, and the weekday of Raksha Bandhan.",
+            "Ask: \"What weekday is the 1st? Count seven days on to find the next Tuesday.\"",
+            "Find your friends' birthdays and mark them."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child learns that some numbers are names or labels and not amounts."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does bus number 17 mean 17 buses?\"",
+          "why": "Your child understands that a number can be a label, such as a house number or a jersey number.",
+          "good": "\"No, it is a label.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if people had counted in groups of 5 or 12? What would you pick?\"",
+          "why": "People did count in other ways. The Babylonians used groups of sixty, and we still use it for minutes and seconds. We chose ten, probably because of our fingers. Your child learns that this was a choice.",
+          "next": "Do not give an answer. Ask them to explain their pick.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do numbers exist by themselves, or only when someone counts?\"",
+          "why": "Mathematicians and thinkers have argued about this for more than two thousand years, and no test has settled it.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you think the notches on the Ishango bone were for?\"",
+          "why": "This bone tool was found in 1950 in what is now the Democratic Republic of the Congo and is about 20,000 to 25,000 years old. It has rows of cut notches that may be a count, but nobody knows what, or whether they are a count at all.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -403,6 +866,53 @@
         "Textbook pages 1–15",
         "a heap of beans",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Your child does a worksheet, answers the check questions and teaches it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 4 tens and 6 ones? Which is more, 58 or 85? How many ten strips make 100?\"",
+          "why": "Your child quickly recalls tens and ones and compares numbers.",
+          "good": "46; 85; 10.",
+          "next": "Let them use cards or beans if they want."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the smallest two-digit number? What is the largest?\"",
+          "why": "Your child shows they understand that the smallest two-digit number is 10 and the largest is 99.",
+          "good": "10 and 99."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy or grandparent how to count a big heap of beans quickly, using tens and ones.\"",
+          "why": "Teaching someone else shows how well your child understands counting in tens.",
+          "next": "Praise the reasons, not only the answers."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a tens-and-ones way the only way to count?\"",
+          "why": "People have chosen other ways to count. We chose ten and it works for us. Your child learns that grouping is a choice.",
+          "next": "Do not give an answer. Listen first.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A honeybee keeps count of the tents she flies past. Is she doing maths?\"",
+          "why": "She has no number words. Trained honeybees and crows have matched exact numbers up to four. Whether this is counting is argued about.",
+          "next": "Do not give an answer. Ask: \"Does counting need words?\"",
+          "open": true
+        }
       ]
     }
   ],

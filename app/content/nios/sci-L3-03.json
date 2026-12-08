@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Our Festivals",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 3 (pages 33–44), 2016",
-  "summary": "India is a land of festivals of many religions and regions, often celebrated together. Your child learns the stories and customs of Makara Sankranti, Holi, Eid-ul-Fitr, Guru Nanak Jayanti, Dussehra, Deepawali, Christmas, Mahavir Jayanti and Buddha Purnima, and our three national festivals, and finds the science inside them: why festival dates follow the sun and the moon, how natural colours work, and why smoke and noise harm us.",
+  "summary": "The book tells the stories, customs and messages of Makara Sankranti, Holi, Eid-ul-Fitr, Guru Nanak Jayanti, Dussehra, Deepawali, Christmas, Mahavir Jayanti and Buddha Purnima, and the three national festivals. It uses lists, stories, pictures and exercises, and asks children to keep festivals clean and safe.",
   "goals": [
     "By the end your child can name at least eight Indian festivals, say which religion or region each belongs to, and give its month or day and its main message.",
     "By the end your child can explain that Makara Sankranti is a harvest festival with different names (Pongal, Bihu, Lohri, Uttarayan, Khichadi) in different states.",
@@ -16,18 +16,54 @@
     "By the end your child can explain how ideas like Aryabhata's spinning Earth and Guru Nanak's shared kitchen were questioned before they were accepted."
   ],
   "words": [
-    ["festival", "a special day or days of celebration that a community shares every year"],
-    ["harvest", "the time when ripe crops are cut and gathered in from the fields"],
-    ["Uttarayan", "the sun's journey northward in the sky after winter, when days start getting longer"],
-    ["Purnima", "the full moon day, when the whole round face of the moon shines"],
-    ["Amavasya", "the new moon day, when the moon cannot be seen at all"],
-    ["crescent", "the thin curved shape of the moon just after the new moon; its sighting starts each Islamic month"],
-    ["legend", "an old story told for generations to explain why we do something"],
-    ["Zakat", "charity that Muslims give to people in need; at Eid-ul-Fitr a special gift of food or money called fitra is given before the prayer"],
-    ["langar", "the free community kitchen in a gurdwara where everyone sits together and eats the same food"],
-    ["tableau", "a decorated float in a parade showing a scene, like a state's culture on Republic Day"],
-    ["Republic", "a country whose head of state is chosen, not born to the job, and which is governed by a constitution"],
-    ["pollution", "harmful dirt, smoke, gases or noise added to air, water or land"]
+    [
+      "festival",
+      "a special day or days of celebration that a community shares every year"
+    ],
+    [
+      "harvest",
+      "the time when ripe crops are cut and gathered in from the fields"
+    ],
+    [
+      "Uttarayan",
+      "the sun's journey northward in the sky after winter, when days start getting longer"
+    ],
+    [
+      "Purnima",
+      "the full moon day, when the whole round face of the moon shines"
+    ],
+    [
+      "Amavasya",
+      "the new moon day, when the moon cannot be seen at all"
+    ],
+    [
+      "crescent",
+      "the thin curved shape of the moon just after the new moon; its sighting starts each Islamic month"
+    ],
+    [
+      "legend",
+      "an old story told for generations to explain why we do something"
+    ],
+    [
+      "Zakat",
+      "charity that Muslims give to people in need; at Eid-ul-Fitr a special gift of food or money called fitra is given before the prayer"
+    ],
+    [
+      "langar",
+      "the free community kitchen in a gurdwara where everyone sits together and eats the same food"
+    ],
+    [
+      "tableau",
+      "a decorated float in a parade showing a scene, like a state's culture on Republic Day"
+    ],
+    [
+      "Republic",
+      "a country whose head of state is chosen, not born to the job, and which is governed by a constitution"
+    ],
+    [
+      "pollution",
+      "harmful dirt, smoke, gases or noise added to air, water or land"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -63,8 +99,65 @@
           "ref": "e1"
         }
       ],
-      "need": ["NIOS EVS Level A book, page 33", "chart paper and sketch pens", "this year's calendar", "a straight stick or 30 cm ruler, clay or a bottle of sand", "a sheet of paper, tape, a ruler", "a phone compass"],
-      "prep": [{"task": "Find a sunny spot that gets sun at noon, and check this year's dates for Eid, Holi and Diwali on a calendar", "when": "night before"}]
+      "need": [
+        "NIOS EVS Level A book, page 33",
+        "chart paper and sketch pens",
+        "this year's calendar",
+        "a straight stick or 30 cm ruler, clay or a bottle of sand",
+        "a sheet of paper, tape, a ruler",
+        "a phone compass"
+      ],
+      "prep": [
+        {
+          "task": "Find a sunny spot that gets sun at noon, and check this year's dates for Eid, Holi and Diwali on a calendar",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 33",
+      "book": "The book says India is a land of festivals, many of them after the harvest, and names the three national festivals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is your favourite festival? What do we eat, wear and do on that day? Who comes to our home?\"",
+          "why": "Your child starts from a festival they know and describes it in their own words.",
+          "next": "Ask: \"Which festival of a friend or neighbour have you joined?\" For example seviyan at Eid, or cake at Christmas."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would farmers celebrate after the harvest?\"",
+          "why": "Your child links festivals to the farming year, which is a big reason many Indian festivals fall when they do.",
+          "good": "\"Their hard work is over and the house is full of new grain.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are national festivals?\"",
+          "why": "Your child learns the three festivals everyone celebrates, whatever their religion: Independence Day, Republic Day and Gandhi Jayanti.",
+          "good": "\"Independence Day, Republic Day and Gandhi Jayanti, celebrated by everyone.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child puts the festivals of this chapter on a calendar wheel and sees which ones move."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child sets up a noon shadow stick that, over a week, shows how the sun's height changes through the year."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which festivals have a fixed date every year and which move? Why do you think some move?\"",
+          "why": "Your child notices that some festivals follow the sun and some follow the moon, which is explained later in the chapter.",
+          "open": true,
+          "next": "Do not give an answer. Circle the moving ones on the calendar to come back to."
+        }
+      ]
     },
     {
       "n": 2,
@@ -105,8 +198,86 @@
           "ref": "v1"
         }
       ],
-      "need": ["NIOS EVS book page 34", "the shadow stick and paper", "half a cup of white til, a quarter cup of jaggery, ghee", "a kadhai and spoon (adult use)", "a revolving chair or open space"],
-      "prep": [{"task": "Buy til and jaggery for the laddoos", "when": "night before"}]
+      "need": [
+        "NIOS EVS book page 34",
+        "the shadow stick and paper",
+        "half a cup of white til, a quarter cup of jaggery, ghee",
+        "a kadhai and spoon (adult use)",
+        "a revolving chair or open space"
+      ],
+      "prep": [
+        {
+          "task": "Buy til and jaggery for the laddoos",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 34",
+      "book": "The book describes Makara Sankranti and its many names in different states.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shadow check",
+          "mins": 3,
+          "why": "Your child checks how much the noon shadow has changed in one day.",
+          "steps": [
+            "At noon put the stick back in exactly the same place.",
+            "Mark the tip of the shadow and write the date.",
+            "Ask: \"Has it moved since yesterday?\" Only a tiny bit, which is why we wait a week."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One harvest, many names",
+          "mins": 8,
+          "why": "Your child learns how one festival is celebrated in different states, and why it is shared across India.",
+          "steps": [
+            "List: Tamil Nadu, Pongal (new rice cooked with jaggery and milk until it boils over). Assam, Bihu (Magh or Bhogali Bihu, a feast after the harvest). North India, a holy dip in the Ganga at Haridwar and Prayag. Bihar, Uttar Pradesh and Uttarakhand, Khichadi Sankranti. Gujarat, kite flying (Uttarayan). Punjab, Lohri with a bonfire.",
+            "Ask: \"Why are til and rice in so many of these foods?\" (They have just been harvested.)",
+            "Ask: \"What does it tell us that every state celebrates at the same time?\" (Our culture is based on farming, and the whole country shares the same joy.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a winter sweet from sesame and jaggery and shares it with a neighbour."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is til-gud a good food for winter?\"",
+          "why": "Your child learns that til and jaggery have fat and energy that keep the body warm.",
+          "good": "\"Til and jaggery are rich in energy and keep the body warm.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "What does 'the sun turns north' mean?",
+          "mins": 9,
+          "why": "Your child learns the real science behind Uttarayan: the sun's northward turn begins at the winter solstice, about three weeks before Makara Sankranti.",
+          "steps": [
+            "In the morning face east with your child, or use a drawing.",
+            "Explain: in winter the sun rises a little south of east and stays low. After the shortest day of the year, it rises a little further north each morning and climbs higher at noon, so days grow longer and warmer.",
+            "Say: \"The sun's northward turn begins around 21 to 22 December. Makara Sankranti, around 14 January, is counted by the stars. The Earth's slow wobble has moved the two apart over about 1,700 years. Long ago they fell together.\"",
+            "Ask: \"Which is the shortest day of the year?\" About 21 December."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Aryabhata: the Earth spins",
+          "mins": 8,
+          "need": "a revolving chair, or space to turn on the spot",
+          "why": "Aryabhata, writing in India in 499 CE at the age of 23, said the Earth spins and the stars only seem to move, like trees seen from a moving boat. He also said the moon shines by reflecting sunlight, and that eclipses are shadows, not demons swallowing the sun. Your child feels how a spinning person sees the room move.",
+          "steps": [
+            "Your child turns slowly on the spot or sits on a revolving chair.",
+            "Ask: \"Does the room seem to move? Is it really moving?\"",
+            "Ask: \"Sitting still, you cannot feel the Earth spinning, and the sun seems to move. What evidence would make you believe the Earth is the one moving?\" Do not give an answer."
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -140,8 +311,67 @@
           "ref": "a3"
         }
       ],
-      "need": ["NIOS EVS book pages 34–35", "haldi, besan or cornflour, a beetroot, a handful of spinach or mehendi powder", "baking soda or soap, a lemon", "plates, spoons, paper and a paintbrush", "palash flowers if available", "notebook for the moon diary"],
-      "prep": [{"task": "Grate and squeeze one beetroot and spread the juice on a spoon of cornflour on a plate to dry", "when": "night before"}]
+      "need": [
+        "NIOS EVS book pages 34–35",
+        "haldi, besan or cornflour, a beetroot, a handful of spinach or mehendi powder",
+        "baking soda or soap, a lemon",
+        "plates, spoons, paper and a paintbrush",
+        "palash flowers if available",
+        "notebook for the moon diary"
+      ],
+      "prep": [
+        {
+          "task": "Grate and squeeze one beetroot and spread the juice on a spoon of cornflour on a plate to dry",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 34–35",
+      "book": "The book tells the story of Prahlad and Holika and describes Holi in Braj and Punjab.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why was Hiranyakashyap angry with his son? What happened to Holika in the fire?\"",
+          "why": "Your child retells the story of Prahlad and Holika in their own words.",
+          "good": "Prahlad worshipped Lord Vishnu instead of his father. Holika burnt and Prahlad was saved."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do people burn in the Holika Dahan bonfire, as the book says?\"",
+          "why": "Your child learns the meaning of the bonfire: the triumph of good over evil.",
+          "good": "\"Injustice.\"",
+          "next": "Read about Lathmar Holi in Barsana, and Hola Mohalla in Punjab. Hola Mohalla is a Sikh festival at Anandpur Sahib the day after Holi, with displays of martial skills, started by Guru Gobind Singh."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What things spoil Holi? Why are chemical colours harmful?\"",
+          "why": "Your child learns that mud, chemical colours, alcohol, bhang and fighting spoil the festival. Cheap colours can hold things like heavy metals, engine oil or industrial dyes that burn skin and hurt eyes.",
+          "good": "\"Chemical colours can burn skin and hurt eyes.\"",
+          "next": "Ask your child to make one Holi promise and write it down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child makes colours from kitchen things and finds that turmeric changes colour with soap."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child begins drawing the moon each night, to see its shape change through the weeks."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Haldi turned red-brown with soap and stayed yellow with lemon. Is 'natural' the same as 'no chemicals'?\"",
+          "why": "Every colour, natural or factory-made, is a chemical. Turmeric's yellow is a chemical called curcumin, and a colour that changes like this is called an indicator. The point is that kitchen colours are chemicals we already eat safely, while cheap factory colours may contain things never meant for skin.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they would check on a packet of colour."
+        }
+      ]
     },
     {
       "n": 4,
@@ -183,8 +413,75 @@
           "ref": "ws1"
         }
       ],
-      "need": ["NIOS EVS book pages 36–37", "a lamp or phone torch, a ball or an orange and a pencil", "a room that can be darkened", "the moon diary", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 36–37",
+        "a lamp or phone torch, a ball or an orange and a pencil",
+        "a room that can be darkened",
+        "the moon diary",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 36–37",
+      "book": "The book describes Ramazan and Eid-ul-Fitr, and Guru Nanak Jayanti with the langar.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do Muslims do during the month of Ramazan? When does Eid begin?\"",
+          "why": "Your child learns that people fast from dawn to dusk, pray and give charity called Zakat, and that Eid begins the day after the new crescent moon is seen.",
+          "good": "They fast from dawn to dusk, pray, and give Zakat. Eid is the day after the crescent is seen.",
+          "next": "If you have Muslim friends or neighbours, plan to greet them with \"Eid Mubarak\". Ask: \"Why is it called Meethi Eid?\" Sweet seviyan are made."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child uses a ball and a lamp to see why the moon changes shape and why some festival dates move."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is Eid about 11 days earlier every year?\"",
+          "why": "Your child learns that 12 moon-months make only about 354 days, which is 11 fewer than a year of 365.",
+          "good": "\"Twelve moon months are shorter than a year.\"",
+          "next": "Say: \"Hindu festivals like Diwali also follow the moon, but an extra month, adhik maas, is added about every three years to keep them in the same season.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Whose birth does Guru Nanak Jayanti celebrate, and on which day? What is langar?\"",
+          "why": "Your child learns that Guru Nanak Jayanti falls on Kartik Purnima, the Festival of Light (Prakash Utsav), and that langar is a free community meal in the gurdwara for everyone, whatever their caste, religion or status.",
+          "good": "Guru Nanak, the first Sikh Guru. Kartik Purnima."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the three questions in 3.1 on page 37 ask?\"",
+          "why": "Your child checks what they learnt about Sankranti, Eid and Guru Parva.",
+          "good": "Makara Sankranti in Tamil Nadu is Pongal. Eid is the day after the crescent moon is seen at the end of Ramazan. We celebrate Guru Parva because Guru Nanak was born on this day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If clouds hide the crescent but a calculation says it is there, has the new month begun? What would you trust more, your eyes or a calculation, and why?\"",
+          "why": "Islamic months start with a new crescent moon. Traditionally people must see it with their own eyes, and in India moon-sighting committees announce it. Today astronomers can calculate when the crescent will be visible, and some Muslim groups use that, while many scholars say the moon must be seen. So Eid can fall on different days in different places. This is a live debate.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue both sides."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think eating the same food, sitting in the same row, makes people feel equal? What would you need to see to know that a custom has really changed people's minds?\"",
+          "why": "Guru Nanak, born in Talwandi in Punjab, taught that all people are equal, whatever their caste, religion or whether they are a man or a woman. In his time many people would not eat with people of other castes, so the langar, with everyone in one row on the floor, was a bold idea. Your child thinks about how a custom can change a belief.",
+          "open": true,
+          "next": "Listen fully before you share your own view."
+        }
+      ]
     },
     {
       "n": 5,
@@ -231,8 +528,78 @@
           "ref": "ws2"
         }
       ],
-      "need": ["NIOS EVS book pages 37–40", "a diya or candle, matches (adult use)", "a steel spoon, white tissues", "the moon diary and shadow stick", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 37–40",
+        "a diya or candle, matches (adult use)",
+        "a steel spoon, white tissues",
+        "the moon diary and shadow stick",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 37–40",
+      "book": "The book describes Durga Puja and Dussehra, Deepawali, Christmas, Mahavir Jayanti and Buddha Purnima.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Moon diary and shadow check",
+          "mins": 3,
+          "why": "Your child tracks the moon and the noon shadow over several days.",
+          "steps": [
+            "Look at the moon diary. Ask: \"Is the moon getting fatter (waxing) or thinner (waning)?\"",
+            "Check the noon shadow and mark today's tip."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the nine days before Vijayadashami called? What happens on Dussehra day? What is the message?\"",
+          "why": "Your child learns Navratri and Dussehra, and the message of the victory of truth over evil.",
+          "good": "Navratri. Effigies of Ravana, Kumbhakarna and Meghnad are burnt after nine days of Ramlila. The victory of justice, truth and good over evil.",
+          "next": "Ask: \"Where is Durga Puja celebrated with great fanfare?\" West Bengal and Bihar. \"Which two places are famous for Dussehra?\" Kullu and Mysuru."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you count the five days of Deepawali on your fingers? Why is Deepawali on Amavasya a good night for lamps?\"",
+          "why": "Your child learns the five days: Dhanteras, Narak Chaturdashi, Deepawali with Lakshmi Puja, Govardhan Puja and Bhai Dooj, and sees why lamps show light on the darkest night.",
+          "good": "\"It is the darkest night, with no moon, so the lamps show light over darkness.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is Christmas also called? Who was Mahavira? What does Buddha Purnima mark?\"",
+          "why": "Your child learns three more festivals: Christmas (Bada Din) with its message of love and service to the poor, Mahavir Jayanti for the 24th Jain Tirthankara who taught that non-violence is the highest religion, and Buddha Purnima for the birth of the Buddha, who taught compassion. Many Buddhists also remember his enlightenment and passing on this day.",
+          "good": "Bada Din. The 24th and last Jain Tirthankara. The Buddha's birth.",
+          "next": "Christmas is celebrated with special enthusiasm in Goa, Nagaland, Kerala, Mizoram and Meghalaya. Then do 3.2 on page 39 aloud."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child finds out with a diya and a spoon that smoke has real bits in it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How could your family celebrate Deepawali with more light and less smoke?\"",
+          "why": "Firecrackers burn gunpowder and metal salts all at once, so they make far more smoke and harmful gases than a diya. The smallest bits, PM2.5, go deep into our lungs and can make asthma and coughs worse, and loud bangs can damage hearing. Children, old and sick people, pets and birds suffer most. Your child thinks of a cleaner way to celebrate.",
+          "good": "More diyas and electric lights, fewer crackers, a community celebration instead of every house bursting its own.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What does the festival teach about whom we should care for when we celebrate?\"",
+          "why": "Your child links the festival message to the people and animals who are hurt by noise and smoke.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -279,8 +646,73 @@
           "ref": "ws2"
         }
       ],
-      "need": ["NIOS EVS book pages 40–42, 44", "white paper, scissors, ruler, saffron, green and blue crayons", "the shadow stick and paper", "the festival calendar"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 40–42, 44",
+        "white paper, scissors, ruler, saffron, green and blue crayons",
+        "the shadow stick and paper",
+        "the festival calendar"
+      ],
+      "prep": [],
+      "pages": "Pages 40–44",
+      "book": "The book describes Independence Day, Republic Day and Gandhi Jayanti, and ends with a clean and safe festival box.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened on 15 August 1947? On 26 January 1950? Who hoists the flag each time?\"",
+          "why": "Your child learns the dates and meaning of Independence Day and Republic Day.",
+          "good": "India became free from British rule. The Constitution came into force and India became a Republic. The Prime Minister at the Red Fort, the President on Republic Day.",
+          "next": "Rajpath in Delhi was renamed Kartavya Path in 2022. Ask: \"Why are tableaux from every state in the parade?\" To show the culture and progress of every part of India."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child draws a paper flag with the correct proportions and counts the 24 spokes of the Ashoka Chakra."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When was Gandhiji born? What message did he give? Where is his memorial?\"",
+          "why": "Your child learns what Gandhi Jayanti marks and the message of truth and non-violence that Gandhiji gave.",
+          "good": "2 October 1869, in Porbandar, Gujarat. Truth and non-violence. Rajghat in Delhi, where people offer flowers, sing Ramdhun and spin the charkha.",
+          "next": "Do 3.3 on pages 41 and 42 aloud."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Shadow results",
+          "mins": 8,
+          "why": "Your child finishes the week-long test and finds out whether the noon sun stands higher or lower as time goes on.",
+          "steps": [
+            "At noon put the stick back in place, mark the tip and measure the length.",
+            "Compare with the first mark and your child's guess.",
+            "Ask: \"Did the noon shadow get longer or shorter?\" From late December the noon sun climbs a little higher each day, so for the next weeks shadows get shorter. Later in the year the sun sinks again and they get longer.",
+            "If you hardly saw a change, explain that near the solstices the sun's noon height changes very slowly, and a month-long test shows it clearly.",
+            "Ask: \"So when does Uttarayan really start?\" At the winter solstice, around 21 to 22 December."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan a clean, safe festival",
+          "mins": 4,
+          "why": "Your child plans one practical way to make a festival cleaner for everyone.",
+          "steps": [
+            "Ask: \"What bad habits do some people have at festivals?\" Smoking, chewing tobacco, drinking alcohol, gambling, loud crackers, throwing mud.",
+            "Plan one clean-up for the next festival: your family and two neighbours pick up cracker paper or colour packets in your lane for 20 minutes.",
+            "Write the plan on the festival calendar."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we celebrate freedom? Who do you think was left out of the story of freedom that we usually hear?\"",
+          "why": "Your child begins to see that a national story has many people in it, and some are remembered less.",
+          "open": true,
+          "next": "Do not give an answer. Ask whom they would add."
+        }
+      ]
     },
     {
       "n": 7,
@@ -313,8 +745,66 @@
           "do": "Your child is now the teacher. Using the festival calendar, the moon diary, the ball-and-lamp model and the paper flag, they teach you (or a grandparent) in 5 minutes: festivals of different religions and their messages, why some dates move with the moon, and our three national festivals. Ask two 'student' questions: 'Why is Eid on a different date every year?' and 'Why are natural colours better for Holi?' End by hanging the festival calendar on the wall and agreeing to keep drawing the moon until the next Purnima."
         }
       ],
-      "need": ["NIOS EVS book pages 42–44", "worksheet ws3", "the festival calendar, moon diary, ball and lamp, paper flag"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 42–44",
+        "worksheet ws3",
+        "the festival calendar, moon diary, ball and lamp, paper flag"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with nine points to revise and exercises on pages 42 to 44.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Revise with the exercises",
+          "mins": 10,
+          "why": "Your child ties the main ideas together by saying them aloud.",
+          "steps": [
+            "Read the nine 'Let's Revise' points on page 42 aloud, then do the Exercises on pages 42 to 44 aloud.",
+            "Exercise 2 pairs: Guru Parva and Guru Nanak, Dashahra and Durga Puja, Eid-ul-Fitr and Ramazan, Christmas and Jesus Christ, Mahavir Jayanti and Lord Mahavira, Independence Day and 15th August, Republic Day and 26 January, 2nd October and Mahatma Gandhi.",
+            "Exercise 3: agriculture, Pongal, Hola Mohalla, Red Fort.",
+            "Exercise 4: right, wrong (kites are flown on Makara Sankranti), right, right, wrong (Buddha Purnima marks the Buddha's birth), wrong (2 October), right."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Lesson check",
+          "mins": 8,
+          "why": "Your child shows what they remember without the book.",
+          "steps": [
+            "Ask the 8 check questions aloud, one at a time. Tick the ones answered well.",
+            "For a missed answer, open the right page for a minute, then ask again in different words."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "the festival calendar, moon diary, ball and lamp, paper flag",
+          "why": "Your child understands an idea best when they can teach it.",
+          "steps": [
+            "Your child teaches in 5 minutes: festivals of different religions and their messages, why some dates move with the moon, and our three national festivals.",
+            "Ask two student questions: \"Why is Eid on a different date every year?\" and \"Why are natural colours better for Holi?\"",
+            "Hang the festival calendar on the wall and agree to keep drawing the moon until the next Purnima."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which festivals in this lesson do you think are for everyone, and which are for one group? Can a festival belong to more than one group?\"",
+          "why": "Your child thinks about shared festivals and unity in diversity, using real examples such as sweets shared on Eid or cake at Christmas.",
+          "open": true,
+          "next": "Do not give an answer. Ask for an example from your own neighbourhood."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -324,20 +814,120 @@
       "title": "Festivals and their stories",
       "day": 4,
       "sections": [
-        ["A. Makara Sankranti", [
-          {"t": "match", "p": "Match each word to the idea behind it.", "pairs": [["Amavasya", "The Moon is between the Earth and the Sun"], ["Purnima", "The Earth is between the Sun and the Moon"], ["A moon calendar", "Each month begins with the new crescent"], ["A harvest festival", "Held when the new crops are ready"], ["Uttarayan", "The noon sun climbs higher each day"]]},
-          {"t": "mcq", "p": "Makara Sankranti is mainly a festival of:", "opts": ["The monsoon", "The harvest", "A king's victory", "The new year at school"], "a": 1}
-        ]],
-        ["B. Holi, Eid and Guru Parva", [
-          {"t": "fill", "p": "Holi is celebrated on the full moon day of the month of ____.", "a": ["Phalgun", "Phalguna"]},
-          {"t": "fill", "p": "Holi comes on a full-moon night. On a full-moon night, the Moon's whole lit side faces the ____.", "a": ["Earth", "earth"]},
-          {"t": "mcq", "p": "Eid-ul-Fitr is celebrated:", "opts": ["On 25 December", "The day after the crescent moon is seen at the end of Ramazan", "On Kartik Purnima", "On Amavasya"], "a": 1},
-          {"t": "fill", "p": "A moon-month is about 29 and a half days. So 12 moon-months make about ____ days.", "a": ["354", "355"]},
-          {"t": "mcq", "p": "In a langar, food is served to:", "opts": ["Only Sikhs", "Only the poor", "Everyone, whatever their caste, religion or status", "Only the priests"], "a": 2}
-        ]],
-        ["C. Good habits", [
-          {"t": "sort", "p": "Sort these into things that make a festival better and things that spoil it.", "items": ["Natural colours", "Throwing mud", "Sharing sweets with neighbours", "Very loud crackers", "Forgiving old quarrels", "Coal-tar on faces"], "cats": ["Makes it better", "Spoils it"]}
-        ]]
+        [
+          "A. Makara Sankranti",
+          [
+            {
+              "t": "match",
+              "p": "Match each word to the idea behind it.",
+              "pairs": [
+                [
+                  "Amavasya",
+                  "The Moon is between the Earth and the Sun"
+                ],
+                [
+                  "Purnima",
+                  "The Earth is between the Sun and the Moon"
+                ],
+                [
+                  "A moon calendar",
+                  "Each month begins with the new crescent"
+                ],
+                [
+                  "A harvest festival",
+                  "Held when the new crops are ready"
+                ],
+                [
+                  "Uttarayan",
+                  "The noon sun climbs higher each day"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Makara Sankranti is mainly a festival of:",
+              "opts": [
+                "The monsoon",
+                "The harvest",
+                "A king's victory",
+                "The new year at school"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Holi, Eid and Guru Parva",
+          [
+            {
+              "t": "fill",
+              "p": "Holi is celebrated on the full moon day of the month of ____.",
+              "a": [
+                "Phalgun",
+                "Phalguna"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Holi comes on a full-moon night. On a full-moon night, the Moon's whole lit side faces the ____.",
+              "a": [
+                "Earth",
+                "earth"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Eid-ul-Fitr is celebrated:",
+              "opts": [
+                "On 25 December",
+                "The day after the crescent moon is seen at the end of Ramazan",
+                "On Kartik Purnima",
+                "On Amavasya"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A moon-month is about 29 and a half days. So 12 moon-months make about ____ days.",
+              "a": [
+                "354",
+                "355"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In a langar, food is served to:",
+              "opts": [
+                "Only Sikhs",
+                "Only the poor",
+                "Everyone, whatever their caste, religion or status",
+                "Only the priests"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. Good habits",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these into things that make a festival better and things that spoil it.",
+              "items": [
+                "Natural colours",
+                "Throwing mud",
+                "Sharing sweets with neighbours",
+                "Very loud crackers",
+                "Forgiving old quarrels",
+                "Coal-tar on faces"
+              ],
+              "cats": [
+                "Makes it better",
+                "Spoils it"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -346,20 +936,101 @@
       "title": "Festival detective",
       "day": 5,
       "sections": [
-        ["A. Who am I?", [
-          {"t": "mcq", "p": "I am celebrated for nine nights before a tenth day when effigies are burnt. I am:", "opts": ["Christmas", "Navratri and Dussehra", "Pongal", "Republic Day"], "a": 1},
-          {"t": "mcq", "p": "A festival of lamps falls on the darkest night of the month, when no moon can be seen. Why is that night so dark?", "opts": ["The Moon is between the Earth and the Sun, so its lit side faces away from us", "The Moon has gone out", "Clouds always cover the Moon that night", "The Sun is closer that night"], "a": 0},
-          {"t": "mcq", "p": "I remember a teacher who said non-violence is the highest religion. I am:", "opts": ["Mahavir Jayanti", "Bihu", "Christmas", "Lohri"], "a": 0}
-        ]],
-        ["B. Science inside festivals", [
-          {"t": "write", "p": "You painted haldi water on paper and touched it with soapy water. What happened, and what does it tell you about colours?", "lines": 3},
-          {"t": "write", "p": "The spoon above the diya turned black. What is that black stuff, and why is it bad to breathe lots of it?", "lines": 3},
-          {"t": "draw", "p": "Draw the moon on Amavasya, on a crescent day and on Purnima, as you saw them in the ball-and-lamp model."}
-        ]],
-        ["C. National festivals and the moon", [
-          {"t": "table", "p": "Fill in the national festivals.", "cols": ["Festival", "Date", "Year it marks", "Who hoists the flag or what people do"], "rows": 3, "prefill": ["Independence Day", "Republic Day", "Gandhi Jayanti"]},
-          {"t": "sort", "p": "Sort these festivals by what decides their date.", "items": ["Christmas", "Holi", "Eid-ul-Fitr", "Independence Day", "Guru Nanak Jayanti", "Republic Day", "Deepawali"], "cats": ["Fixed date in the calendar", "Follows the moon"]}
-        ]]
+        [
+          "A. Who am I?",
+          [
+            {
+              "t": "mcq",
+              "p": "I am celebrated for nine nights before a tenth day when effigies are burnt. I am:",
+              "opts": [
+                "Christmas",
+                "Navratri and Dussehra",
+                "Pongal",
+                "Republic Day"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A festival of lamps falls on the darkest night of the month, when no moon can be seen. Why is that night so dark?",
+              "opts": [
+                "The Moon is between the Earth and the Sun, so its lit side faces away from us",
+                "The Moon has gone out",
+                "Clouds always cover the Moon that night",
+                "The Sun is closer that night"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "I remember a teacher who said non-violence is the highest religion. I am:",
+              "opts": [
+                "Mahavir Jayanti",
+                "Bihu",
+                "Christmas",
+                "Lohri"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Science inside festivals",
+          [
+            {
+              "t": "write",
+              "p": "You painted haldi water on paper and touched it with soapy water. What happened, and what does it tell you about colours?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "The spoon above the diya turned black. What is that black stuff, and why is it bad to breathe lots of it?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw the moon on Amavasya, on a crescent day and on Purnima, as you saw them in the ball-and-lamp model."
+            }
+          ]
+        ],
+        [
+          "C. National festivals and the moon",
+          [
+            {
+              "t": "table",
+              "p": "Fill in the national festivals.",
+              "cols": [
+                "Festival",
+                "Date",
+                "Year it marks",
+                "Who hoists the flag or what people do"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Independence Day",
+                "Republic Day",
+                "Gandhi Jayanti"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these festivals by what decides their date.",
+              "items": [
+                "Christmas",
+                "Holi",
+                "Eid-ul-Fitr",
+                "Independence Day",
+                "Guru Nanak Jayanti",
+                "Republic Day",
+                "Deepawali"
+              ],
+              "cats": [
+                "Fixed date in the calendar",
+                "Follows the moon"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -368,19 +1039,65 @@
       "title": "Festival puzzles and views",
       "day": 7,
       "sections": [
-        ["A. Calendar puzzles", [
-          {"t": "fill", "p": "12 moon-months make about 354 days. A calendar year has 365 days. So Eid comes about ____ days earlier each year.", "a": ["11", "eleven"]},
-          {"t": "write", "p": "If Eid was in April this year, in which month will it be about three years from now? Show how you worked it out.", "lines": 3},
-          {"t": "mcq", "p": "Why does Deepawali stay in October or November even though it follows the moon?", "opts": ["It does not follow the moon", "An extra month is added to the Hindu calendar about every three years", "The moon is always full in Kartik", "The government fixes it"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if the Earth did not spin? Would we still have day and night? Explain using a ball and a lamp.", "lines": 3},
-          {"t": "write", "p": "What if every festival in India were celebrated by only one religion and no one joined anyone else's? What would we lose?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some people say Eid should begin only when the crescent is seen with the eyes; others say we can calculate it. Write one good reason for each side.", "lines": 4},
-          {"t": "write", "p": "Makara Sankranti is on about 14 January, but the noon sun starts climbing higher from about 21 December. Using your shadow stick results, explain how both can be called the start of Uttarayan.", "lines": 4}
-        ]]
+        [
+          "A. Calendar puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "12 moon-months make about 354 days. A calendar year has 365 days. So Eid comes about ____ days earlier each year.",
+              "a": [
+                "11",
+                "eleven"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "If Eid was in April this year, in which month will it be about three years from now? Show how you worked it out.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Why does Deepawali stay in October or November even though it follows the moon?",
+              "opts": [
+                "It does not follow the moon",
+                "An extra month is added to the Hindu calendar about every three years",
+                "The moon is always full in Kartik",
+                "The government fixes it"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the Earth did not spin? Would we still have day and night? Explain using a ball and a lamp.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if every festival in India were celebrated by only one religion and no one joined anyone else's? What would we lose?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some people say Eid should begin only when the crescent is seen with the eyes; others say we can calculate it. Write one good reason for each side.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Makara Sankranti is on about 14 January, but the noon sun starts climbing higher from about 21 December. Using your shadow stick results, explain how both can be called the start of Uttarayan.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -390,7 +1107,13 @@
       "title": "The noon shadow stick",
       "day": 1,
       "question": "Does the length of the noon shadow change from week to week, and what does that tell us about the sun's path?",
-      "need": ["a straight stick or 30 cm ruler", "clay or a bottle filled with sand to hold it upright", "a sheet of paper and tape", "a ruler and pencil", "a phone compass and clock"],
+      "need": [
+        "a straight stick or 30 cm ruler",
+        "clay or a bottle filled with sand to hold it upright",
+        "a sheet of paper and tape",
+        "a ruler and pencil",
+        "a phone compass and clock"
+      ],
       "steps": [
         "Tape the paper flat on a sunny floor and stand the stick upright at one edge of it.",
         "Mark where the stick stands so you can put it back in exactly the same place.",
@@ -410,7 +1133,14 @@
       "title": "Natural Holi colours and the turmeric surprise",
       "day": 3,
       "question": "Can we make safe colours from kitchen things, and are colours just colours, or are they chemicals that can change?",
-      "need": ["haldi (turmeric), besan or cornflour", "one beetroot", "spinach or mehendi powder", "baking soda or soap", "a lemon", "plates, spoons, a paintbrush, white paper"],
+      "need": [
+        "haldi (turmeric), besan or cornflour",
+        "one beetroot",
+        "spinach or mehendi powder",
+        "baking soda or soap",
+        "a lemon",
+        "plates, spoons, a paintbrush, white paper"
+      ],
       "steps": [
         "Mix 1 spoon of haldi into 4 spoons of besan or cornflour for yellow.",
         "Rub beetroot juice into cornflour and let it dry on a plate for pink.",
@@ -430,7 +1160,12 @@
       "title": "Phases of the moon with a ball and a lamp",
       "day": 4,
       "question": "Why does the moon change shape through the month, from Amavasya to Purnima?",
-      "need": ["a lamp without a shade, or a phone torch on a pile of books", "a ball or an orange stuck on a pencil", "a room that can be darkened", "the moon diary"],
+      "need": [
+        "a lamp without a shade, or a phone torch on a pile of books",
+        "a ball or an orange stuck on a pencil",
+        "a room that can be darkened",
+        "the moon diary"
+      ],
       "steps": [
         "Darken the room and switch on the lamp on one side: this is the sun.",
         "Your child holds the ball at arm's length, slightly above their head: their head is the Earth, the ball is the moon.",
@@ -450,7 +1185,12 @@
       "title": "The soot test: what is smoke?",
       "day": 5,
       "question": "Is smoke only a gas, or does it carry tiny solid bits that can get into our lungs?",
-      "need": ["a diya or candle and matches (adult use)", "a steel spoon", "white tissues", "an agarbatti (optional)"],
+      "need": [
+        "a diya or candle and matches (adult use)",
+        "a steel spoon",
+        "white tissues",
+        "an agarbatti (optional)"
+      ],
       "steps": [
         "An adult lights the diya and holds a steel spoon about 2 cm above the flame for 10 seconds.",
         "Let the spoon cool for a minute, then your child wipes the bottom with a white tissue.",
@@ -471,7 +1211,11 @@
       "title": "Our festival calendar wheel",
       "day": 1,
       "mins": 17,
-      "need": ["chart paper", "sketch pens", "this year's calendar"],
+      "need": [
+        "chart paper",
+        "sketch pens",
+        "this year's calendar"
+      ],
       "steps": [
         "Draw a big circle and divide it into 12 slices, with January at the top.",
         "Write each festival from the lesson in its month, with a small drawing (a kite, a diya, a star, a crescent).",
@@ -487,7 +1231,13 @@
       "title": "Til-gud laddoos for Makara Sankranti",
       "day": 2,
       "mins": 12,
-      "need": ["half a cup of white til", "a quarter cup of jaggery", "1 spoon ghee", "a kadhai and spoon", "a greased plate"],
+      "need": [
+        "half a cup of white til",
+        "a quarter cup of jaggery",
+        "1 spoon ghee",
+        "a kadhai and spoon",
+        "a greased plate"
+      ],
       "steps": [
         "An adult dry-roasts the til on low heat until it smells nutty, then sets it aside.",
         "An adult melts the jaggery with the ghee and a spoon of water until it bubbles.",
@@ -503,7 +1253,11 @@
       "title": "Moon diary",
       "day": 3,
       "mins": 8,
-      "need": ["a notebook", "a pencil", "a calendar showing Purnima and Amavasya"],
+      "need": [
+        "a notebook",
+        "a pencil",
+        "a calendar showing Purnima and Amavasya"
+      ],
       "steps": [
         "Each night at about the same time, find the moon from a window or outdoors.",
         "Draw its shape in a small box with the date and time.",
@@ -519,7 +1273,12 @@
       "title": "A paper Tiranga with the right proportions",
       "day": 6,
       "mins": 9,
-      "need": ["white paper", "scissors", "a ruler", "saffron, green and navy-blue crayons"],
+      "need": [
+        "white paper",
+        "scissors",
+        "a ruler",
+        "saffron, green and navy-blue crayons"
+      ],
       "steps": [
         "Cut paper to 15 cm long and 10 cm high (3 to 2).",
         "Draw two lines to make three equal stripes, each about 3.3 cm high.",
@@ -564,13 +1323,37 @@
     }
   ],
   "check": [
-    {"q": "What does 'unity in diversity' mean, and how do festivals show it?", "a": "People of many religions, regions and languages live as one country. Festivals show it because people of other religions join each other's celebrations, such as Eid seviyan, Christmas cake and Diwali sweets shared among neighbours."},
-    {"q": "One harvest festival in mid-January has different names and customs in different states. Why might that be, and why is it held at that time?", "a": "India is large, with many languages and ways of life, so each place celebrates in its own way, with its own name and food. It comes in mid-January because new crops like rice, til and sugarcane are ready, and the noon sun is starting to climb higher."},
-    {"q": "Many festivals tell a story of good winning over evil. Why might people keep telling such stories? And what can make a festival like Holi unsafe or unkind?", "a": "The stories remind people to be brave and do right, and they bring families together each year. Holi is spoiled by mud, chemical colours that hurt skin and eyes, drunkenness and using the day for revenge."},
-    {"q": "Why does Eid come about 11 days earlier every year?", "a": "The Islamic calendar follows the moon: 12 moon-months are about 354 days, 11 days fewer than a 365-day year. Each month begins when the new crescent moon is seen."},
-    {"q": "What is langar and what does it teach?", "a": "Langar is the free community meal in a gurdwara, served to everyone, whatever their caste, religion or status, sitting together. It teaches equality, sharing and service."},
-    {"q": "Why are too many crackers at Deepawali harmful, and who do they hurt most?", "a": "Crackers make smoke full of tiny particles and harmful gases, and very loud noise. These hurt the lungs and ears of children, old people, sick people and animals most."},
-    {"q": "What are our three national festivals and what does each mark?", "a": "Independence Day, 15 August, freedom from British rule in 1947; Republic Day, 26 January, the Constitution coming into force in 1950; Gandhi Jayanti, 2 October, Mahatma Gandhi's birth in 1869."},
-    {"q": "Why does the moon look different on Amavasya and Purnima?", "a": "The moon is lit by the sun. On Amavasya it is between the Earth and the sun, so we see its dark side; on Purnima it is on the far side of the Earth, so we see its whole lit face."}
+    {
+      "q": "What does 'unity in diversity' mean, and how do festivals show it?",
+      "a": "People of many religions, regions and languages live as one country. Festivals show it because people of other religions join each other's celebrations, such as Eid seviyan, Christmas cake and Diwali sweets shared among neighbours."
+    },
+    {
+      "q": "One harvest festival in mid-January has different names and customs in different states. Why might that be, and why is it held at that time?",
+      "a": "India is large, with many languages and ways of life, so each place celebrates in its own way, with its own name and food. It comes in mid-January because new crops like rice, til and sugarcane are ready, and the noon sun is starting to climb higher."
+    },
+    {
+      "q": "Many festivals tell a story of good winning over evil. Why might people keep telling such stories? And what can make a festival like Holi unsafe or unkind?",
+      "a": "The stories remind people to be brave and do right, and they bring families together each year. Holi is spoiled by mud, chemical colours that hurt skin and eyes, drunkenness and using the day for revenge."
+    },
+    {
+      "q": "Why does Eid come about 11 days earlier every year?",
+      "a": "The Islamic calendar follows the moon: 12 moon-months are about 354 days, 11 days fewer than a 365-day year. Each month begins when the new crescent moon is seen."
+    },
+    {
+      "q": "What is langar and what does it teach?",
+      "a": "Langar is the free community meal in a gurdwara, served to everyone, whatever their caste, religion or status, sitting together. It teaches equality, sharing and service."
+    },
+    {
+      "q": "Why are too many crackers at Deepawali harmful, and who do they hurt most?",
+      "a": "Crackers make smoke full of tiny particles and harmful gases, and very loud noise. These hurt the lungs and ears of children, old people, sick people and animals most."
+    },
+    {
+      "q": "What are our three national festivals and what does each mark?",
+      "a": "Independence Day, 15 August, freedom from British rule in 1947; Republic Day, 26 January, the Constitution coming into force in 1950; Gandhi Jayanti, 2 October, Mahatma Gandhi's birth in 1869."
+    },
+    {
+      "q": "Why does the moon look different on Amavasya and Purnima?",
+      "a": "The moon is lit by the sun. On Amavasya it is between the Earth and the sun, so we see its dark side; on Purnima it is on the far side of the Earth, so we see its whole lit face."
+    }
   ]
 }

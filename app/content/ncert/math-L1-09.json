@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Utsav",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 9 (pages 98-104)",
-  "summary": "Festivals bring colours, shapes and repeating decorations. Your child finds patterns in a festival picture, extends patterns of shapes, colours and numbers, makes patterns with real things, fingerprints and vegetable prints, and completes a kolam. They learn that a pattern needs a rule we can say, that there can be more than one rule that fits, and that bees and people both make patterns.",
+  "summary": "The book uses a festival picture, shapes, colours, fingerprints and numbers to show patterns that repeat or grow. Your child finds the part that repeats, says what comes next, makes patterns with real things, and completes a kolam.",
   "goals": [
     "By the end your child can find and say the repeating part of a pattern of shapes, colours, sounds or numbers.",
     "By the end your child can say what comes next and extend a pattern by drawing or colouring.",
@@ -89,7 +89,58 @@
         "pencil and paper",
         "coloured bangles or beads (about 8)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 98–99",
+      "book": "The book talks about harvest festivals and asks your child to find shapes and things that repeat in a festival picture.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you find something here that repeats? Something that goes the same way again and again?\"",
+          "when": "Looking at a printed kurta, a floor tile, a saree border or a mat.",
+          "why": "Your child learns to spot a repeat in things they see every day.",
+          "good": "\"Stripes. The flowers on the border.\"",
+          "next": "If they find nothing, point to a row of bangles and say: \"Two red, two green, two red, two green. That repeats.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which festivals do we keep? What do we make, eat or draw on that day?\"",
+          "when": "Looking at page 99.",
+          "why": "Your child links the picture to their own festivals, and finds things that repeat in them, such as kites, rows of flags and rangoli.",
+          "next": "Ask them to point at three things that repeat."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shape hunt",
+          "mins": 8,
+          "need": "Paper and pencil.",
+          "why": "Your child counts shapes in a picture and checks their count, as people who do maths do.",
+          "steps": [
+            "Ask: \"How many circles can you find? How many triangles? How many squares?\"",
+            "Make one mark on paper for each.",
+            "Ask: \"Which shape is the most?\"",
+            "If the numbers differ from yours, count again together."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which row has a pattern? What is the part that repeats?\"",
+          "when": "Lay out row 1: red, green, red, green. Row 2: red, red, green, blue, green.",
+          "why": "Your child learns that a pattern has a part that repeats in a way we can predict.",
+          "good": "\"Row 1. Red, green.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a big red bangle the same as a small red bangle?\"",
+          "why": "Your child learns that we decide what counts as the same, by colour only or by colour and size, and that people choose what to notice.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue both sides."
+        }
+      ]
     },
     {
       "n": 2,
@@ -127,7 +178,52 @@
         "8 to 10 pebbles, beans and leaves",
         "pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 100",
+      "book": "The book asks your child to extend patterns of shapes by drawing the next ones.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a pattern with real things, says it aloud, and adds the next pieces."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the part that repeats? What comes next?\"",
+          "when": "For each row on page 100, read the row aloud first: \"circle, square, circle, square.\"",
+          "why": "Your child finds the repeating part and extends the row by drawing.",
+          "next": "If stuck, say the whole row again from the start, or cover the last picture with a finger and ask what it should be."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is this one repeating the same piece, or growing?\"",
+          "when": "For the rows that get longer each time.",
+          "why": "Your child learns that a pattern can repeat or grow, and that both are patterns because we can tell what comes next.",
+          "next": "For the two patterns side by side, ask: \"Is one the same as the other?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name the pattern with letters",
+          "mins": 3,
+          "why": "Your child learns that letters are a short way to write a pattern, and only the repeat matters.",
+          "steps": [
+            "Say \"AB\" for red, blue, red, blue. Say \"AAB\" for red, red, blue.",
+            "Ask your child to name the patterns of three things in the room with letters, such as the tiles or a necklace."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is clap, clap, clap, clap a pattern? What is the part that repeats?\"",
+          "why": "Your child thinks about whether the repeating part can be just one thing. People can disagree about this.",
+          "open": true,
+          "next": "Do not give an answer. Let them try it out."
+        }
+      ]
     },
     {
       "n": 3,
@@ -171,6 +267,49 @@
           "task": "Buy 2 bhindi (okra) and ask an adult to cut them across",
           "when": "night before"
         }
+      ],
+      "pages": "Page 101",
+      "book": "The book shows Munna making a pattern with fingerprints and asks what colour comes after pink.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What colour should come after pink, and why?\"",
+          "when": "Looking at the picture on page 101.",
+          "why": "Your child gives a reason that fits the pattern they see.",
+          "good": "A reason that matches the pattern, even if it is different from yours.",
+          "next": "Ask: \"Could someone give a different answer and still be right?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes their own pattern from fingerprints and says the rule for it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen a cut vegetable with a pattern in the middle?\"",
+          "when": "With a cut bhindi (an adult does the cutting), a bottle cap, a coin and a bangle.",
+          "why": "Your child looks closely at the shapes of everyday things, and guesses what shape each end would print.",
+          "good": "\"Bhindi is a star with points.\"",
+          "next": "Do not print yet. Check the guesses in the next activity."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Red, pink, red, pink. What comes next? Can you give two different ways to continue?\"",
+          "why": "A few steps of a pattern fit more than one rule. Your child learns that the next step is a guess from a rule we choose, so we say the rule out loud for others to check.",
+          "open": true,
+          "good": "\"Red, if the two colours take turns. Or white, if the rule is red, pink, white.\"",
+          "next": "Do not pick one. Say that both are right if the rule fits."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is everyone's fingerprint different? Look at your lines closely.\"",
+          "why": "Your child sees that each person has their own loops and swirls, so no two prints are exactly the same."
+        }
       ]
     },
     {
@@ -209,6 +348,38 @@
         {
           "task": "Keep vegetables for printing (bhindi, potato, onion)",
           "when": "night before"
+        }
+      ],
+      "pages": "Page 102",
+      "book": "The book asks your child to extend colour patterns and to complete patterns with gaps.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What goes in the empty place? How do you know?\"",
+          "when": "For each pattern with gaps on page 102.",
+          "why": "Your child uses the repeat to fill a gap and explains why.",
+          "good": "\"The one before is yellow, so now red.\"",
+          "next": "If wrong, say the pattern aloud from the start and let them hear the break."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes a pattern from cut vegetables and sees that natural things are alike but not identical."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are two vegetable prints the same pattern if they are not exactly alike?\"",
+          "why": "A vegetable grows by itself, so its cut end is not exactly the same each time. Your child sees that two prints are the same pattern if they follow the rule, even if they are not identical.",
+          "open": true,
+          "next": "Do not give an answer. Let them look at the prints side by side."
         }
       ]
     },
@@ -249,7 +420,58 @@
         "worksheet ws2",
         "beans for building steps"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 103–104",
+      "book": "The book asks your child to fill in missing numbers in a number pattern.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clap and stamp",
+          "mins": 5,
+          "why": "Your child finds the next move in a pattern of movement and sound.",
+          "steps": [
+            "Clap, clap, stamp. Clap, clap, stamp. Ask: \"What is the next move?\"",
+            "Change to clap, stamp, snap, clap, stamp, snap and ask for the next three moves.",
+            "Swap roles: your child makes a rhythm and you guess."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does this row change? Does it go up by the same each time, or repeat?\"",
+          "when": "For each row of numbers on page 103: 2, 4, 6 goes up by two; 1, 2, 1, 2 repeats.",
+          "why": "Your child finds the rule of a number pattern and fills the gaps.",
+          "next": "If unclear, build the steps with beans, and say the finished row aloud."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a dance from a repeating pattern of moves."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a pattern begins 2, 4, what comes next? Is it always 6?\"",
+          "why": "Two numbers fit more than one rule. Adding two each time gives 6, and adding the number to itself gives 8. Your child sees that we check more steps before we trust a rule.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to find a rule that gives 8."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a last number in the pattern 2, 4, 6, 8?\"",
+          "why": "Your child learns that a pattern can go on for ever, because we can always add two more.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What is the biggest number you can say? Can you add two to it?\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -288,7 +510,49 @@
         "paper, pencil, rice flour or chalk",
         "a picture of a honeycomb"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 104",
+      "book": "The book asks your child to complete a kolam with the help of Murthy and Vani.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who made this pattern in our home: a person or an animal?\"",
+          "when": "Looking at the floor, a kitchen wall or a plate.",
+          "why": "Your child finds a repeating pattern and says what comes next. Keep their answer for the bee talk below."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child draws a kolam on a grid of dots and checks that the two halves match."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Amma draws a kolam without a drawing to copy. Is she doing maths? What rule is she following?\"",
+          "why": "Gift Siromoney, Rani Siromoney and Kamala Krithivasan of Madras Christian College, Chennai, studied kolam in the early 1970s. They wrote rules called array grammars that build a pattern on a grid. Your child sees that a pattern that looks like art can also be written as rules.",
+          "open": true,
+          "next": "Do not give an answer. Say: \"Rules can be used to draw it again.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Honeybees build rooms with six sides. Why do you think it matters that the rooms fit together with no gaps?\"",
+          "why": "In 1999 the mathematician Thomas Hales proved that six sides use the least wall for rooms of the same size. We cannot say the bees know that. They make a pattern that fits together without gaps and wastes little wax.",
+          "open": true,
+          "good": "\"Less wax and no wasted space.\"",
+          "next": "Show a picture of a honeycomb if you can. Do not say that the bees know the maths."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does a bee know they are making a pattern? How could you find out?\"",
+          "why": "Your child thinks about how we can tell what another living being knows.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they would watch for."
+        }
+      ]
     },
     {
       "n": 7,
@@ -326,7 +590,59 @@
         "worksheet ws3",
         "beans or bangles"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with projects: a pattern walk and a dance.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pattern walk",
+          "mins": 6,
+          "why": "Your child finds repeating patterns and mirrored patterns in the world around them.",
+          "steps": [
+            "Walk inside or outside the house.",
+            "Look at leaves, a butterfly picture, a saree or dupatta, tiles or a beehive.",
+            "Ask: \"Which one repeats? Which is the same on two sides?\"",
+            "Ask your child to find five."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "need": "Beans or bangles.",
+          "why": "Your child shows what they understand by making a pattern, saying the part that repeats, and then making one that grows.",
+          "steps": [
+            "Your child makes a pattern, says the repeating part and asks what comes next.",
+            "Then they make a pattern that grows.",
+            "Ask: \"How can you tell if a pattern is a repeating one?\"",
+            "End with: \"Where will you look for a pattern tomorrow?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does it feel good to know what comes next?\"",
+          "why": "Your child thinks about why patterns matter to people, in songs and in stories we know well.",
+          "open": true,
+          "next": "Do not give an answer. Ask them for a song they know well."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do zebras have stripes?\"",
+          "why": "Scientists have argued about this for more than a hundred years. The best evidence so far says stripes help keep biting flies away, but not everyone agrees.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they think."
+        }
+      ]
     }
   ],
   "worksheets": [

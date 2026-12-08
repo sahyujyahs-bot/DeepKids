@@ -1,762 +1,1074 @@
 {
- "key": "cambridge|math|1|8",
- "board": "cambridge",
- "subj": "math",
- "level": 1,
- "n": 8,
- "title": "Counting and presenting data, Carroll diagrams, Sorting data",
- "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 3B core activities 28.1 to 28.3 (pages 88-90). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child counts real things, shows the counts as lists and block graphs, and sorts things into boxes with yes-or-no rules, including a box with four sections for two rules at once. They meet Lewis Carroll, whose name the diagrams carry, see that a rule we choose decides the groups, and notice that honeybees keep their things sorted too.",
- "goals": [
-  "By the end your child can sort a set of things by a rule and count each group.",
-  "By the end your child can show counts as a list and a block graph and say which is most and fewest.",
-  "By the end your child can place things in a one-rule or a two-rule Carroll diagram.",
-  "By the end your child can say that the same things can be sorted in more than one way, and that the total stays the same."
- ],
- "words": [
-  [
-   "sort",
-   "put things into groups by a rule"
+  "key": "cambridge|math|1|8",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 1,
+  "n": 8,
+  "title": "Counting and presenting data, Carroll diagrams, Sorting data",
+  "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 3B core activities 28.1 to 28.3 (pages 88-90). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book teaches counting real things, showing the counts as a list and a block graph, and sorting things into boxes. It uses Carroll diagrams, first with one yes-or-no rule and then with two rules in a box of four sections. The activities are counting, sorting and drawing.",
+  "goals": [
+    "By the end your child can sort a set of things by a rule and count each group.",
+    "By the end your child can show counts as a list and a block graph and say which is most and fewest.",
+    "By the end your child can place things in a one-rule or a two-rule Carroll diagram.",
+    "By the end your child can say that the same things can be sorted in more than one way, and that the total stays the same."
   ],
-  [
-   "rule",
-   "what decides which group a thing goes into"
-  ],
-  [
-   "count",
-   "say how many by touching each thing once"
-  ],
-  [
-   "block graph",
-   "a picture of counts, with one square for each thing"
-  ],
-  [
-   "Carroll diagram",
-   "a box with sections, where each thing goes in the section its rule says"
-  ],
-  [
-   "data",
-   "the facts we collect by counting or asking"
-  ],
-  [
-   "most and fewest",
-   "the biggest count and the smallest count"
-  ],
-  [
-   "total",
-   "all the groups added together"
-  ]
- ],
- "day_mins": 30,
- "days": [
-  {
-   "n": 1,
-   "title": "What is in our kitchen?",
-   "goal": "Sort and count real things, and see that the same pile can be sorted in more than one way.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Which pile has more?",
-     "mins": 5,
-     "do": "Put 6 steel spoons and 4 steel cups on the floor in two separate piles, not in neat rows. Ask 'Which pile has more?' Let your child find out by pairing one spoon with one cup, or by counting. Good answer: 'Spoons, because 6 is more than 4' or 'two spoons have no cup to match.' If stuck, line them up side by side and say 'Which line is longer?'"
-    },
-    {
-     "kind": "do",
-     "title": "Sort a bag of things",
-     "mins": 10,
-     "do": "Empty a bag of mixed things on a mat: 3 onions, 4 tomatoes, 2 potatoes, 5 lemons (or any vegetables and fruits you have; any numbers up to 10 are fine). Ask your child to put the same kind together, then count each group by touching each one once. Say each count aloud: 'There are 4 tomatoes.' Ask 'Which group is biggest? Which is smallest?' Write the counts as a list on paper: onion 3, tomato 4. Keep it, we use it on day 2."
-    },
-    {
-     "kind": "talk",
-     "title": "Same pile, new sort",
-     "mins": 8,
-     "do": "Put the same things back in a heap. Ask 'Can we sort them a different way?' Good answers: by colour (red things, other things), by 'things that grow under the soil'. Sort once more by the new rule and count. Ask 'Is the number of things still the same?' (Yes, the same things, so the same total.) If stuck, suggest 'red or not red'. Say 'The rule we choose decides the groups.'"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 7,
-     "do": "Ask your child to say what they did: 'I sorted things into groups and counted each group.' Ask 'What is a good thing about counting each group?' Listen for 'we know which has more'. Tell them tomorrow they will make a picture of the counts. Look at the book's pages 88 to 90 together so they know which pages come next; do not start them yet."
-    }
-   ],
-   "need": [
-    "a bag of mixed vegetables and fruits (about 14 things)",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Counting and presenting (core activity 28.1)",
-   "goal": "Count things and show the counts as a list and a block graph.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count and clap",
-     "mins": 5,
-     "do": "Show 5 fingers, then 3, then 8, and ask your child to say the number and clap that many times. Ask 'Which is more, 8 claps or 3 claps?' Good answer: 8. If stuck, show both on fingers side by side."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 28.1 in the book",
-     "mins": 10,
-     "do": "Open the book to the pages for 'Core activity 28.1 Counting and presenting data' (the unit covers pages 88 to 90; follow the book's pages and let your child do what the pictures ask: count each kind of thing and show the count). Read each instruction aloud. Let your child touch every object once while counting. Ask 'How do you know you did not miss one?' Good answer: 'I crossed it off' or 'I counted in a line'. If the book's picture is crowded, let them put a dot on each thing as they count."
-    },
-    {
-     "kind": "act",
-     "title": "Make a block graph with squares",
-     "mins": 10,
-     "do": "Do Activity a1 with the vegetable list you made yesterday. Draw squares in a column for each vegetable, one small square for each one, side by side so the columns can be compared. Ask 'Which column is tallest? What does that tell us?' Then ask 'How many more tomatoes than potatoes?' Let your child find it by looking at how much taller the column is.",
-     "ref": "a1"
-    },
-    {
-     "kind": "review",
-     "title": "Spot the mistake",
-     "mins": 5,
-     "do": "Show your block graph but colour in 5 squares for a vegetable that had 4. Ask 'Is something wrong?' Let your child count the squares and compare with the list. Good answer: 'This one has one too many.' Praise the checking, not the finding of an error."
-    }
-   ],
-   "need": [
-    "Textbook pages 88 to 90 (Core activity 28.1)",
-    "the vegetable list from day 1",
-    "squared paper or a ruler to draw squares",
-    "pencils"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Pictures of what we counted",
-   "goal": "Present counts as a block graph or picture graph and read it back.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Colour count",
-     "mins": 5,
-     "do": "Ask your child to look around the room and find 3 red things, 2 blue things. Count them aloud. Ask 'Which colour did we find more of?'"
-    },
-    {
-     "kind": "do",
-     "title": "Graph of the family's shoes",
-     "mins": 10,
-     "do": "Line up all the family's shoes by kind: chappals, school shoes, slippers. Count each kind. Draw a block graph: one square for each pair of shoes, columns side by side. Ask 'Which kind do we have most of? How many pairs in all?' Good answer: add the columns, for example 4 + 3 + 2 = 9. If stuck, count all the squares by touching them one at a time. Note that each square stands for one pair, so we say what a square means."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: counting and graphs",
-     "mins": 10,
-     "do": "Give your child worksheet ws1 (core). Read each question aloud if needed. For the questions about a block graph, tell them the graph is described in words: they can draw it quickly on scrap paper first. Watch whether they compare by counting squares, not by guessing. If a question is hard, build the graph with beans and ask again.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "talk",
-     "title": "What does a picture tell us?",
-     "mins": 5,
-     "do": "Ask 'Why do we draw a graph instead of just writing the numbers?' Good answer: 'You can see which is most at a glance.' Ask 'What would we want to know that the graph does not tell us?' (for example, who owns which shoes)."
-    }
-   ],
-   "need": [
-    "the family's shoes",
-    "squared paper",
-    "pencils and crayons"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Carroll diagrams (core activity 28.2): yes and no boxes",
-   "goal": "Sort things into 'is' and 'is not' boxes.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Yes or no?",
-     "mins": 5,
-     "do": "Say 'Has wings?' and name things: crow, cow, aeroplane, fish, butterfly. Your child says yes or no. Ask 'Is it a good question? Does every thing have a yes or no answer?' Good answer: yes for this question, because it is clear. Say 'We call a question with a clear yes or no a sorting rule.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 28.2 in the book",
-     "mins": 10,
-     "do": "Turn to 'Core activity 28.2 Carroll diagrams' in the book (unit pages 88 to 90). Read the instruction aloud. A Carroll diagram is a box (or boxes) with a name on each section; each thing goes in exactly one section. Let your child place each thing and say why. Ask 'Why does this one go here?' Good answer: 'Because it has (the property).' If a thing could go in two places, say 'Read the rule again.'"
-    },
-    {
-     "kind": "act",
-     "title": "Hoop sorting with a rope",
-     "mins": 10,
-     "do": "Do Activity a3. Make a circle on the floor with a rope or a dupatta. Inside the circle goes 'has wheels'; outside goes 'no wheels'. Sort 8 toys or pictures. Count what is inside and outside. Ask 'How many things in all?' (inside plus outside).",
-     "ref": "a3"
-    },
-    {
-     "kind": "review",
-     "title": "Teach it back",
-     "mins": 5,
-     "do": "Ask your child to be the teacher: 'Tell me a rule that sorts these things into two boxes.' Listen for a rule with a clear yes or no."
-    }
-   ],
-   "need": [
-    "Textbook pages 88 to 90 (Core activity 28.2)",
-    "a rope or dupatta",
-    "8 small toys or picture cards",
-    "paper"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Two rules at once",
-   "goal": "Use a box with four sections, for two rules together.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Two-question game",
-     "mins": 5,
-     "do": "Hold up a coin and ask 'Is it big or small? Is it round or not?' Pick other things (a cup, a book) and ask the same two questions. Your child answers both for each thing. Say 'We can ask two questions about the same thing.'"
-    },
-    {
-     "kind": "do",
-     "title": "A four-section diagram",
-     "mins": 12,
-     "do": "Draw a big box on paper. Draw a line down the middle and a line across. Label the two columns 'red' and 'not red' and the two rows 'has a stem' and 'no stem'. Give 8 fruit and vegetable cards (apple, tomato, chilli, banana, brinjal, onion, lemon, carrot). Your child places each in the right box. Ask 'Why did this one go here?' If a thing seems not to fit (for example, a carrot's stem), say 'We decide what the rule means, and then we keep to it.'"
-    },
-    {
-     "kind": "act",
-     "title": "Make your own diagram",
-     "mins": 8,
-     "do": "Ask your child to choose their own two rules for their toys or clothes and draw their own four-box diagram. Ask 'What are your two rules?' Listen for rules with clear answers."
-    },
-    {
-     "kind": "review",
-     "title": "Counting the boxes",
-     "mins": 5,
-     "do": "Ask 'How many things are in each of the four boxes? How many in all?' Good answer: add the four counts. Check that the total matches the number of cards."
-    }
-   ],
-   "need": [
-    "8 cards or pictures of fruit and vegetables",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Lewis Carroll and the box",
-   "goal": "Meet the person the diagrams are named after and sort with a different rule.",
-   "steps": [
-    {
-     "kind": "talk",
-     "title": "The man behind the name",
-     "mins": 8,
-     "do": "Do Voice v1. Tell your child that Carroll diagrams are named after Lewis Carroll, who wrote 'Alice's Adventures in Wonderland'. His real name was Charles Dodgson and he was also a maths teacher. Ask 'What do you think he used his boxes for?' Say 'He used them to think about logic, a way to be sure what is true.'",
-     "ref": "v1"
-    },
-    {
-     "kind": "exp",
-     "title": "Same things, different rules",
-     "mins": 12,
-     "do": "Do Experiment e1 with a handful of buttons or beans. First sort by colour, count each group, write the counts. Then sort the same things by size, or by the number of holes, and count again. Ask 'Are the counts the same?' (The groups change, the total does not.) Ask 'Which rule is best?' Say 'It depends on what we want to find out.'",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Everyone sorts: the honeybee's comb",
-     "mins": 5,
-     "do": "Do Activity a2 briefly. Tell your child that honeybees keep honey, pollen and baby bees in different parts of the comb. Ask 'Why would it be good to keep things in groups?' Good answer: 'So they can find them.' Say 'We do not know exactly what the bee thinks, but the bees do keep their things sorted.'",
-     "ref": "a2"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 5,
-     "do": "Ask your child to say one thing they would sort at home and what the rule would be."
-    }
-   ],
-   "need": [
-    "buttons, beans or seeds of different colours and sizes",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Sorting data (core activity 28.3)",
-   "goal": "Sort data, count each group and talk about what it tells us.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Guess my rule",
-     "mins": 5,
-     "do": "Sort 6 objects into two groups without telling the rule (for example, 'things that roll' and 'things that do not'). Ask your child to guess the rule. Then swap roles: they choose a rule and you guess. Praise clear rules."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 28.3 in the book",
-     "mins": 10,
-     "do": "Turn to 'Core activity 28.3 Sorting data' (unit pages 88 to 90). Read the instructions aloud and let your child sort what the page asks for. Let them say aloud the rule they used. Ask 'How many in each group? How many in all?' If stuck, ask them to put real things on the page first."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: Carroll diagrams",
-     "mins": 10,
-     "do": "Give your child worksheet ws2 (stretch). Read each question aloud. Where a question asks about a diagram, say that the diagram is described in words and your child can draw it. Check each answer by asking 'How do you know?'",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Who chose the rule?",
-     "mins": 5,
-     "do": "Ask 'If two people sort the same objects, can they both be right?' Good answer: 'Yes, if they use different rules.' Say 'Maths often starts by choosing a rule that everyone agrees on.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 88 to 90 (Core activity 28.3)",
-    "6 household objects"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Review and check",
-   "goal": "Review counting, graphs, Carroll diagrams and sorting, and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick quiz",
-     "mins": 8,
-     "do": "Ask your child these aloud and let them answer without help: 'What do we call a box with sections to sort things?' (A Carroll diagram.) 'In a block graph, what does each square stand for?' (One thing; the graph says which.) 'How do you know which group has the most?' (The tallest column.) Praise explanations, not just answers."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: sorting puzzles",
-     "mins": 10,
-     "do": "Give your child worksheet ws3 (challenge). Let them work alone first, then talk through each answer together. If an answer is wrong, ask 'How could we check?' and let them find it with real objects.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 7,
-     "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words. Make a note of any they find hard and revisit them next week."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 5,
-     "do": "Ask your child to be the teacher and show you how to sort the family's shoes into a block graph. Listen for: 'Sort, count, one square for each, side by side.'"
-    }
-   ],
-   "need": [
-    "the family's shoes or buttons",
-    "squared paper",
-    "pencils"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Counting and graphs",
-   "day": 3,
-   "sections": [
+  "words": [
     [
-     "A. Counting from a list",
-     [
-      {
-       "t": "mcq",
-       "p": "A basket holds 4 mangoes, 3 bananas and 5 guavas. Which fruit has the most?",
-       "opts": [
-        "Mangoes",
-        "Bananas",
-        "Guavas",
-        "They are all the same"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "In the same basket, which fruit has the fewest?",
-       "opts": [
-        "Mangoes",
-        "Bananas",
-        "Guavas",
-        "They are all the same"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "The mangoes and bananas together make ____ fruits.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "There are ____ fruits in the whole basket.",
-       "a": [
-        "12"
-       ]
-      }
-     ]
+      "sort",
+      "put things into groups by a rule"
     ],
     [
-     "B. Block graphs",
-     [
-      {
-       "t": "fill",
-       "p": "In a block graph each square is one child. Red has 5 squares, blue has 2 and green has 4. ____ children chose red.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many more children chose red than blue? ____",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many children in all? ____",
-       "a": [
-        "11"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which colour was chosen by the fewest children?",
-       "opts": [
-        "Red",
-        "Blue",
-        "Green",
-        "None"
-       ],
-       "a": 1
-      },
-      {
-       "t": "table",
-       "p": "Write the counts in a table.",
-       "cols": [
-        "Colour",
-        "How many children"
-       ],
-       "rows": 3,
-       "prefill": [
-        "Red",
-        "Blue",
-        "Green"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why do we put each thing in only one group when we count?",
-       "lines": 2
-      }
-     ]
+      "rule",
+      "what decides which group a thing goes into"
+    ],
+    [
+      "count",
+      "say how many by touching each thing once"
+    ],
+    [
+      "block graph",
+      "a picture of counts, with one square for each thing"
+    ],
+    [
+      "Carroll diagram",
+      "a box with sections, where each thing goes in the section its rule says"
+    ],
+    [
+      "data",
+      "the facts we collect by counting or asking"
+    ],
+    [
+      "most and fewest",
+      "the biggest count and the smallest count"
+    ],
+    [
+      "total",
+      "all the groups added together"
     ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Carroll diagrams",
-   "day": 7,
-   "sections": [
-    [
-     "A. One rule",
-     [
-      {
-       "t": "sort",
-       "p": "Sort these things by the rule 'has wheels'.",
-       "items": [
-        "bicycle",
-        "spoon",
-        "auto-rickshaw",
-        "book",
-        "bus",
-        "pillow"
-       ],
-       "cats": [
-        "Has wheels",
-        "No wheels"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is a good sorting rule?",
-       "opts": [
-        "Things I like",
-        "Things that are red",
-        "Things that are nice",
-        "Things that are good"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "If 3 things have wheels and 4 do not, there are ____ things.",
-       "a": [
-        "7"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Two rules",
-     [
-      {
-       "t": "mcq",
-       "p": "A diagram has columns 'red' and 'not red' and rows 'has a stem' and 'no stem'. Where does a red apple with a stem go?",
-       "opts": [
-        "Red, no stem",
-        "Red, has a stem",
-        "Not red, has a stem",
-        "Not red, no stem"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "A yellow banana with a stem goes in:",
-       "opts": [
-        "Red, has a stem",
-        "Not red, has a stem",
-        "Red, no stem",
-        "Not red, no stem"
-       ],
-       "a": 1
-      },
-      {
-       "t": "match",
-       "p": "Match the thing to its box (red or not red).",
-       "pairs": [
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "What is in our kitchen?",
+      "goal": "Sort and count real things, and see that the same pile can be sorted in more than one way.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which pile has more?",
+          "mins": 5,
+          "do": "Put 6 steel spoons and 4 steel cups on the floor in two separate piles, not in neat rows. Ask 'Which pile has more?' Let your child find out by pairing one spoon with one cup, or by counting. Good answer: 'Spoons, because 6 is more than 4' or 'two spoons have no cup to match.' If stuck, line them up side by side and say 'Which line is longer?'"
+        },
+        {
+          "kind": "do",
+          "title": "Sort a bag of things",
+          "mins": 10,
+          "do": "Empty a bag of mixed things on a mat: 3 onions, 4 tomatoes, 2 potatoes, 5 lemons (or any vegetables and fruits you have; any numbers up to 10 are fine). Ask your child to put the same kind together, then count each group by touching each one once. Say each count aloud: 'There are 4 tomatoes.' Ask 'Which group is biggest? Which is smallest?' Write the counts as a list on paper: onion 3, tomato 4. Keep it, we use it on day 2."
+        },
+        {
+          "kind": "talk",
+          "title": "Same pile, new sort",
+          "mins": 8,
+          "do": "Put the same things back in a heap. Ask 'Can we sort them a different way?' Good answers: by colour (red things, other things), by 'things that grow under the soil'. Sort once more by the new rule and count. Ask 'Is the number of things still the same?' (Yes, the same things, so the same total.) If stuck, suggest 'red or not red'. Say 'The rule we choose decides the groups.'"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 7,
+          "do": "Ask your child to say what they did: 'I sorted things into groups and counted each group.' Ask 'What is a good thing about counting each group?' Listen for 'we know which has more'. Tell them tomorrow they will make a picture of the counts. Look at the book's pages 88 to 90 together so they know which pages come next; do not start them yet."
+        }
+      ],
+      "need": [
+        "a bag of mixed vegetables and fruits (about 14 things)",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "Before the book, this part sorts and counts real things from the kitchen.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which pile has more, the 6 spoons or the 4 cups?\"",
+          "when": "Put the two piles on the floor, not in neat rows.",
+          "why": "Your child compares two groups by pairing things or counting, and learns that more means a bigger number.",
+          "good": "\"Spoons, because 6 is more than 4\", or \"two spoons have no cup to match\".",
+          "next": "If stuck, line them up side by side and ask which line is longer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort a bag of things",
+          "mins": 10,
+          "need": "A bag of mixed vegetables and fruit (for example 3 onions, 4 tomatoes, 2 potatoes, 5 lemons), paper",
+          "why": "Your child sorts things into groups and counts each group by touching each one once.",
+          "steps": [
+            "Empty the bag on a mat and ask your child to put the same kind together.",
+            "Count each group by touching each one once and say each count aloud: \"There are 4 tomatoes.\"",
+            "Ask: \"Which group is biggest? Which is smallest?\"",
+            "Write the counts as a list (onion 3, tomato 4) and keep it for the block graph."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can we sort these a different way? Is the number of things still the same?\"",
+          "why": "Your child learns that the rule we choose decides the groups, but the total stays the same.",
+          "good": "A new rule such as \"red things and other things\" or \"grows under the soil\". Yes, the total is the same.",
+          "next": "If stuck, suggest \"red or not red\"."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Counting and presenting (core activity 28.1)",
+      "goal": "Count things and show the counts as a list and a block graph.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count and clap",
+          "mins": 5,
+          "do": "Show 5 fingers, then 3, then 8, and ask your child to say the number and clap that many times. Ask 'Which is more, 8 claps or 3 claps?' Good answer: 8. If stuck, show both on fingers side by side."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 28.1 in the book",
+          "mins": 10,
+          "do": "Open the book to the pages for 'Core activity 28.1 Counting and presenting data' (the unit covers pages 88 to 90; follow the book's pages and let your child do what the pictures ask: count each kind of thing and show the count). Read each instruction aloud. Let your child touch every object once while counting. Ask 'How do you know you did not miss one?' Good answer: 'I crossed it off' or 'I counted in a line'. If the book's picture is crowded, let them put a dot on each thing as they count."
+        },
+        {
+          "kind": "act",
+          "title": "Make a block graph with squares",
+          "mins": 10,
+          "do": "Do Activity a1 with the vegetable list you made yesterday. Draw squares in a column for each vegetable, one small square for each one, side by side so the columns can be compared. Ask 'Which column is tallest? What does that tell us?' Then ask 'How many more tomatoes than potatoes?' Let your child find it by looking at how much taller the column is.",
+          "ref": "a1"
+        },
+        {
+          "kind": "review",
+          "title": "Spot the mistake",
+          "mins": 5,
+          "do": "Show your block graph but colour in 5 squares for a vegetable that had 4. Ask 'Is something wrong?' Let your child count the squares and compare with the list. Good answer: 'This one has one too many.' Praise the checking, not the finding of an error."
+        }
+      ],
+      "need": [
+        "Textbook pages 88 to 90 (Core activity 28.1)",
+        "the vegetable list from day 1",
+        "squared paper or a ruler to draw squares",
+        "pencils"
+      ],
+      "pages": "Core activity 28.1",
+      "book": "The book asks your child to count each kind of thing and show the count.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know you did not miss one when you counted?\"",
+          "why": "Your child learns ways to count carefully, such as crossing off or counting in a line.",
+          "good": "\"I crossed it off\", or \"I counted in a line\".",
+          "next": "If the picture is crowded, let them put a dot on each thing as they count."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child turns the vegetable list into a block graph and sees which is most and which is fewest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which column is tallest? What does that tell us? How many more tomatoes than potatoes?\"",
+          "why": "Your child reads a graph and finds how many more by comparing the heights of the columns.",
+          "good": "\"Tomatoes are the most.\" and the difference counted from the columns.",
+          "next": "If stuck, count the extra squares one at a time."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spot the mistake",
+          "mins": 5,
+          "why": "Your child checks a graph against the list and learns that checking is as good as being right the first time.",
+          "steps": [
+            "Show your block graph with 5 squares coloured for a vegetable that had 4.",
+            "Ask: \"Is something wrong?\"",
+            "Let your child count the squares and compare with the list."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Pictures of what we counted",
+      "goal": "Present counts as a block graph or picture graph and read it back.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Colour count",
+          "mins": 5,
+          "do": "Ask your child to look around the room and find 3 red things, 2 blue things. Count them aloud. Ask 'Which colour did we find more of?'"
+        },
+        {
+          "kind": "do",
+          "title": "Graph of the family's shoes",
+          "mins": 10,
+          "do": "Line up all the family's shoes by kind: chappals, school shoes, slippers. Count each kind. Draw a block graph: one square for each pair of shoes, columns side by side. Ask 'Which kind do we have most of? How many pairs in all?' Good answer: add the columns, for example 4 + 3 + 2 = 9. If stuck, count all the squares by touching them one at a time. Note that each square stands for one pair, so we say what a square means."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: counting and graphs",
+          "mins": 10,
+          "do": "Give your child worksheet ws1 (core). Read each question aloud if needed. For the questions about a block graph, tell them the graph is described in words: they can draw it quickly on scrap paper first. Watch whether they compare by counting squares, not by guessing. If a question is hard, build the graph with beans and ask again.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "What does a picture tell us?",
+          "mins": 5,
+          "do": "Ask 'Why do we draw a graph instead of just writing the numbers?' Good answer: 'You can see which is most at a glance.' Ask 'What would we want to know that the graph does not tell us?' (for example, who owns which shoes)."
+        }
+      ],
+      "need": [
+        "the family's shoes",
+        "squared paper",
+        "pencils and crayons"
+      ],
+      "pages": "Core activity 28.1",
+      "book": "The book shows counts as pictures and a block graph that your child reads back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Graph of the family's shoes",
+          "mins": 10,
+          "need": "All the family's shoes, paper",
+          "why": "Your child makes a block graph from real things and reads which is most and how many in all.",
+          "steps": [
+            "Line up the shoes by kind: chappals, school shoes, slippers. Count each kind.",
+            "Draw a block graph with one square for each pair, columns side by side.",
+            "Say what one square means.",
+            "Ask: \"Which kind do we have most of? How many pairs in all?\" (add the columns, for example 4 + 3 + 2 = 9)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we draw a graph instead of just writing the numbers?\"",
+          "why": "A graph lets us see which is most at a glance. Your child learns what a picture of numbers gives us.",
+          "good": "\"You can see which is most at a glance.\"",
+          "next": "Ask what the graph does not tell us, for example who owns which shoes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would we want to know that the graph does not tell us?\"",
+          "why": "Your child learns that every graph leaves things out, so we should ask what is missing.",
+          "good": "\"Whose shoes they are\", or \"which ones are new\".",
+          "next": "Ask how we could find that out."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Carroll diagrams (core activity 28.2): yes and no boxes",
+      "goal": "Sort things into 'is' and 'is not' boxes.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Yes or no?",
+          "mins": 5,
+          "do": "Say 'Has wings?' and name things: crow, cow, aeroplane, fish, butterfly. Your child says yes or no. Ask 'Is it a good question? Does every thing have a yes or no answer?' Good answer: yes for this question, because it is clear. Say 'We call a question with a clear yes or no a sorting rule.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 28.2 in the book",
+          "mins": 10,
+          "do": "Turn to 'Core activity 28.2 Carroll diagrams' in the book (unit pages 88 to 90). Read the instruction aloud. A Carroll diagram is a box (or boxes) with a name on each section; each thing goes in exactly one section. Let your child place each thing and say why. Ask 'Why does this one go here?' Good answer: 'Because it has (the property).' If a thing could go in two places, say 'Read the rule again.'"
+        },
+        {
+          "kind": "act",
+          "title": "Hoop sorting with a rope",
+          "mins": 10,
+          "do": "Do Activity a3. Make a circle on the floor with a rope or a dupatta. Inside the circle goes 'has wheels'; outside goes 'no wheels'. Sort 8 toys or pictures. Count what is inside and outside. Ask 'How many things in all?' (inside plus outside).",
+          "ref": "a3"
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 5,
+          "do": "Ask your child to be the teacher: 'Tell me a rule that sorts these things into two boxes.' Listen for a rule with a clear yes or no."
+        }
+      ],
+      "need": [
+        "Textbook pages 88 to 90 (Core activity 28.2)",
+        "a rope or dupatta",
+        "8 small toys or picture cards",
+        "paper"
+      ],
+      "pages": "Core activity 28.2",
+      "book": "The book shows a Carroll diagram, a box with named sections where each thing goes in exactly one section.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Has wings? Crow. Cow. Aeroplane. Fish. Butterfly.\"",
+          "why": "Your child answers yes or no for each thing and learns that a good sorting rule gives a clear yes or no.",
+          "good": "Yes for the crow, aeroplane and butterfly; no for the cow and fish.",
+          "next": "Say: a question with a clear yes or no is a sorting rule."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sorts toys into inside and outside a rope circle, counts each group and adds them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does this one go here?\"",
+          "why": "Your child gives the reason for each choice using the rule.",
+          "good": "\"Because it has (the property).\"",
+          "next": "If a thing could go in two places, say: read the rule again."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tell me a rule that sorts these things into two boxes.\"",
+          "why": "Your child makes their own rule with a clear yes or no, which is harder than following one.",
+          "good": "A rule with a clear answer, such as \"has wheels\".",
+          "next": "Swap roles and guess their rule."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Two rules at once",
+      "goal": "Use a box with four sections, for two rules together.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Two-question game",
+          "mins": 5,
+          "do": "Hold up a coin and ask 'Is it big or small? Is it round or not?' Pick other things (a cup, a book) and ask the same two questions. Your child answers both for each thing. Say 'We can ask two questions about the same thing.'"
+        },
+        {
+          "kind": "do",
+          "title": "A four-section diagram",
+          "mins": 12,
+          "do": "Draw a big box on paper. Draw a line down the middle and a line across. Label the two columns 'red' and 'not red' and the two rows 'has a stem' and 'no stem'. Give 8 fruit and vegetable cards (apple, tomato, chilli, banana, brinjal, onion, lemon, carrot). Your child places each in the right box. Ask 'Why did this one go here?' If a thing seems not to fit (for example, a carrot's stem), say 'We decide what the rule means, and then we keep to it.'"
+        },
+        {
+          "kind": "act",
+          "title": "Make your own diagram",
+          "mins": 8,
+          "do": "Ask your child to choose their own two rules for their toys or clothes and draw their own four-box diagram. Ask 'What are your two rules?' Listen for rules with clear answers."
+        },
+        {
+          "kind": "review",
+          "title": "Counting the boxes",
+          "mins": 5,
+          "do": "Ask 'How many things are in each of the four boxes? How many in all?' Good answer: add the four counts. Check that the total matches the number of cards."
+        }
+      ],
+      "need": [
+        "8 cards or pictures of fruit and vegetables",
+        "paper and pencil"
+      ],
+      "pages": "Core activity 28.2",
+      "book": "The book uses a box of four sections to sort by two rules at once.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is this coin big or small? Is it round or not?\" Ask the same of a cup and a book.",
+          "why": "Your child learns that we can ask two questions about the same thing.",
+          "good": "Answers to both questions for every thing.",
+          "next": "Say: this is how a four-section diagram works."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A four-section diagram",
+          "mins": 12,
+          "need": "Paper, 8 fruit and vegetable cards (apple, tomato, chilli, banana, brinjal, onion, lemon, carrot)",
+          "why": "Your child places each card using two rules at once and says why.",
+          "steps": [
+            "Draw a big box with a line down the middle and a line across.",
+            "Label the columns \"red\" and \"not red\", and the rows \"has a stem\" and \"no stem\".",
+            "Ask your child to place each card in the right section.",
+            "Ask: \"Why did this one go here?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A carrot has a stem under its leaves. Where should it go?\"",
+          "why": "Some things do not fit a rule clearly. Your child learns that we decide what a rule means and then keep to it.",
+          "good": "Any choice with a clear reason.",
+          "next": "Do not give an answer. Say: we decide what the rule means, then keep to it.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make your own diagram",
+          "mins": 8,
+          "need": "Toys or clothes, paper",
+          "why": "Your child makes up two rules of their own and draws their own four-box diagram.",
+          "steps": [
+            "Ask your child to choose two rules for their toys or clothes.",
+            "Draw the four boxes and sort.",
+            "Ask: \"What are your two rules?\"",
+            "Count the things in each box and in all, and check that the total matches."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Lewis Carroll and the box",
+      "goal": "Meet the person the diagrams are named after and sort with a different rule.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "The man behind the name",
+          "mins": 8,
+          "do": "Do Voice v1. Tell your child that Carroll diagrams are named after Lewis Carroll, who wrote 'Alice's Adventures in Wonderland'. His real name was Charles Dodgson and he was also a maths teacher. Ask 'What do you think he used his boxes for?' Say 'He used them to think about logic, a way to be sure what is true.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "exp",
+          "title": "Same things, different rules",
+          "mins": 12,
+          "do": "Do Experiment e1 with a handful of buttons or beans. First sort by colour, count each group, write the counts. Then sort the same things by size, or by the number of holes, and count again. Ask 'Are the counts the same?' (The groups change, the total does not.) Ask 'Which rule is best?' Say 'It depends on what we want to find out.'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Everyone sorts: the honeybee's comb",
+          "mins": 5,
+          "do": "Do Activity a2 briefly. Tell your child that honeybees keep honey, pollen and baby bees in different parts of the comb. Ask 'Why would it be good to keep things in groups?' Good answer: 'So they can find them.' Say 'We do not know exactly what the bee thinks, but the bees do keep their things sorted.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 5,
+          "do": "Ask your child to say one thing they would sort at home and what the rule would be."
+        }
+      ],
+      "need": [
+        "buttons, beans or seeds of different colours and sizes",
+        "paper and pencil"
+      ],
+      "pages": "Core activity 28.2",
+      "book": "The book uses the name Carroll diagram; this part meets the person it is named after.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might a picture of boxes help us think more clearly than just saying the rule?\"",
+          "why": "Carroll diagrams are named after Lewis Carroll, whose real name was Charles Dodgson. He taught maths at Oxford, wrote the Alice stories, and in 1896 published a book on logic that used boxes like these to sort things by whether they have a property. Your child thinks about why a picture can make thinking clearer.",
+          "good": "\"You can see it all at once.\"",
+          "next": "Do not give an answer. Let them say what they think."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child sorts the same things by two different rules and sees that the groups change but the total does not."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which rule is best for sorting these buttons?\"",
+          "why": "The best rule depends on what we want to find out. Your child learns that there is no single right way to sort.",
+          "good": "\"It depends what we want to know.\"",
+          "next": "Do not name a best rule. Ask what question each rule would answer.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Honeybees keep honey, pollen and baby bees in different parts of the comb. Your child sees that other living beings keep their things sorted too, though we do not know what a bee thinks."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one thing at home you would sort? What would the rule be?\"",
+          "why": "Your child links sorting to their own life and says a rule.",
+          "good": "\"Clothes by who wears them.\"",
+          "next": "Do the sort together if there is time."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Sorting data (core activity 28.3)",
+      "goal": "Sort data, count each group and talk about what it tells us.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess my rule",
+          "mins": 5,
+          "do": "Sort 6 objects into two groups without telling the rule (for example, 'things that roll' and 'things that do not'). Ask your child to guess the rule. Then swap roles: they choose a rule and you guess. Praise clear rules."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 28.3 in the book",
+          "mins": 10,
+          "do": "Turn to 'Core activity 28.3 Sorting data' (unit pages 88 to 90). Read the instructions aloud and let your child sort what the page asks for. Let them say aloud the rule they used. Ask 'How many in each group? How many in all?' If stuck, ask them to put real things on the page first."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: Carroll diagrams",
+          "mins": 10,
+          "do": "Give your child worksheet ws2 (stretch). Read each question aloud. Where a question asks about a diagram, say that the diagram is described in words and your child can draw it. Check each answer by asking 'How do you know?'",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Who chose the rule?",
+          "mins": 5,
+          "do": "Ask 'If two people sort the same objects, can they both be right?' Good answer: 'Yes, if they use different rules.' Say 'Maths often starts by choosing a rule that everyone agrees on.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 88 to 90 (Core activity 28.3)",
+        "6 household objects"
+      ],
+      "pages": "Core activity 28.3",
+      "book": "The book asks your child to sort what the page shows, say the rule, and count each group.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess my rule",
+          "mins": 5,
+          "need": "6 objects",
+          "why": "Your child learns to find a rule from the groups, and then to make one.",
+          "steps": [
+            "Sort 6 objects into two groups without saying the rule, for example \"things that roll\" and \"things that do not\".",
+            "Ask your child to guess the rule.",
+            "Swap roles: your child chooses a rule and you guess."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many in each group? How many in all?\"",
+          "why": "Your child counts each group and adds them to get the total.",
+          "good": "The group counts and a total that matches the number of things.",
+          "next": "If stuck, put real things on the page first."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If two people sort the same things, can they both be right?\"",
+          "why": "Two people can sort the same things in different ways and both be right if their rules are clear. Your child learns that maths often starts by choosing a rule everyone agrees on.",
+          "good": "\"Yes, if they use different rules.\"",
+          "next": "Try it: sort the same things two ways and compare.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and check",
+      "goal": "Review counting, graphs, Carroll diagrams and sorting, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick quiz",
+          "mins": 8,
+          "do": "Ask your child these aloud and let them answer without help: 'What do we call a box with sections to sort things?' (A Carroll diagram.) 'In a block graph, what does each square stand for?' (One thing; the graph says which.) 'How do you know which group has the most?' (The tallest column.) Praise explanations, not just answers."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: sorting puzzles",
+          "mins": 10,
+          "do": "Give your child worksheet ws3 (challenge). Let them work alone first, then talk through each answer together. If an answer is wrong, ask 'How could we check?' and let them find it with real objects.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 7,
+          "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words. Make a note of any they find hard and revisit them next week."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 5,
+          "do": "Ask your child to be the teacher and show you how to sort the family's shoes into a block graph. Listen for: 'Sort, count, one square for each, side by side.'"
+        }
+      ],
+      "need": [
+        "the family's shoes or buttons",
+        "squared paper",
+        "pencils"
+      ],
+      "pages": "Whole chapter",
+      "book": "The child reviews counting, graphs, Carroll diagrams and sorting.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we call a box with sections to sort things? In a block graph, what does each square stand for? How do you know which group has the most?\"",
+          "why": "A quick review of the main words and ideas.",
+          "good": "A Carroll diagram; one thing (the graph says which); the tallest column.",
+          "next": "Praise their explanations, not just the answers."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 5,
+          "need": "The family's shoes, paper",
+          "why": "Teaching shows what your child understands about sorting and counting.",
+          "steps": [
+            "Ask your child to be the teacher and show you how to sort the family's shoes into a block graph.",
+            "Listen for: sort, count, one square for each, side by side."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a worksheet answer is wrong, how could we check it with real things?\"",
+          "why": "Your child learns to test an answer with real objects, instead of just being told it is wrong.",
+          "good": "\"Put the real things out and count them.\"",
+          "next": "Let them find the answer with real objects."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Counting and graphs",
+      "day": 3,
+      "sections": [
         [
-         "Tomato",
-         "red"
+          "A. Counting from a list",
+          [
+            {
+              "t": "mcq",
+              "p": "A basket holds 4 mangoes, 3 bananas and 5 guavas. Which fruit has the most?",
+              "opts": [
+                "Mangoes",
+                "Bananas",
+                "Guavas",
+                "They are all the same"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "In the same basket, which fruit has the fewest?",
+              "opts": [
+                "Mangoes",
+                "Bananas",
+                "Guavas",
+                "They are all the same"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The mangoes and bananas together make ____ fruits.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ fruits in the whole basket.",
+              "a": [
+                "12"
+              ]
+            }
+          ]
         ],
         [
-         "Lemon",
-         "not red"
-        ],
-        [
-         "Brinjal",
-         "not red"
-        ],
-        [
-         "Strawberry",
-         "red"
+          "B. Block graphs",
+          [
+            {
+              "t": "fill",
+              "p": "In a block graph each square is one child. Red has 5 squares, blue has 2 and green has 4. ____ children chose red.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many more children chose red than blue? ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many children in all? ____",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which colour was chosen by the fewest children?",
+              "opts": [
+                "Red",
+                "Blue",
+                "Green",
+                "None"
+              ],
+              "a": 1
+            },
+            {
+              "t": "table",
+              "p": "Write the counts in a table.",
+              "cols": [
+                "Colour",
+                "How many children"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Red",
+                "Blue",
+                "Green"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we put each thing in only one group when we count?",
+              "lines": 2
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "In a four-box diagram, each thing goes in ____ box.",
-       "a": [
-        "1",
-        "one"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Make your own rule that sorts the people in your family into two groups. Write the rule.",
-       "lines": 2
-      },
-      {
-       "t": "write",
-       "p": "Can the same thing go in two boxes of the same diagram? Why or why not?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Sorting puzzles",
-   "day": 8,
-   "sections": [
-    [
-     "A. Numbers in groups",
-     [
-      {
-       "t": "fill",
-       "p": "Class has 6 girls and 5 boys. Altogether ____ children.",
-       "a": [
-        "11"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Of 10 children, 7 like mangoes. ____ do not like mangoes.",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A block graph has 4 squares for tea, 6 for milk and 2 for juice. How many children chose tea or milk?",
-       "opts": [
-        "4",
-        "6",
-        "10",
-        "12"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "Which pair has the same total as 4 + 6?",
-       "opts": [
-        "5 + 5",
-        "3 + 6",
-        "7 + 4",
-        "2 + 6"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Think",
-     [
-      {
-       "t": "mcq",
-       "p": "Two children sort the same buttons: one by colour, one by size. Who is right?",
-       "opts": [
-        "Only the one who uses colour",
-        "Only the one who uses size",
-        "Both, they used different rules",
-        "Neither"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "When you sort the same 12 buttons a new way, there are still ____ buttons.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "A friend says 'My block graph has a tall column, so it must be the best group.' What would you say?",
-       "lines": 3
-      },
-      {
-       "t": "draw",
-       "p": "Draw a four-box diagram for 8 toys and put them in the boxes. Write the two rules."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Same things, different rules",
-   "day": 6,
-   "question": "Does the count change when the rule changes?",
-   "need": [
-    "20 buttons, beans or seeds of different colours and sizes",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Pour out the buttons and count them: write the total.",
-    "Sort by colour. Count each group and write the numbers.",
-    "Mix them again. Sort by size (big, small). Count each group.",
-    "Add up the groups each time and compare with the total."
-   ],
-   "predict": "Ask your child to guess: 'Will we get the same groups both times? Will the total change?'",
-   "observe": "The groups are different when the rule is different, but the total stays the same.",
-   "why": "A rule decides how we cut a pile into groups, but it does not add or take away things. Counting the groups and adding them always gives back the total. The rule we choose depends on the question we want to answer.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: the vegetable bag graph",
-   "day": 2,
-   "mins": 10,
-   "need": [
-    "the vegetable list from day 1",
-    "squared paper",
-    "crayons"
-   ],
-   "steps": [
-    "Look at your list of vegetables and their counts.",
-    "Draw one column of squares for each kind, one square for each one, side by side, bottom lines level.",
-    "Colour each column a different colour.",
-    "Ask which column is tallest and which is shortest, and how many more are in the tallest."
-   ],
-   "outcome": "A block graph of the vegetable bag, made from real counting."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: the honeybee's sorted comb",
-   "day": 6,
-   "mins": 5,
-   "need": [
-    "a picture of a honeycomb if you have one (optional)"
-   ],
-   "steps": [
-    "Tell your child that a honeybee colony keeps honey, pollen and the young bees (eggs, grubs and pupae) in different parts of the wax comb.",
-    "Ask: 'Why would sorting be a good idea for the bees?'",
-    "Ask your child to draw a comb with three kinds of cells and label them: honey, pollen, babies."
-   ],
-   "outcome": "A drawing of a comb sorted into three groups, and the idea that other beings keep their things sorted too."
-  },
-  {
-   "id": "a3",
-   "title": "Hoop sorting with a rope",
-   "day": 4,
-   "mins": 10,
-   "need": [
-    "a rope or dupatta",
-    "8 small toys or picture cards"
-   ],
-   "steps": [
-    "Lay the rope in a circle on the floor.",
-    "Choose a rule such as 'has wheels' and say it aloud.",
-    "Your child puts each toy inside or outside the circle.",
-    "Count inside, count outside, add them."
-   ],
-   "outcome": "A real Carroll-style sort and a total that matches the number of toys."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Lewis Carroll (Charles Dodgson, 1832 to 1898), England",
-   "idea": "Charles Dodgson taught maths at Oxford and wrote the Alice stories as Lewis Carroll. In 1896 he published a book on logic, called 'Symbolic Logic', which used boxes divided into sections to sort things by whether they have a property or not. These are now called Carroll diagrams.",
-   "then": "Most people knew him for his stories, and the boxes were treated as a teaching tool. Some of his logic puzzles were thought odd.",
-   "now": "Carroll diagrams are used in schools around the world to sort things and show what is true. The idea of using a picture to check what follows from a rule is still a part of logic.",
-   "status": "accepted",
-   "ask": "Why might a picture of boxes help us think more clearly than just saying the rule?",
-   "day": 6
-  }
- ],
- "check": [
-  {
-   "q": "What does a block graph's tallest column tell us?",
-   "a": "The group with the most things."
-  },
-  {
-   "q": "A basket has 5 mangoes and 3 apples. How many fruits?",
-   "a": "8."
-  },
-  {
-   "q": "What is a Carroll diagram?",
-   "a": "A box with sections where each thing goes in one section, by a rule."
-  },
-  {
-   "q": "Can we sort the same things in two different ways?",
-   "a": "Yes. The groups change but the total stays the same."
-  },
-  {
-   "q": "Who chooses the sorting rule?",
-   "a": "The person sorting, so people can use different rules and all be right."
-  },
-  {
-   "q": "Why do we count each group by touching each thing once?",
-   "a": "So we do not miss one or count one twice."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Carroll diagrams",
+      "day": 7,
+      "sections": [
+        [
+          "A. One rule",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these things by the rule 'has wheels'.",
+              "items": [
+                "bicycle",
+                "spoon",
+                "auto-rickshaw",
+                "book",
+                "bus",
+                "pillow"
+              ],
+              "cats": [
+                "Has wheels",
+                "No wheels"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is a good sorting rule?",
+              "opts": [
+                "Things I like",
+                "Things that are red",
+                "Things that are nice",
+                "Things that are good"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "If 3 things have wheels and 4 do not, there are ____ things.",
+              "a": [
+                "7"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Two rules",
+          [
+            {
+              "t": "mcq",
+              "p": "A diagram has columns 'red' and 'not red' and rows 'has a stem' and 'no stem'. Where does a red apple with a stem go?",
+              "opts": [
+                "Red, no stem",
+                "Red, has a stem",
+                "Not red, has a stem",
+                "Not red, no stem"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A yellow banana with a stem goes in:",
+              "opts": [
+                "Red, has a stem",
+                "Not red, has a stem",
+                "Red, no stem",
+                "Not red, no stem"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the thing to its box (red or not red).",
+              "pairs": [
+                [
+                  "Tomato",
+                  "red"
+                ],
+                [
+                  "Lemon",
+                  "not red"
+                ],
+                [
+                  "Brinjal",
+                  "not red"
+                ],
+                [
+                  "Strawberry",
+                  "red"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In a four-box diagram, each thing goes in ____ box.",
+              "a": [
+                "1",
+                "one"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Make your own rule that sorts the people in your family into two groups. Write the rule.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Can the same thing go in two boxes of the same diagram? Why or why not?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Sorting puzzles",
+      "day": 8,
+      "sections": [
+        [
+          "A. Numbers in groups",
+          [
+            {
+              "t": "fill",
+              "p": "Class has 6 girls and 5 boys. Altogether ____ children.",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Of 10 children, 7 like mangoes. ____ do not like mangoes.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A block graph has 4 squares for tea, 6 for milk and 2 for juice. How many children chose tea or milk?",
+              "opts": [
+                "4",
+                "6",
+                "10",
+                "12"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which pair has the same total as 4 + 6?",
+              "opts": [
+                "5 + 5",
+                "3 + 6",
+                "7 + 4",
+                "2 + 6"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "Two children sort the same buttons: one by colour, one by size. Who is right?",
+              "opts": [
+                "Only the one who uses colour",
+                "Only the one who uses size",
+                "Both, they used different rules",
+                "Neither"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "When you sort the same 12 buttons a new way, there are still ____ buttons.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A friend says 'My block graph has a tall column, so it must be the best group.' What would you say?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a four-box diagram for 8 toys and put them in the boxes. Write the two rules."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Same things, different rules",
+      "day": 6,
+      "question": "Does the count change when the rule changes?",
+      "need": [
+        "20 buttons, beans or seeds of different colours and sizes",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pour out the buttons and count them: write the total.",
+        "Sort by colour. Count each group and write the numbers.",
+        "Mix them again. Sort by size (big, small). Count each group.",
+        "Add up the groups each time and compare with the total."
+      ],
+      "predict": "Ask your child to guess: 'Will we get the same groups both times? Will the total change?'",
+      "observe": "The groups are different when the rule is different, but the total stays the same.",
+      "why": "A rule decides how we cut a pile into groups, but it does not add or take away things. Counting the groups and adding them always gives back the total. The rule we choose depends on the question we want to answer.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: the vegetable bag graph",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "the vegetable list from day 1",
+        "squared paper",
+        "crayons"
+      ],
+      "steps": [
+        "Look at your list of vegetables and their counts.",
+        "Draw one column of squares for each kind, one square for each one, side by side, bottom lines level.",
+        "Colour each column a different colour.",
+        "Ask which column is tallest and which is shortest, and how many more are in the tallest."
+      ],
+      "outcome": "A block graph of the vegetable bag, made from real counting."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the honeybee's sorted comb",
+      "day": 6,
+      "mins": 5,
+      "need": [
+        "a picture of a honeycomb if you have one (optional)"
+      ],
+      "steps": [
+        "Tell your child that a honeybee colony keeps honey, pollen and the young bees (eggs, grubs and pupae) in different parts of the wax comb.",
+        "Ask: 'Why would sorting be a good idea for the bees?'",
+        "Ask your child to draw a comb with three kinds of cells and label them: honey, pollen, babies."
+      ],
+      "outcome": "A drawing of a comb sorted into three groups, and the idea that other beings keep their things sorted too."
+    },
+    {
+      "id": "a3",
+      "title": "Hoop sorting with a rope",
+      "day": 4,
+      "mins": 10,
+      "need": [
+        "a rope or dupatta",
+        "8 small toys or picture cards"
+      ],
+      "steps": [
+        "Lay the rope in a circle on the floor.",
+        "Choose a rule such as 'has wheels' and say it aloud.",
+        "Your child puts each toy inside or outside the circle.",
+        "Count inside, count outside, add them."
+      ],
+      "outcome": "A real Carroll-style sort and a total that matches the number of toys."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Lewis Carroll (Charles Dodgson, 1832 to 1898), England",
+      "idea": "Charles Dodgson taught maths at Oxford and wrote the Alice stories as Lewis Carroll. In 1896 he published a book on logic, called 'Symbolic Logic', which used boxes divided into sections to sort things by whether they have a property or not. These are now called Carroll diagrams.",
+      "then": "Most people knew him for his stories, and the boxes were treated as a teaching tool. Some of his logic puzzles were thought odd.",
+      "now": "Carroll diagrams are used in schools around the world to sort things and show what is true. The idea of using a picture to check what follows from a rule is still a part of logic.",
+      "status": "accepted",
+      "ask": "Why might a picture of boxes help us think more clearly than just saying the rule?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What does a block graph's tallest column tell us?",
+      "a": "The group with the most things."
+    },
+    {
+      "q": "A basket has 5 mangoes and 3 apples. How many fruits?",
+      "a": "8."
+    },
+    {
+      "q": "What is a Carroll diagram?",
+      "a": "A box with sections where each thing goes in one section, by a rule."
+    },
+    {
+      "q": "Can we sort the same things in two different ways?",
+      "a": "Yes. The groups change but the total stays the same."
+    },
+    {
+      "q": "Who chooses the sorting rule?",
+      "a": "The person sorting, so people can use different rules and all be right."
+    },
+    {
+      "q": "Why do we count each group by touching each thing once?",
+      "a": "So we do not miss one or count one twice."
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Money",
   "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 6 'Money' (pages 102-108). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
-  "summary": "Your child learns why people made money by trying to swap, then uses rupee coins and notes to make totals, pay exactly, run a pretend shop and find change by counting up. They meet punch-marked coins and cleaner fish. The big ideas: money works because people agree on its value, and animals also trade without it.",
+  "summary": "Your child learns why people made money by trying to swap, then uses rupee coins and notes to make totals, pay exactly, run a pretend shop and find change by counting up. They meet punch-marked coins and cleaner fish.",
   "goals": [
     "By the end your child can name rupee coins and notes and say their values.",
     "By the end your child can make an amount in more than one way.",
@@ -85,6 +85,41 @@
         "Textbook pages 102–103",
         "5 small things for swapping, two sets",
         "real coins and notes"
+      ],
+      "pages": "Pages 102–103",
+      "book": "The book opens the unit with pictures of coins and notes, and your child looks at real coins alongside.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we had no money, how could I get a notebook from the shop?\"",
+          "why": "Your child thinks about life without money and meets the word barter, swapping things.",
+          "good": "\"I could swap something for it.\"",
+          "next": "Say: people swapped things like grain for cloth."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child tries swapping small things and finds out why swapping is hard."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would make swapping easier?\"",
+          "why": "Something everyone wants and accepts, like coins, makes trade easier. Your child sees how money can work as an agreement.",
+          "good": "\"Something everyone likes, like coins.\"",
+          "next": "Say: many people think money began something like this, but nobody knows for sure."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"This ₹10 note is just paper. Why will a shopkeeper give you sweets for it?\"",
+          "why": "People agree the paper is worth ten rupees. Your child sees that the agreement is what makes money work, and that it is a human choice.",
+          "good": "\"Because everyone agrees it is worth ten rupees.\"",
+          "next": "Do not give an answer first. Listen.",
+          "open": true
+        }
       ]
     },
     {
@@ -121,6 +156,50 @@
         "Textbook pages 104–105",
         "real coins and notes (or paper copies)",
         "paper and pencil"
+      ],
+      "pages": "Pages 104–105",
+      "book": "The book teaches counting coins and notes, and your child holds real coins next to each picture.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is printed on each coin and note? What is its size and colour? Which is worth the most?\"",
+          "when": "Put out real coins ₹1, ₹2, ₹5, ₹10 and notes ₹10, ₹20, ₹50, ₹100. Do not let your child put coins in their mouth.",
+          "why": "Your child looks closely at real money and learns that size does not show value.",
+          "good": "\"The ₹100 note is worth the most.\"",
+          "next": "Say: bigger or thicker does not mean worth more."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make amounts",
+          "mins": 14,
+          "why": "Your child builds amounts from coins and finds the fewest coins.",
+          "steps": [
+            "Ask your child to make ₹7 with coins: ₹5 + ₹2, or ₹2 + ₹2 + ₹2 + ₹1.",
+            "Make ₹15, ₹20 and ₹26.",
+            "Ask: what is the fewest coins for ₹12? ₹10 and ₹2.",
+            "If stuck, start with the biggest coin that fits, then the next.",
+            "Write each total as a sum: 5 + 5 + 2 = 12."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is more: one ₹10 note or three ₹2 coins? Which is heavier?\"",
+          "why": "Your child separates value from weight and size.",
+          "good": "\"₹10 is more.\"",
+          "next": "Say: money value is not weight or size."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides what a coin or note is worth?\"",
+          "why": "Money is worth what people agree it is worth, and a government or a ruler often sets that. Your child sees that value is decided by people, so do not give an answer.",
+          "good": "Any answer with a reason.",
+          "next": "Come back to this in the punch-marked coins part.",
+          "open": true
+        }
       ]
     },
     {
@@ -158,6 +237,45 @@
         "Textbook pages 106–107",
         "real coins or paper money",
         "Worksheet 1"
+      ],
+      "pages": "Pages 106–107",
+      "book": "The book works on totals, and your child says each total aloud as they count.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can I pay ₹10 with coins? How many ways can you find?\"",
+          "why": "Your child finds many ways to make the same amount.",
+          "good": "\"One ₹10 coin. Two ₹5. Five ₹2. Ten ₹1.\"",
+          "next": "Say: there are many ways to make the same amount."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pay exactly",
+          "mins": 12,
+          "why": "Your child counts out exact money in two ways and checks a shopkeeper's work.",
+          "steps": [
+            "Call out amounts 9, 14, 18 and 25. Your child counts out the exact money.",
+            "Ask for two different ways for ₹14.",
+            "Ask: which uses fewer coins? Which would a shopkeeper like?",
+            "Swap places and let your child be the shopkeeper who checks you."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you were a shopkeeper, would you like to be paid in many small coins or in one note? Why?\"",
+          "why": "Your child sees that different people have different needs, and that the same amount can be easy or hard to handle.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -196,6 +314,44 @@
         "10 household items with price tags",
         "real coins and notes",
         "paper and pencil"
+      ],
+      "pages": "Page 108",
+      "book": "The book's last page has an investigation, and your child answers by talking.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Price tags",
+          "mins": 6,
+          "why": "Your child sees that a price tells how much money for one item.",
+          "steps": [
+            "Write price tags for ten items at home: banana ₹6, biscuit ₹10, pencil ₹5, eraser ₹3, notebook ₹20 and so on.",
+            "Say: the price tells how much money for one item."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child runs a pretend shop, adds prices, takes money and gives change."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides a price? Why does a mango cost more in winter than in summer?\"",
+          "why": "Prices change with how many mangoes are around and how many people want them. People decide, and prices can be fair or unfair.",
+          "good": "\"There are fewer mangoes in winter.\"",
+          "next": "Ask: when is a price unfair?",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How much did I spend in all? Do I have enough for a third item?\"",
+          "why": "Your child adds prices and compares the total to what the customer has.",
+          "good": "\"₹30 so far, I have ₹20 left.\"",
+          "next": "If stuck, add the two prices by tens and ones."
+        }
       ]
     },
     {
@@ -233,6 +389,46 @@
         "Worksheet 2",
         "real coins and notes",
         "paper and pencil"
+      ],
+      "pages": "Pages 106–108",
+      "book": "The book's pages on totals and change are worked alongside the shop.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You have ₹20 and spend ₹6. How much is left?\"",
+          "why": "Your child finds what is left, which is the change when paying with a note.",
+          "good": "\"₹14.\"",
+          "next": "Do two more such questions."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Counting up",
+          "mins": 14,
+          "why": "Your child finds change by counting up from the price, as shopkeepers do.",
+          "steps": [
+            "Say: a pencil costs ₹37 and you pay ₹50.",
+            "Count aloud: 37, then 3 more makes 40, then 10 more makes 50, so change is 13.",
+            "Let your child give you change with real coins by saying this aloud.",
+            "Practise ₹6 from ₹10, ₹18 from ₹20, ₹45 from ₹100.",
+            "Ask: why start from the price and go up to what you paid? It uses the same steps shopkeepers do."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if the shopkeeper had no coins to give back?\"",
+          "why": "Shopkeepers need small coins. This is why people in markets ask for exact money. Your child sees how the shop and the customer depend on each other.",
+          "good": "\"They cannot give change.\"",
+          "next": "Say: that is why people ask for exact money.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -272,6 +468,52 @@
         "Worksheet 3",
         "a picture of a punch-marked coin if you can find one",
         "2 toys and some beans"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book's puzzles are used here, along with India's oldest coins and cleaner fish.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you save ₹5 every week, how much after 4 weeks? After 10 weeks?\"",
+          "why": "Your child sees that saving is adding the same number again and again.",
+          "good": "\"₹20. ₹50.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears about the punch-marked coins of India, whose makers nobody knows by name."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a coin was stamped with a mark? Who would need to trust it?\"",
+          "why": "Coins were made for people to use, but who made them, and who decided what they were worth, was often someone with power. Your child sees that trust and power are part of money.",
+          "good": "\"So people know it is real.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child acts out cleaner fish and bigger fish trading with no money, and asks where the money is."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a cleaner fish trade like buying and selling? Where is the money?\"",
+          "why": "Scientists who study cleaner fish describe it as a kind of market, because each side seems to choose a partner. There is no money, and the food is the payment. Your child sees that trading is not only for people.",
+          "good": "\"The food is the payment.\"",
+          "next": "Say: scientists still study how this works.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
       ]
     },
     {
@@ -307,6 +549,37 @@
       "need": [
         "Check questions",
         "real coins"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review; here your child teaches it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many ₹2 make ₹10? What is ₹5 + ₹5 + ₹2? Make ₹17 with the fewest coins. You pay ₹20 for a ₹13 book. What is the change?\"",
+          "why": "Your child pulls together coins, totals and change.",
+          "good": "\"Five. ₹12. ₹10, ₹5 and ₹2. ₹7.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child explains change in their own words, which shows what they understood.",
+          "steps": [
+            "Ask your child to be the shopkeeper and teach you, a toy or a younger person how to find change by counting up.",
+            "Ask: what do you say first?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is precious but has no price? Does anything have a price that should not?\"",
+          "why": "People disagree. A good question is better than a quick answer, and your child sees that value is bigger than money.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Let your child think.",
+          "open": true
+        }
       ]
     }
   ],

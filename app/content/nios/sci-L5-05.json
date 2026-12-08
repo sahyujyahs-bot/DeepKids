@@ -6,7 +6,7 @@
   "n": 5,
   "title": "The States of India and their Physical Features",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 5 (lesson pages 68–93)",
-  "summary": "Your child learns India's place on the globe and among its neighbours, its states, union territories and capitals, and its six physical divisions: the Himalaya, the northern plains, the peninsular plateau, the Thar desert, the coastal plains and the islands. They find out what shapes India's climate (latitude, the sea, height, mountains and winds), where the main crops grow and why, and how rainfall decides the type of forest, while testing ideas with models, a globe made from an orange and a sand-and-water heating test.",
+  "summary": "The book places India on the globe and the map, then walks through its states, union territories and capitals, its six physical divisions, what shapes its climate, its crops and its forests. It uses map work, a globe made from an orange, a stack of cloths that folds like mountains, and a sand-and-water heating test.",
   "goals": [
     "By the end your child can locate India on a globe using the equator, the Tropic of Cancer and lines of latitude and longitude, and name its neighbours and the seas around it.",
     "By the end your child can find at least 20 states and union territories and their capitals on a map, and knows the current count (28 states and 8 union territories) and why it has changed.",
@@ -16,18 +16,54 @@
     "By the end your child can match the five forest types to rainfall and place and name trees found in each."
   ],
   "words": [
-    ["state / union territory", "a state has its own elected government; a union territory is governed more directly by the central government"],
-    ["capital", "the city where a state's or country's government works"],
-    ["equator", "the imaginary line around the middle of the Earth, dividing it into the northern and southern hemispheres"],
-    ["Tropic of Cancer", "the imaginary line at about 23½° north of the equator; it passes through the middle of India"],
-    ["latitude and longitude", "imaginary lines on a globe: latitudes run east–west and tell how far north or south a place is; longitudes run north–south and tell how far east or west"],
-    ["plateau", "a large area of high, fairly flat land"],
-    ["pass (la)", "a low gap through high mountains that people can cross, such as Nathu La"],
-    ["delta", "the flat, fan-shaped land a river builds with its soil where it meets the sea"],
-    ["climate / weather", "weather is the condition of the air today; climate is the usual pattern of weather in a place over 30 years or more"],
-    ["monsoon", "the seasonal winds that blow from the sea to the land in summer, bringing most of India's rain"],
-    ["kharif / rabi", "kharif crops are sown with the monsoon and harvested in autumn (rice, millets); rabi crops are sown in winter and harvested in spring (wheat, mustard, gram)"],
-    ["deciduous / evergreen", "deciduous trees shed their leaves once a year; evergreen trees keep green leaves all year"]
+    [
+      "state / union territory",
+      "a state has its own elected government; a union territory is governed more directly by the central government"
+    ],
+    [
+      "capital",
+      "the city where a state's or country's government works"
+    ],
+    [
+      "equator",
+      "the imaginary line around the middle of the Earth, dividing it into the northern and southern hemispheres"
+    ],
+    [
+      "Tropic of Cancer",
+      "the imaginary line at about 23½° north of the equator; it passes through the middle of India"
+    ],
+    [
+      "latitude and longitude",
+      "imaginary lines on a globe: latitudes run east–west and tell how far north or south a place is; longitudes run north–south and tell how far east or west"
+    ],
+    [
+      "plateau",
+      "a large area of high, fairly flat land"
+    ],
+    [
+      "pass (la)",
+      "a low gap through high mountains that people can cross, such as Nathu La"
+    ],
+    [
+      "delta",
+      "the flat, fan-shaped land a river builds with its soil where it meets the sea"
+    ],
+    [
+      "climate / weather",
+      "weather is the condition of the air today; climate is the usual pattern of weather in a place over 30 years or more"
+    ],
+    [
+      "monsoon",
+      "the seasonal winds that blow from the sea to the land in summer, bringing most of India's rain"
+    ],
+    [
+      "kharif / rabi",
+      "kharif crops are sown with the monsoon and harvested in autumn (rice, millets); rabi crops are sown in winter and harvested in spring (wheat, mustard, gram)"
+    ],
+    [
+      "deciduous / evergreen",
+      "deciduous trees shed their leaves once a year; evergreen trees keep green leaves all year"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,66 @@
           "do": "Do 'Let's see, what you have learnt 5.1' aloud. I: north – Nepal, China, Bhutan; the three seas – Bay of Bengal, Arabian Sea, Indian Ocean; they meet at Kanyakumari, Tamil Nadu; 28 states and 8 union territories (the book's older figure is 29 and 7); capital – New Delhi. II: the blank asks for neighbours, use 'Nepal and China'; Bhopal; Imphal; Kerala; about 32.87 lakh square km."
         }
       ],
-      "need": ["Lesson pages 68–71", "an outline map of India", "colour pencils"],
-      "prep": [{"task": "Print two outline maps of India (one political, one blank for the physical map)", "when": "night before"}]
+      "need": [
+        "Lesson pages 68–71",
+        "an outline map of India",
+        "colour pencils"
+      ],
+      "prep": [
+        {
+          "task": "Print two outline maps of India (one political, one blank for the physical map)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 68–71",
+      "book": "The book gives India's size, neighbours and seas, then lists the states, union territories and capitals on a political map.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the name of our town, district and state? What is our state's capital?\"",
+          "why": "Your child starts from the place they know and sees that their home sits inside a district, a state and a country.",
+          "next": "Ask which other states they or a relative have visited, and one thing they remember from each: food, language or weather."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a train went 500 km every day, how many days would it take to go from Kashmir to Kanyakumari?\"",
+          "when": "After saying India is about 3,214 km from north to south.",
+          "why": "Your child turns a big distance into days of travel and feels how large India is.",
+          "good": "\"About 6 to 7 days.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which city is the capital of two states?\"",
+          "why": "Your child learns that a capital can be shared and that Chandigarh is also a union territory.",
+          "good": "\"Chandigarh: it is the capital of Punjab and of Haryana.\"",
+          "next": "Tell them maps change: India now has 28 states and 8 union territories, because Jammu and Kashmir and Ladakh became two union territories in 2019 and Dadra and Nagar Haveli joined Daman and Diu in 2020."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns the states and capitals by colouring and starring them region by region, so the names stay with a picture."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who lived on the land where we live now, long before the map was drawn? What did they call it?\"",
+          "why": "Your child learns that a name on a map was chosen by someone, and that people lived there before.",
+          "next": "Help them find out from an elder, a library or the internet. There is no single right answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"One mountain has three names: Chomolungma, Sagarmatha and Everest. Who has the right to name a mountain, a river or an island?\"",
+          "why": "Names can come from the people who lived there first, from the people who drew the map, or from the people who use the name every day. Your child learns that each view has a reason.",
+          "next": "Do not give an answer. Ask who lived there first, who made the map, and who uses the name every day.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +203,75 @@
           "do": "Hand your child the orange halves. They explain to you: equator, hemispheres, tropics, latitude and longitude, and where India is. Then share and eat the orange."
         }
       ],
-      "need": ["Lesson pages 72–73", "an orange", "a fine marker", "a knife (parent)", "a globe or atlas world map with latitude and longitude", "phone map (optional)"],
-      "prep": []
+      "need": [
+        "Lesson pages 72–73",
+        "an orange",
+        "a fine marker",
+        "a knife (parent)",
+        "a globe or atlas world map with latitude and longitude",
+        "phone map (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 72–73",
+      "book": "The book explains the equator, hemispheres, the tropics, and lines of latitude and longitude, with a globe or atlas.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws the equator, poles and tropics on an orange and sees what a hemisphere is by cutting it in half."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you know a place's latitude and longitude, why can you find it exactly?\"",
+          "why": "Your child learns that two lines cross at only one point, like a row and a column in a table.",
+          "good": "\"The two lines meet in just one place.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Latitude and longitude treasure hunt",
+          "mins": 10,
+          "need": "An atlas map with a grid",
+          "why": "Your child practises reading a map grid and sees where the Tropic of Cancer cuts across India.",
+          "steps": [
+            "Call out rough places and let your child find the city: 28.6° N, 77.2° E is Delhi; 19° N, 73° E is Mumbai; 13° N, 80° E is Chennai; 22.5° N, 88.3° E is Kolkata; 8° N, 77.5° E is Kanyakumari.",
+            "Ask them to find the states the Tropic of Cancer crosses: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+            "On a phone, open the map, press and hold on your home, and read its latitude and longitude."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Explain it with the orange",
+          "mins": 5,
+          "need": "The two orange halves",
+          "why": "Your child says the ideas in their own words: equator, hemispheres, tropics, latitude, longitude and where India is. Then you share the orange.",
+          "steps": [
+            "Hold up the orange halves.",
+            "Ask your child to teach you each word, pointing to the lines they drew.",
+            "Ask: \"Which half are we in?\" The answer is the northern half.",
+            "Eat the orange together."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a top of the world? Who decided?\"",
+          "why": "Maps usually put north at the top, but the Earth floats in space and has no top. Your child learns that \"top\" is something people chose.",
+          "good": "\"People decided\", or \"there is no top\".",
+          "next": "Show them a globe and let them turn it upside down."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"All of India uses one clock time, set by the line 82½° E near Prayagraj. Why might a country choose one time for everyone? What would be strange about it?\"",
+          "why": "The sun rises much earlier in the east of India than in the west, so one clock time is a choice. Your child sees that lines and times on a map are agreed by people.",
+          "next": "Do not give an answer. Let them think about a child in Arunachal Pradesh and a child in Gujarat.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +313,90 @@
           "ref": "a3"
         }
       ],
-      "need": ["Lesson pages 73–75", "3–4 towels or cloths", "a ruler", "the blank map for the physical map", "colour pencils"],
-      "prep": []
+      "need": [
+        "Lesson pages 73–75",
+        "3–4 towels or cloths",
+        "a ruler",
+        "the blank map for the physical map",
+        "colour pencils"
+      ],
+      "prep": [],
+      "pages": "Pages 73–75",
+      "book": "The book shows the six physical divisions on a map and describes the northern mountains, their peaks, passes, hill stations and rivers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which colours on the map show high land and which show low land?\"",
+          "why": "Your child learns to read a physical map by colour.",
+          "good": "\"Brown and dark colours are high, green is low.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child draws the six divisions and marks peaks, passes and rivers, so the shape of India's land stays in their mind."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people on slopes make step fields, called terraces?\"",
+          "why": "Your child links a farming habit to the land: flat steps stop water and soil running off the slope, so crops can grow.",
+          "good": "\"The steps hold the water and soil.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees how pushing rock layers makes folds, which is how the Himalaya rose."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name two peaks above 8,000 m, two passes, three hill stations and four rivers that start in the Himalaya.\"",
+          "why": "Your child recalls the main Himalayan places they met, one group at a time.",
+          "good": "Peaks: Everest, Kanchenjunga, Makalu, Dhaulagiri, Nanga Parbat. Passes: Shipki La, Nathu La, Bomdi La. Hill stations: Shimla, Manali, Darjeeling, Gangtok. Rivers: Ganga, Yamuna, Sutlej, Brahmaputra.",
+          "next": "Let them mark what they named on their map."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Measure a tree without climbing it",
+          "mins": 10,
+          "need": "A ruler, a tree or pole",
+          "why": "Your child learns how surveyors like Radhanath Sikdar worked out heights from angles and distances without climbing.",
+          "steps": [
+            "Stand 10 big steps from a tree or pole.",
+            "Hold a ruler at arm's length and see how many centimetres the tree covers.",
+            "Go 20 steps away and measure again.",
+            "Ask: \"Why does the tree look half as tall from twice as far?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Radhanath Sikdar's team measured the world's highest mountain from more than 150 km away. Why would they check the numbers for years before announcing them? What could make such a measurement wrong?\"",
+          "why": "Radhanath Sikdar was a mathematician of the Great Trigonometrical Survey who worked out that Peak XV was the highest in the world; it was announced in 1856. Your child learns that careful checking is part of good science.",
+          "next": "Let them guess: fog, a wrong angle, a ruler that bends. Praise every reasoned idea.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Everest is highest from the sea, Mauna Kea is tallest from its foot, and Chimborazo is farthest from the Earth's centre. Is there any such thing as the highest mountain?\"",
+          "why": "Each answer starts from a different line. Your child learns that a fact like \"highest\" depends on where you start measuring.",
+          "next": "Do not give an answer. Ask whether any starting line is more natural than the others.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Himalaya rises a few millimetres a year, and rivers wear it down at the same time. Is a mountain a thing, or something that is happening?\"",
+          "why": "Your child learns that a mountain keeps its shape while what it is made of keeps changing, like a candle flame.",
+          "next": "Do not give an answer. Ask them to think of a fountain or a candle flame.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -194,8 +437,87 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 75–78", "an old world map you can cut (or a printout)", "scissors", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Lesson pages 75–78",
+        "an old world map you can cut (or a printout)",
+        "scissors",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 75–78",
+      "book": "The book describes the northern plains and the peninsular plateau, with the Central Highlands, the Deccan, the Western and Eastern Ghats and the main rivers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did all the soil of the northern plains come from?\"",
+          "why": "Your child learns that rivers wore soil off the Himalaya and dropped it on the flat land, which is why the plains are so fertile.",
+          "good": "\"The rivers carried it down from the mountains.\"",
+          "next": "Trace the Ganga from Gangotri to the Bay of Bengal on the river map."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do the Godavari, Krishna and Kaveri flow east, but the Narmada and Tapi flow west?\"",
+          "why": "Your child learns that the plateau tilts down towards the east, while the Narmada and Tapi run in long cracks in the rock, called rift valleys, that slope west.",
+          "good": "\"The land slopes east, but those two follow cracks that slope west.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Black soil and cotton",
+          "mins": 5,
+          "why": "Your child connects the ancient lava of the Deccan to the black soil that grows cotton in Maharashtra.",
+          "steps": [
+            "Tell your child the Deccan plateau formed from lava poured out long ago.",
+            "Say that its black soil is called regur and suits cotton.",
+            "Ask: \"What do you wear that comes from cotton?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Do the continents fit together?",
+          "mins": 9,
+          "need": "A world map, scissors",
+          "why": "Your child sees the clue that led Alfred Wegener to think the continents were once joined and have drifted apart.",
+          "steps": [
+            "Cut a world map roughly along the coasts of South America and Africa.",
+            "Slide the pieces together and see how they fit.",
+            "Place India next to Madagascar and Africa.",
+            "Remind your child of the folded cloths: India drifted north and pushed into Asia to raise the Himalaya."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Alfred Wegener had good clues, such as matching fossils and rocks on faraway continents, but no one knew how continents could move. Were the other scientists wrong to doubt him? What should a scientist do when the evidence points one way but nobody knows the cause?\"",
+          "why": "Wegener's idea of drifting continents was accepted in the end. Your child learns that doubt can be fair, and that good clues still count while the cause is unknown.",
+          "next": "Do not give an answer. Let them argue both sides.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"About 66 million years ago the Deccan lava poured out, and at about the same time the dinosaurs died out. How could scientists work out whether the lava, an asteroid, or both caused it? Why does exact dating matter?\"",
+          "why": "Gerta Keller and others argue that gases from the Deccan eruptions changed the climate, while most scientists think a large asteroid was the main cause, and many think both played a part. Your child sees that science can stay undecided on a big question.",
+          "next": "Do not give an answer. Say that scientists still debate it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does the Earth have moving plates, when Venus and Mars do not seem to?\"",
+          "why": "Only one planet with moving plates is known, so no idea can be tested against a second example. Your child learns that some big questions have no answer yet.",
+          "next": "Do not give an answer. Ask what they would want to find out.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -243,8 +565,86 @@
           "do": "Answer 'Let's see, what you have learnt 5.3' part II aloud: two peaks (Kanchenjunga, Dhaulagiri); three Himalayan tourist places (Shimla, Kullu, Darjeeling); two plateau rivers (Godavari, Krishna); capital of Lakshadweep (Kavaratti); two summer holiday places (Shimla, Ooty, Darjeeling); two coastal cities (Mumbai, Chennai)."
         }
       ],
-      "need": ["Lesson pages 78–81", "2 equal bowls, dry sand or soil, water", "a thermometer (kitchen, aquarium or digital) if you have one", "the physical map"],
-      "prep": [{"task": "Find a sunny spot and a thermometer if possible", "when": "morning"}]
+      "need": [
+        "Lesson pages 78–81",
+        "2 equal bowls, dry sand or soil, water",
+        "a thermometer (kitchen, aquarium or digital) if you have one",
+        "the physical map"
+      ],
+      "prep": [
+        {
+          "task": "Find a sunny spot and a thermometer if possible",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 78–80",
+      "book": "The book covers the Thar desert, the coasts and the islands, then six things that shape India's climate.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which do you think will warm up faster in the sun, a bowl of sand or a bowl of water? Which will stay warm longer after sunset?\"",
+          "why": "Your child makes a guess before testing it, which is how a fair test begins.",
+          "next": "Write down their guess and take the first temperature readings."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out for themselves why coastal cities are milder than inland ones."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Climate table: six things that shape climate",
+          "mins": 10,
+          "need": "Paper and pen",
+          "why": "Your child organises the causes of climate so they can explain them.",
+          "steps": [
+            "Draw a table with six rows: Location (latitude), Distance from the sea, Height, Mountains, Surface winds, Upper-air winds.",
+            "Fill in one line each: nearer the equator is hotter; coastal Chennai and Mumbai are mild but Delhi and Jaipur have hot summers and cold winters; it gets about 6.5 °C cooler for every 1,000 m you climb.",
+            "Add: the Himalaya stops monsoon winds so they rain on the plains and block freezing winds from Central Asia; in summer moist winds blow from sea to land and in winter dry winds blow from land to sea; western disturbances bring winter rain and snow to the north-west."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it cold in Shimla but hot in Delhi in May?\"",
+          "why": "Your child uses the idea of height to explain a real difference.",
+          "good": "\"Shimla is high up, and it gets cooler as you climb.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Anna Mani said good weather forecasts depend on good measurements. Why would it matter if India's rain gauges or thermometers gave slightly wrong numbers? How did you make sure your own sand-and-water test was fair?\"",
+          "why": "Anna Mani was a physicist who led the making of weather instruments in India, so the country did not have to import them. Your child learns that fair, careful measurement is the base of all weather knowledge.",
+          "good": "\"Same bowls, same sun, same time for each reading.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did the rise of the Himalaya change the climate of the whole Earth?\"",
+          "why": "The timing fits, because the Earth cooled while the Himalaya rose, and fresh mountain rock can lock away carbon dioxide. But other scientists say other causes, such as ocean currents, also cooled the Earth, and measurements have not settled it.",
+          "next": "Do not give an answer. Say that scientists have not settled it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the length of India's coast depends on the ruler, is the length a fact about India, about the ruler, or both?\"",
+          "why": "A coast has bends within bends, so a shorter ruler finds more length. Your child learns that some measurements depend on how we measure.",
+          "next": "Compare with the straight edge of a notebook, where the ruler made no difference.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tiny coral animals built Lakshadweep. How much of the shape of the land is the work of living beings?\"",
+          "why": "Your child learns that corals, tree roots and lichens shape land, so living beings help make the ground we stand on.",
+          "next": "Ask for one place near home where a plant, an animal or a person has changed the shape of the ground.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -283,8 +683,91 @@
           "do": "Ask: 'Why does rice grow well in West Bengal and Assam, but bajra in Rajasthan?' (Bengal and Assam get heavy rain and have clayey soil; Rajasthan is hot and dry with sandy soil, which suits millets.) 'Why does Punjab grow lots of rice with little rain?' (Canals and tube wells for irrigation.)"
         }
       ],
-      "need": ["Lesson pages 81–84", "packets and jars from the kitchen", "the political map from Day 1", "12 paper slips"],
-      "prep": []
+      "need": [
+        "Lesson pages 81–84",
+        "packets and jars from the kitchen",
+        "the political map from Day 1",
+        "12 paper slips"
+      ],
+      "prep": [],
+      "pages": "Pages 81–84",
+      "book": "The book groups crops into food, cash, plantation and horticulture crops, and describes rice, wheat, millets and pulses with maps.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between a food crop and a cash crop?\"",
+          "why": "Your child learns that food crops are grown mainly to eat and cash crops mainly to sell, often to factories.",
+          "good": "\"One is to eat, the other is to sell.\"",
+          "next": "Ask which crops on their plate today are food crops and which came from a plantation or a horticulture farm. Some can be two things at once."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child links the food in your kitchen to the states and land it comes from."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kharif or rabi?",
+          "mins": 7,
+          "need": "Paper slips",
+          "why": "Your child learns which crops are sown with the monsoon and which in winter.",
+          "steps": [
+            "Write on slips: rice, wheat, jowar, bajra, maize, cotton, mustard, chana, barley, groundnut, peas, soybean.",
+            "Sort them: kharif crops are sown June–July with the monsoon (rice, jowar, bajra, maize, cotton, groundnut, soybean).",
+            "Rabi crops are sown October–November (wheat, mustard, chana, barley, peas).",
+            "Ask: \"Which festival comes at the rabi harvest in Punjab?\" It is Baisakhi. \"And at the kharif harvest in Kerala?\" It is Onam."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does rice grow well in West Bengal and Assam, but bajra in Rajasthan?\"",
+          "why": "Your child links a crop to rain and soil.",
+          "good": "\"Bengal and Assam get heavy rain and clayey soil. Rajasthan is hot and dry with sandy soil.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does Punjab grow so much rice with so little rain?\"",
+          "why": "Your child learns that people can bring water by canals and tube wells.",
+          "good": "\"They use irrigation.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Rice needs heavy rain, yet people grow it in dry places with pumped water. Does a crop have a true home?\"",
+          "why": "Your child compares what the plant needs with where its ancestors grew and with what people can supply.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Cash crops usually earn more money than food crops. If every farmer grew only what pays best, who would grow the ragi and the dal?\"",
+          "why": "Your child follows what would happen to prices and then what farmers would do next.",
+          "next": "Do not give an answer. Ask what would happen to food prices.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most people in cities have never sown or harvested, yet they celebrate Pongal, Bihu and Baisakhi. What does a harvest festival mean to someone who has never seen a harvest?\"",
+          "why": "Your child thinks about why a festival lives on when the work behind it is far away.",
+          "next": "Ask what the festival would be for if it is no longer for their own crop.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The United Nations named 2023 the International Year of Millets, at India's request. Why do you think millets, grown for centuries, got this attention?\"",
+          "why": "Your child learns that millets such as jowar, bajra and ragi need little water and are very nutritious, so old crops can matter again.",
+          "next": "Ask whether their family eats any millet at home.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -317,8 +800,90 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 84–86", "3 fallen leaves", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Lesson pages 84–86",
+        "3 fallen leaves",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 84–86",
+      "book": "The book explains why forests matter and describes the main forest types with their rainfall, places and trees.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Find three things at home that are made from forest products.\"",
+          "why": "Your child sees how forests give wood, paper, honey, cane, gum and bamboo to everyday life.",
+          "good": "A wooden chair, paper, a notebook, a bamboo broom, honey."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Forest table",
+          "mins": 12,
+          "need": "Paper and pen",
+          "why": "Your child links each forest to its rainfall, places and trees.",
+          "steps": [
+            "Draw a table with columns Forest, Rainfall, Places, Trees.",
+            "Evergreen: over 200 cm, Western Ghats, north-east, Andaman and Nicobar; rosewood, rubber, bamboo.",
+            "Moist deciduous: 100–200 cm; teak, sal, sandalwood, jamun. Dry deciduous: 75–100 cm; teak, peepal, neem.",
+            "Thorn: under 75 cm; Rajasthan and Gujarat; babool, khair, date palm. Mangrove: salt-water deltas such as the Sundarbans, named after the sundari tree.",
+            "Himalayan forests change with height: sal and bamboo low down, oak, then pine and deodar, then birch near the top.",
+            "Ask: \"What decides which forest grows where, more than anything?\" The answer is rainfall, and in the mountains, height."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Leaf detective",
+          "mins": 10,
+          "need": "Three fallen leaves",
+          "why": "Your child learns how leaves show how a tree deals with water.",
+          "steps": [
+            "Go outdoors or look at houseplants and nearby trees. Collect three fallen leaves.",
+            "For each, feel how thick it is and look for a waxy shine.",
+            "Thick, waxy leaves, like mango or jamun, help a tree keep water. Thin leaves that drop in the dry season, like teak or gulmohar, save water by shedding. Thorns and tiny leaves, like babool, lose the least water.",
+            "Ask your child which forest type each tree would fit best, and why."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bathua grows unsown in a wheat field and is eaten as a green. Is she a weed or a crop? What makes the difference: the plant, or the farmer's plan?\"",
+          "why": "Your child learns that \"weed\" says what a person wants, not what a plant is.",
+          "next": "Do not give an answer. Ask them to describe the plant without mentioning any person.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a handful of soil holds billions of living beings, where does the soil stop and the life begin?\"",
+          "why": "Your child sees that soil is partly made of living beings, so it is hard to draw a line between them.",
+          "next": "Do not give an answer. Ask them to imagine taking the living beings out one kind at a time.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Soil forms by about a centimetre in hundreds of years and can be lost in one storm. If a field loses a little each year, too little to see, how would anyone find out in time?\"",
+          "why": "Your child thinks about how to notice slow changes and who has to keep watching them.",
+          "next": "Ask what they could mark or measure today, and who would read it later.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Trees called mangroves grow where salt water floods the land. How do you think they help the coast and the living beings there?\"",
+          "why": "Your child links a forest type to a place where land meets the sea and to the animals that depend on it.",
+          "next": "Ask which animals might live among the roots.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -352,8 +917,75 @@
           "ref": "a3"
         }
       ],
-      "need": ["Lesson pages 86–91", "worksheet ws3", "both maps", "the towels"],
-      "prep": []
+      "need": [
+        "Lesson pages 86–91",
+        "worksheet ws3",
+        "both maps",
+        "the towels"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with a revision, exercises and a challenge to check what the child has learned.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Be the tour guide",
+          "mins": 12,
+          "need": "The state map, the physical map and the folded cloths",
+          "why": "Your child teaches India back to you, which shows what they know and where they are unsure.",
+          "steps": [
+            "Your child takes you on a 5-minute journey from Ladakh to Kanyakumari and from Gujarat to Arunachal.",
+            "They name each division, a river, a crop and a forest on the way.",
+            "They explain how the Himalaya formed and why Mumbai is milder than Delhi."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does wheat grow in Punjab in winter but rice in summer?\"",
+          "why": "Your child uses the ideas of rabi and kharif, temperature and water to explain two crops.",
+          "good": "\"Wheat is a winter, rabi crop. Rice is sown with the monsoon.\"",
+          "next": "If stuck, look at the right map together and ask again."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name the capital of Karnataka, Goa, Assam, Manipur, Meghalaya, Gujarat and Jharkhand.\"",
+          "why": "Your child recalls the capitals they learned on the map.",
+          "good": "Bengaluru, Panaji, Dispur, Imphal, Shillong, Gandhinagar, Ranchi.",
+          "next": "Tell them Andhra Pradesh's new capital is being built at Amaravati, though the book still says Hyderabad."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tamil poets sorted land by its flowers, animals and feelings. Modern maps sort land by height and rain. What does each way see that the other misses?\"",
+          "why": "Your child learns that there is more than one way to understand land, and each shows something the other cannot.",
+          "next": "Ask them to describe where they live in both ways.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in the Thar, in Ladakh, on the Kaveri plain and on Kavaratti live very differently. How much of who you are comes from the land you grew up on?\"",
+          "why": "Your child sees how land shapes food, games, clothes and festivals.",
+          "next": "Ask which would change on a different landform.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Will coral islands such as Lakshadweep keep pace with the rising sea?\"",
+          "why": "Healthy reefs can build upward a few millimetres a year, but whether they stay healthy depends on how hot and acid the sea becomes, which depends on choices people have not yet made.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -363,20 +995,126 @@
       "title": "States, globe and land",
       "day": 4,
       "sections": [
-        ["A. States and capitals", [
-          {"t": "match", "p": "Match each state to its capital.", "pairs": [["Madhya Pradesh", "Bhopal"], ["Manipur", "Imphal"], ["Karnataka", "Bengaluru"], ["Odisha", "Bhubaneswar"], ["Chhattisgarh", "Raipur"], ["Meghalaya", "Shillong"]]},
-          {"t": "fill", "p": "The city where a state's government meets and makes its decisions is called the state's ____.", "a": ["capital"]},
-          {"t": "fill", "p": "Today India has ____ states and 8 union territories.", "a": ["28", "twenty-eight"]}
-        ]],
-        ["B. Globe", [
-          {"t": "fill", "p": "The line that divides the Earth into northern and southern hemispheres is the ____.", "a": ["equator"]},
-          {"t": "mcq", "p": "Which line passes through the middle of India?", "opts": ["Equator", "Tropic of Capricorn", "Tropic of Cancer", "Arctic Circle"], "a": 2},
-          {"t": "mcq", "p": "India lies in the:", "opts": ["southern hemisphere", "northern hemisphere", "western hemisphere only", "south polar region"], "a": 1}
-        ]],
-        ["C. Physical divisions", [
-          {"t": "sort", "p": "Sort these into the physical division they belong to.", "items": ["Mount Everest", "Nathu La", "Ganga plain", "Aravalli", "Deccan black soil", "Luni river", "Konkan coast", "Kavaratti"], "cats": ["Northern mountains", "Northern plains", "Peninsular plateau", "Thar desert", "Coastal plains", "Islands"]},
-          {"t": "fill", "p": "The Deccan plateau was formed by ____ eruptions.", "a": ["volcanic", "volcano", "volcanoes"]}
-        ]]
+        [
+          "A. States and capitals",
+          [
+            {
+              "t": "match",
+              "p": "Match each state to its capital.",
+              "pairs": [
+                [
+                  "Madhya Pradesh",
+                  "Bhopal"
+                ],
+                [
+                  "Manipur",
+                  "Imphal"
+                ],
+                [
+                  "Karnataka",
+                  "Bengaluru"
+                ],
+                [
+                  "Odisha",
+                  "Bhubaneswar"
+                ],
+                [
+                  "Chhattisgarh",
+                  "Raipur"
+                ],
+                [
+                  "Meghalaya",
+                  "Shillong"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The city where a state's government meets and makes its decisions is called the state's ____.",
+              "a": [
+                "capital"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Today India has ____ states and 8 union territories.",
+              "a": [
+                "28",
+                "twenty-eight"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Globe",
+          [
+            {
+              "t": "fill",
+              "p": "The line that divides the Earth into northern and southern hemispheres is the ____.",
+              "a": [
+                "equator"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which line passes through the middle of India?",
+              "opts": [
+                "Equator",
+                "Tropic of Capricorn",
+                "Tropic of Cancer",
+                "Arctic Circle"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "India lies in the:",
+              "opts": [
+                "southern hemisphere",
+                "northern hemisphere",
+                "western hemisphere only",
+                "south polar region"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Physical divisions",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these into the physical division they belong to.",
+              "items": [
+                "Mount Everest",
+                "Nathu La",
+                "Ganga plain",
+                "Aravalli",
+                "Deccan black soil",
+                "Luni river",
+                "Konkan coast",
+                "Kavaratti"
+              ],
+              "cats": [
+                "Northern mountains",
+                "Northern plains",
+                "Peninsular plateau",
+                "Thar desert",
+                "Coastal plains",
+                "Islands"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The Deccan plateau was formed by ____ eruptions.",
+              "a": [
+                "volcanic",
+                "volcano",
+                "volcanoes"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -385,19 +1123,108 @@
       "title": "Climate, crops and forests",
       "day": 7,
       "sections": [
-        ["A. Climate", [
-          {"t": "write", "p": "Mumbai and Pune are close together, but Pune is about 560 m higher. Which is usually cooler, and why?", "lines": 2},
-          {"t": "write", "p": "Your sand-and-water test: which warmed faster, and which stayed warm longer? Use this to explain why Chennai has milder winters than Delhi.", "lines": 4},
-          {"t": "mcq", "p": "What brings winter rain and snow to north-west India?", "opts": ["The summer monsoon from the Bay of Bengal", "Western disturbances carried by high-level westerly winds", "Cold winds from the Indian Ocean", "Snow from Antarctica"], "a": 1}
-        ]],
-        ["B. Crops", [
-          {"t": "sort", "p": "Sort these crops.", "items": ["Rice", "Wheat", "Cotton", "Jute", "Tea", "Coffee", "Mango", "Bajra"], "cats": ["Food crop", "Cash crop", "Plantation crop", "Horticulture crop"]},
-          {"t": "table", "p": "Compare rice and wheat.", "cols": ["Crop", "Season (kharif/rabi)", "Water needed", "Two states"], "rows": 2, "prefill": ["Rice", "Wheat"]}
-        ]],
-        ["C. Forests", [
-          {"t": "match", "p": "Match each forest type to its rainfall or place.", "pairs": [["Evergreen", "More than 200 cm of rain"], ["Moist deciduous", "100–200 cm of rain"], ["Thorn", "Less than 75 cm of rain"], ["Mangrove", "Salty river deltas like the Sundarbans"], ["Himalayan", "Changes with height on the mountains"]]},
-          {"t": "write", "p": "Why do many deciduous trees drop their leaves in the dry season?", "lines": 2}
-        ]]
+        [
+          "A. Climate",
+          [
+            {
+              "t": "write",
+              "p": "Mumbai and Pune are close together, but Pune is about 560 m higher. Which is usually cooler, and why?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Your sand-and-water test: which warmed faster, and which stayed warm longer? Use this to explain why Chennai has milder winters than Delhi.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "What brings winter rain and snow to north-west India?",
+              "opts": [
+                "The summer monsoon from the Bay of Bengal",
+                "Western disturbances carried by high-level westerly winds",
+                "Cold winds from the Indian Ocean",
+                "Snow from Antarctica"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Crops",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these crops.",
+              "items": [
+                "Rice",
+                "Wheat",
+                "Cotton",
+                "Jute",
+                "Tea",
+                "Coffee",
+                "Mango",
+                "Bajra"
+              ],
+              "cats": [
+                "Food crop",
+                "Cash crop",
+                "Plantation crop",
+                "Horticulture crop"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Compare rice and wheat.",
+              "cols": [
+                "Crop",
+                "Season (kharif/rabi)",
+                "Water needed",
+                "Two states"
+              ],
+              "rows": 2,
+              "prefill": [
+                "Rice",
+                "Wheat"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Forests",
+          [
+            {
+              "t": "match",
+              "p": "Match each forest type to its rainfall or place.",
+              "pairs": [
+                [
+                  "Evergreen",
+                  "More than 200 cm of rain"
+                ],
+                [
+                  "Moist deciduous",
+                  "100–200 cm of rain"
+                ],
+                [
+                  "Thorn",
+                  "Less than 75 cm of rain"
+                ],
+                [
+                  "Mangrove",
+                  "Salty river deltas like the Sundarbans"
+                ],
+                [
+                  "Himalayan",
+                  "Changes with height on the mountains"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do many deciduous trees drop their leaves in the dry season?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -406,17 +1233,52 @@
       "title": "Geography puzzles",
       "day": 8,
       "sections": [
-        ["A. Explain it", [
-          {"t": "write", "p": "Fossils of the same ancient plant, Glossopteris, are found in India, Africa, South America, Australia and Antarctica. How does Wegener's idea explain this? What else might someone have suggested before his idea?", "lines": 4},
-          {"t": "write", "p": "Kanchenjunga is in India, but Everest is not. Yet Everest was first measured from India. How was it possible to measure a mountain without climbing it?", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if there were no Himalaya? Give two things that would be different about India's climate and rivers.", "lines": 4},
-          {"t": "mcq", "p": "The Western Ghats get very heavy rain on their western side but much less on their eastern side (for example, Mumbai versus Pune). Why?", "opts": ["The east side is closer to the sea", "Moist sea winds rise up the western slopes, cool and drop their rain; the air reaching the other side is drier", "The east side has more trees", "It is colder on the east side"], "a": 1}
-        ]],
-        ["C. Weigh the evidence", [
-          {"t": "write", "p": "Some scientists say the asteroid killed the dinosaurs; others say the Deccan volcanoes did; many say both played a part. What kind of evidence would help decide? Write two ideas.", "lines": 4}
-        ]]
+        [
+          "A. Explain it",
+          [
+            {
+              "t": "write",
+              "p": "Fossils of the same ancient plant, Glossopteris, are found in India, Africa, South America, Australia and Antarctica. How does Wegener's idea explain this? What else might someone have suggested before his idea?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Kanchenjunga is in India, but Everest is not. Yet Everest was first measured from India. How was it possible to measure a mountain without climbing it?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if there were no Himalaya? Give two things that would be different about India's climate and rivers.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "The Western Ghats get very heavy rain on their western side but much less on their eastern side (for example, Mumbai versus Pune). Why?",
+              "opts": [
+                "The east side is closer to the sea",
+                "Moist sea winds rise up the western slopes, cool and drop their rain; the air reaching the other side is drier",
+                "The east side has more trees",
+                "It is colder on the east side"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Weigh the evidence",
+          [
+            {
+              "t": "write",
+              "p": "Some scientists say the asteroid killed the dinosaurs; others say the Deccan volcanoes did; many say both played a part. What kind of evidence would help decide? Write two ideas.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -426,7 +1288,11 @@
       "title": "How the Himalaya was folded up",
       "day": 3,
       "question": "What happens to flat layers of rock when two huge pieces of land push into each other?",
-      "need": ["3–4 bath towels or cloths, ideally of different colours", "a table", "a helper"],
+      "need": [
+        "3–4 bath towels or cloths, ideally of different colours",
+        "a table",
+        "a helper"
+      ],
       "steps": [
         "Lay the towels flat in a neat stack on the table. These are layers of rock and sea-floor mud.",
         "The helper holds one end firmly: this is Asia.",
@@ -445,7 +1311,14 @@
       "title": "Land or water: which heats up faster?",
       "day": 5,
       "question": "Does land (sand or soil) heat up and cool down faster than water? What does this mean for India's climate?",
-      "need": ["2 identical bowls or cups", "dry sand or soil to fill one", "water to fill the other (left out overnight so both start at room temperature)", "a thermometer if possible (kitchen, aquarium or digital); otherwise your fingers", "a sunny spot", "a notebook"],
+      "need": [
+        "2 identical bowls or cups",
+        "dry sand or soil to fill one",
+        "water to fill the other (left out overnight so both start at room temperature)",
+        "a thermometer if possible (kitchen, aquarium or digital); otherwise your fingers",
+        "a sunny spot",
+        "a notebook"
+      ],
       "steps": [
         "Fill one bowl with sand or soil and the other with water, to the same level.",
         "Take the starting temperature of each (push the thermometer about 1 cm into the sand; dip it 1 cm into the water). Without a thermometer, touch each and rate it 1 (cool) to 5 (hot).",
@@ -466,7 +1339,11 @@
       "title": "States and capitals map",
       "day": 1,
       "mins": 15,
-      "need": ["an outline political map of India", "colour pencils", "the book's map on page 70 or an atlas"],
+      "need": [
+        "an outline political map of India",
+        "colour pencils",
+        "the book's map on page 70 or an atlas"
+      ],
       "steps": [
         "Colour each region a different colour family: north, west, south, east, centre, north-east.",
         "Write each state's name and mark its capital with a star.",
@@ -481,7 +1358,11 @@
       "title": "Orange globe",
       "day": 2,
       "mins": 14,
-      "need": ["an orange", "a fine permanent marker", "a knife (parent)"],
+      "need": [
+        "an orange",
+        "a fine permanent marker",
+        "a knife (parent)"
+      ],
       "steps": [
         "Mark the North Pole at the top (stalk end) and the South Pole at the bottom.",
         "Draw the equator round the middle.",
@@ -497,7 +1378,11 @@
       "title": "Physical map of India",
       "day": 3,
       "mins": 15,
-      "need": ["a blank outline map of India", "brown, dark green, light green, yellow, blue pencils", "the book's maps on pages 74 and 76"],
+      "need": [
+        "a blank outline map of India",
+        "brown, dark green, light green, yellow, blue pencils",
+        "the book's maps on pages 74 and 76"
+      ],
       "steps": [
         "Day 3: lightly draw and colour the six divisions: brown for mountains, light green for the northern plains, orange for the plateau, yellow for the Thar, dark green for coastal plains, and circles for islands.",
         "Mark Everest (just outside India, in Nepal), Kanchenjunga, two passes and four Himalayan rivers.",
@@ -512,7 +1397,11 @@
       "title": "Where does our food come from?",
       "day": 6,
       "mins": 15,
-      "need": ["packets and jars from the kitchen", "the Activity a1 map", "small sticky notes or a pencil"],
+      "need": [
+        "packets and jars from the kitchen",
+        "the Activity a1 map",
+        "small sticky notes or a pencil"
+      ],
       "steps": [
         "Collect 8–10 food items: rice, atta, two dals, tea, coffee, sugar, oil, a spice, a coconut or fruit.",
         "Read labels for where each was grown or packed, or ask an elder or the shopkeeper.",
@@ -566,13 +1455,37 @@
     }
   ],
   "check": [
-    {"q": "Name India's neighbours to the north, east and west, and the three seas around it.", "a": "North: Nepal, China, Bhutan. East: Bangladesh, Myanmar. West: Pakistan, Afghanistan. Seas: Bay of Bengal (east), Arabian Sea (west), Indian Ocean (south)."},
-    {"q": "How many states and union territories does India have today, and name the capitals of five states.", "a": "28 states and 8 union territories. For example: Bihar – Patna, Gujarat – Gandhinagar, Kerala – Thiruvananthapuram, Assam – Dispur, Rajasthan – Jaipur."},
-    {"q": "What is the Tropic of Cancer, and where is India on the globe?", "a": "An imaginary line at about 23½° N of the equator; it passes through the middle of India. India is in the northern hemisphere."},
-    {"q": "Name the six physical divisions of India.", "a": "Northern mountains (Himalaya), northern plains, peninsular plateau, Thar desert, coastal plains, islands."},
-    {"q": "How was the Himalaya formed?", "a": "The plate carrying India drifted north from Gondwana and crashed into Asia about 50 million years ago, squeezing and folding the rock layers upwards; it is still rising slowly."},
-    {"q": "Give three factors that affect India's climate, with an example.", "a": "Latitude (places nearer the equator are hotter); distance from the sea (Mumbai milder than Delhi); height (Shimla cooler); mountains (Himalaya blocks cold winds and makes the monsoon rain fall); winds (summer monsoon from the sea)."},
-    {"q": "What is the difference between kharif and rabi crops? Give an example of each.", "a": "Kharif crops are sown with the monsoon and harvested in autumn (rice, bajra, cotton). Rabi crops are sown in winter and harvested in spring (wheat, mustard, gram)."},
-    {"q": "Which forest grows where there is more than 200 cm of rain, and which where there is less than 75 cm? Name a tree of each.", "a": "Evergreen forests (ebony, mahogany, rubber) with over 200 cm; thorn forests (babool, khair, cactus, date palm) with under 75 cm."}
+    {
+      "q": "Name India's neighbours to the north, east and west, and the three seas around it.",
+      "a": "North: Nepal, China, Bhutan. East: Bangladesh, Myanmar. West: Pakistan, Afghanistan. Seas: Bay of Bengal (east), Arabian Sea (west), Indian Ocean (south)."
+    },
+    {
+      "q": "How many states and union territories does India have today, and name the capitals of five states.",
+      "a": "28 states and 8 union territories. For example: Bihar – Patna, Gujarat – Gandhinagar, Kerala – Thiruvananthapuram, Assam – Dispur, Rajasthan – Jaipur."
+    },
+    {
+      "q": "What is the Tropic of Cancer, and where is India on the globe?",
+      "a": "An imaginary line at about 23½° N of the equator; it passes through the middle of India. India is in the northern hemisphere."
+    },
+    {
+      "q": "Name the six physical divisions of India.",
+      "a": "Northern mountains (Himalaya), northern plains, peninsular plateau, Thar desert, coastal plains, islands."
+    },
+    {
+      "q": "How was the Himalaya formed?",
+      "a": "The plate carrying India drifted north from Gondwana and crashed into Asia about 50 million years ago, squeezing and folding the rock layers upwards; it is still rising slowly."
+    },
+    {
+      "q": "Give three factors that affect India's climate, with an example.",
+      "a": "Latitude (places nearer the equator are hotter); distance from the sea (Mumbai milder than Delhi); height (Shimla cooler); mountains (Himalaya blocks cold winds and makes the monsoon rain fall); winds (summer monsoon from the sea)."
+    },
+    {
+      "q": "What is the difference between kharif and rabi crops? Give an example of each.",
+      "a": "Kharif crops are sown with the monsoon and harvested in autumn (rice, bajra, cotton). Rabi crops are sown in winter and harvested in spring (wheat, mustard, gram)."
+    },
+    {
+      "q": "Which forest grows where there is more than 200 cm of rain, and which where there is less than 75 cm? Name a tree of each.",
+      "a": "Evergreen forests (ebony, mahogany, rubber) with over 200 cm; thorn forests (babool, khair, cactus, date palm) with under 75 cm."
+    }
   ]
 }

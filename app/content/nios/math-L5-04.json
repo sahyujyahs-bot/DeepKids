@@ -1,900 +1,1306 @@
 {
- "key": "nios|math|5|4",
- "board": "nios",
- "subj": "math",
- "level": 5,
- "n": 4,
- "title": "Decimals",
- "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 4 Decimals (pages 88 to 147; the teaching is on pages 88 to 102, then revision, exercises and answers)",
- "summary": "Your child starts with rupees and paise and finds that the dot means tenths, hundredths and thousandths. They read, write, compare and order decimals, change between fractions and decimals, add, subtract, multiply and divide decimals by whole numbers, learn percent, and write money, litres, kilograms and metres as decimals. The big ideas: a decimal is a part of a whole, the same amount has many names, and the way we write numbers was worked out by many people in many places.",
- "goals": [
-  "By the end your child can read and write decimals up to thousandths and say the place of each digit.",
-  "By the end your child can change a fraction into a decimal and a decimal into a fraction.",
-  "By the end your child can compare and order decimals.",
-  "By the end your child can add, subtract, multiply and divide decimals by whole numbers.",
-  "By the end your child can change between percent, decimals and fractions with 100 below, and find a percent of a number.",
-  "By the end your child can write rupees and paise, litres, kilograms and metres as decimals."
- ],
- "words": [
-  [
-   "decimal point",
-   "the dot that separates the whole part of a number from the parts smaller than one"
+  "key": "nios|math|5|4",
+  "board": "nios",
+  "subj": "math",
+  "level": 5,
+  "n": 4,
+  "title": "Decimals",
+  "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 4 Decimals (pages 88 to 147; the teaching is on pages 88 to 102, then revision, exercises and answers)",
+  "summary": "The book starts with rupees and paise and shows that the dot means tenths, hundredths and thousandths. It teaches reading, writing, comparing and ordering decimals, changing between fractions and decimals, and adding, subtracting, multiplying and dividing decimals by whole numbers. It then teaches percent, and writing money, litres, kilograms and metres as decimals.",
+  "goals": [
+    "By the end your child can read and write decimals up to thousandths and say the place of each digit.",
+    "By the end your child can change a fraction into a decimal and a decimal into a fraction.",
+    "By the end your child can compare and order decimals.",
+    "By the end your child can add, subtract, multiply and divide decimals by whole numbers.",
+    "By the end your child can change between percent, decimals and fractions with 100 below, and find a percent of a number.",
+    "By the end your child can write rupees and paise, litres, kilograms and metres as decimals."
   ],
-  [
-   "tenth",
-   "one of 10 equal parts of a whole, written 0.1"
-  ],
-  [
-   "hundredth",
-   "one of 100 equal parts of a whole, written 0.01"
-  ],
-  [
-   "thousandth",
-   "one of 1,000 equal parts of a whole, written 0.001"
-  ],
-  [
-   "decimal fraction",
-   "a fraction with 10, 100, 1,000 and so on below, written with a point"
-  ],
-  [
-   "percent",
-   "out of 100; 40% means 40 out of every 100"
-  ],
-  [
-   "paisa",
-   "one hundredth of a rupee"
-  ],
-  [
-   "quotient",
-   "the answer to a division"
-  ],
-  [
-   "place value",
-   "what a digit is worth because of where it stands"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Rupees and paise: the dot in the middle",
-   "goal": "Start from money, see why a point is needed between rupees and paise, and meet tenths and hundredths on pages 88 to 90.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "₹5 and 25 paise",
-     "mins": 7,
-     "do": "Ask 'How do you write five rupees and twenty-five paise?' Let your child write it on paper. Listen for ₹5.25 or 5.25. Ask 'What does the dot do?' Good answer: 'It separates rupees from paise.' Ask 'How many paise make one rupee?' (100.) Ask 'What is one paisa of a rupee?' Good answer: 'One hundredth.' Say 'Today we learn that the dot means more than money: it means parts of a whole.' (Paise coins are rarely used now, but prices still use them.)"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 88 to 89: places to the left and to the right",
-     "mins": 13,
-     "do": "Read pages 88 and 89. Show the place-value table: going left, each place is 10 times bigger; going right, each place is one tenth. Draw your own table: Th, H, T, O . tenths, hundredths, thousandths. Ask 'What is one tenth of 1? One tenth of one tenth?' Good answers: 'Tenth is 0.1, and a tenth of a tenth is a hundredth, 0.01.' Read 'We read 0.1 as zero point one'."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: the metre tape (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1 with a metre tape or ruler. Your child measures their height and other parts, and writes each in metres. Ask 'How many centimetres make one hundredth of a metre? One tenth?'",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Write fractions as decimals (page 90)",
-     "mins": 10,
-     "do": "Read page 90 where fractions with 10, 100 and 1,000 below are written as decimals. Ask your child to write 2/10, 13/100, 15/1000 and 1125/10 as decimals: 0.2, 0.13, 0.015, 112.5. Ask 'How many places after the dot for tenths? For hundredths? For thousandths?' Good answer: '1, 2, 3, as many as the zeros in the bottom number.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 88 to 90",
-    "a metre tape or a ruler and a string",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Reading and writing decimals",
-   "goal": "Say each digit's place in a decimal, and read and write decimals aloud.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Which place?",
-     "mins": 6,
-     "do": "Write 2222.222 on paper. Ask 'What is each 2 worth?' Let your child try, left to right, then check against the table on page 89: 2,000; 200; 20; 2; then 2/10 (0.2), 2/100 (0.02), 2/1000 (0.002). Ask 'What pattern do you see?' Good answer: 'Each is ten times less than the one before.'"
-    },
-    {
-     "kind": "read",
-     "title": "Page 90: reading and place value of decimals",
-     "mins": 14,
-     "do": "Read the table on page 90: 125.021 is read 'one hundred twenty five point zero two one'. Make your child say each digit after the point one at a time. Ask 'Why do we say zero two one and not twenty-one?' Good answer: 'Because the 2 is hundredths and the 1 is thousandths; they are separate places.' Note: the book says 'decimal' where we usually say 'point'. Both are fine; use whichever your child's teacher or exam uses."
-    },
-    {
-     "kind": "do",
-     "title": "Book 4.1 (page 91)",
-     "mins": 15,
-     "do": "Do questions 1, 2 and 3 of 'Let us see what you have learnt 4.1'. Q1: say 25.25, 15.03, 269.250, 115.999, 205.302 and 775.001 in words aloud. Q2 answers: 149.271; 569.527; 887.205; 630.007. Q3 answers: 0.1 = 1/10, 0.001 = 1/1000, 0.01 = 1/100, 0.4 = 4/10, 0.003 = 3/1000, 0.05 = 5/100. For each, ask 'How did you know the bottom number?'"
-    },
-    {
-     "kind": "think",
-     "title": "Does a zero at the end change anything?",
-     "mins": 10,
-     "do": "Write 1.0, 1.00 and 1.000 and ask 'Are these different?' Listen. Say 'The zeros at the end after the point do not change the value, so 1.5 = 1.50 = 1.500. But a zero between the point and a digit does: 0.5 and 0.05 are different.' Ask your child to give one example of each."
-    }
-   ],
-   "need": [
-    "Textbook pages 89 to 91",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Fractions and decimals are cousins",
-   "goal": "Change a fraction into a decimal and back, and hear who first wrote decimals.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Half of a rupee",
-     "mins": 5,
-     "do": "Ask 'How many paise is half a rupee? What is that as a decimal of a rupee?' Good answer: '50 paise, 0.50 or 0.5.' Say 'So 1/2 = 0.5. Today we turn other fractions into decimals.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 91 to 93: from decimals to fractions and back",
-     "mins": 15,
-     "do": "Read pages 91 to 93. Rule 1: count the digits after the point; that many zeros go under 1. So 1.35 = 135/100 and 0.005 = 5/1000. Rule 2: to change a fraction into a decimal, divide the top by the bottom, or make an equal fraction with 10, 100 or 1,000 underneath: 4/5 = 8/10 = 0.8, and 3/25 = 12/100 = 0.12. Ask 'Which method is easier for 7/8?' (Divide: 0.875.) Ask 'Which is easier for 3/50?' (Equal fraction: 6/100 = 0.06.)"
-    },
-    {
-     "kind": "do",
-     "title": "Book 4.2 (page 93)",
-     "mins": 13,
-     "do": "Do 'Let us see what you have learnt 4.2': 3/4, 7/25, 3/125, 9/5, 3/50. Answers: 0.75; 0.28; 0.024; 1.8; 0.06. Ask 'Check 9/5: the answer is more than 1. Why?' Good answer: 'Because 9/5 is an improper fraction; it is more than one whole.'"
-    },
-    {
-     "kind": "talk",
-     "title": "Who first wrote decimals? (Voice v1)",
-     "mins": 12,
-     "do": "Read the Voice v1 card aloud: al-Uqlidisi, al-Kashi and Simon Stevin. Ask 'Why would a new way of writing take a long time to spread?' Listen. Discuss the question on the card.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook pages 91 to 93",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Which is more? Comparing decimals",
-   "goal": "Compare and order decimals with the same or different numbers of digits, with a hundred-square.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Chocolate pieces",
-     "mins": 5,
-     "do": "Ask 'Would you rather have 2 pieces out of 10 equal pieces of a chocolate, or 2 pieces out of 100?' Good answer: '2 out of 10, because the pieces are bigger.' Say 'That is 0.2 against 0.02. Today we decide which decimal is bigger without drawing.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Hundred-square (Experiment e1)",
-     "mins": 15,
-     "do": "Do Experiment e1. Your child shades 0.3, 0.25, 0.09 and 0.5 on 10 by 10 grids and sees which is the most. Ask them to guess the order first. Do not tell them; ask 'How did you decide?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 93 to 94: rules for comparing",
-     "mins": 15,
-     "do": "Read pages 93 and 94. Note for you: the labels on page 93 for 0.5, 0.05 and 0.005 are shifted by a slip: 0.5 is 5/10, 0.05 is 5/100 and 0.005 is 5/1000. Then read the rule: first compare the whole numbers; if equal, compare tenths, then hundredths, then thousandths. Order 12.056, 2.456, 2.067, 10.967, 0.679 from greatest to least: 12.056; 10.967; 2.456; 2.067; 0.679. Ask 'Which looks bigger, 0.75 or 0.7500? Are they different?' (No.)"
-    },
-    {
-     "kind": "do",
-     "title": "Book 4.3 (pages 94 to 95)",
-     "mins": 10,
-     "do": "Do question 1 (i) and question 2 (i) of 4.3. Q1 (i) descending: 8.008, 8.007, 5.01, 5.006, 3.004. Q2 (i) ascending: 9.001, 9.007, 9.01, 9.21, 11.001. Ask 'Where do you look first? Why?' Good answer: 'The whole number part first.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 93 to 95",
-    "squared paper with 10 by 10 grids (or the printed grid on paper)",
-    "coloured pencils"
-   ],
-   "prep": [
-    {
-     "task": "Draw or print four 10 by 10 square grids on squared paper",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Adding and taking away decimals",
-   "goal": "Add and subtract decimals by lining up the points, in a market bill.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Line up the dots",
-     "mins": 5,
-     "do": "Write 25.6 + 3.04 on paper, first with the numbers pushed to the right edge so the dots do not line up. Ask 'Will this work?' Let your child see the mess. Say 'Place values must line up. Tenths under tenths. So the dot goes under the dot.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 95 to 96: adding and subtracting",
-     "mins": 12,
-     "do": "Read pages 95 and 96. Work 25.6 + 3.04 + 34.27 = 62.91 on paper, putting 25.60 and 3.04 so places line up (add a zero to make equal places). Then the kg example: 15.530 + 6.065 + 10.005 + ... and the cloth example 35.50 − 23.28 = 12.22 m. Ask 'Why can I write 25.6 as 25.60?' Good answer: 'A zero at the end does not change the value.'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: the market bill (Activity a2)",
-     "mins": 17,
-     "do": "Do Activity a2. Your child makes a bill for a vegetable market visit with prices per kg in rupees and paise, finds the total and the change from ₹500. Ask 'Will we get more than ₹100 back? Estimate first.'",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 11,
-     "do": "Give your child Worksheet 1. Let them do it alone. Go through it afterwards; for each wrong answer ask 'Show me on the hundred-square or the place-value chart.'",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 95 to 96",
-    "Worksheet 1",
-    "paper and pencil",
-    "a shop price list or flyer"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Multiplying and dividing by whole numbers, and pi",
-   "goal": "Multiply and divide decimals by whole numbers, and meet the long decimal that belongs to every circle.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Sacks of wheat",
-     "mins": 5,
-     "do": "Say 'One sack holds 35.575 kg wheat. How much in 5 sacks?' Let your child estimate: 'about 36 times 5, which is 180'. Say 'The exact answer is on page 96.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 96 to 97: multiplying and dividing",
-     "mins": 15,
-     "do": "Read pages 96 and 97. Multiply 35.575 × 5 = 177.875 as for whole numbers, then count the digits after the point in the number (3) and put the point in the answer. Then division: 835.73 ÷ 7: divide as usual and when you bring down the digit after the point, put a point in the quotient. Answer 119.39. Ask 'How can you check the division?' Good answer: '119.39 × 7 should give 835.73.' Ask 'What if there is a remainder? What do we do?' Good answer: 'Put a zero after the point and keep going.'"
-    },
-    {
-     "kind": "do",
-     "title": "Book 4.4 questions 1, 5 to 9 (pages 97 to 98)",
-     "mins": 13,
-     "do": "Do Q1, Q5 to Q9. Q1: 50.41 + 35.67 = 86.08 (the book prints this sum twice, so make the second one a subtraction: 50.41 − 35.67 = 14.74). Q5: 12.63 ÷ 3 = 4.21. Q6: 633.76 ÷ 4 = 158.44. Q7: 18 − 12.75 = 5.25 m of cloth left. Q8: 4.250 + 1.500 + 0.250 = 6.000 kg. Q9: 8.800 − 7.250 = 1.550 litres. Ask your child to estimate first for each."
-    },
-    {
-     "kind": "talk",
-     "title": "Pi to many decimals (Voice v2)",
-     "mins": 12,
-     "do": "Read the Voice v2 card aloud about Madhava of Kerala. Ask 'Why would anyone want to know pi to eleven places?' Listen for 'to be exact'. Let your child write 3.14159265359 and read it aloud. Discuss the card's question.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Textbook pages 96 to 98",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Percent: out of one hundred",
-   "goal": "Understand percent as hundredths, and switch between percent, decimals and fractions.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "100 balloons",
-     "mins": 5,
-     "do": "Say 'A balloon seller has 100 balloons; 60 are red. What fraction is red? What is left?' Good answers: '60/100; 40 blue.' Say 'Percent means out of 100, so 60 out of 100 is 60 percent, written 60%.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 98 to 100: percent",
-     "mins": 15,
-     "do": "Read pages 98 to 100. 15/100 = 15%; 0.62 = 62/100 = 62%; 0.05 = 5%. To change a decimal to a percent, multiply by 100 (move the point two places right); to change a percent to a decimal, divide by 100. Then the 40% of 200 example: 200 × 40/100 = 80. Ask 'What is 10% of 500? 50% of 80?' Good answers: 50 and 40. Note for you: in the book's salary example the salary is printed as ₹500 and then worked as ₹5,000, and the last subtraction says ₹975; the right answer is 5,000 − 4,125 = ₹875. Tell your child that books can have slips and checking is part of maths."
-    },
-    {
-     "kind": "do",
-     "title": "Book 4.5 (page 100)",
-     "mins": 13,
-     "do": "Do 'Let us see what you have learnt 4.5'. Q1: 73%, 5%, 20%, 2.5%, 8%, 990%. Q2: Aslam's village is 300 km away; 80% by train leaves 20% by bus, which is 60 km. Q3: a 500 litre tank 45% full is 55% empty, which is 275 litres. Then 'Convert percent into decimal': 55% = 0.55, 20% = 0.20, 85% = 0.85, 67% = 0.67. Ask for the reason each time."
-    },
-    {
-     "kind": "think",
-     "title": "Is 100% always the same amount?",
-     "mins": 12,
-     "do": "Ask 'Is 100% of a small bag of rice the same as 100% of a big sack?' Let your child argue. Say 'Percent is a way to say how much of something. 100% is all of it, however big. 50% of a big sack can be more than 100% of a small bag.' Compare 50% of 80 kg with 100% of 30 kg."
-    }
-   ],
-   "need": [
-    "Textbook pages 98 to 100",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Units with decimals: paise, litres, kilograms and metres",
-   "goal": "Write rupees and paise, litres and millilitres, kilograms and grams, and metres and centimetres as decimals, and feel a very small time.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many in one?",
-     "mins": 5,
-     "do": "Ask 'How many paise in a rupee? Grams in a kilogram? Millilitres in a litre? Metres in a kilometre? Centimetres in a metre? Millimetres in a centimetre?' Listen for 100, 1,000, 1,000, 1,000, 100, 10. Say 'These numbers tell us how many places the decimal needs.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 100 to 102: converting units",
-     "mins": 13,
-     "do": "Read pages 100 to 102 and do the first column of 4.6 and the first six of 4.7 aloud (answers at the end of this step). ₹15 and 30 paise = ₹15.30; ₹100 and 1 paisa = ₹100.01. 250 mL = 0.250 L. 500 g = 0.500 kg. 250 m = 0.250 km. 25 cm = 0.25 m. 7 mm = 0.7 cm. Ask 'Why three places for grams and kilograms, but only two for paise and rupees?' Good answer: 'Because a kilogram has 1,000 grams and a rupee has 100 paise.' Answers: ₹55.20; ₹110.03; ₹1.10; ₹27.09; 5.500 kg; 18.150 kg; 25.750 km; 14.750 km; 75.250 km; 300.200 km. Ask 'Why is 110.03 not 110.3?' Good answer: 'Because 3 paise is 3 hundredths, so the tenths hold a zero.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 12,
-     "do": "Give your child Worksheet 2 and let them work alone. Go through it together. Ask for the reason in the written item.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the bat's tiny clock (Activity a3)",
-     "mins": 15,
-     "do": "Do Activity a3. Your child drops a ruler to measure how fast they react, in tenths of a second, and then hears how bats measure echo times a hundred times smaller. Ask 'Which number is smaller, 0.2 or 0.01? How many times?'",
-     "ref": "a3"
-    }
-   ],
-   "need": [
-    "Textbook pages 100 to 102",
-    "a 30 cm ruler",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Review and teach it back",
-   "goal": "Review all of decimals and show you can teach it.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask quick questions: 'What is 3/4 as a decimal? Which is greater, 0.5 or 0.05? 1.5 + 2.25? What is 50% as a decimal? ₹3 and 5 paise?' Praise any method. Ask 'Show me on the hundred-square.' if stuck."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Give your child Worksheet 3. Let them explain each written answer aloud before writing; for the written ones there is no single right answer, and the reason matters.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Let your child use paper or the hundred-square. If an answer is wrong, ask 'Show me with a drawing.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 15,
-     "do": "Ask your child to teach someone: 'What does the dot mean? Why is 0.5 bigger than 0.05? How do we add decimals? What is a percent?' Then ask the big question: 'People once wrote fractions in many ways and decimals took centuries to spread. Is writing 0.5 the best way, or just the way we chose?' Listen. Say 'All of them mean the same amount. People picked the one that is easiest to add and compare.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 88 to 107",
-    "paper, pencil, a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Places, fractions and order",
-   "day": 5,
-   "sections": [
+  "words": [
     [
-     "A. Place value",
-     [
-      {
-       "t": "mcq",
-       "p": "In 7.35 the digit 3 is in the ____ place.",
-       "opts": [
-        "tenths",
-        "hundredths",
-        "thousandths",
-        "ones"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "0.7 = 7/____",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "0.03 = 3/____",
-       "a": [
-        "100"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match each fraction to its decimal.",
-       "pairs": [
+      "decimal point",
+      "the dot that separates the whole part of a number from the parts smaller than one"
+    ],
+    [
+      "tenth",
+      "one of 10 equal parts of a whole, written 0.1"
+    ],
+    [
+      "hundredth",
+      "one of 100 equal parts of a whole, written 0.01"
+    ],
+    [
+      "thousandth",
+      "one of 1,000 equal parts of a whole, written 0.001"
+    ],
+    [
+      "decimal fraction",
+      "a fraction with 10, 100, 1,000 and so on below, written with a point"
+    ],
+    [
+      "percent",
+      "out of 100; 40% means 40 out of every 100"
+    ],
+    [
+      "paisa",
+      "one hundredth of a rupee"
+    ],
+    [
+      "quotient",
+      "the answer to a division"
+    ],
+    [
+      "place value",
+      "what a digit is worth because of where it stands"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Rupees and paise: the dot in the middle",
+      "goal": "Start from money, see why a point is needed between rupees and paise, and meet tenths and hundredths on pages 88 to 90.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "₹5 and 25 paise",
+          "mins": 7,
+          "do": "Ask 'How do you write five rupees and twenty-five paise?' Let your child write it on paper. Listen for ₹5.25 or 5.25. Ask 'What does the dot do?' Good answer: 'It separates rupees from paise.' Ask 'How many paise make one rupee?' (100.) Ask 'What is one paisa of a rupee?' Good answer: 'One hundredth.' Say 'Today we learn that the dot means more than money: it means parts of a whole.' (Paise coins are rarely used now, but prices still use them.)"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 88 to 89: places to the left and to the right",
+          "mins": 13,
+          "do": "Read pages 88 and 89. Show the place-value table: going left, each place is 10 times bigger; going right, each place is one tenth. Draw your own table: Th, H, T, O . tenths, hundredths, thousandths. Ask 'What is one tenth of 1? One tenth of one tenth?' Good answers: 'Tenth is 0.1, and a tenth of a tenth is a hundredth, 0.01.' Read 'We read 0.1 as zero point one'."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the metre tape (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1 with a metre tape or ruler. Your child measures their height and other parts, and writes each in metres. Ask 'How many centimetres make one hundredth of a metre? One tenth?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Write fractions as decimals (page 90)",
+          "mins": 10,
+          "do": "Read page 90 where fractions with 10, 100 and 1,000 below are written as decimals. Ask your child to write 2/10, 13/100, 15/1000 and 1125/10 as decimals: 0.2, 0.13, 0.015, 112.5. Ask 'How many places after the dot for tenths? For hundredths? For thousandths?' Good answer: '1, 2, 3, as many as the zeros in the bottom number.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 88 to 90",
+        "a metre tape or a ruler and a string",
+        "paper and pencil"
+      ],
+      "pages": "Pages 88–90",
+      "book": "The book shows places to the left and right of the dot, and writes fractions with 10, 100 and 1,000 below as decimals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you write five rupees and twenty-five paise? What does the dot do?\"",
+          "why": "Your child links decimals to money they know, and sees the dot as a separator between whole and part.",
+          "good": "\"₹5.25. The dot separates rupees from paise.\"",
+          "next": "Ask: \"How many paise make one rupee?\" 100. Say one paisa is one hundredth of a rupee."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one tenth of 1? What is one tenth of one tenth?\"",
+          "why": "Your child learns that each place to the right of the dot is one tenth of the place before it.",
+          "good": "\"0.1. A tenth of a tenth is a hundredth, 0.01.\"",
+          "next": "Draw the table: Th, H, T, O, point, tenths, hundredths, thousandths."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child measures their own height and writes it as a decimal of a metre."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fractions to decimals",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child learns to write fractions with 10, 100 and 1,000 below as decimals.",
+          "steps": [
+            "Ask your child to write 2/10 (0.2), 13/100 (0.13), 15/1000 (0.015) and 1125/10 (112.5).",
+            "Ask: \"How many places after the dot for tenths? Hundredths? Thousandths?\" 1, 2 and 3, as many as the zeros in the bottom number."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Paise coins are hardly used now, but prices still use them. Why do you think we still count in hundredths?\"",
+          "open": true,
+          "why": "Money in India is counted in hundredths of a rupee, and that is why decimals were already familiar. Your child sees that a number idea can last longer than the coin it began with.",
+          "next": "Do not give an answer. Let your child think about who decides how things are counted."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Reading and writing decimals",
+      "goal": "Say each digit's place in a decimal, and read and write decimals aloud.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which place?",
+          "mins": 6,
+          "do": "Write 2222.222 on paper. Ask 'What is each 2 worth?' Let your child try, left to right, then check against the table on page 89: 2,000; 200; 20; 2; then 2/10 (0.2), 2/100 (0.02), 2/1000 (0.002). Ask 'What pattern do you see?' Good answer: 'Each is ten times less than the one before.'"
+        },
+        {
+          "kind": "read",
+          "title": "Page 90: reading and place value of decimals",
+          "mins": 14,
+          "do": "Read the table on page 90: 125.021 is read 'one hundred twenty five point zero two one'. Make your child say each digit after the point one at a time. Ask 'Why do we say zero two one and not twenty-one?' Good answer: 'Because the 2 is hundredths and the 1 is thousandths; they are separate places.' Note: the book says 'decimal' where we usually say 'point'. Both are fine; use whichever your child's teacher or exam uses."
+        },
+        {
+          "kind": "do",
+          "title": "Book 4.1 (page 91)",
+          "mins": 15,
+          "do": "Do questions 1, 2 and 3 of 'Let us see what you have learnt 4.1'. Q1: say 25.25, 15.03, 269.250, 115.999, 205.302 and 775.001 in words aloud. Q2 answers: 149.271; 569.527; 887.205; 630.007. Q3 answers: 0.1 = 1/10, 0.001 = 1/1000, 0.01 = 1/100, 0.4 = 4/10, 0.003 = 3/1000, 0.05 = 5/100. For each, ask 'How did you know the bottom number?'"
+        },
+        {
+          "kind": "think",
+          "title": "Does a zero at the end change anything?",
+          "mins": 10,
+          "do": "Write 1.0, 1.00 and 1.000 and ask 'Are these different?' Listen. Say 'The zeros at the end after the point do not change the value, so 1.5 = 1.50 = 1.500. But a zero between the point and a digit does: 0.5 and 0.05 are different.' Ask your child to give one example of each."
+        }
+      ],
+      "need": [
+        "Textbook pages 89 to 91",
+        "paper and pencil"
+      ],
+      "pages": "Pages 90–91",
+      "book": "The book teaches reading and saying decimals, with place value, and has exercise 4.1.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In 2222.222, what is each 2 worth? What pattern do you see?\"",
+          "why": "Your child sees that each place is ten times less than the one before it.",
+          "good": "\"2,000; 200; 20; 2; 0.2; 0.02; 0.002. Each is ten times less.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do we say 125.021? Why do we say zero two one and not twenty-one?\"",
+          "why": "Your child learns to read each digit after the point one at a time, because each is a separate place.",
+          "good": "\"One hundred twenty five point zero two one. The 2 is hundredths and the 1 is thousandths.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say and write decimals",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child practises reading decimals and writing them as fractions.",
+          "steps": [
+            "Ask your child to say 25.25, 15.03, 269.250, 115.999, 205.302 and 775.001 aloud.",
+            "Ask them to write 0.1 (1/10), 0.001 (1/1000), 0.01 (1/100), 0.4 (4/10), 0.003 (3/1000) and 0.05 (5/100).",
+            "Ask: \"How did you know the bottom number?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are 1.0, 1.00 and 1.000 different? Is 0.5 the same as 0.05?\"",
+          "why": "Your child learns that zeros at the end after the point do not change the value, but a zero between the point and a digit does.",
+          "good": "\"1.5 = 1.50 = 1.500, but 0.5 and 0.05 are different.\"",
+          "next": "Ask for one example of each."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Fractions and decimals are cousins",
+      "goal": "Change a fraction into a decimal and back, and hear who first wrote decimals.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half of a rupee",
+          "mins": 5,
+          "do": "Ask 'How many paise is half a rupee? What is that as a decimal of a rupee?' Good answer: '50 paise, 0.50 or 0.5.' Say 'So 1/2 = 0.5. Today we turn other fractions into decimals.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 91 to 93: from decimals to fractions and back",
+          "mins": 15,
+          "do": "Read pages 91 to 93. Rule 1: count the digits after the point; that many zeros go under 1. So 1.35 = 135/100 and 0.005 = 5/1000. Rule 2: to change a fraction into a decimal, divide the top by the bottom, or make an equal fraction with 10, 100 or 1,000 underneath: 4/5 = 8/10 = 0.8, and 3/25 = 12/100 = 0.12. Ask 'Which method is easier for 7/8?' (Divide: 0.875.) Ask 'Which is easier for 3/50?' (Equal fraction: 6/100 = 0.06.)"
+        },
+        {
+          "kind": "do",
+          "title": "Book 4.2 (page 93)",
+          "mins": 13,
+          "do": "Do 'Let us see what you have learnt 4.2': 3/4, 7/25, 3/125, 9/5, 3/50. Answers: 0.75; 0.28; 0.024; 1.8; 0.06. Ask 'Check 9/5: the answer is more than 1. Why?' Good answer: 'Because 9/5 is an improper fraction; it is more than one whole.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Who first wrote decimals? (Voice v1)",
+          "mins": 12,
+          "do": "Read the Voice v1 card aloud: al-Uqlidisi, al-Kashi and Simon Stevin. Ask 'Why would a new way of writing take a long time to spread?' Listen. Discuss the question on the card.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 91 to 93",
+        "paper and pencil"
+      ],
+      "pages": "Pages 91–93",
+      "book": "The book teaches changing a decimal to a fraction and a fraction to a decimal, and has exercise 4.2.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many paise is half a rupee? What is that as a decimal?\"",
+          "why": "Your child links a fraction they know to a decimal.",
+          "good": "\"50 paise, 0.50 or 0.5.\"",
+          "next": "Say: so 1/2 = 0.5."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write 1.35 and 0.005 as fractions. What do you notice about the zeros?\"",
+          "why": "Your child learns that the number of digits after the point decides the number of zeros under 1.",
+          "good": "\"135/100 and 5/1000.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is easier for 7/8, dividing or an equal fraction? And for 3/50?\"",
+          "why": "Your child learns two ways to turn a fraction into a decimal and picks the easier one.",
+          "good": "\"Dividing for 7/8: 0.875. An equal fraction for 3/50: 6/100 = 0.06.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fractions to decimals, more",
+          "mins": 13,
+          "need": "Paper",
+          "why": "Your child practises turning more fractions into decimals.",
+          "steps": [
+            "Ask: 3/4 (0.75), 7/25 (0.28), 3/125 (0.024), 9/5 (1.8), 3/50 (0.06).",
+            "Ask: \"Why is 9/5 more than 1?\" Because it is an improper fraction."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India writes numbers in lakhs and many other countries use millions. Here too different places write the decimal mark differently. Does the number change when the mark does?\"",
+          "open": true,
+          "why": "Scholars in the Islamic world used decimal fractions long before Europe did. al-Uqlidisi wrote about Indian arithmetic in Damascus in about 952 CE and used a mark that works like a decimal point, and al-Kashi in Samarkand used decimal fractions for his very accurate sums. In 1585 the Flemish scholar Simon Stevin explained them to the public in Europe in a book called De Thiende. Your child learns that decimals came from many places.",
+          "next": "Do not give an answer. Say the number stays the same when the mark changes."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Which is more? Comparing decimals",
+      "goal": "Compare and order decimals with the same or different numbers of digits, with a hundred-square.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Chocolate pieces",
+          "mins": 5,
+          "do": "Ask 'Would you rather have 2 pieces out of 10 equal pieces of a chocolate, or 2 pieces out of 100?' Good answer: '2 out of 10, because the pieces are bigger.' Say 'That is 0.2 against 0.02. Today we decide which decimal is bigger without drawing.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Hundred-square (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Your child shades 0.3, 0.25, 0.09 and 0.5 on 10 by 10 grids and sees which is the most. Ask them to guess the order first. Do not tell them; ask 'How did you decide?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 93 to 94: rules for comparing",
+          "mins": 15,
+          "do": "Read pages 93 and 94. Note for you: the labels on page 93 for 0.5, 0.05 and 0.005 are shifted by a slip: 0.5 is 5/10, 0.05 is 5/100 and 0.005 is 5/1000. Then read the rule: first compare the whole numbers; if equal, compare tenths, then hundredths, then thousandths. Order 12.056, 2.456, 2.067, 10.967, 0.679 from greatest to least: 12.056; 10.967; 2.456; 2.067; 0.679. Ask 'Which looks bigger, 0.75 or 0.7500? Are they different?' (No.)"
+        },
+        {
+          "kind": "do",
+          "title": "Book 4.3 (pages 94 to 95)",
+          "mins": 10,
+          "do": "Do question 1 (i) and question 2 (i) of 4.3. Q1 (i) descending: 8.008, 8.007, 5.01, 5.006, 3.004. Q2 (i) ascending: 9.001, 9.007, 9.01, 9.21, 11.001. Ask 'Where do you look first? Why?' Good answer: 'The whole number part first.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 93 to 95",
+        "squared paper with 10 by 10 grids (or the printed grid on paper)",
+        "coloured pencils"
+      ],
+      "prep": [
+        {
+          "task": "Draw or print four 10 by 10 square grids on squared paper",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 93–95",
+      "book": "The book teaches comparing and ordering decimals, and has exercise 4.3.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Would you rather have 2 pieces out of 10 equal pieces of a chocolate, or 2 pieces out of 100?\"",
+          "why": "Your child sees that 0.2 is bigger than 0.02, because the pieces are bigger.",
+          "good": "\"2 out of 10, because the pieces are bigger.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child shades decimals on a hundred-square and sees which is more."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put 12.056, 2.456, 2.067, 10.967 and 0.679 from greatest to least. Where do you look first? Why?\"",
+          "why": "Your child learns to compare the whole number part first, then tenths, hundredths and thousandths.",
+          "good": "\"12.056; 10.967; 2.456; 2.067; 0.679. The whole number part first.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which looks bigger, 0.75 or 0.7500? Are they different?\"",
+          "why": "Your child learns that zeros at the end do not change the value.",
+          "good": "\"No, they are the same.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Order decimals",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child practises ordering decimals in both directions.",
+          "steps": [
+            "Ask your child to put 8.008, 8.007, 5.006, 5.01, 3.004 in order from greatest to least: 8.008, 8.007, 5.01, 5.006, 3.004.",
+            "Then 9.21, 9.007, 9.001, 11.001, 9.01 from least to greatest: 9.001, 9.007, 9.01, 9.21, 11.001."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 0.5 bigger than 0.45, even though 45 is a bigger number than 5? How can you tell?\"",
+          "open": true,
+          "why": "A decimal with fewer digits can still be bigger, because the tenths are compared first. Your child learns that the length of the digits does not decide the size.",
+          "next": "Do not give an answer. Let them shade both on a hundred-square."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Adding and taking away decimals",
+      "goal": "Add and subtract decimals by lining up the points, in a market bill.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Line up the dots",
+          "mins": 5,
+          "do": "Write 25.6 + 3.04 on paper, first with the numbers pushed to the right edge so the dots do not line up. Ask 'Will this work?' Let your child see the mess. Say 'Place values must line up. Tenths under tenths. So the dot goes under the dot.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 95 to 96: adding and subtracting",
+          "mins": 12,
+          "do": "Read pages 95 and 96. Work 25.6 + 3.04 + 34.27 = 62.91 on paper, putting 25.60 and 3.04 so places line up (add a zero to make equal places). Then the kg example: 15.530 + 6.065 + 10.005 + ... and the cloth example 35.50 − 23.28 = 12.22 m. Ask 'Why can I write 25.6 as 25.60?' Good answer: 'A zero at the end does not change the value.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the market bill (Activity a2)",
+          "mins": 17,
+          "do": "Do Activity a2. Your child makes a bill for a vegetable market visit with prices per kg in rupees and paise, finds the total and the change from ₹500. Ask 'Will we get more than ₹100 back? Estimate first.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 11,
+          "do": "Give your child Worksheet 1. Let them do it alone. Go through it afterwards; for each wrong answer ask 'Show me on the hundred-square or the place-value chart.'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 95 to 96",
+        "Worksheet 1",
+        "paper and pencil",
+        "a shop price list or flyer"
+      ],
+      "pages": "Pages 95–96",
+      "book": "The book teaches adding and subtracting decimals by lining up the points.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write 25.6 + 3.04 with the numbers pushed to the right edge, so the dots do not line up. Will this work?\"",
+          "why": "Your child learns that place values must line up, tenths under tenths, so the dot goes under the dot.",
+          "good": "\"No, the places are mixed up. The dot goes under the dot.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can I write 25.6 as 25.60?\"",
+          "why": "Your child learns that a zero at the end does not change the value, which helps when lining up places.",
+          "good": "\"A zero at the end does not change the value.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a market bill with rupees and paise, and works out the total and the change."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add and subtract decimals",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child practises adding and subtracting decimals with the dots lined up.",
+          "steps": [
+            "Ask: 25.6 + 3.04 + 34.27 (62.91).",
+            "Ask: 35.50 − 23.28 (12.22).",
+            "Ask for an estimate first."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bill comes to ₹312.75 and you pay ₹500. Will you get more than ₹100 back? Estimate before you work it out.\"",
+          "why": "Your child uses an estimate to decide whether an answer makes sense, a skill shopkeepers and customers use daily.",
+          "good": "\"Yes, 500 − 312 is nearly 190.\" The exact change is ₹187.25."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Multiplying and dividing by whole numbers, and pi",
+      "goal": "Multiply and divide decimals by whole numbers, and meet the long decimal that belongs to every circle.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Sacks of wheat",
+          "mins": 5,
+          "do": "Say 'One sack holds 35.575 kg wheat. How much in 5 sacks?' Let your child estimate: 'about 36 times 5, which is 180'. Say 'The exact answer is on page 96.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 96 to 97: multiplying and dividing",
+          "mins": 15,
+          "do": "Read pages 96 and 97. Multiply 35.575 × 5 = 177.875 as for whole numbers, then count the digits after the point in the number (3) and put the point in the answer. Then division: 835.73 ÷ 7: divide as usual and when you bring down the digit after the point, put a point in the quotient. Answer 119.39. Ask 'How can you check the division?' Good answer: '119.39 × 7 should give 835.73.' Ask 'What if there is a remainder? What do we do?' Good answer: 'Put a zero after the point and keep going.'"
+        },
+        {
+          "kind": "do",
+          "title": "Book 4.4 questions 1, 5 to 9 (pages 97 to 98)",
+          "mins": 13,
+          "do": "Do Q1, Q5 to Q9. Q1: 50.41 + 35.67 = 86.08 (the book prints this sum twice, so make the second one a subtraction: 50.41 − 35.67 = 14.74). Q5: 12.63 ÷ 3 = 4.21. Q6: 633.76 ÷ 4 = 158.44. Q7: 18 − 12.75 = 5.25 m of cloth left. Q8: 4.250 + 1.500 + 0.250 = 6.000 kg. Q9: 8.800 − 7.250 = 1.550 litres. Ask your child to estimate first for each."
+        },
+        {
+          "kind": "talk",
+          "title": "Pi to many decimals (Voice v2)",
+          "mins": 12,
+          "do": "Read the Voice v2 card aloud about Madhava of Kerala. Ask 'Why would anyone want to know pi to eleven places?' Listen for 'to be exact'. Let your child write 3.14159265359 and read it aloud. Discuss the card's question.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 96 to 98",
+        "paper and pencil"
+      ],
+      "pages": "Pages 96–98",
+      "book": "The book teaches multiplying and dividing decimals by whole numbers, and has exercise 4.4.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One sack holds 35.575 kg of wheat. How much in 5 sacks? Estimate first.\"",
+          "why": "Your child estimates, then multiplies as for whole numbers and puts the point in the answer.",
+          "good": "\"About 36 times 5, which is 180.\" The exact answer is 177.875.",
+          "next": "Count the digits after the point in the number and put the point in the answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you divide 835.73 by 7? When do you put the point in the answer? How can you check?\"",
+          "why": "Your child learns to put a point in the answer when bringing down the digit after the point, and to check by multiplying back.",
+          "good": "\"119.39. 119.39 × 7 gives 835.73.\"",
+          "next": "If there is a remainder, put a zero after the point and keep going."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Decimal sums",
+          "mins": 13,
+          "need": "Paper",
+          "why": "Your child practises decimals in everyday problems.",
+          "steps": [
+            "Ask: 12.63 ÷ 3 (4.21) and 633.76 ÷ 4 (158.44).",
+            "Ask: \"18 m of cloth, 12.75 m used. How much is left?\" 5.25 m.",
+            "Ask: \"4.250 kg + 1.500 kg + 0.250 kg.\" 6 kg.",
+            "Ask: \"8.800 litres − 7.250 litres.\" 1.550 litres. Estimate first each time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Pi never ends, and its decimals never settle into a pattern. How could we ever know a number that goes on forever? What does it mean to say we know it to 11 places?\"",
+          "open": true,
+          "why": "Madhava of Sangamagrama in Kerala (about 1340 to about 1425) and the mathematicians of the Kerala school found ways to compute pi as an endless sum of fractions. The value 3.14159265359, correct to about 11 places, is credited to Madhava. Your child sees that Indian mathematicians went far with decimals.",
+          "next": "Do not give an answer. Let them write 3.14159265359 and read it aloud."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Percent: out of one hundred",
+      "goal": "Understand percent as hundredths, and switch between percent, decimals and fractions.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "100 balloons",
+          "mins": 5,
+          "do": "Say 'A balloon seller has 100 balloons; 60 are red. What fraction is red? What is left?' Good answers: '60/100; 40 blue.' Say 'Percent means out of 100, so 60 out of 100 is 60 percent, written 60%.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 98 to 100: percent",
+          "mins": 15,
+          "do": "Read pages 98 to 100. 15/100 = 15%; 0.62 = 62/100 = 62%; 0.05 = 5%. To change a decimal to a percent, multiply by 100 (move the point two places right); to change a percent to a decimal, divide by 100. Then the 40% of 200 example: 200 × 40/100 = 80. Ask 'What is 10% of 500? 50% of 80?' Good answers: 50 and 40. Note for you: in the book's salary example the salary is printed as ₹500 and then worked as ₹5,000, and the last subtraction says ₹975; the right answer is 5,000 − 4,125 = ₹875. Tell your child that books can have slips and checking is part of maths."
+        },
+        {
+          "kind": "do",
+          "title": "Book 4.5 (page 100)",
+          "mins": 13,
+          "do": "Do 'Let us see what you have learnt 4.5'. Q1: 73%, 5%, 20%, 2.5%, 8%, 990%. Q2: Aslam's village is 300 km away; 80% by train leaves 20% by bus, which is 60 km. Q3: a 500 litre tank 45% full is 55% empty, which is 275 litres. Then 'Convert percent into decimal': 55% = 0.55, 20% = 0.20, 85% = 0.85, 67% = 0.67. Ask for the reason each time."
+        },
+        {
+          "kind": "think",
+          "title": "Is 100% always the same amount?",
+          "mins": 12,
+          "do": "Ask 'Is 100% of a small bag of rice the same as 100% of a big sack?' Let your child argue. Say 'Percent is a way to say how much of something. 100% is all of it, however big. 50% of a big sack can be more than 100% of a small bag.' Compare 50% of 80 kg with 100% of 30 kg."
+        }
+      ],
+      "need": [
+        "Textbook pages 98 to 100",
+        "paper and pencil"
+      ],
+      "pages": "Pages 98–100",
+      "book": "The book teaches percent as out of 100, and changing between percent, decimals and fractions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A balloon seller has 100 balloons and 60 are red. What fraction is red? What is left?\"",
+          "why": "Your child learns that percent means out of 100.",
+          "good": "\"60/100, which is 60%. 40 are blue.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 0.62 as a percent? What is 40% as a decimal?\"",
+          "why": "Your child learns to change between decimals and percents by moving the point two places.",
+          "good": "\"62%. 0.40 or 0.4.\"",
+          "next": "To change a decimal to a percent, multiply by 100. To change a percent to a decimal, divide by 100."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 10% of 500? 50% of 80? 40% of 200?\"",
+          "why": "Your child finds a percent of a number by thinking of hundredths.",
+          "good": "\"50. 40. 80.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Percent word problems",
+          "mins": 13,
+          "need": "Paper",
+          "why": "Your child uses percent in everyday situations.",
+          "steps": [
+            "Ask: \"Aslam's village is 300 km away and he goes 80% by train. How far is left?\" 60 km by bus.",
+            "Ask: \"A 500 litre tank is 45% full. How many litres are empty?\" 275.",
+            "Ask for the reason each time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 100% of a small bag of rice the same as 100% of a big sack? Is 50% of 80 kg more than 100% of 30 kg?\"",
+          "open": true,
+          "why": "Percent says how much of something, so 100% is all of it, however big. Your child learns that a percent only has meaning when we know the whole it is part of.",
+          "good": "\"No, 100% is all of it, but the wholes differ. 50% of 80 kg is 40 kg, more than 30 kg.\"",
+          "next": "Do not give an answer first. Let them argue."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Units with decimals: paise, litres, kilograms and metres",
+      "goal": "Write rupees and paise, litres and millilitres, kilograms and grams, and metres and centimetres as decimals, and feel a very small time.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many in one?",
+          "mins": 5,
+          "do": "Ask 'How many paise in a rupee? Grams in a kilogram? Millilitres in a litre? Metres in a kilometre? Centimetres in a metre? Millimetres in a centimetre?' Listen for 100, 1,000, 1,000, 1,000, 100, 10. Say 'These numbers tell us how many places the decimal needs.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 100 to 102: converting units",
+          "mins": 13,
+          "do": "Read pages 100 to 102 and do the first column of 4.6 and the first six of 4.7 aloud (answers at the end of this step). ₹15 and 30 paise = ₹15.30; ₹100 and 1 paisa = ₹100.01. 250 mL = 0.250 L. 500 g = 0.500 kg. 250 m = 0.250 km. 25 cm = 0.25 m. 7 mm = 0.7 cm. Ask 'Why three places for grams and kilograms, but only two for paise and rupees?' Good answer: 'Because a kilogram has 1,000 grams and a rupee has 100 paise.' Answers: ₹55.20; ₹110.03; ₹1.10; ₹27.09; 5.500 kg; 18.150 kg; 25.750 km; 14.750 km; 75.250 km; 300.200 km. Ask 'Why is 110.03 not 110.3?' Good answer: 'Because 3 paise is 3 hundredths, so the tenths hold a zero.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 12,
+          "do": "Give your child Worksheet 2 and let them work alone. Go through it together. Ask for the reason in the written item.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the bat's tiny clock (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3. Your child drops a ruler to measure how fast they react, in tenths of a second, and then hears how bats measure echo times a hundred times smaller. Ask 'Which number is smaller, 0.2 or 0.01? How many times?'",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 100 to 102",
+        "a 30 cm ruler",
+        "paper and pencil"
+      ],
+      "pages": "Pages 100–102",
+      "book": "The book teaches writing rupees and paise, litres, kilograms and metres as decimals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many paise in a rupee? Grams in a kilogram? Millilitres in a litre? Centimetres in a metre? Millimetres in a centimetre?\"",
+          "why": "Your child learns how many places the decimal needs for each pair of units.",
+          "good": "\"100, 1,000, 1,000, 100, 10.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we use three places for grams and kilograms, but only two for paise and rupees?\"",
+          "why": "Your child links the number of places to how many small units fit in the large one.",
+          "good": "\"A kilogram has 1,000 grams and a rupee has 100 paise.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Units as decimals",
+          "mins": 13,
+          "need": "Paper",
+          "why": "Your child practises writing amounts in two units as one decimal.",
+          "steps": [
+            "Ask: ₹15 and 30 paise (₹15.30), ₹100 and 1 paisa (₹100.01), 250 mL in litres (0.250 L), 500 g in kg (0.500 kg), 250 m in km (0.250 km), 25 cm in m (0.25 m), 7 mm in cm (0.7 cm).",
+            "Ask: \"Why is ₹110 and 3 paise written 110.03, not 110.3?\" Because 3 paise is 3 hundredths, so the tenths hold a zero."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child measures how fast they react, in tenths of a second, and meets very small times."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which number is smaller, 0.2 or 0.01? How many times smaller?\"",
+          "why": "Bats use very short echo times to find their way in the dark. Your child sees how small times can be, and that animals use tiny times we can only write as decimals.",
+          "good": "\"0.01 is smaller. It is 20 times smaller.\"",
+          "next": "Do the ruler drop test again and compare."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Review all of decimals and show you can teach it.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask quick questions: 'What is 3/4 as a decimal? Which is greater, 0.5 or 0.05? 1.5 + 2.25? What is 50% as a decimal? ₹3 and 5 paise?' Praise any method. Ask 'Show me on the hundred-square.' if stuck."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Give your child Worksheet 3. Let them explain each written answer aloud before writing; for the written ones there is no single right answer, and the reason matters.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child use paper or the hundred-square. If an answer is wrong, ask 'Show me with a drawing.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach someone: 'What does the dot mean? Why is 0.5 bigger than 0.05? How do we add decimals? What is a percent?' Then ask the big question: 'People once wrote fractions in many ways and decimals took centuries to spread. Is writing 0.5 the best way, or just the way we chose?' Listen. Say 'All of them mean the same amount. People picked the one that is easiest to add and compare.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 88 to 107",
+        "paper, pencil, a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has revision, exercises and answers for the whole lesson.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 3/4 as a decimal? Which is greater, 0.5 or 0.05? What is 1.5 + 2.25? What is 50% as a decimal? How do you write ₹3 and 5 paise?\"",
+          "why": "Your child recalls the key ideas quickly.",
+          "good": "\"0.75. 0.5. 3.75. 0.5. ₹3.05.\"",
+          "next": "If stuck, ask them to show you on a hundred-square."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "why": "Explaining to someone else shows what your child really understands.",
+          "steps": [
+            "Ask your child to teach someone what the dot means and why 0.5 is bigger than 0.05.",
+            "Then how to add decimals and what a percent is."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People once wrote fractions in many ways and decimals took centuries to spread. Is writing 0.5 the best way, or just the way we chose?\"",
+          "open": true,
+          "why": "All the ways mean the same amount. People picked the one that is easiest to add and compare. Your child learns that the way we write numbers is chosen by people.",
+          "next": "Do not give an answer. Say they all mean the same amount."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Places, fractions and order",
+      "day": 5,
+      "sections": [
         [
-         "1/10",
-         "0.1"
+          "A. Place value",
+          [
+            {
+              "t": "mcq",
+              "p": "In 7.35 the digit 3 is in the ____ place.",
+              "opts": [
+                "tenths",
+                "hundredths",
+                "thousandths",
+                "ones"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "0.7 = 7/____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "0.03 = 3/____",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each fraction to its decimal.",
+              "pairs": [
+                [
+                  "1/10",
+                  "0.1"
+                ],
+                [
+                  "3/100",
+                  "0.03"
+                ],
+                [
+                  "5/1000",
+                  "0.005"
+                ],
+                [
+                  "4/10",
+                  "0.4"
+                ]
+              ]
+            }
+          ]
         ],
         [
-         "3/100",
-         "0.03"
+          "B. Fractions and decimals",
+          [
+            {
+              "t": "fill",
+              "p": "3/4 as a decimal is ____",
+              "a": [
+                "0.75"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7/25 as a decimal is ____",
+              "a": [
+                "0.28"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "0.125 as a fraction is:",
+              "opts": [
+                "125/1000",
+                "125/100",
+                "12.5/10",
+                "1/125"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "1.3 = ____/10",
+              "a": [
+                "13"
+              ]
+            }
+          ]
         ],
         [
-         "5/1000",
-         "0.005"
-        ],
-        [
-         "4/10",
-         "0.4"
+          "C. Compare",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is greater?",
+              "opts": [
+                "0.2",
+                "0.02",
+                "They are equal",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Write in ascending order: 0.5, 0.05, 0.005 → ____, ____, ____",
+              "a": [
+                "0.005",
+                "0.05",
+                "0.5"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Compare each decimal with 0.5.",
+              "items": [
+                "0.45",
+                "0.6",
+                "0.095",
+                "0.51",
+                "0.7",
+                "0.05"
+              ],
+              "cats": [
+                "Greater than 0.5",
+                "Less than 0.5"
+              ]
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Fractions and decimals",
-     [
-      {
-       "t": "fill",
-       "p": "3/4 as a decimal is ____",
-       "a": [
-        "0.75"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "7/25 as a decimal is ____",
-       "a": [
-        "0.28"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "0.125 as a fraction is:",
-       "opts": [
-        "125/1000",
-        "125/100",
-        "12.5/10",
-        "1/125"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "1.3 = ____/10",
-       "a": [
-        "13"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Compare",
-     [
-      {
-       "t": "mcq",
-       "p": "Which is greater?",
-       "opts": [
-        "0.2",
-        "0.02",
-        "They are equal",
-        "Cannot tell"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Write in ascending order: 0.5, 0.05, 0.005 → ____, ____, ____",
-       "a": [
-        "0.005",
-        "0.05",
-        "0.5"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Compare each decimal with 0.5.",
-       "items": [
-        "0.45",
-        "0.6",
-        "0.095",
-        "0.51",
-        "0.7",
-        "0.05"
-       ],
-       "cats": [
-        "Greater than 0.5",
-        "Less than 0.5"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Sums, percent and units",
-   "day": 8,
-   "sections": [
-    [
-     "A. Add, take away, multiply, divide",
-     [
-      {
-       "t": "fill",
-       "p": "25.6 + 3.04 + 34.27 = ____",
-       "a": [
-        "62.91"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "35.50 − 23.28 = ____",
-       "a": [
-        "12.22"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "35.575 × 5 = ____",
-       "a": [
-        "177.875"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "12.63 ÷ 3 = ____",
-       "a": [
-        "4.21"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Percent",
-     [
-      {
-       "t": "fill",
-       "p": "15/100 = ____%",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "0.62 = ____%",
-       "a": [
-        "62"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "45% as a decimal is ____",
-       "a": [
-        "0.45"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "40% of 200 is ____",
-       "a": [
-        "80"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Units",
-     [
-      {
-       "t": "fill",
-       "p": "₹5 and 25 paise = ₹ ____",
-       "a": [
-        "5.25"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "5 kg 500 g = ____ kg",
-       "a": [
-        "5.5",
-        "5.500"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "75 km 250 m = ____ km",
-       "a": [
-        "75.25",
-        "75.250"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "12 cm 8 mm = ____ cm",
-       "a": [
-        "12.8"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why can ₹0.5 be written as ₹0.50, but ₹0.5 is not the same as ₹0.05?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Shop, field and think",
-   "day": 9,
-   "sections": [
-    [
-     "A. Shop and field",
-     [
-      {
-       "t": "fill",
-       "p": "Sheela buys copies for ₹150.75 and a book for ₹212.50. She spends ₹____",
-       "a": [
-        "363.25"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "8 kg of lady finger at ₹22.50 per kg cost ₹____",
-       "a": [
-        "180",
-        "180.00"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "1.250 kg of tomato seed shared among five farmers gives each ____ kg",
-       "a": [
-        "0.25",
-        "0.250"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Mohan had 15.500 kg of seed and gave away 3.125 kg. He has ____ kg left.",
-       "a": [
-        "12.375"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Kareem had 400 quintals of wheat and sold 65%. ____ quintals are left unsold.",
-       "a": [
-        "140"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is the smallest?",
-       "opts": [
-        "0.7",
-        "0.07",
-        "0.007",
-        "0.0007"
-       ],
-       "a": 3
-      }
-     ]
-    ],
-    [
-     "B. Think and show",
-     [
-      {
-       "t": "sort",
-       "p": "Which of these equal 0.5?",
-       "items": [
-        "0.50",
-        "0.05",
-        "5/10",
-        "50%",
-        "0.505",
-        "1/2"
-       ],
-       "cats": [
-        "Equal to 0.5",
-        "Not equal to 0.5"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "A child says 0.4 is less than 0.15 because 4 is less than 15. What is wrong? Use a hundred-square or fractions to explain.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "A shopkeeper writes 0.5 kg on one packet and 0.50 kg on another. Are they the same? Explain.",
-       "lines": 3
-      },
-      {
-       "t": "table",
-       "p": "Measure yourself: write each in centimetres and in metres.",
-       "cols": [
-        "Part",
-        "In cm",
-        "In metres"
-       ],
-       "rows": 3,
-       "prefill": [
-        "Hand span",
-        "Height",
-        "Arm length"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Everyone does maths: a bat judges how far a moth is by timing the echo, in hundredths of a second. Why might decimals matter for very small times?",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Hundred-square: which is more?",
-   "day": 4,
-   "question": "How can we compare decimals by their size, not their length?",
-   "need": [
-    "10 by 10 squared grids (4 of them)",
-    "coloured pencils"
-   ],
-   "steps": [
-    "Take four 10 by 10 grids. Each grid is 1 whole, with 100 small squares.",
-    "On the first grid shade 0.3: that is 3 tenths, which is 3 columns of 10 squares (30 squares).",
-    "On the second grid shade 0.25: 25 hundredths (2 columns and 5 more squares).",
-    "On the third shade 0.09: 9 hundredths (9 squares).",
-    "On the fourth shade 0.5: 5 columns.",
-    "Put the grids in order from least shaded to most. Write the decimals in the same order.",
-    "Now ask: which is more, 0.3 or 0.25? The number 25 is bigger than 3, so is 0.25 bigger than 0.3?"
-   ],
-   "predict": "Ask 'Which one do you think will have the most shaded squares: 0.3, 0.25, 0.09 or 0.5?' Write the guess.",
-   "observe": "The order from least to most is 0.09, 0.25, 0.3, 0.5. 0.3 has 30 squares shaded, more than the 25 for 0.25, even though 25 is bigger than 3 as a whole number.",
-   "why": "A decimal is a part of a whole. 0.3 is 30 hundredths, while 0.25 is 25 hundredths. To compare decimals, compare the same places one by one, from the left: tenths first, then hundredths. The length of the digits does not decide the size.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: the metre tape",
-   "day": 1,
-   "mins": 15,
-   "need": [
-    "a metre tape or a ruler and a string",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Measure your child's height with the tape. Say for example 1 m 32 cm. Write it in metres: 1.32 m.",
-    "Measure other things: the length of a hand span (about 0.18 m), the height of a door, the width of a window. Write each in cm and in m.",
-    "Ask: how many centimetres make 0.1 m? 0.01 m? (10 cm and 1 cm.) And how many millimetres make 0.001 m? (1 mm.)",
-    "Order your measurements from smallest to greatest in metres.",
-    "Ask: could we write the same lengths using fractions? (1.32 m = 132/100 m.)"
-   ],
-   "outcome": "A table of measurements in cm and in metres, written as decimals and put in order."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: the market bill",
-   "day": 5,
-   "mins": 17,
-   "need": [
-    "a shop or market price list (rupees and paise)",
-    "paper and pencil",
-    "a calculator to check at the end (optional)"
-   ],
-   "steps": [
-    "Make a pretend market visit. Choose three vegetables with prices like onion ₹42.50 per kg, potato ₹31.25 per kg and lady finger ₹22.50 per kg.",
-    "Decide how much to buy: onion 3 kg, potato 2 kg, lady finger 8 kg.",
-    "Work out each cost: 3 × 42.50 = ₹127.50; 2 × 31.25 = ₹62.50; 8 × 22.50 = ₹180.",
-    "Add the costs in a column with the points lined up: ₹370.00.",
-    "Ask: if you pay with a ₹500 note, how much change? (₹130.00.) Estimate first.",
-    "Ask: at the shop, the price per kg is often in rupees and paise; why not only whole rupees?"
-   ],
-   "outcome": "A market bill with decimal prices, a total and the change, checked by estimation."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: the bat's tiny clock",
-   "day": 8,
-   "mins": 15,
-   "need": [
-    "a 30 cm ruler",
-    "a pencil and paper"
-   ],
-   "steps": [
-    "One person holds the ruler at the top (30 cm end) between the thumb and finger of the other person, who has their hand open near the 0 end, without touching. The holder drops it without warning.",
-    "The catcher grabs it as fast as they can. Read the number at the top of the thumb in cm. Repeat three times.",
-    "A ruler that has fallen 10 cm took about 0.14 s, 20 cm about 0.20 s, and 30 cm about 0.25 s. Find your reaction time from your reading, in decimals.",
-    "Now tell your child about bats. A bat in the dark sends out a sound and listens for the echo; sound travels about 340 m in a second. An echo that returns 0.01 s later (a hundredth of a second) comes from something about 1.7 m away. Bats seem to judge such tiny differences in time very well, which is how they find a moth in the dark.",
-    "Ask: how many times smaller is 0.01 than 0.2? (20 times.) Is it right that a bat's clock is much finer than ours?"
-   ],
-   "outcome": "A measured reaction time in decimals, and a feeling for how small a hundredth of a second is."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "al-Uqlidisi (Damascus, about 952 CE), al-Kashi (Samarkand, about 1427) and Simon Stevin (Flanders, 1548 to 1620)",
-   "idea": "Scholars in the Islamic world used decimal fractions long before Europe did. al-Uqlidisi, who wrote about Indian arithmetic in Damascus in about 952 CE, used a mark that works like a decimal point. al-Kashi in Samarkand worked with decimal fractions for his very accurate calculations. In 1585 the Flemish scholar Simon Stevin wrote a short book, De Thiende (The Tenth), which explained decimal fractions to the public in Europe.",
-   "then": "Stevin's own way of writing used circled numbers and not a point, and many people found his writing strange at first. The decimal point we use came later.",
-   "now": "Decimals are used by almost everyone: in money, measuring, science and computers. Some countries use a comma and others a point for the decimal mark.",
-   "status": "accepted",
-   "ask": "India writes numbers in lakhs and the world writes them in millions; here too different places write the decimal mark differently. Does the number change when the mark does?",
-   "day": 3
-  },
-  {
-   "id": "v2",
-   "who": "Madhava of Sangamagrama (about 1340 to about 1425), Kerala, India",
-   "idea": "Madhava and the mathematicians of the Kerala school found ways to compute pi (the number you get when you divide the distance around a circle by the distance across it) as an endless sum of fractions. The value 3.14159265359, correct to 11 decimal places, is credited to Madhava.",
-   "then": "Madhava's own writings have not survived. We know his work from later Kerala scholars such as Nilakantha (born 1444) and Jyesthadeva, who credited him and explained his methods.",
-   "now": "Historians agree that the Kerala school found these endless sums about 250 years before European mathematicians such as Gregory and Leibniz found similar ones. Exactly who learned from whom is still being studied.",
-   "status": "accepted",
-   "ask": "Pi never ends, and its decimals never settle into a pattern. How could we ever know a number that goes on forever? What does it mean to say we know it to 11 places?",
-   "day": 6
-  }
- ],
- "check": [
-  {
-   "q": "What does the decimal point do?",
-   "a": "It separates the whole part from the parts of one: tenths, hundredths and thousandths come after it."
-  },
-  {
-   "q": "Write 3/4 and 1/1000 as decimals, and 0.125 as a fraction.",
-   "a": "0.75; 0.001; 125/1000 (which is 1/8)."
-  },
-  {
-   "q": "Which is greater, 0.2 or 0.02, and why? Put 0.5, 0.05 and 0.005 in order.",
-   "a": "0.2, because it is 2 tenths, and 0.02 is only 2 hundredths. Ascending: 0.005, 0.05, 0.5."
-  },
-  {
-   "q": "Add 25.6, 3.04 and 34.27, and say what you did first.",
-   "a": "62.91. Line up the points and add a zero to 25.6 to make 25.60."
-  },
-  {
-   "q": "What is 35.575 × 5, and how do you place the point?",
-   "a": "177.875. Multiply as whole numbers and keep the same number of digits after the point as in the decimal number."
-  },
-  {
-   "q": "What is 40% of 200, and what percent is 0.62?",
-   "a": "80, and 62%."
-  },
-  {
-   "q": "Write ₹5 and 25 paise, and 5 kg 500 g, as decimals.",
-   "a": "₹5.25 and 5.5 kg (or 5.500 kg)."
-  },
-  {
-   "q": "Why is 0.5 the same as 0.50, but not the same as 0.05?",
-   "a": "A zero at the end after the point changes nothing, but a zero between the point and the digit moves the digit to the hundredths."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Sums, percent and units",
+      "day": 8,
+      "sections": [
+        [
+          "A. Add, take away, multiply, divide",
+          [
+            {
+              "t": "fill",
+              "p": "25.6 + 3.04 + 34.27 = ____",
+              "a": [
+                "62.91"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "35.50 − 23.28 = ____",
+              "a": [
+                "12.22"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "35.575 × 5 = ____",
+              "a": [
+                "177.875"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "12.63 ÷ 3 = ____",
+              "a": [
+                "4.21"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Percent",
+          [
+            {
+              "t": "fill",
+              "p": "15/100 = ____%",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "0.62 = ____%",
+              "a": [
+                "62"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "45% as a decimal is ____",
+              "a": [
+                "0.45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "40% of 200 is ____",
+              "a": [
+                "80"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Units",
+          [
+            {
+              "t": "fill",
+              "p": "₹5 and 25 paise = ₹ ____",
+              "a": [
+                "5.25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5 kg 500 g = ____ kg",
+              "a": [
+                "5.5",
+                "5.500"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "75 km 250 m = ____ km",
+              "a": [
+                "75.25",
+                "75.250"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "12 cm 8 mm = ____ cm",
+              "a": [
+                "12.8"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why can ₹0.5 be written as ₹0.50, but ₹0.5 is not the same as ₹0.05?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Shop, field and think",
+      "day": 9,
+      "sections": [
+        [
+          "A. Shop and field",
+          [
+            {
+              "t": "fill",
+              "p": "Sheela buys copies for ₹150.75 and a book for ₹212.50. She spends ₹____",
+              "a": [
+                "363.25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8 kg of lady finger at ₹22.50 per kg cost ₹____",
+              "a": [
+                "180",
+                "180.00"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1.250 kg of tomato seed shared among five farmers gives each ____ kg",
+              "a": [
+                "0.25",
+                "0.250"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Mohan had 15.500 kg of seed and gave away 3.125 kg. He has ____ kg left.",
+              "a": [
+                "12.375"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Kareem had 400 quintals of wheat and sold 65%. ____ quintals are left unsold.",
+              "a": [
+                "140"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the smallest?",
+              "opts": [
+                "0.7",
+                "0.07",
+                "0.007",
+                "0.0007"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Think and show",
+          [
+            {
+              "t": "sort",
+              "p": "Which of these equal 0.5?",
+              "items": [
+                "0.50",
+                "0.05",
+                "5/10",
+                "50%",
+                "0.505",
+                "1/2"
+              ],
+              "cats": [
+                "Equal to 0.5",
+                "Not equal to 0.5"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A child says 0.4 is less than 0.15 because 4 is less than 15. What is wrong? Use a hundred-square or fractions to explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A shopkeeper writes 0.5 kg on one packet and 0.50 kg on another. Are they the same? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Measure yourself: write each in centimetres and in metres.",
+              "cols": [
+                "Part",
+                "In cm",
+                "In metres"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Hand span",
+                "Height",
+                "Arm length"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Everyone does maths: a bat judges how far a moth is by timing the echo, in hundredths of a second. Why might decimals matter for very small times?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Hundred-square: which is more?",
+      "day": 4,
+      "question": "How can we compare decimals by their size, not their length?",
+      "need": [
+        "10 by 10 squared grids (4 of them)",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Take four 10 by 10 grids. Each grid is 1 whole, with 100 small squares.",
+        "On the first grid shade 0.3: that is 3 tenths, which is 3 columns of 10 squares (30 squares).",
+        "On the second grid shade 0.25: 25 hundredths (2 columns and 5 more squares).",
+        "On the third shade 0.09: 9 hundredths (9 squares).",
+        "On the fourth shade 0.5: 5 columns.",
+        "Put the grids in order from least shaded to most. Write the decimals in the same order.",
+        "Now ask: which is more, 0.3 or 0.25? The number 25 is bigger than 3, so is 0.25 bigger than 0.3?"
+      ],
+      "predict": "Ask 'Which one do you think will have the most shaded squares: 0.3, 0.25, 0.09 or 0.5?' Write the guess.",
+      "observe": "The order from least to most is 0.09, 0.25, 0.3, 0.5. 0.3 has 30 squares shaded, more than the 25 for 0.25, even though 25 is bigger than 3 as a whole number.",
+      "why": "A decimal is a part of a whole. 0.3 is 30 hundredths, while 0.25 is 25 hundredths. To compare decimals, compare the same places one by one, from the left: tenths first, then hundredths. The length of the digits does not decide the size.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: the metre tape",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "a metre tape or a ruler and a string",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure your child's height with the tape. Say for example 1 m 32 cm. Write it in metres: 1.32 m.",
+        "Measure other things: the length of a hand span (about 0.18 m), the height of a door, the width of a window. Write each in cm and in m.",
+        "Ask: how many centimetres make 0.1 m? 0.01 m? (10 cm and 1 cm.) And how many millimetres make 0.001 m? (1 mm.)",
+        "Order your measurements from smallest to greatest in metres.",
+        "Ask: could we write the same lengths using fractions? (1.32 m = 132/100 m.)"
+      ],
+      "outcome": "A table of measurements in cm and in metres, written as decimals and put in order."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: the market bill",
+      "day": 5,
+      "mins": 17,
+      "need": [
+        "a shop or market price list (rupees and paise)",
+        "paper and pencil",
+        "a calculator to check at the end (optional)"
+      ],
+      "steps": [
+        "Make a pretend market visit. Choose three vegetables with prices like onion ₹42.50 per kg, potato ₹31.25 per kg and lady finger ₹22.50 per kg.",
+        "Decide how much to buy: onion 3 kg, potato 2 kg, lady finger 8 kg.",
+        "Work out each cost: 3 × 42.50 = ₹127.50; 2 × 31.25 = ₹62.50; 8 × 22.50 = ₹180.",
+        "Add the costs in a column with the points lined up: ₹370.00.",
+        "Ask: if you pay with a ₹500 note, how much change? (₹130.00.) Estimate first.",
+        "Ask: at the shop, the price per kg is often in rupees and paise; why not only whole rupees?"
+      ],
+      "outcome": "A market bill with decimal prices, a total and the change, checked by estimation."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the bat's tiny clock",
+      "day": 8,
+      "mins": 15,
+      "need": [
+        "a 30 cm ruler",
+        "a pencil and paper"
+      ],
+      "steps": [
+        "One person holds the ruler at the top (30 cm end) between the thumb and finger of the other person, who has their hand open near the 0 end, without touching. The holder drops it without warning.",
+        "The catcher grabs it as fast as they can. Read the number at the top of the thumb in cm. Repeat three times.",
+        "A ruler that has fallen 10 cm took about 0.14 s, 20 cm about 0.20 s, and 30 cm about 0.25 s. Find your reaction time from your reading, in decimals.",
+        "Now tell your child about bats. A bat in the dark sends out a sound and listens for the echo; sound travels about 340 m in a second. An echo that returns 0.01 s later (a hundredth of a second) comes from something about 1.7 m away. Bats seem to judge such tiny differences in time very well, which is how they find a moth in the dark.",
+        "Ask: how many times smaller is 0.01 than 0.2? (20 times.) Is it right that a bat's clock is much finer than ours?"
+      ],
+      "outcome": "A measured reaction time in decimals, and a feeling for how small a hundredth of a second is."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "al-Uqlidisi (Damascus, about 952 CE), al-Kashi (Samarkand, about 1427) and Simon Stevin (Flanders, 1548 to 1620)",
+      "idea": "Scholars in the Islamic world used decimal fractions long before Europe did. al-Uqlidisi, who wrote about Indian arithmetic in Damascus in about 952 CE, used a mark that works like a decimal point. al-Kashi in Samarkand worked with decimal fractions for his very accurate calculations. In 1585 the Flemish scholar Simon Stevin wrote a short book, De Thiende (The Tenth), which explained decimal fractions to the public in Europe.",
+      "then": "Stevin's own way of writing used circled numbers and not a point, and many people found his writing strange at first. The decimal point we use came later.",
+      "now": "Decimals are used by almost everyone: in money, measuring, science and computers. Some countries use a comma and others a point for the decimal mark.",
+      "status": "accepted",
+      "ask": "India writes numbers in lakhs and the world writes them in millions; here too different places write the decimal mark differently. Does the number change when the mark does?",
+      "day": 3
+    },
+    {
+      "id": "v2",
+      "who": "Madhava of Sangamagrama (about 1340 to about 1425), Kerala, India",
+      "idea": "Madhava and the mathematicians of the Kerala school found ways to compute pi (the number you get when you divide the distance around a circle by the distance across it) as an endless sum of fractions. The value 3.14159265359, correct to 11 decimal places, is credited to Madhava.",
+      "then": "Madhava's own writings have not survived. We know his work from later Kerala scholars such as Nilakantha (born 1444) and Jyesthadeva, who credited him and explained his methods.",
+      "now": "Historians agree that the Kerala school found these endless sums about 250 years before European mathematicians such as Gregory and Leibniz found similar ones. Exactly who learned from whom is still being studied.",
+      "status": "accepted",
+      "ask": "Pi never ends, and its decimals never settle into a pattern. How could we ever know a number that goes on forever? What does it mean to say we know it to 11 places?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What does the decimal point do?",
+      "a": "It separates the whole part from the parts of one: tenths, hundredths and thousandths come after it."
+    },
+    {
+      "q": "Write 3/4 and 1/1000 as decimals, and 0.125 as a fraction.",
+      "a": "0.75; 0.001; 125/1000 (which is 1/8)."
+    },
+    {
+      "q": "Which is greater, 0.2 or 0.02, and why? Put 0.5, 0.05 and 0.005 in order.",
+      "a": "0.2, because it is 2 tenths, and 0.02 is only 2 hundredths. Ascending: 0.005, 0.05, 0.5."
+    },
+    {
+      "q": "Add 25.6, 3.04 and 34.27, and say what you did first.",
+      "a": "62.91. Line up the points and add a zero to 25.6 to make 25.60."
+    },
+    {
+      "q": "What is 35.575 × 5, and how do you place the point?",
+      "a": "177.875. Multiply as whole numbers and keep the same number of digits after the point as in the decimal number."
+    },
+    {
+      "q": "What is 40% of 200, and what percent is 0.62?",
+      "a": "80, and 62%."
+    },
+    {
+      "q": "Write ₹5 and 25 paise, and 5 kg 500 g, as decimals.",
+      "a": "₹5.25 and 5.5 kg (or 5.500 kg)."
+    },
+    {
+      "q": "Why is 0.5 the same as 0.50, but not the same as 0.05?",
+      "a": "A zero at the end after the point changes nothing, but a zero between the point and the digit moves the digit to the hundredths."
+    }
+  ]
 }

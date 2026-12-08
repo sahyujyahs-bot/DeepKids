@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Growing plants",
   "source": "Cambridge Primary Science Learner's Book 1 (Cambridge University Press, 2014), Unit 2 'Growing plants' (pages 16–23)",
-  "summary": "Your child learns the parts of a plant (roots, stem, leaves, and sometimes flowers and fruit) on the tomato plant on page 16 and on real plants outside, grows seeds to find out that seeds need water to grow and that the roots come out first, and tests whether plants need light to grow. They see a plant bend towards a window and find out how scientists, from Charles Darwin to J.C. Bose, discovered how plants grow and move.",
+  "summary": "The book teaches your child the parts of a plant (roots, stem, leaves, and sometimes flowers and fruit) and what each does. Your child grows seeds to find out that seeds need water and that the root comes out first, and tests whether plants need light. It uses a plant hunt, a seed jar test, a light test with a covered plant and a plant bending towards a window.",
   "goals": [
     "By the end your child can name and point to the roots, stem, leaves, flowers and fruit of a real plant and say a job for each.",
     "By the end your child can say that seeds grow into plants, that seeds need water to grow, and that the root comes out first, then the stem and leaves.",
@@ -109,6 +109,52 @@
           "task": "Get 2 small cups or pots and some soil",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 16 and 19",
+      "book": "Page 16 names the parts of a tomato plant. Page 19 starts a seed test with two children, one who waters the seeds and one who forgets.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did we eat today that came from a plant?\"",
+          "why": "Your child links the names of plant parts to food they know: rice and dal are seeds, tomato and bhindi are fruits, palak is a leaf, potato is an underground stem, carrot is a root.",
+          "good": "Any food, with the part named if they can.",
+          "next": "Say \"All these are different parts of plants\" and go on to name the parts."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part is under the soil? Which part holds the plant up? Where is the yellow flower, and what will it turn into?\"",
+          "when": "Pointing at the tomato plant on page 16.",
+          "why": "Your child learns the job of each labelled part by looking at a real picture.",
+          "good": "\"The roots. The stem. The flower will turn into a tomato.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pull up a weed",
+          "mins": 7,
+          "need": "A small weed, or a coriander or methi bunch with roots, and newspaper",
+          "why": "Your child names the parts on a real plant and sees what roots look like.",
+          "steps": [
+            "Water the soil first, then gently pull up a small weed or grass plant with its roots.",
+            "Lay it on newspaper. Your child points to and names each part.",
+            "Ask: \"Why does it have so many thin roots?\" They hold on to the soil and take in water from all around.",
+            "Wash the roots in a bowl of water and look at the tiny hairs."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes a guess, then watches what happens to seeds with water and seeds without water, in a fair test."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sets up two pots of moong seedlings to test, later on, whether plants need light."
+        }
       ]
     },
     {
@@ -148,7 +194,46 @@
         "a magnifying glass or phone camera",
         "notebook and sticky tape"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 17",
+      "book": "Activity 2.1 on page 17 asks your child to find plants outdoors and name the parts, and a garden photo asks where the leaves, flowers, stems and roots are.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you see a leaf? A flower? A stem? Any roots? Why can't we see the roots?\"",
+          "when": "Looking at the garden photo on page 17.",
+          "why": "Your child learns that roots grow down into the soil to hold the plant and drink water, so they are mostly hidden.",
+          "good": "\"Only a little where the trunk meets the ground. Most roots are hidden under the soil.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds and names plant parts on real plants and looks closely at one part."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does every plant have flowers today? Is the tree trunk a stem? Where are the tree's roots?\"",
+          "when": "During the plant hunt.",
+          "why": "Your child learns that plants do not always have flowers or fruit, that a trunk is a big hard stem, and that tree roots spread wide under the ground.",
+          "good": "\"No, not every plant has flowers right now. Yes, a trunk is a stem. The roots are under the ground, and some show above the soil.\"",
+          "next": "Look for roots showing above the soil on a peepal or banyan."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tape in the fallen leaf and flower",
+          "mins": 4,
+          "need": "A fallen leaf and flower, notebook, tape",
+          "why": "Your child makes a record of what they found and labels the parts.",
+          "steps": [
+            "Tape the leaf and flower into the notebook.",
+            "Label them with their names and the plant they came from."
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -191,7 +276,51 @@
         "6 sheets of paper for labels",
         "a knife (for the parent)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 16 and 17",
+      "book": "The book names the parts of a plant. This part asks what each part does.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act out the job of each part",
+          "mins": 8,
+          "need": "Paper to draw a big plant",
+          "why": "Your child learns what each plant part does by acting it out, which helps them remember.",
+          "steps": [
+            "Draw a big plant on paper together and label it.",
+            "Roots hold the plant in the soil and drink water (grip the floor with your toes). The stem holds the plant up and carries water up like a straw (stand tall).",
+            "Leaves catch sunlight and make the plant's food (spread your hands like leaves). The flower makes seeds (cup your hands). The fruit holds and protects the seeds (hold a ball)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if we cut off a plant's roots?\"",
+          "why": "Your child uses what they know about the job of the roots to work out what would happen.",
+          "good": "\"It could not drink water, so it would wilt and die.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees coloured water travel up a stem, which shows that the stem carries water to the leaves and flowers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sorts the foods they eat by the plant part they come from, and learns that bhindi, brinjal and cucumber are fruits because they have seeds inside."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Potato and ginger grow under the ground. Are they roots or something else?\"",
+          "why": "Your child learns that you cannot tell a plant part just from where it grows. Potato and ginger are underground stems, while carrot and radish are roots.",
+          "good": "Any guess with a reason.",
+          "next": "Show them: look for small buds (eyes) on the potato, which roots do not have."
+        }
+      ]
     },
     {
       "n": 4,
@@ -244,6 +373,54 @@
           "task": "Soak 2 more chana or rajma seeds",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 18 and 21",
+      "book": "Page 18 shows how a maize seed grows into a plant, root first. Page 21 asks whether plants need light, using a plant covered with a box.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you think the root comes out first?\"",
+          "when": "Looking at the maize seeds on page 18.",
+          "why": "Your child thinks about why a new plant needs to hold on and drink before it can grow upwards.",
+          "good": "\"So it can hold the seed in the soil and drink water before the shoot grows.\"",
+          "next": "Compare with your own seed jar."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Open a seed",
+          "mins": 8,
+          "need": "A chana or rajma seed soaked overnight, a magnifying glass",
+          "why": "Your child sees that a seed holds a baby plant and its food.",
+          "steps": [
+            "Rub off the skin and gently split the seed into two halves with a fingernail.",
+            "Look with the magnifying glass for the tiny baby plant at one edge, with a root tip and two tiny folded leaves.",
+            "Say: \"The two big halves are the seed's packed lunch. The baby plant lives on this food until its leaves can make food.\"",
+            "Ask: \"Why does a seed need a hard coat?\" To protect the baby plant until it is time to grow."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests whether plants need light by keeping one plant in the light and one in the dark, and changing only that."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we keep both cups in the same place and give them the same water?\"",
+          "why": "Your child learns what makes a test fair: change only one thing and keep everything else the same.",
+          "good": "\"So the only difference is the light.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where did the coloured water go? What does the cut stem show?\"",
+          "when": "Looking at the celery or flower from the coloured water test.",
+          "why": "The coloured dots in a cut celery stalk are the tiny tubes that carry water up the stem. Your child sees that a stem is like a bundle of straws.",
+          "good": "\"The colour went up the stem to the leaves and petals.\""
+        }
       ]
     },
     {
@@ -289,6 +466,41 @@
         {
           "task": "Soak 4 chana seeds in water",
           "when": "night before"
+        }
+      ],
+      "pages": "Page 19",
+      "book": "Page 19 gives the results of the watered and unwatered seeds and says small seeds can grow into big plants.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened to Ana's seeds? What happened to Marta's? Can Marta still grow hers?\"",
+          "when": "Looking at both seed jars.",
+          "why": "Your child explains the result of the test and learns that dry seeds are alive but resting, and wake up when they get water.",
+          "good": "\"Ana's seeds grew roots and shoots. Marta's stayed dry. Yes, if she waters them they will grow.\"",
+          "next": "Pour water into Marta's jar and watch over the next days."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A banyan tree can shade a whole village meeting. It grows from a tiny seed. Where does all that wood come from?\"",
+          "why": "Your child thinks about how something so big comes from something so small.",
+          "next": "Keep the question open for now. The next question gives a clue."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"A man weighed a tree and its soil for five years and gave it only rainwater. The tree got heavy but the soil hardly changed. He said the tree was made from water. Do you think he was right?\"",
+          "why": "Jan Baptist van Helmont did this with a willow tree in the 1600s. He was almost right, but he did not weigh the air. Most of a tree's wood is made from an invisible gas in the air (carbon dioxide), joined together in the leaves using sunlight and water. Your child learns that a careful experiment can still give a wrong answer if something is left out.",
+          "good": "Any answer with a reason. Some children will guess air.",
+          "next": "Explain the gas in the air only after they have given their ideas. Then ask: \"How could a scientist show that air gives something to a plant?\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e4",
+          "why": "Your child learns that roots sense which way is down and grow that way, even when the seed is dropped in any position."
         }
       ]
     },
@@ -337,7 +549,48 @@
         "a pencil",
         "notebook"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 20",
+      "book": "Page 20 shows a plant bent towards a window and says plants grow towards the light.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is this plant bent?\"",
+          "when": "Looking at the picture on page 20. Let your child answer before you read the answer.",
+          "why": "Your child works out from the picture that plants grow towards the light.",
+          "good": "\"It is growing towards the light.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if we turned the pot around?\"",
+          "why": "Your child predicts that the plant will slowly bend back towards the window.",
+          "good": "\"It would slowly bend back towards the window.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child watches over two days how a plant bends towards the light."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What other question about plants could we test at home? How would you make it fair?\"",
+          "why": "Your child learns that every experiment begins with a question and that a fair test changes only one thing.",
+          "good": "\"Do seeds grow faster in warm or cold places?\" or \"Do plants grow better with tap water or salty water?\" Use the same seeds, pots and water and change only one thing.",
+          "next": "Write the questions in the notebook."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A seedling bends towards the light. Which part do you think feels the light, the tip or the part lower down?\"",
+          "why": "Charles Darwin and his son Francis grew grass seedlings by a window. When they covered only the tip, the seedling stopped bending. When they covered the lower part and left the tip open, it still bent. Your child learns that the tip feels the light and something travels down from it.",
+          "good": "\"The tip.\"",
+          "next": "Ask: \"Why did the Darwins cover the tip on some seedlings and the lower part on others?\" Ask what they would cover to test whether a root tip feels which way is down."
+        }
+      ]
     },
     {
       "n": 7,
@@ -383,7 +636,52 @@
         "Learner's Book page 21",
         "the e2 cups, the e4 jar and the a3 window plant"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 20 and 21",
+      "book": "Page 21 gives the result of the light test and says plants need light to grow. A photo of sunflowers asks why they all face the same way.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is different between the plant that was in the light and the one that was in the dark?\"",
+          "when": "Putting the two cups side by side.",
+          "why": "Your child describes the result and learns that plants kept in the dark go pale, tall and weak.",
+          "good": "\"The ones in the dark are yellow or white, tall, thin and floppy. The ones in the light are green and strong.\"",
+          "next": "Put the dark cup in the light and see if it turns green over the next days."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did all the roots grow down, even the seed with its tip pointing up?\"",
+          "when": "Looking at the roots jar.",
+          "why": "Your child sees that roots turn to grow downwards and shoots grow upwards, whichever way the seed lay.",
+          "good": "\"Yes, every root grew down.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are the sunflowers all facing the same way? If you visited at sunrise, which way would you look to see their faces?\"",
+          "when": "Looking at the sunflower field photo on page 21.",
+          "why": "Young sunflowers turn to follow the Sun from east to west during the day and swing back at night. Your child learns that plants move, slowly, in response to light.",
+          "good": "\"They are facing the Sun.\" \"East.\"",
+          "next": "Explain that old, open flowers mostly stop turning and face east."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What will the window plant do after we turn the pot around?\"",
+          "when": "Turning the pot after drawing the plant again.",
+          "why": "Your child makes a prediction from what they have seen.",
+          "good": "\"It will bend back towards the window.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a scientist want to make something tiny look big? What other things grow too slowly for us to see?\"",
+          "why": "J.C. Bose, a physicist in Kolkata, built a machine called the crescograph that magnified a plant's growth thousands of times, so that growth that takes hours to see could be seen in minutes. Your child learns that a clever tool can show us things we cannot see on our own, and that an Indian scientist built it.",
+          "good": "\"A tree growing, a child growing, a nail growing.\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -430,6 +728,35 @@
           "task": "Buy a small packet of marigold or sunflower seeds (any nursery or seed shop)",
           "when": "1 week before"
         }
+      ],
+      "pages": "Page 23",
+      "book": "Page 23 asks your child to help Amy grow a flower and say what the plant needs.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child uses what they learned about seeds, water and light to grow a flower."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Some scientists reported that pea roots grew towards the sound of water running in a sealed pipe, even when the soil there was dry. Do you think roots can hear water? How would you test it?\"",
+          "why": "In 2017 Monica Gagliano and her team reported this. Other scientists want the experiment repeated before they agree, so it is not settled. Your child learns that science has open questions and that a test must keep other things the same, like dampness.",
+          "good": "Any answer with a reason, such as \"we would need to make sure it is not the wet pipe\".",
+          "next": "Do not give an answer. Ask: \"What would you keep the same?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -468,7 +795,51 @@
         "Worksheets ws2 and ws3",
         "the seed jars, moong cups and window plant"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 22-23",
+      "book": "The Check your progress pages ask your child to name the parts of a tomato plant, say what two plants need, and tell Amy how to grow a flower.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell Amy how to grow a sunflower from a seed.\"",
+          "why": "Your child puts together what the seed and plant need, in order.",
+          "good": "\"Plant the seeds in soil, water them and put them in a sunny place. The root comes first, then the stem and leaves, then the flower.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The maize in this field is dry and brown. What does it need? These pale yellow sprouts in the pot, what do they need?\"",
+          "when": "Question 2 on page 23.",
+          "why": "Your child links what they see in a plant to what it is missing.",
+          "good": "\"The maize needs water. The sprouts look like our dark cup, so they need light.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 9,
+          "need": "The seed jars, the two moong cups and the window plant",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent is the student. In 5 minutes they teach the parts of a plant and their jobs, what a seed needs to grow and what grows first, and what happened in the dark.",
+            "Ask: \"If I put a plant in a cupboard, will it grow better or worse?\" and \"Why did the window plant bend?\"",
+            "End by watering the marigold pot and agreeing to check it every day."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "Ask these one at a time, without the book: \"Name the parts of a plant. What does a seed need to grow? Which part comes out first? What happens to a plant kept in the dark?\"",
+          "why": "Your child recalls the main ideas from memory.",
+          "next": "For any miss, look at the page or the seed jar for a minute, then ask again in different words."
+        }
+      ]
     }
   ],
   "worksheets": [

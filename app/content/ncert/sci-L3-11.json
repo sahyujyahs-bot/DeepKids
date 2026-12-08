@@ -6,7 +6,7 @@
   "n": 11,
   "title": "Making Things",
   "source": "NCERT Our Wondrous World, Class 3, Chapter 11 (pages 135–148), Unit 4 'Things Around Us', Reprint 2026-27",
-  "summary": "Starting from the matka, gullak and kulhad at home, your child follows Mini's potter family in Kerala as clay is wetted, kneaded, shaped on the wheel, dried and baked in a kiln, and then makes their own clay from soil. They find repeating patterns in leaves, animals and Indian pottery, learn how bricks are shaped in moulds and baked, watch Rohan's father build a wall brick by brick, compare houses made of mud, grass, wood, stone and brick, test which way of stacking bricks makes a stronger wall, and learn why builders follow safety rules.",
+  "summary": "The book follows Mini's potter family in Kerala as clay is wetted, kneaded, shaped on the wheel, dried and baked, then looks at patterns in nature, how bricks are made and a wall is built, and the many kinds of houses. Your child makes clay from soil, finds patterns, builds model walls, surveys houses nearby and learns why builders wear safety gear.",
   "goals": [
     "By the end your child can describe the steps of pot making in order (collect and clean clay, wet and knead it, shape it on the wheel, dry it, bake it in a kiln, decorate it) and say why a pot is baked.",
     "By the end your child can make usable clay from soil by sieving and settling, shape two objects from it, and explain why baked clay does not turn back into mud.",
@@ -16,18 +16,54 @@
     "By the end your child can explain why construction workers wear helmets, vests and sturdy shoes, and name safety rules at home and school."
   ],
   "words": [
-    ["clay", "a very fine, sticky kind of soil that can be shaped when wet and becomes hard when dried and baked"],
-    ["potter", "a person who makes pots and other things from clay"],
-    ["knead", "to press, fold and squeeze clay or dough again and again until it is smooth and even"],
-    ["consistency", "how thick or runny something is; good clay is neither too watery nor too dry"],
-    ["potter's wheel", "a heavy round wheel that spins fast; the potter shapes wet clay on it with wet hands"],
-    ["kiln", "a potter's oven: a very hot fire inside a closed chamber that bakes clay pots and bricks hard"],
-    ["terracotta", "baked clay, usually reddish-brown, used for pots, kulhads, diyas, tiles and statues; the word means 'baked earth'"],
-    ["pattern", "shapes, lines or colours that repeat in a regular way, like the stripes on a squirrel or the spots on a leopard"],
-    ["mould", "a hollow shape that soft material is pressed or poured into to give it that shape, like an idli mould or a brick mould"],
-    ["brick", "a block of clay or mud shaped in a mould, dried and usually baked in a kiln, used to build walls"],
-    ["construction", "the work of building houses, schools, bridges and roads"],
-    ["sturdy", "strong and steady; hard to knock down or break"]
+    [
+      "clay",
+      "a very fine, sticky kind of soil that can be shaped when wet and becomes hard when dried and baked"
+    ],
+    [
+      "potter",
+      "a person who makes pots and other things from clay"
+    ],
+    [
+      "knead",
+      "to press, fold and squeeze clay or dough again and again until it is smooth and even"
+    ],
+    [
+      "consistency",
+      "how thick or runny something is; good clay is neither too watery nor too dry"
+    ],
+    [
+      "potter's wheel",
+      "a heavy round wheel that spins fast; the potter shapes wet clay on it with wet hands"
+    ],
+    [
+      "kiln",
+      "a potter's oven: a very hot fire inside a closed chamber that bakes clay pots and bricks hard"
+    ],
+    [
+      "terracotta",
+      "baked clay, usually reddish-brown, used for pots, kulhads, diyas, tiles and statues; the word means 'baked earth'"
+    ],
+    [
+      "pattern",
+      "shapes, lines or colours that repeat in a regular way, like the stripes on a squirrel or the spots on a leopard"
+    ],
+    [
+      "mould",
+      "a hollow shape that soft material is pressed or poured into to give it that shape, like an idli mould or a brick mould"
+    ],
+    [
+      "brick",
+      "a block of clay or mud shaped in a mould, dried and usually baked in a kiln, used to build walls"
+    ],
+    [
+      "construction",
+      "the work of building houses, schools, bridges and roads"
+    ],
+    [
+      "sturdy",
+      "strong and steady; hard to knock down or break"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -62,8 +98,66 @@
           "do": "Read the top of page 138: Mini was too young to use the wheel, but she helped her grandfather make patterns and colour the pots, and her favourite clay thing was her piggy bank. Ask the book's question: 'In what ways do you help your parents and grandparents?' Make a list together: watering plants, folding clothes, setting plates, shelling peas, carrying shopping bags. Ask: 'Which job did you learn by watching someone, the way Mini learned by watching Appooppan?' Then ask your child to choose a gullak or other clay item and look closely at it: 'Can you see any marks left by the potter's fingers or the wheel?' (Often faint rings go round the pot, made as it spun.)"
         }
       ],
-      "need": ["Textbook pages 135–138", "clay things from home (matka, kulhad, diyas, gullak)", "a small bucket and a trowel or old spoon", "a sieve, steel chalni or piece of old net", "a wide flat vessel or tub", "water and a stirring stick", "notebook"],
-      "prep": [{"task": "Find a spot with damp, muddy soil (a garden bed, a pond bank or a park corner) where you are allowed to dig a little", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 135–138",
+        "clay things from home (matka, kulhad, diyas, gullak)",
+        "a small bucket and a trowel or old spoon",
+        "a sieve, steel chalni or piece of old net",
+        "a wide flat vessel or tub",
+        "water and a stirring stick",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Find a spot with damp, muddy soil (a garden bed, a pond bank or a park corner) where you are allowed to dig a little",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 135–138",
+      "book": "Mini's grandfather and mother make pots from clay. The book then shows how to make clay from soil.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clay hunt at home",
+          "mins": 5,
+          "why": "Your child notices how many things at home are made of clay and what they have in common.",
+          "steps": [
+            "Find every clay thing at home in 3 minutes: matka, kulhad, diya, flower pot, gullak.",
+            "Line them up.",
+            "Ask: \"What is the same about all of them?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes real clay from soil and sees how heavy and light bits settle at different speeds. It needs a few days, so start it early."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If clay is too watery, what happens? If it is too dry?\"",
+          "why": "Your child understands that a potter needs clay that is just right to hold a shape.",
+          "good": "\"Too watery flops; too dry cracks.\"",
+          "next": "Say that we will test this when we make our own clay."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which job did you learn by watching someone, the way Mini learned by watching her grandfather?\"",
+          "why": "Your child sees that skills pass from person to person by watching and helping.",
+          "next": "Make a list of ways they help at home."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who really made this matka?\"",
+          "open": true,
+          "why": "Your child begins to see that a simple pot depends on the potter, the soil, the water, the sun and the fire, and on others who taught the potter.",
+          "next": "Write their first guess down and come back to it after the pot-making steps."
+        }
+      ]
     },
     {
       "n": 2,
@@ -91,8 +185,57 @@
           "do": "At home, your child draws in the box on page 137 the things they saw at the potter's place, and writes their names. Then ask the book's question: 'Which of the potter's products do you use at home?' Tick them. Ask your child to explain to you in their own words how the clay took shape on the wheel. Good answer: 'The wheel spins the clay round and round, so when the potter holds his hand still, his hand touches every part of the clay evenly. That makes the pot perfectly round.' Write down the answers the potter gave to your questions."
         }
       ],
-      "need": ["Textbook page 137", "an adult to go with, and travel to a local potter's workshop (or a video of a potter's wheel)", "a list of 3 questions", "a little money to buy a kulhad or diya", "notebook and colours"],
-      "prep": [{"task": "Find a local potter (kumhar) and check that you may visit and watch, or find a good video of a potter at the wheel", "when": "1 week before"}]
+      "need": [
+        "Textbook page 137",
+        "an adult to go with, and travel to a local potter's workshop (or a video of a potter's wheel)",
+        "a list of 3 questions",
+        "a little money to buy a kulhad or diya",
+        "notebook and colours"
+      ],
+      "prep": [
+        {
+          "task": "Find a local potter (kumhar) and check that you may visit and watch, or find a good video of a potter at the wheel",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Page 137",
+      "book": "Your child visits a real potter and watches how clay is shaped on a spinning wheel.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Seeing a potter at work shows your child how skill and tools turn soil into useful things."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw what the potter makes",
+          "mins": 9,
+          "why": "Your child records what they saw and explains it in their own words.",
+          "steps": [
+            "Draw the potter's products and write their names.",
+            "Tick the ones you use at home.",
+            "Ask your child to say how clay took shape on the wheel."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at our clay tub without stirring it. What has happened?\"",
+          "why": "Your child sees that the soil has sorted itself into layers, with coarse bits at the bottom and fine mud above.",
+          "good": "\"The gritty bits sank and the water cleared.\"",
+          "next": "Draw the layers. Do not pour off the water yet."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ask the potter: who taught you? Do your children want to do this work?\"",
+          "open": true,
+          "why": "Your child learns that craft skills can be lost if no one learns them, and that craftspeople are often not given the credit they deserve.",
+          "next": "Listen and write the answers down."
+        }
+      ]
     },
     {
       "n": 3,
@@ -126,8 +269,59 @@
           "do": "Read your child's Day 1 guess about how a matka is made. Ask: 'What did you get right? What did you not know before?' Then ask: 'Who really made the matka?' Lead your child to see that many helped: the river or field that gave the clay, the water that softened it, the potter's hands and skill, the wheel, the sun that dried it and the fire that baked it."
         }
       ],
-      "need": ["Textbook pages 138–139", "the clay tub", "newspaper", "a sunny place and a shady place", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 138–139",
+        "the clay tub",
+        "newspaper",
+        "a sunny place and a shady place",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 138–139",
+      "book": "Your child finishes making clay, shapes two things and puts the pot-making steps in order.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pour off the water and make dough",
+          "mins": 12,
+          "need": "Newspaper",
+          "why": "Your child separates fine clay from sand and learns why sand sinks first.",
+          "steps": [
+            "Tip the tub gently and pour off the clear water.",
+            "Feel the layers: smooth and sticky on top, gritty below.",
+            "Scoop the smooth layer onto newspaper and let it dry a little.",
+            "Knead it like atta until it forms a ball that does not crack or stick.",
+            "Ask: \"Why did the sand sink first?\" Bigger grains are heavier and sink faster."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests how clay dries and cracks, and sets up the test that shows why potters bake clay."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Put pot making in order",
+          "mins": 10,
+          "why": "Your child understands that each step in making a pot has a reason.",
+          "steps": [
+            "Number the six pictures in order, using Mini's story.",
+            "Ask why for each step: \"Why must a pot dry before the kiln?\" Water turns to steam in the fire and can burst it.",
+            "Write the whole process in the notebook."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a clay pot keep water cool without electricity?\"",
+          "why": "Water slowly seeps through tiny holes in clay and evaporates from the outside, which takes heat away. Your child links an old Indian way of cooling to real science.",
+          "good": "\"The water comes out and dries and makes it cool.\"",
+          "next": "Touch the outside of a wet matka and a steel pot."
+        }
+      ]
     },
     {
       "n": 4,
@@ -169,8 +363,60 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 139–141", "pencil and colours", "a phone for photos of patterned animals", "the dried clay objects from Day 3 and poster paint or a toothpick", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 139–141",
+        "pencil and colours",
+        "a phone for photos of patterned animals",
+        "the dried clay objects from Day 3 and poster paint or a toothpick",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 139–141",
+      "book": "Your child finds repeating patterns in nature and on Indian pottery and uses them to decorate pots.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child learns to spot patterns on plants, animals and things, and use them to decorate a pot of their own."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which pattern repeats in a line? Which goes round in a circle or a spiral?\"",
+          "why": "Your child sorts patterns by how they repeat, which helps them see them more clearly.",
+          "good": "\"Leaflets go in a line; seeds in a sunflower spiral.\"",
+          "next": "Look at the patterns at the top of page 140 and say what repeats."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a leopard have spots and a squirrel have stripes? How could skin make a pattern by itself?\"",
+          "why": "In 1952 Alan Turing, a mathematician in England, showed that two chemicals spreading through growing skin at different speeds can make evenly spaced spots or stripes on their own.",
+          "good": "Any idea. Nobody draws the spots.",
+          "next": "Ask why scientists wanted tests on real animals as well as mathematics."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which of these pots would you like to own: blue pottery of Jaipur, black Longpi pottery from Manipur, black pottery of Nizamabad, the terracotta horses of Bankura?\"",
+          "why": "Your child sees that every part of India has its own pottery tradition made by its own craftspeople.",
+          "next": "Ask why they chose it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would happen if there were no patterns in nature?\"",
+          "open": true,
+          "why": "Your child imagines that some animals hide using stripes and spots, and that patterns help us tell plants and animals apart.",
+          "next": "Do not give an answer. Enjoy their ideas."
+        }
+      ]
     },
     {
       "n": 5,
@@ -210,8 +456,78 @@
           "ref": "v2"
         }
       ],
-      "need": ["Textbook pages 142–143", "the dried clay balls", "the kulhad from the potter (or a piece of broken clay pot) and 2 glasses of water", "an idli stand or kulfi mould", "5–6 empty matchboxes", "clay or stiff atta dough", "a ruler and a plate", "a real brick if available"],
-      "prep": [{"task": "Collect 5–6 empty matchboxes for brick moulds", "when": "1 week before"}]
+      "need": [
+        "Textbook pages 142–143",
+        "the dried clay balls",
+        "the kulhad from the potter (or a piece of broken clay pot) and 2 glasses of water",
+        "an idli stand or kulfi mould",
+        "5–6 empty matchboxes",
+        "clay or stiff atta dough",
+        "a ruler and a plate",
+        "a real brick if available"
+      ],
+      "prep": [
+        {
+          "task": "Collect 5–6 empty matchboxes for brick moulds",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Pages 142–143",
+      "book": "Bricks are shaped in moulds and baked in a kiln. Rohan watches a wall go up.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Test: why do we bake clay?",
+          "mins": 10,
+          "need": "Sun-dried clay ball, a kulhad or a broken diya, two glasses of water",
+          "why": "Your child sees that dried clay turns back to mud in water but baked clay does not, and so understands why pots and bricks are baked.",
+          "steps": [
+            "Check the sun-dried and shade-dried balls from earlier: which is drier? Did any crack?",
+            "Predict what will happen, then put the dried ball in one glass and the baked kulhad in the other.",
+            "Wait 10 minutes and stir once.",
+            "The dried ball softens. The kulhad stays hard."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make mini bricks",
+          "mins": 10,
+          "need": "Matchbox tray, clay or stiff atta dough, ruler",
+          "why": "Your child learns how a mould makes every brick the same size, and gets bricks for the wall test.",
+          "steps": [
+            "Press clay into the matchbox tray and scrape the top flat.",
+            "Tap it out onto a plate.",
+            "Make at least 20 and dry them in the sun.",
+            "Ask: \"Why does same size matter when building a wall?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the workers put between the bricks? What does 'brick by brick' mean when we learn to read?\"",
+          "why": "Your child learns that mortar glues bricks, and that small steps add up to something big.",
+          "good": "\"Mortar. Little steps make something big.\"",
+          "next": "Ask how one wall became a big building."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bricks from cities hundreds of kilometres apart, like Harappa and Lothal, had the same proportions of about 1 : 2 : 4. How could they agree on a size without phones or rulers like ours?\"",
+          "open": true,
+          "why": "Harappan builders in cities in today's India and Pakistan made bricks about 4,500 years ago. Your child thinks about how people shared ideas.",
+          "next": "Measure a matchbox brick and see if its length is about twice its width."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who makes bricks today, and who carries them? Do we see their work?\"",
+          "open": true,
+          "why": "Your child begins to see the people behind every wall, and to think about whether their work is noticed and fairly paid.",
+          "next": "Do not give an answer. Ask what they would want to know about them."
+        }
+      ]
     },
     {
       "n": 6,
@@ -252,8 +568,58 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 144–145", "notebook and pencil for the survey", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 144–145",
+        "notebook and pencil for the survey",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 144–145",
+      "book": "Houses are made of many materials. Your child names house types and surveys their lane.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child counts what houses near them are made of, and sees what they have in common."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name the house",
+          "mins": 8,
+          "why": "Your child learns the names and materials of different kinds of houses and why people build them.",
+          "steps": [
+            "Look at each house picture and fill in the table: name and material.",
+            "Help with: mud house with thatch, houseboat, stilt house, igloo, tent, brick or concrete house, stone house in the hills.",
+            "For each ask: \"Why do people there build this way?\" They use what is nearby and build for the weather."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would thick mud walls keep a house cool?\"",
+          "why": "Your child learns that mud takes a long time to heat up, so the day's heat reaches the inside only when it is night.",
+          "good": "\"Mud heats slowly.\"",
+          "next": "Say honestly that the book says cow dung keeps out insects; we do not know how well this works, and we could test it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you built a school in a hot, dry village that sometimes gets heavy rain, what would you build it from? What would you test first?\"",
+          "open": true,
+          "why": "Some builders, such as the Auroville Earth Institute in Tamil Nadu, say earth is local and keeps houses cool and needs less burning. Others prefer concrete, which lasts in heavy rain. Your child weighs both sides.",
+          "next": "Do not give an answer. Ask what problem each material has."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people in Assam build houses on stilts?\"",
+          "why": "Your child sees that people read their land: rivers flood, so they build above the water with bamboo and wood.",
+          "good": "\"For floods.\"",
+          "next": "Ask what a home in a snowy place would need."
+        }
+      ]
     },
     {
       "n": 7,
@@ -295,8 +661,60 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook page 146", "20 dried matchbox bricks, or matchboxes stuffed with paper", "a flat table", "4 sheets of A4 paper, 2 thick books, a ruler, 20 one-rupee coins", "a timer", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook page 146",
+        "20 dried matchbox bricks, or matchboxes stuffed with paper",
+        "a flat table",
+        "4 sheets of A4 paper, 2 thick books, a ruler, 20 one-rupee coins",
+        "a timer",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Page 146",
+      "book": "Your child builds two model walls and learns why builders wear safety gear.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests which brick pattern makes a stronger wall and sees why builders always stagger bricks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child discovers that the shape of paper, not just the paper, decides how strong it is."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a builder wear a helmet, a bright vest and sturdy shoes? What are our safety rules at home and at school?\"",
+          "why": "Your child learns what each piece of gear protects and thinks about rules in their own life.",
+          "good": "\"Helmet for falling bricks; vest so drivers see them; shoes for nails.\"",
+          "next": "Write three home safety rules and stick them on the fridge."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Laurie Baker built houses in Kerala with a wall with air holes inside, called a rat-trap bond. Would it be weaker than a solid wall? How would you test it?\"",
+          "why": "Laurie Baker was an architect from England who lived in Kerala and built cheap, cool homes from local brick, stone and tiles. Your child learns to test a surprising idea instead of just trusting it.",
+          "good": "\"Push on it, or put weight on it.\"",
+          "next": "Show with four matchbox bricks on their edges. Ask what is in the hollow: air."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The paper was the same each time. What made it stronger?\"",
+          "why": "Your child sees that shape matters as much as material, as in tin roofs, cardboard boxes and bicycle frames.",
+          "good": "\"Its shape.\"",
+          "next": "Look for folds or tubes in things at home."
+        }
+      ]
     },
     {
       "n": 8,
@@ -330,8 +748,62 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 147–148", "a local craftsperson to visit or phone", "an old pencil to break", "notebook", "worksheets ws2 and ws3"],
-      "prep": [{"task": "Ask a local carpenter, tailor, toy maker or other craftsperson if your child may visit or call them with a few questions", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 147–148",
+        "a local craftsperson to visit or phone",
+        "an old pencil to break",
+        "notebook",
+        "worksheets ws2 and ws3"
+      ],
+      "prep": [
+        {
+          "task": "Ask a local carpenter, tailor, toy maker or other craftsperson if your child may visit or call them with a few questions",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 147–148",
+      "book": "Your child interviews a maker, finds out how a pencil is made, and thinks about statues.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child asks a skilled person how they make things and what materials they use."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How is a pencil made?",
+          "mins": 6,
+          "need": "An old pencil",
+          "why": "Your child learns where everyday things come from by taking one apart.",
+          "steps": [
+            "Ask elders how pencils, erasers, pens and notebooks are made.",
+            "Break an old pencil: the black part is graphite, not lead, mixed with clay and baked.",
+            "Write the steps for one object in as much detail as possible."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are idols for immersion better made of natural clay than plaster of Paris? Would a baked terracotta statue dissolve in water?\"",
+          "why": "Natural clay dissolves back into mud in water, but plaster of Paris does not dissolve well and harms the water. A baked terracotta statue does not dissolve at all, which links to the baking test.",
+          "good": "\"Clay dissolves; baked clay does not.\"",
+          "next": "Ask what else could be used for idols."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is this maker's work like the potter's? Who is the maker you would never have met?\"",
+          "why": "Your child sees that skilled makers use natural materials, tools and years of practice, and that this work is valuable even if it is not famous.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 9,
@@ -363,8 +835,54 @@
           "do": "Your child is the teacher; you, a sibling or a grandparent are the students. Using their own clay objects, the kulhad, the matchbox bricks and their drawings, they teach in 5–7 minutes: how clay is made into a pot (in order), why we bake clay, how bricks are made, why staggered bricks make a stronger wall, two kinds of houses and why they are built that way, and one safety rule for builders. They should rebuild the two walls and let the 'students' push them. Ask two 'student' questions: 'Why can't we put a wet pot straight into the kiln?' and 'Why do people in Assam build houses on stilts?' End by displaying their clay objects and the patterned pot on a shelf as a mini exhibition."
         }
       ],
-      "need": ["Textbook page 147", "the clay objects, kulhad, matchbox bricks and drawings from this week", "notebook and colours"],
-      "prep": []
+      "need": [
+        "Textbook page 147",
+        "the clay objects, kulhad, matchbox bricks and drawings from this week",
+        "notebook and colours"
+      ],
+      "prep": [],
+      "pages": "Page 147 and whole chapter",
+      "book": "Your child answers reflection questions and teaches the chapter back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 14,
+          "need": "Clay objects, the kulhad, matchbox bricks, drawings",
+          "why": "Teaching what they learned shows what your child understands and what needs another look.",
+          "steps": [
+            "Your child is the teacher and the family are students.",
+            "They show how clay becomes a pot in order, why we bake clay and how bricks are made.",
+            "They rebuild both walls and let the students push them.",
+            "They name two kinds of houses and one safety rule for builders.",
+            "Ask: \"Why can't we put a wet pot straight into the kiln?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a kiln? What are houses made of? Why do we have different kinds of houses?\"",
+          "why": "Your child recalls the main ideas and links each to a reason.",
+          "good": "\"A kiln is a very hot oven; houses differ by weather and what is found near.\"",
+          "next": "For a missed one, look at the page for one minute and ask again in different words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People find ideas for their art in nature. Is it fair to copy a living thing's design and give nothing back?\"",
+          "open": true,
+          "why": "Many designs come from nature, such as Velcro from burdock hooks and self-cleaning surfaces from lotus leaves. Your child thinks about credit for living things and for the people who first noticed.",
+          "next": "Do not give an answer. Ask what we could give back."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do clay pots, bricks and homes you saw today carry the work of nature and of people?\"",
+          "why": "Your child connects what they made with what was given by the earth, sun, water and many hands.",
+          "next": "Display the clay objects as a small exhibition."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -374,21 +892,112 @@
       "title": "Pots, patterns, bricks and houses",
       "day": 4,
       "sections": [
-        ["A. Making a pot", [
-          {"t": "fill", "p": "The potter's oven, where pots are baked in a very hot fire, is called a ____.", "a": ["kiln"]},
-          {"t": "mcq", "p": "Appooppan made sure the clay was:", "opts": ["Very watery", "Very dry and crumbly", "Neither too watery nor too dry", "Full of stones"], "a": 2},
-          {"t": "write", "p": "Write the steps of making a clay pot in the correct order.", "lines": 4},
-          {"t": "mcq", "p": "Why is a pot baked in a kiln?", "opts": ["To change its colour only", "So it becomes hard and does not turn back into mud in water", "To make it lighter", "To make it smell nice"], "a": 1}
-        ]],
-        ["B. Patterns", [
-          {"t": "match", "p": "Match each animal to its pattern.", "pairs": [["Leopard", "Spots"], ["Squirrel", "Stripes on the back"], ["Peacock", "'Eyes' on its tail feathers"], ["Fish", "Overlapping scales"]]},
-          {"t": "draw", "p": "Draw a pot and decorate it with a pattern from a leaf or an animal. Repeat the pattern at least four times."}
-        ]],
-        ["C. Bricks and houses", [
-          {"t": "fill", "p": "Bricks are shaped in ____, just like idlis and kulfi.", "a": ["moulds", "mould", "molds", "mold"]},
-          {"t": "sort", "p": "Sort these things by what they are made of.", "items": ["Matka", "Brick", "Kulhad", "Bamboo stilt house", "Thatched roof", "Houseboat"], "cats": ["Clay or mud", "Bamboo, wood or grass"]},
-          {"t": "write", "p": "Write what most houses in your neighbourhood are made of.", "lines": 2}
-        ]]
+        [
+          "A. Making a pot",
+          [
+            {
+              "t": "fill",
+              "p": "The potter's oven, where pots are baked in a very hot fire, is called a ____.",
+              "a": [
+                "kiln"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Appooppan made sure the clay was:",
+              "opts": [
+                "Very watery",
+                "Very dry and crumbly",
+                "Neither too watery nor too dry",
+                "Full of stones"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Write the steps of making a clay pot in the correct order.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Why is a pot baked in a kiln?",
+              "opts": [
+                "To change its colour only",
+                "So it becomes hard and does not turn back into mud in water",
+                "To make it lighter",
+                "To make it smell nice"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Patterns",
+          [
+            {
+              "t": "match",
+              "p": "Match each animal to its pattern.",
+              "pairs": [
+                [
+                  "Leopard",
+                  "Spots"
+                ],
+                [
+                  "Squirrel",
+                  "Stripes on the back"
+                ],
+                [
+                  "Peacock",
+                  "'Eyes' on its tail feathers"
+                ],
+                [
+                  "Fish",
+                  "Overlapping scales"
+                ]
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a pot and decorate it with a pattern from a leaf or an animal. Repeat the pattern at least four times."
+            }
+          ]
+        ],
+        [
+          "C. Bricks and houses",
+          [
+            {
+              "t": "fill",
+              "p": "Bricks are shaped in ____, just like idlis and kulfi.",
+              "a": [
+                "moulds",
+                "mould",
+                "molds",
+                "mold"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these things by what they are made of.",
+              "items": [
+                "Matka",
+                "Brick",
+                "Kulhad",
+                "Bamboo stilt house",
+                "Thatched roof",
+                "Houseboat"
+              ],
+              "cats": [
+                "Clay or mud",
+                "Bamboo, wood or grass"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write what most houses in your neighbourhood are made of.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -397,19 +1006,88 @@
       "title": "Builders and makers",
       "day": 7,
       "sections": [
-        ["A. Wall test", [
-          {"t": "draw", "p": "Draw the two walls you built: bricks stacked straight on top of each other, and bricks shifted by half a brick in each row. Mark which one was sturdier."},
-          {"t": "write", "p": "Explain why the staggered wall is harder to push over. Use the words 'joins' and 'rows'.", "lines": 3},
-          {"t": "mcq", "p": "In the paper bridge test, the same sheet of paper held more coins after you folded it into a zig-zag. What made it stronger?", "opts": ["The paper got thicker", "Its shape", "The coins were lighter", "The books moved closer"], "a": 1}
-        ]],
-        ["B. The right house for the place", [
-          {"t": "match", "p": "Match each place to a house that suits it.", "pairs": [["A river valley in Assam that floods", "House on bamboo stilts"], ["A hot, dry village in Rajasthan", "Thick mud walls and a thatched roof"], ["The snowy Arctic", "Igloo of snow blocks"], ["People who move with their animals", "Tent"]]},
-          {"t": "write", "p": "Why might a family in a hill town build with stone rather than mud?", "lines": 2}
-        ]],
-        ["C. Clay science", [
-          {"t": "table", "p": "Write what happened in your clay tests.", "cols": ["Test", "What I guessed", "What happened"], "rows": 3, "prefill": ["Clay ball dried in sun vs shade", "Sun-dried clay ball in water", "Baked kulhad in water"]},
-          {"t": "write", "p": "When you left muddy water to settle, which layer was at the bottom and which was on top? Why?", "lines": 2}
-        ]]
+        [
+          "A. Wall test",
+          [
+            {
+              "t": "draw",
+              "p": "Draw the two walls you built: bricks stacked straight on top of each other, and bricks shifted by half a brick in each row. Mark which one was sturdier."
+            },
+            {
+              "t": "write",
+              "p": "Explain why the staggered wall is harder to push over. Use the words 'joins' and 'rows'.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In the paper bridge test, the same sheet of paper held more coins after you folded it into a zig-zag. What made it stronger?",
+              "opts": [
+                "The paper got thicker",
+                "Its shape",
+                "The coins were lighter",
+                "The books moved closer"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. The right house for the place",
+          [
+            {
+              "t": "match",
+              "p": "Match each place to a house that suits it.",
+              "pairs": [
+                [
+                  "A river valley in Assam that floods",
+                  "House on bamboo stilts"
+                ],
+                [
+                  "A hot, dry village in Rajasthan",
+                  "Thick mud walls and a thatched roof"
+                ],
+                [
+                  "The snowy Arctic",
+                  "Igloo of snow blocks"
+                ],
+                [
+                  "People who move with their animals",
+                  "Tent"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why might a family in a hill town build with stone rather than mud?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Clay science",
+          [
+            {
+              "t": "table",
+              "p": "Write what happened in your clay tests.",
+              "cols": [
+                "Test",
+                "What I guessed",
+                "What happened"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Clay ball dried in sun vs shade",
+                "Sun-dried clay ball in water",
+                "Baked kulhad in water"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "When you left muddy water to settle, which layer was at the bottom and which was on top? Why?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -418,19 +1096,62 @@
       "title": "Maker's puzzles and builders who thought differently",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "A potter puts a pot that is still damp into the hot kiln, and it cracks. Explain why.", "lines": 2},
-          {"t": "write", "p": "The Harappans made bricks in the ratio 1 : 2 : 4. If a brick is 7 cm thick, how wide and how long is it? Why might it help builders if every brick had the same ratio?", "lines": 3},
-          {"t": "mcq", "p": "Which wall uses fewer bricks for the same size and keeps a house cooler?", "opts": ["A solid wall of bricks laid flat", "A rat-trap bond wall with bricks on their edges and air gaps inside", "A wall of bricks stacked straight up", "A wall of glass"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if clay did not harden when baked? Name three things in your home that could not exist.", "lines": 3},
-          {"t": "write", "p": "What if all builders stopped wearing helmets? Write what could happen and what rule you would make.", "lines": 2}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some people say mud houses are best because they are cool and kind to the environment. Others say concrete houses are best because they are strong and need fewer repairs. Write one good point for each side and say which you would choose for a hot, dry village.", "lines": 4},
-          {"t": "write", "p": "Alan Turing said spots and stripes could form by themselves from simple chemical rules. Biologists ignored this for many years. What evidence do you think finally made them take it seriously?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "A potter puts a pot that is still damp into the hot kiln, and it cracks. Explain why.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "The Harappans made bricks in the ratio 1 : 2 : 4. If a brick is 7 cm thick, how wide and how long is it? Why might it help builders if every brick had the same ratio?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which wall uses fewer bricks for the same size and keeps a house cooler?",
+              "opts": [
+                "A solid wall of bricks laid flat",
+                "A rat-trap bond wall with bricks on their edges and air gaps inside",
+                "A wall of bricks stacked straight up",
+                "A wall of glass"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if clay did not harden when baked? Name three things in your home that could not exist.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if all builders stopped wearing helmets? Write what could happen and what rule you would make.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some people say mud houses are best because they are cool and kind to the environment. Others say concrete houses are best because they are strong and need fewer repairs. Write one good point for each side and say which you would choose for a hot, dry village.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Alan Turing said spots and stripes could form by themselves from simple chemical rules. Biologists ignored this for many years. What evidence do you think finally made them take it seriously?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -440,7 +1161,15 @@
       "title": "Make your own clay (Book Activity 2, page 138)",
       "day": 1,
       "question": "How can we get smooth clay out of ordinary muddy soil?",
-      "need": ["a small bucket of soil from a wet or muddy place", "a trowel or old spoon", "a sieve, steel chalni or old net", "a wide flat vessel or tub", "water", "a stirring stick", "newspaper"],
+      "need": [
+        "a small bucket of soil from a wet or muddy place",
+        "a trowel or old spoon",
+        "a sieve, steel chalni or old net",
+        "a wide flat vessel or tub",
+        "water",
+        "a stirring stick",
+        "newspaper"
+      ],
       "steps": [
         "With an adult, collect soil from a wet or muddy place.",
         "Push it through a sieve or net to remove pebbles, stones, sand grains, leaves and roots.",
@@ -461,7 +1190,12 @@
       "title": "Why do we bake clay?",
       "day": 3,
       "question": "How does drying change clay, and why does a baked kulhad stay hard in water when dried clay does not?",
-      "need": ["3 small balls of clay of the same size", "a sunny spot and a shady spot", "a baked clay kulhad or a piece of broken clay pot or diya", "2 glasses of water"],
+      "need": [
+        "3 small balls of clay of the same size",
+        "a sunny spot and a shady spot",
+        "a baked clay kulhad or a piece of broken clay pot or diya",
+        "2 glasses of water"
+      ],
       "steps": [
         "Make two clay balls of the same size. Put one in the sun and one in the shade.",
         "On Day 5, compare them: which is drier and harder? Did either crack?",
@@ -480,7 +1214,10 @@
       "title": "Make a wall (Book Activity 6, page 146)",
       "day": 7,
       "question": "Which way of arranging bricks makes a sturdier wall: stacked straight up, or staggered by half a brick in each row?",
-      "need": ["about 20 dried matchbox clay bricks, matchboxes stuffed with paper, or small paper boxes", "a flat table"],
+      "need": [
+        "about 20 dried matchbox clay bricks, matchboxes stuffed with paper, or small paper boxes",
+        "a flat table"
+      ],
       "steps": [
         "Wall 1: build 4 columns of bricks, 5 bricks high, with every brick directly on top of the one below.",
         "Wall 2: lay a row of 4 bricks. In the next row, shift every brick by half, so each sits across the join of two bricks below. Use half bricks at the ends if needed. Build 5 rows.",
@@ -499,7 +1236,13 @@
       "title": "Paper bridge: does shape make things strong?",
       "day": 7,
       "question": "Can the same sheet of paper hold more weight if we change its shape?",
-      "need": ["4 sheets of A4 paper", "2 thick books of the same height", "a ruler", "20 one-rupee coins", "a timer"],
+      "need": [
+        "4 sheets of A4 paper",
+        "2 thick books of the same height",
+        "a ruler",
+        "20 one-rupee coins",
+        "a timer"
+      ],
       "steps": [
         "Place the two books 15 cm apart.",
         "Lay a flat sheet of paper across the gap. Add coins one at a time to the middle until it sags to the table. Count.",
@@ -521,7 +1264,12 @@
       "title": "Visit a potter (Book Activity 1, page 137)",
       "day": 2,
       "mins": 28,
-      "need": ["an adult to go with", "a list of 3 questions", "notebook and pencil", "a little money to buy a kulhad or diya"],
+      "need": [
+        "an adult to go with",
+        "a list of 3 questions",
+        "notebook and pencil",
+        "a little money to buy a kulhad or diya"
+      ],
       "steps": [
         "Find a potter's workshop near you and ask if you may watch.",
         "Write three questions to ask the potter before you go.",
@@ -539,7 +1287,12 @@
       "title": "Pattern hunt and patterned pot (Book Activity 4, page 140)",
       "day": 4,
       "mins": 21,
-      "need": ["the textbook page 140", "pencil and colours", "a dried clay object from Day 3", "poster paint and a thin brush, or a toothpick for scratching"],
+      "need": [
+        "the textbook page 140",
+        "pencil and colours",
+        "a dried clay object from Day 3",
+        "poster paint and a thin brush, or a toothpick for scratching"
+      ],
       "steps": [
         "Go outside and look for patterns on plants, animals and things.",
         "Draw one leaf pattern, one animal with a pattern and one pattern on a thing in the boxes on page 140.",
@@ -554,7 +1307,11 @@
       "title": "Neighbourhood house survey (page 144)",
       "day": 6,
       "mins": 12,
-      "need": ["notebook", "pencil", "an adult to walk with"],
+      "need": [
+        "notebook",
+        "pencil",
+        "an adult to walk with"
+      ],
       "steps": [
         "Make a table: Building, Type, Walls made of, Roof made of, Something special.",
         "Walk along your lane or around your building for 10 minutes.",
@@ -570,7 +1327,11 @@
       "title": "Interview a maker (page 147)",
       "day": 8,
       "mins": 15,
-      "need": ["a local craftsperson or toy maker to visit or phone", "a list of questions", "notebook and pencil"],
+      "need": [
+        "a local craftsperson or toy maker to visit or phone",
+        "a list of questions",
+        "notebook and pencil"
+      ],
       "steps": [
         "Choose someone who makes things by hand: carpenter, tailor, basket maker, cobbler, goldsmith, toy maker.",
         "Prepare questions: what they make, which materials and where from, which tools, how they learned, the hardest part, how long one piece takes.",
@@ -625,13 +1386,37 @@
     }
   ],
   "check": [
-    {"q": "What are the steps of making a clay pot?", "a": "Collect clay and remove stones and leaves; add water and pound and knead it until it is neither too watery nor too dry; shape it on the potter's wheel; dry it; bake it in a kiln; decorate it with patterns."},
-    {"q": "What is a kiln, and why is a pot baked in it?", "a": "A potter's oven with a very hot fire. Baking changes the clay into hard terracotta, so it does not turn back into mud in water."},
-    {"q": "How could you get smooth clay out of ordinary soil, and why does it work?", "a": "Sieve the soil to remove stones and leaves, then leave it in water for a few days. Heavy sand sinks to the bottom and the fine clay settles on top. Pour off the water and use the smooth top layer."},
-    {"q": "What is a pattern? Give one example from a plant and one from an animal.", "a": "Shapes, lines or colours that repeat in a regular way. For example, leaflets in pairs on a neem stem, veins on a leaf; stripes on a squirrel, spots on a leopard, eyes on a peacock's feathers."},
-    {"q": "How are bricks made?", "a": "Mud or clay is pressed into a mould to give it its shape, dried, and baked in a kiln so it becomes hard."},
-    {"q": "In our wall test, which wall was sturdier and why?", "a": "The staggered wall, where each brick sits across two bricks below. The joins do not line up, so the bricks hold each other and the whole wall acts as one piece."},
-    {"q": "Name three kinds of houses and what they are made of. Why are houses different in different places?", "a": "For example: mud house (mud, cow dung, grass), stilt house (bamboo and wood), houseboat (wood), igloo (snow), brick or concrete house (bricks, cement, steel). They differ because of the weather and the materials found nearby."},
-    {"q": "Why do construction workers wear helmets, safety vests and sturdy shoes?", "a": "Helmets protect the head from falling bricks and tools; bright vests help others see them; sturdy shoes protect the feet from nails, rods and falling objects and stop slipping."}
+    {
+      "q": "What are the steps of making a clay pot?",
+      "a": "Collect clay and remove stones and leaves; add water and pound and knead it until it is neither too watery nor too dry; shape it on the potter's wheel; dry it; bake it in a kiln; decorate it with patterns."
+    },
+    {
+      "q": "What is a kiln, and why is a pot baked in it?",
+      "a": "A potter's oven with a very hot fire. Baking changes the clay into hard terracotta, so it does not turn back into mud in water."
+    },
+    {
+      "q": "How could you get smooth clay out of ordinary soil, and why does it work?",
+      "a": "Sieve the soil to remove stones and leaves, then leave it in water for a few days. Heavy sand sinks to the bottom and the fine clay settles on top. Pour off the water and use the smooth top layer."
+    },
+    {
+      "q": "What is a pattern? Give one example from a plant and one from an animal.",
+      "a": "Shapes, lines or colours that repeat in a regular way. For example, leaflets in pairs on a neem stem, veins on a leaf; stripes on a squirrel, spots on a leopard, eyes on a peacock's feathers."
+    },
+    {
+      "q": "How are bricks made?",
+      "a": "Mud or clay is pressed into a mould to give it its shape, dried, and baked in a kiln so it becomes hard."
+    },
+    {
+      "q": "In our wall test, which wall was sturdier and why?",
+      "a": "The staggered wall, where each brick sits across two bricks below. The joins do not line up, so the bricks hold each other and the whole wall acts as one piece."
+    },
+    {
+      "q": "Name three kinds of houses and what they are made of. Why are houses different in different places?",
+      "a": "For example: mud house (mud, cow dung, grass), stilt house (bamboo and wood), houseboat (wood), igloo (snow), brick or concrete house (bricks, cement, steel). They differ because of the weather and the materials found nearby."
+    },
+    {
+      "q": "Why do construction workers wear helmets, safety vests and sturdy shoes?",
+      "a": "Helmets protect the head from falling bricks and tools; bright vests help others see them; sturdy shoes protect the feet from nails, rods and falling objects and stop slipping."
+    }
   ]
 }

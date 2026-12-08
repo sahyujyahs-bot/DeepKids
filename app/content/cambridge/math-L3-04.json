@@ -1,988 +1,1594 @@
 {
- "key": "cambridge|math|3|4",
- "board": "cambridge",
- "subj": "math",
- "level": 3,
- "n": 4,
- "title": "Three-digit numbers, Comparing numbers, Multiplying by 10",
- "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 2A core activities 12.1 to 16.3 (pages 44-65). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child builds and compares three-digit numbers, sees what multiplying by 10 does to the digits, rounds to the nearest 10 and 100, estimates and checks, doubles and halves bigger numbers, investigates patterns in adding and subtracting, and uses column methods with carrying and exchanging. They explore multiples of 2, 3, 4, 5, 6, 9 and 10, compare Indian and international ways of writing big numbers, and meet Shakuntala Devi.",
- "goals": [
-  "By the end your child can read, write, compare and order three-digit numbers.",
-  "By the end your child can multiply a number by 10 and say what happens to the digits.",
-  "By the end your child can round to the nearest 10 and 100 and estimate before calculating.",
-  "By the end your child can double and halve, and add and subtract three-digit numbers with carrying and exchanging.",
-  "By the end your child can find multiples of 2, 3, 4, 5, 6, 9 and 10 and spot patterns in them."
- ],
- "words": [
-  [
-   "three-digit number",
-   "a number with hundreds, tens and ones, such as 482"
+  "key": "cambridge|math|3|4",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 3,
+  "n": 4,
+  "title": "Three-digit numbers, Comparing numbers, Multiplying by 10",
+  "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 2A core activities 12.1 to 16.3 (pages 44-65). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book builds, reads and compares three-digit numbers, shows what multiplying by 10 does, rounds and estimates, doubles and halves, and adds and subtracts with carrying and exchanging. It also investigates addition and subtraction patterns and finds multiples of 2, 3, 4, 5, 6, 9 and 10. Children use beans, number lines, cards and column sums.",
+  "goals": [
+    "By the end your child can read, write, compare and order three-digit numbers.",
+    "By the end your child can multiply a number by 10 and say what happens to the digits.",
+    "By the end your child can round to the nearest 10 and 100 and estimate before calculating.",
+    "By the end your child can double and halve, and add and subtract three-digit numbers with carrying and exchanging.",
+    "By the end your child can find multiples of 2, 3, 4, 5, 6, 9 and 10 and spot patterns in them."
   ],
-  [
-   "greater than and less than",
-   "> and <, to compare numbers"
+  "words": [
+    [
+      "three-digit number",
+      "a number with hundreds, tens and ones, such as 482"
+    ],
+    [
+      "greater than and less than",
+      "> and <, to compare numbers"
+    ],
+    [
+      "round",
+      "to change a number to a nearby simpler one"
+    ],
+    [
+      "estimate",
+      "a sensible guess made using what we know"
+    ],
+    [
+      "carry",
+      "move ten of one place to the next place when adding"
+    ],
+    [
+      "exchange",
+      "swap one of a place for ten of the place below when subtracting"
+    ],
+    [
+      "multiple",
+      "a number you reach by skip-counting in jumps of a number"
+    ],
+    [
+      "lakh",
+      "one hundred thousand, written 1,00,000"
+    ]
   ],
-  [
-   "round",
-   "to change a number to a nearby simpler one"
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "How many? Three-digit numbers (core activity 12.1)",
+      "goal": "Read, write and build numbers with hundreds, tens and ones.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many steps?",
+          "mins": 5,
+          "do": "Ask 'How many steps do you take from our door to the gate?' Let your child guess and write it. Say 'Big numbers need a good way to be written.'"
+        },
+        {
+          "kind": "do",
+          "title": "Build 3-digit numbers",
+          "mins": 15,
+          "do": "Use paper or beans: a sheet of 100 beans in a bag is one hundred, a cup of ten beans is a ten, single beans are ones. Build 243: 2 bags, 4 cups, 3 beans. Ask 'What does the 4 mean?' (4 tens, 40.) Write it as 200 + 40 + 3. Build 405 and 450. Ask 'What is different about these?' (The tens and ones places have swapped; the zero holds an empty place.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 12.1 in the book",
+          "mins": 13,
+          "do": "Open the book to 'Core activity 12.1 Three-digit numbers' (the unit's pages are 44 to 65; follow the book's pages). Read the instructions aloud. Your child reads, writes and builds each number and says it in words, such as 'three hundred and twelve'. Ask 'How do you know the 3 means 300?' Good answer: 'It is in the hundreds place.'"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 7,
+          "do": "Ask your child to write 'five hundred and six' (506) and to explain why there is a zero. Ask 'What is 100 more than 506?' (606.)"
+        }
+      ],
+      "need": [
+        "beans in cups and bags",
+        "paper and pencil",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to read, write and build three-digit numbers and to say them in words.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many steps do you take from our door to the gate? Guess and write it.\"",
+          "why": "Your child meets a real need for big numbers and how to write them.",
+          "next": "Walk and count to check the guess."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Build 3-digit numbers with beans",
+          "mins": 15,
+          "need": "Beans, bags, cups",
+          "why": "Your child sees that the place of a digit decides what it is worth.",
+          "steps": [
+            "Use a bag of 100 beans as one hundred, a cup of ten beans as a ten, and single beans as ones.",
+            "Build 243: 2 bags, 4 cups, 3 beans. Ask: \"What does the 4 mean?\" (4 tens, 40.) Write it as 200 + 40 + 3.",
+            "Build 405 and 450 and ask: \"What is different about these?\" (The tens and ones places have swapped; the zero holds an empty place.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write five hundred and six. Why is there a zero? What is 100 more than 506?\"",
+          "why": "Your child learns that a zero holds an empty place, and adds a hundred by changing one digit.",
+          "good": "506, \"no tens\", and 606."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people needed a zero? What would 506 look like without one?\"",
+          "open": true,
+          "why": "Without a zero, 506 and 56 could look the same. Your child sees that a zero is a mark for \"nothing here\", which is a great idea, and Indian mathematicians were among the first to use zero as a number.",
+          "next": "Do not give a single answer. Let them try writing 506 without a zero."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "How people write and say big numbers",
+      "goal": "See place value grow into bigger numbers and how India and the world group digits.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Say them",
+          "mins": 5,
+          "do": "Say numbers for your child to write: 372, 807, 990, 1000. Ask 'What comes after 999?' (1000.) 'How many tens make 100?' (10.) 'How many hundreds make 1000?' (10.)"
+        },
+        {
+          "kind": "do",
+          "title": "A thousand and beyond",
+          "mins": 12,
+          "do": "Draw a place-value chart with thousands, hundreds, tens, ones. Write 1,234 (one thousand two hundred and thirty-four). Ask 'Which place is new?' Say 'Ten hundreds make a thousand.' Say that the book is about three-digit numbers, but we can see where they lead."
+        },
+        {
+          "kind": "talk",
+          "title": "Lakhs and millions",
+          "mins": 13,
+          "do": "Do Voice v1. In India we write 1,00,000 as one lakh and 1,00,00,000 as one crore; in much of the world 100,000 is written with commas after each three digits. Write 100000 both ways. Ask 'Which looks easier to you?' Ask 'Do the digits mean the same thing in both?' (Yes, only the commas differ.) Say that people agreed on these ways.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Make a number pattern",
+          "mins": 10,
+          "do": "Ask your child to count in 100s from 0 to 1000 and write each. Then in 10s from 100 to 200. Ask 'What stays the same? What changes?' (Hundreds stay while tens change, and so on.)"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book works with three-digit numbers. This part looks at where they lead and how people write big numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What comes after 999? How many tens make 100? How many hundreds make 1000?\"",
+          "why": "Your child sees that each place is ten times the one before.",
+          "good": "1000, 10, 10."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A thousand and beyond",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child sees where three-digit numbers lead, with a new place for thousands.",
+          "steps": [
+            "Draw a place-value chart with thousands, hundreds, tens and ones.",
+            "Write 1,234 and say it: one thousand two hundred and thirty-four.",
+            "Ask: \"Which place is new?\" Say: \"Ten hundreds make a thousand.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count in hundreds and tens",
+          "mins": 10,
+          "why": "Your child sees which digits change and which stay the same when counting.",
+          "steps": [
+            "Count in 100s from 0 to 1000 and write each number.",
+            "Count in 10s from 100 to 200.",
+            "Ask: \"What stays the same? What changes?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child sees that India writes big numbers as lakhs and crores, and much of the world uses thousands and millions, and that the digits mean the same in both."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which grouping would you choose if you had to pick one for the whole world? Why?\"",
+          "open": true,
+          "why": "1,00,000 and 100,000 are the same number written two ways. Each has good reasons and people have agreed on different ways, so your child can weigh both.",
+          "next": "Do not give an answer. Ask each side's good reason."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Comparing numbers (core activity 12.2)",
+      "goal": "Compare and order numbers using place value and the signs < and >.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which is more?",
+          "mins": 5,
+          "do": "Say two numbers, such as 56 and 65, and ask 'Which is more?' Then 317 and 371. Ask 'How did you decide?' Good answer: 'I looked at the hundreds first, then tens.'"
+        },
+        {
+          "kind": "act",
+          "title": "Digit card game",
+          "mins": 15,
+          "do": "Do Activity a3. Make number cards 0 to 9. Deal three cards each and make the biggest 3-digit number you can. The larger number wins. Ask 'Where did you put the biggest digit?' (In the hundreds.) Then make the smallest number you can (the smallest non-zero digit in the hundreds place).",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 12.2 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 12.2 Comparing numbers'. Say that the sign < means 'is less than' and > means 'is greater than'; the open side faces the bigger number. Read each instruction aloud. Your child writes < or > between pairs, and orders numbers from smallest to biggest. If stuck, put the numbers in a place-value chart and compare each place from the left."
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask 'Which is greater, 408 or 480?' (480.) 'How do you know?' (Hundreds are the same, 8 tens beats 0 tens.) 'Write it with the sign.' (408 < 480.)"
+        }
+      ],
+      "need": [
+        "number cards 0 to 9 (make from paper)",
+        "paper and pencil",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to compare numbers and order them, using the signs < and >.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is more, 56 or 65? Which is more, 317 or 371? How did you decide?\"",
+          "why": "Your child compares by looking at the hundreds first, then the tens.",
+          "good": "\"I looked at the hundreds first, then tens.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes the biggest and smallest number they can, and sees that the biggest digit goes in the hundreds place."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is greater, 408 or 480? How do you know? Write it with a sign.\"",
+          "why": "Your child compares place by place and uses < or > to write it.",
+          "good": "480. The hundreds are the same, and 8 tens beat 0 tens. 408 < 480.",
+          "next": "Say that the open side of the sign faces the bigger number. If stuck, use a place-value chart."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think we start comparing from the hundreds and not from the ones?\"",
+          "why": "The hundreds are worth the most. Your child understands that place decides how much a digit matters, which is the main idea of our number system.",
+          "good": "\"Because the hundreds are worth more.\""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Multiplying by 10 (core activity 12.3)",
+      "goal": "See what happens to the digits when we multiply by 10.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Tens",
+          "mins": 5,
+          "do": "Count in tens from 0 to 100. Ask 'How many tens in 30?' (3.) 'How many tens in 70?' (7.) Say 'To multiply by 10 is to make ten times as many.'"
+        },
+        {
+          "kind": "do",
+          "title": "The digit move",
+          "mins": 15,
+          "do": "Make 3 cups of ten beans. Ask 'How many beans?' (30.) Write 3 × 10 = 30. Do 5 × 10 = 50, 12 × 10 = 120 (12 cups of ten beans; one hundred and twenty). Write the numbers in a place-value chart and see each digit move one place to the left, and a zero fill the ones place. Ask 'Why do we need the zero?' (To hold the ones place; otherwise 12 would stay 12.) Say 'The digits move one place left. They do not just get a zero stuck on.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 12.3 in the book",
+          "mins": 10,
+          "do": "Turn to 'Core activity 12.3 Multiplying by 10'. Read the instructions aloud. Your child answers and says what happened to the digits. Ask 'What is 10 × 45?' (450.) If stuck, use the place-value chart."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: three-digit numbers",
+          "mins": 10,
+          "do": "Give your child worksheet ws1 (core). Read each question aloud if needed. Let them use the beans or a chart. Ask them to explain two answers aloud.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "beans and cups",
+        "a place-value chart on paper",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to multiply numbers by 10 and say what happens to the digits.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The digit move",
+          "mins": 15,
+          "need": "Beans, cups, a place-value chart",
+          "why": "Your child sees that multiplying by 10 moves every digit one place left. It is not a trick of sticking on a zero.",
+          "steps": [
+            "Make 3 cups of ten beans and ask: \"How many beans?\" (30.) Write 3 × 10 = 30.",
+            "Do 5 × 10 = 50 and 12 × 10 = 120.",
+            "Write each in a place-value chart and see every digit move one place left, with a zero filling the ones place.",
+            "Ask: \"Why do we need the zero?\" (To hold the ones place; otherwise 12 would stay 12.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many tens in 30? In 70? What is 10 × 45?\"",
+          "why": "Your child links multiplying by 10 to counting tens.",
+          "good": "3, 7, 450.",
+          "next": "If stuck, use the place-value chart."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Someone says: to multiply by 10, just stick a zero on the end. What is good about that rule, and what is it missing?\"",
+          "open": true,
+          "why": "The rule works for whole numbers but hides why. The digits really move one place left. Your child sees the difference between a rule that works and understanding why it works.",
+          "next": "Do not give an answer. Ask what happens with a number such as 2.5, and say that they will learn it later."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Rounding to the nearest 10 and 100 (core activity 13.1)",
+      "goal": "Round numbers to the nearest 10 and 100 using place value.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Nearest ten",
+          "mins": 5,
+          "do": "Draw a number line from 20 to 30. Put 23 on it. Ask 'Is it closer to 20 or 30?' (20.) Put 27. (30.) Put 25 and say it is exactly halfway."
+        },
+        {
+          "kind": "do",
+          "title": "The rounding rule",
+          "mins": 12,
+          "do": "Say 'We look at the digit to the right. If it is 5 or more we round up; if it is less than 5 we round down.' Round 47 to the nearest 10 (50). Round 62 (60). Round 463 to the nearest 10 (460). Round 463 to the nearest 100 (500, since the tens digit is 6) and 421 (400). Say that 5 is halfway and we agree to round up. This is a rule people chose so everyone gets the same answer."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 13.1 in the book",
+          "mins": 13,
+          "do": "Turn to 'Core activity 13.1 Rounding the nearest 10 and 100'. Read the instructions aloud. Your child rounds and uses a number line. Ask 'Why is 350 rounded to 400?' (It is halfway; we round up.) If stuck, use the number line."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: rounding at the shop",
+          "mins": 10,
+          "do": "Do Activity a1. Look at 4 prices in a shop flyer or a bill (for example ₹48, ₹93, ₹127, ₹312). Round each to the nearest ₹10 and add the rounded prices to see about how much they cost. Ask 'Why do shoppers round?' (To check quickly if they have enough.)",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "number lines on paper",
+        "a shop bill or price list",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to round numbers to the nearest 10 and 100 using a number line.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nearest ten on a number line",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child sees rounding as finding the closest ten.",
+          "steps": [
+            "Draw a number line from 20 to 30 and put 23 on it. Ask: \"Is it closer to 20 or 30?\" (20.)",
+            "Put 27 on it. (30.)",
+            "Put 25 on it and say it is exactly halfway."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The rounding rule",
+          "mins": 10,
+          "why": "Your child learns to look at the digit to the right to decide whether to round up or down.",
+          "steps": [
+            "Say: \"We look at the digit to the right. If it is 5 or more we round up; if it is less than 5 we round down.\"",
+            "Round 47 to the nearest 10 (50), 62 (60) and 463 (460).",
+            "Round 463 to the nearest 100 (500, since the tens digit is 6) and 421 (400)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is 350 rounded to 400?\"",
+          "why": "Your child learns what to do when a number is exactly halfway.",
+          "good": "\"It is halfway; we round up.\"",
+          "next": "If stuck, use the number line."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child rounds real prices to check quickly if there is enough money."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we round 5 up, and not down? Who decided?\"",
+          "open": true,
+          "why": "Halfway is exactly in the middle, so both ways are as close. People chose to round up so that everyone gets the same answer. Your child learns that some maths rules are agreements.",
+          "next": "Do not give an answer. Say that some people round to the nearest even number, and that both are agreements."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Estimating (core activity 13.2)",
+      "goal": "Estimate an amount, then check, and see how rounding helps.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many beans?",
+          "mins": 5,
+          "do": "Show a jar of about 40 beans for 3 seconds. Ask 'About how many?' Write the guess. Do not count yet."
+        },
+        {
+          "kind": "exp",
+          "title": "Estimate and check",
+          "mins": 15,
+          "do": "Do Experiment e2. Estimate the beans by counting a small group of ten and seeing how many groups fit in the jar. Then count them exactly in tens. Compare. Ask 'How close was your estimate? What helped?' Good answer: 'Making tens.'",
+          "ref": "e2"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 13.2 in the book",
+          "mins": 10,
+          "do": "Turn to 'Core activity 13.2 Estimating'. Read the instructions aloud. Your child estimates and checks. Ask 'Is estimating the same as guessing?' (No: we use what we know.)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: ants judge a nest",
+          "mins": 10,
+          "do": "Do Activity a2. Tell your child that scientists studied small ants that choose a new nest in a rock crack. They found that the ants seem to judge how big a place is by how often a second trip crosses the first trail. The scientists' idea is still being tested. Ask 'Why does a small ant need to know the size of a nest?' (To fit the whole colony.)",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "a jar of about 40 beans",
+        "small cups",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to estimate and then check, and to see that estimating is not the same as guessing.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"About how many beans are in this jar?\"",
+          "when": "Show a jar of about 40 beans for 3 seconds.",
+          "why": "Your child makes a first estimate before using a method.",
+          "next": "Write the guess down. Do not count yet."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child estimates by counting a group of ten and seeing how many fit, and then checks by counting."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How close was your estimate? What helped?\"",
+          "why": "Your child reflects on a method that works.",
+          "good": "\"Making tens.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is estimating the same as guessing?\"",
+          "open": true,
+          "why": "We estimate with something we know, such as the size of a group of ten. Your child sees that a good estimate has a reason.",
+          "good": "\"No: we use what we know.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child learns how small ants may judge the size of a nest, and that scientists are still testing this idea."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Doubling and halving (core activity 14.1)",
+      "goal": "Double and halve numbers, using place value for bigger ones.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Doubles",
+          "mins": 5,
+          "do": "Say numbers 5, 12, 25, 40 and ask for the double: 10, 24, 50, 80. Ask 'What is double 50?' (100.)"
+        },
+        {
+          "kind": "do",
+          "title": "Double a big number",
+          "mins": 15,
+          "do": "Write 140. Double the hundreds (100 + 100 = 200) and the tens (40 + 40 = 80): 280. Do 235: double 200 = 400, double 30 = 60, double 5 = 10: 470. Halve 360: half of 300 is 150, half of 60 is 30, so 180. Ask 'How can you check?' Good answer: 'Double the half.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 14.1 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 14.1 Doubling and halving'. Read the instructions aloud. Your child doubles and halves. Ask 'Which is easier, doubling or halving?' Let them say how they did each."
+        },
+        {
+          "kind": "talk",
+          "title": "Shakuntala Devi",
+          "mins": 8,
+          "do": "Do Voice v2. Tell your child about a woman from Bengaluru who was famous for doing very hard sums in her head. Ask 'How might someone get good at mental sums?' (Practice, finding easier steps like doubling.)",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to double and halve numbers, including bigger ones.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is double 5? Double 12? Double 25? Double 40? What is double 50?\"",
+          "why": "Your child warms up with quick doubles that build to 100.",
+          "good": "10, 24, 50, 80, 100."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Double and halve big numbers",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child splits a big number into hundreds, tens and ones to double or halve it.",
+          "steps": [
+            "Write 140. Double the hundreds (100 + 100 = 200) and the tens (40 + 40 = 80): 280.",
+            "Do 235: double 200 = 400, double 30 = 60, double 5 = 10: 470.",
+            "Halve 360: half of 300 is 150, half of 60 is 30, so 180.",
+            "Ask: \"How can you check?\" (Double the half.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is easier, doubling or halving? How did you do each?\"",
+          "why": "Your child explains a method in their own words.",
+          "next": "Let them say which steps they used."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Your child meets Shakuntala Devi from Bengaluru, who became famous for working out very hard sums in her head."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which steps from this chapter, like doubling or rounding, could help you do a hard sum in your head?\"",
+          "open": true,
+          "why": "Shakuntala Devi's story invites your child to think about how easy steps can build to a hard sum.",
+          "good": "\"Break it into hundreds and tens, then double.\""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Investigating addition (core activity 15.1)",
+      "goal": "Look for patterns and ways in addition, trying many sums.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Pairs to 100",
+          "mins": 5,
+          "do": "Say a multiple of 10 and ask for its partner to 100: 30 gives 70, 60 gives 40. Ask 'What is the partner of 45?' (55.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Make 500",
+          "mins": 15,
+          "do": "Do Experiment e1. Find pairs of 3-digit numbers that add to 500 (for example 250 + 250, 300 + 200, 150 + 350). Write each and then look for a pattern. Ask 'When one number goes up by 10, what happens to the other?' (It goes down by 10.) Find at least five pairs.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 15.1 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 15.1 Investigating addition'. Read the instructions aloud. Your child works through the investigation and tells you what they notice. If stuck, ask 'What do you do first? What happens if you change one number?'"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask 'What pattern did we find when we made 500?' Good answer: 'If one part is bigger by 10, the other is smaller by 10.'"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "counters",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to investigate addition, try many sums and say what they notice.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What goes with 30 to make 100? With 60? With 45?\"",
+          "why": "Your child learns pairs to 100, which help with all later sums.",
+          "good": "70, 40, 55."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds many pairs of numbers that add to 500, and sees that what one part gains the other loses."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When one number goes up by 10, what happens to the other?\"",
+          "why": "Your child describes a pattern in their own words.",
+          "good": "\"It goes down by 10.\"",
+          "next": "If stuck, ask: \"What do you do first? What happens if you change one number?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Will the pattern for pairs that make 500 work for pairs that make 700? Why do you think so?\"",
+          "open": true,
+          "why": "Your child learns that a pattern in maths works for a reason, not just a few examples. If the total stays the same, what one part gains the other must lose.",
+          "next": "Do not give an answer. Let them test it with five pairs."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Investigating subtraction (core activity 15.2)",
+      "goal": "Look for patterns and ways in subtraction, and see it as the opposite of addition.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Take away tens",
+          "mins": 5,
+          "do": "Say 'What is 90 − 40?' (50.) 'What is 190 − 40?' (150.) Ask 'What stays the same?'"
+        },
+        {
+          "kind": "do",
+          "title": "Difference and distance",
+          "mins": 15,
+          "do": "Draw a number line. Subtract 200 − 140 by jumping from 140 up to 200 (60) rather than taking away. Ask 'How far is it from 140 to 200?' (60.) Then do 352 − 198: jump from 198 to 200 (2) and then to 352 (152), total 154. Say 'Subtraction can also find the gap between two numbers.' Check by adding: 154 + 198 = 352."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 15.2 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 15.2 Investigating subtraction'. Read the instructions aloud. Your child works through the investigation. Ask 'How can you check your answer?' (Add the answer to the smaller number.)"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask 'What is the gap between 298 and 500?' (202.) 'How did you find it?'"
+        }
+      ],
+      "need": [
+        "a number line on paper",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to investigate subtraction and see it as the opposite of addition.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 90 − 40? What is 190 − 40? What stays the same?\"",
+          "why": "Your child sees that taking away tens works the same with bigger numbers.",
+          "good": "50 and 150. The tens part is the same."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Subtract by finding the gap",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child learns that subtraction can find the gap between two numbers by jumping on a number line.",
+          "steps": [
+            "Draw a number line. For 200 − 140, jump from 140 up to 200 (60).",
+            "For 352 − 198, jump from 198 to 200 (2) and then to 352 (152): total 154.",
+            "Say: \"Subtraction can also find the gap between two numbers.\"",
+            "Check by adding: 154 + 198 = 352."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the gap between 298 and 500? How did you find it?\"",
+          "why": "Your child uses jumps to find a difference, and can explain how.",
+          "good": "202. \"I jumped 2 to 300, then 200 to 500.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can we check a subtraction by adding?\"",
+          "why": "Addition and subtraction undo each other. Your child sees that the two are linked in a way that helps them trust their answer.",
+          "good": "\"The answer plus the smaller number gives back the big one.\""
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Adding with three-digit numbers (core activity 15.3)",
+      "goal": "Add three-digit numbers, with carrying.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Estimate first",
+          "mins": 5,
+          "do": "Ask 'About how much is 298 + 305?' Round: 300 + 300 = 600. Say 'We estimate first so we know the answer is sensible.'"
+        },
+        {
+          "kind": "do",
+          "title": "Column addition",
+          "mins": 15,
+          "do": "Write 345 + 278 with hundreds, tens and ones lined up. Add the ones: 5 + 8 = 13, write 3, carry 10 as one ten. Tens: 4 + 7 + 1 = 12, write 2, carry 1 hundred. Hundreds: 3 + 2 + 1 = 6. Answer 623. Use beans to show the carrying. Check against the estimate (about 300 + 300 = 600). Ask 'What does carrying mean?' (Ten ones make a ten.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 15.3 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 15.3 Adding and subtracting with three-digit numbers' and do the addition questions today. Read the instructions aloud. Ask your child to estimate first. If stuck, build the numbers with beans."
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask them to solve 276 + 149 (the answer is 425) on squared paper, estimate it first, and explain each carry aloud to you."
+        }
+      ],
+      "need": [
+        "beans in cups and bags",
+        "squared paper to line up digits",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to add three-digit numbers, with carrying.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"About how much is 298 + 305?\"",
+          "why": "Your child rounds first to know the answer should be about 600.",
+          "good": "\"300 + 300 = 600.\"",
+          "next": "Say: \"We estimate first so we know the answer is sensible.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Column addition",
+          "mins": 15,
+          "need": "Squared paper, beans",
+          "why": "Your child adds ones, tens and hundreds in columns and carries when a column goes past 9.",
+          "steps": [
+            "Write 345 + 278 with hundreds, tens and ones lined up.",
+            "Ones: 5 + 8 = 13, write 3, carry 10 as one ten. Tens: 4 + 7 + 1 = 12, write 2, carry 1 hundred. Hundreds: 3 + 2 + 1 = 6. Answer 623.",
+            "Use beans to show the carrying.",
+            "Check against the estimate (about 600)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does carrying mean?\"",
+          "why": "Your child explains the idea behind carrying and not only the steps.",
+          "good": "\"Ten ones make a ten.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Solve and explain",
+          "mins": 8,
+          "need": "Squared paper",
+          "why": "Your child solves a sum alone and explains each carry aloud.",
+          "steps": [
+            "Ask them to solve 276 + 149 (the answer is 425) on squared paper.",
+            "Ask them to estimate it first.",
+            "Ask them to explain each carry aloud to you."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you think of another way to add 345 and 278 without columns?\"",
+          "open": true,
+          "why": "There are many ways to add, such as adding hundreds first or rounding up and giving back. Your child sees that a method is a choice and compares ways.",
+          "next": "Do not give an answer. Try each way suggested and compare."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Subtracting with three-digit numbers (core activity 15.3)",
+      "goal": "Subtract three-digit numbers, with exchanging, and check by adding.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Exchange a ten",
+          "mins": 5,
+          "do": "Take 2 cups of ten beans and 3 single beans (23). Ask 'Can I take away 8?' (Not from the ones; exchange one ten for 10 ones.) Do it."
+        },
+        {
+          "kind": "do",
+          "title": "Column subtraction",
+          "mins": 15,
+          "do": "Write 506 − 247. Ones: 6 − 7 does not work; there are no tens, so exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 16 − 7 = 9. Tens: 9 − 4 = 5. Hundreds: 4 − 2 = 2. Answer 259. Check: 259 + 247 = 506. Use beans to show exchanging. Ask 'Why do we exchange?' (To have enough ones to take from.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 15.3 in the book",
+          "mins": 8,
+          "do": "Return to 'Core activity 15.3' and do the subtraction questions. Ask your child to estimate first and to check by adding. If stuck, build with beans."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: rounding and calculating",
+          "mins": 12,
+          "do": "Give your child worksheet ws2 (stretch). Read each question aloud if needed. Let them estimate before they calculate. Ask them to explain two answers aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "beans in cups and bags",
+        "squared paper",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to subtract three-digit numbers with exchanging, and to check by adding.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Exchange a ten",
+          "mins": 5,
+          "need": "Beans, cups",
+          "why": "Your child sees why we exchange a ten for ten ones when there are not enough ones.",
+          "steps": [
+            "Take 2 cups of ten beans and 3 single beans (23).",
+            "Ask: \"Can I take away 8?\" (Not from the ones; exchange one ten for 10 ones.)",
+            "Do the exchange."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Column subtraction",
+          "mins": 15,
+          "need": "Squared paper, beans",
+          "why": "Your child subtracts when exchanging is needed, even across a zero, and checks by adding.",
+          "steps": [
+            "Write 506 − 247. Ones: 6 − 7 does not work and there are no tens, so exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 16 − 7 = 9.",
+            "Tens: 9 − 4 = 5. Hundreds: 4 − 2 = 2. Answer 259.",
+            "Check: 259 + 247 = 506. Use beans to show exchanging."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we exchange?\"",
+          "why": "Your child understands that exchange is a way to have enough ones to take from.",
+          "good": "\"To have enough ones to take from.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Shopkeepers give change by counting up from the price. Why might that be easier than taking away?\"",
+          "open": true,
+          "why": "Counting up finds the gap, which is the same as subtracting. Your child sees that one idea can be done in more than one way, as people do at shops.",
+          "next": "Do not give an answer. Try it with a ₹100 note and a ₹63 bill."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Multiples of 5, 10, 2 and 4 (core activities 16.1 and 16.2)",
+      "goal": "Find and use multiples and see their patterns.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count",
+          "mins": 5,
+          "do": "Count in fives to 60, in tens to 120, in twos to 30, in fours to 48. Ask 'What do you notice about the ones digits of multiples of 5?' (0 or 5.)"
+        },
+        {
+          "kind": "do",
+          "title": "Patterns in multiples",
+          "mins": 13,
+          "do": "Write multiples of 4: 4, 8, 12, 16, 20, 24, 28, 32. Ask 'What do you notice about the ones digits?' (4, 8, 2, 6, 0 repeating.) Ask 'Are multiples of 4 also multiples of 2?' (Yes: double of a double.) Is 14 a multiple of 4? (No: it is a multiple of 2.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activities 16.1 and 16.2 in the book",
+          "mins": 14,
+          "do": "Turn to 'Core activity 16.1 Multiples of 5 and 10' and 'Core activity 16.2 Multiples of 2 and 4'. Read the instructions aloud and let your child do both, stopping to name each pattern. Ask 'How can you tell if a number is a multiple of 10?' (It ends in 0.) If stuck, count in jumps on a number line."
+        },
+        {
+          "kind": "act",
+          "title": "Sort them out",
+          "mins": 8,
+          "do": "Write numbers 1 to 40 on cards. Ask your child to put the multiples of 5 in one pile, then the multiples of 4 in a second. Ask 'Which numbers are in both?' (20 and 40.)"
+        }
+      ],
+      "need": [
+        "cards 1 to 40",
+        "paper and pencil",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to find multiples of 5, 10, 2 and 4 and name the patterns.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Skip count",
+          "mins": 5,
+          "why": "Your child counts in jumps and notices the pattern in the ones digits.",
+          "steps": [
+            "Count in fives to 60, tens to 120, twos to 30 and fours to 48.",
+            "Ask: \"What do you notice about the ones digits of multiples of 5?\" (0 or 5.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Patterns in multiples of 4",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child sees patterns in the ones digits and learns that every multiple of 4 is also a multiple of 2.",
+          "steps": [
+            "Write the multiples of 4: 4, 8, 12, 16, 20, 24, 28, 32.",
+            "Ask: \"What do you notice about the ones digits?\" (4, 8, 2, 6, 0 repeating.)",
+            "Ask: \"Are multiples of 4 also multiples of 2?\" (Yes: double of a double.)",
+            "Ask: \"Is 14 a multiple of 4?\" (No: it is a multiple of 2.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell if a number is a multiple of 10?\"",
+          "why": "Your child finds a quick test for multiples.",
+          "good": "\"It ends in 0.\"",
+          "next": "If stuck, count in jumps on a number line."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort them out",
+          "mins": 8,
+          "need": "Cards 1 to 40",
+          "why": "Your child sorts numbers by two rules at once and finds which are in both.",
+          "steps": [
+            "Write the numbers 1 to 40 on cards.",
+            "Put the multiples of 5 in one pile and the multiples of 4 in another.",
+            "Ask: \"Which numbers are in both?\" (20 and 40.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are the multiples of 5 always ending in 0 or 5? Will this always be true, even for huge numbers?\"",
+          "open": true,
+          "why": "Counting in fives goes around the same two endings every time. Your child begins to ask whether a pattern holds forever and why.",
+          "next": "Do not give an answer. Let them test with 500 and 1005."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "title": "Multiples of 3, 6 and 9 (core activity 16.3)",
+      "goal": "Find multiples of 3, 6 and 9 and look at their patterns.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count",
+          "mins": 5,
+          "do": "Count in threes to 30, sixes to 60 and nines to 90. Ask 'Which numbers did we say in both threes and sixes?' (6, 12, 18, 24, 30.)"
+        },
+        {
+          "kind": "do",
+          "title": "The digit pattern",
+          "mins": 15,
+          "do": "Write the multiples of 9: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90. Add the digits of each: 9, 9, 9, ... Ask 'What do you notice?' Say 'This works for multiples of 9 up to 90, and later you will learn why.' Try multiples of 3 (3, 6, 9, 12, 15, 18): digit sums are 3, 6, 9, 3, 6, 9. Ask 'Is 36 a multiple of 3?' (Yes, 3 + 6 = 9.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 16.3 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 16.3 Multiples of 3, 6 and 9'. Read the instructions aloud. Your child continues the patterns and sorts numbers. Ask 'How do you know?' If stuck, write the multiples in a row."
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask 'Name a number that is a multiple of 3 and of 9.' (For example 27.) 'Is every multiple of 9 a multiple of 3?' (Yes.)"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "Textbook pages 44 to 65"
+      ],
+      "pages": "Pages 44–65",
+      "book": "The book asks your child to continue patterns and sort numbers into multiples of 3, 6 and 9.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count in threes to 30, then in sixes to 60. Which numbers did we say in both?\"",
+          "why": "Your child sees that the multiples of 6 are among the multiples of 3.",
+          "good": "6, 12, 18, 24, 30."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The digit pattern",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child adds the digits of multiples of 9 and 3 and finds a surprising pattern.",
+          "steps": [
+            "Write the multiples of 9: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90.",
+            "Add the digits of each: 9, 9, 9, ... Ask: \"What do you notice?\"",
+            "Say: \"This works for multiples of 9 up to 90, and later you will learn why.\"",
+            "Try the multiples of 3 (3, 6, 9, 12, 15, 18): the digit sums are 3, 6, 9, 3, 6, 9. Ask: \"Is 36 a multiple of 3?\" (Yes, 3 + 6 = 9.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a number that is a multiple of 3 and of 9. Is every multiple of 9 a multiple of 3?\"",
+          "why": "Your child links the two lists of multiples.",
+          "good": "For example 27. Yes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the digits of the multiples of 9 up to 90 always add up to 9?\"",
+          "open": true,
+          "why": "There is a real reason, which your child will meet later. For now they enjoy a pattern that begs for an explanation, as mathematicians do.",
+          "next": "Do not give an answer. Say you do not need to know why yet and write down their ideas."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "title": "Review and check",
+      "goal": "Review three-digit numbers, rounding, estimating, doubling, adding and multiples, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick round",
+          "mins": 8,
+          "do": "Ask: 'What is the value of the 7 in 372?' (70.) 'Round 463 to the nearest 10.' (460.) 'What is 14 × 10?' (140.) 'Double 135.' (270.) 'Is 36 a multiple of 4?' (Yes.) Praise explanations."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: puzzles",
+          "mins": 15,
+          "do": "Give your child worksheet ws3 (challenge). Let them work alone first, then talk through each answer. If an answer is wrong, ask 'How could we check?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words and note any that were hard."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach you how to add 345 and 278 in columns, or how to round 463. Listen for the steps and for 'because'."
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "beans"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review questions on all the ideas in the chapter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the value of the 7 in 372? Round 463 to the nearest 10. What is 14 × 10? Double 135. Is 36 a multiple of 4?\"",
+          "why": "Your child recalls the main ideas of the chapter in a quick round.",
+          "good": "70, 460, 140, 270, yes.",
+          "next": "Praise explanations, not just right answers."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 7,
+          "why": "Your child shows they understand by teaching you.",
+          "steps": [
+            "Ask your child to teach you how to add 345 and 278 in columns, or how to round 463.",
+            "Listen for the steps and for \"because\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do you see big numbers in our life, like in prices, distances or the number of people in a town?\"",
+          "open": true,
+          "why": "Your child links large numbers, rounding and estimating to the real world.",
+          "next": "Do not give an answer. Ask them to estimate one big number, such as the people in your street."
+        }
+      ]
+    }
   ],
-  [
-   "estimate",
-   "a sensible guess made using what we know"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Three-digit numbers",
+      "day": 4,
+      "sections": [
+        [
+          "A. Place value and comparing",
+          [
+            {
+              "t": "mcq",
+              "p": "What is the value of the 7 in 372?",
+              "opts": [
+                "7",
+                "70",
+                "700",
+                "72"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "5 hundreds, 0 tens and 8 ones make ____.",
+              "a": [
+                "508"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the greatest?",
+              "opts": [
+                "389",
+                "398",
+                "983",
+                "893"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Write 98, 409 and 490 from smallest to greatest: 98, ____, ____.",
+              "a": [
+                "409",
+                "490"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sign makes this true? 408 __ 480",
+              "opts": [
+                "<",
+                ">",
+                "="
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Multiplying by 10",
+          [
+            {
+              "t": "fill",
+              "p": "38 × 10 = ____",
+              "a": [
+                "380"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 × 52 = ____",
+              "a": [
+                "520"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "To multiply 47 by 10, each digit moves one place to the ____.",
+              "a": [
+                "left"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is 7 × 10 = 70 and not just 7 with a zero stuck on? Explain with tens and ones.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Rounding and calculating",
+      "day": 11,
+      "sections": [
+        [
+          "A. Rounding and estimating",
+          [
+            {
+              "t": "fill",
+              "p": "47 rounded to the nearest 10 is ____.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "463 rounded to the nearest 10 is ____.",
+              "a": [
+                "460"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "463 rounded to the nearest 100 is ____.",
+              "a": [
+                "500"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "350 rounded to the nearest 100 is:",
+              "opts": [
+                "300",
+                "350",
+                "400",
+                "500"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "About how much is 298 + 305?",
+              "opts": [
+                "500",
+                "600",
+                "700",
+                "800"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Adding and subtracting",
+          [
+            {
+              "t": "fill",
+              "p": "345 + 278 = ____",
+              "a": [
+                "623"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "276 + 149 = ____",
+              "a": [
+                "425"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "506 − 247 = ____",
+              "a": [
+                "259"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "500 − 198 = ____",
+              "a": [
+                "302"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "How can you check that 506 − 247 = 259 is right without redoing the sum?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Number puzzles",
+      "day": 14,
+      "sections": [
+        [
+          "A. Digits and doubles",
+          [
+            {
+              "t": "fill",
+              "p": "The largest number you can make with digits 3, 5 and 8 is ____.",
+              "a": [
+                "853"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The smallest is ____.",
+              "a": [
+                "358"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The difference between the largest and smallest is ____.",
+              "a": [
+                "495"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Double 135 is ____.",
+              "a": [
+                "270"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Half of 480 is ____.",
+              "a": [
+                "240"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Multiples",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is a multiple of 9?",
+              "opts": [
+                "54",
+                "61",
+                "74",
+                "85"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The smallest number that is a multiple of both 4 and 6 is ____.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A bus holds 54 people. 3 buses hold ____ people.",
+              "a": [
+                "162"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A friend says 'Every multiple of 4 is a multiple of 2, but not the other way round.' Is this right? Give an example for each part.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Find a number that is a multiple of 3, 5 and 2. How do you know it is?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "carry",
-   "move ten of one place to the next place when adding"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Pairs that make 500",
+      "day": 8,
+      "question": "What pattern do we find in pairs of numbers that add to 500?",
+      "need": [
+        "paper and pencil",
+        "counters (optional)"
+      ],
+      "steps": [
+        "Write 500 at the top of a page.",
+        "Find a pair of 3-digit numbers that add to 500. Write it.",
+        "Make the first number 10 bigger. Find the second number.",
+        "Keep going until you have at least 8 pairs, and list them in order.",
+        "Look for a pattern."
+      ],
+      "predict": "Ask 'What do you think will happen to the second number when the first goes up by 10?'",
+      "observe": "When one number goes up by 10, the other goes down by 10. The pairs run 100 and 400, 110 and 390, 120 and 380 ...",
+      "why": "The total stays the same, so what one part gains the other part loses. This is a fact about addition: if a + b = 500 then (a + 10) + (b − 10) = 500.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Estimate beans, then count",
+      "day": 6,
+      "question": "How close can we get by estimating?",
+      "need": [
+        "a jar of about 40 beans",
+        "small cups",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the jar for a few seconds and write a guess.",
+        "Take out a cup of 10 beans and place it next to the jar to see the size of ten.",
+        "Think about how many cups of ten would fill the jar. Write a better estimate.",
+        "Count the beans in tens. Compare."
+      ],
+      "predict": "Ask 'About how many do you think there are?' and write it.",
+      "observe": "The second estimate (using a group of ten) is usually closer than the first guess.",
+      "why": "Estimating is using what we know (the size of a group of ten) to make a good guess. It is a different thing from guessing without a reason.",
+      "safety": "",
+      "time": "15 minutes"
+    }
   ],
-  [
-   "exchange",
-   "swap one of a place for ten of the place below when subtracting"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: rounding at the shop",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "a shop bill or price list",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Pick four prices from the bill.",
+        "Round each to the nearest ₹10.",
+        "Add the rounded prices for a quick estimate.",
+        "Add the real prices and compare."
+      ],
+      "outcome": "A quick estimate of a bill, the way shoppers do it."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: ants judge a nest",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Say that some small ants (rock ants) choose a new nest in a crack in a rock.",
+        "Scientists found evidence that they judge the floor size by how often a second trip crosses the trail of the first.",
+        "Draw a small crack as a shape with a wiggly trail inside it.",
+        "Ask 'Why might it help to know the size?'"
+      ],
+      "outcome": "A picture and a talk about how another being may estimate, with the idea honestly said to be a scientists' explanation still being tested."
+    },
+    {
+      "id": "a3",
+      "title": "Digit card game",
+      "day": 3,
+      "mins": 15,
+      "need": [
+        "10 number cards, 0 to 9",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Shuffle the cards and deal three to each player.",
+        "Each makes the biggest 3-digit number they can.",
+        "The bigger number wins a point. Write both numbers and use < or >.",
+        "Play again and make the smallest number."
+      ],
+      "outcome": "A fast game that practises place value and comparing."
+    }
   ],
-  [
-   "multiple",
-   "a number you reach by skip-counting in jumps of a number"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian and international ways of writing big numbers",
+      "idea": "In India we group digits as lakhs and crores: 1,00,000 is one lakh and 1,00,00,000 is one crore. In much of the world digits are grouped in threes: 100,000 is one hundred thousand and 10,000,000 is ten million. The digits and their places mean the same; only the commas and the words differ.",
+      "then": "Different regions chose different ways of grouping and naming big numbers long ago, and each way works for the people who use it.",
+      "now": "Both are used today. Indian newspapers and banks often use lakhs and crores, and when families speak to people in other countries it helps to know both.",
+      "status": "accepted",
+      "ask": "Which grouping would you choose if you had to pick one for the whole world? Why?",
+      "day": 2
+    },
+    {
+      "id": "v2",
+      "who": "Shakuntala Devi (1929 to 2013), India",
+      "idea": "Shakuntala Devi, from Bengaluru, became famous as a 'human computer' for working out very hard sums in her head. In 1980, at Imperial College in London, she was reported to have multiplied two 13-digit numbers in about 28 seconds, and the feat was recorded by Guinness World Records.",
+      "then": "Many people were amazed, and some doubted that such sums could be done in the head. Her results were checked.",
+      "now": "She also wrote books on maths, puzzles and astrology. We do not know exactly how she did the sums, but practice and clever breaking up of numbers are part of how people become fast.",
+      "status": "accepted",
+      "ask": "Which steps from this unit, like doubling or rounding, could help you do a hard sum in your head?",
+      "day": 7
+    }
   ],
-  [
-   "lakh",
-   "one hundred thousand, written 1,00,000"
+  "check": [
+    {
+      "q": "What is the value of the 4 in 243?",
+      "a": "40 (4 tens)."
+    },
+    {
+      "q": "Which is greater, 408 or 480? Write it with a sign.",
+      "a": "480; 408 < 480."
+    },
+    {
+      "q": "What is 12 × 10, and what happens to the digits?",
+      "a": "120; each digit moves one place left and a zero holds the ones place."
+    },
+    {
+      "q": "Round 463 to the nearest 10 and the nearest 100.",
+      "a": "460 and 500."
+    },
+    {
+      "q": "What is double 135?",
+      "a": "270."
+    },
+    {
+      "q": "Add 345 and 278.",
+      "a": "623."
+    },
+    {
+      "q": "How can you check 506 − 247 = 259?",
+      "a": "Add 259 + 247, which should equal 506."
+    }
   ]
- ],
- "day_mins": 40,
- "days": [
-  {
-   "n": 1,
-   "title": "How many? Three-digit numbers (core activity 12.1)",
-   "goal": "Read, write and build numbers with hundreds, tens and ones.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many steps?",
-     "mins": 5,
-     "do": "Ask 'How many steps do you take from our door to the gate?' Let your child guess and write it. Say 'Big numbers need a good way to be written.'"
-    },
-    {
-     "kind": "do",
-     "title": "Build 3-digit numbers",
-     "mins": 15,
-     "do": "Use paper or beans: a sheet of 100 beans in a bag is one hundred, a cup of ten beans is a ten, single beans are ones. Build 243: 2 bags, 4 cups, 3 beans. Ask 'What does the 4 mean?' (4 tens, 40.) Write it as 200 + 40 + 3. Build 405 and 450. Ask 'What is different about these?' (The tens and ones places have swapped; the zero holds an empty place.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 12.1 in the book",
-     "mins": 13,
-     "do": "Open the book to 'Core activity 12.1 Three-digit numbers' (the unit's pages are 44 to 65; follow the book's pages). Read the instructions aloud. Your child reads, writes and builds each number and says it in words, such as 'three hundred and twelve'. Ask 'How do you know the 3 means 300?' Good answer: 'It is in the hundreds place.'"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 7,
-     "do": "Ask your child to write 'five hundred and six' (506) and to explain why there is a zero. Ask 'What is 100 more than 506?' (606.)"
-    }
-   ],
-   "need": [
-    "beans in cups and bags",
-    "paper and pencil",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "How people write and say big numbers",
-   "goal": "See place value grow into bigger numbers and how India and the world group digits.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Say them",
-     "mins": 5,
-     "do": "Say numbers for your child to write: 372, 807, 990, 1000. Ask 'What comes after 999?' (1000.) 'How many tens make 100?' (10.) 'How many hundreds make 1000?' (10.)"
-    },
-    {
-     "kind": "do",
-     "title": "A thousand and beyond",
-     "mins": 12,
-     "do": "Draw a place-value chart with thousands, hundreds, tens, ones. Write 1,234 (one thousand two hundred and thirty-four). Ask 'Which place is new?' Say 'Ten hundreds make a thousand.' Say that the book is about three-digit numbers, but we can see where they lead."
-    },
-    {
-     "kind": "talk",
-     "title": "Lakhs and millions",
-     "mins": 13,
-     "do": "Do Voice v1. In India we write 1,00,000 as one lakh and 1,00,00,000 as one crore; in much of the world 100,000 is written with commas after each three digits. Write 100000 both ways. Ask 'Which looks easier to you?' Ask 'Do the digits mean the same thing in both?' (Yes, only the commas differ.) Say that people agreed on these ways.",
-     "ref": "v1"
-    },
-    {
-     "kind": "act",
-     "title": "Make a number pattern",
-     "mins": 10,
-     "do": "Ask your child to count in 100s from 0 to 1000 and write each. Then in 10s from 100 to 200. Ask 'What stays the same? What changes?' (Hundreds stay while tens change, and so on.)"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Comparing numbers (core activity 12.2)",
-   "goal": "Compare and order numbers using place value and the signs < and >.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Which is more?",
-     "mins": 5,
-     "do": "Say two numbers, such as 56 and 65, and ask 'Which is more?' Then 317 and 371. Ask 'How did you decide?' Good answer: 'I looked at the hundreds first, then tens.'"
-    },
-    {
-     "kind": "act",
-     "title": "Digit card game",
-     "mins": 15,
-     "do": "Do Activity a3. Make number cards 0 to 9. Deal three cards each and make the biggest 3-digit number you can. The larger number wins. Ask 'Where did you put the biggest digit?' (In the hundreds.) Then make the smallest number you can (the smallest non-zero digit in the hundreds place).",
-     "ref": "a3"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 12.2 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 12.2 Comparing numbers'. Say that the sign < means 'is less than' and > means 'is greater than'; the open side faces the bigger number. Read each instruction aloud. Your child writes < or > between pairs, and orders numbers from smallest to biggest. If stuck, put the numbers in a place-value chart and compare each place from the left."
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask 'Which is greater, 408 or 480?' (480.) 'How do you know?' (Hundreds are the same, 8 tens beats 0 tens.) 'Write it with the sign.' (408 < 480.)"
-    }
-   ],
-   "need": [
-    "number cards 0 to 9 (make from paper)",
-    "paper and pencil",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Multiplying by 10 (core activity 12.3)",
-   "goal": "See what happens to the digits when we multiply by 10.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Tens",
-     "mins": 5,
-     "do": "Count in tens from 0 to 100. Ask 'How many tens in 30?' (3.) 'How many tens in 70?' (7.) Say 'To multiply by 10 is to make ten times as many.'"
-    },
-    {
-     "kind": "do",
-     "title": "The digit move",
-     "mins": 15,
-     "do": "Make 3 cups of ten beans. Ask 'How many beans?' (30.) Write 3 × 10 = 30. Do 5 × 10 = 50, 12 × 10 = 120 (12 cups of ten beans; one hundred and twenty). Write the numbers in a place-value chart and see each digit move one place to the left, and a zero fill the ones place. Ask 'Why do we need the zero?' (To hold the ones place; otherwise 12 would stay 12.) Say 'The digits move one place left. They do not just get a zero stuck on.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 12.3 in the book",
-     "mins": 10,
-     "do": "Turn to 'Core activity 12.3 Multiplying by 10'. Read the instructions aloud. Your child answers and says what happened to the digits. Ask 'What is 10 × 45?' (450.) If stuck, use the place-value chart."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: three-digit numbers",
-     "mins": 10,
-     "do": "Give your child worksheet ws1 (core). Read each question aloud if needed. Let them use the beans or a chart. Ask them to explain two answers aloud.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "beans and cups",
-    "a place-value chart on paper",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Rounding to the nearest 10 and 100 (core activity 13.1)",
-   "goal": "Round numbers to the nearest 10 and 100 using place value.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Nearest ten",
-     "mins": 5,
-     "do": "Draw a number line from 20 to 30. Put 23 on it. Ask 'Is it closer to 20 or 30?' (20.) Put 27. (30.) Put 25 and say it is exactly halfway."
-    },
-    {
-     "kind": "do",
-     "title": "The rounding rule",
-     "mins": 12,
-     "do": "Say 'We look at the digit to the right. If it is 5 or more we round up; if it is less than 5 we round down.' Round 47 to the nearest 10 (50). Round 62 (60). Round 463 to the nearest 10 (460). Round 463 to the nearest 100 (500, since the tens digit is 6) and 421 (400). Say that 5 is halfway and we agree to round up. This is a rule people chose so everyone gets the same answer."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 13.1 in the book",
-     "mins": 13,
-     "do": "Turn to 'Core activity 13.1 Rounding the nearest 10 and 100'. Read the instructions aloud. Your child rounds and uses a number line. Ask 'Why is 350 rounded to 400?' (It is halfway; we round up.) If stuck, use the number line."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: rounding at the shop",
-     "mins": 10,
-     "do": "Do Activity a1. Look at 4 prices in a shop flyer or a bill (for example ₹48, ₹93, ₹127, ₹312). Round each to the nearest ₹10 and add the rounded prices to see about how much they cost. Ask 'Why do shoppers round?' (To check quickly if they have enough.)",
-     "ref": "a1"
-    }
-   ],
-   "need": [
-    "number lines on paper",
-    "a shop bill or price list",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Estimating (core activity 13.2)",
-   "goal": "Estimate an amount, then check, and see how rounding helps.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many beans?",
-     "mins": 5,
-     "do": "Show a jar of about 40 beans for 3 seconds. Ask 'About how many?' Write the guess. Do not count yet."
-    },
-    {
-     "kind": "exp",
-     "title": "Estimate and check",
-     "mins": 15,
-     "do": "Do Experiment e2. Estimate the beans by counting a small group of ten and seeing how many groups fit in the jar. Then count them exactly in tens. Compare. Ask 'How close was your estimate? What helped?' Good answer: 'Making tens.'",
-     "ref": "e2"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 13.2 in the book",
-     "mins": 10,
-     "do": "Turn to 'Core activity 13.2 Estimating'. Read the instructions aloud. Your child estimates and checks. Ask 'Is estimating the same as guessing?' (No: we use what we know.)"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: ants judge a nest",
-     "mins": 10,
-     "do": "Do Activity a2. Tell your child that scientists studied small ants that choose a new nest in a rock crack. They found that the ants seem to judge how big a place is by how often a second trip crosses the first trail. The scientists' idea is still being tested. Ask 'Why does a small ant need to know the size of a nest?' (To fit the whole colony.)",
-     "ref": "a2"
-    }
-   ],
-   "need": [
-    "a jar of about 40 beans",
-    "small cups",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Doubling and halving (core activity 14.1)",
-   "goal": "Double and halve numbers, using place value for bigger ones.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Doubles",
-     "mins": 5,
-     "do": "Say numbers 5, 12, 25, 40 and ask for the double: 10, 24, 50, 80. Ask 'What is double 50?' (100.)"
-    },
-    {
-     "kind": "do",
-     "title": "Double a big number",
-     "mins": 15,
-     "do": "Write 140. Double the hundreds (100 + 100 = 200) and the tens (40 + 40 = 80): 280. Do 235: double 200 = 400, double 30 = 60, double 5 = 10: 470. Halve 360: half of 300 is 150, half of 60 is 30, so 180. Ask 'How can you check?' Good answer: 'Double the half.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 14.1 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 14.1 Doubling and halving'. Read the instructions aloud. Your child doubles and halves. Ask 'Which is easier, doubling or halving?' Let them say how they did each."
-    },
-    {
-     "kind": "talk",
-     "title": "Shakuntala Devi",
-     "mins": 8,
-     "do": "Do Voice v2. Tell your child about a woman from Bengaluru who was famous for doing very hard sums in her head. Ask 'How might someone get good at mental sums?' (Practice, finding easier steps like doubling.)",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Investigating addition (core activity 15.1)",
-   "goal": "Look for patterns and ways in addition, trying many sums.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Pairs to 100",
-     "mins": 5,
-     "do": "Say a multiple of 10 and ask for its partner to 100: 30 gives 70, 60 gives 40. Ask 'What is the partner of 45?' (55.)"
-    },
-    {
-     "kind": "exp",
-     "title": "Make 500",
-     "mins": 15,
-     "do": "Do Experiment e1. Find pairs of 3-digit numbers that add to 500 (for example 250 + 250, 300 + 200, 150 + 350). Write each and then look for a pattern. Ask 'When one number goes up by 10, what happens to the other?' (It goes down by 10.) Find at least five pairs.",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 15.1 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 15.1 Investigating addition'. Read the instructions aloud. Your child works through the investigation and tells you what they notice. If stuck, ask 'What do you do first? What happens if you change one number?'"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask 'What pattern did we find when we made 500?' Good answer: 'If one part is bigger by 10, the other is smaller by 10.'"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "counters",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Investigating subtraction (core activity 15.2)",
-   "goal": "Look for patterns and ways in subtraction, and see it as the opposite of addition.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Take away tens",
-     "mins": 5,
-     "do": "Say 'What is 90 − 40?' (50.) 'What is 190 − 40?' (150.) Ask 'What stays the same?'"
-    },
-    {
-     "kind": "do",
-     "title": "Difference and distance",
-     "mins": 15,
-     "do": "Draw a number line. Subtract 200 − 140 by jumping from 140 up to 200 (60) rather than taking away. Ask 'How far is it from 140 to 200?' (60.) Then do 352 − 198: jump from 198 to 200 (2) and then to 352 (152), total 154. Say 'Subtraction can also find the gap between two numbers.' Check by adding: 154 + 198 = 352."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 15.2 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 15.2 Investigating subtraction'. Read the instructions aloud. Your child works through the investigation. Ask 'How can you check your answer?' (Add the answer to the smaller number.)"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask 'What is the gap between 298 and 500?' (202.) 'How did you find it?'"
-    }
-   ],
-   "need": [
-    "a number line on paper",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Adding with three-digit numbers (core activity 15.3)",
-   "goal": "Add three-digit numbers, with carrying.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Estimate first",
-     "mins": 5,
-     "do": "Ask 'About how much is 298 + 305?' Round: 300 + 300 = 600. Say 'We estimate first so we know the answer is sensible.'"
-    },
-    {
-     "kind": "do",
-     "title": "Column addition",
-     "mins": 15,
-     "do": "Write 345 + 278 with hundreds, tens and ones lined up. Add the ones: 5 + 8 = 13, write 3, carry 10 as one ten. Tens: 4 + 7 + 1 = 12, write 2, carry 1 hundred. Hundreds: 3 + 2 + 1 = 6. Answer 623. Use beans to show the carrying. Check against the estimate (about 300 + 300 = 600). Ask 'What does carrying mean?' (Ten ones make a ten.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 15.3 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 15.3 Adding and subtracting with three-digit numbers' and do the addition questions today. Read the instructions aloud. Ask your child to estimate first. If stuck, build the numbers with beans."
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask them to solve 276 + 149 (the answer is 425) on squared paper, estimate it first, and explain each carry aloud to you."
-    }
-   ],
-   "need": [
-    "beans in cups and bags",
-    "squared paper to line up digits",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 11,
-   "title": "Subtracting with three-digit numbers (core activity 15.3)",
-   "goal": "Subtract three-digit numbers, with exchanging, and check by adding.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Exchange a ten",
-     "mins": 5,
-     "do": "Take 2 cups of ten beans and 3 single beans (23). Ask 'Can I take away 8?' (Not from the ones; exchange one ten for 10 ones.) Do it."
-    },
-    {
-     "kind": "do",
-     "title": "Column subtraction",
-     "mins": 15,
-     "do": "Write 506 − 247. Ones: 6 − 7 does not work; there are no tens, so exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 16 − 7 = 9. Tens: 9 − 4 = 5. Hundreds: 4 − 2 = 2. Answer 259. Check: 259 + 247 = 506. Use beans to show exchanging. Ask 'Why do we exchange?' (To have enough ones to take from.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 15.3 in the book",
-     "mins": 8,
-     "do": "Return to 'Core activity 15.3' and do the subtraction questions. Ask your child to estimate first and to check by adding. If stuck, build with beans."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: rounding and calculating",
-     "mins": 12,
-     "do": "Give your child worksheet ws2 (stretch). Read each question aloud if needed. Let them estimate before they calculate. Ask them to explain two answers aloud.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "beans in cups and bags",
-    "squared paper",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 12,
-   "title": "Multiples of 5, 10, 2 and 4 (core activities 16.1 and 16.2)",
-   "goal": "Find and use multiples and see their patterns.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Skip count",
-     "mins": 5,
-     "do": "Count in fives to 60, in tens to 120, in twos to 30, in fours to 48. Ask 'What do you notice about the ones digits of multiples of 5?' (0 or 5.)"
-    },
-    {
-     "kind": "do",
-     "title": "Patterns in multiples",
-     "mins": 13,
-     "do": "Write multiples of 4: 4, 8, 12, 16, 20, 24, 28, 32. Ask 'What do you notice about the ones digits?' (4, 8, 2, 6, 0 repeating.) Ask 'Are multiples of 4 also multiples of 2?' (Yes: double of a double.) Is 14 a multiple of 4? (No: it is a multiple of 2.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activities 16.1 and 16.2 in the book",
-     "mins": 14,
-     "do": "Turn to 'Core activity 16.1 Multiples of 5 and 10' and 'Core activity 16.2 Multiples of 2 and 4'. Read the instructions aloud and let your child do both, stopping to name each pattern. Ask 'How can you tell if a number is a multiple of 10?' (It ends in 0.) If stuck, count in jumps on a number line."
-    },
-    {
-     "kind": "act",
-     "title": "Sort them out",
-     "mins": 8,
-     "do": "Write numbers 1 to 40 on cards. Ask your child to put the multiples of 5 in one pile, then the multiples of 4 in a second. Ask 'Which numbers are in both?' (20 and 40.)"
-    }
-   ],
-   "need": [
-    "cards 1 to 40",
-    "paper and pencil",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 13,
-   "title": "Multiples of 3, 6 and 9 (core activity 16.3)",
-   "goal": "Find multiples of 3, 6 and 9 and look at their patterns.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Skip count",
-     "mins": 5,
-     "do": "Count in threes to 30, sixes to 60 and nines to 90. Ask 'Which numbers did we say in both threes and sixes?' (6, 12, 18, 24, 30.)"
-    },
-    {
-     "kind": "do",
-     "title": "The digit pattern",
-     "mins": 15,
-     "do": "Write the multiples of 9: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90. Add the digits of each: 9, 9, 9, ... Ask 'What do you notice?' Say 'This works for multiples of 9 up to 90, and later you will learn why.' Try multiples of 3 (3, 6, 9, 12, 15, 18): digit sums are 3, 6, 9, 3, 6, 9. Ask 'Is 36 a multiple of 3?' (Yes, 3 + 6 = 9.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 16.3 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 16.3 Multiples of 3, 6 and 9'. Read the instructions aloud. Your child continues the patterns and sorts numbers. Ask 'How do you know?' If stuck, write the multiples in a row."
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask 'Name a number that is a multiple of 3 and of 9.' (For example 27.) 'Is every multiple of 9 a multiple of 3?' (Yes.)"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "Textbook pages 44 to 65"
-   ]
-  },
-  {
-   "n": 14,
-   "title": "Review and check",
-   "goal": "Review three-digit numbers, rounding, estimating, doubling, adding and multiples, and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick round",
-     "mins": 8,
-     "do": "Ask: 'What is the value of the 7 in 372?' (70.) 'Round 463 to the nearest 10.' (460.) 'What is 14 × 10?' (140.) 'Double 135.' (270.) 'Is 36 a multiple of 4?' (Yes.) Praise explanations."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: puzzles",
-     "mins": 15,
-     "do": "Give your child worksheet ws3 (challenge). Let them work alone first, then talk through each answer. If an answer is wrong, ask 'How could we check?'",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words and note any that were hard."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 7,
-     "do": "Ask your child to teach you how to add 345 and 278 in columns, or how to round 463. Listen for the steps and for 'because'."
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "beans"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Three-digit numbers",
-   "day": 4,
-   "sections": [
-    [
-     "A. Place value and comparing",
-     [
-      {
-       "t": "mcq",
-       "p": "What is the value of the 7 in 372?",
-       "opts": [
-        "7",
-        "70",
-        "700",
-        "72"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "5 hundreds, 0 tens and 8 ones make ____.",
-       "a": [
-        "508"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is the greatest?",
-       "opts": [
-        "389",
-        "398",
-        "983",
-        "893"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "Write 98, 409 and 490 from smallest to greatest: 98, ____, ____.",
-       "a": [
-        "409",
-        "490"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which sign makes this true? 408 __ 480",
-       "opts": [
-        "<",
-        ">",
-        "="
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Multiplying by 10",
-     [
-      {
-       "t": "fill",
-       "p": "38 × 10 = ____",
-       "a": [
-        "380"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "10 × 52 = ____",
-       "a": [
-        "520"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "To multiply 47 by 10, each digit moves one place to the ____.",
-       "a": [
-        "left"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why is 7 × 10 = 70 and not just 7 with a zero stuck on? Explain with tens and ones.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Rounding and calculating",
-   "day": 11,
-   "sections": [
-    [
-     "A. Rounding and estimating",
-     [
-      {
-       "t": "fill",
-       "p": "47 rounded to the nearest 10 is ____.",
-       "a": [
-        "50"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "463 rounded to the nearest 10 is ____.",
-       "a": [
-        "460"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "463 rounded to the nearest 100 is ____.",
-       "a": [
-        "500"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "350 rounded to the nearest 100 is:",
-       "opts": [
-        "300",
-        "350",
-        "400",
-        "500"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "About how much is 298 + 305?",
-       "opts": [
-        "500",
-        "600",
-        "700",
-        "800"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Adding and subtracting",
-     [
-      {
-       "t": "fill",
-       "p": "345 + 278 = ____",
-       "a": [
-        "623"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "276 + 149 = ____",
-       "a": [
-        "425"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "506 − 247 = ____",
-       "a": [
-        "259"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "500 − 198 = ____",
-       "a": [
-        "302"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "How can you check that 506 − 247 = 259 is right without redoing the sum?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Number puzzles",
-   "day": 14,
-   "sections": [
-    [
-     "A. Digits and doubles",
-     [
-      {
-       "t": "fill",
-       "p": "The largest number you can make with digits 3, 5 and 8 is ____.",
-       "a": [
-        "853"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The smallest is ____.",
-       "a": [
-        "358"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The difference between the largest and smallest is ____.",
-       "a": [
-        "495"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Double 135 is ____.",
-       "a": [
-        "270"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Half of 480 is ____.",
-       "a": [
-        "240"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Multiples",
-     [
-      {
-       "t": "mcq",
-       "p": "Which is a multiple of 9?",
-       "opts": [
-        "54",
-        "61",
-        "74",
-        "85"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "The smallest number that is a multiple of both 4 and 6 is ____.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A bus holds 54 people. 3 buses hold ____ people.",
-       "a": [
-        "162"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "A friend says 'Every multiple of 4 is a multiple of 2, but not the other way round.' Is this right? Give an example for each part.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Find a number that is a multiple of 3, 5 and 2. How do you know it is?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Pairs that make 500",
-   "day": 8,
-   "question": "What pattern do we find in pairs of numbers that add to 500?",
-   "need": [
-    "paper and pencil",
-    "counters (optional)"
-   ],
-   "steps": [
-    "Write 500 at the top of a page.",
-    "Find a pair of 3-digit numbers that add to 500. Write it.",
-    "Make the first number 10 bigger. Find the second number.",
-    "Keep going until you have at least 8 pairs, and list them in order.",
-    "Look for a pattern."
-   ],
-   "predict": "Ask 'What do you think will happen to the second number when the first goes up by 10?'",
-   "observe": "When one number goes up by 10, the other goes down by 10. The pairs run 100 and 400, 110 and 390, 120 and 380 ...",
-   "why": "The total stays the same, so what one part gains the other part loses. This is a fact about addition: if a + b = 500 then (a + 10) + (b − 10) = 500.",
-   "safety": "",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Estimate beans, then count",
-   "day": 6,
-   "question": "How close can we get by estimating?",
-   "need": [
-    "a jar of about 40 beans",
-    "small cups",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Look at the jar for a few seconds and write a guess.",
-    "Take out a cup of 10 beans and place it next to the jar to see the size of ten.",
-    "Think about how many cups of ten would fill the jar. Write a better estimate.",
-    "Count the beans in tens. Compare."
-   ],
-   "predict": "Ask 'About how many do you think there are?' and write it.",
-   "observe": "The second estimate (using a group of ten) is usually closer than the first guess.",
-   "why": "Estimating is using what we know (the size of a group of ten) to make a good guess. It is a different thing from guessing without a reason.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: rounding at the shop",
-   "day": 5,
-   "mins": 10,
-   "need": [
-    "a shop bill or price list",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Pick four prices from the bill.",
-    "Round each to the nearest ₹10.",
-    "Add the rounded prices for a quick estimate.",
-    "Add the real prices and compare."
-   ],
-   "outcome": "A quick estimate of a bill, the way shoppers do it."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: ants judge a nest",
-   "day": 6,
-   "mins": 10,
-   "need": [
-    "paper and pencil"
-   ],
-   "steps": [
-    "Say that some small ants (rock ants) choose a new nest in a crack in a rock.",
-    "Scientists found evidence that they judge the floor size by how often a second trip crosses the trail of the first.",
-    "Draw a small crack as a shape with a wiggly trail inside it.",
-    "Ask 'Why might it help to know the size?'"
-   ],
-   "outcome": "A picture and a talk about how another being may estimate, with the idea honestly said to be a scientists' explanation still being tested."
-  },
-  {
-   "id": "a3",
-   "title": "Digit card game",
-   "day": 3,
-   "mins": 15,
-   "need": [
-    "10 number cards, 0 to 9",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Shuffle the cards and deal three to each player.",
-    "Each makes the biggest 3-digit number they can.",
-    "The bigger number wins a point. Write both numbers and use < or >.",
-    "Play again and make the smallest number."
-   ],
-   "outcome": "A fast game that practises place value and comparing."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Indian and international ways of writing big numbers",
-   "idea": "In India we group digits as lakhs and crores: 1,00,000 is one lakh and 1,00,00,000 is one crore. In much of the world digits are grouped in threes: 100,000 is one hundred thousand and 10,000,000 is ten million. The digits and their places mean the same; only the commas and the words differ.",
-   "then": "Different regions chose different ways of grouping and naming big numbers long ago, and each way works for the people who use it.",
-   "now": "Both are used today. Indian newspapers and banks often use lakhs and crores, and when families speak to people in other countries it helps to know both.",
-   "status": "accepted",
-   "ask": "Which grouping would you choose if you had to pick one for the whole world? Why?",
-   "day": 2
-  },
-  {
-   "id": "v2",
-   "who": "Shakuntala Devi (1929 to 2013), India",
-   "idea": "Shakuntala Devi, from Bengaluru, became famous as a 'human computer' for working out very hard sums in her head. In 1980, at Imperial College in London, she was reported to have multiplied two 13-digit numbers in about 28 seconds, and the feat was recorded by Guinness World Records.",
-   "then": "Many people were amazed, and some doubted that such sums could be done in the head. Her results were checked.",
-   "now": "She also wrote books on maths, puzzles and astrology. We do not know exactly how she did the sums, but practice and clever breaking up of numbers are part of how people become fast.",
-   "status": "accepted",
-   "ask": "Which steps from this unit, like doubling or rounding, could help you do a hard sum in your head?",
-   "day": 7
-  }
- ],
- "check": [
-  {
-   "q": "What is the value of the 4 in 243?",
-   "a": "40 (4 tens)."
-  },
-  {
-   "q": "Which is greater, 408 or 480? Write it with a sign.",
-   "a": "480; 408 < 480."
-  },
-  {
-   "q": "What is 12 × 10, and what happens to the digits?",
-   "a": "120; each digit moves one place left and a zero holds the ones place."
-  },
-  {
-   "q": "Round 463 to the nearest 10 and the nearest 100.",
-   "a": "460 and 500."
-  },
-  {
-   "q": "What is double 135?",
-   "a": "270."
-  },
-  {
-   "q": "Add 345 and 278.",
-   "a": "623."
-  },
-  {
-   "q": "How can you check 506 − 247 = 259?",
-   "a": "Add 259 + 247, which should equal 506."
-  }
- ]
 }

@@ -104,7 +104,8 @@ def page(title, desc, path, body, extra_ld='', app='/', image=None, body_class='
 <div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="{app}">Open the app</a></div>
 <main>
 {body}
-<p class="foot"><a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Curriculum</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot"><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Homeschool curriculum India</a> · <a href="/class-1-science/">Class 1</a> · <a href="/class-2-science/">Class 2</a> · <a href="/class-3-science/">Class 3</a> · <a href="/class-4-science/">Class 4</a> · <a href="/class-5-science/">Class 5</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot note">DeepKids Gurukul, also written Deep Kids, Deepkids or Deep Kids Gurukul: a homeschooling app for Indian families.</p>
 </main>
 </body>
 </html>
@@ -184,7 +185,7 @@ def unit_page(u, siblings):
             {'@type': 'ListItem', 'position': 2, 'name': title, 'item': SITE + path}]}]}, ensure_ascii=False).replace('</', '<\\/')
     desc = cut(sm, 150)
     # the title Google shows is about 60 characters: the brand goes on only when it fits
-    full = f'{title} (Class {u["level"]})'
+    full = f'{title} (Class {u["level"]} {subj_name})'
     full += ' · DeepKids' if len(full) <= 49 else ''
     return path, page(full, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share, body_class='mid'), out
 

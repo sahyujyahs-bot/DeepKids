@@ -1,841 +1,1233 @@
 {
- "key": "cambridge|math|5|1",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 1,
- "title": "The number system",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 1 'The number system' (pages 10-19)",
- "summary": "Your child looks closely at decimal numbers on price tags and measuring jugs, and learns what each digit is worth down to hundredths. They find out by experiment what really happens when a number is multiplied or divided by 10, 100 or 1000, and then round numbers with one decimal place to the nearest whole number. The big ideas: our way of writing numbers is a human choice that works because each place is ten times its neighbour, and rounding is a rule people agreed on so that everyone gets the same answer.",
- "goals": [
-  "By the end your child can say what each digit is worth in a number with tenths and hundredths, and write such numbers in words and digits.",
-  "By the end your child can multiply and divide whole numbers by 1000 and decimals by 10 and 100, and explain that the digits move places.",
-  "By the end your child can round a number with one decimal place to the nearest whole number and say which numbers round to a given whole number.",
-  "By the end your child can read big numbers in both the Indian way (lakh, crore) and the international way (thousand, million).",
-  "By the end your child can say why 0.5 and 0.50 are the same amount, and why a rounding rule is a choice."
- ],
- "words": [
-  [
-   "place value",
-   "what a digit is worth because of where it sits in the number"
+  "key": "cambridge|math|5|1",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 1,
+  "title": "The number system",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 1 'The number system' (pages 10-19)",
+  "summary": "The book teaches what each digit is worth in numbers with tenths and hundredths, and what happens to the digits when a number is multiplied or divided by 10, 100 or 1000. It then teaches rounding a number with one decimal place to the nearest whole number. It uses a place value grid, number lines, a measuring tape and a dice game.",
+  "goals": [
+    "By the end your child can say what each digit is worth in a number with tenths and hundredths, and write such numbers in words and digits.",
+    "By the end your child can multiply and divide whole numbers by 1000 and decimals by 10 and 100, and explain that the digits move places.",
+    "By the end your child can round a number with one decimal place to the nearest whole number and say which numbers round to a given whole number.",
+    "By the end your child can read big numbers in both the Indian way (lakh, crore) and the international way (thousand, million).",
+    "By the end your child can say why 0.5 and 0.50 are the same amount, and why a rounding rule is a choice."
   ],
-  [
-   "tenth",
-   "one of ten equal parts of one; written 0.1"
-  ],
-  [
-   "hundredth",
-   "one of a hundred equal parts of one; written 0.01"
-  ],
-  [
-   "decimal point",
-   "the dot that separates whole numbers from parts of one"
-  ],
-  [
-   "decompose",
-   "to split a number into parts, such as 23.4 = 20 + 3 + 0.4"
-  ],
-  [
-   "compose",
-   "to put the parts back together into one number"
-  ],
-  [
-   "round",
-   "to swap a number for a nearby, simpler one, such as 3.6 to 4"
-  ],
-  [
-   "nearest whole number",
-   "the whole number that is closest to a decimal"
-  ],
-  [
-   "estimate",
-   "a sensible guess close to the real answer"
-  ],
-  [
-   "digit",
-   "one of the symbols 0 to 9 used to write numbers"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Decimals on price tags",
-   "goal": "Notice that decimal numbers are everywhere in your home, and check what your child already knows (book page 10).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Whose price is bigger?",
-     "mins": 8,
-     "do": "Put two price tags from the kitchen on the table, for example 49.50 and 9.95. Ask 'Which costs more? How do you know?' Listen for 'forty-nine is more than nine' and for confusion over the digits after the dot. Then ask 'What does the 50 after the dot mean?' Good answer: 'fifty paise, half a rupee'. If stuck, say 'A rupee has 100 paise. Half of it is how many?'"
-    },
-    {
-     "kind": "do",
-     "title": "Getting started (page 10)",
-     "mins": 15,
-     "do": "Open page 10 and let your child try questions 1 to 6 on paper, talking aloud. Do not teach yet. Write down which ones feel easy and which are hard: writing numbers in digits (q1), the value of the digit 6 (q2), decomposing (q3), the 'which is not a correct way to show 649' puzzle (q4), 100 times larger (q5), missing numbers with divide and multiply (q6). Answers: q1 5271 and 109 090; q2 6000, 60 and 60 000; q4 option c is the wrong one (609 + 4 makes 613, not 649); q5 33 300. If an answer is wrong, say 'Show me with a drawing of hundreds, tens and ones.'"
-    },
-    {
-     "kind": "act",
-     "title": "Price-tag hunt (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1 now: walk through the kitchen and the shop-bought things in your home and collect eight labels or bills with decimal numbers (prices in rupees and paise, weights like 0.5 kg or 1.5 litre). Stick them on paper and write them in order from smallest to biggest. Ask 'Which digit is the rupees and which is the paise? How many paise in 0.25 of a rupee?' Say 'Every one of these dots was put there on purpose: the digits to its right are parts of one.'",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Where else are decimals? (page 11)",
-     "mins": 7,
-     "do": "Read page 11 aloud: the doctor's medicine doses (a 10 ml dose is ten times a 1 ml dose and ten times smaller than 100 ml) and the shop labels with the dot. Ask 'Why must a doctor get the dot in exactly the right place?' Good answer: 'a dose of 1.0 ml and 10 ml are very different; the place changes the size by ten times'. Then talk with your child about where they have seen decimals: cricket overs, a speedometer, weight at the shop, temperature on a thermometer."
-    }
-   ],
-   "need": [
-    "Textbook pages 10-11",
-    "8 price labels, bills or packets from the kitchen",
-    "paper, glue or tape, pencil"
-   ],
-   "prep": [
-    {
-     "task": "Keep a few shop bills, milk packets and price labels from the week",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Tenths and hundredths: what a digit is worth",
-   "goal": "Build a place value grid, read and write numbers with tenths and hundredths, and meet the Indian and international ways of grouping big numbers (pages 12-13).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Make a place value grid",
-     "mins": 12,
-     "do": "Draw a long strip with boxes labelled (left to right) ten thousands, thousands, hundreds, tens, ones, then a big dot, then tenths, hundredths. Ask 'Each box is how many times the box on its right?' Good answer: 'ten times'. Put the digits of 12 345.67 in the boxes. Ask 'What is the 6 worth? What is the 7 worth?' (6 tenths, which is 0.6, and 7 hundredths, 0.07.) If stuck, fold a paper into ten strips and colour one strip, then cut that strip into ten small pieces: 'one small piece is a hundredth.'"
-    },
-    {
-     "kind": "read",
-     "title": "Worked example 1 (page 13)",
-     "mins": 10,
-     "do": "Read Worked example 1 on page 13 with your child: the number 10 000 + 2000 + 300 + 40 + 5 + 0.6 + 0.07 written in digits and in words. Point to the Tip: after the decimal point we say each digit on its own ('six seven'), never 'sixty-seven'. Ask 'Why would sixty-seven be wrong?' Good answer: 'because the 6 is tenths and the 7 is hundredths, not 6 tens and 7 ones'. Then ask your child to write and say 3050.04 and 0.9."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 1.1 questions 1 to 3 (page 13)",
-     "mins": 13,
-     "do": "Let your child do questions 1, 2 and 3 on page 13 using their grid. Answers: q1 a 1001.01, b 500 005.9, c 403 034.66; q3 values of the 7 are 700, 70 000 (in 70 213.8, the 7 is in the ten-thousands place), 0.7 and 0.07. Check q2 by saying the words back to them. If your child drops a zero (for example writes 5378.12 as 'five thousand three hundred seventy-eight point twelve'), ask them to show the 1 and 2 on the grid."
-    },
-    {
-     "kind": "talk",
-     "title": "Lakh, crore and million",
-     "mins": 10,
-     "do": "Write 1 00 000 (a lakh) and then 100 000 with a different gap. Say 'In India we group 3 digits, then 2, then 2: 12,50,000 is twelve lakh fifty thousand. In most other countries the groups are all 3: 1,250,000 is one million two hundred and fifty thousand.' Ask 'Are they the same number?' (Yes.) The digits and their places are the same; only the commas and the names differ. Ask 'Who chose where the commas go?' Say 'People did. The maths is the same either way.' Ask your child to write one lakh and ten lakh the international way: 100 000 and 1 000 000."
-    }
-   ],
-   "need": [
-    "Textbook pages 12-13",
-    "paper strip, ruler, pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Multiplying and dividing by 10, 100 and 1000",
-   "goal": "Discover by experiment what happens to the digits, then try questions 4 to 9 (pages 13-14).",
-   "steps": [
-    {
-     "kind": "exp",
-     "title": "Experiment e1: the sliding digits",
-     "mins": 25,
-     "do": "Do Experiment e1: use the grid from yesterday and digit cards (write digits 0 to 9 on small paper squares). First ask your child to predict what happens when we multiply by 10. Then do each trial and record. Do not state the rule first.",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 1.1 questions 5 to 7 (page 14)",
-     "mins": 12,
-     "do": "Let your child use the grid for questions 5, 6 and 7 on page 14. Answers: q5 a 35 800, b 100, c 5.6, d 456 000; q6 Sofia started with 20 (work backwards: 20 000 ÷ 10 ÷ 10 ÷ 10); q7 a 345, b 1.68, c 65. Ask 'How did you work out q6?' A good answer: 'I divided by 10 three times'. If stuck, ask 'What number do I start with so that after three jumps of times ten I land on 20 000?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Which number is the odd one out? (question 9, page 14)",
-     "mins": 8,
-     "do": "Read question 9: four statements, each with one missing number. Let your child fill them in. Answers: A 3.3, B 3.3, C 3.03, D 3.3, so C is the odd one out. Ask 'How do you know without a calculator?' Good answer: 'C gives 3.03 because 3.03 × 10 = 30.3; the others give 3.3'. Say 'Convince me' and let them explain to you using the grid."
-    }
-   ],
-   "need": [
-    "Textbook pages 13-14",
-    "paper strips with the grid",
-    "digit cards 0 to 9 on small squares of paper",
-    "pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Practice, a puzzle and where our numbers came from",
-   "goal": "Practise the first half of the unit, solve a clue puzzle, and meet the people who made our number system (pages 14-15).",
-   "steps": [
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core): Place value and the 10, 100, 1000 jumps",
-     "mins": 15,
-     "do": "Do Worksheet 1. Let your child use the grid when they want. Mark with them and ask them to explain one wrong answer by drawing it on the grid.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "do",
-     "title": "Think like a mathematician: Zara's number (page 15)",
-     "mins": 12,
-     "do": "Read Zara's problem: a decimal number less than 1; the hundredths digit is four more than the tenths digit; the digits add up to 10. Let your child try cards or lists: 0.15 (sum 6), 0.26 (sum 8), 0.37 (sum 10). Answer: 0.37. Then ask them to invent a similar clue puzzle for you (the book asks them to make one for a partner). If stuck, say 'Try tenths digit 1: the hundredths digit is 5. What do they add to?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: a zero on birch bark",
-     "mins": 10,
-     "do": "Read Voice v1 aloud: the Bakhshali manuscript, the old Indian page with a dot for zero. Ask 'What does zero do in 308?' Good answer: 'it holds the empty tens place so the 3 does not slide next to the 8'. Ask the voice's question aloud and let your child say what they think.",
-     "ref": "v1"
-    },
-    {
-     "kind": "review",
-     "title": "Look back (page 15)",
-     "mins": 8,
-     "do": "Read the reflection box at the top of page 15: 'Did you use the worked example? Was any question hard? Why?' Let your child answer in their own words and write one sentence in their notebook: 'The hardest part was ... because ...'."
-    }
-   ],
-   "need": [
-    "Textbook pages 14-15",
-    "Worksheet 1 (print or copy onto paper)",
-    "the grid, pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Rounding to the nearest whole number",
-   "goal": "Learn what rounding is for and how a number line shows which whole number is nearer (pages 15-16).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Why do we round? (pages 15-16)",
-     "mins": 8,
-     "do": "Read page 15 starting at '1.2 Rounding decimal numbers'. The book says 'about 3 metres tall' is easier to understand than 3.3 metres. Ask 'When do we want the exact number and when is close enough?' Good answers: 'for a doctor's dose, exact; for the height of an elephant, close enough'. On page 16 read the heights of elephant 3.3 m, giraffe 5.5 m and ostrich 2.7 m and let your child round them: 3, 6 (the book's rule rounds 5 up) and 3."
-    },
-    {
-     "kind": "do",
-     "title": "Worked example 2 and the number line (page 16)",
-     "mins": 15,
-     "do": "Draw a number line 0 to 5 on paper. Place 3.9, 4.5 and 0.4 on it. Ask 'Which whole number is each closest to?' Read the rule in the margin: tenths digit 0, 1, 2, 3, 4 round down; 5, 6, 7, 8, 9 round up. Ask 'Why is 4.5 the tricky one?' Good answer: 'it is exactly halfway'. Say 'People agreed to send halfway numbers up so that everyone gets the same answer. That is a rule we chose.' Let your child round 6.5, 6.4, 9.9 and 0.5 (7, 6, 10, 1)."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the ants that count steps (Activity a2)",
-     "mins": 14,
-     "do": "Do Activity a2: measure your child's pace length in metres to one decimal place, then estimate and check how far the door is by counting steps. Read the short story of the desert ants. Ask 'Why are the ants happy with a rounded answer?'",
-     "ref": "a2"
-    },
-    {
-     "kind": "think",
-     "title": "How tall are you? (page 16)",
-     "mins": 8,
-     "do": "The book asks 'How tall are you?'. Measure your child's height in centimetres with a tape, then write it in metres with decimals (for example 1.27 m) and round to the nearest whole metre and nearest tenth of a metre. Ask 'Which rounding tells you more? Which is easier to say to a friend?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 15-16",
-    "tape measure or ruler and metre scale",
-    "paper for a number line",
-    "pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Practice rounding; half is a choice",
-   "goal": "Do the rounding exercises and decide why a rounding rule is a human choice (page 17).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Exercise 1.2 questions 1 to 4 (page 17)",
-     "mins": 15,
-     "do": "Let your child do questions 1 to 4 on page 17. Answers: q2 66, 101, 44, 56; q3 a 3 cm, b 9 cm, c 7 m, d 0 m; q4 the smallest number with one decimal place that rounds to 5 is 4.5; the largest is 5.4. Ask 'Why is 5.5 not allowed?' Good answer: '5.5 rounds up to 6'. For q1, ask your child to read each arrow's number and round it to the nearest whole number."
-    },
-    {
-     "kind": "do",
-     "title": "Questions 5 and 6: is Marcus right? (page 17)",
-     "mins": 10,
-     "do": "Read question 5: Marcus says 74.5 is 74 to the nearest whole number. Ask 'Is he correct?' Good answer: 'No, with our rule 74.5 rounds up to 75'. Then say 'Some computer programs round halves to the nearest even number, so 74.5 becomes 74 and 75.5 becomes 76, so that the mistakes cancel over many sums. A different rule, and both are used.' For question 6, use a calculator: two numbers with one decimal place that round to 231 and add to 462 (for example 231.0 + 231.0, or 230.7 + 231.3). Ask 'Is there more than one answer?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 12,
-     "do": "Do Worksheet 2. Let your child explain every 'write' item aloud before writing.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: who made the decimal point?",
-     "mins": 8,
-     "do": "Read Voice v2 aloud: Simon Stevin and the history of decimals. Ask the voice's question aloud. Then compare: some countries write 1,5 and some write 1.5 for the same amount.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Textbook page 17",
-    "Worksheet 2",
-    "calculator",
-    "pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Clues, dice and a decimal game",
-   "goal": "Solve a clue puzzle and play Project 1, the decimal dice game (pages 18 and 20).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Question 7 and Think like a mathematician (page 18)",
-     "mins": 15,
-     "do": "Read question 7: choose from 10.42, 9.73, 9.9, 9.37, 7.83, 10.1, 8.7 and 9.55 using four clues (the tenths digit is odd, rounds to 10, no hundredths digit, is less than 10). Answer: 9.9. Ask your child to tell you which clue got rid of which numbers. Then do 'Think like a mathematician' on page 18: roll a dice twice and make a number with one decimal place (a 2 and a 5 make 2.5 or 5.2). List all numbers they can make with two rolls and round each. Ask 'Which numbers are possible with two rolls of 1 to 6?' (Any whole part 1 to 6 with any tenth 1 to 6.)"
-    },
-    {
-     "kind": "game",
-     "title": "Project 1: Decimal dice (page 20)",
-     "mins": 25,
-     "do": "Play the decimal dice game from Activity a3 with the book's rules on page 20. Ask 'Where would you put a 6? Why?' and 'What would you do with a 1 after you have a 5 in the hundreds place?' Good strategies: put big numbers in the highest places when you want a big number; aim for 4 in the hundreds place to be close to 400. After three rounds ask 'What changed when we multiplied by 10 at the end?'",
-     "ref": "a3"
-    },
-    {
-     "kind": "review",
-     "title": "What went well?",
-     "mins": 5,
-     "do": "Ask 'Which question made you think hardest today? What would you do differently next time?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 18 and 20",
-    "a dice or number cards 1 to 6",
-    "paper and pencil",
-    "grid sheet for Project 1 (four boxes per player)"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Check, worksheet 3 and teach it back",
-   "goal": "Show what you know with Check your progress (page 19), finish with the challenge worksheet and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Check your progress, questions 1 to 6 (page 19)",
-     "mins": 15,
-     "do": "Let your child do questions 1 to 6 on page 19 without help. Answers: q1 a 3, b 0.03, c 0.3; q2 a one hundred and three thousand, five hundred and seven point nine = 103 507.9; b 600 000 + 60 000 + 600 + 6 + 0.06 = 660 606.06; q3 a 0.3, b 5.55; q4 5 m, 17 cm (16.5 rounds up), 10 m, 11 cm; q5 card G (0.45); q6 a 20 000, b 54 300 (543 × 1000 = 543 000 = 54 300 × 10). Ask them to explain any wrong answer with the place value grid."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 12,
-     "do": "Do Worksheet 3. For the 'write' items say there is more than one good answer; what matters is the reason.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 8,
-     "do": "Ask the check questions aloud. Let your child answer with the grid in hand. If an answer is wrong ask 'Show me with a drawing.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach a soft toy or another person: 'What is a tenth? What is a hundredth? What happens to the digits when you multiply by 10? How do you round 6.5?' Then ask the big question: 'Why did people choose ten as the size of the step from one place to the next? Would a number system with a step of twelve work?' Listen. Say 'Yes, it would. Some people have counted in twelves and in sixties (60 minutes in an hour). Ten is a choice that fits our ten fingers.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 19",
-    "Worksheet 3",
-    "the grid",
-    "a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Place value and the 10, 100, 1000 jumps",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. What is a digit worth?",
-     [
-      {
-       "t": "mcq",
-       "p": "What is the value of the 8 in 24.68?",
-       "opts": [
-        "8",
-        "0.8",
-        "0.08",
-        "80"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "In 507.34 the digit 3 is worth ____.",
-       "a": [
-        "0.3",
-        "3 tenths"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "20 000 + 500 + 3 + 0.4 + 0.06 = ____",
-       "a": [
-        "20503.46",
-        "20 503.46"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "How do we say 6.05?",
-       "opts": [
-        "six point five",
-        "six point zero five",
-        "six point fifty",
-        "sixty point five"
-       ],
-       "a": 1
-      },
-      {
-       "t": "match",
-       "p": "Match the 4 in each number to its value.",
-       "pairs": [
+      "place value",
+      "what a digit is worth because of where it sits in the number"
+    ],
+    [
+      "tenth",
+      "one of ten equal parts of one; written 0.1"
+    ],
+    [
+      "hundredth",
+      "one of a hundred equal parts of one; written 0.01"
+    ],
+    [
+      "decimal point",
+      "the dot that separates whole numbers from parts of one"
+    ],
+    [
+      "decompose",
+      "to split a number into parts, such as 23.4 = 20 + 3 + 0.4"
+    ],
+    [
+      "compose",
+      "to put the parts back together into one number"
+    ],
+    [
+      "round",
+      "to swap a number for a nearby, simpler one, such as 3.6 to 4"
+    ],
+    [
+      "nearest whole number",
+      "the whole number that is closest to a decimal"
+    ],
+    [
+      "estimate",
+      "a sensible guess close to the real answer"
+    ],
+    [
+      "digit",
+      "one of the symbols 0 to 9 used to write numbers"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Decimals on price tags",
+      "goal": "Notice that decimal numbers are everywhere in your home, and check what your child already knows (book page 10).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Whose price is bigger?",
+          "mins": 8,
+          "do": "Put two price tags from the kitchen on the table, for example 49.50 and 9.95. Ask 'Which costs more? How do you know?' Listen for 'forty-nine is more than nine' and for confusion over the digits after the dot. Then ask 'What does the 50 after the dot mean?' Good answer: 'fifty paise, half a rupee'. If stuck, say 'A rupee has 100 paise. Half of it is how many?'"
+        },
+        {
+          "kind": "do",
+          "title": "Getting started (page 10)",
+          "mins": 15,
+          "do": "Open page 10 and let your child try questions 1 to 6 on paper, talking aloud. Do not teach yet. Write down which ones feel easy and which are hard: writing numbers in digits (q1), the value of the digit 6 (q2), decomposing (q3), the 'which is not a correct way to show 649' puzzle (q4), 100 times larger (q5), missing numbers with divide and multiply (q6). Answers: q1 5271 and 109 090; q2 6000, 60 and 60 000; q4 option c is the wrong one (609 + 4 makes 613, not 649); q5 33 300. If an answer is wrong, say 'Show me with a drawing of hundreds, tens and ones.'"
+        },
+        {
+          "kind": "act",
+          "title": "Price-tag hunt (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1 now: walk through the kitchen and the shop-bought things in your home and collect eight labels or bills with decimal numbers (prices in rupees and paise, weights like 0.5 kg or 1.5 litre). Stick them on paper and write them in order from smallest to biggest. Ask 'Which digit is the rupees and which is the paise? How many paise in 0.25 of a rupee?' Say 'Every one of these dots was put there on purpose: the digits to its right are parts of one.'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Where else are decimals? (page 11)",
+          "mins": 7,
+          "do": "Read page 11 aloud: the doctor's medicine doses (a 10 ml dose is ten times a 1 ml dose and ten times smaller than 100 ml) and the shop labels with the dot. Ask 'Why must a doctor get the dot in exactly the right place?' Good answer: 'a dose of 1.0 ml and 10 ml are very different; the place changes the size by ten times'. Then talk with your child about where they have seen decimals: cricket overs, a speedometer, weight at the shop, temperature on a thermometer."
+        }
+      ],
+      "need": [
+        "Textbook pages 10-11",
+        "8 price labels, bills or packets from the kitchen",
+        "paper, glue or tape, pencil"
+      ],
+      "prep": [
+        {
+          "task": "Keep a few shop bills, milk packets and price labels from the week",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 10–11",
+      "book": "The book opens with decimals in real life and a few starter questions on place value.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which costs more: 49.50 or 9.95? How do you know?\"",
+          "when": "Put two price tags from the kitchen on the table.",
+          "why": "Your child shows whether they understand the digits after the dot, or only compare the whole numbers.",
+          "good": "\"49.50 is more, because 49 is more than 9.\"",
+          "next": "Let them answer first, and write down where they hesitate."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the 50 after the dot mean?\"",
+          "why": "Your child links the digits after the dot to parts of a rupee: 50 paise is half a rupee.",
+          "good": "\"Fifty paise, half a rupee.\"",
+          "next": "If stuck, say: \"A rupee has 100 paise. Half of it is how many?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds decimals in the kitchen and puts them in order, so they see which digit is rupees and which is paise."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many paise are in 0.25 of a rupee?\"",
+          "why": "Your child practises reading the digits after the dot as parts of one.",
+          "good": "\"25 paise.\"",
+          "next": "Try 0.5 and 0.75."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must a doctor put the dot in exactly the right place in a medicine dose?\"",
+          "why": "A dose of 1.0 ml and a dose of 10 ml are very different. Your child learns that the place of a digit changes the size by ten times.",
+          "good": "\"Because the place changes the size by ten times.\"",
+          "next": "Ask where they have seen decimals: cricket overs, a speedometer, weight at the shop, temperature."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people put a dot to show parts of one, instead of using a new number for each part?\"",
+          "why": "Every dot was put there on purpose, so one set of digits can show both big numbers and small parts. Your child sees the dot as a human idea, not a law of nature.",
+          "next": "There is no single answer. Let them guess.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tenths and hundredths: what a digit is worth",
+      "goal": "Build a place value grid, read and write numbers with tenths and hundredths, and meet the Indian and international ways of grouping big numbers (pages 12-13).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Make a place value grid",
+          "mins": 12,
+          "do": "Draw a long strip with boxes labelled (left to right) ten thousands, thousands, hundreds, tens, ones, then a big dot, then tenths, hundredths. Ask 'Each box is how many times the box on its right?' Good answer: 'ten times'. Put the digits of 12 345.67 in the boxes. Ask 'What is the 6 worth? What is the 7 worth?' (6 tenths, which is 0.6, and 7 hundredths, 0.07.) If stuck, fold a paper into ten strips and colour one strip, then cut that strip into ten small pieces: 'one small piece is a hundredth.'"
+        },
+        {
+          "kind": "read",
+          "title": "Worked example 1 (page 13)",
+          "mins": 10,
+          "do": "Read Worked example 1 on page 13 with your child: the number 10 000 + 2000 + 300 + 40 + 5 + 0.6 + 0.07 written in digits and in words. Point to the Tip: after the decimal point we say each digit on its own ('six seven'), never 'sixty-seven'. Ask 'Why would sixty-seven be wrong?' Good answer: 'because the 6 is tenths and the 7 is hundredths, not 6 tens and 7 ones'. Then ask your child to write and say 3050.04 and 0.9."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 1.1 questions 1 to 3 (page 13)",
+          "mins": 13,
+          "do": "Let your child do questions 1, 2 and 3 on page 13 using their grid. Answers: q1 a 1001.01, b 500 005.9, c 403 034.66; q3 values of the 7 are 700, 70 000 (in 70 213.8, the 7 is in the ten-thousands place), 0.7 and 0.07. Check q2 by saying the words back to them. If your child drops a zero (for example writes 5378.12 as 'five thousand three hundred seventy-eight point twelve'), ask them to show the 1 and 2 on the grid."
+        },
+        {
+          "kind": "talk",
+          "title": "Lakh, crore and million",
+          "mins": 10,
+          "do": "Write 1 00 000 (a lakh) and then 100 000 with a different gap. Say 'In India we group 3 digits, then 2, then 2: 12,50,000 is twelve lakh fifty thousand. In most other countries the groups are all 3: 1,250,000 is one million two hundred and fifty thousand.' Ask 'Are they the same number?' (Yes.) The digits and their places are the same; only the commas and the names differ. Ask 'Who chose where the commas go?' Say 'People did. The maths is the same either way.' Ask your child to write one lakh and ten lakh the international way: 100 000 and 1 000 000."
+        }
+      ],
+      "need": [
+        "Textbook pages 12-13",
+        "paper strip, ruler, pencil"
+      ],
+      "pages": "Pages 12–13",
+      "book": "The book builds a place value grid with tenths and hundredths, and reads and writes such numbers in words and digits.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a place value grid",
+          "mins": 12,
+          "need": "Paper, pencil",
+          "why": "Your child sees that each place is ten times the place to its right, and what a tenth and a hundredth are worth.",
+          "steps": [
+            "Draw a long strip with boxes: ten thousands, thousands, hundreds, tens, ones, a big dot, tenths, hundredths.",
+            "Ask: \"Each box is how many times the box on its right?\" (ten times)",
+            "Put the digits of 12 345.67 in the boxes.",
+            "Ask: \"What is the 6 worth? What is the 7 worth?\" (6 tenths, 0.6, and 7 hundredths, 0.07.)",
+            "If stuck, fold a paper into ten strips and colour one. Cut that strip into ten small pieces: one small piece is a hundredth."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we say 0.67 as 'zero point six seven' and not 'sixty-seven'?\"",
+          "why": "After the dot, each digit is said on its own, because the 6 is tenths and the 7 is hundredths, not 6 tens and 7 ones.",
+          "good": "\"Because the 6 is tenths and the 7 is hundredths.\"",
+          "next": "Ask them to write and say 3050.04 and 0.9."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write 10 000 + 2000 + 300 + 40 + 5 + 0.6 + 0.07 in digits and in words.\"",
+          "why": "Your child turns the parts of a number into digits and words, using the grid.",
+          "good": "\"12 345.67\"",
+          "next": "If they drop a zero, ask them to show the digits on the grid."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In 70 213.8, what is the 7 worth? In 0.7? In 0.07?\"",
+          "why": "Your child names the value of the same digit in different places.",
+          "good": "\"70 000, 0.7 and 0.07.\"",
+          "next": "Use the grid to show each."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Write one lakh and ten lakh the international way. Are 12,50,000 and 1,250,000 the same number?\"",
+          "why": "In India we group 3 digits, then 2, then 2: 12,50,000 is twelve lakh fifty thousand. In most other countries the groups are all 3: 1,250,000 is one million two hundred and fifty thousand. Your child sees that the digits and places are the same and only the commas and names differ.",
+          "good": "\"Yes, the same number. One lakh is 100 000, ten lakh is 1 000 000.\"",
+          "next": "Ask: \"Who chose where the commas go?\" (People did. The maths is the same either way.)"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Multiplying and dividing by 10, 100 and 1000",
+      "goal": "Discover by experiment what happens to the digits, then try questions 4 to 9 (pages 13-14).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Experiment e1: the sliding digits",
+          "mins": 25,
+          "do": "Do Experiment e1: use the grid from yesterday and digit cards (write digits 0 to 9 on small paper squares). First ask your child to predict what happens when we multiply by 10. Then do each trial and record. Do not state the rule first.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 1.1 questions 5 to 7 (page 14)",
+          "mins": 12,
+          "do": "Let your child use the grid for questions 5, 6 and 7 on page 14. Answers: q5 a 35 800, b 100, c 5.6, d 456 000; q6 Sofia started with 20 (work backwards: 20 000 ÷ 10 ÷ 10 ÷ 10); q7 a 345, b 1.68, c 65. Ask 'How did you work out q6?' A good answer: 'I divided by 10 three times'. If stuck, ask 'What number do I start with so that after three jumps of times ten I land on 20 000?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Which number is the odd one out? (question 9, page 14)",
+          "mins": 8,
+          "do": "Read question 9: four statements, each with one missing number. Let your child fill them in. Answers: A 3.3, B 3.3, C 3.03, D 3.3, so C is the odd one out. Ask 'How do you know without a calculator?' Good answer: 'C gives 3.03 because 3.03 × 10 = 30.3; the others give 3.3'. Say 'Convince me' and let them explain to you using the grid."
+        }
+      ],
+      "need": [
+        "Textbook pages 13-14",
+        "paper strips with the grid",
+        "digit cards 0 to 9 on small squares of paper",
+        "pencil"
+      ],
+      "pages": "Pages 13–14",
+      "book": "The book asks what happens when a number is multiplied or divided by 10, 100 or 1000.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds by trying that every digit moves one place for each ten, so they understand the rule instead of just memorising it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What number do I start with so that after three jumps of times ten I land on 20 000?\"",
+          "why": "Your child works backwards by dividing by 10 three times, giving 20.",
+          "good": "\"20, because I divided by 10 three times.\"",
+          "next": "Use the grid to show each step."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 3.58 times 10? What is 456 times 1000?\"",
+          "why": "Your child uses the grid to move digits and explains why, not just where.",
+          "good": "\"35.8, because every digit moves one place left.\"",
+          "next": "Check each with the grid."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Four sums each have one missing number. Which one is the odd one out?\"",
+          "when": "Give them the four statements from question 9 on page 14. Three give 3.3 and one gives 3.03.",
+          "why": "Your child uses place value to spot the odd one without a calculator.",
+          "good": "\"C gives 3.03 because 3.03 × 10 = 30.3; the others give 3.3.\"",
+          "next": "Say: \"Convince me,\" and let them explain using the grid."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people say that multiplying by 10 'adds a zero'. When does that work and when does it fail?\"",
+          "why": "Adding a zero only works for whole numbers. For 2.5 times 10, adding a zero would give 2.50, which is wrong. Your child learns that every digit is worth ten times more, and so moves one place left.",
+          "good": "\"2.5 × 10 is 25, not 2.50.\"",
+          "next": "Do not give the rule. Let them find the example that breaks it."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Practice, a puzzle and where our numbers came from",
+      "goal": "Practise the first half of the unit, solve a clue puzzle, and meet the people who made our number system (pages 14-15).",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core): Place value and the 10, 100, 1000 jumps",
+          "mins": 15,
+          "do": "Do Worksheet 1. Let your child use the grid when they want. Mark with them and ask them to explain one wrong answer by drawing it on the grid.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "do",
+          "title": "Think like a mathematician: Zara's number (page 15)",
+          "mins": 12,
+          "do": "Read Zara's problem: a decimal number less than 1; the hundredths digit is four more than the tenths digit; the digits add up to 10. Let your child try cards or lists: 0.15 (sum 6), 0.26 (sum 8), 0.37 (sum 10). Answer: 0.37. Then ask them to invent a similar clue puzzle for you (the book asks them to make one for a partner). If stuck, say 'Try tenths digit 1: the hundredths digit is 5. What do they add to?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: a zero on birch bark",
+          "mins": 10,
+          "do": "Read Voice v1 aloud: the Bakhshali manuscript, the old Indian page with a dot for zero. Ask 'What does zero do in 308?' Good answer: 'it holds the empty tens place so the 3 does not slide next to the 8'. Ask the voice's question aloud and let your child say what they think.",
+          "ref": "v1"
+        },
+        {
+          "kind": "review",
+          "title": "Look back (page 15)",
+          "mins": 8,
+          "do": "Read the reflection box at the top of page 15: 'Did you use the worked example? Was any question hard? Why?' Let your child answer in their own words and write one sentence in their notebook: 'The hardest part was ... because ...'."
+        }
+      ],
+      "need": [
+        "Textbook pages 14-15",
+        "Worksheet 1 (print or copy onto paper)",
+        "the grid, pencil"
+      ],
+      "pages": "Pages 14–15",
+      "book": "The book gives practice on the first half of the unit and a clue puzzle.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Zara's number",
+          "mins": 12,
+          "need": "Paper or cards",
+          "why": "Your child uses place value and addition to solve a clue puzzle, then makes one of their own.",
+          "steps": [
+            "Read: a decimal number less than 1; the hundredths digit is four more than the tenths digit; the digits add up to 10.",
+            "Try: 0.15 (sum 6), 0.26 (sum 8), 0.37 (sum 10). Answer: 0.37.",
+            "Ask your child to invent a similar clue puzzle for you.",
+            "If stuck, say: \"Try tenths digit 1: the hundredths digit is 5. What do they add to?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the zero do in 308?\"",
+          "why": "Your child sees that zero holds the empty tens place so the 3 does not slide next to the 8.",
+          "good": "\"It holds the empty tens place.\"",
+          "next": "Ask what 38 would mean without the zero."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "The Bakhshali manuscript, found in 1881 near Bakhshali, uses a dot for an empty place, a zero used as a placeholder. Oxford's radiocarbon tests in 2017 gave three different centuries, so the pages were made over a long time. Experts still debate its dates."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the oldest zero is a dot on a piece of birch bark, why do we remember some inventors and forget the scribes who copied the pages for hundreds of years?\"",
+          "why": "Your child thinks about whose work gets remembered and whose is forgotten.",
+          "next": "There is no single answer. Let them wonder.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which question today was hardest, and why? Finish this sentence in your notebook: 'The hardest part was ... because ...'\"",
+          "why": "Your child names what was hard and why, which helps them learn.",
+          "next": "Do not correct it. Just read it."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Rounding to the nearest whole number",
+      "goal": "Learn what rounding is for and how a number line shows which whole number is nearer (pages 15-16).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Why do we round? (pages 15-16)",
+          "mins": 8,
+          "do": "Read page 15 starting at '1.2 Rounding decimal numbers'. The book says 'about 3 metres tall' is easier to understand than 3.3 metres. Ask 'When do we want the exact number and when is close enough?' Good answers: 'for a doctor's dose, exact; for the height of an elephant, close enough'. On page 16 read the heights of elephant 3.3 m, giraffe 5.5 m and ostrich 2.7 m and let your child round them: 3, 6 (the book's rule rounds 5 up) and 3."
+        },
+        {
+          "kind": "do",
+          "title": "Worked example 2 and the number line (page 16)",
+          "mins": 15,
+          "do": "Draw a number line 0 to 5 on paper. Place 3.9, 4.5 and 0.4 on it. Ask 'Which whole number is each closest to?' Read the rule in the margin: tenths digit 0, 1, 2, 3, 4 round down; 5, 6, 7, 8, 9 round up. Ask 'Why is 4.5 the tricky one?' Good answer: 'it is exactly halfway'. Say 'People agreed to send halfway numbers up so that everyone gets the same answer. That is a rule we chose.' Let your child round 6.5, 6.4, 9.9 and 0.5 (7, 6, 10, 1)."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the ants that count steps (Activity a2)",
+          "mins": 14,
+          "do": "Do Activity a2: measure your child's pace length in metres to one decimal place, then estimate and check how far the door is by counting steps. Read the short story of the desert ants. Ask 'Why are the ants happy with a rounded answer?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "think",
+          "title": "How tall are you? (page 16)",
+          "mins": 8,
+          "do": "The book asks 'How tall are you?'. Measure your child's height in centimetres with a tape, then write it in metres with decimals (for example 1.27 m) and round to the nearest whole metre and nearest tenth of a metre. Ask 'Which rounding tells you more? Which is easier to say to a friend?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 15-16",
+        "tape measure or ruler and metre scale",
+        "paper for a number line",
+        "pencil"
+      ],
+      "pages": "Pages 15–16",
+      "book": "The book explains why we round, and rounds numbers with one decimal place using a number line.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do we want the exact number, and when is close enough?\"",
+          "why": "Your child learns that rounding is useful when an answer does not need to be exact.",
+          "good": "\"A doctor's dose must be exact; the height of an elephant is close enough.\"",
+          "next": "Ask for an example of each from home."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"An elephant is 3.3 m tall, a giraffe 5.5 m and an ostrich 2.7 m. Round each to the nearest metre.\"",
+          "why": "Your child rounds with the rule that halfway numbers round up.",
+          "good": "\"3, 6 and 3.\"",
+          "next": "Check with a number line."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rounding on a number line",
+          "mins": 15,
+          "need": "Paper, pencil",
+          "why": "Your child sees which whole number a decimal is closest to.",
+          "steps": [
+            "Draw a number line from 0 to 5. Place 3.9, 4.5 and 0.4.",
+            "Ask: \"Which whole number is each closest to?\"",
+            "Tenths digit 0 to 4 round down; 5 to 9 round up.",
+            "Ask: \"Why is 4.5 the tricky one?\" (It is exactly halfway.)",
+            "Round 6.5, 6.4, 9.9 and 0.5. (7, 6, 10, 1)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we send halfway numbers up? Could we have chosen to send them down?\"",
+          "why": "People agreed to round halves up so that everyone gets the same answer. Your child sees that a rounding rule is a choice we made.",
+          "good": "\"We could have, but we agreed on up so everyone gets the same answer.\"",
+          "next": "Say it is a rule we chose."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Desert ants keep track of their steps to find their way home. Your child sees that counting and estimating are done by other living beings, too."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is your height in metres? Round it to the nearest whole metre and to the nearest tenth of a metre. Which rounding tells you more?\"",
+          "when": "Measure your child with a tape.",
+          "why": "Your child sees that rounding to a tenth keeps more information, and rounding to a whole metre is easier to say.",
+          "good": "\"The tenth tells me more; the whole metre is easier to say.\"",
+          "next": "Say 1.27 m and round both ways."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Practice rounding; half is a choice",
+      "goal": "Do the rounding exercises and decide why a rounding rule is a human choice (page 17).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Exercise 1.2 questions 1 to 4 (page 17)",
+          "mins": 15,
+          "do": "Let your child do questions 1 to 4 on page 17. Answers: q2 66, 101, 44, 56; q3 a 3 cm, b 9 cm, c 7 m, d 0 m; q4 the smallest number with one decimal place that rounds to 5 is 4.5; the largest is 5.4. Ask 'Why is 5.5 not allowed?' Good answer: '5.5 rounds up to 6'. For q1, ask your child to read each arrow's number and round it to the nearest whole number."
+        },
+        {
+          "kind": "do",
+          "title": "Questions 5 and 6: is Marcus right? (page 17)",
+          "mins": 10,
+          "do": "Read question 5: Marcus says 74.5 is 74 to the nearest whole number. Ask 'Is he correct?' Good answer: 'No, with our rule 74.5 rounds up to 75'. Then say 'Some computer programs round halves to the nearest even number, so 74.5 becomes 74 and 75.5 becomes 76, so that the mistakes cancel over many sums. A different rule, and both are used.' For question 6, use a calculator: two numbers with one decimal place that round to 231 and add to 462 (for example 231.0 + 231.0, or 230.7 + 231.3). Ask 'Is there more than one answer?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 12,
+          "do": "Do Worksheet 2. Let your child explain every 'write' item aloud before writing.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: who made the decimal point?",
+          "mins": 8,
+          "do": "Read Voice v2 aloud: Simon Stevin and the history of decimals. Ask the voice's question aloud. Then compare: some countries write 1,5 and some write 1.5 for the same amount.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook page 17",
+        "Worksheet 2",
+        "calculator",
+        "pencil"
+      ],
+      "pages": "Page 17",
+      "book": "The book practises rounding and asks whether a rounding claim is right.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the smallest number with one decimal place that rounds to 5? What is the largest? Why is 5.5 not allowed?\"",
+          "why": "Your child understands the range of numbers that round to one whole number. The answers are 4.5 and 5.4, and 5.5 rounds up to 6.",
+          "good": "\"4.5 and 5.4. 5.5 rounds up to 6.\"",
+          "next": "Do the same for 10."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Marcus says 74.5 is 74 to the nearest whole number. Is he right?\"",
+          "why": "Your child applies the rule and finds that 74.5 rounds up to 75.",
+          "good": "\"No, with our rule it rounds up to 75.\"",
+          "next": "Ask: \"What would 75.5 be?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some computer programs round halves to the nearest even number, so 74.5 becomes 74 and 75.5 becomes 76. Why might that be fairer over many sums?\"",
+          "why": "With the nearest-even rule, mistakes cancel out over many sums. Both rules are used. Your child sees that mathematicians can choose different rules for different jobs.",
+          "next": "Do not give an answer. Let them decide which they prefer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Using a calculator, find two numbers with one decimal place that both round to 231 and add to 462. Is there more than one answer?\"",
+          "why": "Your child explores more than one answer, such as 231.0 and 231.0, or 230.7 and 231.3.",
+          "good": "\"Yes, there is more than one.\"",
+          "next": "Ask them to find a third pair."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "In 1585 Simon Stevin wrote a booklet called De Thiende, 'The Tenth', arguing for decimals. Al-Uqlidisi in Damascus (about 950 CE) and al-Kashi in Samarkand (about 1427) had already used decimal fractions. Napier's work in the early 1600s made the decimal point common."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The idea was used in Damascus and Samarkand long before it was published in Europe. Who should be remembered as the maker of decimals? How would you decide?\"",
+          "why": "Your child weighs who first used an idea against who made it widely known. Some countries write 1,5 and some write 1.5 for the same amount.",
+          "next": "There is no single right answer. Do not give one.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Clues, dice and a decimal game",
+      "goal": "Solve a clue puzzle and play Project 1, the decimal dice game (pages 18 and 20).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Question 7 and Think like a mathematician (page 18)",
+          "mins": 15,
+          "do": "Read question 7: choose from 10.42, 9.73, 9.9, 9.37, 7.83, 10.1, 8.7 and 9.55 using four clues (the tenths digit is odd, rounds to 10, no hundredths digit, is less than 10). Answer: 9.9. Ask your child to tell you which clue got rid of which numbers. Then do 'Think like a mathematician' on page 18: roll a dice twice and make a number with one decimal place (a 2 and a 5 make 2.5 or 5.2). List all numbers they can make with two rolls and round each. Ask 'Which numbers are possible with two rolls of 1 to 6?' (Any whole part 1 to 6 with any tenth 1 to 6.)"
+        },
+        {
+          "kind": "game",
+          "title": "Project 1: Decimal dice (page 20)",
+          "mins": 25,
+          "do": "Play the decimal dice game from Activity a3 with the book's rules on page 20. Ask 'Where would you put a 6? Why?' and 'What would you do with a 1 after you have a 5 in the hundreds place?' Good strategies: put big numbers in the highest places when you want a big number; aim for 4 in the hundreds place to be close to 400. After three rounds ask 'What changed when we multiplied by 10 at the end?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "review",
+          "title": "What went well?",
+          "mins": 5,
+          "do": "Ask 'Which question made you think hardest today? What would you do differently next time?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 18 and 20",
+        "a dice or number cards 1 to 6",
+        "paper and pencil",
+        "grid sheet for Project 1 (four boxes per player)"
+      ],
+      "pages": "Pages 18 and 20",
+      "book": "The book uses clues to find a decimal and ends with a decimal dice game.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Choose from 10.42, 9.73, 9.9, 9.37, 7.83, 10.1, 8.7 and 9.55. The tenths digit is odd, it rounds to 10, it has no hundredths digit and it is less than 10. Which is it?\"",
+          "why": "Your child uses place value and rounding together, and each clue rules out some numbers. The answer is 9.9.",
+          "good": "\"9.9.\"",
+          "next": "Ask which clue got rid of which numbers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two rolls of a dice",
+          "mins": 10,
+          "need": "A dice, paper",
+          "why": "Your child makes numbers with one decimal place and rounds them.",
+          "steps": [
+            "Roll a dice twice. Make a number with one decimal place: a 2 and a 5 make 2.5 or 5.2.",
+            "List all the numbers you can make with two rolls and round each.",
+            "Ask: \"Which numbers are possible with two rolls of 1 to 6?\" (Any whole part 1 to 6 with any tenth 1 to 6.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child places digits to make the biggest or closest number, so they feel how much a place is worth."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where would you put a 6? What would you do with a 1 after you have a 5 in the hundreds place?\"",
+          "why": "Your child learns to put big digits in high places when they want a big number.",
+          "good": "\"Put the 6 in a high place when I want a big number.\"",
+          "next": "After three rounds ask: \"What changed when we multiplied by 10 at the end?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which question made you think hardest today? What would you do differently next time?\"",
+          "why": "Your child learns to look back on how they think.",
+          "next": "Accept any honest answer.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Check, worksheet 3 and teach it back",
+      "goal": "Show what you know with Check your progress (page 19), finish with the challenge worksheet and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Check your progress, questions 1 to 6 (page 19)",
+          "mins": 15,
+          "do": "Let your child do questions 1 to 6 on page 19 without help. Answers: q1 a 3, b 0.03, c 0.3; q2 a one hundred and three thousand, five hundred and seven point nine = 103 507.9; b 600 000 + 60 000 + 600 + 6 + 0.06 = 660 606.06; q3 a 0.3, b 5.55; q4 5 m, 17 cm (16.5 rounds up), 10 m, 11 cm; q5 card G (0.45); q6 a 20 000, b 54 300 (543 × 1000 = 543 000 = 54 300 × 10). Ask them to explain any wrong answer with the place value grid."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 12,
+          "do": "Do Worksheet 3. For the 'write' items say there is more than one good answer; what matters is the reason.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child answer with the grid in hand. If an answer is wrong ask 'Show me with a drawing.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a soft toy or another person: 'What is a tenth? What is a hundredth? What happens to the digits when you multiply by 10? How do you round 6.5?' Then ask the big question: 'Why did people choose ten as the size of the step from one place to the next? Would a number system with a step of twelve work?' Listen. Say 'Yes, it would. Some people have counted in twelves and in sixties (60 minutes in an hour). Ten is a choice that fits our ten fingers.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 19",
+        "Worksheet 3",
+        "the grid",
+        "a soft toy"
+      ],
+      "pages": "Page 19 and whole chapter",
+      "book": "The book ends with Check your progress.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a tenth? What is a hundredth? What happens to the digits when you multiply by 10? How do you round 6.5?\"",
+          "when": "Ask your child to teach a soft toy or another person.",
+          "why": "Teaching shows what your child really understands and what needs another look.",
+          "good": "\"A tenth is one of ten parts. Digits move one place left. 6.5 rounds up to 7.\"",
+          "next": "If an answer is wrong, say: \"Show me with a drawing.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Explain 543 × 1000 and how it relates to 54 300 × 10.\"",
+          "why": "Your child uses place value to see that 543 × 1000 = 543 000, which is 54 300 × 10.",
+          "good": "\"They are the same number.\"",
+          "next": "Use the grid to explain any wrong answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did people choose ten as the size of the step from one place to the next? Would a number system with a step of twelve work?\"",
+          "why": "Yes, it would. Some people have counted in twelves and in sixties (60 minutes in an hour). Ten is a choice, probably because we have ten fingers. Your child learns that our number system is a human choice that works because each place is a fixed multiple of its neighbour.",
+          "good": "\"Yes, it would work, but we chose ten.\"",
+          "next": "Do not give the answer first. Let them think.",
+          "open": true
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Place value and the 10, 100, 1000 jumps",
+      "day": 4,
+      "sections": [
         [
-         "40.25",
-         "40"
+          "A. What is a digit worth?",
+          [
+            {
+              "t": "mcq",
+              "p": "What is the value of the 8 in 24.68?",
+              "opts": [
+                "8",
+                "0.8",
+                "0.08",
+                "80"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "In 507.34 the digit 3 is worth ____.",
+              "a": [
+                "0.3",
+                "3 tenths"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "20 000 + 500 + 3 + 0.4 + 0.06 = ____",
+              "a": [
+                "20503.46",
+                "20 503.46"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How do we say 6.05?",
+              "opts": [
+                "six point five",
+                "six point zero five",
+                "six point fifty",
+                "sixty point five"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the 4 in each number to its value.",
+              "pairs": [
+                [
+                  "40.25",
+                  "40"
+                ],
+                [
+                  "0.45",
+                  "0.4"
+                ],
+                [
+                  "3.04",
+                  "0.04"
+                ],
+                [
+                  "400.1",
+                  "400"
+                ]
+              ]
+            }
+          ]
         ],
         [
-         "0.45",
-         "0.4"
-        ],
-        [
-         "3.04",
-         "0.04"
-        ],
-        [
-         "400.1",
-         "400"
+          "B. Jumps of ten",
+          [
+            {
+              "t": "fill",
+              "p": "3.6 × 10 = ____",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "450 ÷ 100 = ____",
+              "a": [
+                "4.5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "0.72 × 100 = ____",
+              "a": [
+                "72"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5300 ÷ 1000 = ____",
+              "a": [
+                "5.3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is 100 times bigger than 0.5?",
+              "opts": [
+                "5",
+                "50",
+                "0.05",
+                "500"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort each calculation by its answer.",
+              "items": [
+                "2.5 × 10",
+                "250 ÷ 10",
+                "0.25 × 1000",
+                "25 × 10",
+                "25 ÷ 10",
+                "0.25 × 10"
+              ],
+              "cats": [
+                "Answer is 2.5",
+                "Answer is 25",
+                "Answer is 250"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is it not quite right to say 'to multiply 6.5 by 10, just add a zero'? What really happens?",
+              "lines": 3
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Jumps of ten",
-     [
-      {
-       "t": "fill",
-       "p": "3.6 × 10 = ____",
-       "a": [
-        "36"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "450 ÷ 100 = ____",
-       "a": [
-        "4.5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "0.72 × 100 = ____",
-       "a": [
-        "72"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "5300 ÷ 1000 = ____",
-       "a": [
-        "5.3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number is 100 times bigger than 0.5?",
-       "opts": [
-        "5",
-        "50",
-        "0.05",
-        "500"
-       ],
-       "a": 1
-      },
-      {
-       "t": "sort",
-       "p": "Sort each calculation by its answer.",
-       "items": [
-        "2.5 × 10",
-        "250 ÷ 10",
-        "0.25 × 1000",
-        "25 × 10",
-        "25 ÷ 10",
-        "0.25 × 10"
-       ],
-       "cats": [
-        "Answer is 2.5",
-        "Answer is 25",
-        "Answer is 250"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why is it not quite right to say 'to multiply 6.5 by 10, just add a zero'? What really happens?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Rounding and mixed practice",
-   "day": 6,
-   "sections": [
-    [
-     "A. Round to the nearest whole number",
-     [
-      {
-       "t": "mcq",
-       "p": "Round 7.4 to the nearest whole number.",
-       "opts": [
-        "7",
-        "8",
-        "7.5",
-        "74"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Round 19.5 to the nearest whole number: ____",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Round 0.8 to the nearest whole number: ____",
-       "a": [
-        "1"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these does NOT round to 12?",
-       "opts": [
-        "11.6",
-        "12.4",
-        "12.5",
-        "11.5"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "The smallest number with one decimal place that rounds to 30 is ____.",
-       "a": [
-        "29.5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The largest number with one decimal place that rounds to 30 is ____.",
-       "a": [
-        "30.4"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Sort each number by the whole number it rounds to.",
-       "items": [
-        "3.2",
-        "3.5",
-        "3.9",
-        "2.5",
-        "2.4",
-        "4.4"
-       ],
-       "cats": [
-        "Rounds to 2",
-        "Rounds to 3",
-        "Rounds to 4"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Use it",
-     [
-      {
-       "t": "mcq",
-       "p": "A bill is ₹126.40. What is it to the nearest rupee?",
-       "opts": [
-        "₹126",
-        "₹127",
-        "₹130",
-        "₹100"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A string is 3.5 m long. Ten of these laid end to end make ____ m.",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "62 ÷ 100 = ____",
-       "a": [
-        "0.62"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "A friend says 74.5 rounds down to 74 because the half is small. What do you say, and why do people agree to round halves up?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Clue puzzles and big numbers",
-   "day": 8,
-   "sections": [
-    [
-     "A. Clue puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "I am less than 1. My hundredths digit is two more than my tenths digit. My two digits add to 8. I am 0.____",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "I am less than 1. My tenths digit is two more than my hundredths digit. My two digits add to 8. I am 0.____",
-       "a": [
-        "53"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Use the digits 4, 6 and 1 once each to make the smallest number of the form _._ _ . It is ____.",
-       "a": [
-        "1.46"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Use the digits 4, 6 and 1 once each to make the largest number of the form _._ _ . It is ____.",
-       "a": [
-        "6.41"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A number is multiplied by 100 and then divided by 10. The answer is 47. The number was ____.",
-       "a": [
-        "4.7"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which calculation has a different answer from the other three?",
-       "opts": [
-        "0.3 × 10",
-        "30 ÷ 10",
-        "0.03 × 100",
-        "300 ÷ 10"
-       ],
-       "a": 3
-      }
-     ]
-    ],
-    [
-     "B. Big numbers and reasons",
-     [
-      {
-       "t": "fill",
-       "p": "12,50,000 in the Indian way is written ____ in the international way (digits only, no commas).",
-       "a": [
-        "1250000",
-        "1,250,000"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Ten lakh is the same as:",
-       "opts": [
-        "1 million",
-        "10 million",
-        "100 thousand",
-        "1 billion"
-       ],
-       "a": 0
-      },
-      {
-       "t": "write",
-       "p": "Is 0.5 the same as 0.50? Explain using rupees.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Two numbers with one decimal place both round to 8. Can they add up to 16.3? Give an example or explain why not.",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "The sliding digits",
-   "day": 3,
-   "question": "What happens to the digits of a number when we multiply or divide it by 10, 100 or 1000?",
-   "need": [
-    "the paper place value grid from Day 2",
-    "digit cards 0 to 9 (small paper squares)",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Put the digits 3, 4 and 5 in the ones, tenths and hundredths boxes to make 3.45. Write it down.",
-    "Now multiply by 10. Slide every card one box to the left. Read the new number.",
-    "Multiply the original 3.45 by 100: slide each card two boxes left. Read the number. Multiply by 1000: three boxes left.",
-    "Start again at 3.45 and divide by 10: slide each card one box right. Then divide by 100: two boxes right.",
-    "Try the same with 0.7 and with 12.5. Write what you notice in a table with the columns: number, times 10, times 100, divided by 10."
-   ],
-   "predict": "Before sliding the cards, ask: 'If we multiply 3.45 by 10, will the answer be bigger or smaller? Will the digits change, or will they just move?' Write the guess and the reason.",
-   "observe": "3.45 × 10 = 34.5, × 100 = 345, × 1000 = 3450 (the empty ones box now needs a 0). 3.45 ÷ 10 = 0.345. The digits stay the same; they all move together, one place per factor of ten. The 0 is needed to hold the empty places. Watch for the tenths digit becoming the ones digit.",
-   "why": "Each place is worth ten times the place on its right. So when a number becomes ten times bigger, every digit becomes worth ten times more, which means it moves one place left. This is simplified: it is just as true to say the decimal point moves, because it is the point between the whole numbers and the parts. 'Adding a zero' only works for whole numbers and is not a good rule for decimals.",
-   "safety": "",
-   "time": "25 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: price-tag hunt",
-   "day": 1,
-   "mins": 15,
-   "need": [
-    "8 labels, bills or packets with decimal numbers",
-    "paper and tape",
-    "pencil"
-   ],
-   "steps": [
-    "Walk through the kitchen and collect eight things that show a decimal number: prices in rupees and paise, weights (0.5 kg), volumes (1.5 litre).",
-    "Stick or copy each onto paper and underline the digits after the dot.",
-    "Put the eight numbers in order from smallest to biggest. Say how you decided.",
-    "Pick the one with the most digits after the dot. Say what each digit is worth.",
-    "Choose two prices and say which is bigger. Ask: if the shopkeeper wrote 4.9 instead of 49 in a shop, how much would the price change?"
-   ],
-   "outcome": "A page of real decimal numbers in order, and a first feeling for tenths and hundredths in daily life."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: desert ants that count steps",
-   "day": 5,
-   "mins": 14,
-   "need": [
-    "tape measure or a 1 m ruler",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Measure your own step in metres to one decimal place, for example 0.4 m. Round it to the nearest tenth if needed.",
-    "Predict how many steps it takes to walk from your seat to the door. Multiply to estimate the distance.",
-    "Walk it, counting steps, then measure with the tape. Compare the estimate with the real distance.",
-    "Read: Cataglyphis ants of the Sahara desert wander far looking for food and then run almost straight home. In 2006 a team of scientists (Matthias Wittlinger, Rüdiger Wehner and Harald Wolf) glued stilts to some ants' legs and cut other ants' legs shorter. The long-legged ants overshot the nest; the short-legged ants stopped short. The scientists concluded the ants keep track of how many steps they took.",
-    "Talk: ants do not write numbers. How are they 'counting'? Is their answer exact, or close enough?"
-   ],
-   "outcome": "A measured step length, an estimate and a check, and a first meeting with the idea that other beings use number."
-  },
-  {
-   "id": "a3",
-   "title": "Project 1: Decimal dice (page 20)",
-   "day": 7,
-   "mins": 25,
-   "need": [
-    "a dice",
-    "paper",
-    "pencil"
-   ],
-   "steps": [
-    "Each player draws four boxes in a row: _ _ _ . _ (three whole-number boxes and one decimal box). Take turns rolling a dice and writing the number in any box that is still empty.",
-    "When all boxes are filled, the winner is the person whose number is closest to 400.",
-    "Play again, but this time multiply your number by 10 before comparing; the winner is closest to 4000. Ask: how is it different?",
-    "Last, play the version where the roller may give the number to the opponent and say which box to put it in. Ask: which numbers did you keep and which did you give away?",
-    "Write down one strategy that worked."
-   ],
-   "outcome": "A game that practises place value, rounding and comparing, with a strategy your child worked out themselves."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The Bakhshali manuscript, India (birch-bark pages found in 1881 near Bakhshali, now in Pakistan; kept at the Bodleian Library, Oxford)",
-   "idea": "The manuscript is a set of old Indian maths pages written on birch bark. It uses a dot to show an empty place in a number, which is a zero used as a placeholder in a place value number. Oxford's radiocarbon tests in 2017 gave three different centuries for the pages (the earliest from about 224 to 383 CE, the others later), which means the pages were made over a long time.",
-   "then": "When the dates were announced, news reports said the manuscript held 'the oldest zero'. Historians were pleased but asked careful questions: the pages are copies and later additions, so when the ideas were first written is not clear.",
-   "now": "Historians agree that Indian mathematicians developed place value with a zero, and that this spread to the Arab world and Europe. The exact date of the manuscript and who first used the dot is still debated. The Maya and Babylonians also used a placeholder zero, so no one people owns zero.",
-   "status": "debated",
-   "ask": "If the oldest zero is a dot on a piece of birch bark, why do you think we remember some inventors and forget the scribes who copied the pages for hundreds of years?",
-   "day": 4
-  },
-  {
-   "id": "v2",
-   "who": "Simon Stevin (1548 to 1620), born in Bruges (now Belgium), with earlier mathematicians in Damascus and Samarkand",
-   "idea": "In 1585 Simon Stevin published a short booklet called De Thiende, 'The Tenth', explaining decimal fractions and arguing that coins, weights and measures should use them. Before him, al-Uqlidisi in Damascus (about 950 CE) and al-Kashi in Samarkand (about 1427) had already used decimal fractions in their books. The decimal point as we write it became common after the work of John Napier in the early 1600s.",
-   "then": "Merchants and scholars in Europe were used to fractions and found Stevin's way odd at first. His own notation, with circled numbers for each place, was awkward and did not last.",
-   "now": "Decimals are used everywhere. Some countries write a decimal point (India, the UK, the USA) and some a comma (for example France and Germany): 1.5 and 1,5 are the same number.",
-   "status": "accepted",
-   "ask": "The idea was used in Damascus and Samarkand long before it was published in Europe. Who should be remembered as 'the maker of decimals'? How would you decide?",
-   "day": 6
-  }
- ],
- "check": [
-  {
-   "q": "What is the 4 worth in 30.47?",
-   "a": "0.4, four tenths."
-  },
-  {
-   "q": "Write 700 000 + 4000 + 20 + 0.5 + 0.08 in digits.",
-   "a": "704 020.58."
-  },
-  {
-   "q": "What is 3.25 × 100? What is 3.25 ÷ 10?",
-   "a": "325 and 0.325. Every digit moves two places left, or one place right."
-  },
-  {
-   "q": "Round 8.5, 12.4 and 0.6 to the nearest whole number.",
-   "a": "9, 12 and 1."
-  },
-  {
-   "q": "What is the smallest number with one decimal place that rounds to 10?",
-   "a": "9.5, because 9.5 rounds up to 10 by our rule."
-  },
-  {
-   "q": "Is 12,50,000 in the Indian way the same as 1,250,000? Why do the commas differ?",
-   "a": "Yes, it is the same number. The grouping of digits is a choice people made in different places."
-  },
-  {
-   "q": "Why can't we say that 6.5 × 10 is 6.50?",
-   "a": "6.50 is the same as 6.5. Multiplying by 10 makes 65: each digit moves one place left."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Rounding and mixed practice",
+      "day": 6,
+      "sections": [
+        [
+          "A. Round to the nearest whole number",
+          [
+            {
+              "t": "mcq",
+              "p": "Round 7.4 to the nearest whole number.",
+              "opts": [
+                "7",
+                "8",
+                "7.5",
+                "74"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Round 19.5 to the nearest whole number: ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Round 0.8 to the nearest whole number: ____",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these does NOT round to 12?",
+              "opts": [
+                "11.6",
+                "12.4",
+                "12.5",
+                "11.5"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The smallest number with one decimal place that rounds to 30 is ____.",
+              "a": [
+                "29.5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The largest number with one decimal place that rounds to 30 is ____.",
+              "a": [
+                "30.4"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort each number by the whole number it rounds to.",
+              "items": [
+                "3.2",
+                "3.5",
+                "3.9",
+                "2.5",
+                "2.4",
+                "4.4"
+              ],
+              "cats": [
+                "Rounds to 2",
+                "Rounds to 3",
+                "Rounds to 4"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Use it",
+          [
+            {
+              "t": "mcq",
+              "p": "A bill is ₹126.40. What is it to the nearest rupee?",
+              "opts": [
+                "₹126",
+                "₹127",
+                "₹130",
+                "₹100"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A string is 3.5 m long. Ten of these laid end to end make ____ m.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "62 ÷ 100 = ____",
+              "a": [
+                "0.62"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A friend says 74.5 rounds down to 74 because the half is small. What do you say, and why do people agree to round halves up?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Clue puzzles and big numbers",
+      "day": 8,
+      "sections": [
+        [
+          "A. Clue puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "I am less than 1. My hundredths digit is two more than my tenths digit. My two digits add to 8. I am 0.____",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am less than 1. My tenths digit is two more than my hundredths digit. My two digits add to 8. I am 0.____",
+              "a": [
+                "53"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Use the digits 4, 6 and 1 once each to make the smallest number of the form _._ _ . It is ____.",
+              "a": [
+                "1.46"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Use the digits 4, 6 and 1 once each to make the largest number of the form _._ _ . It is ____.",
+              "a": [
+                "6.41"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A number is multiplied by 100 and then divided by 10. The answer is 47. The number was ____.",
+              "a": [
+                "4.7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which calculation has a different answer from the other three?",
+              "opts": [
+                "0.3 × 10",
+                "30 ÷ 10",
+                "0.03 × 100",
+                "300 ÷ 10"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Big numbers and reasons",
+          [
+            {
+              "t": "fill",
+              "p": "12,50,000 in the Indian way is written ____ in the international way (digits only, no commas).",
+              "a": [
+                "1250000",
+                "1,250,000"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Ten lakh is the same as:",
+              "opts": [
+                "1 million",
+                "10 million",
+                "100 thousand",
+                "1 billion"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Is 0.5 the same as 0.50? Explain using rupees.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Two numbers with one decimal place both round to 8. Can they add up to 16.3? Give an example or explain why not.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "The sliding digits",
+      "day": 3,
+      "question": "What happens to the digits of a number when we multiply or divide it by 10, 100 or 1000?",
+      "need": [
+        "the paper place value grid from Day 2",
+        "digit cards 0 to 9 (small paper squares)",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put the digits 3, 4 and 5 in the ones, tenths and hundredths boxes to make 3.45. Write it down.",
+        "Now multiply by 10. Slide every card one box to the left. Read the new number.",
+        "Multiply the original 3.45 by 100: slide each card two boxes left. Read the number. Multiply by 1000: three boxes left.",
+        "Start again at 3.45 and divide by 10: slide each card one box right. Then divide by 100: two boxes right.",
+        "Try the same with 0.7 and with 12.5. Write what you notice in a table with the columns: number, times 10, times 100, divided by 10."
+      ],
+      "predict": "Before sliding the cards, ask: 'If we multiply 3.45 by 10, will the answer be bigger or smaller? Will the digits change, or will they just move?' Write the guess and the reason.",
+      "observe": "3.45 × 10 = 34.5, × 100 = 345, × 1000 = 3450 (the empty ones box now needs a 0). 3.45 ÷ 10 = 0.345. The digits stay the same; they all move together, one place per factor of ten. The 0 is needed to hold the empty places. Watch for the tenths digit becoming the ones digit.",
+      "why": "Each place is worth ten times the place on its right. So when a number becomes ten times bigger, every digit becomes worth ten times more, which means it moves one place left. This is simplified: it is just as true to say the decimal point moves, because it is the point between the whole numbers and the parts. 'Adding a zero' only works for whole numbers and is not a good rule for decimals.",
+      "safety": "",
+      "time": "25 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: price-tag hunt",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "8 labels, bills or packets with decimal numbers",
+        "paper and tape",
+        "pencil"
+      ],
+      "steps": [
+        "Walk through the kitchen and collect eight things that show a decimal number: prices in rupees and paise, weights (0.5 kg), volumes (1.5 litre).",
+        "Stick or copy each onto paper and underline the digits after the dot.",
+        "Put the eight numbers in order from smallest to biggest. Say how you decided.",
+        "Pick the one with the most digits after the dot. Say what each digit is worth.",
+        "Choose two prices and say which is bigger. Ask: if the shopkeeper wrote 4.9 instead of 49 in a shop, how much would the price change?"
+      ],
+      "outcome": "A page of real decimal numbers in order, and a first feeling for tenths and hundredths in daily life."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: desert ants that count steps",
+      "day": 5,
+      "mins": 14,
+      "need": [
+        "tape measure or a 1 m ruler",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Measure your own step in metres to one decimal place, for example 0.4 m. Round it to the nearest tenth if needed.",
+        "Predict how many steps it takes to walk from your seat to the door. Multiply to estimate the distance.",
+        "Walk it, counting steps, then measure with the tape. Compare the estimate with the real distance.",
+        "Read: Cataglyphis ants of the Sahara desert wander far looking for food and then run almost straight home. In 2006 a team of scientists (Matthias Wittlinger, Rüdiger Wehner and Harald Wolf) glued stilts to some ants' legs and cut other ants' legs shorter. The long-legged ants overshot the nest; the short-legged ants stopped short. The scientists concluded the ants keep track of how many steps they took.",
+        "Talk: ants do not write numbers. How are they 'counting'? Is their answer exact, or close enough?"
+      ],
+      "outcome": "A measured step length, an estimate and a check, and a first meeting with the idea that other beings use number."
+    },
+    {
+      "id": "a3",
+      "title": "Project 1: Decimal dice (page 20)",
+      "day": 7,
+      "mins": 25,
+      "need": [
+        "a dice",
+        "paper",
+        "pencil"
+      ],
+      "steps": [
+        "Each player draws four boxes in a row: _ _ _ . _ (three whole-number boxes and one decimal box). Take turns rolling a dice and writing the number in any box that is still empty.",
+        "When all boxes are filled, the winner is the person whose number is closest to 400.",
+        "Play again, but this time multiply your number by 10 before comparing; the winner is closest to 4000. Ask: how is it different?",
+        "Last, play the version where the roller may give the number to the opponent and say which box to put it in. Ask: which numbers did you keep and which did you give away?",
+        "Write down one strategy that worked."
+      ],
+      "outcome": "A game that practises place value, rounding and comparing, with a strategy your child worked out themselves."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Bakhshali manuscript, India (birch-bark pages found in 1881 near Bakhshali, now in Pakistan; kept at the Bodleian Library, Oxford)",
+      "idea": "The manuscript is a set of old Indian maths pages written on birch bark. It uses a dot to show an empty place in a number, which is a zero used as a placeholder in a place value number. Oxford's radiocarbon tests in 2017 gave three different centuries for the pages (the earliest from about 224 to 383 CE, the others later), which means the pages were made over a long time.",
+      "then": "When the dates were announced, news reports said the manuscript held 'the oldest zero'. Historians were pleased but asked careful questions: the pages are copies and later additions, so when the ideas were first written is not clear.",
+      "now": "Historians agree that Indian mathematicians developed place value with a zero, and that this spread to the Arab world and Europe. The exact date of the manuscript and who first used the dot is still debated. The Maya and Babylonians also used a placeholder zero, so no one people owns zero.",
+      "status": "debated",
+      "ask": "If the oldest zero is a dot on a piece of birch bark, why do you think we remember some inventors and forget the scribes who copied the pages for hundreds of years?",
+      "day": 4
+    },
+    {
+      "id": "v2",
+      "who": "Simon Stevin (1548 to 1620), born in Bruges (now Belgium), with earlier mathematicians in Damascus and Samarkand",
+      "idea": "In 1585 Simon Stevin published a short booklet called De Thiende, 'The Tenth', explaining decimal fractions and arguing that coins, weights and measures should use them. Before him, al-Uqlidisi in Damascus (about 950 CE) and al-Kashi in Samarkand (about 1427) had already used decimal fractions in their books. The decimal point as we write it became common after the work of John Napier in the early 1600s.",
+      "then": "Merchants and scholars in Europe were used to fractions and found Stevin's way odd at first. His own notation, with circled numbers for each place, was awkward and did not last.",
+      "now": "Decimals are used everywhere. Some countries write a decimal point (India, the UK, the USA) and some a comma (for example France and Germany): 1.5 and 1,5 are the same number.",
+      "status": "accepted",
+      "ask": "The idea was used in Damascus and Samarkand long before it was published in Europe. Who should be remembered as 'the maker of decimals'? How would you decide?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What is the 4 worth in 30.47?",
+      "a": "0.4, four tenths."
+    },
+    {
+      "q": "Write 700 000 + 4000 + 20 + 0.5 + 0.08 in digits.",
+      "a": "704 020.58."
+    },
+    {
+      "q": "What is 3.25 × 100? What is 3.25 ÷ 10?",
+      "a": "325 and 0.325. Every digit moves two places left, or one place right."
+    },
+    {
+      "q": "Round 8.5, 12.4 and 0.6 to the nearest whole number.",
+      "a": "9, 12 and 1."
+    },
+    {
+      "q": "What is the smallest number with one decimal place that rounds to 10?",
+      "a": "9.5, because 9.5 rounds up to 10 by our rule."
+    },
+    {
+      "q": "Is 12,50,000 in the Indian way the same as 1,250,000? Why do the commas differ?",
+      "a": "Yes, it is the same number. The grouping of digits is a choice people made in different places."
+    },
+    {
+      "q": "Why can't we say that 6.5 × 10 is 6.50?",
+      "a": "6.50 is the same as 6.5. Multiplying by 10 makes 65: each digit moves one place left."
+    }
+  ]
 }

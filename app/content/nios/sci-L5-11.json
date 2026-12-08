@@ -6,7 +6,7 @@
   "n": 11,
   "title": "Solar System and Earth",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 11 (lesson pages 161–173)",
-  "summary": "The Sun is a star with eight planets going round it, and our Earth spins on a tilted axis while it travels round the Sun. Your child models day and night, the phases of the Moon (and the Indian Shukla and Krishna Paksha), natural and artificial satellites, the lines of latitude and longitude, why India keeps one standard time, and why the tilt of the Earth (not its distance from the Sun) gives us long and short days and seasons. Along the way they meet Aryabhata, Galileo and the live argument about Pluto, and learn to spot two mistakes in the book's own revision page.",
+  "summary": "The book teaches that the Sun is a star with eight planets, that the tilted Earth spins (day and night) and goes round the Sun (the year), and how the Moon shows phases. It then covers satellites, lines of latitude and longitude, Indian Standard Time, and why the tilt gives long and short days. It uses a Moon diary, a torch and a ball, a lamp and a Moon ball, a walk through the solar system and a grid drawn on an orange.",
   "goals": [
     "By the end your child can name the eight planets in order from the Sun and explain what makes something a planet, a star or a satellite.",
     "By the end your child can show with a torch and a ball how rotation gives day and night and how revolution makes a year of about 365¼ days.",
@@ -16,18 +16,54 @@
     "By the end your child can explain that seasons and long and short days are caused by the tilt of the Earth's axis, and use the dates of perihelion and aphelion as evidence that distance from the Sun is not the cause."
   ],
   "words": [
-    ["star", "a huge ball of very hot glowing gas that makes its own light and heat; the Sun is our nearest star"],
-    ["planet", "a large round body that travels round a star in its own path; the Sun has eight"],
-    ["orbit", "the fixed path in which a planet moves round the Sun, or a satellite moves round a planet"],
-    ["satellite", "a body that moves round a planet; the Moon is Earth's natural satellite, and man-made satellites are machines put into orbit"],
-    ["axis", "an imaginary line through the Earth from the North Pole to the South Pole, around which the Earth spins; it is tilted about 23½°"],
-    ["rotation", "the spinning of the Earth on its axis; one full turn takes about 24 hours and gives us day and night"],
-    ["revolution", "the movement of the Earth round the Sun; one full trip takes about 365 days and 6 hours, which is one year"],
-    ["phases of the Moon", "the changing shapes of the lit part of the Moon that we see, from new moon (amavasya) to full moon (purnima) and back, in about 29½ days"],
-    ["latitude", "imaginary circles running east–west round the Earth, measuring how far north or south a place is from the equator (0° to 90°)"],
-    ["longitude", "imaginary half-circles running from the North Pole to the South Pole, measuring how far east or west a place is from Greenwich (0° to 180°)"],
-    ["equator", "the 0° line of latitude, halfway between the poles, which divides the Earth into the Northern and Southern Hemispheres"],
-    ["standard time", "one clock time agreed for a whole country or region; Indian Standard Time is set by the sun time at 82½° East"]
+    [
+      "star",
+      "a huge ball of very hot glowing gas that makes its own light and heat; the Sun is our nearest star"
+    ],
+    [
+      "planet",
+      "a large round body that travels round a star in its own path; the Sun has eight"
+    ],
+    [
+      "orbit",
+      "the fixed path in which a planet moves round the Sun, or a satellite moves round a planet"
+    ],
+    [
+      "satellite",
+      "a body that moves round a planet; the Moon is Earth's natural satellite, and man-made satellites are machines put into orbit"
+    ],
+    [
+      "axis",
+      "an imaginary line through the Earth from the North Pole to the South Pole, around which the Earth spins; it is tilted about 23½°"
+    ],
+    [
+      "rotation",
+      "the spinning of the Earth on its axis; one full turn takes about 24 hours and gives us day and night"
+    ],
+    [
+      "revolution",
+      "the movement of the Earth round the Sun; one full trip takes about 365 days and 6 hours, which is one year"
+    ],
+    [
+      "phases of the Moon",
+      "the changing shapes of the lit part of the Moon that we see, from new moon (amavasya) to full moon (purnima) and back, in about 29½ days"
+    ],
+    [
+      "latitude",
+      "imaginary circles running east–west round the Earth, measuring how far north or south a place is from the equator (0° to 90°)"
+    ],
+    [
+      "longitude",
+      "imaginary half-circles running from the North Pole to the South Pole, measuring how far east or west a place is from Greenwich (0° to 180°)"
+    ],
+    [
+      "equator",
+      "the 0° line of latitude, halfway between the poles, which divides the Earth into the Northern and Southern Hemispheres"
+    ],
+    [
+      "standard time",
+      "one clock time agreed for a whole country or region; Indian Standard Time is set by the sun time at 82½° East"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,90 @@
           "do": "Explain an important safety rule: never look straight at the Sun, even with sunglasses, and never through binoculars or a camera lens, because it can permanently damage the eyes. Then make a safe Sun viewer: make a pinhole in a card, stand with your back to the Sun, and hold the card so sunlight passes through the hole onto a sheet of white paper held a little away. Your child sees a small bright circle: that is an image of the Sun. Ask: 'What shape is the Sun's image?' (Round.) Write 'The Sun is a star. It is our nearest star' in the notebook."
         }
       ],
-      "need": ["NIOS Environmental Studies Level B, Lesson 11 (lesson pages 161–162)", "notebook for the Moon diary", "a calendar or panchang showing purnima and amavasya", "a peppercorn or mustard seed, a football or big watermelon", "a one-rupee coin", "a card, a pin, a white sheet of paper"],
-      "prep": [{"task": "Check on a calendar or online at what time the Moon is visible tonight or early tomorrow morning", "when": "morning"}]
+      "need": [
+        "NIOS Environmental Studies Level B, Lesson 11 (lesson pages 161–162)",
+        "notebook for the Moon diary",
+        "a calendar or panchang showing purnima and amavasya",
+        "a peppercorn or mustard seed, a football or big watermelon",
+        "a one-rupee coin",
+        "a card, a pin, a white sheet of paper"
+      ],
+      "prep": [
+        {
+          "task": "Check on a calendar or online at what time the Moon is visible tonight or early tomorrow morning",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 161",
+      "book": "The book opens with how people long ago watched the sky, and the Indian calendar made from the Moon's phases.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the Sun rise from our home? Which window or building? And where does it set?\"",
+          "why": "Your child links the words east and west to the sky they see every day.",
+          "good": "\"East, over that building\" and \"west, over the other side\".",
+          "next": "Write the guesses for why the Moon changes shape in the notebook. Do not correct them yet."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the Moon always the same shape? Why do you think it changes?\"",
+          "why": "Your child makes a guess first, so that they can test it later with a lamp and a ball.",
+          "open": true,
+          "next": "Write every guess down. Say: \"This week we will test every one of these guesses.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Drawing the Moon each day shows your child with their own eyes how it grows and shrinks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How big is the Sun?",
+          "mins": 12,
+          "need": "A peppercorn or mustard seed, a big ball or watermelon, a one-rupee coin",
+          "why": "Your child sees that the Sun is huge and that things look small only because they are far away.",
+          "steps": [
+            "Put the seed next to the big ball. Say: \"If Earth were this seed, the Sun would be more than a hundred times as wide as the seed. More than a million Earths fit inside the Sun.\"",
+            "Your child holds the coin at arm's length and covers your face with it from across the room.",
+            "Ask: \"Is the coin bigger than my face? Why does it cover it?\" (It is closer.)",
+            "Ask: \"So why do stars look like dots?\" (They are suns too, but very far away.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A safe Sun viewer",
+          "mins": 10,
+          "need": "A card, a pin, white paper",
+          "why": "Your child learns never to look at the Sun, and finds a safe way to see its round shape.",
+          "steps": [
+            "Say clearly: never look at the Sun, even with sunglasses, binoculars or a camera lens. It can damage eyes for good.",
+            "Make a small pinhole in the card.",
+            "Stand with your back to the Sun. Hold the card so light goes through the hole onto white paper held a little away.",
+            "Ask: \"What shape is the Sun's image?\" (Round.)",
+            "Write in the notebook: \"The Sun is a star. It is our nearest star.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People have watched the stars for a long time. Making calendars from the Moon is a science. Telling a person's future from stars has not been shown to work when tested. Why do you think people still follow it?\"",
+          "why": "Your child learns the difference between astronomy, which can be tested, and astrology, and learns to talk about it with respect for families who follow such traditions.",
+          "open": true,
+          "next": "Keep it calm and respectful. Do not give an answer. Ask: \"How could we test it?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you think of a day in our family calendar that follows the Moon, like a festival?\"",
+          "why": "Your child sees that the Indian calendar and its tithis come from watching the Moon, so ordinary festival dates are a kind of astronomy.",
+          "good": "Diwali, Holi, Raksha Bandhan or Eid, depending on your family."
+        }
+      ]
     },
     {
       "n": 2,
@@ -110,8 +228,87 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 162–163 and 173", "a ball or big round fruit for the Sun", "8 paper chits with planet names and a marker", "a long corridor, terrace or park", "the Moon diary"],
-      "prep": []
+      "need": [
+        "Lesson pages 162–163 and 173",
+        "a ball or big round fruit for the Sun",
+        "8 paper chits with planet names and a marker",
+        "a long corridor, terrace or park",
+        "the Moon diary"
+      ],
+      "prep": [],
+      "pages": "Pages 162–163",
+      "book": "The book names the Sun's eight planets and asks the child to write them in order.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are planets? How many does the Sun have?\"",
+          "why": "Your child can say what a planet is and that the Sun has eight.",
+          "good": "\"Bodies that go round the Sun. Eight.\"",
+          "next": "Look at the Solar System picture together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A sentence for the planet order",
+          "mins": 6,
+          "why": "Your child can write the eight planets in the correct order from the Sun. The book lists Neptune before Uranus, which is wrong.",
+          "steps": [
+            "Say the sentence together: \"My Very Educated Mother Just Served Us Noodles.\"",
+            "Your child writes: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+            "Point out that Uranus is seventh and Neptune eighth, and that the book has them the other way round."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is Earth the only planet with life, as far as we know?\"",
+          "why": "Your child links air, liquid water and the right warmth to being alive.",
+          "good": "\"It has air and water, and is not too hot or too cold.\"",
+          "open": true,
+          "next": "Say \"as far as we know\" and add that scientists are still looking."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Walking the distances shows your child how far apart the planets are and how much of space is empty."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is between the planets?\"",
+          "why": "Your child sees from the walk that most of the solar system is empty space.",
+          "good": "\"Mostly empty space.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When I was young, there were nine planets. Then in 2006 astronomers voted that Pluto is a dwarf planet. Pluto did not change, only the rules did. Is this argument about evidence, or about words? Does it matter what we call it?\"",
+          "why": "Pluto was found in 1930. After 2006 a planet had to go round the Sun, be round, and have cleared its path of other objects, and Pluto fails the third rule. Some scientists, such as Alan Stern, still disagree. Your child learns that science sometimes argues about definitions.",
+          "open": true,
+          "next": "Do not give an answer. Let your child argue one side, then ask them to argue the other."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write the planets from memory",
+          "mins": 6,
+          "why": "Your child practises the eight planets in order using the memory sentence.",
+          "steps": [
+            "Ask: \"What are planets?\" and \"Write the names of the eight planets.\"",
+            "Your child writes the eight names in order, without looking at the sentence.",
+            "Check together. Remember that Uranus comes before Neptune."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the lit part of the Moon bigger or smaller than last time? Is it on the same side?\"",
+          "why": "Your child begins to see a pattern in the Moon diary, which they will explain later.",
+          "next": "Add today's box to the Moon diary."
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +349,77 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 162–163", "a ball (or globe) and a knitting needle or long pencil", "a small paper dot for India", "a torch", "a dark room", "a pencil, atta dough or clay, a sheet of paper, a sunny spot", "the Moon diary"],
-      "prep": []
+      "need": [
+        "Lesson pages 162–163",
+        "a ball (or globe) and a knitting needle or long pencil",
+        "a small paper dot for India",
+        "a torch",
+        "a dark room",
+        "a pencil, atta dough or clay, a sheet of paper, a sunny spot",
+        "the Moon diary"
+      ],
+      "prep": [],
+      "pages": "Page 162",
+      "book": "The book explains that the Earth spins on its axis (rotation) and goes round the Sun (revolution).",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is rotation, and how long does it take? What is revolution, and how long does it take?\"",
+          "why": "Your child can tell spinning from going round the Sun, and knows the times.",
+          "good": "\"Spinning on its axis, about 24 hours. Going round the Sun, about 365 days and 6 hours.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we do with those extra 6 hours each year?\"",
+          "why": "Your child sees that four years of extra hours add up to a day, which is why we have a leap year with 29 February.",
+          "good": "\"They add up to a day every four years, so we add 29 February.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "With a torch and a ball your child sees that night is the half of the Earth turned away from the Sun."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is it day everywhere at once? When India has noon, what does the other side of the ball have?\"",
+          "why": "Your child predicts, then sees that one half of the Earth is always in day and the other half in night.",
+          "good": "\"No. The other side has night.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shadow clock",
+          "mins": 9,
+          "need": "A pencil, dough or clay, paper, a sunny spot",
+          "why": "Your child sees that the shadow moves because the Earth turns, and learns how people told time before clocks.",
+          "steps": [
+            "Stand the pencil upright in the dough on a sheet of paper in the sun.",
+            "Mark the tip of the shadow and write the time. Do it again two more times today, an hour or more apart.",
+            "Ask first: \"Which way will the shadow move? Will it get longer or shorter towards noon?\"",
+            "Say: \"The Sun seems to cross the sky because the Earth is turning.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you sit in a moving train and look out, what seems to move? So how do we know it is the Earth that turns, and not the sky?\"",
+          "why": "About 1,500 years ago in Kusumapura (near today's Patna), Aryabhata wrote that the Earth spins and the stars only seem to move, like trees seem to move backwards from a boat. He wrote this in 499 CE, more than a thousand years before Copernicus. Your child learns that an Indian thinker wrote this clearly long ago, even if he could not prove it.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Was the boat example a proof, or a good argument?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You are moving at about 1,500 kilometres an hour right now, and you notice nothing. What else might be true that you do not notice?\"",
+          "why": "Your child sees that something can be true even when we cannot feel it, and that the air and everything on the ground move along with the Earth, like the air inside a train.",
+          "good": "\"We move along with it smoothly, like in a smooth train.\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -194,8 +460,82 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 163–165", "a lamp without a shade or a bright torch", "a white ball or an orange on a pencil", "a dark room", "the Moon diary"],
-      "prep": []
+      "need": [
+        "Lesson pages 163–165",
+        "a lamp without a shade or a bright torch",
+        "a white ball or an orange on a pencil",
+        "a dark room",
+        "the Moon diary"
+      ],
+      "prep": [],
+      "pages": "Pages 163–165",
+      "book": "The book explains satellites, the phases of the Moon, purnima and amavasya, and what man-made satellites do.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between a planet and a satellite? Does the Moon make its own light?\"",
+          "why": "Your child learns that a satellite goes round a planet, and that the Moon only reflects sunlight.",
+          "good": "\"A planet goes round a star, a satellite goes round a planet. The Moon reflects the Sun's light.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are purnima and amavasya? What are Shukla Paksha and Krishna Paksha?\"",
+          "why": "Your child links the Moon's shape to the words in the Indian calendar.",
+          "good": "\"Purnima is full moon, amavasya is new moon. Shukla Paksha is the bright fortnight when the Moon grows. Krishna Paksha is the dark fortnight when it shrinks.\"",
+          "next": "Ask: \"Which festivals fall on amavasya or purnima?\" (Diwali on amavasya; Holi, Raksha Bandhan and Guru Purnima on purnima.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "With a lamp and a ball your child sees that the Moon's light never changes. Only the amount of the lit half we can see changes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the Earth's shadow what makes the Moon's phases?\"",
+          "why": "Your child clears up a common mistake: the phases are about how much of the lit half we see. The Earth's shadow only falls on the Moon in an eclipse.",
+          "good": "\"No. That is an eclipse. Phases are how much of the lit half we see.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When Dadi watches tomorrow's rain forecast on TV, which satellite work is helping her?\"",
+          "why": "Your child connects satellites to everyday life: weather pictures, TV and phone signals, maps and GPS.",
+          "next": "Tell them India's first satellite, Aryabhata, went up on 19 April 1975, and Chandrayaan-3 landed near the Moon's south pole on 23 August 2023."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1610 Galileo saw four tiny 'stars' beside Jupiter that moved night after night. They were moons going round Jupiter. Why was that a big surprise for people who believed everything in the sky went round the Earth? Some people would not look through his telescope. If someone refuses to look at the evidence, can they still be right?\"",
+          "why": "Galileo's moons showed that not everything goes round the Earth. Your child thinks about why looking at evidence matters more than what everyone believes.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What would you have said to them?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are we in Shukla Paksha or Krishna Paksha now? How do you know?\"",
+          "why": "Your child uses their Moon diary to read the fortnight from the shape.",
+          "good": "\"The Moon is growing, so it is Shukla Paksha\" (or shrinking, Krishna Paksha).",
+          "next": "Add today's box to the Moon diary."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "True or false about satellites and the Moon",
+          "mins": 8,
+          "why": "Your child checks the book's four true-or-false statements and three blanks, and fixes the two statements that are wrong.",
+          "steps": [
+            "Ask the questions in 'Let's see 11.2' (pages 164–165) aloud.",
+            "Statement i is false: bodies that go round stars are planets, not satellites.",
+            "Statement iii is false: the bright full moon night is purnima, not amavasya.",
+            "The blanks are: artificial, information, 29½."
+          ]
+        }
+      ]
     },
     {
       "n": 5,
@@ -235,8 +575,74 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 165–166", "an orange or a ball and markers", "an atlas, a world map or a phone map", "the Moon diary"],
-      "prep": []
+      "need": [
+        "Lesson pages 165–166",
+        "an orange or a ball and markers",
+        "an atlas, a world map or a phone map",
+        "the Moon diary"
+      ],
+      "prep": [],
+      "pages": "Pages 165–166",
+      "book": "The book introduces lines of latitude and longitude, the equator, the tropics and the prime meridian.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need imaginary lines on the Earth?\"",
+          "why": "Your child sees that the lines make a grid so that any place among countless towns and about 196 countries can be found.",
+          "good": "\"So we can find any place.\"",
+          "next": "Say: a globe is a model of the Earth, and a map is a globe printed flat."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which lines run across, like the rungs of a ladder? Which run from pole to pole?\"",
+          "why": "The book's wording can confuse. Latitude lines run east to west and tell how far north or south a place is. Longitude lines run pole to pole and tell how far east or west. Your child learns to keep them apart.",
+          "good": "\"Latitude runs across. Longitude runs pole to pole.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Drawing the lines on an orange helps your child see where the equator, tropics, polar circles and longitudes sit."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the 0° longitude pass? How many longitudes are there?\"",
+          "why": "Your child learns the prime meridian and the 360 longitudes, and the Eastern and Western Hemispheres.",
+          "good": "\"Greenwich, in London. 360: 180 east and 180 west.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find India on the grid",
+          "mins": 11,
+          "need": "An atlas, a world map or a phone map",
+          "why": "Your child finds India on the grid and learns the latitude and longitude of their own city.",
+          "steps": [
+            "Find the equator. It passes south of India, near Sri Lanka.",
+            "Find the Tropic of Cancer. It passes through the middle of India, through states like Gujarat, Madhya Pradesh, Jharkhand, West Bengal, Tripura and Mizoram.",
+            "Ask: \"Is India in the Northern or Southern Hemisphere? Eastern or Western?\" (Northern and Eastern.)",
+            "Find your own city and write its latitude and longitude. For example, Mumbai is about 19° N, 73° E; Kolkata about 22½° N, 88° E."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Greenwich line is 0° because people once agreed to put it there. If the world had agreed on a line through India, what would change and what would stay the same?\"",
+          "why": "Your child learns that where we put 0° is a human choice, even though the Earth itself is real. Ancient Indian astronomers also kept a zero line through Ujjain.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Who decides what counts as the top, the middle or the start?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at all the boxes in the Moon diary so far. Has the Moon been growing or shrinking? How many days until the next purnima or amavasya?\"",
+          "why": "Your child uses the diary to predict, which shows that the Moon follows a pattern.",
+          "next": "Add today's box to the diary."
+        }
+      ]
     },
     {
       "n": 6,
@@ -276,8 +682,85 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 167–169", "a phone clock showing world times", "squared paper or a hand-drawn 1 cm grid", "a torch, a pencil and a ruler", "the Moon diary"],
-      "prep": []
+      "need": [
+        "Lesson pages 167–169",
+        "a phone clock showing world times",
+        "squared paper or a hand-drawn 1 cm grid",
+        "a torch, a pencil and a ruler",
+        "the Moon diary"
+      ],
+      "prep": [],
+      "pages": "Pages 167–169",
+      "book": "The book explains why time differs from place to place, Indian Standard Time, and why days and nights are long and short.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many minutes of time difference are there between two longitude lines one degree apart?\"",
+          "why": "Your child works out that the Earth turns 360° in 24 hours, so 1° is 4 minutes.",
+          "good": "\"4 minutes.\"",
+          "next": "Work out for India: it stretches from about 68° E to 97° E, about 29°, and 29 × 4 = 116 minutes, nearly 2 hours."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the Sun rise in Arunachal Pradesh before or after Gujarat?\"",
+          "why": "Your child uses the 4-minutes-a-degree rule to see that the Sun reaches the east of India almost two hours earlier.",
+          "good": "\"Before, by almost 2 hours.\"",
+          "next": "Explain that India uses one clock time, Indian Standard Time, set by the 82½° E line near Prayagraj and Mirzapur, 5 hours 30 minutes ahead of Greenwich."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Call a cousin abroad",
+          "mins": 7,
+          "why": "Your child practises working out time in other places and sees why a shared clock is needed.",
+          "steps": [
+            "Ask: \"If it is 8 pm in India, what time is it in London, which is 5½ hours behind?\" (2:30 pm.)",
+            "Ask: \"In Dubai, 1½ hours behind?\" (6:30 pm.)",
+            "If you have relatives or friends abroad, look up their city's time and decide together if it is a good time to call.",
+            "Ask: \"Why do we need an agreed clock time when the Sun can tell time?\" (Sun-time is different at every longitude; trains and planes need one shared time.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people in the North-East say they should have their own time zone, because the Sun rises there so early. Should one big country have one time or more than one?\"",
+          "why": "One side says one time keeps trains, offices and TV in step. The other side says the Sun rises nearly two hours earlier in the North-East, so daily life there fits badly with the clock. Your child weighs both.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What would be gained and what would be lost?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are days and nights not equal everywhere? Why is it always cold at the poles?\"",
+          "why": "Your child learns that the tilted axis makes sunlight fall unevenly, and that the Sun's rays slant at the poles.",
+          "good": "\"The Earth's axis is tilted. At the poles the rays slant.\"",
+          "next": "On 21 June the Sun's rays fall straight on the Tropic of Cancer. On 22 December, straight on the Tropic of Capricorn. On 21 March and 23 September, straight on the equator, and day and night are equal."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that the same light spread over more space gives less heat, which is why slanting rays make poles cold."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says the Earth is closest to the Sun on 3 January and farthest on 4 July. In India, is January hot or cold? Is July colder than January? So can being close to the Sun be what makes summer?\"",
+          "why": "Your child finds a mistake in the book by checking the evidence. The Earth's distance changes only a little through the year, and the tilt causes the seasons. That is why Australia has summer in December.",
+          "good": "\"January is winter in India, and July is not colder. So distance is not the cause.\"",
+          "next": "Praise your child for checking instead of just believing the page. Then add today's box to the Moon diary."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"It is winter in Srinagar and summer in Sydney at the same moment. So what season is the Earth in?\"",
+          "why": "The Earth's tilt is steady, and summer and winter are both always there, lit from one side. Your child learns that a season belongs to a place, not to the whole Earth.",
+          "open": true,
+          "next": "Hold a ball under a lamp and ask: \"Was the whole ball ever in one season?\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -319,8 +802,77 @@
           "do": "Your child is the teacher and the family are the students. In 5–7 minutes, using the ball and torch, the Moon ball, the orange grid and the Moon diary, they explain: the Sun and its eight planets; rotation (day and night) and revolution (the year); why the Moon has phases and what the two pakshas are; latitude, longitude and Indian Standard Time; and why the tilt causes seasons. The 'students' ask: 'Is it the Earth's shadow that makes the Moon's phases?' (No; that is an eclipse. Phases are how much of the lit half we see.) and 'Why don't we feel the Earth spinning?' (We move along with it smoothly, like in a smooth train.)"
         }
       ],
-      "need": ["Lesson pages 169–173", "Worksheets ws1, ws2 and ws3", "ball, torch, Moon ball, orange grid and Moon diary from the week"],
-      "prep": []
+      "need": [
+        "Lesson pages 169–173",
+        "Worksheets ws1, ws2 and ws3",
+        "ball, torch, Moon ball, orange grid and Moon diary from the week"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book gives a revision page and exercises with an answer key. Some of its answers have mistakes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let's Revise, with corrections",
+          "mins": 7,
+          "why": "Your child checks every point and learns that books can be wrong too.",
+          "steps": [
+            "Read 'Let's Revise' on pages 169–170 together.",
+            "For each point your child says \"true\" and names the model that showed it, or \"needs fixing\".",
+            "Fix the seasons line: it is the tilt, not the distance.",
+            "Fix the horoscope line: calendars and tithis come from the Moon's phases, horoscopes are astrology, which is not science."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child looks back over the whole diary and tells what pattern they see."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at all the boxes in the Moon diary. What pattern do you see? Did the lit side switch sides?\"",
+          "why": "Your child describes how the Moon grows and shrinks from their own evidence.",
+          "good": "\"It grew on one side, then shrank on the other.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "why": "Your child shows they understand by explaining it to the family, using the ball, torch, Moon ball, orange and Moon diary.",
+          "steps": [
+            "Your child is the teacher, the family are students. In 5 to 7 minutes they explain the Sun and eight planets, rotation and revolution, the Moon's phases and two pakshas, latitude and longitude, Indian Standard Time, and why the tilt gives seasons.",
+            "The students ask: \"Is it the Earth's shadow that makes the Moon's phases?\" (No, that is an eclipse.)",
+            "The students ask: \"Why don't we feel the Earth spinning?\" (We move along with it smoothly, like in a smooth train.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book's answer key has some slips, like swapping latitude and longitude. If a book has mistakes, how can we know what to trust?\"",
+          "why": "Your child learns to check the book against what they have seen with their own models.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What did you check with the torch and the ball?\""
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -330,27 +882,125 @@
       "title": "Sun, Earth and Moon",
       "day": 7,
       "sections": [
-        ["A. The solar system", [
-          {"t": "fill", "p": "The Sun is a ____.", "a": ["star"]},
-          {"t": "fill", "p": "Celestial bodies that go around the Sun are called ____.", "a": ["planets", "planet"]},
-          {"t": "write", "p": "Write the eight planets in order from the Sun.", "lines": 2},
-          {"t": "mcq", "p": "Why is the Earth the only known planet with life?", "opts": ["It is the biggest planet", "It has air and liquid water and is not too hot or cold", "It is closest to the Sun", "It has rings"], "a": 1}
-        ]],
-        ["B. Earth's movements", [
-          {"t": "match", "p": "Match.", "pairs": [
-            ["Rotation", "Spinning on its axis in about 24 hours"],
-            ["Revolution", "Going round the Sun in about 365 days 6 hours"],
-            ["Orbit", "The fixed path round the Sun"],
-            ["Axis", "Imaginary line from North Pole to South Pole"]
-          ]},
-          {"t": "fill", "p": "Day and night happen because the Earth ____ on its axis.", "a": ["rotates", "spins", "turns"]}
-        ]],
-        ["C. Moon and satellites", [
-          {"t": "fill", "p": "The full moon night is called ____.", "a": ["purnima"]},
-          {"t": "fill", "p": "The fortnight from amavasya to purnima, when the Moon grows, is called ____ Paksha.", "a": ["Shukla", "shukla"]},
-          {"t": "mcq", "p": "The Moon shines because:", "opts": ["It makes its own light", "It reflects light from the Sun", "It is on fire", "The Earth lights it"], "a": 1},
-          {"t": "sort", "p": "Sort these.", "items": ["The Moon", "A weather satellite", "Jupiter's moon Io", "A TV satellite", "Chandrayaan-3 orbiter", "Saturn's moon Titan"], "cats": ["Natural satellite", "Artificial satellite"]}
-        ]]
+        [
+          "A. The solar system",
+          [
+            {
+              "t": "fill",
+              "p": "The Sun is a ____.",
+              "a": [
+                "star"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Celestial bodies that go around the Sun are called ____.",
+              "a": [
+                "planets",
+                "planet"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write the eight planets in order from the Sun.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Why is the Earth the only known planet with life?",
+              "opts": [
+                "It is the biggest planet",
+                "It has air and liquid water and is not too hot or cold",
+                "It is closest to the Sun",
+                "It has rings"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Earth's movements",
+          [
+            {
+              "t": "match",
+              "p": "Match.",
+              "pairs": [
+                [
+                  "Rotation",
+                  "Spinning on its axis in about 24 hours"
+                ],
+                [
+                  "Revolution",
+                  "Going round the Sun in about 365 days 6 hours"
+                ],
+                [
+                  "Orbit",
+                  "The fixed path round the Sun"
+                ],
+                [
+                  "Axis",
+                  "Imaginary line from North Pole to South Pole"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Day and night happen because the Earth ____ on its axis.",
+              "a": [
+                "rotates",
+                "spins",
+                "turns"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Moon and satellites",
+          [
+            {
+              "t": "fill",
+              "p": "The full moon night is called ____.",
+              "a": [
+                "purnima"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The fortnight from amavasya to purnima, when the Moon grows, is called ____ Paksha.",
+              "a": [
+                "Shukla",
+                "shukla"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The Moon shines because:",
+              "opts": [
+                "It makes its own light",
+                "It reflects light from the Sun",
+                "It is on fire",
+                "The Earth lights it"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "The Moon",
+                "A weather satellite",
+                "Jupiter's moon Io",
+                "A TV satellite",
+                "Chandrayaan-3 orbiter",
+                "Saturn's moon Titan"
+              ],
+              "cats": [
+                "Natural satellite",
+                "Artificial satellite"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -359,23 +1009,86 @@
       "title": "Latitude, longitude and time",
       "day": 7,
       "sections": [
-        ["A. Lines on the Earth", [
-          {"t": "match", "p": "Match each line to where it is.", "pairs": [
-            ["Equator", "0° latitude"],
-            ["Tropic of Cancer", "23½° North"],
-            ["Tropic of Capricorn", "23½° South"],
-            ["Arctic Circle", "66½° North"],
-            ["Prime meridian", "0° longitude through Greenwich"]
-          ]},
-          {"t": "mcq", "p": "Which line passes through the middle of India?", "opts": ["The equator", "The Tropic of Cancer", "The Tropic of Capricorn", "The Arctic Circle"], "a": 1},
-          {"t": "draw", "p": "Draw a globe. Mark the poles, the equator, both tropics and two longitude lines. Mark roughly where India is."}
-        ]],
-        ["B. Working out time", [
-          {"t": "fill", "p": "The Earth turns 1° of longitude in ____ minutes.", "a": ["4", "four"]},
-          {"t": "write", "p": "Two towns are 10° of longitude apart. How different is their sun time? Show your working.", "lines": 2},
-          {"t": "write", "p": "Itanagar is far east of Ahmedabad. Why does the Sun rise much earlier there, though both clocks show the same Indian Standard Time?", "lines": 3},
-          {"t": "mcq", "p": "On 21 June, which has the longest day?", "opts": ["Delhi", "Sydney in Australia", "A place on the equator", "All have the same"], "a": 0}
-        ]]
+        [
+          "A. Lines on the Earth",
+          [
+            {
+              "t": "match",
+              "p": "Match each line to where it is.",
+              "pairs": [
+                [
+                  "Equator",
+                  "0° latitude"
+                ],
+                [
+                  "Tropic of Cancer",
+                  "23½° North"
+                ],
+                [
+                  "Tropic of Capricorn",
+                  "23½° South"
+                ],
+                [
+                  "Arctic Circle",
+                  "66½° North"
+                ],
+                [
+                  "Prime meridian",
+                  "0° longitude through Greenwich"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which line passes through the middle of India?",
+              "opts": [
+                "The equator",
+                "The Tropic of Cancer",
+                "The Tropic of Capricorn",
+                "The Arctic Circle"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "Draw a globe. Mark the poles, the equator, both tropics and two longitude lines. Mark roughly where India is."
+            }
+          ]
+        ],
+        [
+          "B. Working out time",
+          [
+            {
+              "t": "fill",
+              "p": "The Earth turns 1° of longitude in ____ minutes.",
+              "a": [
+                "4",
+                "four"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Two towns are 10° of longitude apart. How different is their sun time? Show your working.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Itanagar is far east of Ahmedabad. Why does the Sun rise much earlier there, though both clocks show the same Indian Standard Time?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "On 21 June, which has the longest day?",
+              "opts": [
+                "Delhi",
+                "Sydney in Australia",
+                "A place on the equator",
+                "All have the same"
+              ],
+              "a": 0
+            }
+          ]
+        ]
       ]
     },
     {
@@ -384,17 +1097,57 @@
       "title": "Thinking like an astronomer",
       "day": 7,
       "sections": [
-        ["A. Puzzles and what ifs", [
-          {"t": "write", "p": "The Earth is closest to the Sun on about 3 January, yet that is winter in India. Use this to explain what really causes seasons.", "lines": 4},
-          {"t": "write", "p": "What if the Earth's axis were not tilted at all? What would happen to seasons and to the length of days?", "lines": 4},
-          {"t": "write", "p": "A friend says the Moon's phases are the Earth's shadow falling on it. How would you use the lamp-and-ball model to show them why that is wrong?", "lines": 4},
-          {"t": "mcq", "p": "In Australia, which month is usually hottest?", "opts": ["June", "January", "July", "September"], "a": 1}
-        ]],
-        ["B. Weighing the voices", [
-          {"t": "write", "p": "Aryabhata said the Earth spins, but even some later Indian astronomers like Brahmagupta disagreed. Why is it hard to believe the Earth moves when it feels still?", "lines": 3},
-          {"t": "write", "p": "Galileo's moons of Jupiter changed people's minds. Why does seeing something with your own eyes (or a telescope) count as strong evidence?", "lines": 3},
-          {"t": "write", "p": "Should Pluto be called a planet? Give one reason for and one against, then your own decision.", "lines": 4}
-        ]]
+        [
+          "A. Puzzles and what ifs",
+          [
+            {
+              "t": "write",
+              "p": "The Earth is closest to the Sun on about 3 January, yet that is winter in India. Use this to explain what really causes seasons.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if the Earth's axis were not tilted at all? What would happen to seasons and to the length of days?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A friend says the Moon's phases are the Earth's shadow falling on it. How would you use the lamp-and-ball model to show them why that is wrong?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "In Australia, which month is usually hottest?",
+              "opts": [
+                "June",
+                "January",
+                "July",
+                "September"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing the voices",
+          [
+            {
+              "t": "write",
+              "p": "Aryabhata said the Earth spins, but even some later Indian astronomers like Brahmagupta disagreed. Why is it hard to believe the Earth moves when it feels still?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Galileo's moons of Jupiter changed people's minds. Why does seeing something with your own eyes (or a telescope) count as strong evidence?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Should Pluto be called a planet? Give one reason for and one against, then your own decision.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -404,7 +1157,13 @@
       "title": "Torch, ball and a tiny India",
       "day": 3,
       "question": "How does the spinning of the Earth make day and night, and its trip round the Sun make a year?",
-      "need": ["a ball or globe", "a knitting needle or long pencil pushed through it as the axis", "a small paper dot for India", "a torch", "a dark room"],
+      "need": [
+        "a ball or globe",
+        "a knitting needle or long pencil pushed through it as the axis",
+        "a small paper dot for India",
+        "a torch",
+        "a dark room"
+      ],
       "steps": [
         "Stick the India dot on the ball a little above the middle.",
         "Your child holds the torch steady and shines it at the ball from about 1 metre away.",
@@ -423,7 +1182,11 @@
       "title": "Moon phases with a lamp and a ball",
       "day": 4,
       "question": "Why does the Moon look a different shape on different nights?",
-      "need": ["a lamp without a shade or a bright torch on a table", "a white ball or an orange stuck on a pencil", "a dark room"],
+      "need": [
+        "a lamp without a shade or a bright torch on a table",
+        "a white ball or an orange stuck on a pencil",
+        "a dark room"
+      ],
       "steps": [
         "Put the lamp at one side of the room at about head height.",
         "Your child stands a few steps away, holding the ball on the pencil at arm's length, slightly above the head.",
@@ -442,7 +1205,12 @@
       "title": "Straight rays and slanting rays",
       "day": 6,
       "question": "Why do places where sunlight falls at a slant stay cooler?",
-      "need": ["squared paper or a hand-drawn grid of 1 cm squares", "a torch", "a ruler", "a pencil"],
+      "need": [
+        "squared paper or a hand-drawn grid of 1 cm squares",
+        "a torch",
+        "a ruler",
+        "a pencil"
+      ],
       "steps": [
         "Lay the squared paper flat on a table in a slightly dark room.",
         "Your child holds the torch straight down, 20 cm above the paper.",
@@ -463,7 +1231,11 @@
       "title": "Moon diary",
       "day": 1,
       "mins": 10,
-      "need": ["a notebook page with 7 boxes", "a pencil", "a calendar or panchang showing purnima and amavasya"],
+      "need": [
+        "a notebook page with 7 boxes",
+        "a pencil",
+        "a calendar or panchang showing purnima and amavasya"
+      ],
       "steps": [
         "Draw 7 boxes, one for each lesson day, with space for date, time, shape and position.",
         "Each evening (or early morning, if the Moon is up then), go out with your child and find the Moon.",
@@ -479,7 +1251,11 @@
       "title": "Walk the solar system",
       "day": 2,
       "mins": 18,
-      "need": ["a ball or big round fruit for the Sun", "8 paper chits labelled with the planets", "a long corridor, terrace or park"],
+      "need": [
+        "a ball or big round fruit for the Sun",
+        "8 paper chits labelled with the planets",
+        "a long corridor, terrace or park"
+      ],
       "steps": [
         "Place the Sun at one end.",
         "Use heel-to-toe steps (about 25 cm) as 'paces'.",
@@ -495,7 +1271,10 @@
       "title": "Grid on an orange",
       "day": 5,
       "mins": 15,
-      "need": ["an orange or ball", "markers in three colours"],
+      "need": [
+        "an orange or ball",
+        "markers in three colours"
+      ],
       "steps": [
         "Mark the North Pole at the top and the South Pole at the bottom.",
         "Draw the equator round the middle in one colour.",
@@ -540,13 +1319,37 @@
     }
   ],
   "check": [
-    {"q": "What is the difference between a star, a planet and a satellite?", "a": "A star, like the Sun, makes its own light and heat. A planet goes round a star. A satellite goes round a planet, like the Moon round the Earth."},
-    {"q": "Name the eight planets in order from the Sun.", "a": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."},
-    {"q": "What are rotation and revolution, and how long does each take?", "a": "Rotation is the Earth spinning on its axis, in about 24 hours, giving day and night. Revolution is the Earth going round the Sun, in about 365 days and 6 hours, giving a year."},
-    {"q": "Why does the Moon show phases?", "a": "The Sun lights half of the Moon. As the Moon goes round the Earth we see different amounts of the lit half, from none (amavasya) to all (purnima), in about 29½ days."},
-    {"q": "What are Shukla Paksha and Krishna Paksha?", "a": "Shukla Paksha is the bright fortnight from new moon to full moon, when the Moon grows; Krishna Paksha is the dark fortnight from full moon to new moon, when it shrinks."},
-    {"q": "Name two uses of artificial satellites.", "a": "Any two: weather forecasting, spotting forest fires, carrying TV and phone signals, GPS and maps, studying the Moon and planets."},
-    {"q": "Why is time different in different places, and what is Indian Standard Time based on?", "a": "As the Earth turns, the Sun reaches each longitude at a different time, 4 minutes later per degree. India uses one time, set by the 82½° East longitude near Prayagraj (Allahabad)."},
-    {"q": "What causes the seasons and long and short days?", "a": "The tilt of the Earth's axis: the half leaning towards the Sun gets straighter rays and longer days. It is not the distance from the Sun; the Earth is actually closest to the Sun in January."}
+    {
+      "q": "What is the difference between a star, a planet and a satellite?",
+      "a": "A star, like the Sun, makes its own light and heat. A planet goes round a star. A satellite goes round a planet, like the Moon round the Earth."
+    },
+    {
+      "q": "Name the eight planets in order from the Sun.",
+      "a": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+    },
+    {
+      "q": "What are rotation and revolution, and how long does each take?",
+      "a": "Rotation is the Earth spinning on its axis, in about 24 hours, giving day and night. Revolution is the Earth going round the Sun, in about 365 days and 6 hours, giving a year."
+    },
+    {
+      "q": "Why does the Moon show phases?",
+      "a": "The Sun lights half of the Moon. As the Moon goes round the Earth we see different amounts of the lit half, from none (amavasya) to all (purnima), in about 29½ days."
+    },
+    {
+      "q": "What are Shukla Paksha and Krishna Paksha?",
+      "a": "Shukla Paksha is the bright fortnight from new moon to full moon, when the Moon grows; Krishna Paksha is the dark fortnight from full moon to new moon, when it shrinks."
+    },
+    {
+      "q": "Name two uses of artificial satellites.",
+      "a": "Any two: weather forecasting, spotting forest fires, carrying TV and phone signals, GPS and maps, studying the Moon and planets."
+    },
+    {
+      "q": "Why is time different in different places, and what is Indian Standard Time based on?",
+      "a": "As the Earth turns, the Sun reaches each longitude at a different time, 4 minutes later per degree. India uses one time, set by the 82½° East longitude near Prayagraj (Allahabad)."
+    },
+    {
+      "q": "What causes the seasons and long and short days?",
+      "a": "The tilt of the Earth's axis: the half leaning towards the Sun gets straighter rays and longer days. It is not the distance from the Sun; the Earth is actually closest to the Sun in January."
+    }
   ]
 }

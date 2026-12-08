@@ -1,894 +1,1349 @@
 {
- "key": "ncert|math|3|4",
- "board": "ncert",
- "subj": "math",
- "level": 3,
- "n": 4,
- "title": "Vacation with My Nani Maa",
- "source": "NCERT Maths Mela, Class 3, Chapter 4 (pages 29-43)",
- "summary": "Your child learns a hidden-seeds trick and finds that addition and subtraction work together, adds and subtracts with tens frames, ginladi jumps and number lines, solves story problems with box diagrams, and meets magic sums and a magic square. They estimate whether an answer is more or less than 100. The big ideas: addition and subtraction are two sides of the same fact, there are many ways to get one answer, and good estimates keep us honest.",
- "goals": [
-  "By the end your child can find the partner of a number that makes 9, 10, 20 or 100.",
-  "By the end your child can add and subtract two-digit numbers by jumping on a number line or ginladi.",
-  "By the end your child can draw a box diagram for a story problem and decide whether to add or subtract.",
-  "By the end your child can find how much more or less by counting up from the smaller number.",
-  "By the end your child can estimate whether an answer will be more or less than 100.",
-  "By the end your child can say that a problem can have many ways to solve it and the same answer."
- ],
- "words": [
-  [
-   "add",
-   "put together to find the total"
+  "key": "ncert|math|3|4",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 4,
+  "title": "Vacation with My Nani Maa",
+  "source": "NCERT Maths Mela, Class 3, Chapter 4 (pages 29-43)",
+  "summary": "The book starts with a hidden-seeds trick that shows addition and subtraction work together. Children add and subtract with tens frames, bead-string jumps and number lines, solve story problems with box diagrams, give change by counting up, play with magic sums and a magic square, and estimate whether an answer is more or less than 100.",
+  "goals": [
+    "By the end your child can find the partner of a number that makes 9, 10, 20 or 100.",
+    "By the end your child can add and subtract two-digit numbers by jumping on a number line or ginladi.",
+    "By the end your child can draw a box diagram for a story problem and decide whether to add or subtract.",
+    "By the end your child can find how much more or less by counting up from the smaller number.",
+    "By the end your child can estimate whether an answer will be more or less than 100.",
+    "By the end your child can say that a problem can have many ways to solve it and the same answer."
   ],
-  [
-   "subtract",
-   "take away, or find how many more or less"
+  "words": [
+    [
+      "add",
+      "put together to find the total"
+    ],
+    [
+      "subtract",
+      "take away, or find how many more or less"
+    ],
+    [
+      "total",
+      "how many altogether; the sum"
+    ],
+    [
+      "difference",
+      "how much more one number is than another"
+    ],
+    [
+      "partner",
+      "the number that goes with another to make a total, such as 3 and 7 for 10"
+    ],
+    [
+      "number line",
+      "a line where numbers are in order and jumps show adding and taking away"
+    ],
+    [
+      "ginladi",
+      "a string of beads used for jumping and counting"
+    ],
+    [
+      "box diagram",
+      "a bar picture with the parts and the total drawn in boxes"
+    ],
+    [
+      "magic square",
+      "a grid of numbers where every row, column and long diagonal adds to the same total"
+    ],
+    [
+      "estimate",
+      "a good guess made before working it out"
+    ]
   ],
-  [
-   "total",
-   "how many altogether; the sum"
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "The magic hidden-seeds trick",
+      "goal": "Do Nani Maa's trick on page 29 and find how it works.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Coins in my fist",
+          "mins": 8,
+          "do": "Put 9 coins or seeds on the table. Say 'Close your eyes.' Take some into your fist, then ask your child to open their eyes. Show what is left on the table (say 5) and ask 'How many are in my fist?' Let them think. (4.) Ask 'How did you know?' Listen. Good answers: 'there were 9 in all, and 5 are here.' Do it 3 more times with different numbers."
+        },
+        {
+          "kind": "read",
+          "title": "Nani Maa's trick (page 29)",
+          "mins": 8,
+          "do": "Open page 29. Read about Chirag, Nandini and their Nani Maa, who is their best friend and tells stories. Read the trick: you hide some marbles under a handkerchief and she tells you how many are hidden. Ask 'What do you think the trick is?' Do not tell yet. Ask 'What does Nani Maa already know before you hide any?' (How many there are in all.)"
+        },
+        {
+          "kind": "act",
+          "title": "Perform the trick",
+          "mins": 14,
+          "do": "Do Activity a4. Agree a total, say 15 seeds. Your child hides some under a cloth. You look at the seeds left and say how many are hidden. Fill in the table on page 29: total seeds, seeds on the table, and hidden seeds. For 15 in all and 12 on the table, the hidden number is 3. Do all six rows. Then switch: you hide and your child tells you.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "How does the trick work?",
+          "mins": 10,
+          "do": "Ask 'What did you do in your head each time?' Say 'You found the number that goes with the one on the table to make the total.' Then play the teacher's note game: say a number from 1 to 9 and your child says the partner that makes 9 (4 and 5, 7 and 2). Then do the partners of 10 and 20 (13 and 7, 15 and 5, 12 and 8). Say 'It is the same trick, it is addition and subtraction working together: 5 + 4 = 9, so 9 − 5 = 4.'"
+        }
+      ],
+      "need": [
+        "Textbook page 29",
+        "15 seeds or coins",
+        "a cloth or handkerchief",
+        "paper and pencil"
+      ],
+      "pages": "Page 29",
+      "book": "The book tells of Nani Maa's hidden-seeds trick and asks the child to fill a table of total, seen and hidden.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Coins in my fist",
+          "mins": 8,
+          "need": "9 coins or seeds",
+          "why": "Your child finds a hidden number by thinking what goes with the number they can see to make the total.",
+          "steps": [
+            "Put 9 coins on the table. Say \"Close your eyes.\"",
+            "Take some into your fist. Your child opens their eyes and sees what is left, say 5.",
+            "Ask \"How many are in my fist?\" then \"How did you know?\"",
+            "Do it 3 more times with different numbers."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What does Nani Maa already know before you hide anything?\"",
+          "why": "Your child sees that the trick works because the total is known first. Knowing the whole lets you find any missing part.",
+          "good": "\"How many there are in all.\"",
+          "next": "Do not tell the trick yet. Let them guess it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child practises finding the missing part of a total, which is subtraction."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Partners that make 9, 10 and 20",
+          "mins": 10,
+          "why": "Your child sees that addition and subtraction work together: 5 + 4 = 9, so 9 - 5 = 4.",
+          "steps": [
+            "Say a number from 1 to 9 and your child says its partner that makes 9 (4 and 5, 7 and 2).",
+            "Do partners of 10 and then of 20 (13 and 7, 15 and 5, 12 and 8).",
+            "Ask \"What did you do in your head each time?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can addition and subtraction check each other?\"",
+          "why": "Your child learns that one fact, such as 5 + 4 = 9, tells you 9 - 5 = 4 and 9 - 4 = 5 as well.",
+          "good": "\"They are the same numbers, just going the other way.\""
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Balushahi, books and the tens frame",
+      "goal": "Add and take away with stories, and use a tens frame and a card game (pages 30-31).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Nandini's balushahi (page 30)",
+          "mins": 10,
+          "do": "Open page 30. Read how Nandini has 7 balushahi and Chirag has 5. Draw the dots, 7 in one row and 5 in another, then count all of them. 7 + 5 = 12. Then read about someone eating some: 'We bought the same number. Did you eat some?' If 5 were eaten out of 12, how many are left? (7.) Ask 'Why is 7 − 5 the question when you know one of the numbers?' If stuck, cross out dots."
+        },
+        {
+          "kind": "do",
+          "title": "Books for Nani Maa (page 31)",
+          "mins": 8,
+          "do": "Do the books task: 9 story books plus 7 puzzle books. Your child writes the sum. Ask 'How can you do it without counting every one?' (9 + 1 = 10, then 6 more: 16.) That is the 'make ten' trick. Say 'Take 1 from 7 to fill up the 9 to 10, then add what is left.'"
+        },
+        {
+          "kind": "do",
+          "title": "Tens frame (page 31)",
+          "mins": 8,
+          "do": "Do 'Let us Do' on page 31 with a tens frame: draw two rows of five squares. Put counters for 6 and 8: fill the first frame with 6 plus 4 of the 8, then 4 are left to make 14. Do 5 + 10, 9 − 6 and 18 − 9 on the frame. Ask 'Is it easier to see 14 when it is a full ten and 4 more?'"
+        },
+        {
+          "kind": "game",
+          "title": "Card game: three cards make a sum (page 31)",
+          "mins": 14,
+          "do": "Do Activity a1. Make four sets of cards 1 to 10. Spread them face down and take turns to turn one card up. If any three cards on the table make an addition or subtraction (for example 2, 4, 6: 2 + 4 = 6 or 6 − 4 = 2), the player keeps all three. Otherwise leave the card face up. The player with the most cards wins. Ask 'How did you spot a sum quickly?'",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "Textbook pages 30-31",
+        "10 counters",
+        "number cards 1 to 10 (4 sets)",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Make four sets of number cards 1 to 10",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 30-31",
+      "book": "The book adds and takes away balushahi and books, uses a tens frame, and plays a three-card sum game.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nandini's balushahi",
+          "mins": 10,
+          "why": "Your child joins two groups and takes some away, and sees both with dots.",
+          "steps": [
+            "Nandini has 7 balushahi and Chirag has 5. Draw 7 dots in one row and 5 in another and count all: 12.",
+            "If 5 of the 12 were eaten, how many are left? (7)",
+            "Ask \"Why is 7 - 5 the question when you know one of the numbers?\"",
+            "If stuck, cross out dots."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Books for Nani Maa: make ten",
+          "mins": 8,
+          "why": "Your child learns to add 9 + 7 by filling up to ten first, then adding what is left.",
+          "steps": [
+            "9 story books plus 7 puzzle books. Your child writes the sum.",
+            "Ask \"How can you do it without counting every one?\"",
+            "Show: take 1 from 7 to make the 9 into 10, then add the 6 left: 16."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tens frame",
+          "mins": 8,
+          "why": "Your child sees 14 as one full ten and 4 more.",
+          "steps": [
+            "Draw two rows of five squares.",
+            "Put counters for 6 and 8: fill the first frame with 6 plus 4 of the 8, then 4 are left to make 14.",
+            "Do 5 + 10, 9 - 6 and 18 - 9 on the frame.",
+            "Ask \"Is it easier to see 14 when it is a full ten and 4 more?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child spots addition and subtraction facts quickly in three numbers."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there only one way to add 9 and 7? How many ways can you find?\"",
+          "why": "Your child learns that one answer can be reached in many ways, and that people can choose the way that fits them.",
+          "open": true,
+          "next": "Do not pick the best way. Praise each way that works."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Stamps, jumps and giving change",
+      "goal": "Add and subtract bigger numbers on a number line (pages 32-33), and give change by counting up.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "15 stamps and 7 more (page 32)",
+          "mins": 12,
+          "do": "Open page 32. Read that Nandini and Chirag have 15 stamps and Nani Maa gives 7 more. The book shows three ways on the ginladi: +1 seven times; +5 then +1 +1; +10 then −1 −1 −1. Ask 'Which way do you like?' Let your child jump on a number line: 15 → 20 (that is 5 jumped) → 22. Ask 'Do all three reach 22?' (Yes.) Then do 22 + 30 (52)."
+        },
+        {
+          "kind": "do",
+          "title": "How many with monuments? (page 33)",
+          "mins": 10,
+          "do": "Read that they now have 52 stamps; 37 show famous people, and the rest show monuments. Ask 'How can we find the rest?' Show the number line: 37 → 40 (+3) → 50 (+10) → 52 (+2): 3 + 10 + 2 = 15. Say 'Counting up from the smaller number to the bigger one gives the difference.' Then 'How many more to reach 75?' (23: 52 → 60 → 70 → 75, 8 + 10 + 5.) Ask for other ways."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: change in the shop",
+          "mins": 12,
+          "do": "Do Activity a2. Set up a small shop at home with 4 or 5 things marked with prices up to ₹60 and play money. Your child is the shopkeeper. You buy something that costs ₹37 and pay with a ₹50 note. They give you change by counting up: 37, then 40 (3), then 50 (10), saying 'three and ten: thirteen rupees back'. Do five prices. Say 'Real shopkeepers do exactly this: they count up from the price to the note.'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Which way is best?",
+          "mins": 6,
+          "do": "Ask 'Did everyone choose the same jumps? Is there one right way?' Say 'The answers are the same. The ways are different, and that is fine. You pick the one that fits you.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 32-33",
+        "a number line drawn on paper",
+        "play money (notes and coins) and 5 things with prices",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Mark 5 things with prices and collect play money",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 32-33",
+      "book": "The book adds and subtracts with bead-string jumps and number lines and finds how many more by counting up.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "15 stamps and 7 more",
+          "mins": 12,
+          "why": "Your child learns three ways to add 7 and that they all reach 22.",
+          "steps": [
+            "Nandini and Chirag have 15 stamps and Nani Maa gives 7 more.",
+            "Show three ways: +1 seven times; +5 then +1 +1; +10 then -1 -1 -1.",
+            "Your child jumps on a number line: 15 to 20 to 22.",
+            "Ask \"Do all three reach 22?\" Then do 22 + 30 (52)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many show monuments?",
+          "mins": 10,
+          "why": "Your child finds a difference by counting up from the smaller number to the bigger one.",
+          "steps": [
+            "They now have 52 stamps; 37 show famous people. How many show monuments?",
+            "Show the number line: 37 to 40 (+3), to 50 (+10), to 52 (+2): 3 + 10 + 2 = 15.",
+            "Ask \"How many more to reach 75?\" (23: 52 to 60 to 70 to 75.)",
+            "Ask for other ways."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child uses counting up to give change, just as a shopkeeper does."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did everyone choose the same jumps? Is there one right way?\"",
+          "why": "Your child learns that the answers are the same but the ways can differ, and that picking the way that suits them is fine.",
+          "good": "\"The answer is the same but the jumps are different.\"",
+          "open": true,
+          "next": "Do not name the best way."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The ginladi, the frog and the number grid (pages 34-35)",
+      "goal": "Add and subtract using jumps of ten and one, and play the number grid game.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Solve using a ginladi (page 34)",
+          "mins": 12,
+          "do": "Open page 34, question 1. Your child solves 34 + 6, 23 + 12, 33 − 5 and 42 − 15 on a ginladi or a number line. For 34 + 6 they reach 40; for 23 + 12: +10 then +2; for 33 − 5: −3 then −2 (to 30, then 28); for 42 − 15: −10 then −5. Ask them to say each jump aloud."
+        },
+        {
+          "kind": "do",
+          "title": "Frog and grasshopper (page 34)",
+          "mins": 10,
+          "do": "Do questions 2 to 4 on page 34. The frog starts at 7 and jumps 10 at a time (7, 17, 27, ... up to 97). Ask 'What do you notice about the numbers?' (The ones digit stays 7; the tens go up.) The grasshopper jumps back 10 at a time. Ask 'Where would it be after 3 jumps back from 94?' (64.)"
+        },
+        {
+          "kind": "do",
+          "title": "Jump tables (page 35)",
+          "mins": 6,
+          "do": "Do question 5 on page 35: fill the tables by jumping 5, 6 or 9 at a time. For each table the first number is given and the jump is fixed. Ask 'What happens to the ones digit when you jump 5?' (It alternates 4 and 9, or 0 and 5.)"
+        },
+        {
+          "kind": "game",
+          "title": "Number grid race (page 35)",
+          "mins": 12,
+          "do": "Play the grid game on page 35. Each player rolls two dice to make a two-digit number (for example 3 and 5 can be 35 or 53) and moves forward or backward on a 1 to 100 grid. The first to reach a number from 91 to 100 wins. Ask 'Which number did you choose? Why?' Ask 'How did you move 35 on the grid?' (Down three rows, then five across.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 34-35",
+        "a number line and number grid 1-100 on paper",
+        "2 dice",
+        "counters"
+      ],
+      "pages": "Pages 34-35",
+      "book": "The book solves sums on a bead string, with a frog and a grasshopper jumping, in jump tables, and in a number grid game.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Solve using jumps",
+          "mins": 12,
+          "why": "Your child adds and subtracts in steps of ten and one and says each jump aloud.",
+          "steps": [
+            "On a bead string or number line solve 34 + 6, 23 + 12, 33 - 5 and 42 - 15.",
+            "For 34 + 6 reach 40; for 23 + 12 do +10 then +2; for 33 - 5 do -3 then -2; for 42 - 15 do -10 then -5.",
+            "Ask them to say each jump aloud."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Frog and grasshopper",
+          "mins": 10,
+          "why": "Your child spots that jumping by ten keeps the ones digit and changes the tens.",
+          "steps": [
+            "A frog starts at 7 and jumps 10 at a time: 7, 17, 27 up to 97.",
+            "Ask \"What do you notice about the numbers?\" The ones digit stays 7.",
+            "A grasshopper jumps back 10 at a time. Ask \"Where is it after 3 jumps back from 94?\" (64)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jump tables",
+          "mins": 6,
+          "why": "Your child finds patterns when jumping by 5, 6 or 9.",
+          "steps": [
+            "Fill the tables by jumping 5, 6 or 9 at a time.",
+            "Ask \"What happens to the ones digit when you jump 5?\" It switches between 4 and 9, or 0 and 5."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number grid race",
+          "mins": 12,
+          "need": "Two dice, a 1 to 100 grid",
+          "why": "Your child chooses how to move on a grid and sees rows and columns as tens and ones.",
+          "steps": [
+            "Each player rolls two dice to make a two-digit number (3 and 5 can be 35 or 53).",
+            "Move forward or backward on the grid. The first to reach 91 to 100 wins.",
+            "Ask \"Which number did you choose? Why?\"",
+            "Ask \"How did you move 35 on the grid?\" Down three rows, then five across."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does jumping 10 each time leave the ones digit the same?\"",
+          "why": "Your child begins to see that ten is a whole place: adding a ten changes only the tens.",
+          "good": "\"Because ten is a bundle, it only changes the tens.\""
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Number grid, magic sums and magic squares (pages 36-37)",
+      "goal": "Move on the grid with tens and ones, and find the magic in sums.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Moving on the grid (page 36)",
+          "mins": 12,
+          "do": "Open page 36. Read how Nandini at 23 moves 11 on the grid in two ways: ten up and one across, or the other order. Then do tasks a to d: Nandini is at 45 and gets 34; Chirag is at 75 and gets 56; Nandini at 30 gets 66; Chirag at 89 gets 63. Ask your child to draw the arrows on the grid. Ask 'Does it matter if you do the tens first or the ones first?' (No.) Read the teacher's note and say the words: more, added to, total, sum, take away, difference, less."
+        },
+        {
+          "kind": "do",
+          "title": "Magic sums (page 37)",
+          "mins": 10,
+          "do": "Open page 37 and do the 'magic sums' puzzles. Each puzzle has numbers 1 to 9 once each; the rows add to the numbers on the right and the columns to the numbers at the bottom. Your child fills in the empty boxes. Then add up the blue boxes and the red boxes and ask 'What do you find?' (The two totals are the same.) If stuck, start with the biggest total, find which numbers can make it."
+        },
+        {
+          "kind": "exp",
+          "title": "Make a magic square",
+          "mins": 18,
+          "do": "Do Experiment e1. Using 1 to 9, put a number in each of the 9 boxes so every row, column and long diagonal adds to the same total. Try, then use the clue in the experiment. Compare with the square printed on page 37 (2 7 6, 9 5 1, 4 3 8).",
+          "ref": "e1"
+        }
+      ],
+      "need": [
+        "Textbook pages 36-37",
+        "number grid 1 to 100",
+        "a 3 by 3 grid drawn on paper",
+        "nine paper squares marked 1 to 9"
+      ],
+      "pages": "Pages 36-37",
+      "book": "The book moves on the number grid with tens and ones and fills magic sum puzzles and a magic square.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Moving on the grid",
+          "mins": 12,
+          "why": "Your child adds two-digit numbers by moving tens and ones, and sees that the order does not matter.",
+          "steps": [
+            "Nandini at 23 moves 11: ten up and one across, or the other order.",
+            "Do: Nandini at 45 gets 34; Chirag at 75 gets 56; Nandini at 30 gets 66; Chirag at 89 gets 63.",
+            "Your child draws the arrows on the grid.",
+            "Ask \"Does it matter if you do the tens first or the ones first?\" No.",
+            "Say the words: more, added to, total, sum, take away, difference, less."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Magic sums",
+          "mins": 10,
+          "why": "Your child uses totals and the numbers 1 to 9 to find what goes in each box, and spots that the blue and red boxes add to the same total.",
+          "steps": [
+            "Fill the empty boxes: rows add to the numbers on the right, columns to those at the bottom.",
+            "Add up the blue boxes and the red boxes. Ask \"What do you find?\" The totals are the same.",
+            "If stuck, start with the biggest total and find which numbers can make it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that careful thinking, not luck, finds the magic square."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is 5 always in the middle of the magic square?\"",
+          "why": "The middle number is part of four lines of three that each make 15, more than any other number, and 5 is the one that fits. Your child begins to reason about why a pattern must be so.",
+          "open": true,
+          "next": "Let them try other numbers in the middle. Do not tell them yet."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Radishes, tomatoes, and an old magic square (pages 38-39)",
+      "goal": "Add and subtract with a box diagram, and meet magic squares in India.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "25 red and 36 white radishes (page 38)",
+          "mins": 12,
+          "do": "Open page 38. Read that Nani Maa plucked 25 red and 36 white radishes. First estimate: 'About how many in all?' Write the guess. Then solve three ways: bundles and sticks, drawing 25 + 36 in a box, and the number line: 25 → 30 (+5) → 40 → 50 → 60 (+10 each) → 61 (+1). Ask 'Was your guess close?' (61.) Find another way on the empty number line."
+        },
+        {
+          "kind": "do",
+          "title": "100 vegetables in a box (page 39)",
+          "mins": 10,
+          "do": "Read page 39: a box holds 100 vegetables; 65 are tomatoes. Draw the box diagram: a whole bar of 100 with 65 and a question mark. Ask 'Without counting the carrots, how many? What do you do?' (100 − 65 = 35.) Show it on the number line: 65 → 70 (+5) → 100 (+30). Circle the bundle of sticks that shows the carrots. Ask 'Is it more or less than 40? How do you know?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Magic squares from old India",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Show the 4 by 4 square. Ask the ask-question.",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1. Let your child use the ginladi, number line or sticks as needed. For the sort items let them say the word aloud.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 38-39",
+        "number line on paper",
+        "sticks and bundles",
+        "pencil"
+      ],
+      "pages": "Pages 38-39",
+      "book": "The book adds and subtracts with bundles, box diagrams and number lines using radishes and tomatoes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "25 red and 36 white radishes",
+          "mins": 12,
+          "why": "Your child estimates first, then adds in three ways and sees if the guess was close.",
+          "steps": [
+            "Nani Maa plucked 25 red and 36 white radishes. Ask \"About how many in all?\" and write the guess.",
+            "Solve with bundles and sticks, with a box diagram, and on a number line: 25 to 30 to 40 to 50 to 60 to 61.",
+            "Ask \"Was your guess close?\" The answer is 61.",
+            "Find another way on an empty number line."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "100 vegetables in a box",
+          "mins": 10,
+          "why": "Your child learns to draw a box diagram for the whole and a part, and subtract to find the other part.",
+          "steps": [
+            "A box holds 100 vegetables; 65 are tomatoes.",
+            "Draw a bar of 100 with 65 and a question mark.",
+            "Ask \"Without counting the carrots, how many?\" 100 - 65 = 35.",
+            "Show it on a number line: 65 to 70 to 100.",
+            "Ask \"Is it more or less than 40? How do you know?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Magic squares were found in India, in China and in other places. Did people copy each other, or could they find the same pattern alone? What would you need to know to decide?\"",
+          "why": "The 3 by 3 square is known in China as the Lo Shu. A 4 by 4 square with every row, column and long diagonal adding to 34 is carved in the Parshvanath Jain temple at Khajuraho, about a thousand years old. Narayana Pandita wrote rules for magic squares of many sizes in 1356. Your child thinks about how ideas travel or are found again.",
+          "open": true,
+          "next": "Do not give an answer. Say people may have done both."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who made the 4 by 4 magic square at Khajuraho? Do we know their name?\"",
+          "why": "Your child learns that the carvers and thinkers of India made magic squares long ago, and many ordinary makers are not named in the usual story.",
+          "open": true,
+          "next": "Show a picture of the square if you can find one, and let them add a row."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Apples, who collected more, and the lions",
+      "goal": "Add numbers that go past 100, compare, and solve word problems (pages 40-42).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "85 and 67 apples (page 40)",
+          "mins": 12,
+          "do": "Open page 40. Read that Nandini collected 85 apples and Chirag 67. First say 'More than 100 in all?' (Yes: 80 and 20 make 100, and 85 + 67 is more.) Draw the box diagram. Then on the number line from 70: 85 → 90 (+5) → 100 (+10) → 150 (+50) → 152 (+2). Say '85 + 67 = 152.' Ask for another way: 85 + 60 = 145, 145 + 7 = 152."
+        },
+        {
+          "kind": "do",
+          "title": "Who collected more? (page 41)",
+          "mins": 8,
+          "do": "Draw the box diagram for 85 and 67 side by side. Ask 'How much more did Nandini collect?' (18: 85 − 67. Count up: 67 → 70 (3) → 80 (10) → 85 (5): 18.) Say 'Difference means how much more.' Say it in a sentence: 'Nandini collected 18 apples more than Chirag.'"
+        },
+        {
+          "kind": "do",
+          "title": "Word problems (page 42)",
+          "mins": 12,
+          "do": "Do questions 1 to 4. Draw a box diagram for each first. Babli didi sold 34 books and 45 books (79; 11 more on Tuesday). The cricket team made 56 and 65 runs (121). Rama sold 39 vadas on the first day and some more the next day (read the number of extra vadas from the page and add). Gehu had 56 plants and 29 are left (27 dried up). Ask 'How do you know which to do, add or subtract?' (Is it putting together, or finding what is left or how many more?)"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the lions' count",
+          "mins": 8,
+          "do": "Do Activity a3. Tell your child that lionesses in the Serengeti, in Tanzania, were studied by scientists who played the sounds of strange lions roaring. The lionesses seemed to take notice of how many strangers there were. Then play the 'more or fewer' game with beans.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 40-42",
+        "a number line on paper",
+        "beans in two bowls",
+        "pencil"
+      ],
+      "pages": "Pages 40-42",
+      "book": "The book adds numbers past 100, compares with box diagrams, and solves word problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "85 and 67 apples",
+          "mins": 12,
+          "why": "Your child adds past 100 by jumping to the next ten and hundred.",
+          "steps": [
+            "Nandini collected 85 apples and Chirag 67. Ask \"More than 100 in all?\" Yes.",
+            "Draw the box diagram.",
+            "On the number line: 85 to 90 (+5) to 100 (+10) to 150 (+50) to 152 (+2).",
+            "Ask for another way: 85 + 60 = 145, then 145 + 7 = 152."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who collected more?",
+          "mins": 8,
+          "why": "Your child learns that difference means how much more, found by counting up.",
+          "steps": [
+            "Draw the box diagram for 85 and 67 side by side.",
+            "Ask \"How much more did Nandini collect?\" Count up from 67 to 70 (3), 80 (10), 85 (5): 18.",
+            "Say \"Nandini collected 18 apples more than Chirag.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Word problems",
+          "mins": 12,
+          "why": "Your child decides whether to add or subtract by asking whether things are put together or taken away.",
+          "steps": [
+            "For each problem, draw a box diagram first.",
+            "Babli didi sold 34 books and 45 books. The cricket team made 56 and 65 runs. Rama sold 39 vadas on day one and some more on day two. Gehu had 56 plants and 29 are left.",
+            "Ask \"How do you know which to do, add or subtract?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child learns that lionesses, and other animals, may notice how many there are, so counting is not only for people."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a number has many ways to be made, how do you know your answer is right?\"",
+          "why": "Your child learns to check an answer by doing the problem a second way, or by using the opposite sum.",
+          "good": "\"I do it a different way and see if it matches.\""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Race to 100, and more or less than 100 (pages 42-43)",
+      "goal": "Play the race to 100, estimate, and use number lines that start anywhere.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Make your own problem (page 42)",
+          "mins": 6,
+          "do": "Do question 5 on page 42: your child chooses two numbers and writes a word problem with them, such as the number of laddoos in two boxes. Swap problems and solve each other's. Ask 'Is it an adding or a subtracting problem?'"
+        },
+        {
+          "kind": "game",
+          "title": "Race to 100 (page 42)",
+          "mins": 10,
+          "do": "Play the game at the bottom of page 42. Player 1 says a number from 1 to 10. Player 2 adds a number from 1 to 10 to it and says the total. They keep going and the first to say 100 wins. Play three rounds. Ask 'Is there a number that, once you say it, you always win?' (Yes: if you say 89, the other player cannot reach 100 in one turn, since the most they can add is 10 to get 99, and then you say 100. Work backwards: 89, 78, 67, ... Let your child discover this over a few games.)"
+        },
+        {
+          "kind": "do",
+          "title": "More or less than 100? (page 43)",
+          "mins": 12,
+          "do": "Open page 43. Do question 1: for each sum, say 'more or less than 100?' before working it out. Show the example: 150 − 50 is 100, so 150 − 49 is a bit more. Match each to its group. Then do question 2: solve some on a number line, which may start anywhere: 0, 50, 100. Note the teacher's note: the number line can start at any number."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 12,
+          "do": "Do Worksheet 2. Let your child estimate first. Use the number line or sticks to check.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 42-43",
+        "number line on paper",
+        "paper and pencil"
+      ],
+      "pages": "Pages 42-43",
+      "book": "The book plays race to 100, asks the child to write problems, and estimates whether answers are more or less than 100.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make your own problem",
+          "mins": 6,
+          "why": "Your child writes a story with two numbers, such as laddoos in two boxes, which shows they understand when to add or subtract.",
+          "steps": [
+            "Your child chooses two numbers and writes a word problem.",
+            "Swap problems and solve each other's.",
+            "Ask \"Is it an adding or a subtracting problem?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Race to 100",
+          "mins": 10,
+          "why": "Your child plays to find a winning plan by working backwards, which builds number sense.",
+          "steps": [
+            "Player 1 says a number from 1 to 10. Player 2 adds 1 to 10 and says the total.",
+            "Keep going. The first to say 100 wins. Play three rounds.",
+            "Ask \"Is there a number that, once you say it, you always win?\" Yes, 89: work backwards 89, 78, 67.",
+            "Let your child find this over a few games."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "More or less than 100?",
+          "mins": 12,
+          "why": "Your child estimates whether an answer is above or below 100 before working it out.",
+          "steps": [
+            "For each sum, say \"more or less than 100?\" before working it out.",
+            "Example: 150 - 50 is 100, so 150 - 49 is a bit more.",
+            "Solve some on a number line that starts anywhere: 0, 50, 100."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can a number line start anywhere, or must it start at zero?\"",
+          "why": "Your child learns that a number line is a tool people choose how to draw, and it can begin at any number that helps.",
+          "good": "\"It can start anywhere.\""
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review and teach it back",
+      "goal": "Pull together adding and subtracting, do the challenge sheet, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3. For the 'spot the mistake' item, let your child find the mistake themselves by solving it a different way. Ask them to say their idea aloud before writing.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "game",
+          "title": "Quick mental game",
+          "mins": 6,
+          "do": "Play 'Partners': say a number and your child says the partner that makes 10, then 20, then 100 (for example, 35 and 65). Ask 'How did you do it?' Let them describe the jumps."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Accept any method that works. If an answer is wrong, ask the child to show it on a number line."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach someone how to work out 52 − 37 in two different ways, and how to find how many more to reach 100. Ask 'Why can addition and subtraction check each other?' Do not correct small slips; ask 'Can you say that another way?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 29-43",
+        "number line on paper",
+        "pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book reviews adding and subtracting, with a challenge sheet and teaching it back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Partners game",
+          "mins": 6,
+          "why": "Your child finds partners that make 10, 20 and 100 and describes the jumps.",
+          "steps": [
+            "Say a number and your child says the partner that makes 10, then 20, then 100 (for example 35 and 65).",
+            "Ask \"How did you do it?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child shows they understand by teaching two ways to work out 52 - 37 and how many more to reach 100.",
+          "steps": [
+            "Ask your child to teach someone how to work out 52 - 37 in two different ways.",
+            "Ask them to show how many more to reach 100.",
+            "Do not correct small slips. Ask \"Can you say that another way?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are there other magic squares with the numbers 1 to 9, or only one?\"",
+          "why": "Apart from turning and flipping it over, there is only one 3 by 3 magic square with 1 to 9. For bigger squares there are many more, and nobody knows exactly how many 6 by 6 squares there are. Your child learns that maths still has questions nobody has answered.",
+          "open": true,
+          "next": "Let them try to make a different one first."
+        }
+      ]
+    }
   ],
-  [
-   "difference",
-   "how much more one number is than another"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding and taking away",
+      "day": 6,
+      "sections": [
+        [
+          "A. Number partners",
+          [
+            {
+              "t": "fill",
+              "p": "A total of 9. 5 seeds are on the table, so ____ are hidden.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 balushahi and 5 balushahi make ____.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "12 take away 5 is ____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which pair makes 20?",
+              "opts": [
+                "13 and 7",
+                "12 and 9",
+                "15 and 6",
+                "10 and 11"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Bigger numbers",
+          [
+            {
+              "t": "fill",
+              "p": "15 + 7 = ____.",
+              "a": [
+                "22"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "22 + 30 = ____.",
+              "a": [
+                "52"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "52 - 37 = ____.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "25 + 36 = ____.",
+              "a": [
+                "61"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "100 - 65 = ____.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "To work out 52 - 37 by counting up, the jumps are 37 to 40, 40 to 50, then 50 to 52. The jump sizes are",
+              "opts": [
+                "3, 10, 2",
+                "3, 20, 2",
+                "7, 10, 2",
+                "3, 10, 5"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Words",
+          [
+            {
+              "t": "sort",
+              "p": "Which words tell you to add and which to subtract?",
+              "items": [
+                "total",
+                "take away",
+                "sum",
+                "less",
+                "added to",
+                "difference"
+              ],
+              "cats": [
+                "Add",
+                "Subtract"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Numbers past 100 and word problems",
+      "day": 8,
+      "sections": [
+        [
+          "A. Sums and estimates",
+          [
+            {
+              "t": "fill",
+              "p": "On the grid, 23 + 11 is ____.",
+              "a": [
+                "34"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "45 + 34 = ____.",
+              "a": [
+                "79"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "89 + 63 = ____.",
+              "a": [
+                "152"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Is 134 - 56 more or less than 100?",
+              "opts": [
+                "More than 100",
+                "Less than 100",
+                "Exactly 100"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Is 160 - 59 more or less than 100?",
+              "opts": [
+                "More than 100",
+                "Less than 100",
+                "Exactly 100"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Is each answer more than 100 or less than 100?",
+              "items": [
+                "60 + 55",
+                "48 + 30",
+                "90 + 20",
+                "200 - 80",
+                "150 - 60",
+                "76 + 25"
+              ],
+              "cats": [
+                "More than 100",
+                "Less than 100"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Word problems",
+          [
+            {
+              "t": "fill",
+              "p": "Babli sold 28 books on Monday and 45 on Tuesday. Together she sold ____.",
+              "a": [
+                "73"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many more did Babli sell on Tuesday than on Monday?",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Gehu had 64 plants. Some dried up and 29 were left. ____ dried up.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Rama sold 39 vadas on day one and 27 on day two. In all she sold ____.",
+              "a": [
+                "66"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Make a word problem for 85 + 67 and solve it on a number line.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Show two different ways to work out 63 - 28. Which do you like and why?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Magic squares and thinking",
+      "day": 9,
+      "sections": [
+        [
+          "A. Magic squares",
+          [
+            {
+              "t": "fill",
+              "p": "In the magic square 2 7 6 / 9 5 1 / 4 3 8, every row, column and long diagonal adds to ____.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The numbers 1 to 9 add up to ____ in all.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why must each row of a 3 by 3 magic square with 1 to 9 add to 15?",
+              "opts": [
+                "45 shared equally among 3 rows is 15",
+                "because 5 is in the middle",
+                "because 9 is the biggest",
+                "it is just luck"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "In the magic square 4 9 2 / 3 5 7 / 8 1 6 the middle row is 3, 5 and ____.",
+              "a": [
+                "7"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Problems",
+          [
+            {
+              "t": "mcq",
+              "p": "There are 100 apples in all. 38 are red, the rest are green. How many are green?",
+              "opts": [
+                "52",
+                "62",
+                "72",
+                "68"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A box has 100 vegetables: 45 potatoes, 28 onions and the rest tomatoes. How many tomatoes?",
+              "a": [
+                "27"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is more?",
+              "opts": [
+                "85 + 67",
+                "90 + 60",
+                "They are equal"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A frog jumps 10 at a time from 7: 7, 17, 27, ____.",
+              "a": [
+                "37"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A grasshopper jumps back 10 at a time from 94: 94, 84, 74, ____.",
+              "a": [
+                "64"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Pooja says 52 - 37 = 25, because 5 - 3 = 2 and 7 - 2 = 5. Find her mistake. What is the right answer?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Why can a number line start at any number and not only at 0?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a box diagram for: 'Nandini had 54 stamps and got 29 more.'"
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "partner",
-   "the number that goes with another to make a total, such as 3 and 7 for 10"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Make a magic square",
+      "day": 5,
+      "question": "Can the numbers 1 to 9 be placed in a 3 by 3 grid so that every row, column and long diagonal adds to the same total?",
+      "need": [
+        "a 3 by 3 grid drawn on paper",
+        "nine small paper squares marked 1 to 9",
+        "pencil"
+      ],
+      "steps": [
+        "Add up 1 to 9 (1 + 2 + ... + 9 = 45). Three rows use all nine numbers, so each row must add up to 45 shared by 3. What total is that?",
+        "Find some three numbers that make that total, like 1 + 5 + 9.",
+        "Notice which number is in the most of these lists. That one belongs in the middle.",
+        "Place the paper squares in the grid and check every row, column and both long diagonals.",
+        "If it does not work, swap two squares and check again. When it works, compare with the square on page 37."
+      ],
+      "predict": "Ask: 'Do you think there is only one way, or many?' Write the guess.",
+      "observe": "Each line adds to 15. The 5 goes in the middle. The even numbers go in the corners (or the odd ones, depending on which way the square is turned). Turning the square, or flipping it, gives other squares that look different but are the same square.",
+      "why": "Each row must be 45 divided by 3, which is 15. The number 5 is the middle because it can be part of four lines of three numbers that make 15 (the middle row, middle column and both diagonals), more than any other number. Apart from turning and flipping it over, there is only one such square with the numbers 1 to 9. For bigger squares there are many more, and nobody knows exactly how many 6 by 6 magic squares there are.",
+      "safety": "",
+      "time": "25 minutes"
+    }
   ],
-  [
-   "number line",
-   "a line where numbers are in order and jumps show adding and taking away"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Card game: three cards make a sum (page 31)",
+      "day": 2,
+      "mins": 14,
+      "need": [
+        "4 sets of number cards 1 to 10"
+      ],
+      "steps": [
+        "Shuffle all the cards and spread them face down.",
+        "Take turns to turn one card face up.",
+        "If any three cards on the table make an addition or a subtraction (for example 2, 4, 6), the player picks up all three.",
+        "If not, leave the card face up and the next player turns another.",
+        "When all cards are turned, the player with most cards wins."
+      ],
+      "outcome": "A game that practises adding and subtracting within 20 while children look for number families."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: change in the shop",
+      "day": 3,
+      "mins": 12,
+      "need": [
+        "play money",
+        "5 things with price tags up to ₹60",
+        "paper"
+      ],
+      "steps": [
+        "Set up a small shop at home with price tags.",
+        "Your child is the shopkeeper. You are the customer and pay with a note bigger than the price.",
+        "The shopkeeper gives change by counting up from the price to the note, saying each jump.",
+        "For ₹37 paid with ₹50: 37 to 40 is 3, 40 to 50 is 10, so ₹13 back.",
+        "Swap roles. Do five different prices."
+      ],
+      "outcome": "Counting up to give change, which is how many shopkeepers still do it."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the lions' count",
+      "day": 7,
+      "mins": 8,
+      "need": [
+        "a bowl of beans",
+        "two plates"
+      ],
+      "steps": [
+        "Tell your child about the lionesses of the Serengeti. Researchers Karen McComb, Craig Packer and Anne Pusey (1994) played recorded roars of strange lionesses from a hidden loudspeaker and watched how a pride of lionesses responded.",
+        "The lionesses were more willing to go towards the sound when there were more of them than the strangers they heard, and more careful when the strangers seemed to outnumber them. A lioness on her own was more careful when she heard three strangers than when she heard one.",
+        "Now play: put some beans on one plate for 'our pride' and some on another for 'the strangers'. Does the pride go forward or stay back?",
+        "Try different numbers and say why, using more and fewer.",
+        "Ask: 'How might a lion compare numbers without number names?'"
+      ],
+      "outcome": "A talk about comparing groups, which many animals seem to do. The scientists' reading of what the lions are doing is accepted, though how they do it inside is not known."
+    },
+    {
+      "id": "a4",
+      "title": "Do the hidden-seeds trick (page 29)",
+      "day": 1,
+      "mins": 14,
+      "need": [
+        "15 seeds or coins",
+        "a cloth or handkerchief",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Decide the total, for example 15 seeds.",
+        "Your child hides some seeds under a cloth.",
+        "You count what is left on the table and tell how many are hidden.",
+        "Fill in the table on page 29 with the total, seeds on the table and hidden seeds.",
+        "Swap: you hide, they find out."
+      ],
+      "outcome": "The idea that if you know the total and one part, the other part is the difference."
+    }
   ],
-  [
-   "ginladi",
-   "a string of beads used for jumping and counting"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Magic squares in India: the 4 by 4 square at Khajuraho and Narayana Pandita (1356)",
+      "idea": "A 3 by 3 magic square with 1 to 9 is known in China as the Lo Shu square, and the one in your book is the same. In India, people also made magic squares. A 4 by 4 square using the numbers 1 to 16, in which every row, column and the two long diagonals add to 34, is carved in the Parshvanath Jain temple at Khajuraho, a temple that is about a thousand years old. In 1356 the Indian mathematician Narayana Pandita wrote a book called Ganita Kaumudi with rules for making magic squares of many sizes.",
+      "then": "For many people magic squares were charms and holy designs, hung up for good luck. Scholars in different countries found them and wrote rules for making them, each in their own way.",
+      "now": "Magic squares are studied as number puzzles, and there is no known simple count of how many different squares there are of larger sizes. Nobody knows exactly how many 6 by 6 magic squares exist.",
+      "status": "accepted",
+      "ask": "Magic squares were found in India, in China and later in other places. Do you think people copied each other, or could they have found the same pattern alone? What would you need to know to decide?",
+      "day": 6
+    }
   ],
-  [
-   "box diagram",
-   "a bar picture with the parts and the total drawn in boxes"
-  ],
-  [
-   "magic square",
-   "a grid of numbers where every row, column and long diagonal adds to the same total"
-  ],
-  [
-   "estimate",
-   "a good guess made before working it out"
+  "check": [
+    {
+      "q": "There are 9 seeds in all and 5 are on the table. How many are hidden, and how do you know?",
+      "a": "4: 9 − 5, or what goes with 5 to make 9."
+    },
+    {
+      "q": "How can you work out 15 + 7 in a different way from counting 7 ones?",
+      "a": "Jump 15 + 5 = 20 then + 2 = 22; or 15 + 10 − 3."
+    },
+    {
+      "q": "How would you work out 52 − 37 on a number line?",
+      "a": "Count up from 37 to 40 (3), to 50 (10), to 52 (2): 15."
+    },
+    {
+      "q": "A box has 100 vegetables and 65 are tomatoes. How many are carrots?",
+      "a": "35: 100 − 65."
+    },
+    {
+      "q": "What is 85 + 67, and is it more or less than 100?",
+      "a": "152. More than 100."
+    },
+    {
+      "q": "Name three words that tell you to add and three that tell you to subtract.",
+      "a": "Add: total, sum, more, added to. Subtract: take away, difference, less."
+    },
+    {
+      "q": "A 3 by 3 magic square uses 1 to 9. What does each row add to, and what number goes in the middle?",
+      "a": "15, and 5 in the middle."
+    }
   ]
- ],
- "day_mins": 40,
- "days": [
-  {
-   "n": 1,
-   "title": "The magic hidden-seeds trick",
-   "goal": "Do Nani Maa's trick on page 29 and find how it works.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Coins in my fist",
-     "mins": 8,
-     "do": "Put 9 coins or seeds on the table. Say 'Close your eyes.' Take some into your fist, then ask your child to open their eyes. Show what is left on the table (say 5) and ask 'How many are in my fist?' Let them think. (4.) Ask 'How did you know?' Listen. Good answers: 'there were 9 in all, and 5 are here.' Do it 3 more times with different numbers."
-    },
-    {
-     "kind": "read",
-     "title": "Nani Maa's trick (page 29)",
-     "mins": 8,
-     "do": "Open page 29. Read about Chirag, Nandini and their Nani Maa, who is their best friend and tells stories. Read the trick: you hide some marbles under a handkerchief and she tells you how many are hidden. Ask 'What do you think the trick is?' Do not tell yet. Ask 'What does Nani Maa already know before you hide any?' (How many there are in all.)"
-    },
-    {
-     "kind": "act",
-     "title": "Perform the trick",
-     "mins": 14,
-     "do": "Do Activity a4. Agree a total, say 15 seeds. Your child hides some under a cloth. You look at the seeds left and say how many are hidden. Fill in the table on page 29: total seeds, seeds on the table, and hidden seeds. For 15 in all and 12 on the table, the hidden number is 3. Do all six rows. Then switch: you hide and your child tells you.",
-     "ref": "a4"
-    },
-    {
-     "kind": "talk",
-     "title": "How does the trick work?",
-     "mins": 10,
-     "do": "Ask 'What did you do in your head each time?' Say 'You found the number that goes with the one on the table to make the total.' Then play the teacher's note game: say a number from 1 to 9 and your child says the partner that makes 9 (4 and 5, 7 and 2). Then do the partners of 10 and 20 (13 and 7, 15 and 5, 12 and 8). Say 'It is the same trick, it is addition and subtraction working together: 5 + 4 = 9, so 9 − 5 = 4.'"
-    }
-   ],
-   "need": [
-    "Textbook page 29",
-    "15 seeds or coins",
-    "a cloth or handkerchief",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Balushahi, books and the tens frame",
-   "goal": "Add and take away with stories, and use a tens frame and a card game (pages 30-31).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Nandini's balushahi (page 30)",
-     "mins": 10,
-     "do": "Open page 30. Read how Nandini has 7 balushahi and Chirag has 5. Draw the dots, 7 in one row and 5 in another, then count all of them. 7 + 5 = 12. Then read about someone eating some: 'We bought the same number. Did you eat some?' If 5 were eaten out of 12, how many are left? (7.) Ask 'Why is 7 − 5 the question when you know one of the numbers?' If stuck, cross out dots."
-    },
-    {
-     "kind": "do",
-     "title": "Books for Nani Maa (page 31)",
-     "mins": 8,
-     "do": "Do the books task: 9 story books plus 7 puzzle books. Your child writes the sum. Ask 'How can you do it without counting every one?' (9 + 1 = 10, then 6 more: 16.) That is the 'make ten' trick. Say 'Take 1 from 7 to fill up the 9 to 10, then add what is left.'"
-    },
-    {
-     "kind": "do",
-     "title": "Tens frame (page 31)",
-     "mins": 8,
-     "do": "Do 'Let us Do' on page 31 with a tens frame: draw two rows of five squares. Put counters for 6 and 8: fill the first frame with 6 plus 4 of the 8, then 4 are left to make 14. Do 5 + 10, 9 − 6 and 18 − 9 on the frame. Ask 'Is it easier to see 14 when it is a full ten and 4 more?'"
-    },
-    {
-     "kind": "game",
-     "title": "Card game: three cards make a sum (page 31)",
-     "mins": 14,
-     "do": "Do Activity a1. Make four sets of cards 1 to 10. Spread them face down and take turns to turn one card up. If any three cards on the table make an addition or subtraction (for example 2, 4, 6: 2 + 4 = 6 or 6 − 4 = 2), the player keeps all three. Otherwise leave the card face up. The player with the most cards wins. Ask 'How did you spot a sum quickly?'",
-     "ref": "a1"
-    }
-   ],
-   "need": [
-    "Textbook pages 30-31",
-    "10 counters",
-    "number cards 1 to 10 (4 sets)",
-    "paper and pencil"
-   ],
-   "prep": [
-    {
-     "task": "Make four sets of number cards 1 to 10",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Stamps, jumps and giving change",
-   "goal": "Add and subtract bigger numbers on a number line (pages 32-33), and give change by counting up.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "15 stamps and 7 more (page 32)",
-     "mins": 12,
-     "do": "Open page 32. Read that Nandini and Chirag have 15 stamps and Nani Maa gives 7 more. The book shows three ways on the ginladi: +1 seven times; +5 then +1 +1; +10 then −1 −1 −1. Ask 'Which way do you like?' Let your child jump on a number line: 15 → 20 (that is 5 jumped) → 22. Ask 'Do all three reach 22?' (Yes.) Then do 22 + 30 (52)."
-    },
-    {
-     "kind": "do",
-     "title": "How many with monuments? (page 33)",
-     "mins": 10,
-     "do": "Read that they now have 52 stamps; 37 show famous people, and the rest show monuments. Ask 'How can we find the rest?' Show the number line: 37 → 40 (+3) → 50 (+10) → 52 (+2): 3 + 10 + 2 = 15. Say 'Counting up from the smaller number to the bigger one gives the difference.' Then 'How many more to reach 75?' (23: 52 → 60 → 70 → 75, 8 + 10 + 5.) Ask for other ways."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: change in the shop",
-     "mins": 12,
-     "do": "Do Activity a2. Set up a small shop at home with 4 or 5 things marked with prices up to ₹60 and play money. Your child is the shopkeeper. You buy something that costs ₹37 and pay with a ₹50 note. They give you change by counting up: 37, then 40 (3), then 50 (10), saying 'three and ten: thirteen rupees back'. Do five prices. Say 'Real shopkeepers do exactly this: they count up from the price to the note.'",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "Which way is best?",
-     "mins": 6,
-     "do": "Ask 'Did everyone choose the same jumps? Is there one right way?' Say 'The answers are the same. The ways are different, and that is fine. You pick the one that fits you.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 32-33",
-    "a number line drawn on paper",
-    "play money (notes and coins) and 5 things with prices",
-    "pencil"
-   ],
-   "prep": [
-    {
-     "task": "Mark 5 things with prices and collect play money",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "title": "The ginladi, the frog and the number grid (pages 34-35)",
-   "goal": "Add and subtract using jumps of ten and one, and play the number grid game.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Solve using a ginladi (page 34)",
-     "mins": 12,
-     "do": "Open page 34, question 1. Your child solves 34 + 6, 23 + 12, 33 − 5 and 42 − 15 on a ginladi or a number line. For 34 + 6 they reach 40; for 23 + 12: +10 then +2; for 33 − 5: −3 then −2 (to 30, then 28); for 42 − 15: −10 then −5. Ask them to say each jump aloud."
-    },
-    {
-     "kind": "do",
-     "title": "Frog and grasshopper (page 34)",
-     "mins": 10,
-     "do": "Do questions 2 to 4 on page 34. The frog starts at 7 and jumps 10 at a time (7, 17, 27, ... up to 97). Ask 'What do you notice about the numbers?' (The ones digit stays 7; the tens go up.) The grasshopper jumps back 10 at a time. Ask 'Where would it be after 3 jumps back from 94?' (64.)"
-    },
-    {
-     "kind": "do",
-     "title": "Jump tables (page 35)",
-     "mins": 6,
-     "do": "Do question 5 on page 35: fill the tables by jumping 5, 6 or 9 at a time. For each table the first number is given and the jump is fixed. Ask 'What happens to the ones digit when you jump 5?' (It alternates 4 and 9, or 0 and 5.)"
-    },
-    {
-     "kind": "game",
-     "title": "Number grid race (page 35)",
-     "mins": 12,
-     "do": "Play the grid game on page 35. Each player rolls two dice to make a two-digit number (for example 3 and 5 can be 35 or 53) and moves forward or backward on a 1 to 100 grid. The first to reach a number from 91 to 100 wins. Ask 'Which number did you choose? Why?' Ask 'How did you move 35 on the grid?' (Down three rows, then five across.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 34-35",
-    "a number line and number grid 1-100 on paper",
-    "2 dice",
-    "counters"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Number grid, magic sums and magic squares (pages 36-37)",
-   "goal": "Move on the grid with tens and ones, and find the magic in sums.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Moving on the grid (page 36)",
-     "mins": 12,
-     "do": "Open page 36. Read how Nandini at 23 moves 11 on the grid in two ways: ten up and one across, or the other order. Then do tasks a to d: Nandini is at 45 and gets 34; Chirag is at 75 and gets 56; Nandini at 30 gets 66; Chirag at 89 gets 63. Ask your child to draw the arrows on the grid. Ask 'Does it matter if you do the tens first or the ones first?' (No.) Read the teacher's note and say the words: more, added to, total, sum, take away, difference, less."
-    },
-    {
-     "kind": "do",
-     "title": "Magic sums (page 37)",
-     "mins": 10,
-     "do": "Open page 37 and do the 'magic sums' puzzles. Each puzzle has numbers 1 to 9 once each; the rows add to the numbers on the right and the columns to the numbers at the bottom. Your child fills in the empty boxes. Then add up the blue boxes and the red boxes and ask 'What do you find?' (The two totals are the same.) If stuck, start with the biggest total, find which numbers can make it."
-    },
-    {
-     "kind": "exp",
-     "title": "Make a magic square",
-     "mins": 18,
-     "do": "Do Experiment e1. Using 1 to 9, put a number in each of the 9 boxes so every row, column and long diagonal adds to the same total. Try, then use the clue in the experiment. Compare with the square printed on page 37 (2 7 6, 9 5 1, 4 3 8).",
-     "ref": "e1"
-    }
-   ],
-   "need": [
-    "Textbook pages 36-37",
-    "number grid 1 to 100",
-    "a 3 by 3 grid drawn on paper",
-    "nine paper squares marked 1 to 9"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Radishes, tomatoes, and an old magic square (pages 38-39)",
-   "goal": "Add and subtract with a box diagram, and meet magic squares in India.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "25 red and 36 white radishes (page 38)",
-     "mins": 12,
-     "do": "Open page 38. Read that Nani Maa plucked 25 red and 36 white radishes. First estimate: 'About how many in all?' Write the guess. Then solve three ways: bundles and sticks, drawing 25 + 36 in a box, and the number line: 25 → 30 (+5) → 40 → 50 → 60 (+10 each) → 61 (+1). Ask 'Was your guess close?' (61.) Find another way on the empty number line."
-    },
-    {
-     "kind": "do",
-     "title": "100 vegetables in a box (page 39)",
-     "mins": 10,
-     "do": "Read page 39: a box holds 100 vegetables; 65 are tomatoes. Draw the box diagram: a whole bar of 100 with 65 and a question mark. Ask 'Without counting the carrots, how many? What do you do?' (100 − 65 = 35.) Show it on the number line: 65 → 70 (+5) → 100 (+30). Circle the bundle of sticks that shows the carrots. Ask 'Is it more or less than 40? How do you know?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Magic squares from old India",
-     "mins": 8,
-     "do": "Read Voice v1 in your own words. Show the 4 by 4 square. Ask the ask-question.",
-     "ref": "v1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 10,
-     "do": "Do Worksheet 1. Let your child use the ginladi, number line or sticks as needed. For the sort items let them say the word aloud.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 38-39",
-    "number line on paper",
-    "sticks and bundles",
-    "pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Apples, who collected more, and the lions",
-   "goal": "Add numbers that go past 100, compare, and solve word problems (pages 40-42).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "85 and 67 apples (page 40)",
-     "mins": 12,
-     "do": "Open page 40. Read that Nandini collected 85 apples and Chirag 67. First say 'More than 100 in all?' (Yes: 80 and 20 make 100, and 85 + 67 is more.) Draw the box diagram. Then on the number line from 70: 85 → 90 (+5) → 100 (+10) → 150 (+50) → 152 (+2). Say '85 + 67 = 152.' Ask for another way: 85 + 60 = 145, 145 + 7 = 152."
-    },
-    {
-     "kind": "do",
-     "title": "Who collected more? (page 41)",
-     "mins": 8,
-     "do": "Draw the box diagram for 85 and 67 side by side. Ask 'How much more did Nandini collect?' (18: 85 − 67. Count up: 67 → 70 (3) → 80 (10) → 85 (5): 18.) Say 'Difference means how much more.' Say it in a sentence: 'Nandini collected 18 apples more than Chirag.'"
-    },
-    {
-     "kind": "do",
-     "title": "Word problems (page 42)",
-     "mins": 12,
-     "do": "Do questions 1 to 4. Draw a box diagram for each first. Babli didi sold 34 books and 45 books (79; 11 more on Tuesday). The cricket team made 56 and 65 runs (121). Rama sold 39 vadas on the first day and some more the next day (read the number of extra vadas from the page and add). Gehu had 56 plants and 29 are left (27 dried up). Ask 'How do you know which to do, add or subtract?' (Is it putting together, or finding what is left or how many more?)"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the lions' count",
-     "mins": 8,
-     "do": "Do Activity a3. Tell your child that lionesses in the Serengeti, in Tanzania, were studied by scientists who played the sounds of strange lions roaring. The lionesses seemed to take notice of how many strangers there were. Then play the 'more or fewer' game with beans.",
-     "ref": "a3"
-    }
-   ],
-   "need": [
-    "Textbook pages 40-42",
-    "a number line on paper",
-    "beans in two bowls",
-    "pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Race to 100, and more or less than 100 (pages 42-43)",
-   "goal": "Play the race to 100, estimate, and use number lines that start anywhere.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Make your own problem (page 42)",
-     "mins": 6,
-     "do": "Do question 5 on page 42: your child chooses two numbers and writes a word problem with them, such as the number of laddoos in two boxes. Swap problems and solve each other's. Ask 'Is it an adding or a subtracting problem?'"
-    },
-    {
-     "kind": "game",
-     "title": "Race to 100 (page 42)",
-     "mins": 10,
-     "do": "Play the game at the bottom of page 42. Player 1 says a number from 1 to 10. Player 2 adds a number from 1 to 10 to it and says the total. They keep going and the first to say 100 wins. Play three rounds. Ask 'Is there a number that, once you say it, you always win?' (Yes: if you say 89, the other player cannot reach 100 in one turn, since the most they can add is 10 to get 99, and then you say 100. Work backwards: 89, 78, 67, ... Let your child discover this over a few games.)"
-    },
-    {
-     "kind": "do",
-     "title": "More or less than 100? (page 43)",
-     "mins": 12,
-     "do": "Open page 43. Do question 1: for each sum, say 'more or less than 100?' before working it out. Show the example: 150 − 50 is 100, so 150 − 49 is a bit more. Match each to its group. Then do question 2: solve some on a number line, which may start anywhere: 0, 50, 100. Note the teacher's note: the number line can start at any number."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 12,
-     "do": "Do Worksheet 2. Let your child estimate first. Use the number line or sticks to check.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 42-43",
-    "number line on paper",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Review and teach it back",
-   "goal": "Pull together adding and subtracting, do the challenge sheet, and teach it back.",
-   "steps": [
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Do Worksheet 3. For the 'spot the mistake' item, let your child find the mistake themselves by solving it a different way. Ask them to say their idea aloud before writing.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "game",
-     "title": "Quick mental game",
-     "mins": 6,
-     "do": "Play 'Partners': say a number and your child says the partner that makes 10, then 20, then 100 (for example, 35 and 65). Ask 'How did you do it?' Let them describe the jumps."
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Accept any method that works. If an answer is wrong, ask the child to show it on a number line."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach someone how to work out 52 − 37 in two different ways, and how to find how many more to reach 100. Ask 'Why can addition and subtraction check each other?' Do not correct small slips; ask 'Can you say that another way?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 29-43",
-    "number line on paper",
-    "pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Adding and taking away",
-   "day": 6,
-   "sections": [
-    [
-     "A. Number partners",
-     [
-      {
-       "t": "fill",
-       "p": "A total of 9. 5 seeds are on the table, so ____ are hidden.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "7 balushahi and 5 balushahi make ____.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "12 take away 5 is ____.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which pair makes 20?",
-       "opts": [
-        "13 and 7",
-        "12 and 9",
-        "15 and 6",
-        "10 and 11"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Bigger numbers",
-     [
-      {
-       "t": "fill",
-       "p": "15 + 7 = ____.",
-       "a": [
-        "22"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "22 + 30 = ____.",
-       "a": [
-        "52"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "52 - 37 = ____.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "25 + 36 = ____.",
-       "a": [
-        "61"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "100 - 65 = ____.",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "To work out 52 - 37 by counting up, the jumps are 37 to 40, 40 to 50, then 50 to 52. The jump sizes are",
-       "opts": [
-        "3, 10, 2",
-        "3, 20, 2",
-        "7, 10, 2",
-        "3, 10, 5"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "C. Words",
-     [
-      {
-       "t": "sort",
-       "p": "Which words tell you to add and which to subtract?",
-       "items": [
-        "total",
-        "take away",
-        "sum",
-        "less",
-        "added to",
-        "difference"
-       ],
-       "cats": [
-        "Add",
-        "Subtract"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Numbers past 100 and word problems",
-   "day": 8,
-   "sections": [
-    [
-     "A. Sums and estimates",
-     [
-      {
-       "t": "fill",
-       "p": "On the grid, 23 + 11 is ____.",
-       "a": [
-        "34"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "45 + 34 = ____.",
-       "a": [
-        "79"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "89 + 63 = ____.",
-       "a": [
-        "152"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Is 134 - 56 more or less than 100?",
-       "opts": [
-        "More than 100",
-        "Less than 100",
-        "Exactly 100"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Is 160 - 59 more or less than 100?",
-       "opts": [
-        "More than 100",
-        "Less than 100",
-        "Exactly 100"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Is each answer more than 100 or less than 100?",
-       "items": [
-        "60 + 55",
-        "48 + 30",
-        "90 + 20",
-        "200 - 80",
-        "150 - 60",
-        "76 + 25"
-       ],
-       "cats": [
-        "More than 100",
-        "Less than 100"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Word problems",
-     [
-      {
-       "t": "fill",
-       "p": "Babli sold 28 books on Monday and 45 on Tuesday. Together she sold ____.",
-       "a": [
-        "73"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many more did Babli sell on Tuesday than on Monday?",
-       "a": [
-        "17"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Gehu had 64 plants. Some dried up and 29 were left. ____ dried up.",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Rama sold 39 vadas on day one and 27 on day two. In all she sold ____.",
-       "a": [
-        "66"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Make a word problem for 85 + 67 and solve it on a number line.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Show two different ways to work out 63 - 28. Which do you like and why?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Magic squares and thinking",
-   "day": 9,
-   "sections": [
-    [
-     "A. Magic squares",
-     [
-      {
-       "t": "fill",
-       "p": "In the magic square 2 7 6 / 9 5 1 / 4 3 8, every row, column and long diagonal adds to ____.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The numbers 1 to 9 add up to ____ in all.",
-       "a": [
-        "45"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Why must each row of a 3 by 3 magic square with 1 to 9 add to 15?",
-       "opts": [
-        "45 shared equally among 3 rows is 15",
-        "because 5 is in the middle",
-        "because 9 is the biggest",
-        "it is just luck"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "In the magic square 4 9 2 / 3 5 7 / 8 1 6 the middle row is 3, 5 and ____.",
-       "a": [
-        "7"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Problems",
-     [
-      {
-       "t": "mcq",
-       "p": "There are 100 apples in all. 38 are red, the rest are green. How many are green?",
-       "opts": [
-        "52",
-        "62",
-        "72",
-        "68"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A box has 100 vegetables: 45 potatoes, 28 onions and the rest tomatoes. How many tomatoes?",
-       "a": [
-        "27"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is more?",
-       "opts": [
-        "85 + 67",
-        "90 + 60",
-        "They are equal"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A frog jumps 10 at a time from 7: 7, 17, 27, ____.",
-       "a": [
-        "37"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A grasshopper jumps back 10 at a time from 94: 94, 84, 74, ____.",
-       "a": [
-        "64"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Why?",
-     [
-      {
-       "t": "write",
-       "p": "Pooja says 52 - 37 = 25, because 5 - 3 = 2 and 7 - 2 = 5. Find her mistake. What is the right answer?",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "Why can a number line start at any number and not only at 0?",
-       "lines": 3
-      },
-      {
-       "t": "draw",
-       "p": "Draw a box diagram for: 'Nandini had 54 stamps and got 29 more.'"
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Make a magic square",
-   "day": 5,
-   "question": "Can the numbers 1 to 9 be placed in a 3 by 3 grid so that every row, column and long diagonal adds to the same total?",
-   "need": [
-    "a 3 by 3 grid drawn on paper",
-    "nine small paper squares marked 1 to 9",
-    "pencil"
-   ],
-   "steps": [
-    "Add up 1 to 9 (1 + 2 + ... + 9 = 45). Three rows use all nine numbers, so each row must add up to 45 shared by 3. What total is that?",
-    "Find some three numbers that make that total, like 1 + 5 + 9.",
-    "Notice which number is in the most of these lists. That one belongs in the middle.",
-    "Place the paper squares in the grid and check every row, column and both long diagonals.",
-    "If it does not work, swap two squares and check again. When it works, compare with the square on page 37."
-   ],
-   "predict": "Ask: 'Do you think there is only one way, or many?' Write the guess.",
-   "observe": "Each line adds to 15. The 5 goes in the middle. The even numbers go in the corners (or the odd ones, depending on which way the square is turned). Turning the square, or flipping it, gives other squares that look different but are the same square.",
-   "why": "Each row must be 45 divided by 3, which is 15. The number 5 is the middle because it can be part of four lines of three numbers that make 15 (the middle row, middle column and both diagonals), more than any other number. Apart from turning and flipping it over, there is only one such square with the numbers 1 to 9. For bigger squares there are many more, and nobody knows exactly how many 6 by 6 magic squares there are.",
-   "safety": "",
-   "time": "25 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Card game: three cards make a sum (page 31)",
-   "day": 2,
-   "mins": 14,
-   "need": [
-    "4 sets of number cards 1 to 10"
-   ],
-   "steps": [
-    "Shuffle all the cards and spread them face down.",
-    "Take turns to turn one card face up.",
-    "If any three cards on the table make an addition or a subtraction (for example 2, 4, 6), the player picks up all three.",
-    "If not, leave the card face up and the next player turns another.",
-    "When all cards are turned, the player with most cards wins."
-   ],
-   "outcome": "A game that practises adding and subtracting within 20 while children look for number families."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: change in the shop",
-   "day": 3,
-   "mins": 12,
-   "need": [
-    "play money",
-    "5 things with price tags up to ₹60",
-    "paper"
-   ],
-   "steps": [
-    "Set up a small shop at home with price tags.",
-    "Your child is the shopkeeper. You are the customer and pay with a note bigger than the price.",
-    "The shopkeeper gives change by counting up from the price to the note, saying each jump.",
-    "For ₹37 paid with ₹50: 37 to 40 is 3, 40 to 50 is 10, so ₹13 back.",
-    "Swap roles. Do five different prices."
-   ],
-   "outcome": "Counting up to give change, which is how many shopkeepers still do it."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: the lions' count",
-   "day": 7,
-   "mins": 8,
-   "need": [
-    "a bowl of beans",
-    "two plates"
-   ],
-   "steps": [
-    "Tell your child about the lionesses of the Serengeti. Researchers Karen McComb, Craig Packer and Anne Pusey (1994) played recorded roars of strange lionesses from a hidden loudspeaker and watched how a pride of lionesses responded.",
-    "The lionesses were more willing to go towards the sound when there were more of them than the strangers they heard, and more careful when the strangers seemed to outnumber them. A lioness on her own was more careful when she heard three strangers than when she heard one.",
-    "Now play: put some beans on one plate for 'our pride' and some on another for 'the strangers'. Does the pride go forward or stay back?",
-    "Try different numbers and say why, using more and fewer.",
-    "Ask: 'How might a lion compare numbers without number names?'"
-   ],
-   "outcome": "A talk about comparing groups, which many animals seem to do. The scientists' reading of what the lions are doing is accepted, though how they do it inside is not known."
-  },
-  {
-   "id": "a4",
-   "title": "Do the hidden-seeds trick (page 29)",
-   "day": 1,
-   "mins": 14,
-   "need": [
-    "15 seeds or coins",
-    "a cloth or handkerchief",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Decide the total, for example 15 seeds.",
-    "Your child hides some seeds under a cloth.",
-    "You count what is left on the table and tell how many are hidden.",
-    "Fill in the table on page 29 with the total, seeds on the table and hidden seeds.",
-    "Swap: you hide, they find out."
-   ],
-   "outcome": "The idea that if you know the total and one part, the other part is the difference."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Magic squares in India: the 4 by 4 square at Khajuraho and Narayana Pandita (1356)",
-   "idea": "A 3 by 3 magic square with 1 to 9 is known in China as the Lo Shu square, and the one in your book is the same. In India, people also made magic squares. A 4 by 4 square using the numbers 1 to 16, in which every row, column and the two long diagonals add to 34, is carved in the Parshvanath Jain temple at Khajuraho, a temple that is about a thousand years old. In 1356 the Indian mathematician Narayana Pandita wrote a book called Ganita Kaumudi with rules for making magic squares of many sizes.",
-   "then": "For many people magic squares were charms and holy designs, hung up for good luck. Scholars in different countries found them and wrote rules for making them, each in their own way.",
-   "now": "Magic squares are studied as number puzzles, and there is no known simple count of how many different squares there are of larger sizes. Nobody knows exactly how many 6 by 6 magic squares exist.",
-   "status": "accepted",
-   "ask": "Magic squares were found in India, in China and later in other places. Do you think people copied each other, or could they have found the same pattern alone? What would you need to know to decide?",
-   "day": 6
-  }
- ],
- "check": [
-  {
-   "q": "There are 9 seeds in all and 5 are on the table. How many are hidden, and how do you know?",
-   "a": "4: 9 − 5, or what goes with 5 to make 9."
-  },
-  {
-   "q": "How can you work out 15 + 7 in a different way from counting 7 ones?",
-   "a": "Jump 15 + 5 = 20 then + 2 = 22; or 15 + 10 − 3."
-  },
-  {
-   "q": "How would you work out 52 − 37 on a number line?",
-   "a": "Count up from 37 to 40 (3), to 50 (10), to 52 (2): 15."
-  },
-  {
-   "q": "A box has 100 vegetables and 65 are tomatoes. How many are carrots?",
-   "a": "35: 100 − 65."
-  },
-  {
-   "q": "What is 85 + 67, and is it more or less than 100?",
-   "a": "152. More than 100."
-  },
-  {
-   "q": "Name three words that tell you to add and three that tell you to subtract.",
-   "a": "Add: total, sum, more, added to. Subtract: take away, difference, less."
-  },
-  {
-   "q": "A 3 by 3 magic square uses 1 to 9. What does each row add to, and what number goes in the middle?",
-   "a": "15, and 5 in the middle."
-  }
- ]
 }

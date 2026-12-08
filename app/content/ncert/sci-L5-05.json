@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Our Vibrant Country",
   "source": "NCERT Our Wondrous World, Class 5, Unit 3 'Incredible India', Chapter 5 (pages 75–93), Reprint 2026-27",
-  "summary": "Starting from a Republic Day celebration at school, your child explores what makes India one country with many colours: the flag, the anthem and the Constitution, the national emblem and symbols, the languages, monuments and hidden features on our currency notes, and the variety of headgear, drums, music and dance across the states. The book compares India to a forest, which is stronger because it is diverse, and ends with a cultural fair. Alongside, your child tests real science behind the chapter: how banknote security features work, why a tight drum sounds higher, and whether a wild patch really holds more kinds of life than a neat garden.",
+  "summary": "The book uses a Republic Day celebration to explore India's flag, national days, rules and Constitution, the currency note, national symbols, languages, headgear, drums, dances and great people. It uses stories, write boxes, seven activities and a cultural fair project. The main idea is that India's strength comes from its many ways of living, held together by shared values.",
   "goals": [
     "By the end your child can explain what the colours and the chakra of the flag stand for, why we celebrate Republic Day on 26 January and Independence Day on 15 August, and what a constitution is.",
     "By the end your child can read an Indian currency note closely: its value, languages, monument and state, symbols, and at least three hidden security features, and explain why they exist.",
@@ -16,18 +16,54 @@
     "By the end your child can match major dance forms and drums to their states, make a simple drum and explain how tightness and size change its sound."
   ],
   "words": [
-    ["Republic Day", "26 January, the day in 1950 when India began to follow its own Constitution and became a republic"],
-    ["Independence Day", "15 August, the day in 1947 when India became free from British rule"],
-    ["constitution", "the main book of rules for a country; it says how the country is run and lists the rights and duties of its people"],
-    ["republic", "a country where the head of state is chosen, not born into the job like a king or queen"],
-    ["tableau", "a large decorated float in a parade showing a scene from a state's culture or history (plural: tableaux)"],
-    ["national emblem", "the official symbol of India: the three lions on a round platform with the Ashoka Chakra, taken from the Lion Capital of Ashoka at Sarnath"],
-    ["currency", "the money used in a country; India's currency is the rupee, written with the symbol ₹"],
-    ["watermark", "a faint picture inside the paper of a banknote that you can see only when you hold it up to light"],
-    ["diversity", "having many different kinds, for example of plants in a forest or of languages and foods in a country"],
-    ["heritage", "the traditions, buildings, arts and knowledge passed down to us from the past"],
-    ["pitch", "how high or low a sound is; a tight drum skin gives a higher pitch"],
-    ["endemic", "found naturally in only one place in the world, like the Asiatic lion today in the Gir area of Gujarat"]
+    [
+      "Republic Day",
+      "26 January, the day in 1950 when India began to follow its own Constitution and became a republic"
+    ],
+    [
+      "Independence Day",
+      "15 August, the day in 1947 when India became free from British rule"
+    ],
+    [
+      "constitution",
+      "the main book of rules for a country; it says how the country is run and lists the rights and duties of its people"
+    ],
+    [
+      "republic",
+      "a country where the head of state is chosen, not born into the job like a king or queen"
+    ],
+    [
+      "tableau",
+      "a large decorated float in a parade showing a scene from a state's culture or history (plural: tableaux)"
+    ],
+    [
+      "national emblem",
+      "the official symbol of India: the three lions on a round platform with the Ashoka Chakra, taken from the Lion Capital of Ashoka at Sarnath"
+    ],
+    [
+      "currency",
+      "the money used in a country; India's currency is the rupee, written with the symbol ₹"
+    ],
+    [
+      "watermark",
+      "a faint picture inside the paper of a banknote that you can see only when you hold it up to light"
+    ],
+    [
+      "diversity",
+      "having many different kinds, for example of plants in a forest or of languages and foods in a country"
+    ],
+    [
+      "heritage",
+      "the traditions, buildings, arts and knowledge passed down to us from the past"
+    ],
+    [
+      "pitch",
+      "how high or low a sound is; a tight drum skin gives a higher pitch"
+    ],
+    [
+      "endemic",
+      "found naturally in only one place in the world, like the Asiatic lion today in the Gir area of Gujarat"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,65 @@
           "do": "Read the paragraph on page 78 about the parade: fighter jets, state tableaux, cultural programmes, and the Army, Navy, Air Force and paramilitary forces. Ask: 'Why do you think the parade shows both soldiers and dancers?' (It shows that India is protected by its forces and also proud of its many cultures.)"
         }
       ],
-      "need": ["Textbook pages 75–78", "notebook and colour pencils", "chart paper, or a shoebox lid with clay and paper", "a phone to watch part of the parade (optional)"],
-      "prep": []
+      "need": [
+        "Textbook pages 75–78",
+        "notebook and colour pencils",
+        "chart paper, or a shoebox lid with clay and paper",
+        "a phone to watch part of the parade (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 75–78",
+      "book": "Children hoist the flag on Republic Day, learn what its colours mean, sing the National Anthem and plan a state tableau.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen our national flag? Can you draw it from memory?\"",
+          "why": "Your child recalls the flag from real life and checks what they remember against the real thing.",
+          "good": "School, government offices, cars on Republic Day, cricket stadiums, TV parades.",
+          "next": "Compare their drawing with the real flag and ask what they missed."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens in our school or building on Republic Day?\"",
+          "why": "Your child links the chapter to their own celebrations.",
+          "good": "Flag hoisting, songs, sweets, a speech, a drawing competition.",
+          "next": "Ask them to sing or recite Jana Gana Mana."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child chooses what best shows their state, which helps them think about what makes their place special."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the parade show both soldiers and dancers?\"",
+          "why": "Your child sees that a country is made of both strength and culture.",
+          "good": "\"It shows India is strong and also has many cultures.\"",
+          "next": "Ask which one they like to watch."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A flag is cloth and dye. Why do people feel proud or sad when they see one?\"",
+          "why": "Your child sees that a symbol gets its power from what people remember and feel about it.",
+          "good": "\"Because of what it means to people.\"",
+          "next": "There is no single answer. Ask what other symbols make them feel something.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The tiger does not know that they are India's national animal. Does a symbol belong to the animal, or to the people who chose it?\"",
+          "why": "Your child considers that a symbol is a human choice, and thinks about how it affects the living being it names.",
+          "good": "\"It belongs to the people, but the tiger needs protecting.\"",
+          "next": "Do not give an answer. Ask how choosing the tiger helped tigers.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -107,8 +200,64 @@
           "do": "Read the small fact captions on pages 79, 89 and 90 together: India runs the world's largest postal network; India is the world's largest democracy; India has the world's second largest road network. For each, ask a thinking question. Postal network: 'Why would a country need so many post offices?' (To reach every village, including remote mountains and islands.) Democracy: 'What makes a country a democracy?' (People choose their leaders by voting; every adult citizen aged 18 and over can vote.) Roads: 'Is the largest always the best? What else matters?' (Safety, how many people they reach, how they are looked after.)"
         }
       ],
-      "need": ["Textbook pages 79, 81, 89–91", "notebook", "a card for the new rule"],
-      "prep": []
+      "need": [
+        "Textbook pages 79, 81, 89–91",
+        "notebook",
+        "a card for the new rule"
+      ],
+      "prep": [],
+      "pages": "Pages 79–90",
+      "book": "Priya asks whether a free country needs rules, and the book explains the Constitution and why we celebrate 15 August and 26 January.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Imagine a road with no traffic rules, a cricket match with no rules, and a home with no rules. What would happen? Do rules take away freedom or protect it?\"",
+          "why": "Your child sees that rules protect everyone's freedom, not only a few people's.",
+          "good": "\"It would be chaos; rules protect us.\"",
+          "next": "Ask which home rule they find most useful."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five rules and one new rule",
+          "mins": 14,
+          "why": "Your child thinks about why a rule exists and how a new one could be made fairly.",
+          "steps": [
+            "Your child writes five rules your home follows, such as wash hands before eating, put books back, speak politely.",
+            "For each, ask: \"Who does this rule protect?\"",
+            "Together, decide on one new rule. Ask everyone in the family to agree on it and write it down."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "India facts",
+          "mins": 10,
+          "why": "Your child practises asking questions about numbers and claims.",
+          "steps": [
+            "Read the fact captions on pages 79, 89 and 90 together: the world's largest postal network, the world's largest democracy, the second largest road network.",
+            "For each, ask one thinking question, for example: \"Who delivers the post to a faraway village?\" and \"What does democracy mean?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides the rules in our family, and how could a child help decide?\"",
+          "why": "Your child sees that rules in a family can be made by talking, as a small version of how a country makes laws.",
+          "good": "\"We can talk about it and agree.\"",
+          "next": "Ask what they would like to change."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Constitution was written by many people. Who do you think was left out when it was first drafted, and what did they do about it?\"",
+          "why": "Your child learns that rules written long ago can be unfair to some people and can be changed. Dr B.R. Ambedkar led the drafting committee, and he came from a community that was treated unfairly.",
+          "good": "\"Women, the poor, and people treated unfairly were not always heard.\"",
+          "next": "Say that today everyone has a say, and ask how they can use theirs.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -142,8 +291,72 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 80–81 and 91–92", "real currency notes, as many denominations as you can (₹10, ₹20, ₹50, ₹100, ₹200, ₹500)", "a torch, a magnifying glass", "notebook", "worksheet ws1"],
-      "prep": [{"task": "Collect one note of each denomination you have (and an old ₹10 note if possible)", "when": "morning"}]
+      "need": [
+        "Textbook pages 80–81 and 91–92",
+        "real currency notes, as many denominations as you can (₹10, ₹20, ₹50, ₹100, ₹200, ₹500)",
+        "a torch, a magnifying glass",
+        "notebook",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Collect one note of each denomination you have (and an old ₹10 note if possible)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 80–81, 91–92",
+      "book": "The child studies a currency note, its symbols and its hidden features, and fills a table of monuments.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read a currency note",
+          "mins": 12,
+          "need": "A real ₹10, ₹20, ₹50 or ₹100 note.",
+          "why": "Your child learns to read a note closely, as a detective would.",
+          "steps": [
+            "Copy the table on page 80 into the notebook.",
+            "Fill it with the note's value, colour, monument on the back, and the symbols you can find.",
+            "Ask: \"Why do you think they put this picture on the note?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds the hidden features of a banknote and learns how they stop copies."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The tiny round spectacles on a note are the symbol of the Swachh Bharat Abhiyan. Why spectacles?\"",
+          "why": "Your child learns that the spectacles are linked to Gandhi ji and to his insistence on cleanliness.",
+          "good": "\"They are Gandhi ji's spectacles, and he cared about cleanliness.\"",
+          "next": "Ask what cleaning job they do at home."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A note is only paper. Why does everyone agree it is worth something?\"",
+          "why": "Your child sees that money works because people trust it, which is an idea about trust rather than paper.",
+          "good": "\"Because everyone agrees to use it.\"",
+          "next": "Ask what would happen if people stopped trusting it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whose faces and places appear on our notes? Whose do not?\"",
+          "why": "Your child notices who a country chooses to honour. Many people who gave a great deal are not on any note.",
+          "good": "Mostly one person and a few monuments. Many people are not shown.",
+          "next": "Ask who they would add and why.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -184,8 +397,62 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 82–84", "a coin, note or document with the emblem", "paper, colours", "a phone to look up state symbols", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 82–84",
+        "a coin, note or document with the emblem",
+        "paper, colours",
+        "a phone to look up state symbols",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 82–84",
+      "book": "The book explains the National Emblem with its three lions and asks the child to design an emblem and find state symbols.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen the three-lion emblem?\"",
+          "why": "Your child finds the emblem in daily life and sees how often a national symbol is part of ordinary things.",
+          "good": "On a currency note, a passport, a coin, an Aadhaar card.",
+          "next": "Ask what the three lions are said to stand for: strength, courage and confidence."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child chooses what to show on an emblem for their own place, which makes them think about what stands for it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we chose a national fruit, which would you suggest and why?\"",
+          "why": "Your child gives a reason for a choice, as the people who chose the national symbols did.",
+          "good": "Mango, with a reason such as \"it grows all over India\".",
+          "next": "Ask for one reason against their choice."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "One home or two? The Gir lions",
+          "mins": 10,
+          "why": "Your child learns how a success in saving a species led to a debate about whether it is safe for all of them to live in one place.",
+          "steps": [
+            "Tell the story: Asiatic lions once lived across much of northern and western India. Hunting and the loss of land left only a small group in Gir, Gujarat, by the late 1800s. Protection helped them, and the 2020 count found 674.",
+            "The scientist Ravi Chellam and others warned that having all wild Asiatic lions in one place is risky: one disease or fire could harm them all.",
+            "Others worried about moving them. The Supreme Court ordered a second home in 2013.",
+            "Ask: \"Would you move some lions? What would you need to know first?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The lion was India's national animal until the early 1970s. Why might it have changed to the tiger?\"",
+          "why": "Your child sees that national symbols can change, and that tiger conservation was important at that time.",
+          "good": "\"Tigers were becoming rare and needed protection.\"",
+          "next": "Ask them what might change in the future.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -225,8 +492,80 @@
           "do": "Read the 'Do you know?' box on page 85 about translation apps. Try translating 'Thank you, see you tomorrow' into two languages on a phone and ask a speaker if it sounds right; often it is close but not quite natural. Then ask Let us reflect question 1 (page 91): 'If you could learn one more Indian language, which and why?' Your child learns to say 'hello' and 'thank you' in that language today and uses it at dinner."
         }
       ],
-      "need": ["Textbook pages 84–85, 91–92", "a phone for calls, voice notes and translation", "notebook and coloured pens"],
-      "prep": [{"task": "Message 4–6 friends or relatives who speak different languages, asking them to send voice notes of the words for water, mother, three and fish", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 84–85, 91–92",
+        "a phone for calls, voice notes and translation",
+        "notebook and coloured pens"
+      ],
+      "prep": [
+        {
+          "task": "Message 4–6 friends or relatives who speak different languages, asking them to send voice notes of the words for water, mother, three and fish",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 84–85, 91",
+      "book": "The book shows that India has many languages and asks the child to write 'mango' in several of them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What languages do your friends, cousins and neighbours speak?\"",
+          "why": "Your child sees how many languages are close to them.",
+          "good": "A list of five or more.",
+          "next": "Write the list in the notebook."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mango in many languages",
+          "mins": 10,
+          "why": "Your child collects a real word from many Indian languages and compares them.",
+          "steps": [
+            "Fill the table on page 85 for 'mango'. The book gives Tamil 'māmpalam'.",
+            "Ask family and neighbours for the word in their language, and how it is spelled.",
+            "Say each word aloud and ask which ones sound alike."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child collects words in many languages and finds out which ones sound alike, which hints at how languages are related."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Translation app and a new language",
+          "mins": 5,
+          "why": "Your child learns that a machine translation can be close but not natural, and that real speakers know best.",
+          "steps": [
+            "Translate 'Thank you, see you tomorrow' into two languages on a phone.",
+            "Ask a speaker if it sounds right.",
+            "Learn one phrase from a friend or neighbour in a language you do not know."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "How many languages does India have?",
+          "mins": 10,
+          "why": "Your child learns that counting languages is hard, and that scientists and the Census give different numbers.",
+          "steps": [
+            "Tell the story: in the 2011 Census people wrote nearly 20,000 different names for their mother tongues, and the Census grouped them into 1,369 rationalised mother tongues, listing 121 languages.",
+            "A survey led by G.N. Devy counted about 780 languages and warned that many are disappearing.",
+            "Ask: \"Why is it hard to say where one language ends and another begins?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a language stops being spoken, what else is lost?\"",
+          "why": "Your child sees that a language carries songs, stories, food names and ways of knowing, and that losing it means losing all of that.",
+          "good": "\"The stories, songs and the way people see the world.\"",
+          "next": "Ask what they could do to help a language that is not widely spoken.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -267,8 +606,72 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook pages 86–87", "4 sticks and a string or a dupatta to mark squares", "a notebook, pencil, a magnifying glass if available", "dupattas or scarves", "waste cardboard, newspaper, bottle caps, glue, tape"],
-      "prep": [{"task": "Find a neat lawn or flowerbed and a wild, unmown patch near home that you can both visit", "when": "night before"}]
+      "need": [
+        "Textbook pages 86–87",
+        "4 sticks and a string or a dupatta to mark squares",
+        "a notebook, pencil, a magnifying glass if available",
+        "dupattas or scarves",
+        "waste cardboard, newspaper, bottle caps, glue, tape"
+      ],
+      "prep": [
+        {
+          "task": "Find a neat lawn or flowerbed and a wild, unmown patch near home that you can both visit",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 86–87",
+      "book": "The book compares a garden to a forest to show why diversity makes a place strong, and shows India's headgear.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child counts kinds of plants and insects in a neat lawn and in a wild patch, and sees which has more."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A garden needs constant care and a forest looks after itself. Why?\"",
+          "why": "Your child sees that many kinds of plants, animals, birds and insects help each other, which a single-crop garden does not have.",
+          "good": "\"Because in a forest everyone helps each other.\"",
+          "next": "Ask what a forest has that a lawn does not."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes and wears headgear from another part of India, and learns that clothing says where a person is from."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Does diversity make nature stronger?",
+          "mins": 9,
+          "why": "Your child hears that scientists have argued about whether more kinds of living beings make a place stronger.",
+          "steps": [
+            "Tell the story in your own words: in the early 1970s Robert May did mathematics that seemed to show more complicated communities could be less stable.",
+            "Then David Tilman ran a long experiment on plots of grass, and found that plots with more kinds of plants were steadier over time.",
+            "Say that scientists still study this. Ask: \"What would you want to count to find out?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A farm often grows only one crop. What can go wrong with that?\"",
+          "why": "Your child sees that if one disease or pest hits the only crop, everything is lost, which is a risk for people and for the other beings on the farm.",
+          "good": "\"One disease can destroy everything.\"",
+          "next": "Ask how many kinds of millet or dal your family eats."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a country stronger when everyone is the same, or when people are different?\"",
+          "why": "Your child considers the book's claim that diversity makes a country strong, and thinks about both sides.",
+          "good": "Reasons for both sides.",
+          "next": "Do not give an answer. Ask for one example from their own life.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -307,8 +710,79 @@
           "do": "Play a simple rhythm together on your home-made drums: 'dha dhin dhin dha' (four even beats, the first one loud), as in the basic tabla theka. You start; your child copies; then they make a new rhythm and you copy."
         }
       ],
-      "need": ["Textbook pages 88–89", "a phone with internet for drum clips", "balloons or plastic bags, rubber bands", "2 same-size steel dabbas or tins and 1 bigger container", "a few grains of rice", "6 steel glasses and a spoon (optional)"],
-      "prep": [{"task": "Find 5 short videos of tabla, mridangam, dhol, thavil and idakka", "when": "night before"}]
+      "need": [
+        "Textbook pages 88–89",
+        "a phone with internet for drum clips",
+        "balloons or plastic bags, rubber bands",
+        "2 same-size steel dabbas or tins and 1 bigger container",
+        "a few grains of rice",
+        "6 steel glasses and a spoon (optional)"
+      ],
+      "prep": [
+        {
+          "task": "Find 5 short videos of tabla, mridangam, dhol, thavil and idakka",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 88–89",
+      "book": "The book shows drums from different regions and asks the child to list the instruments they know.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What traditional Indian instruments do you know? Which are drums, which have strings and which are blown?\"",
+          "why": "Your child learns to group instruments by how they make sound.",
+          "good": "Drums: tabla, dholak, mridangam. Strings: sitar, veena, sarod, ektara. Wind: bansuri, shehnai.",
+          "next": "Write them in three columns."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Listen and guess",
+          "mins": 8,
+          "need": "A phone with clips of different drums.",
+          "why": "Your child learns to tell drums apart by sound and to link a sound with a picture.",
+          "steps": [
+            "Play 30-second clips of 4 or 5 drums: tabla, mridangam, dhol, thavil, idakka.",
+            "Before each, your child closes their eyes and guesses which picture on page 88 it is.",
+            "Ask what in the sound told them."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child makes a drum and finds out how tightness and size change the sound."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Family rhythm",
+          "mins": 5,
+          "why": "Your child plays a rhythm and creates a new one, which practises counting and listening together.",
+          "steps": [
+            "Play 'dha dhin dhin dha' on your drums: four even beats, with the first one loud.",
+            "You start and your child copies. Then they make a new rhythm and you copy."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If no air travels from the drum to your ear, what reaches you?\"",
+          "why": "Your child learns that sound is a vibration that passes from the drum through the air, one bit pushing the next, and not something that flies out of the drum.",
+          "good": "\"The shaking.\"",
+          "next": "Use a line of coins: tap the first one and watch the push travel."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people everywhere make music? Do any other animals?\"",
+          "why": "Every culture has music. Scientists have ideas, such as bringing people together or calming babies, but none is proven. Humpback whales sing long songs too.",
+          "good": "\"To feel together.\"",
+          "next": "Do not give an answer. Ask what music does for them.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -343,8 +817,65 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 89–91", "a printed or hand-drawn outline map of India", "32 small cards and pens for India Quartets", "a phone for two short dance clips", "worksheet ws2"],
-      "prep": [{"task": "Write the 32 India Quartets cards (or ask your child to help write them the evening before)", "when": "night before"}]
+      "need": [
+        "Textbook pages 89–91",
+        "a printed or hand-drawn outline map of India",
+        "32 small cards and pens for India Quartets",
+        "a phone for two short dance clips",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Write the 32 India Quartets cards (or ask your child to help write them the evening before)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 89–91",
+      "book": "The book shows dances from different states and describes India as many threads woven into one fabric.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child marks where each dance comes from on a map, which builds their picture of India's regions."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plays a card game that links states with their language, dance, food and monument."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says each region is a thread woven into one strong fabric. What does that mean to you?\"",
+          "why": "Your child explains an idea in their own words, which shows if they understood it.",
+          "good": "\"Many different people make one country.\"",
+          "next": "Ask for one thread from your own family."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India has ayurveda and yoga, and also rockets and apps. Do the old and the new fit together or fight each other?\"",
+          "why": "Your child considers how old knowledge and new technology live side by side, and that both can be useful.",
+          "good": "Reasons both ways.",
+          "next": "There is no single answer. Ask for one example of each in your home.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many dances began as stories told by village communities and temple dancers. Who tells stories in your family?\"",
+          "why": "Your child links classical and folk dance to storytelling and sees that the people who kept these arts alive are often not the ones remembered.",
+          "good": "\"Grandparents tell stories.\"",
+          "next": "Ask them to tell you one story they heard."
+        }
+      ]
     },
     {
       "n": 9,
@@ -378,8 +909,75 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 92–93", "ingredients for one simple dish from another state", "a phone to call an elder and to look up facts", "chart paper, props from earlier days", "worksheet ws3"],
-      "prep": [{"task": "Choose the dish and buy its ingredients (for pakhala, cook the rice and soak it the night before)", "when": "night before"}]
+      "need": [
+        "Textbook pages 92–93",
+        "ingredients for one simple dish from another state",
+        "a phone to call an elder and to look up facts",
+        "chart paper, props from earlier days",
+        "worksheet ws3"
+      ],
+      "prep": [
+        {
+          "task": "Choose the dish and buy its ingredients (for pakhala, cook the rice and soak it the night before)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 92–93",
+      "book": "The book asks the child to recognise great Indians and to prepare a booth for a cultural fair.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Great people",
+          "mins": 12,
+          "why": "Your child learns about people whose work shaped India.",
+          "steps": [
+            "Look at the pictures on page 92 and name as many people as you can.",
+            "Write two or three lines about what each person did. For example, Dr B.R. Ambedkar led the drafting of the Constitution.",
+            "Add one person from your own state."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cook a dish from another state",
+          "mins": 15,
+          "why": "Your child learns a new food and where it comes from.",
+          "steps": [
+            "Choose a simple dish from a state your family has never visited: pakhala (Odisha), poha (Madhya Pradesh), sundal (Tamil Nadu).",
+            "Cook it together and talk about where it comes from."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child plans and holds a small cultural fair and presents a state to the family."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which people who helped India are not in the pictures in the book? Why do you think they are missing?\"",
+          "why": "Your child learns that many women and people from communities treated unfairly gave a great deal but are rarely shown.",
+          "good": "\"Women and people from poor families.\"",
+          "next": "Find one person together and read about them.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should a whole country eat the same food, wear the same clothes and speak the same language?\"",
+          "why": "Your child thinks about what is gained and what is lost when everyone is the same.",
+          "good": "\"No, we would lose a lot.\"",
+          "next": "Do not give an answer. Ask what they would miss most.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 10,
@@ -412,8 +1010,70 @@
           "do": "Ask your child to finish this sentence in the notebook: 'My place is a special part of India because…' with three reasons (a language, a food, a festival, a tree or animal, a person). This answers the Note to the Teacher's idea of seeing their own home as a unique part of India."
         }
       ],
-      "need": ["Textbook pages 92–93", "the booth props, poster, drum, headgear and dish", "a currency note, the language table, the dance map"],
-      "prep": [{"task": "Invite family or friends to the home cultural fair and clear a table for the booth", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 92–93",
+        "the booth props, poster, drum, headgear and dish",
+        "a currency note, the language table, the dance map"
+      ],
+      "prep": [
+        {
+          "task": "Invite family or friends to the home cultural fair and clear a table for the booth",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Whole chapter",
+      "book": "The chapter ends with a cultural fair, reflection questions and a task to teach the ideas back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "why": "Your child shows what they understand by teaching someone else.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent are the student.",
+            "In seven minutes, using a currency note, the drum, the language table and the dance map, they teach what the flag means, three hidden secrets of a banknote, and how many ways India is diverse.",
+            "Ask one question at the end."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My corner of India",
+          "mins": 3,
+          "why": "Your child sees their own home as a special part of India.",
+          "steps": [
+            "Your child finishes the sentence in the notebook: 'My place is a special part of India because…'",
+            "They give three reasons: a language, a food, a festival, a tree or animal, a person."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you learn about India this week that you did not know before?\"",
+          "why": "Your child names one thing they learned, which helps them remember it.",
+          "good": "Any real thing from the chapter.",
+          "next": "Ask them to teach it to someone else."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tagore wrote the anthems of two countries, India and Bangladesh. Can one person's songs belong to two countries?\"",
+          "why": "Your child learns that a poet's words can belong to more than one place, and sees how borders and culture do not always match.",
+          "good": "\"Yes, because he lived where people speak Bengali.\"",
+          "next": "There is no single answer. Ask what else is shared between countries.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do some people feel pride when they hear the anthem, and others feel sad or left out?\"",
+          "why": "Your child sees that the same symbol can mean different things to different people, and that this is worth listening to.",
+          "good": "\"Because of what happened to their family.\"",
+          "next": "Do not give an answer. Ask them to listen to one view they have not heard.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -423,20 +1083,136 @@
       "title": "Flag, national days, currency and symbols",
       "day": 3,
       "sections": [
-        ["A. Currency notes", [
-          {"t": "match", "p": "Match each note to the monument on its back.", "pairs": [["₹10", "Sun Temple, Konark"], ["₹20", "Ellora Caves"], ["₹50", "Hampi chariot"], ["₹100", "Rani ki Vav"], ["₹200", "Sanchi Stupa"], ["₹500", "Red Fort"]]},
-          {"t": "mcq", "p": "The small round spectacles on our notes are the symbol of:", "opts": ["The Reserve Bank", "Swachh Bharat Abhiyan (Clean India Mission)", "An eye hospital", "The Election Commission"], "a": 1},
-          {"t": "fill", "p": "When you hold a note up to the light, you can see a faint picture called a ____.", "a": ["watermark"]}
-        ]],
-        ["B. Flag and national days", [
-          {"t": "match", "p": "Match each part of the flag to what it stands for.", "pairs": [["Saffron", "Strength and courage"], ["White", "Peace and truth"], ["Ashoka Chakra", "Duty (dharma)"], ["Green", "Growth and prosperity"]]},
-          {"t": "fill", "p": "The book of rules that a country agrees to follow, which says how it is run and what rights its people have, is called the ____.", "a": ["Constitution"]},
-          {"t": "mcq", "p": "Why do we celebrate 26 January as Republic Day?", "opts": ["India won a war that day", "India began to follow its Constitution on 26 January 1950", "It is Gandhi ji's birthday", "The flag was invented that day"], "a": 1}
-        ]],
-        ["C. National symbols", [
-          {"t": "match", "p": "Match the national symbol.", "pairs": [["National animal", "Tiger"], ["National bird", "Peacock"], ["National emblem", "Three lions with the Ashoka Chakra"]]},
-          {"t": "fill", "p": "When all the wild animals of one kind live in just one area, a single disease could kill them all. Moving some of them to a ____ home would make them safer.", "a": ["second", "new", "another"]}
-        ]]
+        [
+          "A. Currency notes",
+          [
+            {
+              "t": "match",
+              "p": "Match each note to the monument on its back.",
+              "pairs": [
+                [
+                  "₹10",
+                  "Sun Temple, Konark"
+                ],
+                [
+                  "₹20",
+                  "Ellora Caves"
+                ],
+                [
+                  "₹50",
+                  "Hampi chariot"
+                ],
+                [
+                  "₹100",
+                  "Rani ki Vav"
+                ],
+                [
+                  "₹200",
+                  "Sanchi Stupa"
+                ],
+                [
+                  "₹500",
+                  "Red Fort"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The small round spectacles on our notes are the symbol of:",
+              "opts": [
+                "The Reserve Bank",
+                "Swachh Bharat Abhiyan (Clean India Mission)",
+                "An eye hospital",
+                "The Election Commission"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "When you hold a note up to the light, you can see a faint picture called a ____.",
+              "a": [
+                "watermark"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Flag and national days",
+          [
+            {
+              "t": "match",
+              "p": "Match each part of the flag to what it stands for.",
+              "pairs": [
+                [
+                  "Saffron",
+                  "Strength and courage"
+                ],
+                [
+                  "White",
+                  "Peace and truth"
+                ],
+                [
+                  "Ashoka Chakra",
+                  "Duty (dharma)"
+                ],
+                [
+                  "Green",
+                  "Growth and prosperity"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The book of rules that a country agrees to follow, which says how it is run and what rights its people have, is called the ____.",
+              "a": [
+                "Constitution"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do we celebrate 26 January as Republic Day?",
+              "opts": [
+                "India won a war that day",
+                "India began to follow its Constitution on 26 January 1950",
+                "It is Gandhi ji's birthday",
+                "The flag was invented that day"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. National symbols",
+          [
+            {
+              "t": "match",
+              "p": "Match the national symbol.",
+              "pairs": [
+                [
+                  "National animal",
+                  "Tiger"
+                ],
+                [
+                  "National bird",
+                  "Peacock"
+                ],
+                [
+                  "National emblem",
+                  "Three lions with the Ashoka Chakra"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "When all the wild animals of one kind live in just one area, a single disease could kill them all. Moving some of them to a ____ home would make them safer.",
+              "a": [
+                "second",
+                "new",
+                "another"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -445,19 +1221,106 @@
       "title": "Diversity in new cases",
       "day": 8,
       "sections": [
-        ["A. Language detective", [
-          {"t": "write", "p": "The word for 'fish' is 'meen' in Tamil and Malayalam and 'meenu' in Kannada, but 'machhli' in Hindi. What does this tell you about which languages are related?", "lines": 3},
-          {"t": "sort", "p": "Sort these languages into their families.", "items": ["Hindi", "Tamil", "Bengali", "Telugu", "Marathi", "Kannada", "Gujarati", "Malayalam"], "cats": ["Indo-Aryan family", "Dravidian family"]}
-        ]],
-        ["B. Sound science", [
-          {"t": "mcq", "p": "A tabla player taps the side of the drum with a small hammer to make the note higher. What is she doing?", "opts": ["Making the skin looser", "Making the skin tighter", "Making the drum bigger", "Cleaning the drum"], "a": 1},
-          {"t": "mcq", "p": "Which drum gives the deepest sound?", "opts": ["A small khanjira", "The small dayan of the tabla", "A big nagara", "A tight balloon on a cup"], "a": 2},
-          {"t": "write", "p": "Rice grains jumped on our drum when we tapped it. What does this show about how sound is made?", "lines": 2}
-        ]],
-        ["C. Match and map", [
-          {"t": "match", "p": "Match the dance to its state.", "pairs": [["Bharatanatyam", "Tamil Nadu"], ["Kathakali", "Kerala"], ["Bihu", "Assam"], ["Garba", "Gujarat"], ["Bhangra", "Punjab"], ["Odissi", "Odisha"]]},
-          {"t": "write", "p": "In our patch count, the wild patch had more kinds of plants than the lawn. Write two reasons why.", "lines": 3}
-        ]]
+        [
+          "A. Language detective",
+          [
+            {
+              "t": "write",
+              "p": "The word for 'fish' is 'meen' in Tamil and Malayalam and 'meenu' in Kannada, but 'machhli' in Hindi. What does this tell you about which languages are related?",
+              "lines": 3
+            },
+            {
+              "t": "sort",
+              "p": "Sort these languages into their families.",
+              "items": [
+                "Hindi",
+                "Tamil",
+                "Bengali",
+                "Telugu",
+                "Marathi",
+                "Kannada",
+                "Gujarati",
+                "Malayalam"
+              ],
+              "cats": [
+                "Indo-Aryan family",
+                "Dravidian family"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Sound science",
+          [
+            {
+              "t": "mcq",
+              "p": "A tabla player taps the side of the drum with a small hammer to make the note higher. What is she doing?",
+              "opts": [
+                "Making the skin looser",
+                "Making the skin tighter",
+                "Making the drum bigger",
+                "Cleaning the drum"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which drum gives the deepest sound?",
+              "opts": [
+                "A small khanjira",
+                "The small dayan of the tabla",
+                "A big nagara",
+                "A tight balloon on a cup"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Rice grains jumped on our drum when we tapped it. What does this show about how sound is made?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Match and map",
+          [
+            {
+              "t": "match",
+              "p": "Match the dance to its state.",
+              "pairs": [
+                [
+                  "Bharatanatyam",
+                  "Tamil Nadu"
+                ],
+                [
+                  "Kathakali",
+                  "Kerala"
+                ],
+                [
+                  "Bihu",
+                  "Assam"
+                ],
+                [
+                  "Garba",
+                  "Gujarat"
+                ],
+                [
+                  "Bhangra",
+                  "Punjab"
+                ],
+                [
+                  "Odissi",
+                  "Odisha"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In our patch count, the wild patch had more kinds of plants than the lawn. Write two reasons why.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -466,20 +1329,75 @@
       "title": "Puzzles and hard questions",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Why does a banknote have so many hidden features, like a watermark, a security thread and raised ink? What would happen to people's trust in money without them?", "lines": 3},
-          {"t": "mcq", "p": "The national emblem shows three lions, but the stone carving it comes from has four lions standing back to back. Why does a picture of it show only three?", "opts": ["One lion is missing", "From any one side, the fourth lion is hidden behind the others", "One lion is very small", "The fourth lion is painted"], "a": 1},
-          {"t": "fill", "p": "A good symbol, like ₹ or a road sign, works because people can understand it ____ reading many words.", "a": ["without"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if everyone in India spoke only one language? Write one thing that might become easier and two things that would be lost.", "lines": 4},
-          {"t": "write", "p": "What if a farmer grew only one kind of crop on all his land for many years, and a new pest arrived? Use the garden-and-forest idea to explain the risk.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Gujarat says the lions are safe in Gir and well looked after. Scientists say all the lions in one place is risky. Write the strongest point on each side, and what you would decide.", "lines": 4},
-          {"t": "write", "p": "One count says India has 121 languages, another about 780, and the book says more than a thousand. Explain how they can all be honest counts.", "lines": 3},
-          {"t": "mcq", "p": "To test whether diverse grassland survives drought better, which experiment is fairest?", "opts": ["Look at one field after a drought", "Plant many plots with different numbers of plant kinds on the same soil, give them the same drought, and compare", "Ask farmers what they think", "Count trees in a city"], "a": 1}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Why does a banknote have so many hidden features, like a watermark, a security thread and raised ink? What would happen to people's trust in money without them?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "The national emblem shows three lions, but the stone carving it comes from has four lions standing back to back. Why does a picture of it show only three?",
+              "opts": [
+                "One lion is missing",
+                "From any one side, the fourth lion is hidden behind the others",
+                "One lion is very small",
+                "The fourth lion is painted"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A good symbol, like ₹ or a road sign, works because people can understand it ____ reading many words.",
+              "a": [
+                "without"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if everyone in India spoke only one language? Write one thing that might become easier and two things that would be lost.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if a farmer grew only one kind of crop on all his land for many years, and a new pest arrived? Use the garden-and-forest idea to explain the risk.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Gujarat says the lions are safe in Gir and well looked after. Scientists say all the lions in one place is risky. Write the strongest point on each side, and what you would decide.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "One count says India has 121 languages, another about 780, and the book says more than a thousand. Explain how they can all be honest counts.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "To test whether diverse grassland survives drought better, which experiment is fairest?",
+              "opts": [
+                "Look at one field after a drought",
+                "Plant many plots with different numbers of plant kinds on the same soil, give them the same drought, and compare",
+                "Ask farmers what they think",
+                "Count trees in a city"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -489,7 +1407,11 @@
       "title": "Hidden features of a banknote",
       "day": 3,
       "question": "What features are hidden in our currency notes, and how can we find them?",
-      "need": ["real currency notes (₹10, ₹20, ₹50, ₹100, and ₹200 or ₹500 if available)", "a window or a torch", "a magnifying glass"],
+      "need": [
+        "real currency notes (₹10, ₹20, ₹50, ₹100, and ₹200 or ₹500 if available)",
+        "a window or a torch",
+        "a magnifying glass"
+      ],
       "steps": [
         "Look at the note in normal light and draw what you see on both sides.",
         "Hold it up to the light. Find the watermark portrait and the number beside it.",
@@ -509,7 +1431,13 @@
       "title": "Make a drum: tight or loose, big or small?",
       "day": 7,
       "question": "How do the tightness of the skin and the size of the drum change its sound?",
-      "need": ["balloons (necks cut off) or pieces of a plastic bag", "strong rubber bands", "2 steel dabbas or tins of the same size and 1 much bigger container", "a pencil with an eraser end", "a few grains of rice"],
+      "need": [
+        "balloons (necks cut off) or pieces of a plastic bag",
+        "strong rubber bands",
+        "2 steel dabbas or tins of the same size and 1 much bigger container",
+        "a pencil with an eraser end",
+        "a few grains of rice"
+      ],
       "steps": [
         "Stretch a balloon very tightly over one small container and fix it with a rubber band.",
         "Stretch another loosely over the second small container.",
@@ -529,7 +1457,12 @@
       "title": "Neat lawn or wild patch? A diversity count",
       "day": 6,
       "question": "Does a wild patch of ground hold more kinds of plants and small animals than a neat garden lawn?",
-      "need": ["4 sticks and a string, or a dupatta, to mark a 1 m square", "a notebook and pencil", "a magnifying glass if available", "a timer"],
+      "need": [
+        "4 sticks and a string, or a dupatta, to mark a 1 m square",
+        "a notebook and pencil",
+        "a magnifying glass if available",
+        "a timer"
+      ],
       "steps": [
         "Mark a 1 m by 1 m square on a neat lawn or flowerbed.",
         "For 6 minutes, count how many different kinds of plants you see, and how many kinds of small creatures (look under a leaf or stone and put it back).",
@@ -548,7 +1481,11 @@
       "title": "Language families: a sound test",
       "day": 5,
       "question": "Do some Indian languages share words, and does that show that they are related?",
-      "need": ["voice notes or calls from speakers of 6–8 languages", "a table in the notebook", "coloured pens"],
+      "need": [
+        "voice notes or calls from speakers of 6–8 languages",
+        "a table in the notebook",
+        "coloured pens"
+      ],
       "steps": [
         "Choose four everyday words: water, mother, three, fish.",
         "Collect each word in 6–8 languages from family, friends or neighbours.",
@@ -569,7 +1506,9 @@
       "title": "Our state's tableau (Book Activity 1, page 78)",
       "day": 1,
       "mins": 17,
-      "need": ["chart paper and colours, or a shoebox lid, clay, paper cut-outs"],
+      "need": [
+        "chart paper and colours, or a shoebox lid, clay, paper cut-outs"
+      ],
       "steps": [
         "List what makes your state special: a monument, festival, dance, crop, animal, craft and a great person.",
         "Choose 5–7 items for the float.",
@@ -584,7 +1523,9 @@
       "title": "Design an emblem (Book Activity 4 and Draw, pages 82–84)",
       "day": 4,
       "mins": 13,
-      "need": ["paper, pencil and colours"],
+      "need": [
+        "paper, pencil and colours"
+      ],
       "steps": [
         "Spot a tree, bird, animal, flower or object near home or school and choose it as your symbol.",
         "Write one line on why it is a good symbol.",
@@ -599,7 +1540,10 @@
       "title": "India Quartets",
       "day": 8,
       "mins": 14,
-      "need": ["32 small cards", "pens"],
+      "need": [
+        "32 small cards",
+        "pens"
+      ],
       "steps": [
         "Make 4 cards for each of 8 states: language, dance, food, monument.",
         "Shuffle and deal all cards.",
@@ -615,7 +1559,10 @@
       "title": "Headgear of India (Book Activity 6, page 87)",
       "day": 6,
       "mins": 11,
-      "need": ["dupattas or long scarves", "waste cardboard, newspaper, bottle caps, glue and tape"],
+      "need": [
+        "dupattas or long scarves",
+        "waste cardboard, newspaper, bottle caps, glue and tape"
+      ],
       "steps": [
         "Tie a simple pagri or saafa with a dupatta.",
         "Make a cap or crown from waste materials.",
@@ -629,7 +1576,12 @@
       "title": "Dance map of India (Book Activity 7, page 89)",
       "day": 8,
       "mins": 14,
-      "need": ["an outline map of India", "pencils", "the dance pictures on page 89", "a phone for short clips"],
+      "need": [
+        "an outline map of India",
+        "pencils",
+        "the dance pictures on page 89",
+        "a phone for short clips"
+      ],
       "steps": [
         "Find each dance's state.",
         "Write the name or draw a tiny dancer on that state.",
@@ -643,7 +1595,12 @@
       "title": "Home cultural fair (Project 7, pages 92–93)",
       "day": 9,
       "mins": 15,
-      "need": ["chart paper and pens", "props from the week (tableau, headgear, drum)", "a dish from the chosen state", "a table for the booth"],
+      "need": [
+        "chart paper and pens",
+        "props from the week (tableau, headgear, drum)",
+        "a dish from the chosen state",
+        "a table for the booth"
+      ],
       "steps": [
         "Choose a state other than your own.",
         "Find one fact each about its dress, food, festivals, languages and dance or music.",
@@ -688,13 +1645,37 @@
     }
   ],
   "check": [
-    {"q": "What do the colours and the chakra on our flag stand for?", "a": "Saffron for strength and courage, white for peace and truth, green for growth and prosperity, and the blue 24-spoked Ashoka Chakra for duty (dharma)."},
-    {"q": "What is the difference between a country becoming free and a country starting to follow its own Constitution? Which of our national days remembers each?", "a": "Becoming free means another country no longer rules you. Following your own Constitution means rules the people agreed on decide how the country is run. India became free on 15 August 1947, remembered on Independence Day, and began following its Constitution on 26 January 1950, remembered on Republic Day."},
-    {"q": "Name three things you can find on a currency note and one hidden security feature.", "a": "For example: the value in Hindi and English plus 15 more languages, a monument (like Konark on ₹10), Gandhi ji's portrait, the emblem, the ₹ symbol, the Swachh Bharat spectacles. Hidden features: watermark, security thread, raised print, colour-changing number, micro-lettering."},
-    {"q": "Why does a country choose symbols like a national emblem and a flag? What can a symbol say about a country?", "a": "A symbol lets people see and share an idea quickly, without words, even if they speak different languages. It can show what the country is proud of and what it hopes to stand for, such as its long history, or a motto like 'Truth alone triumphs'."},
-    {"q": "Why do scientists want some Gir lions moved to a second home?", "a": "All the world's wild Asiatic lions live in one area, so one disease or disaster could kill them all; a second population would make them safer. Gujarat has opposed it, so it is still debated."},
-    {"q": "Why do Hindi and Bengali share many words while Tamil sounds different?", "a": "Hindi and Bengali belong to the Indo-Aryan family; Tamil belongs to the Dravidian family. Languages from the same family grew from the same older language."},
-    {"q": "Why does the book say a forest is stronger than a garden?", "a": "A forest has many kinds of plants and animals that support each other and it looks after itself; a garden has few kinds and needs constant care. Experiments show diverse communities often survive droughts and pests better."},
-    {"q": "Name two dance forms and their states, and say how you can make a drum sound higher.", "a": "For example Bharatanatyam (Tamil Nadu), Kathakali (Kerala), Bihu (Assam), Bhangra (Punjab), Garba (Gujarat). Tightening the skin, or using a smaller drum, makes it sound higher."}
+    {
+      "q": "What do the colours and the chakra on our flag stand for?",
+      "a": "Saffron for strength and courage, white for peace and truth, green for growth and prosperity, and the blue 24-spoked Ashoka Chakra for duty (dharma)."
+    },
+    {
+      "q": "What is the difference between a country becoming free and a country starting to follow its own Constitution? Which of our national days remembers each?",
+      "a": "Becoming free means another country no longer rules you. Following your own Constitution means rules the people agreed on decide how the country is run. India became free on 15 August 1947, remembered on Independence Day, and began following its Constitution on 26 January 1950, remembered on Republic Day."
+    },
+    {
+      "q": "Name three things you can find on a currency note and one hidden security feature.",
+      "a": "For example: the value in Hindi and English plus 15 more languages, a monument (like Konark on ₹10), Gandhi ji's portrait, the emblem, the ₹ symbol, the Swachh Bharat spectacles. Hidden features: watermark, security thread, raised print, colour-changing number, micro-lettering."
+    },
+    {
+      "q": "Why does a country choose symbols like a national emblem and a flag? What can a symbol say about a country?",
+      "a": "A symbol lets people see and share an idea quickly, without words, even if they speak different languages. It can show what the country is proud of and what it hopes to stand for, such as its long history, or a motto like 'Truth alone triumphs'."
+    },
+    {
+      "q": "Why do scientists want some Gir lions moved to a second home?",
+      "a": "All the world's wild Asiatic lions live in one area, so one disease or disaster could kill them all; a second population would make them safer. Gujarat has opposed it, so it is still debated."
+    },
+    {
+      "q": "Why do Hindi and Bengali share many words while Tamil sounds different?",
+      "a": "Hindi and Bengali belong to the Indo-Aryan family; Tamil belongs to the Dravidian family. Languages from the same family grew from the same older language."
+    },
+    {
+      "q": "Why does the book say a forest is stronger than a garden?",
+      "a": "A forest has many kinds of plants and animals that support each other and it looks after itself; a garden has few kinds and needs constant care. Experiments show diverse communities often survive droughts and pests better."
+    },
+    {
+      "q": "Name two dance forms and their states, and say how you can make a drum sound higher.",
+      "a": "For example Bharatanatyam (Tamil Nadu), Kathakali (Kerala), Bihu (Assam), Bhangra (Punjab), Garba (Gujarat). Tightening the skin, or using a smaller drum, makes it sound higher."
+    }
   ]
 }

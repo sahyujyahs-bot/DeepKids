@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Environments and habitats",
   "source": "Cambridge Primary Science Learner's Book 2 (2nd edition), Unit 1 'Environments and habitats' (pages 2–35)",
-  "summary": "Every living thing needs a habitat: a place that gives it everything it needs to live, such as light, water, soil, air, food and shelter. Your child explores habitats for plants and animals around the home, finds out what rocks are like and how digging them up changes the land, and learns how people can harm or care for the environment.",
+  "summary": "The book teaches that every living thing has a habitat that gives it what it needs, and that plants and animals live in many different habitats. It also covers rocks and how we dig them up, and how people harm or care for the environment. Children draw habitats, hunt for plants and animal clues, test rocks, and survey places near home.",
   "goals": [
     "By the end your child can explain that a habitat is the place where a living thing lives and that it gives the plant or animal everything it needs (light, water, soil and air for plants; food, water, air and a home for animals).",
     "By the end your child can compare two local habitats and say why one has more plants and animals than the other.",
@@ -16,18 +16,54 @@
     "By the end your child can say how litter harms animals and plants, make predictions in a survey and suggest real ways to improve a habitat."
   ],
   "words": [
-    ["environment", "the air, water and land around us where people, animals and plants live"],
-    ["habitat", "the place where a plant or animal lives, which gives it everything it needs"],
-    ["home", "the part of a habitat where an animal sleeps, hides or keeps its babies, like a nest or a burrow"],
-    ["local", "near where you live, such as your street, colony, park or school"],
-    ["model", "a small copy of something real that we make to understand it better"],
-    ["compare", "to look at two things and say how they are the same and how they are different"],
-    ["desert", "a very dry place where it hardly ever rains, like the Thar Desert in Rajasthan"],
-    ["clues", "signs that tell us something is there, such as tracks, droppings or chewed leaves"],
-    ["absorb", "to soak up water, like a sponge or a piece of chalk does"],
-    ["waterproof", "does not let water soak in or pass through, like slate or a plastic raincoat"],
-    ["quarry", "a big open hole where people dig rock out of the ground at the surface"],
-    ["litter", "rubbish dropped in the wrong place, such as wrappers, bottles and plastic bags"]
+    [
+      "environment",
+      "the air, water and land around us where people, animals and plants live"
+    ],
+    [
+      "habitat",
+      "the place where a plant or animal lives, which gives it everything it needs"
+    ],
+    [
+      "home",
+      "the part of a habitat where an animal sleeps, hides or keeps its babies, like a nest or a burrow"
+    ],
+    [
+      "local",
+      "near where you live, such as your street, colony, park or school"
+    ],
+    [
+      "model",
+      "a small copy of something real that we make to understand it better"
+    ],
+    [
+      "compare",
+      "to look at two things and say how they are the same and how they are different"
+    ],
+    [
+      "desert",
+      "a very dry place where it hardly ever rains, like the Thar Desert in Rajasthan"
+    ],
+    [
+      "clues",
+      "signs that tell us something is there, such as tracks, droppings or chewed leaves"
+    ],
+    [
+      "absorb",
+      "to soak up water, like a sponge or a piece of chalk does"
+    ],
+    [
+      "waterproof",
+      "does not let water soak in or pass through, like slate or a plastic raincoat"
+    ],
+    [
+      "quarry",
+      "a big open hole where people dig rock out of the ground at the surface"
+    ],
+    [
+      "litter",
+      "rubbish dropped in the wrong place, such as wrappers, bottles and plastic bags"
+    ]
   ],
   "day_mins": 35,
   "days": [
@@ -62,8 +98,61 @@
           "ref": "a1"
         }
       ],
-      "need": ["Learner's Book pages 2–4", "drawing paper", "pencils and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 2–4",
+        "drawing paper",
+        "pencils and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 2–4",
+      "book": "The book introduces environments and habitats, using a plant on a wall, an eagle and a frog.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Apart from our family, which living things share our home? Where exactly does each one live, and why there?\"",
+          "why": "Your child sees that every living being lives in a place that gives it what it needs, such as a lizard near the tube light where insects gather.",
+          "good": "\"The lizard is near the light because insects come there to eat.\" \"Ants live near the kitchen for crumbs.\"",
+          "next": "Tell them: the place a living being lives in is called its habitat."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does a plant growing on a wall need? What does an eagle need?\"",
+          "why": "Your child learns that plants need light, water, soil and air, and animals need food, water, air and a home.",
+          "good": "Plant: light, water, a little soil, air. Eagle: food, water, air and a home."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a plant's place gets too dry, what can it do? If a lizard's rock gets too hot, what can it do?\"",
+          "why": "Your child learns that plants stay in one place while animals can move to a better place.",
+          "good": "The plant wilts or its seeds may travel. The lizard runs into the shade."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child works out what a frog needs from its home and draws it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which has a bigger habitat, the plant on the wall or the eagle? Why?\"",
+          "why": "The eagle flies far to find food and the plant cannot move. Your child learns that the size of a habitat depends on how far a living being travels for what it needs.",
+          "good": "\"The eagle, because it flies.\"",
+          "next": "Ask: \"What is the biggest habitat you can think of for one animal?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a habitat only a place, or is it also the other living beings in it?\"",
+          "open": true,
+          "why": "A habitat includes the plants, insects and animals that a being eats, hides from or lives beside. Your child starts to see living things as connected.",
+          "good": "Any answer that mentions other living beings, such as \"the frog needs the insects\".",
+          "next": "Do not give an answer. Ask what would happen to the frog if the insects disappeared."
+        }
+      ]
     },
     {
       "n": 2,
@@ -91,8 +180,68 @@
           "ref": "e1"
         }
       ],
-      "need": ["a shoebox", "coloured paper or card", "scissors, glue, colours", "small pebbles or sand (optional)", "a flowerpot or cut bottle and damp soil", "banana peel, a leaf, newspaper, a chips wrapper, a piece of plastic bag", "5 ice-cream sticks as markers", "soap for handwashing"],
-      "prep": [{"task": "Collect a shoebox and keep a banana peel and a chips wrapper aside", "when": "night before"}]
+      "need": [
+        "a shoebox",
+        "coloured paper or card",
+        "scissors, glue, colours",
+        "small pebbles or sand (optional)",
+        "a flowerpot or cut bottle and damp soil",
+        "banana peel, a leaf, newspaper, a chips wrapper, a piece of plastic bag",
+        "5 ice-cream sticks as markers",
+        "soap for handwashing"
+      ],
+      "prep": [
+        {
+          "task": "Collect a shoebox and keep a banana peel and a chips wrapper aside",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 5",
+      "book": "The book shows a fish tank and asks why it is a habitat.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three things a frog needs in its habitat. Why would it not live on our sunny terrace?\"",
+          "why": "Your child uses the idea of a habitat to explain why a living being lives in one place and not another.",
+          "good": "Water, food such as insects, a place to hide or lay eggs; the terrace is too dry and hot."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child designs a habitat by deciding what fish need, such as water, plants, stones, hiding places, food and air."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child starts a two-week test that shows which things in the soil break down and which stay."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we call a fish tank a habitat?\"",
+          "why": "Your child checks that the tank gives the fish all they need.",
+          "good": "\"It has water, air, food, plants and places to hide.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a fish tank a good habitat for a fish, or is a pond or river better? Who decides what is best for the fish?\"",
+          "open": true,
+          "why": "A tank can give the fish what they need, but a river gives them space and the whole web of life they know. Your child thinks about what a living being needs beyond food and water.",
+          "good": "A reason that thinks about the fish's point of view.",
+          "next": "Do not give an answer. Ask what a fish in a tank cannot do that a fish in a river can."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which fish habitats do you know in India: a temple tank, a village pond, Dal Lake, Chilika? What makes each one different?\"",
+          "why": "Your child learns that fish live in many kinds of water, and that each has different plants, animals and food.",
+          "good": "Any real place and one difference, such as salty or fresh water."
+        }
+      ]
     },
     {
       "n": 3,
@@ -118,8 +267,62 @@
           "do": "At home, your child finishes the two drawings side by side and adds labels, as page 6 asks. Then they tell you, in two or three sentences, why the habitats are different. Listen for: 'The park has soil, water and shade, so many plants grow and animals come for food and shelter. The parking area is hot concrete with no soil, so only a little grass grows in the cracks.' Read the 'How am I doing?' box on page 6 and ask them to name one more local place that is a good habitat. Tick the 'Look what I can do!' list on page 6 together."
         }
       ],
-      "need": ["Learner's Book pages 5–6", "notebook or clipboard", "pencil", "a hat and water bottle for outdoors"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 5–6",
+        "notebook or clipboard",
+        "pencil",
+        "a hat and water bottle for outdoors"
+      ],
+      "prep": [],
+      "pages": "Pages 5–6",
+      "book": "The book compares two pictures of habitats and asks the child to look at habitats near them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are there more plants and animals in a habitat with a pond, flowers and trees than in a dry, rocky one?\"",
+          "why": "Your child sees that living beings gather where there is water, soil and food.",
+          "good": "\"There is water, soil and plants, so animals find food, water and shelter.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Habitat A and habitat B",
+          "mins": 20,
+          "need": "Notebook, pencil",
+          "why": "Your child compares two very different places near home and sees why one has more living beings.",
+          "steps": [
+            "Choose two places very different from each other. For example: the ground under a neem or peepal tree, and a hot concrete parking area.",
+            "Spend about 8 minutes at each. Ask: \"What is this place like? Sunny, shady, wet, dry? What plants grow here? What animals might live here?\"",
+            "Count the kinds of plants and animals you see. Make a quick drawing at each place.",
+            "Do not touch animals. Turn stones back gently."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me in two or three sentences why the two places are different.\"",
+          "why": "Your child practises explaining a difference using what they saw.",
+          "good": "\"The park has soil, water and shade, so many things live there. The parking area is hot concrete with no soil.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which comes first, the plants or the animals?\"",
+          "why": "Animals need plants for food, or need other animals that eat plants. Your child sees that plants are the base of a habitat.",
+          "good": "\"Plants, because animals need them to eat.\"",
+          "next": "Ask: \"What eats the plants? What eats those animals?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do cities and concrete have to be bad habitats? What could we add to make a parking area a better home for living beings?\"",
+          "open": true,
+          "why": "Your child thinks about how people can share space with other living beings.",
+          "good": "Trees, pots, water bowls, grass in the gaps.",
+          "next": "Do not give a single answer. Write down their ideas for later."
+        }
+      ]
     },
     {
       "n": 4,
@@ -147,8 +350,65 @@
           "ref": "e2"
         }
       ],
-      "need": ["Learner's Book pages 7–9", "phone camera or notebook", "2 small cups or pots with soil", "2 teaspoons of methi or mustard seeds", "a cupboard or bucket for darkness"],
-      "prep": [{"task": "Find two small pots or cut paper cups with drainage holes and fill with soil", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 7–9",
+        "phone camera or notebook",
+        "2 small cups or pots with soil",
+        "2 teaspoons of methi or mustard seeds",
+        "a cupboard or bucket for darkness"
+      ],
+      "prep": [
+        {
+          "task": "Find two small pots or cut paper cups with drainage holes and fill with soil",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 7–9",
+      "book": "The book shows plants growing in rivers and deserts and lists places to find plants near home.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are there so many plants growing by a river? How can desert plants live with very little water?\"",
+          "why": "Your child links a plant's body to the place it lives, such as thick stems that store water, tiny leaves or long roots.",
+          "good": "River plants have lots of water and light. Desert plants have thick stems, spines or very long roots."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds plants in surprising places and records what each one has: soil, water and light."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests whether a plant needs light by changing only light and keeping everything else the same, which is a fair test."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which place surprised you most for finding a plant? Did every plant have soil, water and light?\"",
+          "why": "Your child sees that even plants in a wall crack find a little of each.",
+          "good": "A real example, such as a peepal seedling in a wall."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the Thar Desert the khejri tree's roots reach water deep underground. What does this tell you about how living beings fit their home?\"",
+          "why": "Living beings change over many generations to suit where they live. Your child learns that a plant's body is shaped by its habitat.",
+          "good": "\"The tree has long roots because the water is far down.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who looks after the plants growing in places no one planted, like the weeds in a wall or the tree in a crack?\"",
+          "open": true,
+          "why": "Your child thinks about plants that grow without people and whether such plants matter.",
+          "good": "\"Nobody\", \"the rain\", \"the birds that dropped the seeds\".",
+          "next": "Do not give an answer. Ask: \"Do you think they matter?\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -182,8 +442,53 @@
           "do": "Ask: 'What would happen if we planted rice in the Thar Desert? Or put a cactus in a paddy field?' (The rice would dry up and die; the cactus would rot because its roots and stem cannot cope with standing water.) Say: 'Different plants like different habitats. That is why we find plants growing in almost every part of planet Earth.'"
         }
       ],
-      "need": ["Learner's Book pages 9–11", "a large sheet of paper", "colours", "the e2 cups"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 9–11",
+        "a large sheet of paper",
+        "colours",
+        "the e2 cups"
+      ],
+      "prep": [],
+      "pages": "Pages 10–11",
+      "book": "The book shows places where plants cannot grow, and a poster activity where a plant asks for a habitat.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are there no plants on sand dunes or on icy mountains? Name another place where plants cannot grow.\"",
+          "why": "Your child uses what plants need to explain why some places have none.",
+          "good": "Dunes have almost no water, ice mountains are too cold. Others: a dark cave, a busy tarred road, the deep sea, hot lava."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child matches a plant to the place it needs, such as rice to a wet, warm paddy field and a cactus to a hot dry place."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if we planted rice in the Thar Desert, or a cactus in a paddy field?\"",
+          "why": "Your child sees that every plant needs the right habitat.",
+          "good": "The rice would dry up. The cactus would rot in standing water."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Farmers grow rice in Kerala, West Bengal and Punjab in flooded fields. Is a flooded field a natural habitat or one people made?\"",
+          "open": true,
+          "why": "A paddy field is made by people, but frogs, fish, birds and insects also live there. Your child thinks about habitats that people and other living beings share.",
+          "good": "Any view with a reason, such as \"people made it, but animals live there too\".",
+          "next": "Do not give an answer. Ask what lives in the field besides rice."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plants cannot choose to leave a bad habitat. How is that different from being an animal?\"",
+          "why": "Your child thinks about how plants cope in one place for life while animals can move.",
+          "good": "\"Plants have to cope where they are.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -210,8 +515,63 @@
           "do": "Do the 'How am I doing?' task on page 12. Your child pretends to be a tree, such as a mango, neem or banyan, and describes the habitat they want to live in: 'I want deep soil for my roots, plenty of sun, rain in the monsoon, space to spread my branches.' Ask: 'Are there other types of plants in your habitat?' (Grass and small herbs under the tree, a money plant or creeper climbing up.) Then you say whether you agree, and ask them to give a reason for one part. Tick the 'Look what I can do!' list on page 12."
         }
       ],
-      "need": ["Learner's Book pages 11–12", "a magnifying glass", "4 sticks or 2 m of string", "notebook and pencil", "the e2 cups"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 11–12",
+        "a magnifying glass",
+        "4 sticks or 2 m of string",
+        "notebook and pencil",
+        "the e2 cups"
+      ],
+      "prep": [],
+      "pages": "Pages 11–12",
+      "book": "The book asks the child to look closely at one small patch and record every plant in it.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Magnifying glass patch",
+          "mins": 20,
+          "need": "Magnifying glass, four sticks or string, notebook",
+          "why": "Your child looks closely at one small patch and finds how many different plants live in a tiny space.",
+          "steps": [
+            "Go to a patch of ground with mixed plants, such as a lawn edge, a roadside or the base of a tree.",
+            "Mark a square about the size of a newspaper sheet with four sticks or string.",
+            "With the magnifying glass find every different plant: grasses, tiny weeds, clover, moss, seedlings.",
+            "Draw at least three plants, one leaf each, and say if each has flowers."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did you find plants growing on a path? Why is a path a hard place for a plant to grow?\"",
+          "why": "Your child links what they saw to what plants need: soil, water and not being crushed.",
+          "good": "\"Feet and wheels crush them, the ground is hard, there is little soil and water.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Pretend you are a mango, neem or banyan tree. What habitat do you want to live in?\"",
+          "why": "Your child describes what a tree needs, such as deep soil, sun, monsoon rain and space.",
+          "good": "\"I want deep soil, sun, rain and room for my branches.\"",
+          "next": "Ask: \"Are there other plants in your habitat?\" (grass, herbs, creepers)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A banyan is home to birds, squirrels and insects. Is a tree a plant, or a whole habitat?\"",
+          "why": "One tree can be a home for many living beings. Your child learns that a habitat can be small, even a single tree.",
+          "good": "\"Both\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you were a tiny plant in that square, what would you think of people walking past?\"",
+          "open": true,
+          "why": "Your child practises seeing the world from a plant's point of view and thinking about their own effect on other living things.",
+          "good": "Any answer with a reason, such as \"I hope no one steps on me\".",
+          "next": "Do not give an answer. Ask how we can walk more carefully."
+        }
+      ]
     },
     {
       "n": 7,
@@ -244,8 +604,76 @@
           "do": "Your child makes four small 'clue cards' to use on tomorrow's hunt. On each card they draw one clue and write what animal it might show: a leaf with holes ('a caterpillar has been eating'), white splashes on a wall ('birds sit here'), a trail of ants ('food is near'), a hole in the ground ('a rat, snake or crab may live here'). Add a fifth card for a sound: 'chirping in the hedge means birds'. If your child is stuck, take them to a potted plant and look under the leaves together."
         }
       ],
-      "need": ["Learner's Book pages 13–14", "a picture of a baya weaver nest (optional)", "5 small pieces of card", "colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 13–14",
+        "a picture of a baya weaver nest (optional)",
+        "5 small pieces of card",
+        "colours"
+      ],
+      "prep": [],
+      "pages": "Pages 13–14",
+      "book": "The book says animals need habitats and may hide, and shows clues that animals leave.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Window watch",
+          "mins": 6,
+          "why": "Your child notices animals around them and thinks about what one animal needs: a place to sleep, food and water.",
+          "steps": [
+            "Stand quietly at a window or balcony for three minutes.",
+            "Your child names every animal they see or hear: crows, pigeons, mynas, a squirrel, ants, a butterfly.",
+            "Choose one animal and ask: \"Where will it sleep? Where will it find food and water? Will it be alone?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell an animal has been here when you cannot see it?\"",
+          "why": "Your child learns that clues like tracks, droppings, nibbled leaves, nests and birdsong show that animals live nearby.",
+          "good": "Tracks, droppings, eaten leaves, a nest, holes, birdsong."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do some animals hide from us?\"",
+          "why": "Your child learns that hiding keeps animals safe from hunters and from people who may hurt them, and that some sleep in the day.",
+          "good": "\"They are scared\", \"so they are not eaten\", \"they come out at night\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clue cards",
+          "mins": 10,
+          "need": "Five small cards, pencil",
+          "why": "Your child learns to read clues and prepares for a real hunt.",
+          "steps": [
+            "Draw one clue on each card and write the animal it might show.",
+            "For example: a leaf with holes (caterpillar), white splashes on a wall (birds sit here), a trail of ants (food is near), a hole in the ground (rat, snake or crab).",
+            "Add a card for a sound: chirping in a hedge means birds."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Salim Ali, the birdman of India",
+          "mins": 10,
+          "why": "Your child hears how an Indian scientist learned about birds by watching them where they live, and how he spoke up to protect their habitats.",
+          "steps": [
+            "Tell it in your own words: as a boy in Bombay, Salim Ali shot a sparrow with a yellow patch on its throat and took it to the Bombay Natural History Society to ask what it was.",
+            "They encouraged him, and he went on to survey birds in many parts of India, watching what they eat and how they nest, including the hanging nests of the baya weaver.",
+            "He also spoke up for bird habitats such as the wetland at Bharatpur, now Keoladeo National Park.",
+            "Ask: \"Why go to forests and wetlands instead of just looking at bird skins in a museum?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What could you learn about a sparrow by watching it outside that you could never learn from a picture in a book?\"",
+          "why": "Your child learns that watching a living being in its home teaches things a picture cannot show: what it eats, where it nests and who lives with it.",
+          "good": "\"What it eats\", \"how it moves\", \"who it plays with\"."
+        }
+      ]
     },
     {
       "n": 8,
@@ -279,8 +707,61 @@
           "do": "Read the green question on page 18: 'When I am learning about animals' habitats, does it help to visit the habitat?' Ask your child to answer from today's hunt with one example. Then read the 'Look what I can do!' list on page 18 and tick each item they can do."
         }
       ],
-      "need": ["Learner's Book pages 15 and 18", "a magnifying glass", "notebook and pencil", "the clue cards from Day 7", "a spoon", "soap"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 15 and 18",
+        "a magnifying glass",
+        "notebook and pencil",
+        "the clue cards from Day 7",
+        "a spoon",
+        "soap"
+      ],
+      "prep": [],
+      "pages": "Page 15",
+      "book": "The book asks the child to look for animals and clues in a habitat near home and fill in a table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child finds real animal clues and records each one with a reason for what it shows."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why were animals harder to find than plants?\"",
+          "why": "Your child learns that plants stay still while animals move, hide or come out at night.",
+          "good": "\"Animals move and hide.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do animals live in this habitat?\"",
+          "why": "Your child links what they found to what the animals need: food, water, and places to hide and nest.",
+          "good": "\"There is food like leaves and insects, water, and places to nest.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you learn about an animal's habitat, does it help to visit it? Give one example from today.\"",
+          "why": "Your child understands that watching is a way of learning.",
+          "good": "A real example from the hunt."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We were quiet so we did not scare the animals. How would you feel if giants came into your home and shouted?\"",
+          "why": "Your child learns to think about how animals feel when people visit their homes.",
+          "good": "\"I would be scared.\"",
+          "next": "Talk about how to watch animals kindly."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which animals live in our building or street that most people do not notice?\"",
+          "why": "Your child learns to notice small, easily missed living beings such as ants, spiders, woodlice and moths.",
+          "good": "Any real small animal they have found."
+        }
+      ]
     },
     {
       "n": 9,
@@ -308,8 +789,73 @@
           "do": "Your child makes a small beetle or ant from clay or atta dough, puts it on a sheet of paper and draws the animal's habitat around it: food (leaves, crumbs), shelter (a stone, a log), water, other animals. Ask: 'Does your habitat have everything it needs?' Then you play the 'friend' from page 17 and say whether you think it is a good habitat and why."
         }
       ],
-      "need": ["Learner's Book pages 16–17", "a clear plastic box or big jar with a lid", "damp soil, dead leaves, twigs, a small stone, a cabbage or lettuce leaf", "dry sticks and stems", "string and scissors (adult use)", "modelling clay or atta dough", "soap"],
-      "prep": [{"task": "Collect a bundle of dry twigs and stems, and look for snails on wet walls or plants if it is monsoon", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 16–17",
+        "a clear plastic box or big jar with a lid",
+        "damp soil, dead leaves, twigs, a small stone, a cabbage or lettuce leaf",
+        "dry sticks and stems",
+        "string and scissors (adult use)",
+        "modelling clay or atta dough",
+        "soap"
+      ],
+      "prep": [
+        {
+          "task": "Collect a bundle of dry twigs and stems, and look for snails on wet walls or plants if it is monsoon",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 16–17",
+      "book": "The book asks the child to build a snail habitat and an insect hotel.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child designs a home for snails with damp soil, leaves, a hiding place and water, and observes how they live."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a7",
+          "why": "Your child builds a safe home for small animals and thinks about who might come to live there."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clay beetle and its habitat",
+          "mins": 7,
+          "need": "Clay or atta dough, paper, pencil",
+          "why": "Your child checks that a habitat has everything an animal needs: food, shelter, water and other animals.",
+          "steps": [
+            "Make a small beetle or ant from clay or atta dough and put it on a sheet of paper.",
+            "Draw its habitat around it: food (leaves, crumbs), shelter (a stone, a log), water, other animals.",
+            "Ask: \"Does your habitat have everything it needs?\" Then you say whether you think it is a good habitat and why."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If more insects come to the insect hotel, will other animals come too?\"",
+          "why": "Your child sees that animals are linked: insects bring birds and lizards that eat them.",
+          "good": "\"Yes, birds and lizards.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Snails and insects are small. Do they matter as much as a tiger or an elephant?\"",
+          "open": true,
+          "why": "Your child thinks about whether big animals matter more than small ones. Small animals feed others and help plants grow.",
+          "good": "A reason either way, such as \"they feed birds\".",
+          "next": "Do not give an answer. Ask what would happen if all the insects were gone."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We let the snails go back where we found them. Why is that the right thing to do?\"",
+          "why": "Your child learns that animals belong in their own homes, and that we are guests when we watch them.",
+          "good": "\"It is their home.\""
+        }
+      ]
     },
     {
       "n": 10,
@@ -336,8 +882,71 @@
           "ref": "e3"
         }
       ],
-      "need": ["Learner's Book pages 19–23", "4–6 rock samples (chalk, pebble, marble or granite piece, brick, coal if available)", "a paperclip", "a magnifying glass", "notebook"],
-      "prep": [{"task": "Collect rock samples: chalk, pebbles, a broken tile piece, a brick bit; ask a tile shop for marble or granite offcuts", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 19–23",
+        "4–6 rock samples (chalk, pebble, marble or granite piece, brick, coal if available)",
+        "a paperclip",
+        "a magnifying glass",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Collect rock samples: chalk, pebbles, a broken tile piece, a brick bit; ask a tile shop for marble or granite offcuts",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 19–23",
+      "book": "The book shows how we use rocks and asks the child to look at rocks and test how hard they are.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rock hunt at home",
+          "mins": 7,
+          "why": "Your child notices how much of home is made of rock, and why people chose it.",
+          "steps": [
+            "Walk round your home and find rock: the kitchen counter, the floor, the grinding stone (sil-batta or ammikal), the steps, pebbles in a pot, chalk.",
+            "Ask: \"Why have people used rocks here?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What other things do we make from rocks?\"",
+          "why": "Your child extends the idea of using rocks to many things, such as gravel for roads, cement, tiles and chalk.",
+          "good": "Gravel, cement, tiles, the grinding stone, chalk, salt."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we find different rock properties useful: strong, soft, waterproof, able to burn?\"",
+          "why": "Your child links a rock's property to its use: strong rocks for buildings, soft chalk for writing, waterproof slate for roofs, coal for fire.",
+          "good": "A rock paired with a use."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests how hard different rocks are with a paperclip and records what they find."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Red Fort is built of red sandstone, the Taj Mahal of white marble, and old temples at Mahabalipuram were carved from granite. Why did builders choose different rocks?\"",
+          "why": "Your child sees that people long ago knew the properties of rocks and chose them carefully. The builders and carvers were skilled in this knowledge.",
+          "good": "\"Marble is smooth and white\", \"granite is hard so it lasts\".",
+          "next": "Ask who they think carved and built them. Many carvers and builders are never named in books."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rock like granite takes millions of years to form. Is it right to use it up?\"",
+          "open": true,
+          "why": "Rock is not made again within a human lifetime. Your child weighs how we use things that cannot easily be replaced.",
+          "good": "A reason, such as \"we should use it carefully\".",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 11,
@@ -365,8 +974,62 @@
           "do": "Ask: 'Which of today's rocks would you use for a roof, and why?' (Slate or granite, because they do not soak up water.) 'Which would be a bad roof?' (Chalk, it soaks up rain and would crumble.) 'Why do you think chalk is good for writing on a blackboard?' (It is soft, so little bits rub off.)"
         }
       ],
-      "need": ["Learner's Book pages 23–24", "rock samples from Day 10", "a spoon and a cup of water", "a magnifying glass", "a world map or globe"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 23–24",
+        "rock samples from Day 10",
+        "a spoon and a cup of water",
+        "a magnifying glass",
+        "a world map or globe"
+      ],
+      "prep": [],
+      "pages": "Pages 23–24",
+      "book": "The book asks the child to test which rocks soak up water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child predicts and tests which rocks soak up water and which are waterproof."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of our rocks would you use for a roof, and why? Which would be a bad roof?\"",
+          "why": "Your child uses test results to choose the right material.",
+          "good": "Slate or granite do not soak up water. Chalk would soak up rain and crumble."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is chalk good for writing on a blackboard?\"",
+          "why": "Your child links a property, softness, to a use.",
+          "good": "\"It is soft, so little bits rub off.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Alfred Wegener and the moving land",
+          "mins": 12,
+          "need": "A world map or globe",
+          "why": "Your child hears how a scientist was laughed at for a good idea backed by clues but no explanation.",
+          "steps": [
+            "Show how the bulge of South America looks like it would fit into the curve of Africa.",
+            "Tell them: Alfred Wegener, a German scientist who studied weather, noticed this too. He proposed in 1912 that the continents were once joined and have drifted apart.",
+            "His clues: the same kinds of rock and the same fossils, such as the plant Glossopteris, are found in India, Africa, South America, Australia and Antarctica.",
+            "Many geologists laughed at him because he could not explain what pushed the continents.",
+            "India is still moving north a few centimetres a year and pushing into Asia, which is how the Himalayas were made."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Wegener had good clues but no explanation of how continents could move. If someone shows you clues but cannot explain how something works, should you believe them, doubt them, or wait for more evidence? Why?\"",
+          "open": true,
+          "why": "Your child practises weighing evidence. Wegener turned out to be right, but only after others found the how.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Say people can disagree about this."
+        }
+      ]
     },
     {
       "n": 12,
@@ -399,8 +1062,63 @@
           "do": "Read page 26's 'How am I doing?': pretend you discover rocks with gold in them under the playground. Ask: 'How could people get the rocks? What would happen to the playground, the trees and the birds there? Is the gold worth it?' There is no single right answer; listen for them weighing what we gain against what the habitat loses. Tick the 'Look what I can do!' list on page 26."
         }
       ],
-      "need": ["Learner's Book pages 24–26", "a wide steel bowl or thali with raised edges", "2 handfuls of mixed soil, sand and pebbles", "a jug of water", "old newspaper to work on"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 24–26",
+        "a wide steel bowl or thali with raised edges",
+        "2 handfuls of mixed soil, sand and pebbles",
+        "a jug of water",
+        "old newspaper to work on"
+      ],
+      "prep": [],
+      "pages": "Pages 24–26",
+      "book": "The book shows how rocks are dug up from quarries, mines and river beds, and what it does to the land.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do we dig rocks from? What do we get from each place?\"",
+          "why": "Your child learns that quarries give limestone, marble, slate and sandstone, mines give coal and salt, and river beds give sand and gravel.",
+          "good": "Quarry, mine, river bed with an example for each. For India: marble from Makrana in Rajasthan, coal from Jharkhand."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Imagine you work in a mine. What might you see? Why do miners wear helmets?\"",
+          "why": "Your child imagines the work and its dangers, and learns that helmets protect miners from falling rock.",
+          "good": "Dark tunnels, dust, black coal, lamps. Helmets protect from falling rocks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child sees how moving water sorts heavy stones from light mud, as rivers do."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened to the animals that lived in the forest where the quarry is now?\"",
+          "why": "Your child links digging rock to losing animals' homes.",
+          "good": "\"They lost their homes; some died, some moved away.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Pretend we find gold in the rocks under the playground. How could people get it? What would happen to the playground, the trees and the birds? Is the gold worth it?\"",
+          "open": true,
+          "why": "Your child weighs what people gain against what a habitat loses, as real decisions about mining do. There are two sides: money and jobs for people, and homes lost for other living beings.",
+          "good": "A thought that names both a gain and a loss.",
+          "next": "Do not give an answer. Ask who should decide, and who should be asked."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who works in mines and quarries? Is their work safe? Is it paid fairly?\"",
+          "open": true,
+          "why": "Many people who dig rocks do hard, dangerous work for little pay. Your child learns that the things we use come from someone's work.",
+          "good": "Any thoughtful answer.",
+          "next": "Do not give an answer. Ask what could make the work safer."
+        }
+      ]
     },
     {
       "n": 13,
@@ -434,8 +1152,66 @@
           "do": "Do Activity 1 on page 28 on a short walk: look for places where people have not cared for the environment (a heap of wrappers near a tea stall, plastic in a drain, rubbish in an empty plot). Your child takes a photo or draws one place. Do not touch the litter. At home, answer the three page 29 questions: 'How could people care for the environment better? Why do people drop litter? What could you do to help?'"
         }
       ],
-      "need": ["Learner's Book pages 27–29", "the e1 pot", "a spoon and old newspaper", "printed or on-screen ws1", "phone camera or notebook", "soap"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 27–29",
+        "the e1 pot",
+        "a spoon and old newspaper",
+        "printed or on-screen ws1",
+        "phone camera or notebook",
+        "soap"
+      ],
+      "prep": [],
+      "pages": "Pages 27–29",
+      "book": "The book shows a turtle and a littered beach, and asks how people affect the environment.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you seen litter where you live? Where? How can litter harm animals and plants?\"",
+          "why": "Your child links litter to harm, such as turtles eating bags, cows eating plastic, glass cutting feet and dirty water poisoning fish.",
+          "good": "A real place and a real harm."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can we do to protect them?\"",
+          "why": "Your child names practical actions: bins, cleaning up, stopping dirty water.",
+          "good": "\"Use bins\", \"clean the beach\", \"stop the dirty water\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Litter look",
+          "mins": 5,
+          "why": "Your child notices places where people have not cared for the environment, and thinks about why.",
+          "steps": [
+            "On a short walk, look for litter: wrappers near a tea stall, plastic in a drain, rubbish in an empty plot.",
+            "Take a photo or draw one place. Do not touch the litter.",
+            "At home ask: \"How could people care better? Why do people drop litter? What could you do?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which litter is worst for a habitat, and why?\"",
+          "why": "Your child learns that litter from living things rots and becomes soil, but plastic stays for many years and can be swallowed by animals.",
+          "good": "\"Plastic, because it does not rot.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people drop litter? Is it only a person's fault, or is it also about having no bins?\"",
+          "open": true,
+          "why": "Litter comes from both choices and from how towns are planned. Your child thinks about different causes and who can fix them.",
+          "good": "More than one reason.",
+          "next": "Do not give an answer. Ask what they would change first."
+        }
+      ]
     },
     {
       "n": 14,
@@ -469,8 +1245,59 @@
           "ref": "a8"
         }
       ],
-      "need": ["Learner's Book pages 29–32", "notebook and pencil", "drawing paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 29–32",
+        "notebook and pencil",
+        "drawing paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 29–32",
+      "book": "The book shows recycling, nature reserves and a survey of places for living things.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which materials can we recycle at home?\"",
+          "why": "Your child learns what can be reused: newspaper, cardboard, glass bottles, metal tins and some plastic bottles that the kabadiwala buys.",
+          "good": "Any of these."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Survey the environment",
+          "mins": 13,
+          "need": "Notebook",
+          "why": "Your child makes a prediction, checks it, and thinks about how to improve a place.",
+          "steps": [
+            "Choose three places near home, such as the parking area, the street and a park.",
+            "Copy this table: Place; Predict, is it a good place for living things?; Is it a good habitat?; Is there litter?; How could we improve it?",
+            "Predict before you go, then visit and fill in the rest. Do not pick up litter without asking an adult.",
+            "Back home ask: \"Were your predictions right? Who might help us?\" (the society secretary, the sweeper, neighbours)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a8",
+          "why": "Your child plans how to turn a poor place into a small nature reserve for plants and animals, and keeps the plan for their own book."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Chipko villagers knew their forests from living there all their lives, not from science books. What kind of evidence could a village grandmother have that cutting trees makes hillsides slide? How could a scientist test it?\"",
+          "open": true,
+          "why": "Your child learns that people who live in a place hold real knowledge about it, and that this knowledge can be tested.",
+          "good": "\"She has seen landslides after trees were cut.\" A scientist could compare hillsides with and without trees.",
+          "next": "Do not give an answer. Say both kinds of knowing are useful."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did the villagers care so much about trees on a hill?\"",
+          "why": "Trees gave firewood, fodder for animals and water from springs, and their roots held the soil. Your child sees that people depend on forests.",
+          "good": "Firewood, fodder, water, holding soil so it does not slide."
+        }
+      ]
     },
     {
       "n": 15,
@@ -492,8 +1319,57 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book page 33", "3 sheets of A4 paper and a stapler", "photos or drawings from earlier days", "glue and colours", "printed or on-screen ws2"],
-      "prep": [{"task": "Print a few phone photos from the plant hunt and clue hunt, or keep the drawings ready", "when": "night before"}]
+      "need": [
+        "Learner's Book page 33",
+        "3 sheets of A4 paper and a stapler",
+        "photos or drawings from earlier days",
+        "glue and colours",
+        "printed or on-screen ws2"
+      ],
+      "prep": [
+        {
+          "task": "Print a few phone photos from the plant hunt and clue hunt, or keep the drawings ready",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 33",
+      "book": "The book asks the child to make a project about the outdoor environment.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our outdoor environment book",
+          "mins": 20,
+          "need": "Three A4 sheets, stapler, pens",
+          "why": "Your child brings together everything they have learnt about habitats near home.",
+          "steps": [
+            "Fold three A4 sheets in half and staple to make a small 8-page book.",
+            "Page by page add: a cover (for example \"The habitats around our building\"); habitats for plants; habitats for animals; where the insect hotel hangs; one place that needs improving; the nature reserve plan; \"How I would care for this place\".",
+            "Use photos, drawings and short sentences."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does this animal eat? Where would it sleep? Where would it find water?\"",
+          "why": "Your child learns three questions to ask about any new animal's habitat.",
+          "good": "Answers using what they know."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How would you care for and improve the outdoor spaces around our home?\"",
+          "open": true,
+          "why": "Your child learns that people can look after places and are part of the habitat too.",
+          "good": "Any real idea, such as planting, a water bowl, fewer plastics.",
+          "next": "Do not give an answer. Pick one idea and try it."
+        }
+      ]
     },
     {
       "n": 16,
@@ -520,8 +1396,64 @@
           "do": "Your child becomes the teacher. Using the frog drawing, the plant hunt table, the rock tables and the environment book, they explain to another family member (a grandparent is ideal): what a habitat is and what it gives a living thing; one place where plants cannot grow and why; how we can tell animals live somewhere even when we can't see them; one rock that absorbs water and one that is waterproof; and two things people can do to care for the environment. The listener should ask at least two 'why' questions. Finish by asking your child: 'Which habitat near our home would you most like to improve, and how?'"
         }
       ],
-      "need": ["Learner's Book pages 34–35", "printed or on-screen ws3", "all the drawings, tables and the environment book"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 34–35",
+        "printed or on-screen ws3",
+        "all the drawings, tables and the environment book"
+      ],
+      "prep": [],
+      "pages": "Pages 34–35",
+      "book": "The book asks questions to check what the child has learnt, such as which animals live near the sea and why slate is used for roofs.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which four things does a tree need in its habitat?\"",
+          "why": "Your child checks they know what plants need.",
+          "good": "Soil, water, the Sun, air."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we use slate for roofs?\"",
+          "why": "Your child uses what they learnt about rocks.",
+          "good": "\"It is waterproof and splits into flat sheets.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people make nature reserves?\"",
+          "why": "Your child links protecting places to protecting the plants and animals that live there.",
+          "good": "\"To protect plants and animals and give them good habitats.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "Frog drawing, plant hunt table, rock tables, environment book",
+          "why": "Your child learns best by explaining. Teaching an adult shows what they truly understand.",
+          "steps": [
+            "Your child is the teacher. They explain what a habitat is and what it gives a living being; one place where plants cannot grow and why; how we can tell animals live somewhere when we cannot see them; one rock that absorbs water and one that is waterproof; two ways to care for the environment.",
+            "The listener asks at least two \"why\" questions.",
+            "End by asking: \"Which habitat near our home would you most like to improve, and how?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India has places set aside for wildlife, such as Keoladeo for birds and Kaziranga for the one-horned rhino. Who should decide which places are protected?\"",
+          "open": true,
+          "why": "Protecting land helps wildlife, but people may also live or farm there. Your child sees that two groups can both have good reasons.",
+          "good": "A reason that considers both people and wildlife.",
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -531,21 +1463,126 @@
       "title": "Habitats, plants, animals and rocks",
       "day": 13,
       "sections": [
-        ["A. What is a habitat?", [
-          {"t": "fill", "p": "The place where a plant or animal lives is called its ____.", "a": ["habitat"]},
-          {"t": "mcq", "p": "Which four things does a plant need from its habitat?", "opts": ["light, water, soil, air", "light, toys, soil, the Moon", "water, a rainbow, air, a pot", "food, a nest, sand, ice"], "a": 0},
-          {"t": "draw", "p": "Draw a habitat for a frog. Label the water, a place to hide, and something the frog eats."}
-        ]],
-        ["B. Plants and animals in their habitats", [
-          {"t": "match", "p": "Match each plant to its habitat.", "pairs": [["Rice", "warm, wet, flooded field"], ["Cactus", "hot, dry desert"], ["Pond weed", "underwater in a pond"], ["Moss", "a shady, damp wall"]]},
-          {"t": "mcq", "p": "Why are there no plants on icy mountain tops?", "opts": ["It is too cold and the water is frozen", "There is too much light", "Animals eat them all", "The air is too warm"], "a": 0},
-          {"t": "sort", "p": "Is it an animal or a clue that an animal has been there?", "items": ["squirrel", "nibbled leaf", "crow", "footprints in mud", "bird droppings", "earthworm"], "cats": ["Animal", "Clue"]}
-        ]],
-        ["C. Rocks", [
-          {"t": "match", "p": "Match each rock to how we use it.", "pairs": [["Slate", "roofs, because it is waterproof"], ["Chalk", "writing, because it is soft"], ["Marble", "statues and floors, because it can be shaped"], ["Coal", "fire, because it burns"]]},
-          {"t": "fill", "p": "A place where we dig rock out at the Earth's surface is called a ____.", "a": ["quarry"]},
-          {"t": "write", "p": "Why is litter bad for animals? Give one example.", "lines": 2}
-        ]]
+        [
+          "A. What is a habitat?",
+          [
+            {
+              "t": "fill",
+              "p": "The place where a plant or animal lives is called its ____.",
+              "a": [
+                "habitat"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which four things does a plant need from its habitat?",
+              "opts": [
+                "light, water, soil, air",
+                "light, toys, soil, the Moon",
+                "water, a rainbow, air, a pot",
+                "food, a nest, sand, ice"
+              ],
+              "a": 0
+            },
+            {
+              "t": "draw",
+              "p": "Draw a habitat for a frog. Label the water, a place to hide, and something the frog eats."
+            }
+          ]
+        ],
+        [
+          "B. Plants and animals in their habitats",
+          [
+            {
+              "t": "match",
+              "p": "Match each plant to its habitat.",
+              "pairs": [
+                [
+                  "Rice",
+                  "warm, wet, flooded field"
+                ],
+                [
+                  "Cactus",
+                  "hot, dry desert"
+                ],
+                [
+                  "Pond weed",
+                  "underwater in a pond"
+                ],
+                [
+                  "Moss",
+                  "a shady, damp wall"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why are there no plants on icy mountain tops?",
+              "opts": [
+                "It is too cold and the water is frozen",
+                "There is too much light",
+                "Animals eat them all",
+                "The air is too warm"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Is it an animal or a clue that an animal has been there?",
+              "items": [
+                "squirrel",
+                "nibbled leaf",
+                "crow",
+                "footprints in mud",
+                "bird droppings",
+                "earthworm"
+              ],
+              "cats": [
+                "Animal",
+                "Clue"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Rocks",
+          [
+            {
+              "t": "match",
+              "p": "Match each rock to how we use it.",
+              "pairs": [
+                [
+                  "Slate",
+                  "roofs, because it is waterproof"
+                ],
+                [
+                  "Chalk",
+                  "writing, because it is soft"
+                ],
+                [
+                  "Marble",
+                  "statues and floors, because it can be shaped"
+                ],
+                [
+                  "Coal",
+                  "fire, because it burns"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A place where we dig rock out at the Earth's surface is called a ____.",
+              "a": [
+                "quarry"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is litter bad for animals? Give one example.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -554,20 +1591,112 @@
       "title": "New habitats, new rocks",
       "day": 15,
       "sections": [
-        ["A. Who lives where?", [
-          {"t": "match", "p": "Match each Indian animal to its habitat.", "pairs": [["Camel", "Thar Desert, Rajasthan"], ["One-horned rhino", "wet grasslands of Kaziranga, Assam"], ["Snow leopard", "cold Himalayan mountains"], ["Olive ridley turtle", "sea and sandy beaches of Odisha"]]},
-          {"t": "mcq", "p": "A camel can go many days without drinking. Why does this help it in its habitat?", "opts": ["There is very little water in the desert", "The desert is full of rivers", "Camels do not like water", "It rains every day in the desert"], "a": 0},
-          {"t": "write", "p": "A peepal seedling is growing out of a crack in an old wall. How does it get water and soil there?", "lines": 3}
-        ]],
-        ["B. Fair tests", [
-          {"t": "mcq", "p": "Riya wants to know if methi needs light. She puts one cup on the window and one in the cupboard. What must she keep the same?", "opts": ["The seeds, soil and water", "Only the colour of the cups", "Nothing needs to be the same", "The light"], "a": 0},
-          {"t": "fill", "p": "Seedlings grown in the dark are tall, thin and ____ instead of green.", "a": ["yellow", "pale", "pale yellow", "white"]}
-        ]],
-        ["C. Rocks and water", [
-          {"t": "table", "p": "Fill in your water drop test results.", "cols": ["Rock", "Prediction: will it absorb water?", "Result: did it absorb water?"], "rows": 4, "prefill": ["Chalk", "Slate", "Marble", "Brick"]},
-          {"t": "mcq", "p": "When you swirl soil and stones in a bowl of water, which stay in the bowl?", "opts": ["The big, heavy stones", "The fine mud", "Nothing stays", "Only the water"], "a": 0},
-          {"t": "write", "p": "A new stone quarry is planned next to a forest. Write two ways it might change the habitat for animals.", "lines": 3}
-        ]]
+        [
+          "A. Who lives where?",
+          [
+            {
+              "t": "match",
+              "p": "Match each Indian animal to its habitat.",
+              "pairs": [
+                [
+                  "Camel",
+                  "Thar Desert, Rajasthan"
+                ],
+                [
+                  "One-horned rhino",
+                  "wet grasslands of Kaziranga, Assam"
+                ],
+                [
+                  "Snow leopard",
+                  "cold Himalayan mountains"
+                ],
+                [
+                  "Olive ridley turtle",
+                  "sea and sandy beaches of Odisha"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A camel can go many days without drinking. Why does this help it in its habitat?",
+              "opts": [
+                "There is very little water in the desert",
+                "The desert is full of rivers",
+                "Camels do not like water",
+                "It rains every day in the desert"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "A peepal seedling is growing out of a crack in an old wall. How does it get water and soil there?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Fair tests",
+          [
+            {
+              "t": "mcq",
+              "p": "Riya wants to know if methi needs light. She puts one cup on the window and one in the cupboard. What must she keep the same?",
+              "opts": [
+                "The seeds, soil and water",
+                "Only the colour of the cups",
+                "Nothing needs to be the same",
+                "The light"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Seedlings grown in the dark are tall, thin and ____ instead of green.",
+              "a": [
+                "yellow",
+                "pale",
+                "pale yellow",
+                "white"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Rocks and water",
+          [
+            {
+              "t": "table",
+              "p": "Fill in your water drop test results.",
+              "cols": [
+                "Rock",
+                "Prediction: will it absorb water?",
+                "Result: did it absorb water?"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Chalk",
+                "Slate",
+                "Marble",
+                "Brick"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When you swirl soil and stones in a bowl of water, which stay in the bowl?",
+              "opts": [
+                "The big, heavy stones",
+                "The fine mud",
+                "Nothing stays",
+                "Only the water"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "A new stone quarry is planned next to a forest. Write two ways it might change the habitat for animals.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -576,19 +1705,73 @@
       "title": "Thinking like a scientist",
       "day": 16,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if all the trees in your park were cut down? Write what would happen to three animals that live there.", "lines": 4},
-          {"t": "write", "p": "A cactus is moved to a paddy field in Kerala. Predict what will happen and explain why.", "lines": 3},
-          {"t": "mcq", "p": "In the litter test, the banana peel broke down but the plastic did not. What does this tell us?", "opts": ["Plastic stays in a habitat for a very long time", "Plastic is good food for worms", "Banana peels are made of plastic", "Soil makes plastic disappear quickly"], "a": 0}
-        ]],
-        ["B. Puzzles", [
-          {"t": "sort", "p": "Sort these by what kind of place they come from.", "items": ["coal", "sand", "marble", "salt", "gravel", "slate"], "cats": ["Quarry or mine", "River bed"]},
-          {"t": "write", "p": "You find a big hole in the ground with fresh soil around it and footprints going in. Name two clues and say what animal might live there. How could you find out without disturbing it?", "lines": 4}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "A scientist says the continents move, but others laugh because he cannot explain what pushes them. Was it fair to doubt him? What kind of evidence could change their minds?", "lines": 4},
-          {"t": "write", "p": "The Chipko villagers wanted to keep their forests; the companies wanted wood to sell. Give one good reason on each side, then say what you would decide.", "lines": 4}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the trees in your park were cut down? Write what would happen to three animals that live there.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A cactus is moved to a paddy field in Kerala. Predict what will happen and explain why.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In the litter test, the banana peel broke down but the plastic did not. What does this tell us?",
+              "opts": [
+                "Plastic stays in a habitat for a very long time",
+                "Plastic is good food for worms",
+                "Banana peels are made of plastic",
+                "Soil makes plastic disappear quickly"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these by what kind of place they come from.",
+              "items": [
+                "coal",
+                "sand",
+                "marble",
+                "salt",
+                "gravel",
+                "slate"
+              ],
+              "cats": [
+                "Quarry or mine",
+                "River bed"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You find a big hole in the ground with fresh soil around it and footprints going in. Name two clues and say what animal might live there. How could you find out without disturbing it?",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "A scientist says the continents move, but others laugh because he cannot explain what pushes them. Was it fair to doubt him? What kind of evidence could change their minds?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "The Chipko villagers wanted to keep their forests; the companies wanted wood to sell. Give one good reason on each side, then say what you would decide.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -598,7 +1781,18 @@
       "title": "What happens to litter in soil?",
       "day": 2,
       "question": "Do all kinds of litter break down in soil, or do some stay the same?",
-      "need": ["a flowerpot or cut plastic bottle with holes in the bottom", "damp garden soil", "a piece of banana peel", "a leaf", "a piece of newspaper", "a piece of chips or biscuit wrapper", "a piece of plastic bag", "5 ice-cream sticks as markers", "a spoon", "soap"],
+      "need": [
+        "a flowerpot or cut plastic bottle with holes in the bottom",
+        "damp garden soil",
+        "a piece of banana peel",
+        "a leaf",
+        "a piece of newspaper",
+        "a piece of chips or biscuit wrapper",
+        "a piece of plastic bag",
+        "5 ice-cream sticks as markers",
+        "a spoon",
+        "soap"
+      ],
       "steps": [
         "Fill the pot with damp garden soil.",
         "Draw each of the five items so you can compare later.",
@@ -619,7 +1813,13 @@
       "title": "Does a plant need light from its habitat?",
       "day": 4,
       "question": "Will seedlings grown in the dark grow the same as seedlings grown in the light?",
-      "need": ["2 small cups or pots with soil", "2 teaspoons of methi or mustard seeds", "water", "a bright windowsill", "a cupboard or upturned bucket"],
+      "need": [
+        "2 small cups or pots with soil",
+        "2 teaspoons of methi or mustard seeds",
+        "water",
+        "a bright windowsill",
+        "a cupboard or upturned bucket"
+      ],
       "steps": [
         "Sprinkle one teaspoon of seeds over the soil in each cup and cover them lightly with soil.",
         "Water both cups with the same amount of water.",
@@ -639,7 +1839,12 @@
       "title": "The paperclip scratch test",
       "day": 10,
       "question": "Which of our rocks are hard and which are soft?",
-      "need": ["4–6 rock samples (chalk, a pebble, a marble or granite tile piece, a brick piece, coal if available)", "an opened paperclip", "a magnifying glass", "notebook"],
+      "need": [
+        "4–6 rock samples (chalk, a pebble, a marble or granite tile piece, a brick piece, coal if available)",
+        "an opened paperclip",
+        "a magnifying glass",
+        "notebook"
+      ],
       "steps": [
         "Lay the rocks on newspaper and number them.",
         "Look at each rock with the magnifying glass and describe its colour, whether it is shiny or dull, and the size of the bits in it.",
@@ -659,7 +1864,13 @@
       "title": "Does this rock absorb water?",
       "day": 11,
       "question": "Which rocks soak up water and which are waterproof?",
-      "need": ["the rock samples from Day 10", "a spoon", "a cup of water", "a magnifying glass", "a results table"],
+      "need": [
+        "the rock samples from Day 10",
+        "a spoon",
+        "a cup of water",
+        "a magnifying glass",
+        "a results table"
+      ],
       "steps": [
         "Draw a table with each rock name across the top and two rows: 'Prediction: Will it absorb water?' and 'Result: Did it absorb water?'.",
         "Write yes or no in the prediction row for each rock.",
@@ -679,7 +1890,12 @@
       "title": "Sorting stones with water",
       "day": 12,
       "question": "Can moving water sort small stones from large ones?",
-      "need": ["a wide steel bowl or thali with raised edges", "2 handfuls of mixed soil, sand and small pebbles", "a jug of water", "old newspaper"],
+      "need": [
+        "a wide steel bowl or thali with raised edges",
+        "2 handfuls of mixed soil, sand and small pebbles",
+        "a jug of water",
+        "old newspaper"
+      ],
       "steps": [
         "Draw the bowl with the soil and stones in it.",
         "Pour in water until it covers the mixture.",
@@ -696,14 +1912,163 @@
     }
   ],
   "activities": [
-    {"id": "a1", "title": "A habitat for a frog", "day": 1, "mins": 15, "need": ["drawing paper", "pencils and colours"], "steps": ["Close your eyes and imagine being a frog in the monsoon.", "List what you would want: water, mud, plants to hide under, insects to eat, a place to lay eggs.", "Draw the habitat on a full page.", "Label each thing with a word and an arrow.", "Add at least three other living things that could share this habitat."], "outcome": "A labelled drawing of a frog habitat showing what a frog needs and who shares its home."},
-    {"id": "a2", "title": "Shoebox fish habitat model", "day": 2, "mins": 20, "need": ["a shoebox", "coloured paper or card", "scissors, glue, colours", "pebbles or sand (optional)"], "steps": ["Turn the shoebox on its side.", "List what fish need: water, plants, a hiding place, food, air.", "Colour or stick blue paper on the back and sides for water.", "Add green paper strips as water plants and stones or sand along the bottom.", "Make a cave from folded card and paper fish to stand inside.", "Label each part with what it gives the fish."], "outcome": "A labelled model of a fish habitat that shows everything the fish need."},
-    {"id": "a3", "title": "Plant habitat hunt", "day": 4, "mins": 17, "need": ["phone camera or notebook", "pencil"], "steps": ["Look for a plant against a wall, in a shady place, in a wet place, in a dry pathway, under something and in a pot.", "Photograph or draw each plant where it is growing.", "For each one, record: Does it have some soil? Water? Light?", "Write one word to describe each habitat: dry, wet, shady, sunny."], "outcome": "A table of six plants and their habitats, showing that plants grow almost anywhere they can get soil, water and light."},
-    {"id": "a4", "title": "Find me a habitat poster", "day": 5, "mins": 18, "need": ["a large sheet of paper", "colours"], "steps": ["Choose to be rice, pond weed or cactus.", "Write the heading 'Can you find me a habitat like this?'", "Write 'I am a…' and say whether you like hot, warm or cold.", "Write 'I need…' for light and for water.", "Draw 'My habitat will look like this…'."], "outcome": "A poster advertising for the right habitat for one plant."},
-    {"id": "a5", "title": "Animal clue hunt table", "day": 8, "mins": 20, "need": ["a magnifying glass", "notebook", "clue cards"], "steps": ["Draw the habitat you are searching in.", "Look quietly under leaves, under stones, on bark and on the ground.", "Each time you find an animal or a clue, write a row: 'This animal might live here…' and '…because I saw…'.", "Put stones and leaves back as you found them."], "outcome": "A table of at least three animals and the clues that show they live in that habitat."},
-    {"id": "a6", "title": "A habitat for snails", "day": 9, "mins": 13, "need": ["a clear plastic box or big jar with a lid with small air holes", "damp soil", "dead leaves and twigs", "a small stone", "a bottle cap of water", "a fresh cabbage or lettuce leaf", "soap"], "steps": ["Draw a plan of the snail habitat first.", "Put damp soil in the bottom, then dead leaves, twigs and a stone to hide under.", "Add the bottle cap of water and the fresh leaf.", "If it is monsoon, gently add two garden snails and close the lid.", "Watch how they move and eat; keep the soil damp.", "Release the snails where you found them the next day and wash hands."], "outcome": "A short-term snail habitat that shows snails need cool, damp, shady places and leaves to eat."},
-    {"id": "a7", "title": "Insect hotel", "day": 9, "mins": 15, "need": ["dry plant stems, sticks, hollow grass or bamboo pieces", "string", "scissors (adult use)"], "steps": ["Collect dry sticks and stems.", "An adult cuts them to about the same length.", "Bundle them tightly and tie string round the middle.", "Tie a longer string to hang the bundle in a shady tree or balcony grill.", "Draw the insect hotel and the insects you hope will come.", "Check it every few days for visitors."], "outcome": "A hanging insect hotel that gives small animals a safe place to hide and lay eggs."},
-    {"id": "a8", "title": "Nature reserve plan and environment book", "day": 14, "mins": 27, "need": ["drawing paper", "3 sheets of A4 and a stapler", "photos or drawings from earlier days", "glue and colours"], "steps": ["Choose one poor habitat from the survey.", "Draw it as it is now and as it could be as a small nature reserve.", "Label each improvement and the animal or plant it helps.", "Make an 8-page book about the habitats around your home.", "Fill it with the plant hunt, clue hunt, insect hotel, survey and nature reserve plan.", "Finish with a page 'How I would care for this place'."], "outcome": "A nature reserve plan and a small book about the habitats around your home."}
+    {
+      "id": "a1",
+      "title": "A habitat for a frog",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "drawing paper",
+        "pencils and colours"
+      ],
+      "steps": [
+        "Close your eyes and imagine being a frog in the monsoon.",
+        "List what you would want: water, mud, plants to hide under, insects to eat, a place to lay eggs.",
+        "Draw the habitat on a full page.",
+        "Label each thing with a word and an arrow.",
+        "Add at least three other living things that could share this habitat."
+      ],
+      "outcome": "A labelled drawing of a frog habitat showing what a frog needs and who shares its home."
+    },
+    {
+      "id": "a2",
+      "title": "Shoebox fish habitat model",
+      "day": 2,
+      "mins": 20,
+      "need": [
+        "a shoebox",
+        "coloured paper or card",
+        "scissors, glue, colours",
+        "pebbles or sand (optional)"
+      ],
+      "steps": [
+        "Turn the shoebox on its side.",
+        "List what fish need: water, plants, a hiding place, food, air.",
+        "Colour or stick blue paper on the back and sides for water.",
+        "Add green paper strips as water plants and stones or sand along the bottom.",
+        "Make a cave from folded card and paper fish to stand inside.",
+        "Label each part with what it gives the fish."
+      ],
+      "outcome": "A labelled model of a fish habitat that shows everything the fish need."
+    },
+    {
+      "id": "a3",
+      "title": "Plant habitat hunt",
+      "day": 4,
+      "mins": 17,
+      "need": [
+        "phone camera or notebook",
+        "pencil"
+      ],
+      "steps": [
+        "Look for a plant against a wall, in a shady place, in a wet place, in a dry pathway, under something and in a pot.",
+        "Photograph or draw each plant where it is growing.",
+        "For each one, record: Does it have some soil? Water? Light?",
+        "Write one word to describe each habitat: dry, wet, shady, sunny."
+      ],
+      "outcome": "A table of six plants and their habitats, showing that plants grow almost anywhere they can get soil, water and light."
+    },
+    {
+      "id": "a4",
+      "title": "Find me a habitat poster",
+      "day": 5,
+      "mins": 18,
+      "need": [
+        "a large sheet of paper",
+        "colours"
+      ],
+      "steps": [
+        "Choose to be rice, pond weed or cactus.",
+        "Write the heading 'Can you find me a habitat like this?'",
+        "Write 'I am a…' and say whether you like hot, warm or cold.",
+        "Write 'I need…' for light and for water.",
+        "Draw 'My habitat will look like this…'."
+      ],
+      "outcome": "A poster advertising for the right habitat for one plant."
+    },
+    {
+      "id": "a5",
+      "title": "Animal clue hunt table",
+      "day": 8,
+      "mins": 20,
+      "need": [
+        "a magnifying glass",
+        "notebook",
+        "clue cards"
+      ],
+      "steps": [
+        "Draw the habitat you are searching in.",
+        "Look quietly under leaves, under stones, on bark and on the ground.",
+        "Each time you find an animal or a clue, write a row: 'This animal might live here…' and '…because I saw…'.",
+        "Put stones and leaves back as you found them."
+      ],
+      "outcome": "A table of at least three animals and the clues that show they live in that habitat."
+    },
+    {
+      "id": "a6",
+      "title": "A habitat for snails",
+      "day": 9,
+      "mins": 13,
+      "need": [
+        "a clear plastic box or big jar with a lid with small air holes",
+        "damp soil",
+        "dead leaves and twigs",
+        "a small stone",
+        "a bottle cap of water",
+        "a fresh cabbage or lettuce leaf",
+        "soap"
+      ],
+      "steps": [
+        "Draw a plan of the snail habitat first.",
+        "Put damp soil in the bottom, then dead leaves, twigs and a stone to hide under.",
+        "Add the bottle cap of water and the fresh leaf.",
+        "If it is monsoon, gently add two garden snails and close the lid.",
+        "Watch how they move and eat; keep the soil damp.",
+        "Release the snails where you found them the next day and wash hands."
+      ],
+      "outcome": "A short-term snail habitat that shows snails need cool, damp, shady places and leaves to eat."
+    },
+    {
+      "id": "a7",
+      "title": "Insect hotel",
+      "day": 9,
+      "mins": 15,
+      "need": [
+        "dry plant stems, sticks, hollow grass or bamboo pieces",
+        "string",
+        "scissors (adult use)"
+      ],
+      "steps": [
+        "Collect dry sticks and stems.",
+        "An adult cuts them to about the same length.",
+        "Bundle them tightly and tie string round the middle.",
+        "Tie a longer string to hang the bundle in a shady tree or balcony grill.",
+        "Draw the insect hotel and the insects you hope will come.",
+        "Check it every few days for visitors."
+      ],
+      "outcome": "A hanging insect hotel that gives small animals a safe place to hide and lay eggs."
+    },
+    {
+      "id": "a8",
+      "title": "Nature reserve plan and environment book",
+      "day": 14,
+      "mins": 27,
+      "need": [
+        "drawing paper",
+        "3 sheets of A4 and a stapler",
+        "photos or drawings from earlier days",
+        "glue and colours"
+      ],
+      "steps": [
+        "Choose one poor habitat from the survey.",
+        "Draw it as it is now and as it could be as a small nature reserve.",
+        "Label each improvement and the animal or plant it helps.",
+        "Make an 8-page book about the habitats around your home.",
+        "Fill it with the plant hunt, clue hunt, insect hotel, survey and nature reserve plan.",
+        "Finish with a page 'How I would care for this place'."
+      ],
+      "outcome": "A nature reserve plan and a small book about the habitats around your home."
+    }
   ],
   "voices": [
     {
@@ -738,13 +2103,37 @@
     }
   ],
   "check": [
-    {"q": "What is a habitat?", "a": "The place where a plant or animal lives, which gives it everything it needs to live."},
-    {"q": "Name four things a plant needs from its habitat.", "a": "Light (from the Sun), water, soil and air."},
-    {"q": "Why do no plants grow on icy mountain tops or moving sand dunes?", "a": "The mountain top is too cold, the water is frozen and there is no soil; the sand dunes have almost no water."},
-    {"q": "You can't see any animals in a garden. How could you tell animals live there?", "a": "By clues: tracks, droppings, nibbled leaves, eggs, nests, holes or birdsong."},
-    {"q": "Why were animals harder to observe than plants?", "a": "Animals move, hide, fly away or come out at night; plants stay in one place."},
-    {"q": "Which rock is good for a roof and which is good for writing? Why?", "a": "Slate for a roof because it is waterproof; chalk for writing because it is soft."},
-    {"q": "How does digging a quarry change the environment?", "a": "Trees and plants are removed, animals lose their homes or die, and a big hole is left with few living things."},
-    {"q": "Why is plastic litter worse for a habitat than a banana peel?", "a": "The banana peel is broken down by tiny living things in the soil, but plastic stays for many years and can hurt or choke animals that eat it or get caught in it."}
+    {
+      "q": "What is a habitat?",
+      "a": "The place where a plant or animal lives, which gives it everything it needs to live."
+    },
+    {
+      "q": "Name four things a plant needs from its habitat.",
+      "a": "Light (from the Sun), water, soil and air."
+    },
+    {
+      "q": "Why do no plants grow on icy mountain tops or moving sand dunes?",
+      "a": "The mountain top is too cold, the water is frozen and there is no soil; the sand dunes have almost no water."
+    },
+    {
+      "q": "You can't see any animals in a garden. How could you tell animals live there?",
+      "a": "By clues: tracks, droppings, nibbled leaves, eggs, nests, holes or birdsong."
+    },
+    {
+      "q": "Why were animals harder to observe than plants?",
+      "a": "Animals move, hide, fly away or come out at night; plants stay in one place."
+    },
+    {
+      "q": "Which rock is good for a roof and which is good for writing? Why?",
+      "a": "Slate for a roof because it is waterproof; chalk for writing because it is soft."
+    },
+    {
+      "q": "How does digging a quarry change the environment?",
+      "a": "Trees and plants are removed, animals lose their homes or die, and a big hole is left with few living things."
+    },
+    {
+      "q": "Why is plastic litter worse for a habitat than a banana peel?",
+      "a": "The banana peel is broken down by tiny living things in the soil, but plastic stays for many years and can hurt or choke animals that eat it or get caught in it."
+    }
   ]
 }

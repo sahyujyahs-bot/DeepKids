@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Our School — A Happy Place",
   "source": "NCERT Our Wondrous World, Class 5, Unit 2 'Health and Well-being', Chapter 4 (pages 55–72), Reprint 2026-27",
-  "summary": "Aasha and Mohit want to turn their school into a green school, a place that manages its waste, saves water and electricity, keeps cool and grows trees, and is safe and kind for everyone. Your child becomes a 'School Explorer' of their own learning place (home, building, colony, or a school you visit): they map it, audit water, electricity, waste, greenery and traffic, test why white roofs and tree shade keep places cool, measure how much a dripping tap wastes, practise fire and road safety, and think about how kindness and respect make a place happy for everyone.",
+  "summary": "The book follows Aasha and Mohit as they ask what makes a school a happy place. The class becomes explorer teams who check electricity, water, greenery, waste and traffic, and then learn about waste sorting, cool roofs, dripping taps, trees, road and fire safety, and kind behaviour. It uses stories, checklists, six activities and reflection questions. A family can do all of it in their own home and colony.",
   "goals": [
     "By the end your child can explain what a green school is and audit their own learning place for water, electricity, waste, greenery and safety, recording what they find.",
     "By the end your child can sort waste into wet, dry and items for recyclers, say which bin colour is which, and explain what happens to wet waste and why separating matters.",
@@ -16,18 +16,54 @@
     "By the end your child can describe a day from another person's point of view (a wheelchair user, a child with a different mother tongue, a sanitation worker) and suggest changes that make a place fair and happy for all."
   ],
   "words": [
-    ["green school", "a school that manages its waste, saves water and electricity, and plants and cares for trees, so it is healthy for people and nature"],
-    ["audit", "a careful check of a place, looking for what is working well and what needs fixing, and writing it down"],
-    ["wet waste", "kitchen and garden waste that rots, such as peels, leftover food, tea leaves and flowers; it goes in the green bin"],
-    ["dry waste", "waste that does not rot quickly, such as paper, plastic, glass, metal and cloth; it goes in the blue bin"],
-    ["segregation", "separating waste into different kinds at the place where it is thrown, so each kind can be handled properly"],
-    ["recycle", "to turn used things like paper, glass and metal into raw material to make new things"],
-    ["compost", "dark, crumbly soil-like stuff made when wet waste rots with the help of microbes and small creatures; it feeds plants"],
-    ["absorb", "to take in; a black surface absorbs most of the sunlight that falls on it and gets hot"],
-    ["reflect", "to bounce back; a white surface reflects most of the sunlight, so it stays cooler"],
-    ["pedestrian crossing", "the striped part of a road (zebra crossing) where people on foot should cross and drivers must stop for them"],
-    ["assembly point", "the safe open place where everyone gathers after leaving a building in a fire or emergency, so staff can check no one is missing"],
-    ["dignity of labour", "the idea that every honest job, such as cleaning, collecting waste or recycling, deserves equal respect"]
+    [
+      "green school",
+      "a school that manages its waste, saves water and electricity, and plants and cares for trees, so it is healthy for people and nature"
+    ],
+    [
+      "audit",
+      "a careful check of a place, looking for what is working well and what needs fixing, and writing it down"
+    ],
+    [
+      "wet waste",
+      "kitchen and garden waste that rots, such as peels, leftover food, tea leaves and flowers; it goes in the green bin"
+    ],
+    [
+      "dry waste",
+      "waste that does not rot quickly, such as paper, plastic, glass, metal and cloth; it goes in the blue bin"
+    ],
+    [
+      "segregation",
+      "separating waste into different kinds at the place where it is thrown, so each kind can be handled properly"
+    ],
+    [
+      "recycle",
+      "to turn used things like paper, glass and metal into raw material to make new things"
+    ],
+    [
+      "compost",
+      "dark, crumbly soil-like stuff made when wet waste rots with the help of microbes and small creatures; it feeds plants"
+    ],
+    [
+      "absorb",
+      "to take in; a black surface absorbs most of the sunlight that falls on it and gets hot"
+    ],
+    [
+      "reflect",
+      "to bounce back; a white surface reflects most of the sunlight, so it stays cooler"
+    ],
+    [
+      "pedestrian crossing",
+      "the striped part of a road (zebra crossing) where people on foot should cross and drivers must stop for them"
+    ],
+    [
+      "assembly point",
+      "the safe open place where everyone gathers after leaving a building in a fire or emergency, so staff can check no one is missing"
+    ],
+    [
+      "dignity of labour",
+      "the idea that every honest job, such as cleaning, collecting waste or recycling, deserves equal respect"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,67 @@
           "do": "Plan a short phone or in-person chat this week with a friend or cousin who goes to a school. Your child will ask: 'What makes your school happy? What is hard? What would you change?' Write the three questions in the notebook now."
         }
       ],
-      "need": ["Textbook pages 55–57", "a notebook titled 'School Explorer'", "a big sheet of paper, pencil, coloured pens", "a walk around your home, building or a nearby school"],
-      "prep": []
+      "need": [
+        "Textbook pages 55–57",
+        "a notebook titled 'School Explorer'",
+        "a big sheet of paper, pencil, coloured pens",
+        "a walk around your home, building or a nearby school"
+      ],
+      "prep": [],
+      "pages": "Pages 55–57",
+      "book": "Aasha and Mohit call school their happy place, a green school is described, and the child draws a map of their learning place.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three places where you feel happy and safe. What makes each one feel that way?\"",
+          "why": "Your child names what makes a place happy: people, things to do, how it looks and how people treat each other.",
+          "good": "People who love them, room to play, quiet, trees, kind words.",
+          "next": "Write their answers in the notebook. They will use them later for the charter."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you really like about our learning place? How could we make it greener?\"",
+          "why": "Your child looks at their own learning place with fresh eyes and thinks of small changes, like a pot of tulsi on the window.",
+          "good": "Plants, saving water, switching off lights, a reading corner.",
+          "next": "Write three ideas on the notebook page."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child draws a map of their learning place and notices what it has and what it lacks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A friend's view",
+          "mins": 3,
+          "why": "Your child learns how another child's place is different from theirs.",
+          "steps": [
+            "Plan a short call or visit with a friend or cousin who goes to school.",
+            "Your child writes three questions now: What makes your school happy? What is hard? What would you change?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A school can be happy for some children and not for others. Who might be left out?\"",
+          "why": "Your child thinks about children for whom a place is not easy, such as a child in a wheelchair or one who speaks another language.",
+          "good": "Children who cannot climb stairs, who are shy, who do not know the language.",
+          "next": "Keep this in mind for the map. They will return to it in the last parts."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does a happy place need a lot of money, or does it need something else?\"",
+          "why": "Your child separates what a place costs from what makes it feel good, such as kindness, cleanliness and shade.",
+          "good": "\"It needs people being kind, clean air, shade.\"",
+          "next": "There is no single answer. Let them think about it.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -103,8 +198,55 @@
           "do": "Ask the four questions on page 59: 1 'What did you find?' 2 'Was there anything that made you feel concerned?' (for example a dripping tap, an uncovered water drum, fans on in an empty room) 3 'Did anything surprise you?' 4 'What made you feel proud?' Your child writes one line for each. Choose the top three problems together and write 'Our Fix-It List' at the bottom of the map."
         }
       ],
-      "need": ["Textbook pages 57–59", "the Day 1 map", "red and green pens", "a phone with a light and sound meter app (optional)", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 57–59",
+        "the Day 1 map",
+        "red and green pens",
+        "a phone with a light and sound meter app (optional)",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 57–59",
+      "book": "The class forms explorer teams (Electricity Savers, Green Guardians, Water Watchers, Traffic Trackers, Waste Warriors) and discusses what they found.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child checks their own home or building like an explorer, using five short checklists."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child measures light and sound in their study corner, and finds out when it is best for reading."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you find? Did anything worry you? Did anything surprise you? What made you proud?\"",
+          "why": "Your child reflects on what they found, so the audit leads to a decision rather than just a list.",
+          "good": "A dripping tap, a fan on in an empty room; something good, like a plant that is well cared for.",
+          "next": "Your child writes one line for each answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rule can work when nobody falls ill and nothing happens. How can anyone know it worked?\"",
+          "why": "Your child learns that a good rule often shows its worth by what does not happen. They see why checking and measuring matters.",
+          "good": "\"We compare homes that follow the rule with those that do not.\"",
+          "next": "Connect it to switching off lights or washing hands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides what 'normal' is in a place? Who decides what is clean?\"",
+          "why": "New people copy what they see. Your child learns that every person, including a child, helps set what a place expects of everyone.",
+          "good": "\"The people who are there first, and everyone who follows.\"",
+          "next": "Ask what one thing they could do to make the new normal better.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -145,8 +287,80 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook pages 59–61", "30 paper chits, 3 boxes, green and blue paper for labels", "an old bucket, matka or big plastic bottle", "dry leaves or newspaper, a handful of garden soil, today's peels", "a cloth to cover"],
-      "prep": [{"task": "Collect dry leaves and a cup of garden soil; keep the day's vegetable peels aside", "when": "morning"}]
+      "need": [
+        "Textbook pages 59–61",
+        "30 paper chits, 3 boxes, green and blue paper for labels",
+        "an old bucket, matka or big plastic bottle",
+        "dry leaves or newspaper, a handful of garden soil, today's peels",
+        "a cloth to cover"
+      ],
+      "prep": [
+        {
+          "task": "Collect dry leaves and a cup of garden soil; keep the day's vegetable peels aside",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 59–61",
+      "book": "The book explains waste management: reduce, reuse, separate dry and wet waste, and what goes to the recycler.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the colour of the bin for dry waste, and for wet waste?\"",
+          "why": "Your child learns the standard colour code and why we separate waste. Dry is blue and wet is green.",
+          "good": "Blue for dry, green for wet.",
+          "next": "Check what your own bins at home are called."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we give to recyclers at home? Where do we keep it until then?\"",
+          "why": "Your child finds out what their family sets aside, such as newspapers, bottles and cartons, and where it goes.",
+          "good": "Raddi, empty bottles, old cartons, broken metal, e-waste.",
+          "next": "Go and look at the corner together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sorts thirty kinds of waste into the right group, which makes the rule easy to remember."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child starts a compost pot and sees what happens to peels and leaves over weeks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Light and sound results",
+          "mins": 4,
+          "why": "Your child reads the three readings and says when their corner is best for reading.",
+          "steps": [
+            "Look at the morning, noon and evening readings from the light and sound check.",
+            "Ask: \"When was the corner best for reading?\"",
+            "Ask: \"What could we change?\" (move the table nearer the window, close the door, turn off the TV)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When we throw something away, where is 'away'?\"",
+          "why": "Your child follows a wrapper in their mind and sees that waste does not disappear, it goes somewhere and stays.",
+          "good": "\"It goes to the dump, or the river, and stays there.\"",
+          "next": "Ask what a banana peel becomes and what a chips packet becomes.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can a microbe eat a banana peel but not a plastic packet?\"",
+          "why": "Microbes eat what their own chemicals can break down. Plastic is new, so most microbes have nothing that fits it. Your child learns that microbes are the living beings that turn peels into soil.",
+          "good": "\"Microbes can break down the peel, but not the plastic.\"",
+          "next": "Ask: \"What is the compost pot for?\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -186,8 +400,80 @@
           "do": "Ask your child to choose one waste rule for your family based on what the worker said (for example 'We wrap broken glass in newspaper and write GLASS on it'). Write it on the Fix-It List on the map and put a date next to it."
         }
       ],
-      "need": ["Textbook pages 60–62", "the compost pot and today's peels", "a few questions written in the notebook", "worksheet ws1"],
-      "prep": [{"task": "Ask your waste collector, building cleaner or raddiwala if they can spare 10 minutes to talk to your child", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 60–62",
+        "the compost pot and today's peels",
+        "a few questions written in the notebook",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Ask your waste collector, building cleaner or raddiwala if they can spare 10 minutes to talk to your child",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 60–62",
+      "book": "The book asks how wet waste is managed and who handles our waste.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where does our wet waste go?",
+          "mins": 8,
+          "why": "Your child finds out where their family's wet waste really goes.",
+          "steps": [
+            "Find out together: a green-bin van, a building compost pit, a cow that eats peels, or an open dump.",
+            "Ask: \"What happens if wet and dry waste are mixed?\" (Wet waste makes dry paper and plastic dirty and hard to recycle.)",
+            "Ask: \"What would happen to the wet waste if no one collected it?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Meet a sanitation worker or recycler",
+          "mins": 15,
+          "why": "Your child learns the work of the people who handle our waste, in their own words.",
+          "steps": [
+            "Before you meet, write three or four polite questions: How long have you done this work? What is hard? What should families do to make it easier?",
+            "Talk for about ten minutes with the person who collects your waste, your building's housekeeping staff, or the raddiwala.",
+            "Thank them and write down what they said."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One thing we will change",
+          "mins": 4,
+          "why": "Your child turns what they heard into a rule for the family.",
+          "steps": [
+            "Choose one waste rule based on what the worker said, such as wrapping broken glass in newspaper and writing GLASS on it.",
+            "Write it on the Fix-It List on the map with a date.",
+            "Check the compost pot: it should smell earthy, not rotten. Add dry leaves if it smells bad."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The work that no place can run without is often paid and respected the least. Is that fair? Why does it happen?\"",
+          "why": "Your child thinks about who does cleaning work and why it is respected so little. They see that a place would stop working within a week without this work.",
+          "good": "\"No, it is not fair. It happens because people look down on the work.\"",
+          "next": "Do not give an answer. Ask how we can show respect.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Waste pickers are sometimes called dirty. What do they really do for the city?\"",
+          "why": "Waste pickers pull out bottles, paper and metal that would otherwise be dumped, and send them for recycling. Your child learns to respect people whose work the usual story ignores.",
+          "good": "\"They clean up and help recycling.\"",
+          "next": "Ask what we can do to make their work safer, such as sorting our waste."
+        }
+      ]
     },
     {
       "n": 5,
@@ -227,8 +513,79 @@
           "do": "Choose the hottest room from the audit. Your child draws it and marks three changes you could actually make this week (for example: hang a light-coloured bedsheet or chik outside the west window in the afternoon, keep a matka of water, open the two windows opposite each other in the early morning and close them at noon, keep potted plants on the sunny sill). Try one change today and check tomorrow whether the room feels cooler at 3 pm."
         }
       ],
-      "need": ["Textbook pages 62–63", "2 similar tiles, flat stones or steel plates", "black and white paint, paper or powder", "2 ice cubes, a thermometer if available", "a sunny spot", "notebook"],
-      "prep": [{"task": "Paint one tile black and one white so the paint is dry", "when": "night before"}]
+      "need": [
+        "Textbook pages 62–63",
+        "2 similar tiles, flat stones or steel plates",
+        "black and white paint, paper or powder",
+        "2 ice cubes, a thermometer if available",
+        "a sunny spot",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Paint one tile black and one white so the paint is dry",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 62–63",
+      "book": "The book asks why some rooms are hotter than others and tests black and white surfaces in the sun.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which room in our home is hottest in the afternoon? Which is coolest? Why do you think so?\"",
+          "why": "Your child links heat to the position of the room, such as the top floor under the roof or a window facing west.",
+          "good": "Top floor, west window, no shade, a tin roof.",
+          "next": "Write the answers on the map."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees how a black surface warms up faster than a white one, and links it to roof colour."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we painted our roof white, what would happen?\"",
+          "why": "Your child uses the tile test to predict that a white roof reflects sunlight, so rooms stay cooler and fans use less power.",
+          "good": "\"It reflects the light, so the room below is cooler.\"",
+          "next": "Ask who would gain the most."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cool-down plan for one room",
+          "mins": 7,
+          "why": "Your child plans three small, real changes that make the hottest room cooler.",
+          "steps": [
+            "Choose the hottest room from the audit and draw it.",
+            "Mark three changes you can make this week: a light bedsheet or chik on the west window, a matka of water, opening two opposite windows in the early morning.",
+            "Choose who will do each one."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "White roofs for hot cities",
+          "mins": 9,
+          "why": "Your child hears how one simple idea, painting roofs white, was pushed by a scientist and then used by an Indian city.",
+          "steps": [
+            "Tell the story in your own words: Art Rosenfeld, a physicist in the USA, argued for years that white roofs keep homes cooler and save electricity.",
+            "After a deadly heat wave in 2010, Ahmedabad made a Heat Action Plan in 2013, the first of its kind in South Asia, and cool roofs were part of it.",
+            "Ask: \"Why do you think people took so long to try something so simple?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets hot first when a city gets hotter: the family with a tin roof, or the one with an air conditioner?\"",
+          "why": "Your child sees that heat is not felt equally, and that a cheap fix such as a white roof can matter most to the families who have the least.",
+          "good": "\"The family with the tin roof.\"",
+          "next": "Ask what a city could do to help them.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -269,8 +626,85 @@
           "do": "Go back to the drip from Experiment e2. If it is a home tap, look together at how it could be fixed (often a worn-out rubber washer inside, costing a few rupees) and decide who will fix it or call the plumber this week. If it is in your building, your child writes a polite note to the building secretary or caretaker, with the measured result: 'The tap near the stairs drips 14 litres a day, over 5,000 litres a year. Please could it be fixed?' Tick it off the Fix-It List when done."
         }
       ],
-      "need": ["Textbook pages 63–65", "a dripping tap or a plastic bottle with a pinhole", "a 200 ml glass, a measuring cup, a timer", "paper for a note", "the compost pot"],
-      "prep": []
+      "need": [
+        "Textbook pages 63–65",
+        "a dripping tap or a plastic bottle with a pinhole",
+        "a 200 ml glass, a measuring cup, a timer",
+        "paper for a note",
+        "the compost pot"
+      ],
+      "prep": [],
+      "pages": "Pages 63–65",
+      "book": "The dripping tap activity shows how much a small drip wastes, and the book lists ways to save and catch water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures a drip and sees that something small, repeated all day, adds up to a lot."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What easy things can we do so we waste less water?\"",
+          "why": "Your child thinks of simple actions, which makes saving water something they can do.",
+          "good": "Fix leaks the same day, use a mug and a bucket instead of a running tap, reuse rinse water for plants.",
+          "next": "Choose one and write it on the Fix-It List."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fix it, really",
+          "mins": 9,
+          "why": "Your child follows the drip to its end: a repair or a polite request.",
+          "steps": [
+            "Look at the dripping tap: often a worn rubber washer costs only a few rupees.",
+            "Decide who will fix it or call the plumber this week.",
+            "If it is in the building, your child writes a polite note to the secretary."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compost check",
+          "mins": 3,
+          "why": "Your child sees how peels change, and writes it in the Compost Log.",
+          "steps": [
+            "Add peels with a layer of dry leaves and stir gently.",
+            "Ask: \"Can you still see the peels from the first day? Are they softer, darker or smaller?\"",
+            "Write it in the log."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Ice stupas of Ladakh",
+          "mins": 10,
+          "why": "Your child hears how an engineer from Ladakh solved a water problem by freezing winter stream water into ice towers that melt in spring.",
+          "steps": [
+            "Read the caption on page 65 about ice stupas, tall ice towers that melt slowly in summer for school gardens.",
+            "Tell the story of Sonam Wangchuk: Ladakh has plenty of stream water in winter, but villages run short in spring when farmers need it.",
+            "In the winter of 2013 he helped make ice towers to store winter water. Ask: \"Why is a tall tower better than a flat sheet of ice?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A small drip is harmless. But a drip never stops. When is something small not small?\"",
+          "why": "Your child sees that a tiny amount, repeated every minute of every day, can be very large. This is a first look at how small habits add up.",
+          "good": "\"When it keeps going all day and all year.\"",
+          "next": "Ask for one other example, such as a leaf of waste or a minute of light."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets water first when there is not enough: a farm, a factory, a city, a village?\"",
+          "why": "Your child meets the real question of sharing water, which has no easy answer and affects many beings: people, animals, trees and rivers.",
+          "good": "Any reasoned answer, such as \"people to drink first\".",
+          "next": "Do not give an answer. Ask who else needs water, such as animals and trees.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -311,8 +745,79 @@
           "do": "Do Activity 5 question 3 on page 66 in a small way: plant one pot for butterflies on a sunny window or balcony. Good choices that grow easily in India: marigold (genda), lantana (in a pot only, as it spreads), periwinkle (sadabahar), ixora, tulsi left to flower, or curry leaf, which lemon butterfly caterpillars eat. Your child labels the pot and waters it. Ask them to watch it each day and note any visitors in the notebook."
         }
       ],
-      "need": ["Textbook pages 59, 65–66", "2 identical steel glasses, a thermometer (a kitchen or aquarium thermometer is best)", "a shady tree or wall and a sunny spot", "a pot, soil and a marigold, periwinkle or tulsi plant or seeds", "worksheet ws2"],
-      "prep": [{"task": "Buy a small flowering plant or a packet of marigold seeds and some potting soil", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 59, 65–66",
+        "2 identical steel glasses, a thermometer (a kitchen or aquarium thermometer is best)",
+        "a shady tree or wall and a sunny spot",
+        "a pot, soil and a marigold, periwinkle or tulsi plant or seeds",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small flowering plant or a packet of marigold seeds and some potting soil",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 65–66",
+      "book": "The book describes what trees give a place, and Activity 5 compares water in shade with water in the sun.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Trees and visitors",
+          "mins": 10,
+          "why": "Your child learns to notice the trees near them and the beings that live in them.",
+          "steps": [
+            "Walk around your building, colony or a park for eight minutes.",
+            "Name the trees near you (ask a gardener or a neighbour).",
+            "Write what visitors you see on each tree: birds, squirrels, ants, butterflies.",
+            "Write one way each tree helps people."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that shade from a tree keeps water cooler, and learns why trees cool a place."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plant for butterflies",
+          "mins": 4,
+          "why": "Your child plants something that welcomes other living beings to the home.",
+          "steps": [
+            "Plant one pot in a sunny window or balcony.",
+            "Easy choices in India: marigold (genda), periwinkle (sadabahar), ixora, tulsi left to flower, curry leaf.",
+            "Watch it for a week and write who visits."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The Forest Man of Assam",
+          "mins": 9,
+          "why": "Your child hears how one person planted a forest, and sees that a single person can change a place.",
+          "steps": [
+            "Tell the story of Jadav Payeng: in 1979, as a teenager, he saw snakes that had died of heat on a bare sandbank of the Brahmaputra near Majuli.",
+            "He began planting bamboo and then trees, carrying water to them. Over many years the sandbank became a forest.",
+            "Ask: \"What would you plant if you had a bare patch of land?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A tree is home to many beings. If we cut it, who loses their home?\"",
+          "why": "Your child sees a tree as a place where many living beings live, and not only as something that gives shade to people.",
+          "good": "Birds, squirrels, insects, lizards, bats.",
+          "next": "Ask: \"What could we do instead?\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -350,8 +855,81 @@
           "do": "Practise the book's fire drill at home. Choose a 'fire' room. Say 'Fire drill!' Your child moves quickly and calmly (no running) to the nearest exit, crawls low for the last few metres as if under smoke with a cloth over the mouth, does not hide in a cupboard or bathroom, and goes down the stairs (not the lift) to the assembly point you chose. At the assembly point they count family members and tell you if anyone is 'missing'. Then practise 'stop, drop and roll' if clothes catch fire: stop, drop to the ground, cover the face with the hands and roll. Time the drill, and do it once more to beat the time calmly."
         }
       ],
-      "need": ["Textbook pages 66–69", "A4 sheet, thick sketch pens", "a cloth or handkerchief for the drill", "a timer"],
-      "prep": []
+      "need": [
+        "Textbook pages 66–69",
+        "A4 sheet, thick sketch pens",
+        "a cloth or handkerchief for the drill",
+        "a timer"
+      ],
+      "prep": [],
+      "pages": "Pages 66–69",
+      "book": "Thomas sees a road accident, the book lists traffic rules and fire safety, and the child designs a signboard and does a fire drill.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Traffic at the gate",
+          "mins": 10,
+          "why": "Your child watches real traffic and sees which rules help and which are broken.",
+          "steps": [
+            "Stand at a safe spot near your gate or a busy crossing for six minutes.",
+            "Count how many people cross at the zebra crossing and how many do not.",
+            "Ask: \"What do you think about what Mohit said, that people do not follow rules?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me three traffic rules and why each one matters.\"",
+          "why": "Your child links a rule to the reason behind it, so it is something they will follow without being told.",
+          "good": "Cross at a zebra crossing after looking right, left and right; walk on the footpath; red means stop; wear a helmet.",
+          "next": "Ask which one is hardest to follow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Design a gate signboard",
+          "mins": 10,
+          "need": "An A4 sheet and colours.",
+          "why": "Your child learns to put one clear message in a few words and a picture.",
+          "steps": [
+            "Design a sign for your gate with a short message, such as 'SLOW! Children crossing'.",
+            "Add a picture or symbol.",
+            "Put it up if the building allows."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Home fire drill",
+          "mins": 12,
+          "why": "Your child practises what to do in a fire, so they stay calm and know where to go.",
+          "steps": [
+            "Find where the fire extinguisher is and check the date on its label.",
+            "Agree on one assembly point outside.",
+            "Say \"Fire drill!\". Your child walks quickly (no running) to the nearest exit, crawls low for the last few metres, and does not hide in a cupboard or bathroom.",
+            "Do not use the lift."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A ramp built for one wheelchair user also helps people with prams and suitcases. Should every place be built for the person who finds it hardest?\"",
+          "why": "Your child sees that designing for the person with the most difficulty often helps everyone.",
+          "good": "\"Yes, because it helps many people.\"",
+          "next": "There are good reasons on both sides, including cost. Ask who is left out if it is not built.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rule is the same for a baby and for a strong adult. Should rules be written for the strongest or the weakest?\"",
+          "why": "Your child thinks about road and fire rules from the point of view of an elderly person or a small child.",
+          "good": "\"For the weakest, so everyone is safe.\"",
+          "next": "Ask who is hardest hit if the rule is too loose.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -385,8 +963,83 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 70–71", "the Day 1 map", "12 cards for Dream School Draft", "worksheet ws3"],
-      "prep": [{"task": "Write the 12 Dream School feature cards with their costs", "when": "night before"}]
+      "need": [
+        "Textbook pages 70–71",
+        "the Day 1 map",
+        "12 cards for Dream School Draft",
+        "worksheet ws3"
+      ],
+      "prep": [
+        {
+          "task": "Write the 12 Dream School feature cards with their costs",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 70–72",
+      "book": "The book asks what we would do in five real situations, and how a day looks from another person's point of view.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What would you do?",
+          "mins": 12,
+          "why": "Your child practises choosing a kind action in a real situation.",
+          "steps": [
+            "Take the five situations from page 70 one by one: pushing in line at the tap, scribbling on a bench, a wrapper thrown in the playground, and the others in the book.",
+            "For each, ask: \"What would you do? What would happen next?\"",
+            "Let them act it out if they like."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A day in someone else's shoes",
+          "mins": 12,
+          "why": "Your child learns what it feels like to use a place when it is hard for you.",
+          "steps": [
+            "Your child chooses one: a student who uses a wheelchair, a student who speaks a different mother tongue, or a sanitation worker.",
+            "Look at the map from part 1 through their eyes: where would a wheelchair get stuck?",
+            "Your child writes three changes."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child makes trade-offs when designing a dream school with a budget."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A new child copies what they see, whether it is pushing or a line. Who decides what is normal in a place?\"",
+          "why": "Your child sees that the first people at a place set the example for everyone who comes next.",
+          "good": "\"The people who were there before.\"",
+          "next": "Ask what example they set today.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When many people watch someone in trouble, do they help or hold back?\"",
+          "why": "Scientists tested this in 1968 and found that people helped less when others were near. Films of real quarrels in 2020 found someone usually helped. Your child learns that the evidence has two sides.",
+          "good": "\"It depends.\"",
+          "next": "Do not give an answer. Ask what they would do.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rat frees a trapped companion and shares her chocolate. Did humans invent kindness, or is it older than humans?\"",
+          "why": "Your child considers that kindness has been seen in other animals, and that humans did not invent it.",
+          "good": "\"It is older than humans.\"",
+          "next": "Mention that scientists still argue about what the rat feels."
+        }
+      ]
     },
     {
       "n": 10,
@@ -420,8 +1073,64 @@
           "do": "Do Let us reflect question 8 on page 72. Your child writes and gives a one-minute speech on 'My Dream School' to the family, standing up as at a morning assembly. It must mention what makes it special (green, safe, kind), who helps keep it that way (sanitation workers, teachers, students), and what every student can do. After the speech, your child is the teacher for 5 more minutes: using the map, the tiles and the drip calculation, they explain three things: why we separate waste, why white roofs and trees cool a place, and how much a dripping tap wastes. Ask two 'student' questions: 'Is a used tissue dry waste for recycling?' and 'Where do we go if there is a fire?' End with applause."
         }
       ],
-      "need": ["Textbook pages 71–72", "chart paper, coloured paper for leaves, glue or tape", "the map, the tiles and the drip calculation", "a sheet for the charter"],
-      "prep": []
+      "need": [
+        "Textbook pages 71–72",
+        "chart paper, coloured paper for leaves, glue or tape",
+        "the map, the tiles and the drip calculation",
+        "a sheet for the charter"
+      ],
+      "prep": [],
+      "pages": "Pages 71–72",
+      "book": "The chapter closes with a happiness tree, a learning place charter, check questions and a short speech.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "The family draws a happiness tree and writes a charter, so the ideas of the chapter become their own rules."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compost and survey wrap-up",
+          "mins": 5,
+          "why": "Your child sees that compost takes weeks, and shares what they learned from a friend.",
+          "steps": [
+            "Look at the compost pot: peels should be darker and breaking down. It will take six to eight weeks to become crumbly compost, so put a date on the calendar.",
+            "Share what the friend said about their school and compare it with your own place."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: my one-minute speech",
+          "mins": 15,
+          "why": "Your child shows what they understand by speaking about their dream school.",
+          "steps": [
+            "Your child writes a one-minute speech called 'My Dream School'.",
+            "It must mention what makes the place special (green, safe, kind) and who helps keep it that way.",
+            "They give it standing up, like a morning assembly."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people in India lack clean water and toilets at school or home. Is a clean, green place a right or a luxury?\"",
+          "why": "Your child considers who gets a clean, safe place and who does not. This links the whole chapter to fairness.",
+          "good": "\"It should be a right for everyone.\"",
+          "next": "Do not give an answer. Ask what they would change first.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many people does it take to change what is normal in a place?\"",
+          "why": "In 2018 a team found that when about a quarter of a group held to a new way, the whole group switched. Your child sees that a few people can change a place.",
+          "good": "\"Not everyone, only a few who keep on.\"",
+          "next": "Nobody knows exactly how many it takes. Ask who they could start with.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -431,19 +1140,108 @@
       "title": "Green school basics",
       "day": 4,
       "sections": [
-        ["A. What is a green school?", [
-          {"t": "write", "p": "Write four things a green school does.", "lines": 3},
-          {"t": "match", "p": "Match the explorer team to what it checks.", "pairs": [["Water watchers", "Leaking taps and uncovered tanks"], ["Electricity savers", "Lights and fans left on in empty rooms"], ["Waste warriors", "Litter and separate bins"], ["Green guardians", "Trees, plants and a compost pit"], ["Traffic trackers", "Speeding vehicles and zebra crossings"]]}
-        ]],
-        ["B. Sort the waste", [
-          {"t": "sort", "p": "Sort these items.", "items": ["Banana peel", "Tea leaves", "Old newspaper", "Glass bottle", "Eggshells", "Chips packet", "Puja flowers", "Cardboard box", "Broken steel vessel"], "cats": ["Wet waste (green bin)", "Dry waste (blue bin)", "Items for recycler"]},
-          {"t": "fill", "p": "Wet waste goes in the ____ bin.", "a": ["green"]},
-          {"t": "fill", "p": "Dry waste goes in the ____ bin.", "a": ["blue"]}
-        ]],
-        ["C. Why it matters", [
-          {"t": "mcq", "p": "What happens if we do not separate our waste?", "opts": ["Nothing changes", "Wet waste makes dry waste dirty so it cannot be recycled, and mixed waste smells and spreads disease", "The bins get lighter", "Recyclers earn more"], "a": 1},
-          {"t": "mcq", "p": "Why should water tanks and coolers be kept covered and dry when not in use?", "opts": ["To look nice", "So mosquitoes cannot breed in them", "To make the water warm", "So birds can drink"], "a": 1}
-        ]]
+        [
+          "A. What is a green school?",
+          [
+            {
+              "t": "write",
+              "p": "Write four things a green school does.",
+              "lines": 3
+            },
+            {
+              "t": "match",
+              "p": "Match the explorer team to what it checks.",
+              "pairs": [
+                [
+                  "Water watchers",
+                  "Leaking taps and uncovered tanks"
+                ],
+                [
+                  "Electricity savers",
+                  "Lights and fans left on in empty rooms"
+                ],
+                [
+                  "Waste warriors",
+                  "Litter and separate bins"
+                ],
+                [
+                  "Green guardians",
+                  "Trees, plants and a compost pit"
+                ],
+                [
+                  "Traffic trackers",
+                  "Speeding vehicles and zebra crossings"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Sort the waste",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these items.",
+              "items": [
+                "Banana peel",
+                "Tea leaves",
+                "Old newspaper",
+                "Glass bottle",
+                "Eggshells",
+                "Chips packet",
+                "Puja flowers",
+                "Cardboard box",
+                "Broken steel vessel"
+              ],
+              "cats": [
+                "Wet waste (green bin)",
+                "Dry waste (blue bin)",
+                "Items for recycler"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Wet waste goes in the ____ bin.",
+              "a": [
+                "green"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Dry waste goes in the ____ bin.",
+              "a": [
+                "blue"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Why it matters",
+          [
+            {
+              "t": "mcq",
+              "p": "What happens if we do not separate our waste?",
+              "opts": [
+                "Nothing changes",
+                "Wet waste makes dry waste dirty so it cannot be recycled, and mixed waste smells and spreads disease",
+                "The bins get lighter",
+                "Recyclers earn more"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Why should water tanks and coolers be kept covered and dry when not in use?",
+              "opts": [
+                "To look nice",
+                "So mosquitoes cannot breed in them",
+                "To make the water warm",
+                "So birds can drink"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -452,19 +1250,78 @@
       "title": "Explorer cases",
       "day": 7,
       "sections": [
-        ["A. Cool it", [
-          {"t": "mcq", "p": "Class 5B is on the top floor with a black tarred roof and gets very hot. Which change would help most and cost least?", "opts": ["Paint the roof white", "Buy more fans", "Close all windows all day", "Paint the walls black"], "a": 0},
-          {"t": "write", "p": "In our test, water in the sun got warmer than water under the tree. Give two reasons why a tree's shade is cooler than open ground.", "lines": 3}
-        ]],
-        ["B. Water sums", [
-          {"t": "fill", "p": "A tap fills a 200 ml glass in 10 minutes. In one day (1,440 minutes) it fills ____ glasses.", "a": ["144"]},
-          {"t": "fill", "p": "144 glasses of 200 ml is about ____ litres.", "a": ["28.8", "29", "about 29"]},
-          {"t": "write", "p": "A school has 10 dripping taps like this. How much water is lost in a week? Show your working.", "lines": 3}
-        ]],
-        ["C. Plan it", [
-          {"t": "table", "p": "Plan a compost pit for a school canteen.", "cols": ["Question", "My answer"], "rows": 4, "prefill": ["What can go in?", "What must not go in?", "What do we add to stop bad smells?", "Where will the compost be used?"]},
-          {"t": "write", "p": "A new student uses a wheelchair. Walk through your Day 1 map in your mind. Write three places that would be hard and one fix for each.", "lines": 4}
-        ]]
+        [
+          "A. Cool it",
+          [
+            {
+              "t": "mcq",
+              "p": "Class 5B is on the top floor with a black tarred roof and gets very hot. Which change would help most and cost least?",
+              "opts": [
+                "Paint the roof white",
+                "Buy more fans",
+                "Close all windows all day",
+                "Paint the walls black"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "In our test, water in the sun got warmer than water under the tree. Give two reasons why a tree's shade is cooler than open ground.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Water sums",
+          [
+            {
+              "t": "fill",
+              "p": "A tap fills a 200 ml glass in 10 minutes. In one day (1,440 minutes) it fills ____ glasses.",
+              "a": [
+                "144"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "144 glasses of 200 ml is about ____ litres.",
+              "a": [
+                "28.8",
+                "29",
+                "about 29"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A school has 10 dripping taps like this. How much water is lost in a week? Show your working.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Plan it",
+          [
+            {
+              "t": "table",
+              "p": "Plan a compost pit for a school canteen.",
+              "cols": [
+                "Question",
+                "My answer"
+              ],
+              "rows": 4,
+              "prefill": [
+                "What can go in?",
+                "What must not go in?",
+                "What do we add to stop bad smells?",
+                "Where will the compost be used?"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A new student uses a wheelchair. Walk through your Day 1 map in your mind. Write three places that would be hard and one fix for each.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     },
     {
@@ -473,19 +1330,68 @@
       "title": "Puzzles and different views",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "A black car and a white car are parked in the sun. Which is hotter inside after an hour? Explain using the words absorb and reflect.", "lines": 3},
-          {"t": "mcq", "p": "Why does an ice stupa melt more slowly than the same amount of ice spread flat on a field?", "opts": ["It is colder inside a stupa", "A tall cone has less surface facing the sun for the same amount of ice", "It is made of salt water", "People cover it at night"], "a": 1},
-          {"t": "write", "p": "A matka keeps water cool without electricity. Use what you learnt in Chapters 1 and 3 to explain how.", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if every roof in your city were painted white? Write two good effects and one question you would want scientists to check.", "lines": 3},
-          {"t": "write", "p": "What if there were no sanitation workers for one month in your city? What would happen, week by week?", "lines": 4}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "One person says: 'One person cannot make a difference to the environment.' Think of a man who planted trees on a bare riverbank every day for years until it became a forest. Use this to answer, and also say what one person could NOT do alone.", "lines": 4},
-          {"t": "mcq", "p": "A town says its white-roof scheme made homes cooler. Which evidence is strongest?", "opts": ["The roofs look nice", "Indoor temperatures measured in many white-roof and dark-roof homes on the same hot days", "One family said they felt better", "A poster about it"], "a": 1}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "A black car and a white car are parked in the sun. Which is hotter inside after an hour? Explain using the words absorb and reflect.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Why does an ice stupa melt more slowly than the same amount of ice spread flat on a field?",
+              "opts": [
+                "It is colder inside a stupa",
+                "A tall cone has less surface facing the sun for the same amount of ice",
+                "It is made of salt water",
+                "People cover it at night"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A matka keeps water cool without electricity. Use what you learnt in Chapters 1 and 3 to explain how.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if every roof in your city were painted white? Write two good effects and one question you would want scientists to check.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if there were no sanitation workers for one month in your city? What would happen, week by week?",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "One person says: 'One person cannot make a difference to the environment.' Think of a man who planted trees on a bare riverbank every day for years until it became a forest. Use this to answer, and also say what one person could NOT do alone.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "A town says its white-roof scheme made homes cooler. Which evidence is strongest?",
+              "opts": [
+                "The roofs look nice",
+                "Indoor temperatures measured in many white-roof and dark-roof homes on the same hot days",
+                "One family said they felt better",
+                "A poster about it"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -495,7 +1401,13 @@
       "title": "Black tile, white tile (Book Activity 3, page 62)",
       "day": 5,
       "question": "Does a black surface get hotter in the sun than a white one?",
-      "need": ["2 similar tiles, flat stones or steel plates", "black and white paint (or black and white paper, or charcoal and chalk powder)", "a sunny spot", "2 ice cubes", "a thermometer or a timer"],
+      "need": [
+        "2 similar tiles, flat stones or steel plates",
+        "black and white paint (or black and white paper, or charcoal and chalk powder)",
+        "a sunny spot",
+        "2 ice cubes",
+        "a thermometer or a timer"
+      ],
       "steps": [
         "Paint or cover one tile black and the other white. Let them dry.",
         "Place both side by side in full sun for 20 minutes.",
@@ -514,7 +1426,13 @@
       "title": "How much does a dripping tap waste? (Book Activity 4, page 64)",
       "day": 6,
       "question": "How much water can a slow drip waste in a day and in a year?",
-      "need": ["a dripping tap, or a plastic bottle of water with a pinhole in the bottom", "a 200 ml glass", "a measuring cup", "a timer", "paper and pencil"],
+      "need": [
+        "a dripping tap, or a plastic bottle of water with a pinhole in the bottom",
+        "a 200 ml glass",
+        "a measuring cup",
+        "a timer",
+        "paper and pencil"
+      ],
       "steps": [
         "Put the glass under the drip and start the timer.",
         "Stop when the glass is full (or measure how long to collect 50 ml and multiply by 4).",
@@ -534,7 +1452,13 @@
       "title": "Water under a tree, water in the sun (Book Activity 5, page 66)",
       "day": 7,
       "question": "How much cooler does water stay in a tree's shade than in direct sun?",
-      "need": ["2 identical steel glasses", "tap water", "a thermometer (a kitchen or aquarium thermometer is best; a fever thermometer only reads up to about 42 °C)", "a shady tree (or wall) and a sunny spot", "a timer"],
+      "need": [
+        "2 identical steel glasses",
+        "tap water",
+        "a thermometer (a kitchen or aquarium thermometer is best; a fever thermometer only reads up to about 42 °C)",
+        "a shady tree (or wall) and a sunny spot",
+        "a timer"
+      ],
       "steps": [
         "Fill both glasses with the same tap water.",
         "Measure and record the temperature of each.",
@@ -553,7 +1477,11 @@
       "title": "Light and sound check of our learning corner",
       "day": 2,
       "question": "How bright and how noisy is our study place at different times of day?",
-      "need": ["a phone with a free light-meter and sound-meter app, or a 1–5 rating scale", "a table in the notebook", "a clock"],
+      "need": [
+        "a phone with a free light-meter and sound-meter app, or a 1–5 rating scale",
+        "a table in the notebook",
+        "a clock"
+      ],
       "steps": [
         "Sit where your child usually studies.",
         "Record the time, the light level and the sound level, and what you can hear.",
@@ -574,7 +1502,11 @@
       "title": "Map of my learning place (Book Activity 1, page 56)",
       "day": 1,
       "mins": 20,
-      "need": ["a big sheet of paper", "pencil and coloured pens", "a walk around home, building or a school"],
+      "need": [
+        "a big sheet of paper",
+        "pencil and coloured pens",
+        "a walk around home, building or a school"
+      ],
       "steps": [
         "Walk around and note the main features.",
         "Draw the place from above: rooms or buildings, play area, garden or trees, water tanks, gate, paths.",
@@ -589,7 +1521,12 @@
       "title": "The explorer audit (pages 57–58)",
       "day": 2,
       "mins": 25,
-      "need": ["the five checklists on page 58", "the map", "red and green pens", "notebook"],
+      "need": [
+        "the five checklists on page 58",
+        "the map",
+        "red and green pens",
+        "notebook"
+      ],
       "steps": [
         "Assign a team name to each family member.",
         "Spend about 5 minutes on each team's checklist: electricity, greenery, water, traffic, waste.",
@@ -604,7 +1541,11 @@
       "title": "Segregation game (Book Activity 2, page 61)",
       "day": 3,
       "mins": 15,
-      "need": ["30–40 paper chits", "3 boxes", "green and blue paper for labels"],
+      "need": [
+        "30–40 paper chits",
+        "3 boxes",
+        "green and blue paper for labels"
+      ],
       "steps": [
         "Write or draw one waste item on each chit, including items from your own home.",
         "Label the boxes green 'Wet waste', blue 'Dry waste' and 'Items for recycler'.",
@@ -619,7 +1560,14 @@
       "title": "Compost pot",
       "day": 3,
       "mins": 13,
-      "need": ["an old bucket, matka or big plastic bottle with holes (adult makes them)", "dry leaves or torn newspaper", "a handful of garden soil", "vegetable and fruit peels", "a cloth", "a stick for stirring"],
+      "need": [
+        "an old bucket, matka or big plastic bottle with holes (adult makes them)",
+        "dry leaves or torn newspaper",
+        "a handful of garden soil",
+        "vegetable and fruit peels",
+        "a cloth",
+        "a stick for stirring"
+      ],
       "steps": [
         "Put a layer of dry leaves at the bottom.",
         "Add a layer of peels, then a handful of soil, then dry leaves.",
@@ -635,7 +1583,10 @@
       "title": "Dream School Draft",
       "day": 9,
       "mins": 11,
-      "need": ["12 feature cards with costs", "₹12 of play budget per player (written on paper)"],
+      "need": [
+        "12 feature cards with costs",
+        "₹12 of play budget per player (written on paper)"
+      ],
       "steps": [
         "Lay out the 12 feature cards with their costs.",
         "Take turns picking a card, paying its cost from your ₹12.",
@@ -650,7 +1601,12 @@
       "title": "Learning Place Charter and happiness tree",
       "day": 10,
       "mins": 13,
-      "need": ["chart paper", "coloured paper leaves", "glue or tape", "pens"],
+      "need": [
+        "chart paper",
+        "coloured paper leaves",
+        "glue or tape",
+        "pens"
+      ],
       "steps": [
         "Draw a big tree with branches on chart paper.",
         "Each person adds leaves with one small action that makes the place happier.",
@@ -694,13 +1650,37 @@
     }
   ],
   "check": [
-    {"q": "What is a green school?", "a": "A school that manages its waste, saves water, uses electricity carefully, and plants and cares for trees, so it is clean, healthy and safe."},
-    {"q": "Which bin is for wet waste and which for dry waste? Give two examples of each.", "a": "Green for wet waste (peels, tea leaves, leftover food); blue for dry waste (paper, plastic, glass, metal)."},
-    {"q": "Why should we separate waste, and who helps us handle it?", "a": "So wet waste can be composted and dry waste recycled, and to avoid smelly, disease-spreading dumps. Sanitation workers, waste pickers and recyclers like raddiwalas help, and their work deserves respect."},
-    {"q": "Why does a white roof keep a room cooler than a black roof?", "a": "White reflects most of the sunlight; black absorbs it and turns it into heat."},
-    {"q": "In our test, which glass of water stayed cooler and why?", "a": "The glass under the tree, because the leaves blocked the sunlight, and trees also cool the air by giving off water vapour."},
-    {"q": "Why is a dripping tap a big problem even though each drop is tiny?", "a": "It drips all day and night; small drops multiplied by 1,440 minutes a day add up to many litres a day and thousands of litres a year."},
-    {"q": "Name three traffic rules.", "a": "For example: cross at the zebra crossing after looking right, left and right again; wear a helmet on a two-wheeler and a seat belt in a car; stop at red and go only at green; walk on the footpath."},
-    {"q": "What should you do in a fire?", "a": "Shout to warn others, leave calmly and quickly by the nearest exit, crawl low under smoke with the mouth covered, do not hide or use the lift, never go back inside, go to the assembly point and tell an adult if anyone is missing."}
+    {
+      "q": "What is a green school?",
+      "a": "A school that manages its waste, saves water, uses electricity carefully, and plants and cares for trees, so it is clean, healthy and safe."
+    },
+    {
+      "q": "Which bin is for wet waste and which for dry waste? Give two examples of each.",
+      "a": "Green for wet waste (peels, tea leaves, leftover food); blue for dry waste (paper, plastic, glass, metal)."
+    },
+    {
+      "q": "Why should we separate waste, and who helps us handle it?",
+      "a": "So wet waste can be composted and dry waste recycled, and to avoid smelly, disease-spreading dumps. Sanitation workers, waste pickers and recyclers like raddiwalas help, and their work deserves respect."
+    },
+    {
+      "q": "Why does a white roof keep a room cooler than a black roof?",
+      "a": "White reflects most of the sunlight; black absorbs it and turns it into heat."
+    },
+    {
+      "q": "In our test, which glass of water stayed cooler and why?",
+      "a": "The glass under the tree, because the leaves blocked the sunlight, and trees also cool the air by giving off water vapour."
+    },
+    {
+      "q": "Why is a dripping tap a big problem even though each drop is tiny?",
+      "a": "It drips all day and night; small drops multiplied by 1,440 minutes a day add up to many litres a day and thousands of litres a year."
+    },
+    {
+      "q": "Name three traffic rules.",
+      "a": "For example: cross at the zebra crossing after looking right, left and right again; wear a helmet on a two-wheeler and a seat belt in a car; stop at red and go only at green; walk on the footpath."
+    },
+    {
+      "q": "What should you do in a fire?",
+      "a": "Shout to warn others, leave calmly and quickly by the nearest exit, crawl low under smoke with the mouth covered, do not hide or use the lift, never go back inside, go to the assembly point and tell an adult if anyone is missing."
+    }
   ]
 }

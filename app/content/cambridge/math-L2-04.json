@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Statistics",
   "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 4 'Statistics' (pages 68-78). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
-  "summary": "Your child asks a question, collects votes, records them in tally charts and reads the answers. They sort things with a Carroll diagram, using a rule and its opposite, and ask who might be missing from any survey. They meet honeybee votes and Florence Nightingale's pictures. The big ideas: the rule you sort by changes what you see, and numbers can be used to persuade.",
+  "summary": "Your child asks a question, collects votes, records them in tally charts and reads the answers. They sort things with a Carroll diagram, using a rule and its opposite. They meet honeybee votes and Florence Nightingale's pictures of numbers.",
   "goals": [
     "By the end your child can collect data with a tally chart and count in fives.",
     "By the end your child can answer questions about the most, the fewest and how many more.",
@@ -79,6 +79,49 @@
         "Textbook pages 68–69",
         "paper and pencil",
         "family members to ask"
+      ],
+      "pages": "Pages 68–69",
+      "book": "The book opens the unit with a tally chart and asks what question was asked and what is most popular.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which fruit shall we eat after dinner: mango, banana, guava or papaya?\"",
+          "when": "Ask each family member to name one.",
+          "why": "Your child collects votes from the family and finds who got the most. This is a survey, and what we collect is called data.",
+          "good": "\"Mango got the most.\"",
+          "next": "Let your child make a mark on paper for each vote."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tally marks",
+          "mins": 10,
+          "why": "Your child learns to count in fives with tally marks and to draw a tally for any number.",
+          "steps": [
+            "Show how: one stroke for each vote, and for the fifth, a line across the four.",
+            "Ask: why do we group them in fives? It is easy to count 5, 10, 15.",
+            "Say 3, 7, 12 and 20 and let your child draw each tally.",
+            "Draw a tally and ask them to count it. If stuck, circle each gate and count in fives."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would someone want to know the favourite fruit of a class? Who might use it?\"",
+          "why": "A shop, a canteen or a school planning lunch might use it. Your child sees that data helps people decide, but only tells what people said that day.",
+          "good": "\"The canteen could buy the fruit people like.\"",
+          "next": "Say: data only tells what people said that day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we only asked the grown-ups, would the answer be the same?\"",
+          "why": "The answer depends on who is asked. Your child begins to see that a survey shows only the people who were counted.",
+          "good": "\"It might be different.\"",
+          "next": "Try asking a different group and compare.",
+          "open": true
+        }
       ]
     },
     {
@@ -117,6 +160,43 @@
         "paper, pencil, ruler",
         "a clock or phone for timing",
         "a window or gate with a view of the road"
+      ],
+      "pages": "Pages 70–71",
+      "book": "The book asks your child to make its own tally chart and explain how they counted.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In ten minutes, what will pass most: cars, autos, cycles or buses? Which least?\"",
+          "when": "Sit at a window or gate that looks onto a road.",
+          "why": "Your child makes a guess before counting and later checks how close it was.",
+          "good": "Any guess.",
+          "next": "Write the guesses down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a tally chart of passing vehicles and counts in fives."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we counted at 8 at night, would the answer be the same? What if it rained?\"",
+          "why": "A survey tells about one time and place only. Your child learns why people repeat surveys.",
+          "good": "\"No, there would be fewer cars at night.\"",
+          "next": "Count again at another time and compare.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who is on the road that we did not count?\"",
+          "why": "People walking and others who are not in a vehicle do not appear in our chart. Your child sees that who is counted depends on what we choose to count.",
+          "good": "\"The people walking.\"",
+          "next": "Add a row for people on foot.",
+          "open": true
+        }
       ]
     },
     {
@@ -154,6 +234,49 @@
         "Textbook pages 72–73",
         "traffic chart from Day 2",
         "Worksheet 1"
+      ],
+      "pages": "Pages 72–73",
+      "book": "The book works on reading charts, with questions your child can answer by talking.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the gates",
+          "mins": 7,
+          "why": "Your child reads tallies quickly by counting in fives and spots a wrong tally.",
+          "steps": [
+            "Draw tallies for 8, 13, 20 and 27 and ask your child to say each number.",
+            "Ask: how many gates are 20? 4.",
+            "Draw a wrong one, such as a tally with 6 strokes but no gate, for them to spot."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Questions from the chart",
+          "mins": 13,
+          "why": "Your child answers questions about most, fewest and how many more from the traffic chart.",
+          "steps": [
+            "Use the traffic chart you made.",
+            "Ask: which got the most? The fewest? How many more cars than buses? How many in all? Which two together are more than 20?",
+            "Write each answer and how you know.",
+            "If stuck, put a finger on the row and count in fives, then add the singles."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is one thing the chart cannot tell us?\"",
+          "why": "A chart shows how many, but not why. Your child sees that numbers answer some questions and leave others open.",
+          "good": "\"It does not say why there are more cars.\"",
+          "next": "Ask what you could do to find the reason.",
+          "open": true
+        }
       ]
     },
     {
@@ -192,6 +315,42 @@
         "string or chalk",
         "12 household things",
         "paper"
+      ],
+      "pages": "Pages 74–75",
+      "book": "The book teaches the Carroll diagram, and your child says the rule for each box before sorting.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Stand up if you are wearing something blue. Can someone be neither?\"",
+          "when": "Say it as a game.",
+          "why": "Your child sees that each person is in one box, blue or not blue, which is how a Carroll diagram works.",
+          "good": "\"No, everyone is in one group.\"",
+          "next": "Say: a Carroll diagram has a box for yes and a box for not."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sorts twelve things into two boxes on the floor by a rule and meets a tricky one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If I sort the same things by is it made of metal, do the boxes change?\"",
+          "why": "The rule decides the sorting, and people choose the rule. Your child sees that different rules show different things.",
+          "good": "\"Yes, different things go in the boxes.\"",
+          "next": "Say: who chooses the rule shapes what we see."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a spoon something with a handle? Who decides?\"",
+          "why": "A spoon's handle runs into its bowl, so it is hard to say where the handle stops. Your child sees that rules need care and that two people can sort the same thing differently.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Say: sometimes we have to decide the rule carefully.",
+          "open": true
+        }
       ]
     },
     {
@@ -230,6 +389,46 @@
         "cards with numbers",
         "paper and pencil",
         "Worksheet 2"
+      ],
+      "pages": "Pages 76–77",
+      "book": "The book has two-rule Carroll diagrams, with pair work.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Sort 3, 8, 12, 15, 20, 21 into even and not even. How do you know 15 is not even?\"",
+          "when": "Write the numbers on cards.",
+          "why": "Your child sorts by a number rule and explains why one number does not fit.",
+          "good": "\"It leaves one over in pairs.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A diagram with four boxes",
+          "mins": 14,
+          "why": "Your child uses two rules at once and sees that a box can be empty.",
+          "steps": [
+            "Draw a grid with columns wears glasses and no glasses, and rows adult and child.",
+            "Ask your child to place family members, neighbours or characters from a story.",
+            "Ask: which box is empty? Why?",
+            "Make a number grid: even or not even across, more than 10 or not more than 10 down.",
+            "If stuck, say the two rules one after the other."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a box stays empty, does that mean nothing fits, or that we did not look hard enough?\"",
+          "why": "Your child learns that an empty box can be a finding or a gap in who we asked.",
+          "good": "Any answer with a reason.",
+          "next": "Look for someone to fill the box.",
+          "open": true
+        }
       ]
     },
     {
@@ -270,6 +469,44 @@
         "3 coloured papers",
         "beans, 3 cups",
         "Worksheet 3"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book's data puzzles are used here, with bees and Florence Nightingale.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Three people vote for one of three snacks. Does the winner mean everyone likes it?\"",
+          "when": "Tally the votes.",
+          "why": "Your child sees that the most votes means most people, not everyone.",
+          "good": "\"No, only most people.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child plays a scout bee and sees how honeybee swarms choose a new home by agreement."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears how Florence Nightingale used pictures of numbers to show that disease killed more soldiers than wounds."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a picture of numbers persuade someone more than a list? Who might not want to see the numbers?\"",
+          "why": "A picture shows the answer at a glance, so people with power may not like it. Your child sees that numbers can be used to persuade, and that this can be fair or unfair.",
+          "good": "\"A picture is easier to see. Someone who is wrong might not like it.\"",
+          "next": "Draw a bar of 10 and a bar of 3 side by side and ask which is bigger at a glance.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
       ]
     },
     {
@@ -305,6 +542,38 @@
       "need": [
         "Textbook page 78",
         "Check questions"
+      ],
+      "pages": "Page 78",
+      "book": "The book ends with a review page; here your child teaches it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a survey? How many is a gate of tally marks? Draw the tally for 13. Sort 8, 11, 14, 17 into even and not even.\"",
+          "why": "Your child pulls together the main skills of the unit.",
+          "good": "\"A survey asks people a question. A gate is five. 13 is two gates and three. Even: 8, 14. Not even: 11, 17.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child explains how to run a survey in their own words.",
+          "steps": [
+            "Ask your child to teach you, a toy or a younger person how to make a tally chart for favourite colours.",
+            "Ask them how to answer which is the favourite.",
+            "Ask: what would you do first and what second?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who could be left out of our traffic survey? Who might not be counted in any survey?\"",
+          "why": "Good mathematicians ask who is counted and who is missing. Your child sees that numbers show only the people who were asked.",
+          "good": "\"People who were not there.\"",
+          "next": "Name one group that surveys often miss, such as people with no phone.",
+          "open": true
+        }
       ]
     }
   ],

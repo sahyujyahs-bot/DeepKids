@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Plants and Animals Live Together",
   "source": "NCERT Our Wondrous World, Class 3, Unit 2, Chapter 5 (pages 62–71), Reprint 2026-27",
-  "summary": "Wherever there are plants there are animals: living on them, around them and under them in the soil. Your child goes back to their plant friend from Chapter 4 to feel, smell and examine the soil, discovers what soil is made of and who lives in it, spots animals using plants for food, shelter, nesting and rest, and learns to listen for and copy bird sounds. Along the way they grow hidden seeds out of plain soil, separate soil into layers in a jar, test whether cupped ears really help, and meet scientists who showed how worms build soil, how birds choose their nests and why the birds went quiet.",
+  "summary": "The book shows that where there are plants there are animals: on them, around them and under them in the soil. Your child feels and smells soil, finds out what it is made of, hunts for small creatures, sees how animals use plants for food, homes and rest, and listens to birds. They use a plant friend from the last chapter, a soil jar, a hidden-seed tray and a bird-sound table.",
   "goals": [
     "By the end your child can describe soil by its colour, feel and smell, compare soil from near a plant with soil far from plants, and say how soil changes after rain.",
     "By the end your child can explain that soil is made of broken-up rock, old leaves, roots, stems and living and dead creatures, and show it with a jar test.",
@@ -16,17 +16,50 @@
     "By the end your child can put the stages of a butterfly's life in order and say what evidence would show that noise or chemicals affect birds."
   ],
   "words": [
-    ["soil", "the topmost layer of the Earth's surface, made of rocks broken into tiny pieces mixed with old leaves, roots, stems and living and dead creatures"],
-    ["texture", "how something feels when you touch it: rough, smooth, grainy, sticky, hard or soft"],
-    ["humus", "the dark, soft part of soil made from rotted leaves, roots and dead creatures; it holds water and feeds plants"],
-    ["shelter", "a safe place to rest, hide or live, away from rain, sun and enemies"],
-    ["hollow", "an empty space inside a tree trunk or branch where birds and squirrels can nest"],
-    ["nest", "a home that a bird or animal makes to lay eggs or bring up its young"],
-    ["nectar", "the sweet juice inside flowers that sunbirds, bees and butterflies drink"],
-    ["caterpillar", "the young, worm-like stage of a butterfly or moth that eats leaves"],
-    ["pupa", "the resting stage when a caterpillar changes into a butterfly; a butterfly's pupa is called a chrysalis and a moth's is often wrapped in a silk cocoon"],
-    ["habitat", "the place where a plant or animal lives and finds food, water and shelter"],
-    ["decomposer", "a living thing, like an earthworm, a fungus or tiny bacteria, that breaks down dead plants and animals into soil"]
+    [
+      "soil",
+      "the topmost layer of the Earth's surface, made of rocks broken into tiny pieces mixed with old leaves, roots, stems and living and dead creatures"
+    ],
+    [
+      "texture",
+      "how something feels when you touch it: rough, smooth, grainy, sticky, hard or soft"
+    ],
+    [
+      "humus",
+      "the dark, soft part of soil made from rotted leaves, roots and dead creatures; it holds water and feeds plants"
+    ],
+    [
+      "shelter",
+      "a safe place to rest, hide or live, away from rain, sun and enemies"
+    ],
+    [
+      "hollow",
+      "an empty space inside a tree trunk or branch where birds and squirrels can nest"
+    ],
+    [
+      "nest",
+      "a home that a bird or animal makes to lay eggs or bring up its young"
+    ],
+    [
+      "nectar",
+      "the sweet juice inside flowers that sunbirds, bees and butterflies drink"
+    ],
+    [
+      "caterpillar",
+      "the young, worm-like stage of a butterfly or moth that eats leaves"
+    ],
+    [
+      "pupa",
+      "the resting stage when a caterpillar changes into a butterfly; a butterfly's pupa is called a chrysalis and a moth's is often wrapped in a silk cocoon"
+    ],
+    [
+      "habitat",
+      "the place where a plant or animal lives and finds food, water and shelter"
+    ],
+    [
+      "decomposer",
+      "a living thing, like an earthworm, a fungus or tiny bacteria, that breaks down dead plants and animals into soil"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -67,8 +100,72 @@
           "do": "Remind your child of the plant friend they chose in Chapter 4 (or choose one now: a tree or shrub you can visit often). Tell them this week they will study the animals and soil around it. Ask them to guess and write in the notebook: 'How many different kinds of animals do you think live on and around your plant friend?' We will check on Day 4."
         }
       ],
-      "need": ["Textbook pages 62–64", "2 trays or old ice-cream boxes with holes in the bottom", "4 cups of soil from bare ground", "a spoon or trowel", "a pressure cooker or steamer (adult use)", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 62–64",
+        "2 trays or old ice-cream boxes with holes in the bottom",
+        "4 cups of soil from bare ground",
+        "a spoon or trowel",
+        "a pressure cooker or steamer (adult use)",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 62–64",
+      "book": "The book shows animals living on and around plants, and asks why they choose to live near plants.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look under one leaf",
+          "mins": 5,
+          "need": "Any plant: a pot, a hedge or a tree",
+          "why": "Your child learns to look slowly and see that even a small plant is a home for animals.",
+          "steps": [
+            "Go to a plant. Ask your child to look on top of the leaves, under them, on the stem and on the soil, without touching.",
+            "Ask: \"Did you find any animal at all? Even a tiny one?\"",
+            "If they find none, ask: \"Do you see any clue that an animal visited?\" Holes in leaves, a web or a line of ants all count."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do these animals choose to live near plants?\"",
+          "why": "Your child links plants to food, shade from sun and rain, hiding places and nest material.",
+          "good": "Food such as leaves, fruit, nectar and seeds; shelter; hiding places; things to build nests with.",
+          "next": "Ask them to point to one animal in the book and say which of these it uses."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Show me how big",
+          "mins": 7,
+          "why": "Your child practises describing size and where an animal was seen, which is the first skill of a scientist.",
+          "steps": [
+            "For each animal your child has seen, ask where they saw it.",
+            "Ask them to show its size with fingers, hands or arms: an ant between two fingertips, a squirrel along the forearm, an elephant with both arms wide and then even bigger."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that soil that looks empty can still grow plants, and learns to make a guess and test it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many different kinds of animals live on and around our plant friend? Write your guess in the notebook.\"",
+          "when": "Use the plant your child chose in the last chapter, or pick a tree or shrub you can visit often.",
+          "why": "Your child makes a guess now and checks it later, so they see how careful looking can change an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there any living thing that needs nobody else?\"",
+          "open": true,
+          "why": "Your child starts to see that every living being depends on others. Some thinkers say a few tiny living beings come close to living alone, and others say none truly do.",
+          "next": "Do not give an answer. Come back to it when you play the web game at the end."
+        }
+      ]
     },
     {
       "n": 2,
@@ -101,8 +198,73 @@
           "ref": "e2"
         }
       ],
-      "need": ["Textbook pages 64–65", "2 small cups for soil samples", "2 clear jars or plastic bottles with lids", "water", "notebook and pencil"],
-      "prep": []
+      "need": [
+        "Textbook pages 64–65",
+        "2 small cups for soil samples",
+        "2 clear jars or plastic bottles with lids",
+        "water",
+        "notebook and pencil"
+      ],
+      "prep": [],
+      "pages": "Pages 64–65",
+      "book": "The book asks your child to feel, look at and smell soil near a plant and far from plants, and says what soil is made of.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel the soil near the plant",
+          "mins": 12,
+          "need": "A small cup",
+          "why": "Your child describes soil with hands and nose, and learns that soil is not just dirt.",
+          "steps": [
+            "At the plant friend, ask: \"What colour is the soil under your feet?\" Let them stand barefoot on it if they are happy to.",
+            "They pick up a little soil. Ask: \"Is it dry, damp, rough, smooth, hard or grainy? Is there anything in it, such as leaves or insects?\"",
+            "Ask them to smell it and remember the smell.",
+            "Fill a small cup with this soil and take it home."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Soil far from plants",
+          "mins": 6,
+          "need": "A second cup",
+          "why": "Your child compares two soils and sees that soil near plants is different from bare soil.",
+          "steps": [
+            "Take a little soil from a place far from any plant, such as a bare playground or a path.",
+            "Ask: \"Is it different from the soil near your plant friend? In what ways?\" Paler, harder, sandier and no smell are all good answers.",
+            "Write the date in the notebook. After the next rain, repeat the first test from the same spot."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which cup has more old leaves and roots in it? How do you know?\"",
+          "why": "Your child gives a reason from what they saw and smelled, not only a guess.",
+          "good": "\"The one from near the plant, because it is darker and smells earthy.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where did the tiny bits of broken rock in soil come from?\"",
+          "why": "Your child learns that soil is made slowly: heat and cold, rain, roots and rivers crack big rocks into smaller and smaller pieces over a very long time.",
+          "next": "If stuck, ask what happens to a rock left in the sun and rain for a thousand years."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees with their own eyes that soil is a mixture of rock pieces and the remains of living things."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the soil in our plant pot alive?\"",
+          "open": true,
+          "why": "Soil is full of living beings such as worms, fungi and bacteria, but the soil itself is a mixture. Your child thinks about what counts as alive.",
+          "next": "Do not give an answer. Ask what in the pot is alive and what is not."
+        }
+      ]
     },
     {
       "n": 3,
@@ -143,8 +305,73 @@
           "do": "Ask: 'Every year a big tree drops thousands of leaves. Why isn't the ground buried under a mountain of old leaves?' Let your child think. Good answer: 'Worms, termites, woodlice, fungi and tiny germs eat them and turn them into soil.' Tell them these clean-up creatures are called decomposers, and the dark, soft soil they make is called humus. Ask: 'Which of today's creatures were decomposers?' (Earthworms, woodlice, millipedes, termites.)"
         }
       ],
-      "need": ["Textbook pages 65–66", "a magnifying glass if available", "a flowerpot, stone or brick and a pile of leaves in a shady spot", "the Minibeast Hunt table in the notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 65–66",
+        "a magnifying glass if available",
+        "a flowerpot, stone or brick and a pile of leaves in a shady spot",
+        "the Minibeast Hunt table in the notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 65–66",
+      "book": "The book names the creatures that live on and in soil and asks why more plants and animals appear in the monsoon.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds soil creatures and records where they were and what they were doing."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why were the creatures all hiding in dark, damp places?\"",
+          "why": "Your child links a living being's body to the place that suits them: many soil creatures dry out in the sun and are easy for birds to see.",
+          "good": "\"So they do not dry out, and so birds cannot find them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In the monsoon there are many more plants and animals. Where did they come from? Why could we not see them before?\"",
+          "why": "Your child learns that seeds and some insects wait in the soil until rain comes. The seed tray tests this.",
+          "next": "Ask: \"Which of our experiments is testing this?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Every year a big tree drops thousands of leaves. Why is the ground not buried under old leaves?\"",
+          "why": "Your child learns that worms, termites, woodlice, fungi and tiny germs eat dead leaves and turn them into soil. They are called decomposers.",
+          "good": "\"Small creatures eat them and turn them into soil.\"",
+          "next": "Ask which of today's creatures were decomposers."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Meet an earthworm",
+          "mins": 5,
+          "why": "Your child meets a worm as a living being with her own way of moving, and sees why gardeners welcome her.",
+          "steps": [
+            "If you found an earthworm, place her on a damp leaf on your child's palm for a few seconds.",
+            "Watch how she moves, then put her gently back on the soil.",
+            "Tell them: Charles Darwin spent about 40 years measuring worms in his garden. He showed how worms pull dead leaves underground and slowly mix and make soil."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Darwin did not guess; he measured for years. If you wanted to find out whether worms make soil better for plants, what test could you set up with two pots?\"",
+          "why": "Your child plans a fair test: two pots that are the same except for the worms.",
+          "good": "Two pots of the same soil and the same water, with worms in only one.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do earthworms come up after heavy rain?\"",
+          "open": true,
+          "why": "Scientists do not agree. Some think worms travel more easily on wet ground, and others think they escape burrows that fill with water. Your child learns that even common things are not fully explained.",
+          "next": "Do not give an answer. Ask what they could watch to find out."
+        }
+      ]
     },
     {
       "n": 4,
@@ -179,8 +406,62 @@
           "ref": "e1"
         }
       ],
-      "need": ["Textbook page 66", "notebook or the book's table", "a magnifying glass if available", "worksheet ws1", "the e1 trays and e2 jars"],
-      "prep": []
+      "need": [
+        "Textbook page 66",
+        "notebook or the book's table",
+        "a magnifying glass if available",
+        "worksheet ws1",
+        "the e1 trays and e2 jars"
+      ],
+      "prep": [],
+      "pages": "Pages 66–67",
+      "book": "The book asks your child to watch their plant friend for 15 minutes and fill in a table of the animals they see.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Animal spotting",
+          "mins": 20,
+          "need": "The notebook",
+          "why": "Your child practises careful looking and describing, which is how scientists work.",
+          "steps": [
+            "Stand near the plant friend for 15 minutes. Look at the plant first, then all around, near and far, high and low.",
+            "For each animal, your child writes what they saw, what it was on and what it was doing. For example: a small hopping insect, on the grass, jumping.",
+            "Ask: \"How many kinds did you find? Is that more or less than your guess?\"",
+            "Show that \"a black bird with a long forked tail on the wire\" is a better description than \"a bird\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We planted nothing in the first tray. Did anything grow? Where did it come from?\"",
+          "why": "Your child counts seedlings and starts to see that seeds were already hiding in the soil.",
+          "next": "Let them think. The full answer comes when you finish the seed test."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Water both seed trays the same",
+          "mins": 2,
+          "why": "Your child sees that a fair test changes only one thing. Here, only the heating of the soil is different.",
+          "steps": [
+            "Give both trays the same few spoons of water.",
+            "Ask: \"What is the one thing that is different between the trays?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which animals do you think have eaten from the tree outside our window?\"",
+          "why": "Your child learns that one tree feeds many animals, and that the tree has her own life and her own reasons for making fruit.",
+          "next": "Ask them to look for signs of a visitor before saying who it was."
+        }
+      ]
     },
     {
       "n": 5,
@@ -213,8 +494,81 @@
           "do": "Go out for 8 minutes and look for signs of animals using plants: chewed leaves, a half-eaten fruit under a tree, droppings, a nest in a tree, a hole in a trunk, ants on flowers, a squirrel carrying something. Your child adds each sign to the Food, Shelter or Resting columns. Ask: 'Is the plant getting anything back from these animals?' (Yes, sometimes: bees and butterflies carry pollen, birds and monkeys drop seeds far away, ants and earthworms loosen the soil.)"
         }
       ],
-      "need": ["Textbook pages 67–68", "thin twigs, dry grass, leaves, cotton or thread", "a small lemon or a ball of clay", "a large leaf, a toothpick", "a photo of a baya nest (phone) if possible"],
-      "prep": []
+      "need": [
+        "Textbook pages 67–68",
+        "thin twigs, dry grass, leaves, cotton or thread",
+        "a small lemon or a ball of clay",
+        "a large leaf, a toothpick",
+        "a photo of a baya nest (phone) if possible"
+      ],
+      "prep": [],
+      "pages": "Pages 67–68",
+      "book": "The book shows how animals use plants for food, shelter, nests and rest.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food, home or rest",
+          "mins": 8,
+          "why": "Your child sorts animals by how they use a plant, and sees that one animal can use a plant in more than one way.",
+          "steps": [
+            "Draw three columns in the notebook: Food, Shelter or nest, Resting.",
+            "For each animal in the book, your child writes it in the right column. Some go in two.",
+            "Ask: \"How many of these animals have you seen?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Build a nest with a beak",
+          "mins": 14,
+          "need": "Thin twigs, dry grass, leaves, thread, a toothpick, a large leaf, a small ball of clay or a lemon",
+          "why": "Your child feels how hard it is for a bird to build a nest with only a beak, and learns that bird nests are made with great skill.",
+          "steps": [
+            "Your child builds a cup-shaped nest that can hold the clay ball. They may use only the thumb and forefinger of one hand, with the other hand behind their back. Give 8 minutes.",
+            "Then try the tailorbird way: poke holes along two edges of a big leaf with a toothpick and stitch them into a cone with thread.",
+            "Ask: \"How hard was it? How many trips would a bird make to carry all this?\" Many hundreds."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look around for signs of animals using plants. What can you find?\"",
+          "when": "Go outside for 8 minutes.",
+          "why": "Your child finds real clues such as chewed leaves, half-eaten fruit, droppings, nests and holes, and adds each one to the three columns."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the plant getting anything back from these animals?\"",
+          "why": "Your child sees that plants and animals give to each other: bees and butterflies carry pollen, birds and monkeys carry seeds far away, and ants and worms loosen the soil.",
+          "good": "Pollen carried, seeds spread, soil loosened."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might a baya weaver hang her nest from a thin branch over water?\"",
+          "why": "Salim Ali, a bird watcher from Mumbai, showed by watching for hours that the male baya weaves the hanging nest and the female inspects it and chooses. Your child thinks about how a nest keeps young safe.",
+          "good": "Snakes, cats and monkeys find it hard to reach.",
+          "next": "If you can, show a photo of baya nests hanging from a palm or babul tree."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Salim Ali learned about the baya by watching quietly for hours, not by catching her. What can you learn by watching that you could never learn from a picture?\"",
+          "open": true,
+          "why": "Your child learns that patient watching is real science, and that many great Indian naturalists learned this way.",
+          "next": "Do not give an answer. Try watching one bird for five minutes tomorrow."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are plants here to feed animals and people?\"",
+          "open": true,
+          "why": "Many people say yes because most animal food starts with plants. Another view is that each plant lives her own life, and her fruit has a job for her: getting her seeds carried away. Your child learns to question the idea that everything is for people.",
+          "next": "Do not give an answer. Ask what the mango tree wants her fruit to do."
+        }
+      ]
     },
     {
       "n": 6,
@@ -248,8 +602,74 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 68–69", "a phone with a ticking sound or a bird-call recording", "a measuring tape or a long corridor", "the bird-sound diary table"],
-      "prep": [{"task": "Plan to be on the balcony, terrace or in a park around sunrise for the first bird count", "when": "night before"}]
+      "need": [
+        "Textbook pages 68–69",
+        "a phone with a ticking sound or a bird-call recording",
+        "a measuring tape or a long corridor",
+        "the bird-sound diary table"
+      ],
+      "prep": [
+        {
+          "task": "Plan to be on the balcony, terrace or in a park around sunrise for the first bird count",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 68–69",
+      "book": "The book asks your child to listen for bird sounds, try cupping their ears, copy bird calls and find when birds are heard most.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Close your eyes and listen",
+          "mins": 7,
+          "why": "Your child learns to tell birds apart by sound, which is how most bird watchers find them.",
+          "steps": [
+            "Best in the early morning, on a balcony, terrace or in a park. Your child closes their eyes and listens for 2 minutes.",
+            "Ask: \"How many different sounds did you hear? Can you tell which birds?\"",
+            "Some common ones: pigeon \"gutru-gu\", crow \"kaa-kaa\", koel a rising \"ku-oo\", parakeet a sharp \"kreee\", coppersmith barbet \"tuk-tuk-tuk\" like a tapping hammer."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests an idea instead of just believing it, and learns why cupping an ear helps."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Copy the birds",
+          "mins": 10,
+          "need": "The notebook",
+          "why": "Your child learns bird sounds by copying them and starts a list of local birds.",
+          "steps": [
+            "Your child copies the sound of a bird they have heard, and you guess the bird. Then swap.",
+            "They write a table with two columns, Name of the bird and Sound made, starting with Pigeon, Gutru Gu. Aim for five birds.",
+            "If you have a phone, play the recording of a bird they could not name and listen together."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do birds call at all?\"",
+          "why": "Your child learns that bird sounds are messages, not just songs.",
+          "good": "To say where they are, to warn of danger, to call a mate, to keep others out, and for chicks to ask for food."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child collects their own numbers and uses them to answer the book's question about when birds are heard most."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a bird sings in the morning, who is she talking to?\"",
+          "open": true,
+          "why": "Scientists know birds sing to mark their home and to find a mate, but they are still finding out how much a song says and who hears it. Your child learns that bird sounds are a language we only partly understand.",
+          "next": "Do not give an answer. Listen together and guess if the call is a warning or a greeting."
+        }
+      ]
     },
     {
       "n": 7,
@@ -298,8 +718,67 @@
           "ref": "ws2"
         }
       ],
-      "need": ["the e1 trays", "the bird-sound diary", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "the e1 trays",
+        "the bird-sound diary",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 66, 69",
+      "book": "The book asks why we might not hear birds. Your child finishes the seed test and reads about scientists who studied this.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the hidden-seed test",
+          "mins": 8,
+          "why": "Your child sees the result and links it to why bare ground turns green after the first monsoon rain.",
+          "steps": [
+            "Count the seedlings in each tray and draw a few.",
+            "Ask: \"We planted no seeds. Where did these come from?\" Seeds were already hiding in the soil.",
+            "Ask: \"Why did the heated tray grow so little?\" Heating killed the hidden seeds.",
+            "Ask: \"Now can you explain why so many new plants appear in the monsoon?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which time of day had the most bird sounds in our diary? Why?\"",
+          "why": "Your child reads a table of their own counts and gives a reason.",
+          "good": "Usually early morning, then evening. Some think the still, cool air lets sound carry far, and birds also call as they settle for the night.",
+          "next": "If the counts are not finished, add today's and look again."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you do not hear any birds, what do you think is the reason?\"",
+          "why": "Your child gives several possible reasons and learns that one thing can have many causes.",
+          "good": "Traffic noise, no trees, hot afternoon rest, rain, no food or water, or sprays that killed the insects.",
+          "next": "Write down all the reasons. Two of them are looked at next."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A spray kills the caterpillars eating your vegetables. How could it end up harming a bird that never touched the spray?\"",
+          "why": "Rachel Carson, an American marine biologist, collected evidence that sprays such as DDT harmed birds and other animals, and wrote Silent Spring in 1962. Your child learns that poison can pass from insects to the birds that eat them.",
+          "good": "The bird eats poisoned insects and the poison builds up in her body.",
+          "next": "Ask: \"What would you need to measure to prove it?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a mixer-grinder is loud, how do you change your voice so Mummy can hear? Could birds do the same?\"",
+          "open": true,
+          "why": "In 2003 two scientists in the Netherlands found that city great tits sing higher notes than birds in quiet places, and later studies found similar changes. Scientists still argue about whether the birds change their song on purpose to be heard.",
+          "good": "\"We speak louder or higher.\"",
+          "next": "Do not give an answer. Ask how you could test it: what would you change and what would you keep the same?"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 8,
@@ -331,8 +810,77 @@
           "do": "Play Web of Life. Write 12 cards and lay them in a circle on the floor: neem tree, grass, mango tree, sunbird, myna, honeybee, caterpillar, earthworm, frog, snake, cow and child. Take turns picking two cards, joining them with a piece of string or a wool strand, and saying how one depends on the other ('The earthworm makes soil for the grass', 'The sunbird drinks nectar from the mango flower and carries its pollen'). When there are at least 15 strings, draw a 'Gone!' card for one living thing (for example honeybee): lift that card and every string tied to it. Ask: 'Who has lost something? What happens to them now?' Then make a rescue plan: how could we help bees come back? (Grow flowering plants, stop spraying poisons, keep water.)"
         }
       ],
-      "need": ["Textbook pages 70–71", "your Day 2 soil notes", "colour pencils", "12 cards and a ball of wool or string"],
-      "prep": [{"task": "Write the 12 Web of Life cards on scrap paper and find a ball of wool or string", "when": "night before"}]
+      "need": [
+        "Textbook pages 70–71",
+        "your Day 2 soil notes",
+        "colour pencils",
+        "12 cards and a ball of wool or string"
+      ],
+      "prep": [
+        {
+          "task": "Write the 12 Web of Life cards on scrap paper and find a ball of wool or string",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 70–71",
+      "book": "The book has reflection questions, a drawing of the plant friend with its visitors, and a story about a caterpillar becoming a butterfly.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is soil made of?\"",
+          "why": "Your child says in their own words what they found out with the jar test.",
+          "good": "Broken rock, old leaves, roots, stems, and living and dead creatures."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which animals, birds and insects did you notice around plants? How does each one rely on a plant? Which is your favourite example?\"",
+          "why": "Your child pulls together what they saw and links animals to the plants they use."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw my plant friend with its visitors",
+          "mins": 9,
+          "need": "Coloured pens",
+          "why": "Your child shows where animals were found on the plant, which makes patterns easy to see.",
+          "steps": [
+            "Your child draws the plant friend.",
+            "Use small coloured dots for each animal: for example red for ants, blue for birds, green for caterpillars, brown for creatures in the soil. Add a key.",
+            "Ask: \"Which part had the most visitors: the flowers, the leaves, the trunk or the soil?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A caterpillar eats leaves for days, then stops eating, makes a case, comes out as a butterfly and flies away. Put these changes in order. Why did she eat so much first?\"",
+          "why": "Your child learns that a caterpillar stores up food for a change when she cannot eat at all. A butterfly caterpillar makes a hard case called a chrysalis, and many moth caterpillars spin a silk cocoon.",
+          "good": "She needs a store of food for the time when she does not eat."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Web of Life",
+          "mins": 15,
+          "need": "12 cards, string or wool",
+          "why": "Your child sees that living beings depend on one another and that losing one affects many.",
+          "steps": [
+            "Write 12 cards and lay them in a circle: neem tree, grass, mango tree, sunbird, myna, honeybee, caterpillar, earthworm, frog, snake, cow, child.",
+            "Take turns joining two cards with string and saying how one depends on the other, such as: \"The earthworm makes soil for the grass.\"",
+            "When there are 15 strings, pick a card for one living being to be gone, for example honeybee. Lift her card and every string.",
+            "Ask: \"Who has lost something? What happens to them now?\" Then plan how to help bees return: flowering plants, no poison sprays and water."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is nature a balance where everyone helps everyone?\"",
+          "open": true,
+          "why": "Many partnerships, such as the fig and the fig wasp, are very old and steady. But living things also eat and compete with each other, and many ecologists now see nature as always changing, not as a fixed balance.",
+          "next": "Do not give an answer. Ask for one example of helping and one of harming from the web."
+        }
+      ]
     },
     {
       "n": 9,
@@ -366,8 +914,62 @@
           "ref": "a3"
         }
       ],
-      "need": ["worksheet ws3", "the soil jars, seed trays, minibeast table, plant-friend drawing and bird diary", "a shallow clay or steel bowl, a stone, a little bajra or broken rice", "a potted flowering plant if possible"],
-      "prep": []
+      "need": [
+        "worksheet ws3",
+        "the soil jars, seed trays, minibeast table, plant-friend drawing and bird diary",
+        "a shallow clay or steel bowl, a stone, a little bajra or broken rice",
+        "a potted flowering plant if possible"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with reflection, so this part checks the whole chapter and gives a project to keep going.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Soil jars, seed trays, the animal table, the plant drawing and the bird diary",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and you are the student. In 5 minutes they teach what soil is made of and who lives in it, three ways animals use plants, why many plants and animals appear in the monsoon, and when birds sing most and why.",
+            "Ask two student questions: \"Why did plants grow in a tray where we planted nothing?\" and \"Why is the soil near a plant darker than soil on a bare path?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is the soil near a plant darker than the soil on a bare path?\"",
+          "why": "Your child uses the jar test to explain: soil near plants gets dead leaves and roots all the time, and decomposers turn them into dark humus.",
+          "good": "\"More old leaves and roots rot into it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child keeps watching for weeks and learns that small kindnesses such as water and food bring wild visitors."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If all the bees in our city disappeared, which of our foods would we miss?\"",
+          "why": "Your child links their own meals to the work of animals, and sees why plants and bees need each other.",
+          "next": "Look at your dinner plate together and name which foods came from flowers."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do plants sense which animals are visiting them?\"",
+          "open": true,
+          "why": "One study found that evening primrose flowers made sweeter nectar within minutes of hearing a bee buzz. Other scientists are still testing it. Your child learns that people are still finding out how plants live.",
+          "next": "Do not give an answer. Ask what a flower might sense."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -377,19 +979,101 @@
       "title": "Soil and the creatures that live with plants",
       "day": 4,
       "sections": [
-        ["A. What is soil?", [
-          {"t": "fill", "p": "Soil is the topmost layer of the Earth's ____.", "a": ["surface"]},
-          {"t": "mcq", "p": "Soil is made of:", "opts": ["Only sand", "Broken-up rock, old leaves, roots, stems and living and dead creatures", "Only water and air", "Plastic and stones"], "a": 1},
-          {"t": "mcq", "p": "In our jar test, which settled at the bottom first?", "opts": ["Floating leaf bits", "Small stones and coarse sand", "Fine clay", "Nothing settled"], "a": 1}
-        ]],
-        ["B. Who lives in the soil?", [
-          {"t": "sort", "p": "Sort these creatures: are they usually seen any time, or mostly after rain?", "items": ["Ants", "Earthworms", "Termites", "Millipedes", "Small beetles", "Grasshoppers"], "cats": ["Any time", "Mostly after rain"]},
-          {"t": "write", "p": "Why did the creatures in our minibeast hunt hide under stones and pots?", "lines": 2}
-        ]],
-        ["C. Animals and plants", [
-          {"t": "match", "p": "Match the animal to how it uses the plant.", "pairs": [["Tailorbird", "Stitches leaves to make a nest"], ["Sunbird", "Drinks nectar from flowers"], ["Owl", "Brings up its young in a tree hollow"], ["Camel", "Eats leaves"], ["Bat", "Rests on branches"]]},
-          {"t": "draw", "p": "Draw one animal you saw near your plant friend and show what it was doing."}
-        ]]
+        [
+          "A. What is soil?",
+          [
+            {
+              "t": "fill",
+              "p": "Soil is the topmost layer of the Earth's ____.",
+              "a": [
+                "surface"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Soil is made of:",
+              "opts": [
+                "Only sand",
+                "Broken-up rock, old leaves, roots, stems and living and dead creatures",
+                "Only water and air",
+                "Plastic and stones"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "In our jar test, which settled at the bottom first?",
+              "opts": [
+                "Floating leaf bits",
+                "Small stones and coarse sand",
+                "Fine clay",
+                "Nothing settled"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Who lives in the soil?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these creatures: are they usually seen any time, or mostly after rain?",
+              "items": [
+                "Ants",
+                "Earthworms",
+                "Termites",
+                "Millipedes",
+                "Small beetles",
+                "Grasshoppers"
+              ],
+              "cats": [
+                "Any time",
+                "Mostly after rain"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why did the creatures in our minibeast hunt hide under stones and pots?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Animals and plants",
+          [
+            {
+              "t": "match",
+              "p": "Match the animal to how it uses the plant.",
+              "pairs": [
+                [
+                  "Tailorbird",
+                  "Stitches leaves to make a nest"
+                ],
+                [
+                  "Sunbird",
+                  "Drinks nectar from flowers"
+                ],
+                [
+                  "Owl",
+                  "Brings up its young in a tree hollow"
+                ],
+                [
+                  "Camel",
+                  "Eats leaves"
+                ],
+                [
+                  "Bat",
+                  "Rests on branches"
+                ]
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw one animal you saw near your plant friend and show what it was doing."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -398,19 +1082,88 @@
       "title": "New places, same ideas",
       "day": 7,
       "sections": [
-        ["A. Food, shelter or rest?", [
-          {"t": "sort", "p": "Sort how each animal is using the plant.", "items": ["A parakeet eating a guava", "A baya weaver hanging its nest from a palm", "A leopard sleeping on a branch", "A bee in a sunflower", "A squirrel carrying twigs", "A cow grazing"], "cats": ["Food", "Shelter or nest", "Resting"]},
-          {"t": "mcq", "p": "A tree has a big hollow in its trunk. Which animal is most likely to use it?", "opts": ["A fish", "A barbet or an owl", "A camel", "An earthworm"], "a": 1}
-        ]],
-        ["B. Soil detective", [
-          {"t": "table", "p": "Compare your two soil samples.", "cols": ["Where", "Colour", "Feel", "Smell", "Things in it"], "rows": 2, "prefill": ["Near my plant friend", "Far from plants"]},
-          {"t": "write", "p": "Soil near a plant is often darker and smells earthy. Give a reason, using what decomposers do.", "lines": 3}
-        ]],
-        ["C. Birds", [
-          {"t": "fill", "p": "The book writes the pigeon's sound as '____'.", "a": ["gutru gu", "Gutru Gu"]},
-          {"t": "write", "p": "In my bird diary, the most bird sounds were heard in the ____. Write a reason why.", "lines": 2},
-          {"t": "write", "p": "In our seed tray, plants grew where we planted nothing. Use this to explain why a bare plot turns green in the monsoon.", "lines": 3}
-        ]]
+        [
+          "A. Food, shelter or rest?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort how each animal is using the plant.",
+              "items": [
+                "A parakeet eating a guava",
+                "A baya weaver hanging its nest from a palm",
+                "A leopard sleeping on a branch",
+                "A bee in a sunflower",
+                "A squirrel carrying twigs",
+                "A cow grazing"
+              ],
+              "cats": [
+                "Food",
+                "Shelter or nest",
+                "Resting"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A tree has a big hollow in its trunk. Which animal is most likely to use it?",
+              "opts": [
+                "A fish",
+                "A barbet or an owl",
+                "A camel",
+                "An earthworm"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Soil detective",
+          [
+            {
+              "t": "table",
+              "p": "Compare your two soil samples.",
+              "cols": [
+                "Where",
+                "Colour",
+                "Feel",
+                "Smell",
+                "Things in it"
+              ],
+              "rows": 2,
+              "prefill": [
+                "Near my plant friend",
+                "Far from plants"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Soil near a plant is often darker and smells earthy. Give a reason, using what decomposers do.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Birds",
+          [
+            {
+              "t": "fill",
+              "p": "The book writes the pigeon's sound as '____'.",
+              "a": [
+                "gutru gu",
+                "Gutru Gu"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In my bird diary, the most bird sounds were heard in the ____. Write a reason why.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "In our seed tray, plants grew where we planted nothing. Use this to explain why a bare plot turns green in the monsoon.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -419,20 +1172,73 @@
       "title": "Puzzles, what-ifs and scientists who noticed",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "A tree drops 10,000 leaves every year, but the ground under it is never covered a metre deep. Where do the leaves go?", "lines": 2},
-          {"t": "mcq", "p": "Put a butterfly's life in order: which comes straight after 'caterpillar eats and grows'?", "opts": ["Egg", "Pupa (chrysalis)", "Butterfly flies away", "Caterpillar hatches"], "a": 1},
-          {"t": "write", "p": "A tray of soil is baked hot in an oven, cooled, watered and left beside a tray of unbaked soil. The baked tray grows almost nothing. Why?", "lines": 2}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all the earthworms and decomposers in a garden disappeared? What would happen to the dead leaves and to the plants?", "lines": 3},
-          {"t": "write", "p": "What if all the big old trees with hollows in your area were cut down? Which animals would lose their homes?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Many farmers once thought earthworms were pests. How could you find out, by testing instead of guessing, whether earthworms help soil?", "lines": 3},
-          {"t": "mcq", "p": "Some birds in noisy cities sing higher songs. Which question are scientists still arguing about?", "opts": ["Whether birds sing at all", "Whether the higher song is a real change to be heard over noise, or just a side effect of singing louder", "Whether cities have birds", "Whether birds have ears"], "a": 1},
-          {"t": "write", "p": "Rachel Carson said insect sprays were killing birds. The companies that made them said she was wrong. What evidence would you collect to decide who was right?", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "A tree drops 10,000 leaves every year, but the ground under it is never covered a metre deep. Where do the leaves go?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Put a butterfly's life in order: which comes straight after 'caterpillar eats and grows'?",
+              "opts": [
+                "Egg",
+                "Pupa (chrysalis)",
+                "Butterfly flies away",
+                "Caterpillar hatches"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A tray of soil is baked hot in an oven, cooled, watered and left beside a tray of unbaked soil. The baked tray grows almost nothing. Why?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the earthworms and decomposers in a garden disappeared? What would happen to the dead leaves and to the plants?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if all the big old trees with hollows in your area were cut down? Which animals would lose their homes?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Many farmers once thought earthworms were pests. How could you find out, by testing instead of guessing, whether earthworms help soil?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Some birds in noisy cities sing higher songs. Which question are scientists still arguing about?",
+              "opts": [
+                "Whether birds sing at all",
+                "Whether the higher song is a real change to be heard over noise, or just a side effect of singing louder",
+                "Whether cities have birds",
+                "Whether birds have ears"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Rachel Carson said insect sprays were killing birds. The companies that made them said she was wrong. What evidence would you collect to decide who was right?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -442,7 +1248,13 @@
       "title": "Seeds hiding in the soil",
       "day": 1,
       "question": "If we plant nothing, will anything grow from plain soil? Are there seeds hiding in it?",
-      "need": ["2 trays or old ice-cream boxes with holes punched in the bottom", "4 cups of soil from bare ground", "a pressure cooker or steamer (adult use)", "water and a spoon", "labels"],
+      "need": [
+        "2 trays or old ice-cream boxes with holes punched in the bottom",
+        "4 cups of soil from bare ground",
+        "a pressure cooker or steamer (adult use)",
+        "water and a spoon",
+        "labels"
+      ],
       "steps": [
         "Collect about 4 cups of soil from a patch of ground where nothing is growing now.",
         "Put half the soil in a steel bowl and steam it in a pressure cooker or steamer for 20 minutes (adult job). Let it cool completely.",
@@ -462,7 +1274,13 @@
       "title": "Soil jar test: what is soil made of?",
       "day": 2,
       "question": "What is inside soil, and is soil from near a plant different from soil far from plants?",
-      "need": ["2 clear jars or plastic bottles with tight lids", "a cup of soil from near your plant friend", "a cup of soil from far from plants", "water", "a marker"],
+      "need": [
+        "2 clear jars or plastic bottles with tight lids",
+        "a cup of soil from near your plant friend",
+        "a cup of soil from far from plants",
+        "water",
+        "a marker"
+      ],
       "steps": [
         "Label the jars 'Near plant' and 'Far from plants'.",
         "Put one cup of each soil into its jar.",
@@ -482,7 +1300,12 @@
       "title": "Do cupped ears really help?",
       "day": 6,
       "question": "Can we hear a faint sound from farther away when we cup our hands behind our ears, as the book shows on page 68?",
-      "need": ["a phone playing a soft ticking sound or a bird call on repeat", "a long corridor, room or terrace", "a measuring tape or counting steps", "notebook"],
+      "need": [
+        "a phone playing a soft ticking sound or a bird call on repeat",
+        "a long corridor, room or terrace",
+        "a measuring tape or counting steps",
+        "notebook"
+      ],
       "steps": [
         "Put the phone at one end of the corridor at a low, steady volume.",
         "Your child stands next to it, then walks backwards slowly, facing it, with hands down, and stops where they can only just hear it. Mark and measure the distance.",
@@ -504,7 +1327,11 @@
       "title": "Minibeast hunt",
       "day": 3,
       "mins": 15,
-      "need": ["a flowerpot, flat stone, brick and a pile of leaves in a shady spot", "a magnifying glass if available", "a table in the notebook: Where I looked, What I found, How many, What it was doing, Drawing"],
+      "need": [
+        "a flowerpot, flat stone, brick and a pile of leaves in a shady spot",
+        "a magnifying glass if available",
+        "a table in the notebook: Where I looked, What I found, How many, What it was doing, Drawing"
+      ],
       "steps": [
         "Choose four hiding places: under a pot, under a stone, in a pile of leaves, and on or under tree bark.",
         "Lift each one slowly and gently. Look before you touch.",
@@ -520,7 +1347,10 @@
       "title": "Bird-sound diary: morning, afternoon, evening",
       "day": 6,
       "mins": 10,
-      "need": ["a table in the notebook: Date, Time of day, Number of different bird sounds, Total calls counted, Birds I could name", "a watch or phone timer"],
+      "need": [
+        "a table in the notebook: Date, Time of day, Number of different bird sounds, Total calls counted, Birds I could name",
+        "a watch or phone timer"
+      ],
       "steps": [
         "Choose one listening spot: a balcony, window, terrace or park bench.",
         "Listen for exactly 3 minutes in the early morning, the afternoon and the evening.",
@@ -536,7 +1366,13 @@
       "title": "Wildlife-friendly corner (three-week project)",
       "day": 9,
       "mins": 8,
-      "need": ["a shallow clay or steel bowl and a stone", "clean water", "a little bajra or broken rice", "a potted flowering plant (marigold, tulsi, periwinkle or ixora)", "a visitor log page"],
+      "need": [
+        "a shallow clay or steel bowl and a stone",
+        "clean water",
+        "a little bajra or broken rice",
+        "a potted flowering plant (marigold, tulsi, periwinkle or ixora)",
+        "a visitor log page"
+      ],
       "steps": [
         "Choose a quiet, safe spot on a balcony, ledge or garden corner, out of reach of cats.",
         "Put the bowl of water with a stone in it, so insects and small birds can land.",
@@ -591,12 +1427,33 @@
     }
   ],
   "check": [
-    {"q": "What is soil made of?", "a": "Rocks broken into tiny pieces (stones, sand, silt, clay), mixed with old leaves, roots and stems and living and dead creatures; rotted remains make dark humus."},
-    {"q": "How was the soil near your plant friend different from soil far from plants?", "a": "Usually darker, softer, damper and earthy-smelling, with leaves, roots and small creatures; soil far from plants was often paler, harder or sandier with fewer living things."},
-    {"q": "Name four creatures that live in or on the soil. Which ones appear mostly after rain?", "a": "Ants, termites, small beetles, grasshoppers, earthworms, millipedes, woodlice. Earthworms and millipedes appear mostly when the soil is wet after rain."},
-    {"q": "Where do the new plants that appear in the monsoon come from?", "a": "From seeds that were already resting in the soil, waiting for water; our plain-soil tray grew plants even though we planted nothing."},
-    {"q": "Give three examples of animals using plants, one each for food, nest and rest.", "a": "Food: monkeys eat fruit, sunbirds drink nectar, camels eat leaves, caterpillars munch leaves. Nest: tailorbirds stitch leaves, owls use tree hollows, squirrels and crows use twigs. Rest: bats and leopards rest on branches."},
-    {"q": "When do we hear the most bird sounds, and why might we hear none?", "a": "Usually in the early morning, and again in the evening. We might hear none because of traffic noise, no trees or food, hot afternoon rest, rain, or chemicals that killed the insects birds eat."},
-    {"q": "Put the stages of a caterpillar becoming a butterfly in order.", "a": "It eats and grows, then stops eating; it forms a chrysalis (a moth makes a cocoon); its body is rebuilt inside; it comes out as a butterfly; it dries its wings and flies away."}
+    {
+      "q": "What is soil made of?",
+      "a": "Rocks broken into tiny pieces (stones, sand, silt, clay), mixed with old leaves, roots and stems and living and dead creatures; rotted remains make dark humus."
+    },
+    {
+      "q": "How was the soil near your plant friend different from soil far from plants?",
+      "a": "Usually darker, softer, damper and earthy-smelling, with leaves, roots and small creatures; soil far from plants was often paler, harder or sandier with fewer living things."
+    },
+    {
+      "q": "Name four creatures that live in or on the soil. Which ones appear mostly after rain?",
+      "a": "Ants, termites, small beetles, grasshoppers, earthworms, millipedes, woodlice. Earthworms and millipedes appear mostly when the soil is wet after rain."
+    },
+    {
+      "q": "Where do the new plants that appear in the monsoon come from?",
+      "a": "From seeds that were already resting in the soil, waiting for water; our plain-soil tray grew plants even though we planted nothing."
+    },
+    {
+      "q": "Give three examples of animals using plants, one each for food, nest and rest.",
+      "a": "Food: monkeys eat fruit, sunbirds drink nectar, camels eat leaves, caterpillars munch leaves. Nest: tailorbirds stitch leaves, owls use tree hollows, squirrels and crows use twigs. Rest: bats and leopards rest on branches."
+    },
+    {
+      "q": "When do we hear the most bird sounds, and why might we hear none?",
+      "a": "Usually in the early morning, and again in the evening. We might hear none because of traffic noise, no trees or food, hot afternoon rest, rain, or chemicals that killed the insects birds eat."
+    },
+    {
+      "q": "Put the stages of a caterpillar becoming a butterfly in order.",
+      "a": "It eats and grows, then stops eating; it forms a chrysalis (a moth makes a cocoon); its body is rebuilt inside; it comes out as a butterfly; it dries its wings and flies away."
+    }
   ]
 }

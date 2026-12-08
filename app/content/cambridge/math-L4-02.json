@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Unit 1B: Measuring weight, Telling the time (1), Using timetables",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 1B core activities 4.1 to 6.2 (pages 24-33). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child weighs things and reads scales in kilograms and grams, tells the time to the minute in 12-hour and 24-hour form, reads and makes timetables, and finds area by counting squares and with length times width. They find the perimeter of shapes and see that the same fence can hold different areas. The big ideas: units of weight and time are agreements people made, a balance compares weights directly, and area and perimeter measure different things.",
+  "summary": "The book teaches weighing and reading scales in kilograms and grams, telling the time to the minute in 12-hour and 24-hour form, and reading timetables. It then covers area by counting squares and with length times width, and perimeter. It uses scales, clocks, squared paper and real timetables.",
   "goals": [
     "By the end your child can read a scale in kilograms and grams and change between the two.",
     "By the end your child can tell the time to the minute in 12-hour and 24-hour form.",
@@ -87,7 +87,50 @@
         "paper and pencil",
         "book (core activity 4.1)"
       ],
-      "n": 1
+      "n": 1,
+      "pages": "Pages 24-27",
+      "book": "The book weighs things and reads kilograms and grams from a scale.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Heavy or light?",
+          "mins": 8,
+          "need": "A lemon, a steel plate, a bag of rice, a bottle of oil, a spoon, a scale",
+          "why": "Your child learns that hands can guess but a scale tells for sure.",
+          "steps": [
+            "Line the five things up from lightest to heaviest by holding them.",
+            "Weigh each with the scale. Ask: \"Were you right? Which was surprising?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child weighs real groceries and writes each weight in kilograms and grams and in grams only."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Between 1 kg and 2 kg there are 10 marks. How much is each mark? Where would 1 kg 300 g be?\"",
+          "why": "Your child learns to count how much each small mark on a scale is worth. Each mark is 100 g, and 1 kg 300 g is three marks past 1 kg.",
+          "good": "\"100 g. Three marks past 1 kg.\"",
+          "next": "Practise 3 kg 400 g = 3400 g and 2750 g = 2 kg 750 g."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Convert and compare",
+          "mins": 8,
+          "need": "Cards",
+          "why": "Your child orders weights written in different ways.",
+          "steps": [
+            "Write on cards: 2 kg 500 g, 2050 g, 2 kg 5 g, 2500 g, 2 kg 50 g.",
+            "Order them. (2 kg 5 g, 2 kg 50 g = 2050 g, 2 kg 500 g = 2500 g.)",
+            "Ask: \"How can you tell the two pairs are equal?\""
+          ]
+        }
+      ]
     },
     {
       "title": "Weights long ago and a homemade balance",
@@ -127,7 +170,55 @@
         "kitchen scale",
         "book (core activity 4.1)"
       ],
-      "n": 2
+      "n": 2,
+      "pages": "Pages 27-28",
+      "book": "The book compares weights with a balance and shows how people agreed on weights.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that a balance compares two weights directly, without any numbers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weight problems",
+          "mins": 12,
+          "why": "Your child solves weight stories with bar drawings and checks by working backwards.",
+          "steps": [
+            "4 bags of rice each 750 g. (3 kg.)",
+            "A 5 kg sack with 1 kg 200 g used. (3 kg 800 g.)",
+            "How many 250 g packets in 2 kg? (8.)",
+            "Draw a bar for each. Check by working backwards."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate then weigh",
+          "mins": 7,
+          "why": "Your child learns that comparing with something they know makes estimates better.",
+          "steps": [
+            "Estimate the weight of five household things before weighing. Write the estimate and the true weight.",
+            "Ask: \"Which estimate was closest? What helped you?\" (Comparing with something known, like a 1 kg bag.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "In Indus cities such as Harappa, Mohenjo-daro and Lothal, about 2600 to 1900 BCE, people used small stone cube weights in a pattern. Scholars still debate the details."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If every trader in a market had a different weight, what would happen? Who needs a shared weight more, the buyer or the seller?\"",
+          "why": "Your child sees why people agree on weights, and thinks about who is hurt without them. There is no single answer, so do not give one.",
+          "good": "Any answer with a reason.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Telling the time (1)",
@@ -164,7 +255,52 @@
         "paper",
         "book (core activity 5.1)"
       ],
-      "n": 3
+      "n": 3,
+      "pages": "Pages 28-30",
+      "book": "The book reads clocks to the minute and teaches the 12-hour and 24-hour clock.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What time is it?",
+          "mins": 8,
+          "need": "A clock with movable hands",
+          "why": "Your child reads clock faces and writes the digital time.",
+          "steps": [
+            "Set quarter past 4, 10 to 3, 7:42 and 11:58. Your child says each and writes it (4:15, 2:50, 7:42, 11:58).",
+            "Ask: \"Which hand is the hour hand? How do you know?\" (Shorter, and moves slowly.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do railways use the 24-hour clock?\"",
+          "when": "Show that each small mark is a minute and each number is 5 minutes.",
+          "why": "Your child learns that after noon the 24-hour clock counts on, so 3:45 pm is 15:45. It avoids confusing 6 in the morning with 6 in the evening.",
+          "good": "\"So morning and evening times are not confused.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two kinds of time",
+          "mins": 12,
+          "need": "Cards",
+          "why": "Your child changes between 12-hour and 24-hour times in both directions.",
+          "steps": [
+            "Write 6:50 am, 3:45 pm, 9:10 pm, 12:30 am. Your child writes 06:50, 15:45, 21:10, 00:30.",
+            "Then do it the other way.",
+            "Ask: \"What is 00:00?\" (Midnight.) \"And 12:00?\" (Noon.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are there 60 minutes in an hour and 24 hours in a day? Why not 10 or 100?\"",
+          "why": "The Babylonians counted in sixties, and during the French Revolution some tried a ten-hour day, but people did not keep it. Nature gives us a day and a year, but not an hour or a minute. Your child learns that these are choices.",
+          "good": "\"People chose it.\"",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Using timetables",
@@ -202,7 +338,42 @@
         "paper and pencil",
         "book (core activity 5.2)"
       ],
-      "n": 4
+      "n": 4,
+      "pages": "Pages 30-31",
+      "book": "The book reads timetables and finds how long journeys take.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What time does the first bus leave? When does it get to the last stop? How long does the whole journey take?\"",
+          "when": "Use a timetable in the book or a real one.",
+          "why": "Your child learns to read rows and columns and find differences by counting on, such as 08:10 to 09:40 is 1 h 30 min.",
+          "good": "\"1 hour 30 minutes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plans a day trip with a real timetable and works out journey time and waiting time."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Night journey",
+          "mins": 7,
+          "why": "Your child finds a time that crosses midnight by counting on.",
+          "steps": [
+            "Ask: \"A bus leaves at 22:45 and arrives at 02:10 the next day. How long is the journey?\"",
+            "Count: 15 min to 23:00, 3 hours to 02:00, 10 more min: 3 hours 25 minutes.",
+            "Draw a number line."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "title": "Making a timetable",
@@ -240,7 +411,44 @@
         "a clock",
         "book (core activity 5.2)"
       ],
-      "n": 5
+      "n": 5,
+      "pages": "Pages 31-32",
+      "book": "The book makes timetables and plans a day with them.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our timetable for a day",
+          "mins": 14,
+          "why": "Your child writes a timetable and works out how long each thing takes.",
+          "steps": [
+            "Write tomorrow's timetable with at least eight events (get up, study, bath, eat, play, helping at home, sleep), with start and end times.",
+            "Ask: \"How long is each? How much time do you play altogether? How much for study?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child learns that bird watchers record when winter visitors arrive, and records when birds visit near the house."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do some birds come at the same time every day? Why might they?\"",
+          "why": "Your child thinks about why living beings keep to a daily pattern, such as food, light or temperature.",
+          "good": "\"They come when there is food or it is warm.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides the timetable of a school or a bus? Who is left waiting if the bus times are changed? Do all places have the same buses?\"",
+          "why": "A timetable is a plan that people make for others, so who it helps is a good question. Your child learns to notice who is left out.",
+          "good": "Any answer with a reason.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Area (1)",
@@ -278,7 +486,49 @@
         "a notebook",
         "book (core activity 6.1)"
       ],
-      "n": 6
+      "n": 6,
+      "pages": "Pages 32-33",
+      "book": "The book finds area by counting squares in square centimetres.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cover the cover",
+          "mins": 8,
+          "need": "Sticky notes or small paper squares",
+          "why": "Your child learns that area is how much flat surface a shape covers.",
+          "steps": [
+            "Cover a notebook cover with sticky notes, no gaps and no overlaps.",
+            "Ask: \"How many did you use? What is the area?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child estimates the area of a curved shape by counting whole and half squares."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you count the squares quickly? Are two shapes with the same area always the same shape?\"",
+          "why": "Your child learns to count rows and multiply, and that shapes like 2 by 6 and 3 by 4 both have area 12 cm².",
+          "good": "\"Count rows and multiply. No, they can look different.\"",
+          "next": "Say the unit is the square centimetre, cm²."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Same area, different shapes",
+          "mins": 8,
+          "need": "Squared paper",
+          "why": "Your child sees that many shapes have the same area.",
+          "steps": [
+            "Draw three different shapes each with 12 squares: 3 by 4, 2 by 6, an L-shape. Check by counting.",
+            "Ask: \"How many different rectangles can have area 12?\" (1 by 12, 2 by 6, 3 by 4.)"
+          ]
+        }
+      ]
     },
     {
       "title": "Area of rectangles",
@@ -317,7 +567,53 @@
         "tape measure",
         "book (core activity 6.1)"
       ],
-      "n": 7
+      "n": 7,
+      "pages": "Page 33",
+      "book": "The book finds the area of rectangles with length times width.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rectangle shortcut",
+          "mins": 14,
+          "why": "Your child learns that the area of a rectangle is length times width, and uses it to find missing sides.",
+          "steps": [
+            "Show that a 6 cm by 4 cm rectangle has 4 rows of 6 squares: 24 cm².",
+            "Ask: \"What is the area of a square with side 5 cm?\" (25.)",
+            "Ask: \"A rectangle has area 36 cm² and length 9 cm. What is the width?\" (4, because 9 × 4 = 36.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Area problems",
+          "mins": 10,
+          "why": "Your child uses area on real things and sees that square metres are much bigger squares.",
+          "steps": [
+            "A tile 20 cm by 20 cm (400 cm²). A table top 120 cm by 60 cm (7200 cm²). A courtyard 6 m by 5 m (30 m²).",
+            "Ask: \"How many 20 cm tiles cover the table top?\" (6 by 3 = 18.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child looks at honeycomb made by bees, and learns that Thomas Hales proved in 1999 that equal hexagons use the least wall for equal cells."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would less wall be good for bees? Do the bees plan the shape, or does it just happen?\"",
+          "why": "Less wall means less wax to make. Scientists still discuss how much the bees plan the shape and how much comes from wax softening and flowing. Do not give an answer.",
+          "good": "\"Less wax to make.\"",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "title": "Perimeter (1)",
@@ -356,7 +652,48 @@
         "tape measure",
         "book (core activity 6.2)"
       ],
-      "n": 8
+      "n": 8,
+      "pages": "Pages 33-34",
+      "book": "The book finds perimeter and compares it with area.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Walk the edge",
+          "mins": 8,
+          "why": "Your child learns that perimeter is the distance all the way round a shape, and is not the same as area.",
+          "steps": [
+            "Walk round the edge of a courtyard or a mat, counting steps.",
+            "Say: \"The distance all the way round is the perimeter.\"",
+            "Ask: \"Is perimeter the same as area?\" (No: one is the edge, the other is the flat surface inside.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Perimeter of rectangles",
+          "mins": 14,
+          "why": "Your child finds a perimeter and a missing side.",
+          "steps": [
+            "Rectangle 6 cm by 4 cm: 6 + 4 + 6 + 4 = 20 cm (or 2 × (6 + 4)). Square with side 5 cm: 20 cm.",
+            "Ask: \"If a rectangle's perimeter is 24 cm and its length is 8 cm, what is its width?\" (4: 8 + 4 + 8 + 4 = 24.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child sees that the same fence can hold different areas, and that the 5 by 5 square holds the most."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Same fence, different area. Why?\"",
+          "why": "Your child learns that perimeter and area measure different things, so a long thin shape and a square can use the same edge but cover different amounts.",
+          "good": "\"The edge length is the same, but the inside is different.\"",
+          "next": "Draw 1 by 9 and 5 by 5 side by side."
+        }
+      ]
     },
     {
       "title": "Review and check",
@@ -392,7 +729,32 @@
         "worksheets",
         "check questions"
       ],
-      "n": 9
+      "n": 9,
+      "pages": "Whole chapter",
+      "book": "The book reviews weight, time, timetables, area and perimeter.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you teach me the difference between area and perimeter with a drawing, or how to read a 24-hour time?\"",
+          "why": "Teaching shows whether your child understands the reasons, not only the answers.",
+          "good": "\"Area is inside, perimeter is round the edge.\"",
+          "next": "Listen for the units: cm², cm, kg, g, hours and minutes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The cubes of the Indus cities, the hours of Babylon, the metre of the French: people had to agree. What happens in a market if everyone has a different kilo?\"",
+          "why": "Units are agreements, so it matters who is at the table when they are made. Your child learns to ask who is left out.",
+          "good": "\"Buyers and sellers would argue, and someone would be cheated.\"",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [

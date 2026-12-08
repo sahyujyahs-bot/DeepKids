@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Shapes Around Us",
   "source": "NCERT Joyful Mathematics, Class 2, Chapter 2 (pages 16–22)",
-  "summary": "Your child holds, rolls and sorts everyday objects, and finds the solid shapes inside musical instruments and kitchen things: cube, cuboid, cylinder, cone and sphere. They count flat faces, edges and corners by decorating a real box, play touch-and-tell, and meet honeybees that build six-sided tubes. The big ideas: we pick clean shapes to describe messy things, and names and counting rules are chosen by people (here, a curved side is not counted as a flat face).",
+  "summary": "The book shows children the solid shapes in everyday things and musical instruments: cube, cuboid, cylinder, cone and sphere. They count flat faces, edges and corners by decorating a gift box, match objects to shapes, and play touch-and-tell. The book counts only flat faces as faces, and treats a curved side separately.",
   "goals": [
     "By the end your child can name a cube, cuboid, cylinder, cone and sphere in everyday objects.",
     "By the end your child can say which solids roll, slide or stack, and why.",
@@ -96,6 +96,73 @@
           "task": "Collect 8 different objects from the kitchen and room",
           "when": "morning"
         }
+      ],
+      "pages": "Page 16",
+      "book": "Your child looks at a picture of shapes around us and meets the names cube, cuboid, cylinder, cone and sphere.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Roll, slide or stack?",
+          "mins": 10,
+          "need": "8 kitchen things such as a lemon, tin, dice, matchbox, paper cone, steel glass, belan and small box; a tilted tray",
+          "why": "Your child learns by hands which shapes roll, slide or stack.",
+          "steps": [
+            "Put the things on the floor. Ask your child to pick one and say what it can do: roll, slide, stack or stand.",
+            "Try each on a slightly slanted tray.",
+            "Ask: \"Which things roll? Which stay put? Which can you stack?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What shapes do you see in this picture?\"",
+          "why": "Your child describes shapes in their own words before learning the names.",
+          "good": "Any words, such as round, long, square.",
+          "next": "Say we will give some of them real names. Show the five names on paper slips beside a matching object."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort the objects two ways",
+          "mins": 10,
+          "why": "Your child learns that the same things can be sorted in different ways, and we choose the rule.",
+          "steps": [
+            "Sort the kitchen things any way your child likes and ask them to say the rule.",
+            "Sort again with a different rule, for example things that roll and things that do not.",
+            "Ask: \"Which rule did you like better? Is there only one right way?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a ball round and a brick like a box? Why do we not make wheels square?\"",
+          "why": "Your child links the shape of a thing to its job.",
+          "good": "A ball rolls, bricks stack, a box fits in a bag, and square wheels would not roll."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are so many things people make like boxes, and so many things in the sky round?\"",
+          "why": "Your child thinks about why boxes stack and fit together, and about why round things in nature may come from how they are formed.",
+          "next": "Do not give an answer. Think of bricks that must fit together.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A tin rolls lying down and stays standing up. So is a tin a roller or not?\"",
+          "why": "Your child learns that rolling depends on which part of the tin touches the ground, so one thing can be both.",
+          "good": "\"It depends which part touches the ground.\"",
+          "next": "Try it with the tin."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can you stack boxes but not balls?\"",
+          "why": "Your child sees that flat faces sit on each other, while a curved part touches only at a point.",
+          "good": "\"Flat parts touch more.\""
+        }
       ]
     },
     {
@@ -141,6 +208,46 @@
           "task": "Wash and dry an empty tin and a small bottle",
           "when": "morning"
         }
+      ],
+      "pages": "Page 17",
+      "book": "Your child finds shapes in drums, matkas, shehnais and harmoniums, and says which are alike.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the harmonium like a drum or like a box? How can you tell?\"",
+          "why": "Your child compares shapes by looking at faces and corners.",
+          "good": "\"A box. It has flat faces and corners, and the drum has round faces and a curved side.\"",
+          "next": "If stuck, ask: \"Is it round all the way around, or does it have square corners?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these instruments have you seen or played: tabla, dholak, mridangam, veena, flute, nadaswaram, harmonium? Which one is the odd one out and why?\"",
+          "why": "Your child links shapes to instruments from home and gives a reason.",
+          "next": "Some instruments are beaten, some plucked and some blown. Ask them to hum or tap one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child links the shape of a drum to its sound and tests with a small and a big tin."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could a drum be shaped like a cone? What about a cube?\"",
+          "why": "Your child tests ideas about shape and sound. Real drums come in many shapes. The Indian damaru is two cones joined at the point, like an hourglass.",
+          "next": "Test with whatever you have. Let them say what they hear.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which instruments from our family or festivals have you heard? Who plays them?\"",
+          "why": "Your child connects shapes and sounds to music made by people they know.",
+          "next": "Ask them to tap one out."
+        }
       ]
     },
     {
@@ -179,6 +286,67 @@
         "a tray and a book to slope it",
         "cube, cuboid, cylinder, cone, sphere objects (dice, chalk box, tin, paper cone, ball)",
         "paper slips and pencil"
+      ],
+      "pages": "Page 18",
+      "book": "Your child matches instruments and objects to their solid shapes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you think this is a cone?\"",
+          "why": "Your child explains why a shape fits a name by looking at its parts.",
+          "good": "\"It has a point and one flat round face.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out which solids roll, slide or tumble and why."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name them on paper",
+          "mins": 5,
+          "why": "Your child connects each solid to its name.",
+          "steps": [
+            "Write cube, cuboid, cylinder, cone and sphere on paper slips.",
+            "Ask your child to place each slip next to an object.",
+            "Add the names in your home language."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A matka is not a perfect sphere. Is it a sphere?\"",
+          "why": "Your child learns that in maths we use a clean shape to describe a real, messy thing. A matka is nearly a sphere.",
+          "good": "\"Nearly.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided to call this a cone? What do you call it in your home language?\"",
+          "why": "Your child learns that names are chosen by people. Different languages have different names for the same shape.",
+          "next": "Write the home-language names next to the English ones.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a perfect ball anywhere?\"",
+          "why": "Every ball people have made has tiny bumps, and even the Earth is a little wider round its middle. Nobody knows whether a perfect ball exists outside our minds.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dung beetle makes a ball without knowing the word ball. What does the beetle know?\"",
+          "why": "Your child thinks about whether we need words to know a thing rolls. Nobody has found a way to ask the beetle what they are aiming for.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -224,6 +392,65 @@
           "task": "Find a cuboid box and cut 20 small paper stars and 20 dots",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 19–20",
+      "book": "Heena and Atif decorate a gift box with a star on each face, ribbon on each edge and pompom on each corner; your child counts.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many faces does the box have? How many ribbons? How many pompoms?\"",
+          "why": "Your child counts faces, edges and corners of a box.",
+          "good": "6 faces, 12 edges, 8 corners.",
+          "next": "Do not give the answers first. Let them touch a chalk box or duster."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child counts faces, edges and corners on a real box and finds a way not to count twice."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does a cube have the same numbers as a cuboid?\"",
+          "why": "Your child learns that a cube and a cuboid both have 6 faces, 12 edges and 8 corners.",
+          "good": "\"Yes, 6, 12 and 8.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count for other shapes",
+          "mins": 8,
+          "why": "Your child counts for the cylinder, cone and sphere and learns that the book counts only flat faces.",
+          "steps": [
+            "Fill the table of stars, ribbons and pompoms for each object. Start with the cube and cuboid, then the cylinder, cone and sphere.",
+            "Say: \"The curved side of a cylinder is not flat. Count only the flat faces for stars. We call the curved side a curved surface.\"",
+            "Say this is the rule this book uses. Some other books count the curved surface as a face."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which solid needs no pompoms at all? Which needs only one?\"",
+          "why": "Your child links the number of pointed corners to each solid and sees which ones have none.",
+          "good": "The sphere and the cylinder need none. The cone needs one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the curved side of a cylinder a face?\"",
+          "why": "This book counts only flat faces, but some other books count the curved side as a face. Your child learns that counting rules are chosen by people.",
+          "next": "Do not give an answer. Accept any reason.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many corners does this room's floor have?\"",
+          "why": "Your child uses the idea of corners in a real space around them.",
+          "next": "Count together and mark each corner as you go."
+        }
       ]
     },
     {
@@ -264,6 +491,58 @@
         "coins or bangles",
         "a picture of a honeycomb (optional)",
         "pencil and crayons"
+      ],
+      "pages": "Page 21",
+      "book": "Your child writes the solid, faces, edges and corners for objects in a picture.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the table of objects",
+          "mins": 10,
+          "need": "Real objects",
+          "why": "Your child names the solid and counts faces, edges and corners of objects.",
+          "steps": [
+            "For each object in the picture, write which solid it looks like and its faces, edges and corners.",
+            "Touch real objects to check. Count only flat faces; give the curved surface a separate note.",
+            "Ask: \"Which ones have the same numbers?\" The cube and cuboid."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which solids have corners and roll? Which roll but have no corners?\"",
+          "why": "Your child sorts solids by two features and finds patterns in a table.",
+          "good": "The cone has both. The sphere and cylinder roll with no corners.",
+          "next": "Colour corners red and rolling blue in a table on paper."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child sees a shape in nature and learns that scientists are still working out how honeybees get six sides."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do honeybees make the six sides of each cell so even?\"",
+          "why": "Some scientists say the bees shape every wall themselves. Others say warm wax flows and pulls the walls straight. Scientists are still studying it.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is a murre's egg pointed at one end?\"",
+          "why": "For a long time people said it rolls in a circle so it does not fall off the cliff. Tim Birkhead and his team tested this and found it does not explain the shape well. They found pointed eggs may sit more steadily on a slope. Scientists are still studying it.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -297,6 +576,57 @@
         "a cloth or bag",
         "objects from Day 1",
         "pencil"
+      ],
+      "pages": "Page 22",
+      "book": "Your child plays touch and tell, and names objects with no corners, one corner, three corners.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child names a solid by touch and by clues, then gives clues for someone else."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name objects by corners",
+          "mins": 10,
+          "why": "Your child thinks of objects with different numbers of corners.",
+          "steps": [
+            "Name objects with no corners, one corner, three corners and some other number.",
+            "If stuck on three corners, say: \"A triangle has three corners. Think of a flat triangle, such as a triangular flag or a folded dosa.\"",
+            "Ask: \"Is the folded dosa a solid or a flat shape?\" Flat shapes come in a later chapter."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If wheels were square, what would a bus ride feel like?\"",
+          "why": "Your child imagines why shape matters for a job, and why wheels are round.",
+          "good": "\"Bumpy, because a square would not roll.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Earth is a ball. So why does the ground look flat?\"",
+          "why": "Your child thinks about size and how a very large curved surface looks flat up close.",
+          "good": "\"Because we are so small compared to the Earth.\"",
+          "next": "Think of an ant walking on a football.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Look at the Moon tonight. Is it a circle today?\"",
+          "why": "Your child learns that a circle is flat and the Moon is a ball, though from here its edge looks like a circle.",
+          "next": "Do not give an answer. Go out and look together.",
+          "open": true
+        }
       ]
     },
     {
@@ -340,6 +670,51 @@
         {
           "task": "Collect thin cardboard (cereal box) and a ball of dough or clay",
           "when": "night before"
+        }
+      ],
+      "pages": "Whole chapter",
+      "book": "Your child makes a solid from cardboard, does the challenge sheet and teaches it back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a solid",
+          "mins": 10,
+          "need": "Cardboard, scissors, tape, clay or dough",
+          "why": "Your child builds a solid and counts its corners and edges.",
+          "steps": [
+            "Cut four equal triangles and tape them to make a four-face solid, called a tetrahedron.",
+            "Ask: \"How many corners? How many edges?\" 4 corners and 6 edges.",
+            "Make a ball of clay or dough with one curved surface and no flat face."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a cube? How is a cylinder different from a cone? Why can a ball roll anywhere?\"",
+          "why": "Your child explains solids in their own words, which shows what they have understood.",
+          "next": "Let them hold a real solid as they answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a matka really a sphere?\"",
+          "why": "Your child learns that in maths we use a clean shape to describe a real, messy thing. A matka is nearly a sphere.",
+          "good": "\"Nearly.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"No dosa is a perfect circle. So how do we all know what a perfect circle is?\"",
+          "why": "Your child thinks about whether a perfect shape is real or an idea in our minds. Thinkers have argued about this for more than two thousand years.",
+          "next": "Do not give an answer. Ask: \"Have you ever seen one?\"",
+          "open": true
         }
       ]
     }

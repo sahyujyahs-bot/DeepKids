@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Reading, Understanding, Forming and Writing Numbers",
   "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 1 (pages 1 to 30)",
-  "summary": "Your child counts and writes numbers from 1 to 1000 in digits and words, finds out why ten ones make a ten and ten tens make a hundred, and learns that the place of a digit decides its worth. They compare numbers with the signs for greater than, less than and equal to, find the numbers before and after, and put numbers in order. Along the way they meet ants that count steps, the Indian zero, and a number system built on twenty.",
+  "summary": "The book teaches your child to read, write and compare numbers from 1 to 1000, and shows that the place of a digit decides what it is worth. It uses tables, number names, a hundred chart, the signs for greater than, less than and equal to, and exercises after each section.",
   "goals": [
     "By the end your child can read and write numbers from 1 to 1000 in digits and in words.",
     "By the end your child can say the place value of each digit of a two-digit or three-digit number.",
@@ -98,6 +98,72 @@
         "Textbook pages 1 to 3",
         "beans, matchsticks or small stones (about 50)",
         "notebook and pencil"
+      ],
+      "pages": "Pages 1–3",
+      "book": "The book shows why we use numbers and teaches 1 to 9 in digits and in words.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many of us?",
+          "mins": 8,
+          "need": "Nothing",
+          "why": "Your child sees that counting answers real questions about their own home, and practises counting one thing at a time.",
+          "steps": [
+            "Ask your child to find out: how many people live in your home, how many steel plates are on the shelf, how many windows there are.",
+            "Let them count aloud, touching each one.",
+            "Ask: \"What did you do to get the answer?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Say one to five in our home language. Is the amount different from the English one?\"",
+          "why": "Your child learns that the names for numbers differ between languages but the amount stays the same. The signs 1, 2, 3 are also something people agreed on.",
+          "good": "\"The names are different but the amount is the same.\"",
+          "next": "Ask them to teach you one number name in another language they know."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do you see numbers at a shop, on a bus, on a calendar?\"",
+          "why": "Your child connects numbers to places they meet every day, so numbers feel useful.",
+          "good": "Price tags, bus numbers, dates."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Beans for 1 to 9",
+          "mins": 12,
+          "need": "9 beans, notebook",
+          "why": "Your child links each amount to its digit and its word.",
+          "steps": [
+            "Put out 1 bean, then 2, then 3, up to 9, in a row.",
+            "For each group your child says the number, writes the digit, and writes the word.",
+            "Hold up 10 beans and ask: \"How many digits do we need to write this?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can 9 not be bigger than 9 in this group of one-digit numbers?\"",
+          "why": "Your child sees that 10 needs two digits, so 9 is the greatest one-digit number.",
+          "good": "\"Because 10 has two digits.\"",
+          "next": "Hold up 10 beans and ask how many digits are needed to write it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts real things carefully and writes the numbers in digits and in words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do you know you counted every one, and none twice?\"",
+          "why": "Your child learns to explain how they know a count is right, which is the start of checking their own work.",
+          "good": "\"I moved each one to a new pile as I counted.\""
+        }
       ]
     },
     {
@@ -141,6 +207,73 @@
         "Textbook pages 4 to 8",
         "20 matchsticks or ice-cream sticks and 2 rubber bands",
         "pencil and notebook"
+      ],
+      "pages": "Pages 4–8",
+      "book": "The book shows 9 + 1 = 10 and then the numbers 11 to 20, with the names and exercises.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nine and one more",
+          "mins": 8,
+          "need": "9 beans",
+          "why": "Your child sees that one more than 9 starts a new group of ten.",
+          "steps": [
+            "Count out 9 beans. Ask: \"What if I add one more?\"",
+            "Write 9 + 1 = 10 and say \"plus\" and \"equals\".",
+            "Ask: \"How many digits does 10 have?\"",
+            "Point to the 1 and say it is a group of ten. Point to the 0 and say there are no ones left over."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bundle ten sticks",
+          "mins": 10,
+          "need": "20 matchsticks or ice-cream sticks, 2 rubber bands",
+          "why": "Your child sees why ten ones make one ten, and reads 11 to 19 as one bundle and some loose sticks.",
+          "steps": [
+            "Ask your child to make a bundle of exactly ten and check by counting.",
+            "Lay one bundle and 3 loose sticks. Ask: \"What number is this?\"",
+            "Do the same for 11, 15 and 18."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does 19 + 1 make a new bundle?\"",
+          "why": "Your child explains in their own words that ten ones make one ten.",
+          "good": "\"Ten ones make one ten.\"",
+          "next": "Add loose sticks one at a time to a bundle of nine."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which number names from eleven to twenty sound like their digits, and which do not?\"",
+          "why": "Your child notices that names are what people said long ago, and do not always follow the pattern. Thirteen to nineteen end in teen, but eleven and twelve do not. The amount is always one bundle and some loose ones.",
+          "next": "Ask how number names in your home language work, and whether they have odd ones too."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Show me with the sticks",
+          "mins": 10,
+          "need": "Sticks",
+          "why": "Your child checks number words and digits by building them, not only by guessing.",
+          "steps": [
+            "Say a number such as 14 and ask your child to build it with a bundle and loose sticks.",
+            "Write number words on paper and ask your child to join each word to its digit, reading the word aloud first.",
+            "If an answer is wrong, say: \"Show me with the sticks.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We count in tens, maybe because we have ten fingers. If we counted fingers and toes, would 20 be the number that starts a new bundle? What would 100 look like then?\"",
+          "why": "The Maya of Mexico and Central America counted in twenties. Your child learns that starting a new bundle at ten is a choice, and the maths still works with other choices.",
+          "open": true,
+          "next": "Hold up all fingers and toes and count to 20 together. Do not give an answer; let them think."
+        }
       ]
     },
     {
@@ -178,6 +311,52 @@
         "Textbook pages 8 to 10",
         "big sheet of paper, ruler, pencil, colours",
         "a few beans for the ant activity (optional)"
+      ],
+      "pages": "Pages 8–10",
+      "book": "The book teaches the names and digits for 21 to 99 and the greatest two-digit number.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a hundred chart",
+          "mins": 12,
+          "need": "Big sheet, pencil, a yellow crayon",
+          "why": "Your child sees the pattern in the numbers 1 to 100 and learns how tens and ones change.",
+          "steps": [
+            "Draw a grid of 10 rows and 10 columns.",
+            "Write 1 to 100 in order, row by row.",
+            "Ask: \"What do you notice going down a column?\"",
+            "Colour every number that ends in 0 yellow."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is easier to read, 47 as digits or as the words forty-seven?\"",
+          "why": "Your child sees that digits and words say the same thing: 4 in the tens place and 7 in the ones place is forty and seven.",
+          "next": "Let them pick a number on the chart and say its name. Then say a name and let them find the number."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would happen if an ant had longer legs?\"",
+          "why": "Your child thinks about how a living being could find its way home by counting steps, and what would go wrong if the steps were longer.",
+          "open": true,
+          "next": "Let them guess. Do not correct. This links to the ant activity."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child counts steps and learns that scientists found desert ants seem to keep count of their steps to find home. Nobody has asked the ants, so we say \"seem\"."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one more than 99? Where have you seen numbers bigger than 99?\"",
+          "why": "Your child begins to see that numbers go on past 99, and that big numbers are all around: the price of a bag of rice, a bus fare, the steps up a temple.",
+          "good": "They guess 100, or name a big number they have seen."
+        }
       ]
     },
     {
@@ -216,6 +395,49 @@
         "Textbook pages 10 to 13",
         "100 dry beans or chickpeas, ten small bowls",
         "pencil"
+      ],
+      "pages": "Pages 10–13",
+      "book": "The book shows 99 + 1 = 100 and 999 + 1 = 1000, with the least and greatest numbers of each size.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes ten piles of ten and sees that ten tens make a hundred."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one more than 999? What do you notice in 199 + 1, 299 + 1, 399 + 1?\"",
+          "why": "Your child sees that the hundreds digit goes up by one and the other digits become 0.",
+          "next": "Count with beans: 9 hundreds, 9 tens and 9 ones, then add one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Least and greatest",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child learns the least and greatest number with one, two, three or four digits.",
+          "steps": [
+            "Ask: least one-digit number? Greatest one-digit number?",
+            "Ask the same for two-digit, three-digit and four-digit numbers, and write each answer.",
+            "Notice that zero is left out of the list for now, because we are counting things."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a number with more digits always bigger?\"",
+          "why": "Your child tests an idea against examples, here 99 and 100, and 5 and 12, and sees how digits decide size.",
+          "good": "\"Yes, for numbers that do not start with zero, because more digits means more places.\"",
+          "next": "Ask them to try 99 and 100 first."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -252,6 +474,72 @@
       "need": [
         "Textbook pages 13 to 15",
         "beans, bowls, paper, pencil"
+      ],
+      "pages": "Pages 13–15",
+      "book": "The book teaches place value in two-digit and three-digit numbers, and the role of zero.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Same digit, different worth",
+          "mins": 7,
+          "need": "Beans",
+          "why": "Your child sees that the same digit is worth different amounts in different places.",
+          "steps": [
+            "Write 33. Ask: \"Are both 3s the same?\"",
+            "Put 3 loose beans, then a bundle of 3 tens (30 beans).",
+            "Say: the first 3 is worth 3 and the second 3 is worth 30. This is called place value."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tens and ones mat",
+          "mins": 10,
+          "need": "Paper, sticks",
+          "why": "Your child learns to read a two-digit number as tens and ones.",
+          "steps": [
+            "Draw a mat with two columns, Tens and Ones.",
+            "Show 25 with 2 bundles and 5 sticks.",
+            "Ask: \"What is the value of 2 in 25? Of 5?\"",
+            "Write 25 = 2 tens + 5 ones = 20 + 5."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hundreds, tens and ones",
+          "mins": 10,
+          "need": "Beans, bowls, paper",
+          "why": "Your child learns to read a three-digit number as hundreds, tens and ones, and sees what zero does.",
+          "steps": [
+            "Make 325 with beans and bowls, or on a mat with Hundreds, Tens and Ones.",
+            "Ask: \"What is the value of each digit?\" (300, 20, 5.)",
+            "Show 405 and ask: \"What goes in the tens column?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would 405 be if we left out the zero?\"",
+          "why": "Your child sees that zero keeps the other digits in their places, so leaving it out gives a different number.",
+          "good": "\"It would be 45, a different number.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What else in the world holds a place and has nothing in it?\"",
+          "why": "The zero in 405 holds an empty place, just as an empty seat on a bus does. Your child links zero to things in their own life.",
+          "good": "An empty seat on a bus. A blank on a form.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who found the zero? Was it one person?\"",
+          "why": "The Indian way of writing numbers with place value and a zero is much older than the mathematician Brahmagupta (about 598 to 668 CE, Bhinmal in Rajasthan). In his book of 628 CE he wrote rules for working with zero as a number. Some historians say the oldest known written zero in India, a dot, is in the Bakhshali manuscript. Different peoples found different ways to show \"nothing here\".",
+          "next": "Say it did not come from one person. Do not give a single name as the answer."
+        }
       ]
     },
     {
@@ -291,6 +579,50 @@
         "digit cards 0 to 9 (make from paper)",
         "beans or sticks",
         "pencil"
+      ],
+      "pages": "Pages 15–17",
+      "book": "The book teaches expanded form, such as 248 = 200 + 40 + 8.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Break the number apart",
+          "mins": 10,
+          "need": "7 cards, sticks",
+          "why": "Your child learns to write a number as hundreds, tens and ones.",
+          "steps": [
+            "Write seven two-digit numbers on cards, such as 34, 58, 72, 90, 15, 83, 49.",
+            "Your child picks a card, builds the number with bundles and sticks, and writes it in expanded form.",
+            "Ask: \"Why do we write + 0 for 40?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In 65, which place is the 6 in? What is it worth?\"",
+          "why": "Your child says the place and the worth of a digit aloud before writing, which makes expanded form easier.",
+          "good": "\"The 6 is in the tens place and is worth 60.\"",
+          "next": "Show the number with sticks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes three-digit numbers from digit cards and writes each in expanded form."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is the biggest number you can make from the digits 3, 0 and 5? What is the smallest, not starting with zero?\"",
+          "why": "Your child reasons about which digit should go in which place to get the biggest and smallest numbers.",
+          "good": "530 is biggest and 305 is smallest.",
+          "next": "Ask them to check by trying all the other orders."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -328,6 +660,56 @@
         "Textbook pages 17 to 21",
         "digit cards 0 to 9",
         "pencil and notebook"
+      ],
+      "pages": "Pages 17–21",
+      "book": "The book teaches the signs greater than, less than and equal to, and the number before and after.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Meena has 45 rupees and Ravi has 54 rupees. Who has more? How do you know?\"",
+          "why": "Your child compares by looking at the tens first, which is how the signs work.",
+          "good": "\"Look at the tens first, 5 tens is more than 4 tens.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The signs = < >",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child learns to read and write the signs for equal, less than and greater than.",
+          "steps": [
+            "Draw two big arrows > and <. Say: the open mouth faces the bigger number.",
+            "Write 6 < 9, 7 > 5 and 6 = 6, and ask your child to read each aloud.",
+            "Compare 385 and 428: hundreds first, then tens, then ones."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell which is bigger, 385 or 428, without counting?\"",
+          "why": "Your child learns to compare by looking at the biggest place first.",
+          "good": "\"The hundreds digit.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child practises making and comparing numbers, and says each comparison aloud with the sign."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Before and after",
+          "mins": 12,
+          "need": "Hundred chart",
+          "why": "Your child learns that the number before is one less and the number after is one more.",
+          "steps": [
+            "Ask: \"What is the number before 100? After 999?\"",
+            "Use the hundred chart to count if stuck.",
+            "Ask for the number before and after a few more numbers, including ones ending in 0."
+          ]
+        }
       ]
     },
     {
@@ -366,6 +748,50 @@
         "beans and bowls",
         "a soft toy",
         "pencil"
+      ],
+      "pages": "Pages 21–25",
+      "book": "The book teaches ascending and descending order, with a review of the lesson.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Climb up, climb down",
+          "mins": 10,
+          "need": "Stairs or steps at home",
+          "why": "Your child links ascending to counting up and descending to counting down, using their own body.",
+          "steps": [
+            "Climb the stairs counting up from 1.",
+            "Come back down counting down.",
+            "Ask: \"Which direction is ascending?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me how to read 407, write it in words, and say what each digit is worth.\"",
+          "why": "Your child checks their own understanding of place value by using beans and bowls.",
+          "next": "If an answer is wrong, say: \"Show me with the beans.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy how to compare 407 and 470.\"",
+          "why": "Explaining to someone else shows your child what they truly understand.",
+          "good": "\"Hundreds are the same, so look at the tens: 7 tens is more than 0 tens.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is zero a number, or is it just a way to hold a place?\"",
+          "why": "Both are true. Zero holds a place, and mathematicians also treat it as a number you can add and subtract. People took a long time to agree on that.",
+          "open": true,
+          "next": "Do not give an answer. Listen first, then say that both are true."
+        }
       ]
     }
   ],

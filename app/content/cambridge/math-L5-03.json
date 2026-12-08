@@ -1,924 +1,1405 @@
 {
- "key": "cambridge|math|5|3",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 3,
- "title": "Numbers and sequences",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 3 'Numbers and sequences' (pages 35-46)",
- "summary": "Your child counts on and back in steady jumps, even below zero, and finds that the jump size is the number you multiply by. They then build square and triangular numbers from counters, see them inside multiplication tables and in a triangle of numbers that Indian scholars wrote down more than a thousand years ago, and sort numbers into prime and composite with a sieve. The big ideas: patterns can be predicted far ahead without counting every step, and prime numbers are the 'atoms' every whole number is built from.",
- "goals": [
-  "By the end your child can continue a sequence from a first term and a rule, count back through zero, and find the 10th or 100th term without listing every term.",
-  "By the end your child can find the jump size of a sequence and link it to multiplication.",
-  "By the end your child can make and extend dot patterns for square and triangular numbers and name the square numbers from 1 to 100.",
-  "By the end your child can find all the prime numbers up to 100 and say why 1 is not prime and 2 is.",
-  "By the end your child can tell prime numbers from composite numbers and explain how they know.",
-  "By the end your child can explain a matchstick pattern with a rule and use it to predict a large case."
- ],
- "words": [
-  [
-   "sequence",
-   "a list of numbers that follows a rule"
+  "key": "cambridge|math|5|3",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 3,
+  "title": "Numbers and sequences",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 3 'Numbers and sequences' (pages 35-46)",
+  "summary": "The book teaches counting on and back in steady jumps, even below zero, and finding any term of a sequence from the first term and the jump. It then builds square and triangular numbers from dots, and sorts numbers into prime and composite using factors and a sieve. It uses counters, matchsticks, number lines and a hundred chart.",
+  "goals": [
+    "By the end your child can continue a sequence from a first term and a rule, count back through zero, and find the 10th or 100th term without listing every term.",
+    "By the end your child can find the jump size of a sequence and link it to multiplication.",
+    "By the end your child can make and extend dot patterns for square and triangular numbers and name the square numbers from 1 to 100.",
+    "By the end your child can find all the prime numbers up to 100 and say why 1 is not prime and 2 is.",
+    "By the end your child can tell prime numbers from composite numbers and explain how they know.",
+    "By the end your child can explain a matchstick pattern with a rule and use it to predict a large case."
   ],
-  [
-   "term",
-   "one number in a sequence"
+  "words": [
+    [
+      "sequence",
+      "a list of numbers that follows a rule"
+    ],
+    [
+      "term",
+      "one number in a sequence"
+    ],
+    [
+      "term-to-term rule",
+      "the rule that tells you how to get from one term to the next"
+    ],
+    [
+      "linear sequence",
+      "a sequence that goes up or down by the same amount each time"
+    ],
+    [
+      "square number",
+      "a number made by multiplying a whole number by itself, such as 25 = 5 × 5"
+    ],
+    [
+      "triangular number",
+      "the total number of dots in a triangle of rows 1, 2, 3 and so on: 1, 3, 6, 10, 15"
+    ],
+    [
+      "factor",
+      "a number that divides another number exactly"
+    ],
+    [
+      "multiple",
+      "a number in the times table of another number"
+    ],
+    [
+      "prime number",
+      "a number with exactly two factors: 1 and itself"
+    ],
+    [
+      "composite number",
+      "a number with more than two factors"
+    ]
   ],
-  [
-   "term-to-term rule",
-   "the rule that tells you how to get from one term to the next"
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Patterns in everyday life",
+      "goal": "Notice number patterns in the child's own day and meet the ideas of a sequence and a rule (pages 35-36).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Clap the tala (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1: clap the 8 beats of adi tala, count the cycles, and notice how the total grows by 8 each cycle. Ask 'After 5 rounds how many beats have we clapped? How did you know without counting?' Good answer: 'five lots of 8, which is 40'.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Getting started (page 35)",
+          "mins": 15,
+          "do": "Let your child try questions 1 to 4 on page 35. q1: start at 16, subtract 3 each time; the first number below zero is -2 (16, 13, 10, 7, 4, 1, -2). q2: 516, 616, 716, 816: the rule is 'add 100'; the next two terms are 916 and 1016. q3 asks for the next term in a dot pattern and its mathematical name. q4: a 2-digit number that is a multiple of 3 and 4 and ends in 6 is 36. Do not teach; note which ones feel hard."
+        },
+        {
+          "kind": "read",
+          "title": "The pancake mix (page 36)",
+          "mins": 8,
+          "do": "Read page 36 aloud. The table: 1 cup of pancake mix makes 8 pancakes, 2 cups make 16, 3 cups make 24. Ask 'How many cups for 40 pancakes?' Answer: 5 cups. Ask 'How did you work it out?' Good answers: 'keep adding 8' or '40 divided by 8'. Say 'Both are right; the second skips the counting.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Where are the patterns?",
+          "mins": 7,
+          "do": "Ask your child to find sequences in their own day: bells in school at equal gaps, the steps on stairs, the days of a week, an auto-rickshaw meter. Ask 'What is the rule for each one?' Collect three examples in a notebook."
+        }
+      ],
+      "need": [
+        "Textbook pages 35-36",
+        "paper and pencil",
+        "a notebook"
+      ],
+      "pages": "Pages 35–36",
+      "book": "The book opens with number patterns in daily life and a few starter questions on sequences.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child claps the 8 beats of adi tala and sees that the total grows by 8 each cycle, which is a number pattern in music."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"After 5 rounds of the tala, how many beats have we clapped? How did you know without counting?\"",
+          "why": "Your child learns to use multiplication to skip the counting.",
+          "good": "\"Five lots of 8, which is 40.\"",
+          "next": "Try 12 rounds."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Start at 16 and subtract 3 each time. What is the first number below zero?\"",
+          "why": "Your child counts back through zero in steady jumps. The terms are 16, 13, 10, 7, 4, 1, −2.",
+          "good": "\"−2.\"",
+          "next": "Do not teach yet. Note which starter questions feel hard."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One cup of pancake mix makes 8 pancakes, 2 cups make 16, 3 cups make 24. How many cups for 40 pancakes? How did you work it out?\"",
+          "why": "Your child sees two ways: keep adding 8, or divide 40 by 8. The second skips the counting.",
+          "good": "\"5 cups. Keep adding 8, or 40 divided by 8.\"",
+          "next": "Say: \"Both are right; the second skips the counting.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Find sequences in your own day: bells in school at equal gaps, the steps on stairs, the days of a week. What is the rule for each?\"",
+          "why": "Your child sees that number patterns are all around them, and names the rule for each.",
+          "next": "Collect three examples in a notebook."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people like patterns that repeat, like a tala, a kolam border or a song?\"",
+          "why": "Patterns let us know what comes next, which makes music and design feel steady. Your child thinks about why people everywhere make them.",
+          "next": "There is no single answer. Let them wonder.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Starting a sequence: the first term and the rule",
+      "goal": "Learn the words term and term-to-term rule and find a far term quickly (page 37-38).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Worked example 1 (page 37)",
+          "mins": 10,
+          "do": "Read page 37 with your child: the first term is 1 and the rule is 'add 4', giving 1, 5, 9, 13. Then the 10th term: start at 1 and add 9 jumps of 4, which is 1 + 9 × 4 = 37. Ask 'Why 9 jumps and not 10?' Good answer: 'because the first term is already there; you only jump between terms'. If stuck, draw the terms as stepping stones and count the gaps."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment e1: matchstick squares",
+          "mins": 25,
+          "do": "Do Experiment e1: build squares in a row with matchsticks (or ice-cream sticks) and look for the pattern in the number of sticks. Predict first, then build, then use the pattern to predict a far case.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 3.1 question 1 and 2 (page 38)",
+          "mins": 10,
+          "do": "Let your child do question 1 (a stick pattern: draw the next pattern, complete the table, find the term-to-term rule and the number of sticks in the 10th pattern) and question 2 (first term 1, rule 'add 11'; find the 15th term; answer 155, because 1 + 14 × 11 = 155). Ask 'Which is quicker: listing all fifteen terms or using the jump?' Good answer: 'the jump'."
+        }
+      ],
+      "need": [
+        "Textbook pages 37-38",
+        "30 matchsticks or ice-cream sticks",
+        "paper, pencil"
+      ],
+      "pages": "Pages 37–38",
+      "book": "The book names the first term and the term-to-term rule and finds a far term.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The first term is 1 and the rule is add 4: 1, 5, 9, 13. What is the 10th term? Why 9 jumps and not 10?\"",
+          "why": "Your child sees that the first term is already there, so you only jump between terms: 1 + 9 × 4 = 37.",
+          "good": "\"37, because the first term is already there.\"",
+          "next": "If stuck, draw the terms as stepping stones and count the gaps."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child builds matchstick squares and finds that the jump is the number we multiply by and the first term shifts the whole pattern. They can then predict a far case without building it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The first term is 1 and the rule is add 11. What is the 15th term? Which is quicker: listing all fifteen terms or using the jump?\"",
+          "why": "Your child uses the jump to skip the listing: 1 + 14 × 11 = 155.",
+          "good": "\"155. Using the jump is quicker.\"",
+          "next": "Try the 100th term."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the next stick pattern",
+          "mins": 10,
+          "need": "Matchsticks or paper",
+          "why": "Your child finds the term-to-term rule from a stick pattern and uses it for a far term.",
+          "steps": [
+            "Draw the next pattern in the stick pattern from question 1 on page 38.",
+            "Complete the table of sticks.",
+            "Find the term-to-term rule.",
+            "Use it to find the number of sticks in the 10th pattern."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do mathematicians look for a rule instead of building every case?\"",
+          "why": "A rule lets you predict any term without building it. Your child sees that finding a rule is a way of knowing ahead of time.",
+          "next": "Ask: \"What is the 1000th term, and how do you know?\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Counting back through zero",
+      "goal": "Count back in steady jumps below zero, and notice that some sequences never land on a number (page 38-39).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "The number line below zero",
+          "mins": 10,
+          "do": "Draw a line from -10 to 20 on paper. Ask 'Where do we see numbers below zero?' (Temperature in a freezer or on a hill, lift buttons, a cricket net run rate.) Start at 16 and count back 3 at a time past zero. Ask 'What happens after 1?' Good answer: 'the next number is -2'."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 3.1 questions 3 to 5 (page 38)",
+          "mins": 20,
+          "do": "Let your child do q3: start at 40, subtract 9: 40, 31, 22, 13, 4, -5, -14; the first two below zero are -5 and -14. q4: count back from 88 in steps of 8; will 1 be there? No: every number is a multiple of 8 (88 = 8 × 11). q5: first term 155, rule 'subtract 7'; Sofia says she will reach 0. She is wrong: 155 = 7 × 22 + 1, so the terms go ... 8, 1, -6 and miss 0. Ask 'How can you tell without counting down?' If stuck, ask 'Is 155 in the 7 times table?'"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 6 and 7: equal jumps (pages 38-39)",
+          "mins": 15,
+          "do": "Let your child do q6: 1, _, _, 7 with equal jumps (answer 3 and 5: 3 jumps cover 6, so each is 2). Then q7: 1, _, _, _, 21: 4 jumps cover 20, each is 5, so 6, 11, 16. Ask 'How did you find the jump?' Good answer: 'I took away the first from the last and shared it by the number of jumps'. Write that rule as a sentence in the notebook."
+        }
+      ],
+      "need": [
+        "Textbook pages 38-39",
+        "number line from -10 to 20",
+        "paper and pencil"
+      ],
+      "pages": "Pages 38–39",
+      "book": "The book counts back in steady jumps below zero and fills in missing terms.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do we see numbers below zero? Start at 16 and count back 3 at a time past zero.\"",
+          "when": "Draw a number line from −10 to 20.",
+          "why": "Your child links negative numbers to real things and counts back through zero.",
+          "good": "A freezer or a hill's temperature, lift buttons. \"After 1 comes −2.\"",
+          "next": "Count back again from 40 in jumps of 9: 40, 31, 22, 13, 4, −5, −14."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count back from 88 in steps of 8. Will 1 be there?\"",
+          "why": "Your child sees that every number is a multiple of 8 (88 = 8 × 11), so 1 is never reached.",
+          "good": "\"No, every number is a multiple of 8.\"",
+          "next": "If stuck, ask: \"Is 1 in the 8 times table?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The first term is 155 and the rule is subtract 7. Sofia says she will reach 0. Is she right? How can you tell without counting down?\"",
+          "why": "Your child sees that 155 = 7 × 22 + 1, so the terms go 8, 1, −6 and miss 0.",
+          "good": "\"No. 155 is not in the 7 times table.\"",
+          "next": "If stuck, ask: \"Is 155 in the 7 times table?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"1, _, _, 7 has equal jumps. What are the missing numbers? What about 1, _, _, _, 21?\"",
+          "why": "Your child finds the jump by taking the first from the last and sharing by the number of jumps. The answers are 3 and 5, and 6, 11 and 16.",
+          "good": "\"I took away the first from the last and shared it by the number of jumps.\"",
+          "next": "Write the rule as a sentence in the notebook."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we need numbers below zero? Who first used them?\"",
+          "why": "Negative numbers help us show debts, cold and going down. Your child thinks about why people needed a number for less than nothing.",
+          "next": "There is no single answer. Do not give one.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Jump size and multiplication",
+      "goal": "Find the jump size when you know the first term, and see that a sequence is a times table in disguise (page 39).",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Think like a mathematician: five sequences (page 39)",
+          "mins": 20,
+          "do": "Read page 39. The table gives, for each of five sequences A to E, the first term, jump size and number of terms. Let your child write each: A 1, 5, 9, 13, 17; B 20, 17, 14, 11, 8; C -15, -4, 7, 18, 29; D 100, 74, 48, 22, -4; E -40, -25, -10, 5, 20. Then ask them to make up two of their own and swap with you. Ask 'What happens to the terms if the jump is a minus?' (they go down). 'Which sequence crosses zero? How can you tell before you write it out?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 15,
+          "do": "Do Worksheet 1. Listen for 'the jump' and 'the first term' in the answers.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "Jumps and times tables",
+          "mins": 10,
+          "do": "Write the 4 times table in a row: 4, 8, 12, 16 ... and the sequence 1, 5, 9, 13 ... underneath. Ask 'What do you notice?' Good answer: 'the second one is the first one with 3 taken off' (4 - 3 = 1). Say 'A jump of 4 is the 4 times table; the first term shifts it up or down. The book calls this relating the jump size to multiplication.'"
+        }
+      ],
+      "need": [
+        "Textbook page 39",
+        "Worksheet 1",
+        "paper, pencil"
+      ],
+      "pages": "Page 39",
+      "book": "The book asks children to write out five sequences from a first term and a jump, and links jump size to multiplication.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five sequences",
+          "mins": 20,
+          "need": "Paper, pencil",
+          "why": "Your child writes sequences from a first term and jump size, and sees which ones cross zero.",
+          "steps": [
+            "Write each: A first term 1, jump +4; B 20, jump −3; C −15, jump +11; D 100, jump −26; E −40, jump +15. Each has five terms.",
+            "Check: A 1, 5, 9, 13, 17; B 20, 17, 14, 11, 8; C −15, −4, 7, 18, 29; D 100, 74, 48, 22, −4; E −40, −25, −10, 5, 20.",
+            "Ask your child to make up two of their own and swap with you.",
+            "Ask: \"What happens to the terms if the jump is a minus?\" (They go down.)",
+            "Ask: \"Which sequence crosses zero? How can you tell before you write it out?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write the 4 times table, 4, 8, 12, 16, and under it 1, 5, 9, 13. What do you notice?\"",
+          "why": "Your child sees that a jump of 4 is the 4 times table and the first term shifts it up or down.",
+          "good": "\"The second one is the first one with 3 taken off.\"",
+          "next": "Try the 3 times table and the sequence 2, 5, 8, 11."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a sequence a times table in disguise? What changes and what stays the same?\"",
+          "why": "The jump stays the same and only the start shifts. Your child sees that two patterns that look different can have the same structure.",
+          "next": "There is no single answer. Let them explain in their own words.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Square numbers",
+      "goal": "Make square numbers from counters and spot them in a multiplication table (pages 40-41).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Make squares from counters",
+          "mins": 12,
+          "do": "Give your child 30 counters (beans or coins). Make a single counter, then 4 in a 2 by 2 square, then 9, then 16. Ask 'How many new counters did you add each time?' Good answer: '3, then 5, then 7'. Say 'This is a pattern in the pattern: the jumps themselves go up by 2.' Write 1, 4, 9, 16, 25 and ask for the next."
+        },
+        {
+          "kind": "read",
+          "title": "Page 40 and Worked example 2 (pages 40-41)",
+          "mins": 13,
+          "do": "Read page 40: look along the diagonal of the 6 by 6 multiplication table (1, 4, 9, 16, 25, 36). Ask 'What do you notice?' Good answer: 'they are the numbers multiplied by themselves'. Then page 41, Worked example 2: the squares and the notation 4² = 16. Point out the four ways the book writes 16: the picture, 1 + 3 + 5 + 7, 4 × 4, 4². Ask 'Which way is easiest to use?' Let your child choose."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 3.2 question 1 (page 41)",
+          "mins": 10,
+          "do": "Let your child draw the dot pattern for the 5th square number (5 by 5) and say the 10th square number: 100. Ask 'How would you find the 20th without drawing?' (20 × 20 = 400.) Ask 'Which are the square numbers from 1 to 100?' and let them list: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100."
+        },
+        {
+          "kind": "do",
+          "title": "Square flooring",
+          "mins": 10,
+          "do": "Look at a tiled floor or a chessboard. Count the tiles in one row and the rows. Ask 'Is the total a square number?' (An 8 by 8 chessboard has 64.) Ask 'What size of floor needs 49 tiles?' (7 by 7.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 40-41",
+        "30 counters or beans",
+        "paper and pencil",
+        "a chessboard or tiled floor"
+      ],
+      "pages": "Pages 40–41",
+      "book": "The book builds square numbers from dots and finds them in a multiplication table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make squares from counters",
+          "mins": 12,
+          "need": "30 counters, beans or coins",
+          "why": "Your child builds square numbers and sees that the jumps between them go up by 2.",
+          "steps": [
+            "Make a single counter, then 4 in a 2 by 2 square, then 9, then 16.",
+            "Ask: \"How many new counters did you add each time?\" (3, then 5, then 7)",
+            "Say: \"This is a pattern in the pattern: the jumps themselves go up by 2.\"",
+            "Write 1, 4, 9, 16, 25 and ask for the next."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look along the diagonal of a multiplication table: 1, 4, 9, 16, 25, 36. What do you notice?\"",
+          "why": "Your child sees that these numbers are a number multiplied by itself.",
+          "good": "\"They are the numbers multiplied by themselves.\"",
+          "next": "Show the four ways to write 16: the picture, 1 + 3 + 5 + 7, 4 × 4 and 4². Ask which is easiest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the 10th square number? How would you find the 20th without drawing?\"",
+          "why": "Your child uses multiplication to find square numbers: 10 × 10 = 100 and 20 × 20 = 400.",
+          "good": "\"100 and 400.\"",
+          "next": "Ask them to list the square numbers from 1 to 100: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count the tiles in one row of a tiled floor or a chessboard, and the rows. Is the total a square number? What size of floor needs 49 tiles?\"",
+          "why": "Your child finds square numbers in the real world: an 8 by 8 chessboard has 64, and 49 tiles is 7 by 7.",
+          "good": "\"64, and 7 by 7.\"",
+          "next": "Find another square in the house."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are they called square numbers? Why not another shape?\"",
+          "why": "A square number is the number of dots that make a square. Your child sees that the name comes from a picture people drew.",
+          "next": "There is no single answer. Let them draw.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Triangular numbers and Pingala's triangle",
+      "goal": "Build triangular numbers, see the triangle of numbers in question 4 and meet its history (page 42).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Maths in life: stacking fruit (Activity a2)",
+          "mins": 15,
+          "do": "Do Activity a2: build triangular stacks of 1, 2, 3, 4, 5 rows with counters or oranges as a shopkeeper might, and count. Ask 'How many are in a stack with 6 rows?' Good answer: 21 (1+2+3+4+5+6).",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 3.2 questions 2 to 5 (page 42)",
+          "mins": 20,
+          "do": "Let your child do q2 (a Carroll diagram: a table with four boxes, choose a number greater than 50 and less than 100 for each; many answers: for example 64 is square and even, 81 square and not even, 52 not square and even, 53 not square and not even). q3: 1, 3, 6, 10 then 15, 21: these are triangular numbers. q4: the triangle with 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; the next rows are 1 5 10 10 5 1 and 1 6 15 20 15 6 1; the row sums are 1, 2, 4, 8, 16, 32, 64, 128 (each is double the one before). q5: 36, 64, 81."
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: the mountain of Pingala",
+          "mins": 10,
+          "do": "Read Voice v1 aloud: the triangle of numbers has been drawn by many people in many places. Then ask the ask.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook page 42",
+        "counters or oranges",
+        "paper and pencil",
+        "Voice card"
+      ],
+      "pages": "Page 42",
+      "book": "The book builds triangular numbers and a triangle of numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child stacks fruit in rows and counts, so they see how triangular numbers grow."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many are in a stack with 6 rows?\"",
+          "why": "Your child adds 1 + 2 + 3 + 4 + 5 + 6 to find 21.",
+          "good": "\"21.\"",
+          "next": "Say the triangular numbers: 1, 3, 6, 10, 15, 21."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A triangle of numbers",
+          "mins": 20,
+          "need": "Paper, pencil",
+          "why": "Your child builds a triangle of numbers and finds patterns in the rows.",
+          "steps": [
+            "Write the rows: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1.",
+            "Each number is the sum of the two above it.",
+            "Write the next rows: 1 5 10 10 5 1 and 1 6 15 20 15 6 1.",
+            "Add each row: 1, 2, 4, 8, 16, 32, 64, 128. Each is double the one before.",
+            "Choose a number between 50 and 100 for a Carroll diagram: for example 64 is square and even, 81 square and not even, 52 not square and even, 53 neither.",
+            "Which of these are square numbers: 36, 64, 81?"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Pingala wrote a book on the rhythm of poems in Sanskrit, the Chandahshastra, between about the 3rd and 1st century BCE (dates are uncertain). Later scholars such as Halayudha in the 10th century CE explained the Meru Prastara, 'the steps of Mount Meru', the same triangle of numbers. It counts the ways to put short and long beats into a poem line."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Several people in different parts of the world found the same triangle. Who should it be named after? Does it matter?\"",
+          "why": "One view is that the first person to find it should be named. Another is that every person who found it deserves credit. Your child weighs who gets named and why.",
+          "next": "Do not give an answer. Ask them to pick one and say why.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Squares meet triangles",
+      "goal": "Explore a square times itself and find numbers that are both square and triangular (pages 42-43).",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Square and triangular: is any number both? (page 42)",
+          "mins": 12,
+          "do": "Read the note at the bottom of page 42: 1 is both a square and a triangular number; continue the triangular sequence to the 8th term and find another. Triangular numbers: 1, 3, 6, 10, 15, 21, 28, 36. 36 = 6 × 6 is also a square. Say 'This is a fact we found, not a rule we chose: 1 and 36 are both. The next one is 1225, much further on.' Ask 'How would you look for the next one?'"
+        },
+        {
+          "kind": "think",
+          "title": "Think like a mathematician: 2-digit squares (page 43)",
+          "mins": 15,
+          "do": "Read the problem: 15 × 15 = 225. What is the smallest 2-digit number whose square has three digits? Answer: 10 (10 × 10 = 100). Use a calculator to find the largest 2-digit number whose square has three digits: 31 (31 × 31 = 961; 32 × 32 = 1024). Ask 'How can you check that no bigger one works?' Good answer: 'try 32, it gives four digits'. Ask them to explain it to you (the book says if you explain you are convincing)."
+        },
+        {
+          "kind": "do",
+          "title": "Two triangles make a square",
+          "mins": 8,
+          "do": "With counters, make a triangular number of 3 and then another of 6, joined to make a 3 by 3 square. Ask 'What happens if I put two triangular numbers next to each other: 3 and 6, 6 and 10?' (They make 9 and 16: squares.) Ask 'Is it always true?' Say we will test with 10 and 15 on the worksheet."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 10,
+          "do": "Do the start of Worksheet 2 (sections A and B). Let your child draw the dot patterns when stuck.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 42-43",
+        "calculator",
+        "counters",
+        "Worksheet 2"
+      ],
+      "pages": "Pages 42–43",
+      "book": "The book finds numbers that are both square and triangular, and explores 2-digit squares.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"1 is both a square and a triangular number. Continue the triangular numbers to the 8th term. Is there another that is both?\"",
+          "why": "Your child finds that 36 is both: the triangular numbers go 1, 3, 6, 10, 15, 21, 28, 36 and 36 = 6 × 6.",
+          "good": "\"36.\"",
+          "next": "Ask: \"How would you look for the next one?\" The next is 1225, much further on."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the smallest 2-digit number whose square has three digits? What is the largest?\"",
+          "why": "Your child uses a calculator and checks: 10 × 10 = 100 and 31 × 31 = 961, while 32 × 32 = 1024 has four digits.",
+          "good": "\"10 and 31.\"",
+          "next": "Ask: \"How can you check that no bigger one works?\" Say: \"Explain it to me so I am convinced.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two triangles make a square",
+          "mins": 8,
+          "need": "Counters",
+          "why": "Your child sees that two triangular numbers next to each other make a square.",
+          "steps": [
+            "Make a triangular number of 3 and another of 6, joined to make a 3 by 3 square.",
+            "Ask: \"What if I put 6 and 10 next to each other?\" (16, a square.)",
+            "Ask: \"Is it always true?\" Test it with 10 and 15 later."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We found that 1 and 36 are both square and triangular. Is that something we chose or something we found?\"",
+          "why": "It is a fact we found, not a rule we chose. Your child separates a discovery from a choice in maths.",
+          "good": "\"We found it.\"",
+          "next": "Say it is true whatever anyone decides."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Prime numbers: the sieve",
+      "goal": "Sort numbers by their factors and find all the primes up to 100 (pages 43-44).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Factors and primes (pages 43-44)",
+          "mins": 10,
+          "do": "Read page 43. The book says some numbers have exactly two factors: 3 has 1 and 3; 7 has 1 and 7. Ask 'What are the factors of 6? of 12? of 13?' (6: 1, 2, 3, 6; 12: 1, 2, 3, 4, 6, 12; 13: 1, 13.) Say 'A number with exactly two factors is a prime number. A number with more than two is composite. And 1 is neither, because it has only one factor.' Read the page 44 note that prime numbers help protect online payments."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment e2: the sieve",
+          "mins": 30,
+          "do": "Do Experiment e2: cross out the multiples on a 1 to 100 chart to reveal the primes, a method used more than two thousand years ago. Predict how many primes there will be.",
+          "ref": "e2"
+        },
+        {
+          "kind": "review",
+          "title": "Primes under 100",
+          "mins": 5,
+          "do": "Write the 25 primes on a card: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97. Ask 'Which is the only even prime?' (2.) 'Why?' (every other even number can be divided by 2.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 43-44",
+        "a 1 to 100 chart (10 by 10)",
+        "coloured pencils",
+        "paper"
+      ],
+      "pages": "Pages 43–44",
+      "book": "The book sorts numbers by their factors and shows how to find primes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the factors of 6? Of 12? Of 13?\"",
+          "why": "Your child learns that 6 has 1, 2, 3, 6; 12 has 1, 2, 3, 4, 6, 12; and 13 has only 1 and 13.",
+          "good": "\"13 has only two factors.\"",
+          "next": "Say: \"A number with exactly two factors is a prime number. A number with more than two is composite. And 1 is neither, because it has only one factor.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child crosses out multiples on a 1 to 100 chart and finds the primes. This method is named after Eratosthenes, a Greek scholar of Cyrene who lived about 276 to 194 BCE. The primes never end, which Euclid proved more than 2000 years ago."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is the only even prime? Why?\"",
+          "why": "Your child sees that every other even number can be divided by 2.",
+          "good": "\"2, because every other even number can be divided by 2.\"",
+          "next": "Write the 25 primes on a card: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Prime numbers help protect online payments. Why would a number that has only two factors be useful for keeping secrets?\"",
+          "why": "Multiplying two big primes is easy, but finding them again from the answer is very hard, which helps protect information. Your child links an old idea to something in daily life.",
+          "next": "There is no single answer. Do not explain how it works.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Practising primes and cicadas",
+      "goal": "Practise with the questions on pages 44-45 and meet the insects that appear in prime numbers of years (pages 44-45).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Exercise 3.3 questions 1 to 3 (page 44)",
+          "mins": 12,
+          "do": "Let your child do q1: which of 11, 21, 31, 41, 51, 61 are prime? (11, 31, 41, 61; 21 = 3 × 7 and 51 = 3 × 17.) q2: odd one out among 19, 39, 49: there are several good answers (19 is prime, 39 is a multiple of 3 but not a square, 49 is a square). q3: a number with more than two factors is called a composite number. Say 'Convince me', and ask for reasons, not only answers."
+        },
+        {
+          "kind": "do",
+          "title": "Questions 4 to 6 (page 45)",
+          "mins": 18,
+          "do": "Let your child do q4: a Venn diagram with square numbers, prime numbers and even numbers for 15, 16, 17, 18, 19 (16 is square and even, 17 and 19 are prime, 18 is even, 15 is none). q5: the number is 23 (not less than 20, less than 25, odd, prime). q6: with cards 1, 2, 5, 9: a prime is 19, 29 or 59; a multiple of 3 is 12, 15, 21 or 51; a square is 25; a factor of 36 is 12. Ask 'Is there only one answer?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: cicadas (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3: read about periodic cicadas of North America that stay underground for 13 or 17 years, then wait with all other cycles to test the idea that a prime-number cycle hides them from predators.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 44-45",
+        "paper, pencil",
+        "a calendar for Activity a3"
+      ],
+      "pages": "Pages 44–45",
+      "book": "The book practises primes, composites and Venn diagrams.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of 11, 21, 31, 41, 51, 61 are prime? Convince me.\"",
+          "why": "Your child explains with factors: 11, 31, 41 and 61 are prime; 21 = 3 × 7 and 51 = 3 × 17.",
+          "good": "\"21 is 3 times 7, so it is not prime.\"",
+          "next": "Ask for reasons, not only answers."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is the odd one out: 19, 39 or 49? Is there only one answer?\"",
+          "why": "There are several good answers: 19 is prime, 39 is a multiple of 3 and not a square, 49 is a square. Your child learns that a good reason matters more than one answer.",
+          "next": "Ask for a different reason for each."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I am not less than 20 and less than 25. I am odd and prime. What am I?\"",
+          "why": "Your child uses clues about size, odd and prime to find 23.",
+          "good": "\"23.\"",
+          "next": "Ask them to make a similar clue puzzle."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"With the cards 1, 2, 5 and 9, make a prime, a multiple of 3, a square and a factor of 36.\"",
+          "why": "Your child uses all the ideas at once: a prime is 19, 29 or 59; a multiple of 3 is 12, 15, 21 or 51; a square is 25; and a factor of 36 is 12.",
+          "next": "Ask: \"Is there only one answer?\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Periodic cicadas of North America stay underground for 13 or 17 years, which are prime numbers. Your child tests the idea that a prime-number cycle hides them from predators."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might a prime number of years help cicadas hide from their predators?\"",
+          "why": "A prime cycle meets other cycles less often, so predators with a short cycle meet cicadas rarely. Scientists have this idea but it is not fully settled. Your child sees that living beings may use patterns of numbers.",
+          "next": "Let them test it with the activity. Do not give the answer.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Project 2: Pattern prediction",
+      "goal": "Predict how many matchsticks a big pattern needs without building it (pages 46-48).",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Think like a mathematician: four primes (page 46)",
+          "mins": 8,
+          "do": "Read page 46: use all the digit cards 2, 3, 5, 6, 7, 8, 9 to make four prime numbers. For example 2, 5, 67 and 389. Ask 'Is 389 prime? How do you check?' (Try dividing by 2, 3, 5, 7, 11, 13, 17, 19: none go exactly.) There are many answers. Let your child find a different set."
+        },
+        {
+          "kind": "game",
+          "title": "Project 2: matchstick triangles (pages 47-48)",
+          "mins": 22,
+          "do": "Do Project 2 using Activity a4 (the matchstick pattern). Follow the book's drawings on pages 47 and 48: Marcus builds the pattern in one way and Zara in another; the question is how many matchsticks 10 triangles need, and 101. If the pattern is a strip of triangles sharing sides, the rule is 2 sticks for each new triangle and 1 to start. Ask 'How can you be sure for 101 triangles without building them?'",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: a clerk who loved numbers",
+          "mins": 8,
+          "do": "Read Voice v2 aloud, the story of Srinivasa Ramanujan. Ask your child to say what they notice about who was allowed to be a mathematician, then ask the question at the end.",
+          "ref": "v2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge), section A",
+          "mins": 7,
+          "do": "Start Worksheet 3 (challenge) with section A on primes. Leave section B for tomorrow. Ask for a reason with each answer.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 46-48",
+        "50 matchsticks or ice-cream sticks",
+        "digit cards 2, 3, 5, 6, 7, 8, 9",
+        "Worksheet 3"
+      ],
+      "pages": "Pages 46–48",
+      "book": "The book finishes with a prime puzzle and a matchstick project.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Use all of the digit cards 2, 3, 5, 6, 7, 8 and 9 to make four prime numbers. Is 389 prime? How do you check?\"",
+          "why": "Your child uses divisibility to test a number, trying 2, 3, 5, 7, 11, 13, 17 and 19. One answer is 2, 5, 67 and 389.",
+          "good": "\"I tried dividing by smaller primes and none go exactly.\"",
+          "next": "Ask them to find a different set."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child builds a matchstick pattern and finds the rule to predict how many matchsticks a big case needs. For a strip of triangles that share sides, the rule is 2 sticks for each new triangle and 1 to start."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many matchsticks do 10 triangles need? And 101 triangles? How can you be sure without building them?\"",
+          "why": "Your child uses the rule to predict a big case without building it.",
+          "good": "\"2 for each new triangle and 1 to start.\"",
+          "next": "Ask them to check the rule with a small case."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Srinivasa Ramanujan (1887–1920) grew up in Kumbakonam and worked as a clerk in the Madras Port Trust. With almost no formal training in advanced maths he filled notebooks with number results. In 1913 he wrote to the Cambridge mathematician G. H. Hardy, who invited him to England."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ramanujan had no grand teacher and no university degree when he began, but many of his ideas were right. What does that tell you about who gets to do maths? Who else might have been missed?\"",
+          "why": "Your child thinks about who is allowed to be a mathematician, and who was left out.",
+          "next": "There is no single answer. Let them name people who may have been missed.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Check, review and teach it back",
+      "goal": "Show what you know (page 46) and say it all again.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Check your progress (page 46)",
+          "mins": 15,
+          "do": "Let your child do questions 1 to 5 on page 46 alone. q1: 9, 16, 25 (choice C). q2: 7, 13, 19, 25, 31, 37 and 2, 9, 16, 23, 30, 37. q3: 1, 4, 7, 10, 13 (jump 3). q4: Zara will not say 77: every number she says is one more than a multiple of 7 (1, 8, 15, 22 ...), and 77 is exactly a multiple of 7. q5: 17 (17 + 1 = 18). Ask them to explain any wrong answer."
+        },
+        {
+          "kind": "ws",
+          "title": "Finish Worksheet 3 (challenge)",
+          "mins": 10,
+          "do": "Finish Worksheet 3: sections A and B. For the 'write' items, ask for the reason first.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child answer using counters or a hundred chart in hand."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy: 'What is a term-to-term rule? What is a square number? What is a prime number? How do you find the 100th term of a pattern without listing?' Then ask the big question: 'Is the sequence of prime numbers a pattern, even though we have no rule that tells us the next one easily? Who decides what counts as a pattern?' Listen. Say 'Mathematicians still do not know a simple rule for the primes; that is one of the great open questions.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 35-48",
+        "Worksheet 3",
+        "counters, hundred chart",
+        "a soft toy"
+      ],
+      "pages": "Page 46 and whole chapter",
+      "book": "The book ends with Check your progress.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Zara counts in sevens from 1. Will she say 77? How do you know?\"",
+          "why": "Your child sees that every number she says is one more than a multiple of 7 (1, 8, 15, 22 …), and 77 is exactly a multiple of 7.",
+          "good": "\"No, because her numbers are one more than a multiple of 7.\"",
+          "next": "Ask them to explain any wrong answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a term-to-term rule? What is a square number? What is a prime number? How do you find the 100th term of a pattern without listing?\"",
+          "when": "Ask your child to teach a soft toy.",
+          "why": "Teaching it back shows what your child understands and which idea needs another look.",
+          "next": "Use counters or a hundred chart if they get stuck."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the sequence of prime numbers a pattern, even though we have no simple rule that tells us the next one? Who decides what counts as a pattern?\"",
+          "why": "Mathematicians still do not know a simple rule for the primes. That is one of the great open questions. Your child thinks about what a pattern is.",
+          "next": "Do not give an answer. Let them argue both ways.",
+          "open": true
+        }
+      ]
+    }
   ],
-  [
-   "linear sequence",
-   "a sequence that goes up or down by the same amount each time"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Jumps and rules",
+      "day": 4,
+      "sections": [
+        [
+          "A. Going up and down",
+          [
+            {
+              "t": "fill",
+              "p": "First term 3, rule 'add 5'. The terms are 3, 8, 13, ____.",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "First term 2, rule 'add 3'. The 10th term is ____.",
+              "a": [
+                "29"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is the rule for 50, 44, 38, 32?",
+              "opts": [
+                "add 6",
+                "subtract 6",
+                "subtract 5",
+                "add 4"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "12, 7, 2, ____ (rule: subtract 5)",
+              "a": [
+                "-3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3, ____, ____, 15 (equal jumps)",
+              "a": [
+                "7",
+                "11"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Will 40 be in the sequence 4, 8, 12, 16, ...?",
+              "opts": [
+                "Yes, it is in the 4 times table",
+                "No, it skips it",
+                "Only if we start at 5",
+                "Only if we go backwards"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Sticks and zero",
+          [
+            {
+              "t": "fill",
+              "p": "Pattern 1 needs 4 sticks and each new pattern needs 3 more. Pattern 8 needs ____ sticks.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Will -1 be in the sequence 14, 11, 8, 5, ...?",
+              "opts": [
+                "Yes",
+                "No",
+                "Only -2",
+                "We cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Start at 10 and subtract 4 each time. The first number below zero is ____.",
+              "a": [
+                "-2"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Does 2, 4, 6, 8, ... include the number 101? Explain how you know without counting.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Squares and triangles",
+      "day": 7,
+      "sections": [
+        [
+          "A. Square numbers",
+          [
+            {
+              "t": "fill",
+              "p": "7² = ____",
+              "a": [
+                "49"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is NOT a square number?",
+              "opts": [
+                "36",
+                "49",
+                "50",
+                "64"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The 10th square number is ____.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1 + 3 + 5 + 7 + 9 = ____",
+              "a": [
+                "25"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Triangular numbers",
+          [
+            {
+              "t": "fill",
+              "p": "1, 3, 6, 10, 15, ____",
+              "a": [
+                "21"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The 8th triangular number is ____.",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is a triangular number?",
+              "opts": [
+                "12",
+                "15",
+                "18",
+                "20"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort each number.",
+              "items": [
+                "1",
+                "4",
+                "6",
+                "9",
+                "10",
+                "16",
+                "21",
+                "25",
+                "36"
+              ],
+              "cats": [
+                "Square only",
+                "Triangular only",
+                "Both"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Add the triangular numbers 10 and 15. What do you get? Draw dots to show why two triangular numbers next to each other make a square.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Primes and predictions",
+      "day": 11,
+      "sections": [
+        [
+          "A. Primes",
+          [
+            {
+              "t": "mcq",
+              "p": "Which of these is a prime number?",
+              "opts": [
+                "21",
+                "27",
+                "31",
+                "39"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Sort each number.",
+              "items": [
+                "2",
+                "9",
+                "11",
+                "15",
+                "17",
+                "23",
+                "25",
+                "29"
+              ],
+              "cats": [
+                "Prime",
+                "Composite"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The only even prime number is ____.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I am a prime number between 30 and 40 and my digits add to 4. I am ____.",
+              "a": [
+                "31"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why is 1 not a prime number?",
+              "opts": [
+                "It is odd",
+                "It has only one factor",
+                "It is too small to count",
+                "It is a square"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 = ____",
+              "a": [
+                "77"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Thinking it through",
+          [
+            {
+              "t": "fill",
+              "p": "I am a prime number between 1 and 20 and when I add 1 I get a multiple of 5. I am ____.",
+              "a": [
+                "19"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A predator comes every 2 years. A 13-year cicada brood and the predator both appear in the same year only every ____ years.",
+              "a": [
+                "26"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is 2 a prime number but 4 is not?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A pattern uses 3 sticks for the first triangle and 2 more for each extra triangle. How many sticks for 50 triangles? Explain your rule.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "square number",
-   "a number made by multiplying a whole number by itself, such as 25 = 5 × 5"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Matchstick squares",
+      "day": 2,
+      "question": "How many matchsticks do we need for 10 squares in a row, and for 100?",
+      "need": [
+        "30 matchsticks or ice-cream sticks",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make one square from 4 sticks. Count the sticks.",
+        "Add a square next to it, sharing a side. Count all the sticks. Do the same for 3 and 4 squares in a row.",
+        "Record the results in a table: number of squares, number of sticks.",
+        "Look at the sticks column. What is the term-to-term rule?",
+        "Use the rule to predict the sticks for 10 squares. Build 10 to check.",
+        "Predict the sticks for 100 squares without building."
+      ],
+      "predict": "Before building ask: 'Will each new square need 4 more sticks, or fewer? Why?' Write the guess.",
+      "observe": "1 square needs 4 sticks, 2 need 7, 3 need 10, 4 need 13. Each new square adds 3 sticks, because it shares one side. 10 squares need 31 sticks (4 + 9 × 3) and 100 squares need 301 (4 + 99 × 3). The sticks column is a linear sequence with jump 3. Another way: 3 sticks for each square plus 1 more: 3 × 10 + 1 = 31.",
+      "why": "A linear sequence goes up by the same jump each time. The jump is the number you multiply by (3 times the number of squares) and the first term decides how far the whole times table is shifted (here, plus 1). A rule like this lets you predict any term without building it, which is why mathematicians look for the rule.",
+      "safety": "Do not use real matches; use ice-cream sticks or toothpicks without a head.",
+      "time": "25 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "The sieve of Eratosthenes",
+      "day": 8,
+      "question": "Which numbers up to 100 have no factors except 1 and themselves?",
+      "need": [
+        "a 10 by 10 chart of 1 to 100",
+        "coloured pencils",
+        "a ruler"
+      ],
+      "steps": [
+        "Cross out 1: it has only one factor.",
+        "Circle 2. Cross out every second number after it (4, 6, 8 ...).",
+        "Circle the next number that is not crossed out (3). Cross out every third number after it.",
+        "Circle the next uncrossed number (5). Cross out every fifth number. Then 7.",
+        "Keep going until every number is either circled or crossed out. Count the circled numbers.",
+        "Look at the circled numbers. Where are most of them? Are there gaps?"
+      ],
+      "predict": "Ask: 'How many primes do you think there are up to 100? More than 10? More than 50?' Write the guess.",
+      "observe": "The 25 circled numbers are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97. After 7 there is nothing more to cross out. The primes get thinner but do not stop.",
+      "why": "A number is crossed out because it is a multiple of a smaller number, so it has a factor other than 1 and itself. Anything left must be prime. You only need to sieve with 2, 3, 5 and 7 because 11 × 11 = 121 is already past 100. This method is named after Eratosthenes, a Greek scholar of Cyrene who lived about 276 to 194 BCE. Nobody knows a simple rule that gives the next prime; the primes never end, which Euclid proved more than 2000 years ago.",
+      "safety": "",
+      "time": "30 minutes"
+    }
   ],
-  [
-   "triangular number",
-   "the total number of dots in a triangle of rows 1, 2, 3 and so on: 1, 3, 6, 10, 15"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: clap the tala",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "your hands",
+        "paper to tally"
+      ],
+      "steps": [
+        "Learn adi tala, the 8 beats of a Carnatic cycle: one clap and three finger counts (4 beats), then clap and wave (2 beats), then clap and wave again (2 beats). Count aloud 1 to 8 as you clap.",
+        "Clap 5 cycles. Make a table: cycle number, beats so far (8, 16, 24 ...).",
+        "Ask: after 5 cycles, how many beats? After 10 cycles?",
+        "Say the rule: 'add 8 each cycle'. Then say the 8 times table.",
+        "Now clap a cycle of 6 beats (do the 6 times table) and compare. When do the two cycles start again together?"
+      ],
+      "outcome": "A sequence you can clap, say and write, and a feeling that rhythm is repeated addition."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: stacking fruit",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "21 counters, small stones or oranges",
+        "paper"
+      ],
+      "steps": [
+        "Make a flat triangle: 1 counter in the first row, 2 in the second, 3 in the third. Count all the counters.",
+        "Add a fourth row of 4. Count the total. Continue to 6 rows.",
+        "Write the totals in order: 1, 3, 6, 10, 15, 21. Say the rule: add the next row number.",
+        "Ask: how many counters are in the 7th row? How many in all? (7 more: 28.)",
+        "Look at shop stacks, a pyramid of oranges or a stack of cups. Which are triangular numbers?"
+      ],
+      "outcome": "The triangular numbers made with your hands, with a rule you can use for any row."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: cicadas and prime years",
+      "day": 9,
+      "mins": 15,
+      "need": [
+        "a calendar or a table of years",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Read: periodical cicadas of North America (the genus Magicicada) spend 13 or 17 years underground and then come up all at once. The numbers 13 and 17 are both prime.",
+        "Make a table: years in the cycle, which years a 2-year, 3-year, 4-year or 6-year predator would meet them. For a 12-year brood: every 2 years, 3, 4 and 6-year predator meets them. For a 13-year brood a 2-year predator meets them only every 26 years.",
+        "Talk: why could being a prime number of years help? The idea is that it avoids lining up with a predator's own cycle.",
+        "Say honestly: scientists still debate this idea. Some think it helps avoid predators, some think it helps avoid breeding with other broods. No one knows for sure.",
+        "Ask: does the cicada know it is prime, or did the cycles that lined up less often simply survive?"
+      ],
+      "outcome": "A first meeting with a real puzzle, where a prime number appears in the life of an animal, and an honest 'not yet known'."
+    },
+    {
+      "id": "a4",
+      "title": "Project 2: matchstick triangles and houses (pages 47-48)",
+      "day": 10,
+      "mins": 25,
+      "need": [
+        "50 matchsticks or ice-cream sticks",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Build Marcus's pattern as shown on page 47, one triangle at a time. Count the sticks after each triangle.",
+        "Build Zara's method (page 48), counting the horizontal and slanted sticks separately.",
+        "Fill a table: number of triangles, number of sticks. Find the rule.",
+        "Use the rule for 10 triangles and 101 triangles. Do both children's methods give the same answer?",
+        "Do the three 'houses' pattern at the end of page 48. Draw the next house and find how many sticks for 10 houses and 101 houses."
+      ],
+      "outcome": "A rule for a growing pattern, tested on small cases and used on a large one, and a first taste of proving something by reasoning, not counting."
+    }
   ],
-  [
-   "factor",
-   "a number that divides another number exactly"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Pingala, India (lived some time between about the 3rd and 1st century BCE; the dates are uncertain) and the mathematicians who came after",
+      "idea": "Pingala wrote a book on the rhythm of poems in Sanskrit, the Chandahshastra. Later scholars, notably Halayudha in the 10th century CE, explained a staircase of numbers they called the Meru Prastara, 'the steps of Mount Meru', which is the same triangle of numbers as in question 4 on page 42. It counts the ways to put short and long beats into a poem line.",
+      "then": "The same triangle was found by Chinese scholars (Jia Xian in the 11th century, Yang Hui in the 13th), by Persian ones (Al-Karaji and Omar Khayyam) and in 1654 by the French mathematician Blaise Pascal, after whom Europeans named it.",
+      "now": "It is usually called Pascal's triangle. Many mathematicians now say it should carry the other names too. It holds many number patterns, including the triangular numbers and the row sums 1, 2, 4, 8.",
+      "status": "accepted",
+      "ask": "Several people in different parts of the world found the same triangle. Who should it be named after? Does it matter?",
+      "day": 6
+    },
+    {
+      "id": "v2",
+      "who": "Srinivasa Ramanujan (1887 to 1920), Tamil Nadu, India, who went to Cambridge",
+      "idea": "Ramanujan grew up in Kumbakonam and worked as a clerk in the Madras Port Trust. With almost no formal training in advanced maths he filled notebooks with number results. In 1913 he wrote to the Cambridge mathematician G. H. Hardy, who saw how remarkable they were and invited him to England. A famous story tells that Hardy came to visit him in hospital in a taxi numbered 1729 and called it a dull number; Ramanujan replied that it is the smallest number that is a sum of two cubes in two different ways (1 + 1728 and 729 + 1000).",
+      "then": "Some mathematicians in England were doubtful about a self-taught clerk from India. Hardy and others checked his results, many of which were new and true, and he was made a Fellow of the Royal Society in 1918. He became ill, returned to India in 1919, and died in 1920 at the age of 32.",
+      "now": "His results, many of which he wrote without full proofs, are still being studied and proved. The story of the taxi is told by Hardy, and the facts of 1729 are true.",
+      "status": "accepted",
+      "ask": "Ramanujan had no grand teacher and no university degree, but many of his ideas were right. What does that tell you about who gets to do maths? Who else might have been missed?",
+      "day": 10
+    }
   ],
-  [
-   "multiple",
-   "a number in the times table of another number"
-  ],
-  [
-   "prime number",
-   "a number with exactly two factors: 1 and itself"
-  ],
-  [
-   "composite number",
-   "a number with more than two factors"
+  "check": [
+    {
+      "q": "A sequence starts at 1 and adds 4 each time. What is the 10th term? How do you find it quickly?",
+      "a": "37: 1 + 9 jumps of 4 = 37. Jump count is one less than the term number."
+    },
+    {
+      "q": "Start at 40 and subtract 9 each time. What are the first two numbers below zero?",
+      "a": "-5 and -14."
+    },
+    {
+      "q": "What are the first five square numbers? What is 12 × 12 called?",
+      "a": "1, 4, 9, 16, 25. 144 is the square of 12, written 12²."
+    },
+    {
+      "q": "What are the first six triangular numbers?",
+      "a": "1, 3, 6, 10, 15, 21."
+    },
+    {
+      "q": "What is a prime number? Is 1 prime? Is 2 prime?",
+      "a": "A number with exactly two factors, 1 and itself. 1 is not prime (one factor). 2 is prime, the only even prime."
+    },
+    {
+      "q": "Is 51 prime? How do you know?",
+      "a": "No. 51 = 3 × 17, so it has more than two factors."
+    },
+    {
+      "q": "Will the sequence 1, 8, 15, 22, ... include 77? How can you tell without listing?",
+      "a": "No. Every term is one more than a multiple of 7, and 77 is exactly a multiple of 7."
+    },
+    {
+      "q": "Name a number that is both square and triangular.",
+      "a": "1 or 36."
+    }
   ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Patterns in everyday life",
-   "goal": "Notice number patterns in the child's own day and meet the ideas of a sequence and a rule (pages 35-36).",
-   "steps": [
-    {
-     "kind": "act",
-     "title": "Clap the tala (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1: clap the 8 beats of adi tala, count the cycles, and notice how the total grows by 8 each cycle. Ask 'After 5 rounds how many beats have we clapped? How did you know without counting?' Good answer: 'five lots of 8, which is 40'.",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Getting started (page 35)",
-     "mins": 15,
-     "do": "Let your child try questions 1 to 4 on page 35. q1: start at 16, subtract 3 each time; the first number below zero is -2 (16, 13, 10, 7, 4, 1, -2). q2: 516, 616, 716, 816: the rule is 'add 100'; the next two terms are 916 and 1016. q3 asks for the next term in a dot pattern and its mathematical name. q4: a 2-digit number that is a multiple of 3 and 4 and ends in 6 is 36. Do not teach; note which ones feel hard."
-    },
-    {
-     "kind": "read",
-     "title": "The pancake mix (page 36)",
-     "mins": 8,
-     "do": "Read page 36 aloud. The table: 1 cup of pancake mix makes 8 pancakes, 2 cups make 16, 3 cups make 24. Ask 'How many cups for 40 pancakes?' Answer: 5 cups. Ask 'How did you work it out?' Good answers: 'keep adding 8' or '40 divided by 8'. Say 'Both are right; the second skips the counting.'"
-    },
-    {
-     "kind": "talk",
-     "title": "Where are the patterns?",
-     "mins": 7,
-     "do": "Ask your child to find sequences in their own day: bells in school at equal gaps, the steps on stairs, the days of a week, an auto-rickshaw meter. Ask 'What is the rule for each one?' Collect three examples in a notebook."
-    }
-   ],
-   "need": [
-    "Textbook pages 35-36",
-    "paper and pencil",
-    "a notebook"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Starting a sequence: the first term and the rule",
-   "goal": "Learn the words term and term-to-term rule and find a far term quickly (page 37-38).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Worked example 1 (page 37)",
-     "mins": 10,
-     "do": "Read page 37 with your child: the first term is 1 and the rule is 'add 4', giving 1, 5, 9, 13. Then the 10th term: start at 1 and add 9 jumps of 4, which is 1 + 9 × 4 = 37. Ask 'Why 9 jumps and not 10?' Good answer: 'because the first term is already there; you only jump between terms'. If stuck, draw the terms as stepping stones and count the gaps."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment e1: matchstick squares",
-     "mins": 25,
-     "do": "Do Experiment e1: build squares in a row with matchsticks (or ice-cream sticks) and look for the pattern in the number of sticks. Predict first, then build, then use the pattern to predict a far case.",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 3.1 question 1 and 2 (page 38)",
-     "mins": 10,
-     "do": "Let your child do question 1 (a stick pattern: draw the next pattern, complete the table, find the term-to-term rule and the number of sticks in the 10th pattern) and question 2 (first term 1, rule 'add 11'; find the 15th term; answer 155, because 1 + 14 × 11 = 155). Ask 'Which is quicker: listing all fifteen terms or using the jump?' Good answer: 'the jump'."
-    }
-   ],
-   "need": [
-    "Textbook pages 37-38",
-    "30 matchsticks or ice-cream sticks",
-    "paper, pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Counting back through zero",
-   "goal": "Count back in steady jumps below zero, and notice that some sequences never land on a number (page 38-39).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "The number line below zero",
-     "mins": 10,
-     "do": "Draw a line from -10 to 20 on paper. Ask 'Where do we see numbers below zero?' (Temperature in a freezer or on a hill, lift buttons, a cricket net run rate.) Start at 16 and count back 3 at a time past zero. Ask 'What happens after 1?' Good answer: 'the next number is -2'."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 3.1 questions 3 to 5 (page 38)",
-     "mins": 20,
-     "do": "Let your child do q3: start at 40, subtract 9: 40, 31, 22, 13, 4, -5, -14; the first two below zero are -5 and -14. q4: count back from 88 in steps of 8; will 1 be there? No: every number is a multiple of 8 (88 = 8 × 11). q5: first term 155, rule 'subtract 7'; Sofia says she will reach 0. She is wrong: 155 = 7 × 22 + 1, so the terms go ... 8, 1, -6 and miss 0. Ask 'How can you tell without counting down?' If stuck, ask 'Is 155 in the 7 times table?'"
-    },
-    {
-     "kind": "do",
-     "title": "Questions 6 and 7: equal jumps (pages 38-39)",
-     "mins": 15,
-     "do": "Let your child do q6: 1, _, _, 7 with equal jumps (answer 3 and 5: 3 jumps cover 6, so each is 2). Then q7: 1, _, _, _, 21: 4 jumps cover 20, each is 5, so 6, 11, 16. Ask 'How did you find the jump?' Good answer: 'I took away the first from the last and shared it by the number of jumps'. Write that rule as a sentence in the notebook."
-    }
-   ],
-   "need": [
-    "Textbook pages 38-39",
-    "number line from -10 to 20",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Jump size and multiplication",
-   "goal": "Find the jump size when you know the first term, and see that a sequence is a times table in disguise (page 39).",
-   "steps": [
-    {
-     "kind": "think",
-     "title": "Think like a mathematician: five sequences (page 39)",
-     "mins": 20,
-     "do": "Read page 39. The table gives, for each of five sequences A to E, the first term, jump size and number of terms. Let your child write each: A 1, 5, 9, 13, 17; B 20, 17, 14, 11, 8; C -15, -4, 7, 18, 29; D 100, 74, 48, 22, -4; E -40, -25, -10, 5, 20. Then ask them to make up two of their own and swap with you. Ask 'What happens to the terms if the jump is a minus?' (they go down). 'Which sequence crosses zero? How can you tell before you write it out?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 15,
-     "do": "Do Worksheet 1. Listen for 'the jump' and 'the first term' in the answers.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "talk",
-     "title": "Jumps and times tables",
-     "mins": 10,
-     "do": "Write the 4 times table in a row: 4, 8, 12, 16 ... and the sequence 1, 5, 9, 13 ... underneath. Ask 'What do you notice?' Good answer: 'the second one is the first one with 3 taken off' (4 - 3 = 1). Say 'A jump of 4 is the 4 times table; the first term shifts it up or down. The book calls this relating the jump size to multiplication.'"
-    }
-   ],
-   "need": [
-    "Textbook page 39",
-    "Worksheet 1",
-    "paper, pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Square numbers",
-   "goal": "Make square numbers from counters and spot them in a multiplication table (pages 40-41).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Make squares from counters",
-     "mins": 12,
-     "do": "Give your child 30 counters (beans or coins). Make a single counter, then 4 in a 2 by 2 square, then 9, then 16. Ask 'How many new counters did you add each time?' Good answer: '3, then 5, then 7'. Say 'This is a pattern in the pattern: the jumps themselves go up by 2.' Write 1, 4, 9, 16, 25 and ask for the next."
-    },
-    {
-     "kind": "read",
-     "title": "Page 40 and Worked example 2 (pages 40-41)",
-     "mins": 13,
-     "do": "Read page 40: look along the diagonal of the 6 by 6 multiplication table (1, 4, 9, 16, 25, 36). Ask 'What do you notice?' Good answer: 'they are the numbers multiplied by themselves'. Then page 41, Worked example 2: the squares and the notation 4² = 16. Point out the four ways the book writes 16: the picture, 1 + 3 + 5 + 7, 4 × 4, 4². Ask 'Which way is easiest to use?' Let your child choose."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 3.2 question 1 (page 41)",
-     "mins": 10,
-     "do": "Let your child draw the dot pattern for the 5th square number (5 by 5) and say the 10th square number: 100. Ask 'How would you find the 20th without drawing?' (20 × 20 = 400.) Ask 'Which are the square numbers from 1 to 100?' and let them list: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100."
-    },
-    {
-     "kind": "do",
-     "title": "Square flooring",
-     "mins": 10,
-     "do": "Look at a tiled floor or a chessboard. Count the tiles in one row and the rows. Ask 'Is the total a square number?' (An 8 by 8 chessboard has 64.) Ask 'What size of floor needs 49 tiles?' (7 by 7.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 40-41",
-    "30 counters or beans",
-    "paper and pencil",
-    "a chessboard or tiled floor"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Triangular numbers and Pingala's triangle",
-   "goal": "Build triangular numbers, see the triangle of numbers in question 4 and meet its history (page 42).",
-   "steps": [
-    {
-     "kind": "act",
-     "title": "Maths in life: stacking fruit (Activity a2)",
-     "mins": 15,
-     "do": "Do Activity a2: build triangular stacks of 1, 2, 3, 4, 5 rows with counters or oranges as a shopkeeper might, and count. Ask 'How many are in a stack with 6 rows?' Good answer: 21 (1+2+3+4+5+6).",
-     "ref": "a2"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 3.2 questions 2 to 5 (page 42)",
-     "mins": 20,
-     "do": "Let your child do q2 (a Carroll diagram: a table with four boxes, choose a number greater than 50 and less than 100 for each; many answers: for example 64 is square and even, 81 square and not even, 52 not square and even, 53 not square and not even). q3: 1, 3, 6, 10 then 15, 21: these are triangular numbers. q4: the triangle with 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; the next rows are 1 5 10 10 5 1 and 1 6 15 20 15 6 1; the row sums are 1, 2, 4, 8, 16, 32, 64, 128 (each is double the one before). q5: 36, 64, 81."
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: the mountain of Pingala",
-     "mins": 10,
-     "do": "Read Voice v1 aloud: the triangle of numbers has been drawn by many people in many places. Then ask the ask.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook page 42",
-    "counters or oranges",
-    "paper and pencil",
-    "Voice card"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Squares meet triangles",
-   "goal": "Explore a square times itself and find numbers that are both square and triangular (pages 42-43).",
-   "steps": [
-    {
-     "kind": "think",
-     "title": "Square and triangular: is any number both? (page 42)",
-     "mins": 12,
-     "do": "Read the note at the bottom of page 42: 1 is both a square and a triangular number; continue the triangular sequence to the 8th term and find another. Triangular numbers: 1, 3, 6, 10, 15, 21, 28, 36. 36 = 6 × 6 is also a square. Say 'This is a fact we found, not a rule we chose: 1 and 36 are both. The next one is 1225, much further on.' Ask 'How would you look for the next one?'"
-    },
-    {
-     "kind": "think",
-     "title": "Think like a mathematician: 2-digit squares (page 43)",
-     "mins": 15,
-     "do": "Read the problem: 15 × 15 = 225. What is the smallest 2-digit number whose square has three digits? Answer: 10 (10 × 10 = 100). Use a calculator to find the largest 2-digit number whose square has three digits: 31 (31 × 31 = 961; 32 × 32 = 1024). Ask 'How can you check that no bigger one works?' Good answer: 'try 32, it gives four digits'. Ask them to explain it to you (the book says if you explain you are convincing)."
-    },
-    {
-     "kind": "do",
-     "title": "Two triangles make a square",
-     "mins": 8,
-     "do": "With counters, make a triangular number of 3 and then another of 6, joined to make a 3 by 3 square. Ask 'What happens if I put two triangular numbers next to each other: 3 and 6, 6 and 10?' (They make 9 and 16: squares.) Ask 'Is it always true?' Say we will test with 10 and 15 on the worksheet."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 10,
-     "do": "Do the start of Worksheet 2 (sections A and B). Let your child draw the dot patterns when stuck.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 42-43",
-    "calculator",
-    "counters",
-    "Worksheet 2"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Prime numbers: the sieve",
-   "goal": "Sort numbers by their factors and find all the primes up to 100 (pages 43-44).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Factors and primes (pages 43-44)",
-     "mins": 10,
-     "do": "Read page 43. The book says some numbers have exactly two factors: 3 has 1 and 3; 7 has 1 and 7. Ask 'What are the factors of 6? of 12? of 13?' (6: 1, 2, 3, 6; 12: 1, 2, 3, 4, 6, 12; 13: 1, 13.) Say 'A number with exactly two factors is a prime number. A number with more than two is composite. And 1 is neither, because it has only one factor.' Read the page 44 note that prime numbers help protect online payments."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment e2: the sieve",
-     "mins": 30,
-     "do": "Do Experiment e2: cross out the multiples on a 1 to 100 chart to reveal the primes, a method used more than two thousand years ago. Predict how many primes there will be.",
-     "ref": "e2"
-    },
-    {
-     "kind": "review",
-     "title": "Primes under 100",
-     "mins": 5,
-     "do": "Write the 25 primes on a card: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97. Ask 'Which is the only even prime?' (2.) 'Why?' (every other even number can be divided by 2.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 43-44",
-    "a 1 to 100 chart (10 by 10)",
-    "coloured pencils",
-    "paper"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Practising primes and cicadas",
-   "goal": "Practise with the questions on pages 44-45 and meet the insects that appear in prime numbers of years (pages 44-45).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Exercise 3.3 questions 1 to 3 (page 44)",
-     "mins": 12,
-     "do": "Let your child do q1: which of 11, 21, 31, 41, 51, 61 are prime? (11, 31, 41, 61; 21 = 3 × 7 and 51 = 3 × 17.) q2: odd one out among 19, 39, 49: there are several good answers (19 is prime, 39 is a multiple of 3 but not a square, 49 is a square). q3: a number with more than two factors is called a composite number. Say 'Convince me', and ask for reasons, not only answers."
-    },
-    {
-     "kind": "do",
-     "title": "Questions 4 to 6 (page 45)",
-     "mins": 18,
-     "do": "Let your child do q4: a Venn diagram with square numbers, prime numbers and even numbers for 15, 16, 17, 18, 19 (16 is square and even, 17 and 19 are prime, 18 is even, 15 is none). q5: the number is 23 (not less than 20, less than 25, odd, prime). q6: with cards 1, 2, 5, 9: a prime is 19, 29 or 59; a multiple of 3 is 12, 15, 21 or 51; a square is 25; a factor of 36 is 12. Ask 'Is there only one answer?'"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: cicadas (Activity a3)",
-     "mins": 15,
-     "do": "Do Activity a3: read about periodic cicadas of North America that stay underground for 13 or 17 years, then wait with all other cycles to test the idea that a prime-number cycle hides them from predators.",
-     "ref": "a3"
-    }
-   ],
-   "need": [
-    "Textbook pages 44-45",
-    "paper, pencil",
-    "a calendar for Activity a3"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Project 2: Pattern prediction",
-   "goal": "Predict how many matchsticks a big pattern needs without building it (pages 46-48).",
-   "steps": [
-    {
-     "kind": "think",
-     "title": "Think like a mathematician: four primes (page 46)",
-     "mins": 8,
-     "do": "Read page 46: use all the digit cards 2, 3, 5, 6, 7, 8, 9 to make four prime numbers. For example 2, 5, 67 and 389. Ask 'Is 389 prime? How do you check?' (Try dividing by 2, 3, 5, 7, 11, 13, 17, 19: none go exactly.) There are many answers. Let your child find a different set."
-    },
-    {
-     "kind": "game",
-     "title": "Project 2: matchstick triangles (pages 47-48)",
-     "mins": 22,
-     "do": "Do Project 2 using Activity a4 (the matchstick pattern). Follow the book's drawings on pages 47 and 48: Marcus builds the pattern in one way and Zara in another; the question is how many matchsticks 10 triangles need, and 101. If the pattern is a strip of triangles sharing sides, the rule is 2 sticks for each new triangle and 1 to start. Ask 'How can you be sure for 101 triangles without building them?'",
-     "ref": "a4"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: a clerk who loved numbers",
-     "mins": 8,
-     "do": "Read Voice v2 aloud, the story of Srinivasa Ramanujan. Ask your child to say what they notice about who was allowed to be a mathematician, then ask the question at the end.",
-     "ref": "v2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge), section A",
-     "mins": 7,
-     "do": "Start Worksheet 3 (challenge) with section A on primes. Leave section B for tomorrow. Ask for a reason with each answer.",
-     "ref": "ws3"
-    }
-   ],
-   "need": [
-    "Textbook pages 46-48",
-    "50 matchsticks or ice-cream sticks",
-    "digit cards 2, 3, 5, 6, 7, 8, 9",
-    "Worksheet 3"
-   ]
-  },
-  {
-   "n": 11,
-   "title": "Check, review and teach it back",
-   "goal": "Show what you know (page 46) and say it all again.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Check your progress (page 46)",
-     "mins": 15,
-     "do": "Let your child do questions 1 to 5 on page 46 alone. q1: 9, 16, 25 (choice C). q2: 7, 13, 19, 25, 31, 37 and 2, 9, 16, 23, 30, 37. q3: 1, 4, 7, 10, 13 (jump 3). q4: Zara will not say 77: every number she says is one more than a multiple of 7 (1, 8, 15, 22 ...), and 77 is exactly a multiple of 7. q5: 17 (17 + 1 = 18). Ask them to explain any wrong answer."
-    },
-    {
-     "kind": "ws",
-     "title": "Finish Worksheet 3 (challenge)",
-     "mins": 10,
-     "do": "Finish Worksheet 3: sections A and B. For the 'write' items, ask for the reason first.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 8,
-     "do": "Ask the check questions aloud. Let your child answer using counters or a hundred chart in hand."
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 12,
-     "do": "Ask your child to teach a soft toy: 'What is a term-to-term rule? What is a square number? What is a prime number? How do you find the 100th term of a pattern without listing?' Then ask the big question: 'Is the sequence of prime numbers a pattern, even though we have no rule that tells us the next one easily? Who decides what counts as a pattern?' Listen. Say 'Mathematicians still do not know a simple rule for the primes; that is one of the great open questions.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 35-48",
-    "Worksheet 3",
-    "counters, hundred chart",
-    "a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Jumps and rules",
-   "day": 4,
-   "sections": [
-    [
-     "A. Going up and down",
-     [
-      {
-       "t": "fill",
-       "p": "First term 3, rule 'add 5'. The terms are 3, 8, 13, ____.",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "First term 2, rule 'add 3'. The 10th term is ____.",
-       "a": [
-        "29"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "What is the rule for 50, 44, 38, 32?",
-       "opts": [
-        "add 6",
-        "subtract 6",
-        "subtract 5",
-        "add 4"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "12, 7, 2, ____ (rule: subtract 5)",
-       "a": [
-        "-3"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3, ____, ____, 15 (equal jumps)",
-       "a": [
-        "7",
-        "11"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Will 40 be in the sequence 4, 8, 12, 16, ...?",
-       "opts": [
-        "Yes, it is in the 4 times table",
-        "No, it skips it",
-        "Only if we start at 5",
-        "Only if we go backwards"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Sticks and zero",
-     [
-      {
-       "t": "fill",
-       "p": "Pattern 1 needs 4 sticks and each new pattern needs 3 more. Pattern 8 needs ____ sticks.",
-       "a": [
-        "25"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Will -1 be in the sequence 14, 11, 8, 5, ...?",
-       "opts": [
-        "Yes",
-        "No",
-        "Only -2",
-        "We cannot tell"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Start at 10 and subtract 4 each time. The first number below zero is ____.",
-       "a": [
-        "-2"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Does 2, 4, 6, 8, ... include the number 101? Explain how you know without counting.",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Squares and triangles",
-   "day": 7,
-   "sections": [
-    [
-     "A. Square numbers",
-     [
-      {
-       "t": "fill",
-       "p": "7² = ____",
-       "a": [
-        "49"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is NOT a square number?",
-       "opts": [
-        "36",
-        "49",
-        "50",
-        "64"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "The 10th square number is ____.",
-       "a": [
-        "100"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "1 + 3 + 5 + 7 + 9 = ____",
-       "a": [
-        "25"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Triangular numbers",
-     [
-      {
-       "t": "fill",
-       "p": "1, 3, 6, 10, 15, ____",
-       "a": [
-        "21"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The 8th triangular number is ____.",
-       "a": [
-        "36"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is a triangular number?",
-       "opts": [
-        "12",
-        "15",
-        "18",
-        "20"
-       ],
-       "a": 1
-      },
-      {
-       "t": "sort",
-       "p": "Sort each number.",
-       "items": [
-        "1",
-        "4",
-        "6",
-        "9",
-        "10",
-        "16",
-        "21",
-        "25",
-        "36"
-       ],
-       "cats": [
-        "Square only",
-        "Triangular only",
-        "Both"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Add the triangular numbers 10 and 15. What do you get? Draw dots to show why two triangular numbers next to each other make a square.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Primes and predictions",
-   "day": 11,
-   "sections": [
-    [
-     "A. Primes",
-     [
-      {
-       "t": "mcq",
-       "p": "Which of these is a prime number?",
-       "opts": [
-        "21",
-        "27",
-        "31",
-        "39"
-       ],
-       "a": 2
-      },
-      {
-       "t": "sort",
-       "p": "Sort each number.",
-       "items": [
-        "2",
-        "9",
-        "11",
-        "15",
-        "17",
-        "23",
-        "25",
-        "29"
-       ],
-       "cats": [
-        "Prime",
-        "Composite"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The only even prime number is ____.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "I am a prime number between 30 and 40 and my digits add to 4. I am ____.",
-       "a": [
-        "31"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Why is 1 not a prime number?",
-       "opts": [
-        "It is odd",
-        "It has only one factor",
-        "It is too small to count",
-        "It is a square"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 = ____",
-       "a": [
-        "77"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Thinking it through",
-     [
-      {
-       "t": "fill",
-       "p": "I am a prime number between 1 and 20 and when I add 1 I get a multiple of 5. I am ____.",
-       "a": [
-        "19"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A predator comes every 2 years. A 13-year cicada brood and the predator both appear in the same year only every ____ years.",
-       "a": [
-        "26"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why is 2 a prime number but 4 is not?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "A pattern uses 3 sticks for the first triangle and 2 more for each extra triangle. How many sticks for 50 triangles? Explain your rule.",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Matchstick squares",
-   "day": 2,
-   "question": "How many matchsticks do we need for 10 squares in a row, and for 100?",
-   "need": [
-    "30 matchsticks or ice-cream sticks",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make one square from 4 sticks. Count the sticks.",
-    "Add a square next to it, sharing a side. Count all the sticks. Do the same for 3 and 4 squares in a row.",
-    "Record the results in a table: number of squares, number of sticks.",
-    "Look at the sticks column. What is the term-to-term rule?",
-    "Use the rule to predict the sticks for 10 squares. Build 10 to check.",
-    "Predict the sticks for 100 squares without building."
-   ],
-   "predict": "Before building ask: 'Will each new square need 4 more sticks, or fewer? Why?' Write the guess.",
-   "observe": "1 square needs 4 sticks, 2 need 7, 3 need 10, 4 need 13. Each new square adds 3 sticks, because it shares one side. 10 squares need 31 sticks (4 + 9 × 3) and 100 squares need 301 (4 + 99 × 3). The sticks column is a linear sequence with jump 3. Another way: 3 sticks for each square plus 1 more: 3 × 10 + 1 = 31.",
-   "why": "A linear sequence goes up by the same jump each time. The jump is the number you multiply by (3 times the number of squares) and the first term decides how far the whole times table is shifted (here, plus 1). A rule like this lets you predict any term without building it, which is why mathematicians look for the rule.",
-   "safety": "Do not use real matches; use ice-cream sticks or toothpicks without a head.",
-   "time": "25 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "The sieve of Eratosthenes",
-   "day": 8,
-   "question": "Which numbers up to 100 have no factors except 1 and themselves?",
-   "need": [
-    "a 10 by 10 chart of 1 to 100",
-    "coloured pencils",
-    "a ruler"
-   ],
-   "steps": [
-    "Cross out 1: it has only one factor.",
-    "Circle 2. Cross out every second number after it (4, 6, 8 ...).",
-    "Circle the next number that is not crossed out (3). Cross out every third number after it.",
-    "Circle the next uncrossed number (5). Cross out every fifth number. Then 7.",
-    "Keep going until every number is either circled or crossed out. Count the circled numbers.",
-    "Look at the circled numbers. Where are most of them? Are there gaps?"
-   ],
-   "predict": "Ask: 'How many primes do you think there are up to 100? More than 10? More than 50?' Write the guess.",
-   "observe": "The 25 circled numbers are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97. After 7 there is nothing more to cross out. The primes get thinner but do not stop.",
-   "why": "A number is crossed out because it is a multiple of a smaller number, so it has a factor other than 1 and itself. Anything left must be prime. You only need to sieve with 2, 3, 5 and 7 because 11 × 11 = 121 is already past 100. This method is named after Eratosthenes, a Greek scholar of Cyrene who lived about 276 to 194 BCE. Nobody knows a simple rule that gives the next prime; the primes never end, which Euclid proved more than 2000 years ago.",
-   "safety": "",
-   "time": "30 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: clap the tala",
-   "day": 1,
-   "mins": 15,
-   "need": [
-    "your hands",
-    "paper to tally"
-   ],
-   "steps": [
-    "Learn adi tala, the 8 beats of a Carnatic cycle: one clap and three finger counts (4 beats), then clap and wave (2 beats), then clap and wave again (2 beats). Count aloud 1 to 8 as you clap.",
-    "Clap 5 cycles. Make a table: cycle number, beats so far (8, 16, 24 ...).",
-    "Ask: after 5 cycles, how many beats? After 10 cycles?",
-    "Say the rule: 'add 8 each cycle'. Then say the 8 times table.",
-    "Now clap a cycle of 6 beats (do the 6 times table) and compare. When do the two cycles start again together?"
-   ],
-   "outcome": "A sequence you can clap, say and write, and a feeling that rhythm is repeated addition."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: stacking fruit",
-   "day": 6,
-   "mins": 15,
-   "need": [
-    "21 counters, small stones or oranges",
-    "paper"
-   ],
-   "steps": [
-    "Make a flat triangle: 1 counter in the first row, 2 in the second, 3 in the third. Count all the counters.",
-    "Add a fourth row of 4. Count the total. Continue to 6 rows.",
-    "Write the totals in order: 1, 3, 6, 10, 15, 21. Say the rule: add the next row number.",
-    "Ask: how many counters are in the 7th row? How many in all? (7 more: 28.)",
-    "Look at shop stacks, a pyramid of oranges or a stack of cups. Which are triangular numbers?"
-   ],
-   "outcome": "The triangular numbers made with your hands, with a rule you can use for any row."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: cicadas and prime years",
-   "day": 9,
-   "mins": 15,
-   "need": [
-    "a calendar or a table of years",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Read: periodical cicadas of North America (the genus Magicicada) spend 13 or 17 years underground and then come up all at once. The numbers 13 and 17 are both prime.",
-    "Make a table: years in the cycle, which years a 2-year, 3-year, 4-year or 6-year predator would meet them. For a 12-year brood: every 2 years, 3, 4 and 6-year predator meets them. For a 13-year brood a 2-year predator meets them only every 26 years.",
-    "Talk: why could being a prime number of years help? The idea is that it avoids lining up with a predator's own cycle.",
-    "Say honestly: scientists still debate this idea. Some think it helps avoid predators, some think it helps avoid breeding with other broods. No one knows for sure.",
-    "Ask: does the cicada know it is prime, or did the cycles that lined up less often simply survive?"
-   ],
-   "outcome": "A first meeting with a real puzzle, where a prime number appears in the life of an animal, and an honest 'not yet known'."
-  },
-  {
-   "id": "a4",
-   "title": "Project 2: matchstick triangles and houses (pages 47-48)",
-   "day": 10,
-   "mins": 25,
-   "need": [
-    "50 matchsticks or ice-cream sticks",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Build Marcus's pattern as shown on page 47, one triangle at a time. Count the sticks after each triangle.",
-    "Build Zara's method (page 48), counting the horizontal and slanted sticks separately.",
-    "Fill a table: number of triangles, number of sticks. Find the rule.",
-    "Use the rule for 10 triangles and 101 triangles. Do both children's methods give the same answer?",
-    "Do the three 'houses' pattern at the end of page 48. Draw the next house and find how many sticks for 10 houses and 101 houses."
-   ],
-   "outcome": "A rule for a growing pattern, tested on small cases and used on a large one, and a first taste of proving something by reasoning, not counting."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Pingala, India (lived some time between about the 3rd and 1st century BCE; the dates are uncertain) and the mathematicians who came after",
-   "idea": "Pingala wrote a book on the rhythm of poems in Sanskrit, the Chandahshastra. Later scholars, notably Halayudha in the 10th century CE, explained a staircase of numbers they called the Meru Prastara, 'the steps of Mount Meru', which is the same triangle of numbers as in question 4 on page 42. It counts the ways to put short and long beats into a poem line.",
-   "then": "The same triangle was found by Chinese scholars (Jia Xian in the 11th century, Yang Hui in the 13th), by Persian ones (Al-Karaji and Omar Khayyam) and in 1654 by the French mathematician Blaise Pascal, after whom Europeans named it.",
-   "now": "It is usually called Pascal's triangle. Many mathematicians now say it should carry the other names too. It holds many number patterns, including the triangular numbers and the row sums 1, 2, 4, 8.",
-   "status": "accepted",
-   "ask": "Several people in different parts of the world found the same triangle. Who should it be named after? Does it matter?",
-   "day": 6
-  },
-  {
-   "id": "v2",
-   "who": "Srinivasa Ramanujan (1887 to 1920), Tamil Nadu, India, who went to Cambridge",
-   "idea": "Ramanujan grew up in Kumbakonam and worked as a clerk in the Madras Port Trust. With almost no formal training in advanced maths he filled notebooks with number results. In 1913 he wrote to the Cambridge mathematician G. H. Hardy, who saw how remarkable they were and invited him to England. A famous story tells that Hardy came to visit him in hospital in a taxi numbered 1729 and called it a dull number; Ramanujan replied that it is the smallest number that is a sum of two cubes in two different ways (1 + 1728 and 729 + 1000).",
-   "then": "Some mathematicians in England were doubtful about a self-taught clerk from India. Hardy and others checked his results, many of which were new and true, and he was made a Fellow of the Royal Society in 1918. He became ill, returned to India in 1919, and died in 1920 at the age of 32.",
-   "now": "His results, many of which he wrote without full proofs, are still being studied and proved. The story of the taxi is told by Hardy, and the facts of 1729 are true.",
-   "status": "accepted",
-   "ask": "Ramanujan had no grand teacher and no university degree, but many of his ideas were right. What does that tell you about who gets to do maths? Who else might have been missed?",
-   "day": 10
-  }
- ],
- "check": [
-  {
-   "q": "A sequence starts at 1 and adds 4 each time. What is the 10th term? How do you find it quickly?",
-   "a": "37: 1 + 9 jumps of 4 = 37. Jump count is one less than the term number."
-  },
-  {
-   "q": "Start at 40 and subtract 9 each time. What are the first two numbers below zero?",
-   "a": "-5 and -14."
-  },
-  {
-   "q": "What are the first five square numbers? What is 12 × 12 called?",
-   "a": "1, 4, 9, 16, 25. 144 is the square of 12, written 12²."
-  },
-  {
-   "q": "What are the first six triangular numbers?",
-   "a": "1, 3, 6, 10, 15, 21."
-  },
-  {
-   "q": "What is a prime number? Is 1 prime? Is 2 prime?",
-   "a": "A number with exactly two factors, 1 and itself. 1 is not prime (one factor). 2 is prime, the only even prime."
-  },
-  {
-   "q": "Is 51 prime? How do you know?",
-   "a": "No. 51 = 3 × 17, so it has more than two factors."
-  },
-  {
-   "q": "Will the sequence 1, 8, 15, 22, ... include 77? How can you tell without listing?",
-   "a": "No. Every term is one more than a multiple of 7, and 77 is exactly a multiple of 7."
-  },
-  {
-   "q": "Name a number that is both square and triangular.",
-   "a": "1 or 36."
-  }
- ]
 }

@@ -1,1007 +1,1465 @@
 {
- "key": "cambridge|math|2|10",
- "board": "cambridge",
- "subj": "math",
- "level": 2,
- "n": 10,
- "title": "Calculating",
- "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 10 'Calculating' (pages 146–167). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (146–167) alongside it.",
- "summary": "Your child adds and subtracts two 2-digit numbers using bundles of ten, number lines and counting up, then sees that addition and subtraction are partners. They meet multiplication as equal groups and arrays in the 2, 5 and 10 tables and division as sharing and grouping. The big ideas: ten ones make a new ten, operations can undo each other, and equal is not always fair.",
- "goals": [
-  "By the end your child can add and subtract two 2-digit numbers, with and without regrouping.",
-  "By the end your child can check an addition by subtracting and a subtraction by adding.",
-  "By the end your child can use equal groups and arrays to multiply, and can say the 2, 5 and 10 tables.",
-  "By the end your child can share and group to divide by 2, 5 and 10 and say what is left over.",
-  "By the end your child can say that zero holds an empty place and can explain why they chose a method."
- ],
- "words": [
-  [
-   "add",
-   "put numbers together to find the total"
+  "key": "cambridge|math|2|10",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 2,
+  "n": 10,
+  "title": "Calculating",
+  "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 10 'Calculating' (pages 146–167). The pages are a scan with no text layer, so this plan follows the unit and topic titles; follow the book's own pages by number (146–167) alongside it.",
+  "summary": "The book teaches your child to add and subtract two 2-digit numbers with bundles of ten, number lines and counting up. It then teaches multiplication as equal groups and arrays in the 2, 5 and 10 tables, and division as sharing and grouping.",
+  "goals": [
+    "By the end your child can add and subtract two 2-digit numbers, with and without regrouping.",
+    "By the end your child can check an addition by subtracting and a subtraction by adding.",
+    "By the end your child can use equal groups and arrays to multiply, and can say the 2, 5 and 10 tables.",
+    "By the end your child can share and group to divide by 2, 5 and 10 and say what is left over.",
+    "By the end your child can say that zero holds an empty place and can explain why they chose a method."
   ],
-  [
-   "subtract",
-   "take one number from another to find what is left"
+  "words": [
+    [
+      "add",
+      "put numbers together to find the total"
+    ],
+    [
+      "subtract",
+      "take one number from another to find what is left"
+    ],
+    [
+      "regroup",
+      "trade ten ones for one ten, or one ten for ten ones"
+    ],
+    [
+      "inverse",
+      "an operation that undoes another, such as subtract undoing add"
+    ],
+    [
+      "multiply",
+      "find the total of equal groups"
+    ],
+    [
+      "array",
+      "objects in equal rows and columns"
+    ],
+    [
+      "divide",
+      "share equally or make equal groups"
+    ],
+    [
+      "double",
+      "two times a number"
+    ],
+    [
+      "even",
+      "a number that can be shared between 2 with none left"
+    ],
+    [
+      "odd",
+      "a number that has 1 left over when shared between 2"
+    ]
   ],
-  [
-   "regroup",
-   "trade ten ones for one ten, or one ten for ten ones"
+  "day_mins": 35,
+  "days": [
+    {
+      "n": 1,
+      "title": "Adding at the shop",
+      "goal": "Open with a real shopping question and add two 2-digit numbers with no carrying, using bundles of ten.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How much altogether?",
+          "mins": 6,
+          "do": "Ask 'At the shop a pencil is ₹12 and a notebook is ₹23. How much do I pay?' Let your child try any way: counting on a number line, with coins or fingers. Ask 'How did you do it?' and write down each way. Listen for 'ten and two, twenty and three' or 'I put the tens together'. Say 'There are many ways to add. Today we will pick the clearest and find why it works.'"
+        },
+        {
+          "kind": "do",
+          "title": "Bundles of ten",
+          "mins": 14,
+          "do": "Give 40 ice-cream sticks or lolly sticks and rubber bands. Make bundles of ten and loose ones. Show 23 as 2 bundles and 3 loose sticks, and 12 as 1 bundle and 2 loose. Join them: 3 bundles and 5 loose is 35. Let your child do 34 + 25, 41 + 36 and 52 + 27 with sticks first, then write the sum with tens under tens and ones under ones. Ask 'Which do we add first? Does the order matter?' Good answer: 'ones with ones and tens with tens'. If stuck, say the number as tens and ones."
+        },
+        {
+          "kind": "read",
+          "title": "Open the unit (start at page 146)",
+          "mins": 10,
+          "do": "Open the book at page 146 (the unit runs to page 167; the pages are a scan, so look at them together by their pictures). Ask 'What are the children in the picture adding? What tools do they use, a number line, blocks, a number square?' Let your child choose one method on the page and try its first example aloud. Say you will return to the book's own pages each day, in its order."
+        },
+        {
+          "kind": "think",
+          "title": "Why place matters",
+          "mins": 5,
+          "do": "Write 3 and 2 on paper. Make 23 and 32 with your sticks. Ask 'Same digits, same numbers?' Listen for 'no, the place is different'. Say 'The digit 2 means 2 tens in 23 and 2 ones in 32. People chose this way of writing, and it is why adding by place works.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "40 ice-cream sticks and rubber bands",
+        "paper and pencil"
+      ],
+      "pages": "Pages 146–147",
+      "book": "The book opens with children adding two numbers using a number line, blocks and a number square.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A pencil is ₹12 and a notebook is ₹23. How much do I pay?\"",
+          "why": "Your child adds two 2-digit numbers in any way that makes sense to them, and explains how they did it.",
+          "good": "\"Ten and two, twenty and three\" or \"I put the tens together.\"",
+          "next": "Write down each way they find."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add with bundles of ten",
+          "mins": 14,
+          "need": "40 lolly sticks and rubber bands",
+          "why": "Your child sees that adding means putting tens with tens and ones with ones.",
+          "steps": [
+            "Make bundles of ten and loose sticks. Show 23 as 2 bundles and 3 loose, and 12 as 1 bundle and 2 loose.",
+            "Join them: 3 bundles and 5 loose is 35.",
+            "Do 34 + 25, 41 + 36 and 52 + 27 with sticks, then write each sum with tens under tens and ones under ones.",
+            "Ask: \"Which do we add first? Does the order matter?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We have a 3 and a 2. Is 23 the same number as 32?\"",
+          "why": "The digit 2 means 2 tens in 23 and 2 ones in 32. People chose this way of writing, and it is why adding by place works.",
+          "good": "\"No, the place is different.\"",
+          "next": "Make both numbers with sticks to show it."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Adding when ten ones make a new ten",
+      "goal": "Add two 2-digit numbers with carrying and meet the idea that ten ones become one ten.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count in tens",
+          "mins": 5,
+          "do": "Count by tens from 5 (5, 15, 25...) and from 3 (3, 13, 23...) up to about 63. Ask 'What stays the same? What changes?' Good answer: 'the ones digit stays, the tens digit goes up by one'."
+        },
+        {
+          "kind": "do",
+          "title": "Trading ten ones for one ten",
+          "mins": 14,
+          "do": "With your sticks, make 38 (3 bundles, 8 loose) and 27 (2 bundles, 7 loose). Join them: 5 bundles and 15 loose. Ask 'Fifteen loose is too many. What can we do?' Let your child trade ten loose for a new bundle. Now there are 6 bundles and 5 loose: 65. Write 38 + 27 = 65, with a small 1 under the tens for the new bundle. Repeat with 46 + 29 (75) and 57 + 35 (92). If stuck, ask 'How many loose? Is it ten or more?'"
+        },
+        {
+          "kind": "read",
+          "title": "Adding with carrying in the book",
+          "mins": 10,
+          "do": "Find the pages where the book adds two numbers and the ones make more than ten, and read the examples with your child. For each, ask 'Which step is the same as our bundles?' Let your child point at the 'trade'. Give two more sums to try, 28 + 15 and 49 + 26 (43 and 75), and let your child choose the method they like."
+        },
+        {
+          "kind": "talk",
+          "title": "The first rules for zero (Voice v2)",
+          "mins": 6,
+          "do": "Read Voice v2 aloud. Ask 'Why does 40 need a zero?' Listen for 'to show there are no ones'. Say 'Without a zero the digit 4 could mean 4 or 40 or 400. The zero holds the place.'",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "40 ice-cream sticks and rubber bands",
+        "paper and pencil"
+      ],
+      "pages": "Pages 148–150",
+      "book": "The book adds two numbers when the ones make more than ten.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count by tens from 5, then from 3. What stays the same? What changes?\"",
+          "why": "Your child sees that the ones digit stays and the tens digit goes up by one each time.",
+          "good": "\"The ones digit stays the same.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Trade ten ones for one ten",
+          "mins": 14,
+          "need": "Lolly sticks and rubber bands",
+          "why": "Your child learns that when ten ones are joined they make a new ten.",
+          "steps": [
+            "Make 38 and 27 with sticks. Join them: 5 bundles and 15 loose.",
+            "Ask: \"Fifteen loose is too many. What can we do?\" Let your child tie ten loose into a new bundle.",
+            "Now there are 6 bundles and 5 loose, which is 65. Write 38 + 27 = 65 with a small 1 under the tens for the new bundle.",
+            "Repeat with 46 + 29 (75) and 57 + 35 (92)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 28 + 15? What is 49 + 26?\"",
+          "why": "Your child chooses a method they like and uses it on new sums.",
+          "good": "43 and 75."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Your child meets Brahmagupta, who wrote the first rules for zero as a number in India."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would be hard if we had no zero to hold an empty place? How would you write the difference between 4 and 40?\"",
+          "why": "Without a zero the digit 4 could mean 4 or 40 or 400. Indian place value, with zero holding an empty place, lets us write 40 and 4 differently.",
+          "good": "\"Zero shows there are no ones.\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Jumping on a number line",
+      "goal": "Add by jumping, in tens and then ones, and choose a method.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Add tens fast",
+          "mins": 5,
+          "do": "Rapid fire: 30 + 20, 40 + 40, 60 + 30, 50 + 50, 70 + 20. Ask 'How do you do it so fast?' Good answer: 'it is 3 tens and 2 tens, which is 5 tens'."
+        },
+        {
+          "kind": "do",
+          "title": "Draw a number line",
+          "mins": 14,
+          "do": "Draw a long line on paper marked 0 to 100 in tens. Add 36 + 27: start at 36, jump 20 to 56, then jump 4 to 60, then jump 3 to 63. Let your child say each jump. Do 48 + 35 (83) and 59 + 24 (83). Ask 'What do you notice about the last two answers?' Good: 'both are 83 though the numbers are different'. Ask why: 59 is 11 more than 48 and 24 is 11 less than 35, so what one gains the other loses and the total stays the same."
+        },
+        {
+          "kind": "read",
+          "title": "Number line problems in the book",
+          "mins": 8,
+          "do": "Open the book's pages with number lines and let your child choose three problems. Ask 'Which jumps did you use?' Accept different jumps that reach the same answer. If wrong, ask 'Where did you land after the tens?'"
+        },
+        {
+          "kind": "act",
+          "title": "The shop game",
+          "mins": 8,
+          "do": "One person is the shopkeeper. Use paper price tags between ₹10 and ₹49. The customer picks two things and says the total. The shopkeeper checks on the number line. Swap roles after four rounds. Ask 'Which method did you use this time?'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "paper, pencil, ruler",
+        "price tags written on paper"
+      ],
+      "pages": "Pages 151–153",
+      "book": "The book adds by jumping on a number line.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"30 + 20? 40 + 40? 60 + 30? 70 + 20? How do you do it so fast?\"",
+          "why": "Your child adds tens just like ones, by counting tens.",
+          "good": "\"3 tens and 2 tens is 5 tens.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jump on a number line",
+          "mins": 14,
+          "need": "Paper and pencil",
+          "why": "Your child adds by jumping in tens and then ones, and says each jump.",
+          "steps": [
+            "Draw a line marked from 0 to 100 in tens.",
+            "Add 36 + 27: start at 36, jump 20 to 56, jump 4 to 60, then jump 3 to 63.",
+            "Do 48 + 35 (83) and 59 + 24 (83).",
+            "Ask: \"What do you notice about the last two answers?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"48 + 35 and 59 + 24 both make 83. Why?\"",
+          "why": "59 is 11 more than 48 and 24 is 11 less than 35. What one gains the other loses, so the total stays the same.",
+          "good": "\"One went up and the other went down by the same amount.\"",
+          "next": "Try making a new pair with the same total."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The shop game",
+          "mins": 8,
+          "need": "Paper price tags between ₹10 and ₹49",
+          "why": "Your child adds two prices and checks the total on a number line.",
+          "steps": [
+            "One person is the shopkeeper. The customer picks two price tags and says the total.",
+            "The shopkeeper checks on the number line.",
+            "Swap roles after four rounds.",
+            "Ask: \"Which method did you use this time?\""
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Taking away tens and ones",
+      "goal": "Subtract a 2-digit number from a 2-digit number when no exchange is needed.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Subtract tens",
+          "mins": 5,
+          "do": "Rapid fire: 70 - 30, 90 - 20, 50 - 50, 80 - 60. Ask 'What is 8 tens minus 6 tens?' Say 'We can subtract tens just like ones.'"
+        },
+        {
+          "kind": "do",
+          "title": "Take away with sticks",
+          "mins": 14,
+          "do": "Show 74 as 7 bundles and 4 loose. Take away 32: remove 3 bundles and 2 loose. Count what is left: 4 bundles and 2 loose, 42. Write 74 - 32 = 42 with tens under tens. Do 86 - 41 (45) and 59 - 23 (36). Ask 'Do we take away ones first or tens first? Does it matter?' Good answer: 'either, but be careful to keep place'."
+        },
+        {
+          "kind": "read",
+          "title": "Subtraction in the book",
+          "mins": 10,
+          "do": "Read the book's first subtraction examples with your child. For each ask 'What is taken away? What is left? Can you check it by adding?' Do not worry about how the book writes it; let your child pick the method that makes sense."
+        },
+        {
+          "kind": "act",
+          "title": "How many left?",
+          "mins": 6,
+          "do": "Play 'shop shelves': place 60 sticks as stock. Your child sells 23 and then 15, and says how many are left each time (37, then 22). Ask 'What if we sold 40 now? Can we?' Say 'We only have 22 sticks, so we cannot sell 40.' Let them see that 22 is less than 40."
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "60 ice-cream sticks or counters, in bundles of ten",
+        "paper and pencil"
+      ],
+      "pages": "Pages 154–156",
+      "book": "The book subtracts a 2-digit number without needing an exchange.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"70 - 30? 90 - 20? 50 - 50? What is 8 tens minus 6 tens?\"",
+          "why": "Your child subtracts tens just like ones, by counting tens."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Take away with sticks",
+          "mins": 14,
+          "need": "Lolly sticks and rubber bands",
+          "why": "Your child sees subtraction as taking away tens and ones from a number.",
+          "steps": [
+            "Show 74 as 7 bundles and 4 loose. Take away 32: remove 3 bundles and 2 loose.",
+            "Count what is left: 42. Write 74 - 32 = 42 with tens under tens.",
+            "Do 86 - 41 (45) and 59 - 23 (36).",
+            "Ask: \"Do we take away ones first or tens first? Does it matter?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shop shelves",
+          "mins": 6,
+          "need": "60 sticks",
+          "why": "Your child uses subtraction to say how many are left, and sees that you cannot take away more than you have.",
+          "steps": [
+            "Place 60 sticks as stock. Your child sells 23, then 15, and says how many are left each time (37, then 22).",
+            "Ask: \"What if we sold 40 now? Can we?\"",
+            "They see that 22 is less than 40."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you check 74 - 32 = 42 by adding? How?\"",
+          "why": "Your child learns that adding the answer back to what was taken away should give the first number.",
+          "good": "\"42 + 32 is 74.\""
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Taking away when we need to exchange",
+      "goal": "Subtract with exchange: unbundle a ten into ten ones, and give change by counting up.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Make a ten",
+          "mins": 5,
+          "do": "Ask 'What do I add to 7 to make 10? To 36 to make 40? To 58 to make 60?' (3, 4, 2). Say 'Counting up to the next ten is a very strong tool.'"
+        },
+        {
+          "kind": "do",
+          "title": "Unbundle a ten",
+          "mins": 12,
+          "do": "With sticks make 52 as 5 bundles and 2 loose. Ask 'Can I take 7 loose from 2 loose?' Let your child open one bundle: now 4 bundles and 12 loose. Take 7 loose: 5 left. Take away 2 bundles: 2 bundles. Answer 25. Do 63 - 18 (45) and 81 - 46 (35). Ask 'Is it still the same 52? Did the number change when we opened the bundle?' Listen for 'no, it is the same, only grouped differently'."
+        },
+        {
+          "kind": "act",
+          "title": "Shopkeeper's change (Activity a1)",
+          "mins": 13,
+          "do": "Do Activity a1 with play coins. A customer buys something for ₹37 and pays ₹50. The shopkeeper counts up, saying '37, 40, 50' and hands back coins as they count. Do three more with prices your child chooses. Ask 'Is counting up the same as subtracting?' (Yes, 50 - 37 = 13.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "Exchange in the book",
+          "mins": 5,
+          "do": "Look at the book's pages where subtraction needs exchange. Ask 'What does the small number show? Which step is the unbundling?' If stuck, hold up the sticks again."
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "40 sticks and rubber bands",
+        "play coins and notes (₹1, ₹2, ₹5, ₹10, ₹20) or real ones"
+      ],
+      "pages": "Pages 157–159",
+      "book": "The book subtracts with exchange.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do I add to 7 to make 10? To 36 to make 40? To 58 to make 60?\"",
+          "why": "Your child practises counting up to the next ten, a strong tool for subtraction.",
+          "good": "3, 4 and 2."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Unbundle a ten",
+          "mins": 12,
+          "need": "Lolly sticks and rubber bands",
+          "why": "Your child learns that to subtract when there are not enough ones, you open a ten into ten ones.",
+          "steps": [
+            "Make 52 as 5 bundles and 2 loose. Ask: \"Can I take 7 loose from 2 loose?\"",
+            "Open one bundle: now 4 bundles and 12 loose. Take 7 loose, leaving 5. Take 2 bundles, leaving 2.",
+            "The answer is 25. Do 63 - 18 (45) and 81 - 46 (35).",
+            "Ask: \"Is it still the same 52? Did the number change when we opened the bundle?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child gives change by counting up, as a shopkeeper does, and sees that it is the same as subtracting."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did the number change when we opened the bundle?\"",
+          "why": "Your child learns that regrouping changes how a number is shown, not its size.",
+          "good": "\"No, it is the same, only grouped differently.\""
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Addition and subtraction are partners",
+      "goal": "See that addition and subtraction undo each other and use this to check answers.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Undo it",
+          "mins": 5,
+          "do": "Say: 'I think of a number, add 10, and get 34. What was it?' (24). Do it again with take away: 'Subtract 6 and get 20.' (26). Say 'You undid what I did. That is what we study today.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Four sums from three numbers (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Write 23, 14 and 37 on three cards. Your child finds all the addition and subtraction sums that can be made from them. Ask 'How many different sums? What do you notice?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Connecting add and subtract in the book",
+          "mins": 7,
+          "do": "Read the book's pages on inverse sums, where an addition and a subtraction use the same numbers. Ask 'If 45 + 20 = 65, what else do we know? Why?' Good answers: '65 - 20 = 45', '65 - 45 = 20'."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 8,
+          "do": "Do Worksheet 1 (core), section A. Let your child say each answer aloud and check by the partner sum: 'If 34 + 25 = 59, then 59 - 25 should be 34. Is it?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "three cards",
+        "paper and pencil"
+      ],
+      "pages": "Pages 160–161",
+      "book": "The book shows that an addition and a subtraction use the same numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I think of a number, add 10, and get 34. What was it? I subtract 6 and get 20. What was it?\"",
+          "why": "Your child undoes what was done, which is the idea behind checking sums.",
+          "good": "24 and 26."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds all the sums that can be made from three numbers and sees that addition and subtraction are partners."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 45 + 20 = 65, what else do we know?\"",
+          "why": "Your child uses one sum to make others, which lets them check their answers.",
+          "good": "\"65 - 20 = 45\" and \"65 - 45 = 20\"."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"I add a number and then take the same number away. Where do I end up?\"",
+          "why": "You end where you started. This is why a subtraction can check an addition and an addition can check a subtraction.",
+          "good": "\"Back where you began.\""
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Fact families, missing numbers and word problems",
+      "goal": "Use partner sums to find missing numbers and solve short stories.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Missing number",
+          "mins": 6,
+          "do": "Write '__ + 14 = 50' on paper. Ask 'What goes in the blank?' Let your child choose: 50 - 14 = 36. Check: 36 + 14 = 50. Do '63 - __ = 20' (43)."
+        },
+        {
+          "kind": "do",
+          "title": "Spot the mistake",
+          "mins": 12,
+          "do": "Write on paper 'Meena says 52 - 27 = 35'. Ask your child to check using addition: 35 + 27 = 62, not 52, so she is wrong. Find the right answer (25) and the likely slip (she took the smaller digit from the larger, 7 - 2 = 5, instead of exchanging). Say 'Mistakes are clues, not shame.' Let your child invent a wrong sum for you to find."
+        },
+        {
+          "kind": "read",
+          "title": "Word problems in the book",
+          "mins": 10,
+          "do": "Choose three word problems from the book's pages in this part. Ask 'What do we know? What do we want to find? Is it add or subtract?' Let your child draw a number line or bar. Good answer: 'altogether means add, how many left means subtract'. If the story has more than one step, split it."
+        },
+        {
+          "kind": "ws",
+          "title": "Finish Worksheet 1 (core)",
+          "mins": 7,
+          "do": "Finish Worksheet 1 (core), section B. Check each answer together by doing the partner sum.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "paper and pencil"
+      ],
+      "pages": "Pages 162–163",
+      "book": "The book uses partner sums to find missing numbers and solve word problems.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What number goes in the blank: __ + 14 = 50? And 63 - __ = 20?\"",
+          "why": "Your child uses partner sums to find a missing number and checks it.",
+          "good": "36 and 43.",
+          "next": "Check: 36 + 14 should be 50."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spot the mistake",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child learns to check a sum by the partner sum and finds that mistakes are clues.",
+          "steps": [
+            "Write: \"Meena says 52 - 27 = 35\". Ask your child to check using addition: 35 + 27 is 62, not 52, so she is wrong.",
+            "Find the right answer (25) and the likely slip: she took the smaller digit from the larger, 7 - 2 = 5, instead of exchanging.",
+            "Say: \"Mistakes are clues, not shame.\"",
+            "Let your child invent a wrong sum for you to find."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we know? What do we want to find? Is it add or subtract?\"",
+          "why": "Your child learns to read a word problem in steps before choosing how to solve it.",
+          "good": "\"Altogether means add. How many left means subtract.\"",
+          "next": "If the story has more than one step, split it."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Equal groups and arrays",
+      "goal": "Meet multiplication as equal groups and as rows in an array.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Groups in the kitchen",
+          "mins": 5,
+          "do": "Show 3 plates with 4 pieces of fruit on each. Ask 'How many pieces?' Let them count. Say 'When every group has the same number, there is a quicker way than counting one by one.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Turn the array (Experiment e2)",
+          "mins": 12,
+          "do": "Do Experiment e2. Your child makes 3 rows of 5 beans, then turns the paper a quarter turn. Ask 'How many rows now? How many in each? Is the total the same?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "act",
+          "title": "Idli plates and arrays (Activity a2)",
+          "mins": 12,
+          "do": "Do Activity a2: count the cups in an idli plate or the cups in a muffin tray (or draw one). Ask 'How many rows? How many in a row?' Write 'rows × in each row'. Show the little × sign and say 'times'. Write 3 × 4 = 12 and say 'three fours are twelve'. Let your child draw an array for 2 × 5.",
+          "ref": "a2"
+        },
+        {
+          "kind": "read",
+          "title": "Multiplication in the book",
+          "mins": 6,
+          "do": "Read the book's first pages on equal groups together. Ask 'Which pictures show equal groups? Which do not?' Good answers: 'groups must have the same number'. If unsure, count each group aloud."
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "15 beans or dried peas",
+        "an idli plate or muffin tray if you have one",
+        "paper and pencil"
+      ],
+      "pages": "Pages 164–165",
+      "book": "The book teaches multiplication as equal groups.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"There are 3 plates with 4 pieces of fruit on each. How many pieces?\"",
+          "why": "Your child sees that when every group has the same number there is a quicker way than counting one by one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child turns an array and sees that the total stays the same."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts rows and cups in an idli plate and writes multiplication sums."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If I turn the 3 rows of 5 beans, is the total the same? Is 5 - 3 the same as 3 - 5?\"",
+          "why": "Turning an array adds and takes away nothing, so we only need to learn half of a table. It is not true for every operation: 5 - 3 is not 3 - 5.",
+          "good": "\"Turning does not change the total, but taking away does change.\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Twos, fives and tens",
+      "goal": "Count in twos, fives and tens and see the patterns in the tables.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count",
+          "mins": 6,
+          "do": "Count by 2s to 20, by 5s to 50, by 10s to 100, clapping on each. Ask 'What do you notice about 5s? About 10s?' Good answers: 'the last digit is 0 or 5', 'the last digit is always 0'."
+        },
+        {
+          "kind": "do",
+          "title": "Write the tables",
+          "mins": 12,
+          "do": "Ask your child to write 1 × 2 to 10 × 2, 1 × 5 to 10 × 5 and 1 × 10 to 10 × 10 as a list (2, 4, 6...). Ask 'Which table looks like a tens table? Which answers in the 5s table also appear in the 10s table? Why?' (Every second one, such as 10, 20, 30, because two fives make a ten). Use coloured pencils: circle the even numbers in 2s. Ask 'Are all answers of 2s even? Why?'"
+        },
+        {
+          "kind": "outdoor",
+          "title": "Everyone does maths: legs and petals (Activity a3)",
+          "mins": 12,
+          "do": "Do Activity a3 in a garden or from a picture. Count legs in groups: 2 for a bird, 4 for a goat or dog, 6 for an ant, 8 for a spider; petals 5 for hibiscus. Write the repeated addition and the multiplication. Ask 'How many legs on 3 spiders?' (24)",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Tables in the book",
+          "mins": 5,
+          "do": "Look at the book's pages on 2s, 5s and 10s. Let your child do two of the questions aloud and say how they know."
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "paper and pencil, coloured pencils",
+        "a garden, a picture of animals or a nature book"
+      ],
+      "pages": "Pages 165–166",
+      "book": "The book teaches the 2, 5 and 10 tables.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count by 2s to 20, by 5s to 50 and by 10s to 100, clapping. What do you notice about the 5s? About the 10s?\"",
+          "why": "Your child sees patterns in the tables to help them remember.",
+          "good": "\"The last digit is 0 or 5\" and \"the last digit is always 0\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write the tables",
+          "mins": 12,
+          "need": "Paper and coloured pencils",
+          "why": "Your child writes out the 2, 5 and 10 tables and sees how they are connected.",
+          "steps": [
+            "Write 1 × 2 to 10 × 2, 1 × 5 to 10 × 5 and 1 × 10 to 10 × 10 as lists.",
+            "Ask: \"Which answers in the 5s table also appear in the 10s table? Why?\" Every second one, such as 10, 20 and 30, because two fives make a ten.",
+            "Circle the even numbers in the 2s. Ask: \"Are all answers of 2s even? Why?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child counts legs and petals in a garden and finds that multiplication is how living things are counted too."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many legs on 3 spiders?\"",
+          "why": "Your child uses repeated groups to multiply.",
+          "good": "24."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Sharing and grouping: division",
+      "goal": "Meet division as sharing equally and as making groups, and ask what is fair.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Share 12 sweets",
+          "mins": 5,
+          "do": "Give 12 dry fruits or counters. Ask 'Share these equally between 2 people. How many each?' (6). 'Between 3?' (4). 'Between 5?' Listen. Say 'Between 5 we have 2 left over. Not everything shares equally.'"
+        },
+        {
+          "kind": "act",
+          "title": "Fair shares (Activity a4)",
+          "mins": 15,
+          "do": "Do Activity a4. Share 20 counters among 2, then 5, then 10 plates. Say each as 'twenty shared between five is four'. Then ask the big question: is equal always fair?",
+          "ref": "a4"
+        },
+        {
+          "kind": "read",
+          "title": "Division in the book",
+          "mins": 8,
+          "do": "Read the book's pages on sharing and grouping. Ask 'Which pictures show sharing, which show making groups? Can you tell the difference in the answer?' Good: 'the same answer, two different questions'. Write 20 ÷ 5 = 4 and say 'twenty divided by five is four'."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 7,
+          "do": "Start Worksheet 2 (stretch): section A (multiplication) now, section B (division) tomorrow. Let your child say each answer aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "20 counters, 10 paper plates",
+        "paper and pencil"
+      ],
+      "pages": "Page 167",
+      "book": "The book teaches division as sharing and grouping.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Share 12 dry fruits equally between 2 people. How many each? Between 3? Between 5?\"",
+          "why": "Your child learns that division is sharing equally, and that sometimes there is some left over.",
+          "good": "6, 4, and \"2 left over\"."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child shares 20 counters among different plates and asks whether equal is always fair."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is equal always fair?\"",
+          "why": "Your child thinks about whether sharing the same amount is fair when people need different amounts.",
+          "open": true,
+          "next": "Do not give an answer. Ask for an example from their own life."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 20 shared between 5? Say it as 20 ÷ 5 = 4.\"",
+          "why": "Your child learns to say and write a division sum, and sees that sharing and making groups give the same answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Multiplication and division are partners; two Indian voices",
+      "goal": "Connect multiplication and division, solve stories, and meet Bhaskara and the book of Lilavati.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Two facts from one",
+          "mins": 6,
+          "do": "Say '3 × 5 = 15'. Ask 'What can I say about 15 ÷ 5? About 15 ÷ 3?' Let them find 3 and 5. Say 'Divide and multiply undo each other, as add and subtract do.'"
+        },
+        {
+          "kind": "do",
+          "title": "Fact family cards",
+          "mins": 10,
+          "do": "Write a family on four cards: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5. Let your child make their own for 2, 5 and 10 tables, for example 3 × 10 = 30. Ask 'How many sums in a family? Which numbers stay the same?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Bhaskara and Lilavati (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1. Ask the question at the end. Then give your child two story problems in your own words and a 12th-century feel: 'A garland seller has 5 garlands of 10 flowers. How many flowers?' (50) 'She shares 30 flowers equally among 10 girls. How many each?' (3)",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Finish Worksheet 2 (stretch)",
+          "mins": 11,
+          "do": "Finish Worksheet 2 (stretch): section B (division). Ask your child to check each division with the matching multiplication.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "four index cards",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book shows that multiplication and division undo each other.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"3 × 5 = 15. What can I say about 15 ÷ 5? About 15 ÷ 3?\"",
+          "why": "Your child finds that dividing undoes multiplying, as subtracting undoes adding.",
+          "good": "3 and 5."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fact family cards",
+          "mins": 10,
+          "need": "Four cards",
+          "why": "Your child sees that four sums come from the same three numbers.",
+          "steps": [
+            "Write a family on four cards: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 5 = 4 and 20 ÷ 4 = 5.",
+            "Let your child make their own for the 2, 5 and 10 tables, such as 3 × 10 = 30.",
+            "Ask: \"How many sums in a family? Which numbers stay the same?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child meets Bhaskara II, who wrote a book of arithmetic problems in India."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A garland seller has 5 garlands of 10 flowers each. How many flowers? She shares 30 flowers equally among 10 girls. How many each?\"",
+          "why": "Your child solves stories with multiplication and division.",
+          "good": "50 and 3."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you could write a book of maths problems for children, what questions about your town would you ask?\"",
+          "why": "Your child learns that maths questions can come from the places and people around them, as Bhaskara's did.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Review and teach it back",
+      "goal": "Review add, subtract, multiply and divide, then teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask rapid questions: '46 + 27? 80 - 35? 5 × 6? 40 ÷ 10? What undoes addition? What undoes multiplication?' Accept any method and ask how they got it."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3 (challenge). Let your child explain each written answer aloud first. For the last two questions say there is no single right answer; the reason matters.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with sticks or on a number line.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach a soft toy how to find 38 + 27 and how to share 20 laddus among 5 children. Then ask 'Who decided that we write 38 as 3 and 8? Could we write it another way?' Listen. Say 'People chose this way of writing, and it works. Other peoples chose other ways, such as the Roman letters, where the place of a symbol means something different.'"
+        }
+      ],
+      "need": [
+        "Learner's Book 2, pages 146–167",
+        "sticks, paper, soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions on the whole unit.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 46 + 27? 80 - 35? 5 × 6? 40 ÷ 10? What undoes addition? What undoes multiplication?\"",
+          "why": "Your child uses all four operations and the idea that they undo each other.",
+          "good": "73, 45, 30, 4, subtraction and division.",
+          "next": "Ask how they got each answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy how to find 38 + 27 and how to share 20 laddus among 5 children.\"",
+          "why": "Teaching someone else shows what your child understands and helps them remember it.",
+          "next": "If an answer is wrong, ask: \"Show me with sticks or on a number line.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided that we write 38 as 3 and 8? Could we write it another way?\"",
+          "why": "People chose this way of writing, and it works. Other peoples chose other ways, such as the Roman letters, where the place of a symbol means something different.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their ideas."
+        }
+      ]
+    }
   ],
-  [
-   "inverse",
-   "an operation that undoes another, such as subtract undoing add"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Add, subtract and partner sums",
+      "day": 6,
+      "sections": [
+        [
+          "A. Adding and subtracting",
+          [
+            {
+              "t": "fill",
+              "p": "34 + 25 = ____",
+              "a": [
+                "59"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "47 + 28 = ____",
+              "a": [
+                "75"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "63 - 21 = ____",
+              "a": [
+                "42"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "71 - 36 = ____",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sum checks 58 + 17 = 75?",
+              "opts": [
+                "75 - 17",
+                "75 + 17",
+                "58 - 17",
+                "17 - 58"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Partner sums",
+          [
+            {
+              "t": "fill",
+              "p": "26 + 38 = 64, so 64 - 38 = ____",
+              "a": [
+                "26"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "90 - 45 = 45, so 45 + 45 = ____",
+              "a": [
+                "90"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the sum to its answer.",
+              "pairs": [
+                [
+                  "35 + 20",
+                  "55"
+                ],
+                [
+                  "80 - 30",
+                  "50"
+                ],
+                [
+                  "49 + 11",
+                  "60"
+                ],
+                [
+                  "72 - 27",
+                  "45"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A pencil costs ₹18 and an eraser ₹15. How much for both?",
+              "opts": [
+                "₹3",
+                "₹33",
+                "₹23",
+                "₹30"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Zainab says 52 - 27 = 35. You add 35 + 27. What do you get?",
+              "opts": [
+                "52",
+                "62",
+                "72",
+                "8"
+              ],
+              "a": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Multiplication and division",
+      "day": 10,
+      "sections": [
+        [
+          "A. Multiplication",
+          [
+            {
+              "t": "fill",
+              "p": "5 plates with 2 idlis on each plate: 2 + 2 + 2 + 2 + 2 = ____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4 × 5 = ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 × 10 = ____",
+              "a": [
+                "70"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the same as 3 × 5?",
+              "opts": [
+                "5 + 5 + 5",
+                "3 + 3",
+                "5 + 3",
+                "3 + 5 + 5"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the double.",
+              "pairs": [
+                [
+                  "Double 6",
+                  "12"
+                ],
+                [
+                  "Double 9",
+                  "18"
+                ],
+                [
+                  "Double 20",
+                  "40"
+                ],
+                [
+                  "Double 15",
+                  "30"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Division",
+          [
+            {
+              "t": "fill",
+              "p": "20 laddus shared equally among 5 children. Each gets ____",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "30 ÷ 10 = ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "18 ÷ 2 = ?",
+              "opts": [
+                "8",
+                "9",
+                "16",
+                "20"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "40 ÷ 5 = ____",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Is each number even or odd?",
+              "items": [
+                "12",
+                "15",
+                "20",
+                "27",
+                "30",
+                "41"
+              ],
+              "cats": [
+                "Even",
+                "Odd"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Can 20 sweets be shared equally among 3 children with none left over? Try it with counters and say what happens.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles with numbers",
+      "day": 12,
+      "sections": [
+        [
+          "A. Number puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A spider has 8 legs. 3 spiders have ____ legs.",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A farmer plants 6 rows of 5 saplings and then 4 more. How many saplings? ____",
+              "a": [
+                "34"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "I think of a number, double it and get 36. The number is ____",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "____ + 28 = 70",
+              "a": [
+                "42"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which one is NOT equal to 40?",
+              "opts": [
+                "25 + 15",
+                "50 - 10",
+                "4 × 10",
+                "30 + 20"
+              ],
+              "a": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A pack of 5 pens costs ₹10. How much for 3 packs?",
+              "opts": [
+                "₹15",
+                "₹30",
+                "₹50",
+                "₹13"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Thinking",
+          [
+            {
+              "t": "write",
+              "p": "Is 64 - 29 the same as 64 - 30 and then adding 1? Explain why this works.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Why can an even number be shared between 2 with none left, but an odd number always has 1 left over?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Meera says sharing 20 laddus equally between 2 children is always fair. When might equal not be fair? What would you do?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "multiply",
-   "find the total of equal groups"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Four sums from three numbers",
+      "day": 6,
+      "question": "Do addition and subtraction undo each other?",
+      "need": [
+        "3 cards or papers",
+        "pencil"
+      ],
+      "steps": [
+        "Write 23, 14 and 37 on three cards, one number on each.",
+        "Find every addition sum you can make with them, like 14 + 23 = 37.",
+        "Find every subtraction sum you can make, like 37 - 14 = 23.",
+        "Write all of them in a list and count how many.",
+        "Try again with another trio: 25, 40 and 65."
+      ],
+      "predict": "Ask: 'How many different sums do you think we can make from three numbers?' Write the guess.",
+      "observe": "Four sums for each trio: two additions (14 + 23 = 37 and 23 + 14 = 37) and two subtractions (37 - 14 = 23 and 37 - 23 = 14). The biggest number is always the answer of the additions and the first number of the subtractions.",
+      "why": "Adding a number and then taking the same number away brings you back to where you started. The sums are partners, so a subtraction can check an addition and an addition can check a subtraction.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Turn the array",
+      "day": 8,
+      "question": "Does 3 rows of 5 hold the same as 5 rows of 3?",
+      "need": [
+        "15 beans, dried peas or buttons",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Put 15 beans on the table in 3 rows of 5.",
+        "Count the rows and the number in each row, then write 3 × 5.",
+        "Turn the paper a quarter turn. Count the rows and the number in each row again.",
+        "Write what you see: 5 × 3.",
+        "Try 2 rows of 7 (14 beans) and 4 rows of 5 (20 beans)."
+      ],
+      "predict": "Ask: 'If I turn the beans, will the number of beans change?' Write the guess.",
+      "observe": "Every array gives two multiplication facts with the same answer: 3 × 5 = 5 × 3 = 15.",
+      "why": "Turning an array does not add or take away any beans, so the total stays the same. This is why we only need to learn half of a table. It is not true for every operation: 5 - 3 is not 3 - 5.",
+      "safety": "",
+      "time": "15 minutes"
+    }
   ],
-  [
-   "array",
-   "objects in equal rows and columns"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: the shopkeeper's change",
+      "day": 5,
+      "mins": 13,
+      "need": [
+        "play coins and notes, or real ones",
+        "paper tags with prices"
+      ],
+      "steps": [
+        "One person is the shopkeeper, one the customer.",
+        "Choose a price between ₹10 and ₹49 and a payment of ₹50.",
+        "The shopkeeper counts up from the price to the next ten, then to ₹50, handing coins as they count: 37, 40, 50.",
+        "Add the coins to find the change and write the subtraction: 50 - 37 = 13.",
+        "Swap roles and do four more."
+      ],
+      "outcome": "A real way many shopkeepers give change, by counting up, and a link between counting on and taking away."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: idli plates and arrays",
+      "day": 8,
+      "mins": 12,
+      "need": [
+        "an idli plate or a muffin tray, or a drawing of one",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count the cups in one row and the number of rows.",
+        "Write 'rows × in each row' and the answer.",
+        "Count the cups the other way (turn the plate).",
+        "Draw an array for 2 × 5 and for 5 × 2 on paper.",
+        "Ask: how many idlis if we use 3 plates?"
+      ],
+      "outcome": "An array drawn from a real kitchen thing, and the first sense that rows and columns make multiplication."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: legs and petals",
+      "day": 9,
+      "mins": 12,
+      "need": [
+        "a garden or picture of animals",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Choose animals: a sparrow has 2 legs, a goat 4, an ant 6, a spider 8.",
+        "Draw 3 of one kind and count the legs in groups: 6 + 6 + 6.",
+        "Write it as a multiplication: 3 × 6 = 18.",
+        "Count the petals of a hibiscus flower: usually 5. How many petals on 4 flowers? Count by 5s.",
+        "Say: whom did you not count? How would a bee count a flower?"
+      ],
+      "outcome": "A page of true facts about legs and petals, and repeated adding turned into multiplication."
+    },
+    {
+      "id": "a4",
+      "title": "Fair shares",
+      "day": 10,
+      "mins": 15,
+      "need": [
+        "20 counters or dry fruits",
+        "10 paper plates"
+      ],
+      "steps": [
+        "Put the 20 counters in a heap in the middle.",
+        "Share them equally among 2 plates, then 5, then 10, one at a time.",
+        "Write each as a division: 20 ÷ 2 = 10, 20 ÷ 5 = 4, 20 ÷ 10 = 2.",
+        "Imagine one child has not eaten all day. Is equal still fair?",
+        "Talk about how families decide who gets what."
+      ],
+      "outcome": "Division as sharing, and the question of whether equal and fair mean the same."
+    }
   ],
-  [
-   "divide",
-   "share equally or make equal groups"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Bhaskara II, also called Bhaskaracharya (1114 to about 1185), India",
+      "idea": "Bhaskara wrote the Lilavati, a book of arithmetic problems and rules, as the first part of a larger work finished in 1150. It covers adding, subtracting, multiplying and dividing, fractions, and many everyday problems about money, goods and shares. Many problems are written in verse.",
+      "then": "A story says the book was named for his daughter, Lilavati. That story is told in many places, but it comes from long after his time, so we cannot be sure it is true.",
+      "now": "The book was copied and taught for centuries in India. People still study it for the way it presents problems, and it shows how long people have been solving questions about sharing and buying.",
+      "status": "accepted",
+      "ask": "If you could write a book of maths problems for children, what questions about your town would you ask? Is a story about the name of the book needed for the maths to be good?",
+      "day": 11
+    },
+    {
+      "id": "v2",
+      "who": "Brahmagupta (born 598, died about 668), India",
+      "idea": "In his book written in 628, Brahmagupta gave rules for using zero as a number, such as that adding zero to a number leaves it the same, and that a number minus itself is zero. Indian place value, with zero holding an empty place, is what lets us write 40 and 4 differently.",
+      "then": "Other cultures had used a mark for an empty place, but Brahmagupta is the earliest we know who set out the rules of zero as a number. His rule for dividing by zero was not right in today's maths.",
+      "now": "Today we say dividing by zero cannot be done. The number system with place value and zero spread from India to the Arab world and then to Europe, and we use it every day.",
+      "status": "accepted",
+      "ask": "What would be hard if we had no zero to hold an empty place? How would you write the difference between 4 and 40?",
+      "day": 2
+    }
   ],
-  [
-   "double",
-   "two times a number"
-  ],
-  [
-   "even",
-   "a number that can be shared between 2 with none left"
-  ],
-  [
-   "odd",
-   "a number that has 1 left over when shared between 2"
+  "check": [
+    {
+      "q": "How do you add 38 + 27 with bundles and loose sticks?",
+      "a": "Add the ones (8 + 7 = 15), trade ten ones for a new bundle, then add the tens: 65."
+    },
+    {
+      "q": "What is 52 - 27, and how can you check it?",
+      "a": "25. Check: 25 + 27 = 52."
+    },
+    {
+      "q": "If 23 + 14 = 37, name two subtractions with these numbers.",
+      "a": "37 - 14 = 23 and 37 - 23 = 14."
+    },
+    {
+      "q": "What does 4 × 5 mean, and what is the answer?",
+      "a": "Four groups of five, or 4 rows of 5: 20."
+    },
+    {
+      "q": "Why do 3 × 5 and 5 × 3 have the same answer?",
+      "a": "Turning an array of 3 rows of 5 gives 5 rows of 3; no beans were added or taken away."
+    },
+    {
+      "q": "Share 30 laddus equally among 10 children. How many each?",
+      "a": "3."
+    },
+    {
+      "q": "What does zero do in the number 40?",
+      "a": "It holds the place of the ones, so the 4 means four tens."
+    },
+    {
+      "q": "Is sharing equally always fair?",
+      "a": "Not always. Equal means the same amount; fair may depend on need. People decide together."
+    }
   ]
- ],
- "day_mins": 35,
- "days": [
-  {
-   "n": 1,
-   "title": "Adding at the shop",
-   "goal": "Open with a real shopping question and add two 2-digit numbers with no carrying, using bundles of ten.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How much altogether?",
-     "mins": 6,
-     "do": "Ask 'At the shop a pencil is ₹12 and a notebook is ₹23. How much do I pay?' Let your child try any way: counting on a number line, with coins or fingers. Ask 'How did you do it?' and write down each way. Listen for 'ten and two, twenty and three' or 'I put the tens together'. Say 'There are many ways to add. Today we will pick the clearest and find why it works.'"
-    },
-    {
-     "kind": "do",
-     "title": "Bundles of ten",
-     "mins": 14,
-     "do": "Give 40 ice-cream sticks or lolly sticks and rubber bands. Make bundles of ten and loose ones. Show 23 as 2 bundles and 3 loose sticks, and 12 as 1 bundle and 2 loose. Join them: 3 bundles and 5 loose is 35. Let your child do 34 + 25, 41 + 36 and 52 + 27 with sticks first, then write the sum with tens under tens and ones under ones. Ask 'Which do we add first? Does the order matter?' Good answer: 'ones with ones and tens with tens'. If stuck, say the number as tens and ones."
-    },
-    {
-     "kind": "read",
-     "title": "Open the unit (start at page 146)",
-     "mins": 10,
-     "do": "Open the book at page 146 (the unit runs to page 167; the pages are a scan, so look at them together by their pictures). Ask 'What are the children in the picture adding? What tools do they use, a number line, blocks, a number square?' Let your child choose one method on the page and try its first example aloud. Say you will return to the book's own pages each day, in its order."
-    },
-    {
-     "kind": "think",
-     "title": "Why place matters",
-     "mins": 5,
-     "do": "Write 3 and 2 on paper. Make 23 and 32 with your sticks. Ask 'Same digits, same numbers?' Listen for 'no, the place is different'. Say 'The digit 2 means 2 tens in 23 and 2 ones in 32. People chose this way of writing, and it is why adding by place works.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "40 ice-cream sticks and rubber bands",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Adding when ten ones make a new ten",
-   "goal": "Add two 2-digit numbers with carrying and meet the idea that ten ones become one ten.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count in tens",
-     "mins": 5,
-     "do": "Count by tens from 5 (5, 15, 25...) and from 3 (3, 13, 23...) up to about 63. Ask 'What stays the same? What changes?' Good answer: 'the ones digit stays, the tens digit goes up by one'."
-    },
-    {
-     "kind": "do",
-     "title": "Trading ten ones for one ten",
-     "mins": 14,
-     "do": "With your sticks, make 38 (3 bundles, 8 loose) and 27 (2 bundles, 7 loose). Join them: 5 bundles and 15 loose. Ask 'Fifteen loose is too many. What can we do?' Let your child trade ten loose for a new bundle. Now there are 6 bundles and 5 loose: 65. Write 38 + 27 = 65, with a small 1 under the tens for the new bundle. Repeat with 46 + 29 (75) and 57 + 35 (92). If stuck, ask 'How many loose? Is it ten or more?'"
-    },
-    {
-     "kind": "read",
-     "title": "Adding with carrying in the book",
-     "mins": 10,
-     "do": "Find the pages where the book adds two numbers and the ones make more than ten, and read the examples with your child. For each, ask 'Which step is the same as our bundles?' Let your child point at the 'trade'. Give two more sums to try, 28 + 15 and 49 + 26 (43 and 75), and let your child choose the method they like."
-    },
-    {
-     "kind": "talk",
-     "title": "The first rules for zero (Voice v2)",
-     "mins": 6,
-     "do": "Read Voice v2 aloud. Ask 'Why does 40 need a zero?' Listen for 'to show there are no ones'. Say 'Without a zero the digit 4 could mean 4 or 40 or 400. The zero holds the place.'",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "40 ice-cream sticks and rubber bands",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Jumping on a number line",
-   "goal": "Add by jumping, in tens and then ones, and choose a method.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Add tens fast",
-     "mins": 5,
-     "do": "Rapid fire: 30 + 20, 40 + 40, 60 + 30, 50 + 50, 70 + 20. Ask 'How do you do it so fast?' Good answer: 'it is 3 tens and 2 tens, which is 5 tens'."
-    },
-    {
-     "kind": "do",
-     "title": "Draw a number line",
-     "mins": 14,
-     "do": "Draw a long line on paper marked 0 to 100 in tens. Add 36 + 27: start at 36, jump 20 to 56, then jump 4 to 60, then jump 3 to 63. Let your child say each jump. Do 48 + 35 (83) and 59 + 24 (83). Ask 'What do you notice about the last two answers?' Good: 'both are 83 though the numbers are different'. Ask why: 59 is 11 more than 48 and 24 is 11 less than 35, so what one gains the other loses and the total stays the same."
-    },
-    {
-     "kind": "read",
-     "title": "Number line problems in the book",
-     "mins": 8,
-     "do": "Open the book's pages with number lines and let your child choose three problems. Ask 'Which jumps did you use?' Accept different jumps that reach the same answer. If wrong, ask 'Where did you land after the tens?'"
-    },
-    {
-     "kind": "act",
-     "title": "The shop game",
-     "mins": 8,
-     "do": "One person is the shopkeeper. Use paper price tags between ₹10 and ₹49. The customer picks two things and says the total. The shopkeeper checks on the number line. Swap roles after four rounds. Ask 'Which method did you use this time?'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "paper, pencil, ruler",
-    "price tags written on paper"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Taking away tens and ones",
-   "goal": "Subtract a 2-digit number from a 2-digit number when no exchange is needed.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Subtract tens",
-     "mins": 5,
-     "do": "Rapid fire: 70 - 30, 90 - 20, 50 - 50, 80 - 60. Ask 'What is 8 tens minus 6 tens?' Say 'We can subtract tens just like ones.'"
-    },
-    {
-     "kind": "do",
-     "title": "Take away with sticks",
-     "mins": 14,
-     "do": "Show 74 as 7 bundles and 4 loose. Take away 32: remove 3 bundles and 2 loose. Count what is left: 4 bundles and 2 loose, 42. Write 74 - 32 = 42 with tens under tens. Do 86 - 41 (45) and 59 - 23 (36). Ask 'Do we take away ones first or tens first? Does it matter?' Good answer: 'either, but be careful to keep place'."
-    },
-    {
-     "kind": "read",
-     "title": "Subtraction in the book",
-     "mins": 10,
-     "do": "Read the book's first subtraction examples with your child. For each ask 'What is taken away? What is left? Can you check it by adding?' Do not worry about how the book writes it; let your child pick the method that makes sense."
-    },
-    {
-     "kind": "act",
-     "title": "How many left?",
-     "mins": 6,
-     "do": "Play 'shop shelves': place 60 sticks as stock. Your child sells 23 and then 15, and says how many are left each time (37, then 22). Ask 'What if we sold 40 now? Can we?' Say 'We only have 22 sticks, so we cannot sell 40.' Let them see that 22 is less than 40."
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "60 ice-cream sticks or counters, in bundles of ten",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Taking away when we need to exchange",
-   "goal": "Subtract with exchange: unbundle a ten into ten ones, and give change by counting up.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Make a ten",
-     "mins": 5,
-     "do": "Ask 'What do I add to 7 to make 10? To 36 to make 40? To 58 to make 60?' (3, 4, 2). Say 'Counting up to the next ten is a very strong tool.'"
-    },
-    {
-     "kind": "do",
-     "title": "Unbundle a ten",
-     "mins": 12,
-     "do": "With sticks make 52 as 5 bundles and 2 loose. Ask 'Can I take 7 loose from 2 loose?' Let your child open one bundle: now 4 bundles and 12 loose. Take 7 loose: 5 left. Take away 2 bundles: 2 bundles. Answer 25. Do 63 - 18 (45) and 81 - 46 (35). Ask 'Is it still the same 52? Did the number change when we opened the bundle?' Listen for 'no, it is the same, only grouped differently'."
-    },
-    {
-     "kind": "act",
-     "title": "Shopkeeper's change (Activity a1)",
-     "mins": 13,
-     "do": "Do Activity a1 with play coins. A customer buys something for ₹37 and pays ₹50. The shopkeeper counts up, saying '37, 40, 50' and hands back coins as they count. Do three more with prices your child chooses. Ask 'Is counting up the same as subtracting?' (Yes, 50 - 37 = 13.)",
-     "ref": "a1"
-    },
-    {
-     "kind": "read",
-     "title": "Exchange in the book",
-     "mins": 5,
-     "do": "Look at the book's pages where subtraction needs exchange. Ask 'What does the small number show? Which step is the unbundling?' If stuck, hold up the sticks again."
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "40 sticks and rubber bands",
-    "play coins and notes (₹1, ₹2, ₹5, ₹10, ₹20) or real ones"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Addition and subtraction are partners",
-   "goal": "See that addition and subtraction undo each other and use this to check answers.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Undo it",
-     "mins": 5,
-     "do": "Say: 'I think of a number, add 10, and get 34. What was it?' (24). Do it again with take away: 'Subtract 6 and get 20.' (26). Say 'You undid what I did. That is what we study today.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Four sums from three numbers (Experiment e1)",
-     "mins": 15,
-     "do": "Do Experiment e1. Write 23, 14 and 37 on three cards. Your child finds all the addition and subtraction sums that can be made from them. Ask 'How many different sums? What do you notice?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Connecting add and subtract in the book",
-     "mins": 7,
-     "do": "Read the book's pages on inverse sums, where an addition and a subtraction use the same numbers. Ask 'If 45 + 20 = 65, what else do we know? Why?' Good answers: '65 - 20 = 45', '65 - 45 = 20'."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 8,
-     "do": "Do Worksheet 1 (core), section A. Let your child say each answer aloud and check by the partner sum: 'If 34 + 25 = 59, then 59 - 25 should be 34. Is it?'",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "three cards",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Fact families, missing numbers and word problems",
-   "goal": "Use partner sums to find missing numbers and solve short stories.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Missing number",
-     "mins": 6,
-     "do": "Write '__ + 14 = 50' on paper. Ask 'What goes in the blank?' Let your child choose: 50 - 14 = 36. Check: 36 + 14 = 50. Do '63 - __ = 20' (43)."
-    },
-    {
-     "kind": "do",
-     "title": "Spot the mistake",
-     "mins": 12,
-     "do": "Write on paper 'Meena says 52 - 27 = 35'. Ask your child to check using addition: 35 + 27 = 62, not 52, so she is wrong. Find the right answer (25) and the likely slip (she took the smaller digit from the larger, 7 - 2 = 5, instead of exchanging). Say 'Mistakes are clues, not shame.' Let your child invent a wrong sum for you to find."
-    },
-    {
-     "kind": "read",
-     "title": "Word problems in the book",
-     "mins": 10,
-     "do": "Choose three word problems from the book's pages in this part. Ask 'What do we know? What do we want to find? Is it add or subtract?' Let your child draw a number line or bar. Good answer: 'altogether means add, how many left means subtract'. If the story has more than one step, split it."
-    },
-    {
-     "kind": "ws",
-     "title": "Finish Worksheet 1 (core)",
-     "mins": 7,
-     "do": "Finish Worksheet 1 (core), section B. Check each answer together by doing the partner sum.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Equal groups and arrays",
-   "goal": "Meet multiplication as equal groups and as rows in an array.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Groups in the kitchen",
-     "mins": 5,
-     "do": "Show 3 plates with 4 pieces of fruit on each. Ask 'How many pieces?' Let them count. Say 'When every group has the same number, there is a quicker way than counting one by one.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Turn the array (Experiment e2)",
-     "mins": 12,
-     "do": "Do Experiment e2. Your child makes 3 rows of 5 beans, then turns the paper a quarter turn. Ask 'How many rows now? How many in each? Is the total the same?'",
-     "ref": "e2"
-    },
-    {
-     "kind": "act",
-     "title": "Idli plates and arrays (Activity a2)",
-     "mins": 12,
-     "do": "Do Activity a2: count the cups in an idli plate or the cups in a muffin tray (or draw one). Ask 'How many rows? How many in a row?' Write 'rows × in each row'. Show the little × sign and say 'times'. Write 3 × 4 = 12 and say 'three fours are twelve'. Let your child draw an array for 2 × 5.",
-     "ref": "a2"
-    },
-    {
-     "kind": "read",
-     "title": "Multiplication in the book",
-     "mins": 6,
-     "do": "Read the book's first pages on equal groups together. Ask 'Which pictures show equal groups? Which do not?' Good answers: 'groups must have the same number'. If unsure, count each group aloud."
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "15 beans or dried peas",
-    "an idli plate or muffin tray if you have one",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Twos, fives and tens",
-   "goal": "Count in twos, fives and tens and see the patterns in the tables.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Skip count",
-     "mins": 6,
-     "do": "Count by 2s to 20, by 5s to 50, by 10s to 100, clapping on each. Ask 'What do you notice about 5s? About 10s?' Good answers: 'the last digit is 0 or 5', 'the last digit is always 0'."
-    },
-    {
-     "kind": "do",
-     "title": "Write the tables",
-     "mins": 12,
-     "do": "Ask your child to write 1 × 2 to 10 × 2, 1 × 5 to 10 × 5 and 1 × 10 to 10 × 10 as a list (2, 4, 6...). Ask 'Which table looks like a tens table? Which answers in the 5s table also appear in the 10s table? Why?' (Every second one, such as 10, 20, 30, because two fives make a ten). Use coloured pencils: circle the even numbers in 2s. Ask 'Are all answers of 2s even? Why?'"
-    },
-    {
-     "kind": "outdoor",
-     "title": "Everyone does maths: legs and petals (Activity a3)",
-     "mins": 12,
-     "do": "Do Activity a3 in a garden or from a picture. Count legs in groups: 2 for a bird, 4 for a goat or dog, 6 for an ant, 8 for a spider; petals 5 for hibiscus. Write the repeated addition and the multiplication. Ask 'How many legs on 3 spiders?' (24)",
-     "ref": "a3"
-    },
-    {
-     "kind": "read",
-     "title": "Tables in the book",
-     "mins": 5,
-     "do": "Look at the book's pages on 2s, 5s and 10s. Let your child do two of the questions aloud and say how they know."
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "paper and pencil, coloured pencils",
-    "a garden, a picture of animals or a nature book"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Sharing and grouping: division",
-   "goal": "Meet division as sharing equally and as making groups, and ask what is fair.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Share 12 sweets",
-     "mins": 5,
-     "do": "Give 12 dry fruits or counters. Ask 'Share these equally between 2 people. How many each?' (6). 'Between 3?' (4). 'Between 5?' Listen. Say 'Between 5 we have 2 left over. Not everything shares equally.'"
-    },
-    {
-     "kind": "act",
-     "title": "Fair shares (Activity a4)",
-     "mins": 15,
-     "do": "Do Activity a4. Share 20 counters among 2, then 5, then 10 plates. Say each as 'twenty shared between five is four'. Then ask the big question: is equal always fair?",
-     "ref": "a4"
-    },
-    {
-     "kind": "read",
-     "title": "Division in the book",
-     "mins": 8,
-     "do": "Read the book's pages on sharing and grouping. Ask 'Which pictures show sharing, which show making groups? Can you tell the difference in the answer?' Good: 'the same answer, two different questions'. Write 20 ÷ 5 = 4 and say 'twenty divided by five is four'."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 7,
-     "do": "Start Worksheet 2 (stretch): section A (multiplication) now, section B (division) tomorrow. Let your child say each answer aloud.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "20 counters, 10 paper plates",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 11,
-   "title": "Multiplication and division are partners; two Indian voices",
-   "goal": "Connect multiplication and division, solve stories, and meet Bhaskara and the book of Lilavati.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Two facts from one",
-     "mins": 6,
-     "do": "Say '3 × 5 = 15'. Ask 'What can I say about 15 ÷ 5? About 15 ÷ 3?' Let them find 3 and 5. Say 'Divide and multiply undo each other, as add and subtract do.'"
-    },
-    {
-     "kind": "do",
-     "title": "Fact family cards",
-     "mins": 10,
-     "do": "Write a family on four cards: 4 × 5 = 20, 5 × 4 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5. Let your child make their own for 2, 5 and 10 tables, for example 3 × 10 = 30. Ask 'How many sums in a family? Which numbers stay the same?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Bhaskara and Lilavati (Voice v1)",
-     "mins": 8,
-     "do": "Read Voice v1. Ask the question at the end. Then give your child two story problems in your own words and a 12th-century feel: 'A garland seller has 5 garlands of 10 flowers. How many flowers?' (50) 'She shares 30 flowers equally among 10 girls. How many each?' (3)",
-     "ref": "v1"
-    },
-    {
-     "kind": "ws",
-     "title": "Finish Worksheet 2 (stretch)",
-     "mins": 11,
-     "do": "Finish Worksheet 2 (stretch): section B (division). Ask your child to check each division with the matching multiplication.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "four index cards",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 12,
-   "title": "Review and teach it back",
-   "goal": "Review add, subtract, multiply and divide, then teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask rapid questions: '46 + 27? 80 - 35? 5 × 6? 40 ÷ 10? What undoes addition? What undoes multiplication?' Accept any method and ask how they got it."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Do Worksheet 3 (challenge). Let your child explain each written answer aloud first. For the last two questions say there is no single right answer; the reason matters.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 8,
-     "do": "Ask the check questions aloud. If an answer is wrong, do not correct at once: ask 'Show me with sticks or on a number line.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 7,
-     "do": "Ask your child to teach a soft toy how to find 38 + 27 and how to share 20 laddus among 5 children. Then ask 'Who decided that we write 38 as 3 and 8? Could we write it another way?' Listen. Say 'People chose this way of writing, and it works. Other peoples chose other ways, such as the Roman letters, where the place of a symbol means something different.'"
-    }
-   ],
-   "need": [
-    "Learner's Book 2, pages 146–167",
-    "sticks, paper, soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Add, subtract and partner sums",
-   "day": 6,
-   "sections": [
-    [
-     "A. Adding and subtracting",
-     [
-      {
-       "t": "fill",
-       "p": "34 + 25 = ____",
-       "a": [
-        "59"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "47 + 28 = ____",
-       "a": [
-        "75"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "63 - 21 = ____",
-       "a": [
-        "42"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "71 - 36 = ____",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which sum checks 58 + 17 = 75?",
-       "opts": [
-        "75 - 17",
-        "75 + 17",
-        "58 - 17",
-        "17 - 58"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Partner sums",
-     [
-      {
-       "t": "fill",
-       "p": "26 + 38 = 64, so 64 - 38 = ____",
-       "a": [
-        "26"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "90 - 45 = 45, so 45 + 45 = ____",
-       "a": [
-        "90"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match the sum to its answer.",
-       "pairs": [
-        [
-         "35 + 20",
-         "55"
-        ],
-        [
-         "80 - 30",
-         "50"
-        ],
-        [
-         "49 + 11",
-         "60"
-        ],
-        [
-         "72 - 27",
-         "45"
-        ]
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A pencil costs ₹18 and an eraser ₹15. How much for both?",
-       "opts": [
-        "₹3",
-        "₹33",
-        "₹23",
-        "₹30"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Zainab says 52 - 27 = 35. You add 35 + 27. What do you get?",
-       "opts": [
-        "52",
-        "62",
-        "72",
-        "8"
-       ],
-       "a": 1
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Multiplication and division",
-   "day": 10,
-   "sections": [
-    [
-     "A. Multiplication",
-     [
-      {
-       "t": "fill",
-       "p": "5 plates with 2 idlis on each plate: 2 + 2 + 2 + 2 + 2 = ____",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "4 × 5 = ____",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "7 × 10 = ____",
-       "a": [
-        "70"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is the same as 3 × 5?",
-       "opts": [
-        "5 + 5 + 5",
-        "3 + 3",
-        "5 + 3",
-        "3 + 5 + 5"
-       ],
-       "a": 0
-      },
-      {
-       "t": "match",
-       "p": "Match the double.",
-       "pairs": [
-        [
-         "Double 6",
-         "12"
-        ],
-        [
-         "Double 9",
-         "18"
-        ],
-        [
-         "Double 20",
-         "40"
-        ],
-        [
-         "Double 15",
-         "30"
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Division",
-     [
-      {
-       "t": "fill",
-       "p": "20 laddus shared equally among 5 children. Each gets ____",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "30 ÷ 10 = ____",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "18 ÷ 2 = ?",
-       "opts": [
-        "8",
-        "9",
-        "16",
-        "20"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "40 ÷ 5 = ____",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Is each number even or odd?",
-       "items": [
-        "12",
-        "15",
-        "20",
-        "27",
-        "30",
-        "41"
-       ],
-       "cats": [
-        "Even",
-        "Odd"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Can 20 sweets be shared equally among 3 children with none left over? Try it with counters and say what happens.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles with numbers",
-   "day": 12,
-   "sections": [
-    [
-     "A. Number puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "A spider has 8 legs. 3 spiders have ____ legs.",
-       "a": [
-        "24"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A farmer plants 6 rows of 5 saplings and then 4 more. How many saplings? ____",
-       "a": [
-        "34"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "I think of a number, double it and get 36. The number is ____",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "____ + 28 = 70",
-       "a": [
-        "42"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which one is NOT equal to 40?",
-       "opts": [
-        "25 + 15",
-        "50 - 10",
-        "4 × 10",
-        "30 + 20"
-       ],
-       "a": 3
-      },
-      {
-       "t": "mcq",
-       "p": "A pack of 5 pens costs ₹10. How much for 3 packs?",
-       "opts": [
-        "₹15",
-        "₹30",
-        "₹50",
-        "₹13"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Thinking",
-     [
-      {
-       "t": "write",
-       "p": "Is 64 - 29 the same as 64 - 30 and then adding 1? Explain why this works.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "Why can an even number be shared between 2 with none left, but an odd number always has 1 left over?",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "Meera says sharing 20 laddus equally between 2 children is always fair. When might equal not be fair? What would you do?",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Four sums from three numbers",
-   "day": 6,
-   "question": "Do addition and subtraction undo each other?",
-   "need": [
-    "3 cards or papers",
-    "pencil"
-   ],
-   "steps": [
-    "Write 23, 14 and 37 on three cards, one number on each.",
-    "Find every addition sum you can make with them, like 14 + 23 = 37.",
-    "Find every subtraction sum you can make, like 37 - 14 = 23.",
-    "Write all of them in a list and count how many.",
-    "Try again with another trio: 25, 40 and 65."
-   ],
-   "predict": "Ask: 'How many different sums do you think we can make from three numbers?' Write the guess.",
-   "observe": "Four sums for each trio: two additions (14 + 23 = 37 and 23 + 14 = 37) and two subtractions (37 - 14 = 23 and 37 - 23 = 14). The biggest number is always the answer of the additions and the first number of the subtractions.",
-   "why": "Adding a number and then taking the same number away brings you back to where you started. The sums are partners, so a subtraction can check an addition and an addition can check a subtraction.",
-   "safety": "",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Turn the array",
-   "day": 8,
-   "question": "Does 3 rows of 5 hold the same as 5 rows of 3?",
-   "need": [
-    "15 beans, dried peas or buttons",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Put 15 beans on the table in 3 rows of 5.",
-    "Count the rows and the number in each row, then write 3 × 5.",
-    "Turn the paper a quarter turn. Count the rows and the number in each row again.",
-    "Write what you see: 5 × 3.",
-    "Try 2 rows of 7 (14 beans) and 4 rows of 5 (20 beans)."
-   ],
-   "predict": "Ask: 'If I turn the beans, will the number of beans change?' Write the guess.",
-   "observe": "Every array gives two multiplication facts with the same answer: 3 × 5 = 5 × 3 = 15.",
-   "why": "Turning an array does not add or take away any beans, so the total stays the same. This is why we only need to learn half of a table. It is not true for every operation: 5 - 3 is not 3 - 5.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: the shopkeeper's change",
-   "day": 5,
-   "mins": 13,
-   "need": [
-    "play coins and notes, or real ones",
-    "paper tags with prices"
-   ],
-   "steps": [
-    "One person is the shopkeeper, one the customer.",
-    "Choose a price between ₹10 and ₹49 and a payment of ₹50.",
-    "The shopkeeper counts up from the price to the next ten, then to ₹50, handing coins as they count: 37, 40, 50.",
-    "Add the coins to find the change and write the subtraction: 50 - 37 = 13.",
-    "Swap roles and do four more."
-   ],
-   "outcome": "A real way many shopkeepers give change, by counting up, and a link between counting on and taking away."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: idli plates and arrays",
-   "day": 8,
-   "mins": 12,
-   "need": [
-    "an idli plate or a muffin tray, or a drawing of one",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Count the cups in one row and the number of rows.",
-    "Write 'rows × in each row' and the answer.",
-    "Count the cups the other way (turn the plate).",
-    "Draw an array for 2 × 5 and for 5 × 2 on paper.",
-    "Ask: how many idlis if we use 3 plates?"
-   ],
-   "outcome": "An array drawn from a real kitchen thing, and the first sense that rows and columns make multiplication."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: legs and petals",
-   "day": 9,
-   "mins": 12,
-   "need": [
-    "a garden or picture of animals",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Choose animals: a sparrow has 2 legs, a goat 4, an ant 6, a spider 8.",
-    "Draw 3 of one kind and count the legs in groups: 6 + 6 + 6.",
-    "Write it as a multiplication: 3 × 6 = 18.",
-    "Count the petals of a hibiscus flower: usually 5. How many petals on 4 flowers? Count by 5s.",
-    "Say: whom did you not count? How would a bee count a flower?"
-   ],
-   "outcome": "A page of true facts about legs and petals, and repeated adding turned into multiplication."
-  },
-  {
-   "id": "a4",
-   "title": "Fair shares",
-   "day": 10,
-   "mins": 15,
-   "need": [
-    "20 counters or dry fruits",
-    "10 paper plates"
-   ],
-   "steps": [
-    "Put the 20 counters in a heap in the middle.",
-    "Share them equally among 2 plates, then 5, then 10, one at a time.",
-    "Write each as a division: 20 ÷ 2 = 10, 20 ÷ 5 = 4, 20 ÷ 10 = 2.",
-    "Imagine one child has not eaten all day. Is equal still fair?",
-    "Talk about how families decide who gets what."
-   ],
-   "outcome": "Division as sharing, and the question of whether equal and fair mean the same."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Bhaskara II, also called Bhaskaracharya (1114 to about 1185), India",
-   "idea": "Bhaskara wrote the Lilavati, a book of arithmetic problems and rules, as the first part of a larger work finished in 1150. It covers adding, subtracting, multiplying and dividing, fractions, and many everyday problems about money, goods and shares. Many problems are written in verse.",
-   "then": "A story says the book was named for his daughter, Lilavati. That story is told in many places, but it comes from long after his time, so we cannot be sure it is true.",
-   "now": "The book was copied and taught for centuries in India. People still study it for the way it presents problems, and it shows how long people have been solving questions about sharing and buying.",
-   "status": "accepted",
-   "ask": "If you could write a book of maths problems for children, what questions about your town would you ask? Is a story about the name of the book needed for the maths to be good?",
-   "day": 11
-  },
-  {
-   "id": "v2",
-   "who": "Brahmagupta (born 598, died about 668), India",
-   "idea": "In his book written in 628, Brahmagupta gave rules for using zero as a number, such as that adding zero to a number leaves it the same, and that a number minus itself is zero. Indian place value, with zero holding an empty place, is what lets us write 40 and 4 differently.",
-   "then": "Other cultures had used a mark for an empty place, but Brahmagupta is the earliest we know who set out the rules of zero as a number. His rule for dividing by zero was not right in today's maths.",
-   "now": "Today we say dividing by zero cannot be done. The number system with place value and zero spread from India to the Arab world and then to Europe, and we use it every day.",
-   "status": "accepted",
-   "ask": "What would be hard if we had no zero to hold an empty place? How would you write the difference between 4 and 40?",
-   "day": 2
-  }
- ],
- "check": [
-  {
-   "q": "How do you add 38 + 27 with bundles and loose sticks?",
-   "a": "Add the ones (8 + 7 = 15), trade ten ones for a new bundle, then add the tens: 65."
-  },
-  {
-   "q": "What is 52 - 27, and how can you check it?",
-   "a": "25. Check: 25 + 27 = 52."
-  },
-  {
-   "q": "If 23 + 14 = 37, name two subtractions with these numbers.",
-   "a": "37 - 14 = 23 and 37 - 23 = 14."
-  },
-  {
-   "q": "What does 4 × 5 mean, and what is the answer?",
-   "a": "Four groups of five, or 4 rows of 5: 20."
-  },
-  {
-   "q": "Why do 3 × 5 and 5 × 3 have the same answer?",
-   "a": "Turning an array of 3 rows of 5 gives 5 rows of 3; no beans were added or taken away."
-  },
-  {
-   "q": "Share 30 laddus equally among 10 children. How many each?",
-   "a": "3."
-  },
-  {
-   "q": "What does zero do in the number 40?",
-   "a": "It holds the place of the ones, so the 4 means four tens."
-  },
-  {
-   "q": "Is sharing equally always fair?",
-   "a": "Not always. Equal means the same amount; fair may depend on need. People decide together."
-  }
- ]
 }

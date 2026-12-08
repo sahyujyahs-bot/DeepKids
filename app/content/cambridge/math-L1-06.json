@@ -1,887 +1,1269 @@
 {
- "key": "cambridge|math|1|6",
- "board": "cambridge",
- "subj": "math",
- "level": 1,
- "n": 6,
- "title": "Unit 2C: What is money?, A class shop, Length (1)",
- "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 2C core activities 15.1 to 18.3 (pages 45-55). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child learns what money is for and uses rupee coins in a class shop, compares and measures length, orders things by weight, measures capacity with their own units, and meets the minute, the days of the week and the months. The big ideas: money works because we agree to trust it, we need the same unit to measure fairly, and the days and months are a calendar people share.",
- "goals": [
-  "By the end your child can name rupee coins and use them to buy and add",
-  "can measure and compare length with equal units",
-  "can order things by weight and compare capacity",
-  "can say the days and months in order and use a calendar"
- ],
- "words": [
-  [
-   "money",
-   "coins and notes that we use to buy things"
+  "key": "cambridge|math|1|6",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 1,
+  "n": 6,
+  "title": "Unit 2C: What is money?, A class shop, Length (1)",
+  "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 2C core activities 15.1 to 18.3 (pages 45-55). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book teaches what money is for and how to use rupee coins in a class shop. It then covers measuring length with equal units, ordering things by weight, comparing and measuring capacity with cups and spoons, and meeting the minute, the days of the week and the months. It uses a play shop, measuring, pouring, and a calendar.",
+  "goals": [
+    "By the end your child can name rupee coins and use them to buy and add",
+    "can measure and compare length with equal units",
+    "can order things by weight and compare capacity",
+    "can say the days and months in order and use a calendar"
   ],
-  [
-   "price",
-   "how much something costs"
+  "words": [
+    [
+      "money",
+      "coins and notes that we use to buy things"
+    ],
+    [
+      "price",
+      "how much something costs"
+    ],
+    [
+      "heavier",
+      "weighs more"
+    ],
+    [
+      "lighter",
+      "weighs less"
+    ],
+    [
+      "capacity",
+      "how much a container holds"
+    ],
+    [
+      "minute",
+      "60 seconds"
+    ],
+    [
+      "week",
+      "seven days"
+    ],
+    [
+      "month",
+      "one of twelve parts of a year"
+    ]
   ],
-  [
-   "heavier",
-   "weighs more"
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "What is money?",
+      "goal": "Know what money is for and name rupee coins and notes.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Swap game",
+          "mins": 6,
+          "do": "Say 'I have a banana and want your pencil. Would you swap?' Let your child say yes or no. Then say 'What if you do not want a banana?' Listen. Say 'Money solves this: everyone accepts it for anything.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 15.1",
+          "mins": 12,
+          "do": "Open the book at Core activity 15.1 What is money?. Find the pages whose footer says '15.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Look at the coins and notes the book shows. Ask your child to name each one and say which is worth the most. Show real ₹1, ₹2, ₹5, ₹10 coins and a ₹10 and ₹20 note next to the pictures."
+        },
+        {
+          "kind": "do",
+          "title": "Coin rubbing and sorting",
+          "mins": 8,
+          "do": "Place a sheet of paper on a coin and rub with a pencil to see the pattern. Sort the coins by value. Ask 'Is the biggest coin the one worth the most?' (not always) Say 'The number tells the value.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Why money?",
+          "mins": 4,
+          "do": "Ask 'What would happen if there were no money?' Listen. Say 'People used to swap things, like rice for cloth, and sometimes used shells called cowries. Money is something people agreed to trust.' Ask 'Why does a coin work only if everyone agrees?'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 15.1)",
+        "real or play coins and notes",
+        "paper and pencil"
+      ],
+      "pages": "Core activity 15.1",
+      "book": "The book shows rupee coins and notes and asks your child to name them and say which is worth the most.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I have a banana and want your pencil. Would you swap? What if you do not want a banana?\"",
+          "why": "Your child sees that swapping only works when both people want what the other has, which is the problem money solves.",
+          "good": "\"No, I would not swap\", or \"I would need something else you like\".",
+          "next": "Say: money is something everyone accepts for anything."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Coin rubbing and sorting",
+          "mins": 8,
+          "need": "Real coins, paper, pencil",
+          "why": "Your child learns that the number on a coin tells its value, not its size.",
+          "steps": [
+            "Put a sheet of paper over a coin and rub with a pencil to see the pattern.",
+            "Sort the coins by value, from least to most.",
+            "Ask: \"Is the biggest coin the one worth the most?\" (not always)",
+            "Say: the number tells the value."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match real money to the book",
+          "mins": 5,
+          "need": "Real Rs 1, 2, 5, 10 coins and a Rs 10 and Rs 20 note",
+          "why": "Your child learns to name each coin and note and to say which is worth the most.",
+          "steps": [
+            "Put the real coins and notes next to the pictures in the book.",
+            "Ask your child to name each one.",
+            "Ask which is worth the most."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would happen if there were no money?\"",
+          "why": "Your child thinks about how people lived and traded before money, and why we need it.",
+          "good": "\"We would have to swap things.\"",
+          "next": "Say that people once swapped things like rice for cloth, and used shells called cowries."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a coin work only if everyone agrees it is worth something?\"",
+          "why": "A coin is only metal; it works because people trust it. Your child starts to see that money is an agreement between people.",
+          "good": "\"Because if the shopkeeper says no, it is useless.\"",
+          "next": "Do not give the answer. Let them think about it.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "A class shop",
+      "goal": "Buy and sell in a play shop.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Price tags",
+          "mins": 5,
+          "do": "Write prices ₹1 to ₹10 on slips of paper. Ask 'Which item would you give each price? Why is a pencil cheaper than a bag?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 15.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 15.2 A class shop. Find the pages whose footer says '15.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Follow the shop scene. Ask 'What does each thing cost? How much for two?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our shop",
+          "mins": 12,
+          "do": "Do Activity a1. Set up a shop with real household things and prices. One is the shopkeeper, one is the customer. Pay with coins and count the total.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Enough money?",
+          "mins": 3,
+          "do": "Ask 'If you have ₹5 and a toy costs ₹8, can you buy it? How many more rupees?' (3)."
+        }
+      ],
+      "need": [
+        "the book (Core activity 15.2)",
+        "household things with price tags",
+        "play coins"
+      ],
+      "pages": "Core activity 15.2",
+      "book": "The book shows a class shop and asks what each thing costs and how much two things cost.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which item would you give each price from Rs 1 to Rs 10? Why is a pencil cheaper than a bag?\"",
+          "when": "Write the prices on slips of paper first.",
+          "why": "Your child links price to the size and use of things, and practises numbers up to 10.",
+          "good": "A reason such as \"a bag is bigger and takes more to make\".",
+          "next": "Swap the slips and ask them to change a price and explain why."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child adds up prices and pays with real coins in a shop they run themselves."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you have Rs 5 and a toy costs Rs 8, can you buy it? How many more rupees do you need?\"",
+          "why": "Your child finds the difference between two amounts of money, which is how we know if we have enough.",
+          "good": "\"No, I need Rs 3 more.\"",
+          "next": "If stuck, lay out 5 coins and count on to 8."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides the price of a thing in a shop? Is it always fair?\"",
+          "why": "Prices are decided by people, and not always in the same way. Your child begins to ask who sets a price and why.",
+          "good": "\"The shopkeeper\", or \"it depends how many people want it\".",
+          "next": "Do not give an answer. Tell them about the sabzi seller and the supermarket, and ask if prices are the same.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Length",
+      "goal": "Compare and measure length with units; first worksheet.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How far?",
+          "mins": 5,
+          "do": "Ask 'Whose step is longer, yours or mine?' Walk five steps each and compare how far you got. Say 'To be fair, we need the same unit.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 16.1",
+          "mins": 8,
+          "do": "Open the book at Core activity 16.1 Length (1). Find the pages whose footer says '16.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Measure the things on the page with the unit the book uses. Start at one end and leave no gaps."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the bee's dance",
+          "mins": 7,
+          "do": "Do Activity a2. Tell your child that a honeybee that has found flowers does a waggle dance to tell the others how far and in which direction to fly; scientist Karl von Frisch worked this out. Try your own dance: a longer wiggle means farther.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core). Let your child use coins and cubes to check.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "the book (Core activity 16.1)",
+        "cubes or paper clips",
+        "coins",
+        "pencil"
+      ],
+      "pages": "Core activity 16.1",
+      "book": "The book asks your child to measure things with the same unit, starting at one end with no gaps.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Whose step is longer?",
+          "mins": 5,
+          "why": "Your child learns that a fair comparison of length needs the same unit for everyone.",
+          "steps": [
+            "Each of you walk five steps.",
+            "Compare how far each of you got.",
+            "Say: to be fair, we need the same unit.",
+            "Measure again with the same small object, like a pencil, and compare."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "A honeybee that finds flowers uses a dance to tell others how far to fly, so your child sees that measuring distance is something other living beings do too."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If everyone used a different unit, like their own foot, what would go wrong?\"",
+          "why": "Your child understands why people agreed on shared units, and that a fair measure has to mean the same to everyone.",
+          "good": "\"We would not agree on how long a thing is.\"",
+          "next": "Let them compare your foot and theirs on the same table."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Ordering weight",
+      "goal": "Put things in order from lightest to heaviest.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Hold and guess",
+          "mins": 5,
+          "do": "Put a pencil, an apple and a school bag in front of your child. Ask 'Which is the lightest? Which is the heaviest?' Let them hold them, one in each hand."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 16.2",
+          "mins": 8,
+          "do": "Open the book at Core activity 16.2 Ordering weight. Find the pages whose footer says '16.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use the words lighter and heavier. Ask 'How can you check?'"
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: weigh with your hands and a balance",
+          "mins": 12,
+          "do": "Do Experiment e1. Order five things by weight, first by hand, then with a homemade balance.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Big does not mean heavy",
+          "mins": 5,
+          "do": "Show a balloon and a stone of the same size. Ask 'Which is heavier?' Say 'Size does not tell us. We have to check.' Ask 'What is big but light? What is small but heavy?'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 16.2)",
+        "a homemade balance (coat hanger, two bags)",
+        "five small things"
+      ],
+      "prep": [
+        {
+          "task": "Gather two bags, a coat hanger and string for the balance.",
+          "when": "night before"
+        }
+      ],
+      "pages": "Core activity 16.2",
+      "book": "The book asks your child to put things in order from lightest to heaviest, using the words lighter and heavier.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hold and guess",
+          "mins": 5,
+          "need": "A pencil, an apple and a school bag",
+          "why": "Your child learns to compare weights by feel and to use the words lightest and heaviest.",
+          "steps": [
+            "Put the pencil, apple and bag in front of your child.",
+            "Ask: \"Which is the lightest? Which is the heaviest?\"",
+            "Let them hold two at a time, one in each hand."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child orders things by weight first by hand and then with a balance, and sees that the balance is a fairer check."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you check which is heavier?\"",
+          "why": "Your child learns that we check by weighing, and not only by guessing.",
+          "good": "\"Hold both\", or \"use a balance\".",
+          "next": "Let them try their idea."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which is heavier, a balloon or a stone of the same size? What is big but light? What is small but heavy?\"",
+          "when": "Show a balloon and a stone of the same size.",
+          "why": "Your child learns that how big a thing looks does not tell us how heavy it is, so we have to check.",
+          "good": "A feather or a pillow (big and light) and a coin or key (small and heavy).",
+          "next": "Ask them to find one more of each around the house."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Capacity",
+      "goal": "Compare how much containers hold.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Pour and compare",
+          "mins": 5,
+          "do": "Pour water from a jug into two different containers. Ask 'Which holds more?' Say 'How much it holds is its capacity.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 17.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 17.1 Capacity. Find the pages whose footer says '17.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use the words full, empty, holds more, holds less."
+        },
+        {
+          "kind": "do",
+          "title": "Fill and pour",
+          "mins": 10,
+          "do": "Fill a small cup with water and pour it into a bowl, counting cups until the bowl is full. Do the same with a jar. Ask 'Which took more cups? Which has the bigger capacity?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Capacity in the kitchen",
+          "mins": 5,
+          "do": "Ask 'Where do we use cups, spoons and bottles at home?' Good answers: cooking, medicine, water. Say 'Cooks and doctors need the same amount each time.'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 17.1)",
+        "a jug, bowl, jar, small cup",
+        "water or rice"
+      ],
+      "pages": "Core activity 17.1",
+      "book": "The book uses the words full, empty, holds more and holds less to compare containers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which holds more water, this one or that one?\"",
+          "when": "Pour water from a jug into two different containers.",
+          "why": "Your child learns that the amount a container can hold is its capacity.",
+          "good": "A clear choice with a reason, such as \"the tall one is wider\".",
+          "next": "Say: how much it holds is its capacity."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill and pour",
+          "mins": 10,
+          "need": "A small cup, a bowl, a jar, water",
+          "why": "Your child compares the capacity of two containers by counting how many cups each takes.",
+          "steps": [
+            "Fill the cup and pour it into the bowl. Count cups until the bowl is full.",
+            "Do the same with the jar.",
+            "Ask: \"Which took more cups? Which has the bigger capacity?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do we use cups, spoons and bottles at home? Why must the amount be the same each time?\"",
+          "why": "Your child links measuring capacity to real life, such as cooking and medicine, where the right amount matters.",
+          "good": "Cooking, medicine, water.",
+          "next": "Say that cooks and doctors need the same amount each time."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Measuring capacity with our own units",
+      "goal": "Use cups and spoons to measure how much containers hold.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many spoonfuls?",
+          "mins": 5,
+          "do": "Guess how many spoonfuls fill a small cup. Check by pouring. Ask 'Why do we need more spoonfuls than cupfuls to fill a bowl?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 17.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 17.2 Non-standard measures of capacity. Find the pages whose footer says '17.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use a cup, a spoon or a bottle cap as the unit. Say 'The smaller the unit, the more we need.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: rice and water",
+          "mins": 5,
+          "do": "Do Activity a3. Measure rice or dal for a meal in cups, and water in a jug.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Let your child check with cups if needed.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "the book (Core activity 17.2)",
+        "cups, spoons, bottle caps",
+        "water or rice"
+      ],
+      "pages": "Core activity 17.2",
+      "book": "The book uses a cup, a spoon or a bottle cap as a unit to measure how much a container holds.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many spoonfuls?",
+          "mins": 5,
+          "need": "A spoon, a small cup, water",
+          "why": "Your child guesses and then checks, learning that a smaller unit needs more of it to fill the same container.",
+          "steps": [
+            "Guess how many spoonfuls fill a small cup.",
+            "Check by pouring.",
+            "Ask: \"Why do we need more spoonfuls than cupfuls to fill a bowl?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child measures rice or dal and water for a real meal, using cups and a jug."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would you rather measure a bucket of water with a spoon or a cup? Why?\"",
+          "why": "Your child learns that the size of a unit changes how many we need, and that a good unit fits the job.",
+          "good": "\"A cup, because a spoon would take too long.\"",
+          "next": "Let them test it with the real spoon and cup."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Minutes",
+      "goal": "Meet the minute and what we can do in a minute.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "A minute of quiet",
+          "mins": 5,
+          "do": "Sit still for what you think is a minute. Ask your child to tell you when they think a minute is done. Check on a clock. Ask 'Was it long or short?' Say 'A minute is 60 seconds.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 18.1",
+          "mins": 8,
+          "do": "Open the book at Core activity 18.1 Minutes. Find the pages whose footer says '18.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Show each time on a clock. The long hand is the minute hand."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: how long is a minute?",
+          "mins": 12,
+          "do": "Do Experiment e2. Find out how many claps, jumps or letters your child can do in one minute.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "Fast and slow",
+          "mins": 5,
+          "do": "Ask 'What takes less than a minute? (brushing a tooth, a clap) What takes much more? (a meal, a school day)' Write two lists."
+        }
+      ],
+      "need": [
+        "the book (Core activity 18.1)",
+        "a clock or phone timer",
+        "paper and pencil"
+      ],
+      "pages": "Core activity 18.1",
+      "book": "The book introduces the minute and shows times on a clock, where the long hand is the minute hand.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A minute of quiet",
+          "mins": 5,
+          "need": "A clock with a second hand or a phone timer",
+          "why": "Your child feels how long a minute is and learns that a minute is 60 seconds.",
+          "steps": [
+            "Sit still and ask your child to say when they think a minute is done.",
+            "Check on the clock.",
+            "Ask: \"Was it long or short?\"",
+            "Say: a minute is 60 seconds."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child counts how much they can do in one minute and sees that a minute is always the same length."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What takes less than a minute? What takes much more?\"",
+          "why": "Your child compares how long different things take.",
+          "good": "Less: brushing a tooth, a clap. More: a meal, a school day.",
+          "next": "Write two lists together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A minute felt long when you waited. Is a minute the same length every time?\"",
+          "why": "A clock measures the same minute every time, but time can feel slow or fast. Your child learns that clocks measure time, and feelings do not.",
+          "good": "\"Yes, the clock says so, but it felt long\".",
+          "next": "Ask when time feels fast, such as playing, and when it feels slow, such as waiting."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Days of the week",
+      "goal": "Say the days in order and know the day before and after.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Name the days",
+          "mins": 5,
+          "do": "Say the days of the week together: Monday to Sunday. Ask 'What day is it today? Yesterday? Tomorrow?' Say 'There are seven days in a week, and then the week starts again.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 18.2",
+          "mins": 8,
+          "do": "Open the book at Core activity 18.2 Days of the week. Find the pages whose footer says '18.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to fill in the days in order and say 'before' and 'after'."
+        },
+        {
+          "kind": "act",
+          "title": "Our week",
+          "mins": 10,
+          "do": "Do Activity a4. Make a week chart with the seven days and draw one thing the family does each day: market day, school day, a festival.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "Why seven?",
+          "mins": 7,
+          "do": "Read Voice v1 in your own words and ask the question at the end. Then say the Indian names Ravivar (Sunday), Somvar (Monday) and Mangalvar (Tuesday) and ask 'Which day is this? What are the names after?'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "the book (Core activity 18.2)",
+        "a large sheet of paper",
+        "coloured pens"
+      ],
+      "pages": "Core activity 18.2",
+      "book": "The book asks your child to put the days in order and say the day before and after.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What day is it today? What was yesterday? What is tomorrow?\"",
+          "when": "Say the days of the week together first, Monday to Sunday.",
+          "why": "Your child learns the seven days in order and the days before and after.",
+          "good": "Correct names for the three days.",
+          "next": "Say: there are seven days in a week, and then the week starts again."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a week chart and links each day to something the family really does."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people used the sky to name their days? What would you name the days after?\"",
+          "why": "In India and in many other places, the days are named after the Sun, the Moon and five wandering lights in the sky that we now call planets. Your child learns that the days come from what people saw above them.",
+          "good": "Any reason with the sky, animals or things they love.",
+          "next": "Do not give an answer. Let them make up names.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ravivar, Somvar, Mangalvar. Which days are these? What are the names after?\"",
+          "why": "In Hindi, Ravivar is Sun-day, Somvar is Moon-day and Mangalvar is Mars-day. Your child sees that the Indian names for days come from the same sky as the English ones.",
+          "good": "Sunday, Monday, Tuesday.",
+          "next": "Say that Mangalvar is named for the planet Mars."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Months of the year",
+      "goal": "Say the months in order and find birthdays on a calendar.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "The twelve months",
+          "mins": 5,
+          "do": "Say the months together: January to December. Ask 'Which month is your birthday? Which comes before it? After it?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 18.3",
+          "mins": 8,
+          "do": "Open the book at Core activity 18.3 Months of the year (1). Find the pages whose footer says '18.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to put the months in order and say how many there are (12)."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our calendar",
+          "mins": 9,
+          "do": "Do Activity a5. Use a real wall calendar to find the family's birthdays and two festival days. Ask 'Which month has the most birthdays? How many months until the next one?'",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 8,
+          "do": "Do Worksheet 3 (challenge). Let your child use the calendar.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "the book (Core activity 18.3)",
+        "a wall calendar",
+        "pencil"
+      ],
+      "pages": "Core activity 18.3",
+      "book": "The book asks your child to put the twelve months in order and count them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which month is your birthday? Which comes before it? Which after?\"",
+          "when": "Say the months together, January to December, first.",
+          "why": "Your child learns the order of the twelve months and the month before and after.",
+          "good": "The correct months in order.",
+          "next": "Ask them to say all twelve without help."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child uses a real calendar to find birthdays and festivals, and counts the months until the next one."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our family also keeps festivals by another calendar. How do we know when Diwali or Eid comes?\"",
+          "why": "Many Indian families follow festival dates set by the Moon, which do not fall on the same day each year. Your child learns that people keep more than one calendar.",
+          "good": "\"By the Moon\", or \"the elders tell us\".",
+          "next": "Look up this year's date for a festival you keep and compare it with last year's.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review money, measures and time and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: 'What is a coin for? Which is heavier, a stone or a leaf? Which holds more, a cup or a bucket? How many days in a week? What month comes after June?'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Note any your child misses and look at them again tomorrow."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy how to buy something with coins, how to put things in order by weight, and what a minute and a week are. Then ask the big question: 'Why do we all use the same days and months?' Listen. Ask them to draw their favourite thing from the unit."
+        }
+      ],
+      "need": [
+        "a soft toy",
+        "play coins",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The child reviews money, measures and time, and answers check questions from the whole chapter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a coin for? Which is heavier, a stone or a leaf? Which holds more, a cup or a bucket? How many days in a week? What month comes after June?\"",
+          "why": "A quick review of money, weight, capacity and time, to see what your child remembers.",
+          "good": "Short correct answers.",
+          "next": "Note any they miss and look at them again tomorrow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it to a soft toy",
+          "mins": 12,
+          "need": "A soft toy, paper and pencil",
+          "why": "Teaching someone else shows what your child really understands about coins, weight, minutes and weeks.",
+          "steps": [
+            "Ask your child to teach the soft toy how to buy something with coins.",
+            "Ask them to show how to put things in order by weight.",
+            "Ask them to explain what a minute and a week are.",
+            "Ask them to draw their favourite thing from the chapter."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we all use the same days and months?\"",
+          "why": "Your child thinks about how a calendar and shared units only work because people agree on them.",
+          "good": "\"So we can all meet on the same day.\"",
+          "next": "Do not give an answer. Listen to their idea.",
+          "open": true
+        }
+      ]
+    }
   ],
-  [
-   "lighter",
-   "weighs less"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Money and length",
+      "day": 3,
+      "sections": [
+        [
+          "A. Money",
+          [
+            {
+              "t": "fill",
+              "p": "₹2 and ₹5 make ₹____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You have ₹10 and spend ₹6. You have ₹____ left.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is worth the most?",
+              "opts": [
+                "a ₹1 coin",
+                "a ₹5 coin",
+                "a ₹2 coin",
+                "a ₹10 note"
+              ],
+              "a": 3
+            },
+            {
+              "t": "match",
+              "p": "Match the price to the cost of two items (same price).",
+              "pairs": [
+                [
+                  "₹2 each",
+                  "₹4"
+                ],
+                [
+                  "₹3 each",
+                  "₹6"
+                ],
+                [
+                  "₹5 each",
+                  "₹10"
+                ],
+                [
+                  "₹1 each",
+                  "₹2"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Length",
+          [
+            {
+              "t": "mcq",
+              "p": "String A is 7 cubes long. String B is 5 cubes long. Which is longer?",
+              "opts": [
+                "A",
+                "B",
+                "the same"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "How many cubes longer is A than B?",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "To measure fairly we should use:",
+              "opts": [
+                "different units",
+                "the same unit",
+                "our guess"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "Draw a line that is 5 cubes long."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Weight and capacity",
+      "day": 6,
+      "sections": [
+        [
+          "A. Weight",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the heaviest?",
+              "opts": [
+                "a feather",
+                "a book",
+                "a stone",
+                "a leaf"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Sort into 'lighter than a book' and 'heavier than a book'.",
+              "items": [
+                "a feather",
+                "a brick",
+                "a leaf",
+                "a school bag"
+              ],
+              "cats": [
+                "lighter than a book",
+                "heavier than a book"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A big balloon and a small stone. Which is heavier?",
+              "opts": [
+                "the balloon",
+                "the stone"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Capacity",
+          [
+            {
+              "t": "fill",
+              "p": "A jug holds 6 cups. A bowl holds 4 cups. The jug holds ____ more cups.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "It takes 8 spoonfuls or 2 cupfuls to fill a bowl. Which unit is bigger?",
+              "opts": [
+                "the spoon",
+                "the cup"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A bucket holds 10 mugs. Half of the bucket holds ____ mugs.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You need to measure rice for four people. How would you do it with a cup?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Time",
+      "day": 9,
+      "sections": [
+        [
+          "A. Days and months",
+          [
+            {
+              "t": "mcq",
+              "p": "What day comes after Tuesday?",
+              "opts": [
+                "Monday",
+                "Wednesday",
+                "Thursday",
+                "Sunday"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "What day comes before Sunday?",
+              "opts": [
+                "Monday",
+                "Friday",
+                "Saturday",
+                "Thursday"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ months in a year.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which month comes after March?",
+              "opts": [
+                "February",
+                "April",
+                "May",
+                "June"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Match and think",
+          [
+            {
+              "t": "match",
+              "p": "Match the festival or day to its month.",
+              "pairs": [
+                [
+                  "Republic Day",
+                  "January"
+                ],
+                [
+                  "Independence Day",
+                  "August"
+                ],
+                [
+                  "Children's Day",
+                  "November"
+                ]
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the Indian name to the day.",
+              "pairs": [
+                [
+                  "Ravivar",
+                  "Sunday"
+                ],
+                [
+                  "Somvar",
+                  "Monday"
+                ],
+                [
+                  "Mangalvar",
+                  "Tuesday"
+                ],
+                [
+                  "Budhvar",
+                  "Wednesday"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A minute is ____ seconds.",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name two things that take about a minute and two that take much longer.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "capacity",
-   "how much a container holds"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Weigh with hands and a balance",
+      "day": 4,
+      "question": "Can we put five things in order of weight, and does the balance agree with our hands?",
+      "need": [
+        "five small things such as a pencil, an apple, a spoon, a cup, a book",
+        "a coat hanger with two bags"
+      ],
+      "steps": [
+        "Hold two things, one in each hand. Say which feels heavier.",
+        "Put the five things in a row from lightest to heaviest by feel.",
+        "Hang a bag at each end of a coat hanger from a hook. Test pairs.",
+        "Does the balance agree with your hands? Fix the order."
+      ],
+      "predict": "Ask: 'Which will be the heaviest? Which the lightest?' Write the guess.",
+      "observe": "The heavier thing makes its end go down. Sometimes hands are fooled when two things are close in weight.",
+      "why": "A balance compares fairly and shows the order. Our hands can be tricked, so we check.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "How long is a minute?",
+      "day": 7,
+      "question": "How much can we do in one minute?",
+      "need": [
+        "a clock or phone timer",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Set the timer for one minute.",
+        "Clap as many times as you can. Count.",
+        "Jump on the spot and count. Write the number.",
+        "Write your name as many times as you can. Count."
+      ],
+      "predict": "Ask: 'How many claps in a minute? Write your guess.'",
+      "observe": "Counts for each action. Claps are many, writing names are fewer.",
+      "why": "One minute is the same length every time, but how much we do depends on what we do. Time is measured by clocks, not by how it feels.",
+      "safety": "",
+      "time": "15 minutes"
+    }
   ],
-  [
-   "minute",
-   "60 seconds"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: our shop",
+      "day": 2,
+      "mins": 12,
+      "need": [
+        "household things",
+        "price tags",
+        "play coins"
+      ],
+      "steps": [
+        "Put price tags (₹1 to ₹10) on six things.",
+        "One is the shopkeeper and one is the customer.",
+        "The customer buys two things and pays with coins.",
+        "Count the total together.",
+        "Swap roles."
+      ],
+      "outcome": "A shop and a child who has paid and counted real or play coins."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the bee's dance",
+      "day": 3,
+      "mins": 7,
+      "need": [
+        "a clear space"
+      ],
+      "steps": [
+        "Say: a honeybee finds flowers and goes back to the hive.",
+        "She does a waggle dance on the comb: a longer waggle tells the others the flowers are farther away.",
+        "Try your own waggle dance: short wiggle for near, long wiggle for far.",
+        "Guess your partner's message."
+      ],
+      "outcome": "A dance and the idea that a bee measures distance."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: rice and water",
+      "day": 6,
+      "mins": 5,
+      "need": [
+        "a cup",
+        "rice or dal",
+        "a jug of water"
+      ],
+      "steps": [
+        "Measure rice for a meal in cups.",
+        "Pour the water for cooking with the jug and count the cups.",
+        "Say how many cups of water for each cup of rice."
+      ],
+      "outcome": "A meal made with measured cups."
+    },
+    {
+      "id": "a4",
+      "title": "Our week",
+      "day": 8,
+      "mins": 10,
+      "need": [
+        "a large sheet of paper",
+        "pens"
+      ],
+      "steps": [
+        "Write the seven days in a row.",
+        "Draw one thing the family does on each day.",
+        "Colour the day it is today.",
+        "Say what comes after Sunday."
+      ],
+      "outcome": "A week chart for the wall."
+    },
+    {
+      "id": "a5",
+      "title": "Maths in life: our calendar",
+      "day": 9,
+      "mins": 9,
+      "need": [
+        "a wall calendar",
+        "pencil"
+      ],
+      "steps": [
+        "Find your child's birthday and circle it.",
+        "Find two other family birthdays.",
+        "Find a festival day such as Independence Day (15 August).",
+        "Count the months until the next birthday."
+      ],
+      "outcome": "A marked calendar."
+    }
   ],
-  [
-   "week",
-   "seven days"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The seven days of the week",
+      "idea": "In India and in many other places, the seven days are named after the Sun, the Moon and five wandering lights in the sky that we now call planets: Mars, Mercury, Jupiter, Venus and Saturn. In Hindi, Ravivar is Sun-day, Somvar is Moon-day, Mangalvar is Mars-day and so on.",
+      "then": "People who watched the sky many centuries ago noticed seven moving lights and named the days after them. The seven-day week is very old, and several peoples have used it.",
+      "now": "Today almost the whole world uses the seven-day week. Historians are still looking into exactly who began it, so we say it is very old.",
+      "status": "debated",
+      "ask": "Why do you think people used the sky to name their days? What would you name the days after?",
+      "day": 8
+    }
   ],
-  [
-   "month",
-   "one of twelve parts of a year"
+  "check": [
+    {
+      "q": "Why do people use money?",
+      "a": "So we can swap things easily when everyone agrees on what a coin is worth."
+    },
+    {
+      "q": "Which is worth more, ₹5 or ₹2?",
+      "a": "₹5."
+    },
+    {
+      "q": "How do we compare the weight of two things?",
+      "a": "Hold them or use a balance; the heavier side goes down."
+    },
+    {
+      "q": "Why do we need more spoonfuls than cupfuls?",
+      "a": "The spoon is smaller."
+    },
+    {
+      "q": "How many seconds in a minute?",
+      "a": "60."
+    },
+    {
+      "q": "What day comes after Saturday?",
+      "a": "Sunday."
+    },
+    {
+      "q": "How many months are in a year?",
+      "a": "Twelve."
+    }
   ]
- ],
- "day_mins": 30,
- "days": [
-  {
-   "n": 1,
-   "title": "What is money?",
-   "goal": "Know what money is for and name rupee coins and notes.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Swap game",
-     "mins": 6,
-     "do": "Say 'I have a banana and want your pencil. Would you swap?' Let your child say yes or no. Then say 'What if you do not want a banana?' Listen. Say 'Money solves this: everyone accepts it for anything.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 15.1",
-     "mins": 12,
-     "do": "Open the book at Core activity 15.1 What is money?. Find the pages whose footer says '15.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Look at the coins and notes the book shows. Ask your child to name each one and say which is worth the most. Show real ₹1, ₹2, ₹5, ₹10 coins and a ₹10 and ₹20 note next to the pictures."
-    },
-    {
-     "kind": "do",
-     "title": "Coin rubbing and sorting",
-     "mins": 8,
-     "do": "Place a sheet of paper on a coin and rub with a pencil to see the pattern. Sort the coins by value. Ask 'Is the biggest coin the one worth the most?' (not always) Say 'The number tells the value.'"
-    },
-    {
-     "kind": "talk",
-     "title": "Why money?",
-     "mins": 4,
-     "do": "Ask 'What would happen if there were no money?' Listen. Say 'People used to swap things, like rice for cloth, and sometimes used shells called cowries. Money is something people agreed to trust.' Ask 'Why does a coin work only if everyone agrees?'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 15.1)",
-    "real or play coins and notes",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "A class shop",
-   "goal": "Buy and sell in a play shop.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Price tags",
-     "mins": 5,
-     "do": "Write prices ₹1 to ₹10 on slips of paper. Ask 'Which item would you give each price? Why is a pencil cheaper than a bag?'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 15.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 15.2 A class shop. Find the pages whose footer says '15.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Follow the shop scene. Ask 'What does each thing cost? How much for two?'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: our shop",
-     "mins": 12,
-     "do": "Do Activity a1. Set up a shop with real household things and prices. One is the shopkeeper, one is the customer. Pay with coins and count the total.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Enough money?",
-     "mins": 3,
-     "do": "Ask 'If you have ₹5 and a toy costs ₹8, can you buy it? How many more rupees?' (3)."
-    }
-   ],
-   "need": [
-    "the book (Core activity 15.2)",
-    "household things with price tags",
-    "play coins"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Length",
-   "goal": "Compare and measure length with units; first worksheet.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How far?",
-     "mins": 5,
-     "do": "Ask 'Whose step is longer, yours or mine?' Walk five steps each and compare how far you got. Say 'To be fair, we need the same unit.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 16.1",
-     "mins": 8,
-     "do": "Open the book at Core activity 16.1 Length (1). Find the pages whose footer says '16.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Measure the things on the page with the unit the book uses. Start at one end and leave no gaps."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the bee's dance",
-     "mins": 7,
-     "do": "Do Activity a2. Tell your child that a honeybee that has found flowers does a waggle dance to tell the others how far and in which direction to fly; scientist Karl von Frisch worked this out. Try your own dance: a longer wiggle means farther.",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: core",
-     "mins": 10,
-     "do": "Do Worksheet 1 (core). Let your child use coins and cubes to check.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "the book (Core activity 16.1)",
-    "cubes or paper clips",
-    "coins",
-    "pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Ordering weight",
-   "goal": "Put things in order from lightest to heaviest.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Hold and guess",
-     "mins": 5,
-     "do": "Put a pencil, an apple and a school bag in front of your child. Ask 'Which is the lightest? Which is the heaviest?' Let them hold them, one in each hand."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 16.2",
-     "mins": 8,
-     "do": "Open the book at Core activity 16.2 Ordering weight. Find the pages whose footer says '16.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use the words lighter and heavier. Ask 'How can you check?'"
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: weigh with your hands and a balance",
-     "mins": 12,
-     "do": "Do Experiment e1. Order five things by weight, first by hand, then with a homemade balance.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "Big does not mean heavy",
-     "mins": 5,
-     "do": "Show a balloon and a stone of the same size. Ask 'Which is heavier?' Say 'Size does not tell us. We have to check.' Ask 'What is big but light? What is small but heavy?'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 16.2)",
-    "a homemade balance (coat hanger, two bags)",
-    "five small things"
-   ],
-   "prep": [
-    {
-     "task": "Gather two bags, a coat hanger and string for the balance.",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Capacity",
-   "goal": "Compare how much containers hold.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Pour and compare",
-     "mins": 5,
-     "do": "Pour water from a jug into two different containers. Ask 'Which holds more?' Say 'How much it holds is its capacity.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 17.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 17.1 Capacity. Find the pages whose footer says '17.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use the words full, empty, holds more, holds less."
-    },
-    {
-     "kind": "do",
-     "title": "Fill and pour",
-     "mins": 10,
-     "do": "Fill a small cup with water and pour it into a bowl, counting cups until the bowl is full. Do the same with a jar. Ask 'Which took more cups? Which has the bigger capacity?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Capacity in the kitchen",
-     "mins": 5,
-     "do": "Ask 'Where do we use cups, spoons and bottles at home?' Good answers: cooking, medicine, water. Say 'Cooks and doctors need the same amount each time.'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 17.1)",
-    "a jug, bowl, jar, small cup",
-    "water or rice"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Measuring capacity with our own units",
-   "goal": "Use cups and spoons to measure how much containers hold.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many spoonfuls?",
-     "mins": 5,
-     "do": "Guess how many spoonfuls fill a small cup. Check by pouring. Ask 'Why do we need more spoonfuls than cupfuls to fill a bowl?'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 17.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 17.2 Non-standard measures of capacity. Find the pages whose footer says '17.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use a cup, a spoon or a bottle cap as the unit. Say 'The smaller the unit, the more we need.'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: rice and water",
-     "mins": 5,
-     "do": "Do Activity a3. Measure rice or dal for a meal in cups, and water in a jug.",
-     "ref": "a3"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: stretch",
-     "mins": 10,
-     "do": "Do Worksheet 2 (stretch). Let your child check with cups if needed.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "the book (Core activity 17.2)",
-    "cups, spoons, bottle caps",
-    "water or rice"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Minutes",
-   "goal": "Meet the minute and what we can do in a minute.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "A minute of quiet",
-     "mins": 5,
-     "do": "Sit still for what you think is a minute. Ask your child to tell you when they think a minute is done. Check on a clock. Ask 'Was it long or short?' Say 'A minute is 60 seconds.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 18.1",
-     "mins": 8,
-     "do": "Open the book at Core activity 18.1 Minutes. Find the pages whose footer says '18.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Show each time on a clock. The long hand is the minute hand."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: how long is a minute?",
-     "mins": 12,
-     "do": "Do Experiment e2. Find out how many claps, jumps or letters your child can do in one minute.",
-     "ref": "e2"
-    },
-    {
-     "kind": "talk",
-     "title": "Fast and slow",
-     "mins": 5,
-     "do": "Ask 'What takes less than a minute? (brushing a tooth, a clap) What takes much more? (a meal, a school day)' Write two lists."
-    }
-   ],
-   "need": [
-    "the book (Core activity 18.1)",
-    "a clock or phone timer",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Days of the week",
-   "goal": "Say the days in order and know the day before and after.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Name the days",
-     "mins": 5,
-     "do": "Say the days of the week together: Monday to Sunday. Ask 'What day is it today? Yesterday? Tomorrow?' Say 'There are seven days in a week, and then the week starts again.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 18.2",
-     "mins": 8,
-     "do": "Open the book at Core activity 18.2 Days of the week. Find the pages whose footer says '18.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to fill in the days in order and say 'before' and 'after'."
-    },
-    {
-     "kind": "act",
-     "title": "Our week",
-     "mins": 10,
-     "do": "Do Activity a4. Make a week chart with the seven days and draw one thing the family does each day: market day, school day, a festival.",
-     "ref": "a4"
-    },
-    {
-     "kind": "talk",
-     "title": "Why seven?",
-     "mins": 7,
-     "do": "Read Voice v1 in your own words and ask the question at the end. Then say the Indian names Ravivar (Sunday), Somvar (Monday) and Mangalvar (Tuesday) and ask 'Which day is this? What are the names after?'",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "the book (Core activity 18.2)",
-    "a large sheet of paper",
-    "coloured pens"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Months of the year",
-   "goal": "Say the months in order and find birthdays on a calendar.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "The twelve months",
-     "mins": 5,
-     "do": "Say the months together: January to December. Ask 'Which month is your birthday? Which comes before it? After it?'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 18.3",
-     "mins": 8,
-     "do": "Open the book at Core activity 18.3 Months of the year (1). Find the pages whose footer says '18.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to put the months in order and say how many there are (12)."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: our calendar",
-     "mins": 9,
-     "do": "Do Activity a5. Use a real wall calendar to find the family's birthdays and two festival days. Ask 'Which month has the most birthdays? How many months until the next one?'",
-     "ref": "a5"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: challenge",
-     "mins": 8,
-     "do": "Do Worksheet 3 (challenge). Let your child use the calendar.",
-     "ref": "ws3"
-    }
-   ],
-   "need": [
-    "the book (Core activity 18.3)",
-    "a wall calendar",
-    "pencil"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Review and teach it back",
-   "goal": "Review money, measures and time and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 8,
-     "do": "Ask: 'What is a coin for? Which is heavier, a stone or a leaf? Which holds more, a cup or a bucket? How many days in a week? What month comes after June?'"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Note any your child misses and look at them again tomorrow."
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 12,
-     "do": "Ask your child to teach a soft toy how to buy something with coins, how to put things in order by weight, and what a minute and a week are. Then ask the big question: 'Why do we all use the same days and months?' Listen. Ask them to draw their favourite thing from the unit."
-    }
-   ],
-   "need": [
-    "a soft toy",
-    "play coins",
-    "paper and pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Money and length",
-   "day": 3,
-   "sections": [
-    [
-     "A. Money",
-     [
-      {
-       "t": "fill",
-       "p": "₹2 and ₹5 make ₹____.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "You have ₹10 and spend ₹6. You have ₹____ left.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is worth the most?",
-       "opts": [
-        "a ₹1 coin",
-        "a ₹5 coin",
-        "a ₹2 coin",
-        "a ₹10 note"
-       ],
-       "a": 3
-      },
-      {
-       "t": "match",
-       "p": "Match the price to the cost of two items (same price).",
-       "pairs": [
-        [
-         "₹2 each",
-         "₹4"
-        ],
-        [
-         "₹3 each",
-         "₹6"
-        ],
-        [
-         "₹5 each",
-         "₹10"
-        ],
-        [
-         "₹1 each",
-         "₹2"
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Length",
-     [
-      {
-       "t": "mcq",
-       "p": "String A is 7 cubes long. String B is 5 cubes long. Which is longer?",
-       "opts": [
-        "A",
-        "B",
-        "the same"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "How many cubes longer is A than B?",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "To measure fairly we should use:",
-       "opts": [
-        "different units",
-        "the same unit",
-        "our guess"
-       ],
-       "a": 1
-      },
-      {
-       "t": "draw",
-       "p": "Draw a line that is 5 cubes long."
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Weight and capacity",
-   "day": 6,
-   "sections": [
-    [
-     "A. Weight",
-     [
-      {
-       "t": "mcq",
-       "p": "Which is the heaviest?",
-       "opts": [
-        "a feather",
-        "a book",
-        "a stone",
-        "a leaf"
-       ],
-       "a": 2
-      },
-      {
-       "t": "sort",
-       "p": "Sort into 'lighter than a book' and 'heavier than a book'.",
-       "items": [
-        "a feather",
-        "a brick",
-        "a leaf",
-        "a school bag"
-       ],
-       "cats": [
-        "lighter than a book",
-        "heavier than a book"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A big balloon and a small stone. Which is heavier?",
-       "opts": [
-        "the balloon",
-        "the stone"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Capacity",
-     [
-      {
-       "t": "fill",
-       "p": "A jug holds 6 cups. A bowl holds 4 cups. The jug holds ____ more cups.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "It takes 8 spoonfuls or 2 cupfuls to fill a bowl. Which unit is bigger?",
-       "opts": [
-        "the spoon",
-        "the cup"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A bucket holds 10 mugs. Half of the bucket holds ____ mugs.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "You need to measure rice for four people. How would you do it with a cup?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Time",
-   "day": 9,
-   "sections": [
-    [
-     "A. Days and months",
-     [
-      {
-       "t": "mcq",
-       "p": "What day comes after Tuesday?",
-       "opts": [
-        "Monday",
-        "Wednesday",
-        "Thursday",
-        "Sunday"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "What day comes before Sunday?",
-       "opts": [
-        "Monday",
-        "Friday",
-        "Saturday",
-        "Thursday"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "There are ____ months in a year.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which month comes after March?",
-       "opts": [
-        "February",
-        "April",
-        "May",
-        "June"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Match and think",
-     [
-      {
-       "t": "match",
-       "p": "Match the festival or day to its month.",
-       "pairs": [
-        [
-         "Republic Day",
-         "January"
-        ],
-        [
-         "Independence Day",
-         "August"
-        ],
-        [
-         "Children's Day",
-         "November"
-        ]
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match the Indian name to the day.",
-       "pairs": [
-        [
-         "Ravivar",
-         "Sunday"
-        ],
-        [
-         "Somvar",
-         "Monday"
-        ],
-        [
-         "Mangalvar",
-         "Tuesday"
-        ],
-        [
-         "Budhvar",
-         "Wednesday"
-        ]
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A minute is ____ seconds.",
-       "a": [
-        "60"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Name two things that take about a minute and two that take much longer.",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Weigh with hands and a balance",
-   "day": 4,
-   "question": "Can we put five things in order of weight, and does the balance agree with our hands?",
-   "need": [
-    "five small things such as a pencil, an apple, a spoon, a cup, a book",
-    "a coat hanger with two bags"
-   ],
-   "steps": [
-    "Hold two things, one in each hand. Say which feels heavier.",
-    "Put the five things in a row from lightest to heaviest by feel.",
-    "Hang a bag at each end of a coat hanger from a hook. Test pairs.",
-    "Does the balance agree with your hands? Fix the order."
-   ],
-   "predict": "Ask: 'Which will be the heaviest? Which the lightest?' Write the guess.",
-   "observe": "The heavier thing makes its end go down. Sometimes hands are fooled when two things are close in weight.",
-   "why": "A balance compares fairly and shows the order. Our hands can be tricked, so we check.",
-   "safety": "",
-   "time": "20 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "How long is a minute?",
-   "day": 7,
-   "question": "How much can we do in one minute?",
-   "need": [
-    "a clock or phone timer",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Set the timer for one minute.",
-    "Clap as many times as you can. Count.",
-    "Jump on the spot and count. Write the number.",
-    "Write your name as many times as you can. Count."
-   ],
-   "predict": "Ask: 'How many claps in a minute? Write your guess.'",
-   "observe": "Counts for each action. Claps are many, writing names are fewer.",
-   "why": "One minute is the same length every time, but how much we do depends on what we do. Time is measured by clocks, not by how it feels.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: our shop",
-   "day": 2,
-   "mins": 12,
-   "need": [
-    "household things",
-    "price tags",
-    "play coins"
-   ],
-   "steps": [
-    "Put price tags (₹1 to ₹10) on six things.",
-    "One is the shopkeeper and one is the customer.",
-    "The customer buys two things and pays with coins.",
-    "Count the total together.",
-    "Swap roles."
-   ],
-   "outcome": "A shop and a child who has paid and counted real or play coins."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: the bee's dance",
-   "day": 3,
-   "mins": 7,
-   "need": [
-    "a clear space"
-   ],
-   "steps": [
-    "Say: a honeybee finds flowers and goes back to the hive.",
-    "She does a waggle dance on the comb: a longer waggle tells the others the flowers are farther away.",
-    "Try your own waggle dance: short wiggle for near, long wiggle for far.",
-    "Guess your partner's message."
-   ],
-   "outcome": "A dance and the idea that a bee measures distance."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: rice and water",
-   "day": 6,
-   "mins": 5,
-   "need": [
-    "a cup",
-    "rice or dal",
-    "a jug of water"
-   ],
-   "steps": [
-    "Measure rice for a meal in cups.",
-    "Pour the water for cooking with the jug and count the cups.",
-    "Say how many cups of water for each cup of rice."
-   ],
-   "outcome": "A meal made with measured cups."
-  },
-  {
-   "id": "a4",
-   "title": "Our week",
-   "day": 8,
-   "mins": 10,
-   "need": [
-    "a large sheet of paper",
-    "pens"
-   ],
-   "steps": [
-    "Write the seven days in a row.",
-    "Draw one thing the family does on each day.",
-    "Colour the day it is today.",
-    "Say what comes after Sunday."
-   ],
-   "outcome": "A week chart for the wall."
-  },
-  {
-   "id": "a5",
-   "title": "Maths in life: our calendar",
-   "day": 9,
-   "mins": 9,
-   "need": [
-    "a wall calendar",
-    "pencil"
-   ],
-   "steps": [
-    "Find your child's birthday and circle it.",
-    "Find two other family birthdays.",
-    "Find a festival day such as Independence Day (15 August).",
-    "Count the months until the next birthday."
-   ],
-   "outcome": "A marked calendar."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The seven days of the week",
-   "idea": "In India and in many other places, the seven days are named after the Sun, the Moon and five wandering lights in the sky that we now call planets: Mars, Mercury, Jupiter, Venus and Saturn. In Hindi, Ravivar is Sun-day, Somvar is Moon-day, Mangalvar is Mars-day and so on.",
-   "then": "People who watched the sky many centuries ago noticed seven moving lights and named the days after them. The seven-day week is very old, and several peoples have used it.",
-   "now": "Today almost the whole world uses the seven-day week. Historians are still looking into exactly who began it, so we say it is very old.",
-   "status": "debated",
-   "ask": "Why do you think people used the sky to name their days? What would you name the days after?",
-   "day": 8
-  }
- ],
- "check": [
-  {
-   "q": "Why do people use money?",
-   "a": "So we can swap things easily when everyone agrees on what a coin is worth."
-  },
-  {
-   "q": "Which is worth more, ₹5 or ₹2?",
-   "a": "₹5."
-  },
-  {
-   "q": "How do we compare the weight of two things?",
-   "a": "Hold them or use a balance; the heavier side goes down."
-  },
-  {
-   "q": "Why do we need more spoonfuls than cupfuls?",
-   "a": "The spoon is smaller."
-  },
-  {
-   "q": "How many seconds in a minute?",
-   "a": "60."
-  },
-  {
-   "q": "What day comes after Saturday?",
-   "a": "Sunday."
-  },
-  {
-   "q": "How many months are in a year?",
-   "a": "Twelve."
-  }
- ]
 }

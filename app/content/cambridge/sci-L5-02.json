@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Sound",
   "source": "Cambridge Primary Science Learner's Book 5 (2nd edition), Unit 2 'Sound' (pages 31–55): 2.1 How are sounds made? (pages 31–37), 2.2 Volume and pitch (pages 38–41), 2.3 Changing the volume of sound (pages 42–47), 2.4 Changing the pitch of sound (pages 48–52), Project: Noise in my community (page 53), Check your progress (pages 54–55)",
-  "summary": "Your child discovers that every sound comes from something vibrating, and that the vibrations travel through solids, liquids and gases to our ears, best of all through solids. They learn to describe sounds by volume (loud or quiet, measured in decibels) and pitch (high or low), and link these to big or small, fast or slow vibrations. Along the way they plan and run proper fair tests, naming the control, independent and dependent variables, muffle a ringing phone, tune a rubber-band guitar, build a bottle jal tarang and survey the noise in their own neighbourhood.",
+  "summary": "The book teaches that every sound comes from something vibrating, and that vibrations travel through solids, liquids and gases, best through solids. It then covers volume (loud or quiet, in decibels) and pitch (high or low), how to make sounds louder or quieter, and how strings and columns of air change pitch. Children run fair tests, tune a rubber-band guitar, make a bottle jal tarang and survey noise in their neighbourhood.",
   "goals": [
     "By the end your child can explain that sounds are made by vibrations and describe how the vibrations travel from a source through a material to the ear.",
     "By the end your child can say that sound travels through solids, liquids and gases, best through solids, and explain why using the particle model.",
@@ -16,18 +16,54 @@
     "By the end your child can name sources of noise pollution in their area and suggest ways to muffle or reduce it."
   ],
   "words": [
-    ["vibrate", "to move quickly back and forth, again and again; every sound starts with something vibrating"],
-    ["vibration", "one very quick back-and-forth movement; often too fast to see but you can feel it, like humming with a hand on your throat"],
-    ["source", "the thing that makes a sound, such as a drum, a pressure cooker or a singing bird"],
-    ["particles", "the tiny bits that all solids, liquids and gases are made of; sound passes from particle to particle"],
-    ["volume", "how loud or quiet a sound is; bigger vibrations make a louder sound"],
-    ["decibel (dB)", "the unit for measuring how loud a sound is; a whisper is about 20–30 dB, and sounds above 85 dB can damage hearing if you hear them for a long time"],
-    ["pitch", "how high or low a sound is; fast vibrations make a high pitch, slow vibrations a low pitch"],
-    ["independent variable", "the one thing you choose to change in a fair test"],
-    ["dependent variable", "the thing you measure or observe, which changes because of what you changed"],
-    ["control variable", "a thing you keep the same so that the test is fair"],
-    ["muffle", "to make a sound quieter by blocking or soaking up its vibrations, for example with cloth or foam"],
-    ["amplifier", "a machine that makes a sound signal bigger, so a loudspeaker can play it louder"]
+    [
+      "vibrate",
+      "to move quickly back and forth, again and again; every sound starts with something vibrating"
+    ],
+    [
+      "vibration",
+      "one very quick back-and-forth movement; often too fast to see but you can feel it, like humming with a hand on your throat"
+    ],
+    [
+      "source",
+      "the thing that makes a sound, such as a drum, a pressure cooker or a singing bird"
+    ],
+    [
+      "particles",
+      "the tiny bits that all solids, liquids and gases are made of; sound passes from particle to particle"
+    ],
+    [
+      "volume",
+      "how loud or quiet a sound is; bigger vibrations make a louder sound"
+    ],
+    [
+      "decibel (dB)",
+      "the unit for measuring how loud a sound is; a whisper is about 20–30 dB, and sounds above 85 dB can damage hearing if you hear them for a long time"
+    ],
+    [
+      "pitch",
+      "how high or low a sound is; fast vibrations make a high pitch, slow vibrations a low pitch"
+    ],
+    [
+      "independent variable",
+      "the one thing you choose to change in a fair test"
+    ],
+    [
+      "dependent variable",
+      "the thing you measure or observe, which changes because of what you changed"
+    ],
+    [
+      "control variable",
+      "a thing you keep the same so that the test is fair"
+    ],
+    [
+      "muffle",
+      "to make a sound quieter by blocking or soaking up its vibrations, for example with cloth or foam"
+    ],
+    [
+      "amplifier",
+      "a machine that makes a sound signal bigger, so a loudspeaker can play it louder"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,74 @@
           "do": "Go round the house and find three sounds you can FEEL as well as hear: a hand flat on the running washing machine or fridge, fingertips lightly touching a steel glass after flicking it, a hand on the speaker of a music player, or a hand on the side of a dholak or tabla while someone plays. Each time ask: 'What is vibrating here?' Your child writes three sentences: 'When the ____ vibrates I hear a sound.' Go back to the sound map and let them improve their first answer to 'How did the sound get into your ear?'"
         }
       ],
-      "need": ["Learner's Book pages 31–34", "an empty glass jar or steel katori", "cling film and a rubber band", "a pinch of raw rice", "a steel thali or tin tray and a wooden spoon", "a pencil", "notebook"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 31–34",
+        "an empty glass jar or steel katori",
+        "cling film and a rubber band",
+        "a pinch of raw rice",
+        "a steel thali or tin tray and a wooden spoon",
+        "a pencil",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 31–34",
+      "book": "Children see that sound comes from vibrations, using rice grains that jump on stretched cling film.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two-minute sound map",
+          "mins": 7,
+          "why": "Your child notices the many sounds around them and starts wondering how a sound gets from its source to their ear.",
+          "steps": [
+            "Sit in one spot at home with eyes closed for two minutes.",
+            "Your child draws themselves in the middle and every sound they heard around them, near or far.",
+            "Ask: \"Which sound was the loudest? Which came from furthest away?\"",
+            "Ask: \"How did that sound get from there into your ear?\" Accept any answer and keep it for later."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees with their own eyes that a sound makes things shake, and that the shaking passes through the air."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put your hand on your throat and hum. Then talk. Then stay silent. What did you feel?\"",
+          "why": "Your child feels that their own voice is a vibration, and that it stops when the sound stops.",
+          "good": "\"My throat shakes when I hum or talk, and it stops when I am quiet.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Vibration hunt around the house",
+          "mins": 5,
+          "why": "Your child learns that anything that makes a sound is shaking, even when it looks still.",
+          "steps": [
+            "Find three sounds you can feel as well as hear: a hand flat on the running washing machine or fridge, fingertips lightly on a steel glass after flicking it, a hand on a speaker, or a hand on the side of a dholak or tabla while someone plays.",
+            "Each time ask: \"What is vibrating here?\"",
+            "Your child writes three sentences: \"When the ____ vibrates I hear a sound.\"",
+            "Go back to the sound map and let them improve their answer to \"How did the sound get into your ear?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a tree falls in a forest and no one is there, is there a sound?\"",
+          "why": "Some people say sound is the vibration in the air and some say it only exists when an ear and a brain hear it. Your child thinks about what \"sound\" really means.",
+          "next": "Do not give an answer. Ask what they would need to know to decide.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can the ringing of a temple bell be heard far away but a whisper cannot?\"",
+          "why": "Your child links how loud a sound starts to how far it can travel, and begins thinking about why sound gets fainter with distance.",
+          "good": "\"The bell makes bigger vibrations, so they travel further before they fade.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -102,8 +204,85 @@
           "do": "Fill a bucket with water. Your child presses one ear against the outside of the bucket while you tap two steel spoons together under the water. Then lift the spoons out and tap them in the air at the same distance. Ask: 'Could you hear the spoons through water? Was it louder or quieter than through air?' Children are often surprised that it is loud and clear. Tell them that whales and dolphins call to each other through water across long distances, and that the Indian Navy's ships listen for submarines under water. Write: 'Sound travels through ____ (solids), ____ (liquids) and ____ (gases).'"
         }
       ],
-      "need": ["2 paper or curd cups", "5–8 m thin string or kite thread", "a pencil, matchsticks", "a bucket of water, 2 steel spoons", "a dining table"],
-      "prep": []
+      "need": [
+        "2 paper or curd cups",
+        "5–8 m thin string or kite thread",
+        "a pencil, matchsticks",
+        "a bucket of water, 2 steel spoons",
+        "a dining table"
+      ],
+      "prep": [],
+      "pages": "Pages 35–37",
+      "book": "Children learn that sound travels through solids, liquids and gases, and use the particle model to explain why.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ear on the table",
+          "mins": 7,
+          "why": "Your child hears for themselves that sound travels better through a solid than through air.",
+          "steps": [
+            "Your child puts one ear flat on the dining table and covers the other ear with a hand.",
+            "Scratch the far end of the table very lightly with a fingernail.",
+            "Your child lifts their head and you scratch the same way again.",
+            "Ask: \"When was the scratch louder: through the table or through the air?\" Repeat with a gentle tap of a spoon."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Particles pass the push",
+          "mins": 10,
+          "why": "Your child pictures sound as a push passed from particle to particle, and sees why it moves best through a solid.",
+          "steps": [
+            "Say: everything is made of tiny particles. In a solid they are packed tight, in a liquid they are close but slide around, in a gas they are far apart.",
+            "Stand 5 family members or soft toys in a line, shoulder to shoulder. A gentle push on the first passes quickly to the last.",
+            "Now stand an arm apart. Each must step forward to bump the next, so the push is slower and weaker.",
+            "Ask: \"Which should carry sound best: solid, liquid or gas?\" Write the prediction down."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sees that a tight string carries vibrations from cup to cup, and that a loose or gripped string loses them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sound through water in a bucket",
+          "mins": 10,
+          "why": "Your child learns that sound travels well through liquids, often better than they expect.",
+          "steps": [
+            "Fill a bucket with water.",
+            "Your child presses one ear against the outside of the bucket while you tap two steel spoons together under the water.",
+            "Lift the spoons out and tap them in the air at the same distance.",
+            "Ask: \"Could you hear the spoons through water? Was it louder or quieter than through air?\"",
+            "Your child writes: \"Sound travels through ____ (solids), ____ (liquids) and ____ (gases).\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whales and dolphins call to each other across the sea. Why can they be heard so far away?\"",
+          "why": "Sound travels well through water, so animals that live there can talk across long distances. Your child sees how an animal's home shapes how it communicates.",
+          "good": "\"Water carries sound better than air.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is there no sound in space? How do astronauts talk to each other?\"",
+          "why": "Sound needs particles to pass the vibration on, and space has almost none. Your child uses the particle idea to explain something new.",
+          "good": "\"There is nothing for the vibration to travel through, so they use radio.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A soldier or a villager in old times put an ear to the ground to hear far-off hooves or a train. Why did that work?\"",
+          "why": "Your child links the table test to a real use of sound travelling through the ground.",
+          "next": "Tell them this is dangerous on real railway tracks and must never be tried."
+        }
+      ]
     },
     {
       "n": 3,
@@ -130,8 +309,77 @@
           "do": "Ask questions 1–6 on page 36. 1: Control variable is the sound source; we used the same phone alarm at the same volume and the same distance. 2: Dependent: loudness of the sound. Independent: the material. 3: Fair because only one thing (the material) changed. 4: Which material was best? (Usually the solid wood or steel.) Was this predicted? 5: Pattern: 'Sound was loudest through solids, then liquids, and quietest through air.' 6: The reason, using yesterday's queue game: particles in solids are packed close and touching, so they pass the vibration on quickly and strongly; in a gas they are far apart. Finish with the 'How am I doing?' box and the reflection on page 37."
         }
       ],
-      "need": ["Learner's Book pages 35–37", "a phone alarm or ticking clock", "a sealed zip-lock bag of water", "a wooden board, a steel plate, a balloon", "a ruler to keep distances the same", "notebook with the page 36 table"],
-      "prep": [{"task": "Fill and seal a zip-lock bag of water, blow up a balloon, set a phone alarm tone you can repeat", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 35–37",
+        "a phone alarm or ticking clock",
+        "a sealed zip-lock bag of water",
+        "a wooden board, a steel plate, a balloon",
+        "a ruler to keep distances the same",
+        "notebook with the page 36 table"
+      ],
+      "prep": [
+        {
+          "task": "Fill and seal a zip-lock bag of water, blow up a balloon, set a phone alarm tone you can repeat",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 35–37",
+      "book": "Children name the control, independent and dependent variables and plan a fair test of which material carries sound best.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Change, measure, keep the same",
+          "mins": 8,
+          "why": "Your child learns the three jobs in a fair test: what you change, what you measure and what you keep the same.",
+          "steps": [
+            "Say: the control variable is the thing we keep the same, here the sound source. The independent variable is the thing we change, here the material. The dependent variable is what we measure, here how loud the sound is.",
+            "Your child makes a three-column card in the notebook: \"I change\", \"I measure\", \"I keep the same\".",
+            "Ask: \"In the table test, what did we change, measure and keep the same?\" (Changed: air or table. Measured: how loud. Kept the same: the scratch and the distance.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child runs a proper fair test, and learns that repeating a measurement makes the result more trustworthy."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which material carried the sound best? Is that what you predicted?\"",
+          "why": "Your child compares their result with their guess and finds the pattern in their own data.",
+          "good": "\"Sound was loudest through solids, then liquids, and quietest through air.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why was our test fair?\"",
+          "why": "Your child explains that only one thing, the material, was changed.",
+          "good": "\"Because we kept the same sound, the same volume and the same distance each time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Using the queue game, why does sound travel best through a solid?\"",
+          "why": "Your child explains the result with the particle idea instead of just reporting it.",
+          "good": "\"The particles in a solid are packed close and touching, so they pass the vibration on quickly.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we repeat each test twice instead of trusting the first answer?\"",
+          "why": "Your child sees that one measurement can be wrong by chance, and that scientists repeat to be more sure.",
+          "good": "\"The first time might be a mistake or luck.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sound in air travels about 340 metres every second, in water about 1,500 and in steel about 5,000 or more. Why do you think it is so much faster in steel?\"",
+          "why": "Your child links a real set of numbers to the particle picture of a solid, a liquid and a gas.",
+          "good": "\"The particles in steel are packed tight, so they pass the push on fast.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -164,8 +412,82 @@
           "do": "Ask questions 1–8 at the top of page 40. 1–3: loudest, quietest, were predictions right? 4: Independent variable: the source of sound (we chose different sounds). 5: Main control variable: the distance from the meter (1 metre). 6: Dependent variable: the volume in decibels. 7: 'If the singers sing quietly, how will the vibrations change?' (They become smaller.) 8: 'Why are some sounds loud and others quiet?' (Loud sounds have big vibrations, which carry more energy; quiet sounds have small vibrations.) Note any sound over 85 dB in red and talk about it: 'Should anyone stand next to that for a long time?'"
         }
       ],
-      "need": ["Learner's Book pages 38–40", "a phone with a free sound level meter app", "a measuring tape", "the jar and rice from Day 1", "notebook"],
-      "prep": [{"task": "Install and test a free sound level meter app on a phone", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 38–40",
+        "a phone with a free sound level meter app",
+        "a measuring tape",
+        "the jar and rice from Day 1",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Install and test a free sound level meter app on a phone",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 38–40",
+      "book": "Children describe sounds by volume, read the decibel line and measure real sounds with a sound level meter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two words: volume and pitch",
+          "mins": 6,
+          "why": "Your child learns to describe any sound with two separate words, how loud it is and how high it is.",
+          "steps": [
+            "Play 20 seconds of a bhajan, film song or Carnatic concert.",
+            "Ask: \"Is this loud or quiet? High or low?\"",
+            "Write VOLUME and PITCH at the top of a new notebook page."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bigger vibrations, louder sound",
+          "mins": 8,
+          "why": "Your child sees that a loud sound comes from big vibrations.",
+          "steps": [
+            "Tap the jar with the rice gently, then harder, and watch the rice.",
+            "Ask: \"Which made bigger vibrations? Which was louder?\"",
+            "Say: volume is how loud or quiet a sound is, and it is measured in decibels (dB)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plans a fair measurement, records the readings and chooses a table or bar chart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If the singers sing quietly, how do the vibrations change?\"",
+          "why": "Your child links quiet sounds to small vibrations.",
+          "good": "\"The vibrations get smaller.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did we change, what did we measure and what did we keep the same in the sound meter test?\"",
+          "why": "Your child names the three variables in a new test.",
+          "good": "\"Changed: the sound. Measured: decibels. Kept the same: one metre distance.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sounds above 85 decibels can damage ears. Should anyone stand next to one for a long time?\"",
+          "why": "Your child links the numbers they measured to the health of their own ears, and to workers who are near loud machines every day.",
+          "next": "Mark every reading over 85 in red and talk about where in daily life they happen."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Phone sound meters are not exact. Can we still trust them?\"",
+          "why": "Your child learns that a measurement can be good enough for comparing even when it is not perfect, and that scientists always ask how accurate a tool is.",
+          "next": "Do not give an answer. Ask what they would do to check the app.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -205,8 +527,66 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 40–41", "a 30 cm plastic or steel ruler", "a table edge", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 40–41",
+        "a 30 cm plastic or steel ruler",
+        "a table edge",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 40–41",
+      "book": "Children learn that pitch depends on how fast something vibrates and meet animals that use sounds we cannot hear.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Make a high \\\"eee\\\" and a low \\\"ooo\\\" with your hand on your throat. Which buzzed faster?\"",
+          "why": "Your child feels that a higher sound has faster vibrations.",
+          "good": "\"The high one, though it was hard to feel.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Twanging ruler",
+          "mins": 10,
+          "why": "Your child sees that a shorter vibrating ruler makes a higher note, and that hitting harder changes volume, not pitch.",
+          "steps": [
+            "Hold a 30 cm ruler flat on the table edge so most of it sticks out. Twang the free end.",
+            "Slide it in so only 10 cm sticks out and twang again.",
+            "Ask: \"How did the vibrations change? How did the sound change?\"",
+            "Twang the same length gently, then hard. Ask: \"Did the pitch change or the volume?\"",
+            "Your child writes two sentences: one about pitch, one about volume."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"To sing a higher note, what must your vocal cords do?\"",
+          "why": "Your child links high pitch to fast vibration in their own body.",
+          "good": "\"They must vibrate faster.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Spallanzani found that bats with covered eyes still flew through a room of threads, but bats with blocked ears crashed. He could not hear any sound from them. Is it fair to believe something you cannot sense? What evidence would convince you?\"",
+          "why": "In the 1790s Lazzaro Spallanzani in Italy showed bats use their ears to find their way, but others laughed because no one could hear a sound. Your child thinks about trusting evidence for something we cannot sense. In 1938 Donald Griffin showed that bats make sounds too high for humans to hear.",
+          "next": "Do not give an answer. Ask what test they would design.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Dogs hear higher sounds than we do, and dolphins, bats, mice and some insects use sounds we cannot hear. What else might be going on around us that we cannot hear?\"",
+          "why": "Your child learns that humans hear only part of all the sounds there are, and that other animals live in a different world of sound.",
+          "next": "The flying foxes in big Indian trees are fruit bats and mostly use sight and smell. The small bats near streetlights hunt using echoes.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -239,8 +619,79 @@
           "do": "Do the 'Plan a fair test' activity on page 44. Your child thinks of their own question about loud and quiet sounds, for example: 'Does a bigger steel glass make a louder ting?', 'Does a dholak sound louder when it is hit harder?' or 'Is the sound of a bell louder when I stand closer?' In the notebook they write: my question; materials; steps; what I will change, measure and keep the same; how I will present results (table or bar chart). Then carry it out quickly with the sound meter app and write a one-line conclusion using the words vibration and volume."
         }
       ],
-      "need": ["Learner's Book pages 42–44", "a cardboard tube at least 50 cm long (or chart paper and tape)", "a small alarm clock or phone", "a measuring tape", "chart paper for the megaphone", "the sound meter app"],
-      "prep": [{"task": "Save two kitchen-roll tubes or get a sheet of chart paper and tape", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 42–44",
+        "a cardboard tube at least 50 cm long (or chart paper and tape)",
+        "a small alarm clock or phone",
+        "a measuring tape",
+        "chart paper for the megaphone",
+        "the sound meter app"
+      ],
+      "prep": [
+        {
+          "task": "Save two kitchen-roll tubes or get a sheet of chart paper and tape",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 42–44",
+      "book": "Children find out how a microphone, amplifier and loudspeaker make sound louder, listen through a tube and plan their own fair test.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"At a wedding or a Ganpati pandal, how does the singer's voice get so loud?\"",
+          "why": "Your child learns that a microphone picks up the sound, an amplifier makes it louder and a loudspeaker sends it out.",
+          "good": "\"A microphone, an amplifier and a loudspeaker work together.\"",
+          "next": "Ask: \"What is vibrating inside a loudspeaker?\" It is a paper or plastic cone you can feel."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that a tube guides vibrations to the ear so the sound is louder."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Paper megaphone and ear trumpet",
+          "mins": 6,
+          "why": "Your child sees that a cone can gather vibrations or send them in one direction.",
+          "steps": [
+            "Roll a sheet of chart paper into a cone and tape it.",
+            "Your child calls your name across the room once without the cone and once through it, with the same effort.",
+            "Turn the cone round and use the wide end as an ear trumpet.",
+            "Ask: \"Why did old ear trumpets have this shape?\" (The wide end collects vibrations from a larger area and the narrow end funnels them into the ear.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan your own fair test",
+          "mins": 13,
+          "why": "Your child practises planning an investigation from their own question.",
+          "steps": [
+            "Your child picks a question about loud and quiet sounds, for example: \"Does a bigger steel glass make a louder ting?\" or \"Is a bell louder when I stand closer?\"",
+            "In the notebook they write: my question, materials, steps, what I will change, measure and keep the same, and how I will show results (table or bar chart).",
+            "Carry it out with the sound meter app.",
+            "They write a one-line conclusion using the words vibration and volume."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A doctor's stethoscope, an old ship's speaking tube and a gramophone horn have no electricity. How do they make sound reach you?\"",
+          "why": "Your child sees that the same idea, guiding vibrations so they do not spread out, is used in many everyday tools.",
+          "good": "\"They keep the vibrations together and guide them to the ear.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a louder sound always a better sound?\"",
+          "why": "Your child thinks about when loud helps (a call across a field) and when it hurts (a sleeping baby, ears).",
+          "next": "Do not give an answer. Ask for one example of each.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -274,8 +725,67 @@
           "do": "Do question 8 on page 46 as a family discussion: 'What noise pollution is there where we live? Who suffers most?' (Babies, old people, people who are unwell, students studying, street dogs and birds.) 'What could be done?' Ideas: no-honking signs, quieter crackers or none, thicker curtains, planting trees along roads, keeping music low at night. Tell your child that next time they will survey other people about this."
         }
       ],
-      "need": ["Learner's Book pages 44–46", "a shoe box with a lid", "a phone with an alarm tone, a second phone with the sound meter app", "newspaper, bubble wrap, an old woollen shawl or blanket, a towel, thermocol pieces", "a measuring tape"],
-      "prep": [{"task": "Collect a shoe box, bubble wrap, newspaper and thermocol packing pieces", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 44–46",
+        "a shoe box with a lid",
+        "a phone with an alarm tone, a second phone with the sound meter app",
+        "newspaper, bubble wrap, an old woollen shawl or blanket, a towel, thermocol pieces",
+        "a measuring tape"
+      ],
+      "prep": [
+        {
+          "task": "Collect a shoe box, bubble wrap, newspaper and thermocol packing pieces",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 44–46",
+      "book": "Children learn about noise pollution and how sound is muffled, and test which material muffles a ringing phone best.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What noises in our town or city are too loud? Which ones can we reduce and which can we only muffle?\"",
+          "why": "Your child names real noise pollution near them, like honking, wedding bands, DJ trucks, crackers, drills and loudspeakers.",
+          "next": "Tell them India has rules: loudspeakers are not allowed at night between 10 p.m. and 6 a.m., except on a few special occasions."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child finds which soft materials soak up sound best, and keeps the test fair."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who suffers most from noise where we live? What could be done?\"",
+          "why": "Your child thinks about people and animals affected by noise: babies, old people, people who are unwell, students, street dogs and birds.",
+          "good": "Ideas such as no-honking signs, quieter crackers or none, thicker curtains, trees along roads and quiet music at night.",
+          "next": "Say they will ask other people about this later."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do workers near a road drill wear ear defenders?\"",
+          "why": "Your child links a muffling material to protecting a real person's hearing.",
+          "good": "\"The foam soaks up the vibrations so less reaches their ears.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 2023 a team in Israel led by Lilach Hadany recorded tomato and tobacco plants making tiny clicks, too high for us to hear, when they were thirsty or cut. If a plant makes a sound when it is thirsty, does that mean it is talking? What experiment could show whether a moth or a bat listens to these sounds?\"",
+          "why": "Scientists disagree on what the clicks mean. Some think they are just a side effect of the plant's water systems, and some think other living things may hear and use them. Your child thinks about the difference between making a sound and sending a message.",
+          "next": "Do not give an answer. Remind them that bats' sounds were missed for about 140 years until someone had the right detector.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides how loud is too loud in a place where many people live?\"",
+          "why": "Your child sees that noise is shared by everyone and that rules, neighbours and communities all have a say.",
+          "next": "Do not give an answer. Ask who has the least power to complain.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -316,8 +826,74 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 48–49", "a guitar, or a shoe box or tiffin box with 4 rubber bands of different thickness and a pencil", "a phone to play violin and tabla recordings", "a steel plate", "worksheet ws2"],
-      "prep": [{"task": "Find 4 rubber bands of different thickness and an open box", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 48–49",
+        "a guitar, or a shoe box or tiffin box with 4 rubber bands of different thickness and a pencil",
+        "a phone to play violin and tabla recordings",
+        "a steel plate",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Find 4 rubber bands of different thickness and an open box",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 48–49",
+      "book": "Children see how tighter, thinner and shorter strings change the pitch of a stringed instrument.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "High note, low note",
+          "mins": 6,
+          "why": "Your child hears a high or low note and links it to what a violin does.",
+          "steps": [
+            "Play a short violin piece, such as a Carnatic violin recording or any violin music on the phone.",
+            "Your child raises a hand for a high note and lowers it for a low one.",
+            "Ask: \"What is vibrating to make the sound?\" (The strings, and then the wooden body of the violin.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does an out-of-tune instrument sound horrible?\"",
+          "why": "Your child learns that notes need to be at the right pitch to sound good together.",
+          "good": "\"The notes are not where they should be, so they clash.\"",
+          "next": "Name instruments they may have seen: sitar, veena, sarod, santoor, tanpura, ektara."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child discovers that tighter, thinner and shorter strings give a higher note."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Clangy plate and tabla",
+          "mins": 8,
+          "why": "In India, C.V. Raman studied why the violin and drums like the tabla and mridangam sound so musical. In the 1920s and 1930s, with his colleagues, he found that the black patch (syahi) in the middle of the drum head makes it ring with a clear note. Your child hears the difference for themselves.",
+          "steps": [
+            "Tap the middle of a plain steel plate and listen: a clangy noise with no clear note.",
+            "Play a tabla recording (or a real tabla or dholak): a clear note you could sing.",
+            "Ask: \"What do you think the black patch does?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tabla makers added the black patch long before anyone could explain it. How could craftspeople find something that works without knowing why? Is that knowledge 'science'?\"",
+          "why": "Your child thinks about whether skilled makers and scientists both discover true things, in different ways. Some people say only tested explanations are science, and others say careful craft knowledge also counts.",
+          "next": "Do not give an answer. Ask what each kind of knowledge can do that the other cannot.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -351,8 +927,79 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 50–52", "8 glass bottles of the same size and shape", "a large jug of water and food colouring", "a steel spoon", "a bansuri or toy whistle if you have one"],
-      "prep": [{"task": "Wash and collect 8 identical glass bottles", "when": "1 week before"}]
+      "need": [
+        "Learner's Book pages 50–52",
+        "8 glass bottles of the same size and shape",
+        "a large jug of water and food colouring",
+        "a steel spoon",
+        "a bansuri or toy whistle if you have one"
+      ],
+      "prep": [
+        {
+          "task": "Wash and collect 8 identical glass bottles",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Pages 50–52",
+      "book": "Children learn that wind instruments make sound by vibrating a column of air, and test how air column length changes pitch.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"On a bansuri, what happens to the note when you cover all the holes?\"",
+          "why": "Your child learns that covering holes makes the vibrating air column longer, and a long column gives a low note.",
+          "good": "\"It gets lower, because the air column is longer.\"",
+          "next": "If you have a bansuri or toy whistle, your child covers the holes one by one and listens."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child discovers that blowing and tapping the same bottles give opposite patterns, because different things are vibrating."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the link between the length of the air column and the pitch?\"",
+          "why": "Your child states the pattern in their own words.",
+          "good": "\"The longer the column of air, the slower the vibrations and the lower the pitch.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must the bottles be the same size and shape?\"",
+          "why": "Your child understands that a different bottle would change the pitch for another reason, so the test would not be fair.",
+          "good": "\"The bottle is the control variable; only the water level should change.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Play a tune on the bottles",
+          "mins": 7,
+          "why": "Your child uses what they learned to tune a real instrument and teach someone else.",
+          "steps": [
+            "Show a sister, brother or grandparent how to make sounds by blowing across a bottle.",
+            "Your child tries the first notes of a simple song, such as \"Sa Re Ga Ma Pa\" or \"Twinkle Twinkle\", adjusting the water with a spoon.",
+            "Ask: \"To make this note higher, do you add or pour out water?\" (When blowing: add water. When tapping: pour out water.)",
+            "Finish section C of worksheet ws2."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many wind instruments around the world, like the bansuri, shehnai, nadaswaram, conch and panpipes, work on the same idea. Why do people in so many places invent similar instruments?\"",
+          "why": "Your child sees that the same piece of science, a vibrating column of air, was found by many cultures. Hariprasad Chaurasia made the bansuri famous and Bismillah Khan the shehnai.",
+          "next": "Do not give an answer. Ask what else people everywhere might discover alike.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The jal tarang is an Indian instrument of porcelain bowls with water, struck with sticks. How do you think the player tunes it?\"",
+          "why": "Tapping gives a lower note with more water because more water makes the vibrating part heavier and slower. Your child uses this to explain an old Indian instrument.",
+          "good": "\"By changing how much water is in each bowl.\""
+        }
+      ]
     },
     {
       "n": 10,
@@ -385,8 +1032,64 @@
           "do": "Discuss the book's point at the top of page 53: science and technology can have positive and negative effects. Ask: 'Name a sound machine that helps people.' (Hearing aids, microphones for teachers, ambulance sirens, alarms.) 'Name one that harms.' (Pressure horns, very loud speakers.) 'Is an ambulance siren noise pollution?' Help your child see that it is loud on purpose, for safety, which is a fair trade-off; a DJ truck at 2 a.m. is not. Your child writes two sentences for each side. Finish the project on two sheets of A4: the table, the dot plot and ideas to reduce noise."
         }
       ],
-      "need": ["Learner's Book page 53", "2 sheets of A4 paper, ruler, pencil", "a list of people to ask (family, neighbours, relatives on the phone)"],
-      "prep": [{"task": "Tell 3 or 4 neighbours or relatives that your child will ask them a few questions about noise", "when": "2 days before"}]
+      "need": [
+        "Learner's Book page 53",
+        "2 sheets of A4 paper, ruler, pencil",
+        "a list of people to ask (family, neighbours, relatives on the phone)"
+      ],
+      "prep": [
+        {
+          "task": "Tell 3 or 4 neighbours or relatives that your child will ask them a few questions about noise",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 53",
+      "book": "Children survey people about noise in their community, make a dot plot and suggest ways to reduce it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which loud noises near our home can you list? Aim for at least 8.\"",
+          "why": "Your child prepares the survey by naming real sources of noise near them, such as horns, building sites, generators, wedding bands, crackers, trains and aeroplanes.",
+          "good": "A list of at least 8 sources."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child collects real data from real people and learns how to ask questions politely.",
+          "need": "A grown-up stays with your child when they talk to people outside the family."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a dot plot",
+          "mins": 10,
+          "why": "Your child learns to show results as a dot plot and read which noise disturbs people most.",
+          "steps": [
+            "Write the noise sources along a line at the bottom of a page.",
+            "For each person who ticked a noise, draw one dot above it, stacking dots neatly in a column.",
+            "Ask: \"Which column is tallest? Which two noises disturb people most?\"",
+            "Choose those two and write what is being done (no-horn zones, night-time loudspeaker rules, building work hours) and what else could be done (trees, double windows, quieter vehicles, talking to the society committee)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is an ambulance siren noise pollution? What about a DJ truck at 2 a.m.?\"",
+          "why": "Your child thinks about when a loud sound is a fair trade for safety and when it is just selfish noise.",
+          "good": "\"The siren is loud on purpose to save lives. The DJ truck is not.\"",
+          "next": "Do not give an answer too quickly. Ask who decides what is fair.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Name a sound machine that helps people and one that harms. Can one machine do both?\"",
+          "why": "Hearing aids, microphones for teachers and alarms help, while pressure horns and very loud speakers harm. Your child sees that the same science can help or harm depending on how people use it.",
+          "next": "Your child writes two sentences for each side."
+        }
+      ]
     },
     {
       "n": 11,
@@ -419,8 +1122,71 @@
           "do": "Your child becomes the teacher. Using the jar and rice, the string telephone, the box guitar and the bottles, they teach you in 6 minutes: how sound is made, how it travels and through what, what makes it loud or quiet, and what makes it high or low. Then they present the noise project. Ask two 'student' questions: 'Why could you hear me better through the string telephone when the string was tight?' and 'How do I make a guitar string play a higher note?' Praise answers that use the words vibration, particles, volume and pitch."
         }
       ],
-      "need": ["Learner's Book pages 54–55", "worksheet ws3", "the jar, string telephone, box guitar and bottles from the unit", "the noise project sheets"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 54–55",
+        "worksheet ws3",
+        "the jar, string telephone, box guitar and bottles from the unit",
+        "the noise project sheets"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Children review the whole unit, answer the Check your progress questions and teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"True or false: you measure volume with a sound level meter. Sound travels only through gases. Loud sounds come from big vibrations. Fast vibrations make a high pitch.\"",
+          "why": "Your child fixes common mix-ups and says the right idea in their own words.",
+          "good": "True, false (sound travels through solids, liquids and gases), true, true.",
+          "next": "If wrong, ask them to show you with the jar, the ruler or the bottles."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you make a guitar string, or a recorder, play a higher note?\"",
+          "why": "Your child applies what they learned about strings and columns of air to a new instrument.",
+          "good": "\"Tighter, thinner or shorter string; fewer holes covered on a recorder so the air column is shorter.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Two containers hold air and water, and a third holds sand. You put an ear against each with a clock inside. Which will sound loudest? What would you keep the same?\"",
+          "why": "Your child plans a fair test of sound through a gas, a liquid and a solid.",
+          "good": "\"The sand, because it is a solid. Keep the same clock and same-size containers.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "why": "Teaching someone else shows your child what they understand and what they still need to work on.",
+          "steps": [
+            "Using the jar and rice, the string telephone, the box guitar and the bottles, your child teaches you in 6 minutes: how sound is made, how it travels, what makes it loud or quiet, and what makes it high or low.",
+            "Then they present their noise project.",
+            "Ask two student questions: \"Why could you hear me better through the string telephone when the string was tight?\" and \"How do I make a guitar string play a higher note?\"",
+            "Praise answers that use the words vibration, particles, volume and pitch."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"There is no air on the Moon. Can astronauts talk to each other there? How?\"",
+          "why": "Your child uses the particle idea to explain why sound cannot travel in a vacuum.",
+          "good": "\"No air means no particles to pass the vibration on, so they use radio.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which of the people we met in this chapter surprised you most: Spallanzani, Griffin, Raman or the scientists who listened to plants? Why?\"",
+          "why": "Your child remembers that sound science grew from people in many places, including India, who were sometimes laughed at, and from questions nobody could yet answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -430,22 +1196,145 @@
       "title": "How sound works",
       "day": 5,
       "sections": [
-        ["A. Making and moving sound", [
-          {"t": "fill", "p": "All sounds are made when something ____.", "a": ["vibrates", "vibrate"]},
-          {"t": "mcq", "p": "When you tapped the jar, why did the rice jump?", "opts": ["The pencil touched the rice", "The jar vibrated and the vibrations travelled to the plastic wrap", "Air blew the rice", "The rice was alive"], "a": 1},
-          {"t": "sort", "p": "Sort these by what the sound travelled through.", "items": ["Hearing a bird outside", "Ear on the table hearing a scratch", "Spoons tapped under water in a bucket", "String telephone", "Thunder", "Hearing a train through a wall"], "cats": ["Solid", "Liquid", "Gas"]},
-          {"t": "mcq", "p": "Sound travels best through:", "opts": ["Gases", "Liquids", "Solids", "Nothing"], "a": 2}
-        ]],
-        ["B. Volume and pitch", [
-          {"t": "match", "p": "Match each sound to its description.", "pairs": [["Whisper", "Quiet"], ["Pressure cooker whistle", "Loud and high"], ["Thunder", "Loud and low"], ["Mosquito buzz", "Quiet and high"], ["Cow mooing", "Low"]]},
-          {"t": "fill", "p": "Volume is measured in ____.", "a": ["decibels", "dB", "decibel"]},
-          {"t": "fill", "p": "Fast vibrations make a ____ pitched sound.", "a": ["high", "higher"]},
-          {"t": "mcq", "p": "A sound is louder when the vibrations are:", "opts": ["Bigger", "Smaller", "Slower", "Colder"], "a": 0}
-        ]],
-        ["C. Fair test words", [
-          {"t": "match", "p": "In the materials test, match each variable.", "pairs": [["Independent variable", "The material the sound travelled through"], ["Dependent variable", "How loud the sound was"], ["Control variable", "The same phone alarm every time"]]},
-          {"t": "write", "p": "Why did we repeat each test twice?", "lines": 2}
-        ]]
+        [
+          "A. Making and moving sound",
+          [
+            {
+              "t": "fill",
+              "p": "All sounds are made when something ____.",
+              "a": [
+                "vibrates",
+                "vibrate"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When you tapped the jar, why did the rice jump?",
+              "opts": [
+                "The pencil touched the rice",
+                "The jar vibrated and the vibrations travelled to the plastic wrap",
+                "Air blew the rice",
+                "The rice was alive"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort these by what the sound travelled through.",
+              "items": [
+                "Hearing a bird outside",
+                "Ear on the table hearing a scratch",
+                "Spoons tapped under water in a bucket",
+                "String telephone",
+                "Thunder",
+                "Hearing a train through a wall"
+              ],
+              "cats": [
+                "Solid",
+                "Liquid",
+                "Gas"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Sound travels best through:",
+              "opts": [
+                "Gases",
+                "Liquids",
+                "Solids",
+                "Nothing"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Volume and pitch",
+          [
+            {
+              "t": "match",
+              "p": "Match each sound to its description.",
+              "pairs": [
+                [
+                  "Whisper",
+                  "Quiet"
+                ],
+                [
+                  "Pressure cooker whistle",
+                  "Loud and high"
+                ],
+                [
+                  "Thunder",
+                  "Loud and low"
+                ],
+                [
+                  "Mosquito buzz",
+                  "Quiet and high"
+                ],
+                [
+                  "Cow mooing",
+                  "Low"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Volume is measured in ____.",
+              "a": [
+                "decibels",
+                "dB",
+                "decibel"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Fast vibrations make a ____ pitched sound.",
+              "a": [
+                "high",
+                "higher"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A sound is louder when the vibrations are:",
+              "opts": [
+                "Bigger",
+                "Smaller",
+                "Slower",
+                "Colder"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Fair test words",
+          [
+            {
+              "t": "match",
+              "p": "In the materials test, match each variable.",
+              "pairs": [
+                [
+                  "Independent variable",
+                  "The material the sound travelled through"
+                ],
+                [
+                  "Dependent variable",
+                  "How loud the sound was"
+                ],
+                [
+                  "Control variable",
+                  "The same phone alarm every time"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why did we repeat each test twice?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -454,20 +1343,83 @@
       "title": "Sound in new places",
       "day": 8,
       "sections": [
-        ["A. Explain it", [
-          {"t": "write", "p": "During a thunderstorm, Arjun sees the lightning first and hears the thunder a few seconds later. Both happen at the same moment. Why does he hear the thunder later?", "lines": 3},
-          {"t": "write", "p": "Priya's hostel room is next to a busy road. Suggest three ways to muffle the noise and say why each works.", "lines": 4},
-          {"t": "mcq", "p": "A construction worker should wear ear defenders because:", "opts": ["They keep his ears warm", "Sounds above about 85 dB can damage hearing over time", "They make sounds higher", "They help him hear better"], "a": 1}
-        ]],
-        ["B. Strings", [
-          {"t": "fill", "p": "The tighter the string, the ____ the pitch.", "a": ["higher"]},
-          {"t": "fill", "p": "The thicker the string, the ____ the pitch.", "a": ["lower"]},
-          {"t": "write", "p": "A sitar player presses a string halfway along its length. What happens to the pitch and why?", "lines": 2}
-        ]],
-        ["C. Bottles", [
-          {"t": "table", "p": "Record your bottle results from Day 9.", "cols": ["Bottle", "Water level (low/medium/high)", "Pitch when blown", "Pitch when tapped"], "rows": 4, "prefill": ["1", "2", "3", "4"]},
-          {"t": "write", "p": "Why did the pattern for tapping go the opposite way to the pattern for blowing?", "lines": 3}
-        ]]
+        [
+          "A. Explain it",
+          [
+            {
+              "t": "write",
+              "p": "During a thunderstorm, Arjun sees the lightning first and hears the thunder a few seconds later. Both happen at the same moment. Why does he hear the thunder later?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Priya's hostel room is next to a busy road. Suggest three ways to muffle the noise and say why each works.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "A construction worker should wear ear defenders because:",
+              "opts": [
+                "They keep his ears warm",
+                "Sounds above about 85 dB can damage hearing over time",
+                "They make sounds higher",
+                "They help him hear better"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Strings",
+          [
+            {
+              "t": "fill",
+              "p": "The tighter the string, the ____ the pitch.",
+              "a": [
+                "higher"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The thicker the string, the ____ the pitch.",
+              "a": [
+                "lower"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A sitar player presses a string halfway along its length. What happens to the pitch and why?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Bottles",
+          [
+            {
+              "t": "table",
+              "p": "Record your bottle results from Day 9.",
+              "cols": [
+                "Bottle",
+                "Water level (low/medium/high)",
+                "Pitch when blown",
+                "Pitch when tapped"
+              ],
+              "rows": 4,
+              "prefill": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why did the pattern for tapping go the opposite way to the pattern for blowing?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -476,19 +1428,61 @@
       "title": "Thinking about sound",
       "day": 11,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Astronauts on the Moon cannot talk to each other through the air, even standing side by side. Why? How could they 'hear' each other without a radio if their helmets touched?", "lines": 4},
-          {"t": "write", "p": "Ravi's sound meter app gave 72 dB, 75 dB and 90 dB for the same mixer grinder. What should he do with the 90 dB reading, and why do scientists repeat measurements?", "lines": 3},
-          {"t": "mcq", "p": "An elephant's call is too low for us to hear. This means its vibrations are:", "opts": ["Very fast", "Very slow", "Very big", "Not vibrations at all"], "a": 1}
-        ]],
-        ["B. Design it", [
-          {"t": "draw", "p": "Design a quiet room for a baby in a noisy city flat. Label at least four materials or features and say what each does to the sound."},
-          {"t": "write", "p": "Plan a fair test to find out whether a steel tumbler or a glass tumbler makes a higher 'ting' when tapped. List what you change, measure and keep the same.", "lines": 4}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Spallanzani was laughed at for saying bats use their ears to fly in the dark. He had no machine to hear bat sounds. Was it fair for others to doubt him? What should they have done instead?", "lines": 4},
-          {"t": "write", "p": "A family wants loud music at a wedding until 1 a.m.; a neighbour has a baby and an exam the next day. Use what you know about noise to suggest a fair rule.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Astronauts on the Moon cannot talk to each other through the air, even standing side by side. Why? How could they 'hear' each other without a radio if their helmets touched?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Ravi's sound meter app gave 72 dB, 75 dB and 90 dB for the same mixer grinder. What should he do with the 90 dB reading, and why do scientists repeat measurements?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "An elephant's call is too low for us to hear. This means its vibrations are:",
+              "opts": [
+                "Very fast",
+                "Very slow",
+                "Very big",
+                "Not vibrations at all"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Design it",
+          [
+            {
+              "t": "draw",
+              "p": "Design a quiet room for a baby in a noisy city flat. Label at least four materials or features and say what each does to the sound."
+            },
+            {
+              "t": "write",
+              "p": "Plan a fair test to find out whether a steel tumbler or a glass tumbler makes a higher 'ting' when tapped. List what you change, measure and keep the same.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Spallanzani was laughed at for saying bats use their ears to fly in the dark. He had no machine to hear bat sounds. Was it fair for others to doubt him? What should they have done instead?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A family wants loud music at a wedding until 1 a.m.; a neighbour has a baby and an exam the next day. Use what you know about noise to suggest a fair rule.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -498,7 +1492,15 @@
       "title": "Jumping rice (Think like a scientist 1, page 33)",
       "day": 1,
       "question": "How do sounds travel from a source to something else?",
-      "need": ["an empty glass jar or steel katori", "cling film", "a rubber band", "a pinch of raw rice", "a pencil", "a steel thali or tin tray", "a wooden spoon"],
+      "need": [
+        "an empty glass jar or steel katori",
+        "cling film",
+        "a rubber band",
+        "a pinch of raw rice",
+        "a pencil",
+        "a steel thali or tin tray",
+        "a wooden spoon"
+      ],
       "steps": [
         "Stretch cling film tightly over the top of the jar and fix it with a rubber band so it is smooth like a drum.",
         "Sprinkle 10–15 grains of raw rice on the cling film.",
@@ -518,7 +1520,15 @@
       "title": "How well does sound travel through different materials? (Think like a scientist 2, pages 35–36)",
       "day": 3,
       "question": "Does sound travel better through solids, liquids or gases?",
-      "need": ["a phone alarm or ticking clock (the same source throughout)", "a sealed zip-lock bag of water", "a wooden board or the dining table", "a steel plate", "a blown-up balloon", "a ruler", "notebook with the page 36 table"],
+      "need": [
+        "a phone alarm or ticking clock (the same source throughout)",
+        "a sealed zip-lock bag of water",
+        "a wooden board or the dining table",
+        "a steel plate",
+        "a blown-up balloon",
+        "a ruler",
+        "notebook with the page 36 table"
+      ],
       "steps": [
         "Copy the table from page 36: Material sound travelled through, Loudness of sound (✓ quiet, ✓✓ loud, ✓✓✓ very loud).",
         "Write your prediction for each material.",
@@ -540,7 +1550,12 @@
       "title": "Listen through a tube (Think like a scientist 1, pages 43–44)",
       "day": 6,
       "question": "Does a tube make a sound louder, and what happens as the sound source moves further away?",
-      "need": ["a cardboard tube at least 50 cm long", "a small alarm clock or a phone with a soft ringtone", "a measuring tape", "notebook"],
+      "need": [
+        "a cardboard tube at least 50 cm long",
+        "a small alarm clock or a phone with a soft ringtone",
+        "a measuring tape",
+        "notebook"
+      ],
       "steps": [
         "Put the clock on the table 50 cm from your child's ear. Listen with no tube and score loudness 1, 2 or 3.",
         "Put one end of the tube near the clock and the other at your child's ear, 50 cm apart. Score loudness.",
@@ -559,7 +1574,13 @@
       "title": "Which material muffles sound best? (Think like a scientist 2, page 46)",
       "day": 7,
       "question": "Which material makes a ringing phone in a box quietest?",
-      "need": ["a shoe box with a lid", "one phone playing an alarm tone", "a second phone with a sound meter app", "newspaper, bubble wrap, a woollen shawl or blanket, a towel, thermocol pieces", "a measuring tape"],
+      "need": [
+        "a shoe box with a lid",
+        "one phone playing an alarm tone",
+        "a second phone with a sound meter app",
+        "newspaper, bubble wrap, a woollen shawl or blanket, a towel, thermocol pieces",
+        "a measuring tape"
+      ],
       "steps": [
         "Set the alarm tone and volume and do not change them.",
         "Put the phone in the empty box, close the lid, and measure the volume 1 metre away with the meter app. This is your 'no material' reading.",
@@ -579,7 +1600,13 @@
       "title": "Make sounds by blowing: the bottle jal tarang (Think like a scientist, pages 51–52)",
       "day": 9,
       "question": "How does the length of the column of air in a bottle change the pitch?",
-      "need": ["8 glass bottles of the same size and shape", "a large jug of water", "food colouring", "a steel spoon", "a ruler"],
+      "need": [
+        "8 glass bottles of the same size and shape",
+        "a large jug of water",
+        "food colouring",
+        "a steel spoon",
+        "a ruler"
+      ],
       "steps": [
         "Colour the water in the jug with a few drops of food colouring.",
         "Pour water into each bottle so that the levels go up step by step, from nearly empty to nearly full.",
@@ -602,7 +1629,12 @@
       "title": "String telephone",
       "day": 2,
       "mins": 18,
-      "need": ["2 paper or curd cups", "5–8 m of thin string or kite thread (not glass-coated manja)", "a pencil", "2 half matchsticks"],
+      "need": [
+        "2 paper or curd cups",
+        "5–8 m of thin string or kite thread (not glass-coated manja)",
+        "a pencil",
+        "2 half matchsticks"
+      ],
       "steps": [
         "Make a small hole in the centre of the bottom of each cup with a pencil point.",
         "Thread the string through each hole from the outside and tie it to half a matchstick inside so it cannot slip out.",
@@ -618,7 +1650,11 @@
       "title": "Decibel detectives (Think like a scientist, page 39)",
       "day": 4,
       "mins": 20,
-      "need": ["a phone with a free sound level meter app", "a measuring tape", "notebook or squared paper"],
+      "need": [
+        "a phone with a free sound level meter app",
+        "a measuring tape",
+        "notebook or squared paper"
+      ],
       "steps": [
         "Predict which of 8 household sounds will be loudest and quietest.",
         "Hold the phone 1 metre from each sound, at the same height.",
@@ -634,7 +1670,11 @@
       "title": "Rubber-band box guitar (Activity, page 49)",
       "day": 8,
       "mins": 18,
-      "need": ["an open shoe box or tiffin box", "4 rubber bands of different thickness", "a pencil"],
+      "need": [
+        "an open shoe box or tiffin box",
+        "4 rubber bands of different thickness",
+        "a pencil"
+      ],
       "steps": [
         "Stretch the 4 rubber bands across the open box, from thinnest to thickest.",
         "Slide a pencil under the bands near one end as a bridge.",
@@ -650,7 +1690,12 @@
       "title": "Noise in my community survey (Project, page 53)",
       "day": 10,
       "mins": 22,
-      "need": ["a survey table on paper", "a pencil", "a list of 10–20 people to ask", "A4 sheets for the dot plot"],
+      "need": [
+        "a survey table on paper",
+        "a pencil",
+        "a list of 10–20 people to ask",
+        "A4 sheets for the dot plot"
+      ],
       "steps": [
         "List at least 8 noise sources near your home.",
         "Make a table with the noises down the side.",
@@ -695,13 +1740,37 @@
     }
   ],
   "check": [
-    {"q": "How are all sounds made?", "a": "By something vibrating, moving very quickly back and forth, like a drum skin, a guitar string, our vocal cords or a column of air."},
-    {"q": "How does the sound of a temple bell reach your ear?", "a": "The bell vibrates and pushes on the air particles next to it; each particle passes the vibration on to the next until it reaches your eardrum, which vibrates too."},
-    {"q": "Does sound travel best through solids, liquids or gases? Why?", "a": "Through solids, because their particles are packed close together and touching, so they pass vibrations on quickly and strongly. Gas particles are far apart."},
-    {"q": "What is the difference between volume and pitch?", "a": "Volume is how loud or quiet a sound is (big vibrations are loud); pitch is how high or low it is (fast vibrations are high)."},
-    {"q": "What unit is volume measured in, and why should we be careful with sounds above 85?", "a": "Decibels (dB). Sounds louder than about 85 dB can damage our hearing, especially if we hear them for a long time."},
-    {"q": "Give three ways to make a guitar or sitar string play a higher note.", "a": "Tighten it, use a thinner string, or press it down to make the vibrating part shorter."},
-    {"q": "In the bottle experiment, which bottle gave the lowest note when you blew across it, and why?", "a": "The one with the least water, because it had the longest column of air, which vibrates most slowly."},
-    {"q": "In a fair test of which material muffles sound best, what are the independent, dependent and control variables?", "a": "Independent: the material. Dependent: how loud the sound is (dB). Control: the same sound source, volume, box and distance."}
+    {
+      "q": "How are all sounds made?",
+      "a": "By something vibrating, moving very quickly back and forth, like a drum skin, a guitar string, our vocal cords or a column of air."
+    },
+    {
+      "q": "How does the sound of a temple bell reach your ear?",
+      "a": "The bell vibrates and pushes on the air particles next to it; each particle passes the vibration on to the next until it reaches your eardrum, which vibrates too."
+    },
+    {
+      "q": "Does sound travel best through solids, liquids or gases? Why?",
+      "a": "Through solids, because their particles are packed close together and touching, so they pass vibrations on quickly and strongly. Gas particles are far apart."
+    },
+    {
+      "q": "What is the difference between volume and pitch?",
+      "a": "Volume is how loud or quiet a sound is (big vibrations are loud); pitch is how high or low it is (fast vibrations are high)."
+    },
+    {
+      "q": "What unit is volume measured in, and why should we be careful with sounds above 85?",
+      "a": "Decibels (dB). Sounds louder than about 85 dB can damage our hearing, especially if we hear them for a long time."
+    },
+    {
+      "q": "Give three ways to make a guitar or sitar string play a higher note.",
+      "a": "Tighten it, use a thinner string, or press it down to make the vibrating part shorter."
+    },
+    {
+      "q": "In the bottle experiment, which bottle gave the lowest note when you blew across it, and why?",
+      "a": "The one with the least water, because it had the longest column of air, which vibrates most slowly."
+    },
+    {
+      "q": "In a fair test of which material muffles sound best, what are the independent, dependent and control variables?",
+      "a": "Independent: the material. Dependent: how loud the sound is (dB). Control: the same sound source, volume, box and distance."
+    }
   ]
 }

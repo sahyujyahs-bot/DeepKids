@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Going to the Mela",
   "source": "NCERT Our Wondrous World, Class 3, Unit 1, Chapter 2 (pages 19–33), Reprint 2026-27",
-  "summary": "Nita and Radha, their Dadiji, their neighbours Sneha and Rohit and Mohan Chacha's family travel together by bus and autorickshaw to a mela. Your child learns how to prepare for a trip, how to travel safely and care for elders, what keeps people safe at a crowded mela (a map, a Lost and Found booth, ambulance, fire engine, police and a police dog), why we wash hands before eating, and how to read a simple sketch map. Along the way they test how mela toys like the firki and lattu work and meet scientists who changed how we think about germs, crowds and a dog's nose.",
+  "summary": "Nita, Radha, their Dadiji and their neighbours travel to a mela by bus and autorickshaw. The book covers preparing for a trip, caring for an elder, road and bus safety, the helpers at a mela, washing hands before eating, and reading a sketch map. Children pack a bag, draw their route to school, and run a mock mela.",
   "goals": [
     "By the end your child can list what to prepare before a trip and say how to help an elder who finds walking hard.",
     "By the end your child can name vehicles they see around them and give at least four safety rules for walking on the road and travelling by bus.",
@@ -16,17 +16,50 @@
     "By the end your child can read a simple sketch map, find places on it and draw the route from home to school."
   ],
   "words": [
-    ["mela", "a fair: a big gathering in an open ground with stalls, rides, food, shows and many people"],
-    ["stall", "a small shop set up for a short time at a mela, selling one kind of thing"],
-    ["conductor", "the person on a bus who sells tickets and helps passengers"],
-    ["reserved seat", "a seat kept for certain people, like elders, people with disabilities or women"],
-    ["volunteer", "a person who helps others without being paid, like the helpers at the Lost and Found booth"],
-    ["Lost and Found", "a booth where lost children and lost things are kept safely until their families come"],
-    ["map", "a drawing of a place seen from above, showing where things are; a quick rough map is called a sketch"],
-    ["route", "the path you take to get from one place to another"],
-    ["germs", "living things too small to see that can make us sick; many stick to dirty hands"],
-    ["friction", "the rubbing force between two surfaces that slows down moving things"],
-    ["crowd", "a large number of people close together in one place"]
+    [
+      "mela",
+      "a fair: a big gathering in an open ground with stalls, rides, food, shows and many people"
+    ],
+    [
+      "stall",
+      "a small shop set up for a short time at a mela, selling one kind of thing"
+    ],
+    [
+      "conductor",
+      "the person on a bus who sells tickets and helps passengers"
+    ],
+    [
+      "reserved seat",
+      "a seat kept for certain people, like elders, people with disabilities or women"
+    ],
+    [
+      "volunteer",
+      "a person who helps others without being paid, like the helpers at the Lost and Found booth"
+    ],
+    [
+      "Lost and Found",
+      "a booth where lost children and lost things are kept safely until their families come"
+    ],
+    [
+      "map",
+      "a drawing of a place seen from above, showing where things are; a quick rough map is called a sketch"
+    ],
+    [
+      "route",
+      "the path you take to get from one place to another"
+    ],
+    [
+      "germs",
+      "living things too small to see that can make us sick; many stick to dirty hands"
+    ],
+    [
+      "friction",
+      "the rubbing force between two surfaces that slows down moving things"
+    ],
+    [
+      "crowd",
+      "a large number of people close together in one place"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -66,8 +99,66 @@
           "do": "On a small card, your child writes their full name, a parent's name and two phone numbers, and slips it into the special bag or a pocket. Practise: you say 'What is your Papa's phone number?' and they say it from memory. Repeat until they can say one number without looking. Explain: 'At a mela, this card and this number are how the Lost and Found volunteers will find us.'"
         }
       ],
-      "need": ["Textbook pages 19–21", "a small bag and things to pack (bottle, cap, hanky, snack, coins)", "notebook and pencil", "a small card"],
-      "prep": []
+      "need": [
+        "Textbook pages 19–21",
+        "a small bag and things to pack (bottle, cap, hanky, snack, coins)",
+        "notebook and pencil",
+        "a small card"
+      ],
+      "prep": [],
+      "pages": "Pages 19–21",
+      "book": "The families get ready for the mela; Dadiji first says no because her legs hurt.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you been to a mela, a fair or a big festival ground? What did you see, hear, smell and eat?\"",
+          "why": "Your child uses all their senses to remember a place, which prepares them for the chapter.",
+          "good": "\"Loud music\", \"smell of jalebi\", \"so many people\".",
+          "next": "If they have never been, ask about the busiest place they know: a railway station, a temple on a festival day, a wedding."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pack the special bag",
+          "mins": 15,
+          "need": "A bag, paper, pencil",
+          "why": "Your child learns to plan for a trip and to give a reason for each thing they pack.",
+          "steps": [
+            "Write a checklist first, then pack and tick each item.",
+            "A good list: filled water bottle, cap, small towel, a little money in a pouch, snack, tissue, plastic bag for rubbish, a card with the family's phone number and address, any medicine an elder needs.",
+            "After each item ask: \"Why do we need this?\"",
+            "If they pack only toys, ask: \"What will you do if you get thirsty, or lost?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Dadiji's legs hurt. What could we do so she can enjoy the mela too?\"",
+          "why": "Your child thinks of practical ways to include an elder.",
+          "good": "Walk slowly with her, hold her hand, find a seat, take a wheelchair, carry her bag, stop for rests.",
+          "next": "Ask: \"Is there someone in our family who needs help when we go out?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Phone-number card",
+          "mins": 4,
+          "need": "A small card",
+          "why": "Your child learns their family's phone number so they can ask for help if they are lost.",
+          "steps": [
+            "Write their full name, a parent's name and two phone numbers on a card. Put it in the bag or a pocket.",
+            "Ask: \"What is your Papa's phone number?\" until they can say one number without looking."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who looks after us when we go out, and how do we look after them?\"",
+          "why": "Your child sees that caring goes both ways, between the young and the old, and that people who need help are part of every family.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -105,8 +196,73 @@
           "do": "Do the page 24 task: your child writes or tells you, in 4–5 sentences, about a trip they took with friends, neighbours or family. Prompt with: 'Where did you go? How did you travel? Who came? What did you carry? What was the best part?' Write their words down if writing is slow."
         }
       ],
-      "need": ["Textbook pages 22–24", "coins or play money", "notebook and pencil", "a safe spot to watch the road"],
-      "prep": []
+      "need": [
+        "Textbook pages 22–24",
+        "coins or play money",
+        "notebook and pencil",
+        "a safe spot to watch the road"
+      ],
+      "prep": [],
+      "pages": "Pages 22–24",
+      "book": "The families travel by bus, with tickets and rules for a safe journey.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must we keep our hands and head inside the bus window?\"",
+          "why": "Your child understands that a passing vehicle, pole or branch could hit them.",
+          "good": "\"Something could hit us.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rohit's father asked for five full and four half tickets. Who might the full tickets be for? If a full ticket costs ₹20 and a half ticket is half of that, what does he pay?\"",
+          "why": "Your child practises multiplication and adding money in a real situation.",
+          "good": "5 × ₹20 = ₹100, 4 × ₹10 = ₹40, total ₹140.",
+          "next": "Use coins if they need to count. Ask: \"Why do children pay half?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Vehicle tally",
+          "mins": 13,
+          "need": "Notebook, a safe spot near the road",
+          "why": "Your child collects real data and finds which vehicle is most common and which carries the most people.",
+          "steps": [
+            "Make tally columns: walking, cycle, scooter or motorbike, autorickshaw or e-rickshaw, car, bus, truck or tempo, other.",
+            "Make one mark for each that passes in 10 minutes.",
+            "Count each column. Ask: \"Which was most common? Which carries the most people? Which uses no fuel?\"",
+            "Ask: \"What transport do you take within your town or village?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Give me five safety rules for walking and for the bus.\"",
+          "why": "Your child recalls the rules in their own words.",
+          "good": "Walk on the footpath, look right-left-right before crossing, use a zebra crossing or a grown-up, hold an elder's hand, wait for the bus to stop before getting on.",
+          "next": "Ask: \"Why look both ways even on a one-way road?\" A cycle or bike may come the wrong way."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Describe a trip",
+          "mins": 5,
+          "why": "Your child practises telling a story in order.",
+          "steps": [
+            "Your child tells or writes 4–5 sentences about a trip with friends, neighbours or family.",
+            "Prompt: \"Where did you go? How did you travel? Who came? What did you carry? What was the best part?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which of the vehicles we counted needs no fuel? Which would you choose to go to school, and why?\"",
+          "why": "Your child begins to weigh speed, cost, comfort and the effect on air and people when choosing how to travel.",
+          "next": "Accept different reasons.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -139,8 +295,59 @@
           "do": "Ask: 'What makes the firki go? What makes a lattu go? A puppet? A doll?' (Moving air; a pull of the string; the puppeteer's hands and strings; the child's own imagination.) 'Which mela toys need electricity?' Ask your child to name two toys at home that need no battery and say what makes each move. Tell them tomorrow they will test spinning tops and make a dugdugi."
         }
       ],
-      "need": ["Textbook pages 25–27, 29", "3 squares of paper (two 15 cm, one 20 cm)", "scissors, glue", "3 drawing pins and 3 beads or small pieces of eraser", "3 pencils with erasers or thin sticks", "a table fan", "a phone timer"],
-      "prep": [{"task": "Cut three paper squares and find pins and beads for the firkis", "when": "night before"}]
+      "need": [
+        "Textbook pages 25–27, 29",
+        "3 squares of paper (two 15 cm, one 20 cm)",
+        "scissors, glue",
+        "3 drawing pins and 3 beads or small pieces of eraser",
+        "3 pencils with erasers or thin sticks",
+        "a table fan",
+        "a phone timer"
+      ],
+      "prep": [
+        {
+          "task": "Cut three paper squares and find pins and beads for the firkis",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 25–29",
+      "book": "At the mela, the children see helpers, buy toys and ride the giant wheel.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the Lost and Found booth for? Why are fire engines and ambulances at a mela?\"",
+          "why": "Your child understands that with many people, cooking fires, lights and rides, help must reach fast.",
+          "good": "\"To help families find each other\" and \"in case of fire or injury\"."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you got lost at a mela, what would you do?\"",
+          "why": "Your child learns what to do if they are lost.",
+          "good": "Stay where you are, go to a volunteer, a police officer or the Lost and Found booth, say your name and your family's phone number, and never leave with a stranger."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes and tests pinwheels to see what makes them spin fastest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What makes a firki go? A lattu? A puppet? Which mela toys need electricity? Name two toys at home that need no battery.\"",
+          "why": "Your child learns that toys move by air, a pull, hands or imagination.",
+          "good": "Moving air; a pull of the string; the puppeteer's hands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do big melas have maps, a Lost and Found and a police dog? What would a mela be like without them?\"",
+          "why": "Your child begins to see that crowded places work because many people do many jobs, from volunteers to stall-keepers.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -176,8 +383,56 @@
           "ref": "ws1"
         }
       ],
-      "need": ["a lattu (wooden top) or a CD/cardboard circle and a pencil stub", "a steel thali, a carpet or towel", "phone timer", "2 paper cups, a pencil, string, 2 beads or buttons, tape", "worksheet ws1"],
-      "prep": [{"task": "Keep aside 2 paper cups and 2 beads or buttons for the dugdugi", "when": "night before"}]
+      "need": [
+        "a lattu (wooden top) or a CD/cardboard circle and a pencil stub",
+        "a steel thali, a carpet or towel",
+        "phone timer",
+        "2 paper cups, a pencil, string, 2 beads or buttons, tape",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Keep aside 2 paper cups and 2 beads or buttons for the dugdugi",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 27–28",
+      "book": "The children buy spinning tops and toys.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests a top on different surfaces and learns that rubbing slows things down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a pellet drum and sees what makes the sound."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v4",
+          "q": "\"Did you understand the firki better by making and testing it, or would reading about it have been enough? How could we find out which way helps children learn more?\"",
+          "why": "Arvind Gupta, an engineer from IIT Kanpur, left factory work to teach science with toys made from waste. His free films show thousands of toys in many Indian languages. He received the Padma Shri in 2018. Your child thinks about how they learn best.",
+          "next": "Look at one short \"Toys from Trash\" video at arvindguptatoys.com and pick one toy to make on the weekend.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What can you make from things we would throw away?\"",
+          "why": "Your child sees that waste can become useful, and that clever things can be made from very little.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -218,8 +473,61 @@
           "ref": "v3"
         }
       ],
-      "need": ["Textbook page 28", "a spoon of cooking oil, a pinch of haldi, soap, a white cloth or tissue", "4 identical cups, a cloth, elaichi, jeera, lemon peel, coffee or tea leaves"],
-      "prep": []
+      "need": [
+        "Textbook page 28",
+        "a spoon of cooking oil, a pinch of haldi, soap, a white cloth or tissue",
+        "4 identical cups, a cloth, elaichi, jeera, lemon peel, coffee or tea leaves"
+      ],
+      "prep": [],
+      "pages": "Page 28",
+      "book": "The families wash their hands before eating, and a police dog is with a police officer.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would the mela ground look like if everyone threw their leaf plates on the ground?\"",
+          "why": "Your child links a small habit, using the dustbin, to a clean shared place.",
+          "good": "\"Dirty, smelly\", flies, cows eating plastic, slippery."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees how soap lifts oil that water alone cannot remove."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sniff like a police dog",
+          "mins": 7,
+          "need": "4 identical cups, a cloth, elaichi, jeera, lemon peel, coffee or tea leaves",
+          "why": "Your child learns that smell is hard to name without practice, and how different a dog's nose is.",
+          "steps": [
+            "Put a pinch of each smell in a cup and cover with a cloth with holes.",
+            "Your child sniffs with eyes closed and guesses.",
+            "Hide an elaichi pod in the room while they wait outside. Let them find it by smell alone. They usually cannot.",
+            "Ask: \"How is a dog's nose different from ours?\" Dogs have many millions more smell sensors."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v1",
+          "q": "\"Why do you think the other doctors did not want to believe Dr Semmelweis? Should people believe something that works even before anyone knows why?\"",
+          "why": "In 1847 in a Vienna hospital, Ignaz Semmelweis noticed mothers died more often in the ward run by doctors than by midwives. When doctors washed their hands in a cleaning liquid, deaths fell from about one in ten to one or two in a hundred. Many doctors refused to believe him because he could not say why it worked.",
+          "next": "Ask: \"What made his numbers good evidence?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v3",
+          "q": "\"If a dog sniffs 10 jars and picks the right one 8 times, is that good enough? What if the person holding the leash knew which jar was right?\"",
+          "why": "Some scientists train dogs to sniff out certain illnesses, and it works in some tests but not as well in others, so scientists still argue. Your child learns how to design a fair test.",
+          "next": "Do not give an answer. Ask how they would stop the handler giving clues.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -258,8 +566,86 @@
           "do": "Do 'Sharing Experience' on page 29: your child imagines being Nita, Radha, Sneha or Rohit and tells you three interesting things they would do at the mela, and why. Ask them to include one thing they would do to help Dadiji."
         }
       ],
-      "need": ["Textbook pages 28–29", "an atlas or a phone map of India", "chalk or tape, a metre tape", "a card for the safety plan", "a phone to call an elder"],
-      "prep": [{"task": "Ask a grandparent or elder to be ready for a 10-minute call about melas in their childhood", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 28–29",
+        "an atlas or a phone map of India",
+        "chalk or tape, a metre tape",
+        "a card for the safety plan",
+        "a phone to call an elder"
+      ],
+      "prep": [
+        {
+          "task": "Ask a grandparent or elder to be ready for a 10-minute call about melas in their childhood",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 28–29",
+      "book": "A fact box on the Kumbh Mela, and tasks about how melas have changed.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why might so many people come together by a river?\"",
+          "why": "Your child learns that the Kumbh Mela is held at Haridwar, Prayagraj, Nashik and Ujjain, on the banks of the Ganga, Yamuna, Godavari and Shipra, and that so many people need water.",
+          "next": "Find the four places on a map of India."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our family's mela safety plan",
+          "mins": 10,
+          "need": "A card",
+          "why": "Your child makes a plan they can follow if they are separated from the family.",
+          "steps": [
+            "Where do we meet if we get separated? Choose something tall and easy to find, like the entrance gate or giant wheel.",
+            "Whom do we ask for help? A police officer, a volunteer, a stall-keeper with a family, the Lost and Found booth.",
+            "What do I say? My name, my parent's name and phone number.",
+            "What do I never do? Leave the ground or go with a stranger.",
+            "Role-play: you are the volunteer; your child tells you they are lost."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Melas when elders were young",
+          "mins": 9,
+          "need": "An elder, notebook",
+          "why": "Your child learns how things have changed from someone who remembers.",
+          "steps": [
+            "Ask an elder: How did you go to the mela? What did you buy and how much did it cost? What rides and shows were there?",
+            "Write the answers. Listen for walking or bullock carts, toys for a few paise, a bioscope, a hand-turned giant wheel.",
+            "Ask: \"What has changed and what is still the same?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Imagine you are Nita, Radha, Sneha or Rohit. What three things would you do at the mela, and what would you do to help Dadiji?\"",
+          "why": "Your child imagines the story and thinks of ways to include an elder."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "A crowd squeeze test",
+          "mins": 10,
+          "need": "Chalk or tape, cushions",
+          "why": "Your child sees that crowds become dangerous when too many people are squeezed into too small a space.",
+          "steps": [
+            "Draw a 1-metre square on the floor.",
+            "Stand 2 people in it. Then 4, then 6, using cushions if you need.",
+            "Ask: \"At 6, can anyone move their arms? What if someone fell?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v2",
+          "q": "\"If people in a crowd mostly help each other, why might news reports still say \\\"panic\\\"? What would you need to see in a video to decide whether a crowd panicked or was squeezed?\"",
+          "why": "John Drury, who studies crowds at the University of Sussex, interviewed survivors of real emergencies and found most people stayed calm and helped strangers. Crowd-safety scientists show that crushes happen when too many people are packed into too little space, often at narrow gates. Your child learns to question what is said about crowds.",
+          "next": "Ask first: \"What do you think happens when something scary happens in a crowd?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -293,8 +679,64 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 30–31", "a strip of paper or thread", "a cup, a book and a pencil box", "a stool or chair", "colour pencils", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 30–31",
+        "a strip of paper or thread",
+        "a cup, a book and a pencil box",
+        "a stool or chair",
+        "colour pencils",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 30–31",
+      "book": "The child reads a sketch map and draws the route from home to school.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Reading a sketch",
+          "mins": 10,
+          "need": "The sketch on page 30, a thread or paper strip",
+          "why": "Your child practises reading a map and comparing distances.",
+          "steps": [
+            "Circle Rohit and Sneha's house, and Nita and Radha's house.",
+            "Say whose house is closer to the parade ground. Count the blocks or measure each path with a thread.",
+            "Trace with a finger the way from the police station to the parade ground, saying each place you pass.",
+            "Ask: \"How did you decide which house is closer?\" A good answer compares the length of the paths."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bird's-eye view",
+          "mins": 7,
+          "need": "A cup, a book, a pencil box",
+          "why": "Your child understands that a map is drawn as if looking straight down.",
+          "steps": [
+            "Draw the three things from the side.",
+            "Look straight down from a safe height and draw them again: the cup becomes a circle, the book a rectangle.",
+            "Say: \"A map is drawn as if you were a bird looking down.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child notices turns and landmarks on a real route and draws them as a map."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would a map made by a bird, a dog or a crow look the same as ours?\"",
+          "why": "Your child begins to think that different beings find their way in different ways, by sight, smell or sound.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -322,8 +764,60 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 32–33", "the firkis, dugdugi and top from this week", "a bedsheet or tables for stalls", "paper notes and coins as play money", "price cards and a marker", "worksheet ws3"],
-      "prep": [{"task": "Invite a sibling, cousin, neighbour or grandparent to be customers and the Lost and Found volunteer; make play money", "when": "night before"}]
+      "need": [
+        "Textbook pages 32–33",
+        "the firkis, dugdugi and top from this week",
+        "a bedsheet or tables for stalls",
+        "paper notes and coins as play money",
+        "price cards and a marker",
+        "worksheet ws3"
+      ],
+      "prep": [
+        {
+          "task": "Invite a sibling, cousin, neighbour or grandparent to be customers and the Lost and Found volunteer; make play money",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 32–33",
+      "book": "Reflection questions, matching mela helpers, and a mock mela.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we care for our elders? How can we stay safe on a journey?\"",
+          "why": "Your child pulls together what they learned in their own words.",
+          "good": "Walk at their pace, give them a seat, carry their bags, keep their medicines, listen to their stories."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who does what at a mela?",
+          "mins": 6,
+          "why": "Your child learns the jobs that make a mela work.",
+          "steps": [
+            "Match each picture on page 32 with a word: firefighter, halwai, toy seller, puppeteer, bangle seller, volunteer, police officer, medical attendant, mehendi artist.",
+            "Ask for each: \"What does this person do at a mela?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child runs a stall, handles money and gives change, and follows the lost-child plan."
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A mela is built in a week and gone in a week. What stays behind after it ends?\"",
+          "why": "Your child thinks about what lasts after a big event, such as memories, friends, the toy makers' income and the rubbish on the ground.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -355,8 +849,56 @@
           "do": "Find out together whether a mela, haat, exhibition or festival fair is coming up near you (ask neighbours, check a local newspaper). If there is one, plan the visit using the special bag and safety card, and decide one thing to observe there, such as counting how many kinds of toys need no battery, or spotting the Lost and Found booth and the ambulance."
         }
       ],
-      "need": ["Textbook page 33", "colour pencils", "the special bag, safety card, firki and route map"],
-      "prep": []
+      "need": [
+        "Textbook page 33",
+        "colour pencils",
+        "the special bag, safety card, firki and route map"
+      ],
+      "prep": [],
+      "pages": "Page 33 and whole chapter",
+      "book": "The child draws the vehicles around them and checks what they have learnt.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the vehicles",
+          "mins": 8,
+          "need": "Paper, pencils",
+          "why": "Your child links each vehicle to what it carries.",
+          "steps": [
+            "Draw and label the vehicles you see near home and school.",
+            "Under each, write one word for what it carries: people, goods, sick people, water, rubbish.",
+            "Ask: \"Which has a siren, and why?\" Ambulance, fire engine, police jeep: so others move aside."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me what to pack for a mela, how to travel safely, what to do if you get lost, why to wash hands before eating, and how a firki works.\"",
+          "why": "Teaching it back shows your child has understood and can explain in order.",
+          "next": "Ask: \"Why can't I just rinse my hands with water?\" and \"Why does the top stop faster on the carpet?\" Praise answers that use what they saw."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan a real mela visit",
+          "mins": 5,
+          "why": "Your child uses what they learnt in a real outing.",
+          "steps": [
+            "Find out if a mela, haat or festival fair is coming near you.",
+            "Plan the visit with the special bag and safety card.",
+            "Pick one thing to observe, such as counting toys that need no battery."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people everywhere make festivals, even people who have never met?\"",
+          "why": "Your child thinks about why people gather around seasons, harvests and belonging. Scientists who study people do not agree on which reason came first.",
+          "next": "Ask: \"Which festival from another state would you join?\"",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -366,21 +908,115 @@
       "title": "The mela trip",
       "day": 4,
       "sections": [
-        ["A. Getting there", [
-          {"t": "mcq", "p": "A grandmother's legs hurt, but she wants to come to the mela. What would help her most?", "opts": ["A seat on the bus and a wheelchair at the mela", "Walking faster to get there sooner", "Going on her own", "Standing all the way on the bus"], "a": 0},
-          {"t": "fill", "p": "Some seats on a bus are ____ for older people, so they always have a place to sit.", "a": ["reserved", "kept"]},
-          {"t": "sort", "p": "Is it safe or unsafe on a bus or road?", "items": ["Putting your head out of the window", "Holding an elder's hand while walking", "Jumping around on the bus", "Looking both ways before crossing", "Sitting on your seat", "Getting off before the bus stops"], "cats": ["Safe", "Unsafe"]}
-        ]],
-        ["B. At the mela", [
-          {"t": "match", "p": "Match each helper to their job at the mela.", "pairs": [["Lost and Found volunteer", "Helps lost children find their families"], ["Ambulance", "Takes sick or hurt people for treatment"], ["Fire engine", "Puts out fires"], ["Police dog", "Sniffs out hidden or dangerous things"]]},
-          {"t": "fill", "p": "The children bought spinning tops, puppets, ____ and dolls at the toy stall.", "a": ["phirkis", "firkis", "pinwheels"]},
-          {"t": "write", "p": "You are lost at the mela. Write three things you will do.", "lines": 3}
-        ]],
-        ["C. Clean and healthy", [
-          {"t": "mcq", "p": "Why should we wash our hands before eating?", "opts": ["To make them cold", "To wash off germs that can make us sick", "Because the food was hot", "To pass time"], "a": 1},
-          {"t": "fill", "p": "After eating, the children put all the waste in the ____.", "a": ["dustbin", "bin"]},
-          {"t": "draw", "p": "Draw one mela food you would like to eat and the dustbin where its plate will go."}
-        ]]
+        [
+          "A. Getting there",
+          [
+            {
+              "t": "mcq",
+              "p": "A grandmother's legs hurt, but she wants to come to the mela. What would help her most?",
+              "opts": [
+                "A seat on the bus and a wheelchair at the mela",
+                "Walking faster to get there sooner",
+                "Going on her own",
+                "Standing all the way on the bus"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Some seats on a bus are ____ for older people, so they always have a place to sit.",
+              "a": [
+                "reserved",
+                "kept"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Is it safe or unsafe on a bus or road?",
+              "items": [
+                "Putting your head out of the window",
+                "Holding an elder's hand while walking",
+                "Jumping around on the bus",
+                "Looking both ways before crossing",
+                "Sitting on your seat",
+                "Getting off before the bus stops"
+              ],
+              "cats": [
+                "Safe",
+                "Unsafe"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. At the mela",
+          [
+            {
+              "t": "match",
+              "p": "Match each helper to their job at the mela.",
+              "pairs": [
+                [
+                  "Lost and Found volunteer",
+                  "Helps lost children find their families"
+                ],
+                [
+                  "Ambulance",
+                  "Takes sick or hurt people for treatment"
+                ],
+                [
+                  "Fire engine",
+                  "Puts out fires"
+                ],
+                [
+                  "Police dog",
+                  "Sniffs out hidden or dangerous things"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The children bought spinning tops, puppets, ____ and dolls at the toy stall.",
+              "a": [
+                "phirkis",
+                "firkis",
+                "pinwheels"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You are lost at the mela. Write three things you will do.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Clean and healthy",
+          [
+            {
+              "t": "mcq",
+              "p": "Why should we wash our hands before eating?",
+              "opts": [
+                "To make them cold",
+                "To wash off germs that can make us sick",
+                "Because the food was hot",
+                "To pass time"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "After eating, the children put all the waste in the ____.",
+              "a": [
+                "dustbin",
+                "bin"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw one mela food you would like to eat and the dustbin where its plate will go."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -389,20 +1025,84 @@
       "title": "Mela maps and money",
       "day": 7,
       "sections": [
-        ["A. Spend wisely", [
-          {"t": "table", "p": "You have ₹100. Prices: balloon ₹15, chaat ₹30, bangles ₹40, firki ₹10, ride ₹25, kulfi ₹20. Choose four things.", "cols": ["Item", "Price (₹)"], "rows": 5, "prefill": ["", "", "", "", "Total"]},
-          {"t": "mcq", "p": "Which set costs exactly ₹100?", "opts": ["Bangles, chaat, kulfi, firki", "Ride, kulfi, chaat, balloon", "Bangles, ride, chaat", "Kulfi, firki, balloon, ride"], "a": 0},
-          {"t": "fill", "p": "A full bus ticket costs ₹20 and a half ticket ₹10. Five full and four half tickets cost ₹____.", "a": ["140"]}
-        ]],
-        ["B. Read a map", [
-          {"t": "draw", "p": "Draw a mela map from above with the entrance, 4 stalls, a giant wheel, a Lost and Found booth, a water point and a dustbin. Add a key."},
-          {"t": "write", "p": "On your map, write the route from the entrance to the water point, using words like 'turn left at', 'go past'.", "lines": 3},
-          {"t": "mcq", "p": "On a map, a round water tank seen from above looks like a:", "opts": ["Circle", "Triangle", "Tall rectangle", "Star"], "a": 0}
-        ]],
-        ["C. How toys work", [
-          {"t": "draw", "p": "Draw a firki and arrows to show where the air comes from and which way the firki turns."},
-          {"t": "write", "p": "Your top spun longest on the steel thali and shortest on the carpet. Why?", "lines": 2}
-        ]]
+        [
+          "A. Spend wisely",
+          [
+            {
+              "t": "table",
+              "p": "You have ₹100. Prices: balloon ₹15, chaat ₹30, bangles ₹40, firki ₹10, ride ₹25, kulfi ₹20. Choose four things.",
+              "cols": [
+                "Item",
+                "Price (₹)"
+              ],
+              "rows": 5,
+              "prefill": [
+                "",
+                "",
+                "",
+                "",
+                "Total"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which set costs exactly ₹100?",
+              "opts": [
+                "Bangles, chaat, kulfi, firki",
+                "Ride, kulfi, chaat, balloon",
+                "Bangles, ride, chaat",
+                "Kulfi, firki, balloon, ride"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A full bus ticket costs ₹20 and a half ticket ₹10. Five full and four half tickets cost ₹____.",
+              "a": [
+                "140"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Read a map",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a mela map from above with the entrance, 4 stalls, a giant wheel, a Lost and Found booth, a water point and a dustbin. Add a key."
+            },
+            {
+              "t": "write",
+              "p": "On your map, write the route from the entrance to the water point, using words like 'turn left at', 'go past'.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "On a map, a round water tank seen from above looks like a:",
+              "opts": [
+                "Circle",
+                "Triangle",
+                "Tall rectangle",
+                "Star"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. How toys work",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a firki and arrows to show where the air comes from and which way the firki turns."
+            },
+            {
+              "t": "write",
+              "p": "Your top spun longest on the steel thali and shortest on the carpet. Why?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -411,19 +1111,62 @@
       "title": "Mela puzzles and scientists' ideas",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Nine people went on the bus. Five tickets were full and four were half. If the conductor got ₹175 in all and a half ticket costs half a full ticket, how much is a full ticket? (Hint: a half ticket is half a full one, so 4 halves cost the same as 2 fulls.)", "lines": 2},
-          {"t": "write", "p": "A firki with 8 blades spun slower in a gentle breeze than one with 4 blades, but in a strong fan both spun fast. Give one possible reason.", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a mela had no map at the entrance and no Lost and Found booth? What could go wrong, and what would you add?", "lines": 3},
-          {"t": "write", "p": "What if nobody at the mela put their waste in a dustbin for a week? Think about flies, cows, rain and smell.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Long ago, a doctor noticed that far fewer mothers died in a hospital ward where doctors washed their hands. Many doctors refused to believe him. Why is this good evidence? Why might people refuse to believe evidence?", "lines": 4},
-          {"t": "mcq", "p": "Crowd scientists say the biggest danger in a big crowd is usually:", "opts": ["People panicking for no reason", "Too many people squeezed into too small a space", "Loud music", "Too many stalls"], "a": 1},
-          {"t": "write", "p": "Some dogs sniffed out an illness well in a laboratory but less well in a real hospital. What would you need to see before you trusted a dog instead of a doctor's test?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Nine people went on the bus. Five tickets were full and four were half. If the conductor got ₹175 in all and a half ticket costs half a full ticket, how much is a full ticket? (Hint: a half ticket is half a full one, so 4 halves cost the same as 2 fulls.)",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "A firki with 8 blades spun slower in a gentle breeze than one with 4 blades, but in a strong fan both spun fast. Give one possible reason.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a mela had no map at the entrance and no Lost and Found booth? What could go wrong, and what would you add?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if nobody at the mela put their waste in a dustbin for a week? Think about flies, cows, rain and smell.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Long ago, a doctor noticed that far fewer mothers died in a hospital ward where doctors washed their hands. Many doctors refused to believe him. Why is this good evidence? Why might people refuse to believe evidence?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Crowd scientists say the biggest danger in a big crowd is usually:",
+              "opts": [
+                "People panicking for no reason",
+                "Too many people squeezed into too small a space",
+                "Loud music",
+                "Too many stalls"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Some dogs sniffed out an illness well in a laboratory but less well in a real hospital. What would you need to see before you trusted a dog instead of a doctor's test?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -433,7 +1176,15 @@
       "title": "Firki lab: what makes a pinwheel spin fastest?",
       "day": 3,
       "question": "Does the number and size of blades change how fast a paper firki spins in moving air?",
-      "need": ["3 squares of paper (two 15 cm and one 20 cm)", "scissors and glue", "3 drawing pins and 3 small beads", "3 pencils with erasers or thin sticks", "a table fan", "a felt pen", "a phone timer"],
+      "need": [
+        "3 squares of paper (two 15 cm and one 20 cm)",
+        "scissors and glue",
+        "3 drawing pins and 3 small beads",
+        "3 pencils with erasers or thin sticks",
+        "a table fan",
+        "a felt pen",
+        "a phone timer"
+      ],
       "steps": [
         "For each firki: draw both diagonals on a square, cut from each corner along the diagonal two-thirds of the way to the centre, and fold every other corner to the middle. Push a pin through the corners and the centre, add a bead behind, and pin it loosely into the eraser or stick.",
         "Make one small 4-blade firki (15 cm), one big 4-blade firki (20 cm), and an 8-blade firki by gluing a second small firki behind the first, turned so its blades sit between the first one's blades.",
@@ -453,7 +1204,14 @@
       "title": "Lattu surface test",
       "day": 4,
       "question": "On which surface does a spinning top spin longest, and why does it slow down at all?",
-      "need": ["a lattu (wooden top with string) or a homemade top: a pencil stub pushed through the centre of a CD or a cardboard circle", "a steel thali or a smooth tile", "the bare floor", "a carpet, mat or folded towel", "a phone timer", "notebook"],
+      "need": [
+        "a lattu (wooden top with string) or a homemade top: a pencil stub pushed through the centre of a CD or a cardboard circle",
+        "a steel thali or a smooth tile",
+        "the bare floor",
+        "a carpet, mat or folded towel",
+        "a phone timer",
+        "notebook"
+      ],
       "steps": [
         "Make a table: surface, spin 1, spin 2, spin 3 (seconds).",
         "Spin the top on the steel thali and time it until it falls over.",
@@ -473,7 +1231,14 @@
       "title": "The haldi germ test",
       "day": 5,
       "question": "Does rinsing with water clean our hands as well as washing with soap?",
-      "need": ["a few drops of cooking oil", "a pinch of haldi (turmeric)", "soap", "running water or a mug and bucket", "a white cloth or tissue", "a timer"],
+      "need": [
+        "a few drops of cooking oil",
+        "a pinch of haldi (turmeric)",
+        "soap",
+        "running water or a mug and bucket",
+        "a white cloth or tissue",
+        "a timer"
+      ],
       "steps": [
         "Rub a few drops of oil and a pinch of haldi all over both hands, including between the fingers and under the nails. This is our pretend 'germs'.",
         "Rinse the left hand only under water for 5 seconds, without soap.",
@@ -495,7 +1260,14 @@
       "title": "Make a dugdugi (pellet drum)",
       "day": 4,
       "mins": 12,
-      "need": ["2 paper cups", "a pencil", "2 pieces of string about 10 cm long", "2 beads or buttons", "tape", "colour pens"],
+      "need": [
+        "2 paper cups",
+        "a pencil",
+        "2 pieces of string about 10 cm long",
+        "2 beads or buttons",
+        "tape",
+        "colour pens"
+      ],
       "steps": [
         "Cut the two cups so each is about 3 cm tall, keeping the bottoms. These bottoms are the drum skins.",
         "Make a hole in the side of each cup near the open edge and push the pencil through both, so the cups sit open-end to open-end with the pencil between them as a handle.",
@@ -511,7 +1283,10 @@
       "title": "My route to school (Book page 31)",
       "day": 7,
       "mins": 15,
-      "need": ["the book's space on page 31 or a sheet of paper", "pencil, colour pencils, a ruler"],
+      "need": [
+        "the book's space on page 31 or a sheet of paper",
+        "pencil, colour pencils, a ruler"
+      ],
       "steps": [
         "On the next walk or ride to school (or another place you go often), say aloud every turn and every landmark, and note them on a slip of paper.",
         "On the page, draw home at one edge and school at the other.",
@@ -527,7 +1302,15 @@
       "title": "Our mini mela (Book Activity D, page 33)",
       "day": 8,
       "mins": 22,
-      "need": ["3 tables or a bedsheet", "toys made this week", "pretend or real snacks", "bangles or craft items", "price cards", "play money: ₹100 per customer in paper notes and coins", "a money log sheet"],
+      "need": [
+        "3 tables or a bedsheet",
+        "toys made this week",
+        "pretend or real snacks",
+        "bangles or craft items",
+        "price cards",
+        "play money: ₹100 per customer in paper notes and coins",
+        "a money log sheet"
+      ],
       "steps": [
         "Decide three stalls and who runs each.",
         "Make price cards in ₹ for every item.",
@@ -582,12 +1365,33 @@
     }
   ],
   "check": [
-    {"q": "Name four things you should pack before going to a mela, and say why one of them matters.", "a": "For example a filled water bottle, a cap, a little money, a snack, a hanky, a bag for rubbish, a card with your name and phone number. The phone-number card helps the Lost and Found volunteers find your family if you get lost."},
-    {"q": "Name three ways people can help an older person with sore legs on a trip to a busy place.", "a": "Hold their hand and walk slowly, help them on and off the bus, give them a seat kept for older people, and fetch a wheelchair for long walks. Stay close to them in the crowd."},
-    {"q": "Give three rules for travelling safely on a bus or a road.", "a": "Look both ways before crossing; walk carefully watching vehicles from both directions; sit on your seat and don't jump around; never put your hands or head out of the window; wait for the bus to stop before getting on or off."},
-    {"q": "Why are a Lost and Found booth, an ambulance and a fire engine kept at a mela?", "a": "Lost and Found keeps lost children and things safe until families come; the ambulance takes sick or hurt people for treatment; the fire engine puts out any fire. In a crowd, help must be ready close by."},
-    {"q": "What should you do if you get lost at a mela?", "a": "Stay where you are or go to the meeting point, ask a police officer, a volunteer or the Lost and Found booth for help, tell them your name and your parent's phone number, and never go away with a stranger."},
-    {"q": "In our haldi test, why did the soap hand come clean but the water-only hand stay yellow?", "a": "The haldi was stuck in oil, and oil does not mix with water. Soap grabs the oil with one end and water with the other, so it lifts the oil and the 'germs' off and they rinse away."},
-    {"q": "What makes a firki spin, and why does a top stop sooner on a carpet?", "a": "Moving air pushes on the slanted blades and turns the firki. A top is slowed by friction; a soft, rough carpet rubs and drags its tip much more than a smooth steel plate."}
+    {
+      "q": "Name four things you should pack before going to a mela, and say why one of them matters.",
+      "a": "For example a filled water bottle, a cap, a little money, a snack, a hanky, a bag for rubbish, a card with your name and phone number. The phone-number card helps the Lost and Found volunteers find your family if you get lost."
+    },
+    {
+      "q": "Name three ways people can help an older person with sore legs on a trip to a busy place.",
+      "a": "Hold their hand and walk slowly, help them on and off the bus, give them a seat kept for older people, and fetch a wheelchair for long walks. Stay close to them in the crowd."
+    },
+    {
+      "q": "Give three rules for travelling safely on a bus or a road.",
+      "a": "Look both ways before crossing; walk carefully watching vehicles from both directions; sit on your seat and don't jump around; never put your hands or head out of the window; wait for the bus to stop before getting on or off."
+    },
+    {
+      "q": "Why are a Lost and Found booth, an ambulance and a fire engine kept at a mela?",
+      "a": "Lost and Found keeps lost children and things safe until families come; the ambulance takes sick or hurt people for treatment; the fire engine puts out any fire. In a crowd, help must be ready close by."
+    },
+    {
+      "q": "What should you do if you get lost at a mela?",
+      "a": "Stay where you are or go to the meeting point, ask a police officer, a volunteer or the Lost and Found booth for help, tell them your name and your parent's phone number, and never go away with a stranger."
+    },
+    {
+      "q": "In our haldi test, why did the soap hand come clean but the water-only hand stay yellow?",
+      "a": "The haldi was stuck in oil, and oil does not mix with water. Soap grabs the oil with one end and water with the other, so it lifts the oil and the 'germs' off and they rinse away."
+    },
+    {
+      "q": "What makes a firki spin, and why does a top stop sooner on a carpet?",
+      "a": "Moving air pushes on the slanted blades and turns the firki. A top is slowed by friction; a soft, rough carpet rubs and drags its tip much more than a smooth steel plate."
+    }
   ]
 }

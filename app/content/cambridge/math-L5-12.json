@@ -1,836 +1,1242 @@
 {
- "key": "cambridge|math|5|12",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 12,
- "title": "Data",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 12 'Data' (pages 129-144)",
- "summary": "Your child asks statistical questions, collects data by counting and measuring, and shows it in tables, bar charts, dot plots, waffle diagrams, frequency diagrams and line graphs. They read the patterns, say what the graph does and does not show, and carry out their own investigation, such as how a shadow changes over a day. The big ideas: a picture can show a pattern at a glance, and who we ask, and what we leave out, shapes the answer.",
- "goals": [
-  "By the end your child can say what a statistical question is and make one up.",
-  "By the end your child can make and read tally tables, bar charts, dot plots and waffle diagrams.",
-  "By the end your child can find fractions and percentages from a waffle diagram.",
-  "By the end your child can draw and read a frequency diagram for measurements in groups.",
-  "By the end your child can draw, read and describe a line graph and estimate between points.",
-  "By the end your child can choose a display for a question and say why."
- ],
- "words": [
-  [
-   "data",
-   "facts, counts and measurements that we collect"
+  "key": "cambridge|math|5|12",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 12,
+  "title": "Data",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 12 'Data' (pages 129-144)",
+  "summary": "The book teaches asking questions that data can answer, then collecting counts and measurements and showing them as bar charts, dot plots, waffle diagrams, frequency diagrams and line graphs. Your child reads the patterns, compares scales, and carries out their own investigation of how a shadow changes in a day.",
+  "goals": [
+    "By the end your child can say what a statistical question is and make one up.",
+    "By the end your child can make and read tally tables, bar charts, dot plots and waffle diagrams.",
+    "By the end your child can find fractions and percentages from a waffle diagram.",
+    "By the end your child can draw and read a frequency diagram for measurements in groups.",
+    "By the end your child can draw, read and describe a line graph and estimate between points.",
+    "By the end your child can choose a display for a question and say why."
   ],
-  [
-   "statistical question",
-   "a question whose answers vary and that we answer by collecting data"
-  ],
-  [
-   "tally chart",
-   "a table that records counts with marks, in groups of five"
-  ],
-  [
-   "frequency",
-   "how many times something happens"
-  ],
-  [
-   "dot plot",
-   "a chart where each dot is one item above a number line or category"
-  ],
-  [
-   "waffle diagram",
-   "a grid of equal squares that shows shares of a whole"
-  ],
-  [
-   "frequency diagram",
-   "a bar graph for measurements in groups, with the bars touching"
-  ],
-  [
-   "line graph",
-   "a graph that joins points to show how something changes over time"
-  ],
-  [
-   "axis",
-   "the line along the bottom or side of a graph (x-axis and y-axis)"
-  ],
-  [
-   "scale",
-   "the numbers marked along an axis"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "What can data tell us?",
-   "goal": "Open Unit 12 by asking questions you can answer by counting and measuring, and try the Getting started questions on pages 129 and 130.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count and guess",
-     "mins": 8,
-     "do": "Ask 'Which colour of vehicle do you think we will see most on our road: white, red, black or silver?' Write the guesses. Say 'Today we begin with a question and later we will collect data to answer it. Data means facts we collect, such as counts and measurements, so we can look at the whole picture instead of one person's guess.'"
-    },
-    {
-     "kind": "do",
-     "title": "Getting started: two bar charts of heights (page 129)",
-     "mins": 15,
-     "do": "Open page 129. It shows two bar charts of the heights of the children in Hexagon Class and Pentagon Class, in groups such as 126 to 130 cm. Ask each question aloud: how many children in a group, how many are 141 cm or taller in Pentagon class, how many children in each class in total (add the bars). Question d asks why the classes may be different; accept ideas such as different ages or class sizes, and ask 'What else would you need to know?' Say that a chart shows what happened but not always why."
-    },
-    {
-     "kind": "do",
-     "title": "Getting started: percentage and a dot plot (page 130)",
-     "mins": 14,
-     "do": "Question 2 asks what percentage of a diagram is shaded: count the equal parts first, then say out of 100. Then read the dot plot of colours of cars passing a school: ask 'What can you work out? Which colour is the most common? How many cars in all?' Read it by counting dots. Ask 'How many other ways can you show data?' (tables, bar charts, pictograms, tally charts) and write the list."
-    },
-    {
-     "kind": "talk",
-     "title": "Questions we could ask",
-     "mins": 8,
-     "do": "Ask your child for three questions about your home or street that counting could answer (for example: how many two-wheelers go past in ten minutes, which fruit is eaten most this week). Write them down for later days."
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "the book, pages 129 and 130"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Statistical questions and waffle diagrams",
-   "goal": "Learn what a statistical question is and how a waffle diagram shows shares (pages 131 and 132).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Ways to show data (page 131)",
-     "mins": 10,
-     "do": "Read page 131: bar chart, dot plot, waffle diagram, statistical question and data. Ask 'What is a statistical question?' Good answer: one where the answers can be different and we collect data to answer it, such as 'How many brothers and sisters do children in our class have?' and not 'How many brothers and sisters do I have?'. Ask your child to make up two statistical questions."
-    },
-    {
-     "kind": "do",
-     "title": "Worked example 1: a waffle diagram (page 132)",
-     "mins": 17,
-     "do": "Read worked example 1: favourite flower with rose 10, lily 5, daisy 4, daffodil 1. Total is 20 people. Draw a 4 by 5 grid of 20 squares, one square per person, and colour 10 squares for rose, 5 lily, 4 daisy and 1 daffodil; make a key. Ask 'What fraction chose rose?' (10/20 = 1/2) 'What percentage?' (50%). Ask 'Would a 10 by 10 grid work for 20 people?' (each person would be 5 squares)."
-    },
-    {
-     "kind": "act",
-     "title": "Count the vehicles (Activity a1)",
-     "mins": 13,
-     "do": "Do Activity a1. Sit by a window or gate for 10 minutes and tally the vehicles that pass. See the activity for steps.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Why choose a waffle?",
-     "mins": 5,
-     "do": "Ask 'When is a waffle diagram better than a bar chart?' Good answer: when we want to see the share of the whole, such as 'half the people chose rose'."
-    }
-   ],
-   "need": [
-    "squared paper",
-    "coloured pencils",
-    "the book, pages 131 and 132"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Dot plots and jugs",
-   "goal": "Read a dot plot, then redraw a graph on a matching scale so two graphs can be compared (pages 133 and 134).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Exercise 12.1 question 1: ages at the zoo (page 133)",
-     "mins": 15,
-     "do": "The dot plot shows the ages of children visiting a zoo. Ask: how many 2 year olds (count the dots over 2), how many children are over 9 (add the dots above 9). Then question c: the zoo wants a new play area; who should it be for? Your child should use the data: find the ages with the most dots, for example the middle ages. Ask 'Would you decide the same if the data were from a holiday week?'"
-    },
-    {
-     "kind": "do",
-     "title": "Question 2: Jug A and Jug B (page 134)",
-     "mins": 20,
-     "do": "Two line graphs show the water in two jugs every 10 minutes, one in litres (Jug A) and one in millilitres (Jug B). Ask your child to redraw Jug B's graph in litres so the scales match: divide the millilitres by 1000, for example 800 ml is 0.8 litres. Then answer the questions a to f by reading both graphs: how much water in each jug at 40 minutes, how many times each was refilled (a sudden rise), and how much more water in jug A than B at 60 minutes. Say 'We changed the scale so that the graphs can be compared.'"
-    },
-    {
-     "kind": "talk",
-     "title": "Different scales can mislead",
-     "mins": 10,
-     "do": "Show two bars: one is 5 cm tall on a graph that starts at 0, the other 6 cm on a graph that starts at 4. Ask 'Which looks like the bigger difference?' Say that the way we choose the scale can change what a chart makes us feel. Ask 'Who might want to choose a scale that makes a number look big?'"
-    }
-   ],
-   "need": [
-    "squared paper",
-    "a ruler",
-    "pencil",
-    "the book, pages 133 and 134"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "More waffles and tally charts",
-   "goal": "Use waffle diagrams to find fractions and percentages, and read tally charts (pages 134 to 136).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Questions 3 and 4: books and ice creams (pages 134 and 135)",
-     "mins": 17,
-     "do": "Question 3: a waffle diagram of the number of books 30 people read in one month; ask how many read 0 books, how many read more than 4, what fraction read 2 books (count squares out of 30) and what percentage read 3 books (count squares, divide by 30, times 100). Question 4: an ice cream company's waffle of 100 squares; complete the frequency table: strawberry 500, vanilla 100, mint 400 (20%), chocolate 980, blackcurrant 20 sold. The total is 2000, so strawberry is 25%, vanilla 5%, chocolate 49% and blackcurrant 1%. Ask 'What percentage were not chocolate?' (51%)."
-    },
-    {
-     "kind": "do",
-     "title": "Question 5: hotels by month (pages 135 and 136)",
-     "mins": 10,
-     "do": "Question 5 gives tally charts for two hotels. Hotel Beachfront has visitors by month, with the most in July and August. Complete the tally for Hotel Snowy Mountain by counting strokes (a crossed group is 5), then draw a bar chart for one hotel and a dot plot for the other. Look at the pattern and say why: Beachfront is busiest in the hot months and Snowy Mountain in the cold months. Ask 'Where could these hotels be?'"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: count the beings in a garden (Activity a2)",
-     "mins": 8,
-     "do": "Do Activity a2. Count the living things you can see in a small patch for 10 minutes and tally by kind. See the activity.",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws1: core",
-     "mins": 10,
-     "do": "Give worksheet ws1. Let your child work alone, then check together and ask them how they chose which display to use.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "squared paper",
-    "coloured pencils",
-    "a magnifying glass if you have one",
-    "worksheet ws1",
-    "the book, pages 134 to 136"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Hamza's bracelets",
-   "goal": "Plan a statistical investigation, collect data and show it three ways (page 136).",
-   "steps": [
-    {
-     "kind": "exp",
-     "title": "How many tiles for a name? (experiment e1)",
-     "mins": 22,
-     "do": "Do experiment e1, the page 136 'Think like a mathematician' task. Hamza puts one tile for each letter of a child's name. Your child collects names from family, neighbours or friends, tallies the number of letters and shows the data in a dot plot, bar chart or waffle diagram. See the experiment for steps.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "Which display, and what number of tiles?",
-     "mins": 8,
-     "do": "Ask 'How many tiles should Hamza put on the bracelets? Why?' Possible answers: the most common length (the mode), or enough for the longest name. Ask 'Who might be left out if we choose only one number?' (people with long names). Say 'Many Indian names are long, like Lakshmipriya; names differ across the country.'"
-    },
-    {
-     "kind": "do",
-     "title": "Show the data a different way",
-     "mins": 7,
-     "do": "Ask your child to show the same data in one other form (if they made a dot plot, make a waffle). Ask 'What does each display show best?' Listen for 'the dot plot shows each name, the waffle shows shares'."
-    },
-    {
-     "kind": "watch",
-     "title": "Florence Nightingale's diagrams (Voice v1)",
-     "mins": 8,
-     "do": "Read Voice v1 about Florence Nightingale and her statistical diagrams. Talk about the question.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "a list of names to count",
-    "coloured pencils",
-    "the book, page 136"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Frequency diagrams and line graphs",
-   "goal": "Meet measured data, frequency diagrams with groups and the first line graph (pages 137 and 138).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Counting and measuring (page 137)",
-     "mins": 10,
-     "do": "Read page 137: sometimes we collect measurements, not counts of categories, such as heights or times. Ask 'Which is a measurement: the number of pets, or the length of a pencil?' Then read the definitions: frequency diagram and line graph. Ask your child for three questions that need measurements, for example how tall are children in the family, how long does tea take to cool."
-    },
-    {
-     "kind": "do",
-     "title": "Worked example 2: describe a line graph (pages 137 and 138)",
-     "mins": 15,
-     "do": "Read worked example 2. The line graph shows temperature (y-axis) against time in minutes (x-axis). Describe the shape in words: the line starts at 3°, goes up to 5°, then goes down to 2°. Ask your child to describe it themselves first, using words like up, down and level. Say 'A line graph is good for things that change over time.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 12.2 question 1 (pages 138 and 139)",
-     "mins": 12,
-     "do": "A frequency diagram shows the times it took runners to finish a race, in groups of 5 minutes. Read it: how many took between 15 and 20 minutes, how many took less than 15. Question c: Arun says the longest time was 20 minutes; he might not be right, because the bar holds all runners in the group from 15 up to less than 20, or because the bars show groups, not each runner's exact time. Ask 'What would we need to know the longest time?'"
-    },
-    {
-     "kind": "watch",
-     "title": "Counting a whole country (Voice v2)",
-     "mins": 8,
-     "do": "Read Voice v2 about P. C. Mahalanobis and the surveys of India. Discuss the question at the end.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "the book, pages 137 to 139"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Drawing a frequency diagram",
-   "goal": "Draw a frequency diagram from a table and compare it with a bar chart (pages 139 and 140).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Question 2: heights of twenty dogs (page 139)",
-     "mins": 18,
-     "do": "The table gives dog heights in groups: 30 to less than 40 has 6 dogs, 40 to less than 50 has 7, 50 to less than 60 has 4, 60 to less than 70 has 2, 70 to less than 80 has 1; 20 dogs in all. On squared paper, draw the x-axis with 30, 40, 50, 60, 70, 80 along it and the y-axis (frequency) from 0 to 8. Draw a bar for each group, touching its neighbours. Ask 'Which group has most dogs? How many dogs are less than 50 cm?' (13). Ask 'Why do the bars touch?' (the groups run on without gaps along a number line)."
-    },
-    {
-     "kind": "talk",
-     "title": "Question 3: bar chart or frequency diagram (page 140)",
-     "mins": 10,
-     "do": "Ask your child to say one way bar charts and frequency diagrams are different and one way they are the same. Similar: both use bar height for how many. Different: a bar chart is for categories (gaps between bars, any order); a frequency diagram is for measurements in groups on a number line (bars touch, fixed order). Write their ideas, as the book asks them to discuss and write down more."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws2: stretch",
-     "mins": 12,
-     "do": "Give worksheet ws2. Let your child work alone and then check together.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "review",
-     "title": "Group boundaries",
-     "mins": 5,
-     "do": "Ask 'A dog is exactly 40 cm tall. Which group is it in?' (40 to less than 50). Ask why the book writes 'to less than' rather than 'to'. (So every height belongs to exactly one group.)"
-    }
-   ],
-   "need": [
-    "squared paper",
-    "a ruler",
-    "worksheet ws2",
-    "the book, pages 139 and 140"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Line graphs of temperature",
-   "goal": "Read, estimate from and draw line graphs (pages 140 and 141).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Question 4: Zoe's playground temperatures (page 140)",
-     "mins": 18,
-     "do": "Temperatures were measured five times in a day: 8°C at 9 a.m., 12 at 11 a.m., 14 at 1 p.m., 15 at 3 p.m., and 11 at 5 p.m. Read the line graph: 11°C at 5 p.m., 8°C at 9 a.m. Estimate at 10 a.m.: halfway between 8 and 12, so about 10°C. Estimate when it was 13°C: about 12 noon (between 12 and 14) and about 4 p.m. (between 15 and 11). Ask 'Why is 10°C only an estimate?' (we did not measure it; we assume the line between points is a guess)."
-    },
-    {
-     "kind": "do",
-     "title": "Question 5: two cups of water (page 141)",
-     "mins": 17,
-     "do": "Mike measured the temperature of two cups of water every 10 minutes for an hour. Cup 1 went 10, 10, 11, 12, 14, 17, 18 degrees and cup 2 went 10, 9, 7, 5, 4, 3, 3. Your child draws a line graph for each, with time along the bottom and temperature up the side, and describes each: cup 1 gets warmer slowly and then faster, and cup 2 gets colder and then levels off. Question e: possible reasons are that cup 1 was in the sun and cup 2 in a cold place, such as the fridge or the shade. Ask 'How could we test that?'"
-    },
-    {
-     "kind": "think",
-     "title": "Share different explanations",
-     "mins": 10,
-     "do": "The book asks you to share your explanation with the class and hear others. You are the class: ask your child 'Which explanations can you think of? Which is the best?' and offer a different idea to let them judge it. Say that many explanations can fit the same graph, and we test them with more data."
-    }
-   ],
-   "need": [
-    "squared paper",
-    "a ruler",
-    "coloured pencils",
-    "the book, pages 140 and 141"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Your own investigation: the shadow",
-   "goal": "Collect data over a day, choose a graph and describe the pattern (pages 141 and 142).",
-   "steps": [
-    {
-     "kind": "exp",
-     "title": "How does a shadow change over a day? (experiment e2)",
-     "mins": 18,
-     "do": "Do experiment e2, one of the choices on page 142. Stand a stick in the ground and measure its shadow at three or four times across the day; use the measurements to draw a line graph. This session is for the evening: draw the graph and describe it. See the experiment for steps.",
-     "ref": "e2"
-    },
-    {
-     "kind": "think",
-     "title": "What is the pattern and why? (page 142)",
-     "mins": 12,
-     "do": "Look at the graph with your child. Ask 'Describe the pattern in words. Where is the shadow shortest?' (near midday, when the sun is highest) 'Why?' Ask them to write one sentence answering the question and one sentence explaining the pattern. Then ask the book's reflection: was a line graph the best choice? Why or why not? Good answer: yes, because we measured the change over time."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws3: challenge",
-     "mins": 15,
-     "do": "Give worksheet ws3. Let your child work alone and then check together. The writing items need a full sentence with a reason.",
-     "ref": "ws3"
-    }
-   ],
-   "need": [
-    "a stick, a ruler or tape",
-    "chalk or a pencil to mark the shadow tip",
-    "paper",
-    "worksheet ws3"
-   ],
-   "prep": [
-    {
-     "task": "Put the stick in the ground in a sunny place and measure its shadow at around 9 a.m., 12 noon and 3 p.m.",
-     "when": "morning"
-    }
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Review and teach it back",
-   "goal": "Do Check your progress on pages 143 and 144 and teach the unit back.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Check your progress (pages 143 and 144)",
-     "mins": 22,
-     "do": "Question 1: insects found in an hour: beetle 20, butterfly 5, ladybird 3, moth 2, wasp 10; total 40. Draw a waffle diagram of 40 squares (a 5 by 8 grid) and find the percentage of beetles (20 out of 40 = 50%). Question 2: two dot plots of thumb lengths in Class A and Class B; describe each pattern and the difference and suggest why (for example the classes may be different ages). Question 3: draw a frequency diagram for parcel masses: 0 to less than 2 has 7, 2 to less than 4 has 5, 4 to less than 6 has 4, 6 to less than 8 has 0, 8 to less than 10 has 2. Question 4: a line graph of a candle's height as it burns; read the start height, the loss in an hour and estimate in between. If any go wrong, go back to the day that taught it."
-    },
-    {
-     "kind": "act",
-     "title": "Make a question and a display",
-     "mins": 8,
-     "do": "Your child picks one more question about the family (for example 'how many glasses of water do we drink in a day') and decides how to collect the data and which display suits it, with a reason. They do not need to collect it today."
-    },
-    {
-     "kind": "check",
-     "title": "Teach it back",
-     "mins": 15,
-     "do": "Ask your child to teach you when to use a bar chart, a dot plot, a waffle diagram, a frequency diagram and a line graph, using their own examples from this unit. Then ask the check questions aloud and note any to revisit."
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "squared paper",
-    "the book, pages 143 and 144"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Waffles and displays",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Waffle diagrams",
-     [
-      {
-       "t": "fill",
-       "p": "A waffle grid of 20 squares shows 10 rose, 5 lily, 4 daisy, 1 daffodil. The percentage who chose rose is ____%.",
-       "a": [
-        "50"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The percentage who chose lily is ____%.",
-       "a": [
-        "25"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "On a waffle diagram of 100 squares, 49 are coloured for chocolate. The percentage is:",
-       "opts": [
-        "4.9%",
-        "49%",
-        "94%",
-        "100%"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "An ice cream company sold 2000 ice creams, 500 were strawberry. The percentage is ____%.",
-       "a": [
-        "25"
-       ]
-      }
-     ]
+      "data",
+      "facts, counts and measurements that we collect"
     ],
     [
-     "B. Choosing a display",
-     [
-      {
-       "t": "match",
-       "p": "Match each job to the best display.",
-       "pairs": [
+      "statistical question",
+      "a question whose answers vary and that we answer by collecting data"
+    ],
+    [
+      "tally chart",
+      "a table that records counts with marks, in groups of five"
+    ],
+    [
+      "frequency",
+      "how many times something happens"
+    ],
+    [
+      "dot plot",
+      "a chart where each dot is one item above a number line or category"
+    ],
+    [
+      "waffle diagram",
+      "a grid of equal squares that shows shares of a whole"
+    ],
+    [
+      "frequency diagram",
+      "a bar graph for measurements in groups, with the bars touching"
+    ],
+    [
+      "line graph",
+      "a graph that joins points to show how something changes over time"
+    ],
+    [
+      "axis",
+      "the line along the bottom or side of a graph (x-axis and y-axis)"
+    ],
+    [
+      "scale",
+      "the numbers marked along an axis"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "What can data tell us?",
+      "goal": "Open Unit 12 by asking questions you can answer by counting and measuring, and try the Getting started questions on pages 129 and 130.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count and guess",
+          "mins": 8,
+          "do": "Ask 'Which colour of vehicle do you think we will see most on our road: white, red, black or silver?' Write the guesses. Say 'Today we begin with a question and later we will collect data to answer it. Data means facts we collect, such as counts and measurements, so we can look at the whole picture instead of one person's guess.'"
+        },
+        {
+          "kind": "do",
+          "title": "Getting started: two bar charts of heights (page 129)",
+          "mins": 15,
+          "do": "Open page 129. It shows two bar charts of the heights of the children in Hexagon Class and Pentagon Class, in groups such as 126 to 130 cm. Ask each question aloud: how many children in a group, how many are 141 cm or taller in Pentagon class, how many children in each class in total (add the bars). Question d asks why the classes may be different; accept ideas such as different ages or class sizes, and ask 'What else would you need to know?' Say that a chart shows what happened but not always why."
+        },
+        {
+          "kind": "do",
+          "title": "Getting started: percentage and a dot plot (page 130)",
+          "mins": 14,
+          "do": "Question 2 asks what percentage of a diagram is shaded: count the equal parts first, then say out of 100. Then read the dot plot of colours of cars passing a school: ask 'What can you work out? Which colour is the most common? How many cars in all?' Read it by counting dots. Ask 'How many other ways can you show data?' (tables, bar charts, pictograms, tally charts) and write the list."
+        },
+        {
+          "kind": "talk",
+          "title": "Questions we could ask",
+          "mins": 8,
+          "do": "Ask your child for three questions about your home or street that counting could answer (for example: how many two-wheelers go past in ten minutes, which fruit is eaten most this week). Write them down for later days."
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "the book, pages 129 and 130"
+      ],
+      "pages": "Pages 129-130",
+      "book": "Getting started questions: two bar charts of heights, a percentage from a diagram, and a dot plot of car colours.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which colour of vehicle do you think we will see most on our road: white, red, black or silver?\"",
+          "why": "Your child makes a guess that data can later test. Data means facts we collect, such as counts and measurements, so we see the whole picture and not one person's guess.",
+          "next": "Write the guesses down to check later."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two bar charts of heights",
+          "mins": 15,
+          "why": "Your child reads bar charts and sees that a chart shows what happened but not always why.",
+          "steps": [
+            "Open page 129 with two bar charts of heights of children in two classes.",
+            "Ask: how many children are in a group, how many are 141 cm or taller in Pentagon class, how many children in each class in total (add the bars).",
+            "Ask why the classes may differ. Accept ideas such as different ages or class sizes, and ask: \"What else would you need to know?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Percentage and dot plot",
+          "mins": 14,
+          "why": "Your child reads a percentage from a diagram and reads a dot plot by counting dots.",
+          "steps": [
+            "Question 2: what percentage of the diagram is shaded? Count the equal parts first, then say out of 100.",
+            "Read the dot plot of car colours: Which colour is most common? How many cars in all?",
+            "Ask: \"How many other ways can you show data?\" (tables, bar charts, pictograms, tally charts) and write the list."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are three questions about our home or street that counting could answer?\"",
+          "why": "Your child learns to turn things they notice into questions that data can answer.",
+          "good": "\"How many two-wheelers go past in ten minutes?\" or \"Which fruit is eaten most this week?\"",
+          "next": "Write them down for later."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Statistical questions and waffle diagrams",
+      "goal": "Learn what a statistical question is and how a waffle diagram shows shares (pages 131 and 132).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Ways to show data (page 131)",
+          "mins": 10,
+          "do": "Read page 131: bar chart, dot plot, waffle diagram, statistical question and data. Ask 'What is a statistical question?' Good answer: one where the answers can be different and we collect data to answer it, such as 'How many brothers and sisters do children in our class have?' and not 'How many brothers and sisters do I have?'. Ask your child to make up two statistical questions."
+        },
+        {
+          "kind": "do",
+          "title": "Worked example 1: a waffle diagram (page 132)",
+          "mins": 17,
+          "do": "Read worked example 1: favourite flower with rose 10, lily 5, daisy 4, daffodil 1. Total is 20 people. Draw a 4 by 5 grid of 20 squares, one square per person, and colour 10 squares for rose, 5 lily, 4 daisy and 1 daffodil; make a key. Ask 'What fraction chose rose?' (10/20 = 1/2) 'What percentage?' (50%). Ask 'Would a 10 by 10 grid work for 20 people?' (each person would be 5 squares)."
+        },
+        {
+          "kind": "act",
+          "title": "Count the vehicles (Activity a1)",
+          "mins": 13,
+          "do": "Do Activity a1. Sit by a window or gate for 10 minutes and tally the vehicles that pass. See the activity for steps.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Why choose a waffle?",
+          "mins": 5,
+          "do": "Ask 'When is a waffle diagram better than a bar chart?' Good answer: when we want to see the share of the whole, such as 'half the people chose rose'."
+        }
+      ],
+      "need": [
+        "squared paper",
+        "coloured pencils",
+        "the book, pages 131 and 132"
+      ],
+      "pages": "Pages 131-132",
+      "book": "Defines statistical question, data, bar chart, dot plot and waffle diagram, and works through a waffle diagram of favourite flowers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a statistical question? Make up two.\"",
+          "why": "Your child learns that a statistical question is one where the answers can be different and we collect data to answer it.",
+          "good": "\"How many brothers and sisters do children in our class have?\" is statistical. \"How many do I have?\" is not.",
+          "next": "Ask them to make up two statistical questions of their own."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Waffle diagram of favourite flowers",
+          "mins": 17,
+          "need": "Squared paper, coloured pencils",
+          "why": "Your child sees each person as one square and reads fractions and percentages from the picture.",
+          "steps": [
+            "Favourite flower: rose 10, lily 5, daisy 4, daffodil 1. The total is 20 people.",
+            "Draw a 4 by 5 grid of 20 squares. Colour 10 for rose, 5 lily, 4 daisy, 1 daffodil, and make a key.",
+            "Ask: \"What fraction chose rose?\" (10/20 = 1/2) \"What percentage?\" (50%)",
+            "Ask: \"Would a 10 by 10 grid work for 20 people?\" (each person would be 5 squares)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child collects real data by tallying the vehicles that pass, so a statistical question gets a real answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When is a waffle diagram better than a bar chart?\"",
+          "why": "Your child learns to choose a display for a reason: a waffle shows the share of the whole.",
+          "good": "\"When we want to see the share, such as half the people chose rose.\""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Dot plots and jugs",
+      "goal": "Read a dot plot, then redraw a graph on a matching scale so two graphs can be compared (pages 133 and 134).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Exercise 12.1 question 1: ages at the zoo (page 133)",
+          "mins": 15,
+          "do": "The dot plot shows the ages of children visiting a zoo. Ask: how many 2 year olds (count the dots over 2), how many children are over 9 (add the dots above 9). Then question c: the zoo wants a new play area; who should it be for? Your child should use the data: find the ages with the most dots, for example the middle ages. Ask 'Would you decide the same if the data were from a holiday week?'"
+        },
+        {
+          "kind": "do",
+          "title": "Question 2: Jug A and Jug B (page 134)",
+          "mins": 20,
+          "do": "Two line graphs show the water in two jugs every 10 minutes, one in litres (Jug A) and one in millilitres (Jug B). Ask your child to redraw Jug B's graph in litres so the scales match: divide the millilitres by 1000, for example 800 ml is 0.8 litres. Then answer the questions a to f by reading both graphs: how much water in each jug at 40 minutes, how many times each was refilled (a sudden rise), and how much more water in jug A than B at 60 minutes. Say 'We changed the scale so that the graphs can be compared.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Different scales can mislead",
+          "mins": 10,
+          "do": "Show two bars: one is 5 cm tall on a graph that starts at 0, the other 6 cm on a graph that starts at 4. Ask 'Which looks like the bigger difference?' Say that the way we choose the scale can change what a chart makes us feel. Ask 'Who might want to choose a scale that makes a number look big?'"
+        }
+      ],
+      "need": [
+        "squared paper",
+        "a ruler",
+        "pencil",
+        "the book, pages 133 and 134"
+      ],
+      "pages": "Pages 133-134",
+      "book": "Exercise 12.1 questions 1 and 2: a dot plot of zoo visitors' ages, and graphs of water in two jugs on different scales.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ages at the zoo",
+          "mins": 15,
+          "why": "Your child reads a dot plot and uses the data to make a decision.",
+          "steps": [
+            "The dot plot shows the ages of children visiting a zoo. How many 2 year olds? (count the dots) How many children are over 9? (add the dots above 9)",
+            "The zoo wants a new play area. Who should it be for? Use the data: find the ages with the most dots.",
+            "Ask: \"Would you decide the same if the data were from a holiday week?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jug A and Jug B",
+          "mins": 20,
+          "why": "Your child changes a scale so two graphs can be compared fairly.",
+          "steps": [
+            "Two line graphs show water in two jugs every 10 minutes: Jug A in litres and Jug B in millilitres.",
+            "Redraw Jug B in litres. Divide the millilitres by 1000, for example 800 ml is 0.8 litres.",
+            "Read both graphs: water at 40 minutes, how many times each was refilled (a sudden rise), how much more in jug A than B at 60 minutes.",
+            "Say: \"We changed the scale so the graphs can be compared.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"One bar is 5 cm tall on a graph that starts at 0. Another is 6 cm on a graph that starts at 4. Which looks like the bigger difference? Who might want to choose a scale that makes a number look big?\"",
+          "why": "The scale we choose can change what a chart makes us feel, so a graph can mislead even if every number is right. Your child learns to look at the scale before believing a picture.",
+          "next": "Do not give an answer. Let them draw both and compare."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "More waffles and tally charts",
+      "goal": "Use waffle diagrams to find fractions and percentages, and read tally charts (pages 134 to 136).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Questions 3 and 4: books and ice creams (pages 134 and 135)",
+          "mins": 17,
+          "do": "Question 3: a waffle diagram of the number of books 30 people read in one month; ask how many read 0 books, how many read more than 4, what fraction read 2 books (count squares out of 30) and what percentage read 3 books (count squares, divide by 30, times 100). Question 4: an ice cream company's waffle of 100 squares; complete the frequency table: strawberry 500, vanilla 100, mint 400 (20%), chocolate 980, blackcurrant 20 sold. The total is 2000, so strawberry is 25%, vanilla 5%, chocolate 49% and blackcurrant 1%. Ask 'What percentage were not chocolate?' (51%)."
+        },
+        {
+          "kind": "do",
+          "title": "Question 5: hotels by month (pages 135 and 136)",
+          "mins": 10,
+          "do": "Question 5 gives tally charts for two hotels. Hotel Beachfront has visitors by month, with the most in July and August. Complete the tally for Hotel Snowy Mountain by counting strokes (a crossed group is 5), then draw a bar chart for one hotel and a dot plot for the other. Look at the pattern and say why: Beachfront is busiest in the hot months and Snowy Mountain in the cold months. Ask 'Where could these hotels be?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: count the beings in a garden (Activity a2)",
+          "mins": 8,
+          "do": "Do Activity a2. Count the living things you can see in a small patch for 10 minutes and tally by kind. See the activity.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws1: core",
+          "mins": 10,
+          "do": "Give worksheet ws1. Let your child work alone, then check together and ask them how they chose which display to use.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "squared paper",
+        "coloured pencils",
+        "a magnifying glass if you have one",
+        "worksheet ws1",
+        "the book, pages 134 to 136"
+      ],
+      "pages": "Pages 134-136",
+      "book": "Exercise 12.1 questions 3 to 5: waffle diagrams of books and ice creams, and tally charts of hotel visitors.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Books and ice creams",
+          "mins": 17,
+          "why": "Your child finds fractions and percentages from waffle diagrams.",
+          "steps": [
+            "Question 3: a waffle diagram of books 30 people read in a month. How many read 0 books? More than 4? What fraction read 2 books (count squares out of 30)? What percentage read 3 books (squares ÷ 30 × 100)?",
+            "Question 4: an ice cream company's waffle of 100 squares. Sold: strawberry 500, vanilla 100, mint 400, chocolate 980, blackcurrant 20. The total is 2000, so strawberry is 25%, vanilla 5%, chocolate 49% and blackcurrant 1%.",
+            "Ask: \"What percentage were not chocolate?\" (51%)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hotels by month",
+          "mins": 10,
+          "why": "Your child completes a tally chart and shows the same data in different displays.",
+          "steps": [
+            "Question 5 gives tally charts for two hotels. Hotel Beachfront has most visitors in July and August.",
+            "Complete the tally for Hotel Snowy Mountain by counting strokes (a crossed group is 5).",
+            "Draw a bar chart for one hotel and a dot plot for the other.",
+            "Say why: Beachfront is busiest in hot months and Snowy Mountain in cold months. Ask: \"Where could these hotels be?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child counts the living things in a small patch, and notices that a garden holds many beings who live alongside us and that we do not usually count."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How did you choose which display to use?\"",
+          "when": "After the worksheet",
+          "why": "Your child gives a reason for their choice of chart, which shows they understand what each chart is for."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Hamza's bracelets",
+      "goal": "Plan a statistical investigation, collect data and show it three ways (page 136).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "How many tiles for a name? (experiment e1)",
+          "mins": 22,
+          "do": "Do experiment e1, the page 136 'Think like a mathematician' task. Hamza puts one tile for each letter of a child's name. Your child collects names from family, neighbours or friends, tallies the number of letters and shows the data in a dot plot, bar chart or waffle diagram. See the experiment for steps.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Which display, and what number of tiles?",
+          "mins": 8,
+          "do": "Ask 'How many tiles should Hamza put on the bracelets? Why?' Possible answers: the most common length (the mode), or enough for the longest name. Ask 'Who might be left out if we choose only one number?' (people with long names). Say 'Many Indian names are long, like Lakshmipriya; names differ across the country.'"
+        },
+        {
+          "kind": "do",
+          "title": "Show the data a different way",
+          "mins": 7,
+          "do": "Ask your child to show the same data in one other form (if they made a dot plot, make a waffle). Ask 'What does each display show best?' Listen for 'the dot plot shows each name, the waffle shows shares'."
+        },
+        {
+          "kind": "watch",
+          "title": "Florence Nightingale's diagrams (Voice v1)",
+          "mins": 8,
+          "do": "Read Voice v1 about Florence Nightingale and her statistical diagrams. Talk about the question.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a list of names to count",
+        "coloured pencils",
+        "the book, page 136"
+      ],
+      "pages": "Page 136",
+      "book": "Hamza's bracelets task: plan an investigation, collect data and show it in three ways.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child collects names, tallies the number of letters and shows the data in a dot plot, bar chart or waffle diagram."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"How many tiles should Hamza put on the bracelets? Who might be left out if we choose only one number?\"",
+          "why": "The most common length is one choice, and the longest name is another. People with long names would be left out by the first one. Many Indian names are long, like Lakshmipriya, and names differ across the country. Your child learns that who we ask and what we leave out shape the answer.",
+          "next": "Do not give an answer. Let them argue for each choice."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does each display show best: the dot plot or the waffle?\"",
+          "when": "After showing the same data a second way",
+          "why": "Your child sees that different displays show different things.",
+          "good": "\"The dot plot shows each name, the waffle shows shares.\"",
+          "next": "Ask them to show the same data in one other form."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Florence Nightingale drew data as a picture so people could feel it. How can a picture show something a table of numbers does not? Can a picture also be unfair?\"",
+          "why": "Nightingale nursed soldiers in the Crimean War (1853 to 1856) and used statistics to show that most of the soldiers who died, died of disease and dirty conditions, not wounds. In 1858 she used a new kind of diagram, often called a coxcomb diagram, so people who did not read tables could see the point. Your child learns that pictures can persuade, for good and for bad.",
+          "next": "Do not give an answer. Link back to the scale question."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Frequency diagrams and line graphs",
+      "goal": "Meet measured data, frequency diagrams with groups and the first line graph (pages 137 and 138).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Counting and measuring (page 137)",
+          "mins": 10,
+          "do": "Read page 137: sometimes we collect measurements, not counts of categories, such as heights or times. Ask 'Which is a measurement: the number of pets, or the length of a pencil?' Then read the definitions: frequency diagram and line graph. Ask your child for three questions that need measurements, for example how tall are children in the family, how long does tea take to cool."
+        },
+        {
+          "kind": "do",
+          "title": "Worked example 2: describe a line graph (pages 137 and 138)",
+          "mins": 15,
+          "do": "Read worked example 2. The line graph shows temperature (y-axis) against time in minutes (x-axis). Describe the shape in words: the line starts at 3°, goes up to 5°, then goes down to 2°. Ask your child to describe it themselves first, using words like up, down and level. Say 'A line graph is good for things that change over time.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 12.2 question 1 (pages 138 and 139)",
+          "mins": 12,
+          "do": "A frequency diagram shows the times it took runners to finish a race, in groups of 5 minutes. Read it: how many took between 15 and 20 minutes, how many took less than 15. Question c: Arun says the longest time was 20 minutes; he might not be right, because the bar holds all runners in the group from 15 up to less than 20, or because the bars show groups, not each runner's exact time. Ask 'What would we need to know the longest time?'"
+        },
+        {
+          "kind": "watch",
+          "title": "Counting a whole country (Voice v2)",
+          "mins": 8,
+          "do": "Read Voice v2 about P. C. Mahalanobis and the surveys of India. Discuss the question at the end.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "the book, pages 137 to 139"
+      ],
+      "pages": "Pages 137-139",
+      "book": "Explains measured data, frequency diagrams and line graphs, with worked example 2 and Exercise 12.2 question 1 on race times.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is a measurement: the number of pets, or the length of a pencil?\"",
+          "why": "Your child learns the difference between counting and measuring, which decides which graph to use.",
+          "good": "\"The length of the pencil.\"",
+          "next": "Ask for three questions that need measurements, such as how tall are children in the family or how long does tea take to cool."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Describe a line graph",
+          "mins": 15,
+          "why": "Your child describes how something changes over time using words like up, down and level.",
+          "steps": [
+            "Worked example 2: a line graph shows temperature against time in minutes.",
+            "Ask your child to describe it first. The line starts at 3 degrees, goes up to 5, then down to 2.",
+            "Say: \"A line graph is good for things that change over time.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Race times",
+          "mins": 12,
+          "why": "Your child learns that a bar in a frequency diagram holds a group of runners, not one time.",
+          "steps": [
+            "A frequency diagram shows the times runners took to finish, in groups of 5 minutes.",
+            "How many took between 15 and 20 minutes? How many took less than 15?",
+            "Arun says the longest time was 20 minutes. He might not be right, because the bar holds all runners from 15 up to less than 20.",
+            "Ask: \"What would we need to know the longest time?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"If we ask only the people in our street to learn what all of India eats for breakfast, whose breakfast are we missing?\"",
+          "why": "P. C. Mahalanobis founded the Indian Statistical Institute in Kolkata in 1931 and developed large sample surveys, in which a carefully chosen small part of the people tells us about the whole. The National Sample Survey began in 1950 and studied farms and households across India. Your child learns that the people we ask decide what we learn.",
+          "next": "Do not give an answer. Ask how they would choose people fairly."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Drawing a frequency diagram",
+      "goal": "Draw a frequency diagram from a table and compare it with a bar chart (pages 139 and 140).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Question 2: heights of twenty dogs (page 139)",
+          "mins": 18,
+          "do": "The table gives dog heights in groups: 30 to less than 40 has 6 dogs, 40 to less than 50 has 7, 50 to less than 60 has 4, 60 to less than 70 has 2, 70 to less than 80 has 1; 20 dogs in all. On squared paper, draw the x-axis with 30, 40, 50, 60, 70, 80 along it and the y-axis (frequency) from 0 to 8. Draw a bar for each group, touching its neighbours. Ask 'Which group has most dogs? How many dogs are less than 50 cm?' (13). Ask 'Why do the bars touch?' (the groups run on without gaps along a number line)."
+        },
+        {
+          "kind": "talk",
+          "title": "Question 3: bar chart or frequency diagram (page 140)",
+          "mins": 10,
+          "do": "Ask your child to say one way bar charts and frequency diagrams are different and one way they are the same. Similar: both use bar height for how many. Different: a bar chart is for categories (gaps between bars, any order); a frequency diagram is for measurements in groups on a number line (bars touch, fixed order). Write their ideas, as the book asks them to discuss and write down more."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws2: stretch",
+          "mins": 12,
+          "do": "Give worksheet ws2. Let your child work alone and then check together.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "review",
+          "title": "Group boundaries",
+          "mins": 5,
+          "do": "Ask 'A dog is exactly 40 cm tall. Which group is it in?' (40 to less than 50). Ask why the book writes 'to less than' rather than 'to'. (So every height belongs to exactly one group.)"
+        }
+      ],
+      "need": [
+        "squared paper",
+        "a ruler",
+        "worksheet ws2",
+        "the book, pages 139 and 140"
+      ],
+      "pages": "Pages 139-140",
+      "book": "Exercise 12.2 questions 2 and 3: drawing a frequency diagram of dog heights and comparing it with a bar chart.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Heights of twenty dogs",
+          "mins": 18,
+          "need": "Squared paper",
+          "why": "Your child draws a frequency diagram, where bars touch because the groups run along a number line.",
+          "steps": [
+            "Dog heights: 30 to less than 40 has 6 dogs, 40 to less than 50 has 7, 50 to less than 60 has 4, 60 to less than 70 has 2, 70 to less than 80 has 1. That is 20 dogs.",
+            "Draw the x-axis with 30, 40, 50, 60, 70, 80 and the y-axis (frequency) from 0 to 8. Draw a bar for each group, touching its neighbours.",
+            "Ask: \"Which group has most dogs? How many dogs are less than 50 cm?\" (13)",
+            "Ask: \"Why do the bars touch?\" (the groups run on without gaps)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How are a bar chart and a frequency diagram the same, and how are they different?\"",
+          "why": "Your child learns when to use each: a bar chart is for categories and a frequency diagram is for measurements in groups.",
+          "good": "\"Both use bar height for how many. A bar chart has gaps and any order. A frequency diagram has touching bars on a number line.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A dog is exactly 40 cm tall. Which group is it in? Why does the book write 'to less than'?\"",
+          "why": "Your child learns that the groups are set so every height belongs to exactly one group.",
+          "good": "\"40 to less than 50. So no height is in two groups.\""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Line graphs of temperature",
+      "goal": "Read, estimate from and draw line graphs (pages 140 and 141).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Question 4: Zoe's playground temperatures (page 140)",
+          "mins": 18,
+          "do": "Temperatures were measured five times in a day: 8°C at 9 a.m., 12 at 11 a.m., 14 at 1 p.m., 15 at 3 p.m., and 11 at 5 p.m. Read the line graph: 11°C at 5 p.m., 8°C at 9 a.m. Estimate at 10 a.m.: halfway between 8 and 12, so about 10°C. Estimate when it was 13°C: about 12 noon (between 12 and 14) and about 4 p.m. (between 15 and 11). Ask 'Why is 10°C only an estimate?' (we did not measure it; we assume the line between points is a guess)."
+        },
+        {
+          "kind": "do",
+          "title": "Question 5: two cups of water (page 141)",
+          "mins": 17,
+          "do": "Mike measured the temperature of two cups of water every 10 minutes for an hour. Cup 1 went 10, 10, 11, 12, 14, 17, 18 degrees and cup 2 went 10, 9, 7, 5, 4, 3, 3. Your child draws a line graph for each, with time along the bottom and temperature up the side, and describes each: cup 1 gets warmer slowly and then faster, and cup 2 gets colder and then levels off. Question e: possible reasons are that cup 1 was in the sun and cup 2 in a cold place, such as the fridge or the shade. Ask 'How could we test that?'"
+        },
+        {
+          "kind": "think",
+          "title": "Share different explanations",
+          "mins": 10,
+          "do": "The book asks you to share your explanation with the class and hear others. You are the class: ask your child 'Which explanations can you think of? Which is the best?' and offer a different idea to let them judge it. Say that many explanations can fit the same graph, and we test them with more data."
+        }
+      ],
+      "need": [
+        "squared paper",
+        "a ruler",
+        "coloured pencils",
+        "the book, pages 140 and 141"
+      ],
+      "pages": "Pages 140-141",
+      "book": "Exercise 12.2 questions 4 and 5: reading Zoe's playground temperatures, and drawing line graphs for two cups of water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Zoe's playground temperatures",
+          "mins": 18,
+          "why": "Your child reads a line graph and estimates between measured points.",
+          "steps": [
+            "Temperatures: 8 degrees at 9 a.m., 12 at 11 a.m., 14 at 1 p.m., 15 at 3 p.m., 11 at 5 p.m.",
+            "Read: 11 degrees at 5 p.m., 8 at 9 a.m.",
+            "Estimate at 10 a.m.: halfway between 8 and 12, so about 10.",
+            "Estimate when it was 13 degrees: about noon, and about 4 p.m.",
+            "Ask: \"Why is 10 only an estimate?\" (we did not measure it)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two cups of water",
+          "mins": 17,
+          "need": "Squared paper",
+          "why": "Your child draws and describes two line graphs.",
+          "steps": [
+            "Mike measured two cups of water every 10 minutes for an hour. Cup 1: 10, 10, 11, 12, 14, 17, 18 degrees. Cup 2: 10, 9, 7, 5, 4, 3, 3.",
+            "Draw a line graph for each: time along the bottom, temperature up the side.",
+            "Describe each: cup 1 gets warmer slowly and then faster. Cup 2 gets colder and then levels off.",
+            "Ask: \"Why might they differ?\" (cup 1 in the sun, cup 2 in the fridge or shade). Ask: \"How could we test that?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"What are different explanations for why one cup warmed and the other cooled? Which is the best?\"",
+          "why": "Many explanations can fit the same graph, and we test them with more data. Your child learns to hold more than one idea at once.",
+          "next": "Offer a different idea yourself and let them judge it. Do not give the answer."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Your own investigation: the shadow",
+      "goal": "Collect data over a day, choose a graph and describe the pattern (pages 141 and 142).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "How does a shadow change over a day? (experiment e2)",
+          "mins": 18,
+          "do": "Do experiment e2, one of the choices on page 142. Stand a stick in the ground and measure its shadow at three or four times across the day; use the measurements to draw a line graph. This session is for the evening: draw the graph and describe it. See the experiment for steps.",
+          "ref": "e2"
+        },
+        {
+          "kind": "think",
+          "title": "What is the pattern and why? (page 142)",
+          "mins": 12,
+          "do": "Look at the graph with your child. Ask 'Describe the pattern in words. Where is the shadow shortest?' (near midday, when the sun is highest) 'Why?' Ask them to write one sentence answering the question and one sentence explaining the pattern. Then ask the book's reflection: was a line graph the best choice? Why or why not? Good answer: yes, because we measured the change over time."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws3: challenge",
+          "mins": 15,
+          "do": "Give worksheet ws3. Let your child work alone and then check together. The writing items need a full sentence with a reason.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "a stick, a ruler or tape",
+        "chalk or a pencil to mark the shadow tip",
+        "paper",
+        "worksheet ws3"
+      ],
+      "prep": [
+        {
+          "task": "Put the stick in the ground in a sunny place and measure its shadow at around 9 a.m., 12 noon and 3 p.m.",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 141-142",
+      "book": "Your own investigation: collect data over a day, choose a graph and describe the pattern.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures a shadow at different times of day and draws a line graph, so they see the sun's path as data."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Describe the pattern in words. Where is the shadow shortest? Why?\"",
+          "why": "Your child explains a pattern in data, which is the point of drawing a graph.",
+          "good": "\"Near midday, when the sun is highest.\"",
+          "next": "Ask them to write one sentence about the pattern and one explaining why."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Was a line graph the best choice? Why or why not?\"",
+          "why": "Your child gives a reason for choosing a graph.",
+          "good": "\"Yes, because we measured the change over time.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"The sun seems to move across the sky, but it is the Earth that turns. People built stone sundials, such as at Jaipur's Jantar Mantar, to tell the time from shadows. How can a shadow tell the time?\"",
+          "why": "The huge stone sundial at Jantar Mantar in Jaipur was built under Maharaja Sawai Jai Singh II in the early 1700s. Your child links their own shadow data to an Indian instrument that uses the same idea.",
+          "next": "Do not give an answer. Let them guess first."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Do Check your progress on pages 143 and 144 and teach the unit back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Check your progress (pages 143 and 144)",
+          "mins": 22,
+          "do": "Question 1: insects found in an hour: beetle 20, butterfly 5, ladybird 3, moth 2, wasp 10; total 40. Draw a waffle diagram of 40 squares (a 5 by 8 grid) and find the percentage of beetles (20 out of 40 = 50%). Question 2: two dot plots of thumb lengths in Class A and Class B; describe each pattern and the difference and suggest why (for example the classes may be different ages). Question 3: draw a frequency diagram for parcel masses: 0 to less than 2 has 7, 2 to less than 4 has 5, 4 to less than 6 has 4, 6 to less than 8 has 0, 8 to less than 10 has 2. Question 4: a line graph of a candle's height as it burns; read the start height, the loss in an hour and estimate in between. If any go wrong, go back to the day that taught it."
+        },
+        {
+          "kind": "act",
+          "title": "Make a question and a display",
+          "mins": 8,
+          "do": "Your child picks one more question about the family (for example 'how many glasses of water do we drink in a day') and decides how to collect the data and which display suits it, with a reason. They do not need to collect it today."
+        },
+        {
+          "kind": "check",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach you when to use a bar chart, a dot plot, a waffle diagram, a frequency diagram and a line graph, using their own examples from this unit. Then ask the check questions aloud and note any to revisit."
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "squared paper",
+        "the book, pages 143 and 144"
+      ],
+      "pages": "Pages 143-144 / Whole chapter",
+      "book": "Review questions on pages 143 and 144 on waffle diagrams, dot plots, frequency diagrams and a line graph.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check your progress",
+          "mins": 22,
+          "why": "Your child shows they can make and read the main kinds of graph.",
+          "steps": [
+            "Insects found in an hour: beetle 20, butterfly 5, ladybird 3, moth 2, wasp 10. The total is 40. Draw a waffle of 40 squares (5 by 8) and find the percentage of beetles (50%).",
+            "Two dot plots of thumb lengths in Class A and Class B: describe each pattern and the difference, and suggest why.",
+            "Draw a frequency diagram for parcel masses: 0 to less than 2 has 7, 2 to less than 4 has 5, 4 to less than 6 has 4, 6 to less than 8 has 0, 8 to less than 10 has 2.",
+            "A line graph of a candle's height as it burns: read the start height, the loss in an hour, and estimate in between.",
+            "If any go wrong, go back to the part that taught it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a question and a display",
+          "mins": 8,
+          "why": "Your child plans their own investigation and picks a display with a reason.",
+          "steps": [
+            "Your child picks a question about the family, such as how many glasses of water we drink in a day.",
+            "They decide how to collect the data and which display suits it, with a reason.",
+            "They do not need to collect it today."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me when to use a bar chart, a dot plot, a waffle diagram, a frequency diagram and a line graph.\"",
+          "why": "Explaining to someone else shows whether your child can choose the right display and fixes the idea.",
+          "next": "Write down any they find hard and go back to it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Who is left out of the data we collected this week?\"",
+          "why": "Every set of data leaves some people or beings out. Your child learns to ask who was not counted.",
+          "next": "Do not give an answer. Accept any idea."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Waffles and displays",
+      "day": 4,
+      "sections": [
         [
-         "Share of 100 sold",
-         "Waffle diagram"
+          "A. Waffle diagrams",
+          [
+            {
+              "t": "fill",
+              "p": "A waffle grid of 20 squares shows 10 rose, 5 lily, 4 daisy, 1 daffodil. The percentage who chose rose is ____%.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The percentage who chose lily is ____%.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "On a waffle diagram of 100 squares, 49 are coloured for chocolate. The percentage is:",
+              "opts": [
+                "4.9%",
+                "49%",
+                "94%",
+                "100%"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "An ice cream company sold 2000 ice creams, 500 were strawberry. The percentage is ____%.",
+              "a": [
+                "25"
+              ]
+            }
+          ]
         ],
         [
-         "Temperature through a day",
-         "Line graph"
-        ],
-        [
-         "Colours of cars passing",
-         "Bar chart or dot plot"
-        ],
-        [
-         "Heights of dogs in groups",
-         "Frequency diagram"
+          "B. Choosing a display",
+          [
+            {
+              "t": "match",
+              "p": "Match each job to the best display.",
+              "pairs": [
+                [
+                  "Share of 100 sold",
+                  "Waffle diagram"
+                ],
+                [
+                  "Temperature through a day",
+                  "Line graph"
+                ],
+                [
+                  "Colours of cars passing",
+                  "Bar chart or dot plot"
+                ],
+                [
+                  "Heights of dogs in groups",
+                  "Frequency diagram"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is a statistical question?",
+              "opts": [
+                "How old is Riya?",
+                "How many pets do the children in our class have?",
+                "How tall is the door?",
+                "What time is it?"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Hamza needs to know how many tiles to put on bracelets for children's names. Say how you would collect data for him.",
+              "lines": 3
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is a statistical question?",
-       "opts": [
-        "How old is Riya?",
-        "How many pets do the children in our class have?",
-        "How tall is the door?",
-        "What time is it?"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "Hamza needs to know how many tiles to put on bracelets for children's names. Say how you would collect data for him.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Frequency diagrams and line graphs",
-   "day": 7,
-   "sections": [
-    [
-     "A. Dogs' heights",
-     [
-      {
-       "t": "fill",
-       "p": "The table shows 6, 7, 4, 2 and 1 dogs in five groups. The total number of dogs is ____.",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "How many dogs are less than 50 cm tall?",
-       "opts": [
-        "6",
-        "7",
-        "13",
-        "14"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A dog is exactly 40 cm tall. Which group is it in?",
-       "opts": [
-        "30 to less than 40",
-        "40 to less than 50",
-        "50 to less than 60",
-        "It is in two groups"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Zoe's temperatures (8, 12, 14, 15, 11 at 9 a.m., 11 a.m., 1 p.m., 3 p.m., 5 p.m.)",
-     [
-      {
-       "t": "fill",
-       "p": "The temperature at 5 p.m. was ____ °C.",
-       "a": [
-        "11"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The highest temperature was ____ °C.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "From 3 p.m. to 5 p.m. the temperature fell by ____ °C.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "The temperature at 10 a.m. is best estimated as:",
-       "opts": [
-        "8 °C",
-        "10 °C",
-        "12 °C",
-        "15 °C"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "C. Think",
-     [
-      {
-       "t": "write",
-       "p": "Give one way bar charts and frequency diagrams are the same and one way they are different.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Cups, parcels and choosing graphs",
-   "day": 9,
-   "sections": [
-    [
-     "A. Mike's cups (cup 1: 10 at start to 18 after 60 min; cup 2: 10 to 3)",
-     [
-      {
-       "t": "fill",
-       "p": "Cup 1 rose by ____ °C in the hour.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Cup 2 fell by ____ °C in the hour.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "After 60 minutes cup 1 was ____ °C warmer than cup 2.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which cup could have been left in the sun?",
-       "opts": [
-        "Cup 1",
-        "Cup 2",
-        "Neither",
-        "Both"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Parcels (0 to less than 2 kg: 7, 2 to 4: 5, 4 to 6: 4, 6 to 8: 0, 8 to 10: 2)",
-     [
-      {
-       "t": "fill",
-       "p": "The total number of parcels is ____.",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "What does the gap for 6 to less than 8 show?",
-       "opts": [
-        "No parcels in that group",
-        "A mistake",
-        "8 parcels",
-        "Many parcels"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "How many parcels are 4 kg or more?",
-       "opts": [
-        "4",
-        "6",
-        "8",
-        "18"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "C. Write",
-     [
-      {
-       "t": "write",
-       "p": "Would a line graph be a good way to show the favourite colours of 20 children? Explain.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Make up a question that you could answer by collecting measurements. Say how you would collect the data and which graph you would use.",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "How many letters in a name?",
-   "day": 5,
-   "question": "How many tiles should Hamza put on bracelets for children's names?",
-   "need": [
-    "paper and pencil",
-    "coloured pencils",
-    "squared paper"
-   ],
-   "steps": [
-    "Decide whose names you will count: family, neighbours, friends, a class. Decide how many names, at least 20.",
-    "Collect the names and count the letters in each.",
-    "Make a table with the headings Number of letters, Tally and Frequency, and fill it in.",
-    "Show your data in a dot plot, a bar chart or a waffle diagram.",
-    "Write one sentence to answer the question and say which number of tiles you chose and why."
-   ],
-   "predict": "Ask your child before collecting: 'How many letters do you think most names have?' and write the guess.",
-   "observe": "Many people find most names have 4 to 7 letters, but results depend on whom you ask. Your table and graph may show a different pattern.",
-   "why": "Data helps us answer a question, but whom we ask changes the answer. A small or narrow group, such as one family, may give a pattern that is not true of everyone. This is why statisticians think carefully about who is in the data and who is not.",
-   "safety": "",
-   "time": "25 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Shadow stick through the day",
-   "day": 9,
-   "question": "How does the length of the shadow of a stick change during a day?",
-   "need": [
-    "a straight stick about 30 cm long",
-    "soil or a tub of sand to hold it upright, in a sunny place",
-    "a ruler or tape",
-    "chalk or small stones",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Stand the stick upright in a sunny spot where it can stay all day.",
-    "At about 9 a.m., 12 noon and 3 p.m. (more times if you can), mark the end of the shadow with chalk and measure its length.",
-    "Write each time and length in a table.",
-    "Draw a line graph with time along the bottom and shadow length up the side.",
-    "Describe the pattern in words and write a sentence explaining it."
-   ],
-   "predict": "Ask your child: 'When do you think the shadow will be shortest?' and write the guess with a reason.",
-   "observe": "The shadow is longest in the early morning and late afternoon and shortest around noon. It also points to different sides, because the sun's position changes during the day.",
-   "why": "The sun is lowest in the sky in the morning and evening, so it casts long shadows; it is highest near noon, when shadows are shortest. The sun seems to move because the Earth turns. This is why ancient sundials, including the huge stone sundial at Jaipur's Jantar Mantar, built under Maharaja Sawai Jai Singh II in the early 1700s, can tell the time.",
-   "safety": "Do not look at the sun.",
-   "time": "10 minutes on three visits during the day, plus 20 minutes to draw the graph"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: the vehicle count",
-   "day": 2,
-   "mins": 13,
-   "need": [
-    "paper and pencil",
-    "a window or a gate with a view of the road"
-   ],
-   "steps": [
-    "Decide your question, for example: which kind of vehicle passes most: cycles, scooters, autos, cars or buses?",
-    "Make a tally table with the five kinds.",
-    "Count for 10 minutes and tally each vehicle.",
-    "Total each row and show the counts in a dot plot or bar chart.",
-    "Say what the data shows and what you would change if you counted at another time of day."
-   ],
-   "outcome": "A tally table and a graph of real traffic data, and a first experience that counting at one time does not show the whole day."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: counting the beings in a garden",
-   "day": 4,
-   "mins": 8,
-   "need": [
-    "paper and pencil",
-    "a small patch of garden, a pot or a tree trunk"
-   ],
-   "steps": [
-    "Look at one small patch for 10 minutes.",
-    "Tally each kind of living thing you see: ants, beetles, butterflies, spiders, birds, plants of different kinds.",
-    "Show the counts in a bar chart.",
-    "Say what you could not count and why (some are hidden, too small or fast).",
-    "Say how a different time of day might change the counts."
-   ],
-   "outcome": "A tally and a bar chart of the living things in one patch, and the honest point that we are the ones counting; the beings are not doing our maths, but we are using maths to notice them."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Florence Nightingale (1820 to 1910), England",
-   "idea": "Nightingale nursed British soldiers in the Crimean War (1854 to 1856) and then used statistics to argue that most soldiers died of disease and dirty conditions rather than of wounds. In 1858 she used a new kind of diagram, now often called a polar area or 'coxcomb' diagram, to show the number of deaths each month, so that people who did not read tables could see the point.",
-   "then": "Army officers and politicians could ignore long tables of figures, but her diagrams were harder to ignore. In 1858 she was elected a Fellow of the Statistical Society.",
-   "now": "Hospital hygiene and clean water improved, and her work is seen as an early example of data used to change policy. Historians point out that she worked with others, including the statistician William Farr, whose figures she used.",
-   "status": "accepted",
-   "ask": "She drew the data so people could feel it. How can a picture show something a table of numbers does not? Can a picture also be unfair?",
-   "day": 5
-  },
-  {
-   "id": "v2",
-   "who": "Prasanta Chandra Mahalanobis (1893 to 1972), India",
-   "idea": "Mahalanobis founded the Indian Statistical Institute in Kolkata in 1931. He developed large-scale sample surveys, in which a carefully chosen small part of the population tells us about the whole. The National Sample Survey began in 1950 and studied farm crops and household life across India.",
-   "then": "When India became independent, planners needed facts about food, work and farms for a huge, varied country. Counting everyone was too slow and costly; sampling made it possible.",
-   "now": "Sample surveys are used all over the world. People still argue about how to choose a sample fairly and who may be left out.",
-   "status": "accepted",
-   "ask": "If we ask only the people in our street to learn what all of India eats for breakfast, whose breakfast are we missing?",
-   "day": 6
-  }
- ],
- "check": [
-  {
-   "q": "What is a statistical question? Give one example.",
-   "a": "A question where answers vary and we collect data to answer it, such as 'How many pets do the children in our class have?'"
-  },
-  {
-   "q": "When is a waffle diagram a good choice?",
-   "a": "When we want to show shares of a whole, such as the percentage that chose each flavour."
-  },
-  {
-   "q": "A waffle diagram has 40 squares and 20 are beetles. What percentage are beetles?",
-   "a": "50%."
-  },
-  {
-   "q": "What is the difference between a bar chart and a frequency diagram?",
-   "a": "A bar chart shows categories with gaps between bars; a frequency diagram shows measurements in groups along a number line, with bars that touch."
-  },
-  {
-   "q": "In a frequency diagram a dog is exactly 40 cm tall. Which group is it in, and why do we write 'to less than'?",
-   "a": "40 to less than 50. 'To less than' makes each height belong to exactly one group."
-  },
-  {
-   "q": "When is a line graph the best choice?",
-   "a": "When we measure something that changes over time, such as temperature or the length of a shadow."
-  },
-  {
-   "q": "Zoe's temperature was 8 °C at 9 a.m. and 12 °C at 11 a.m. Estimate it at 10 a.m. and say why it is only an estimate.",
-   "a": "About 10 °C. We did not measure at 10 a.m., so we are guessing that the change was steady."
-  },
-  {
-   "q": "Why can the answer to a data question change depending on whom we ask?",
-   "a": "A sample from only some people may not match everyone, so we must think about who is included and who is left out."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Frequency diagrams and line graphs",
+      "day": 7,
+      "sections": [
+        [
+          "A. Dogs' heights",
+          [
+            {
+              "t": "fill",
+              "p": "The table shows 6, 7, 4, 2 and 1 dogs in five groups. The total number of dogs is ____.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many dogs are less than 50 cm tall?",
+              "opts": [
+                "6",
+                "7",
+                "13",
+                "14"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A dog is exactly 40 cm tall. Which group is it in?",
+              "opts": [
+                "30 to less than 40",
+                "40 to less than 50",
+                "50 to less than 60",
+                "It is in two groups"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Zoe's temperatures (8, 12, 14, 15, 11 at 9 a.m., 11 a.m., 1 p.m., 3 p.m., 5 p.m.)",
+          [
+            {
+              "t": "fill",
+              "p": "The temperature at 5 p.m. was ____ °C.",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The highest temperature was ____ °C.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "From 3 p.m. to 5 p.m. the temperature fell by ____ °C.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The temperature at 10 a.m. is best estimated as:",
+              "opts": [
+                "8 °C",
+                "10 °C",
+                "12 °C",
+                "15 °C"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Give one way bar charts and frequency diagrams are the same and one way they are different.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Cups, parcels and choosing graphs",
+      "day": 9,
+      "sections": [
+        [
+          "A. Mike's cups (cup 1: 10 at start to 18 after 60 min; cup 2: 10 to 3)",
+          [
+            {
+              "t": "fill",
+              "p": "Cup 1 rose by ____ °C in the hour.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Cup 2 fell by ____ °C in the hour.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "After 60 minutes cup 1 was ____ °C warmer than cup 2.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which cup could have been left in the sun?",
+              "opts": [
+                "Cup 1",
+                "Cup 2",
+                "Neither",
+                "Both"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Parcels (0 to less than 2 kg: 7, 2 to 4: 5, 4 to 6: 4, 6 to 8: 0, 8 to 10: 2)",
+          [
+            {
+              "t": "fill",
+              "p": "The total number of parcels is ____.",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What does the gap for 6 to less than 8 show?",
+              "opts": [
+                "No parcels in that group",
+                "A mistake",
+                "8 parcels",
+                "Many parcels"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many parcels are 4 kg or more?",
+              "opts": [
+                "4",
+                "6",
+                "8",
+                "18"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Write",
+          [
+            {
+              "t": "write",
+              "p": "Would a line graph be a good way to show the favourite colours of 20 children? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make up a question that you could answer by collecting measurements. Say how you would collect the data and which graph you would use.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How many letters in a name?",
+      "day": 5,
+      "question": "How many tiles should Hamza put on bracelets for children's names?",
+      "need": [
+        "paper and pencil",
+        "coloured pencils",
+        "squared paper"
+      ],
+      "steps": [
+        "Decide whose names you will count: family, neighbours, friends, a class. Decide how many names, at least 20.",
+        "Collect the names and count the letters in each.",
+        "Make a table with the headings Number of letters, Tally and Frequency, and fill it in.",
+        "Show your data in a dot plot, a bar chart or a waffle diagram.",
+        "Write one sentence to answer the question and say which number of tiles you chose and why."
+      ],
+      "predict": "Ask your child before collecting: 'How many letters do you think most names have?' and write the guess.",
+      "observe": "Many people find most names have 4 to 7 letters, but results depend on whom you ask. Your table and graph may show a different pattern.",
+      "why": "Data helps us answer a question, but whom we ask changes the answer. A small or narrow group, such as one family, may give a pattern that is not true of everyone. This is why statisticians think carefully about who is in the data and who is not.",
+      "safety": "",
+      "time": "25 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Shadow stick through the day",
+      "day": 9,
+      "question": "How does the length of the shadow of a stick change during a day?",
+      "need": [
+        "a straight stick about 30 cm long",
+        "soil or a tub of sand to hold it upright, in a sunny place",
+        "a ruler or tape",
+        "chalk or small stones",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Stand the stick upright in a sunny spot where it can stay all day.",
+        "At about 9 a.m., 12 noon and 3 p.m. (more times if you can), mark the end of the shadow with chalk and measure its length.",
+        "Write each time and length in a table.",
+        "Draw a line graph with time along the bottom and shadow length up the side.",
+        "Describe the pattern in words and write a sentence explaining it."
+      ],
+      "predict": "Ask your child: 'When do you think the shadow will be shortest?' and write the guess with a reason.",
+      "observe": "The shadow is longest in the early morning and late afternoon and shortest around noon. It also points to different sides, because the sun's position changes during the day.",
+      "why": "The sun is lowest in the sky in the morning and evening, so it casts long shadows; it is highest near noon, when shadows are shortest. The sun seems to move because the Earth turns. This is why ancient sundials, including the huge stone sundial at Jaipur's Jantar Mantar, built under Maharaja Sawai Jai Singh II in the early 1700s, can tell the time.",
+      "safety": "Do not look at the sun.",
+      "time": "10 minutes on three visits during the day, plus 20 minutes to draw the graph"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: the vehicle count",
+      "day": 2,
+      "mins": 13,
+      "need": [
+        "paper and pencil",
+        "a window or a gate with a view of the road"
+      ],
+      "steps": [
+        "Decide your question, for example: which kind of vehicle passes most: cycles, scooters, autos, cars or buses?",
+        "Make a tally table with the five kinds.",
+        "Count for 10 minutes and tally each vehicle.",
+        "Total each row and show the counts in a dot plot or bar chart.",
+        "Say what the data shows and what you would change if you counted at another time of day."
+      ],
+      "outcome": "A tally table and a graph of real traffic data, and a first experience that counting at one time does not show the whole day."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: counting the beings in a garden",
+      "day": 4,
+      "mins": 8,
+      "need": [
+        "paper and pencil",
+        "a small patch of garden, a pot or a tree trunk"
+      ],
+      "steps": [
+        "Look at one small patch for 10 minutes.",
+        "Tally each kind of living thing you see: ants, beetles, butterflies, spiders, birds, plants of different kinds.",
+        "Show the counts in a bar chart.",
+        "Say what you could not count and why (some are hidden, too small or fast).",
+        "Say how a different time of day might change the counts."
+      ],
+      "outcome": "A tally and a bar chart of the living things in one patch, and the honest point that we are the ones counting; the beings are not doing our maths, but we are using maths to notice them."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820 to 1910), England",
+      "idea": "Nightingale nursed British soldiers in the Crimean War (1854 to 1856) and then used statistics to argue that most soldiers died of disease and dirty conditions rather than of wounds. In 1858 she used a new kind of diagram, now often called a polar area or 'coxcomb' diagram, to show the number of deaths each month, so that people who did not read tables could see the point.",
+      "then": "Army officers and politicians could ignore long tables of figures, but her diagrams were harder to ignore. In 1858 she was elected a Fellow of the Statistical Society.",
+      "now": "Hospital hygiene and clean water improved, and her work is seen as an early example of data used to change policy. Historians point out that she worked with others, including the statistician William Farr, whose figures she used.",
+      "status": "accepted",
+      "ask": "She drew the data so people could feel it. How can a picture show something a table of numbers does not? Can a picture also be unfair?",
+      "day": 5
+    },
+    {
+      "id": "v2",
+      "who": "Prasanta Chandra Mahalanobis (1893 to 1972), India",
+      "idea": "Mahalanobis founded the Indian Statistical Institute in Kolkata in 1931. He developed large-scale sample surveys, in which a carefully chosen small part of the population tells us about the whole. The National Sample Survey began in 1950 and studied farm crops and household life across India.",
+      "then": "When India became independent, planners needed facts about food, work and farms for a huge, varied country. Counting everyone was too slow and costly; sampling made it possible.",
+      "now": "Sample surveys are used all over the world. People still argue about how to choose a sample fairly and who may be left out.",
+      "status": "accepted",
+      "ask": "If we ask only the people in our street to learn what all of India eats for breakfast, whose breakfast are we missing?",
+      "day": 6
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a statistical question? Give one example.",
+      "a": "A question where answers vary and we collect data to answer it, such as 'How many pets do the children in our class have?'"
+    },
+    {
+      "q": "When is a waffle diagram a good choice?",
+      "a": "When we want to show shares of a whole, such as the percentage that chose each flavour."
+    },
+    {
+      "q": "A waffle diagram has 40 squares and 20 are beetles. What percentage are beetles?",
+      "a": "50%."
+    },
+    {
+      "q": "What is the difference between a bar chart and a frequency diagram?",
+      "a": "A bar chart shows categories with gaps between bars; a frequency diagram shows measurements in groups along a number line, with bars that touch."
+    },
+    {
+      "q": "In a frequency diagram a dog is exactly 40 cm tall. Which group is it in, and why do we write 'to less than'?",
+      "a": "40 to less than 50. 'To less than' makes each height belong to exactly one group."
+    },
+    {
+      "q": "When is a line graph the best choice?",
+      "a": "When we measure something that changes over time, such as temperature or the length of a shadow."
+    },
+    {
+      "q": "Zoe's temperature was 8 °C at 9 a.m. and 12 °C at 11 a.m. Estimate it at 10 a.m. and say why it is only an estimate.",
+      "a": "About 10 °C. We did not measure at 10 a.m., so we are guessing that the change was steady."
+    },
+    {
+      "q": "Why can the answer to a data question change depending on whom we ask?",
+      "a": "A sample from only some people may not match everyone, so we must think about who is included and who is left out."
+    }
+  ]
 }

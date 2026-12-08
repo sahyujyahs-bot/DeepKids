@@ -1,0 +1,10 @@
+{
+ "unit": "sci.community.getting-around.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2011, John Wann and his team at Royal Holloway, University of London, tested more than 100 primary-school children. Many of the children could not reliably tell that a vehicle was coming closer. This happened when it moved faster than about 30 kilometres per hour. The adults did better. This is one reason to hold a grown-up's hand, and a reason for drivers to slow down near schools."
+  }
+ ]
+}

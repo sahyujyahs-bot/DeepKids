@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Forces and movement",
   "source": "Cambridge Primary Science Learner's Book 3 (Board and Cross, 1st edition, 2014), Unit 6 'Forces and movement' (pages 58–69)",
-  "summary": "Your child learns that pushes and pulls are forces, and that forces can start and stop things moving, make them speed up or slow down, change their direction and change their shape. They compare small and big forces, make and use a forcemeter to measure forces in newtons, and investigate friction, the force that acts when two surfaces rub together, by pulling a toy across different surfaces at home.",
+  "summary": "The book teaches that a push or a pull is a force, and that forces can start, stop, speed up, slow down, turn and reshape things. Children do tug of war, drop clay and balls, compare small and big forces with a balloon, make a rubber band forcemeter, measure forces in newtons and test friction on different surfaces.",
   "goals": [
     "By the end your child can say that a force is a push or a pull, and give examples of forces starting, stopping, speeding up, slowing down and changing the direction of moving things.",
     "By the end your child can describe how forces change the shape of materials, and carry out a fair test dropping a ball or clay from different heights, explaining the pattern.",
@@ -15,18 +15,54 @@
     "By the end your child can explain that friction acts when two surfaces rub together, that rough surfaces usually make more friction than smooth ones, and plan and carry out a fair friction test."
   ],
   "words": [
-    ["force", "a push or a pull"],
-    ["push", "a force that moves something away from you"],
-    ["pull", "a force that moves something towards you"],
-    ["direction", "the way something is moving or facing, such as left, right, up or down"],
-    ["speed up", "go faster (the book says 'get faster')"],
-    ["slow down", "go slower"],
-    ["effect", "what happens because of something; the effect of a force can be a change in movement or shape"],
-    ["observe", "to look carefully and notice what happens"],
-    ["forcemeter", "a tool with a spring and a scale that measures the size of a pull"],
-    ["newton", "the unit we measure force in, written N; an apple about 100 g pulls down with about 1 N"],
-    ["friction", "a force that acts when two surfaces rub together; it slows things down and helps things grip"],
-    ["grip", "to hold on without slipping, like shoes on a floor"]
+    [
+      "force",
+      "a push or a pull"
+    ],
+    [
+      "push",
+      "a force that moves something away from you"
+    ],
+    [
+      "pull",
+      "a force that moves something towards you"
+    ],
+    [
+      "direction",
+      "the way something is moving or facing, such as left, right, up or down"
+    ],
+    [
+      "speed up",
+      "go faster (the book says 'get faster')"
+    ],
+    [
+      "slow down",
+      "go slower"
+    ],
+    [
+      "effect",
+      "what happens because of something; the effect of a force can be a change in movement or shape"
+    ],
+    [
+      "observe",
+      "to look carefully and notice what happens"
+    ],
+    [
+      "forcemeter",
+      "a tool with a spring and a scale that measures the size of a pull"
+    ],
+    [
+      "newton",
+      "the unit we measure force in, written N; an apple about 100 g pulls down with about 1 N"
+    ],
+    [
+      "friction",
+      "a force that acts when two surfaces rub together; it slows things down and helps things grip"
+    ],
+    [
+      "grip",
+      "to hold on without slipping, like shoes on a floor"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -72,7 +108,61 @@
         "a ribbon, a soft space outdoors or a mat",
         "notebook and pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 58",
+      "book": "The book introduces push, pull and force with a tug of war, and says forces can start, stop, speed up, slow down and turn things.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Open the fridge door. Was that a push or a pull? Now close it. Switch on the fan. Open a drawer. Squeeze the toothpaste.\"",
+          "why": "Your child learns that every push and every pull is a force and that they have used forces all morning without knowing the word.",
+          "good": "Pull, push, push, pull, push.",
+          "next": "Say: every push and every pull is called a force."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In a tug of war, where do you feel the pull and where do you feel the push?\"",
+          "when": "After a safe tug of war on grass or a mat, with a rope or twisted dupattas.",
+          "why": "Your child learns that hands pull the rope and feet push against the ground so you are not dragged forward.",
+          "good": "\"Pull in my arms, push in my feet.\"",
+          "next": "Ask what happens when both teams pull equally hard (the ribbon in the middle does not move)."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When two forces are the same size and pull opposite ways, nothing moves. Is there still a force?\"",
+          "why": "Your child learns that a thing that is not moving can still have forces acting on it, but they are balanced. When one force is bigger, the rope moves that way.",
+          "good": "\"Yes, both teams are pulling.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could the children do so they do not get hurt in a tug of war?\"",
+          "why": "Your child thinks about safety: play on soft grass, wear shoes with grip, do not wrap the rope round hands, let go together, and have an adult start and stop it.",
+          "good": "Any sensible safety idea."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Push and pull hunt",
+          "mins": 12,
+          "need": "Notebook",
+          "why": "Your child finds real forces at home and sorts them into pushes and pulls.",
+          "steps": [
+            "Draw two columns, Push and Pull.",
+            "Walk round the home for 10 minutes and write at least 6 in each column. Think of a door handle, a switch, a zip, a tap, rolling a chapati with a belan, a bucket rope and a dabba lid."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In cricket, what forces start the ball, stop it, make it faster, slow it down or change its direction?\"",
+          "why": "Your child links the five things forces can do to a game they know.",
+          "good": "Bowler throws, fielder catches, batsman hits harder, grass slows it, bat turns it."
+        }
+      ]
     },
     {
       "n": 2,
@@ -115,6 +205,51 @@
           "task": "Blow up a balloon and fill a large bowl with water",
           "when": "morning"
         }
+      ],
+      "pages": "Page 59",
+      "book": "The book has your child start, stop and change the direction of a ball, water, a balloon, a chair and a pencil.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child feels the pushes and pulls that start, stop and turn five different things."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Make a list of forces you have used so far today. Name five things you move with a pulling force.\"",
+          "why": "Your child spots forces in their own day.",
+          "good": "A drawer, a zip, a fridge door, a school bag, a kite string, a bucket from a well."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a game where you change the direction of a ball.\"",
+          "why": "Your child links forces turning a ball to games they play.",
+          "good": "Cricket, football, hockey, volleyball, tennis, badminton with a shuttle."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "A pull without touching",
+          "mins": 10,
+          "need": "Two magnets, a steel paper clip, a ball",
+          "why": "Your child learns that some forces work without touching, and that gravity is a pull from the Earth.",
+          "steps": [
+            "Put a paper clip on the table and bring a magnet slowly closer. It jumps to the magnet. Ask: \"Is that a push or a pull?\"",
+            "Turn one of two magnets round. They push each other apart.",
+            "Drop a ball and ask: \"What started it moving?\" The Earth pulls it down without touching it. That pull is called gravity."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How can the Earth pull a ball when it is not touching it?\"",
+          "why": "Your child is led to see that a force can act across empty space. Why gravity works like this is a deep question that scientists still study.",
+          "open": true,
+          "next": "Do not try to explain it fully. Say that it is one of the big questions in science."
+        }
       ]
     },
     {
@@ -149,7 +284,49 @@
         "a tennis ball or small rubber ball",
         "a measuring tape, a durrie or carpet"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 59 (Challenge)",
+      "book": "The book asks how the size of a push changes how far a ball moves.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we make the push bigger in steps, and keep everything else the same?\"",
+          "when": "Before showing a plan.",
+          "why": "Your child plans a fair test. A ramp that is higher each time gives a bigger push from gravity. Keep the same ball, floor and ramp.",
+          "open": true,
+          "next": "Another idea is pulling a rubber band back 2 cm, 4 cm and 6 cm."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tests whether a bigger push makes a ball go further and learns why each height is tried three times."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we do each height three times?\"",
+          "why": "Your child learns that results vary a little, and three tries show the usual result and help spot a mistake.",
+          "good": "\"Because a try can go wrong, and three shows what usually happens.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did the ball stop rolling in the end? Did it get tired?\"",
+          "why": "Greek thinker Aristotle said moving things stop unless something keeps pushing, and many people believed it for nearly two thousand years because it matches what we see. Isaac Newton said a moving thing keeps moving unless a force, such as rubbing or air, slows it. Your child learns that a well-known idea can be wrong.",
+          "good": "\"Something slows it down, like the floor.\"",
+          "next": "Roll the ball on a tile floor and then on a durrie. Ask which goes further and what slows it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aristotle's idea fitted what everyone saw, but it was wrong. What experiment could show a ball stops because of friction and not because it 'wants' to stop?\"",
+          "why": "Your child learns to test an idea. Rolling the ball on smoother and smoother surfaces shows it goes further each time.",
+          "open": true,
+          "next": "Do not give an answer. Ask what happens on ice or glass."
+        }
+      ]
     },
     {
       "n": 4,
@@ -200,6 +377,50 @@
           "task": "Knead a fist-sized ball of atta dough and keep it covered (or buy modelling clay)",
           "when": "morning"
         }
+      ],
+      "pages": "Page 60",
+      "book": "The book shows that forces change the shape of things, with a potter, a baker and a carpenter, and drops clay from different heights.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did the ramp test show? Did any of the three tries look wrong? Why?\"",
+          "why": "Your child writes a conclusion from their own results: a bigger push means the ball rolls further. They also spot results that look wrong.",
+          "good": "\"The higher the ramp, the further the ball rolled.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The kumhar makes a diya, the roti-maker rolls dough, the carpenter makes a door. Which force does each use, a push or a pull?\"",
+          "why": "Your child links forces changing shape to the work of people around them, including the goldsmith hammering a bangle.",
+          "good": "Mostly pushes, sometimes pulls and stretching."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shape the dough",
+          "mins": 7,
+          "need": "Atta dough or play dough, a sponge or rubber ball",
+          "why": "Your child feels that some materials keep their new shape, some spring back, and some break.",
+          "steps": [
+            "Squash the dough flat, roll it into a snake, stretch it, twist it and press a thumb in to make a diya. After each ask which force was used.",
+            "Squeeze a sponge or rubber ball and let go. It springs back.",
+            "Say: dough and clay keep their new shape, a sponge or rubber band springs back, and a biscuit breaks."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child drops clay from five heights and sees that a bigger force makes a bigger change of shape."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened as the height got bigger? Why?\"",
+          "why": "Your child uses force ideas to explain a pattern. From higher up, gravity makes the ball faster, so the floor pushes back harder and squashes it more.",
+          "good": "\"The higher the drop, the more squashed the clay.\""
+        }
       ]
     },
     {
@@ -245,6 +466,43 @@
           "task": "Boil one small potato and let it cool",
           "when": "morning"
         }
+      ],
+      "pages": "Page 61",
+      "book": "The book drops a ball onto a biscuit, clay, vegetables and a stone, and asks how nature changes the shape of the land.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child drops the same ball on five different things and finds out that different materials respond differently to the same force."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do all materials change shape when you push or pull them by hand?\"",
+          "why": "Your child learns that some materials need a much bigger force. The stone did not change, the dough did, the biscuit broke and a sponge springs back.",
+          "good": "\"No, some did not change at all.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which workers have to change the shape of materials?\"",
+          "why": "Your child lists people whose work uses forces on materials.",
+          "good": "Kumhar, baker, carpenter, blacksmith, goldsmith, tailor, mason, sculptor, cobbler."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which forces in nature change the shape of the land? Which are fast and which are very slow?\"",
+          "why": "Your child links forces to the land they know. Rivers carry silt and cut valleys, waves change the Kerala and Odisha coasts, wind builds dunes in the Thar desert, monsoon rain causes landslides, and over millions of years the land carrying India pushed into Asia and crumpled the rock into the Himalayas.",
+          "good": "Landslides and floods are fast. Mountains and valleys are very slow.",
+          "next": "Ask which of these they have seen near home."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -289,7 +547,53 @@
         "rubber bands, a toy car, a steel tiffin, a school bag, a book, a ruler",
         "a balloon, a plastic cup, a chair, a bucket of water"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 62–63",
+      "book": "The book compares small and big forces with Omar's elastic toys and a balloon test.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Omar's elastic pull",
+          "mins": 8,
+          "need": "A rubber band, a ruler, a toy car, a steel tiffin box, a school bag, a book",
+          "why": "Your child sees that a rubber band stretches more when a bigger force is used, so it can show the size of a force.",
+          "steps": [
+            "Tie the rubber band to each object in turn and pull it slowly along the floor. Hold a ruler beside the band to see how long it stretches.",
+            "Record the stretched length for each.",
+            "Ask: \"Which needed the biggest pull? How do you know?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child uses a balloon as a force meter and sorts forces into very small, medium and large."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did the wall move? Was there still a force?\"",
+          "why": "Your child learns that a big force can be acting even when nothing moves.",
+          "good": "\"Yes, I pushed hard even though the wall did not move.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put these in order from the biggest force to the smallest: a horse pulling a cart, a girl lifting a book, a train pulling wagons, a bird picking up a leaf.\"",
+          "why": "Your child compares everyday forces and gives reasons.",
+          "good": "Train, horse, girl, bird.",
+          "next": "Ask: \"Saida stretches an elastic band. Is that a pull or a push?\" (A pull.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How could you measure the size of a force?\"",
+          "why": "Your child thinks of their own ways before the book's: how far a rubber band stretches, how squashed a balloon or sponge gets, or a weighing scale.",
+          "open": true,
+          "next": "Say that tomorrow they will build a real force-measuring tool."
+        }
+      ]
     },
     {
       "n": 7,
@@ -329,6 +633,45 @@
           "task": "Collect five sealed 100 g packets (or weigh 100 g of dal into five small bags)",
           "when": "night before"
         }
+      ],
+      "pages": "Page 64, and beyond",
+      "book": "This part goes beyond the book: your child builds their own forcemeter from a rubber band.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a scale in newtons by hanging known weights, and learns that about 100 g pulls down with 1 newton."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Test the forcemeter",
+          "mins": 8,
+          "need": "Your homemade forcemeter, an apple, steel spoon, pencil box, small water bottle",
+          "why": "Your child uses their own tool to measure forces and checks it against a known weight.",
+          "steps": [
+            "Hang each object from the hook, read the scale and write the force in newtons.",
+            "An apple of about 100 g should read about 1 N. Did it?",
+            "If you have a kitchen scale, weigh each object in grams and divide by 100 to compare."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did 2 N stretch the band about twice as far as 1 N?\"",
+          "why": "In 1678 the English scientist Robert Hooke published the rule that a spring stretches in proportion to the pull. Your child tests this on their own band. Rubber bands follow the rule only roughly, while metal springs follow it closely until they are overstretched.",
+          "good": "\"About twice, but not exactly.\"",
+          "next": "Show the spring in a ballpoint pen or a luggage scale if you have one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Hooke hid his discovery in a puzzle for two years so nobody could steal it. Is it better for scientists to share ideas at once, or to protect them? What could go wrong each way?\"",
+          "why": "Your child thinks about credit and sharing in science. There are good reasons on both sides.",
+          "open": true,
+          "next": "Do not give an answer. Ask what each side would say."
+        }
       ]
     },
     {
@@ -362,7 +705,45 @@
         "string for loops",
         "squared paper and coloured pencils for the bar chart"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 64–65",
+      "book": "The book introduces the forcemeter and the newton, and has your child measure pulls around the home.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Two children push on a piece of foam. Who pushed harder? How can you tell?\"",
+          "why": "Your child learns that the foam squashes more under a bigger push, which is how a force can be seen. A forcemeter measures the size of a pull using a spring, and force is measured in newtons (N), named after Isaac Newton.",
+          "good": "\"The foam squashed more.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child predicts and measures six pulls around the home in newtons and draws a bar chart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which pull was biggest? Was that what you predicted? Which surprised you?\"",
+          "why": "Your child compares their prediction with their result. The fridge door often surprises children because a magnet strip in the seal holds it shut.",
+          "next": "Ask: \"Why should we pull slowly and steadily? Why did we measure twice?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should we pull slowly and steadily when we measure a force?\"",
+          "why": "Your child learns that a sudden jerk gives a bigger reading for a moment, so the test would not be fair.",
+          "good": "\"A jerk makes the reading too big.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who was Isaac Newton, and why is a unit of force named after him?\"",
+          "why": "Your child learns that units of measurement are often named after people who studied them. People from many places helped to build the ideas of force.",
+          "next": "Ask what other units they know that are named after people."
+        }
+      ]
     },
     {
       "n": 9,
@@ -399,7 +780,50 @@
         "Learner's Book page 65",
         "a bathroom scale or kitchen scale"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 65",
+      "book": "The book shows forces in sport, such as tennis, climbing and sailing, and asks what could measure pushing forces.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A tennis player hits a ball. A sail catches the wind. A cycle helmet takes a crash. Is each a push or a pull? What does the force do?\"",
+          "why": "Your child names the force and what it does, using the six effects they know: start, stop, speed up, slow down, change direction, change shape.",
+          "good": "Tennis: a push that changes direction and speed. Sail: wind pushes and speeds up the boat. Helmet: takes the push and spreads it out."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the unit of force: a newton, a forcemeter or a pull?\"",
+          "why": "Your child separates the unit, the tool and the idea.",
+          "good": "A newton. A forcemeter is the tool, and a pull is a kind of force."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must sports equipment be strong? What could go wrong with a bat, a rope or a helmet that breaks?\"",
+          "why": "Your child understands that equipment has to take big forces without breaking so people stay safe.",
+          "good": "\"It could break and hurt someone.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Measure a push with a bathroom scale",
+          "mins": 12,
+          "need": "A bathroom scale or kitchen scale",
+          "why": "Your child finds a way to measure pushing forces, since a bathroom scale measures how hard you push down.",
+          "steps": [
+            "Ask: \"When you stand on a scale, are you pushing or pulling it?\" (Pushing down.)",
+            "Push down with one finger, a whole palm, two hands and as hard as you can, reading the number each time.",
+            "Each kilogram of push is about 10 newtons, so a 20 kg push is about 200 N. Convert the readings together."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 10,
@@ -438,7 +862,51 @@
         "a heavy book, a towel",
         "a matchbox or small box, the homemade forcemeter"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 66",
+      "book": "The book explains friction as the force when two surfaces rub together, with slides, shoes, ice and bats.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel friction",
+          "mins": 10,
+          "need": "Soap, a book, a towel, shoes",
+          "why": "Your child feels that friction can make heat, grip and drag.",
+          "steps": [
+            "Rub dry hands for 10 seconds, then rub soapy hands. Which was warmer and which slid easily?",
+            "Walk carefully in socks on a tile floor, then in rubber chappals. Which grips better?",
+            "Look at the bottom of a sports shoe and a school shoe. The bumpy pattern gives more grip.",
+            "Push a heavy book across a smooth table, then across a towel. Which is harder?",
+            "Each time ask: is friction helping or getting in the way?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does friction help us at home? Where is it a nuisance?\"",
+          "why": "Your child sees friction as useful and as a nuisance. It helps with shoes, cycle brakes, tyres, matchsticks and holding a pencil, and it is a nuisance in a squeaky hinge, a stiff drawer or shoes wearing out.",
+          "good": "Helps: grip, brakes. Nuisance: squeaky hinge, heavy almirah.",
+          "next": "Ask how to make friction less (oil, wheels, soap) and more (rough soles, sand, grip tape)."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A box lying flat and the same box standing on its narrow side: which needs more force to pull?\"",
+          "when": "Try it with a matchbox and your homemade forcemeter.",
+          "why": "Your child tests a rule found by Leonardo da Vinci around 500 years ago: friction depends on how hard the surfaces press together, not on how much of the surface touches.",
+          "good": "\"About the same.\"",
+          "next": "Predict first, then test."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Leonardo found the rules of friction first, but almost nobody knew, and about 200 years later Guillaume Amontons found them again. Does a discovery count if it is never shared? Who should get the credit?\"",
+          "why": "Your child thinks about who gets credit and why sharing matters.",
+          "open": true,
+          "next": "Do not give an answer. Ask what each side would say."
+        }
+      ]
     },
     {
       "n": 11,
@@ -477,6 +945,54 @@
           "task": "Make ice cubes; find sandpaper (from a hardware shop) or a gravel patch",
           "when": "night before"
         }
+      ],
+      "pages": "Page 67",
+      "book": "The book tests friction by pulling a trolley over different surfaces with a forcemeter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which surface do you think will make the most friction? What will you change and what will you keep the same?\"",
+          "when": "Before the test.",
+          "why": "Your child plans a fair test: change only the surface, keep the same toy, the same load, pull slowly and read the force just as it starts to move.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child pulls a toy across five surfaces and finds that more friction needs a bigger pull."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Faye goes faster on the slide in cotton clothes than in woollen clothes. Explain why.\"",
+          "why": "Your child uses the idea of friction to explain: cotton is smoother than wool, so there is less friction. Wool is rough and fluffy, so it rubs more and slows her.",
+          "good": "\"Wool rubs more, so there is more friction.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When does friction act?\"",
+          "why": "Your child states the idea in their own words.",
+          "good": "\"When two surfaces rub or try to slide over each other.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are some shoes safer on ice than others? And why is ice slippery in the first place?\"",
+          "when": "Push an ice cube on a plate, then a steel spoon.",
+          "why": "Rough shoes with deep treads grip better, as people in Ladakh and Kashmir know. Scientists have argued for about 170 years about why ice is slippery. Michael Faraday suggested a thin water-like layer is always on ice. Others said a skate's pressure melts it, or that rubbing makes heat. Newer research suggests the water molecules at the surface of ice are loosely held and can move. Your child learns that science does not always have a final answer.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they would measure to test it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For over 100 years schools taught that pressure melts the ice under a skate, until scientists did the sums. How can measuring or calculating show that a popular explanation is wrong?\"",
+          "why": "Your child learns that even widely taught explanations can be tested and found wrong.",
+          "open": true
+        }
       ]
     },
     {
@@ -514,7 +1030,58 @@
         "Learner's Book pages 68–69",
         "the rope, ramp, ball, clay, balloon, forcemeter and results tables from this unit"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 68–69",
+      "book": "The book ends with Check your progress questions on stopping a ball, forcemeter readings, bar charts and friction.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A ball is bouncing towards Kamili. How can she stop it? How can she change its direction?\"",
+          "why": "Your child uses force ideas in a new situation.",
+          "good": "Catch it or put a foot in its way. Hit or kick it at an angle."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Three forcemeters read 5 N, 10 N and 20 N. Which is measuring the greatest force? How can you tell?\"",
+          "why": "Your child reads forcemeters and knows that a bigger reading means a bigger force and a more stretched spring.",
+          "good": "20 N, because the spring is stretched furthest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a rolling ball stop? Why do cricket shoes have spikes?\"",
+          "why": "Your child uses friction to explain both: friction slows a rolling ball, and spikes dig in for grip.",
+          "good": "\"Friction slows it down. Spikes give more grip.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Your rope, ramp and ball, clay, balloon, forcemeter and friction table",
+          "why": "Teaching someone else is the best way to make ideas stay.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent are the student for about 5 minutes.",
+            "They explain what a force is, what forces can do, small and big forces, how a forcemeter works and what a newton is, and when friction helps or gets in the way.",
+            "Praise any answer that uses their own measurements."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If there were no friction at all, what would happen when you tried to walk, write or hold a cup?\"",
+          "why": "Your child imagines a world without friction and sees how much we rely on it.",
+          "open": true,
+          "next": "Do not give an answer. Let them list what would go wrong."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -524,19 +1091,113 @@
       "title": "Pushes, pulls and changing shape",
       "day": 5,
       "sections": [
-        ["A. Push or pull?", [
-          {"t": "sort", "p": "Is each one a push or a pull?", "items": ["opening a drawer", "kicking a football", "switching on a light", "flying a kite on its string", "squeezing toothpaste", "lifting a school bag", "rolling a chapati", "opening the fridge"], "cats": ["Push", "Pull"]},
-          {"t": "fill", "p": "A push or a pull is called a ____.", "a": ["force"]}
-        ]],
-        ["B. What forces do", [
-          {"t": "match", "p": "Match each cricket moment to what the force does.", "pairs": [["The bowler throws the ball", "Starts it moving"], ["The fielder catches the ball", "Stops it moving"], ["The batsman hits the ball back", "Changes its direction"], ["The grass rubs on the rolling ball", "Slows it down"]]},
-          {"t": "mcq", "p": "In a tug of war, the feet of each team:", "opts": ["Pull on the rope", "Push against the ground", "Do nothing", "Pull the other team"], "a": 1}
-        ]],
-        ["C. Changing shape", [
-          {"t": "mcq", "p": "When the clay ball was dropped from higher up, it:", "opts": ["Stayed round", "Got more squashed", "Bounced higher", "Got bigger"], "a": 1},
-          {"t": "sort", "p": "What happens when you squeeze each one hard and let go?", "items": ["atta dough", "sponge", "biscuit", "rubber ball", "clay", "stone"], "cats": ["Keeps new shape", "Springs back", "Breaks", "No change"]},
-          {"t": "write", "p": "Name a worker who changes the shape of a material and say which force they use.", "lines": 2}
-        ]]
+        [
+          "A. Push or pull?",
+          [
+            {
+              "t": "sort",
+              "p": "Is each one a push or a pull?",
+              "items": [
+                "opening a drawer",
+                "kicking a football",
+                "switching on a light",
+                "flying a kite on its string",
+                "squeezing toothpaste",
+                "lifting a school bag",
+                "rolling a chapati",
+                "opening the fridge"
+              ],
+              "cats": [
+                "Push",
+                "Pull"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A push or a pull is called a ____.",
+              "a": [
+                "force"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What forces do",
+          [
+            {
+              "t": "match",
+              "p": "Match each cricket moment to what the force does.",
+              "pairs": [
+                [
+                  "The bowler throws the ball",
+                  "Starts it moving"
+                ],
+                [
+                  "The fielder catches the ball",
+                  "Stops it moving"
+                ],
+                [
+                  "The batsman hits the ball back",
+                  "Changes its direction"
+                ],
+                [
+                  "The grass rubs on the rolling ball",
+                  "Slows it down"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In a tug of war, the feet of each team:",
+              "opts": [
+                "Pull on the rope",
+                "Push against the ground",
+                "Do nothing",
+                "Pull the other team"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Changing shape",
+          [
+            {
+              "t": "mcq",
+              "p": "When the clay ball was dropped from higher up, it:",
+              "opts": [
+                "Stayed round",
+                "Got more squashed",
+                "Bounced higher",
+                "Got bigger"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "What happens when you squeeze each one hard and let go?",
+              "items": [
+                "atta dough",
+                "sponge",
+                "biscuit",
+                "rubber ball",
+                "clay",
+                "stone"
+              ],
+              "cats": [
+                "Keeps new shape",
+                "Springs back",
+                "Breaks",
+                "No change"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name a worker who changes the shape of a material and say which force they use.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -545,20 +1206,91 @@
       "title": "Measuring forces in new situations",
       "day": 9,
       "sections": [
-        ["A. Sizes of force", [
-          {"t": "write", "p": "Put these in order from smallest force to biggest: an ant carrying a grain of rice, an auto-rickshaw pulling away, a child pulling a toy car, an elephant pushing a log.", "lines": 2},
-          {"t": "write", "p": "Ravi pushes a balloon against a pillow and then against the almirah. Which squashes the balloon more? What does that tell you?", "lines": 2}
-        ]],
-        ["B. Forcemeters", [
-          {"t": "fill", "p": "Force is measured in ____ (N).", "a": ["newtons", "newton"]},
-          {"t": "mcq", "p": "A 100 g packet of salt hangs on a forcemeter. The reading is about:", "opts": ["100 N", "10 N", "1 N", "0 N"], "a": 2},
-          {"t": "table", "p": "Measure four pulls with a forcemeter, such as opening a drawer or lifting a bag. Write each pull and its size.", "cols": ["Pull", "Force (N)"], "rows": 4},
-          {"t": "write", "p": "Why should you pull the forcemeter slowly and steadily, not with a jerk?", "lines": 2}
-        ]],
-        ["C. Forces around us", [
-          {"t": "match", "p": "Match each picture idea to the force.", "pairs": [["Wind on a sail", "A push that moves the boat"], ["A climbing rope", "A pull that holds the climber"], ["A magnet and a pin", "A pull without touching"], ["A dropped ball", "Gravity pulling it down"]]},
-          {"t": "write", "p": "A bathroom scale measures a push. Explain how you could use it to find out who in your family can push the hardest with one hand.", "lines": 3}
-        ]]
+        [
+          "A. Sizes of force",
+          [
+            {
+              "t": "write",
+              "p": "Put these in order from smallest force to biggest: an ant carrying a grain of rice, an auto-rickshaw pulling away, a child pulling a toy car, an elephant pushing a log.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Ravi pushes a balloon against a pillow and then against the almirah. Which squashes the balloon more? What does that tell you?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Forcemeters",
+          [
+            {
+              "t": "fill",
+              "p": "Force is measured in ____ (N).",
+              "a": [
+                "newtons",
+                "newton"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A 100 g packet of salt hangs on a forcemeter. The reading is about:",
+              "opts": [
+                "100 N",
+                "10 N",
+                "1 N",
+                "0 N"
+              ],
+              "a": 2
+            },
+            {
+              "t": "table",
+              "p": "Measure four pulls with a forcemeter, such as opening a drawer or lifting a bag. Write each pull and its size.",
+              "cols": [
+                "Pull",
+                "Force (N)"
+              ],
+              "rows": 4
+            },
+            {
+              "t": "write",
+              "p": "Why should you pull the forcemeter slowly and steadily, not with a jerk?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Forces around us",
+          [
+            {
+              "t": "match",
+              "p": "Match each picture idea to the force.",
+              "pairs": [
+                [
+                  "Wind on a sail",
+                  "A push that moves the boat"
+                ],
+                [
+                  "A climbing rope",
+                  "A pull that holds the climber"
+                ],
+                [
+                  "A magnet and a pin",
+                  "A pull without touching"
+                ],
+                [
+                  "A dropped ball",
+                  "Gravity pulling it down"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A bathroom scale measures a push. Explain how you could use it to find out who in your family can push the hardest with one hand.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -567,20 +1299,84 @@
       "title": "Friction puzzles and big ideas",
       "day": 12,
       "sections": [
-        ["A. Friction puzzles", [
-          {"t": "write", "p": "Your friction test results: the toy needed 1 N on tiles, 2 N on wood and 4 N on the towel. Write a conclusion and give a reason for the pattern.", "lines": 3},
-          {"t": "write", "p": "Anil tested friction but put a heavy packet in the toy for the towel test and an empty toy for the tile test. Why is his test unfair?", "lines": 2},
-          {"t": "mcq", "p": "Why do cycle brakes have rubber pads?", "opts": ["To make the cycle lighter", "To make lots of friction on the wheel and slow it down", "To keep the wheel clean", "To make the bell ring"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if there were suddenly no friction at all? Describe three things that would happen when you tried to walk, eat dinner and ride a cycle.", "lines": 4},
-          {"t": "write", "p": "Newton said a moving ball keeps moving unless a force acts on it. Where could a ball keep moving for a very, very long time? Why there?", "lines": 3}
-        ]],
-        ["C. Comparing ideas", [
-          {"t": "match", "p": "Match each person to their idea.", "pairs": [["Aristotle", "Moving things stop by themselves unless pushed"], ["Isaac Newton", "Moving things keep moving unless a force acts"], ["Robert Hooke", "A spring stretches in proportion to the pull"], ["Leonardo da Vinci", "Friction does not depend on how much surface touches"]]},
-          {"t": "write", "p": "Aristotle's idea seemed to fit everyday life, because things around us do stop. Why do you think it took so long for people to see that friction was stopping them?", "lines": 3},
-          {"t": "write", "p": "Scientists still argue about exactly why ice is slippery. Does that mean we know nothing about it? What do they agree on?", "lines": 3}
-        ]]
+        [
+          "A. Friction puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Your friction test results: the toy needed 1 N on tiles, 2 N on wood and 4 N on the towel. Write a conclusion and give a reason for the pattern.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Anil tested friction but put a heavy packet in the toy for the towel test and an empty toy for the tile test. Why is his test unfair?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Why do cycle brakes have rubber pads?",
+              "opts": [
+                "To make the cycle lighter",
+                "To make lots of friction on the wheel and slow it down",
+                "To keep the wheel clean",
+                "To make the bell ring"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if there were suddenly no friction at all? Describe three things that would happen when you tried to walk, eat dinner and ride a cycle.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Newton said a moving ball keeps moving unless a force acts on it. Where could a ball keep moving for a very, very long time? Why there?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing ideas",
+          [
+            {
+              "t": "match",
+              "p": "Match each person to their idea.",
+              "pairs": [
+                [
+                  "Aristotle",
+                  "Moving things stop by themselves unless pushed"
+                ],
+                [
+                  "Isaac Newton",
+                  "Moving things keep moving unless a force acts"
+                ],
+                [
+                  "Robert Hooke",
+                  "A spring stretches in proportion to the pull"
+                ],
+                [
+                  "Leonardo da Vinci",
+                  "Friction does not depend on how much surface touches"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Aristotle's idea seemed to fit everyday life, because things around us do stop. Why do you think it took so long for people to see that friction was stopping them?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Scientists still argue about exactly why ice is slippery. Does that mean we know nothing about it? What do they agree on?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -590,7 +1386,13 @@
       "title": "Does a bigger push make a ball go further? (Challenge, page 59)",
       "day": 3,
       "question": "How does the size of the push given to a ball affect how far it rolls?",
-      "need": ["a tray or board for a ramp", "4 thick books", "a tennis ball or small rubber ball", "a measuring tape", "a results table"],
+      "need": [
+        "a tray or board for a ramp",
+        "4 thick books",
+        "a tennis ball or small rubber ball",
+        "a measuring tape",
+        "a results table"
+      ],
       "steps": [
         "Make a ramp by resting one end of the tray on one book, on a smooth floor with plenty of space.",
         "Hold the ball at the top of the ramp and let go without pushing.",
@@ -610,7 +1412,12 @@
       "title": "Investigating forces with a ball of clay (Activity 6.2a)",
       "day": 4,
       "question": "What is the effect on a ball of clay of dropping it from higher and higher?",
-      "need": ["a lemon-sized ball of modelling clay, play dough or atta dough", "a ruler (and a measuring tape for bigger heights)", "a tile floor or steel plate", "a results table"],
+      "need": [
+        "a lemon-sized ball of modelling clay, play dough or atta dough",
+        "a ruler (and a measuring tape for bigger heights)",
+        "a tile floor or steel plate",
+        "a results table"
+      ],
       "steps": [
         "Roll the clay into a smooth ball. Measure its width.",
         "Hold it so its bottom is 5 cm above the floor and let it drop.",
@@ -630,7 +1437,17 @@
       "title": "Dropping a ball onto objects (Activity 6.2b)",
       "day": 5,
       "question": "What happens to the shape of different materials when the same heavy ball is dropped on them?",
-      "need": ["a biscuit", "a lump of clay or dough", "a slice of raw potato or carrot", "a piece of boiled potato", "a stone", "a chart paper rolled into a 40 cm tube", "a heavy ball (cricket ball in a sock, or a big steel marble)", "a steel plate", "a results table"],
+      "need": [
+        "a biscuit",
+        "a lump of clay or dough",
+        "a slice of raw potato or carrot",
+        "a piece of boiled potato",
+        "a stone",
+        "a chart paper rolled into a 40 cm tube",
+        "a heavy ball (cricket ball in a sock, or a big steel marble)",
+        "a steel plate",
+        "a results table"
+      ],
       "steps": [
         "Try changing the shape of each object with your hands and note which were easy.",
         "Copy the table from page 61: Object, Prediction, Result.",
@@ -650,7 +1467,12 @@
       "title": "Measuring forces (Activity 6.4)",
       "day": 8,
       "question": "How big are the pulling forces needed for everyday jobs at home?",
-      "need": ["the homemade rubber band forcemeter or a luggage spring scale", "string for loops", "a results table", "squared paper for a bar chart"],
+      "need": [
+        "the homemade rubber band forcemeter or a luggage spring scale",
+        "string for loops",
+        "a results table",
+        "squared paper for a bar chart"
+      ],
       "steps": [
         "Choose 6 pulls: the fridge door, a drawer, a chair along the floor, a school bag lifted, a cupboard door, a slipper along the floor.",
         "Predict the order from biggest to smallest force.",
@@ -670,7 +1492,14 @@
       "title": "Forces and friction (Activity 6.5)",
       "day": 11,
       "question": "Which surface produces the most friction with a toy being pulled across it?",
-      "need": ["a toy car or small box", "a 200 g packet", "string", "the homemade forcemeter or a spring scale", "surfaces: smooth tile floor, steel thali, towel or durrie, sandpaper or gravel, wooden table", "a results table"],
+      "need": [
+        "a toy car or small box",
+        "a 200 g packet",
+        "string",
+        "the homemade forcemeter or a spring scale",
+        "surfaces: smooth tile floor, steel thali, towel or durrie, sandpaper or gravel, wooden table",
+        "a results table"
+      ],
       "steps": [
         "Put the 200 g packet in or on the toy so the load is the same every time.",
         "Tie the toy to the forcemeter with string.",
@@ -692,7 +1521,15 @@
       "title": "Forces start and stop things moving (Activity 6.1)",
       "day": 2,
       "mins": 18,
-      "need": ["a ball", "some water in a bowl", "a balloon", "a chair", "a pencil", "a spoon", "a results table"],
+      "need": [
+        "a ball",
+        "some water in a bowl",
+        "a balloon",
+        "a chair",
+        "a pencil",
+        "a spoon",
+        "a results table"
+      ],
       "steps": [
         "Find a way to start each object moving and feel the push or pull you use.",
         "Find a way to stop each object while it is moving.",
@@ -706,7 +1543,10 @@
       "title": "Investigating how much force (Activity 6.3)",
       "day": 6,
       "mins": 14,
-      "need": ["a balloon, not too full", "five objects to push against: a plastic cup, a book, a chair, a bucket of water, the wall"],
+      "need": [
+        "a balloon, not too full",
+        "five objects to push against: a plastic cup, a book, a chair, a bucket of water, the wall"
+      ],
       "steps": [
         "Hold the balloon between your hands and the object.",
         "Push through the balloon until the object moves (or as hard as you safely can for the wall).",
@@ -721,7 +1561,16 @@
       "title": "Make a rubber band forcemeter",
       "day": 7,
       "mins": 20,
-      "need": ["a 30 cm ruler or card strip", "sticky tape", "a drawing pin or hook", "2–3 strong rubber bands", "a paper clip", "a small polythene bag with handles", "five 100 g packets", "a marker"],
+      "need": [
+        "a 30 cm ruler or card strip",
+        "sticky tape",
+        "a drawing pin or hook",
+        "2–3 strong rubber bands",
+        "a paper clip",
+        "a small polythene bag with handles",
+        "five 100 g packets",
+        "a marker"
+      ],
       "steps": [
         "Tape the ruler or card strip upright to the side of a table or door frame.",
         "Hang a rubber band from a pin at the top, and an S-hook made from a paper clip from the bottom of the band.",
@@ -776,12 +1625,33 @@
     }
   ],
   "check": [
-    {"q": "What is a force? Give an example of a push and a pull.", "a": "A push or a pull. Push: kicking a ball, closing a door. Pull: opening a drawer, lifting a bag."},
-    {"q": "Name four things a force can do to a moving object.", "a": "Start it, stop it, make it speed up or slow down, change its direction (and forces can also change its shape)."},
-    {"q": "When we dropped clay from higher up, what happened and why?", "a": "It squashed more, because it was falling faster and needed a bigger force from the floor to stop it; a bigger force makes a bigger change of shape."},
-    {"q": "Put in order from biggest to smallest force: a bird picking up a leaf, a train pulling wagons, a girl lifting a book.", "a": "Train pulling wagons, girl lifting a book, bird picking up a leaf."},
-    {"q": "What is a forcemeter and what unit does it measure in?", "a": "A tool with a spring that stretches to measure the size of a pull; it measures in newtons (N), named after Isaac Newton."},
-    {"q": "What is friction, and give one way it helps us and one way it is a nuisance.", "a": "A force that acts when two surfaces rub together. Helps: shoes grip the floor, brakes stop a cycle. Nuisance: squeaky hinges, stiff drawers, wearing out shoes."},
-    {"q": "Which surfaces need the biggest pull to drag a toy across them, and how would you make the test fair?", "a": "Rough or soft surfaces like sandpaper, gravel or a towel; we used the same toy with the same load, pulled slowly and steadily, and measured three times on each surface."}
+    {
+      "q": "What is a force? Give an example of a push and a pull.",
+      "a": "A push or a pull. Push: kicking a ball, closing a door. Pull: opening a drawer, lifting a bag."
+    },
+    {
+      "q": "Name four things a force can do to a moving object.",
+      "a": "Start it, stop it, make it speed up or slow down, change its direction (and forces can also change its shape)."
+    },
+    {
+      "q": "When we dropped clay from higher up, what happened and why?",
+      "a": "It squashed more, because it was falling faster and needed a bigger force from the floor to stop it; a bigger force makes a bigger change of shape."
+    },
+    {
+      "q": "Put in order from biggest to smallest force: a bird picking up a leaf, a train pulling wagons, a girl lifting a book.",
+      "a": "Train pulling wagons, girl lifting a book, bird picking up a leaf."
+    },
+    {
+      "q": "What is a forcemeter and what unit does it measure in?",
+      "a": "A tool with a spring that stretches to measure the size of a pull; it measures in newtons (N), named after Isaac Newton."
+    },
+    {
+      "q": "What is friction, and give one way it helps us and one way it is a nuisance.",
+      "a": "A force that acts when two surfaces rub together. Helps: shoes grip the floor, brakes stop a cycle. Nuisance: squeaky hinges, stiff drawers, wearing out shoes."
+    },
+    {
+      "q": "Which surfaces need the biggest pull to drag a toy across them, and how would you make the test fair?",
+      "a": "Rough or soft surfaces like sandpaper, gravel or a towel; we used the same toy with the same load, pulled slowly and steadily, and measured three times on each surface."
+    }
   ]
 }

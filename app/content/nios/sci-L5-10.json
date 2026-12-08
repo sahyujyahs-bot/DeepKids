@@ -6,7 +6,7 @@
   "n": 10,
   "title": "Sources of Energy and their Importance",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 10 (lesson pages 149–160)",
-  "summary": "Energy is the power to do work, and we need it for everything, even while asleep. Your child learns the difference between non-renewable sources (coal, kerosene, petrol, diesel, cooking gas) and renewable ones (food, sunlight, wind, flowing water, biogas), meets seven kinds of energy from the book through hands-on tests with sunlight, a pinwheel, a water wheel and magnets, builds the book's solar cooker, and finds practical ways to save energy at home. Along the way they meet a forgotten woman scientist, a solar inventor ahead of his time and a live debate about how long oil will last.",
+  "summary": "The book explains that energy is the power to do work and sorts sources into those that run out (coal, kerosene, petrol, diesel, cooking gas) and those that keep coming back (sunlight, wind, flowing water, food, biogas). It describes seven kinds of energy and ways to save energy at home. It uses a pinwheel, a water wheel, a magnet test and a box solar cooker.",
   "goals": [
     "By the end your child can explain what energy is and why we need it, even when we sleep.",
     "By the end your child can sort sources of energy into non-renewable and renewable, give examples of each and explain why non-renewable sources will run out.",
@@ -16,18 +16,54 @@
     "By the end your child can explain why predictions about how long oil will last keep changing, and what kind of evidence they depend on."
   ],
   "words": [
-    ["energy", "the power or ability to do work, such as moving, lifting, heating, lighting or growing"],
-    ["source of energy", "a thing from which we get energy, such as food, coal, petrol, the Sun or the wind"],
-    ["non-renewable", "a source that gets used up and cannot be made again in our lifetime, like coal, petrol, diesel, kerosene and natural gas; they took millions of years to form underground"],
-    ["renewable", "a source that keeps coming back and does not run out, like sunlight, wind and flowing water"],
-    ["fossil fuel", "coal, oil (petrol, diesel, kerosene) and natural gas, formed over millions of years from the remains of ancient plants and tiny sea creatures buried underground"],
-    ["solar energy", "energy from the Sun, which reaches us as light and heat"],
-    ["solar cell", "a flat panel that turns sunlight directly into electricity, like the panels on rooftops and on solar street lights"],
-    ["windmill", "a machine with large blades turned by the wind; it can pump water, grind flour or, as a wind turbine, make electricity"],
-    ["hydro energy", "energy from flowing or falling water; in a hydro power station the water turns machines that make electricity ('hydro' means water)"],
-    ["biogas", "a gas that burns, made when animal dung, crop waste and dry leaves rot inside a closed tank without air; also called gobar gas"],
-    ["electrical energy", "energy carried by electricity through wires to run bulbs, fans, fridges, computers and trains"],
-    ["magnetic energy", "the book's name for the power of a magnet to pull iron and steel towards it, used in cranes and electric bells"]
+    [
+      "energy",
+      "the power or ability to do work, such as moving, lifting, heating, lighting or growing"
+    ],
+    [
+      "source of energy",
+      "a thing from which we get energy, such as food, coal, petrol, the Sun or the wind"
+    ],
+    [
+      "non-renewable",
+      "a source that gets used up and cannot be made again in our lifetime, like coal, petrol, diesel, kerosene and natural gas; they took millions of years to form underground"
+    ],
+    [
+      "renewable",
+      "a source that keeps coming back and does not run out, like sunlight, wind and flowing water"
+    ],
+    [
+      "fossil fuel",
+      "coal, oil (petrol, diesel, kerosene) and natural gas, formed over millions of years from the remains of ancient plants and tiny sea creatures buried underground"
+    ],
+    [
+      "solar energy",
+      "energy from the Sun, which reaches us as light and heat"
+    ],
+    [
+      "solar cell",
+      "a flat panel that turns sunlight directly into electricity, like the panels on rooftops and on solar street lights"
+    ],
+    [
+      "windmill",
+      "a machine with large blades turned by the wind; it can pump water, grind flour or, as a wind turbine, make electricity"
+    ],
+    [
+      "hydro energy",
+      "energy from flowing or falling water; in a hydro power station the water turns machines that make electricity ('hydro' means water)"
+    ],
+    [
+      "biogas",
+      "a gas that burns, made when animal dung, crop waste and dry leaves rot inside a closed tank without air; also called gobar gas"
+    ],
+    [
+      "electrical energy",
+      "energy carried by electricity through wires to run bulbs, fans, fridges, computers and trains"
+    ],
+    [
+      "magnetic energy",
+      "the book's name for the power of a magnet to pull iron and steel towards it, used in cranes and electric bells"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,75 @@
           "do": "Look at the list together and ask: 'Which energy did we find most often?' (Usually electricity.) 'Which things need fuel that gets burnt?' (Stove, scooter, perhaps a generator or diya.) Ask your child to write the sentence 'Energy is the power to do work' in the notebook and then add one sentence of their own about why our home needs it."
         }
       ],
-      "need": ["NIOS Environmental Studies Level B, Lesson 10 (lesson pages 149–150)", "a watch or phone timer", "notebook and pencil"],
-      "prep": []
+      "need": [
+        "NIOS Environmental Studies Level B, Lesson 10 (lesson pages 149–150)",
+        "a watch or phone timer",
+        "notebook and pencil"
+      ],
+      "prep": [],
+      "pages": "Pages 149–150",
+      "book": "The book says energy is the strength to do work, and that we need it for everything we do, even while asleep.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you feel when you have skipped breakfast and it is nearly lunch? What happens to Papa's scooter when the petrol runs out? What is the same about you without food and the scooter without petrol?\"",
+          "why": "Your child links food and fuel to the power that lets things work, which scientists call energy.",
+          "good": "\"Both need something to give them power to work.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do we need energy while sleeping? Can you think of anything you do that needs no energy at all?\"",
+          "why": "Your child learns that even a still, sleeping body uses energy because the heart keeps beating, the lungs keep breathing and the body stays warm. Even thinking uses energy.",
+          "good": "\"Yes, the heart and lungs keep working. No, even thinking uses energy.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Your sleeping heart",
+          "mins": 7,
+          "need": "A clock or timer",
+          "why": "Your child sees that the heart keeps working at rest and works harder with exercise.",
+          "steps": [
+            "Show your child how to find the pulse on the inside of the wrist below the thumb, using two fingers. Count the beats for 15 seconds while sitting still and multiply by 4.",
+            "They lie flat with eyes closed for 2 minutes. Count again.",
+            "They do 30 jumping jacks. Count again. Write the three numbers.",
+            "Ask: \"Did your heart stop when you were resting? When did it beat fastest? Why?\" It slowed but kept going, and beat fastest after jumping, because muscles needed more energy."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds where energy is used in every room and where it comes from."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which energy did we find most often? Which things need fuel that gets burnt?\"",
+          "when": "After the home energy hunt.",
+          "why": "Your child looks for patterns in their own list.",
+          "good": "\"Electricity. The stove, the scooter, perhaps a diya.\"",
+          "next": "Ask them to write: \"Energy is the power to do work\", and one sentence of their own about why our home needs it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You are asleep and perfectly still. Your body is using energy as fast as a bright bulb. What is it doing with all of it?\"",
+          "why": "A sleeping grown-up uses about 80 to 100 watts all night, which is why we wake up hungry. Your child thinks about everything that never stops inside a still body.",
+          "next": "Do not give an answer. Ask them to put a hand on their chest.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Science can count energy perfectly and cannot say what energy is. Can you truly understand something that you can measure but cannot describe?\"",
+          "why": "Physicists calculate energy and its total never changes, but, as Richard Feynman wrote, they do not know what energy is. Your child learns that there are deep questions even about familiar things.",
+          "next": "Do not give an answer. Ask for something they know well but could not define, like a friend's voice.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -108,8 +211,83 @@
           "do": "Bring three packets from the kitchen, for example biscuits, a breakfast cereal or poha packet, and a packet of namkeen. On the back, find 'Energy' in the nutrition table, written in kcal (kilocalories) per 100 g. Your child writes each number down. Ask: 'Which gives the most energy for the same weight?' (Usually the fried namkeen, because fat stores a lot of energy.) Explain: 'kcal is how scientists measure food energy. A child of 10 needs roughly 1,700–2,000 kcal a day; it depends on how active they are.' Ask: 'Does more energy always mean healthier?' (No; food also needs to give protein, vitamins and fibre. We will learn more in Lesson 12.)"
         }
       ],
-      "need": ["Lesson pages 150–152 and 159", "12 small paper slips", "3 food packets with nutrition labels", "notebook"],
-      "prep": []
+      "need": [
+        "Lesson pages 150–152 and 159",
+        "12 small paper slips",
+        "3 food packets with nutrition labels",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 150–152",
+      "book": "The book sorts sources of energy into non-renewable and renewable, and explains that food gives us energy.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we keep using coal, petrol and cooking gas continuously, won't they come to an end? Once we burn them, can we make more?\"",
+          "why": "Your child learns that coal formed over millions of years from buried ancient forests, and oil and gas from tiny sea creatures buried under the sea floor, so we cannot make more in our lifetime.",
+          "good": "\"Yes, they will end. No, it took millions of years.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Renewable or not? Card sort",
+          "mins": 8,
+          "need": "12 paper slips",
+          "why": "Your child sorts sources of energy into those that run out and those that come back.",
+          "steps": [
+            "Write on slips: coal, petrol, diesel, kerosene, cooking gas, sunlight, wind, river water, food, cow dung, firewood, battery.",
+            "Sort into two piles: \"Runs out\" and \"Keeps coming back\", and give a reason for each.",
+            "Talk about the tricky ones: firewood and cow dung come back only if we grow trees and keep animals and do not use them faster than they grow. A battery is not a source: it stores energy that came from somewhere else, often from burning coal."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the energy in your roti come from? And in milk?\"",
+          "why": "Your child traces food energy back to the Sun: wheat is a plant that made its food from sunlight, and the cow ate grass that used sunlight.",
+          "good": "\"The Sun to the wheat to the roti. The Sun to the grass to the cow to the milk.\"",
+          "next": "Draw it: Sun, grass, cow, milk, me."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food energy on the packet",
+          "mins": 12,
+          "need": "Three packets: biscuits, cereal or poha, namkeen",
+          "why": "Your child learns to read the energy number on a food packet.",
+          "steps": [
+            "On the back of each packet, find \"Energy\" in the nutrition table, in kcal per 100 g, and write the numbers down.",
+            "Ask: \"Which gives the most energy for the same weight?\" Usually the fried namkeen, because fat stores a lot of energy.",
+            "Explain that a child of 10 needs roughly 1,700 to 2,000 kcal a day, depending on how active they are.",
+            "Ask: \"Does more energy always mean healthier?\" No, food also gives protein, vitamins and fibre."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People have predicted again and again that oil will run out by a certain year, and the year passed. Does that mean the forecast was useless, or that something changed? What would you need to know to make a better forecast?\"",
+          "why": "In 1956 the geologist M. King Hubbert predicted that oil in the mainland USA would peak around 1970, and it did. Since then new oil keeps being found and new ways of digging it are invented, so dates keep moving. Everyone agrees only a fixed amount lies underground. The book says oil and gas will finish in 30 to 35 years, and coal in up to 100.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Coal is still forming in swamps today. Is the line between renewable and non-renewable in the source, or in how patient we are?\"",
+          "why": "Your child compares how long the Earth takes to make a thing with how long we take to burn it.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Only humans use energy from outside their own bodies, don't they?\"",
+          "why": "Kites and vultures climb on rising warm air, albatrosses cross oceans on the wind, and lizards warm their bodies in the sunshine. Your child learns that other living beings use energy from outside their bodies too.",
+          "next": "Do not give an answer. Ask what other living beings use sunshine or wind.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -150,8 +328,83 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 152–153", "2 identical bottles or steel tumblers", "black paper or cloth, white paper, rubber bands", "a kitchen thermometer if available", "2 handkerchiefs", "a sunny spot", "a timer"],
-      "prep": [{"task": "Check the weather; this day needs at least an hour of sunshine (swap with Day 4 if it is cloudy)", "when": "morning"}]
+      "need": [
+        "Lesson pages 152–153",
+        "2 identical bottles or steel tumblers",
+        "black paper or cloth, white paper, rubber bands",
+        "a kitchen thermometer if available",
+        "2 handkerchiefs",
+        "a sunny spot",
+        "a timer"
+      ],
+      "prep": [
+        {
+          "task": "Check the weather; this day needs at least an hour of sunshine (swap with Day 4 if it is cloudy)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 152–153",
+      "book": "The book describes solar energy, which reaches us as light and heat, and lists its uses.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In what two forms does solar energy reach us? Name five uses.\"",
+          "why": "Your child learns that the Sun gives light and heat, used for drying clothes and grains, plants making food, cooking, heating water and making electricity with solar cells.",
+          "good": "\"Light and heat. Drying clothes, plants, cooking, heating water, solar panels.\"",
+          "next": "Explain that our skin makes Vitamin D in sunshine, which helps bones take in calcium. A little morning or late-afternoon sun is enough, and too much midday sun can burn."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out which colour soaks up the most heat from the Sun."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people in hot places like Rajasthan wear white clothes, and why are solar cooker boxes painted black inside?\"",
+          "when": "After reading the bottles.",
+          "why": "Your child uses their result: white reflects sunlight and stays cooler, black absorbs it and gets hot.",
+          "good": "\"White reflects sunlight and stays cooler. Black absorbs it and gets hot.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Solar around us",
+          "mins": 7,
+          "why": "Your child learns to spot sunlight being used in the world around them.",
+          "steps": [
+            "Look out of the window or on a short walk for solar panels: on rooftops, solar street lights, traffic signals, a solar water heater tank, or a solar calculator at home.",
+            "Ask: \"Which of these turns sunlight into electricity, and which uses the Sun's heat?\" Panels and cells make electricity, and the water heater uses heat.",
+            "Tell them Kochi airport in Kerala became the world's first airport to run fully on solar power, in 2015."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Augustin Mouchot's solar machine worked, but coal won because it was cheaper. Is the best energy source always the cheapest one? What else should we count?\"",
+          "why": "In the 1860s Augustin Mouchot, a French teacher, worried that France's coal would run out and built machines with curved mirrors that boiled water for a small steam engine. At the 1878 World's Fair in Paris his solar machine won a gold medal. Coal was cheap, worked at night and on cloudy days, and his work was dropped. Your child sees that cost is only one thing to count.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Electric scooters and trains run on clean energy. Is that true?\"",
+          "why": "An electric motor makes no smoke where it runs, but the electricity has to be made somewhere, and in India about 7 of every 10 units come from burning coal.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can we store the Sun's energy cheaply enough to light every home all night?\"",
+          "why": "Batteries are improving fast, but nobody yet knows which kind of storage will be cheap and clean enough for everyone.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -191,8 +444,75 @@
           "do": "Ask: 'What was the same about the pinwheel and the water wheel?' (Something moving, air or water, pushed the blades and made them turn.) 'Are wind and flowing water renewable? Why?' (Yes; the Sun heats the air and makes winds, and the Sun evaporates water that falls as rain and flows down rivers, again and again.) Write in the notebook: 'Moving air and moving water have energy that can turn a wheel.'"
         }
       ],
-      "need": ["Lesson page 153", "a square of paper, scissors, a drawing pin, a pencil with an eraser or a straw", "a table fan", "6–8 plastic spoons, a cork or small paper cup, a skewer or pencil", "a big bowl or bucket and a jug of water", "a timer"],
-      "prep": [{"task": "Collect plastic spoons and a cork or cup for the water wheel", "when": "night before"}]
+      "need": [
+        "Lesson page 153",
+        "a square of paper, scissors, a drawing pin, a pencil with an eraser or a straw",
+        "a table fan",
+        "6–8 plastic spoons, a cork or small paper cup, a skewer or pencil",
+        "a big bowl or bucket and a jug of water",
+        "a timer"
+      ],
+      "prep": [
+        {
+          "task": "Collect plastic spoons and a cork or cup for the water wheel",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 153",
+      "book": "The book explains wind energy and the pinwheel, and how flowing water is used in hydro power stations.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a pinwheel spin faster when children run with it? What three jobs can windmills do?\"",
+          "why": "Your child learns that more air pushes harder on the blades, and that windmills pump water, make electricity and grind flour.",
+          "good": "\"More air pushes the blades. Pump water, make electricity, grind flour.\"",
+          "next": "Tell them India has big wind farms in Tamil Nadu, Gujarat, Karnataka and Rajasthan."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a pinwheel and tests how the strength of the wind changes how fast it spins."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does the book show that flowing water has energy? How does a hydro power station work?\"",
+          "why": "Your child learns that rivers carry heavy logs downstream, and that a dam stores water high up, the water falls through pipes and spins turbines, and the turbines turn a generator that makes electricity.",
+          "good": "\"Rivers carry logs. Falling water spins turbines that make electricity.\"",
+          "next": "Tell them about the Bhakra dam on the Sutlej in Himachal Pradesh."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child makes a water wheel and finds out what makes it turn faster."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What was the same about the pinwheel and the water wheel? Are wind and flowing water renewable? Why?\"",
+          "why": "Your child learns that something moving pushed the blades, and that the Sun heats the air to make winds and evaporates water that falls as rain and flows down rivers again and again.",
+          "good": "\"Moving air and water turned them. Yes, because the Sun keeps making them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Old water mills called gharats in the Himalayas use a stream to turn a millstone and grind flour. Why do you think this idea was used long before electricity?\"",
+          "why": "Your child learns that people in India used flowing water for work for a very long time.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dam gives electricity, and it also floods land where people and animals live. Who should decide whether to build one?\"",
+          "why": "Your child thinks about who gains, who loses and who is not asked.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -233,8 +553,73 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 154–156 and 159", "a fridge magnet or bar magnet and a thin plastic bag", "a tray with iron nails or safety pins, steel clips, a steel spoon, aluminium foil, a copper coin or wire, a brass key, plastic buttons, matchsticks, sand", "Worksheet ws1"],
-      "prep": []
+      "need": [
+        "Lesson pages 154–156 and 159",
+        "a fridge magnet or bar magnet and a thin plastic bag",
+        "a tray with iron nails or safety pins, steel clips, a steel spoon, aluminium foil, a copper coin or wire, a brass key, plastic buttons, matchsticks, sand",
+        "Worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 154–156",
+      "book": "The book describes biogas, electrical and magnetic energy, and explains why we need alternatives to coal and petrol.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What goes into a biogas plant? Why is this better than throwing the dung away?\"",
+          "why": "Your child learns that bacteria in a closed tank with no air break down dung and waste and give off a gas, mostly methane, that burns for cooking and light, and what is left is good manure.",
+          "good": "\"Dung and crop waste. We get fuel and manure from waste.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name five things in our home that use electrical energy. How is most of India's electricity made?\"",
+          "why": "Your child learns that most of India's electricity is still made by burning coal, so saving electricity also saves coal.",
+          "good": "\"Fan, light, fridge, mixer, TV. By burning coal.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds that a magnet picks up only some metals and learns why scrap yards use magnets on cranes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need alternatives to coal, kerosene and petrol? Which alternatives does the book name?\"",
+          "why": "Your child learns that coal, kerosene and petrol run out with heavy use, and that solar, wind, water and biogas are some alternatives.",
+          "good": "\"They are running out. Solar, wind, water and biogas.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Eunice Foote did a simple test with jars in the sun. What would you need to add to her experiment to be sure the carbon dioxide, and not something else, made the jar hotter?\"",
+          "why": "In 1856 Eunice Newton Foote put different gases in glass cylinders in the sunshine and found that the one with carbon dioxide got hottest. She suggested that more of this gas in the air would warm the Earth. Her work was mostly forgotten for over 150 years. Burning coal, petrol and gas gives off carbon dioxide, and sun and wind do not burn anything.",
+          "next": "Do not give an answer. Ask why her finding matters for the choice between coal and solar energy.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Nuclear power gives steady energy through night and monsoon and adds almost none of the gas that heats the Earth. Should it count as clean energy?\"",
+          "why": "Some climate scientists say yes. Others point to nuclear waste: nobody can test a store for thousands of years, so its safety rests on calculations. Your child sees that a good choice of energy has costs on every side.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If electricity from coal, wind and uranium mixes in the wires, can anyone say their own fan runs on clean energy?\"",
+          "why": "Your child thinks about what changes at the power stations when one more fan is switched on.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -268,8 +653,75 @@
           "do": "After about an hour (or at the end of the day), open the cooker. Your child feels around the bowl carefully with the back of a hand (it may be hot) and notes what happened: melted butter or chocolate, softened tomato or warm poha. Ask: 'Why does the book call this the Sun God preparing your food? What fuel did we use?' (None; only sunlight.) 'When would this cooker not work?' (At night, on cloudy days, in the monsoon.)"
         }
       ],
-      "need": ["Lesson pages 156 and 160", "2 identical small steel vessels, one lid, measuring cup", "a timer", "a shoebox or carton, black paper, aluminium foil, glue or tape, clear plastic sheet or cling film, a stick", "a small black or steel bowl, soaked poha or tomato slices or a cube of butter"],
-      "prep": [{"task": "Collect a shoebox, black paper, foil and cling film for the solar cooker; check that tomorrow's forecast is sunny", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 156 and 160",
+        "2 identical small steel vessels, one lid, measuring cup",
+        "a timer",
+        "a shoebox or carton, black paper, aluminium foil, glue or tape, clear plastic sheet or cling film, a stick",
+        "a small black or steel bowl, soaked poha or tomato slices or a cube of butter"
+      ],
+      "prep": [
+        {
+          "task": "Collect a shoebox, black paper, foil and cling film for the solar cooker; check that tomorrow's forecast is sunny",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 156 and 160",
+      "book": "The book lists ways to save energy at home, and gives a task to build a solar cooker from a box.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does each of these save energy: switching off lights and fans, keeping a lid on a pot, soaking dal and rice, using a pressure cooker, travelling by bus?\"",
+          "why": "Your child learns that switching off saves electricity and the coal burnt to make it, a lid keeps heat in, soaked dal cooks faster, and a bus carries 40 people on the fuel of a few cars.",
+          "good": "\"Each uses less fuel or electricity for the same job.\"",
+          "next": "The book mentions CFL bulbs, but LED bulbs use even less electricity."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child times water boiling with and without a lid and sees how much gas a lid saves."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child builds a box cooker that cooks with sunlight alone and learns what each part does."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the job of the black paper, the foil and the plastic? When would this cooker not work?\"",
+          "when": "After checking the cooker.",
+          "why": "Your child learns that black absorbs heat, foil reflects more sunlight in, and plastic lets light in and traps the heat. It does not work at night, on cloudy days or in the monsoon.",
+          "good": "\"Black absorbs heat, foil sends sunlight in, plastic traps the heat. It does not work at night or on cloudy days.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If LED lamps make light very cheap, will people light more and save nothing? How could you test this in your own home?\"",
+          "why": "Over 150 years engines and lamps have become far more efficient, and the world's total energy use has still risen. Some economists say that making machines more efficient can increase the total we use. Your child learns to decide what to count before and after.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Energy cannot be destroyed. So what exactly is 'used up' when a torch goes dim, and what are we saving when we save energy?\"",
+          "why": "Your child learns that the energy still exists, spread out as warm air and heat, but can no longer easily do work.",
+          "next": "Do not give an answer. Ask where the torch's energy is now.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India should stop building coal power stations now. Do you agree?\"",
+          "why": "Coal smoke shortens lives in Indian cities and mining districts, and a new coal station runs for forty years while the Earth heats. But families in coal districts rely on coal for work, and solar with storage is still being developed. Your child hears both sides.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -310,8 +762,78 @@
           "do": "Your child is the teacher for the family. In 5 minutes, using the pinwheel, water wheel, magnet and solar cooker, they must explain: what energy is; renewable and non-renewable sources with examples; four kinds of energy; and why we must save energy. The 'student' asks: 'If the Sun gives so much energy, why don't we use only solar?' and 'Is a battery a source of energy?'. End with a family pledge on a paper stuck on the fridge: three energy-saving actions the family will follow, chosen by your child, such as 'lids on every pot', 'last one out switches off the fan', 'soak dal before cooking'."
         }
       ],
-      "need": ["Lesson page 157", "Worksheets ws2 and ws3", "the pinwheel, water wheel, magnet and solar cooker from the week", "the Day 1 energy hunt list", "paper for the pledge"],
-      "prep": []
+      "need": [
+        "Lesson page 157",
+        "Worksheets ws2 and ws3",
+        "the pinwheel, water wheel, magnet and solar cooker from the week",
+        "the Day 1 energy hunt list",
+        "paper for the pledge"
+      ],
+      "prep": [],
+      "pages": "Pages 157–160",
+      "book": "The book revises with a list of key points and an exercise on sources and kinds of energy.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back and family pledge",
+          "mins": 12,
+          "need": "The pinwheel, water wheel, magnet and solar cooker",
+          "why": "Your child teaches you, which shows what they know and where they are unsure.",
+          "steps": [
+            "Your child is the teacher. In 5 minutes they explain what energy is, renewable and non-renewable sources with examples, four kinds of energy, and why we must save energy.",
+            "The student asks: \"If the Sun gives so much energy, why don't we use only solar?\" and \"Is a battery a source of energy?\"",
+            "End with a family pledge on a paper stuck on the fridge: three energy-saving actions chosen by your child, such as lids on every pot, the last one out switches off the fan, or soaking dal before cooking."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill in the home energy hunt",
+          "mins": 7,
+          "need": "The home energy hunt list",
+          "why": "Your child completes the blanks in the \"Where does that come from?\" column now that they know about coal power stations, cooking gas and food energy.",
+          "steps": [
+            "Read the key points together.",
+            "After each point, your child points to something from the week that showed it: the pulse count, the card sort, the black bottle, the pinwheel, the water wheel, the magnets, the solar cooker.",
+            "Fill in any blanks on the home energy hunt list."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which of these would you want your family to do first: switch off appliances, use LED bulbs, cook with a lid, or put up a solar panel? Why?\"",
+          "why": "Your child weighs cost, effort and effect and gives reasons.",
+          "next": "Do not give an answer. Praise reasons that use the week's tests.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can the fusion that powers the Sun be made to work in a power station on Earth?\"",
+          "why": "Machines have made fusion happen for short bursts, but none yet gives out far more energy than it takes to run, hour after hour. Some physicists expect success within decades and others doubt it.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why was it easier for Foote and Mouchot to be forgotten than for the people who sold coal?\"",
+          "why": "Your child thinks about who gets remembered and who gets money, and why good ideas sometimes wait more than a hundred years.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -321,26 +843,117 @@
       "title": "Sources and kinds of energy",
       "day": 5,
       "sections": [
-        ["A. Sources of energy", [
-          {"t": "fill", "p": "The power or capacity to do work is called ____.", "a": ["energy"]},
-          {"t": "sort", "p": "Sort these sources of energy.", "items": ["Coal", "Sunlight", "Petrol", "Wind", "Kerosene", "Flowing water", "Diesel", "Food", "Cooking gas"], "cats": ["Non-renewable", "Renewable"]},
-          {"t": "mcq", "p": "Why are coal and petrol called non-renewable?", "opts": ["They are not useful", "They finish after use and take millions of years to form", "They come from the Sun every day", "They are made in factories"], "a": 1},
-          {"t": "write", "p": "Why do we need energy even when we are asleep?", "lines": 2}
-        ]],
-        ["B. Kinds of energy", [
-          {"t": "match", "p": "Match each kind of energy to where it is used.", "pairs": [
-            ["Solar energy", "Solar cooker and drying grains"],
-            ["Wind energy", "Windmill pumping water"],
-            ["Hydro energy", "Hydro power station"],
-            ["Organic energy", "Gobar gas plant"],
-            ["Electrical energy", "Running a fan"],
-            ["Magnetic energy", "Crane lifting scrap iron"]
-          ]},
-          {"t": "fill", "p": "On earth life is possible because of ____ energy.", "a": ["solar"]},
-          {"t": "fill", "p": "Magnetic energy is used to separate ____ from a pile of scrap.", "a": ["iron"]},
-          {"t": "mcq", "p": "In a biogas plant the gas is made from:", "opts": ["Sand and stones", "Animal dung and crop waste", "Petrol and diesel", "Sea water"], "a": 1},
-          {"t": "draw", "p": "Draw the energy chain for your glass of milk, from the Sun to you."}
-        ]]
+        [
+          "A. Sources of energy",
+          [
+            {
+              "t": "fill",
+              "p": "The power or capacity to do work is called ____.",
+              "a": [
+                "energy"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these sources of energy.",
+              "items": [
+                "Coal",
+                "Sunlight",
+                "Petrol",
+                "Wind",
+                "Kerosene",
+                "Flowing water",
+                "Diesel",
+                "Food",
+                "Cooking gas"
+              ],
+              "cats": [
+                "Non-renewable",
+                "Renewable"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why are coal and petrol called non-renewable?",
+              "opts": [
+                "They are not useful",
+                "They finish after use and take millions of years to form",
+                "They come from the Sun every day",
+                "They are made in factories"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do we need energy even when we are asleep?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Kinds of energy",
+          [
+            {
+              "t": "match",
+              "p": "Match each kind of energy to where it is used.",
+              "pairs": [
+                [
+                  "Solar energy",
+                  "Solar cooker and drying grains"
+                ],
+                [
+                  "Wind energy",
+                  "Windmill pumping water"
+                ],
+                [
+                  "Hydro energy",
+                  "Hydro power station"
+                ],
+                [
+                  "Organic energy",
+                  "Gobar gas plant"
+                ],
+                [
+                  "Electrical energy",
+                  "Running a fan"
+                ],
+                [
+                  "Magnetic energy",
+                  "Crane lifting scrap iron"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "On earth life is possible because of ____ energy.",
+              "a": [
+                "solar"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Magnetic energy is used to separate ____ from a pile of scrap.",
+              "a": [
+                "iron"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In a biogas plant the gas is made from:",
+              "opts": [
+                "Sand and stones",
+                "Animal dung and crop waste",
+                "Petrol and diesel",
+                "Sea water"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "Draw the energy chain for your glass of milk, from the Sun to you."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -349,22 +962,84 @@
       "title": "Energy in new situations",
       "day": 7,
       "sections": [
-        ["A. Which source would you choose?", [
-          {"t": "mcq", "p": "A village in Ladakh gets bright sun almost every day but has no electricity line. Which would help most to light homes?", "opts": ["Solar panels with batteries", "A hydro dam on a dry stream", "Kerosene shipped in", "A windmill in a still valley"], "a": 0},
-          {"t": "mcq", "p": "A dairy farmer in Punjab has 20 buffaloes. Which source can turn his waste into cooking fuel and manure?", "opts": ["A biogas plant", "A solar cooker", "A magnet", "A diesel generator"], "a": 0},
-          {"t": "write", "p": "Kanyakumari has strong winds for much of the year. What kind of energy could it use and how?", "lines": 2},
-          {"t": "write", "p": "Your black bottle got hotter than the white one. Use this to explain why the inside of a solar cooker is black.", "lines": 3}
-        ]],
-        ["B. Our home energy audit", [
-          {"t": "table", "p": "Walk around your home for 5 minutes. List things that were on or wasting energy when no one needed them, and what you would do.", "cols": ["What I found", "Energy wasted", "What we can do"], "rows": 5},
-          {"t": "match", "p": "Match the habit to why it saves energy.", "pairs": [
-            ["Covering the pot", "Heat does not escape with the steam"],
-            ["Soaking dal first", "It cooks faster, so less gas"],
-            ["Taking the bus", "One vehicle's fuel carries many people"],
-            ["Switching to LED bulbs", "Same light for much less electricity"],
-            ["Closing a dripping tap", "Pumping water uses electricity"]
-          ]}
-        ]]
+        [
+          "A. Which source would you choose?",
+          [
+            {
+              "t": "mcq",
+              "p": "A village in Ladakh gets bright sun almost every day but has no electricity line. Which would help most to light homes?",
+              "opts": [
+                "Solar panels with batteries",
+                "A hydro dam on a dry stream",
+                "Kerosene shipped in",
+                "A windmill in a still valley"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A dairy farmer in Punjab has 20 buffaloes. Which source can turn his waste into cooking fuel and manure?",
+              "opts": [
+                "A biogas plant",
+                "A solar cooker",
+                "A magnet",
+                "A diesel generator"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Kanyakumari has strong winds for much of the year. What kind of energy could it use and how?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Your black bottle got hotter than the white one. Use this to explain why the inside of a solar cooker is black.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Our home energy audit",
+          [
+            {
+              "t": "table",
+              "p": "Walk around your home for 5 minutes. List things that were on or wasting energy when no one needed them, and what you would do.",
+              "cols": [
+                "What I found",
+                "Energy wasted",
+                "What we can do"
+              ],
+              "rows": 5
+            },
+            {
+              "t": "match",
+              "p": "Match the habit to why it saves energy.",
+              "pairs": [
+                [
+                  "Covering the pot",
+                  "Heat does not escape with the steam"
+                ],
+                [
+                  "Soaking dal first",
+                  "It cooks faster, so less gas"
+                ],
+                [
+                  "Taking the bus",
+                  "One vehicle's fuel carries many people"
+                ],
+                [
+                  "Switching to LED bulbs",
+                  "Same light for much less electricity"
+                ],
+                [
+                  "Closing a dripping tap",
+                  "Pumping water uses electricity"
+                ]
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -373,17 +1048,57 @@
       "title": "Thinking like an energy scientist",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Coal, petrol and your roti all got their energy from the Sun long ago or recently. Explain how coal's energy came from the Sun.", "lines": 4},
-          {"t": "write", "p": "A battery runs a torch. Is a battery a source of energy or a store of energy? Explain where its energy came from.", "lines": 3},
-          {"t": "write", "p": "Solar panels do not work at night. Suggest two ways a town using solar power could still have lights at night.", "lines": 3},
-          {"t": "mcq", "p": "Which makes the water wheel turn fastest?", "opts": ["A thin trickle from low down", "A thick stream from high up", "Still water in a bucket", "Water poured beside the wheel"], "a": 1}
-        ]],
-        ["B. Weighing the voices", [
-          {"t": "write", "p": "The book says oil will last 30–35 years. Others said similar things 50 years ago. Why do these forecasts keep changing? Does that mean oil will never run out?", "lines": 4},
-          {"t": "write", "p": "Mouchot's sun engine worked, but people chose coal. What has changed since 1878 that makes solar power popular now?", "lines": 3},
-          {"t": "write", "p": "Eunice Foote's result was ignored for over a century. What can we do to make sure good ideas get noticed, whoever finds them?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Coal, petrol and your roti all got their energy from the Sun long ago or recently. Explain how coal's energy came from the Sun.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A battery runs a torch. Is a battery a source of energy or a store of energy? Explain where its energy came from.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Solar panels do not work at night. Suggest two ways a town using solar power could still have lights at night.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which makes the water wheel turn fastest?",
+              "opts": [
+                "A thin trickle from low down",
+                "A thick stream from high up",
+                "Still water in a bucket",
+                "Water poured beside the wheel"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing the voices",
+          [
+            {
+              "t": "write",
+              "p": "The book says oil will last 30–35 years. Others said similar things 50 years ago. Why do these forecasts keep changing? Does that mean oil will never run out?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Mouchot's sun engine worked, but people chose coal. What has changed since 1878 that makes solar power popular now?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Eunice Foote's result was ignored for over a century. What can we do to make sure good ideas get noticed, whoever finds them?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -393,7 +1108,16 @@
       "title": "Black bottle, white bottle",
       "day": 3,
       "question": "Does the colour of a container change how much of the Sun's heat it soaks up?",
-      "need": ["2 identical plastic bottles or steel tumblers", "black paper or cloth", "white paper", "rubber bands or tape", "tap water and a measuring cup", "a kitchen thermometer if available", "a sunny spot", "a timer"],
+      "need": [
+        "2 identical plastic bottles or steel tumblers",
+        "black paper or cloth",
+        "white paper",
+        "rubber bands or tape",
+        "tap water and a measuring cup",
+        "a kitchen thermometer if available",
+        "a sunny spot",
+        "a timer"
+      ],
       "steps": [
         "Wrap one bottle in black paper and the other in white paper.",
         "Fill both with the same amount of tap water from the same tap. Check that both feel the same, or measure the temperature.",
@@ -412,7 +1136,14 @@
       "title": "Build a water wheel",
       "day": 4,
       "question": "Can flowing water do work, and does faster or higher water do more?",
-      "need": ["6–8 plastic spoons", "a cork or a small paper cup", "a skewer, straight stick or pencil for the axle", "a big bowl or bucket", "a jug of water", "a timer"],
+      "need": [
+        "6–8 plastic spoons",
+        "a cork or a small paper cup",
+        "a skewer, straight stick or pencil for the axle",
+        "a big bowl or bucket",
+        "a jug of water",
+        "a timer"
+      ],
       "steps": [
         "Push the spoons into the sides of the cork or cup, evenly spaced, with all the bowls facing the same way.",
         "Push the skewer through the centre so the wheel can spin on it.",
@@ -432,7 +1163,19 @@
       "title": "Magnet rescue from the scrap pile",
       "day": 5,
       "question": "Which materials does a magnet pull, and how can that help sort scrap?",
-      "need": ["a fridge magnet or bar magnet", "a thin plastic bag", "a tray", "iron nails or safety pins", "steel paper clips and a steel spoon", "an aluminium foil ball", "a copper coin or wire", "a brass key", "plastic buttons", "wooden matchsticks", "a handful of sand"],
+      "need": [
+        "a fridge magnet or bar magnet",
+        "a thin plastic bag",
+        "a tray",
+        "iron nails or safety pins",
+        "steel paper clips and a steel spoon",
+        "an aluminium foil ball",
+        "a copper coin or wire",
+        "a brass key",
+        "plastic buttons",
+        "wooden matchsticks",
+        "a handful of sand"
+      ],
       "steps": [
         "Mix all the items and the sand on the tray.",
         "Put the magnet inside the plastic bag.",
@@ -451,7 +1194,14 @@
       "title": "Lid on or lid off?",
       "day": 6,
       "question": "Does covering a pot really save cooking gas?",
-      "need": ["2 identical small steel vessels", "one lid", "a measuring cup", "tap water", "a gas stove (parent only)", "a timer"],
+      "need": [
+        "2 identical small steel vessels",
+        "one lid",
+        "a measuring cup",
+        "tap water",
+        "a gas stove (parent only)",
+        "a timer"
+      ],
       "steps": [
         "Pour exactly 2 cups of tap water into each vessel.",
         "Parent heats the first vessel with the lid on, on a medium flame. The child times how long until it reaches a rolling boil.",
@@ -472,7 +1222,10 @@
       "title": "Home energy hunt",
       "day": 1,
       "mins": 18,
-      "need": ["a notebook with three columns: 'Thing or work', 'What energy does it use?', 'Where does that come from?'", "a pencil"],
+      "need": [
+        "a notebook with three columns: 'Thing or work', 'What energy does it use?', 'Where does that come from?'",
+        "a pencil"
+      ],
       "steps": [
         "Walk through every room, including the kitchen, bathroom and balcony.",
         "For each thing that moves, heats, cools or lights up, write it in column 1.",
@@ -488,7 +1241,16 @@
       "title": "Paper pinwheel wind test",
       "day": 4,
       "mins": 14,
-      "need": ["a square of stiff paper about 15 cm", "scissors", "a ruler and pencil", "a drawing pin", "a pencil with an eraser or a straw", "a marker", "a table fan", "a timer"],
+      "need": [
+        "a square of stiff paper about 15 cm",
+        "scissors",
+        "a ruler and pencil",
+        "a drawing pin",
+        "a pencil with an eraser or a straw",
+        "a marker",
+        "a table fan",
+        "a timer"
+      ],
       "steps": [
         "Draw both diagonals on the square.",
         "Cut along each diagonal from the corner about two-thirds of the way to the centre.",
@@ -504,7 +1266,16 @@
       "title": "Box solar cooker (lesson page 160)",
       "day": 6,
       "mins": 20,
-      "need": ["a shoebox or cardboard carton with a flap lid", "black paper", "aluminium foil", "glue or tape", "clear plastic sheet, cling film or a glass pane (parent handles glass)", "a stick to prop the lid", "a small black or steel bowl", "soaked poha, tomato slices, or a cube of butter or chocolate"],
+      "need": [
+        "a shoebox or cardboard carton with a flap lid",
+        "black paper",
+        "aluminium foil",
+        "glue or tape",
+        "clear plastic sheet, cling film or a glass pane (parent handles glass)",
+        "a stick to prop the lid",
+        "a small black or steel bowl",
+        "soaked poha, tomato slices, or a cube of butter or chocolate"
+      ],
       "steps": [
         "Stick black paper on the inside (and outside if you like) of the box.",
         "Stick foil, smooth side out, on the inside of the lid flap to make a reflector.",
@@ -549,12 +1320,33 @@
     }
   ],
   "check": [
-    {"q": "What is energy, and why do we need it even when sleeping?", "a": "Energy is the power to do work. While we sleep our heart, lungs and brain keep working and the body stays warm, which all need energy."},
-    {"q": "What is the difference between renewable and non-renewable sources? Give two examples of each.", "a": "Non-renewable sources get used up and cannot be replaced in our lifetime, like coal and petrol. Renewable sources keep coming back, like sunlight and wind (also flowing water and food)."},
-    {"q": "Name four sources of energy we use, and say what each one is good for.", "a": "For example: food gives our bodies energy; sunlight can heat water and make electricity with solar panels; wind can turn windmills; falling water can make electricity; dung and waste can make biogas for cooking."},
-    {"q": "Why does a pinwheel spin faster when you run with it?", "a": "More air pushes on the blades, so the wind energy is greater and more work of spinning is done."},
-    {"q": "How is electricity made in a hydro power station?", "a": "Water stored behind a dam falls through pipes and spins turbines, which turn generators that make electricity."},
-    {"q": "What goes into a biogas plant and what comes out?", "a": "Animal dung, dead plants, dry leaves and crop waste go in; bacteria break them down without air and give a gas (mostly methane) for cooking and light, and the leftover is manure."},
-    {"q": "Give four ways to save energy at home.", "a": "Any four: switch off lights and fans when not needed, don't leave taps running, cover pots while cooking, use only as much water as needed, soak dal and rice before cooking, use a pressure cooker, use LED or CFL bulbs, take public transport."}
+    {
+      "q": "What is energy, and why do we need it even when sleeping?",
+      "a": "Energy is the power to do work. While we sleep our heart, lungs and brain keep working and the body stays warm, which all need energy."
+    },
+    {
+      "q": "What is the difference between renewable and non-renewable sources? Give two examples of each.",
+      "a": "Non-renewable sources get used up and cannot be replaced in our lifetime, like coal and petrol. Renewable sources keep coming back, like sunlight and wind (also flowing water and food)."
+    },
+    {
+      "q": "Name four sources of energy we use, and say what each one is good for.",
+      "a": "For example: food gives our bodies energy; sunlight can heat water and make electricity with solar panels; wind can turn windmills; falling water can make electricity; dung and waste can make biogas for cooking."
+    },
+    {
+      "q": "Why does a pinwheel spin faster when you run with it?",
+      "a": "More air pushes on the blades, so the wind energy is greater and more work of spinning is done."
+    },
+    {
+      "q": "How is electricity made in a hydro power station?",
+      "a": "Water stored behind a dam falls through pipes and spins turbines, which turn generators that make electricity."
+    },
+    {
+      "q": "What goes into a biogas plant and what comes out?",
+      "a": "Animal dung, dead plants, dry leaves and crop waste go in; bacteria break them down without air and give a gas (mostly methane) for cooking and light, and the leftover is manure."
+    },
+    {
+      "q": "Give four ways to save energy at home.",
+      "a": "Any four: switch off lights and fans when not needed, don't leave taps running, cover pots while cooking, use only as much water as needed, soak dal and rice before cooking, use a pressure cooker, use LED or CFL bulbs, take public transport."
+    }
   ]
 }

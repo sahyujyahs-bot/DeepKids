@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Living things",
   "source": "Cambridge Primary Science Learner's Book 3 (Board and Cross, 1st edition, 2014), Unit 3 'Living things' (pages 26–37)",
-  "summary": "Your child learns the seven life processes (breathing, feeding, moving, sensing, producing young, growing and excreting) and uses them to decide what is alive. They follow how humans, animals and plants grow in stages, how animals get food while plants make their own using sunlight, how living things move and reproduce, how people are similar and different (including fingerprints), and how scientists sort living things into groups using questions.",
+  "summary": "The book teaches the seven life processes and uses them to decide what is living, then covers growth, food, movement and reproduction, how people are alike and different, and how to sort living things into groups. Children sort living and non-living things, test a seed and yeast, take fingerprints, collect data about people and sort leaves and small animals.",
   "goals": [
     "By the end your child can list the seven life processes and use them to decide whether something is living, non-living or was once alive, explaining tricky cases like fire, a seed or a toy kite.",
     "By the end your child can describe the stages of growth of a human (baby, toddler, child, teenager, adult), name the young of common animals, and describe how a seed grows into a flowering plant.",
@@ -16,18 +16,54 @@
     "By the end your child can sort animals and leaves into groups using yes/no questions, and explain why scientists group living things."
   ],
   "words": [
-    ["life processes", "the seven things all living things do: breathe, feed (need water and food), move, sense, produce young, grow and excrete"],
-    ["breathe", "to take in air (for animals) so the body can get the oxygen it needs; plants also take in and give out gases"],
-    ["excrete", "to get rid of waste the body has made, for example in urine, sweat or the carbon dioxide we breathe out"],
-    ["young", "the babies of a living thing, such as a kitten, a cub, a tadpole or a seedling"],
-    ["adult", "a living thing that is fully grown"],
-    ["reproduce", "to make new living things of the same kind, by having babies, laying eggs or making seeds"],
-    ["offspring", "the young that a living thing produces"],
-    ["similar", "nearly the same, but not exactly"],
-    ["fingerprint", "the pattern of tiny ridges on the tip of your finger; loops, whorls and arches; no two people's are the same"],
-    ["data", "facts and numbers we collect, such as everyone's height or eye colour"],
-    ["tally", "a quick way of counting by drawing lines in groups of five (four lines and a fifth across them)"],
-    ["group", "to put things together because they share something, such as 'animals with feathers'"]
+    [
+      "life processes",
+      "the seven things all living things do: breathe, feed (need water and food), move, sense, produce young, grow and excrete"
+    ],
+    [
+      "breathe",
+      "to take in air (for animals) so the body can get the oxygen it needs; plants also take in and give out gases"
+    ],
+    [
+      "excrete",
+      "to get rid of waste the body has made, for example in urine, sweat or the carbon dioxide we breathe out"
+    ],
+    [
+      "young",
+      "the babies of a living thing, such as a kitten, a cub, a tadpole or a seedling"
+    ],
+    [
+      "adult",
+      "a living thing that is fully grown"
+    ],
+    [
+      "reproduce",
+      "to make new living things of the same kind, by having babies, laying eggs or making seeds"
+    ],
+    [
+      "offspring",
+      "the young that a living thing produces"
+    ],
+    [
+      "similar",
+      "nearly the same, but not exactly"
+    ],
+    [
+      "fingerprint",
+      "the pattern of tiny ridges on the tip of your finger; loops, whorls and arches; no two people's are the same"
+    ],
+    [
+      "data",
+      "facts and numbers we collect, such as everyone's height or eye colour"
+    ],
+    [
+      "tally",
+      "a quick way of counting by drawing lines in groups of five (four lines and a fifth across them)"
+    ],
+    [
+      "group",
+      "to put things together because they share something, such as 'animals with feathers'"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -75,7 +111,51 @@
         "18 dry rajma or moong seeds, 3 small pebbles",
         "3 glass jars, tissue or blotting paper, water"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 26–27",
+      "book": "Asks what makes something alive and introduces the seven life processes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Both a toy car and an ant move. Is the car alive? Is the ant alive? How do you know?\"",
+          "why": "Your child begins to use reasons to decide what is alive: the ant eats, grows, has babies and senses things, while the car only moves when something winds it.",
+          "good": "\"The ant eats and grows. The car doesn't.\"",
+          "next": "Write their reasons and look at them again later."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the plant alive because it is green? Is the bee alive because it is flying?\"",
+          "why": "Your child tests the book's four children's ideas and sees that one sign alone, such as green or flying, does not prove something is alive.",
+          "good": "\"No. A green toy isn't alive, and a kite flies too.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Learn the seven life processes",
+          "mins": 12,
+          "why": "Your child learns what living things do: move, breathe, sense, grow, make young, make waste and need food and water. The word MRS GREN helps them remember.",
+          "steps": [
+            "Read the list on page 27.",
+            "Teach MRS GREN: Movement, Respiration (breathing), Sensitivity (senses), Growth, Reproduction (young), Excretion (waste), Nutrition (food and water).",
+            "Check each one against your child: \"Do you move? Do you sense? What do you do for waste?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child starts a test of whether a dry seed is alive, using wet jars, dry jars and pebbles."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which life process does the toy car fail first?\"",
+          "why": "Your child uses the life processes to explain why the toy car is not alive.",
+          "good": "\"It cannot grow or have young.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -127,6 +207,51 @@
           "task": "Buy a small packet of dried yeast (from a bakery-supplies shop or supermarket) and 2 balloons",
           "when": "2 days before"
         }
+      ],
+      "pages": "Pages 27",
+      "book": "Sorts living from non-living and answers tricky questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts about 16 things into living and non-living, and explains each choice with a life process."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A horse can run, eat, drink and see. Is it alive?\"",
+          "why": "Your child learns that a living thing does all seven processes, and that running, eating and seeing are only some of them.",
+          "good": "\"Yes. It also breathes, grows, has foals and makes waste.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests whether yeast is alive by watching for gas from yeast fed with sugar."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know if something is living?\"",
+          "why": "Your child answers in one or two sentences using today's evidence from the life processes.",
+          "good": "\"I check the life processes. The yeast ate sugar and made gas.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Fire grows, moves, needs air and makes waste. Is fire alive?\"",
+          "why": "Fire does some of what living things do, so it is a good puzzle. It does not make young, sense, or eat food in the way a living thing does. Your child learns to test an idea against every life process.",
+          "open": true,
+          "next": "Do not give an answer. Ask which processes fire does and which it does not."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a wooden chair alive? Was it once alive?\"",
+          "why": "Your child learns a third group: things that were once alive, like wood, leather and a dry leaf, which are not alive now.",
+          "good": "\"It was part of a tree once, but it is not alive now.\""
+        }
       ]
     },
     {
@@ -177,6 +302,46 @@
           "task": "Find photos of your child as a baby, toddler and younger child",
           "when": "2 days before"
         }
+      ],
+      "pages": "Page 28",
+      "book": "Shows the stages of growth in humans and plants.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have the seeds in the wet jar changed? What about the dry jar and the pebbles? Was the dry seed alive all along?\"",
+          "why": "Your child learns that a dry seed is alive but resting, which scientists call dormant, and needs water to start growing.",
+          "good": "\"Yes, it was asleep. Water woke it up.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My growth timeline",
+          "mins": 12,
+          "need": "4 or 5 family photos, a long strip of paper, a ruler and a wall",
+          "why": "Your child sees their own growth in order, and learns the stages: baby, toddler, child, teenager, adult.",
+          "steps": [
+            "Lay the photos in order on the strip and label each stage.",
+            "Measure your child's height against the wall with a ruler and book flat on the head. Mark it with today's date.",
+            "Ask: \"Where are you in the cycle? Where are Dada and Dadi?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you draw the four stages of a plant, and write the matching human stage under each?\"",
+          "why": "Your child compares how plants and people grow, and sees that a seed is more like an egg than a baby.",
+          "good": "Seed, beginning to grow, young plant, flowering plant."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A virus can only make copies inside a living cell. A baby cannot survive without a parent either. Is that the same? Which of the seven life processes would a virus need to do on its own for you to call it alive?\"",
+          "when": "Explain first: viruses are far too small to see with an ordinary microscope. They have genetic material wrapped in a coat of protein. They cause colds, flu and measles. They cannot feed, grow or make copies of themselves alone, but after they get inside a living cell they use the cell's machinery to make copies. Outside a cell they do nothing.",
+          "why": "Scientists still argue about whether viruses are alive. Some say no, because they cannot do the life processes on their own. Others say they carry instructions, change over time and make copies, so they belong with life. Your child learns that the line between living and non-living is not always clear.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue both sides."
+        }
       ]
     },
     {
@@ -223,7 +388,46 @@
         "a cup of bird seed (bajra, broken rice or kangni)",
         "a shallow clay dish for water"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 29",
+      "book": "Shows that animals get food from plants and other animals, and that plants make their own sugars.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the animals you know eat? Plants, animals, or both?\"",
+          "why": "Your child sorts animals by what they eat: a cow eats plants, a cat eats animals, a crow and a sparrow eat both.",
+          "good": "Gives the animal and whether it eats plants, animals or both."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a bird feeder and water bowl suited to Indian heat, and looks after the birds that visit."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do plants make their food?\"",
+          "why": "Your child explains that green plants use sunlight, water and carbon dioxide to make sugar, and give out oxygen.",
+          "good": "\"With sunlight, in their green parts.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does our food come from?\"",
+          "why": "Your child traces food back to plants: rice, dal and vegetables come from plants, and milk, eggs and fish from animals that ate plants or other animals.",
+          "good": "\"From plants, and from animals that ate plants.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plants make their own food. Who makes the food that people and animals eat?\"",
+          "why": "Your child sees that nearly all the food we eat starts with plants using sunlight, so living things depend on each other.",
+          "open": true,
+          "next": "Follow one meal, such as dal rice, back to the sun."
+        }
+      ]
     },
     {
       "n": 5,
@@ -269,6 +473,44 @@
           "task": "Buy split pins (paper fasteners) from a stationery shop; sow 2 cups of moong if you have no seedlings (or plant sprouted seeds from the jar)",
           "when": "2 days before"
         }
+      ],
+      "pages": "Page 30",
+      "book": "Looks at how people, animals and plants move.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is each child in the playground picture moving?\"",
+          "why": "Your child notices many kinds of movement: batting, running, jumping, swimming, skipping.",
+          "good": "Names at least four."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a body model with joints and sees how arms and legs bend at the shoulder, elbow, hip and knee."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees whether a plant grows towards a window light, using a shoebox with a hole."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Darwin could not see or name the 'influence' moving down the stem, but he was sure it was there. Is it scientific to believe in something you cannot see? What evidence made his idea convincing?\"",
+          "when": "Tell them: Charles Darwin and his son Francis grew grass seedlings near a window. The seedlings bent towards the light. When they covered only the very tip with a tiny cap, the seedling did not bend.",
+          "why": "The cap test showed that the tip senses the light and tells the rest of the stem to bend. Your child learns that we can be confident about something we cannot see from what it does.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plants cannot walk. How else can a plant move?\"",
+          "why": "Your child learns that plants move by growing, for example towards light or spreading across the ground.",
+          "good": "\"By growing in a direction.\""
+        }
       ]
     },
     {
@@ -313,7 +555,52 @@
         "Learner's Book page 31",
         "notebook and pencil for the hunt"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 31, 26–31",
+      "book": "Explains reproduction, and how animals make homes for their young.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name an animal and the shelter it makes for its eggs or young.\"",
+          "why": "Your child thinks about care for young. The baya weaver weaves a hanging nest, sparrows nest in gaps in walls, tailorbirds stitch leaves, and a tiger has a den.",
+          "good": "The baya weaver or sparrow, with its nest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do some animals, like fish, leave their young, while others care for them?\"",
+          "why": "Your child learns that some animals make very many eggs and leave them, and others have few young and look after them.",
+          "good": "\"Some make lots of eggs. Others stay with a few.\"",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Signs of new life hunt",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child finds real signs of reproduction near home and links them to what they learned.",
+          "steps": [
+            "Go round the building, garden or a park.",
+            "Look for: a nest (look but never touch), a pigeon on eggs, ants carrying eggs, a spider's egg sac, seeds and pods, flowers, baby plants near a big one, a mother cat or dog with young.",
+            "For each, ask: \"Who made this? How will the young be looked after?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A mother cat carries her kittens in her mouth. A fish lays eggs and swims away. Is one of them a better parent?\"",
+          "why": "Your child learns that different living beings care for their young in different ways, and that each way works for that animal's life.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -353,7 +640,52 @@
         "a soft dark pencil, scrap paper, clear sticky tape, white paper",
         "a magnifying glass if you have one"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 32",
+      "book": "Notices how people are similar and different, and takes fingerprints.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What two things are similar and what two are different about these people?\"",
+          "why": "Your child practises noticing similarities and differences in people.",
+          "good": "Same body parts; different height, hair, eye colour."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Similar and different in our family",
+          "mins": 8,
+          "need": "A mirror",
+          "why": "Your child looks closely at themselves and their family and finds how we are alike and different.",
+          "steps": [
+            "Stand in front of a mirror, with a sibling or another family member if you can.",
+            "List 3 things that are similar and 3 that are different.",
+            "Look at ear lobes (attached or hanging free), tongue rolling, and writing hand."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child takes fingerprints of all ten fingers and sorts them into loop, arch and whorl."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The system is called after the boss, not the people who did much of the work. How could we find out today who really did what, more than a hundred years ago? What kind of evidence would you look for?\"",
+          "when": "Tell them: in the 1890s in Kolkata, two Indian police officers of the Bengal police, Azizul Haque and Hem Chandra Bose, worked out how to sort thousands of fingerprint cards into groups by the patterns on each finger, so one card could be found quickly. It is still called the Henry system, after their British boss Edward Henry.",
+          "why": "Your child sees that credit in history often goes to the person in charge, and that we can look for letters, records and testimony to learn who did the work. Fingerprints are now used all over the world.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could two people ever have the same fingerprints?\"",
+          "why": "Your child learns that every person has their own fingerprints, even identical twins, which is why they are used to identify people.",
+          "good": "\"No. Everyone's are different.\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -404,6 +736,44 @@
           "task": "Ask family and neighbours if your child may measure them and ask about eye and hair colour",
           "when": "night before"
         }
+      ],
+      "pages": "Page 33",
+      "book": "Collects data about people and talks about differences we are born with.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child collects data from at least eight people and tallies the results."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In what ways are we the same as other people? How are we different from each other?\"",
+          "why": "Your child learns that all people have the same body parts and life processes, but differ in height, hair colour and many other things.",
+          "good": "Same body and needs; different height, hair, eyes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is height something we are born with, or something that changes?\"",
+          "why": "Your child sorts differences into 'born with' (eye colour, fingerprints, natural hair colour, blood group) and 'can change or learn' (hair length, languages, favourite food).",
+          "good": "\"Both. Family matters, and food and growing matter too.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you think about the idea that being different is good?\"",
+          "why": "Your child thinks about why a world of people who all look the same would not be better, and how differences are normal, whatever the colour of our eyes or hair.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -441,7 +811,58 @@
         "a magnifying glass if you have one",
         "paper and pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 34–35",
+      "book": "Groups living things, helps the zookeeper sort animals, and sorts small animals with yes or no questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The zookeeper has enclosures for animals with feathers, fur and scales. Which animals go where?\"",
+          "why": "Your child learns why scientists sort living things into groups: it helps us find, name and compare them.",
+          "good": "Feathers: pelican, swan, eagle. Fur: mouse, panda, lion."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort the picture cards",
+          "mins": 10,
+          "why": "Your child practises sorting in more than one way, first into two groups and then each group again.",
+          "steps": [
+            "Look at the twelve pictures at the bottom of page 34.",
+            "Sort them into two groups, then sort each group again.",
+            "Try a different way, for example plants and animals, or animals with legs and without."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Juma has an earthworm, a fly, a millipede, a spider, a snail, a ladybird and a moth. What groups can he put them in?\"",
+          "why": "Your child uses features such as wings and number of legs to make groups.",
+          "good": "Wings or no wings; no legs, six legs, eight legs or many legs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Minibeast hunt and sorting key",
+          "mins": 15,
+          "need": "Paper and pencil",
+          "why": "Your child looks closely at small animals and makes a yes or no question tree to sort them.",
+          "steps": [
+            "Look under pots, stones and leaves and on walls. Do not pick the animals up. Draw each one.",
+            "Back home, make a sorting tree on paper starting with a question like 'Does it have legs?'",
+            "Check that every animal ends in its own place."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there only one right way to sort living things?\"",
+          "why": "Your child learns that groups depend on the question you ask: size, colour, legs, where they live. Scientists choose groups that show how living things are related.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 10,
@@ -486,6 +907,44 @@
           "task": "Collect 12–15 different fallen leaves on a walk (or ask your child to)",
           "when": "night before"
         }
+      ],
+      "pages": "Page 35",
+      "book": "Sorts leaves, answers questions about groups, and finishes the light test.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child opens the box and compares seedlings that grew inside with those outside, and says what moved and why."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child sorts leaves in more than one way and writes a label for each group."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do scientists need to group animals and plants?\"",
+          "why": "Your child learns that there are millions of kinds of living things, and grouping helps us find, name, study and compare them.",
+          "good": "\"There are too many to study one by one.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many groups of animals and plants do you know?\"",
+          "why": "Your child lists the groups they know: mammals, birds, fish, reptiles, amphibians, insects and spiders; flowering plants, trees, grasses, ferns and mosses.",
+          "good": "At least four groups."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Woese grouped microbes by what was inside them, not by what they looked like. Why might two things that look alike belong in different groups? Can you think of an animal that looks like a fish but is not one?\"",
+          "when": "Tell them: in 1977 Carl Woese compared a molecule found inside the cells of many tiny living things. He and George Fox found that some, which lived in places like swamps and the mud of rice fields and looked just like bacteria, were completely different inside.",
+          "why": "Your child sees that looks can fool us, and that new evidence can change the groups scientists use. A whale or a dolphin looks like a fish but is a mammal.",
+          "open": true
+        }
       ]
     },
     {
@@ -523,7 +982,50 @@
         "Learner's Book pages 36–37",
         "the seed jar, yeast bottle, body model, fingerprints, tally chart, leaves and seedlings from this unit"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 36–37 and whole chapter",
+      "book": "Asks the book's progress questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is this thing alive? Which life process tells you?\"",
+          "when": "Pick several things from around the house or from pictures.",
+          "why": "Your child uses a life process as evidence for their answer.",
+          "good": "\"Alive, because it grows.\" or \"Not alive, because it doesn't breathe.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the stages in the lives of a frog, a hen and a plant?\"",
+          "why": "Your child links growth stages to different animals and plants: frog spawn, tadpole, frog; egg, chick, hen; seed, seedling, plant.",
+          "good": "Names the stages in order."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "The seed jar, yeast bottle, body model, fingerprints, tally chart, sorted leaves, bent seedlings",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child teaches for 5 minutes: MRS GREN, how living things grow and get food, how they move and reproduce, how people are alike and different, and how to sort living things.",
+            "You ask two student questions."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you met a new thing and could not tell if it was alive, what would you test?\"",
+          "why": "Your child uses the life processes as a plan for finding out, as a scientist would.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -533,21 +1035,126 @@
       "title": "Life processes, growth, food and young",
       "day": 6,
       "sections": [
-        ["A. Is it alive?", [
-          {"t": "write", "p": "Write the seven life processes (use MRS GREN to help).", "lines": 3},
-          {"t": "sort", "p": "Sort these things.", "items": ["sparrow", "neem tree", "earthworm", "bicycle", "cloud", "wooden table", "mushroom", "fire", "cotton shirt", "yeast"], "cats": ["Living", "Never alive", "Once alive"]},
-          {"t": "mcq", "p": "A toy kite moves and flies. It is not alive because:", "opts": ["It is not green", "It cannot grow, feed, sense or reproduce", "It is too light", "It does not have legs"], "a": 1}
-        ]],
-        ["B. Growth and food", [
-          {"t": "fill", "p": "The stages of human growth are baby, toddler, child, ____ and adult.", "a": ["teenager"]},
-          {"t": "match", "p": "Match each animal to its young.", "pairs": [["Cat", "Kitten"], ["Frog", "Tadpole"], ["Bear", "Cub"], ["Hen", "Chick"], ["Cow", "Calf"]]},
-          {"t": "fill", "p": "Plants make their own food using light from the ____.", "a": ["Sun", "sun"]}
-        ]],
-        ["C. Moving and young", [
-          {"t": "mcq", "p": "How does a plant move?", "opts": ["It walks to water", "It grows slowly towards the light", "It cannot move at all", "It flies"], "a": 1},
-          {"t": "mcq", "p": "Which animal carries its young in a pouch?", "opts": ["Fish", "Kangaroo", "Butterfly", "Sparrow"], "a": 1},
-          {"t": "write", "p": "Name an animal that makes a home for its eggs or young, and describe the home.", "lines": 2}
-        ]]
+        [
+          "A. Is it alive?",
+          [
+            {
+              "t": "write",
+              "p": "Write the seven life processes (use MRS GREN to help).",
+              "lines": 3
+            },
+            {
+              "t": "sort",
+              "p": "Sort these things.",
+              "items": [
+                "sparrow",
+                "neem tree",
+                "earthworm",
+                "bicycle",
+                "cloud",
+                "wooden table",
+                "mushroom",
+                "fire",
+                "cotton shirt",
+                "yeast"
+              ],
+              "cats": [
+                "Living",
+                "Never alive",
+                "Once alive"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A toy kite moves and flies. It is not alive because:",
+              "opts": [
+                "It is not green",
+                "It cannot grow, feed, sense or reproduce",
+                "It is too light",
+                "It does not have legs"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Growth and food",
+          [
+            {
+              "t": "fill",
+              "p": "The stages of human growth are baby, toddler, child, ____ and adult.",
+              "a": [
+                "teenager"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each animal to its young.",
+              "pairs": [
+                [
+                  "Cat",
+                  "Kitten"
+                ],
+                [
+                  "Frog",
+                  "Tadpole"
+                ],
+                [
+                  "Bear",
+                  "Cub"
+                ],
+                [
+                  "Hen",
+                  "Chick"
+                ],
+                [
+                  "Cow",
+                  "Calf"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Plants make their own food using light from the ____.",
+              "a": [
+                "Sun",
+                "sun"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Moving and young",
+          [
+            {
+              "t": "mcq",
+              "p": "How does a plant move?",
+              "opts": [
+                "It walks to water",
+                "It grows slowly towards the light",
+                "It cannot move at all",
+                "It flies"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which animal carries its young in a pouch?",
+              "opts": [
+                "Fish",
+                "Kangaroo",
+                "Butterfly",
+                "Sparrow"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Name an animal that makes a home for its eggs or young, and describe the home.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -556,19 +1163,81 @@
       "title": "Living things in new cases",
       "day": 8,
       "sections": [
-        ["A. Tricky cases", [
-          {"t": "write", "p": "A dry moong seed sits in a jar for a year and does nothing. Then Meena plants it and it grows. Was it alive all year? Explain using the life processes.", "lines": 3},
-          {"t": "write", "p": "A robot vacuum cleaner moves round the room, senses walls and 'eats' dust. Is it alive? Which life processes is it missing?", "lines": 3}
-        ]],
-        ["B. Food and life cycles", [
-          {"t": "write", "p": "Trace this food back to the Sun: a glass of milk. Write each step.", "lines": 2},
-          {"t": "table", "p": "Draw or write the life stages of these living things.", "cols": ["Living thing", "Stage 1", "Stage 2", "Stage 3"], "rows": 3, "prefill": ["Frog", "Butterfly", "Mango tree"]}
-        ]],
-        ["C. Data", [
-          {"t": "table", "p": "Ask your family and friends what colour their eyes are. Make a tally chart of eye colours.", "cols": ["Eye colour", "Tally", "Total"], "rows": 4},
-          {"t": "fill", "p": "In a tally, the fifth line is drawn ____ the first four.", "a": ["across", "through"]},
-          {"t": "mcq", "p": "Which fingerprint type has lines that come in from one side, curve round and go back out the same side?", "opts": ["Whorl", "Arch", "Loop", "Spiral"], "a": 2}
-        ]]
+        [
+          "A. Tricky cases",
+          [
+            {
+              "t": "write",
+              "p": "A dry moong seed sits in a jar for a year and does nothing. Then Meena plants it and it grows. Was it alive all year? Explain using the life processes.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A robot vacuum cleaner moves round the room, senses walls and 'eats' dust. Is it alive? Which life processes is it missing?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Food and life cycles",
+          [
+            {
+              "t": "write",
+              "p": "Trace this food back to the Sun: a glass of milk. Write each step.",
+              "lines": 2
+            },
+            {
+              "t": "table",
+              "p": "Draw or write the life stages of these living things.",
+              "cols": [
+                "Living thing",
+                "Stage 1",
+                "Stage 2",
+                "Stage 3"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Frog",
+                "Butterfly",
+                "Mango tree"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Data",
+          [
+            {
+              "t": "table",
+              "p": "Ask your family and friends what colour their eyes are. Make a tally chart of eye colours.",
+              "cols": [
+                "Eye colour",
+                "Tally",
+                "Total"
+              ],
+              "rows": 4
+            },
+            {
+              "t": "fill",
+              "p": "In a tally, the fifth line is drawn ____ the first four.",
+              "a": [
+                "across",
+                "through"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which fingerprint type has lines that come in from one side, curve round and go back out the same side?",
+              "opts": [
+                "Whorl",
+                "Arch",
+                "Loop",
+                "Spiral"
+              ],
+              "a": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -577,19 +1246,62 @@
       "title": "Puzzles, keys and big ideas",
       "day": 11,
       "sections": [
-        ["A. Make a sorting key", [
-          {"t": "write", "p": "Write yes/no questions that would sort these six animals into six separate boxes: crow, house lizard, goat, ant, spider, fish.", "lines": 5},
-          {"t": "write", "p": "Why is 'Is it big?' a poor sorting question, and 'Does it have more than six legs?' a good one?", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a fish looked after every one of its thousands of eggs, like a bird does? Could it? Explain why fish lay so many eggs instead.", "lines": 3},
-          {"t": "write", "p": "In Darwin's experiment, a cap over the tip of a seedling stopped it bending to the light. Predict what would happen if the cap was put on the stem instead, below the tip. Why?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some scientists say viruses are alive; others say they are not. Give one reason for each side, then say what you think and why.", "lines": 4},
-          {"t": "mcq", "p": "Carl Woese's new group of life was laughed at in 1977 but accepted later. What changed people's minds?", "opts": ["He shouted louder", "More scientists checked the evidence and found the same thing", "The tiny living things changed", "A king ordered it"], "a": 1},
-          {"t": "write", "p": "The fingerprint sorting system is named after Edward Henry, but Azizul Haque and Hem Chandra Bose did much of the work. Why does it matter who gets the credit in science?", "lines": 3}
-        ]]
+        [
+          "A. Make a sorting key",
+          [
+            {
+              "t": "write",
+              "p": "Write yes/no questions that would sort these six animals into six separate boxes: crow, house lizard, goat, ant, spider, fish.",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "Why is 'Is it big?' a poor sorting question, and 'Does it have more than six legs?' a good one?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a fish looked after every one of its thousands of eggs, like a bird does? Could it? Explain why fish lay so many eggs instead.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "In Darwin's experiment, a cap over the tip of a seedling stopped it bending to the light. Predict what would happen if the cap was put on the stem instead, below the tip. Why?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some scientists say viruses are alive; others say they are not. Give one reason for each side, then say what you think and why.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Carl Woese's new group of life was laughed at in 1977 but accepted later. What changed people's minds?",
+              "opts": [
+                "He shouted louder",
+                "More scientists checked the evidence and found the same thing",
+                "The tiny living things changed",
+                "A king ordered it"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "The fingerprint sorting system is named after Edward Henry, but Azizul Haque and Hem Chandra Bose did much of the work. Why does it matter who gets the credit in science?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -599,7 +1311,13 @@
       "title": "Is a dry seed alive? The seed jar",
       "day": 1,
       "question": "Is a dry seed alive, even though it seems to do nothing? What does it need to start growing?",
-      "need": ["18 dry rajma or moong seeds", "3 small pebbles", "3 glass jars", "tissue or blotting paper", "water"],
+      "need": [
+        "18 dry rajma or moong seeds",
+        "3 small pebbles",
+        "3 glass jars",
+        "tissue or blotting paper",
+        "water"
+      ],
       "steps": [
         "Line two jars with tissue or blotting paper pressed against the glass.",
         "Pour 2 cm of water into those two jars so the paper soaks it up and stays wet.",
@@ -619,7 +1337,14 @@
       "title": "Is yeast alive? The balloon test",
       "day": 2,
       "question": "Dry yeast looks like sand. Does it do any of the life processes?",
-      "need": ["1 sachet (about 2 teaspoons) of dried yeast", "2 teaspoons of sugar", "warm water", "2 small plastic bottles", "2 balloons", "a funnel or rolled paper"],
+      "need": [
+        "1 sachet (about 2 teaspoons) of dried yeast",
+        "2 teaspoons of sugar",
+        "warm water",
+        "2 small plastic bottles",
+        "2 balloons",
+        "a funnel or rolled paper"
+      ],
       "steps": [
         "Pour half a cup of warm water (bath-warm, not hot) into each bottle.",
         "Add 1 teaspoon of sugar to each bottle.",
@@ -639,7 +1364,13 @@
       "title": "Do plants move towards light? The shoebox test",
       "day": 5,
       "question": "Can a plant move? Which way will seedlings grow if light comes in through one small hole?",
-      "need": ["a shoebox with lid", "scissors (adult)", "2 small cups of moong seedlings of similar size", "a bright window", "water"],
+      "need": [
+        "a shoebox with lid",
+        "scissors (adult)",
+        "2 small cups of moong seedlings of similar size",
+        "a bright window",
+        "water"
+      ],
       "steps": [
         "Cut a hole about 3 cm wide in one short end of the shoebox.",
         "Put one cup of seedlings at the far end of the box, away from the hole, and close the lid.",
@@ -661,7 +1392,11 @@
       "title": "Living or non-living? (Activity 3.1)",
       "day": 2,
       "mins": 14,
-      "need": ["a large sheet of paper", "pens", "about 16 pictures from magazines or word cards"],
+      "need": [
+        "a large sheet of paper",
+        "pens",
+        "about 16 pictures from magazines or word cards"
+      ],
       "steps": [
         "Draw two columns on the sheet: Living and Non-living (add a third, Once alive, if needed).",
         "Cut out or draw about 16 pictures or word cards.",
@@ -676,7 +1411,14 @@
       "title": "Bird feeder and water bowl (Activity 3.2, Indian version)",
       "day": 4,
       "mins": 17,
-      "need": ["a 1-litre plastic bottle", "scissors (adult)", "string", "a pencil or ice-cream stick", "a cup of bird seed (bajra, broken rice or kangni)", "a shallow clay dish"],
+      "need": [
+        "a 1-litre plastic bottle",
+        "scissors (adult)",
+        "string",
+        "a pencil or ice-cream stick",
+        "a cup of bird seed (bajra, broken rice or kangni)",
+        "a shallow clay dish"
+      ],
       "steps": [
         "An adult cuts a window about 5 cm by 5 cm in the side of the bottle, 5 cm above the bottom.",
         "Make two small holes under the window and push a pencil or stick through as a perch.",
@@ -692,7 +1434,12 @@
       "title": "Model of the moving parts of your body (Activity 3.3)",
       "day": 5,
       "mins": 14,
-      "need": ["card", "scissors", "about 10 split pins (paper fasteners)", "pencil and crayons"],
+      "need": [
+        "card",
+        "scissors",
+        "about 10 split pins (paper fasteners)",
+        "pencil and crayons"
+      ],
       "steps": [
         "Draw a head-and-body piece, two upper arms, two lower arms with hands, two upper legs and two lower legs with feet on card.",
         "Cut them out and colour them.",
@@ -707,7 +1454,13 @@
       "title": "Fingerprints and people data (Activity 3.4)",
       "day": 7,
       "mins": 17,
-      "need": ["a soft dark pencil", "clear sticky tape", "white paper", "a measuring tape", "a clipboard or hard book"],
+      "need": [
+        "a soft dark pencil",
+        "clear sticky tape",
+        "white paper",
+        "a measuring tape",
+        "a clipboard or hard book"
+      ],
       "steps": [
         "Make a pencil-graphite patch, rub a fingertip on it, press clear tape on the fingertip and stick the print on paper. Do all ten fingers.",
         "Label each print loop, whorl or arch.",
@@ -722,7 +1475,11 @@
       "title": "Sorting leaves (Activity 3.5)",
       "day": 10,
       "mins": 13,
-      "need": ["12–15 different fallen leaves", "string, bangles or drawn circles as hoops", "small paper labels"],
+      "need": [
+        "12–15 different fallen leaves",
+        "string, bangles or drawn circles as hoops",
+        "small paper labels"
+      ],
       "steps": [
         "Look closely at each leaf: size, shape, edge, colour, veins, smell, feel.",
         "Sort the leaves into groups and put each group into a hoop.",
@@ -776,12 +1533,33 @@
     }
   ],
   "check": [
-    {"q": "List the seven life processes.", "a": "Movement, breathing (respiration), senses (sensitivity), growth, producing young (reproduction), getting rid of waste (excretion), and needing food and water (nutrition)."},
-    {"q": "Is a fire alive? Explain.", "a": "No. It needs air, grows and moves, but it cannot sense, does not produce young like living things do, and is not made of living cells."},
-    {"q": "What are the stages of growth of a human being?", "a": "Baby, toddler, child, teenager, adult."},
-    {"q": "How do plants get their food, and how do animals get theirs?", "a": "Plants make their own sugars using sunlight, carbon dioxide from the air and water, giving out oxygen. Animals eat plants or other animals."},
-    {"q": "How do plants move? What would seedlings in a dark shoebox with one hole do?", "a": "They move slowly by growing, for example towards the light; their seeds also move. Seedlings in the box bend towards the hole where the light comes in."},
-    {"q": "Give one animal that cares for its young and one that does not.", "a": "Cares: kangaroo (pouch), bird (nest), polar bear (den). Does not: most fish, butterflies (caterpillars look after themselves)."},
-    {"q": "Name the three types of fingerprint, and say why we sort living things into groups using questions.", "a": "Loop, whorl and arch. Grouping helps scientists find, name and study the millions of kinds of living things; yes/no questions about features you can see make the sorting clear and repeatable."}
+    {
+      "q": "List the seven life processes.",
+      "a": "Movement, breathing (respiration), senses (sensitivity), growth, producing young (reproduction), getting rid of waste (excretion), and needing food and water (nutrition)."
+    },
+    {
+      "q": "Is a fire alive? Explain.",
+      "a": "No. It needs air, grows and moves, but it cannot sense, does not produce young like living things do, and is not made of living cells."
+    },
+    {
+      "q": "What are the stages of growth of a human being?",
+      "a": "Baby, toddler, child, teenager, adult."
+    },
+    {
+      "q": "How do plants get their food, and how do animals get theirs?",
+      "a": "Plants make their own sugars using sunlight, carbon dioxide from the air and water, giving out oxygen. Animals eat plants or other animals."
+    },
+    {
+      "q": "How do plants move? What would seedlings in a dark shoebox with one hole do?",
+      "a": "They move slowly by growing, for example towards the light; their seeds also move. Seedlings in the box bend towards the hole where the light comes in."
+    },
+    {
+      "q": "Give one animal that cares for its young and one that does not.",
+      "a": "Cares: kangaroo (pouch), bird (nest), polar bear (den). Does not: most fish, butterflies (caterpillars look after themselves)."
+    },
+    {
+      "q": "Name the three types of fingerprint, and say why we sort living things into groups using questions.",
+      "a": "Loop, whorl and arch. Grouping helps scientists find, name and study the millions of kinds of living things; yes/no questions about features you can see make the sorting clear and repeatable."
+    }
   ]
 }

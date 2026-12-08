@@ -1,1080 +1,1564 @@
 {
- "key": "cambridge|math|1|1",
- "board": "cambridge",
- "subj": "math",
- "level": 1,
- "n": 1,
- "title": "Unit 1A: Recognising and saying numbers up to ten, Counting to ten, Make ten",
- "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 1A core activities 1.1 to 12.2 (pages 4-36). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child learns to say, read and count numbers to ten, finds how many more make ten, takes away from ten, doubles numbers and finds the pairs that make ten. They guess how many before counting, count past twenty, and sort numbers into odd and even and into order. The big ideas: the last number said tells how many, ten is a group we choose, and numbers are signs we all agreed on.",
- "goals": [
-  "By the end your child can say, read and count to 20 and a little past",
-  "knows the pairs that make 10",
-  "can double small numbers and say what is left when taking away from 10",
-  "can make a sensible guess and then check",
-  "can tell odd numbers from even by pairing"
- ],
- "words": [
-  [
-   "double",
-   "two of the same number added: 3 and 3 make 6"
+  "key": "cambridge|math|1|1",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 1,
+  "n": 1,
+  "title": "Unit 1A: Recognising and saying numbers up to ten, Counting to ten, Make ten",
+  "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 1A core activities 1.1 to 12.2 (pages 4-36). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book teaches your child to say, read and count numbers to ten, make ten, take away from ten, double, split numbers into pairs, guess how many, count past twenty, and tell odd from even. It uses counting with counters, pictures and short written tasks.",
+  "goals": [
+    "By the end your child can say, read and count to 20 and a little past",
+    "knows the pairs that make 10",
+    "can double small numbers and say what is left when taking away from 10",
+    "can make a sensible guess and then check",
+    "can tell odd numbers from even by pairing"
   ],
-  [
-   "pair",
-   "two things that go together"
+  "words": [
+    [
+      "double",
+      "two of the same number added: 3 and 3 make 6"
+    ],
+    [
+      "pair",
+      "two things that go together"
+    ],
+    [
+      "even",
+      "a number you can share into pairs with none left over"
+    ],
+    [
+      "odd",
+      "a number that leaves one over when you pair"
+    ],
+    [
+      "estimate",
+      "a sensible guess about how many"
+    ],
+    [
+      "between",
+      "in the middle of two numbers, like 15 between 14 and 16"
+    ],
+    [
+      "take away",
+      "remove some and see what is left"
+    ],
+    [
+      "zero",
+      "the number for none"
+    ]
   ],
-  [
-   "even",
-   "a number you can share into pairs with none left over"
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Numbers all around us",
+      "goal": "Say and recognise the numbers 0 to 10 and notice where they live in our home.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Number hunt",
+          "mins": 5,
+          "do": "Go on a number hunt in one room. Ask your child to find things that have a number on them: a clock, a calendar, a phone, a packet, a house number. Each time ask 'What number is that? Say it for me.' Write the ones found on a sheet of paper. Good answers: 4 on a bus ticket, 2 on a switch board. If stuck, point at the clock and ask for any one number."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 1.1",
+          "mins": 12,
+          "do": "Open the book at Core activity 1.1 Recognising and saying numbers up to ten. Find the pages whose footer says '1.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say each number out loud as they touch it. If a number is hard to read, build it with that many beans first."
+        },
+        {
+          "kind": "do",
+          "title": "Number cards line-up",
+          "mins": 8,
+          "do": "Write the numbers 0 to 10 on small cards (one per card). Mix them up face up on the floor. Ask your child to put them in a line from the smallest and say each one aloud as it goes down. Then hide one card, cover the line with a hand, and ask 'Which one is missing?' Praise the looking, not the speed."
+        },
+        {
+          "kind": "talk",
+          "title": "Who chose these shapes?",
+          "mins": 5,
+          "do": "Show your child the written 7 and say 'Somebody a long time ago decided this shape means seven. We all agreed.' Ask: 'Could we use a picture of a leaf to mean seven instead?' Listen. Say 'Yes, if everyone agreed! Numbers are signs people chose to share.'"
+        }
+      ],
+      "need": [
+        "the book (Unit 1A, Core activity 1.1)",
+        "paper and pencil",
+        "11 small cards or paper squares",
+        "beans or counters"
+      ],
+      "pages": "Pages 4-7",
+      "book": "Your child reads and says the numbers 0 to 10 and counts pictures.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number hunt",
+          "mins": 5,
+          "why": "Your child learns to read numbers they meet every day, so numbers feel useful and not only like a school task.",
+          "steps": [
+            "Walk round one room. Find things with a number on them: a clock, a calendar, a phone, a packet, a house number.",
+            "Each time ask: \"What number is that? Say it for me.\"",
+            "Write the numbers you find on a sheet of paper.",
+            "If stuck, point at the clock and ask for any one number."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number cards line-up",
+          "mins": 8,
+          "need": "Small cards or paper squares",
+          "why": "Your child practises the order of the numbers 0 to 10 and learns to notice which one is missing.",
+          "steps": [
+            "Write 0 to 10 on small cards, one per card. Mix them face up on the floor.",
+            "Ask your child to put them in a line from the smallest, saying each number as it goes down.",
+            "Hide one card and cover the line with your hand. Ask: \"Which one is missing?\"",
+            "Praise the careful looking, not the speed."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could we use a picture of a leaf to mean seven? Who decided what 7 looks like?\"",
+          "when": "Show them a written 7 first.",
+          "why": "Your child learns that number shapes are signs that people chose and agreed to share, so a different sign would work just as well if everyone used it.",
+          "good": "\"Yes, if everyone agreed\", or \"people chose it\".",
+          "next": "Say: \"Numbers are signs people chose to share.\" Do not rush to explain more.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which numbers do you see every day? Could we have used other signs? What would stay the same?\"",
+          "why": "Our digits 0 to 9, and the idea that where a digit stands tells its value, grew out of the number system used in India. Indian numerals with a sign for zero are found in writings from about the 800s CE, such as a temple inscription at Gwalior, and Brahmagupta wrote rules for zero in a book of 628 CE. Your child learns that the numbers they use came from people's work.",
+          "good": "\"The amount stays the same, only the sign changes.\"",
+          "next": "Tell them in your own words that people in India built the number signs we use today.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Counting to ten",
+      "goal": "Count up to ten things one by one and know the last number said tells how many.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count the steps",
+          "mins": 5,
+          "do": "Count aloud together as you walk five steps, then clap ten claps. Ask 'What number did we say last?' Say 'The last number tells us how many.' Do it twice with different things, such as ten jumps."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 1.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 1.2 Counting to ten. Find the pages whose footer says '1.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to touch each picture once only and say the number as they touch. If they lose their place, put a small mark on each thing counted."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: counting the shopping",
+          "mins": 10,
+          "do": "Do Activity a1. Sit with the family's real vegetables, fruit or spoons and let your child count ten of something, move each item to a new pile as it is counted, and say how many at the end.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Does the order change the count?",
+          "mins": 5,
+          "do": "Line up 6 beans, count them (6). Then push the same beans into a ring and ask 'How many now? Do I need to count again?' Listen. Say 'The number stays the same, however we arrange them.' Try once more, spreading them out."
+        }
+      ],
+      "need": [
+        "the book (Core activity 1.2)",
+        "10 or more beans or spoons",
+        "a plate",
+        "paper and pencil"
+      ],
+      "pages": "Pages 8-11",
+      "book": "Your child counts up to ten things, one by one.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the steps",
+          "mins": 5,
+          "why": "Your child learns that the last number said tells how many.",
+          "steps": [
+            "Count aloud together as you walk five steps, then clap ten claps.",
+            "Ask: \"What number did we say last?\"",
+            "Say: \"The last number tells us how many.\"",
+            "Do it again with ten jumps."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts real things from home, touching each one once and moving it to a new pile, and says how many there are at the end."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"I count 6 beans. Now I push them into a ring. How many now? Do I need to count again?\"",
+          "when": "Use 6 beans. Try once more by spreading them out.",
+          "why": "Your child learns that the number of things stays the same however they are arranged, which is a big idea in counting.",
+          "good": "\"Still 6, the beans are the same.\"",
+          "next": "Say: \"The number stays the same, however we arrange them.\" Then spread the beans out and ask again."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Make ten",
+      "goal": "Find how many more are needed to make ten.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Fingers to ten",
+          "mins": 5,
+          "do": "Hold up some fingers, for example 6. Ask 'How many more to make ten fingers?' (4). Do it with 3, 7, 8. Let your child show the fingers that are down. If stuck, count the folded fingers aloud."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 2.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 2.1 Make ten. Find the pages whose footer says '2.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Give your child 10 counters so they can show each question. Ask 'How many do you have? How many more do you need?'"
+        },
+        {
+          "kind": "act",
+          "title": "Bead string of ten",
+          "mins": 10,
+          "do": "Do Activity a2. Thread 10 beads or buttons, or draw 10 circles in a row. Colour some red and the rest blue. Say 'Three red and ___ blue make ten.' Do five different colourings.",
+          "ref": "a2"
+        },
+        {
+          "kind": "review",
+          "title": "Ten story",
+          "mins": 5,
+          "do": "Say 'Ten people are in an auto and 4 are inside; how many are still waiting outside?' (6). Make up one story together and tell it with the beans."
+        }
+      ],
+      "need": [
+        "the book (Core activity 2.1)",
+        "10 beads, buttons or beans",
+        "two crayons",
+        "paper"
+      ],
+      "pages": "Pages 12-15",
+      "book": "Your child finds how many more are needed to make ten.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fingers to ten",
+          "mins": 5,
+          "why": "Your child learns the partner of each number that makes ten by looking at the fingers that are folded down.",
+          "steps": [
+            "Hold up some fingers, for example 6.",
+            "Ask: \"How many more to make ten fingers?\" (4)",
+            "Do the same with 3, 7 and 8. Let your child show the fingers that are down.",
+            "If stuck, count the folded fingers aloud."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees ten split into two colours and says each pair that makes ten, in five different ways."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ten story",
+          "mins": 5,
+          "need": "Beans",
+          "why": "Your child uses make-ten in a story and practises finding what is left over.",
+          "steps": [
+            "Say: \"Ten people want to ride in an auto and 4 are inside. How many are still waiting outside?\" (6)",
+            "Make up one more story together and tell it with the beans."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did people choose ten as the group we count in?\"",
+          "why": "Your child learns that ten is a group we choose, and that it matches the ten fingers many people count on. Other groupings are possible, and people have used them in other places.",
+          "next": "Do not give an answer. Let them guess, then look at their fingers together.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Ten take away",
+      "goal": "Take away from ten and say what is left; first worksheet.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Disappearing beans",
+          "mins": 5,
+          "do": "Put 10 beans on the table. Cover some with a cloth, say 'I took away 3 under the cloth', and ask how many are showing (7). Do four rounds. Ask 'How did you know?' Good answers: 'I counted' or 'I know 3 and 7 make ten.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 2.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 2.2 Ten take away. Find the pages whose footer says '2.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child cross out pictures or move counters to take away, then say the number left."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core) with your child, one question at a time. Ask for the reason for each: 'How do you know?' If stuck, use beans.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "Zero left",
+          "mins": 5,
+          "do": "Take away all 10 beans. Ask 'How many are left?' (none, zero, 0). Say 'Zero is a number too: the number for none.' Ask 'Where in the house is there zero of something?'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 2.2)",
+        "10 beans",
+        "a cloth",
+        "pencil"
+      ],
+      "pages": "Pages 16-19",
+      "book": "Your child takes away from ten and says what is left, then does worksheet 1.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Disappearing beans",
+          "mins": 5,
+          "need": "10 beans and a cloth",
+          "why": "Your child learns to take away from ten and to explain how they know what is left.",
+          "steps": [
+            "Put 10 beans on the table.",
+            "Cover some with a cloth. Say: \"I took away 3 under the cloth.\"",
+            "Ask how many are showing (7). Do four rounds.",
+            "Ask: \"How did you know?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"I take away all 10 beans. How many are left? Where in the house is there zero of something?\"",
+          "why": "Your child learns that zero is a number too, the number for none, and finds zero in their own home.",
+          "good": "\"None, zero\", and an example such as \"zero elephants in the kitchen\".",
+          "next": "Say: \"Zero is a number too: the number for none.\" Ask for another example.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Doubles",
+      "goal": "Know that a double is the same number added to itself, and find doubles in the living world.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Mirror hands",
+          "mins": 5,
+          "do": "Hold up 3 fingers on one hand and 3 on the other. Say 'Three and three, a double.' Ask 'How many fingers in all?' (6). Do double 1, 2, 4, 5. Ask 'Why are they called doubles?' Good answer: 'Two of the same.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 2.3",
+          "mins": 10,
+          "do": "Open the book at Core activity 2.3 Doubles. Find the pages whose footer says '2.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child draw or lay out two equal groups and count all."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: doubles in living things",
+          "mins": 10,
+          "do": "Do Activity a3. Look at pictures or real insects, birds and your own body. Ask 'A bird has two wings, a butterfly has two pairs of wings: how many wings is that?' (4). Count the legs of an ant (6, which is double 3) and a spider (8, double 4).",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "Is every number a double?",
+          "mins": 5,
+          "do": "Ask 'Can we make 5 by doubling a whole number?' Try with beans: two heaps that are the same; 5 beans always leave one extra. Say 'That's a big idea we will meet again on odd and even.' Do not rush the answer."
+        }
+      ],
+      "need": [
+        "the book (Core activity 2.3)",
+        "beans",
+        "pictures of a butterfly, an ant and a spider, or a nature book"
+      ],
+      "pages": "Pages 20-23",
+      "book": "Your child doubles numbers using two equal groups.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mirror hands",
+          "mins": 5,
+          "why": "Your child learns that a double is the same number twice, and says the double of small numbers.",
+          "steps": [
+            "Hold up 3 fingers on one hand and 3 on the other.",
+            "Say: \"Three and three, a double.\" Ask how many fingers in all (6).",
+            "Do the doubles of 1, 2, 4 and 5.",
+            "Ask: \"Why are they called doubles?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds doubles in living beings, such as wings, ant legs and spider legs, and sees that maths is all around us."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can we make 5 by doubling a whole number?\"",
+          "when": "Try with 5 beans, two heaps that are the same.",
+          "why": "Your child finds that 5 beans always leave one extra, which is the first step to the idea of odd numbers. They reason it out with beans.",
+          "good": "\"No, there is always one left.\"",
+          "next": "Say it is a big idea you will meet again on odd and even. Do not rush the answer.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Number pairs less than ten",
+      "goal": "Break numbers smaller than ten into two parts in different ways.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Hidden beans",
+          "mins": 5,
+          "do": "Show 5 beans in your hand, put some under one cup and some under the other, and say 'There are 5 altogether; I can see 2.' Ask how many are hiding (3). Do again with 6 and 4."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 4.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 4.1 Number pairs less than ten. Find the pages whose footer says '4.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'What is the other part?' for each. Use beans in two cups if needed."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: all the pairs of 6",
+          "mins": 10,
+          "do": "Do Experiment e1. Your child splits 6 beans into two heaps in every way they can and writes each pair. Predict first: 'How many different pairs?' After, ask 'What do you notice when one heap grows?' (the other shrinks).",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Is 2 and 4 the same as 4 and 2?",
+          "mins": 5,
+          "do": "Show 2 beans and 4 beans. Swap places. Ask 'Same total?' Say 'Yes, in adding the order does not change the total. People decided to count 2 and 4 as one pair.'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 4.1)",
+        "10 beans",
+        "two cups",
+        "paper"
+      ],
+      "pages": "Pages 24-27",
+      "book": "Your child breaks numbers smaller than ten into two parts.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hidden beans",
+          "mins": 5,
+          "need": "Beans and two cups",
+          "why": "Your child finds the missing part when the total is known.",
+          "steps": [
+            "Show 5 beans in your hand. Put some under one cup and some under the other.",
+            "Say: \"There are 5 altogether; I can see 2.\"",
+            "Ask how many are hiding (3).",
+            "Do again with 6 and 4."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child splits 6 into every pair they can find and notices that when one heap grows the other shrinks."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 2 and 4 the same as 4 and 2?\"",
+          "when": "Show 2 beans and 4 beans, then swap places.",
+          "why": "Your child learns that adding in a different order gives the same total, and that counting 2 and 4 as one pair or two pairs is a choice people make.",
+          "good": "\"Same total, 6.\"",
+          "next": "Both ways of counting are fine. Do not give a single answer to \"how many pairs\".",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Ten and a bit more",
+      "goal": "Make numbers from 11 to 20 as ten and some more.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Ten fingers and more",
+          "mins": 5,
+          "do": "Hold up all ten fingers and then 3 more (a helper's hand). Ask 'How many?' Say 'Ten and three is thirteen.' Do 12, 15, 18. Ask 'What do you see in the number 15? Where is the ten?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 4.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 4.2 Ten and a bit more. Find the pages whose footer says '4.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to show each number as a ten and some more with counters."
+        },
+        {
+          "kind": "act",
+          "title": "Ten-frame",
+          "mins": 10,
+          "do": "Fold paper into two rows of five squares (a ten frame). Fill it with ten counters. Put 4 more on a new sheet and say 'ten and four is fourteen'. Do 11, 16, 19. Make a card for each, writing 10 + 4 = 14."
+        },
+        {
+          "kind": "review",
+          "title": "Quick quiz",
+          "mins": 5,
+          "do": "Ask 'What is ten and 7?' 'What is 10 and 1?' 'What comes after 14?' Let your child answer with beans or fingers."
+        }
+      ],
+      "need": [
+        "the book (Core activity 4.2)",
+        "20 counters",
+        "paper",
+        "pencil"
+      ],
+      "pages": "Pages 28-30",
+      "book": "Your child makes numbers from 11 to 20 as ten and some more.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ten fingers and more",
+          "mins": 5,
+          "why": "Your child learns that numbers after ten are ten and some more.",
+          "steps": [
+            "Hold up all ten fingers and then 3 more on a helper's hand.",
+            "Ask: \"How many?\" Say: \"Ten and three is thirteen.\"",
+            "Do 12, 15 and 18.",
+            "Ask: \"What do you see in the number 15? Where is the ten?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ten-frame",
+          "mins": 10,
+          "need": "Paper, counters",
+          "why": "Your child sees each number from 11 to 19 as a full ten and some more, and learns to write it as 10 + 4 = 14.",
+          "steps": [
+            "Fold paper into two rows of five squares to make a ten frame.",
+            "Fill it with ten counters.",
+            "Put 4 more on a new sheet and say: \"ten and four is fourteen.\"",
+            "Do 11, 16 and 19. Make a card for each, writing 10 + 4 = 14."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is ten and 7? What is 10 and 1? What comes after 14?\"",
+          "why": "Your child practises the numbers from 11 to 20 quickly and with confidence.",
+          "next": "Let them answer with beans or fingers."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Estimating",
+      "goal": "Make a sensible guess of how many, then check by counting.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Handful guess",
+          "mins": 5,
+          "do": "Take a small handful of beans, show them to your child for three seconds and ask for a guess. Count them together. Ask 'Was your guess close? Was it too high or too low?' Say 'A good guess is not random; we use what we know.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 5.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 5.1 Estimating. Find the pages whose footer says '5.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask for a guess before counting every time. Praise a guess that is near, not only exact."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: guess the handful",
+          "mins": 10,
+          "do": "Do Experiment e2. Three rounds: guess, count, write both, compare. Notice if guesses get closer.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "Why estimate?",
+          "mins": 5,
+          "do": "Ask 'When do we guess how many instead of counting?' Good answers: 'a crowd', 'sweets in a jar', 'stars'. Say 'Guessing helps us know if something is about right.'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 5.1)",
+        "a bowl of beans",
+        "paper and pencil"
+      ],
+      "pages": "Pages 31-32",
+      "book": "Your child makes a sensible guess of how many and then counts to check.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Handful guess",
+          "mins": 5,
+          "need": "Beans",
+          "why": "Your child learns to make a sensible guess and then check it.",
+          "steps": [
+            "Take a small handful of beans and show them for three seconds.",
+            "Ask for a guess. Count together.",
+            "Ask: \"Was your guess close? Too high or too low?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child guesses, counts and compares over three rounds and sees their guesses get closer with practice."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When do we guess how many instead of counting?\"",
+          "why": "Your child learns why people estimate: for a crowd, sweets in a jar or stars in the sky, a good guess tells us if something is about right.",
+          "good": "\"A crowd\", \"sweets in a jar\", \"stars\".",
+          "next": "Say: \"A guess is not a wrong answer. It is a first step.\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "More estimating; worksheet 2",
+      "goal": "Use a known amount to guess others and practise with a worksheet.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Use a ten to guess",
+          "mins": 5,
+          "do": "Put 10 beans in a pile. Show a larger heap and ask 'About how many? Is it more than the ten pile? Twice as much?' Count to check. Say 'Using a ten helps our guess.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 5.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 5.2 More estimating. Find the pages whose footer says '5.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say 'I think about ___' before counting, and to explain what helped."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Let your child use beans for any hard question.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Estimate or count?",
+          "mins": 5,
+          "do": "Ask 'Which of these would you count and which would you estimate: pencils in your box, grains of rice in a bag, steps to the gate?' Listen to the reason."
+        }
+      ],
+      "need": [
+        "the book (Core activity 5.2)",
+        "beans",
+        "pencil"
+      ],
+      "pages": "Pages 33-34",
+      "book": "Your child uses a known amount to guess others, then does worksheet 2.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Use a ten to guess",
+          "mins": 5,
+          "need": "Beans",
+          "why": "Your child learns to use something they know, a pile of ten, to guess a bigger amount.",
+          "steps": [
+            "Put 10 beans in a pile.",
+            "Show a larger heap and ask: \"About how many? More than the ten pile? Twice as much?\"",
+            "Count to check."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which would you count and which would you estimate: pencils in your box, grains of rice in a bag, steps to the gate?\"",
+          "why": "Your child decides for themselves when exact counting is needed and when a good guess is enough, and gives a reason.",
+          "next": "Listen to the reason. Several answers can be right.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Number pairs to ten",
+      "goal": "Know the pairs of numbers that make ten.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Partner to ten",
+          "mins": 5,
+          "do": "Say 'Seven!' and let your child say its partner for ten (3). Do 2, 9, 5, 6, 1, 4, 8. If stuck, show on fingers. Reverse: your child calls a number and you answer."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 7.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 7.1 Number pairs to ten. Find the pages whose footer says '7.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child use a bead string or a ten frame to show each pair."
+        },
+        {
+          "kind": "act",
+          "title": "Make-ten card game",
+          "mins": 10,
+          "do": "Play Activity a4 with number cards 0 to 10: lay them face down; each player turns two; if they make ten the player keeps the pair; otherwise turn them back. Play until all pairs are found.",
+          "ref": "a4"
+        },
+        {
+          "kind": "think",
+          "title": "The pattern of pairs",
+          "mins": 5,
+          "do": "Write 1+9, 2+8, 3+7, 4+6, 5+5 in a column. Ask 'What do you notice? What happens to the first numbers? to the second?' (one goes up by one, the other goes down by one)."
+        }
+      ],
+      "need": [
+        "the book (Core activity 7.1)",
+        "number cards 0 to 10, two sets",
+        "bead string or ten frame"
+      ],
+      "pages": "Pages 35-37",
+      "book": "Your child learns the pairs of numbers that make ten.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Seven! What is its partner for ten?\"",
+          "why": "Your child learns to say the partner of each number that makes ten, quickly.",
+          "next": "Do 2, 9, 5, 6, 1, 4, 8. If stuck, show it on fingers. Then swap: your child calls a number and you answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child finds and keeps the pairs that make ten in a game of number cards."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Look at 1+9, 2+8, 3+7, 4+6, 5+5. What do you notice? What happens to the first numbers? To the second?\"",
+          "when": "Write them in a column first.",
+          "why": "Your child finds a pattern by themselves: the first number goes up by one while the second goes down by one.",
+          "good": "\"One goes up and the other goes down.\"",
+          "next": "Ask: \"Will it keep going?\" and try 6+4.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Beyond 20",
+      "goal": "Count and read numbers past twenty.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count to thirty",
+          "mins": 5,
+          "do": "Count together from 1 to 30, clapping on each tens number (10, 20, 30). Ask 'What comes after 20? After 29?' Let your child lead one round."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 7.2",
+          "mins": 10,
+          "do": "Open the book at Core activity 7.2 Beyond 20. Find the pages whose footer says '7.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Group things in tens and ones when counting a big set. If numbers beyond 20 are hard, use two ten-frames."
+        },
+        {
+          "kind": "read",
+          "title": "Voice: where our numbers come from",
+          "mins": 5,
+          "do": "Read Voice v1 aloud to your child in your own words and ask the question.",
+          "ref": "v1"
+        },
+        {
+          "kind": "game",
+          "title": "Say my next number",
+          "mins": 10,
+          "do": "Play 'say my next number'. Say a number from 18 to 28 and your child says the one after it; swap roles and make one deliberate mistake for your child to catch. Then write 21 to 30 on ten paper squares, shuffle them and let your child put them in order. Ask 'What is the same in 21, 22, 23?' (they all start with 2, which means two tens)."
+        }
+      ],
+      "need": [
+        "the book (Core activity 7.2)",
+        "counters",
+        "a 1 to 30 number strip, if you have one"
+      ],
+      "pages": "Pages 38-40",
+      "book": "Your child counts and reads numbers past twenty.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count to thirty",
+          "mins": 5,
+          "why": "Your child learns the counting words after 20 and hears how the tens repeat.",
+          "steps": [
+            "Count together from 1 to 30, clapping on each tens number (10, 20, 30).",
+            "Ask: \"What comes after 20? After 29?\"",
+            "Let your child lead one round."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say my next number",
+          "mins": 10,
+          "need": "10 paper squares",
+          "why": "Your child learns what comes next and notices that 21, 22, 23 all start with a 2, which means two tens.",
+          "steps": [
+            "Say a number from 18 to 28. Your child says the one after.",
+            "Swap roles. Make one mistake on purpose for your child to catch.",
+            "Write 21 to 30 on ten paper squares, shuffle and let your child put them in order.",
+            "Ask: \"What is the same in 21, 22, 23?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our numbers came from India. Could people have used other signs? What would stay the same?\"",
+          "why": "Our digits 0 to 9 and the idea that a digit's place tells its value grew out of the number system used in India. Indian numerals with a sign for zero are found in writings from about the 800s CE, such as a temple inscription at Gwalior, and Brahmagupta wrote rules for zero in a book of 628 CE. Your child learns the numbers they write have a story.",
+          "next": "Do not give an answer. Ask: \"What would you have used for zero?\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Even and odd numbers",
+      "goal": "Pair things up to see which numbers are even and which are odd.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Partners at the door",
+          "mins": 5,
+          "do": "Call 6 children's toys or family members to line up in pairs. Ask 'Does everyone have a partner?' Try with 7 (one is left). Say 'When everyone has a partner the number is even; when one is left over the number is odd.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 11.1",
+          "mins": 8,
+          "do": "Open the book at Core activity 11.1 Pairs – even numbers. Find the pages whose footer says '11.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Pair counters to check each number."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 11.2",
+          "mins": 7,
+          "do": "Open the book at Core activity 11.2 Odd numbers. Find the pages whose footer says '11.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say how they know a number is odd."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: sharing sweets",
+          "mins": 10,
+          "do": "Do Activity a5. Share the numbers 1 to 10 of laddus (or beans) between two plates and decide which numbers share fairly with none left over.",
+          "ref": "a5"
+        }
+      ],
+      "need": [
+        "the book (Core activities 11.1 and 11.2)",
+        "10 beans or small sweets",
+        "two plates"
+      ],
+      "pages": "Pages 41-44",
+      "book": "Your child pairs things up to find odd and even numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Partners at the door",
+          "mins": 5,
+          "why": "Your child learns that an even number pairs up with none left over and an odd number leaves one.",
+          "steps": [
+            "Call 6 toys or family members to line up in pairs.",
+            "Ask: \"Does everyone have a partner?\"",
+            "Try with 7. One is left.",
+            "Say: \"When everyone has a partner the number is even. When one is left over the number is odd.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child shares laddus fairly between two plates and finds which numbers share with none left over."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do you know that 9 is odd?\"",
+          "why": "Your child explains in their own words how pairing tells odd from even, rather than just remembering a rule.",
+          "good": "\"There is one left over when I make pairs.\"",
+          "next": "Ask them to prove it with counters."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "title": "Numbers in order and between",
+      "goal": "Order numbers and find a number between two others.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Neighbour numbers",
+          "mins": 5,
+          "do": "Say a number and ask 'What number comes just before? just after?' (for 7: 6 and 8). Do 3, 9, 12, 18."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 12.1",
+          "mins": 8,
+          "do": "Open the book at Core activity 12.1 Numbers in order. Find the pages whose footer says '12.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use number cards to put them in order."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 12.2",
+          "mins": 7,
+          "do": "Open the book at Core activity 12.2 Between. Find the pages whose footer says '12.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'Which number lives between these two?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 10,
+          "do": "Do Worksheet 3 (challenge). Ask your child to give a reason for each answer.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "the book (Core activities 12.1 and 12.2)",
+        "number cards 0 to 20",
+        "pencil"
+      ],
+      "pages": "Pages 45-48",
+      "book": "Your child puts numbers in order and finds a number between two others.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What number comes just before 7? Just after?\"",
+          "why": "Your child learns the neighbours of a number and uses them to find their place in order.",
+          "next": "Do 3, 9, 12 and 18."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which number lives between 14 and 16?\"",
+          "why": "Your child learns what \"between\" means for numbers.",
+          "next": "Use number cards in a line to show it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a number between 4 and 5?\"",
+          "why": "Your child learns that whole numbers have no whole number between neighbours, and finds that this question leads to bigger ideas they will meet later.",
+          "next": "Do not give an answer. Say you will come back to it when they learn about parts of a whole.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "title": "Review and teach it back",
+      "goal": "Review the unit and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: 'Count to 20.' 'What makes 10 with 6?' 'Double 4?' 'Is 9 odd or even?' 'What number is between 14 and 16?'"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud and let your child answer with beans or fingers. Write down any they miss and look at them again tomorrow."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 12,
+          "do": "Ask your child to teach a soft toy how to make ten with beans, and how to find out if a number is odd or even. Then ask the big question: 'Who decided what the number 7 looks like?' Listen. Say 'People chose, and then everyone shared it.' Hand your child the pencil to draw their favourite thing they counted in this unit."
+        }
+      ],
+      "need": [
+        "a soft toy",
+        "beans",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "Your child reviews what the chapter covered.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count to 20. What makes 10 with 6? Double 4? Is 9 odd or even? What number is between 14 and 16?\"",
+          "why": "Your child brings together what they know from the whole chapter in a few quick questions.",
+          "next": "Write down any they miss and try them again tomorrow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "A soft toy and beans",
+          "why": "Your child understands an idea better when they teach it to someone else.",
+          "steps": [
+            "Ask your child to teach a soft toy how to make ten with beans.",
+            "Ask them to teach how to find out if a number is odd or even.",
+            "Hand them the pencil to draw their favourite thing they counted."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided what the number 7 looks like?\"",
+          "why": "Your child learns that people chose the number signs and then everyone shared them, and that the number signs we use came from India.",
+          "good": "\"People chose it, and everyone shared it.\"",
+          "next": "Say: \"People chose, and then everyone shared it.\"",
+          "open": true
+        }
+      ]
+    }
   ],
-  [
-   "odd",
-   "a number that leaves one over when you pair"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Numbers to ten",
+      "day": 4,
+      "sections": [
+        [
+          "A. Counting and pairs",
+          [
+            {
+              "t": "mcq",
+              "p": "Which number comes after 7?",
+              "opts": [
+                "6",
+                "8",
+                "9",
+                "10"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "5 and ____ make 10.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 take away 4 is ____.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "7 and 3 together make:",
+              "opts": [
+                "9",
+                "10",
+                "11",
+                "4"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match each double to its answer.",
+              "pairs": [
+                [
+                  "1 + 1",
+                  "2"
+                ],
+                [
+                  "2 + 2",
+                  "4"
+                ],
+                [
+                  "3 + 3",
+                  "6"
+                ],
+                [
+                  "4 + 4",
+                  "8"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Doubles and none",
+          [
+            {
+              "t": "fill",
+              "p": "Double 5 is ____.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "10 take away 10 leaves:",
+              "opts": [
+                "0",
+                "1",
+                "10",
+                "20"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A butterfly has 2 pairs of wings. How many wings?",
+              "opts": [
+                "2",
+                "3",
+                "4",
+                "6"
+              ],
+              "a": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw 10 dots in two colours. How many dots of each colour did you draw?"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Estimating, pairs and ten and more",
+      "day": 9,
+      "sections": [
+        [
+          "A. Pairs and guesses",
+          [
+            {
+              "t": "mcq",
+              "p": "Which pair does NOT make 10?",
+              "opts": [
+                "3 and 7",
+                "6 and 4",
+                "5 and 4",
+                "8 and 2"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "4 + ____ = 9",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 take away ____ leaves 3.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A handful of beans is about as many as the fingers on both hands. Which is the best guess?",
+              "opts": [
+                "3",
+                "10",
+                "50",
+                "100"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Ten and more",
+          [
+            {
+              "t": "fill",
+              "p": "10 and 6 more make ____.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 + 4 = ____",
+              "a": [
+                "14"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What comes after 19?",
+              "opts": [
+                "18",
+                "20",
+                "21",
+                "30"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "20, 21, 22, ____",
+              "a": [
+                "23"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Write two pairs that make 10.",
+              "cols": [
+                "First",
+                "Second"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "write",
+              "p": "Say how you would guess how many grains of rice are on a spoon.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Odd, even and in order",
+      "day": 13,
+      "sections": [
+        [
+          "A. Odd and even",
+          [
+            {
+              "t": "sort",
+              "p": "Sort the numbers into even and odd.",
+              "items": [
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "cats": [
+                "even",
+                "odd"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Anu has 7 sweets. She shares them equally between two friends. What happens?",
+              "opts": [
+                "Nothing is left over",
+                "1 is left over",
+                "2 are left over",
+                "She has none"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Double a number is 14. The number is ____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is even?",
+              "opts": [
+                "11",
+                "12",
+                "13",
+                "15"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Order and between",
+          [
+            {
+              "t": "mcq",
+              "p": "Which number is between 14 and 16?",
+              "opts": [
+                "13",
+                "15",
+                "17",
+                "20"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Smallest first: 9, 3, 7 becomes ____, ____, ____.",
+              "a": [
+                "3",
+                "7",
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The number before 20 is ____ and the number after 20 is ____.",
+              "a": [
+                "19",
+                "21"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each number to its partner to make 10.",
+              "pairs": [
+                [
+                  "1",
+                  "9"
+                ],
+                [
+                  "2",
+                  "8"
+                ],
+                [
+                  "3",
+                  "7"
+                ],
+                [
+                  "4",
+                  "6"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why can you not share 9 beans into two equal heaps?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "estimate",
-   "a sensible guess about how many"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "All the pairs of 6",
+      "day": 6,
+      "question": "In how many ways can 6 beans be split into two heaps, and what is the pattern?",
+      "need": [
+        "6 beans",
+        "paper and pencil",
+        "two cups"
+      ],
+      "steps": [
+        "Count out 6 beans.",
+        "Split them into two heaps any way you like, such as 2 and 4.",
+        "Write the pair.",
+        "Move one bean from one heap to the other and write the new pair.",
+        "Keep going until you have all the pairs, from 0 and 6 to 6 and 0."
+      ],
+      "predict": "Ask: 'How many different pairs do you think there are?' Write the guess.",
+      "observe": "The pairs 0+6, 1+5, 2+4, 3+3, 4+2, 5+1, 6+0. When one heap goes up by one the other goes down by one, and 3+3 is a double.",
+      "why": "Whenever the total stays 6, a bean taken from one heap goes to the other. If we count 0 and 6 there are 7 pairs. Writing 2+4 and 4+2 both is our choice; some people count them as the same pair.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Guess the handful",
+      "day": 8,
+      "question": "How close can we get when we guess how many, and does practice help?",
+      "need": [
+        "a bowl of beans",
+        "a cup",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take a small handful of beans (fewer than 20) and hide it in your closed hand.",
+        "Open it quickly on the table and ask your child to guess.",
+        "Write the guess.",
+        "Count the beans together in twos or by touching each once.",
+        "Write the real number and say how close the guess was. Repeat three times."
+      ],
+      "predict": "Ask: 'How close do you think your guess will be?'",
+      "observe": "A small table of guesses and true counts. Do the guesses get nearer each time? Do children guess lower or higher?",
+      "why": "Guessing well means using something you know, like a ten you can see. People who guess often get better. A guess is not a wrong answer; it is a first step.",
+      "safety": "",
+      "time": "15 minutes"
+    }
   ],
-  [
-   "between",
-   "in the middle of two numbers, like 15 between 14 and 16"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: counting the shopping",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "vegetables, fruit or spoons from your kitchen",
+        "a plate"
+      ],
+      "steps": [
+        "Put ten of one thing on the table (for example 10 bananas, or 10 spoons).",
+        "Let your child move them one at a time to a plate and say each number.",
+        "Ask 'How many on the plate?' Put the last-said number as the answer.",
+        "Try 7 tomatoes and then 9 onions."
+      ],
+      "outcome": "A child who counts real things, touching each once, and says the last number as the total."
+    },
+    {
+      "id": "a2",
+      "title": "Bead string of ten",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "10 beads or buttons",
+        "thread or string",
+        "two crayons",
+        "paper"
+      ],
+      "steps": [
+        "Thread ten beads on a string, or draw ten circles in a row.",
+        "Colour some red and the rest blue.",
+        "Say 'Four red and six blue make ten.'",
+        "Do five different colourings."
+      ],
+      "outcome": "A bead string of ten with pairs written beside it."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: doubles in living things",
+      "day": 5,
+      "mins": 10,
+      "need": [
+        "a nature book or pictures of insects",
+        "paper and pencil",
+        "(or) a walk outside to look at insects"
+      ],
+      "steps": [
+        "Ask: 'A butterfly has 2 pairs of wings. How many wings?' (4)",
+        "Look at an ant picture. Count its legs (6). Is that a double? (double 3)",
+        "Count a spider's legs (8, double 4). Say that spiders are not insects.",
+        "Look at your own body: eyes, ears, hands, legs. Which numbers come in twos?",
+        "Draw one of the animals and write its double."
+      ],
+      "outcome": "A drawing of an animal with its double written beside it, and a child who knows that many bodies come in pairs."
+    },
+    {
+      "id": "a4",
+      "title": "Make-ten card game",
+      "day": 10,
+      "mins": 10,
+      "need": [
+        "number cards 0 to 10, two sets"
+      ],
+      "steps": [
+        "Shuffle both sets and put the cards face down in rows.",
+        "Take turns turning two cards.",
+        "If the two make ten, keep them; if not, turn them back.",
+        "Play until all pairs are found; the one with more pairs wins, but notice that everyone helps find the pairs."
+      ],
+      "outcome": "Pairs of ten learned by playing."
+    },
+    {
+      "id": "a5",
+      "title": "Maths in life: sharing sweets",
+      "day": 12,
+      "mins": 10,
+      "need": [
+        "10 beans or small sweets",
+        "two plates"
+      ],
+      "steps": [
+        "Put 1 bean on the table and share it between the two plates. Can you do it with none left over?",
+        "Try 2, 3, 4, up to 10.",
+        "Write the numbers that share fairly in one list and those that do not in another.",
+        "Say which list is even and which is odd."
+      ],
+      "outcome": "Two lists of numbers: even (2, 4, 6, 8, 10) and odd (1, 3, 5, 7, 9)."
+    }
   ],
-  [
-   "take away",
-   "remove some and see what is left"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The people of India, who built the number signs we use",
+      "idea": "Our digits 0 to 9 and the idea that where a digit stands tells its value grew out of the number system used in India. Indian numerals with a sign for zero are found in writings from about the 800s CE, such as a temple inscription at Gwalior, and Brahmagupta wrote rules for zero in a book of 628 CE.",
+      "then": "Mathematicians in the Arab world such as al-Khwarizmi (about 780 to 850) wrote about the Indian way of counting and it spread to Europe, where people called the digits 'Arabic numbers'. Many people at first kept using Roman numerals.",
+      "now": "The digits are used all over the world. Other peoples had other number signs: the Romans wrote I, V, X; the Maya counted in twenties.",
+      "status": "accepted",
+      "ask": "Which numbers do you see every day? Could we have used other signs, like a leaf for one? What would stay the same?",
+      "day": 11
+    }
   ],
-  [
-   "zero",
-   "the number for none"
+  "check": [
+    {
+      "q": "What number comes after 19?",
+      "a": "Twenty."
+    },
+    {
+      "q": "What goes with 6 to make 10?",
+      "a": "4."
+    },
+    {
+      "q": "What is double 4?",
+      "a": "8."
+    },
+    {
+      "q": "Is 7 odd or even? How do you know?",
+      "a": "Odd: if you pair 7 beans, one is left over."
+    },
+    {
+      "q": "Which number is between 14 and 16?",
+      "a": "15."
+    },
+    {
+      "q": "Which is more, 12 or 9? How do you know?",
+      "a": "12, because it comes later when we count."
+    },
+    {
+      "q": "Why do many people count in tens?",
+      "a": "We have ten fingers. It is a choice people made; others counted in twenties, as the Maya did."
+    }
   ]
- ],
- "day_mins": 30,
- "days": [
-  {
-   "n": 1,
-   "title": "Numbers all around us",
-   "goal": "Say and recognise the numbers 0 to 10 and notice where they live in our home.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Number hunt",
-     "mins": 5,
-     "do": "Go on a number hunt in one room. Ask your child to find things that have a number on them: a clock, a calendar, a phone, a packet, a house number. Each time ask 'What number is that? Say it for me.' Write the ones found on a sheet of paper. Good answers: 4 on a bus ticket, 2 on a switch board. If stuck, point at the clock and ask for any one number."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 1.1",
-     "mins": 12,
-     "do": "Open the book at Core activity 1.1 Recognising and saying numbers up to ten. Find the pages whose footer says '1.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say each number out loud as they touch it. If a number is hard to read, build it with that many beans first."
-    },
-    {
-     "kind": "do",
-     "title": "Number cards line-up",
-     "mins": 8,
-     "do": "Write the numbers 0 to 10 on small cards (one per card). Mix them up face up on the floor. Ask your child to put them in a line from the smallest and say each one aloud as it goes down. Then hide one card, cover the line with a hand, and ask 'Which one is missing?' Praise the looking, not the speed."
-    },
-    {
-     "kind": "talk",
-     "title": "Who chose these shapes?",
-     "mins": 5,
-     "do": "Show your child the written 7 and say 'Somebody a long time ago decided this shape means seven. We all agreed.' Ask: 'Could we use a picture of a leaf to mean seven instead?' Listen. Say 'Yes, if everyone agreed! Numbers are signs people chose to share.'"
-    }
-   ],
-   "need": [
-    "the book (Unit 1A, Core activity 1.1)",
-    "paper and pencil",
-    "11 small cards or paper squares",
-    "beans or counters"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Counting to ten",
-   "goal": "Count up to ten things one by one and know the last number said tells how many.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count the steps",
-     "mins": 5,
-     "do": "Count aloud together as you walk five steps, then clap ten claps. Ask 'What number did we say last?' Say 'The last number tells us how many.' Do it twice with different things, such as ten jumps."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 1.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 1.2 Counting to ten. Find the pages whose footer says '1.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to touch each picture once only and say the number as they touch. If they lose their place, put a small mark on each thing counted."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: counting the shopping",
-     "mins": 10,
-     "do": "Do Activity a1. Sit with the family's real vegetables, fruit or spoons and let your child count ten of something, move each item to a new pile as it is counted, and say how many at the end.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Does the order change the count?",
-     "mins": 5,
-     "do": "Line up 6 beans, count them (6). Then push the same beans into a ring and ask 'How many now? Do I need to count again?' Listen. Say 'The number stays the same, however we arrange them.' Try once more, spreading them out."
-    }
-   ],
-   "need": [
-    "the book (Core activity 1.2)",
-    "10 or more beans or spoons",
-    "a plate",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Make ten",
-   "goal": "Find how many more are needed to make ten.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Fingers to ten",
-     "mins": 5,
-     "do": "Hold up some fingers, for example 6. Ask 'How many more to make ten fingers?' (4). Do it with 3, 7, 8. Let your child show the fingers that are down. If stuck, count the folded fingers aloud."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 2.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 2.1 Make ten. Find the pages whose footer says '2.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Give your child 10 counters so they can show each question. Ask 'How many do you have? How many more do you need?'"
-    },
-    {
-     "kind": "act",
-     "title": "Bead string of ten",
-     "mins": 10,
-     "do": "Do Activity a2. Thread 10 beads or buttons, or draw 10 circles in a row. Colour some red and the rest blue. Say 'Three red and ___ blue make ten.' Do five different colourings.",
-     "ref": "a2"
-    },
-    {
-     "kind": "review",
-     "title": "Ten story",
-     "mins": 5,
-     "do": "Say 'Ten people are in an auto and 4 are inside; how many are still waiting outside?' (6). Make up one story together and tell it with the beans."
-    }
-   ],
-   "need": [
-    "the book (Core activity 2.1)",
-    "10 beads, buttons or beans",
-    "two crayons",
-    "paper"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Ten take away",
-   "goal": "Take away from ten and say what is left; first worksheet.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Disappearing beans",
-     "mins": 5,
-     "do": "Put 10 beans on the table. Cover some with a cloth, say 'I took away 3 under the cloth', and ask how many are showing (7). Do four rounds. Ask 'How did you know?' Good answers: 'I counted' or 'I know 3 and 7 make ten.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 2.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 2.2 Ten take away. Find the pages whose footer says '2.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child cross out pictures or move counters to take away, then say the number left."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: core",
-     "mins": 10,
-     "do": "Do Worksheet 1 (core) with your child, one question at a time. Ask for the reason for each: 'How do you know?' If stuck, use beans.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "talk",
-     "title": "Zero left",
-     "mins": 5,
-     "do": "Take away all 10 beans. Ask 'How many are left?' (none, zero, 0). Say 'Zero is a number too: the number for none.' Ask 'Where in the house is there zero of something?'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 2.2)",
-    "10 beans",
-    "a cloth",
-    "pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Doubles",
-   "goal": "Know that a double is the same number added to itself, and find doubles in the living world.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Mirror hands",
-     "mins": 5,
-     "do": "Hold up 3 fingers on one hand and 3 on the other. Say 'Three and three, a double.' Ask 'How many fingers in all?' (6). Do double 1, 2, 4, 5. Ask 'Why are they called doubles?' Good answer: 'Two of the same.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 2.3",
-     "mins": 10,
-     "do": "Open the book at Core activity 2.3 Doubles. Find the pages whose footer says '2.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child draw or lay out two equal groups and count all."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: doubles in living things",
-     "mins": 10,
-     "do": "Do Activity a3. Look at pictures or real insects, birds and your own body. Ask 'A bird has two wings, a butterfly has two pairs of wings: how many wings is that?' (4). Count the legs of an ant (6, which is double 3) and a spider (8, double 4).",
-     "ref": "a3"
-    },
-    {
-     "kind": "think",
-     "title": "Is every number a double?",
-     "mins": 5,
-     "do": "Ask 'Can we make 5 by doubling a whole number?' Try with beans: two heaps that are the same; 5 beans always leave one extra. Say 'That's a big idea we will meet again on odd and even.' Do not rush the answer."
-    }
-   ],
-   "need": [
-    "the book (Core activity 2.3)",
-    "beans",
-    "pictures of a butterfly, an ant and a spider, or a nature book"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Number pairs less than ten",
-   "goal": "Break numbers smaller than ten into two parts in different ways.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Hidden beans",
-     "mins": 5,
-     "do": "Show 5 beans in your hand, put some under one cup and some under the other, and say 'There are 5 altogether; I can see 2.' Ask how many are hiding (3). Do again with 6 and 4."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 4.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 4.1 Number pairs less than ten. Find the pages whose footer says '4.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'What is the other part?' for each. Use beans in two cups if needed."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: all the pairs of 6",
-     "mins": 10,
-     "do": "Do Experiment e1. Your child splits 6 beans into two heaps in every way they can and writes each pair. Predict first: 'How many different pairs?' After, ask 'What do you notice when one heap grows?' (the other shrinks).",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "Is 2 and 4 the same as 4 and 2?",
-     "mins": 5,
-     "do": "Show 2 beans and 4 beans. Swap places. Ask 'Same total?' Say 'Yes, in adding the order does not change the total. People decided to count 2 and 4 as one pair.'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 4.1)",
-    "10 beans",
-    "two cups",
-    "paper"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Ten and a bit more",
-   "goal": "Make numbers from 11 to 20 as ten and some more.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Ten fingers and more",
-     "mins": 5,
-     "do": "Hold up all ten fingers and then 3 more (a helper's hand). Ask 'How many?' Say 'Ten and three is thirteen.' Do 12, 15, 18. Ask 'What do you see in the number 15? Where is the ten?'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 4.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 4.2 Ten and a bit more. Find the pages whose footer says '4.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to show each number as a ten and some more with counters."
-    },
-    {
-     "kind": "act",
-     "title": "Ten-frame",
-     "mins": 10,
-     "do": "Fold paper into two rows of five squares (a ten frame). Fill it with ten counters. Put 4 more on a new sheet and say 'ten and four is fourteen'. Do 11, 16, 19. Make a card for each, writing 10 + 4 = 14."
-    },
-    {
-     "kind": "review",
-     "title": "Quick quiz",
-     "mins": 5,
-     "do": "Ask 'What is ten and 7?' 'What is 10 and 1?' 'What comes after 14?' Let your child answer with beans or fingers."
-    }
-   ],
-   "need": [
-    "the book (Core activity 4.2)",
-    "20 counters",
-    "paper",
-    "pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Estimating",
-   "goal": "Make a sensible guess of how many, then check by counting.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Handful guess",
-     "mins": 5,
-     "do": "Take a small handful of beans, show them to your child for three seconds and ask for a guess. Count them together. Ask 'Was your guess close? Was it too high or too low?' Say 'A good guess is not random; we use what we know.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 5.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 5.1 Estimating. Find the pages whose footer says '5.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask for a guess before counting every time. Praise a guess that is near, not only exact."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: guess the handful",
-     "mins": 10,
-     "do": "Do Experiment e2. Three rounds: guess, count, write both, compare. Notice if guesses get closer.",
-     "ref": "e2"
-    },
-    {
-     "kind": "talk",
-     "title": "Why estimate?",
-     "mins": 5,
-     "do": "Ask 'When do we guess how many instead of counting?' Good answers: 'a crowd', 'sweets in a jar', 'stars'. Say 'Guessing helps us know if something is about right.'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 5.1)",
-    "a bowl of beans",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "More estimating; worksheet 2",
-   "goal": "Use a known amount to guess others and practise with a worksheet.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Use a ten to guess",
-     "mins": 5,
-     "do": "Put 10 beans in a pile. Show a larger heap and ask 'About how many? Is it more than the ten pile? Twice as much?' Count to check. Say 'Using a ten helps our guess.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 5.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 5.2 More estimating. Find the pages whose footer says '5.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say 'I think about ___' before counting, and to explain what helped."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: stretch",
-     "mins": 10,
-     "do": "Do Worksheet 2 (stretch). Let your child use beans for any hard question.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Estimate or count?",
-     "mins": 5,
-     "do": "Ask 'Which of these would you count and which would you estimate: pencils in your box, grains of rice in a bag, steps to the gate?' Listen to the reason."
-    }
-   ],
-   "need": [
-    "the book (Core activity 5.2)",
-    "beans",
-    "pencil"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Number pairs to ten",
-   "goal": "Know the pairs of numbers that make ten.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Partner to ten",
-     "mins": 5,
-     "do": "Say 'Seven!' and let your child say its partner for ten (3). Do 2, 9, 5, 6, 1, 4, 8. If stuck, show on fingers. Reverse: your child calls a number and you answer."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 7.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 7.1 Number pairs to ten. Find the pages whose footer says '7.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Let your child use a bead string or a ten frame to show each pair."
-    },
-    {
-     "kind": "act",
-     "title": "Make-ten card game",
-     "mins": 10,
-     "do": "Play Activity a4 with number cards 0 to 10: lay them face down; each player turns two; if they make ten the player keeps the pair; otherwise turn them back. Play until all pairs are found.",
-     "ref": "a4"
-    },
-    {
-     "kind": "think",
-     "title": "The pattern of pairs",
-     "mins": 5,
-     "do": "Write 1+9, 2+8, 3+7, 4+6, 5+5 in a column. Ask 'What do you notice? What happens to the first numbers? to the second?' (one goes up by one, the other goes down by one)."
-    }
-   ],
-   "need": [
-    "the book (Core activity 7.1)",
-    "number cards 0 to 10, two sets",
-    "bead string or ten frame"
-   ]
-  },
-  {
-   "n": 11,
-   "title": "Beyond 20",
-   "goal": "Count and read numbers past twenty.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count to thirty",
-     "mins": 5,
-     "do": "Count together from 1 to 30, clapping on each tens number (10, 20, 30). Ask 'What comes after 20? After 29?' Let your child lead one round."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 7.2",
-     "mins": 10,
-     "do": "Open the book at Core activity 7.2 Beyond 20. Find the pages whose footer says '7.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Group things in tens and ones when counting a big set. If numbers beyond 20 are hard, use two ten-frames."
-    },
-    {
-     "kind": "read",
-     "title": "Voice: where our numbers come from",
-     "mins": 5,
-     "do": "Read Voice v1 aloud to your child in your own words and ask the question.",
-     "ref": "v1"
-    },
-    {
-     "kind": "game",
-     "title": "Say my next number",
-     "mins": 10,
-     "do": "Play 'say my next number'. Say a number from 18 to 28 and your child says the one after it; swap roles and make one deliberate mistake for your child to catch. Then write 21 to 30 on ten paper squares, shuffle them and let your child put them in order. Ask 'What is the same in 21, 22, 23?' (they all start with 2, which means two tens)."
-    }
-   ],
-   "need": [
-    "the book (Core activity 7.2)",
-    "counters",
-    "a 1 to 30 number strip, if you have one"
-   ]
-  },
-  {
-   "n": 12,
-   "title": "Even and odd numbers",
-   "goal": "Pair things up to see which numbers are even and which are odd.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Partners at the door",
-     "mins": 5,
-     "do": "Call 6 children's toys or family members to line up in pairs. Ask 'Does everyone have a partner?' Try with 7 (one is left). Say 'When everyone has a partner the number is even; when one is left over the number is odd.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 11.1",
-     "mins": 8,
-     "do": "Open the book at Core activity 11.1 Pairs – even numbers. Find the pages whose footer says '11.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Pair counters to check each number."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 11.2",
-     "mins": 7,
-     "do": "Open the book at Core activity 11.2 Odd numbers. Find the pages whose footer says '11.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask your child to say how they know a number is odd."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: sharing sweets",
-     "mins": 10,
-     "do": "Do Activity a5. Share the numbers 1 to 10 of laddus (or beans) between two plates and decide which numbers share fairly with none left over.",
-     "ref": "a5"
-    }
-   ],
-   "need": [
-    "the book (Core activities 11.1 and 11.2)",
-    "10 beans or small sweets",
-    "two plates"
-   ]
-  },
-  {
-   "n": 13,
-   "title": "Numbers in order and between",
-   "goal": "Order numbers and find a number between two others.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Neighbour numbers",
-     "mins": 5,
-     "do": "Say a number and ask 'What number comes just before? just after?' (for 7: 6 and 8). Do 3, 9, 12, 18."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 12.1",
-     "mins": 8,
-     "do": "Open the book at Core activity 12.1 Numbers in order. Find the pages whose footer says '12.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Use number cards to put them in order."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 12.2",
-     "mins": 7,
-     "do": "Open the book at Core activity 12.2 Between. Find the pages whose footer says '12.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'Which number lives between these two?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: challenge",
-     "mins": 10,
-     "do": "Do Worksheet 3 (challenge). Ask your child to give a reason for each answer.",
-     "ref": "ws3"
-    }
-   ],
-   "need": [
-    "the book (Core activities 12.1 and 12.2)",
-    "number cards 0 to 20",
-    "pencil"
-   ]
-  },
-  {
-   "n": 14,
-   "title": "Review and teach it back",
-   "goal": "Review the unit and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 8,
-     "do": "Ask: 'Count to 20.' 'What makes 10 with 6?' 'Double 4?' 'Is 9 odd or even?' 'What number is between 14 and 16?'"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud and let your child answer with beans or fingers. Write down any they miss and look at them again tomorrow."
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 12,
-     "do": "Ask your child to teach a soft toy how to make ten with beans, and how to find out if a number is odd or even. Then ask the big question: 'Who decided what the number 7 looks like?' Listen. Say 'People chose, and then everyone shared it.' Hand your child the pencil to draw their favourite thing they counted in this unit."
-    }
-   ],
-   "need": [
-    "a soft toy",
-    "beans",
-    "paper and pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Numbers to ten",
-   "day": 4,
-   "sections": [
-    [
-     "A. Counting and pairs",
-     [
-      {
-       "t": "mcq",
-       "p": "Which number comes after 7?",
-       "opts": [
-        "6",
-        "8",
-        "9",
-        "10"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "5 and ____ make 10.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "10 take away 4 is ____.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "7 and 3 together make:",
-       "opts": [
-        "9",
-        "10",
-        "11",
-        "4"
-       ],
-       "a": 1
-      },
-      {
-       "t": "match",
-       "p": "Match each double to its answer.",
-       "pairs": [
-        [
-         "1 + 1",
-         "2"
-        ],
-        [
-         "2 + 2",
-         "4"
-        ],
-        [
-         "3 + 3",
-         "6"
-        ],
-        [
-         "4 + 4",
-         "8"
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Doubles and none",
-     [
-      {
-       "t": "fill",
-       "p": "Double 5 is ____.",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "10 take away 10 leaves:",
-       "opts": [
-        "0",
-        "1",
-        "10",
-        "20"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "A butterfly has 2 pairs of wings. How many wings?",
-       "opts": [
-        "2",
-        "3",
-        "4",
-        "6"
-       ],
-       "a": 2
-      },
-      {
-       "t": "draw",
-       "p": "Draw 10 dots in two colours. How many dots of each colour did you draw?"
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Estimating, pairs and ten and more",
-   "day": 9,
-   "sections": [
-    [
-     "A. Pairs and guesses",
-     [
-      {
-       "t": "mcq",
-       "p": "Which pair does NOT make 10?",
-       "opts": [
-        "3 and 7",
-        "6 and 4",
-        "5 and 4",
-        "8 and 2"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "4 + ____ = 9",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "10 take away ____ leaves 3.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A handful of beans is about as many as the fingers on both hands. Which is the best guess?",
-       "opts": [
-        "3",
-        "10",
-        "50",
-        "100"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Ten and more",
-     [
-      {
-       "t": "fill",
-       "p": "10 and 6 more make ____.",
-       "a": [
-        "16"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "10 + 4 = ____",
-       "a": [
-        "14"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "What comes after 19?",
-       "opts": [
-        "18",
-        "20",
-        "21",
-        "30"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "20, 21, 22, ____",
-       "a": [
-        "23"
-       ]
-      },
-      {
-       "t": "table",
-       "p": "Write two pairs that make 10.",
-       "cols": [
-        "First",
-        "Second"
-       ],
-       "rows": 3
-      },
-      {
-       "t": "write",
-       "p": "Say how you would guess how many grains of rice are on a spoon.",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Odd, even and in order",
-   "day": 13,
-   "sections": [
-    [
-     "A. Odd and even",
-     [
-      {
-       "t": "sort",
-       "p": "Sort the numbers into even and odd.",
-       "items": [
-        "2",
-        "3",
-        "4",
-        "5",
-        "6",
-        "7",
-        "8",
-        "9"
-       ],
-       "cats": [
-        "even",
-        "odd"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Anu has 7 sweets. She shares them equally between two friends. What happens?",
-       "opts": [
-        "Nothing is left over",
-        "1 is left over",
-        "2 are left over",
-        "She has none"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Double a number is 14. The number is ____.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number is even?",
-       "opts": [
-        "11",
-        "12",
-        "13",
-        "15"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Order and between",
-     [
-      {
-       "t": "mcq",
-       "p": "Which number is between 14 and 16?",
-       "opts": [
-        "13",
-        "15",
-        "17",
-        "20"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Smallest first: 9, 3, 7 becomes ____, ____, ____.",
-       "a": [
-        "3",
-        "7",
-        "9"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The number before 20 is ____ and the number after 20 is ____.",
-       "a": [
-        "19",
-        "21"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match each number to its partner to make 10.",
-       "pairs": [
-        [
-         "1",
-         "9"
-        ],
-        [
-         "2",
-         "8"
-        ],
-        [
-         "3",
-         "7"
-        ],
-        [
-         "4",
-         "6"
-        ]
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why can you not share 9 beans into two equal heaps?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "All the pairs of 6",
-   "day": 6,
-   "question": "In how many ways can 6 beans be split into two heaps, and what is the pattern?",
-   "need": [
-    "6 beans",
-    "paper and pencil",
-    "two cups"
-   ],
-   "steps": [
-    "Count out 6 beans.",
-    "Split them into two heaps any way you like, such as 2 and 4.",
-    "Write the pair.",
-    "Move one bean from one heap to the other and write the new pair.",
-    "Keep going until you have all the pairs, from 0 and 6 to 6 and 0."
-   ],
-   "predict": "Ask: 'How many different pairs do you think there are?' Write the guess.",
-   "observe": "The pairs 0+6, 1+5, 2+4, 3+3, 4+2, 5+1, 6+0. When one heap goes up by one the other goes down by one, and 3+3 is a double.",
-   "why": "Whenever the total stays 6, a bean taken from one heap goes to the other. If we count 0 and 6 there are 7 pairs. Writing 2+4 and 4+2 both is our choice; some people count them as the same pair.",
-   "safety": "",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Guess the handful",
-   "day": 8,
-   "question": "How close can we get when we guess how many, and does practice help?",
-   "need": [
-    "a bowl of beans",
-    "a cup",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Take a small handful of beans (fewer than 20) and hide it in your closed hand.",
-    "Open it quickly on the table and ask your child to guess.",
-    "Write the guess.",
-    "Count the beans together in twos or by touching each once.",
-    "Write the real number and say how close the guess was. Repeat three times."
-   ],
-   "predict": "Ask: 'How close do you think your guess will be?'",
-   "observe": "A small table of guesses and true counts. Do the guesses get nearer each time? Do children guess lower or higher?",
-   "why": "Guessing well means using something you know, like a ten you can see. People who guess often get better. A guess is not a wrong answer; it is a first step.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: counting the shopping",
-   "day": 2,
-   "mins": 10,
-   "need": [
-    "vegetables, fruit or spoons from your kitchen",
-    "a plate"
-   ],
-   "steps": [
-    "Put ten of one thing on the table (for example 10 bananas, or 10 spoons).",
-    "Let your child move them one at a time to a plate and say each number.",
-    "Ask 'How many on the plate?' Put the last-said number as the answer.",
-    "Try 7 tomatoes and then 9 onions."
-   ],
-   "outcome": "A child who counts real things, touching each once, and says the last number as the total."
-  },
-  {
-   "id": "a2",
-   "title": "Bead string of ten",
-   "day": 3,
-   "mins": 10,
-   "need": [
-    "10 beads or buttons",
-    "thread or string",
-    "two crayons",
-    "paper"
-   ],
-   "steps": [
-    "Thread ten beads on a string, or draw ten circles in a row.",
-    "Colour some red and the rest blue.",
-    "Say 'Four red and six blue make ten.'",
-    "Do five different colourings."
-   ],
-   "outcome": "A bead string of ten with pairs written beside it."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: doubles in living things",
-   "day": 5,
-   "mins": 10,
-   "need": [
-    "a nature book or pictures of insects",
-    "paper and pencil",
-    "(or) a walk outside to look at insects"
-   ],
-   "steps": [
-    "Ask: 'A butterfly has 2 pairs of wings. How many wings?' (4)",
-    "Look at an ant picture. Count its legs (6). Is that a double? (double 3)",
-    "Count a spider's legs (8, double 4). Say that spiders are not insects.",
-    "Look at your own body: eyes, ears, hands, legs. Which numbers come in twos?",
-    "Draw one of the animals and write its double."
-   ],
-   "outcome": "A drawing of an animal with its double written beside it, and a child who knows that many bodies come in pairs."
-  },
-  {
-   "id": "a4",
-   "title": "Make-ten card game",
-   "day": 10,
-   "mins": 10,
-   "need": [
-    "number cards 0 to 10, two sets"
-   ],
-   "steps": [
-    "Shuffle both sets and put the cards face down in rows.",
-    "Take turns turning two cards.",
-    "If the two make ten, keep them; if not, turn them back.",
-    "Play until all pairs are found; the one with more pairs wins, but notice that everyone helps find the pairs."
-   ],
-   "outcome": "Pairs of ten learned by playing."
-  },
-  {
-   "id": "a5",
-   "title": "Maths in life: sharing sweets",
-   "day": 12,
-   "mins": 10,
-   "need": [
-    "10 beans or small sweets",
-    "two plates"
-   ],
-   "steps": [
-    "Put 1 bean on the table and share it between the two plates. Can you do it with none left over?",
-    "Try 2, 3, 4, up to 10.",
-    "Write the numbers that share fairly in one list and those that do not in another.",
-    "Say which list is even and which is odd."
-   ],
-   "outcome": "Two lists of numbers: even (2, 4, 6, 8, 10) and odd (1, 3, 5, 7, 9)."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The people of India, who built the number signs we use",
-   "idea": "Our digits 0 to 9 and the idea that where a digit stands tells its value grew out of the number system used in India. Written Indian numerals with a sign for zero are found in books from about the 600s CE, such as Brahmagupta's of 628 CE.",
-   "then": "Mathematicians in the Arab world such as al-Khwarizmi (about 780 to 850) wrote about the Indian way of counting and it spread to Europe, where people called the digits 'Arabic numbers'. Many people at first kept using Roman numerals.",
-   "now": "The digits are used all over the world. Other peoples had other number signs: the Romans wrote I, V, X; the Maya counted in twenties.",
-   "status": "accepted",
-   "ask": "Which numbers do you see every day? Could we have used other signs, like a leaf for one? What would stay the same?",
-   "day": 11
-  }
- ],
- "check": [
-  {
-   "q": "What number comes after 19?",
-   "a": "Twenty."
-  },
-  {
-   "q": "What goes with 6 to make 10?",
-   "a": "4."
-  },
-  {
-   "q": "What is double 4?",
-   "a": "8."
-  },
-  {
-   "q": "Is 7 odd or even? How do you know?",
-   "a": "Odd: if you pair 7 beans, one is left over."
-  },
-  {
-   "q": "Which number is between 14 and 16?",
-   "a": "15."
-  },
-  {
-   "q": "Which is more, 12 or 9? How do you know?",
-   "a": "12, because it comes later when we count."
-  },
-  {
-   "q": "Why do many people count in tens?",
-   "a": "We have ten fingers. It is a choice people made; others counted in twenties, as the Maya did."
-  }
- ]
 }

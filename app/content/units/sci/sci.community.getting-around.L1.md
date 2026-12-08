@@ -1,7 +1,7 @@
 # Getting around: ways to travel, road signs and staying safe
 `sci.community.getting-around.L1`
 
-**Summary.** A bus driver sees a small red lamp and stops a bus as heavy as three elephants. Why does a lamp have that power? In this lesson you meet the many ways people get around, from walking to boats, buses and trains. You read road signs and signals, and test how much room a moving body needs to stop. You also meet the helpers of the road and learn when to call 112.
+**Summary.** A bus driver sees a small red lamp and stops a bus as heavy as many elephants. Why does a lamp have that power? In this lesson you meet the many ways people get around, from walking to boats, buses and trains. You read road signs and signals, and test how much room a moving body needs to stop. You also meet the helpers of the road and learn when to call 112.
 
 **Intro.** *Walk from one wall of the room to the other. That was a journey. Now think of the rice or the atta in your kitchen. How did that food reach your home? Did the rice walk?* You moved across the room with your own legs. The rice came much further, perhaps on a bullock cart, then a lorry, then a cycle or a person's shoulder. People and things are on the move all day long. In this lesson you find out how they travel, how so many travellers share one road, and what keeps them from bumping into each other.
 
@@ -90,9 +90,9 @@ Look at one Indian road for one minute. You may see walkers, cycles, scooters, a
 ### A moving thing cannot stop at once · *defined*
 **Definition:** A moving body keeps moving until something slows it down. The room a mover needs to stop is called the stopping distance. More speed needs more room.
 
-Walk fast and try to stop exactly on a line. Your feet go a little past the line. First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 25 metres to stop. That is about as long as two buses standing nose to tail. So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.
+Walk fast and try to stop exactly on a line. Your feet go a little past the line. First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 30 metres to stop on a dry road. That is about as long as two and a half buses standing nose to tail. So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.
 - e.g. On a wet road, wheels slide, and every vehicle needs even more room to stop.
-- e.g. A fast train needs about a kilometre to stop. That is why nobody should ever walk on railway tracks.
+- e.g. A fast train can need a kilometre or more to stop. That is why nobody should ever walk on railway tracks.
 - e.g. A cyclist who brakes hard still rolls forward a few metres.
 - e.g. A ball rolled across the floor keeps going after your hand lets go.
 - **Aristotle, a thinker of ancient Greece, about 350 BCE:** A moving thing stops by itself as soon as the push ends. This fitted what people saw every day: a cart stops when the bullocks stop pulling.
@@ -115,7 +115,7 @@ Red means stop and wait behind the line. Green means go, if the way is clear. Am
 - e.g. At a railway level crossing, a red lamp and a closed gate mean that a train is coming.
 - e.g. When a traffic police officer gives a hand signal, the hand counts before the lamp.
 - **People whose eyes do not tell red from green, who are more often boys and men:** They read the place of the lamp and not its colour. The top lamp is stop and the bottom lamp is go. That is one reason the order is never changed.
-- **Scientists who study light:** Air, dust and mist scatter red light less than other colours. So a red lamp can be seen from far away. This is one reason red was chosen for the most important message.
+- **Scientists who study light:** Air scatters red light a little less than other colours, so a red lamp can be seen from far away. This may be one reason red was chosen for the most important message, but nobody is sure which reasons mattered most.
 - **Railway workers of the 1800s:** The colours came from the railways, which had signals long before motor cars. On early railways red meant danger, and the other colours changed over the years until green came to mean go.
 ### The zebra crossing, and how to cross a road · *defined*
 **Definition:** A zebra crossing is a band of broad white stripes painted across a road. It marks a place for people to walk across, and drivers must slow down and let them.
@@ -128,12 +128,12 @@ Here is how to cross. Stop at the edge. Look right, then left, then right again.
 ### Road signs speak in shapes, colours and pictures · *defined*
 **Definition:** A road sign is a board that gives a message to road users through its shape, its colour and a picture.
 
-A driver has about one second to read a sign. So signs use shapes and pictures in place of long words. In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A blue board gives helpful news, such as a hospital nearby. The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word. The school-ahead sign is a red triangle with a picture of a schoolchild. The sign tells drivers to slow down, because children are near.
+A driver has about one second to read a sign. So signs use shapes and pictures in place of long words. In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A board, often blue, gives helpful news, such as a hospital nearby. The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word. The school-ahead sign is a red triangle with a picture of a schoolchild. The sign tells drivers to slow down, because children are near.
 - e.g. A picture of a horn with a line through it means no horn. You see this sign near hospitals.
 - e.g. A picture of a bump warns of a speed breaker ahead.
 - e.g. On forest roads near Mudumalai and Bandipur, signs warn that elephants and deer may cross.
 - e.g. India has many languages and scripts. A picture can be read by a driver from any state.
-- **The countries that signed the Vienna Convention on Road Signs and Signals in 1968:** They agreed to use mostly the same shapes and colours. A lorry driver who crosses a border can then read the signs without learning a new language.
+- **The countries that agreed to the Vienna Convention on Road Signs and Signals of 1968:** They agreed to use mostly the same shapes and colours. A lorry driver who crosses a border can then read the signs without learning a new language.
 - **Blind people, and the groups that speak for them:** A painted sign says nothing to a person who cannot see. A crossing also needs signals that beep, and bumpy tiles on the footpath that a foot or a cane can feel.
 ### A road rule works because everyone shares it · *defined*
 **Definition:** A road rule is an agreement that tells every road user what the others will do.
@@ -143,7 +143,7 @@ In India, vehicles keep to the left side of the road. In many countries, such as
 - e.g. On 3 September 1967, Sweden changed from keeping left to keeping right. The whole country changed on the same morning, because a rule kept by only some people is dangerous.
 - e.g. A queue at a bus stop is a rule too. Everyone knows whose turn comes next.
 - e.g. On a crowded staircase, people who keep to one side pass each other without pushing.
-- **Iain Couzin and Nigel Franks, who studied army ants in Panama and wrote about them in 2003:** Army ants on a busy trail form lanes. Ants going out keep to the two sides, and ants carrying food home keep to the middle. No ant gives orders. Each ant turns a little away from those she meets, and the lanes appear.
+- **Iain Couzin and Nigel Franks, who studied army ants and wrote about them in 2003:** Army ants on a busy trail form lanes. Ants going out keep to the two sides, and ants carrying food home keep to the middle. No ant gives orders. Each ant turns a little away from those she meets, and the lanes appear.
 - **Thomas Hobbes, an English thinker, in his book 'Leviathan' of 1651:** People keep rules mainly because they fear punishment. On this view, roads are safe because of fines and the police.
 - **Drivers and walkers at a busy Indian junction:** Written rules are only half of it. People also agree from moment to moment, with a look, a wave of the hand, a nod or a short horn. Road users are talking to each other all the time.
 ### Keeping safe as a passenger · *defined*
@@ -159,7 +159,7 @@ A passenger is moving as fast as the vehicle. If the vehicle stops suddenly, the
 
 A bus driver watches the road, three mirrors and about 50 passengers, for many hours a day. A conductor gives tickets, helps people find their stop, and signals to the driver when everyone is safely on. Traffic police officers stand at junctions in heat, rain and smoke, and guide the traffic with their hands. Train drivers, boat pilots and the keepers of railway gates do the same careful work. Other helpers are seldom seen. They sweep the roads, mend the signals at night and paint the white lines. People who deliver things by cycle carry much of a town's food and post.
 - e.g. M. Vasanthakumari of Kanyakumari began driving a Tamil Nadu government bus in 1993, and is widely described as one of the first women bus drivers in Asia.
-- e.g. Surekha Yadav of Maharashtra became a train driver in 1988, and is widely described as India's first woman to do so.
+- e.g. Surekha Yadav of Maharashtra became a train driver in the late 1980s, and is widely described as India's first woman to do so.
 - e.g. A conductor's whistle or bell tells the driver when to stop and when to go.
 - e.g. A tired driver reacts more slowly. Rest breaks for drivers are part of road safety.
 ### 112 is the number for an emergency · *defined*
@@ -174,23 +174,23 @@ An emergency is a time when someone needs help at once. Someone is badly hurt, o
 
 For most of history, roads were used by walkers, carts and animals. Motor cars are only about 140 years old. In the last hundred years, many cities rebuilt their roads so that motor vehicles could go fast. Footpaths became narrow, and crossings became few. Today some cities are changing roads back. The people who plan roads hold different views, and each view has good reasons.
 - e.g. In 2019, Pondy Bazaar in Chennai was rebuilt with wide footpaths and benches for walkers.
-- e.g. On Raahgiri Day in Gurugram, which began in 2013, some roads are closed to motor vehicles so that people can walk, cycle and play.
+- e.g. Raahgiri Day began in Gurugram in 2013. On those Sunday mornings some roads were closed to motor vehicles so that people could walk, cycle and play.
 - e.g. In many places, a speed limit of 30 kilometres per hour is set near schools.
 - **Road engineers who plan for the flow of vehicles:** Wide, fast roads carry food, goods, buses and ambulances across a city quickly. Walkers are safest when they are kept apart from vehicles, on overbridges and in subways.
 - **Planners who design for walkers, such as Jan Gehl of Copenhagen:** A street is a place for people first. Slow traffic, wide footpaths and crossings at ground level serve everyone, including older people, small children and wheelchair users, who cannot climb a bridge.
 - **Street vendors and their unions in India:** A street is also a place of work. People sell fruit, flowers and tea there, and many families live on that income. A road plan should leave them room.
 
 ## Mostly agreed
-- Slower traffic saves the lives of people who walk. *How we know:* The World Health Organization has gathered crash records from many countries. A person struck by a car at 30 kilometres per hour usually lives. At 50 kilometres per hour the chance of dying is several times higher. This is why low speed limits are set near schools and markets.
+- Slower traffic saves the lives of people who walk. *How we know:* Studies of crash records from several countries agree on this. A person struck by a car at 30 kilometres per hour usually lives. At 50 kilometres per hour the chance of dying is several times higher. This is why low speed limits are set near schools and markets.
 - A helmet that fits and is strapped on greatly lowers the chance of a serious head injury in a two-wheeler crash. *How we know:* Reviews of many hospital studies from many countries, summed up by the World Health Organization, all point the same way. An unstrapped helmet flies off and gives little protection.
-- Human eyes judge the speed of a vehicle coming straight towards them poorly, and children's eyes are still learning to do it. *How we know:* In 2011, John Wann and his team at Royal Holloway, University of London, tested more than 100 primary-school children. Most could not reliably tell that a vehicle was coming closer when the vehicle moved faster than about 30 kilometres per hour. Adults made the same mistake at higher speeds. This is one reason to hold a grown-up's hand, and a reason for drivers to slow down near schools.
+- Human eyes judge the speed of a vehicle coming straight towards them poorly, and children's eyes are still learning to do it. *How we know:* In 2011, John Wann and his team at Royal Holloway, University of London, tested more than 100 primary-school children. Many of the children could not reliably tell that a vehicle was coming closer. This happened when it moved faster than about 30 kilometres per hour. The adults did better. This is one reason to hold a grown-up's hand, and a reason for drivers to slow down near schools.
 
 ## How we found out
 **John Peake Knight, William Potts, Garrett Morgan, June McCarroll, 1868 to 1951.** When motor cars were new, most people thought that two signals were enough: stop and go. It seemed sensible, because a walker can stop in one step. The first street signal stood outside Parliament in London in 1868. A railway engineer, John Peake Knight, designed it with moving arms and gas lamps, and a police officer worked it by hand. Electric lamps of red and green came to American cities in the 1910s. But crashes kept happening at the moment of change. A driver close to the line could not stop in time, and the cross traffic was already starting. In 1920 William Potts, a police officer in Detroit, added a third, amber lamp. In 1923 Garrett Morgan, an African American inventor, patented a signal with a pause that halted every direction. The pause gave moving vehicles room to stop. About 1917 June McCarroll, a woman in California, painted a white line down the middle of a road by hand. A lorry had forced her car off the road.  In 1951 the first zebra crossing was painted in Slough, in England.  
 *What people believed before:* Two signals, stop and go, are enough, because stopping takes no time.
 
 ## Challenging perspectives
-- **Taking away signals, signs and kerbs can make a junction safer.** (Hans Monderman, a Dutch traffic engineer, who rebuilt junctions in the town of Drachten in the Netherlands from the 1980s to the 2000s; *debated*)  
+- **Taking away signals, signs and kerbs can make a junction safer.** (Hans Monderman, a Dutch traffic engineer, who rebuilt junctions in the town of Drachten in the Netherlands around the year 2000; *debated*)  
   For: With no lamp to tell them, drivers slowed down, looked at the people around them and agreed by eye and hand. At several of his junctions, the number of crashes fell.  
   Against: Groups of blind and partly sighted people say that they cannot agree by eye, so these junctions shut them out. Many engineers add that the idea fails on wide roads with fast or heavy traffic.
 - **A foot overbridge is the safest way for walkers to cross a busy road.** (Many road-building bodies in India and other countries; *debated*)  
@@ -216,7 +216,7 @@ The Stop Line Test shows that no mover can stop in an instant. So nobody on a ro
 - **Isha Upanishad, verse 1:** Everything that moves in this moving world is filled with the One. Enjoy what is given by letting go, and do not grab what belongs to another. (The sage speaks of the whole of life, and not of traffic. A junction gives a small picture of the same teaching. Each road user gives up a turn, and by that giving, everyone gets through.)
 - **Tao Te Ching, chapter 64:** A journey of a thousand li begins under one's own feet. A li is an old Chinese measure, about half a kilometre. (This lesson found the same thing in a plain way. Every trip by bus, train or boat begins and ends with a walk. The walker is the root of all transport.)
 - Science (settled): In 1687 Isaac Newton wrote his first law of motion. A moving body keeps going straight at the same speed, unless a force acts on it.
-- Science (settled): A person needs about a fifth of a second to react to a simple signal. A driver often needs about one second to begin braking.
+- Science (settled): A person needs about a fifth to a quarter of a second to react to a simple signal. A driver often needs about one second to begin braking.
 - Other view, Thomas Hobbes, in 'Leviathan', 1651: People are separate, and each looks after their own safety first. They keep rules because they fear being punished or hurt. On this view a junction shows fear and self-interest at work, and no oneness is needed to explain it.
 - Practice, The red lamp breath (3 min): Walk slowly on the spot. When I say 'red', stop and stand as still as you can. Now notice what has not stopped. Is your chest moving? Can you feel your heart? Are you swaying a little? Take three slow breaths. When I say 'green', walk again. We will do this three times.
 - Ask: When you stop, what in you keeps moving?
@@ -277,7 +277,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 ## Games
 ### g1 · Sign and Meaning Pairs: a card game with eight pairs (20 min)
 - **rules:** There are 16 cards: 8 sign cards and 8 meaning cards. Mix them and lay them face down in four rows of four.; Players take turns. On your turn, turn over two cards and read them out loud.; If one is a sign card and the other is the meaning of that sign, it is a pair. Keep both cards and take another turn.; If they are not a pair, turn them face down again in the same places. The next player goes.; When you keep a pair, say the meaning in your own words. A grown-up helps with the reading.; The game ends when all 8 pairs have been found. The player with the most pairs wins. If players have the same number, they all win.; Playing alone: count how many turns you need to find all 8 pairs. Try to use fewer turns next time.; With 2, 3 or 4 players, every turn finds out something, because every card is turned face up at some time.
-- **Printable cards: 8 sign cards:** Sign card 1: a red eight-sided board with the white word STOP.; Sign card 2: a red triangle with a small schoolchild inside.; Sign card 3: a blue square with a white walker on white stripes.; Sign card 4: a traffic signal with the top red lamp lit.; Sign card 5: a traffic signal with the middle amber lamp lit.; Sign card 6: a traffic signal with the bottom green lamp lit.; Sign card 7: a red standing figure on a walker's signal.; Sign card 8: a green walking figure on a walker's signal.
+- **Printable cards: 8 sign cards:** Sign card 1: a red eight-sided board with the white word STOP.; Sign card 2: a red triangle with a small schoolchild inside.; Sign card 3: a red-bordered triangle with a black walker on stripes.; Sign card 4: a traffic signal with the top red lamp lit.; Sign card 5: a traffic signal with the middle amber lamp lit.; Sign card 6: a traffic signal with the bottom green lamp lit.; Sign card 7: a red standing figure on a walker's signal.; Sign card 8: a green walking figure on a walker's signal.
 - **Printable cards: 8 meaning cards:** Meaning card 1: Stop fully at this sign. Go on when the way is clear.; Meaning card 2: Slow down. Children are near.; Meaning card 3: Walkers cross here. Drivers slow down and wait.; Meaning card 4: Red lamp. Stop behind the line and wait.; Meaning card 5: Amber lamp. The signal is about to turn red. Get ready to stop.; Meaning card 6: Green lamp. Go, if the way is clear.; Meaning card 7: Walker, wait. Do not step out.; Meaning card 8: Walker, cross now, after you have looked.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player, with a box for each pair won:** Player name and eight small boxes to colour in, one for each pair won.; Total pairs for each player.
 - **g1s1 (6 min) · grown-up needed**  
@@ -413,9 +413,9 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
   *Child mode:* Draw a square. Draw a short slanting line across each corner. Colour it red. Write STOP.
   - Note: The eight-sided shape is called an octagon. Count the sides together.
 - **a3s2 (8 min)**  
-  *Parent does:* Draw the school-ahead sign as a red triangle with a small child in black inside it. Then draw the zebra crossing sign as a blue square with a white walking figure and white stripes. Signs differ a little from place to place, so look for the ones on your own roads. Ask what each sign tells a driver.  
-  *Parent says:* A red triangle is a warning. What do you think the school sign tells a driver? A blue board gives helpful news. What does the crossing sign tell?  
-  *Child mode:* Draw a red triangle with a child inside. Draw a blue square with a walker on stripes.
+  *Parent does:* Draw the school-ahead sign as a red triangle with a small child in black inside it. Then draw the zebra crossing sign as a red-bordered triangle with a small black walking figure and stripes. Signs differ a little from place to place, so look for the ones on your own roads. Ask what each sign tells a driver.  
+  *Parent says:* A red triangle is a warning. What do you think the school sign tells a driver? The crossing sign is a warning triangle too. What does it tell a driver?  
+  *Child mode:* Draw a red triangle with a child inside. Draw a red triangle with a walker on stripes.
   - Ask: What does the school-ahead sign tell a driver? (good: Slow down, because children are near.; Watch out, there is a school ahead.)
 - **a3s3 (4 min) · grown-up needed**  
   *Parent does:* Stand the three signs up on the floor with toy cars or small boxes as vehicles. Ask your child to drive a toy car past each sign and to do what it says. If you want the shapes cut out, a grown-up should do the cutting.  
@@ -559,11 +559,11 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 2. (truefalse) A passenger who is not held keeps moving forward when a vehicle stops suddenly.  
    **Answer:** True. *Why:* True. The passenger was moving as fast as the vehicle, and the body goes on moving when the vehicle stops.
 3. (match) Match each sign to its message.  
-   **Answer:** a red triangle with a schoolchild → slow down, children are near; a red eight-sided board → stop; white stripes across the road → walkers cross here; a blue board with a hospital → a hospital is near. *Why:* The shape, the colour and the picture together give the message in a second.
+   **Answer:** a red triangle with a schoolchild → slow down, children are near; a red eight-sided board → stop; white stripes across the road → walkers cross here; a board with a hospital sign → a hospital is near. *Why:* The shape, the colour and the picture together give the message in a second.
 4. (odd) Which is the odd one out, and why? A ferry, a shikara, a sailing boat, a lorry.  
    **Answer:** A lorry, because it travels on land. The other three travel on water.. *Why:* A ferry, a shikara and a sailing boat are boats. The lorry is the only one that needs a road.
 5. (order) Put these in order, from needing the least room to stop to needing the most.  
-   **Answer:** ['A child walking slowly', 'A cyclist', 'A car at 50 kilometres an hour', 'A fast train']. *Why:* A heavier or faster thing needs more room. A fast train needs about a kilometre to stop.
+   **Answer:** ['A child walking slowly', 'A cyclist', 'A car at 50 kilometres an hour', 'A fast train']. *Why:* A heavier or faster thing needs more room. A fast train can need a kilometre or more to stop.
 6. (write) Why should you wait until a bus has left before you cross the road behind it?  
    **Answer:** While the bus is there, it hides the road, so you cannot see the vehicles coming and they cannot see you. When it has gone, you can see the whole road.. *Why:* A strong answer says that you and the drivers must be able to see each other.
 7. (mcq) Who gives out tickets and tells the driver when everyone is safely on the bus?  
@@ -576,9 +576,9 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 10. (fill) When you call 112, you tell the helper what has happened, where you are and your ____.  
    **Answer:** ['name']. *Why:* The helper needs to know what, where and who, so that help can come and can call you back.
 ### Why rules, signs and signals work (challenge) (challenge, 10 questions)
-1. (mcq) A car needs about 25 metres to stop on a dry road. Then rain falls. How much room does it need now?  
-   Options: Less than 25 metres / The same, 25 metres / More than 25 metres  
-   **Answer:** More than 25 metres. *Why:* On a wet road the wheels rub less on the ground and slide more, so the car takes longer to stop. That is the same thing the ball showed on the bare floor and the towel.
+1. (mcq) A car needs about 30 metres to stop on a dry road. Then rain falls. How much room does it need now?  
+   Options: Less than 30 metres / The same, 30 metres / More than 30 metres  
+   **Answer:** More than 30 metres. *Why:* On a wet road the wheels rub less on the ground and slide more, so the car takes longer to stop. That is the same thing the ball showed on the bare floor and the towel.
 2. (truefalse) If France keeps right and India keeps left, one of them has the wrong rule.  
    **Answer:** False. *Why:* False. Both rules are good. What matters is that everyone on a road keeps the same side.
 3. (write) Your toes went past the line even though you wanted to stop. Give two reasons.  
@@ -649,7 +649,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
    **Answer:** What has happened, where I am and my name. *Why:* The helper needs to know what has happened and where to go. Your name helps them call you back. Staying silent gives them nothing to work with.
 
 ## Applications
-- A railway level crossing closes its gate well before a train arrives, because a fast train needs about a kilometre to stop. The gate is a rule that is built into the road, and it keeps everyone safe even if nobody sees the train.
+- A railway level crossing closes its gate well before a train arrives, because a fast train can need a kilometre or more to stop. The gate is a rule that is built into the road, and it keeps everyone safe even if nobody sees the train.
 - A school zone has a low speed limit, a red triangle sign and often a speed breaker. Next time you pass one, notice how all three make a driver slow down. Then the bus has room to stop for a child who steps out.
 - Ferries in Kochi and in the backwaters of Kerala carry people and bicycles all day. In those places the water is the road. A life jacket on a boat is a passenger's safety gear, as a seat belt is in a car.
 - A traffic police officer at a junction in Mysuru or Chennai guides vehicles with a hand signal when the lamps do not work. Notice that drivers obey a raised hand because they have agreed to.
@@ -681,7 +681,7 @@ Ameena did not answer. She was watching a crow on top of the dark signal pole. T
 - Why did the stop sign get so many compliments? *Everybody said it had eight sides to its story.*
 - Why did the cycle fall over? *It was two-tyred.*
 - What did your toes say to the stop line? *'Sorry, we heard you. We were just on our way past.'*
-- What did the bus say to the child who stepped out suddenly? *'I would love to stop at once, but I need about 25 metres first!'*
+- What did the bus say to the child who stepped out suddenly? *'I would love to stop at once, but I need about 30 metres first!'*
 - Why did the cow sit in the middle of the road? *She said it was the best seat in town, and every bus came round to say hello.*
 - What does a bus say when its brakes squeak? *'Please stop me. I am too busy to stop myself!'*
 - Why was the ball on the tray so surprised when the tray stopped? *Nobody had told it that the bus was going to stop. It kept going and said, 'Wheee!'*

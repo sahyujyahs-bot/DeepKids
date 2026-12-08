@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Fraction",
   "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 5 (pages 77 to 84)",
-  "summary": "Your child folds and cuts rotis, paper and strips into equal parts and learns that a fraction names how much of a whole we take. They write halves, thirds, quarters and three-quarters, meet the words numerator and denominator, compare pieces, find a fraction of a group of beans, and see how living cells split in halves. They learn that a fraction always depends on its whole.",
+  "summary": "The book teaches fractions by sharing a roti into equal parts. It names halves, thirds, quarters and three-quarters, teaches the words numerator and denominator, compares pieces, and finds a fraction of a group, with figures to colour and exercises.",
   "goals": [
     "By the end your child can say that fraction parts must be equal.",
     "By the end your child can write and read 1/2, 1/3, 1/4, 2/3 and 3/4.",
@@ -86,6 +86,53 @@
         "Textbook pages 77 and 78",
         "a roti or dosa, or 4 paper circles",
         "scissors, pencil"
+      ],
+      "pages": "Pages 77–78",
+      "book": "The book shares a roti into two and three equal parts and introduces the half.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child folds a roti into two equal pieces and learns that fair sharing means equal parts."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What if the roti was cut into one big piece and one small piece? Is each a half?\"",
+          "why": "Your child sees that a fraction needs equal parts.",
+          "good": "\"Not fair. It is not a half.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Equal or not equal?",
+          "mins": 10,
+          "need": "4 paper circles, scissors",
+          "why": "Your child sorts shapes into equal and unequal parts, and learns that only equal parts can be called halves or thirds.",
+          "steps": [
+            "Fold one circle exactly in half. Cut one badly into a big part and a small part.",
+            "Cut another into 3 equal parts and the last into 3 parts of different sizes.",
+            "Ask your child to sort them. Ask: \"Which has a half? Which has a third?\"",
+            "Keep the pieces for the next part."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many halves make a whole roti? How many thirds make a whole?\"",
+          "why": "Your child learns that the parts put together make the whole.",
+          "good": "2 halves and 3 thirds.",
+          "next": "Ask: if I eat one half and you eat the other half, who ate more?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Fair is not always equal, but equal is where we start. When would someone get a bigger share and still be treated fairly?\"",
+          "why": "Your child separates two ideas: equal parts in a fraction, and fairness in real life. A hungrier person may need more, even though a fraction needs equal parts.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their ideas."
+        }
       ]
     },
     {
@@ -124,6 +171,57 @@
         "Textbook pages 78 and 79",
         "paper circles, strips of paper",
         "scissors, colours"
+      ],
+      "pages": "Pages 78–79",
+      "book": "The book counts equal parts and writes a half as 1/2, with the words numerator and denominator.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Are the parts really equal?",
+          "mins": 10,
+          "need": "Folded circles from before",
+          "why": "Your child checks that parts are equal before naming a fraction.",
+          "steps": [
+            "Show figures divided into parts. Ask your child to count the parts and write the number.",
+            "Before each one, ask: \"Are the parts really equal?\"",
+            "If not, say: \"This one is not divided into equal parts, so we cannot call these fractions.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Numerator and denominator",
+          "mins": 12,
+          "need": "Paper, circles",
+          "why": "Your child learns what the top and bottom numbers of a fraction mean.",
+          "steps": [
+            "Write ½. The number above the line (1) is the numerator; the number below (2) is the denominator.",
+            "Say: the denominator names how many equal parts the whole is cut into. The numerator counts how many we take.",
+            "Ask for the fraction of a roti cut in 4 equal parts with 1 taken. Ask: \"Which number is the denominator?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child builds a fraction wall and sees that a half is bigger than a quarter."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which piece is bigger, a half or a quarter?\"",
+          "why": "Your child compares pieces of the same whole.",
+          "good": "\"A half.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Write 3 4 with no line and 3/4 with a line. Which is easier to read? Does it matter which way we write it, if we all agree?\"",
+          "why": "In Indian writing from about 600 to 1200 CE, a fraction was written with one number above the other and no line between them. The number below told what kind of part and the number above how many. Your child sees that how we write fractions was worked out slowly, in many places.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they think the bar does."
+        }
       ]
     },
     {
@@ -163,6 +261,54 @@
         "3 identical strips of paper",
         "scissors, colours",
         "pencil"
+      ],
+      "pages": "Pages 80–81",
+      "book": "The book names 1/4, 3/4, 1/3 and 2/3 and compares pieces.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quarters and three-quarters",
+          "mins": 10,
+          "need": "Paper, crayons",
+          "why": "Your child sees that three-fourths means 3 out of 4 equal parts.",
+          "steps": [
+            "Fold a paper into 4 equal parts and colour 3.",
+            "Write the fraction for the coloured part (3/4) and for the uncoloured part (1/4).",
+            "Ask: \"Together, how much have the coloured and uncoloured parts made?\" (The whole.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Thirds and two-thirds",
+          "mins": 10,
+          "need": "Paper strip, crayons",
+          "why": "Your child folds a strip into thirds, which is hard, and learns to check that the parts are equal.",
+          "steps": [
+            "Fold a paper strip into 3 equal parts, like a letter. Colour 1 part and write 1/3. Colour 2 parts and write 2/3.",
+            "Ask: \"How many thirds make a whole? What fraction is not coloured?\"",
+            "If parts do not match, lay them on top of one another to check."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child compares one piece from a half, a third and a quarter of the same strip and sees which is bigger."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you notice about the bottom numbers of 1/2, 1/3 and 1/4?\"",
+          "why": "When the same whole is cut into more equal parts, each part gets smaller. This holds only when the wholes are the same size.",
+          "good": "\"The bigger the bottom number, the smaller the piece.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -201,6 +347,63 @@
         "Textbook pages 81 to 83",
         "beans, folded paper",
         "pencil"
+      ],
+      "pages": "Pages 81–83",
+      "book": "The book finds fractions of a group and has exercise questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A fraction of a group",
+          "mins": 10,
+          "need": "9 beans",
+          "why": "Your child learns that a fraction of a group means dividing the group into equal parts and counting the parts you want.",
+          "steps": [
+            "Put out 8 beans. Ask for half (4), a quarter (2), three-quarters (6).",
+            "Put out 9 beans and ask for a third (3) and two-thirds (6).",
+            "Ask: \"What is half of 7 beans?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is half of 7 beans? Can it be shared into two equal groups of whole beans?\"",
+          "why": "Your child meets a limit: some groups cannot be halved into whole things. People made new numbers to deal with this, and your child will meet them later.",
+          "open": true,
+          "next": "Do not give an answer. Say it is something they will meet later."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write fractions from figures",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child names the numerator and denominator of given fractions.",
+          "steps": [
+            "Ask: \"Which is the numerator of 4/7?\"",
+            "Write half, one-fourth, one-third and two-thirds as fractions.",
+            "Show 6/4: six quarters is more than one whole, since 4 quarters make a whole and 2 more quarters."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child folds paper in half again and again, and sees how living cells split in two."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If one cell splits in two, and each splits again, how many cells after 3 splittings?\"",
+          "why": "Bacteria and other tiny living beings grow and then split into two roughly equal new cells, and each of those grows and splits again. They are not exactly one-eighth of the first cell, because they grew before they split. Your child sees halves and doubles in nature.",
+          "good": "8.",
+          "next": "Ask: is each of the 8 exactly 1/8 of the first cell? Say roughly."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -238,6 +441,50 @@
         "Textbook pages 81 to 84",
         "paper, ruler, pencil, beans",
         "a soft toy"
+      ],
+      "pages": "Pages 83–84",
+      "book": "The book colours fractions, writes them in words and revises.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour it and say it",
+          "mins": 10,
+          "need": "Paper, ruler, crayons",
+          "why": "Your child writes fractions from coloured figures and colours figures for given fractions.",
+          "steps": [
+            "Ask your child to colour figures for 1/4, 2/3 and 3/4, folding or drawing with a ruler.",
+            "Before each fraction, ask: \"Is every part the same size?\"",
+            "Write fractions in words: 1/5 is one-fifth, 3/8 is three-eighths."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me 3/4 of 8 beans.\"",
+          "why": "Your child shows that they can find a fraction of a group.",
+          "good": "6 beans.",
+          "next": "If wrong, say: \"Show me with a strip.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy what a half is and why the parts must be equal.\"",
+          "why": "Explaining to someone else shows what your child truly understands about numerator, denominator and equal parts."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is half of a small roti the same as half of a big roti?\"",
+          "why": "Both are one half of their own whole, but they are not the same amount. A fraction always depends on its whole.",
+          "open": true,
+          "next": "Ask them to draw a small roti and a big roti and show half of each."
+        }
       ]
     }
   ],

@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Staying Healthy and Happy",
   "source": "NCERT Our Wondrous World, Class 3, Chapter 9 (pages 109–120), Unit 3 'Gifts of Nature', Reprint 2026-27",
-  "summary": "This chapter builds the daily habits that keep body and mind healthy: brushing twice, washing hands with soap, bathing, drinking water, eating well, sleeping enough and playing outside. Your child meets Moyna's Dadu and his neem datun, makes an eco-friendly peel cleaner, notices how animals keep clean, feels what exercise does to the heart and breath, plays traditional and modern games, learns where it is safe to play and what to say to strangers, and tracks a whole week of their own health to find patterns.",
+  "summary": "The book builds the daily habits that keep body and mind healthy: brushing, washing hands with soap, bathing, drinking water, eating well, sleeping, and playing. It uses the story of a grandfather's neem datun, a table of a week's habits, games, safe places to play, and what to do about strangers. Your child tests soap, checks their pulse after exercise, makes a peel cleaner, and tracks their own week.",
   "goals": [
     "By the end your child can list a healthy daily routine (brushing twice, handwashing with soap at the right times, bathing, 6–8 glasses of water, meals, outdoor play, enough sleep) and check their own day against it.",
     "By the end your child can explain why soap cleans hands better than water alone, and wash their hands properly for at least 20 seconds.",
@@ -16,18 +16,54 @@
     "By the end your child can fill a weekly health table and a 24-hour circle and find a link between sleep, food, play and how they feel."
   ],
   "words": [
-    ["hygiene", "the habits that keep our body and surroundings clean so that germs do not make us ill"],
-    ["germs", "living things far too small to see, such as some bacteria and viruses, that can make us sick; most tiny living things are harmless or helpful"],
-    ["routine", "the things we do every day, usually in the same order, like brushing teeth after waking up"],
-    ["datun", "a twig of neem, babool or karanj that is chewed into a soft brush to clean the teeth, an old Indian habit"],
-    ["reetha and shikakai", "the dried fruits of the soapnut tree and the pods of a climbing acacia, used in India for washing hair and clothes; they make a natural lather"],
-    ["groom", "to clean the body, fur or feathers carefully, as monkeys do for each other and birds do with their beaks"],
-    ["exercise", "moving the body hard enough to breathe faster and feel warm, like running, skipping, swimming or yoga"],
-    ["pulse", "the beat of the heart that you can feel at your wrist or neck as it pushes blood around the body"],
-    ["stamina", "how long you can keep going at running, skipping or climbing before you get tired"],
-    ["flexibility", "how easily your body can bend and stretch"],
-    ["stranger", "a person you do not know"],
-    ["mould", "a fuzzy growth of tiny fungi that appears on old, damp food; it grows from invisible spores in the air and on our hands"]
+    [
+      "hygiene",
+      "the habits that keep our body and surroundings clean so that germs do not make us ill"
+    ],
+    [
+      "germs",
+      "living things far too small to see, such as some bacteria and viruses, that can make us sick; most tiny living things are harmless or helpful"
+    ],
+    [
+      "routine",
+      "the things we do every day, usually in the same order, like brushing teeth after waking up"
+    ],
+    [
+      "datun",
+      "a twig of neem, babool or karanj that is chewed into a soft brush to clean the teeth, an old Indian habit"
+    ],
+    [
+      "reetha and shikakai",
+      "the dried fruits of the soapnut tree and the pods of a climbing acacia, used in India for washing hair and clothes; they make a natural lather"
+    ],
+    [
+      "groom",
+      "to clean the body, fur or feathers carefully, as monkeys do for each other and birds do with their beaks"
+    ],
+    [
+      "exercise",
+      "moving the body hard enough to breathe faster and feel warm, like running, skipping, swimming or yoga"
+    ],
+    [
+      "pulse",
+      "the beat of the heart that you can feel at your wrist or neck as it pushes blood around the body"
+    ],
+    [
+      "stamina",
+      "how long you can keep going at running, skipping or climbing before you get tired"
+    ],
+    [
+      "flexibility",
+      "how easily your body can bend and stretch"
+    ],
+    [
+      "stranger",
+      "a person you do not know"
+    ],
+    [
+      "mould",
+      "a fuzzy growth of tiny fungi that appears on old, damp food; it grows from invisible spores in the air and on our hands"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -69,8 +105,75 @@
           "do": "Use the teacher's note on page 112: routines can be different depending on where we live and how much water we have. Ask: 'If a family has to carry water from a hand pump far away, how might their bath routine be different from ours?' Good answers: they may bathe with one bucket, wash hands with a small lota, or use ash or mud to scrub utensils. Ask: 'Are they less clean?' (No; they are being careful with water, and clean habits can be kept with very little water.)"
         }
       ],
-      "need": ["Textbook pages 109–110, 112, 119", "notebook and pencil", "nail clipper", "peels of 8–12 oranges, mosambis or lemons", "10 cloves or 2–3 bay leaves", "about 2 cups (500 ml) white vinegar", "a clean half-litre glass jar with a lid", "a label"],
-      "prep": [{"task": "Save orange, mosambi or lemon peels in a box in the fridge until you have 8–12, and buy white vinegar", "when": "1 week before"}]
+      "need": [
+        "Textbook pages 109–110, 112, 119",
+        "notebook and pencil",
+        "nail clipper",
+        "peels of 8–12 oranges, mosambis or lemons",
+        "10 cloves or 2–3 bay leaves",
+        "about 2 cups (500 ml) white vinegar",
+        "a clean half-litre glass jar with a lid",
+        "a label"
+      ],
+      "prep": [
+        {
+          "task": "Save orange, mosambi or lemon peels in a box in the fridge until you have 8–12, and buy white vinegar",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Pages 109–112, 119",
+      "book": "The book asks your child to check their clean-and-bright habits, write their daily routine, and make a cleaner from fruit peels.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did I brush my teeth today? Did I take a shower? Did I comb my hair? Did I wash my hands with soap? Are my nails trimmed and clean?\"",
+          "why": "Your child checks their own habits honestly, which is the start of looking after themselves.",
+          "next": "Look at their nails under a light and ask why dirt hides under long nails. Trim them if they need it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write my daily routine",
+          "mins": 12,
+          "need": "The notebook",
+          "why": "Your child plans a whole day of healthy habits and sees where they fit.",
+          "steps": [
+            "Write in order everything they do in a normal day, with rough times.",
+            "Include the seven things from the book: shower, washing hands with soap, brushing teeth, 6 to 8 glasses of water, meals, at least 8 hours of sleep and playing outside.",
+            "Some come more than once, such as washing hands before every meal and after the toilet.",
+            "Ask: \"Do you brush twice, after waking up and before bed? Do you rinse your mouth after every meal?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child keeps a record of a week of habits and moods, and can look for patterns at the end."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a kinder cleaner from fruit peels and learns why it has to sit for two weeks."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a family has to carry water from a hand pump far away, how might their bath routine be different from ours? Are they less clean?\"",
+          "why": "Routines differ from home to home. Your child learns that clean habits can be kept with very little water.",
+          "good": "They may bathe with one bucket or wash hands with a small lota. No, they are being careful with water.",
+          "next": "Say that being clean does not need a lot of water."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Children's doctors suggest 9 to 12 hours of sleep for your age. The book says at least 8. Why might they differ?\"",
+          "open": true,
+          "why": "Experts and books use different rules, and every child is a bit different. Your child learns to check a number against how they feel.",
+          "next": "Do not give an answer. Watch how you feel on days with more and less sleep."
+        }
+      ]
     },
     {
       "n": 2,
@@ -112,8 +215,67 @@
           "ref": "a3"
         }
       ],
-      "need": ["cooking oil and haldi", "soap and a towel", "a plate of water and black pepper", "chart paper and colours for a poster", "3 slices of bread or chapati, 3 zip bags, a clean spoon or tongs, a marker", "paper and pencil for the story drawing"],
-      "prep": []
+      "need": [
+        "cooking oil and haldi",
+        "soap and a towel",
+        "a plate of water and black pepper",
+        "chart paper and colours for a poster",
+        "3 slices of bread or chapati, 3 zip bags, a clean spoon or tongs, a marker",
+        "paper and pencil for the story drawing"
+      ],
+      "prep": [],
+      "pages": "Pages 110–111",
+      "book": "The book asks when to wash hands with soap and how germs spread.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that water alone does not remove oil and germs, and that soap does."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "When do we wash hands?",
+          "mins": 5,
+          "need": "Paper and pens",
+          "why": "Your child learns the moments that matter for hand washing.",
+          "steps": [
+            "Make a small poster for the wash basin: wash with soap after the toilet, before eating, before cooking, after coming home, after touching animals, after blowing the nose, after handling garbage.",
+            "Ask: \"Why before eating, and not only after?\" Whatever is on our hands goes into our mouth with the food.",
+            "Your child draws the six steps: palms, backs, between fingers, thumbs, nails, wrists."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child makes a fair test with a control and sees that unwashed hands carry things that grow."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which slice do you think will grow the most mould?\"",
+          "why": "Your child makes a guess and gives a reason before the test.",
+          "next": "Never open the bags."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the other doctors were angry, even though washing hands saved lives?\"",
+          "open": true,
+          "why": "In 1847 Ignaz Semmelweis in Vienna showed that when doctors washed their hands, fewer mothers died after childbirth. Many other doctors did not accept it. Your child thinks about why people resist ideas that challenge them.",
+          "next": "Do not give an answer. Draw two hospital rooms and show how crosses fell when doctors washed their hands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Semmelweis had the numbers. What else would you need to make doctors believe you?\"",
+          "open": true,
+          "why": "Evidence alone does not always convince people. Your child thinks about trust and how to explain an idea so others will listen.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 3,
@@ -153,8 +315,73 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 110–112", "a neem or babool twig (datun) if available", "toothbrush, fluoride toothpaste, a timer", "a phone to call an elder", "3–4 reetha (soapnuts) and warm water if available", "notebook"],
-      "prep": [{"task": "Buy a datun twig from a vegetable seller or temple shop, and a few reetha if available", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 110–112",
+        "a neem or babool twig (datun) if available",
+        "toothbrush, fluoride toothpaste, a timer",
+        "a phone to call an elder",
+        "3–4 reetha (soapnuts) and warm water if available",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Buy a datun twig from a vegetable seller or temple shop, and a few reetha if available",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 111–112",
+      "book": "The book tells how Moyna's Dadu cleans his teeth with a neem twig, and asks your child to ask elders how they cleaned hair, body, clothes and teeth.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does Dadu like his twig? Why did Moyna prefer babool?\"",
+          "why": "Your child notices that a fresh twig makes a fresh brush each day and that people choose by taste.",
+          "good": "It is fresh each day, removes food between teeth and massages the gums. Neem was too bitter for Moyna."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Try a datun, then brush like a dentist",
+          "mins": 10,
+          "need": "A fresh neem or babool twig, toothbrush, a timer",
+          "why": "Your child tries the old way, then learns the careful way to brush.",
+          "steps": [
+            "If you can get a twig, wash it and chew one end until it frays. Rub it over the teeth. Ask which they like.",
+            "Then brush with a toothbrush for 2 minutes with a timer, using a pea-sized dab of fluoride toothpaste: small circles outside every tooth, then inside, then the tops, then gently the tongue.",
+            "Ask: \"Which teeth did you nearly forget?\" Usually the back ones and the insides."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ask an elder how they cleaned",
+          "mins": 12,
+          "need": "Table: Hair, Body, Clothes, Teeth, Utensils",
+          "why": "Your child learns what people used before packaged soaps and what can still be found.",
+          "steps": [
+            "Call a grandparent or older neighbour. Ask: \"What did you use to wash your hair, body, clothes and teeth when you were young? Can these be found now?\"",
+            "Common answers: reetha and shikakai for hair; besan, haldi or multani mitti for the body; datun or tooth powder for teeth; ash, mud and coconut husk for utensils.",
+            "If you have reetha, soak 3 or 4 in warm water and squeeze them. Ask: \"Why does reetha foam like soap?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A toothbrush with fluoride paste protects better against holes. A datun is fresh, free and makes no plastic waste. If you had to choose for a village with no shops, what would you choose? What would you need to know first?\"",
+          "open": true,
+          "why": "The Sushruta Samhita, an ancient Indian medical book, described datun, and many cultures used twigs. Today dentists value fluoride, which makes the outer layer of teeth stronger. Your child weighs both sides.",
+          "next": "Do not give an answer. Ask what they would test."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do we lose when old ways of cleaning disappear?\"",
+          "open": true,
+          "why": "Some old ways were careful and kind to the earth, and some are not enough on their own. Your child thinks about keeping the best of both.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 4,
@@ -196,8 +423,69 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 113–114", "the bread bags", "a watch or phone timer with seconds", "a skipping rope", "notebook", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 113–114",
+        "the bread bags",
+        "a watch or phone timer with seconds",
+        "a skipping rope",
+        "notebook",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 113–114",
+      "book": "The book says animals keep clean too, and shows playing outdoors and indoors, with an activity of hop, skip and jump.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Watch animals clean themselves",
+          "mins": 8,
+          "why": "Your child learns that animals keep themselves clean and tidy too, in their own ways.",
+          "steps": [
+            "Ask: \"Why do monkeys pick through each other's fur?\" To remove insects and dirt, and to stay friends.",
+            "Go to a balcony, terrace or park for 6 minutes. Look for crows or pigeons preening or splashing, a cat licking her paws, a dog scratching or rolling, ants cleaning their feelers.",
+            "Your child writes each animal and how she cleans herself."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child feels and measures how exercise makes the heart and breathing speed up."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child tries different ways of moving and learns which ones tire which muscles."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What other games do you play with a skipping rope?\"",
+          "why": "Your child names and shares games they know, which helps them stay active in ways they enjoy.",
+          "next": "Teach a friend one rope game this week."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your pulse went up when you jumped. Why does your heart need to beat faster?\"",
+          "why": "Muscles need more oxygen from the blood when they work hard, so the heart pumps faster and the lungs breathe faster. A fit person's pulse returns to normal sooner. Your child links their body to what they can measure.",
+          "good": "The muscles need more oxygen quickly."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do monkeys groom each other, besides getting rid of insects?\"",
+          "why": "Grooming also helps monkeys stay friends. Your child sees that caring for each other's bodies can also be a way of making friendships.",
+          "good": "It helps them stay friends."
+        }
+      ]
     },
     {
       "n": 5,
@@ -236,8 +524,81 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 114–116", "a pencil for the word search", "paper, a dice and buttons for Germ Busters", "a mat for yoga"],
-      "prep": [{"task": "Draw the Germ Busters track and make 6 Shield cards", "when": "night before"}]
+      "need": [
+        "Textbook pages 114–116",
+        "a pencil for the word search",
+        "paper, a dice and buttons for Germ Busters",
+        "a mat for yoga"
+      ],
+      "prep": [
+        {
+          "task": "Draw the Germ Busters track and make 6 Shield cards",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 114–116",
+      "book": "The book talks about Harpreet's grandmother who stays active with walking and chess, and shows games and a word search.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does chess keep the mind active? Why does Harpreet's grandmother still walk a little even though her knees hurt?\"",
+          "why": "Your child learns that both mind and body need to stay active, and that gentle movement keeps muscles and joints working.",
+          "good": "Chess needs planning, remembering and guessing. Gentle movement keeps muscles and joints from getting stiffer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which elder in our family could you play a game with this week?\"",
+          "why": "Your child plans time with an elder and sees games as a way to be close to family."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name the Game and I Spy",
+          "mins": 12,
+          "why": "Your child names many games, finds them in a word grid and sorts them by team or Indian origin.",
+          "steps": [
+            "Look at the game pictures: \"Can you name them? Have you played them?\"",
+            "Find and circle the ten hidden games: badminton, basketball, cricket, football, gymnastics, hockey, kabaddi, kho-kho, tennis and volleyball.",
+            "Ask: \"Which are Indian games? Which need a team? Which can you play with one friend?\" Kabaddi and kho-kho are traditional Indian games."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Germ Busters board game",
+          "mins": 12,
+          "need": "Paper, dice, buttons",
+          "why": "Your child plays to remember habits that keep germs away.",
+          "steps": [
+            "Draw a track of 30 squares from Wake up to Bedtime.",
+            "Mark Habit squares (washed hands plus 3, played outside plus 2, drank water plus 1, slept on time plus 3, brushed twice plus 2) and Germ squares (forgot to wash after the toilet minus 4, ate with dirty hands minus 3, sneezed without covering minus 2).",
+            "A player on a Germ square can stay put with a Shield card, which is earned by acting out a healthy habit correctly.",
+            "First to Bedtime wins. Ask which habit they most want to land on tomorrow."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three kinds of exercise",
+          "mins": 7,
+          "why": "Your child learns that the body needs stamina, strength and flexibility.",
+          "steps": [
+            "Stamina for heart and lungs: running, skipping, cycling, swimming. Strength for muscles and bones: climbing, frog jumps, carrying a small bucket of water. Flexibility: yoga poses such as tadasana and bhujangasana, touching the toes.",
+            "Do one minute of each together.",
+            "Ask: \"Is kabaddi stamina, strength or both?\" It uses both, and flexibility too."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What can an older person who cannot run still do to stay active in body and mind?\"",
+          "open": true,
+          "why": "Your child thinks about staying active at every age and every ability, including people with painful knees.",
+          "next": "Do not give an answer. Ask what a grandparent they know does."
+        }
+      ]
     },
     {
       "n": 6,
@@ -278,8 +639,67 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 117–118", "the bread bags", "a bowl of curd", "a small card for your phone number"],
-      "prep": [{"task": "Choose a family password with your partner or the adults who pick your child up", "when": "morning"}]
+      "need": [
+        "Textbook pages 117–118",
+        "the bread bags",
+        "a bowl of curd",
+        "a small card for your phone number"
+      ],
+      "prep": [
+        {
+          "task": "Choose a family password with your partner or the adults who pick your child up",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 117–118",
+      "book": "The book shows safe and unsafe places to play and how to answer a stranger.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the mould test tell us about our hands? Why did even the untouched slice get some mould?\"",
+          "why": "Your child reads the results and learns that unwashed hands carry many invisible germs, and that mould spores also float in the air.",
+          "good": "Unwashed hands carry more germs; soap removes most. Spores are in the air everywhere.",
+          "next": "Throw the bags away sealed, without opening them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is this place safe or unsafe to play, and why?\"",
+          "when": "For each picture on the page: a busy road, a park, a school ground, a roof without railings, a construction site.",
+          "why": "Your child learns to spot danger before it happens.",
+          "good": "Road: unsafe, fast vehicles. Roof without railings: unsafe, you can fall. Construction site: unsafe, open pits and falling bricks. Park with an adult and school ground: safe.",
+          "next": "Ask about your own building: the parking area, lift, water tank, stairs. Agree on two safe places and one rule, such as telling an adult where you are going."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Strangers: say No, Go, Tell",
+          "mins": 14,
+          "why": "Your child practises what to say and do, so they can act calmly if a stranger approaches them.",
+          "steps": [
+            "Read the comic on page 118. In each picture a stranger tries a trick: offering sweets, saying \"your mother asked me to pick you up\", or offering a ride.",
+            "Role-play: you act the stranger and your child says \"No, thank you\" clearly, walks away and tells a trusted adult.",
+            "Set a family password, a secret word that anyone sent to fetch your child must say.",
+            "Ask: \"If someone says Papa sent them but does not know the password, what will you do?\" Not go with them, and tell a trusted adult."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which day this week did you feel best? What was different about that day?\"",
+          "why": "Your child begins to see patterns between what they do and how they feel.",
+          "next": "Keep filling in the health table."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should we kill every germ?\"",
+          "open": true,
+          "why": "Some germs make us ill, but curd is made by living bacteria, and many live in our bodies and help. In 1989 a British doctor, David Strachan, found children with more older siblings had less hay fever and suggested early germs may train the body's defence. Scientists still debate this.",
+          "next": "Do not give an answer. Ask: \"Children on farms seem to have fewer allergies. What else about farm life might explain it?\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -314,8 +734,56 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 119–120", "the weekly health table", "a big sheet of paper, a plate to trace, a ruler, 8 colours", "a calendar", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 119–120",
+        "the weekly health table",
+        "a big sheet of paper, a plate to trace, a ruler, 8 colours",
+        "a calendar",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 119–120",
+      "book": "The book asks your child to find patterns in their week and to draw how they spend 24 hours.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"On the days you felt good, how much did you sleep? Did you play outside? Did you eat breakfast? What was different on a day you felt not so good?\"",
+          "why": "Your child reads their own week and finds a pattern between habits and how they feel.",
+          "good": "For example: \"When I slept less I felt tired and grumpy\" or \"On days I played outside I slept better.\"",
+          "next": "They write down one pattern they found."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sees how their 24 hours are spent, and thinks about what to change."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My stamina plan",
+          "mins": 5,
+          "why": "Your child picks one activity to build stamina and plans when and with whom.",
+          "steps": [
+            "Choose one activity to do at least twice a week: running in the park, skipping 100 times, climbing stairs, cycling, swimming or dancing.",
+            "Write it on a calendar for the next two weeks and decide who will join them.",
+            "Use the skipping scores as a starting point and count again in two weeks."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Feelings are the body's way of telling us something. What is your body telling you today?\"",
+          "why": "Your child learns to listen to how they feel and link it to sleep, food, play and company, instead of ignoring it.",
+          "next": "Ask: \"Who could you tell if you felt bad for many days?\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -349,8 +817,63 @@
           "ref": "a1"
         }
       ],
-      "need": ["worksheet ws3", "soap, water and a towel for the demonstration", "a toothbrush", "the peel-cleaner jar and a calendar"],
-      "prep": []
+      "need": [
+        "worksheet ws3",
+        "soap, water and a towel for the demonstration",
+        "a toothbrush",
+        "the peel-cleaner jar and a calendar"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with reflection, so this part checks the chapter, lets your child teach it, and returns to the peel cleaner.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: Health Teacher",
+          "mins": 14,
+          "need": "Soap, water, a toothbrush",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the Health Teacher and you or a grandparent are the class. In 6 to 8 minutes they teach their daily routine, how to wash hands properly with soap for 20 seconds, how to brush, why exercise makes the heart beat faster, and the No, Go, Tell rule.",
+            "Ask two student questions: \"Why can't I just rinse my hands with water?\" and \"Is every germ bad?\"",
+            "Let them lead the family in one minute of frog jumps and one minute of stretching."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The cleaner countdown",
+          "mins": 4,
+          "need": "The peel jar, a calendar",
+          "why": "Your child ends the two-week wait for their cleaner and uses it, and learns that vinegar can dull marble.",
+          "steps": [
+            "Count the days left until the Ready on date and mark it on the calendar.",
+            "On that day, strain the liquid through a cloth into a bottle and mix one cup in a bucket of water to mop the floor together.",
+            "Say: \"Not on marble or granite. Vinegar is an acid and can make marble dull.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't I just rinse my hands with water?\"",
+          "why": "Your child explains in their own words why soap is needed: it grabs oil and dirt so water can carry them away.",
+          "good": "Water alone slides over the oil on our skin. Soap lifts the oil and dirt."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Semmelweis was right, but doctors did not listen for years. Datun is old and works, but doctors also say fluoride helps. How do you decide who to believe?\"",
+          "open": true,
+          "why": "Your child weighs old wisdom, new evidence, and the people who bring them, and learns to ask what evidence there is.",
+          "next": "Do not give an answer. Praise answers that use evidence, such as: \"the bread with dirty hands grew more mould\"."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -360,21 +883,131 @@
       "title": "Clean habits and an active body",
       "day": 4,
       "sections": [
-        ["A. My daily routine", [
-          {"t": "fill", "p": "We should brush our teeth ____ a day, once after waking up and once before going to bed.", "a": ["twice", "two times", "2 times"]},
-          {"t": "sort", "p": "When should you wash your hands with soap?", "items": ["After using the toilet", "Before eating", "After coming home from outdoors", "After touching a pet", "While watching TV", "After reading a clean book"], "cats": ["Must wash with soap", "No special need"]},
-          {"t": "mcq", "p": "Why does soap clean hands better than water alone?", "opts": ["Soap smells nice", "Soap breaks up the oil and grease that hold dirt and germs, so water can wash them away", "Soap is colourful", "Water is too cold"], "a": 1},
-          {"t": "fill", "p": "The book says we should drink ____ to ____ glasses of water every day.", "a": ["6 to 8", "6, 8", "six to eight", "6-8"]}
-        ]],
-        ["B. Old ways of keeping clean", [
-          {"t": "match", "p": "Match each traditional thing to what it was used for.", "pairs": [["Neem or babool datun", "Cleaning teeth"], ["Reetha and shikakai", "Washing hair"], ["Ash and coconut husk", "Scrubbing utensils"], ["Orange peel and vinegar", "Home cleaner for floors"]]},
-          {"t": "mcq", "p": "Some people clean their teeth with a fresh neem twig instead of a brush. What could be good about a twig brush?", "opts": ["It is made of plastic", "It is fresh every day, cleans between the teeth and rubs the gums", "It is sweet", "It lasts for a year"], "a": 1}
-        ]],
-        ["C. Moving and staying safe", [
-          {"t": "mcq", "p": "After running fast, you breathe faster and your heart beats faster. Why?", "opts": ["You are scared", "Your muscles need more oxygen, so the heart and lungs work harder", "You are hungry", "Your shoes are tight"], "a": 1},
-          {"t": "sort", "p": "Safe or unsafe place to play?", "items": ["A busy road", "A park", "A school ground", "A roof without railings", "A construction site"], "cats": ["Safe", "Unsafe"]},
-          {"t": "write", "p": "A stranger at the school gate says, 'Your mother asked me to pick you up.' Write exactly what you will say and do.", "lines": 3}
-        ]]
+        [
+          "A. My daily routine",
+          [
+            {
+              "t": "fill",
+              "p": "We should brush our teeth ____ a day, once after waking up and once before going to bed.",
+              "a": [
+                "twice",
+                "two times",
+                "2 times"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "When should you wash your hands with soap?",
+              "items": [
+                "After using the toilet",
+                "Before eating",
+                "After coming home from outdoors",
+                "After touching a pet",
+                "While watching TV",
+                "After reading a clean book"
+              ],
+              "cats": [
+                "Must wash with soap",
+                "No special need"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why does soap clean hands better than water alone?",
+              "opts": [
+                "Soap smells nice",
+                "Soap breaks up the oil and grease that hold dirt and germs, so water can wash them away",
+                "Soap is colourful",
+                "Water is too cold"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The book says we should drink ____ to ____ glasses of water every day.",
+              "a": [
+                "6 to 8",
+                "6, 8",
+                "six to eight",
+                "6-8"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Old ways of keeping clean",
+          [
+            {
+              "t": "match",
+              "p": "Match each traditional thing to what it was used for.",
+              "pairs": [
+                [
+                  "Neem or babool datun",
+                  "Cleaning teeth"
+                ],
+                [
+                  "Reetha and shikakai",
+                  "Washing hair"
+                ],
+                [
+                  "Ash and coconut husk",
+                  "Scrubbing utensils"
+                ],
+                [
+                  "Orange peel and vinegar",
+                  "Home cleaner for floors"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Some people clean their teeth with a fresh neem twig instead of a brush. What could be good about a twig brush?",
+              "opts": [
+                "It is made of plastic",
+                "It is fresh every day, cleans between the teeth and rubs the gums",
+                "It is sweet",
+                "It lasts for a year"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Moving and staying safe",
+          [
+            {
+              "t": "mcq",
+              "p": "After running fast, you breathe faster and your heart beats faster. Why?",
+              "opts": [
+                "You are scared",
+                "Your muscles need more oxygen, so the heart and lungs work harder",
+                "You are hungry",
+                "Your shoes are tight"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Safe or unsafe place to play?",
+              "items": [
+                "A busy road",
+                "A park",
+                "A school ground",
+                "A roof without railings",
+                "A construction site"
+              ],
+              "cats": [
+                "Safe",
+                "Unsafe"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A stranger at the school gate says, 'Your mother asked me to pick you up.' Write exactly what you will say and do.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -383,20 +1016,92 @@
       "title": "Health detective",
       "day": 7,
       "sections": [
-        ["A. Explain it", [
-          {"t": "write", "p": "In our bread test, the slice touched with dirty hands grew the most mould. Write what this tells us, and why we put one untouched slice in the test as well.", "lines": 3},
-          {"t": "write", "p": "Reetha makes lather like soap. Why might some families choose reetha instead of shampoo?", "lines": 2},
-          {"t": "mcq", "p": "Your peel cleaner should not be used on a marble floor. Why?", "opts": ["It smells too nice", "Vinegar is an acid and can make marble dull and rough", "It is too orange", "Marble is already clean"], "a": 1}
-        ]],
-        ["B. Pulse puzzles", [
-          {"t": "table", "p": "Write your pulse results (beats in 15 seconds × 4 = beats per minute).", "cols": ["When", "Beats in 15 seconds", "Beats per minute", "Breaths in 15 seconds"], "rows": 3, "prefill": ["Resting", "Just after 1 minute of jumping", "After 3 minutes of rest"]},
-          {"t": "fill", "p": "If I count 25 beats in 15 seconds, my pulse is ____ beats per minute.", "a": ["100"]},
-          {"t": "sort", "p": "Which kind of exercise is each mostly for?", "items": ["Running", "Skipping", "Climbing a rope", "Wall push-ups", "Touching your toes", "Cobra pose (bhujangasana)"], "cats": ["Stamina", "Strength", "Flexibility"]}
-        ]],
-        ["C. My week, my day", [
-          {"t": "write", "p": "Look at your weekly health table. Write one pattern you found between sleep, food or play and how you felt.", "lines": 3},
-          {"t": "write", "p": "Moyna spends 8 hours sleeping, 6 studying and 2 playing outside. Add up all her hours from page 120. Do they make 24? Which hours would you change in your own circle, and why?", "lines": 3}
-        ]]
+        [
+          "A. Explain it",
+          [
+            {
+              "t": "write",
+              "p": "In our bread test, the slice touched with dirty hands grew the most mould. Write what this tells us, and why we put one untouched slice in the test as well.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Reetha makes lather like soap. Why might some families choose reetha instead of shampoo?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Your peel cleaner should not be used on a marble floor. Why?",
+              "opts": [
+                "It smells too nice",
+                "Vinegar is an acid and can make marble dull and rough",
+                "It is too orange",
+                "Marble is already clean"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Pulse puzzles",
+          [
+            {
+              "t": "table",
+              "p": "Write your pulse results (beats in 15 seconds × 4 = beats per minute).",
+              "cols": [
+                "When",
+                "Beats in 15 seconds",
+                "Beats per minute",
+                "Breaths in 15 seconds"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Resting",
+                "Just after 1 minute of jumping",
+                "After 3 minutes of rest"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If I count 25 beats in 15 seconds, my pulse is ____ beats per minute.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which kind of exercise is each mostly for?",
+              "items": [
+                "Running",
+                "Skipping",
+                "Climbing a rope",
+                "Wall push-ups",
+                "Touching your toes",
+                "Cobra pose (bhujangasana)"
+              ],
+              "cats": [
+                "Stamina",
+                "Strength",
+                "Flexibility"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. My week, my day",
+          [
+            {
+              "t": "write",
+              "p": "Look at your weekly health table. Write one pattern you found between sleep, food or play and how you felt.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Moyna spends 8 hours sleeping, 6 studying and 2 playing outside. Add up all her hours from page 120. Do they make 24? Which hours would you change in your own circle, and why?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -405,20 +1110,67 @@
       "title": "Germ puzzles and doctors who disagreed",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Germs are too small to see. How did our bread test let us 'see' that our hands carry tiny living things?", "lines": 2},
-          {"t": "mcq", "p": "Rina washed her hands with soap but dried them on a dirty towel. What is the problem?", "opts": ["No problem", "Germs from the dirty towel can get back onto her clean hands", "The soap will stop working", "Her hands will be too dry"], "a": 1},
-          {"t": "write", "p": "A family must carry every bucket of water from a hand pump 1 km away. Plan a clean routine for them that uses as little water as possible.", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if nobody in your city washed their hands for a month? Think of homes, schools and hospitals. Write three things that might happen.", "lines": 3},
-          {"t": "write", "p": "What if children slept only 6 hours every night for a month? Use your health table to guess how they would feel and do in school.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "In 1847 Semmelweis showed that handwashing saved mothers' lives, but many doctors refused to believe him. Why do you think they refused? What evidence finally changed people's minds?", "lines": 3},
-          {"t": "write", "p": "One scientist says, 'Keep everything very clean.' Another says, 'Children need to play in soil and with animals, or they may get more allergies.' Can both be partly right? Explain when each idea matters.", "lines": 4},
-          {"t": "write", "p": "Dadu says datun is best. The dentist says use a toothbrush with fluoride toothpaste. Write one good reason on each side.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Germs are too small to see. How did our bread test let us 'see' that our hands carry tiny living things?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Rina washed her hands with soap but dried them on a dirty towel. What is the problem?",
+              "opts": [
+                "No problem",
+                "Germs from the dirty towel can get back onto her clean hands",
+                "The soap will stop working",
+                "Her hands will be too dry"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A family must carry every bucket of water from a hand pump 1 km away. Plan a clean routine for them that uses as little water as possible.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if nobody in your city washed their hands for a month? Think of homes, schools and hospitals. Write three things that might happen.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if children slept only 6 hours every night for a month? Use your health table to guess how they would feel and do in school.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "In 1847 Semmelweis showed that handwashing saved mothers' lives, but many doctors refused to believe him. Why do you think they refused? What evidence finally changed people's minds?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "One scientist says, 'Keep everything very clean.' Another says, 'Children need to play in soil and with animals, or they may get more allergies.' Can both be partly right? Explain when each idea matters.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Dadu says datun is best. The dentist says use a toothbrush with fluoride toothpaste. Write one good reason on each side.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -428,7 +1180,14 @@
       "title": "Water only or soap?",
       "day": 2,
       "question": "Does soap remove oily dirt and germs from our hands better than plain water, and how?",
-      "need": ["half a teaspoon of cooking oil", "a pinch of haldi (turmeric)", "soap", "a towel", "a plate of water", "ground black pepper"],
+      "need": [
+        "half a teaspoon of cooking oil",
+        "a pinch of haldi (turmeric)",
+        "soap",
+        "a towel",
+        "a plate of water",
+        "ground black pepper"
+      ],
       "steps": [
         "Mix the oil and haldi and rub it all over your child's hands: these are the pretend 'germs'.",
         "Rinse the hands under water only for 20 seconds. Look at how much yellow is left.",
@@ -448,7 +1207,11 @@
       "title": "What does exercise do to my heart?",
       "day": 4,
       "question": "How do our heartbeat and breathing change when we exercise, and how quickly do they return to normal?",
-      "need": ["a watch or phone timer with seconds", "notebook and pencil", "space to jump or run on the spot"],
+      "need": [
+        "a watch or phone timer with seconds",
+        "notebook and pencil",
+        "space to jump or run on the spot"
+      ],
       "steps": [
         "Find the pulse: two fingers on the inside of the wrist below the thumb, or on the side of the neck.",
         "Sit still for 1 minute. Count heartbeats for 15 seconds and multiply by 4. Count breaths for 15 seconds.",
@@ -468,7 +1231,15 @@
       "title": "Clean hands, dirty hands and bread mould",
       "day": 2,
       "question": "Do our unwashed hands carry invisible living things that can grow on food?",
-      "need": ["3 slices of bread (preferably without preservatives) or 3 pieces of plain chapati", "3 zip-lock bags", "a clean spoon or tongs", "soap and water", "a few drops of water", "a marker", "a warm, dark cupboard"],
+      "need": [
+        "3 slices of bread (preferably without preservatives) or 3 pieces of plain chapati",
+        "3 zip-lock bags",
+        "a clean spoon or tongs",
+        "soap and water",
+        "a few drops of water",
+        "a marker",
+        "a warm, dark cupboard"
+      ],
       "steps": [
         "Using a clean spoon or tongs, put slice 1 into a bag without touching it. Label it 'Not touched'.",
         "After playing outside, your child rubs slice 2 all over with unwashed hands. Bag it and label it 'Dirty hands'.",
@@ -491,7 +1262,14 @@
       "title": "Orange-peel home cleaner (Book Activity 1, page 112)",
       "day": 1,
       "mins": 12,
-      "need": ["peels of 8–12 oranges, mosambis or lemons", "10 whole cloves or 2–3 bay leaves (optional)", "about 2 cups (500 ml) white vinegar", "a clean half-litre glass jar with a tight lid", "a label", "a cloth for straining and a bottle"],
+      "need": [
+        "peels of 8–12 oranges, mosambis or lemons",
+        "10 whole cloves or 2–3 bay leaves (optional)",
+        "about 2 cups (500 ml) white vinegar",
+        "a clean half-litre glass jar with a tight lid",
+        "a label",
+        "a cloth for straining and a bottle"
+      ],
       "steps": [
         "Look at the cleaners used at home and read their labels together.",
         "Pack the peels into the jar, adding the cloves or bay leaves.",
@@ -508,7 +1286,12 @@
       "title": "Hop, skip, jump! (Book Activity 2, page 114)",
       "day": 4,
       "mins": 12,
-      "need": ["a skipping rope", "open space indoors or outside", "a friend or sibling if possible", "notebook for scores"],
+      "need": [
+        "a skipping rope",
+        "open space indoors or outside",
+        "a friend or sibling if possible",
+        "notebook for scores"
+      ],
       "steps": [
         "Walk like a duck across the room or yard.",
         "Jump like a frog: squat down and leap forward.",
@@ -525,7 +1308,10 @@
       "title": "My weekly health table (page 119)",
       "day": 1,
       "mins": 8,
-      "need": ["notebook", "ruler and pencil"],
+      "need": [
+        "notebook",
+        "ruler and pencil"
+      ],
       "steps": [
         "Copy the table from page 119: Day, Brushed twice?, Toilet in the morning?, Shower?, Hours of sleep, Breakfast, TV or phone time, Outdoor play time, How did I feel?",
         "Fill in one row every night at bedtime for seven days.",
@@ -540,7 +1326,12 @@
       "title": "My 24-hour circle (page 120)",
       "day": 7,
       "mins": 12,
-      "need": ["a large sheet of paper", "a big plate to trace a circle", "a ruler", "8 colours"],
+      "need": [
+        "a large sheet of paper",
+        "a big plate to trace a circle",
+        "a ruler",
+        "8 colours"
+      ],
       "steps": [
         "Trace a big circle and divide it into 4 quarters with two lines through the middle.",
         "Divide each quarter into 3 equal slices, making 12.",
@@ -585,13 +1376,37 @@
     }
   ],
   "check": [
-    {"q": "Name five things that should be in a healthy daily routine.", "a": "Any five: brushing teeth twice, washing hands with soap at the right times, taking a bath, drinking 6–8 glasses of water, eating healthy meals, playing outside, sleeping enough (at least 8 hours; 9–12 is better for children), rinsing the mouth after eating, keeping nails trimmed."},
-    {"q": "When must you wash your hands with soap, and why is soap better than water alone?", "a": "After the toilet, before eating, after coming home from outside, after touching animals or garbage. Soap breaks up the oil that holds dirt and germs so water can wash them away."},
-    {"q": "What is datun? Name two plants used for it.", "a": "A twig chewed into a brush to clean the teeth, an old Indian habit. Neem, babool and karanj are used."},
-    {"q": "How do animals keep themselves clean? Give two examples.", "a": "Monkeys groom each other to remove insects, birds clean their feathers with their beaks, cats lick their fur, flies rub their legs, birds bathe in water."},
-    {"q": "What happens to your heartbeat and breathing when you run fast, and why?", "a": "They get faster and deeper, because the muscles need more oxygen and food, so the heart pumps more blood and the lungs take in more air. We also feel warm, get red cheeks and sweat."},
-    {"q": "Name two places that are unsafe to play and say why.", "a": "A busy road (vehicles can hit you), a roof without railings (you can fall), a construction site (pits, falling things, sharp rods, machines)."},
-    {"q": "A stranger offers you sweets or a ride home. What should you do?", "a": "Say 'No, thank you', walk away to a safe place, and tell a trusted adult. Never go with anyone who does not know the family password."},
-    {"q": "You touch one slice of bread with unwashed hands and another with hands washed with soap, then keep both in bags for a week. Which grows more mould, and what does it teach us?", "a": "Usually the one touched with unwashed hands. Unwashed hands carry many tiny living things we cannot see; washing with soap removes most of them."}
+    {
+      "q": "Name five things that should be in a healthy daily routine.",
+      "a": "Any five: brushing teeth twice, washing hands with soap at the right times, taking a bath, drinking 6–8 glasses of water, eating healthy meals, playing outside, sleeping enough (at least 8 hours; 9–12 is better for children), rinsing the mouth after eating, keeping nails trimmed."
+    },
+    {
+      "q": "When must you wash your hands with soap, and why is soap better than water alone?",
+      "a": "After the toilet, before eating, after coming home from outside, after touching animals or garbage. Soap breaks up the oil that holds dirt and germs so water can wash them away."
+    },
+    {
+      "q": "What is datun? Name two plants used for it.",
+      "a": "A twig chewed into a brush to clean the teeth, an old Indian habit. Neem, babool and karanj are used."
+    },
+    {
+      "q": "How do animals keep themselves clean? Give two examples.",
+      "a": "Monkeys groom each other to remove insects, birds clean their feathers with their beaks, cats lick their fur, flies rub their legs, birds bathe in water."
+    },
+    {
+      "q": "What happens to your heartbeat and breathing when you run fast, and why?",
+      "a": "They get faster and deeper, because the muscles need more oxygen and food, so the heart pumps more blood and the lungs take in more air. We also feel warm, get red cheeks and sweat."
+    },
+    {
+      "q": "Name two places that are unsafe to play and say why.",
+      "a": "A busy road (vehicles can hit you), a roof without railings (you can fall), a construction site (pits, falling things, sharp rods, machines)."
+    },
+    {
+      "q": "A stranger offers you sweets or a ride home. What should you do?",
+      "a": "Say 'No, thank you', walk away to a safe place, and tell a trusted adult. Never go with anyone who does not know the family password."
+    },
+    {
+      "q": "You touch one slice of bread with unwashed hands and another with hands washed with soap, then keep both in bags for a week. Which grows more mould, and what does it teach us?",
+      "a": "Usually the one touched with unwashed hands. Unwashed hands carry many tiny living things we cannot see; washing with soap removes most of them."
+    }
   ]
 }

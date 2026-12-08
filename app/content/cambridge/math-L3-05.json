@@ -1,844 +1,1280 @@
 {
- "key": "cambridge|math|3|5",
- "board": "cambridge",
- "subj": "math",
- "level": 3,
- "n": 5,
- "title": "Digital clocks, Time intervals, The calendar",
- "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 2B core activities 17.1 to 19.3 (pages 66-79). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child reads and writes digital times, including the 24-hour clock, finds time intervals on a time line, plans a journey from a timetable, uses a calendar, and estimates and measures length, mass and capacity. They then add, subtract and multiply amounts of money in rupees and paise and make a bill. They meet Jai Singh's giant sundial, learn how bees keep time, and hear about the Indian national calendar.",
- "goals": [
-  "By the end your child can read and write digital times, in 12-hour and 24-hour form.",
-  "By the end your child can work out how long between two times, using a time line.",
-  "By the end your child can use a calendar to find days, weeks and dates.",
-  "By the end your child can estimate and then measure length, mass and capacity with the right units.",
-  "By the end your child can add, subtract and multiply amounts of money and find change."
- ],
- "words": [
-  [
-   "digital clock",
-   "a clock that shows the time in numbers, such as 4:15"
+  "key": "cambridge|math|3|5",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 3,
+  "n": 5,
+  "title": "Digital clocks, Time intervals, The calendar",
+  "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 2B core activities 17.1 to 19.3 (pages 66-79). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book teaches digital times and the 24-hour clock, how long it takes from one time to another, and the calendar. It then asks children to estimate and measure length, mass and capacity, and to add, subtract and multiply money. Children use time lines, calendars, kitchen scales and shopping bills.",
+  "goals": [
+    "By the end your child can read and write digital times, in 12-hour and 24-hour form.",
+    "By the end your child can work out how long between two times, using a time line.",
+    "By the end your child can use a calendar to find days, weeks and dates.",
+    "By the end your child can estimate and then measure length, mass and capacity with the right units.",
+    "By the end your child can add, subtract and multiply amounts of money and find change."
   ],
-  [
-   "24-hour clock",
-   "a clock that counts to 24 so it needs no a.m. or p.m."
-  ],
-  [
-   "interval",
-   "how much time between two times"
-  ],
-  [
-   "timetable",
-   "a list of times for trains, buses or lessons"
-  ],
-  [
-   "leap year",
-   "a year of 366 days"
-  ],
-  [
-   "estimate",
-   "a sensible guess made using what we know"
-  ],
-  [
-   "capacity",
-   "how much a container holds"
-  ],
-  [
-   "change",
-   "the money given back when we pay more than the price"
-  ]
- ],
- "day_mins": 40,
- "days": [
-  {
-   "n": 1,
-   "title": "Digital clocks (core activity 17.1)",
-   "goal": "Read and write digital times, with a.m., p.m. and the 24-hour clock.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "What time is the train?",
-     "mins": 5,
-     "do": "Show a railway ticket, a bus timing or a phone screen with a time on it (or write '14:35'). Ask 'What time is this?' Listen to what your child thinks. Say 'This way of writing time is called digital. Today we learn to read it.'"
-    },
-    {
-     "kind": "do",
-     "title": "Analogue to digital",
-     "mins": 15,
-     "do": "Set a toy clock to quarter past 4. Write 4:15 beside it. Set half past 9 (9:30), quarter to 7 (6:45), 5 past 12 (12:05). Say the two numbers: hours then minutes, with the colon between. Ask 'What does the 45 mean in 6:45?' (45 minutes past 6.) Ask 'How is it quarter to 7 if the number is 6:45?' (45 minutes after 6 is quarter to 7.) Ask your child to set and write three of their own."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 17.1 in the book",
-     "mins": 12,
-     "do": "Open the book to 'Core activity 17.1 Digital clocks' (the unit's pages are 66 to 79; follow the book's pages). Read the instructions aloud. Your child reads each digital clock, writes the time in words, and matches analogue and digital times. Ask 'How do you know it is 3:20, not 4:20?' If stuck, set a toy clock to match."
-    },
-    {
-     "kind": "talk",
-     "title": "The 24-hour clock",
-     "mins": 8,
-     "do": "Say 'Railways and airlines often use a clock that goes to 24, so there is no need to say a.m. or p.m.' Write 13:00 = 1 p.m., 15:30 = 3:30 p.m., 18:00 = 6 p.m. Ask 'What is 20:00 in the 12-hour clock?' (8 p.m.) Say 'After 12 noon we add 12.'"
-    }
-   ],
-   "need": [
-    "a toy clock with movable hands",
-    "a ticket or timetable with times (optional)",
-    "paper and pencil",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Sundials and the Jantar Mantar",
-   "goal": "See how people told the time before clocks, and practise digital times.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Digital times quick-fire",
-     "mins": 5,
-     "do": "Say times in words and ask your child to write them digitally: 'half past 7' (7:30), 'quarter past 11' (11:15), 'ten to 2' (1:50). Ask 'How did you get 1:50?' (10 minutes before 2.)"
-    },
-    {
-     "kind": "act",
-     "title": "A shadow clock",
-     "mins": 13,
-     "do": "If it is a sunny day, stand a pencil upright in clay or a lump of dough on a sheet of paper in the sun. Mark the tip of the shadow every hour. Ask 'Where does the shadow go? Does it get longer or shorter?' (It moves round and is shortest near noon.) If it is cloudy, use a torch for the sun and move it slowly. Ask 'How can a shadow tell the time?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Jai Singh's giant sundial",
-     "mins": 12,
-     "do": "Do Voice v1. Tell your child about the Jantar Mantar in Jaipur: huge stone instruments built in the 1720s and 1730s by Maharaja Sawai Jai Singh II for watching the sun, moon and stars. The giant sundial there, the Samrat Yantra, tells the time by the shadow of a tall edge. Ask 'Why would someone build a sundial so big?' Good answer: 'A bigger shadow can be read more exactly.'",
-     "ref": "v1"
-    },
-    {
-     "kind": "review",
-     "title": "Two ways to say it",
-     "mins": 10,
-     "do": "Ask your child to say these digital times in words: 8:15, 5:45, 12:30, 3:05. Then say these times and ask for the digital one: 'twenty to nine' (8:40) and 'five past ten' (10:05)."
-    }
-   ],
-   "need": [
-    "clay or dough",
-    "a pencil",
-    "paper",
-    "a torch (if not sunny)",
-    "a toy clock"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Time intervals: how long? (core activity 17.2)",
-   "goal": "Work out how long it takes from one time to another.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How long is an hour?",
-     "mins": 5,
-     "do": "Ask 'How many minutes in an hour?' (60.) 'In half an hour?' (30.) Ask 'What can you do in 5 minutes? In an hour?' Let them tell you."
-    },
-    {
-     "kind": "do",
-     "title": "Jumping on a time line",
-     "mins": 15,
-     "do": "Draw a time line with 8:00, 9:00, 10:00, 11:00. To find the time from 8:40 to 9:25: jump to 9:00 (20 minutes), then to 9:25 (25 minutes). Add: 45 minutes. Ask 'How can you check?' (Add 45 minutes to 8:40: 8:40 + 20 = 9:00 + 25 = 9:25.) Do 9:15 to 11:45 (2 hours 30 minutes). Say 'The line shows each jump.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 17.2 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 17.2 Time intervals'. Read the instructions aloud. Your child works out how long between two times and what time it will be after a stated time. Ask 'What do you do when the minutes pass the hour?' Good answer: 'Jump to the next hour first.'"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: bees know the time",
-     "mins": 8,
-     "do": "Do Activity a2. Ask 'Do you think a bee knows the time?' Tell your child that in 1929 Ingeborg Beling trained honeybees to come to a dish at one time of day, and the bees came at that time on later days. Say 'Scientists found that bees carry an inner clock.' Ask 'Why would flowers and bees both need a clock?' (Flowers open nectar at certain hours.)",
-     "ref": "a2"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "a toy clock",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Timetables and journeys",
-   "goal": "Use intervals to plan a journey and read a timetable.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How long until...?",
-     "mins": 5,
-     "do": "Ask 'How long until dinner?' using the clock. Let your child say it in hours and minutes."
-    },
-    {
-     "kind": "act",
-     "title": "Plan a train journey",
-     "mins": 15,
-     "do": "Do Activity a1. Invent a timetable: Chennai Egmore 6:15, Chengalpattu 7:05, Villupuram 8:45, Trichy 11:30. Ask 'How long from Chennai to Chengalpattu?' (50 minutes.) 'From Villupuram to Trichy?' (2 hours 45 minutes.) 'How long from Chennai to Trichy?' (5 hours 15 minutes.) Say these are made-up times, not a real train.",
-     "ref": "a1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: clocks and intervals",
-     "mins": 12,
-     "do": "Give your child worksheet ws1 (core). Read each question aloud. Let them use a time line or toy clock. Ask them to explain two answers aloud.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask 'What is the interval from 3:50 to 4:20?' (30 minutes.) 'How did you find it?'"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "a toy clock",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "The calendar (core activity 17.3)",
-   "goal": "Use a calendar for days, weeks and months, and meet the Indian national calendar.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Days of the week",
-     "mins": 5,
-     "do": "Say the days of the week in order starting from today. Ask 'What day will it be in 10 days?' (3 days later in the week than today.) Ask 'How did you work it out?'"
-    },
-    {
-     "kind": "do",
-     "title": "Days in the months",
-     "mins": 13,
-     "do": "Show the knuckle trick: make a fist; each knuckle is a month with 31 days and each dip between is a month with 30 days (February excepted). Go from January on the first knuckle: January 31, February (a dip), March 31, April 30, May 31, June 30, July 31, then start again from the first knuckle for August 31, September 30, October 31, November 30, December 31. February has 28 days, and 29 days in a leap year. Say the year has 365 days and a bit more than a quarter day left over, so every fourth year gets an extra day on 29 February (a simplification: some century years skip it). Ask 'How many days in a leap year?' (366.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 17.3 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 17.3 The calendar'. Read the instructions aloud. Your child reads dates, finds days of the week and counts days between two dates. Ask 'How many days from 5 March to 20 March?' (15.) If stuck, mark the dates on a wall calendar."
-    },
-    {
-     "kind": "talk",
-     "title": "Meghnad Saha and the Indian national calendar",
-     "mins": 10,
-     "do": "Do Voice v2. Tell your child that India has a national calendar, created by a committee led by the scientist Meghnad Saha in the 1950s, used alongside the usual calendar. Ask 'Why would a country want its own calendar?' Say that there are many calendars in India, such as the Tamil calendar, each used for festivals.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "a wall calendar",
-    "paper and pencil",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Estimating length, mass and capacity (core activity 18.1)",
-   "goal": "Estimate before measuring, and learn what the units look like.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Units hunt",
-     "mins": 5,
-     "do": "Hold a metre ruler. Ask 'What is about one metre long?' (A big step; the width of a door.) Ask 'What is about 1 kilogram?' (A bag of sugar or rice.) 'What is about a litre?' (A water bottle.)"
-    },
-    {
-     "kind": "exp",
-     "title": "Estimate then measure",
-     "mins": 15,
-     "do": "Do Experiment e1. Make a table with 5 things: length of the table, width of a book, mass of a mango, mass of a bag of rice, capacity of a jug. Write your estimate with a unit, then measure with a ruler, kitchen scale or measuring jug. Write the real number. Ask 'How close were you? Which was hardest to estimate?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 18.1 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 18.1 Estimating'. Read the instructions aloud. Your child estimates and then checks. Ask 'What unit do you use for how long a pencil is?' (Centimetres.)"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask 'How many centimetres in a metre?' (100.) 'How many grams in a kilogram?' (1000.) 'How many millilitres in a litre?' (1000.)"
-    }
-   ],
-   "need": [
-    "a ruler and tape",
-    "kitchen scales",
-    "a measuring jug",
-    "a mango and a bag of rice",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Measuring (core activity 18.2)",
-   "goal": "Measure with a ruler, scales and jug, and read the scales properly.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Read the scale",
-     "mins": 5,
-     "do": "Show the kitchen scale or jug. Ask 'What does each little line stand for?' Count between two numbers to find out (for example, each line is 100 ml or 50 g)."
-    },
-    {
-     "kind": "do",
-     "title": "Measure carefully",
-     "mins": 15,
-     "do": "Measure the width of a book to the nearest centimetre, the mass of a bag of rice and the capacity of a bottle. Ask 'Why does a ruler start at 0?' Say 'We start at the end of the thing and at the zero mark.' Ask 'What if the thing lies between two marks?' (Say 'about' and give the nearest mark.) Write each measure with its unit."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 18.2 in the book",
-     "mins": 10,
-     "do": "Turn to 'Core activity 18.2 Measuring'. Read the instructions aloud. Your child reads each scale and records the measure with the right unit. If stuck, ask them to say what each small line stands for first."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: calendar and measures",
-     "mins": 10,
-     "do": "Give your child worksheet ws2 (stretch). Read each question aloud if needed. Let them use a calendar and the scales. Ask them to explain two answers aloud.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "a ruler",
-    "kitchen scales",
-    "a jug",
-    "a calendar",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Calculating with money (core activity 19.1)",
-   "goal": "Add and subtract money in rupees and paise.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Money facts",
-     "mins": 5,
-     "do": "Ask 'How many paise in a rupee?' (100.) 'How many paise in ₹2.50?' (250.) Ask 'What is ₹10 − ₹3.50?' (₹6.50.) Note: the book may use dollars and cents; the maths is identical."
-    },
-    {
-     "kind": "do",
-     "title": "Column addition with money",
-     "mins": 15,
-     "do": "Write ₹18.75 + ₹24.50, lined up by the point. Add paise: 75 + 50 = 125, write 25 and carry 1 rupee. Add rupees: 18 + 24 + 1 = 43. Answer ₹43.25. Then take away: ₹50 − ₹43.25 = ₹6.75 (change). Check by adding 43.25 + 6.75 = 50. Ask 'Why do we line up the points?' (So paise are added to paise and rupees to rupees.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 19.1 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 19.1 Calculating with money'. Read the instructions aloud. Your child adds, subtracts and finds change. Ask them to estimate first. If stuck, change everything to paise."
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask 'What is ₹4.25 + ₹3.50?' (₹7.75.) 'How much change from ₹10?' (₹2.25.)"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "coins",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "More calculations with money (core activities 19.2 and 19.3)",
-   "goal": "Multiply and share money, find change and make a bill.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Buy three",
-     "mins": 5,
-     "do": "Say 'One banana costs ₹6.50. What do three cost?' Let them think. (₹19.50.) Ask how they worked it out. Good answers: double and add one more, or ₹6 × 3 and 50 paise × 3."
-    },
-    {
-     "kind": "act",
-     "title": "Picnic bill",
-     "mins": 15,
-     "do": "Do Activity a3. Make a shopping list for a picnic: 3 samosas at ₹12.50 each, 2 bottles of water at ₹20 each, 4 bananas at ₹6.25 each. Work out the cost of each line (₹37.50, ₹40.00, ₹25.00), the total (₹102.50) and the change from ₹200 (₹97.50). Ask 'Which is easier to do first: each line or the total?'",
-     "ref": "a3"
-    },
-    {
-     "kind": "read",
-     "title": "Core activities 19.2 and 19.3 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 19.2 More calculations with money (1)' and 'Core activity 19.3 More calculations with money (2)'. Read the instructions aloud and let your child do both, estimating first. If stuck, change to paise or draw a table."
-    },
-    {
-     "kind": "review",
-     "title": "Sharing money",
-     "mins": 8,
-     "do": "Ask 'Three friends share ₹45 equally. How much each?' (₹15.) 'Check by multiplying.' (3 × 15 = 45.) Ask 'What if we share ₹45 among 4?' (₹11.25, a harder one to talk through: 11 × 4 = 44, and 1 rupee left over means 25 paise each.)"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "coins and notes",
-    "Textbook pages 66 to 79"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Review and check",
-   "goal": "Review digital clocks, intervals, the calendar, measuring and money, and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick round",
-     "mins": 8,
-     "do": "Ask: 'Write quarter to 4 digitally.' (3:45.) 'How long from 9:20 to 10:05?' (45 minutes.) 'How many days in a leap year?' (366.) 'How many ml in 2 litres?' (2000.) 'What is ₹6.50 × 2?' (₹13.) Praise explanations."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: money puzzles",
-     "mins": 15,
-     "do": "Give your child worksheet ws3 (challenge). Let them work alone first, then talk through each answer. If an answer is wrong, ask 'How could we check?'",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words and note any that were hard."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 7,
-     "do": "Ask your child to teach you how to find the time from 9:40 to 11:15 on a time line. Listen for the jumps and for 'because'."
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "a toy clock"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Clocks and intervals",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Digital times",
-     [
-      {
-       "t": "mcq",
-       "p": "3:45 p.m. on a 24-hour clock is:",
-       "opts": [
-        "03:45",
-        "13:45",
-        "15:45",
-        "23:45"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "Write 7:05 a.m. as a 24-hour time: ____",
-       "a": [
-        "07:05",
-        "7:05"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "18:30 is ____:30 p.m. in the 12-hour clock.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match the times.",
-       "pairs": [
+      "digital clock",
+      "a clock that shows the time in numbers, such as 4:15"
+    ],
+    [
+      "24-hour clock",
+      "a clock that counts to 24 so it needs no a.m. or p.m."
+    ],
+    [
+      "interval",
+      "how much time between two times"
+    ],
+    [
+      "timetable",
+      "a list of times for trains, buses or lessons"
+    ],
+    [
+      "leap year",
+      "a year of 366 days"
+    ],
+    [
+      "estimate",
+      "a sensible guess made using what we know"
+    ],
+    [
+      "capacity",
+      "how much a container holds"
+    ],
+    [
+      "change",
+      "the money given back when we pay more than the price"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Digital clocks (core activity 17.1)",
+      "goal": "Read and write digital times, with a.m., p.m. and the 24-hour clock.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What time is the train?",
+          "mins": 5,
+          "do": "Show a railway ticket, a bus timing or a phone screen with a time on it (or write '14:35'). Ask 'What time is this?' Listen to what your child thinks. Say 'This way of writing time is called digital. Today we learn to read it.'"
+        },
+        {
+          "kind": "do",
+          "title": "Analogue to digital",
+          "mins": 15,
+          "do": "Set a toy clock to quarter past 4. Write 4:15 beside it. Set half past 9 (9:30), quarter to 7 (6:45), 5 past 12 (12:05). Say the two numbers: hours then minutes, with the colon between. Ask 'What does the 45 mean in 6:45?' (45 minutes past 6.) Ask 'How is it quarter to 7 if the number is 6:45?' (45 minutes after 6 is quarter to 7.) Ask your child to set and write three of their own."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 17.1 in the book",
+          "mins": 12,
+          "do": "Open the book to 'Core activity 17.1 Digital clocks' (the unit's pages are 66 to 79; follow the book's pages). Read the instructions aloud. Your child reads each digital clock, writes the time in words, and matches analogue and digital times. Ask 'How do you know it is 3:20, not 4:20?' If stuck, set a toy clock to match."
+        },
+        {
+          "kind": "talk",
+          "title": "The 24-hour clock",
+          "mins": 8,
+          "do": "Say 'Railways and airlines often use a clock that goes to 24, so there is no need to say a.m. or p.m.' Write 13:00 = 1 p.m., 15:30 = 3:30 p.m., 18:00 = 6 p.m. Ask 'What is 20:00 in the 12-hour clock?' (8 p.m.) Say 'After 12 noon we add 12.'"
+        }
+      ],
+      "need": [
+        "a toy clock with movable hands",
+        "a ticket or timetable with times (optional)",
+        "paper and pencil",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to read digital clocks, write the time in words and match digital with analogue clocks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What time is this?\"",
+          "when": "Show a railway ticket, a bus timing or a phone screen, or write 14:35.",
+          "why": "Your child meets digital time in a real place and says what they think it means.",
+          "next": "Say: \"This way of writing time is called digital.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Analogue to digital",
+          "mins": 15,
+          "need": "A toy clock, paper",
+          "why": "Your child learns to write the hours and minutes of a clock with a colon in between.",
+          "steps": [
+            "Set the toy clock to quarter past 4 and write 4:15 beside it.",
+            "Set half past 9 (9:30), quarter to 7 (6:45) and 5 past 12 (12:05).",
+            "Say: \"Hours first, then minutes, with a colon between.\"",
+            "Ask: \"What does the 45 mean in 6:45?\" (45 minutes past 6.)",
+            "Ask: \"How is it quarter to 7 if the number is 6:45?\" (45 minutes after 6 is quarter to 7.)",
+            "Ask your child to set and write three of their own."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know it is 3:20 and not 4:20?\"",
+          "why": "Your child checks the hour hand and the minutes to read a clock correctly.",
+          "next": "If stuck, set a toy clock to match."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The 24-hour clock",
+          "mins": 8,
+          "why": "Your child learns how railways and airlines write time without a.m. or p.m.",
+          "steps": [
+            "Say: \"Railways and airlines often use a clock that goes to 24, so there is no need to say a.m. or p.m.\"",
+            "Write 13:00 = 1 p.m., 15:30 = 3:30 p.m., 18:00 = 6 p.m.",
+            "Ask: \"What is 20:00 in the 12-hour clock?\" (8 p.m.)",
+            "Say: \"After 12 noon we subtract 12 to read it in the 12-hour clock.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might railways and airlines choose a clock that goes to 24?\"",
+          "open": true,
+          "why": "A train at 3 o'clock could be morning or afternoon, and the 24-hour clock avoids that mistake. Your child sees that people choose a way of writing to prevent mistakes.",
+          "next": "Do not give an answer. Ask what could go wrong if a ticket said only 3:30."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Sundials and the Jantar Mantar",
+      "goal": "See how people told the time before clocks, and practise digital times.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Digital times quick-fire",
+          "mins": 5,
+          "do": "Say times in words and ask your child to write them digitally: 'half past 7' (7:30), 'quarter past 11' (11:15), 'ten to 2' (1:50). Ask 'How did you get 1:50?' (10 minutes before 2.)"
+        },
+        {
+          "kind": "act",
+          "title": "A shadow clock",
+          "mins": 13,
+          "do": "If it is a sunny day, stand a pencil upright in clay or a lump of dough on a sheet of paper in the sun. Mark the tip of the shadow every hour. Ask 'Where does the shadow go? Does it get longer or shorter?' (It moves round and is shortest near noon.) If it is cloudy, use a torch for the sun and move it slowly. Ask 'How can a shadow tell the time?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Jai Singh's giant sundial",
+          "mins": 12,
+          "do": "Do Voice v1. Tell your child about the Jantar Mantar in Jaipur: huge stone instruments built in the 1720s and 1730s by Maharaja Sawai Jai Singh II for watching the sun, moon and stars. The giant sundial there, the Samrat Yantra, tells the time by the shadow of a tall edge. Ask 'Why would someone build a sundial so big?' Good answer: 'A bigger shadow can be read more exactly.'",
+          "ref": "v1"
+        },
+        {
+          "kind": "review",
+          "title": "Two ways to say it",
+          "mins": 10,
+          "do": "Ask your child to say these digital times in words: 8:15, 5:45, 12:30, 3:05. Then say these times and ask for the digital one: 'twenty to nine' (8:40) and 'five past ten' (10:05)."
+        }
+      ],
+      "need": [
+        "clay or dough",
+        "a pencil",
+        "paper",
+        "a torch (if not sunny)",
+        "a toy clock"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book has digital time practice. This part adds a look at how people told the time before clocks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write half past 7, quarter past 11 and ten to 2 as digital times. How did you get 1:50?\"",
+          "why": "Your child changes time words into digits.",
+          "good": "7:30, 11:15, 1:50. \"10 minutes before 2.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A shadow clock",
+          "mins": 13,
+          "need": "A pencil, clay or dough, paper, sunshine or a torch",
+          "why": "Your child sees that a moving shadow can tell the time.",
+          "steps": [
+            "Stand a pencil upright in clay on a sheet of paper in the sun.",
+            "Mark the tip of the shadow every hour.",
+            "Ask: \"Where does the shadow go? Does it get longer or shorter?\" (It moves round and is shortest near noon.)",
+            "If it is cloudy, use a torch for the sun and move it slowly.",
+            "Ask: \"How can a shadow tell the time?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Say these in words: 8:15, 5:45, 12:30, 3:05. Now write 'twenty to nine' and 'five past ten' as digital times.\"",
+          "why": "Your child moves both ways between words and digits.",
+          "good": "Quarter past 8, quarter to 6, half past 12, five past 3. 8:40 and 10:05."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child learns about the giant sundial in Jaipur, built by Maharaja Jai Singh II in the 1720s and 1730s, and how a bigger shadow can be read more exactly."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might a bigger sundial tell the time more exactly than a small one?\"",
+          "why": "A big shadow moves a longer way, so a small change in time is easier to see. Your child learns that size can help measuring.",
+          "good": "\"A bigger shadow can be read more exactly.\""
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Time intervals: how long? (core activity 17.2)",
+      "goal": "Work out how long it takes from one time to another.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How long is an hour?",
+          "mins": 5,
+          "do": "Ask 'How many minutes in an hour?' (60.) 'In half an hour?' (30.) Ask 'What can you do in 5 minutes? In an hour?' Let them tell you."
+        },
+        {
+          "kind": "do",
+          "title": "Jumping on a time line",
+          "mins": 15,
+          "do": "Draw a time line with 8:00, 9:00, 10:00, 11:00. To find the time from 8:40 to 9:25: jump to 9:00 (20 minutes), then to 9:25 (25 minutes). Add: 45 minutes. Ask 'How can you check?' (Add 45 minutes to 8:40: 8:40 + 20 = 9:00 + 25 = 9:25.) Do 9:15 to 11:45 (2 hours 30 minutes). Say 'The line shows each jump.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 17.2 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 17.2 Time intervals'. Read the instructions aloud. Your child works out how long between two times and what time it will be after a stated time. Ask 'What do you do when the minutes pass the hour?' Good answer: 'Jump to the next hour first.'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees know the time",
+          "mins": 8,
+          "do": "Do Activity a2. Ask 'Do you think a bee knows the time?' Tell your child that in 1929 Ingeborg Beling trained honeybees to come to a dish at one time of day, and the bees came at that time on later days. Say 'Scientists found that bees carry an inner clock.' Ask 'Why would flowers and bees both need a clock?' (Flowers open nectar at certain hours.)",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a toy clock",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to work out how long it is between two times and what time it will be after a given time.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many minutes in an hour? In half an hour? What can you do in 5 minutes? In an hour?\"",
+          "why": "Your child gets a feel for the length of a minute and an hour.",
+          "good": "60 and 30, and their own examples."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jumping on a time line",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child finds how long between two times by jumping to the next hour first.",
+          "steps": [
+            "Draw a time line with 8:00, 9:00, 10:00, 11:00.",
+            "To find the time from 8:40 to 9:25, jump to 9:00 (20 minutes), then to 9:25 (25 minutes). Add: 45 minutes.",
+            "Check by adding 45 minutes to 8:40: 8:40 + 20 = 9:00, + 25 = 9:25.",
+            "Do 9:15 to 11:45 (2 hours 30 minutes)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you do when the minutes pass the hour?\"",
+          "why": "Your child learns to break a jump into steps.",
+          "good": "\"Jump to the next hour first.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child learns that honeybees have an inner clock, which a scientist found by training bees to come at one time of day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think a bee knows the time? Why would flowers and bees both need a clock?\"",
+          "open": true,
+          "why": "Flowers give nectar at certain hours, so bees that arrive on time save energy. Your child thinks about how living things keep time without a clock.",
+          "next": "Do not give an answer. Ask whether we have an inner clock too, for example waking before the alarm."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Timetables and journeys",
+      "goal": "Use intervals to plan a journey and read a timetable.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How long until...?",
+          "mins": 5,
+          "do": "Ask 'How long until dinner?' using the clock. Let your child say it in hours and minutes."
+        },
+        {
+          "kind": "act",
+          "title": "Plan a train journey",
+          "mins": 15,
+          "do": "Do Activity a1. Invent a timetable: Chennai Egmore 6:15, Chengalpattu 7:05, Villupuram 8:45, Trichy 11:30. Ask 'How long from Chennai to Chengalpattu?' (50 minutes.) 'From Villupuram to Trichy?' (2 hours 45 minutes.) 'How long from Chennai to Trichy?' (5 hours 15 minutes.) Say these are made-up times, not a real train.",
+          "ref": "a1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: clocks and intervals",
+          "mins": 12,
+          "do": "Give your child worksheet ws1 (core). Read each question aloud. Let them use a time line or toy clock. Ask them to explain two answers aloud.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask 'What is the interval from 3:50 to 4:20?' (30 minutes.) 'How did you find it?'"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a toy clock",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to use time intervals to plan a journey and read a timetable.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How long is it until dinner?\"",
+          "when": "Use the clock on the wall.",
+          "why": "Your child finds a real interval and says it in hours and minutes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child reads a made-up train timetable and finds how long each part of a journey takes."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the interval from 3:50 to 4:20? How did you find it?\"",
+          "why": "Your child jumps to the hour first and adds.",
+          "good": "30 minutes. \"10 minutes to 4:00, then 20 more.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a journey takes 5 hours 15 minutes, how could you make the time pass? What would you notice on a window seat?\"",
+          "open": true,
+          "why": "Your child links a number of hours to a real journey in their own life and thinks about how long it feels.",
+          "next": "Do not give an answer. Plan a trip you might take."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The calendar (core activity 17.3)",
+      "goal": "Use a calendar for days, weeks and months, and meet the Indian national calendar.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Days of the week",
+          "mins": 5,
+          "do": "Say the days of the week in order starting from today. Ask 'What day will it be in 10 days?' (3 days later in the week than today.) Ask 'How did you work it out?'"
+        },
+        {
+          "kind": "do",
+          "title": "Days in the months",
+          "mins": 13,
+          "do": "Show the knuckle trick: make a fist; each knuckle is a month with 31 days and each dip between is a month with 30 days (February excepted). Go from January on the first knuckle: January 31, February (a dip), March 31, April 30, May 31, June 30, July 31, then start again from the first knuckle for August 31, September 30, October 31, November 30, December 31. February has 28 days, and 29 days in a leap year. Say the year has 365 days and a bit more than a quarter day left over, so every fourth year gets an extra day on 29 February (a simplification: some century years skip it). Ask 'How many days in a leap year?' (366.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 17.3 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 17.3 The calendar'. Read the instructions aloud. Your child reads dates, finds days of the week and counts days between two dates. Ask 'How many days from 5 March to 20 March?' (15.) If stuck, mark the dates on a wall calendar."
+        },
+        {
+          "kind": "talk",
+          "title": "Meghnad Saha and the Indian national calendar",
+          "mins": 10,
+          "do": "Do Voice v2. Tell your child that India has a national calendar, created by a committee led by the scientist Meghnad Saha in the 1950s, used alongside the usual calendar. Ask 'Why would a country want its own calendar?' Say that there are many calendars in India, such as the Tamil calendar, each used for festivals.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "a wall calendar",
+        "paper and pencil",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to read dates, find days of the week and count days between two dates.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What day will it be in 10 days? How did you work it out?\"",
+          "why": "Your child uses weeks of 7 days to find a day later in the week.",
+          "good": "3 days later in the week than now.",
+          "next": "Say the days of the week in order first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Days in the months",
+          "mins": 13,
+          "why": "Your child learns how many days each month has and what a leap year is.",
+          "steps": [
+            "Make a fist. Each knuckle is a month with 31 days and each dip is a month with 30 days, except February.",
+            "Go from January on the first knuckle to July, then start again on the first knuckle for August to December.",
+            "Say: \"February has 28 days, and 29 in a leap year.\"",
+            "Say: \"A year has 365 days and about a quarter of a day extra, so every fourth year has an extra day on 29 February.\" (Some century years skip it.)",
+            "Ask: \"How many days in a leap year?\" (366.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many days from 5 March to 20 March?\"",
+          "why": "Your child counts the days between two dates.",
+          "good": "15.",
+          "next": "If stuck, mark the dates on a wall calendar."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Your child learns that India has a national calendar made by a committee led by the scientist Meghnad Saha, used alongside the usual one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might a country want one calendar for everyone, and why might families keep their own?\"",
+          "open": true,
+          "why": "One calendar helps everyone plan together, while many calendars, such as the Tamil calendar, are tied to festivals and family life. Both have good reasons.",
+          "next": "Do not give an answer. Ask which calendar your family uses for festivals."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Estimating length, mass and capacity (core activity 18.1)",
+      "goal": "Estimate before measuring, and learn what the units look like.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Units hunt",
+          "mins": 5,
+          "do": "Hold a metre ruler. Ask 'What is about one metre long?' (A big step; the width of a door.) Ask 'What is about 1 kilogram?' (A bag of sugar or rice.) 'What is about a litre?' (A water bottle.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Estimate then measure",
+          "mins": 15,
+          "do": "Do Experiment e1. Make a table with 5 things: length of the table, width of a book, mass of a mango, mass of a bag of rice, capacity of a jug. Write your estimate with a unit, then measure with a ruler, kitchen scale or measuring jug. Write the real number. Ask 'How close were you? Which was hardest to estimate?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 18.1 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 18.1 Estimating'. Read the instructions aloud. Your child estimates and then checks. Ask 'What unit do you use for how long a pencil is?' (Centimetres.)"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask 'How many centimetres in a metre?' (100.) 'How many grams in a kilogram?' (1000.) 'How many millilitres in a litre?' (1000.)"
+        }
+      ],
+      "need": [
+        "a ruler and tape",
+        "kitchen scales",
+        "a measuring jug",
+        "a mango and a bag of rice",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to estimate lengths, masses and capacities and then check, using the right units.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is about one metre long? About 1 kilogram? About a litre?\"",
+          "why": "Your child learns what each unit looks and feels like.",
+          "good": "A big step or a door's width; a bag of sugar or rice; a water bottle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child estimates five things, measures them and sees how close the estimates were."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How close were you? Which was hardest to estimate?\"",
+          "why": "Your child learns from measuring to improve their next estimate."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many centimetres in a metre? How many grams in a kilogram? How many millilitres in a litre?\"",
+          "why": "Your child learns the links between units.",
+          "good": "100, 1000, 1000."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Before there were rulers and scales, how do you think people measured things, such as a length of cloth or the grain in a sack?\"",
+          "open": true,
+          "why": "People used hands, arm lengths and bowls, and the results differed from person to person. Your child sees why we agreed on standard units.",
+          "next": "Do not give an answer. Measure the table in hand spans and compare with someone else."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Measuring (core activity 18.2)",
+      "goal": "Measure with a ruler, scales and jug, and read the scales properly.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Read the scale",
+          "mins": 5,
+          "do": "Show the kitchen scale or jug. Ask 'What does each little line stand for?' Count between two numbers to find out (for example, each line is 100 ml or 50 g)."
+        },
+        {
+          "kind": "do",
+          "title": "Measure carefully",
+          "mins": 15,
+          "do": "Measure the width of a book to the nearest centimetre, the mass of a bag of rice and the capacity of a bottle. Ask 'Why does a ruler start at 0?' Say 'We start at the end of the thing and at the zero mark.' Ask 'What if the thing lies between two marks?' (Say 'about' and give the nearest mark.) Write each measure with its unit."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 18.2 in the book",
+          "mins": 10,
+          "do": "Turn to 'Core activity 18.2 Measuring'. Read the instructions aloud. Your child reads each scale and records the measure with the right unit. If stuck, ask them to say what each small line stands for first."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: calendar and measures",
+          "mins": 10,
+          "do": "Give your child worksheet ws2 (stretch). Read each question aloud if needed. Let them use a calendar and the scales. Ask them to explain two answers aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "a ruler",
+        "kitchen scales",
+        "a jug",
+        "a calendar",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to read scales and record each measure with the right unit.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does each little line on this scale stand for?\"",
+          "when": "Show a kitchen scale or a jug.",
+          "why": "Your child learns to count the steps between two numbers before reading a scale.",
+          "good": "For example, each line is 100 ml or 50 g."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure carefully",
+          "mins": 15,
+          "need": "A ruler, kitchen scale, jug, a book, a bag of rice, a bottle",
+          "why": "Your child measures with care and writes each number with its unit.",
+          "steps": [
+            "Measure the width of a book to the nearest centimetre.",
+            "Measure the mass of a bag of rice and the capacity of a bottle.",
+            "Ask: \"Why does a ruler start at 0?\" Say: \"We start at the end of the thing and at the zero mark.\"",
+            "Ask: \"What if the thing lies between two marks?\" (Say \"about\" and give the nearest mark.)",
+            "Write each measure with its unit."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If two people measure the same book and get slightly different numbers, who is right?\"",
+          "open": true,
+          "why": "Every measurement is a little uncertain, so we say \"about\". Your child learns that measuring is a careful act, not a perfect one.",
+          "next": "Do not give an answer. Measure again and compare."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Calculating with money (core activity 19.1)",
+      "goal": "Add and subtract money in rupees and paise.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Money facts",
+          "mins": 5,
+          "do": "Ask 'How many paise in a rupee?' (100.) 'How many paise in ₹2.50?' (250.) Ask 'What is ₹10 − ₹3.50?' (₹6.50.) Note: the book may use dollars and cents; the maths is identical."
+        },
+        {
+          "kind": "do",
+          "title": "Column addition with money",
+          "mins": 15,
+          "do": "Write ₹18.75 + ₹24.50, lined up by the point. Add paise: 75 + 50 = 125, write 25 and carry 1 rupee. Add rupees: 18 + 24 + 1 = 43. Answer ₹43.25. Then take away: ₹50 − ₹43.25 = ₹6.75 (change). Check by adding 43.25 + 6.75 = 50. Ask 'Why do we line up the points?' (So paise are added to paise and rupees to rupees.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 19.1 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 19.1 Calculating with money'. Read the instructions aloud. Your child adds, subtracts and finds change. Ask them to estimate first. If stuck, change everything to paise."
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask 'What is ₹4.25 + ₹3.50?' (₹7.75.) 'How much change from ₹10?' (₹2.25.)"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "coins",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to add, subtract and find change with amounts in rupees and paise. The book may say dollars and cents, and the maths is the same.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many paise in a rupee? How many paise in ₹2.50? What is ₹10 − ₹3.50?\"",
+          "why": "Your child recalls the link between rupees and paise.",
+          "good": "100, 250, ₹6.50."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Column addition with money",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child lines up the point so that paise are added to paise and rupees to rupees, and finds change.",
+          "steps": [
+            "Write ₹18.75 + ₹24.50, lined up by the point.",
+            "Add paise: 75 + 50 = 125, write 25 and carry 1 rupee. Add rupees: 18 + 24 + 1 = 43. Answer ₹43.25.",
+            "Take away: ₹50 − ₹43.25 = ₹6.75 (change).",
+            "Check by adding 43.25 + 6.75 = 50."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we line up the points?\"",
+          "why": "Your child understands why place matters in money as in other numbers.",
+          "good": "\"So paise are added to paise and rupees to rupees.\"",
+          "next": "If stuck, change everything to paise."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is ₹4.25 + ₹3.50? How much change from ₹10?\"",
+          "why": "Your child adds two amounts of money and works out the change from a ten-rupee note.",
+          "good": "₹7.75, ₹2.25."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Shops often charge ₹99 and not ₹100. Why do you think they do this? Does it work on you?\"",
+          "open": true,
+          "why": "A price ending in 99 looks smaller than the next round number. Your child begins to think about how prices are chosen to affect what we buy.",
+          "next": "Do not give an answer. Find a real price tag and check."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "More calculations with money (core activities 19.2 and 19.3)",
+      "goal": "Multiply and share money, find change and make a bill.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Buy three",
+          "mins": 5,
+          "do": "Say 'One banana costs ₹6.50. What do three cost?' Let them think. (₹19.50.) Ask how they worked it out. Good answers: double and add one more, or ₹6 × 3 and 50 paise × 3."
+        },
+        {
+          "kind": "act",
+          "title": "Picnic bill",
+          "mins": 15,
+          "do": "Do Activity a3. Make a shopping list for a picnic: 3 samosas at ₹12.50 each, 2 bottles of water at ₹20 each, 4 bananas at ₹6.25 each. Work out the cost of each line (₹37.50, ₹40.00, ₹25.00), the total (₹102.50) and the change from ₹200 (₹97.50). Ask 'Which is easier to do first: each line or the total?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Core activities 19.2 and 19.3 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 19.2 More calculations with money (1)' and 'Core activity 19.3 More calculations with money (2)'. Read the instructions aloud and let your child do both, estimating first. If stuck, change to paise or draw a table."
+        },
+        {
+          "kind": "review",
+          "title": "Sharing money",
+          "mins": 8,
+          "do": "Ask 'Three friends share ₹45 equally. How much each?' (₹15.) 'Check by multiplying.' (3 × 15 = 45.) Ask 'What if we share ₹45 among 4?' (₹11.25, a harder one to talk through: 11 × 4 = 44, and 1 rupee left over means 25 paise each.)"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "coins and notes",
+        "Textbook pages 66 to 79"
+      ],
+      "pages": "Pages 66–79",
+      "book": "The book asks your child to multiply and share money, find change and make a bill.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One banana costs ₹6.50. What do three cost? How did you work it out?\"",
+          "why": "Your child multiplies money in their own way.",
+          "good": "₹19.50. \"Double and add one more\", or \"₹6 × 3 and 50 paise × 3\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a picnic bill, finds the cost of each line and the total, and works out change from ₹200."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is easier to do first: each line or the total?\"",
+          "why": "Your child thinks about how to organise a bill.",
+          "next": "Let them try both ways."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Three friends share ₹45 equally. How much each? Check by multiplying.\"",
+          "why": "Your child sees that sharing and multiplying undo each other.",
+          "good": "₹15, and 3 × 15 = 45."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if we share ₹45 among 4 friends? What is fair?\"",
+          "open": true,
+          "why": "₹45 does not split into whole rupees, and ₹11.25 each works only because of paise. Your child sees that what is fair can need smaller parts.",
+          "good": "11 × 4 = 44, and 1 rupee left over means 25 paise each.",
+          "next": "Do not give an answer first. Let them try with coins."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and check",
+      "goal": "Review digital clocks, intervals, the calendar, measuring and money, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick round",
+          "mins": 8,
+          "do": "Ask: 'Write quarter to 4 digitally.' (3:45.) 'How long from 9:20 to 10:05?' (45 minutes.) 'How many days in a leap year?' (366.) 'How many ml in 2 litres?' (2000.) 'What is ₹6.50 × 2?' (₹13.) Praise explanations."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: money puzzles",
+          "mins": 15,
+          "do": "Give your child worksheet ws3 (challenge). Let them work alone first, then talk through each answer. If an answer is wrong, ask 'How could we check?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words and note any that were hard."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach you how to find the time from 9:40 to 11:15 on a time line. Listen for the jumps and for 'because'."
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a toy clock"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review questions on time, the calendar, measures and money.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write quarter to 4 digitally. How long from 9:20 to 10:05? How many days in a leap year? How many ml in 2 litres? What is ₹6.50 × 2?\"",
+          "why": "Your child recalls the main ideas of the chapter in a quick round.",
+          "good": "3:45, 45 minutes, 366, 2000, ₹13.",
+          "next": "Praise explanations, not just answers."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 7,
+          "need": "Paper",
+          "why": "Your child shows they understand intervals by teaching you.",
+          "steps": [
+            "Ask your child to teach you how to find the time from 9:40 to 11:15 on a time line.",
+            "Listen for the jumps and for \"because\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which would you rather lose: all the clocks, all the calendars or all the scales? What would we do without it?\"",
+          "open": true,
+          "why": "Time, dates and measures help people plan and trade fairly. Your child thinks about why these tools matter and how people managed without them.",
+          "next": "Do not give an answer. Let them argue each side."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Clocks and intervals",
+      "day": 4,
+      "sections": [
         [
-         "1:00 p.m.",
-         "13:00"
+          "A. Digital times",
+          [
+            {
+              "t": "mcq",
+              "p": "3:45 p.m. on a 24-hour clock is:",
+              "opts": [
+                "03:45",
+                "13:45",
+                "15:45",
+                "23:45"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Write 7:05 a.m. as a 24-hour time: ____",
+              "a": [
+                "07:05",
+                "7:05"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "18:30 is ____:30 p.m. in the 12-hour clock.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the times.",
+              "pairs": [
+                [
+                  "1:00 p.m.",
+                  "13:00"
+                ],
+                [
+                  "6:00 a.m.",
+                  "06:00"
+                ],
+                [
+                  "11:30 p.m.",
+                  "23:30"
+                ],
+                [
+                  "12:00 midnight",
+                  "00:00"
+                ]
+              ]
+            }
+          ]
         ],
         [
-         "6:00 a.m.",
-         "06:00"
-        ],
-        [
-         "11:30 p.m.",
-         "23:30"
-        ],
-        [
-         "12:00 midnight",
-         "00:00"
+          "B. Intervals",
+          [
+            {
+              "t": "fill",
+              "p": "From 8:40 to 9:25 is ____ minutes.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "From 9:15 to 11:45 is:",
+              "opts": [
+                "2 hours",
+                "2 hours 30 minutes",
+                "3 hours",
+                "1 hour 30 minutes"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A train leaves at 14:20 and the journey takes 1 hour 50 minutes. It arrives at ____ (24-hour).",
+              "a": [
+                "16:10"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is it easier to jump to the next whole hour first when working out an interval?",
+              "lines": 2
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Intervals",
-     [
-      {
-       "t": "fill",
-       "p": "From 8:40 to 9:25 is ____ minutes.",
-       "a": [
-        "45"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "From 9:15 to 11:45 is:",
-       "opts": [
-        "2 hours",
-        "2 hours 30 minutes",
-        "3 hours",
-        "1 hour 30 minutes"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A train leaves at 14:20 and the journey takes 1 hour 50 minutes. It arrives at ____ (24-hour).",
-       "a": [
-        "16:10"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why is it easier to jump to the next whole hour first when working out an interval?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Calendar and measures",
-   "day": 7,
-   "sections": [
-    [
-     "A. The calendar",
-     [
-      {
-       "t": "fill",
-       "p": "April has ____ days.",
-       "a": [
-        "30"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A leap year has ____ days.",
-       "a": [
-        "366"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3 weeks and 5 days is ____ days.",
-       "a": [
-        "26"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "5 March is a Monday. What day is 14 March?",
-       "opts": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday"
-       ],
-       "a": 2
-      }
-     ]
-    ],
-    [
-     "B. Measures",
-     [
-      {
-       "t": "fill",
-       "p": "2 m 35 cm = ____ cm",
-       "a": [
-        "235"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3 kg 500 g = ____ g",
-       "a": [
-        "3500"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2 l = ____ ml",
-       "a": [
-        "2000"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is the best unit to measure the length of a pencil?",
-       "opts": [
-        "km",
-        "m",
-        "cm",
-        "kg"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "About how much does a mango weigh?",
-       "opts": [
-        "3 g",
-        "300 g",
-        "30 kg",
-        "3 kg"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "Why do we estimate before we measure?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Money puzzles",
-   "day": 10,
-   "sections": [
-    [
-     "A. Calculating",
-     [
-      {
-       "t": "fill",
-       "p": "3 samosas at ₹12.50 cost ₹____.",
-       "a": [
-        "37.50",
-        "37.5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "5 pens at ₹8.25 cost ₹____.",
-       "a": [
-        "41.25"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "₹18.75 + ₹24.50 + ₹6.25 = ₹____",
-       "a": [
-        "49.50",
-        "49.5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "You pay ₹100 for a bill of ₹63.40. Change: ₹____",
-       "a": [
-        "36.60",
-        "36.6"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3 friends share ₹45 equally. Each gets ₹____.",
-       "a": [
-        "15"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Think",
-     [
-      {
-       "t": "mcq",
-       "p": "A book costs ₹49.75. About how much is it, to the nearest ₹10?",
-       "opts": [
-        "₹40",
-        "₹50",
-        "₹60",
-        "₹45"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Which costs more: 4 pencils at ₹6.50 or 3 at ₹8.25?",
-       "opts": [
-        "4 pencils",
-        "3 pencils",
-        "Same",
-        "Cannot tell"
-       ],
-       "a": 0
-      },
-      {
-       "t": "write",
-       "p": "Make up a shopping list with three things and work out the total and the change from ₹100.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "A friend added ₹12.50 + ₹6.75 and got ₹18.125. What did they do wrong? What is the right answer?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Estimate, then measure",
-   "day": 6,
-   "question": "How close can we get by estimating, and what makes it easier?",
-   "need": [
-    "a ruler and tape",
-    "kitchen scales",
-    "a measuring jug",
-    "a mango, a bag of rice, a table, a book",
-    "a table for results"
-   ],
-   "steps": [
-    "Draw a table with columns: thing, my estimate, measured.",
-    "Estimate the length of the table and the width of a book. Write them with units.",
-    "Hold the mango and the bag of rice, and estimate their mass.",
-    "Estimate the capacity of the jug in ml.",
-    "Measure each carefully and write the result. Work out how far off each estimate was."
-   ],
-   "predict": "Ask 'Which one do you think you will be closest on?' Write the guess.",
-   "observe": "Estimates are usually near but not exact. Things we have handled before (a bag of rice) are easier to estimate.",
-   "why": "An estimate is a sensible guess made by comparing with something we already know, such as a metre, a kilogram or a litre. Measuring then tells us how good our judgment was, which improves it for next time.",
-   "safety": "Dry the floor if water spills.",
-   "time": "25 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: plan a train journey",
-   "day": 4,
-   "mins": 15,
-   "need": [
-    "paper and pencil",
-    "a toy clock"
-   ],
-   "steps": [
-    "Write a made-up timetable with 4 stations and times.",
-    "Ask how long between each pair of stations.",
-    "Ask when you will arrive if you leave Chennai at 6:15.",
-    "Write the intervals in a table."
-   ],
-   "outcome": "A timetable with intervals worked out, the way travellers use them."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: bees know the time",
-   "day": 3,
-   "mins": 8,
-   "need": [
-    "paper and pencil"
-   ],
-   "steps": [
-    "Tell the story of how bees came to a dish at the same time each day.",
-    "Draw a flower and a clock face showing when it opens.",
-    "Ask 'What does an inner clock help a bee do?'",
-    "Say that scientists now find clocks inside many animals, plants and fungi."
-   ],
-   "outcome": "A picture and a talk about how other beings keep time."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: picnic bill",
-   "day": 9,
-   "mins": 15,
-   "need": [
-    "paper and pencil",
-    "coins and notes (optional)"
-   ],
-   "steps": [
-    "Write the list: 3 samosas at ₹12.50, 2 bottles of water at ₹20, 4 bananas at ₹6.25.",
-    "Work out each line.",
-    "Add for the total.",
-    "Find the change from ₹200."
-   ],
-   "outcome": "A real bill worked out line by line, and change counted."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Sawai Jai Singh II (1688 to 1743), India",
-   "idea": "Jai Singh II, the Maharaja of Jaipur, built five observatories called Jantar Mantar in the early 1700s. The one at Jaipur holds the Samrat Yantra, a giant sundial whose shadow can be read to a few seconds. He sent scholars to learn from other places and wanted star tables made more exact.",
-   "then": "Some astronomers elsewhere were already using telescopes, but his large stone instruments were made to be read with the eye. Many people still think of them as monuments, not science.",
-   "now": "The Jantar Mantar at Jaipur is a UNESCO World Heritage site and the sundial is still used to tell the time. The observations from it were real, and it also shows how a big instrument can make a small shadow easier to read.",
-   "status": "accepted",
-   "ask": "Why might a bigger sundial tell the time more exactly than a small one?",
-   "day": 2
-  },
-  {
-   "id": "v2",
-   "who": "Meghnad Saha (1893 to 1956) and the Indian national calendar",
-   "idea": "Meghnad Saha, an Indian physicist, led a Calendar Reform Committee set up in 1952. It prepared a national calendar based on the Saka era, with fixed month lengths, which the government adopted in 1957 for official use alongside the usual calendar.",
-   "then": "India had many regional calendars used for festivals, and the committee found around thirty different ones in use, so the aim was a single civil one.",
-   "now": "The national calendar is used in some official papers, while most people use the usual calendar for work and their regional one for festivals. Both count the same days; the names and starts of the year differ.",
-   "status": "accepted",
-   "ask": "Why might a country want one calendar for everyone, and why might families keep their own?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "Write quarter to 7 as a digital time.",
-   "a": "6:45."
-  },
-  {
-   "q": "What is 15:30 on the 12-hour clock?",
-   "a": "3:30 p.m."
-  },
-  {
-   "q": "How long from 8:40 to 9:25?",
-   "a": "45 minutes."
-  },
-  {
-   "q": "How many days are in a leap year, and which month gets the extra day?",
-   "a": "366; February."
-  },
-  {
-   "q": "How many ml are in 2 litres?",
-   "a": "2000 ml."
-  },
-  {
-   "q": "What is ₹18.75 + ₹24.50?",
-   "a": "₹43.25."
-  },
-  {
-   "q": "Why do we estimate before measuring or calculating?",
-   "a": "So we can check that the answer is sensible."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Calendar and measures",
+      "day": 7,
+      "sections": [
+        [
+          "A. The calendar",
+          [
+            {
+              "t": "fill",
+              "p": "April has ____ days.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A leap year has ____ days.",
+              "a": [
+                "366"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 weeks and 5 days is ____ days.",
+              "a": [
+                "26"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "5 March is a Monday. What day is 14 March?",
+              "opts": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Measures",
+          [
+            {
+              "t": "fill",
+              "p": "2 m 35 cm = ____ cm",
+              "a": [
+                "235"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 kg 500 g = ____ g",
+              "a": [
+                "3500"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 l = ____ ml",
+              "a": [
+                "2000"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the best unit to measure the length of a pencil?",
+              "opts": [
+                "km",
+                "m",
+                "cm",
+                "kg"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "About how much does a mango weigh?",
+              "opts": [
+                "3 g",
+                "300 g",
+                "30 kg",
+                "3 kg"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do we estimate before we measure?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Money puzzles",
+      "day": 10,
+      "sections": [
+        [
+          "A. Calculating",
+          [
+            {
+              "t": "fill",
+              "p": "3 samosas at ₹12.50 cost ₹____.",
+              "a": [
+                "37.50",
+                "37.5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "5 pens at ₹8.25 cost ₹____.",
+              "a": [
+                "41.25"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "₹18.75 + ₹24.50 + ₹6.25 = ₹____",
+              "a": [
+                "49.50",
+                "49.5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "You pay ₹100 for a bill of ₹63.40. Change: ₹____",
+              "a": [
+                "36.60",
+                "36.6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 friends share ₹45 equally. Each gets ₹____.",
+              "a": [
+                "15"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "A book costs ₹49.75. About how much is it, to the nearest ₹10?",
+              "opts": [
+                "₹40",
+                "₹50",
+                "₹60",
+                "₹45"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which costs more: 4 pencils at ₹6.50 or 3 at ₹8.25?",
+              "opts": [
+                "4 pencils",
+                "3 pencils",
+                "Same",
+                "Cannot tell"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Make up a shopping list with three things and work out the total and the change from ₹100.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A friend added ₹12.50 + ₹6.75 and got ₹18.125. What did they do wrong? What is the right answer?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Estimate, then measure",
+      "day": 6,
+      "question": "How close can we get by estimating, and what makes it easier?",
+      "need": [
+        "a ruler and tape",
+        "kitchen scales",
+        "a measuring jug",
+        "a mango, a bag of rice, a table, a book",
+        "a table for results"
+      ],
+      "steps": [
+        "Draw a table with columns: thing, my estimate, measured.",
+        "Estimate the length of the table and the width of a book. Write them with units.",
+        "Hold the mango and the bag of rice, and estimate their mass.",
+        "Estimate the capacity of the jug in ml.",
+        "Measure each carefully and write the result. Work out how far off each estimate was."
+      ],
+      "predict": "Ask 'Which one do you think you will be closest on?' Write the guess.",
+      "observe": "Estimates are usually near but not exact. Things we have handled before (a bag of rice) are easier to estimate.",
+      "why": "An estimate is a sensible guess made by comparing with something we already know, such as a metre, a kilogram or a litre. Measuring then tells us how good our judgment was, which improves it for next time.",
+      "safety": "Dry the floor if water spills.",
+      "time": "25 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: plan a train journey",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "paper and pencil",
+        "a toy clock"
+      ],
+      "steps": [
+        "Write a made-up timetable with 4 stations and times.",
+        "Ask how long between each pair of stations.",
+        "Ask when you will arrive if you leave Chennai at 6:15.",
+        "Write the intervals in a table."
+      ],
+      "outcome": "A timetable with intervals worked out, the way travellers use them."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: bees know the time",
+      "day": 3,
+      "mins": 8,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Tell the story of how bees came to a dish at the same time each day.",
+        "Draw a flower and a clock face showing when it opens.",
+        "Ask 'What does an inner clock help a bee do?'",
+        "Say that scientists now find clocks inside many animals, plants and fungi."
+      ],
+      "outcome": "A picture and a talk about how other beings keep time."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: picnic bill",
+      "day": 9,
+      "mins": 15,
+      "need": [
+        "paper and pencil",
+        "coins and notes (optional)"
+      ],
+      "steps": [
+        "Write the list: 3 samosas at ₹12.50, 2 bottles of water at ₹20, 4 bananas at ₹6.25.",
+        "Work out each line.",
+        "Add for the total.",
+        "Find the change from ₹200."
+      ],
+      "outcome": "A real bill worked out line by line, and change counted."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Sawai Jai Singh II (1688 to 1743), India",
+      "idea": "Jai Singh II, the Maharaja of Jaipur, built five observatories called Jantar Mantar in the early 1700s. The one at Jaipur holds the Samrat Yantra, a giant sundial whose shadow can be read to a few seconds. He sent scholars to learn from other places and wanted star tables made more exact.",
+      "then": "Some astronomers elsewhere were already using telescopes, but his large stone instruments were made to be read with the eye. Many people still think of them as monuments, not science.",
+      "now": "The Jantar Mantar at Jaipur is a UNESCO World Heritage site and the sundial is still used to tell the time. The observations from it were real, and it also shows how a big instrument can make a small shadow easier to read.",
+      "status": "accepted",
+      "ask": "Why might a bigger sundial tell the time more exactly than a small one?",
+      "day": 2
+    },
+    {
+      "id": "v2",
+      "who": "Meghnad Saha (1893 to 1956) and the Indian national calendar",
+      "idea": "Meghnad Saha, an Indian physicist, led a Calendar Reform Committee set up in 1952. It prepared a national calendar based on the Saka era, with fixed month lengths, which the government adopted in 1957 for official use alongside the usual calendar.",
+      "then": "India had many regional calendars used for festivals, and the committee found around thirty different ones in use, so the aim was a single civil one.",
+      "now": "The national calendar is used in some official papers, while most people use the usual calendar for work and their regional one for festivals. Both count the same days; the names and starts of the year differ.",
+      "status": "accepted",
+      "ask": "Why might a country want one calendar for everyone, and why might families keep their own?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "Write quarter to 7 as a digital time.",
+      "a": "6:45."
+    },
+    {
+      "q": "What is 15:30 on the 12-hour clock?",
+      "a": "3:30 p.m."
+    },
+    {
+      "q": "How long from 8:40 to 9:25?",
+      "a": "45 minutes."
+    },
+    {
+      "q": "How many days are in a leap year, and which month gets the extra day?",
+      "a": "366; February."
+    },
+    {
+      "q": "How many ml are in 2 litres?",
+      "a": "2000 ml."
+    },
+    {
+      "q": "What is ₹18.75 + ₹24.50?",
+      "a": "₹43.25."
+    },
+    {
+      "q": "Why do we estimate before measuring or calculating?",
+      "a": "So we can check that the answer is sensible."
+    }
+  ]
 }

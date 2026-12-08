@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Measuring Length",
   "source": "NCERT Maths Mela, Class 4, Chapter 6 (pages 80–94)",
-  "summary": "Your child makes ropes of one metre, half a metre and a quarter metre, walks and jumps along them, and estimates and measures real distances. They meet the centimetre, learn that a metre is 100 centimetres, convert between metres and centimetres, and measure the length around shapes (perimeter). The big ideas: we measure with a unit that people agree on, an estimate is a useful guess, and shapes with the same boundary can look different.",
+  "summary": "The book teaches measuring length. Children make ropes of one metre, half a metre and a quarter metre, walk and jump along them, estimate and measure real distances, learn that 1 metre is 100 centimetres, and find the perimeter of shapes. They use ropes, tapes, dot grids, a toy car and their own hands.",
   "goals": [
     "By the end your child can say that tall, wide, long and deep all tell us about length.",
     "By the end your child can make and use ropes of 1 m, 1/2 m and 1/4 m and estimate lengths.",
@@ -93,6 +93,57 @@
           "task": "Get a metre scale or tailor's tape and 5 m of string",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 80–81",
+      "book": "Notice what can be measured, test a metre in the room, and make ropes of 1 m, half a metre and a quarter metre.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How long is a metre?",
+          "mins": 8,
+          "need": "A metre scale or tape",
+          "why": "Your child tests their own sense of a metre and sees that guessing needs checking.",
+          "steps": [
+            "Ask your child to hold their hands apart to show a metre, with no ruler.",
+            "Measure with the tape.",
+            "Ask: \"Were you close? Too long or too short?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How deep is a well? How wide is a door? How tall is a tree? How long is a pencil lying down, and how tall is it standing up?\"",
+          "why": "Your child learns that tall, wide, long and deep are all lengths, with different words for different directions.",
+          "next": "Ask them to find one thing at home that can be called tall, long and wide, depending on how you place it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check what you know about a metre",
+          "mins": 10,
+          "need": "Tape",
+          "why": "Your child tests ideas about length against real things in the house.",
+          "steps": [
+            "Is the height of most children in the class more than a metre? Is your arm less than a metre?",
+            "Measure the door and the board.",
+            "Say true or false for each."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes ropes of 1 m, half a metre and a quarter metre and sees how they fit together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many centimetres do you think a half-metre rope is? A quarter-metre?\"",
+          "why": "Your child makes a guess from what the ropes show, before the chapter says it.",
+          "good": "50 and 25.",
+          "open": false
+        }
       ]
     },
     {
@@ -131,6 +182,58 @@
         "your 1 m, 1/2 m and 1/4 m ropes",
         "chalk",
         "paper and pencil"
+      ],
+      "pages": "Page 81",
+      "book": "Use the ropes to make lines of 1 m, 5 m and 10 m and feel how long they are.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Lines of 1, 5 and 10 metres",
+          "mins": 15,
+          "need": "1 m rope, chalk",
+          "why": "Your child learns that a longer length is the unit repeated.",
+          "steps": [
+            "Chalk a 1 m line with your rope.",
+            "Ask: \"How will you make a 5 m line?\" (Use the rope five times.)",
+            "Make a 10 m line.",
+            "Ask: \"How many half-metre ropes would fit in 10 m?\" (20)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that the distance stays the same, while the number of steps depends on how big each step is."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate and check",
+          "mins": 8,
+          "why": "Your child gets better at estimating by checking guesses.",
+          "steps": [
+            "Guess how many steps from the front door to the gate, and to the kitchen.",
+            "Write the guesses, then walk and count.",
+            "Compare."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you and I measure the yard with our own steps, will we get the same number? What if we use a 1 m rope?\"",
+          "why": "Your child learns why people agree on one unit. Before the metre, each place had its own measures, such as the length of a foot, a finger or an arm.",
+          "good": "\"No, because our steps are different. Yes with the rope.\"",
+          "next": "The metre was agreed in France in the 1790s. India made it the official system in the 1950s and 1960s."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which measures did people use before metres in our family or place?\"",
+          "why": "Your child learns that many peoples measured with their own units, so a common one helps.",
+          "open": true,
+          "next": "Ask a grandparent. They may know the hath or the gaz."
+        }
       ]
     },
     {
@@ -169,6 +272,48 @@
         "ropes and a tape",
         "chalk",
         "paper and pencil"
+      ],
+      "pages": "Page 82",
+      "book": "Measure how far children jump and estimate the size of a room.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child estimates first, then measures with ropes, and learns that fair measuring starts from the same line."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Length and breadth of a room",
+          "mins": 12,
+          "need": "Metre rope or tape",
+          "why": "Your child estimates and measures a room in metres and compares their estimate with the measure.",
+          "steps": [
+            "Estimate the length and breadth in metres.",
+            "Measure by laying the rope end to end and counting.",
+            "Ask: \"How far was your guess? Which is longer, the length or the breadth?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A hundred metres in footsteps",
+          "mins": 8,
+          "need": "Long tape, safe open space",
+          "why": "Your child makes a rough ruler from their own steps.",
+          "steps": [
+            "Measure 100 m with a long tape and pace it.",
+            "Ask: \"How many of your steps make 100 m? How many make 10 m?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does the tallest child jump the furthest?\"",
+          "why": "Your child learns to make a guess and then test it with the table of results, even if the guess is wrong.",
+          "next": "Look at your table."
+        }
       ]
     },
     {
@@ -206,6 +351,54 @@
         "Textbook page 83",
         "paper and pencil",
         "your 1 m rope"
+      ],
+      "pages": "Page 83",
+      "book": "Use known lengths to guess big ones, and meet a desert ant that counts steps.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess the length",
+          "mins": 12,
+          "why": "Your child uses a known length, like a bus or a bat, to work out others.",
+          "steps": [
+            "Look at the pictures on page 83 of a bus, a bat, blue whales, ostriches and crocodiles.",
+            "Ask: \"How many buses equal two blue whales? How many bats make one whale?\"",
+            "Use the numbers printed on the page."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Door and ceiling",
+          "mins": 8,
+          "need": "1 m rope",
+          "why": "Your child learns that comparing with something known makes a good guess.",
+          "steps": [
+            "Ask: \"How high is the door in metres? The ceiling?\"",
+            "Measure the door with the rope."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child learns how scientists found that a desert ant seems to measure distance by counting her steps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does the ant use metres? Why do people need a common unit when an ant does not?\"",
+          "why": "Your child learns that every living being measures in its own way. The ant only needs to get herself home, but people need to tell each other and build together.",
+          "good": "\"The ant only needs to get home. We need to tell others.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would stilts make the ant walk too far?\"",
+          "why": "Your child follows a real experiment: each step is longer, but she counts the same number of steps.",
+          "good": "\"Longer steps, same count.\""
+        }
       ]
     },
     {
@@ -244,6 +437,48 @@
         "Textbook pages 84–85",
         "a ruler or metre scale, a tailor's tape",
         "paper and pencil"
+      ],
+      "pages": "Pages 84–85",
+      "book": "Meet the centimetre, see that 1 m = 100 cm, and measure small things.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you measure a rice grain or an eraser? Look at a scale and a tailor's tape. What do you notice about the marks?\"",
+          "why": "Your child learns that a metre scale has 100 equal parts, each a centimetre, and that a number on a scale tells how far from the start.",
+          "next": "Point out that a centimetre is the gap between two marks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Metres and centimetres",
+          "mins": 8,
+          "need": "Ropes, tape",
+          "why": "Your child learns that 1 m is 100 cm, half a metre is 50 cm and a quarter is 25 cm.",
+          "steps": [
+            "Lay the half-metre rope along the tape and read 50.",
+            "Do the same with the quarter-metre rope.",
+            "Ask: \"How many cm in 2 metres? In 3?\" (200 and 300)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child measures family members in centimetres as a tailor does."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a tailor use centimetres and not metres?\"",
+          "why": "Your child learns that smaller units fit better for small things.",
+          "good": "\"Small steps give a better fit.\""
+        }
       ]
     },
     {
@@ -281,6 +516,62 @@
         "Textbook pages 85–88",
         "a scale, a tape, toy cars, a ramp",
         "paper and pencil"
+      ],
+      "pages": "Pages 85–88",
+      "book": "Measure objects with a ruler, estimate with a hand, and find how far a toy car travels.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure and order",
+          "mins": 10,
+          "need": "Ruler or scale",
+          "why": "Your child measures in centimetres and learns where to place the zero.",
+          "steps": [
+            "Measure objects and list them from shortest to longest.",
+            "Ask: \"What if the object does not start at 0?\" (Read the difference between the marks.)",
+            "Estimate if a fingernail, a grain of wheat and a rajma seed are more or less than 1 cm. Then measure."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child learns to make a fair test: the same start, the same release and the same place to measure from."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Your hand as a ruler",
+          "mins": 12,
+          "need": "Paper, ruler",
+          "why": "Your child makes their own measuring tool and checks how close their estimate was.",
+          "steps": [
+            "Trace your hand and measure from the wrist to the tip of the middle finger.",
+            "Estimate a textbook, a chair and a desk in hand spans, then measure.",
+            "Ask: \"How close were you?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ashwin's broken scale",
+          "mins": 8,
+          "need": "Ruler, tape",
+          "why": "Your child learns to measure from any mark by subtracting the starting number from the end number.",
+          "steps": [
+            "Cover the first 2 cm of a ruler with tape.",
+            "Measure a pencil starting at the 2 cm mark.",
+            "Ask: \"How do you find the length?\" (End mark minus 2.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the heaviest car always the farthest?\"",
+          "why": "Your child learns that many things matter, such as wheels, weight and a smooth floor.",
+          "next": "Test it."
+        }
       ]
     },
     {
@@ -324,6 +615,65 @@
         "Textbook pages 89–90",
         "a tape, pencil, wall",
         "paper and pencil"
+      ],
+      "pages": "Pages 89–90",
+      "book": "Write lengths two ways (1 m 20 cm and 120 cm), match wells and depths, and measure heights.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Stickers on a board",
+          "mins": 10,
+          "why": "Your child uses centimetres to find how many short pieces fit in a long one.",
+          "steps": [
+            "Fill the number line from 0 to 100 cm in tens: 25 cm, 50 cm, 75 cm.",
+            "A 2 m board is covered with stickers 20 cm long. How many stickers? (10)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ramu says his height is 120 cm. Shamu says 1 m 20 cm. Who is right? What is 1 m 5 cm in cm? Why is it not 150?\"",
+          "why": "Your child learns that 1 m = 100 cm, so 1 m 20 cm is 120 cm and 1 m 5 cm is 105 cm.",
+          "good": "\"Both are right. 105, because 1 m is 100 and 5 more.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match the wells",
+          "mins": 10,
+          "why": "Your child changes metres and centimetres to match depths.",
+          "steps": [
+            "Match 1 m 40 cm with 140 cm, 4 m 60 cm with 460 cm, 2 m 30 cm with 230 cm.",
+            "Ask: \"How can you match fast?\" (Turn each into cm.)",
+            "Note: the book's last line writes 800 m, but it should be 800 cm."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure everyone's height",
+          "mins": 8,
+          "need": "Tape, pencil",
+          "why": "Your child measures real heights and writes them two ways.",
+          "steps": [
+            "Stand each person against a wall and mark the top of the head.",
+            "Write height in cm, and in m and cm.",
+            "Ask: \"Who is tallest? Shortest? Who is taller than 1 m 20 cm?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Rulers in the Indus cities",
+          "mins": 7,
+          "why": "Your child learns that the cities of Harappa, Mohenjo-daro and Lothal, from the Indus civilisation (about 2600 to 1900 BCE), were built with baked bricks of set sizes (often in the ratio 4 : 2 : 1). Small scales with equal marks, made of shell or ivory, have been found at Mohenjo-daro and Lothal.",
+          "steps": [
+            "Hold up a ruler.",
+            "Ask: \"Why would a city of thousands need bricks of the same size and a ruler with equal marks?\"",
+            "Ask: \"What could go wrong if every builder used their own foot?\""
+          ]
+        }
       ]
     },
     {
@@ -362,6 +712,57 @@
         "string, scale",
         "dot grid paper",
         "coloured pencils"
+      ],
+      "pages": "Pages 91–94",
+      "book": "Measure the boundary of a shape, and find that different shapes can have the same boundary.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen a boundary? A fence, a compound wall, a bangle, the lace around a dupatta?\"",
+          "why": "Your child learns that the length of the boundary of a shape is its perimeter: the distance you would walk if you went right around the edge.",
+          "next": "Ask them to name one boundary at home."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which boundary is longest?",
+          "mins": 12,
+          "need": "Thread, dot-grid paper",
+          "why": "Your child counts steps of 1 cm to find the perimeter.",
+          "steps": [
+            "Use a thread to follow the edge of each shape.",
+            "On a dot grid with 1 cm between dots, count the gaps to find each perimeter.",
+            "Ask: \"Did you count the dots or the gaps?\" (The gaps.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that different shapes can have the same perimeter, which is only the length around the edge."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Perimeter of 20 cm",
+          "mins": 10,
+          "need": "Dot-grid paper",
+          "why": "Your child draws different shapes with the same perimeter.",
+          "steps": [
+            "Draw a square of side 5 cm, a rectangle 7 by 3 and a rectangle 8 by 2.",
+            "Add the four sides of each to check.",
+            "Ask: \"Do they cover the same space inside?\" (No: 25, 21 and 16 squares.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Two shapes have the same boundary. Do they cover the same space inside? Which would you rather have as a garden?\"",
+          "why": "Your child learns that perimeter tells the distance around, not how much space is inside. The space inside is called area, which comes later.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -406,6 +807,52 @@
         "Textbook pages 80–94",
         "a tape, string, paper",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Review length, units and perimeter, and teach it back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick-fire",
+          "mins": 4,
+          "need": "Tape",
+          "why": "Your child checks what they know with a tape in hand.",
+          "steps": [
+            "Ask: \"How many cm in 1 m? In half a metre? Show me 25 cm. What is 1 m 30 cm in cm?\" (100, 50, 130)",
+            "A rectangle 5 cm by 3 cm: what is the perimeter? (16)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "A soft toy",
+          "why": "Your child explains length and perimeter in their own words.",
+          "steps": [
+            "Ask them to teach the toy: What is a metre? What is a centimetre? How do we measure the boundary of a garden?",
+            "If an answer is wrong, ask: \"Show me with the tape.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We all agreed to measure with metres. A silver ant counts her steps. Who is right? Is a unit found in nature or chosen by us?\"",
+          "why": "Your child learns that the length is real, but the name and size of the unit are our choice.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     }
   ],

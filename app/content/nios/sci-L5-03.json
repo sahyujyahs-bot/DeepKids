@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Our Social Issues",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 3 (lesson pages 33–54)",
-  "summary": "Every society has strengths and problems, and this lesson looks honestly at some of India's: the strain of very large families on food, health and schooling; why education matters for everyone, especially girls; why women have not had equal respect and chances, and how laws, schooling and politics are changing that; and the unfair practice of dowry and the laws against it. Your child works with real numbers (literacy rates, sex ratios, sharing a family budget) and real people who fought for fairness, and learns that girls and boys have exactly equal rights.",
+  "summary": "The book looks honestly at some of India's social problems: very large families and shared resources, why education matters for everyone, why women have not had equal respect and chances, the laws and steps that are changing that, and the unfair custom of dowry. It uses reading aloud, \"Let's see\" questions, a revision list and an exercise.",
   "goals": [
     "By the end your child can explain, with a simple sharing test, how the number of people in a family affects each person's share of food, money and attention, and why the book calls a small family a happy household.",
     "By the end your child can give at least five reasons why education matters, and explain that education is more than reading and writing.",
@@ -16,18 +16,54 @@
     "By the end your child can explain what dowry is, why it is unfair and illegal, how it differs from stri-dhan (gifts that belong only to the woman), and what young people can do to end it."
   ],
   "words": [
-    ["social issue", "a problem that affects many people in a society and needs everyone's effort to solve"],
-    ["population", "the number of people living in a place"],
-    ["malnutrition", "poor health caused by not getting enough of the right kinds of food"],
-    ["literacy rate", "the percentage of people (aged 7 and above in India's census) who can read and write with understanding"],
-    ["discrimination", "treating someone unfairly because of who they are, such as being a girl"],
-    ["equality", "everyone having the same rights, respect and chances"],
-    ["reservation", "keeping a share of seats or posts for a group that was kept out unfairly, such as one-third of panchayat seats for women"],
-    ["sex ratio", "the number of girls or women for every 1,000 boys or men"],
-    ["dowry", "money or goods demanded from a bride's family by the groom's family as a condition of marriage; illegal in India since 1961"],
-    ["stri-dhan", "gifts given freely to a woman before, at or after her marriage, which belong to her alone"],
-    ["domestic violence", "hurting or bullying a family member at home; a crime under Indian law"],
-    ["empowered", "having the knowledge, money, confidence and rights to make your own choices"]
+    [
+      "social issue",
+      "a problem that affects many people in a society and needs everyone's effort to solve"
+    ],
+    [
+      "population",
+      "the number of people living in a place"
+    ],
+    [
+      "malnutrition",
+      "poor health caused by not getting enough of the right kinds of food"
+    ],
+    [
+      "literacy rate",
+      "the percentage of people (aged 7 and above in India's census) who can read and write with understanding"
+    ],
+    [
+      "discrimination",
+      "treating someone unfairly because of who they are, such as being a girl"
+    ],
+    [
+      "equality",
+      "everyone having the same rights, respect and chances"
+    ],
+    [
+      "reservation",
+      "keeping a share of seats or posts for a group that was kept out unfairly, such as one-third of panchayat seats for women"
+    ],
+    [
+      "sex ratio",
+      "the number of girls or women for every 1,000 boys or men"
+    ],
+    [
+      "dowry",
+      "money or goods demanded from a bride's family by the groom's family as a condition of marriage; illegal in India since 1961"
+    ],
+    [
+      "stri-dhan",
+      "gifts given freely to a woman before, at or after her marriage, which belong to her alone"
+    ],
+    [
+      "domestic violence",
+      "hurting or bullying a family member at home; a crime under Indian law"
+    ],
+    [
+      "empowered",
+      "having the knowledge, money, confidence and rights to make your own choices"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -82,8 +118,79 @@
           "do": "Ask your child: 'In one sentence, why does the book think a small family is a happy household?' A good answer: 'When the same income is shared by fewer people, each child gets enough food, care and schooling.'"
         }
       ],
-      "need": ["Lesson pages 33–36", "24 biscuits, coins or buttons", "8 small plates or paper squares", "chart paper for the chores audit", "a pencil"],
-      "prep": [{"task": "Draw the chores-audit chart with jobs down the side and family members across the top", "when": "night before"}]
+      "need": [
+        "Lesson pages 33–36",
+        "24 biscuits, coins or buttons",
+        "8 small plates or paper squares",
+        "chart paper for the chores audit",
+        "a pencil"
+      ],
+      "prep": [
+        {
+          "task": "Draw the chores-audit chart with jobs down the side and family members across the top",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 33–36",
+      "book": "Introduces social issues and says why a small family is a happy household.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts who really does the jobs at home for three days, so the family can look at fairness with real numbers later."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says some problems stop the whole society from moving forward, not only the people they hurt. Why?\"",
+          "why": "Your child learns that when girls and women cannot study, work or decide, the whole country loses their talent.",
+          "good": "If half the people cannot study or work, the country loses half its talent.",
+          "next": "Tell your child: \"This week we are going to be fairness detectives.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child shares the same amount between a family of 3 and a family of 8 and sees how each person's share changes, for food, money and a parent's time."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did our sharing test show what the book says about big families: not enough food for all, mothers' health, farms split into tiny plots?\"",
+          "why": "Your child links a number they worked out to the book's problems of big families, so the lesson comes from evidence and not only from the book.",
+          "good": "When the same income is shared by more people, each gets less.",
+          "next": "Say: \"Many big families are loving and happy too. The book's point is that when money and food are limited, fewer people means each child gets more.\" Do \"Let's see 3.1\" aloud."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In one sentence, why does the book think a small family is a happy household?\"",
+          "why": "Your child puts the main idea of the book into their own words.",
+          "good": "\"When the same income is shared by fewer people, each child gets enough food, care and schooling.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Was Malthus right?",
+          "mins": 8,
+          "why": "Your child learns that a famous prediction about population turned out wrong, and why we should be careful when we predict from today's numbers.",
+          "steps": [
+            "Tell the story: Thomas Robert Malthus (1766–1834) of England argued in 1798 that population grows faster than food, so unless people have fewer children, hunger and disease will pull the population back down. In the 1960s and 1970s, some writers predicted mass famines in India for the same reason, and that did not happen.",
+            "Add: India's average number of children per woman has fallen from about six in 1950 to about two today.",
+            "Ask: \"Malthus looked at the numbers of his time and made a prediction that turned out wrong. What did he not foresee? What should we be careful about when we predict the future from today's numbers?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If families have fewer children, does that mean each child is loved less? Can a family be big and happy?\"",
+          "why": "Your child sees that love and money are different things, and no child or family is to blame for how many people are in it.",
+          "good": "Love does not depend on the number. Money, food and time are what get shared.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -127,8 +234,70 @@
           "do": "Your child makes up a short slogan for a poster about education for all, for example 'Padhega India, tabhi badhega India' ('When India learns, India grows') or one of their own, and draws a small picture to go with it. Stick it near their study table."
         }
       ],
-      "need": ["Lesson pages 36–40", "paper and colours"],
-      "prep": []
+      "need": [
+        "Lesson pages 36–40",
+        "paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 36–40",
+      "book": "Explains why education matters for everyone and what families can do.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Baiju's family never went to school, and Sudhakar's family did. What could Baiju's children do to change things?\"",
+          "why": "Your child learns that a family stays poor from lack of chances, not because they are bad people, and that school and adult classes can change it.",
+          "good": "Go to school. Free schooling is a right up to class 8. Adults can join literacy classes and then study through NIOS.",
+          "next": "Say: \"Many families who never went to school are clean, wise and hard-working.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ways we learn",
+          "mins": 8,
+          "why": "Your child sees how many ways they learn, and that books are a store-house of knowledge that you can only use if you can read.",
+          "steps": [
+            "Your child lists ten things they know, and how they learnt each: by seeing, hearing, reading or practising. For example tying shoelaces (practising), a bhajan (hearing), making chai (seeing and practising), names of planets (reading).",
+            "Ask: \"Which of these could you not have learnt without being able to read?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which three reasons for education matter most to you? Give an example for each.\"",
+          "why": "Your child names real uses of education, such as reading a bank passbook, a ration card or a medicine label.",
+          "good": "A person who can read can check a passbook or medicine label. If you know germs cause illness, you wash your hands instead of blaming bad luck.",
+          "next": "Do \"Let's see 3.2\" aloud: mother-father; store-house; way; life; helpful."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a child aged 9 is working in a tea stall instead of going to school, is that allowed?\"",
+          "why": "Your child learns that every child aged 6 to 14 has a right to free school, and that children under 14 must not be employed in such work.",
+          "good": "No. Every child has a right to free school.",
+          "next": "Tell them about the Right of Children to Free and Compulsory Education Act, 2009. Make a list of what a child can do: tell a friend's parents gently that school is free, share books, teach a younger child to read."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says some boys go to school while girls do housework all day. Why is she not given the right to study?\"",
+          "why": "Your child thinks about why some families treat girls and boys differently, and why that is unfair.",
+          "good": "Listen to their answer. Old ways of thinking, money, or the wish to get a girl married.",
+          "next": "Do not give an answer. Ask: \"What would you say to that family?\"",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Education poster line",
+          "mins": 5,
+          "why": "Your child turns what they have learnt into a short slogan for others.",
+          "steps": [
+            "Your child makes up a short slogan for a poster about education for all, such as \"Padhega India, tabhi badhega India\" (When India learns, India grows), or their own.",
+            "They draw a small picture and stick it near their study table."
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -168,8 +337,60 @@
           "do": "Ask your child to say one sentence about girls' education 'then' (1848 or 1951) and one about 'now' (2011), using numbers from the graph."
         }
       ],
-      "need": ["Lesson pages 38–39", "squared or graph paper", "a ruler", "two colour pencils"],
-      "prep": []
+      "need": [
+        "Lesson pages 38–39",
+        "squared or graph paper",
+        "a ruler",
+        "two colour pencils"
+      ],
+      "prep": [],
+      "pages": "Pages 38–39",
+      "book": "Describes the history of girls' education, why women should be educated, and the rise in literacy.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Out of 100 women, how many could read at Independence? What would that mean for a mother trying to read her child's medicine label?\"",
+          "why": "Your child makes a number real: in 1951 only about 9 in 100 women could read.",
+          "good": "About 9.",
+          "next": "Say: there were exceptions long ago, such as Gargi and Maitreyi, women thinkers who appear in the Upanishads, and Buddhist nuns whose poems were collected in the Therigatha. But most girls did not get the same chances as boys."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws a graph of men's and women's literacy and sees how the gap has narrowed over 50 years."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In which year was the gap between men and women biggest? Is the gap getting smaller?\"",
+          "why": "Your child reads their own graph to find a trend.",
+          "good": "The gap was biggest in 1981, about 27 points, and narrowed to about 17 by 2011. Women's literacy more than quadrupled, from 15% to 65%.",
+          "next": "Ask for one sentence about girls' education then (1848 or 1951) and one about now (2011)."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says if a mother is educated, the whole family becomes educated. Why?\"",
+          "why": "Your child learns why educating women helps everyone: they can teach children, help with homework, and understand health and money.",
+          "good": "She teaches the children, helps with homework and understands health and money matters.",
+          "next": "Discuss two points: educate women and make them self-reliant, and make them aware of their rights."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Savitribai Phule",
+          "mins": 10,
+          "why": "Your child learns who began teaching girls in Pune and what it cost her, and thinks about what really changes people's minds.",
+          "steps": [
+            "Tell the story: Savitribai Phule (1831–1897) was married at about nine and was taught to read by her husband Jyotirao (1827–1890). In 1848 the Phules started a school for girls in Bhide Wada, Pune, one of the first schools for girls run by Indians, and Savitribai became its teacher. They opened many more schools, including for children of castes then treated as untouchable.",
+            "Act out the story told of her carrying a second sari because people threw mud and dung at her on the way, and changing when she reached the school.",
+            "Ask: \"Why did people get so angry at the idea of girls learning?\" (They were afraid of change and thought girls belonged only at home.)",
+            "Ask: \"The people who threw mud thought they were protecting society. What could have changed their minds: an argument, a law, or seeing educated girls succeed? Which works best?\" Do not give an answer."
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -203,8 +424,54 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 40–42", "the chores-audit chart from Day 1", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Lesson pages 40–42",
+        "the chores-audit chart from Day 1",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 40–42",
+      "book": "Explains that men and women are equal and gives reasons why women have been left behind.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who does the most jobs at home? Are some jobs done only by women or only by men? Is any job a girl's job or a boy's job by nature?\"",
+          "why": "Your child reads the chores chart as evidence, and learns that anyone can learn any household job.",
+          "good": "No job is a girl's job or a boy's job by nature. Anyone can learn to cook, fix a tap, pay a bill or sweep.",
+          "next": "Make a fairer plan: one new job each family member, including boys and men, takes this week. Write it on the chart. Be honest if the chart shows your own home is unequal."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book gives seven reasons women are left behind. Name one and say how it could be fixed.\"",
+          "why": "Your child learns the causes of unequal treatment, so that they can think about fixes.",
+          "good": "Social customs (a boy's birth celebrated more), money and who controls it, men making decisions, illiteracy, poverty, the wish for a son, ideas that women are weak. Fixes: school, jobs, laws, changing how people think.",
+          "next": "Say simply: \"Sometimes women are hurt or bullied at home, and that is a crime.\" Do not go into details."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book names brave women: Rani Durgavati, Mirabai, Jijabai, Ahilyabai Holkar and Rani Lakshmibai. Some women reach the top, while others in many villages cannot even speak in front of men. How can both be true in one country?\"",
+          "why": "Your child learns that a country can have great women and still treat many women unfairly, and that the usual story hides the second part.",
+          "good": "Some women had money, power or support, others did not. Laws and customs differ from place to place.",
+          "next": "Add: Rani Padmini is known mainly from legend and a poem by Malik Muhammad Jayasi, so historians are unsure of her story. Ahilyabai Holkar ruled Indore and built ghats and temples across India. Rani Durgavati defended Gondwana against the Mughals.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Isn't housework a woman's job?\"",
+          "why": "Your child practises answering a common belief with evidence from their own chart and with fairness.",
+          "good": "No. It is a job for whoever lives in the house.",
+          "next": "Do \"Let's see 3.3\" aloud: backbone; teacher; weak; stories; girl."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 5,
@@ -244,8 +511,79 @@
           "do": "Answer 'Let's see, what you have learnt 3.4' aloud. 1: the Right to Education Act (2009), free and compulsory school for ages 6–14. 2: one-third of seats (half in many states). 3: schools, colleges, hospitals, offices, industries, shops, farms, the police and the army. 4: maintenance (money to live on) and custody of children. 5: the Protection of Women from Domestic Violence Act, 2005."
         }
       ],
-      "need": ["Lesson pages 42–45", "a coin", "a tally sheet", "the literacy graph from Day 3"],
-      "prep": []
+      "need": [
+        "Lesson pages 42–45",
+        "a coin",
+        "a tally sheet",
+        "the literacy graph from Day 3"
+      ],
+      "prep": [],
+      "pages": "Pages 42–45",
+      "book": "Describes how education, politics, work and the law are improving the status of girls and women.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does it matter that women sit in the panchayat?\"",
+          "why": "Your child learns that women raise problems others may ignore, and that at least one-third of seats in panchayats and municipalities are reserved for women.",
+          "good": "They raise problems such as water, toilets and girls' schooling.",
+          "next": "Add: the 73rd and 74th Amendments (1992) reserve one-third of seats, and many states, such as Bihar, now reserve half. In 2023 Parliament passed a law, the Nari Shakti Vandan Adhiniyam, to reserve one-third of seats in the Lok Sabha and state assemblies. The reservation will apply only after the next census and redrawing of constituencies."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do girls need a law to say they can keep their own name?\"",
+          "why": "Your child learns that custom often took away a woman's choices, which is why laws are needed.",
+          "good": "Because custom often took away a woman's choices.",
+          "next": "Explain five rights: a woman can choose whom to marry after 18; she can keep her own name; her stri-dhan belongs to her alone; since 2005 daughters have the same right as sons in Hindu family property; she can go to court if treated cruelly. The law against domestic violence is the Protection of Women from Domestic Violence Act, 2005."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees from coin tosses that numbers of girls and boys should be close to even, so a big gap shows that people have been treating girls unfairly."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Out of every 1,000 boys, how many girls would we expect to be born? How many did the 2011 Census count aged 0 to 6?\"",
+          "why": "Your child compares an expected number with a real one, to see an unfairness hidden in daily life.",
+          "good": "About 950 girls for every 1,000 boys is natural. The 2011 Census counted only 918.",
+          "next": "Explain calmly: \"Some families wanted only sons. They used machines to find out before birth whether the baby was a girl, and then stopped the girl being born. This is completely wrong and against the law. Every girl has exactly the same right to be born and to live as every boy.\" The 1994 law makes finding out a baby's sex before birth illegal."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Amartya Sen's missing women",
+          "mins": 8,
+          "why": "Your child learns how an economist used numbers to find an unfairness that nobody had counted.",
+          "steps": [
+            "Tell the story: Amartya Sen (born 1933, Santiniketan, West Bengal), who won the Nobel Prize in Economics in 1998, wrote an essay in 1990 titled More Than 100 Million Women Are Missing.",
+            "He compared the number of women and men in countries such as India and China with what we would expect if girls and women got the same food, health care and care as boys and men. He calculated that about 10 crore women were missing worldwide, meaning they had died early or never been born because of unequal treatment.",
+            "Ask: \"What expected number did we compare with in our coin-toss test? What other unfairness at home or school could you measure with numbers?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a gap in the numbers of girls and boys show that something people did is the cause, and not bad luck?\"",
+          "why": "Your child learns that chance evens out over many babies, so a big, steady gap must have a cause.",
+          "good": "With crores of babies, the numbers should be close to even. A big gap is not chance.",
+          "next": "Mention the campaign Beti Bachao, Beti Padhao (Save the daughter, educate the daughter), begun in 2015.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Book check 3.4",
+          "mins": 6,
+          "why": "Your child checks what they have learnt about the rights and help for girls and women.",
+          "steps": [
+            "Ask \"Let's see, what you have learnt 3.4\" aloud. 1: the Right to Education Act (2009), free and compulsory school for ages 6 to 14. 2: one-third of seats, and half in many states.",
+            "3: women work in schools, colleges, hospitals, offices, industries, shops, farms, the police and the army. 4: maintenance (money to live on) and custody of children. 5: the Protection of Women from Domestic Violence Act, 2005."
+          ]
+        }
+      ]
     },
     {
       "n": 6,
@@ -285,8 +623,77 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 45–51", "worksheet ws2", "family members for the role-play"],
-      "prep": []
+      "need": [
+        "Lesson pages 45–51",
+        "worksheet ws2",
+        "family members for the role-play"
+      ],
+      "prep": [],
+      "pages": "Pages 45–51",
+      "book": "Tells Phulwa's story and explains dowry: what it is, why it spread, why it is unfair and illegal, and how it differs from stri-dhan.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In Phulwa's story, the groom's father suddenly demanded ₹50,000 in cash. What did Phulwa do that took courage? Was the groom's father being fair?\"",
+          "why": "Your child sees that Phulwa used the law instead of accepting injustice, and that marriage is between two people and two families, not a sale.",
+          "good": "She sent her uncle to report the demand and the police came. No, a marriage is not a sale.",
+          "next": "Read the story of Phulwa's wedding aloud first."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between a gift and a demand? What is stri-dhan?\"",
+          "why": "Your child learns that long ago parents gave household things willingly, and later the groom's side began to demand them. Gifts freely given to the bride are her stri-dhan and belong only to her.",
+          "good": "A gift is freely chosen. A demand is forced. Stri-dhan belongs only to the woman.",
+          "next": "Say: a signed list of gifts should be made."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the law say about dowry? Who is punished?\"",
+          "why": "Your child learns that dowry is illegal, and that giving and taking are both crimes.",
+          "good": "The Dowry Prohibition Act was passed in 1961. Giving and taking dowry are both crimes, with at least 5 years' jail and a fine of ₹15,000 or the value of the dowry, whichever is more. Demanding and advertising it are also punished.",
+          "next": "Say simply: \"Some women were badly harmed because of dowry, and that is why the law punishes it very strictly.\" A dowry death is one within seven years of marriage. The old Indian Penal Code was replaced in 2024 by the Bharatiya Nyaya Sanhita, which still punishes dowry death very severely."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child acts out the wedding twice, with a different ending, to see who has the power to stop dowry."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think dowry spread? What are the book's reasons?\"",
+          "why": "Your child looks at the causes of an unfair custom, and sees that a custom can be changed by people.",
+          "good": "Love of money and showing off (a TV, car or fridge as prestige), a narrow choice of partners because of caste rules, false pride, and families wanting to recover what they spent on a son's education.",
+          "next": "Ask: \"Which of these could change if young people decided to?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the bride's parents want to give a gift, is that dowry?\"",
+          "why": "Your child learns the difference between a free gift, which is her stri-dhan, and a demand.",
+          "good": "No, if it is freely given with no demand. It is her stri-dhan.",
+          "next": "Say: the book's answer is that young people must take the initiative."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which ending of our play was better? Who has the most power to stop dowry?\"",
+          "why": "Your child thinks about who can change an unfair custom, including the groom himself.",
+          "good": "The groom's own refusal. Young people, the girl, the law, neighbours.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 7,
@@ -326,8 +733,57 @@
           "do": "Your child is the teacher. Using the sharing-test plates, the literacy graph, the coin-toss tally and the chores chart, they teach you: why small families can give each child more; why education matters, especially for girls; three laws that protect girls and women; and why dowry is wrong. Ask two 'student' questions: 'Isn't housework a woman's job?' and 'If the bride's parents want to give a gift, is that dowry?' (No, if it is freely given with no demand; then it is her stri-dhan.)"
         }
       ],
-      "need": ["Lesson pages 51–53", "worksheets ws2 and ws3", "the sharing plates, literacy graph, coin tally and chores chart"],
-      "prep": []
+      "need": [
+        "Lesson pages 51–53",
+        "worksheets ws2 and ws3",
+        "the sharing plates, literacy graph, coin tally and chores chart"
+      ],
+      "prep": [],
+      "pages": "Pages 51–53",
+      "book": "Revises the lesson with a list of key points and an exercise.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name two benefits of a small family, two benefits of education and one way to end dowry.\"",
+          "why": "Your child recalls the main ideas of the lesson without the book.",
+          "good": "Better education, better health and food. Jobs and earning, knowing about the country and world, knowing your rights. Educate girls, young people refusing dowry, using the law.",
+          "next": "If a fact is missed, find the page and read it together."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three laws or steps that protect girls and women.\"",
+          "why": "Your child learns the main protections in the lesson.",
+          "good": "The Right to Education Act, one-third of seats for women in panchayats, the ban on finding out a baby's sex before birth, the Dowry Prohibition Act, the law on domestic violence.",
+          "next": "Ask: \"Which one matters most to you, and why?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "why": "Your child explains what they learnt, which shows what they really understand.",
+          "steps": [
+            "Using the sharing test, the literacy graph, the coin-toss tally and the chores chart, your child teaches you: why small families can give each child more; why education matters, especially for girls; three laws that protect girls and women; and why dowry is wrong.",
+            "Ask two student questions: \"Isn't housework a woman's job?\" and \"If the bride's parents want to give a gift, is that dowry?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is one unfairness at home or school that you could count or measure with numbers?\"",
+          "why": "Your child uses what they learnt from Amartya Sen's example and thinks of a real thing to measure.",
+          "good": "Who talks the most in class, who does the chores, who gets pocket money.",
+          "next": "Praise reasons that use evidence and consider other people's views.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -337,20 +793,113 @@
       "title": "Families, education and equality",
       "day": 4,
       "sections": [
-        ["A. Small family", [
-          {"t": "fill", "p": "A family with only parents and their children, living together, is called a ____ family.", "a": ["nuclear", "small"]},
-          {"t": "sort", "p": "Sort these into what the book says about a big family with limited income and a small family.", "items": ["Children may not get a balanced diet", "Mother's health suffers when babies come quickly", "Children get full love and attention", "School fees are easier to pay", "Farms get divided into tiny pieces", "Basic needs are met more easily"], "cats": ["Problem of a big family", "Benefit of a small family"]}
-        ]],
-        ["B. Education", [
-          {"t": "fill", "p": "A child's first teachers are the ____.", "a": ["parents", "mother and father", "mother-father", "father and mother"]},
-          {"t": "fill", "p": "Books are a ____ of knowledge and information.", "a": ["store-house", "storehouse", "store house"]},
-          {"t": "mcq", "p": "The book says education is:", "opts": ["only reading and writing", "gaining knowledge by seeing, hearing, reading and practising", "only for boys", "only for people with jobs"], "a": 1},
-          {"t": "write", "p": "Write three reasons why education is important.", "lines": 3}
-        ]],
-        ["C. Equality", [
-          {"t": "match", "p": "Match each reason women were left behind to its meaning.", "pairs": [["Economic freedom lacking", "Women work but don't control the money"], ["Male-dominated society", "Men make all the big decisions"], ["Illiteracy", "Many women could not read or write"], ["Social thinking", "Women wrongly seen as weak"]]},
-          {"t": "mcq", "p": "Which job is a 'girl's job' by nature?", "opts": ["Cooking", "Sweeping", "Washing clothes", "None: anyone can learn any household job"], "a": 3}
-        ]]
+        [
+          "A. Small family",
+          [
+            {
+              "t": "fill",
+              "p": "A family with only parents and their children, living together, is called a ____ family.",
+              "a": [
+                "nuclear",
+                "small"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into what the book says about a big family with limited income and a small family.",
+              "items": [
+                "Children may not get a balanced diet",
+                "Mother's health suffers when babies come quickly",
+                "Children get full love and attention",
+                "School fees are easier to pay",
+                "Farms get divided into tiny pieces",
+                "Basic needs are met more easily"
+              ],
+              "cats": [
+                "Problem of a big family",
+                "Benefit of a small family"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Education",
+          [
+            {
+              "t": "fill",
+              "p": "A child's first teachers are the ____.",
+              "a": [
+                "parents",
+                "mother and father",
+                "mother-father",
+                "father and mother"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Books are a ____ of knowledge and information.",
+              "a": [
+                "store-house",
+                "storehouse",
+                "store house"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The book says education is:",
+              "opts": [
+                "only reading and writing",
+                "gaining knowledge by seeing, hearing, reading and practising",
+                "only for boys",
+                "only for people with jobs"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write three reasons why education is important.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Equality",
+          [
+            {
+              "t": "match",
+              "p": "Match each reason women were left behind to its meaning.",
+              "pairs": [
+                [
+                  "Economic freedom lacking",
+                  "Women work but don't control the money"
+                ],
+                [
+                  "Male-dominated society",
+                  "Men make all the big decisions"
+                ],
+                [
+                  "Illiteracy",
+                  "Many women could not read or write"
+                ],
+                [
+                  "Social thinking",
+                  "Women wrongly seen as weak"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which job is a 'girl's job' by nature?",
+              "opts": [
+                "Cooking",
+                "Sweeping",
+                "Washing clothes",
+                "None: anyone can learn any household job"
+              ],
+              "a": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -359,18 +908,90 @@
       "title": "Rights, laws and fairness",
       "day": 6,
       "sections": [
-        ["A. Know the law", [
-          {"t": "match", "p": "Match the law or step to what it does.", "pairs": [["Right to Education Act, 2009", "Free and compulsory school for ages 6–14"], ["73rd Amendment, 1992", "One-third of panchayat seats for women"], ["Dowry Prohibition Act, 1961", "Makes giving and taking dowry a crime"], ["Law of 1994 on tests before birth", "Bans finding out a baby's sex before birth"], ["Domestic Violence Act, 2005", "Protects women from harm at home"]]},
-          {"t": "mcq", "p": "A grandmother gives her granddaughter a gold chain, freely, at the granddaughter's wedding. Whose is it?", "opts": ["The husband's", "The mother-in-law's", "The bride's alone: it is her stri-dhan", "The groom's family's"], "a": 2}
-        ]],
-        ["B. Numbers", [
-          {"t": "table", "p": "Your literacy graph: fill in the gap between men and women in each year.", "cols": ["Year", "Men %", "Women %", "Gap"], "rows": 4, "prefill": ["1961", "1981", "2001", "2011"]},
-          {"t": "write", "p": "A family earns ₹12,000 a month for food. How much is that per person for a family of 3? For a family of 8? What does the difference mean for the children?", "lines": 3}
-        ]],
-        ["C. Apply it", [
-          {"t": "write", "p": "Your neighbour's 11-year-old daughter has stopped going to school to look after her baby brother. Using the book's 'What can we do?' list, write two kind, practical things your family could do.", "lines": 4},
-          {"t": "write", "p": "A boy in your class says 'Girls can't be engineers.' What could you say back? Give a reason.", "lines": 3}
-        ]]
+        [
+          "A. Know the law",
+          [
+            {
+              "t": "match",
+              "p": "Match the law or step to what it does.",
+              "pairs": [
+                [
+                  "Right to Education Act, 2009",
+                  "Free and compulsory school for ages 6–14"
+                ],
+                [
+                  "73rd Amendment, 1992",
+                  "One-third of panchayat seats for women"
+                ],
+                [
+                  "Dowry Prohibition Act, 1961",
+                  "Makes giving and taking dowry a crime"
+                ],
+                [
+                  "Law of 1994 on tests before birth",
+                  "Bans finding out a baby's sex before birth"
+                ],
+                [
+                  "Domestic Violence Act, 2005",
+                  "Protects women from harm at home"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A grandmother gives her granddaughter a gold chain, freely, at the granddaughter's wedding. Whose is it?",
+              "opts": [
+                "The husband's",
+                "The mother-in-law's",
+                "The bride's alone: it is her stri-dhan",
+                "The groom's family's"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Numbers",
+          [
+            {
+              "t": "table",
+              "p": "Your literacy graph: fill in the gap between men and women in each year.",
+              "cols": [
+                "Year",
+                "Men %",
+                "Women %",
+                "Gap"
+              ],
+              "rows": 4,
+              "prefill": [
+                "1961",
+                "1981",
+                "2001",
+                "2011"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A family earns ₹12,000 a month for food. How much is that per person for a family of 3? For a family of 8? What does the difference mean for the children?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Apply it",
+          [
+            {
+              "t": "write",
+              "p": "Your neighbour's 11-year-old daughter has stopped going to school to look after her baby brother. Using the book's 'What can we do?' list, write two kind, practical things your family could do.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A boy in your class says 'Girls can't be engineers.' What could you say back? Give a reason.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -379,17 +1000,52 @@
       "title": "Think deeper",
       "day": 7,
       "sections": [
-        ["A. Evidence", [
-          {"t": "write", "p": "If boys and girls are born in nearly equal numbers, why might a district count only 900 girls for every 1,000 boys aged 0–6? Give two possible explanations, and say what extra information would help you find out which is true.", "lines": 4},
-          {"t": "mcq", "p": "Malthus predicted that population growth would always lead to famine. India's population grew more than four times since 1951, yet famines like those of the past did not return. What best explains this?", "opts": ["The population did not really grow", "Farmers grew much more food per field (better seeds, irrigation, fertiliser), and families also chose to have fewer children", "People stopped eating", "Food was all imported"], "a": 1}
-        ]],
-        ["B. Laws and minds", [
-          {"t": "write", "p": "Dowry has been illegal since 1961, but the book says the laws' 'impact is not visible'. Why might a law not be enough to end a custom? What else is needed?", "lines": 4},
-          {"t": "write", "p": "Savitribai Phule was attacked for teaching girls in 1848. Today almost everyone agrees girls should study. What changed people's minds over time, do you think?", "lines": 3}
-        ]],
-        ["C. Your view", [
-          {"t": "write", "p": "Write a short speech (5 sentences) for your building's Republic Day function titled 'Equal rights for girls and boys begin at home'.", "lines": 6}
-        ]]
+        [
+          "A. Evidence",
+          [
+            {
+              "t": "write",
+              "p": "If boys and girls are born in nearly equal numbers, why might a district count only 900 girls for every 1,000 boys aged 0–6? Give two possible explanations, and say what extra information would help you find out which is true.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Malthus predicted that population growth would always lead to famine. India's population grew more than four times since 1951, yet famines like those of the past did not return. What best explains this?",
+              "opts": [
+                "The population did not really grow",
+                "Farmers grew much more food per field (better seeds, irrigation, fertiliser), and families also chose to have fewer children",
+                "People stopped eating",
+                "Food was all imported"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Laws and minds",
+          [
+            {
+              "t": "write",
+              "p": "Dowry has been illegal since 1961, but the book says the laws' 'impact is not visible'. Why might a law not be enough to end a custom? What else is needed?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Savitribai Phule was attacked for teaching girls in 1848. Today almost everyone agrees girls should study. What changed people's minds over time, do you think?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Your view",
+          [
+            {
+              "t": "write",
+              "p": "Write a short speech (5 sentences) for your building's Republic Day function titled 'Equal rights for girls and boys begin at home'.",
+              "lines": 6
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -399,7 +1055,12 @@
       "title": "The sharing test: does family size change each person's share?",
       "day": 1,
       "question": "If two families have the same income, how much does each person get in a family of 3 compared with a family of 8?",
-      "need": ["24 biscuits, coins or buttons (the 'income')", "11 small plates or paper squares", "a clock or phone timer", "paper and pencil"],
+      "need": [
+        "24 biscuits, coins or buttons (the 'income')",
+        "11 small plates or paper squares",
+        "a clock or phone timer",
+        "paper and pencil"
+      ],
       "steps": [
         "Lay out 3 plates for Family A and 8 plates for Family B.",
         "Give Family A 24 biscuits and share them equally. Count how many each person gets.",
@@ -418,7 +1079,12 @@
       "title": "Coin tosses and the missing girls",
       "day": 5,
       "question": "If whether a baby is a boy or a girl is left to nature, how close to equal are the numbers? And what do India's census numbers show?",
-      "need": ["one coin", "a tally sheet with two columns: Heads, Tails", "a pencil", "the census numbers below"],
+      "need": [
+        "one coin",
+        "a tally sheet with two columns: Heads, Tails",
+        "a pencil",
+        "the census numbers below"
+      ],
       "steps": [
         "Toss the coin 10 times and tally heads and tails. Is it exactly 5 and 5?",
         "Toss it 90 more times (take turns) to reach 100 tosses. Tally again.",
@@ -439,7 +1105,11 @@
       "title": "Chores audit: who does what at home?",
       "day": 1,
       "mins": 17,
-      "need": ["chart paper", "a pencil", "3 days of observation"],
+      "need": [
+        "chart paper",
+        "a pencil",
+        "3 days of observation"
+      ],
       "steps": [
         "Day 1: draw a chart with household jobs down the side and family members across the top.",
         "Days 1–3: each time your child sees someone do a job, they make a tick in the right box.",
@@ -455,7 +1125,11 @@
       "title": "Graph of literacy in India, 1961–2011",
       "day": 3,
       "mins": 15,
-      "need": ["squared or graph paper", "a ruler", "two colour pencils (one for men, one for women)"],
+      "need": [
+        "squared or graph paper",
+        "a ruler",
+        "two colour pencils (one for men, one for women)"
+      ],
       "steps": [
         "Draw the axes: census years along the bottom (1961, 1971, 1981, 1991, 2001, 2011), and percentage up the side from 0 to 100, with one square for every 5%.",
         "Plot the census figures (rounded): 1961 men 40%, women 15%; 1971 men 46%, women 22%; 1981 men 56%, women 30%; 1991 men 64%, women 39%; 2001 men 75%, women 54%; 2011 men 82%, women 65%.",
@@ -470,7 +1144,10 @@
       "title": "Phulwa's wedding role-play",
       "day": 6,
       "mins": 11,
-      "need": ["2–4 family members", "simple props (a dupatta, a toy phone)"],
+      "need": [
+        "2–4 family members",
+        "simple props (a dupatta, a toy phone)"
+      ],
       "steps": [
         "Give roles: Phulwa, her father Bodhlal, the groom's father, the groom, a neighbour.",
         "Act 1: follow the book's story, with the demand for ₹50,000, the pleading, and Phulwa sending her uncle to the police.",
@@ -514,13 +1191,37 @@
     }
   ],
   "check": [
-    {"q": "What is a social issue? Name three from this lesson.", "a": "A problem that affects many people and holds society back. For example: very large families with limited income, lack of education especially for girls, unequal treatment of women, dowry, and girls not being allowed to be born."},
-    {"q": "Why can a small family give each child more?", "a": "The same income, food and parents' time are shared among fewer people, so each child gets a bigger share: better food, health, schooling and attention."},
-    {"q": "Give four reasons why education is important.", "a": "It increases knowledge; opens the way to jobs and earning; helps us make good decisions; makes us aware of our rights and duties; helps remove superstition; builds self-confidence; helps the country develop."},
-    {"q": "Far more girls in India learn to read today than 60 years ago. Why does that matter? Give one way it changes a family.", "a": "A woman who can read can do more kinds of work, read medicine labels, letters and forms herself, and help her own children learn. So the whole family gains, not only her."},
-    {"q": "Give three reasons the book gives for women being treated unequally.", "a": "Any three: social customs that value boys more; women not controlling money; men making all decisions; illiteracy; poverty; the wish for sons leading to big families; the wrong idea that women are weak."},
-    {"q": "Name three laws or steps that protect girls and women.", "a": "Any three: Right to Education Act (free school 6–14); one-third (or half) of panchayat seats for women; Dowry Prohibition Act 1961; the 1994 law banning tests to find a baby's sex before birth; the Domestic Violence Act 2005; equal share in family property."},
-    {"q": "Why does a census showing far fewer girls than boys tell us something is wrong?", "a": "Nature gives nearly equal numbers of boys and girls (about 950 girls per 1,000 boys at birth). With crores of babies, a big gap cannot be chance; it means girls were stopped from being born or cared for less."},
-    {"q": "What is the difference between dowry and stri-dhan, and what does the law say about dowry?", "a": "Dowry is money or goods demanded from the bride's family as a condition of marriage; stri-dhan is gifts freely given to the woman, which belong to her alone. Since 1961, giving, taking, demanding and advertising dowry are all crimes punished with jail and fines."}
+    {
+      "q": "What is a social issue? Name three from this lesson.",
+      "a": "A problem that affects many people and holds society back. For example: very large families with limited income, lack of education especially for girls, unequal treatment of women, dowry, and girls not being allowed to be born."
+    },
+    {
+      "q": "Why can a small family give each child more?",
+      "a": "The same income, food and parents' time are shared among fewer people, so each child gets a bigger share: better food, health, schooling and attention."
+    },
+    {
+      "q": "Give four reasons why education is important.",
+      "a": "It increases knowledge; opens the way to jobs and earning; helps us make good decisions; makes us aware of our rights and duties; helps remove superstition; builds self-confidence; helps the country develop."
+    },
+    {
+      "q": "Far more girls in India learn to read today than 60 years ago. Why does that matter? Give one way it changes a family.",
+      "a": "A woman who can read can do more kinds of work, read medicine labels, letters and forms herself, and help her own children learn. So the whole family gains, not only her."
+    },
+    {
+      "q": "Give three reasons the book gives for women being treated unequally.",
+      "a": "Any three: social customs that value boys more; women not controlling money; men making all decisions; illiteracy; poverty; the wish for sons leading to big families; the wrong idea that women are weak."
+    },
+    {
+      "q": "Name three laws or steps that protect girls and women.",
+      "a": "Any three: Right to Education Act (free school 6–14); one-third (or half) of panchayat seats for women; Dowry Prohibition Act 1961; the 1994 law banning tests to find a baby's sex before birth; the Domestic Violence Act 2005; equal share in family property."
+    },
+    {
+      "q": "Why does a census showing far fewer girls than boys tell us something is wrong?",
+      "a": "Nature gives nearly equal numbers of boys and girls (about 950 girls per 1,000 boys at birth). With crores of babies, a big gap cannot be chance; it means girls were stopped from being born or cared for less."
+    },
+    {
+      "q": "What is the difference between dowry and stri-dhan, and what does the law say about dowry?",
+      "a": "Dowry is money or goods demanded from the bride's family as a condition of marriage; stri-dhan is gifts freely given to the woman, which belong to her alone. Since 1961, giving, taking, demanding and advertising dowry are all crimes punished with jail and fines."
+    }
   ]
 }

@@ -1,905 +1,1284 @@
 {
- "key": "cambridge|math|3|1",
- "board": "cambridge",
- "subj": "math",
- "level": 3,
- "n": 1,
- "title": "Place value, 10 less and 10 more, Adding several small numbers",
- "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 1A core activities 1.3 to 6.3 (pages 8-23). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child builds numbers from bundles of tens, uses a hundred square to find 10 more and 10 less, adds several small numbers by making tens, doubles and halves, and finds the families that link adding with taking away and times with sharing. They see multiples as skip-counting patterns, find them in the legs of insects and spiders, and meet the Indian zero and the Egyptian doubling method.",
- "goals": [
-  "By the end your child can say the value of each digit in a two- or three-digit number.",
-  "By the end your child can find 10 more and 10 less than a number and say the pattern.",
-  "By the end your child can add several small numbers in the order that makes them easy.",
-  "By the end your child can double and halve, and write the four facts of an addition or multiplication family.",
-  "By the end your child can list and sort multiples of 2, 3, 5 and 10 and spot patterns in them."
- ],
- "words": [
-  [
-   "place value",
-   "the value a digit has because of where it stands"
+  "key": "cambridge|math|3|1",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 3,
+  "n": 1,
+  "title": "Place value, 10 less and 10 more, Adding several small numbers",
+  "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 1A core activities 1.3 to 6.3 (pages 8-23). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book teaches place value with hundreds, tens and ones, finding 10 more and 10 less, adding several small numbers by making tens, doubling and halving, fact families, calculation strips, and multiples and their patterns. Your child uses bundles of sticks, a hundred square, paper folding, recipes and a number line strip.",
+  "goals": [
+    "By the end your child can say the value of each digit in a two- or three-digit number.",
+    "By the end your child can find 10 more and 10 less than a number and say the pattern.",
+    "By the end your child can add several small numbers in the order that makes them easy.",
+    "By the end your child can double and halve, and write the four facts of an addition or multiplication family.",
+    "By the end your child can list and sort multiples of 2, 3, 5 and 10 and spot patterns in them."
   ],
-  [
-   "hundreds, tens, ones",
-   "the three places in a three-digit number"
-  ],
-  [
-   "double",
-   "two times as many"
-  ],
-  [
-   "half",
-   "one of two equal parts"
-  ],
-  [
-   "fact family",
-   "three numbers that make four facts, such as 5, 7, 12"
-  ],
-  [
-   "multiple",
-   "a number you reach by skip-counting, such as 5, 10, 15"
-  ],
-  [
-   "calculation strip",
-   "a strip or line that shows the steps of a sum"
-  ],
-  [
-   "total",
-   "all the parts added together"
-  ]
- ],
- "day_mins": 40,
- "days": [
-  {
-   "n": 1,
-   "title": "Bundles of ten (core activity 1.3 Place value)",
-   "goal": "See that numbers are built from hundreds, tens and ones, using bundles you make.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many sticks?",
-     "mins": 5,
-     "do": "Spill about 30 ice-cream sticks or matchsticks (or dry neem twigs) on a mat. Ask 'How many do you think?' Write the guess. Ask 'How can we count them quickly without losing track?' Good answer: 'Make groups of ten.' If stuck, make one group of ten together and say 'Now do the rest like this.'"
-    },
-    {
-     "kind": "act",
-     "title": "Make bundles of ten",
-     "mins": 12,
-     "do": "Do Activity a3. Tie every ten sticks with a rubber band. Count the bundles and the loose sticks, for example 3 bundles and 4 loose is 34. Ask 'How many tens? How many ones?' Make another number, such as 27, and write it under a chart with two columns: tens and ones. Ask 'Which digit is the tens digit?' Ask 'What number is 4 tens and 0 ones?' (40.)",
-     "ref": "a3"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 1.3 in the book",
-     "mins": 15,
-     "do": "Open the book to 'Core activity 1.3 Place value' (the unit's pages are 8 to 23; follow the book's pages). Note that the unit's first core activity is numbered 1.3, so your book may begin with earlier pages; start from the 1.3 spread. Read the instructions aloud. Let your child say each number as 'tens and ones' and, if the book has bigger numbers, as 'hundreds, tens and ones'. Ask 'What is the value of the 4 in 46?' Good answer: 'Forty.' If stuck, show with bundles."
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 8,
-     "do": "Ask your child to say what they learned: 'The place of a digit tells its value. In 34 the 3 means 30.' Ask them to make 52 with sticks and to say it in tens and ones."
-    }
-   ],
-   "need": [
-    "about 40 ice-cream sticks or matchsticks",
-    "rubber bands",
-    "paper and pencil",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Hundreds, tens and ones, and the zero place",
-   "goal": "Read and write three-digit numbers, and see why zero is needed to hold a place.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Cover and tell",
-     "mins": 5,
-     "do": "Write 347 on paper. Ask 'What does the 4 mean?' (40.) Ask 'What does the 3 mean?' (300.) Cover the digits one at a time and ask again."
-    },
-    {
-     "kind": "do",
-     "title": "Place-value chart",
-     "mins": 12,
-     "do": "Draw a chart with three columns: hundreds, tens, ones. Use small paper slips: ten slips make a strip (ten), ten strips make a sheet (hundred); or use bundles. Build 206 and write it in the chart. Ask 'What do we write in the tens column?' (0, there are no tens.) Ask 'What if we left the zero out?' (We would read 26, a different number.) Build 260 too and compare."
-    },
-    {
-     "kind": "talk",
-     "title": "Where did our numbers come from?",
-     "mins": 13,
-     "do": "Do Voice v1. Tell your child about the Indian place-value system and the Bakhshali manuscript with a dot for zero. Ask 'Why does a number need a mark to say that a place is empty?' Good answer: 'So we can tell 206 from 26.' Ask 'What would happen if everyone wrote numbers in a different way?'",
-     "ref": "v1"
-    },
-    {
-     "kind": "review",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach you how to read 530 as 'five hundred and thirty' and how to build it with the chart. Say a number and let them write it: four hundred and six."
-    }
-   ],
-   "need": [
-    "paper strips and slips",
-    "a chart on paper",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "10 less and 10 more (core activity 2.1)",
-   "goal": "Find 10 less and 10 more than any number, and see the pattern.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count in tens",
-     "mins": 5,
-     "do": "Count aloud in tens from 3: 3, 13, 23, 33... Ask 'What stays the same?' (The ones digit.) Ask 'What changes?' (The tens digit goes up by one.)"
-    },
-    {
-     "kind": "exp",
-     "title": "Hundred square and the 10 more rule",
-     "mins": 15,
-     "do": "Do Experiment e1. Draw or print a 1 to 100 square (ten rows of ten). Pick a number such as 47. Put a bean on it. Move down one row and say the number (57): 10 more. Move up one row (37): 10 less. Do it with 5 different numbers. Ask 'What do you notice?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 2.1 in the book",
-     "mins": 12,
-     "do": "Turn to 'Core activity 2.1 10 less and 10 more'. Read the instructions aloud. Your child answers each, saying the pattern: 'The tens digit changes by one and the ones digit stays.' If a number crosses a hundred (like 95 plus 10, which is 105), stop and say 'The hundreds digit changes too.'"
-    },
-    {
-     "kind": "review",
-     "title": "Mental flash",
-     "mins": 8,
-     "do": "Say a number and ask for 10 more, then 10 less. Use 26, 58, 93, 100. Ask 'What is 10 less than 100?' (90.) 'What is 10 more than 100?' (110.)"
-    }
-   ],
-   "need": [
-    "a hundred square on paper",
-    "beans",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Adding several small numbers (core activity 3.1)",
-   "goal": "Add three or four small numbers quickly by choosing the order.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Make ten",
-     "mins": 5,
-     "do": "Show your child 4 + 6, 3 + 7, 8 + 2. Ask 'What do they all make?' (10.) Ask them to give the partner of 7 to make 10."
-    },
-    {
-     "kind": "do",
-     "title": "Order does not matter",
-     "mins": 10,
-     "do": "Write 4 + 7 + 6. Ask 'Which two make ten?' (4 and 6.) Add those first: 10, then 7 more: 17. Do 3 + 9 + 7 (3 + 7 = 10, then 19) and 5 + 2 + 8 + 5 (5 + 5 = 10, 2 + 8 = 10, so 20). Ask 'Why can we add in any order?' Good answer: 'The total stays the same, like pouring things in any order into one bag.' Test it with real beans."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 3.1 in the book",
-     "mins": 10,
-     "do": "Turn to 'Core activity 3.1 Adding several small numbers'. Read the instructions aloud. Let your child say how they added each. Praise any method that is correct, for example making tens or doubles. If stuck, ask them to look for the pair that makes ten."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: place value and adding",
-     "mins": 15,
-     "do": "Give your child worksheet ws1 (core). Read each question aloud if needed. Let them use bundles or beans. For the 'write' question, ask them to explain aloud first. Check each answer with 'How do you know?'",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "beans",
-    "paper and pencil",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Doubling and halving (core activity 4.1)",
-   "goal": "Double and halve numbers, and meet the repeated doubling that happens in nature.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Double me",
-     "mins": 5,
-     "do": "Say a number up to 10 and ask for its double: 6 gives 12. Then swap: you say 14 and they say half (7). Ask 'How can we check halves?' Good answer: 'Share into two equal groups.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Fold the paper",
-     "mins": 12,
-     "do": "Do Experiment e2. Fold a sheet of paper in half, open it and count the sections; fold again, and again. Write the counts: 1, 2, 4, 8, 16. Ask 'What is the pattern?' (Each is double the one before.) Say 'This is doubling again and again.'",
-     "ref": "e2"
-    },
-    {
-     "kind": "act",
-     "title": "Double the recipe",
-     "mins": 13,
-     "do": "Do Activity a1. Choose a simple recipe for 2 people, such as 2 cups rice, 4 cups water, 1 spoon of salt. Ask your child to write the amounts for 4 people (double) and for 1 person (half). Cook it if you like. Ask 'What if there are 8 people?' (Double again.) Then read 'Core activity 4.1 Doubling and halving' in the book and do the first few questions.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Egyptian doubling",
-     "mins": 10,
-     "do": "Do Voice v2. Tell your child about Ahmes and how Egyptian scribes multiplied by doubling. Try 5 × 3: write 3, double to 6, double to 12; 5 is 4 + 1, so 12 + 3 = 15. Ask 'Why does this work?'",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "paper",
-    "a simple recipe",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Fact families (core activity 5.1)",
-   "goal": "See that three numbers make a family of facts.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Draw a number house",
-     "mins": 5,
-     "do": "Draw a triangle (roof) with 12 at the top and 5 and 7 at the bottom corners. Ask 'Which facts can you make?' (5 + 7 = 12.)"
-    },
-    {
-     "kind": "do",
-     "title": "Four facts from three numbers",
-     "mins": 12,
-     "do": "With 5, 7 and 12, write four facts: 5 + 7 = 12, 7 + 5 = 12, 12 − 5 = 7, 12 − 7 = 5. Say 'Same three numbers, four facts.' Try 9, 6, 15 and 8, 4, 12. Ask 'Which number is the biggest and where does it go?' (The total goes first in the subtraction.) Use beans to show 12 split into 5 and 7."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 5.1 in the book",
-     "mins": 13,
-     "do": "Turn to 'Core activity 5.1 Fact families'. Your child completes each family. Ask 'Which fact helps you with another?' Good answer: 'If I know 5 + 7 = 12, I know 12 − 7 = 5.' If stuck, draw a number house."
-    },
-    {
-     "kind": "review",
-     "title": "Missing number game",
-     "mins": 10,
-     "do": "Say 'I am thinking of a number that plus 8 makes 15.' Your child finds 7. Take turns. Ask 'How did you find it?' Good answer: 'I used the family: 15 − 8.'"
-    }
-   ],
-   "need": [
-    "beans",
-    "paper and pencil",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Calculation strips (core activity 5.2)",
-   "goal": "Use a strip or number line to show the steps in a calculation.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Jump on a line",
-     "mins": 5,
-     "do": "Draw a number line from 0 to 30 on a strip of paper. Put a counter on 12. Ask 'Where will we be after jumping 10 more?' (22.) Jump on the line."
-    },
-    {
-     "kind": "do",
-     "title": "Make your own strip",
-     "mins": 12,
-     "do": "Cut a strip of paper and mark it in steps of 10 from 0 to 100. Use it to add 38 + 25: start at 38, jump 20 (58), then jump 5 (63). Say each jump aloud. Ask 'Could we jump in another way?' (Jump 2 tens, then 5; or jump 25 in one, then 38 + 25.) Subtract 63 − 25 by jumping back. Check by adding."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 5.2 in the book",
-     "mins": 13,
-     "do": "Turn to 'Core activity 5.2 Calculation strips'. Read what the page asks and follow the book's picture. Let your child say what each part of the strip shows. If the strip in the book is new to you, say 'It shows our jumps in a line'. Ask 'How do you know the answer is right?' and let them check by going the other way."
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 10,
-     "do": "Ask 'Why is a strip useful?' (We can see every step.) Ask them to solve 45 + 18 on their strip."
-    }
-   ],
-   "need": [
-    "paper strips",
-    "pencil",
-    "counters or beans",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Sorting multiples (core activity 6.1)",
-   "goal": "Find multiples of 2, 5 and 10 and sort numbers by them.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Skip count",
-     "mins": 5,
-     "do": "Count aloud in twos to 20, fives to 50 and tens to 100. Ask 'Which numbers did we say in both twos and tens?' (10, 20, 30.)"
-    },
-    {
-     "kind": "do",
-     "title": "Multiples are the skip-count numbers",
-     "mins": 12,
-     "do": "Write 'multiples of 5': 5, 10, 15, 20, 25, 30. Ask 'Do you see a pattern in the last digit?' (0 or 5.) Write the multiples of 2 to 20. Ask 'What do they end with?' (0, 2, 4, 6, 8.) Say 'A multiple is a number you reach by counting in jumps of that size.' Ask 'Is 21 a multiple of 5?' (No.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 6.1 in the book",
-     "mins": 13,
-     "do": "Turn to 'Core activity 6.1 Sorting multiples'. Read the instructions aloud. Your child sorts numbers into groups such as multiples of 2 and multiples of 5. Use a Carroll diagram if the book has one. Ask 'Where does 10 go?' (In both: it is a multiple of 2 and of 5.)"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: multiples and fact families",
-     "mins": 10,
-     "do": "Give your child worksheet ws2 (stretch). Read each question aloud if needed. Ask them to explain two answers aloud.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Multiple fact families (core activity 6.2)",
-   "goal": "Link multiplication and division facts in a family.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Arrays of beans",
-     "mins": 5,
-     "do": "Make 3 rows of 4 beans. Ask 'How many beans in all?' (12.) Write 3 × 4 = 12. Turn the array to make 4 rows of 3. Write 4 × 3 = 12."
-    },
-    {
-     "kind": "do",
-     "title": "Four facts again",
-     "mins": 12,
-     "do": "From 3, 4 and 12 write 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3. Ask 'How are they linked?' Good answer: 'It is the same array read in different ways.' Try 5, 6, 30. Ask 'Which is the biggest number, and where does it go?' (Biggest is the total in multiplication and comes first in division.)"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 6.2 in the book",
-     "mins": 13,
-     "do": "Turn to 'Core activity 6.2 Multiple fact families'. Your child completes the families. Ask 'If 4 × 8 = 32, what is 32 ÷ 8?' (4.) If stuck, build the array with beans."
-    },
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 10,
-     "do": "Say a multiplication fact and ask for the other three facts of its family. Use 2 × 9, 5 × 4 and 10 × 3. Praise the checking."
-    }
-   ],
-   "need": [
-    "beans",
-    "paper and pencil",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Multiple patterns (core activity 6.3) and legs of insects and spiders",
-   "goal": "Spot patterns in multiples and see them in nature.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Pattern hunt",
-     "mins": 5,
-     "do": "Write the multiples of 9 to 90: 9, 18, 27, 36... Ask 'What do the digits add to?' (9 each time: 1 + 8, 2 + 7, 3 + 6.) Ask 'What pattern do the tens and ones make?' (Tens go up by one, ones go down by one.)"
-    },
-    {
-     "kind": "do",
-     "title": "Core activity 6.3 in the book",
-     "mins": 13,
-     "do": "Turn to 'Core activity 6.3 Multiple patterns'. Read each instruction aloud. Your child continues each pattern and says the rule. Ask 'What comes next, and how do you know?' If stuck, write the multiples in a row and look at the ones digits."
-    },
-    {
-     "kind": "act",
-     "title": "Legs in the garden",
-     "mins": 12,
-     "do": "Do Activity a2. An insect has 6 legs; a spider has 8. Ask 'How many legs on 3 ants?' (18.) 'On 4 spiders?' (32.) Make a table of 1 to 5 insects (6, 12, 18, 24, 30) and of 1 to 5 spiders (8, 16, 24, 32, 40). Ask 'What do you notice?' (Both are multiples; 24 appears in both.) Ask 'Which numbers are in both lists?'",
-     "ref": "a2"
-    },
-    {
-     "kind": "review",
-     "title": "Today in one line",
-     "mins": 10,
-     "do": "Ask 'What is a multiple?' Ask them to name three multiples of 4 and one number that is a multiple of both 2 and 5."
-    }
-   ],
-   "need": [
-    "paper and pencil",
-    "a pencil and table to record",
-    "Textbook pages 8 to 23"
-   ]
-  },
-  {
-   "n": 11,
-   "title": "Review and check",
-   "goal": "Review place value, adding, doubling, fact families and multiples, and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick round",
-     "mins": 10,
-     "do": "Ask: 'What is the value of the 6 in 463?' (60.) 'What is 10 less than 83?' (73.) 'Double 17.' (34.) 'Half of 50.' (25.) 'Is 35 a multiple of 5?' (Yes.) Praise explanations."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: puzzles",
-     "mins": 15,
-     "do": "Give your child worksheet ws3 (challenge). Let them work alone, then talk through each answer. For wrong answers, ask 'How could we check?'",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words. Note any that were hard."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 5,
-     "do": "Ask your child to teach you one thing from the unit with the bundles or the strip. Listen for steps and for 'because'."
-    }
-   ],
-   "need": [
-    "bundles of sticks",
-    "paper and pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Place value and adding",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Place value",
-     [
-      {
-       "t": "mcq",
-       "p": "What is the value of the 5 in 352?",
-       "opts": [
-        "5",
-        "50",
-        "500",
-        "52"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "4 tens and 7 ones make ____.",
-       "a": [
-        "47"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "10 more than 64 is ____.",
-       "a": [
-        "74"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "10 less than 38 is ____.",
-       "a": [
-        "28"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number has 2 hundreds, 0 tens and 6 ones?",
-       "opts": [
-        "26",
-        "260",
-        "206",
-        "602"
-       ],
-       "a": 2
-      }
-     ]
+      "place value",
+      "the value a digit has because of where it stands"
     ],
     [
-     "B. Adding",
-     [
-      {
-       "t": "fill",
-       "p": "4 + 6 + 5 = ____",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3 + 8 + 7 = ____",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2 + 9 + 8 + 1 = ____",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why can we add 4 + 7 + 6 in any order? Explain.",
-       "lines": 3
-      }
-     ]
+      "hundreds, tens, ones",
+      "the three places in a three-digit number"
+    ],
+    [
+      "double",
+      "two times as many"
+    ],
+    [
+      "half",
+      "one of two equal parts"
+    ],
+    [
+      "fact family",
+      "three numbers that make four facts, such as 5, 7, 12"
+    ],
+    [
+      "multiple",
+      "a number you reach by skip-counting, such as 5, 10, 15"
+    ],
+    [
+      "calculation strip",
+      "a strip or line that shows the steps of a sum"
+    ],
+    [
+      "total",
+      "all the parts added together"
     ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Multiples and fact families",
-   "day": 8,
-   "sections": [
-    [
-     "A. Fact families",
-     [
-      {
-       "t": "fill",
-       "p": "7 + 8 = 15, so 15 − 8 = ____.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which fact is in the family of 6, 9 and 15?",
-       "opts": [
-        "15 − 9 = 6",
-        "15 + 9 = 6",
-        "6 − 9 = 15",
-        "9 − 15 = 6"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "3 × 5 = 15, so 15 ÷ 3 = ____.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is NOT in the family of 4, 6 and 24?",
-       "opts": [
-        "4 × 6 = 24",
-        "24 ÷ 6 = 4",
-        "24 ÷ 4 = 6",
-        "24 ÷ 6 = 3"
-       ],
-       "a": 3
-      }
-     ]
-    ],
-    [
-     "B. Multiples",
-     [
-      {
-       "t": "mcq",
-       "p": "Which number is a multiple of 5?",
-       "opts": [
-        "32",
-        "45",
-        "51",
-        "28"
-       ],
-       "a": 1
-      },
-      {
-       "t": "match",
-       "p": "Match the multiples.",
-       "pairs": [
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Bundles of ten (core activity 1.3 Place value)",
+      "goal": "See that numbers are built from hundreds, tens and ones, using bundles you make.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many sticks?",
+          "mins": 5,
+          "do": "Spill about 30 ice-cream sticks or matchsticks (or dry neem twigs) on a mat. Ask 'How many do you think?' Write the guess. Ask 'How can we count them quickly without losing track?' Good answer: 'Make groups of ten.' If stuck, make one group of ten together and say 'Now do the rest like this.'"
+        },
+        {
+          "kind": "act",
+          "title": "Make bundles of ten",
+          "mins": 12,
+          "do": "Do Activity a3. Tie every ten sticks with a rubber band. Count the bundles and the loose sticks, for example 3 bundles and 4 loose is 34. Ask 'How many tens? How many ones?' Make another number, such as 27, and write it under a chart with two columns: tens and ones. Ask 'Which digit is the tens digit?' Ask 'What number is 4 tens and 0 ones?' (40.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 1.3 in the book",
+          "mins": 15,
+          "do": "Open the book to 'Core activity 1.3 Place value' (the unit's pages are 8 to 23; follow the book's pages). Note that the unit's first core activity is numbered 1.3, so your book may begin with earlier pages; start from the 1.3 spread. Read the instructions aloud. Let your child say each number as 'tens and ones' and, if the book has bigger numbers, as 'hundreds, tens and ones'. Ask 'What is the value of the 4 in 46?' Good answer: 'Forty.' If stuck, show with bundles."
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 8,
+          "do": "Ask your child to say what they learned: 'The place of a digit tells its value. In 34 the 3 means 30.' Ask them to make 52 with sticks and to say it in tens and ones."
+        }
+      ],
+      "need": [
+        "about 40 ice-cream sticks or matchsticks",
+        "rubber bands",
+        "paper and pencil",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 8 to 10",
+      "book": "The book starts at core activity 1.3 on place value and asks your child to say numbers in tens and ones.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many sticks do you think there are? How can we count them fast without losing track?\"",
+          "why": "Your child finds that grouping in tens is a quick way to count a large number.",
+          "good": "\"Make groups of ten.\"",
+          "next": "If stuck, make one group of ten together and say do the rest like this."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child ties sticks in bundles of ten and sees that 3 bundles and 4 loose sticks make 34."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the value of the 4 in 46? What number is 4 tens and 0 ones?\"",
+          "why": "Your child learns that the place of a digit tells its value.",
+          "good": "\"Forty.\"",
+          "next": "If stuck, show it with bundles."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Make 52 with sticks. Say it in tens and ones.\"",
+          "why": "Your child builds a number and says it in tens and ones to check they understand."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Hundreds, tens and ones, and the zero place",
+      "goal": "Read and write three-digit numbers, and see why zero is needed to hold a place.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Cover and tell",
+          "mins": 5,
+          "do": "Write 347 on paper. Ask 'What does the 4 mean?' (40.) Ask 'What does the 3 mean?' (300.) Cover the digits one at a time and ask again."
+        },
+        {
+          "kind": "do",
+          "title": "Place-value chart",
+          "mins": 12,
+          "do": "Draw a chart with three columns: hundreds, tens, ones. Use small paper slips: ten slips make a strip (ten), ten strips make a sheet (hundred); or use bundles. Build 206 and write it in the chart. Ask 'What do we write in the tens column?' (0, there are no tens.) Ask 'What if we left the zero out?' (We would read 26, a different number.) Build 260 too and compare."
+        },
+        {
+          "kind": "talk",
+          "title": "Where did our numbers come from?",
+          "mins": 13,
+          "do": "Do Voice v1. Tell your child about the Indian place-value system and the Bakhshali manuscript with a dot for zero. Ask 'Why does a number need a mark to say that a place is empty?' Good answer: 'So we can tell 206 from 26.' Ask 'What would happen if everyone wrote numbers in a different way?'",
+          "ref": "v1"
+        },
+        {
+          "kind": "review",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you how to read 530 as 'five hundred and thirty' and how to build it with the chart. Say a number and let them write it: four hundred and six."
+        }
+      ],
+      "need": [
+        "paper strips and slips",
+        "a chart on paper",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 10 to 12",
+      "book": "The book has your child read and write three-digit numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In 347, what does the 4 mean? What does the 3 mean?\"",
+          "why": "Your child reads the value of each digit in a three-digit number.",
+          "good": "\"40 and 300.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Place-value chart",
+          "mins": 12,
+          "need": "Paper slips, or bundles",
+          "why": "Your child builds a three-digit number and sees why the zero is needed to hold a place.",
+          "steps": [
+            "Draw a chart with columns for hundreds, tens and ones.",
+            "Build 206 and write it in the chart.",
+            "Ask what goes in the tens column and what happens if we leave the zero out.",
+            "Build 260 too and compare."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a number need a mark to say that a place is empty? What would 206 look like without the zero?\"",
+          "why": "Our way of writing numbers, with a zero that holds an empty place, grew in India. The Bakhshali manuscript uses a dot for an empty place and Brahmagupta wrote the first known rules for zero in 628 CE. Your child sees why a mark for nothing mattered.",
+          "good": "\"So we can tell 206 from 26.\"",
+          "next": "Ask what would happen if everyone wrote numbers in a different way.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Read 530 aloud and build it with the chart. Now write four hundred and six.\"",
+          "why": "Your child links the spoken number, the written number and the chart."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "10 less and 10 more (core activity 2.1)",
+      "goal": "Find 10 less and 10 more than any number, and see the pattern.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count in tens",
+          "mins": 5,
+          "do": "Count aloud in tens from 3: 3, 13, 23, 33... Ask 'What stays the same?' (The ones digit.) Ask 'What changes?' (The tens digit goes up by one.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Hundred square and the 10 more rule",
+          "mins": 15,
+          "do": "Do Experiment e1. Draw or print a 1 to 100 square (ten rows of ten). Pick a number such as 47. Put a bean on it. Move down one row and say the number (57): 10 more. Move up one row (37): 10 less. Do it with 5 different numbers. Ask 'What do you notice?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 2.1 in the book",
+          "mins": 12,
+          "do": "Turn to 'Core activity 2.1 10 less and 10 more'. Read the instructions aloud. Your child answers each, saying the pattern: 'The tens digit changes by one and the ones digit stays.' If a number crosses a hundred (like 95 plus 10, which is 105), stop and say 'The hundreds digit changes too.'"
+        },
+        {
+          "kind": "review",
+          "title": "Mental flash",
+          "mins": 8,
+          "do": "Say a number and ask for 10 more, then 10 less. Use 26, 58, 93, 100. Ask 'What is 10 less than 100?' (90.) 'What is 10 more than 100?' (110.)"
+        }
+      ],
+      "need": [
+        "a hundred square on paper",
+        "beans",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 12 to 14",
+      "book": "The book's core activity 2.1 asks your child to find 10 less and 10 more.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count in tens from 3: 3, 13, 23, 33. What stays the same? What changes?\"",
+          "why": "Your child sees that counting in tens changes the tens digit and leaves the ones digit.",
+          "good": "\"The ones digit stays; the tens go up by one.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child moves a bean down and up a hundred square and sees that one row is a jump of ten."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 10 more than 100? What is 10 less than 100? What happens to the hundreds digit when we cross 100?\"",
+          "why": "Your child learns that crossing a hundred changes the hundreds digit too.",
+          "good": "\"110 and 90.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 10 more and 10 less than 26, 58 and 93?\"",
+          "why": "Your child practises the rule quickly with different numbers."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Adding several small numbers (core activity 3.1)",
+      "goal": "Add three or four small numbers quickly by choosing the order.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Make ten",
+          "mins": 5,
+          "do": "Show your child 4 + 6, 3 + 7, 8 + 2. Ask 'What do they all make?' (10.) Ask them to give the partner of 7 to make 10."
+        },
+        {
+          "kind": "do",
+          "title": "Order does not matter",
+          "mins": 10,
+          "do": "Write 4 + 7 + 6. Ask 'Which two make ten?' (4 and 6.) Add those first: 10, then 7 more: 17. Do 3 + 9 + 7 (3 + 7 = 10, then 19) and 5 + 2 + 8 + 5 (5 + 5 = 10, 2 + 8 = 10, so 20). Ask 'Why can we add in any order?' Good answer: 'The total stays the same, like pouring things in any order into one bag.' Test it with real beans."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 3.1 in the book",
+          "mins": 10,
+          "do": "Turn to 'Core activity 3.1 Adding several small numbers'. Read the instructions aloud. Let your child say how they added each. Praise any method that is correct, for example making tens or doubles. If stuck, ask them to look for the pair that makes ten."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: place value and adding",
+          "mins": 15,
+          "do": "Give your child worksheet ws1 (core). Read each question aloud if needed. Let them use bundles or beans. For the 'write' question, ask them to explain aloud first. Check each answer with 'How do you know?'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "beans",
+        "paper and pencil",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 14 to 16",
+      "book": "The book's core activity 3.1 asks your child to add several small numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do 4 + 6, 3 + 7 and 8 + 2 all make? What is the partner of 7 to make 10?\"",
+          "why": "Your child finds the pairs that make ten.",
+          "good": "\"They all make 10. The partner of 7 is 3.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Order does not matter",
+          "mins": 10,
+          "need": "Beans",
+          "why": "Your child adds several small numbers by making tens first.",
+          "steps": [
+            "Write 4 + 7 + 6. Ask which two make ten (4 and 6). Add them first, then 7 more: 17.",
+            "Do 3 + 9 + 7 and 5 + 2 + 8 + 5.",
+            "Test it with real beans."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can we add in any order?\"",
+          "why": "Your child learns that the total stays the same however we add, like pouring things into one bag.",
+          "good": "\"The total stays the same.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Doubling and halving (core activity 4.1)",
+      "goal": "Double and halve numbers, and meet the repeated doubling that happens in nature.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Double me",
+          "mins": 5,
+          "do": "Say a number up to 10 and ask for its double: 6 gives 12. Then swap: you say 14 and they say half (7). Ask 'How can we check halves?' Good answer: 'Share into two equal groups.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Fold the paper",
+          "mins": 12,
+          "do": "Do Experiment e2. Fold a sheet of paper in half, open it and count the sections; fold again, and again. Write the counts: 1, 2, 4, 8, 16. Ask 'What is the pattern?' (Each is double the one before.) Say 'This is doubling again and again.'",
+          "ref": "e2"
+        },
+        {
+          "kind": "act",
+          "title": "Double the recipe",
+          "mins": 13,
+          "do": "Do Activity a1. Choose a simple recipe for 2 people, such as 2 cups rice, 4 cups water, 1 spoon of salt. Ask your child to write the amounts for 4 people (double) and for 1 person (half). Cook it if you like. Ask 'What if there are 8 people?' (Double again.) Then read 'Core activity 4.1 Doubling and halving' in the book and do the first few questions.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Egyptian doubling",
+          "mins": 10,
+          "do": "Do Voice v2. Tell your child about Ahmes and how Egyptian scribes multiplied by doubling. Try 5 × 3: write 3, double to 6, double to 12; 5 is 4 + 1, so 12 + 3 = 15. Ask 'Why does this work?'",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "paper",
+        "a simple recipe",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 16 to 18",
+      "book": "The book's core activity 4.1 asks your child to double and halve.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is double 6? What is half of 14? How can we check a half?\"",
+          "why": "Your child doubles and halves small numbers and checks a half by sharing.",
+          "good": "\"Share into two equal groups.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child folds paper again and again and sees the number of sections double each time."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is the pattern in 1, 2, 4, 8, 16?\"",
+          "why": "Each number is double the one before. Many things in life double again and again, such as some cells that divide in two.",
+          "good": "\"Each is double the one before.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child doubles and halves a recipe and sees doubling used at home."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ahmes, a scribe of Egypt about 1550 BCE, multiplied by doubling. To do 5 times 3: write 3, double to 6, double to 12. 5 is 4 + 1, so 12 + 3 = 15. Why does this work? Why does it help that any number can be built from doubles?\"",
+          "why": "The Rhind papyrus shows this method from Egypt. Your child sees that multiplying can be done with only doubling and adding, and thinks about why.",
+          "next": "Let them try 6 times 4 the same way.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Fact families (core activity 5.1)",
+      "goal": "See that three numbers make a family of facts.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Draw a number house",
+          "mins": 5,
+          "do": "Draw a triangle (roof) with 12 at the top and 5 and 7 at the bottom corners. Ask 'Which facts can you make?' (5 + 7 = 12.)"
+        },
+        {
+          "kind": "do",
+          "title": "Four facts from three numbers",
+          "mins": 12,
+          "do": "With 5, 7 and 12, write four facts: 5 + 7 = 12, 7 + 5 = 12, 12 − 5 = 7, 12 − 7 = 5. Say 'Same three numbers, four facts.' Try 9, 6, 15 and 8, 4, 12. Ask 'Which number is the biggest and where does it go?' (The total goes first in the subtraction.) Use beans to show 12 split into 5 and 7."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 5.1 in the book",
+          "mins": 13,
+          "do": "Turn to 'Core activity 5.1 Fact families'. Your child completes each family. Ask 'Which fact helps you with another?' Good answer: 'If I know 5 + 7 = 12, I know 12 − 7 = 5.' If stuck, draw a number house."
+        },
+        {
+          "kind": "review",
+          "title": "Missing number game",
+          "mins": 10,
+          "do": "Say 'I am thinking of a number that plus 8 makes 15.' Your child finds 7. Take turns. Ask 'How did you find it?' Good answer: 'I used the family: 15 − 8.'"
+        }
+      ],
+      "need": [
+        "beans",
+        "paper and pencil",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 18 to 20",
+      "book": "The book's core activity 5.1 asks your child to complete fact families.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Here is a house with 12 on the roof and 5 and 7 below. Which facts can you make?\"",
+          "why": "Your child sees that three numbers make several linked facts.",
+          "good": "\"5 + 7 = 12.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Four facts from three numbers",
+          "mins": 12,
+          "need": "Beans",
+          "why": "Your child writes the four facts of a family and sees how adding and taking away are linked.",
+          "steps": [
+            "With 5, 7 and 12 write 5 + 7 = 12, 7 + 5 = 12, 12 − 5 = 7, 12 − 7 = 5.",
+            "Try 9, 6, 15 and 8, 4, 12.",
+            "Ask which number is the biggest and where it goes.",
+            "Use beans to show 12 split into 5 and 7."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I am thinking of a number that plus 8 makes 15. What is it? How did you find it?\"",
+          "why": "Your child uses a fact family to find a missing number.",
+          "good": "\"15 − 8, from the family.\""
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Calculation strips (core activity 5.2)",
+      "goal": "Use a strip or number line to show the steps in a calculation.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Jump on a line",
+          "mins": 5,
+          "do": "Draw a number line from 0 to 30 on a strip of paper. Put a counter on 12. Ask 'Where will we be after jumping 10 more?' (22.) Jump on the line."
+        },
+        {
+          "kind": "do",
+          "title": "Make your own strip",
+          "mins": 12,
+          "do": "Cut a strip of paper and mark it in steps of 10 from 0 to 100. Use it to add 38 + 25: start at 38, jump 20 (58), then jump 5 (63). Say each jump aloud. Ask 'Could we jump in another way?' (Jump 2 tens, then 5; or jump 25 in one, then 38 + 25.) Subtract 63 − 25 by jumping back. Check by adding."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 5.2 in the book",
+          "mins": 13,
+          "do": "Turn to 'Core activity 5.2 Calculation strips'. Read what the page asks and follow the book's picture. Let your child say what each part of the strip shows. If the strip in the book is new to you, say 'It shows our jumps in a line'. Ask 'How do you know the answer is right?' and let them check by going the other way."
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 10,
+          "do": "Ask 'Why is a strip useful?' (We can see every step.) Ask them to solve 45 + 18 on their strip."
+        }
+      ],
+      "need": [
+        "paper strips",
+        "pencil",
+        "counters or beans",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 20 to 21",
+      "book": "The book's core activity 5.2 uses calculation strips to show the steps.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A counter is on 12 on the line. Where will we be after 10 more?\"",
+          "why": "Your child jumps on a number line to add ten.",
+          "good": "\"22.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make your own strip",
+          "mins": 12,
+          "need": "A paper strip",
+          "why": "Your child uses jumps on a strip to add and take away and sees every step.",
+          "steps": [
+            "Mark a strip in steps of 10 from 0 to 100.",
+            "Add 38 + 25: start at 38, jump 20 to 58, then 5 to 63. Say each jump aloud.",
+            "Ask if they can jump another way.",
+            "Subtract 63 − 25 by jumping back and check by adding."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a strip useful? Solve 45 + 18 on yours.\"",
+          "why": "Your child sees that a strip shows every step of a calculation.",
+          "good": "\"We can see every step. 63.\""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Sorting multiples (core activity 6.1)",
+      "goal": "Find multiples of 2, 5 and 10 and sort numbers by them.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Skip count",
+          "mins": 5,
+          "do": "Count aloud in twos to 20, fives to 50 and tens to 100. Ask 'Which numbers did we say in both twos and tens?' (10, 20, 30.)"
+        },
+        {
+          "kind": "do",
+          "title": "Multiples are the skip-count numbers",
+          "mins": 12,
+          "do": "Write 'multiples of 5': 5, 10, 15, 20, 25, 30. Ask 'Do you see a pattern in the last digit?' (0 or 5.) Write the multiples of 2 to 20. Ask 'What do they end with?' (0, 2, 4, 6, 8.) Say 'A multiple is a number you reach by counting in jumps of that size.' Ask 'Is 21 a multiple of 5?' (No.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 6.1 in the book",
+          "mins": 13,
+          "do": "Turn to 'Core activity 6.1 Sorting multiples'. Read the instructions aloud. Your child sorts numbers into groups such as multiples of 2 and multiples of 5. Use a Carroll diagram if the book has one. Ask 'Where does 10 go?' (In both: it is a multiple of 2 and of 5.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: multiples and fact families",
+          "mins": 10,
+          "do": "Give your child worksheet ws2 (stretch). Read each question aloud if needed. Ask them to explain two answers aloud.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 21 to 22",
+      "book": "The book's core activity 6.1 asks your child to sort multiples.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count in twos to 20, fives to 50 and tens to 100. Which numbers did we say in both twos and tens?\"",
+          "why": "Your child skip counts and finds numbers that appear in more than one count.",
+          "good": "\"10 and 20.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Multiples are the skip-count numbers",
+          "mins": 12,
+          "why": "Your child learns that a multiple is a number you reach by counting in jumps of that size, and finds the pattern in the last digit.",
+          "steps": [
+            "Write the multiples of 5: 5, 10, 15, 20, 25, 30 and ask what the last digit is.",
+            "Write the multiples of 2 to 20 and ask what they end with.",
+            "Ask if 21 is a multiple of 5."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does 10 go if one group is multiples of 2 and one is multiples of 5?\"",
+          "why": "Your child learns that a number can belong to two groups at once.",
+          "good": "\"In both.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Multiple fact families (core activity 6.2)",
+      "goal": "Link multiplication and division facts in a family.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Arrays of beans",
+          "mins": 5,
+          "do": "Make 3 rows of 4 beans. Ask 'How many beans in all?' (12.) Write 3 × 4 = 12. Turn the array to make 4 rows of 3. Write 4 × 3 = 12."
+        },
+        {
+          "kind": "do",
+          "title": "Four facts again",
+          "mins": 12,
+          "do": "From 3, 4 and 12 write 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3. Ask 'How are they linked?' Good answer: 'It is the same array read in different ways.' Try 5, 6, 30. Ask 'Which is the biggest number, and where does it go?' (Biggest is the total in multiplication and comes first in division.)"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 6.2 in the book",
+          "mins": 13,
+          "do": "Turn to 'Core activity 6.2 Multiple fact families'. Your child completes the families. Ask 'If 4 × 8 = 32, what is 32 ÷ 8?' (4.) If stuck, build the array with beans."
+        },
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 10,
+          "do": "Say a multiplication fact and ask for the other three facts of its family. Use 2 × 9, 5 × 4 and 10 × 3. Praise the checking."
+        }
+      ],
+      "need": [
+        "beans",
+        "paper and pencil",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Pages 22 to 23",
+      "book": "The book's core activity 6.2 asks your child to complete multiplication and division families.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Arrays of beans",
+          "mins": 5,
+          "need": "Beans",
+          "why": "Your child sees that the same array shows two multiplication facts.",
+          "steps": [
+            "Make 3 rows of 4 beans and write 3 × 4 = 12.",
+            "Turn the array to make 4 rows of 3 and write 4 × 3 = 12."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Four facts again",
+          "mins": 12,
+          "why": "Your child links multiplication and division in one family.",
+          "steps": [
+            "From 3, 4 and 12 write 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3.",
+            "Ask how they are linked.",
+            "Try 5, 6 and 30."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 4 × 8 = 32, what is 32 ÷ 8? Say the other three facts of 2 × 9.\"",
+          "why": "Your child uses a known fact to find the others in its family.",
+          "good": "\"4.\"",
+          "next": "If stuck, build the array with beans."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Multiple patterns (core activity 6.3) and legs of insects and spiders",
+      "goal": "Spot patterns in multiples and see them in nature.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Pattern hunt",
+          "mins": 5,
+          "do": "Write the multiples of 9 to 90: 9, 18, 27, 36... Ask 'What do the digits add to?' (9 each time: 1 + 8, 2 + 7, 3 + 6.) Ask 'What pattern do the tens and ones make?' (Tens go up by one, ones go down by one.)"
+        },
+        {
+          "kind": "do",
+          "title": "Core activity 6.3 in the book",
+          "mins": 13,
+          "do": "Turn to 'Core activity 6.3 Multiple patterns'. Read each instruction aloud. Your child continues each pattern and says the rule. Ask 'What comes next, and how do you know?' If stuck, write the multiples in a row and look at the ones digits."
+        },
+        {
+          "kind": "act",
+          "title": "Legs in the garden",
+          "mins": 12,
+          "do": "Do Activity a2. An insect has 6 legs; a spider has 8. Ask 'How many legs on 3 ants?' (18.) 'On 4 spiders?' (32.) Make a table of 1 to 5 insects (6, 12, 18, 24, 30) and of 1 to 5 spiders (8, 16, 24, 32, 40). Ask 'What do you notice?' (Both are multiples; 24 appears in both.) Ask 'Which numbers are in both lists?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "review",
+          "title": "Today in one line",
+          "mins": 10,
+          "do": "Ask 'What is a multiple?' Ask them to name three multiples of 4 and one number that is a multiple of both 2 and 5."
+        }
+      ],
+      "need": [
+        "paper and pencil",
+        "a pencil and table to record",
+        "Textbook pages 8 to 23"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book's core activity 6.3 asks your child to continue patterns in multiples.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write the multiples of 9 to 90. What do the digits add to? What do the tens and ones do?\"",
+          "why": "Your child spots patterns in a times table.",
+          "good": "\"They add to 9 each time. Tens go up by one and ones go down by one.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What comes next, and how do you know?\"",
+          "why": "Your child continues a pattern and gives the rule.",
+          "next": "If stuck, write the multiples in a row and look at the ones digits."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child counts the legs of insects and spiders and finds the multiples they share."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"An insect has 6 legs and a spider has 8. Which numbers are in both lists?\"",
+          "why": "Insects and spiders are different kinds of beings, and counting their legs shows multiples such as 24 in both lists. Your child sees multiples in living things.",
+          "good": "\"24.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three multiples of 4 and one number that is a multiple of both 2 and 5.\"",
+          "why": "Your child uses the word multiple correctly."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Review and check",
+      "goal": "Review place value, adding, doubling, fact families and multiples, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick round",
+          "mins": 10,
+          "do": "Ask: 'What is the value of the 6 in 463?' (60.) 'What is 10 less than 83?' (73.) 'Double 17.' (34.) 'Half of 50.' (25.) 'Is 35 a multiple of 5?' (Yes.) Praise explanations."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: puzzles",
+          "mins": 15,
+          "do": "Give your child worksheet ws3 (challenge). Let them work alone, then talk through each answer. For wrong answers, ask 'How could we check?'",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions at the end of this pack one by one, aloud. Accept answers in the child's own words. Note any that were hard."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 5,
+          "do": "Ask your child to teach you one thing from the unit with the bundles or the strip. Listen for steps and for 'because'."
+        }
+      ],
+      "need": [
+        "bundles of sticks",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review questions and puzzles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the value of the 6 in 463? What is 10 less than 83? Double 17. Half of 50. Is 35 a multiple of 5?\"",
+          "why": "Your child recalls the main ideas of the chapter quickly.",
+          "good": "\"60, 73, 34, 25, yes.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me one thing from this chapter using the bundles or the strip.\"",
+          "why": "Explaining to someone else shows what your child really understands.",
+          "next": "Listen for the steps and the word because."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would happen if everyone wrote numbers in a different way?\"",
+          "why": "People can only share numbers if they agree on how to write them. Your child sees that our number system is a shared choice that grew over many places.",
+          "open": true,
+          "next": "Do not give an answer; listen and ask why."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Place value and adding",
+      "day": 4,
+      "sections": [
         [
-         "multiple of 2",
-         "18"
+          "A. Place value",
+          [
+            {
+              "t": "mcq",
+              "p": "What is the value of the 5 in 352?",
+              "opts": [
+                "5",
+                "50",
+                "500",
+                "52"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "4 tens and 7 ones make ____.",
+              "a": [
+                "47"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 more than 64 is ____.",
+              "a": [
+                "74"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "10 less than 38 is ____.",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number has 2 hundreds, 0 tens and 6 ones?",
+              "opts": [
+                "26",
+                "260",
+                "206",
+                "602"
+              ],
+              "a": 2
+            }
+          ]
         ],
         [
-         "multiple of 5",
-         "35"
-        ],
-        [
-         "multiple of 10",
-         "60"
-        ],
-        [
-         "multiple of 3",
-         "21"
+          "B. Adding",
+          [
+            {
+              "t": "fill",
+              "p": "4 + 6 + 5 = ____",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 + 8 + 7 = ____",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 + 9 + 8 + 1 = ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why can we add 4 + 7 + 6 in any order? Explain.",
+              "lines": 3
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Sort the numbers: multiples of 2, or not.",
-       "items": [
-        "14",
-        "15",
-        "20",
-        "23",
-        "36",
-        "41"
-       ],
-       "cats": [
-        "Multiple of 2",
-        "Not a multiple of 2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The first four multiples of 3 are 3, 6, 9 and ____.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Is 20 a multiple of both 2 and 5? Say how you know.",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles about numbers",
-   "day": 11,
-   "sections": [
-    [
-     "A. Doubling and halving",
-     [
-      {
-       "t": "fill",
-       "p": "Double 25 is ____.",
-       "a": [
-        "50"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Half of 70 is ____.",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A paper is folded in half 4 times. It has ____ layers.",
-       "a": [
-        "16"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A recipe for 4 people uses 6 cups of rice. For 2 people it uses:",
-       "opts": [
-        "3 cups",
-        "12 cups",
-        "4 cups",
-        "8 cups"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Multiples and spiders",
-     [
-      {
-       "t": "fill",
-       "p": "5 spiders have ____ legs in all (a spider has 8).",
-       "a": [
-        "40"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3 ants have ____ legs in all (an ant has 6).",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number is a multiple of both 3 and 4?",
-       "opts": [
-        "18",
-        "20",
-        "12",
-        "14"
-       ],
-       "a": 2
-      },
-      {
-       "t": "write",
-       "p": "Find a number that is a multiple of 2, 5 and 10. How many can you find below 50?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Make a number puzzle for a friend using 10 more or 10 less. Write the puzzle and the answer.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "The 10 more rule on a hundred square",
-   "day": 3,
-   "question": "What happens to a number when we move down one row of a hundred square?",
-   "need": [
-    "a hundred square on paper (rows of ten from 1 to 100)",
-    "a bean or counter",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Draw a 10 by 10 square and fill in the numbers 1 to 100.",
-    "Put a bean on 47.",
-    "Move the bean down one row and say the new number.",
-    "Move it up one row and say the new number.",
-    "Repeat with 5 other numbers and write them in a table."
-   ],
-   "predict": "Ask 'What do you think happens to the digits when we move down a row?'",
-   "observe": "Moving down a row always adds 10: the tens digit goes up by one and the ones digit stays the same. Moving up takes away 10.",
-   "why": "Each row has ten numbers, so a step down is a jump of ten. This is place value at work: the tens digit counts how many tens we have.",
-   "safety": "",
-   "time": "15 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Fold a paper again and again",
-   "day": 5,
-   "question": "How does the count of sections grow if we keep folding a paper in half?",
-   "need": [
-    "a sheet of paper",
-    "a pencil",
-    "a table to record"
-   ],
-   "steps": [
-    "Open the sheet and write 1 (one section).",
-    "Fold it in half, open it and count the sections. Write the number.",
-    "Fold it in half twice, open it and count. Then three times.",
-    "Make a table of folds and sections and look for the pattern."
-   ],
-   "predict": "Ask 'How many sections do you think after 4 folds?' Write the guess.",
-   "observe": "The counts are 1, 2, 4, 8, 16. Each is double the one before.",
-   "why": "Each fold cuts every section in half, so the number of sections doubles. After 4 folds there are 2 × 2 × 2 × 2 = 16 sections. Many things in life double again and again, such as some cells that divide in two.",
-   "safety": "",
-   "time": "12 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: double the recipe",
-   "day": 5,
-   "mins": 13,
-   "need": [
-    "a simple recipe for 2 people",
-    "paper and pencil",
-    "the ingredients (optional)"
-   ],
-   "steps": [
-    "Write the amounts for 2 people (for example 2 cups rice, 4 cups water, 1 spoon salt).",
-    "Double each amount for 4 people.",
-    "Halve each amount for 1 person.",
-    "Ask: how many cups of rice for 8 people?",
-    "Cook it if you can, and check the amounts with real cups."
-   ],
-   "outcome": "A doubled and a halved recipe, and practice that doubling is real work in the kitchen."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: legs of insects and spiders",
-   "day": 10,
-   "mins": 12,
-   "need": [
-    "paper and pencil",
-    "a magnifying glass (optional)"
-   ],
-   "steps": [
-    "Say that insects have 6 legs and spiders have 8.",
-    "Make a table for 1 to 5 insects: 6, 12, 18, 24, 30.",
-    "Make a table for 1 to 5 spiders: 8, 16, 24, 32, 40.",
-    "Find the number in both tables (24).",
-    "Ask: why is 24 in both? (It is a multiple of 6 and of 8.)"
-   ],
-   "outcome": "Two lists of multiples drawn from real animals, and a number they share."
-  },
-  {
-   "id": "a3",
-   "title": "Make bundles of ten",
-   "day": 1,
-   "mins": 12,
-   "need": [
-    "about 40 ice-cream sticks",
-    "rubber bands",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Count out about 34 sticks.",
-    "Tie every ten into a bundle.",
-    "Count the bundles and loose sticks and write the number as tens and ones.",
-    "Make another number and write it the same way."
-   ],
-   "outcome": "A place-value model made by the child, and a feel for tens and ones."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Indian mathematicians and the dot for zero (Brahmagupta, born 598 CE)",
-   "idea": "Our way of writing numbers, with a zero that holds an empty place, grew in India. The Bakhshali manuscript, found in 1881 in a village in what is now Pakistan, uses a dot for an empty place. Brahmagupta wrote in 628 CE the first known rules for working with zero as a number.",
-   "then": "The numerals travelled with traders and scholars. A book by Al-Khwarizmi in the 800s CE, translated into Latin, helped them reach Europe, where some people at first preferred Roman numerals.",
-   "now": "In 2017 scientists radiocarbon-dated birch-bark pieces of the manuscript and found some to be from as early as the 3rd or 4th century CE, though historians still discuss what this says about how early the dot was used.",
-   "status": "accepted",
-   "ask": "Why might an empty place need its own mark? What would 206 look like without the zero?",
-   "day": 2
-  },
-  {
-   "id": "v2",
-   "who": "Ahmes, scribe of Egypt (about 1550 BCE)",
-   "idea": "A scribe called Ahmes copied a collection of maths problems onto a scroll known as the Rhind papyrus. It shows how to multiply by doubling: to find 5 times a number, double it twice and add the number once.",
-   "then": "The scribes taught this method for centuries, and it works for any whole number.",
-   "now": "Computers do much arithmetic in the binary system, where doubling is the main step, so a very old idea is still alive.",
-   "status": "accepted",
-   "ask": "Why does it help to know that any number can be built from doubles?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "What is the value of the 6 in 463?",
-   "a": "60 (six tens)."
-  },
-  {
-   "q": "What is 10 more than 85?",
-   "a": "95."
-  },
-  {
-   "q": "Add 4 + 8 + 6 quickly. How did you do it?",
-   "a": "18; making 10 from 4 and 6, then adding 8."
-  },
-  {
-   "q": "What is double 14, and half of 14?",
-   "a": "28 and 7."
-  },
-  {
-   "q": "Write the four facts of the family 4, 5 and 9.",
-   "a": "4 + 5 = 9, 5 + 4 = 9, 9 − 4 = 5, 9 − 5 = 4."
-  },
-  {
-   "q": "Name three multiples of 5.",
-   "a": "For example 5, 10, 15, 20."
-  },
-  {
-   "q": "Why do we write the zero in 206?",
-   "a": "To show there are no tens; without it the number would be read as 26."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Multiples and fact families",
+      "day": 8,
+      "sections": [
+        [
+          "A. Fact families",
+          [
+            {
+              "t": "fill",
+              "p": "7 + 8 = 15, so 15 − 8 = ____.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which fact is in the family of 6, 9 and 15?",
+              "opts": [
+                "15 − 9 = 6",
+                "15 + 9 = 6",
+                "6 − 9 = 15",
+                "9 − 15 = 6"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "3 × 5 = 15, so 15 ÷ 3 = ____.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is NOT in the family of 4, 6 and 24?",
+              "opts": [
+                "4 × 6 = 24",
+                "24 ÷ 6 = 4",
+                "24 ÷ 4 = 6",
+                "24 ÷ 6 = 3"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Multiples",
+          [
+            {
+              "t": "mcq",
+              "p": "Which number is a multiple of 5?",
+              "opts": [
+                "32",
+                "45",
+                "51",
+                "28"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the multiples.",
+              "pairs": [
+                [
+                  "multiple of 2",
+                  "18"
+                ],
+                [
+                  "multiple of 5",
+                  "35"
+                ],
+                [
+                  "multiple of 10",
+                  "60"
+                ],
+                [
+                  "multiple of 3",
+                  "21"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort the numbers: multiples of 2, or not.",
+              "items": [
+                "14",
+                "15",
+                "20",
+                "23",
+                "36",
+                "41"
+              ],
+              "cats": [
+                "Multiple of 2",
+                "Not a multiple of 2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The first four multiples of 3 are 3, 6, 9 and ____.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Is 20 a multiple of both 2 and 5? Say how you know.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles about numbers",
+      "day": 11,
+      "sections": [
+        [
+          "A. Doubling and halving",
+          [
+            {
+              "t": "fill",
+              "p": "Double 25 is ____.",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Half of 70 is ____.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A paper is folded in half 4 times. It has ____ layers.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A recipe for 4 people uses 6 cups of rice. For 2 people it uses:",
+              "opts": [
+                "3 cups",
+                "12 cups",
+                "4 cups",
+                "8 cups"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Multiples and spiders",
+          [
+            {
+              "t": "fill",
+              "p": "5 spiders have ____ legs in all (a spider has 8).",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 ants have ____ legs in all (an ant has 6).",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is a multiple of both 3 and 4?",
+              "opts": [
+                "18",
+                "20",
+                "12",
+                "14"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Find a number that is a multiple of 2, 5 and 10. How many can you find below 50?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make a number puzzle for a friend using 10 more or 10 less. Write the puzzle and the answer.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "The 10 more rule on a hundred square",
+      "day": 3,
+      "question": "What happens to a number when we move down one row of a hundred square?",
+      "need": [
+        "a hundred square on paper (rows of ten from 1 to 100)",
+        "a bean or counter",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Draw a 10 by 10 square and fill in the numbers 1 to 100.",
+        "Put a bean on 47.",
+        "Move the bean down one row and say the new number.",
+        "Move it up one row and say the new number.",
+        "Repeat with 5 other numbers and write them in a table."
+      ],
+      "predict": "Ask 'What do you think happens to the digits when we move down a row?'",
+      "observe": "Moving down a row always adds 10: the tens digit goes up by one and the ones digit stays the same. Moving up takes away 10.",
+      "why": "Each row has ten numbers, so a step down is a jump of ten. This is place value at work: the tens digit counts how many tens we have.",
+      "safety": "",
+      "time": "15 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Fold a paper again and again",
+      "day": 5,
+      "question": "How does the count of sections grow if we keep folding a paper in half?",
+      "need": [
+        "a sheet of paper",
+        "a pencil",
+        "a table to record"
+      ],
+      "steps": [
+        "Open the sheet and write 1 (one section).",
+        "Fold it in half, open it and count the sections. Write the number.",
+        "Fold it in half twice, open it and count. Then three times.",
+        "Make a table of folds and sections and look for the pattern."
+      ],
+      "predict": "Ask 'How many sections do you think after 4 folds?' Write the guess.",
+      "observe": "The counts are 1, 2, 4, 8, 16. Each is double the one before.",
+      "why": "Each fold cuts every section in half, so the number of sections doubles. After 4 folds there are 2 × 2 × 2 × 2 = 16 sections. Many things in life double again and again, such as some cells that divide in two.",
+      "safety": "",
+      "time": "12 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: double the recipe",
+      "day": 5,
+      "mins": 13,
+      "need": [
+        "a simple recipe for 2 people",
+        "paper and pencil",
+        "the ingredients (optional)"
+      ],
+      "steps": [
+        "Write the amounts for 2 people (for example 2 cups rice, 4 cups water, 1 spoon salt).",
+        "Double each amount for 4 people.",
+        "Halve each amount for 1 person.",
+        "Ask: how many cups of rice for 8 people?",
+        "Cook it if you can, and check the amounts with real cups."
+      ],
+      "outcome": "A doubled and a halved recipe, and practice that doubling is real work in the kitchen."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: legs of insects and spiders",
+      "day": 10,
+      "mins": 12,
+      "need": [
+        "paper and pencil",
+        "a magnifying glass (optional)"
+      ],
+      "steps": [
+        "Say that insects have 6 legs and spiders have 8.",
+        "Make a table for 1 to 5 insects: 6, 12, 18, 24, 30.",
+        "Make a table for 1 to 5 spiders: 8, 16, 24, 32, 40.",
+        "Find the number in both tables (24).",
+        "Ask: why is 24 in both? (It is a multiple of 6 and of 8.)"
+      ],
+      "outcome": "Two lists of multiples drawn from real animals, and a number they share."
+    },
+    {
+      "id": "a3",
+      "title": "Make bundles of ten",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "about 40 ice-cream sticks",
+        "rubber bands",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count out about 34 sticks.",
+        "Tie every ten into a bundle.",
+        "Count the bundles and loose sticks and write the number as tens and ones.",
+        "Make another number and write it the same way."
+      ],
+      "outcome": "A place-value model made by the child, and a feel for tens and ones."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian mathematicians and the dot for zero (Brahmagupta, born 598 CE)",
+      "idea": "Our way of writing numbers, with a zero that holds an empty place, grew in India. The Bakhshali manuscript, found in 1881 in a village in what is now Pakistan, uses a dot for an empty place. Brahmagupta wrote in 628 CE the first known rules for working with zero as a number.",
+      "then": "The numerals travelled with traders and scholars. A book by Al-Khwarizmi in the 800s CE, translated into Latin, helped them reach Europe, where some people at first preferred Roman numerals.",
+      "now": "In 2017 scientists radiocarbon-dated birch-bark pieces of the manuscript and found some to be from as early as the 3rd or 4th century CE, though historians still discuss what this says about how early the dot was used.",
+      "status": "accepted",
+      "ask": "Why might an empty place need its own mark? What would 206 look like without the zero?",
+      "day": 2
+    },
+    {
+      "id": "v2",
+      "who": "Ahmes, scribe of Egypt (about 1550 BCE)",
+      "idea": "A scribe called Ahmes copied a collection of maths problems onto a scroll known as the Rhind papyrus. It shows how to multiply by doubling: to find 5 times a number, double it twice and add the number once.",
+      "then": "The scribes taught this method for centuries, and it works for any whole number.",
+      "now": "Computers do much arithmetic in the binary system, where doubling is the main step, so a very old idea is still alive.",
+      "status": "accepted",
+      "ask": "Why does it help to know that any number can be built from doubles?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "What is the value of the 6 in 463?",
+      "a": "60 (six tens)."
+    },
+    {
+      "q": "What is 10 more than 85?",
+      "a": "95."
+    },
+    {
+      "q": "Add 4 + 8 + 6 quickly. How did you do it?",
+      "a": "18; making 10 from 4 and 6, then adding 8."
+    },
+    {
+      "q": "What is double 14, and half of 14?",
+      "a": "28 and 7."
+    },
+    {
+      "q": "Write the four facts of the family 4, 5 and 9.",
+      "a": "4 + 5 = 9, 5 + 4 = 9, 9 − 4 = 5, 9 − 5 = 4."
+    },
+    {
+      "q": "Name three multiples of 5.",
+      "a": "For example 5, 10, 15, 20."
+    },
+    {
+      "q": "Why do we write the zero in 206?",
+      "a": "To show there are no tens; without it the number would be read as 26."
+    }
+  ]
 }

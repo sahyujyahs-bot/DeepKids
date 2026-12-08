@@ -95,7 +95,7 @@
    "concept": "Current is how much charge passes a point each second, and it is measured in amperes",
    "status": "defined",
    "definition": "Electric current is the flow of charge round a circuit. It is measured in amperes, or amps for short. A torch bulb carries about 0.3 amps.",
-   "description": "When the loop is complete, the cell's push sets the electrons moving, all round the loop at once. Current is the measure of how much charge goes past any one point each second. In a torch bulb it is about 0.3 amps. That is a huge number of electrons each second, more than a million million million. Here is a surprise. Each electron moves slowly, less than a millimetre in a second. Yet the bulb lights the moment you close the loop. The wire is already full of electrons from end to end. When the cell pushes, they all start to shuffle together, like a full pipe of water when the tap is opened.",
+   "description": "When the loop is complete, the cell's push sets the electrons moving, all round the loop at once. Current is the measure of how much charge goes past any one point each second. In a torch bulb it is about 0.3 amps. That is a huge number of electrons each second, more than a million million million. Here is a surprise. In the copper wires of a torch, each electron drifts slowly, less than a millimetre in a second. Yet the bulb lights the moment you close the loop. The wire is already full of electrons from end to end. When the cell pushes, they all start to shuffle together, like a full pipe of water when the tap is opened.",
    "examples": [
     "Push one end of a long row of marbles in a groove, and the marble at the far end moves at once. Each marble has barely moved.",
     "A phone charger gives about 1 to 3 amps. A mixer-grinder in a kitchen takes about 3 amps from the wall.",
@@ -110,7 +110,7 @@
    "concept": "More push through the same bulb means more current, so more light, up to the bulb's limit",
    "status": "defined",
    "definition": "A larger voltage across a bulb drives a larger current through its filament, and the filament glows hotter and brighter. Every bulb is made for a certain voltage, printed on it, and much more than that melts the filament.",
-   "description": "A filament glows because the current heats it. On one cell, a 2.5 volt torch bulb carries a small current and its filament glows dull orange. On two cells the current is larger, the filament reaches about 2,500 degrees Celsius, and the light is bright and white. On three cells, the current is larger still. The filament gets hotter than it was built for. It is made of a metal called tungsten, which melts at about 3,400 degrees. Somewhere along its length a thin spot gets there first, melts, and breaks the loop. The bulb flashes and goes dark for good. So look at the metal base of a bulb before you use it. The voltage stamped there is the push it was made for.",
+   "description": "A filament glows because the current heats it. On one cell, a 2.5 volt torch bulb carries a small current and its filament usually glows dull orange. On two cells the current is larger, the filament gets hotter than 2,000 degrees Celsius, and the light is bright and white. On three cells, the current is larger still. The filament gets hotter than it was built for. It is made of a metal called tungsten, which melts at about 3,400 degrees. Somewhere along its length a thin spot gets there first, melts, and breaks the loop. The bulb flashes and goes dark for good. So look at the metal base of a bulb before you use it. The voltage stamped there is the push it was made for.",
    "examples": [
     "A bulb marked 2.5 V suits two cells. A bulb marked 3.8 V suits three. A bulb marked 6 V will barely glow on two.",
     "House bulbs in India are made for 230 volts. Torch bulbs must never be connected to a wall socket, and neither must anything else in these tests."
@@ -211,7 +211,7 @@
    "concept": "A dark bulb is not proof of no current",
    "status": "defined",
    "definition": "A filament gives visible light only when it is very hot. A small current can pass through a bulb without making it hot enough to glow.",
-   "description": "Put three bulbs in a row on one cell. None of them glows. It looks as if the circuit is broken. It is not. A current is going round, far less than what one bulb alone would carry. Each filament warms a little, far below the temperature at which it would glow. You can prove the loop is complete. Leave everything joined and add a second and a third cell in the row. The same three bulbs now light. So 'the bulb is dark' and 'no current flows' are different statements. A bulb is a rough detector. Scientists use meters, which respond to currents thousands of times too small to light a bulb.",
+   "description": "Put three bulbs in a row on one cell. Usually none of them glows in a lit room. It looks as if the circuit is broken. It is not. A current is going round, less than what one bulb alone would carry. Each filament warms a little, well below the temperature at which it would glow. You can prove the loop is complete. Leave everything joined and add a second and a third cell in the row. The same three bulbs now light. So 'the bulb is dark' and 'no current flows' are different statements. A bulb is a rough detector. Scientists use meters, which respond to currents thousands of times too small to light a bulb.",
    "examples": [
     "A filament starts to glow a dull red when it reaches 500 to 600 degrees Celsius. Below that it gives off heat that eyes cannot see.",
     "An LED tester can show a current too small to light a torch bulb."
@@ -350,7 +350,7 @@
      "explanation": "Pressure, flow and narrow pipes match voltage, current and resistance closely, and children know water. It is the best first picture."
     },
     {
-     "who": "Physics teachers in Britain who developed the rope loop model",
+     "who": "Physics teachers who use the rope loop model",
      "explanation": "The rope shows what water hides: the whole loop moves together, nothing is used up, and energy is handed over wherever the rope is gripped."
     },
     {
@@ -408,10 +408,10 @@
    "context": "Families often meet this claim. It is here to show what kind of evidence a claim about old knowledge needs: dated manuscripts and found objects."
   },
   {
-   "claim": "Clay jars about 2,000 years old, found near Baghdad, were batteries.",
+   "claim": "Clay jars from about 1,500 to 2,000 years ago, found near Baghdad, were batteries.",
    "who": "Wilhelm König, who described the jars in 1938, and later popular writers",
-   "for": "Each jar held a copper tube with an iron rod inside. Copies filled with vinegar or grape juice give about half a volt to 1 volt.",
-   "against": "No wires, and no objects that had been worked by electricity, were found with them. Similar jars from the region held written scrolls. Most archaeologists think these were storage jars.",
+   "for": "Each jar held a copper tube with an iron rod inside. Copies filled with vinegar or grape juice give between about half a volt and 2 volts.",
+   "against": "No wires, and no objects that had been worked by electricity, were found with them. Similar jars from the region held rolled papyrus or other soft material. Most archaeologists think these were storage jars.",
    "status": "minority",
    "context": "This claim comes from outside India and has the same weakness. An object that could work as a cell is not proof that it was used as one."
   },
@@ -527,7 +527,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Until about 1800, the only electricity people could make came from rubbing things, and it was gone in one spark. In the 1780s in Bologna, Luigi Galvani and Lucia Galeazzi Galvani saw a dead frog's leg kick when two metals touched the leg. Luigi Galvani believed the electricity was stored in the animal. It was a fair conclusion, because electric fish were already known to give shocks. Alessandro Volta doubted it. He thought the two metals did the pushing. In 1800 he stacked discs of zinc and silver with brine-soaked card between each pair. The stack gave a steady current, and a taller stack gave a stronger one. That was the first battery, and the first proof that cells in a row add up. In 1827 Georg Ohm measured how current depends on the push and on the wire. In 1845 Gustav Kirchhoff showed that current is the same all round a single loop and that the pushes round it must balance. With those rules, people could design a circuit on paper before building it.",
+  "story": "Until about 1800, the only electricity people could make came from rubbing things, and it was gone in one spark. In the 1780s in Bologna, Luigi Galvani and Lucia Galeazzi Galvani saw a dead frog's leg kick when two metals touched the leg. Luigi Galvani believed the electricity was stored in the animal. It was a fair conclusion, because electric fish were already known to give shocks. Alessandro Volta doubted it. He thought the two metals did the pushing. In 1800 he stacked discs of zinc and silver or copper with brine-soaked card between each pair. The stack gave a steady current, and a taller stack gave a stronger one. That was the first battery, and the first proof that cells in a row add up. In 1827 Georg Ohm measured how current depends on the push and on the wire. In 1845 Gustav Kirchhoff showed that current is the same all round a single loop and that the pushes round it must balance. With those rules, people could design a circuit on paper before building it.",
   "who": "Luigi Galvani, Lucia Galeazzi Galvani, Alessandro Volta, Georg Ohm, Gustav Kirchhoff",
   "when": "The 1780s to 1845",
   "wrong_idea": "The electricity that made a frog's leg kick was stored only inside the animal. It was believable because the leg moved with no machine near it, and because fish that give shocks were well known."
@@ -564,7 +564,7 @@
   ],
   "science": [
    {
-    "text": "Every living cell keeps a voltage across its outer skin, and nerve signals are brief changes in it. This was measured directly by Alan Hodgkin and Andrew Huxley in 1939.",
+    "text": "Every living cell keeps a voltage across its outer skin, and nerve signals are brief changes in it. Alan Hodgkin and Andrew Huxley first measured it from inside a nerve fibre in 1939.",
     "status": "settled"
    },
    {
@@ -627,32 +627,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. This lesson covers changing the number of cells and of bulbs in a single loop. Bulbs side by side are left to the lesson on bulbs in a row and bulbs side by side, and the complete loop to the lesson on simple circuits. Safety for the later helper to carry into every hands-on part: cells only, never a wall socket, never a wire alone across a cell, never three cells on one 2.5 volt bulb, and button cells kept away from children under five. Read the voltage stamped on the bulb's metal base before starting.",
+  "note": "Deep fields only. This lesson covers changing the number of cells and of bulbs in a single loop. Bulbs side by side are left to the lesson on bulbs in a row and bulbs side by side, and the complete loop to the lesson on simple circuits. Safety for the later helper to carry into every hands-on part: cells only, never a wall socket, never a wire alone across a cell, never three cells on one 2.5 volt bulb, and button cells kept away from children under five. Read the voltage stamped on the bulb's metal base before starting. Fact check 8 Dec 2026: 23 items checked; 15 fine, 1 corrected (Volta's discs were zinc with silver or copper), 5 softened (electron drift now says in the torch wires, filament temperature, origin of the rope model, Baghdad jar details, Hodgkin and Huxley wording), 2 still unverified (the two home trials below); none removed. The two trial predictions now say 'usually'.",
   "main_investigation": "The Cell Stack Test: what decides how bright a bulb is? Materials: three fresh AA cells, two torch bulbs of the same kind marked 2.5 V, wires or folded strips of aluminium foil, and tape. The child predicts, with a reason, and then builds each loop three times: (1) one cell, one bulb. (2) two cells facing the same way, one bulb. (3) two cells nose to nose, one bulb. (4) three cells with one turned round, one bulb. (5) two cells, two bulbs in a row. (6) three cells, two bulbs in a row. Record each as dark, dull, medium or bright, and compare by counting the sheets of thin white paper needed to hide the glow in a dim room. Expected: 1 dull, 2 bright, 3 dark, 4 dull like 1, 5 dull like 1, 6 medium. Then test each cell alone again to show none was spent. Backup: if a bulb will not light at all on two cells, check the foil contacts and that the bulb is not marked 6 V. If only 3.8 V bulbs are found, the pattern is the same but dimmer throughout, and loop 1 may show no glow, which is itself worth discussing. Second investigation for a later helper: the pencil lead dimmer with two cells and one bulb.",
   "verify": [
-   "AA and D cells both 1.5 volts. Torch bulb about 2.5 volts and 0.3 amps, about 8 ohms when lit.",
-   "Electron drift speed in a torch circuit under a millimetre a second. 0.3 amps being more than a million million million electrons a second.",
-   "Filament temperature about 2,500 degrees Celsius. Tungsten melting at about 3,400 degrees. Cold filament about one-tenth of hot resistance. Dull red glow from about 500 to 600 degrees.",
-   "Luigi Galvani and Lucia Galeazzi Galvani in the 1780s, and her part in the experiments. Volta's pile of 1800 with zinc and silver discs, and his comparison with the electric organ of a ray.",
-   "Georg Ohm 1827, the poor reception in Germany, and the British honour of 1841.",
-   "Gustav Kirchhoff's rules of 1845, when he was 21.",
-   "Roger Osborne 1983 and David Shipstone 1984.",
-   "Filament bulbs turning about 5 parts in 100 of energy into light. A 9 watt LED matching a 60 watt filament bulb. The government LED scheme starting in 2015.",
-   "Nick Holonyak 1962. Akasaki, Amano and Nakamura and the blue LED in the early 1990s. LED turn-on voltages of about 2 volts for red and 3 for white.",
-   "Six cells in a 9 volt battery and in a 12 volt car battery. Solar cells of about half a volt, 60 or 72 in a panel. Electric cars at about 400 volts.",
-   "Electric eel: thousands of cells of about 0.15 volts, 860 volts measured in one kind. Electric rays in Indian seas. Nerve cell voltage of about 0.07 volts.",
-   "Fechner 1860 and Stevens 1957, and the cube root for brightness.",
-   "John Henry Poynting 1884. The rope loop model coming from physics teachers in Britain.",
-   "Benjamin Franklin naming plus and minus in the 1740s. J. J. Thomson 1897.",
-   "The Agastya Samhita claim and the state of the manuscript evidence. Wilhelm König 1938 and the jars found near Baghdad.",
-   "Kamerlingh Onnes 1911. The 2023 South Korean claim and its failure to be repeated.",
-   "Hodgkin and Huxley 1939.",
-   "A fresh AA cell lasting several hours at 0.3 amps.",
-   "Rig Veda 10.129, Tao Te Ching chapter 2, Heraclitus fragment 51 in the Diels-Kranz numbering.",
-   "The proposal that the total energy of the universe may be zero, and that it is not agreed.",
-   "Soft power source made from stacked gel blobs, copying the electric eel (Schroeder, Mayer and colleagues, 2017) (explanations.17, second view).",
-   "Three 2.5 V bulbs in a row on one cell draw much less current than one bulb alone (explanations.11). Check with a meter if one is at hand.",
-   "A 3.8 V torch bulb on one cell glows very faintly or not at all (worksheet stretch item 5)."
+   "Three 2.5 V bulbs in a row on one cell draw less current than one bulb alone, and usually none glows in a lit room (explanations.11). A calculation from typical bulb behaviour says about half the current; check with a meter if one is at hand.",
+   "A 3.8 V torch bulb on one cell usually glows very faintly or not at all (worksheet stretch item 5); try it at home."
   ],
   "flashcard_words": [
    "circuit",
@@ -2499,7 +2478,7 @@
      "t": "truefalse",
      "p": "A bulb marked 3.8 V will shine brightly on one 1.5 volt cell.",
      "a": false,
-     "why": "False. A 3.8 V bulb is made for a bigger push. On one cell it glows very faintly or not at all.",
+     "why": "False. A 3.8 V bulb is made for a bigger push. On one cell it usually glows very faintly or not at all.",
      "outcome": 5
     },
     {

@@ -6,7 +6,7 @@
   "n": 10,
   "title": "Fun at Class Party!",
   "source": "NCERT Maths Mela, Class 3, Chapter 10 (pages 128–138)",
-  "summary": "Your child measures with hand spans, footsteps, strings and then a metre rope. They compare lengths, find the longest and shortest strings, work out if a table will go through a door without lifting it, and use half-metre and quarter-metre ropes. The big ideas: the number depends on the unit; a shared unit makes measuring fair; and other beings, like desert ants, measure distance too.",
+  "summary": "The book teaches measuring with hand spans, footsteps and strings, and then with a metre rope and its half and quarter. Your child compares lengths, finds out if a table fits through a door without lifting it, and checks claims about the body.",
   "goals": [
     "By the end your child can measure a length with a hand span, a foot or a string and say how many.",
     "By the end your child can say why the same table gives different numbers with different hand spans.",
@@ -86,6 +86,39 @@
         "Textbook page 128",
         "a table",
         "paper and pencil"
+      ],
+      "pages": "Page 128",
+      "book": "A class-party picture shows children measuring a door and a table with hand spans, steps and paper strings.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we find the height of our front door if we have no ruler?\"",
+          "why": "Your child thinks of ways to measure with their body or a string.",
+          "good": "Hand spans, steps, string, or standing next to the door.",
+          "next": "Say that people measured long before rulers, with hands, feet and arms."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sees that the same table gives different numbers with different hand spans, because the unit changed and the table did not."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will two people get the same number when they measure the same table with their hand spans?\"",
+          "why": "Your child learns that the number depends on the size of the unit.",
+          "good": "\"No, because hands are different sizes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which way of measuring is best, and why?\"",
+          "why": "Hand spans change from person to person, but a paper strip stays the same if everyone uses the same one. Your child starts to see why we agree on one unit.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their reasons."
+        }
       ]
     },
     {
@@ -123,6 +156,63 @@
         "wool or thread",
         "scissors",
         "ruler or paper strip"
+      ],
+      "pages": "Pages 129–131",
+      "book": "Paper strings are coloured, cut, drawn and compared to find the longest and shortest.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Longest to shortest",
+          "mins": 6,
+          "need": "Thread or paper strips, 4 pieces of different lengths",
+          "why": "Your child learns to compare lengths by starting each at the same line.",
+          "steps": [
+            "Cut 4 pieces of clearly different lengths.",
+            "Put them in order from shortest to longest.",
+            "Ask: \"How do you know?\" Lay them with one end on a line."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must the strings start at the same line?\"",
+          "why": "Your child learns that a comparison is only fair if everything starts from the same place.",
+          "good": "\"Otherwise one looks longer when it is not.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cut, draw and compare",
+          "mins": 14,
+          "need": "Wool thread, ruler or paper strip, paper",
+          "why": "Your child copies a length, and draws longer and shorter strings.",
+          "steps": [
+            "Cut a wool thread as long as a printed line.",
+            "Draw a string longer than another, and one shorter than the decoration string.",
+            "Draw the other half of a moustache, equal in length to the half shown."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which tangled string is longest?",
+          "mins": 8,
+          "need": "A tangled piece of wool",
+          "why": "Your child learns that a curly line can be straightened to measure.",
+          "steps": [
+            "Ask: \"How do we know which is longest if they are curly?\"",
+            "Trace each with a thread and lay it flat."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a curly road always longer than a straight road between the same two places?\"",
+          "why": "Your child thinks about how the path changes the distance, not only the start and end.",
+          "good": "\"Yes, if you follow it the whole way.\"",
+          "next": "Try it with a thread on a drawn road."
+        }
       ]
     },
     {
@@ -162,6 +252,44 @@
         "a ball of string",
         "boxes, books and small objects",
         "a table"
+      ],
+      "pages": "Pages 131–132",
+      "book": "Shelly and Adi use thread to find if a heavy table will go through a door.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did they measure? How can a thread help?\"",
+          "why": "Your child learns that a thread carries a length from one place to another.",
+          "good": "Measure the width of the door with a thread, then hold it against the table."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child measures without lifting, by comparing with a string."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If both the length and the breadth of the table are more than the door width, can it still go through?\"",
+          "why": "Your child learns to think about turning an object on its side, and that a different way of looking can solve a problem.",
+          "good": "\"Yes, if the height is less than the door width, turn it on its side.\"",
+          "next": "Try it with a shoebox and a gap between two books."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child guesses which things will fit through a space and tests it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What cannot pass through our gate at home or school?\"",
+          "why": "Your child links measuring to real life.",
+          "good": "A bus, an elephant or a cupboard."
+        }
       ]
     },
     {
@@ -201,6 +329,42 @@
         "Textbook page 133",
         "string",
         "pencil and the table in Experiment e2"
+      ],
+      "pages": "Page 133",
+      "book": "Three statements about the body are tested: head round is 3 hand spans, forearm is as long as the foot, height is as long as the spread arms.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you think these body claims are true for everyone?\"",
+          "why": "Your child makes a guess before testing it.",
+          "next": "Write down their guess."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests the claims with real measurements on at least 3 people."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If everyone's arm span is close to their height but not exactly, can we use it for measuring things for sale? Why or why not?\"",
+          "why": "A rule about the body can be roughly true for many people and not exact for everyone. Your child sees why trade needs a fixed measure.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears that a Roman architect wrote about arm span and height about 2000 years ago, and that Leonardo da Vinci drew a famous picture of it around 1490."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -240,6 +404,50 @@
         "a metre ruler or tape",
         "rope or thread",
         "scissors"
+      ],
+      "pages": "Pages 133–134",
+      "book": "Leena measures a saree for a curtain, and the book explains how to make a one-metre rope.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it better to use a fixed length than the hand span of one person?\"",
+          "why": "Your child learns that a fixed unit gives everyone the same number.",
+          "good": "\"Everyone gets the same number.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a metre rope",
+          "mins": 12,
+          "need": "A rope, a metre ruler or tape",
+          "why": "Your child makes their own metre to use in later activities.",
+          "steps": [
+            "Knot one end of the rope and lay the ruler against it.",
+            "Mark one metre and make a second knot.",
+            "Check it again on a different metre ruler. Keep the rope."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child learns that flower sellers in Tamil Nadu measure jasmine by the arm, a muzham, and thinks about what happens when two sellers have different arms."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Your child hears that Sanskrit texts used the angula (finger width) and hasta (forearm), and that in the 1790s French scientists proposed the metre."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a hasta is the length of a forearm, which person's forearm should be the standard? What could go wrong?\"",
+          "why": "Your child sees that any standard is a choice people make.",
+          "open": true,
+          "next": "Do not give an answer. Say that people agreed on one metre so everyone can trade and build things that fit."
+        }
       ]
     },
     {
@@ -278,6 +486,62 @@
         "a metre rope",
         "a half-metre rope and a quarter-metre rope",
         "wall space and tape"
+      ],
+      "pages": "Pages 135–136",
+      "book": "Heights and things at home are compared with one metre, then half and quarter metre ropes are made.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Taller or shorter than a metre?",
+          "mins": 12,
+          "need": "Metre rope, tape",
+          "why": "Your child compares heights against a fixed length.",
+          "steps": [
+            "Mark one metre on a wall with your rope.",
+            "Check family members' heights against the mark and say taller or shorter.",
+            "Make sure everyone stands on the same floor line."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Things around us",
+          "mins": 10,
+          "need": "Metre rope, paper",
+          "why": "Your child guesses and then checks which things are about, more than or less than a metre.",
+          "steps": [
+            "Write names of things in your home for each of the three groups.",
+            "Check each with the rope.",
+            "Ask: \"Which was hardest to guess?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half and quarter metre ropes",
+          "mins": 10,
+          "need": "Metre rope, scissors, 2 more ropes",
+          "why": "Your child links half and quarter to a real length, from the Fair Share chapter.",
+          "steps": [
+            "Fold the rope in half to make a half metre. Fold again for a quarter metre.",
+            "Cut two more ropes to those lengths.",
+            "Ask: \"How many quarter metres make a half? A metre?\" (2 and 4)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are two people the same height in the morning and the evening?\"",
+          "why": "Your child sees that even a careful measure can change a little, so we say \"about\".",
+          "open": true,
+          "next": "Measure a family member at two times of day and compare."
+        }
       ]
     },
     {
@@ -316,6 +580,62 @@
         "metre, half-metre and quarter-metre ropes",
         "a ball",
         "paper and pencil"
+      ],
+      "pages": "Pages 137–138",
+      "book": "Objects are measured with three ropes, and jump, throw and fun tasks use the metre.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure with three ropes",
+          "mins": 12,
+          "need": "Metre, half-metre and quarter-metre ropes",
+          "why": "Your child sorts objects as more or less than a quarter, half and one metre.",
+          "steps": [
+            "Find objects and write each in the table.",
+            "Ask: \"Could an object be less than a half and more than a quarter? Name one.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jump and throw",
+          "mins": 10,
+          "need": "Rope, a ball, chalk",
+          "why": "Your child measures real jumps and throws and compares by how much.",
+          "steps": [
+            "Mark a start line. Each person jumps from it.",
+            "Write who jumped more than a quarter, a half and a whole metre.",
+            "Throw a ball and measure with the rope, laying it end to end. Say who threw further and by how much."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Do it for fun",
+          "mins": 8,
+          "need": "Wool, a metre rope",
+          "why": "Your child guesses a length and checks it, and learns that 4 pieces need 3 cuts.",
+          "steps": [
+            "Cut a metre of wool by guessing. Check against the rope to see whose guess is closest.",
+            "Cut a one-metre rope into 4 equal pieces and count the cuts (3).",
+            "Ask: \"Why 3 cuts for 4 pieces?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child hears that desert ants seem to measure distance by counting steps, and honeybees tell their sisters how far food is by a dance. Scientists are still finding out how much of this the ants do by counting."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How would an ant know how far home is?\"",
+          "why": "Your child thinks about how other living beings measure.",
+          "open": true,
+          "next": "Do not give an answer. Say that scientists are still working it out."
+        }
       ]
     },
     {
@@ -353,6 +673,44 @@
         "Textbook pages 128–138",
         "metre rope, half-metre rope, quarter-metre rope",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Check questions let your child show answers with the ropes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do two people get different numbers measuring the same table with hand spans? How many half metres in a metre? How many quarter metres?\"",
+          "why": "Your child recalls the main ideas of the chapter in their own words.",
+          "next": "Let them show with the ropes."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy or sibling how to measure a table with a hand span, why the numbers differ between people and why a metre rope is better.\"",
+          "why": "Teaching it back shows what your child really understands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided how long a metre is? Could it have been a different length?\"",
+          "why": "Any length would do, as long as everybody uses the same. Your child learns that a unit is something people agree on.",
+          "open": true,
+          "next": "Say: \"Yes, any length would do, so long as everybody uses the same.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a hand span a bad unit, or just a different one?\"",
+          "why": "Your child thinks about when a personal measure is useful (a quick guess) and when a shared one is needed (selling cloth).",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     }
   ],

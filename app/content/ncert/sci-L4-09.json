@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Different Lands, Different Lives",
   "source": "NCERT Our Wondrous World, Class 4, Unit 5 'Our Environment', Chapter 9 (pages 130–151), Reprint 2026-27",
-  "summary": "Back from the holidays, Gurpreet, Ritika, Chandni and Nayan share what they saw in the plains of Punjab, the desert of Rajasthan, the coast of Odisha and the mountains of Sikkim. Your child explores how each landform's land, water and climate shape the plants and animals found there and the food, clothes, houses, festivals and art of the people, how people live with challenges like water shortage, cyclones and landslides, and then studies the landform around their own home.",
+  "summary": "The book takes your child to four places in India: the plains of Punjab, the desert of Rajasthan, the coast of Odisha and the mountains of Sikkim. It shows how the land, water and weather shape the plants, animals, food, clothes, houses and festivals, and how people live with water shortage, cyclones and landslides. Your child then studies the land around their own home. The activities use pictures, tables, drawing, cooking, a craft and simple tests.",
   "goals": [
     "By the end your child can describe the four landforms in the chapter (plains, desert, coast, mountains) by their land, water and climate, and find Punjab, Rajasthan, Odisha and Sikkim on a map of India.",
     "By the end your child can explain how a landform shapes the plants and animals found there, for example how a cactus stores water, why pines suit snowy slopes, and how a yak survives the cold.",
@@ -16,18 +16,54 @@
     "By the end your child can describe and draw the landform around their own home and compare it with the four in the book."
   ],
   "words": [
-    ["landform", "a natural shape of the land, such as a plain, a desert, a coast or a mountain"],
-    ["plains", "large, flat stretches of land, often with rivers and rich soil good for farming"],
-    ["fertile", "rich soil that helps plants grow well"],
-    ["desert", "a dry place with very little rainfall, often sandy or rocky, hot by day and cool at night"],
-    ["tanka", "a covered underground tank that stores rainwater, used in desert homes"],
-    ["coastal region", "land beside the sea"],
-    ["cyclone", "a huge, spinning storm that forms over warm seas and brings very strong winds, heavy rain and high waves to the coast"],
-    ["mangrove", "trees and shrubs that grow in salty mud along sea coasts and river mouths, with roots that stand above the water"],
-    ["mountain", "a rocky landform that rises high above the land around it, often with steep slopes and cold weather"],
-    ["valley", "low land between hills or mountains, often with a river"],
-    ["landslide", "when a large amount of soil and rock suddenly slides down a slope, often after heavy rain"],
-    ["climate", "the usual weather of a place over many years: how hot, cold, wet or dry it is"]
+    [
+      "landform",
+      "a natural shape of the land, such as a plain, a desert, a coast or a mountain"
+    ],
+    [
+      "plains",
+      "large, flat stretches of land, often with rivers and rich soil good for farming"
+    ],
+    [
+      "fertile",
+      "rich soil that helps plants grow well"
+    ],
+    [
+      "desert",
+      "a dry place with very little rainfall, often sandy or rocky, hot by day and cool at night"
+    ],
+    [
+      "tanka",
+      "a covered underground tank that stores rainwater, used in desert homes"
+    ],
+    [
+      "coastal region",
+      "land beside the sea"
+    ],
+    [
+      "cyclone",
+      "a huge, spinning storm that forms over warm seas and brings very strong winds, heavy rain and high waves to the coast"
+    ],
+    [
+      "mangrove",
+      "trees and shrubs that grow in salty mud along sea coasts and river mouths, with roots that stand above the water"
+    ],
+    [
+      "mountain",
+      "a rocky landform that rises high above the land around it, often with steep slopes and cold weather"
+    ],
+    [
+      "valley",
+      "low land between hills or mountains, often with a river"
+    ],
+    [
+      "landslide",
+      "when a large amount of soil and rock suddenly slides down a slope, often after heavy rain"
+    ],
+    [
+      "climate",
+      "the usual weather of a place over many years: how hot, cold, wet or dry it is"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,72 @@
           "do": "Ask: 'Which of the four landforms is our home most like: plains, desert, coast or mountains? Or is it something else, like a plateau or a river delta?' Look out of the window together. Accept a reasoned answer ('It is flat, there are fields and a river nearby, so plains'). Tell your child that at the end of the chapter they will draw their own landform for page 149."
         }
       ],
-      "need": ["Textbook pages 130–131", "a map of India (atlas, printed map or phone)", "small stickers or a pencil", "a phone to call relatives", "notebook"],
-      "prep": [{"task": "Tell two or three relatives your child will call to ask about a place they visited", "when": "morning"}]
+      "need": [
+        "Textbook pages 130–131",
+        "a map of India (atlas, printed map or phone)",
+        "small stickers or a pencil",
+        "a phone to call relatives",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Tell two or three relatives your child will call to ask about a place they visited",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 130–131",
+      "book": "Four friends come back from holidays in four different places, and the book asks your child to fill a table about places visited.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of the last place you visited. Was the land flat, hilly, sandy or beside the sea? Was it hotter or colder than home? What did people eat there, and what were the houses made of?\"",
+          "when": "Look at phone photos of the trip if you have them. If your child has not travelled, use a river bank, a hill or the next town.",
+          "why": "Your child starts from their own experience and notices that places differ in land, weather, food and houses.",
+          "good": "\"It was hotter and sandy, and they ate different food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the four places in the book would you most like to visit, and why?\"",
+          "why": "Your child makes a choice now that they can look back on at the end of the chapter and see if it changed.",
+          "next": "Write the answer down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the four places on a map of India",
+          "mins": 10,
+          "need": "A map or atlas, small stickers",
+          "why": "Your child learns where Punjab, Rajasthan, Odisha and Sikkim are and how far they are from home.",
+          "steps": [
+            "Mark Amritsar in Punjab, the Thar desert and Jaisalmer in Rajasthan, Puri in Odisha, Gangtok in Sikkim, and your own town.",
+            "Ask: \"Which is beside the sea? Which is near the snowy Himalayas? Which is closest to us? Which is farthest?\"",
+            "On a physical map, show green for low flat land, yellow-brown for higher land and deserts, dark brown and white for high mountains, blue for sea."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child talks to cousins or friends about places they visited and compares the places by land, weather and food."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the four landforms is our home most like: plains, desert, coast or mountains? Or something else, like a plateau or river delta?\"",
+          "why": "Your child looks at their own surroundings and gives a reason for what they see.",
+          "good": "\"It is flat and has fields and a river, so plains.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which one fact would tell you most about life in a place: its height, its rain, or its distance from the sea?\"",
+          "why": "Your child tests an idea on real places like Leh, Jaisalmer, Kochi and Amritsar and sees how much each fact lets them guess.",
+          "open": true,
+          "next": "Do not give an answer. Try each fact on each place."
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +209,79 @@
           "do": "Read the box at the top of page 134: the Golden Temple, Sri Harmandir Sahib, in Amritsar, is a gold-plated Gurudwara surrounded by a sarovar (water tank); its langar sewa serves free meals to all, cooked, served and washed up by volunteers, and is one of the world's largest community services. Tell your child it serves tens of thousands of people every day, and everyone sits together on the floor in rows, whoever they are. Ask: 'Why do you think everyone sits together and eats the same food?' (Everyone is equal.) 'Which helpers from our food chapter make the langar possible?' (Farmers, volunteers, cooks, washers.)"
         }
       ],
-      "need": ["Textbook pages 132–134", "a tall clear glass, garden soil, sand, a few small pebbles", "makki atta (maize flour) or ingredients for your regional dish", "a tawa"],
-      "prep": [{"task": "Buy a small packet of makki atta or ingredients for your regional dish", "when": "night before"}]
+      "need": [
+        "Textbook pages 132–134",
+        "a tall clear glass, garden soil, sand, a few small pebbles",
+        "makki atta (maize flour) or ingredients for your regional dish",
+        "a tawa"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small packet of makki atta or ingredients for your regional dish",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 132–134",
+      "book": "Gurpreet shows the plains of Punjab, its farms, its favourite food and the langar at the Golden Temple.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the picture of the plains. What kind of land is it? What are people doing? Which animals can you see? What is special about the clothes?\"",
+          "why": "Your child learns to read a picture closely and to link land, work, animals and clothes.",
+          "next": "If your child is unsure, ask them to point and describe."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Corn, mustard and milk: which are grown on the farm and which come from farm animals?\"",
+          "when": "After reading about makki di roti, sarson da saag and lassi.",
+          "why": "Your child separates what comes from plants and what comes from animals in a meal.",
+          "good": "\"Corn and mustard are grown. Milk comes from cows and buffaloes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees how rivers drop fine mud when they slow down, which is how the rich soil of the plains was built."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child links the food of their region to what grows near them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which ingredients in this dish grow near us, and which come from far away?\"",
+          "when": "While cooking.",
+          "why": "Your child notices that many dishes use what grows locally: rice and coconut on coasts, wheat and mustard in Punjab, bajra in dry Rajasthan."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"At the Golden Temple's langar, everyone sits together on the floor and eats the same food. Why do you think that is?\"",
+          "why": "The langar serves free meals to all, cooked, served and washed up by volunteers. Your child learns that sharing food as equals is a value, and thinks about the many people who make a meal possible.",
+          "good": "\"Everyone is equal.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Makki di roti is called a traditional food of Punjab, yet maize reached Punjab less than five hundred years ago. How old must a custom be before it is traditional?\"",
+          "why": "Your child thinks about what \"traditional\" means and who starts a custom.",
+          "open": true,
+          "next": "Ask about something your own family does that feels very old, and who started it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Punjab's plains were turned to wheat and rice with tube wells and fertiliser in the 1960s. Was that the right answer for that land?\"",
+          "why": "For: India did not grow enough food then, and M. S. Swaminathan and the planners of the Green Revolution saw it as the answer. Against: the book's story of rich fertile soil is only half the picture, because farming that way also takes a great deal of water from the ground and many people disagree about the cost. Your child learns that big choices have gains and costs.",
+          "open": true,
+          "next": "Do not give an answer. Ask for one gain and one cost."
+        }
+      ]
     },
     {
       "n": 3,
@@ -150,8 +321,74 @@
           "do": "Ask the question on page 138: 'Why do you think water is scarce in the desert?' Good answers: very little rain falls there in a year; the hot sun and dry winds dry up water quickly; sand lets rain sink away fast; there are few rivers. Tell your child that some parts of the Thar desert get less than a quarter of the rain that falls in Mumbai or Kolkata. Leave the sponges in the sun for a final check this evening."
         }
       ],
-      "need": ["Textbook pages 134–136 and 138", "3 kitchen sponges, cling film, scissors", "a kitchen scale (optional)", "2 identical steel bowls, dry sand or soil, water", "a thermometer if available", "a sunny spot or a desk lamp"],
-      "prep": [{"task": "Collect dry sand or soil and check that tomorrow's weather forecast is sunny (or use a lamp)", "when": "night before"}]
+      "need": [
+        "Textbook pages 134–136 and 138",
+        "3 kitchen sponges, cling film, scissors",
+        "a kitchen scale (optional)",
+        "2 identical steel bowls, dry sand or soil, water",
+        "a thermometer if available",
+        "a sunny spot or a desk lamp"
+      ],
+      "prep": [
+        {
+          "task": "Collect dry sand or soil and check that tomorrow's weather forecast is sunny (or use a lamp)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 134–138",
+      "book": "Ritika shows the desert of Rajasthan: its plants, animals, travel, and why water is scarce.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the desert picture. What kind of land is it? How are the plants different from near us? How do people dress and travel?\"",
+          "why": "Your child links the desert's land and climate to plants, clothes and travel.",
+          "good": "\"Few plants, small and thorny. Covered clothes against sun and sand. Camels for travel.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is the camel called the ship of the desert?\"",
+          "why": "Your child understands why the camel suits sand and can go many days without water.",
+          "good": "\"It carries people and loads across the sand.\"",
+          "next": "Tell them khejri roots go down many metres to reach water, and its pods are the sangri in ker sangri."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests how a cactus's waxy skin and fat stem help it keep water in the hot sun."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds out why deserts are very hot by day and cold at night, and why places near the sea have milder weather."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is water scarce in the desert?\"",
+          "why": "Your child gives reasons using what they saw in the tests.",
+          "good": "\"Very little rain, hot dry winds dry water quickly, sand lets rain sink away, and there are few rivers.\"",
+          "next": "Tell them some parts of the Thar get less than a quarter of the rain that falls in Mumbai or Kolkata."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A desert looks empty. Is it? Is there any place on Earth where nothing at all lives?\"",
+          "why": "Cactus, khejri, lizards, camels and eagles live in the desert. Scientists also keep finding life in very hot springs, deep rock and Antarctic ice. Your child learns that a place that looks empty may be full of life that needs other things.",
+          "open": true,
+          "next": "Ask what a place would need to lack for nothing to live there."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A desert has too little rain for people to live on rain alone. Is that true?\"",
+          "why": "Jaisalmer gets about 20 centimetres of rain a year, but every square metre of ground there still receives rain that can be caught and stored, as the desert's tankas do. Your child learns to ask not only how much rain falls but what people do with it.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -192,8 +429,94 @@
           "do": "Read the bottom of page 137: dal-bati-churma and ker sangri are popular dishes. Ask: 'Ker sangri is made of dried berries and beans from desert plants. Why do you think people in the desert dry their vegetables?' (Fresh vegetables are hard to grow; dried ones keep for months.) Then read the Jaisalmer Fort box on page 138: tall, thick walls of golden sandstone; people still live inside it; Satyajit Ray filmed it in 'Sonar Kella' ('The Golden Fortress'). Ask: 'Why would a desert fort have tall, thick walls?' (To keep out enemies and also the heat and sandstorms.) Then check the ice boxes from Experiment e4 and record the result."
         }
       ],
-      "need": ["Textbook pages 136–138", "something tie-dyed (optional)", "a phone to record an elder", "4 small identical cardboard boxes", "clay or mud, newspaper, cloth", "4 ice cubes and 4 small cups", "a watch"],
-      "prep": [{"task": "Make ice cubes and dig up a little clay or wet mud", "when": "night before"}]
+      "need": [
+        "Textbook pages 136–138",
+        "something tie-dyed (optional)",
+        "a phone to record an elder",
+        "4 small identical cardboard boxes",
+        "clay or mud, newspaper, cloth",
+        "4 ice cubes and 4 small cups",
+        "a watch"
+      ],
+      "prep": [
+        {
+          "task": "Make ice cubes and dig up a little clay or wet mud",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 136–138",
+      "book": "The book describes Rajasthani dress, music, houses with tankas, food and the Jaisalmer fort.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people in a sandy brown land love such bright colours?\"",
+          "when": "After showing bandhini (tie-dye) cloth or the book's picture of bangles and dupatta.",
+          "why": "Your child thinks about why people choose colour and how bandhini is made: cloth is tied in tiny knots before dyeing so the tied spots stay undyed.",
+          "good": "\"They stand out and make the land cheerful.\"",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child asks elders about the folk songs and dances of their own region, so they see how music belongs to a land."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is your region's song about farming, rain, the sea or the hills? What does it tell us about the land?\"",
+          "why": "Your child links music to the way people live on their land."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child tests which wall material keeps heat out best, to see why desert houses are made of thick mud."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people in the desert dry their vegetables, like in ker sangri?\"",
+          "why": "Your child understands that dried food keeps for months where fresh vegetables are hard to grow.",
+          "good": "\"Fresh vegetables are hard to grow, and dried ones keep.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a desert fort like Jaisalmer have tall, thick walls?\"",
+          "when": "After reading about the golden sandstone fort that Satyajit Ray filmed in Sonar Kella.",
+          "why": "Your child links thick walls to keeping out enemies, heat and sandstorms.",
+          "good": "\"To keep out enemies, and also the heat and sandstorms.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Draw a tanka",
+          "mins": 6,
+          "why": "A tanka is a covered round underground tank with a gently sloping clean floor around it, so rain running off the floor flows in through small holes. Your child sees how people kept every drop of rain for dry months.",
+          "steps": [
+            "Draw the sloping floor, the small holes and the covered tank under the ground.",
+            "Ask: \"Where does the rain go? Why is the tank covered?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dry river in Alwar, Rajasthan, flowed again after villagers and Rajendra Singh built johads (small earthen dams) to catch rain. But there were also some good monsoons in those years. How could you tell how much was because of the johads and how much because of rain?\"",
+          "why": "Your child learns to ask what else might have caused a result before giving credit to one cause, and learns that ordinary villagers' knowledge brought water back.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A flat in Chennai, in Leh and in Jaisalmer can look exactly the same. What is gained and what is lost when houses stop answering their land?\"",
+          "why": "Your child compares the speed and cost of cement houses with the comfort of mud and wood houses made for a place.",
+          "open": true,
+          "next": "Think about what each house needs in June and in January."
+        }
+      ]
     },
     {
       "n": 5,
@@ -216,8 +539,8 @@
           "kind": "act",
           "title": "Book Activity 2: Let us Create (page 141)",
           "mins": 20,
-          "do": "Do Activity a4. Read the activity on page 141: use one coastal item to make a decor object like a photo frame, a necklace, a painted pebble, a mini basket or a sand art jar. If you have no shells, use local materials as the book allows: river pebbles, coconut shell, sand, or dried leaves. A sand art jar is easy: colour four small heaps of sand (or fine semolina) with a pinch of turmeric, a few drops of beetroot juice, kumkum and chalk powder, then pour them into a clean glass bottle in layers with a funnel made of rolled paper, tilting the bottle to make waves. Ask your child to add their own creative twist and give it a name. Display it on a shelf."
-          ,"ref": "a4"
+          "do": "Do Activity a4. Read the activity on page 141: use one coastal item to make a decor object like a photo frame, a necklace, a painted pebble, a mini basket or a sand art jar. If you have no shells, use local materials as the book allows: river pebbles, coconut shell, sand, or dried leaves. A sand art jar is easy: colour four small heaps of sand (or fine semolina) with a pinch of turmeric, a few drops of beetroot juice, kumkum and chalk powder, then pour them into a clean glass bottle in layers with a funnel made of rolled paper, tilting the bottle to make waves. Ask your child to add their own creative twist and give it a name. Display it on a shelf.",
+          "ref": "a4"
         },
         {
           "kind": "read",
@@ -226,8 +549,60 @@
           "do": "Read the box on page 141: the Shree Jagannath Temple in Puri is a beautifully carved temple with huge gates; Puri is famous for the Rath Yatra, when thousands of people pull huge, colourful chariots of Jagannath, Subhadra and Balabhadra. Ask: 'Why do you think it takes thousands of people to pull a chariot?' (The chariots are enormous and heavy, made of wood, with big wheels, and pulling together is part of the festival.) Ask: 'Which big festival in our region brings everyone out onto the streets?'"
         }
       ],
-      "need": ["Textbook pages 139–141", "sea shells, pebbles, coconut shell or sand", "a clean glass bottle, paper funnel", "turmeric, beetroot juice, kumkum, chalk powder for colouring sand", "glue and paints"],
-      "prep": [{"task": "Collect a coastal item or local material (shells, pebbles, sand, a coconut shell) and a clean small bottle", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 139–141",
+        "sea shells, pebbles, coconut shell or sand",
+        "a clean glass bottle, paper funnel",
+        "turmeric, beetroot juice, kumkum, chalk powder for colouring sand",
+        "glue and paints"
+      ],
+      "prep": [
+        {
+          "task": "Collect a coastal item or local material (shells, pebbles, sand, a coconut shell) and a clean small bottle",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 139–141",
+      "book": "Chandni shows the coast of Odisha: Puri, its sand art, food, saris and the Rath Yatra, and the book asks for a craft.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the seashore picture. What are people doing? What trees grow near the sea, and how are they different from desert and plains trees? What do people wear?\"",
+          "why": "Your child links the coast to work like fishing, to bending palms that grip sand, and to light cotton clothes in humid air.",
+          "good": "\"Coconut and casuarina, tall with long leaves. Light loose cotton clothes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the fishermen go out so early, at seven in the morning, in Chandni's scrapbook?\"",
+          "why": "Your child thinks about how a day's work depends on the sea.",
+          "good": "\"Fish are caught at dawn and need to reach the morning market.\"",
+          "next": "Tell them Odisha's dishes include dalma, pakhala, chhena poda and rasagola, and that Sambalpuri saris are woven with ikat, where threads are dyed in patterns before weaving."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a craft from a coastal item or a local material, such as a sand-art jar."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you think it takes thousands of people to pull a chariot at the Rath Yatra? Which big festival in our region brings everyone out onto the streets?\"",
+          "when": "After reading about the Shree Jagannath Temple and the Rath Yatra.",
+          "why": "Your child sees that festivals can need whole communities, and links this to their own region.",
+          "good": "\"The chariots are huge and heavy, and pulling together is part of the festival.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a bird's nest natural? Is a house? Is anything made by people really unnatural?\"",
+          "why": "Your child looks at the line between natural and made. People are living beings, too, and many Adivasi and other traditions say people belong inside nature.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 6,
@@ -274,8 +649,70 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 142–143", "a picture of a mangrove forest (book, phone)", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 142–143",
+        "a picture of a mangrove forest (book, phone)",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 142–143",
+      "book": "The book compares coast and desert life, asks your child to identify sea creatures, and explains cyclones and how Odisha prepared.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does life on a coast differ from life in a desert?\"",
+          "why": "Your child compares land, water, work, food, clothes and weather using what they learned.",
+          "good": "Water everywhere versus very little; fishing versus herding camels; light cotton clothes versus covered heads; mild weather versus hot days and cold nights."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it important to keep our beaches clean?\"",
+          "why": "Your child understands that plastic and rubbish harm turtles, fish and birds, who can mistake plastic for food.",
+          "good": "\"Animals can eat the plastic and get hurt.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match the sea creatures",
+          "mins": 8,
+          "why": "Your child learns each creature and one surprising fact about them.",
+          "steps": [
+            "Match each picture to its name: sea turtle, crab, dolphin, corals, seaweed, starfish.",
+            "Add a fact for each: Olive Ridley turtles nest in huge numbers on Odisha beaches such as Gahirmatha and Rushikulya. A crab walks sideways and has its skeleton on the outside. A dolphin breathes air and feeds milk to her babies, and Irrawaddy dolphins live in Chilika Lake. Corals look like rocks but are tiny animals who build stony homes together. Seaweed makes its own food from sunlight. A starfish is not a fish and can grow back a lost arm."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the harmful effects of a cyclone? How can a community be better prepared?\"",
+          "why": "Your child learns what a cyclone does and how warnings, strong shelters, a ready bag, tied-down roofs and mangroves keep people safe.",
+          "good": "Listen to warnings, move to a cyclone shelter in time, keep water, food, torch and medicines ready.",
+          "next": "Explain that a cyclone is a giant spinning storm that grows over warm sea water and brings a storm surge, a rise of the sea that floods the coast."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Forecasts can be wrong. Sometimes people leave home for a storm that turns weaker. Should they still evacuate every time? What would you need to know to decide?\"",
+          "why": "In 1999 a super cyclone killed about 10,000 people in Odisha. Later, with satellites and warnings, close to a million people were moved before cyclone Phailin (2013) and more than a million before cyclone Fani (2019), and far fewer died. Your child weighs the cost of leaving against the cost of staying.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did mangroves save lives in the 1999 cyclone? What would you need to keep the same between villages to make a fair comparison?\"",
+          "why": "Economists Saudamini Das and Jeffrey Vincent reported in 2009 that villages behind wider mangrove belts had fewer deaths. Others say the villages also differed in other ways, and studies of the 2004 tsunami do not all agree. Your child learns to design a fair comparison and that this is still debated.",
+          "open": true,
+          "next": "Show a picture of Bhitarkanika or the Sundarbans. Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -314,8 +751,73 @@
           "do": "Ask the rest of page 148 Question 1: 'Why are traditional houses in Sikkim built with wood?' Good answers: wood is easy to find in the forests; it does not let heat escape quickly, so the house stays warm (feel a wooden and a steel spoon left in a cold place: the steel feels colder because it draws heat from your hand faster); and wood bends a little rather than cracking, which helps in earthquakes, which Sikkim has from time to time. Then Question 2: 'Does your house have any feature similar to houses in the mountains?' (A sloping roof, a wooden door, a chimney, a balcony to catch sun.)"
         }
       ],
-      "need": ["Textbook pages 144–148", "2 equal pieces of cardboard and 2 identical small boxes", "flour, sand or crushed ice", "a cup of water and a tray", "a wooden spoon and a steel spoon"],
-      "prep": []
+      "need": [
+        "Textbook pages 144–148",
+        "2 equal pieces of cardboard and 2 identical small boxes",
+        "flour, sand or crushed ice",
+        "a cup of water and a tray",
+        "a wooden spoon and a steel spoon"
+      ],
+      "prep": [],
+      "pages": "Pages 144–148",
+      "book": "Nayan shows the mountains of Sikkim, its trees, yaks, clothes, houses and festivals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the mountain picture. Which animals can you see? How do the clothes differ from yours? What are the trees like?\"",
+          "why": "Your child links cold weather to woollen clothes, yaks and pointed evergreen trees.",
+          "good": "\"Thick woollen layers, yaks, and cone-shaped pine trees with thin needles.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would people in the cold eat hot food like thukpa? Why do you think pine and oak grow well in mountains?\"",
+          "when": "After reading Nayan's diary.",
+          "why": "Your child understands that food, clothes and trees all fit the cold. Pines have thin waxy needles that lose little water and a cone shape so snow slides off.",
+          "good": "\"Hot food warms the body. Pines let snow slide off.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do yaks survive the cold?\"",
+          "why": "Your child learns that a yak has long hair over a thick woolly undercoat that traps warm air, and big lungs and heart for thin mountain air.",
+          "good": "\"A thick coat that traps warm air.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write a diary page like Nayan's",
+          "mins": 10,
+          "why": "Your child practises writing about a real day and a place with a date, like Nayan did.",
+          "steps": [
+            "Pick one real day out.",
+            "Write the date, the place, and what you saw, ate and wore."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child tests why roofs slope in snowy and rainy places."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are traditional houses in Sikkim built with wood? Does our house have anything like a mountain house?\"",
+          "why": "Your child learns that wood is easy to find, keeps heat in, and bends a little in earthquakes. A steel spoon feels colder than a wooden one because it draws heat from your hand faster.",
+          "good": "\"Wood is local, warm and bends in earthquakes.\"",
+          "next": "Let them feel a steel spoon and a wooden spoon left in a cold place."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A land's climate decides how clever or how hard-working its people are.\" Is it true?\"",
+          "why": "The French writer Montesquieu said this in 1748 and many writers of the colonial period said it after him, pointing to how customs differ between hot and cold lands. But people in every land have made clever answers to the place they live in, as the book's mud houses, tankas, wooden houses and cyclone shelters show. Your child learns to be careful with ideas that rank people by where they live.",
+          "open": true,
+          "next": "Do not give an answer. Ask for one clever idea from each landform."
+        }
+      ]
     },
     {
       "n": 8,
@@ -350,8 +852,69 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook page 148", "2 trays, damp soil, 2 books", "a clump of grass with roots or a tray of 3-day-old moong sprouts", "a cup or bottle with holes punched in the bottom, water", "worksheet ws2"],
-      "prep": [{"task": "Sprout a handful of moong on wet soil in a tray (or find a clump of grass with roots) for the slope test", "when": "2 days before"}]
+      "need": [
+        "Textbook page 148",
+        "2 trays, damp soil, 2 books",
+        "a clump of grass with roots or a tray of 3-day-old moong sprouts",
+        "a cup or bottle with holes punched in the bottom, water",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Sprout a handful of moong on wet soil in a tray (or find a clump of grass with roots) for the slope test",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 148",
+      "book": "The book explains why landslides happen in the rains, what keeps people safe, and how to help those who lose their homes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child sees how plant roots hold soil on a slope and why landslides are common in the rainy season."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can keep people safe from landslides? What can a community do for people who lose their homes?\"",
+          "why": "Your child learns that planting trees and grass on slopes, drains, walls and listening to warnings help, and that neighbours can give shelter, food, clothes and medicines.",
+          "good": "Plant trees and grass, do not build on very steep slopes, move away in very heavy rain, and share food and shelter."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could our family give if a disaster happened near us?\"",
+          "why": "Your child thinks of real, kind action in their own life."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1974, women of Reni village hugged trees to stop loggers. What did they understand about forests and slopes?\"",
+          "why": "Gaura Devi led women who stood in front of the loggers, calling the forest their maika (mother's home). The movement became known as Chipko, meaning to hug or stick to. Leaders such as Chandi Prasad Bhatt and Sunderlal Bahuguna also argued that cutting forests on steep slopes causes landslides and floods. Your child learns to credit village women for knowing the land.",
+          "good": "\"Trees hold the soil and give firewood, fodder and water.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Reni women had no laboratory, but had lived on those slopes all their lives. What kind of evidence did they have? How could a scientist test their idea that cutting trees causes more landslides?\"",
+          "why": "Your child learns that knowledge from living in a place counts as evidence, and thinks of a fair test.",
+          "open": true,
+          "next": "Do not give an answer. Link back to the slope test."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is old local knowledge always right, and is a modern method always better?\"",
+          "why": "Sacred groves, root bridges and kunds have lasted for centuries without using a place up, but old ways can also be wrong or harm some people, and modern methods help in places where they are tested. Your child learns that a method should be tested in the place where it is used.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 9,
@@ -379,8 +942,64 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 149–150", "notebook and pencil for the walk", "colour pencils", "worksheet ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 149–150",
+        "notebook and pencil for the walk",
+        "colour pencils",
+        "worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Pages 149–150",
+      "book": "The book asks your child to draw the landform of their own home and fill a table comparing the four landforms.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child looks carefully at their own surroundings and draws and labels their landform."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things around us are the way they are because of our land and weather?\"",
+          "why": "Your child links what they see at home to the land and the climate.",
+          "good": "\"Flat roofs to dry pickles and papad in the hot sun. Ceiling fans because it is hot and humid.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare the four landforms in a table",
+          "mins": 14,
+          "need": "A big sheet of paper",
+          "why": "Your child puts the whole chapter in one place by comparing trees, animals, houses, clothes, food, festivals and art forms of plains, desert, coast and mountains.",
+          "steps": [
+            "Draw a table with a row for each landform and a column for each of: trees, animals, housing, clothing, food, festivals and art.",
+            "Fill each box from memory first, then look back for anything missing.",
+            "Example: Plains have mango and neem, cows and buffaloes, makki di roti, Lohri or Baisakhi and phulkari. Mountains have pines, yaks, wooden houses with sloping roofs, thukpa and the chaam mask dance."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Walk from a plain up into the hills. At which exact step do you leave the plain and enter the mountain?\"",
+          "why": "Your child sees that names like plain and mountain are drawn by people over land that changes gradually.",
+          "open": true,
+          "next": "Ask what you could measure at each step."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A map shows exactly what is there. Is that true?\"",
+          "why": "Every map leaves things out and shrinks things. A large-scale map shows a small area in great detail. Your child learns that maps are made by people who choose what to show.",
+          "open": true,
+          "next": "Compare the map from part 1 with a photo of the same place."
+        }
+      ]
     },
     {
       "n": 10,
@@ -413,8 +1032,77 @@
           "do": "Your child is now the teacher, and you (or a grandparent or sibling) are the student. Using the map from Day 1, the page 150 table, the coastal craft, and the results of the experiments, they teach in 5–7 minutes: the four landforms and one way each shapes people's food, clothes and houses; how desert plants save water; why mountain roofs slope; and how people stay safe from cyclones and landslides. As the student, ask two tricky questions: 'If deserts are so hot, why do people wear long clothes and not shorts?' (Long, loose clothes shade the skin from the burning sun and blowing sand.) and 'Why don't coconut palms grow on Kangchenjunga?' (It is far too cold; coconut palms need warmth all year.) End by adding your own home's landform to the map with a drawing."
         }
       ],
-      "need": ["paper cards for the game", "drawing paper and colours", "the map from Day 1 and the page 150 table"],
-      "prep": [{"task": "Cut 20 small cards for the Landform Survivor game", "when": "night before"}]
+      "need": [
+        "paper cards for the game",
+        "drawing paper and colours",
+        "the map from Day 1 and the page 150 table"
+      ],
+      "prep": [
+        {
+          "task": "Cut 20 small cards for the Landform Survivor game",
+          "when": "night before"
+        }
+      ],
+      "pages": "Whole chapter and page 151",
+      "book": "The book asks your child to design a dream landform. This part also checks the whole chapter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Landform Survivor game",
+          "mins": 10,
+          "need": "Paper cards",
+          "why": "Your child uses what they know about the four landforms to match homes, food, clothes and transport to a land, and to say what people do when a hard event comes.",
+          "steps": [
+            "Make 4 land cards (Thar desert, Odisha coast, Punjab plains, Sikkim mountains) and about 16 cards for homes, food, clothes and transport.",
+            "Each player draws a land card and picks one card of each kind that fits, and says why.",
+            "The other player throws an event: sandstorm, snowfall, cyclone warning, monsoon landslide or heat wave.",
+            "Win a point by explaining what people there would do. Play two rounds each."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child makes a landform of their own and thinks about its gains and its difficulties."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Has your choice of the place you most want to visit changed? Why?\"",
+          "when": "After the dream landform.",
+          "why": "Your child sees how their thinking has grown over the chapter."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "The map, the comparison table, the craft and the test results",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child teaches for 5 to 7 minutes: the four landforms and how each shapes food, clothes and houses; how desert plants save water; why mountain roofs slope; how people stay safe from cyclones and landslides.",
+            "As the student, ask: \"If deserts are so hot, why do people wear long clothes?\" (Loose long clothes shade the skin from the sun and sand.)",
+            "Ask: \"Why don't coconut palms grow on Kangchenjunga?\" (It is too cold.)",
+            "End by adding your home's landform to the map."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a habitat just a place, or do living beings change it?\"",
+          "why": "Corals build reefs and trees make shade and soil, so living beings make their own homes as well as live in them. Your child learns that a habitat is not only a box.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If your body is home to trillions of microbes, are they part of you, or guests?\"",
+          "why": "Some of them help you digest food, and you could not live well without them. Your child sees that a living body is also a habitat.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -424,21 +1112,139 @@
       "title": "Four landforms",
       "day": 6,
       "sections": [
-        ["A. Which landform?", [
-          {"t": "match", "p": "Match each friend to the landform they visited.", "pairs": [["Gurpreet (Amritsar, Punjab)", "Plains"], ["Ritika (Rajasthan)", "Desert"], ["Chandni (Puri, Odisha)", "Coastal region"], ["Nayan (Gangtok, Sikkim)", "Mountains"]]},
-          {"t": "sort", "p": "Sort these by the landform where you are most likely to find them.", "items": ["Camel", "Yak", "Sea turtle", "Buffalo in large wheat fields", "Cactus", "Pine tree", "Coconut palm", "Khejri"], "cats": ["Plains", "Desert", "Coastal", "Mountains"]},
-          {"t": "fill", "p": "A desert is a dry place with very little ____.", "a": ["rainfall", "rain", "water"]}
-        ]],
-        ["B. Plants and animals", [
-          {"t": "mcq", "p": "Where does a cactus store water?", "opts": ["In its spines", "In its thick stem", "In its flowers", "In the sand"], "a": 1},
-          {"t": "fill", "p": "The camel is called the ship of the ____.", "a": ["desert"]},
-          {"t": "mcq", "p": "Which of these is a mammal that breathes air, even though it lives in the sea?", "opts": ["Starfish", "Crab", "Dolphin", "Seaweed"], "a": 2}
-        ]],
-        ["C. People and their land", [
-          {"t": "match", "p": "Match the food to its region.", "pairs": [["Makki di roti and sarson da saag", "Punjab"], ["Dal-bati-churma and ker sangri", "Rajasthan"], ["Dalma and pakhala", "Odisha"], ["Thukpa and sel roti", "Sikkim"]]},
-          {"t": "mcq", "p": "What is a tanka?", "opts": ["A desert dance", "A covered tank that stores rainwater", "A kind of camel", "A sand dune"], "a": 1},
-          {"t": "write", "p": "Write two things people in Odisha can do to stay safe when a cyclone warning is given.", "lines": 3}
-        ]]
+        [
+          "A. Which landform?",
+          [
+            {
+              "t": "match",
+              "p": "Match each friend to the landform they visited.",
+              "pairs": [
+                [
+                  "Gurpreet (Amritsar, Punjab)",
+                  "Plains"
+                ],
+                [
+                  "Ritika (Rajasthan)",
+                  "Desert"
+                ],
+                [
+                  "Chandni (Puri, Odisha)",
+                  "Coastal region"
+                ],
+                [
+                  "Nayan (Gangtok, Sikkim)",
+                  "Mountains"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these by the landform where you are most likely to find them.",
+              "items": [
+                "Camel",
+                "Yak",
+                "Sea turtle",
+                "Buffalo in large wheat fields",
+                "Cactus",
+                "Pine tree",
+                "Coconut palm",
+                "Khejri"
+              ],
+              "cats": [
+                "Plains",
+                "Desert",
+                "Coastal",
+                "Mountains"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A desert is a dry place with very little ____.",
+              "a": [
+                "rainfall",
+                "rain",
+                "water"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Plants and animals",
+          [
+            {
+              "t": "mcq",
+              "p": "Where does a cactus store water?",
+              "opts": [
+                "In its spines",
+                "In its thick stem",
+                "In its flowers",
+                "In the sand"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The camel is called the ship of the ____.",
+              "a": [
+                "desert"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is a mammal that breathes air, even though it lives in the sea?",
+              "opts": [
+                "Starfish",
+                "Crab",
+                "Dolphin",
+                "Seaweed"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. People and their land",
+          [
+            {
+              "t": "match",
+              "p": "Match the food to its region.",
+              "pairs": [
+                [
+                  "Makki di roti and sarson da saag",
+                  "Punjab"
+                ],
+                [
+                  "Dal-bati-churma and ker sangri",
+                  "Rajasthan"
+                ],
+                [
+                  "Dalma and pakhala",
+                  "Odisha"
+                ],
+                [
+                  "Thukpa and sel roti",
+                  "Sikkim"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is a tanka?",
+              "opts": [
+                "A desert dance",
+                "A covered tank that stores rainwater",
+                "A kind of camel",
+                "A sand dune"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write two things people in Odisha can do to stay safe when a cyclone warning is given.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -447,19 +1253,79 @@
       "title": "Living with the land: new places and problems",
       "day": 8,
       "sections": [
-        ["A. Use your experiments", [
-          {"t": "write", "p": "In our sand-and-water test, which heated up faster? Use this to explain why Jaisalmer can be very hot by day and cold at night, while Puri stays mild.", "lines": 3},
-          {"t": "write", "p": "Which box kept the ice longest in our house test? Why might a family in the desert prefer thick mud walls to thin metal sheets?", "lines": 3},
-          {"t": "mcq", "p": "In the slope test, the planted slope lost less soil. The best explanation is:", "opts": ["Grass is heavier than soil", "Roots hold the soil together and slow down the water", "Grass makes it rain less", "The planted tray was flatter"], "a": 1}
-        ]],
-        ["B. New places", [
-          {"t": "write", "p": "Ladakh is a cold desert high in the mountains. It is very cold and gets very little rain or snow. What kind of roof might houses there have: steeply sloping or flat? Explain.", "lines": 3},
-          {"t": "write", "p": "Kerala has a long coast and very heavy monsoon rain. Name two things you would expect people there to eat and wear, and why.", "lines": 3},
-          {"t": "mcq", "p": "Which is the best clothing for a hot, sandy desert?", "opts": ["Shorts and a vest", "Loose, long clothes and a head covering", "A thick woollen coat", "A raincoat"], "a": 1}
-        ]],
-        ["C. Plan for safety", [
-          {"t": "table", "p": "Make a safety plan for each danger.", "cols": ["Danger", "Where it happens", "One thing to do before", "One thing to do during"], "rows": 3, "prefill": ["Cyclone", "Landslide", "Water shortage"]}
-        ]]
+        [
+          "A. Use your experiments",
+          [
+            {
+              "t": "write",
+              "p": "In our sand-and-water test, which heated up faster? Use this to explain why Jaisalmer can be very hot by day and cold at night, while Puri stays mild.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Which box kept the ice longest in our house test? Why might a family in the desert prefer thick mud walls to thin metal sheets?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In the slope test, the planted slope lost less soil. The best explanation is:",
+              "opts": [
+                "Grass is heavier than soil",
+                "Roots hold the soil together and slow down the water",
+                "Grass makes it rain less",
+                "The planted tray was flatter"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. New places",
+          [
+            {
+              "t": "write",
+              "p": "Ladakh is a cold desert high in the mountains. It is very cold and gets very little rain or snow. What kind of roof might houses there have: steeply sloping or flat? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Kerala has a long coast and very heavy monsoon rain. Name two things you would expect people there to eat and wear, and why.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the best clothing for a hot, sandy desert?",
+              "opts": [
+                "Shorts and a vest",
+                "Loose, long clothes and a head covering",
+                "A thick woollen coat",
+                "A raincoat"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Plan for safety",
+          [
+            {
+              "t": "table",
+              "p": "Make a safety plan for each danger.",
+              "cols": [
+                "Danger",
+                "Where it happens",
+                "One thing to do before",
+                "One thing to do during"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Cyclone",
+                "Landslide",
+                "Water shortage"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -468,20 +1334,67 @@
       "title": "Landform puzzles and live debates",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Both pine needles and cactus spines are thin leaves. One plant lives in the snow and one in the hot desert. What problem do both plants share that thin leaves help with?", "lines": 3},
-          {"t": "write", "p": "Fresh vegetables are hard to grow in the desert, so people dry ker and sangri. Name two other foods people dry or pickle so they keep for a long time, and say why it works.", "lines": 3},
-          {"t": "mcq", "p": "Rivers make the plains fertile mainly by:", "opts": ["Bringing fish", "Dropping fine, rich mud when they slow down and flood", "Washing away soil", "Making the land hot"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all the trees on a mountain slope above a village were cut down? What could happen in the next monsoon, and why?", "lines": 3},
-          {"t": "write", "p": "What if a family from Sikkim moved to Rajasthan and built the same wooden house with a sloping roof? Which features would still help and which might not?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "One study found fewer deaths in villages behind wide mangroves in the 1999 cyclone. Critics said the villages were different in other ways too. Name one other difference that could matter, and how you would make a fairer comparison.", "lines": 4},
-          {"t": "write", "p": "Some people say small johads brought a river back to life; others say good rains also helped. What would you measure, and over how many years, to find out?", "lines": 3},
-          {"t": "write", "p": "Cyclone warnings sometimes cause people to leave home for a storm that turns weaker than expected. Is it still right to evacuate? Give your reasons.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Both pine needles and cactus spines are thin leaves. One plant lives in the snow and one in the hot desert. What problem do both plants share that thin leaves help with?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Fresh vegetables are hard to grow in the desert, so people dry ker and sangri. Name two other foods people dry or pickle so they keep for a long time, and say why it works.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Rivers make the plains fertile mainly by:",
+              "opts": [
+                "Bringing fish",
+                "Dropping fine, rich mud when they slow down and flood",
+                "Washing away soil",
+                "Making the land hot"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the trees on a mountain slope above a village were cut down? What could happen in the next monsoon, and why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if a family from Sikkim moved to Rajasthan and built the same wooden house with a sloping roof? Which features would still help and which might not?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "One study found fewer deaths in villages behind wide mangroves in the 1999 cyclone. Critics said the villages were different in other ways too. Name one other difference that could matter, and how you would make a fairer comparison.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some people say small johads brought a river back to life; others say good rains also helped. What would you measure, and over how many years, to find out?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Cyclone warnings sometimes cause people to leave home for a storm that turns weaker than expected. Is it still right to evacuate? Give your reasons.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -491,7 +1404,14 @@
       "title": "How rivers make fertile plains",
       "day": 2,
       "question": "When muddy river water slows down and stands still, what happens to the soil it carries?",
-      "need": ["a tall clear glass or bottle", "2 spoons garden soil", "1 spoon sand", "a few small pebbles", "water", "a spoon"],
+      "need": [
+        "a tall clear glass or bottle",
+        "2 spoons garden soil",
+        "1 spoon sand",
+        "a few small pebbles",
+        "water",
+        "a spoon"
+      ],
       "steps": [
         "Fill the glass three-quarters with water.",
         "Add the soil, sand and pebbles and stir hard so it looks like a muddy river.",
@@ -510,7 +1430,14 @@
       "title": "How does a cactus save water?",
       "day": 3,
       "question": "Does a waxy covering or having fewer leaves help a plant lose less water in the hot sun?",
-      "need": ["3 identical kitchen sponges", "water", "cling film", "scissors", "a kitchen scale (optional)", "a sunny spot"],
+      "need": [
+        "3 identical kitchen sponges",
+        "water",
+        "cling film",
+        "scissors",
+        "a kitchen scale (optional)",
+        "a sunny spot"
+      ],
       "steps": [
         "Soak each sponge and squeeze it the same way so they are equally wet.",
         "Weigh each (or feel how heavy it is).",
@@ -530,7 +1457,14 @@
       "title": "Sand and water in the sun",
       "day": 3,
       "question": "Which heats up faster in the sun, sand or water, and which cools down faster in the shade?",
-      "need": ["2 identical steel bowls", "dry sand or soil", "water from the same tap", "a sunny spot or a desk lamp", "a thermometer if available", "a watch"],
+      "need": [
+        "2 identical steel bowls",
+        "dry sand or soil",
+        "water from the same tap",
+        "a sunny spot or a desk lamp",
+        "a thermometer if available",
+        "a watch"
+      ],
       "steps": [
         "Fill one bowl with sand and the other with the same amount of water.",
         "Feel (or measure) the starting temperature of each.",
@@ -550,7 +1484,15 @@
       "title": "Which house stays coolest?",
       "day": 4,
       "question": "Do thick mud walls keep the inside of a house cooler than other walls in the hot sun?",
-      "need": ["4 small identical cardboard boxes with lids", "clay or mud", "folded newspaper", "an old cloth", "4 ice cubes of the same size", "4 small cups", "a watch"],
+      "need": [
+        "4 small identical cardboard boxes with lids",
+        "clay or mud",
+        "folded newspaper",
+        "an old cloth",
+        "4 ice cubes of the same size",
+        "4 small cups",
+        "a watch"
+      ],
       "steps": [
         "Line box 1 with a 2 cm layer of clay or mud on the sides, bottom and inside of the lid.",
         "Line box 2 with several layers of newspaper, and box 3 with folded cloth. Leave box 4 bare.",
@@ -570,7 +1512,14 @@
       "title": "Flat roof or sloping roof?",
       "day": 7,
       "question": "Why do houses in snowy, rainy mountains have sloping roofs?",
-      "need": ["2 equal pieces of cardboard", "2 identical small boxes", "flour, sand or crushed ice", "a cup of water", "a tray", "a spoon"],
+      "need": [
+        "2 equal pieces of cardboard",
+        "2 identical small boxes",
+        "flour, sand or crushed ice",
+        "a cup of water",
+        "a tray",
+        "a spoon"
+      ],
       "steps": [
         "Lay one cardboard piece flat on top of a box (a flat roof).",
         "Fold the other in the middle and place it like a tent over the second box (a sloping roof).",
@@ -590,7 +1539,14 @@
       "title": "Bare slope or planted slope?",
       "day": 8,
       "question": "Do plant roots help stop soil from sliding down a slope in heavy rain?",
-      "need": ["2 trays", "damp soil", "2 books to prop up the trays", "a clump of grass with roots, or a tray of 3-day-old moong sprouts", "a cup or bottle with holes in the bottom", "water"],
+      "need": [
+        "2 trays",
+        "damp soil",
+        "2 books to prop up the trays",
+        "a clump of grass with roots, or a tray of 3-day-old moong sprouts",
+        "a cup or bottle with holes in the bottom",
+        "water"
+      ],
       "steps": [
         "Build two equal slopes of damp soil, one in each tray, propped at the same angle with a book.",
         "Press the grass clump or the sprouts firmly into the top part of one slope. Leave the other bare.",
@@ -612,7 +1568,11 @@
       "title": "Places we visited (Book Activity 1, page 131)",
       "day": 1,
       "mins": 18,
-      "need": ["notebook with the page 131 table copied", "a phone", "a map of India"],
+      "need": [
+        "notebook with the page 131 table copied",
+        "a phone",
+        "a map of India"
+      ],
       "steps": [
         "Copy the page 131 table: name, place, type of region, something special.",
         "Fill in your own row.",
@@ -627,7 +1587,10 @@
       "title": "Our region's favourite food (page 133)",
       "day": 2,
       "mins": 12,
-      "need": ["ingredients for your regional dish, or makki atta and warm water", "a tawa"],
+      "need": [
+        "ingredients for your regional dish, or makki atta and warm water",
+        "a tawa"
+      ],
       "steps": [
         "Write the name of your region's most popular food and its main ingredients.",
         "Mark which ingredients grow locally and which come from far away.",
@@ -641,7 +1604,10 @@
       "title": "Folk songs and dances of our region (page 137)",
       "day": 4,
       "mins": 8,
-      "need": ["the page 137 table", "a phone to record"],
+      "need": [
+        "the page 137 table",
+        "a phone to record"
+      ],
       "steps": [
         "Ask a grandparent or elder about the folk dances and folk music of your region.",
         "Write them in the page 137 table.",
@@ -655,7 +1621,12 @@
       "title": "Let us Create: a coastal craft (Book Activity 2, page 141)",
       "day": 5,
       "mins": 20,
-      "need": ["shells, pebbles, sand or a coconut shell", "a clean small glass bottle and a paper funnel", "turmeric, beetroot juice, kumkum and chalk powder", "glue, paint and string"],
+      "need": [
+        "shells, pebbles, sand or a coconut shell",
+        "a clean small glass bottle and a paper funnel",
+        "turmeric, beetroot juice, kumkum and chalk powder",
+        "glue, paint and string"
+      ],
       "steps": [
         "Choose one item: a photo frame, a necklace, a painted pebble, a mini basket or a sand art jar.",
         "For a sand art jar, colour four small heaps of sand with turmeric, beetroot juice, kumkum and chalk, and let them dry.",
@@ -670,7 +1641,11 @@
       "title": "Life in my landform (page 149)",
       "day": 9,
       "mins": 17,
-      "need": ["notebook and pencil", "colour pencils", "Textbook page 149"],
+      "need": [
+        "notebook and pencil",
+        "colour pencils",
+        "Textbook page 149"
+      ],
       "steps": [
         "Walk around your neighbourhood for 10 minutes.",
         "Note the shape of the land, water, trees, animals, house materials and roofs, and people's work.",
@@ -685,7 +1660,10 @@
       "title": "Design a dream landform (page 151, Question 2)",
       "day": 10,
       "mins": 10,
-      "need": ["drawing paper and colours", "Textbook page 151"],
+      "need": [
+        "drawing paper and colours",
+        "Textbook page 151"
+      ],
       "steps": [
         "Pick your favourite features from mountains, plains, coasts and deserts.",
         "Draw a landform that combines them.",
@@ -738,13 +1716,37 @@
     }
   ],
   "check": [
-    {"q": "Name four kinds of land, such as plains or mountains. For each, say one way the land changes how people live there.", "a": "For example: plains are flat with rich soil, so people farm; deserts are dry, so people save water and wear loose clothes; on the coast people fish and must be ready for cyclones; in the mountains people build sloping roofs and farm on steps cut into the hills."},
-    {"q": "Why are the plains good for farming?", "a": "The land is flat, there are rivers for water, and the soil is rich and fertile because rivers have dropped fine, mineral-rich mud there over thousands of years."},
-    {"q": "How do desert plants survive with very little water? Give two ways.", "a": "Some store water in thick stems (cactus), have thick waxy skins and tiny leaves or spines to lose less water, or have very deep roots to reach water underground (khejri)."},
-    {"q": "Why are traditional desert houses made of thick mud, and what is a tanka?", "a": "Thick mud slows down heat getting in, so houses stay cooler by day and warmer at night. A tanka is a covered underground tank that collects and stores rainwater."},
-    {"q": "What does a cyclone do, and what can people living on a coast do to save lives?", "a": "Strong winds, heavy rain and floods from the sea damage houses, trees, crops and boats and can kill people and animals. Odisha uses early warnings, strong cyclone shelters, trained volunteers and moving people to safety in advance."},
-    {"q": "Why do houses in Sikkim have sloping roofs and wooden walls?", "a": "Sloping roofs let snow and rain slide off so the roof does not leak or break. Wood is available locally, keeps the house warm, and bends a little in earthquakes."},
-    {"q": "Why are landslides common in mountains during the rainy season, and what helps prevent them?", "a": "Rain soaks the soil and makes it heavy and slippery, so it slides down steep slopes, especially where trees are cut or slopes are dug. Trees and grass with roots, drains, retaining walls and not building on loose slopes help."},
-    {"q": "Do mangroves protect coasts from cyclones? Is it settled?", "a": "They reduce waves and smaller storm surges and hold the mud in place, which is accepted. How much they protect people from the very biggest surges and tsunamis is still debated, so they are used along with warnings and shelters."}
+    {
+      "q": "Name four kinds of land, such as plains or mountains. For each, say one way the land changes how people live there.",
+      "a": "For example: plains are flat with rich soil, so people farm; deserts are dry, so people save water and wear loose clothes; on the coast people fish and must be ready for cyclones; in the mountains people build sloping roofs and farm on steps cut into the hills."
+    },
+    {
+      "q": "Why are the plains good for farming?",
+      "a": "The land is flat, there are rivers for water, and the soil is rich and fertile because rivers have dropped fine, mineral-rich mud there over thousands of years."
+    },
+    {
+      "q": "How do desert plants survive with very little water? Give two ways.",
+      "a": "Some store water in thick stems (cactus), have thick waxy skins and tiny leaves or spines to lose less water, or have very deep roots to reach water underground (khejri)."
+    },
+    {
+      "q": "Why are traditional desert houses made of thick mud, and what is a tanka?",
+      "a": "Thick mud slows down heat getting in, so houses stay cooler by day and warmer at night. A tanka is a covered underground tank that collects and stores rainwater."
+    },
+    {
+      "q": "What does a cyclone do, and what can people living on a coast do to save lives?",
+      "a": "Strong winds, heavy rain and floods from the sea damage houses, trees, crops and boats and can kill people and animals. Odisha uses early warnings, strong cyclone shelters, trained volunteers and moving people to safety in advance."
+    },
+    {
+      "q": "Why do houses in Sikkim have sloping roofs and wooden walls?",
+      "a": "Sloping roofs let snow and rain slide off so the roof does not leak or break. Wood is available locally, keeps the house warm, and bends a little in earthquakes."
+    },
+    {
+      "q": "Why are landslides common in mountains during the rainy season, and what helps prevent them?",
+      "a": "Rain soaks the soil and makes it heavy and slippery, so it slides down steep slopes, especially where trees are cut or slopes are dug. Trees and grass with roots, drains, retaining walls and not building on loose slopes help."
+    },
+    {
+      "q": "Do mangroves protect coasts from cyclones? Is it settled?",
+      "a": "They reduce waves and smaller storm surges and hold the mud in place, which is accepted. How much they protect people from the very biggest surges and tsunamis is still debated, so they are used along with warnings and shelters."
+    }
   ]
 }

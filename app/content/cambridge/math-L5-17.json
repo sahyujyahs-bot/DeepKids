@@ -1,826 +1,1152 @@
 {
- "key": "cambridge|math|5|17",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 17,
- "title": "Number and the laws of arithmetic",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 17 'Number and the laws of arithmetic' (pages 185-191)",
- "summary": "Your child learns three laws that make calculating easier: the commutative law (add or multiply in either order), the associative law (regroup a multiplication) and the distributive law (split a multiplication into two easier ones). They also learn the agreed order of operations: multiplication and division, then addition and subtraction. They cut a rectangle to see why the distributive law works, test how calculators differ, and find why a number trick always works. The big ideas: some of the rules of arithmetic are found (the laws), and some are agreements (the order), and mathematicians have also made systems where the laws change.",
- "goals": [
-  "By the end your child can say that adding and multiplying can be done in either order and that subtracting and dividing cannot.",
-  "By the end your child can regroup a multiplication to make it easier, using the associative law.",
-  "By the end your child can split a multiplication into two easier ones, using the distributive law, and show why with a rectangle.",
-  "By the end your child can carry out operations in the order: multiplication and division, then addition and subtraction.",
-  "By the end your child can find and correct mistakes in calculations.",
-  "By the end your child can say which rules of arithmetic are found and which are agreed."
- ],
- "words": [
-  [
-   "commutative law",
-   "adding or multiplying numbers in a different order gives the same answer"
+  "key": "cambridge|math|5|17",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 17,
+  "title": "Number and the laws of arithmetic",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 17 'Number and the laws of arithmetic' (pages 185-191)",
+  "summary": "The book teaches three laws that make calculating easier: adding and multiplying can be done in either order, a multiplication can be regrouped, and a multiplication can be split into two easier ones. It also teaches the agreed order of operations: multiplication and division first, then addition and subtraction. It uses counters, a rectangle cut in two, mental methods, a calculator test and a number trick.",
+  "goals": [
+    "By the end your child can say that adding and multiplying can be done in either order and that subtracting and dividing cannot.",
+    "By the end your child can regroup a multiplication to make it easier, using the associative law.",
+    "By the end your child can split a multiplication into two easier ones, using the distributive law, and show why with a rectangle.",
+    "By the end your child can carry out operations in the order: multiplication and division, then addition and subtraction.",
+    "By the end your child can find and correct mistakes in calculations.",
+    "By the end your child can say which rules of arithmetic are found and which are agreed."
   ],
-  [
-   "associative law",
-   "regrouping the numbers in an addition or multiplication gives the same answer"
+  "words": [
+    [
+      "commutative law",
+      "adding or multiplying numbers in a different order gives the same answer"
+    ],
+    [
+      "associative law",
+      "regrouping the numbers in an addition or multiplication gives the same answer"
+    ],
+    [
+      "distributive law",
+      "a multiplication can be split into two multiplications that are added"
+    ],
+    [
+      "decompose",
+      "break a number into smaller parts"
+    ],
+    [
+      "regroup",
+      "put numbers together in a different way"
+    ],
+    [
+      "operation",
+      "adding, subtracting, multiplying or dividing"
+    ],
+    [
+      "order of operations",
+      "the agreed order: multiplication and division, then addition and subtraction"
+    ],
+    [
+      "calculation",
+      "working out an answer with numbers"
+    ]
   ],
-  [
-   "distributive law",
-   "a multiplication can be split into two multiplications that are added"
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "From the abacus to the rules of arithmetic",
+      "goal": "Open the unit by seeing that number facts connect, and meet the idea that calculating follows rules.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Ten-friends on beads",
+          "mins": 8,
+          "do": "Use a string of 10 beads, or an abacus if you have one. Slide 2 beads to one side and say '2 and 8 make 10'. Ask 'If I know 2 + 8 = 10, what else do I know?' (8 + 2 = 10, 10 - 2 = 8, 10 - 8 = 2, 20 + 80 = 100, 12 + 8 = 20 and so on.) Write each. Say 'One fact gave us lots of facts. Today is about the rules that make this work.'"
+        },
+        {
+          "kind": "read",
+          "title": "Getting started (page 185)",
+          "mins": 12,
+          "do": "Question 1: Amy wrote four pairs. Let your child decide true or false: 108 + 6 = 6 + 108 is true; 108 - 6 = 6 - 108 is false; 108 × 6 = 6 × 108 is true; 108 ÷ 6 = 6 ÷ 108 is false. Ask them to say why for each. Question 2: Arun and Marcus work out 19 × 2 × 5. Arun does 19 × 2 = 38 and then 38 × 5 = 190. Marcus does 2 × 5 = 10 first and then 19 × 10 = 190. Ask which is easier and why (Marcus's, because multiplying by 10 is easy). If stuck, use counters."
+        },
+        {
+          "kind": "talk",
+          "title": "The abacus and the calculator (pages 185-186)",
+          "mins": 10,
+          "do": "Read the text on pages 185 and 186 together: the abacus is the earliest recorded calculating device, and calculators and computers must be programmed with rules to calculate correctly. Ask 'Why would a computer need to be told the rules?' Listen for 'it cannot guess what we mean'. Say 'In this unit you will find the rules. They are choices as well as discoveries, and we will find out which are which.'"
+        },
+        {
+          "kind": "do",
+          "title": "Make two orders",
+          "mins": 15,
+          "do": "Give your child 3 small piles of counters: 4, 7 and 5. Ask them to add them in one order, then in a different order, and compare. Then multiply: 2 rows of 3, then 3 rows of 2 (draw both arrays). Ask 'Does swapping the order change the answer?' Then ask 'What about 8 - 3 and 3 - 8? 12 ÷ 4 and 4 ÷ 12?' Let them discover that for some operations the order matters and for others it does not."
+        }
+      ],
+      "need": [
+        "Textbook pages 185-186",
+        "an abacus or beads",
+        "counters",
+        "paper and pencil"
+      ],
+      "pages": "Pages 185-186",
+      "book": "The book checks true or false pairs like 108 + 6 = 6 + 108, compares two ways to work 19 x 2 x 5, and says calculators and computers must be programmed with rules.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ten-friends on beads",
+          "mins": 8,
+          "need": "A string of 10 beads or an abacus",
+          "why": "Your child sees that one number fact gives many more facts.",
+          "steps": [
+            "Slide 2 beads to one side and say '2 and 8 make 10'.",
+            "Ask: \"If I know 2 + 8 = 10, what else do I know?\" (8 + 2 = 10, 10 - 2 = 8, 10 - 8 = 2, 20 + 80 = 100, 12 + 8 = 20 and so on.)",
+            "Write each one down."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 108 + 6 = 6 + 108 true? What about 108 - 6 = 6 - 108? 108 x 6 = 6 x 108? 108 divided by 6 = 6 divided by 108? Say why for each.\"",
+          "why": "Your child begins to see that adding and multiplying can be swapped, and subtracting and dividing cannot.",
+          "good": "True, false, true, false.",
+          "next": "If stuck, use counters."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Arun works out 19 x 2 x 5 by doing 19 x 2 = 38 and then 38 x 5 = 190. Marcus does 2 x 5 = 10 first and then 19 x 10 = 190. Which is easier, and why?\"",
+          "why": "Your child sees that choosing a good order makes a sum easier.",
+          "good": "\"Marcus's, because multiplying by 10 is easy.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make two orders",
+          "mins": 15,
+          "need": "Counters in piles of 4, 7 and 5",
+          "why": "Your child finds by trying which operations can be swapped and which cannot.",
+          "steps": [
+            "Add the three piles in one order, then in another, and compare.",
+            "Multiply: 2 rows of 3, then 3 rows of 2 (draw both arrays).",
+            "Ask: \"Does swapping the order change the answer?\"",
+            "Then ask: \"What about 8 - 3 and 3 - 8? 12 divided by 4 and 4 divided by 12?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a computer need to be told the rules of calculating?\"",
+          "why": "The abacus is one of the oldest calculating tools, and calculators and computers must be programmed with rules. Your child sees that rules in maths are discoveries and also choices.",
+          "good": "\"It cannot guess what we mean.\"",
+          "next": "Say they will find out which rules are found and which are agreed."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "The commutative law",
+      "goal": "Learn that adding and multiplying can be done in either order, and that subtracting and dividing cannot.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which is easier?",
+          "mins": 5,
+          "do": "Ask your child to work out 7 + 38 and then 38 + 7. Ask which was easier and why (start with the bigger number). Say 'Adding in either order gives the same answer. This is called the commutative law.'"
+        },
+        {
+          "kind": "read",
+          "title": "Page 187: the new words",
+          "mins": 10,
+          "do": "Read page 187 with your child. It names the associative law, the commutative law and the distributive law, with the words 'decompose' (break a number into parts) and 'regroup' (put the parts together another way). The commutative law lets you write 7 + 38 as 38 + 7. Ask for another example with multiplication: 5 × 12 = 12 × 5. Ask 'Can you think of other rules to help you with calculations?' Write the ideas for later."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 17.1, question 2 (page 188)",
+          "mins": 15,
+          "do": "Sofia wrote four statements: 88 + 16 = 16 + 88, 18 ÷ 6 = 6 ÷ 18, 34 × 16 = 16 × 34, 56 - 6 = 6 - 56. Ask your child to write true or false for each and to explain the false ones. 18 ÷ 6 is 3 but 6 ÷ 18 is a small fraction, 1/3. 56 - 6 is 50 but 6 - 56 is below zero, minus 50. Ask 'What is the pattern? Which two operations can be swapped?' (adding and multiplying)."
+        },
+        {
+          "kind": "think",
+          "title": "Does order matter in life?",
+          "mins": 15,
+          "do": "Ask your child: 'Does it matter if you put your socks on before your shoes? If you add milk to tea or tea to milk? If you pour water into rice or rice into water when cooking?' Talk about when the order changes the result and when it does not. Then say 'Adding and multiplying numbers can be swapped. Subtracting and dividing cannot. This is a rule of the number system we made, and mathematicians have also made systems where even multiplying cannot be swapped.' Ask 'Why might anybody want a system like that?' Leave it open; you will meet it again on day 7."
+        }
+      ],
+      "need": [
+        "Textbook pages 187-188",
+        "paper and pencil"
+      ],
+      "pages": "Pages 187-188",
+      "book": "The book names the commutative, associative and distributive laws and gives true or false statements about swapping.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 7 + 38? What is 38 + 7? Which was easier, and why?\"",
+          "why": "Your child learns the commutative law: adding in either order gives the same answer, and starting with the bigger number is easier.",
+          "good": "\"Start with the bigger number.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you think of another example with multiplication, like 5 x 12 = 12 x 5? What other rules can help you calculate?\"",
+          "why": "Your child learns the words decompose (break a number into parts) and regroup (put the parts together another way).",
+          "next": "Write their ideas down for later."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "True or false: swapping",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child tests four statements and explains which cannot be swapped.",
+          "steps": [
+            "Write true or false for 88 + 16 = 16 + 88, 18 divided by 6 = 6 divided by 18, 34 x 16 = 16 x 34, 56 - 6 = 6 - 56.",
+            "Explain the false ones: 18 divided by 6 is 3 but 6 divided by 18 is 1/3. 56 - 6 is 50 but 6 - 56 is below zero.",
+            "Ask: \"What is the pattern? Which two operations can be swapped?\" (adding and multiplying)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Does it matter if you put your socks on before your shoes? If you add milk to tea or tea to milk? If you pour water into rice or rice into water when cooking?\"",
+          "why": "Your child sees that sometimes order matters and sometimes it does not, in life as well as in maths.",
+          "next": "Say that mathematicians have also made systems where even multiplying cannot be swapped. Ask why anybody would want such a system. Leave it open."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The associative law",
+      "goal": "Learn to regroup multiplications to make them easier.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Make a hundred",
+          "mins": 4,
+          "do": "Ask for 25 × 4 (100) and then 25 × 4 × 7 (700). Ask 'Which two did you do first?' Say 'You regrouped.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 17.1, question 1 (page 188)",
+          "mins": 12,
+          "do": "Question 1 asks your child to use the digits 2, 5, 6 and 7, each once, to make a multiplication in four different ways, and work out each answer. Let them try. Every order of 2 × 5 × 6 × 7 gives 420, because multiplying can be regrouped: for example (2 × 5) × (6 × 7) = 10 × 42 = 420, and (2 × 6) × (5 × 7) = 12 × 35 = 420. Ask 'What do you notice?' Listen for 'they are all the same'. Say 'This is the associative law: we can group the multiplying in any way.'"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 3 and 5 (page 189)",
+          "mins": 10,
+          "do": "Question 3b: 25 × 9 × 4 = 25 × 4 × 9 = 100 × 9 = 900. Question 3a: 17 × 2 by splitting 17 into 10 and 7. Question 5: use the associative law to work out 50 × 16 × 2 (1 600), 25 × 17 × 4 (1 700) and 15 × 17 × 6 (1 530). Ask your child to say which two numbers they multiplied first each time, and why."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: mental sums at the shop (Activity a3)",
+          "mins": 11,
+          "do": "Do Activity a3: play shop and use friendly pairs, like 25 and 4 or 2 and 5, to work out prices in your head.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 8,
+          "do": "Give your child Worksheet 1. Ask them to say the law they used as they go.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 188-189",
+        "paper and pencil",
+        "price cards and coins (optional)"
+      ],
+      "pages": "Pages 188-189",
+      "book": "The book asks for a multiplication made from the digits 2, 5, 6 and 7 in four ways, and uses the law to work out sums like 25 x 9 x 4.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 25 x 4? And 25 x 4 x 7? Which two did you do first?\"",
+          "why": "Your child learns to regroup: making a hundred first makes the sum easy.",
+          "good": "100, then 700.",
+          "next": "Say: you regrouped."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "2, 5, 6 and 7 in four ways",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child sees that multiplying in any grouping gives the same answer, which is the associative law.",
+          "steps": [
+            "Use the digits 2, 5, 6 and 7, each once, to make a multiplication in four different ways.",
+            "For example (2 x 5) x (6 x 7) = 10 x 42 = 420 and (2 x 6) x (5 x 7) = 12 x 35 = 420.",
+            "Ask: \"What do you notice?\" Listen for 'they are all the same'."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Regroup to make it easy",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child picks the two numbers to multiply first, and says why.",
+          "steps": [
+            "Work out 25 x 9 x 4 = 25 x 4 x 9 = 100 x 9 = 900.",
+            "Work out 50 x 16 x 2 (1 600), 25 x 17 x 4 (1 700) and 15 x 17 x 6 (1 530).",
+            "Ask which two numbers they multiplied first each time, and why."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plays shop and uses friendly pairs like 25 and 4 or 2 and 5 to work out prices in their head."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Which pairs of numbers are 'friends' that multiply to make an easy number? Can you find more than 25 and 4, and 2 and 5?\"",
+          "why": "Your child looks for patterns that make numbers friendly, a habit that real mathematicians use.",
+          "next": "Do not give a list. Let them hunt."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "The distributive law",
+      "goal": "Break a multiplication into two easier ones and see why it works with an area model.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Seven eights",
+          "mins": 5,
+          "do": "Ask 'What is 7 × 8?' Then ask 'If you did not know it, how could you work it out from 7 × 5 and 7 × 3?' Listen for 35 + 21 = 56. Say 'You broke 8 into 5 and 3. That is the distributive law.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Cut a rectangle (Experiment e1)",
+          "mins": 20,
+          "do": "Do Experiment e1: draw a rectangle on squared paper, cut it into two parts and see that the two small areas add up to the whole. Ask them to predict before cutting. Let them write each as a multiplication.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 17.1, question 4 (page 189)",
+          "mins": 15,
+          "do": "Use the distributive law to work out 36 × 8 (30 × 8 + 6 × 8 = 240 + 48 = 288), 48 × 7 (40 × 7 + 8 × 7 = 280 + 56 = 336) and 19 × 6 (10 × 6 + 9 × 6 = 60 + 54 = 114, or 20 × 6 - 1 × 6 = 120 - 6 = 114). Ask for the working to be written. If stuck, draw the rectangle and cut it."
+        },
+        {
+          "kind": "think",
+          "title": "Marcus's mistake (Check your progress question 2, page 191)",
+          "mins": 5,
+          "do": "Marcus works out 19 × 4 by doing 20 × 4 = 80 and then 80 - 1 = 79. Ask your child to find his mistake: he took away 1, but 20 × 4 has one extra 4, not one extra 1. The correct answer is 80 - 4 = 76. Ask them to draw it with a rectangle."
+        }
+      ],
+      "need": [
+        "Textbook pages 189, 191",
+        "1 cm squared paper",
+        "scissors",
+        "paper and pencil"
+      ],
+      "pages": "Pages 189 and 191",
+      "book": "The book uses the distributive law to work out 36 x 8, 48 x 7 and 19 x 6, and shows a mistake in 19 x 4.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 7 x 8? If you did not know it, how could you work it out from 7 x 5 and 7 x 3?\"",
+          "why": "Your child learns the distributive law: break 8 into 5 and 3 and add the two answers, 35 + 21 = 56.",
+          "good": "\"35 + 21 = 56.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child cuts a rectangle in two and sees that the two small areas add up to the whole, which shows why the distributive law works."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Split to multiply",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child splits a multiplication into two easier ones and writes the working.",
+          "steps": [
+            "36 x 8 = 30 x 8 + 6 x 8 = 240 + 48 = 288.",
+            "48 x 7 = 40 x 7 + 8 x 7 = 280 + 56 = 336.",
+            "19 x 6 = 10 x 6 + 9 x 6 = 60 + 54 = 114, or 20 x 6 - 1 x 6 = 114.",
+            "If stuck, draw the rectangle and cut it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Marcus works out 19 x 4 by doing 20 x 4 = 80 and then 80 - 1 = 79. Where did he go wrong?\"",
+          "why": "Your child finds that 20 x 4 has one extra 4, not one extra 1, so the answer is 80 - 4 = 76.",
+          "next": "Ask them to draw it with a rectangle."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Which first? The order of operations",
+      "goal": "Learn the agreed order: multiplication and division first, then addition and subtraction.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Two answers",
+          "mins": 4,
+          "do": "Write 4 + 9 × 5 on paper. Ask two answers: someone adds first (13 × 5 = 65), someone multiplies first (4 + 45 = 49). Ask 'Which do you think is right? Who decides?' Listen without judging."
+        },
+        {
+          "kind": "read",
+          "title": "Worked example 1 (page 188)",
+          "mins": 8,
+          "do": "Read Worked example 1 on page 188: Sofia writes 4 + 9 × 5 = 65 and the book says no, because the rule is to do multiplication and division first, then addition and subtraction, so 4 + 45 = 49. Ask your child 'Why can we not decide for ourselves?' Say 'So that everyone gets the same answer from the same sum. People agreed this rule.'"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 6 and 7 (page 189)",
+          "mins": 12,
+          "do": "Question 6: 6 + 7 × 9 = 69, 14 - 2 × 7 = 0 and 54 + 9 ÷ 3 = 57. Question 7: put +, -, × or ÷ in the gaps to make number sentences true. The four answers are 4 + 6 ÷ 3 = 6, 5 × 6 - 2 = 28, 5 + 9 ÷ 3 = 8 and 8 - 2 × 4 = 0. Let your child try the signs, check by the rule, and cross out the ones that fail. Say 'You are looking for the signs that make a puzzle true.'"
+        },
+        {
+          "kind": "exp",
+          "title": "What does your calculator say? (Experiment e2)",
+          "mins": 13,
+          "do": "Do Experiment e2 with every calculator you can find: a phone, a simple shop calculator, a computer. Type 4 + 9 × 5 and record each answer. Ask why different calculators might give different answers.",
+          "ref": "e2"
+        },
+        {
+          "kind": "talk",
+          "title": "Brahmagupta and zero (Voice v2)",
+          "mins": 8,
+          "do": "Read Voice v2 in your own words. Ask 'Today we found that the order of operations is an agreement. Is zero an agreement too, or did someone find it?' Listen. Say 'People have argued about this for centuries.' Then ask the Ask question.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 188-189",
+        "several calculators",
+        "paper and pencil"
+      ],
+      "pages": "Page 188-189",
+      "book": "The book shows that 4 + 9 x 5 is 49 and not 65, because multiplication and division come before addition and subtraction.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"4 + 9 x 5: one person adds first and gets 65, another multiplies first and gets 49. Which is right? Who decides?\"",
+          "why": "Your child sees that the order of operations is an agreement that people made, so that everyone gets the same answer from the same sum.",
+          "next": "Listen without judging. Then say the agreed rule: multiplication and division first, then addition and subtraction, so 4 + 45 = 49."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Put the signs in",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child uses the agreed order to check a sum and tries signs to make a puzzle true.",
+          "steps": [
+            "Work out 6 + 7 x 9 = 69, 14 - 2 x 7 = 0 and 54 + 9 divided by 3 = 57.",
+            "Put +, -, x or divided by in the gaps to make number sentences true: 4 + 6 divided by 3 = 6, 5 x 6 - 2 = 28, 5 + 9 divided by 3 = 8, 8 - 2 x 4 = 0.",
+            "Try the signs, check by the rule, and cross out the ones that fail."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child types the same sum into every calculator they can find, and sees that people programmed them, so the answers can differ."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Today we found that the order of operations is an agreement. Is zero an agreement too, or did someone find it?\"",
+          "why": "Brahmagupta of India wrote in 628 CE the Brahmasphutasiddhanta, one of the first books known to give rules for arithmetic with zero and with negative numbers, called debts and fortunes. For example, a debt taken from zero is a fortune. Your child thinks about which parts of numbers are found and which are chosen.",
+          "next": "Do not give an answer. Say people have argued about this for centuries. Ask what you would need to check to be sure an agreement about numbers is a good one."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Choose your method, and a number trick",
+      "goal": "Pick the best law for each calculation, then find out why a number trick always works.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Pick a method",
+          "mins": 6,
+          "do": "Ask 'How would you work out 41 × 5 in your head?' Let them tell you. Accept any method. Then offer one more: 40 × 5 + 1 × 5 = 205. Say 'Different roads, same place.'"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 8 and 9 (pages 189-190)",
+          "mins": 12,
+          "do": "Question 8 gives five multiplications: 54 × 6, 22 × 3, 41 × 5, 19 × 4 and 37 × 6. Ask your child to say which method they chose for each (distributive: 54 × 6 = 300 + 24 = 324; 22 × 3 = 60 + 6 = 66; 41 × 5 = 205; 19 × 4 = 80 - 4 = 76; 37 × 6 = 180 + 42 = 222). Question 9: three children multiply a card number by 5 by different methods, and your child must work out which card each chose. Sofia multiplied by 10 to get 210, so her number is 21. Arun halved his number to get 21, so it is 42. Zara found 40 × 5 and took off 2 lots of 5, so it is 38. Ask which method they prefer and why."
+        },
+        {
+          "kind": "act",
+          "title": "Number trick (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1, the 'Think like a mathematician' task on page 190. Choose two different 2-digit numbers and do the steps: multiply the first by 5, add 36, multiply by 20, add the other number, subtract 720. Try several pairs. Ask 'What do you notice? Does it always work?' Do not tell them. When they spot it, ask them to explain why.",
+          "ref": "a1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 12,
+          "do": "Give your child Worksheet 2. It has order-of-operations puzzles and mental methods.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 189-190",
+        "paper and pencil"
+      ],
+      "pages": "Pages 189-190",
+      "book": "The book gives five multiplications to choose a method for, a card puzzle, and a number trick.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you work out 41 x 5 in your head?\"",
+          "why": "Your child sees that there is more than one good road to the same answer.",
+          "next": "Accept any method. Then offer 40 x 5 + 1 x 5 = 205. Say: different roads, same place."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Choose your method",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child picks a method for each multiplication and says why.",
+          "steps": [
+            "Work out 54 x 6 (324), 22 x 3 (66), 41 x 5 (205), 19 x 4 (76) and 37 x 6 (222), and say which method you chose for each.",
+            "Three children multiply a card number by 5. Sofia multiplied by 10 to get 210, so her number is 21. Arun halved his number to get 21, so it is 42. Zara found 40 x 5 and took off 2 lots of 5, so it is 38.",
+            "Ask which method they prefer and why."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a1",
+          "why": "Your child tries a number trick with several pairs of numbers and works out why it always works."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Does the number trick always work? How do you know?\"",
+          "why": "Your child has to give a reason that works for any numbers, and not just the ones they tried.",
+          "next": "Do not tell them. When they spot it, ask them to explain why."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Check your progress, rules we choose, and teach it back",
+      "goal": "Review all three laws and the order of operations, and think about which rules are found and which are chosen.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Check your progress (page 191)",
+          "mins": 6,
+          "do": "Question 1: Arun works out 6 × 5 × 9 × 2 by saying 'multiply 54 by 10'. Ask how he knows: 6 × 9 = 54 and 5 × 2 = 10, because we can multiply in any order. Question 2 you did on day 4. Question 3: 16 + 8 ÷ 4 = 18, 16 - 3 × 2 = 10 and 8 × 7 - 2 = 54. Question 4: 24 × 7 = 20 × 7 + 4 × 7 = 140 + 28 = 168."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 11,
+          "do": "Give your child Worksheet 3. For the writing items, ask them to say their idea aloud before writing.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: do bees count? (Activity a2)",
+          "mins": 8,
+          "do": "Do Activity a2: a short look at what scientists have found about honeybees and numbers. Say honestly that how far bees really count is still being studied.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Emmy Noether and other rules (Voice v1)",
+          "mins": 7,
+          "do": "Read Voice v1 in your own words and ask the Ask question. Link to day 2: a system where multiplying cannot be swapped.",
+          "ref": "v1"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 5,
+          "do": "Ask the check questions aloud. If an answer is wrong, ask 'Which law did you use?'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 8,
+          "do": "Ask your child to teach a soft toy or another person: the commutative law (swap), the associative law (regroup), the distributive law (split) and the order of operations, each with an example. Then ask the big question: 'Which of these rules do you think were found, and which were agreed?' Listen. Say 'The laws are true for all numbers whenever we use the usual rules. The order of operations is an agreement. People chose it so we all read a sum the same way.'"
+        }
+      ],
+      "need": [
+        "Textbook page 191",
+        "paper and pencil",
+        "a soft toy"
+      ],
+      "pages": "Pages 191",
+      "book": "The book reviews all three laws and the order of operations.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check your progress",
+          "mins": 6,
+          "need": "Paper",
+          "why": "Your child checks each law and the order of operations with examples.",
+          "steps": [
+            "Arun works out 6 x 5 x 9 x 2 by saying 'multiply 54 by 10'. Ask how he knows: 6 x 9 = 54 and 5 x 2 = 10.",
+            "Work out 16 + 8 divided by 4 (18), 16 - 3 x 2 (10) and 8 x 7 - 2 (54).",
+            "Work out 24 x 7 = 20 x 7 + 4 x 7 = 140 + 28 = 168.",
+            "If an answer is wrong, ask: \"Which law did you use?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child looks at what scientists have found about honeybees and numbers. How far bees really count is still being studied."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"If the swapping law were dropped, what ordinary jobs, like putting on socks and shoes, would then be better described? Who might have decided Noether's work should not be paid, and what could that tell us about whose work is counted?\"",
+          "why": "Emmy Noether (1882 to 1935), a leader in the area called abstract algebra, studied which rules a system must follow. In some systems, such as those the Irish mathematician William Rowan Hamilton found in 1843, or matrices, multiplying in a different order gives a different answer. Your child links maths to everyday jobs and to credit for women in maths.",
+          "next": "Do not give an answer. Listen to their ideas."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "why": "Your child teaches swapping, regrouping, splitting and the order of operations, each with an example. Teaching shows what they understand.",
+          "steps": [
+            "Ask your child to teach a soft toy or another person.",
+            "Cover: the swapping law, the regrouping law, the splitting law and the order of operations."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Which of these rules do you think were found, and which were agreed?\"",
+          "why": "The laws are true for all numbers when we use the usual rules. The order of operations is an agreement people chose so that everyone reads a sum the same way. Your child thinks about which is which.",
+          "next": "Let them answer first, then share this idea."
+        }
+      ]
+    }
   ],
-  [
-   "decompose",
-   "break a number into smaller parts"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Swapping, regrouping and splitting",
+      "day": 3,
+      "sections": [
+        [
+          "A. Commutative and associative",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is NOT always true?",
+              "opts": [
+                "a + b = b + a",
+                "a × b = b × a",
+                "a - b = b - a",
+                "a × b × c = a × c × b"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "36 + 19 = 19 + ____",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "25 × 7 × 4 = 25 × ____ × 7 = ____",
+              "a": [
+                "4",
+                "700"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which two numbers are easiest to multiply first in 2 × 17 × 5?",
+              "opts": [
+                "2 and 17",
+                "17 and 5",
+                "2 and 5",
+                "any pair"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Is each statement true or false?",
+              "items": [
+                "108 + 6 = 6 + 108",
+                "108 - 6 = 6 - 108",
+                "108 × 6 = 6 × 108",
+                "108 ÷ 6 = 6 ÷ 108",
+                "20 + 5 + 3 = 3 + 5 + 20"
+              ],
+              "cats": [
+                "True",
+                "False"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "50 × 16 × 2 = ____",
+              "a": [
+                "1600"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Distributive",
+          [
+            {
+              "t": "fill",
+              "p": "17 × 2 = 10 × 2 + 7 × 2 = ____",
+              "a": [
+                "34"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "36 × 8 = 30 × 8 + 6 × 8 = ____ + ____ = ____",
+              "a": [
+                "240",
+                "48",
+                "288"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is equal to 48 × 7?",
+              "opts": [
+                "40 × 7 + 8 × 7",
+                "40 × 7 + 8",
+                "48 + 7",
+                "4 × 7 + 8 × 7"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "19 × 6 = 20 × 6 - 1 × 6 = ____",
+              "a": [
+                "114"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain why 25 × 17 × 4 is easier to work out as 25 × 4 × 17.",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Order of operations and mental methods",
+      "day": 6,
+      "sections": [
+        [
+          "A. Which first?",
+          [
+            {
+              "t": "fill",
+              "p": "6 + 7 × 9 = ____",
+              "a": [
+                "69"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "14 - 2 × 7 = ____",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "54 + 9 ÷ 3 =",
+              "opts": [
+                "21",
+                "57",
+                "18",
+                "63"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "What is the first step in 20 - 4 × 3?",
+              "opts": [
+                "20 - 4",
+                "4 × 3",
+                "20 × 3",
+                "3 - 20"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Noor wrote 5 + 3 × 2 = 16. What did she do?",
+              "opts": [
+                "Added first, then multiplied",
+                "Multiplied first",
+                "Divided",
+                "Nothing is wrong"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which signs make 8 ? 2 ? 4 = 0 true?",
+              "opts": [
+                "8 + 2 × 4",
+                "8 - 2 × 4",
+                "8 × 2 - 4",
+                "8 - 2 + 4"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Mental methods and a trick",
+          [
+            {
+              "t": "fill",
+              "p": "42 × 5: halve 42 to get 21, then multiply by 10 to get ____",
+              "a": [
+                "210"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "38 × 5 = 40 × 5 - 2 × 5 = ____",
+              "a": [
+                "190"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6 × 5 × 9 × 2 = 54 × ____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "37 × 6 = 30 × 6 + 7 × 6 = ____",
+              "a": [
+                "222"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Number trick with 23 and 47: 23 × 5 = 115, + 36 = 151, × 20 = 3020, + 47 = 3067, - 720 = ____",
+              "a": [
+                "2347"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why does the trick give your two numbers side by side? (Hint: the first number times 5, plus 36, times 20 is 100 times that number plus 720.)",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 7,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "3 + 4 × 5 - 6 ÷ 2 = ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Marcus works out 19 × 4 as 20 × 4 - 1 = 79. The correct answer is ____.",
+              "a": [
+                "76"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which statements are true for all numbers?",
+              "items": [
+                "a + b = b + a",
+                "a - b = b - a",
+                "a × b = b × a",
+                "a ÷ b = b ÷ a",
+                "(a + b) + c = a + (b + c)",
+                "(a - b) - c = a - (b - c)"
+              ],
+              "cats": [
+                "Always true",
+                "Not always true"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "25 × 36 = 25 × 4 × ____ = ____",
+              "a": [
+                "9",
+                "900"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is equal to 15 × 18?",
+              "opts": [
+                "15 × 20 - 15 × 2",
+                "15 × 20 - 2",
+                "15 × 10 + 8",
+                "15 × 9 × 9"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A calculator that works left to right shows 4 + 9 × 5 = 65. A calculator that follows the order rule shows ____.",
+              "a": [
+                "49"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reason it out",
+          [
+            {
+              "t": "write",
+              "p": "Is the rule 'multiply before you add' a fact about numbers or an agreement? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Try the number trick with 31 and 12. What do you get? Does it always work?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Show two ways to work out 16 × 25 and say which you prefer.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a grid or array to show why 7 × 8 = 7 × 5 + 7 × 3."
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "regroup",
-   "put numbers together in a different way"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Cut a rectangle: the distributive law",
+      "day": 4,
+      "question": "If you cut a rectangle into two parts, how are the areas of the parts related to the area of the whole?",
+      "need": [
+        "1 cm squared paper",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Draw a rectangle 7 cm by 8 cm on squared paper. Count the squares or multiply to find its area.",
+        "Draw a line to cut it into a 7 by 5 part and a 7 by 3 part.",
+        "Find the area of each part. Add them. Compare with the whole.",
+        "Cut along the line and slide the parts apart to check that you have all the squares.",
+        "Do the same for 12 by 7: cut it into 10 by 7 and 2 by 7."
+      ],
+      "predict": "Ask: 'Will the two small areas add to the big one? How can you be sure without counting every square?'",
+      "observe": "7 × 8 = 56, and 7 × 5 + 7 × 3 = 35 + 21 = 56. 12 × 7 = 84, and 10 × 7 + 2 × 7 = 70 + 14 = 84. The parts always add up to the whole.",
+      "why": "A rectangle's area is length times width. Cutting a rectangle's width into two parts makes two smaller rectangles with the same length. They together fill exactly the first rectangle, so their areas add up. This is the distributive law: a × (b + c) = a × b + a × c.",
+      "safety": "Use safe scissors.",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "What does your calculator say?",
+      "day": 5,
+      "question": "Do all calculators follow the rule that multiplication comes before addition?",
+      "need": [
+        "as many calculators as you can find: a phone, a shop calculator, a computer",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Write the sum 4 + 9 × 5. Predict what each calculator will show.",
+        "Press the keys in order: 4, +, 9, ×, 5, =. Write the answer from each calculator.",
+        "Try 20 - 4 × 3 and 6 + 8 ÷ 2 in the same way.",
+        "Make a table of the calculator, the sum and its answer.",
+        "Say which calculators follow the rule and which do not."
+      ],
+      "predict": "Ask: 'Will every calculator give the same answer? Which would you trust?'",
+      "observe": "Many scientific calculators and computer programs give 49, 8 and 10. Some simple calculators work from left to right as keys are pressed and give 65, 48 and 7. The results depend on the calculator.",
+      "why": "The calculator is programmed by people. Some simple calculators carry out each step the moment you press the next key. Others store the whole sum and follow the agreed order. The order rule is a convention that people agreed so that the same sum has the same answer everywhere. A program must be told it.",
+      "safety": "",
+      "time": "15 minutes"
+    }
   ],
-  [
-   "operation",
-   "adding, subtracting, multiplying or dividing"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Number trick (page 190)",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Write two different 2-digit numbers, for example 23 and 47. Call them first and second.",
+        "Multiply the first by 5. Add 36. Multiply the answer by 20. Add the second number. Subtract 720.",
+        "Write the answer. Look at it next to your two numbers.",
+        "Try three more pairs. Does the answer always show your two numbers next to each other?",
+        "Try to explain why: the first number times 5, plus 36, times 20 is 100 times the first number plus 720. Adding the second and taking away 720 leaves 100 times the first plus the second."
+      ],
+      "outcome": "A trick that works for any pair of 2-digit numbers, with a reason found using the laws of arithmetic."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: do bees count?",
+      "day": 7,
+      "mins": 8,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Read: in a 1995 study, Lars Chittka and Karl Geiger trained honeybees to find sugar water after a number of landmarks, and the bees seemed able to count up to about four.",
+        "Read: in 2018 a group of scientists in Australia and France reported that honeybees can treat zero as a number smaller than one. In 2019 a similar group reported that bees could learn to add or subtract one.",
+        "Draw 1, 2, 3 and 4 dots on cards. Ask your child to say which cards they can see the number of without counting.",
+        "Say what you think a bee does: counts, or sees patterns?",
+        "Say what is not known: scientists still argue about how bees do this, and whether it is counting as we do it."
+      ],
+      "outcome": "A look at what scientists have reported about honeybees and number, with honest doubts."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: mental sums at the shop",
+      "day": 3,
+      "mins": 11,
+      "need": [
+        "price cards",
+        "coins or paper money",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make six price cards, such as pencils 4 rupees each, pens 5 each, notebooks 25 each, ghee sachets 15 each.",
+        "Buy these: 25 pencils, 18 pens, 4 notebooks, 6 sachets. Work out each bill in your head. Which friendly pairs helped (25 and 4, 2 and 5)?",
+        "Check each bill with the distributive or associative law and write the working.",
+        "Swap roles. The shopkeeper says a price; the buyer finds the cost of 19 of them using 20 minus 1.",
+        "Ask: which method was fastest? Why?"
+      ],
+      "outcome": "Shop bills worked out by using laws of arithmetic, in your head."
+    }
   ],
-  [
-   "order of operations",
-   "the agreed order: multiplication and division, then addition and subtraction"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Emmy Noether (1882 to 1935), Germany, later the United States",
+      "idea": "Noether studied which rules a system of numbers or objects must follow. She was a leader in the area of mathematics called abstract algebra. In some systems, such as the ones the Irish mathematician William Rowan Hamilton found in 1843 or those of matrices, multiplying in a different order gives a different answer, so the commutative law fails. Noether showed how to study what is left when laws are changed or dropped.",
+      "then": "As a woman she was not allowed to be a paid lecturer at the University of Göttingen for several years; some of her lectures were announced under a male colleague's name. Many leading mathematicians, including David Hilbert and Albert Einstein, praised her work. In 1933 she lost her post because she was Jewish, and moved to the United States.",
+      "now": "Her ideas are central to modern algebra and physics. Laws of arithmetic are now seen as choices of rules, and mathematicians study many different systems with different laws.",
+      "status": "accepted",
+      "ask": "If the commutative law were dropped, what ordinary jobs, like putting on socks and shoes, would then be better described? Who might have decided Noether's work should not be paid, and what could that tell us about whose work is counted?",
+      "day": 7
+    },
+    {
+      "id": "v2",
+      "who": "Brahmagupta (born 598 CE, died about 668 CE), India",
+      "idea": "In 628 CE Brahmagupta wrote the Brahmasphutasiddhanta, one of the first books known to give rules for arithmetic with zero and with negative numbers, called debts and fortunes. For example, he wrote that a debt taken from zero is a fortune, and a fortune taken from zero is a debt.",
+      "then": "His rules were studied in India and the Arab world, and later in Europe. Some of his rules are still correct. He also said zero divided by zero is zero, which is not accepted today.",
+      "now": "Zero and negative numbers are used everywhere. Mathematicians now say that dividing by zero is not defined, because no answer fits the rules we want numbers to follow.",
+      "status": "accepted",
+      "ask": "Brahmagupta's rules are agreements about how zero and debts behave. What would you need to check to be sure an agreement about numbers is a good one?",
+      "day": 5
+    }
   ],
-  [
-   "calculation",
-   "working out an answer with numbers"
+  "check": [
+    {
+      "q": "What is the commutative law? Give one example with adding and one with multiplying.",
+      "a": "We can swap the numbers and get the same answer. 7 + 38 = 38 + 7, and 5 × 12 = 12 × 5."
+    },
+    {
+      "q": "Do subtracting and dividing follow the commutative law? Show an example.",
+      "a": "No. 10 - 4 is 6 but 4 - 10 is not 6. 12 ÷ 4 is 3 but 4 ÷ 12 is not 3."
+    },
+    {
+      "q": "Use the associative law to work out 25 × 17 × 4.",
+      "a": "25 × 4 × 17 = 100 × 17 = 1 700."
+    },
+    {
+      "q": "Use the distributive law to work out 36 × 8.",
+      "a": "30 × 8 + 6 × 8 = 240 + 48 = 288."
+    },
+    {
+      "q": "Work out 6 + 7 × 9 and say which operation comes first.",
+      "a": "69. Multiplication comes first: 6 + 63."
+    },
+    {
+      "q": "Marcus works out 19 × 4 as 80 - 1. What mistake did he make?",
+      "a": "He took away 1, but the extra is one lot of 4, so the answer is 80 - 4 = 76."
+    },
+    {
+      "q": "Is the order of operations a fact about numbers or an agreement?",
+      "a": "An agreement, so everyone reads a sum the same way."
+    },
+    {
+      "q": "Why does 12 × 7 = 10 × 7 + 2 × 7?",
+      "a": "Cutting the rectangle into two gives two smaller rectangles whose areas add up to the whole."
+    }
   ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "From the abacus to the rules of arithmetic",
-   "goal": "Open the unit by seeing that number facts connect, and meet the idea that calculating follows rules.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Ten-friends on beads",
-     "mins": 8,
-     "do": "Use a string of 10 beads, or an abacus if you have one. Slide 2 beads to one side and say '2 and 8 make 10'. Ask 'If I know 2 + 8 = 10, what else do I know?' (8 + 2 = 10, 10 - 2 = 8, 10 - 8 = 2, 20 + 80 = 100, 12 + 8 = 20 and so on.) Write each. Say 'One fact gave us lots of facts. Today is about the rules that make this work.'"
-    },
-    {
-     "kind": "read",
-     "title": "Getting started (page 185)",
-     "mins": 12,
-     "do": "Question 1: Amy wrote four pairs. Let your child decide true or false: 108 + 6 = 6 + 108 is true; 108 - 6 = 6 - 108 is false; 108 × 6 = 6 × 108 is true; 108 ÷ 6 = 6 ÷ 108 is false. Ask them to say why for each. Question 2: Arun and Marcus work out 19 × 2 × 5. Arun does 19 × 2 = 38 and then 38 × 5 = 190. Marcus does 2 × 5 = 10 first and then 19 × 10 = 190. Ask which is easier and why (Marcus's, because multiplying by 10 is easy). If stuck, use counters."
-    },
-    {
-     "kind": "talk",
-     "title": "The abacus and the calculator (pages 185-186)",
-     "mins": 10,
-     "do": "Read the text on pages 185 and 186 together: the abacus is the earliest recorded calculating device, and calculators and computers must be programmed with rules to calculate correctly. Ask 'Why would a computer need to be told the rules?' Listen for 'it cannot guess what we mean'. Say 'In this unit you will find the rules. They are choices as well as discoveries, and we will find out which are which.'"
-    },
-    {
-     "kind": "do",
-     "title": "Make two orders",
-     "mins": 15,
-     "do": "Give your child 3 small piles of counters: 4, 7 and 5. Ask them to add them in one order, then in a different order, and compare. Then multiply: 2 rows of 3, then 3 rows of 2 (draw both arrays). Ask 'Does swapping the order change the answer?' Then ask 'What about 8 - 3 and 3 - 8? 12 ÷ 4 and 4 ÷ 12?' Let them discover that for some operations the order matters and for others it does not."
-    }
-   ],
-   "need": [
-    "Textbook pages 185-186",
-    "an abacus or beads",
-    "counters",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "The commutative law",
-   "goal": "Learn that adding and multiplying can be done in either order, and that subtracting and dividing cannot.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Which is easier?",
-     "mins": 5,
-     "do": "Ask your child to work out 7 + 38 and then 38 + 7. Ask which was easier and why (start with the bigger number). Say 'Adding in either order gives the same answer. This is called the commutative law.'"
-    },
-    {
-     "kind": "read",
-     "title": "Page 187: the new words",
-     "mins": 10,
-     "do": "Read page 187 with your child. It names the associative law, the commutative law and the distributive law, with the words 'decompose' (break a number into parts) and 'regroup' (put the parts together another way). The commutative law lets you write 7 + 38 as 38 + 7. Ask for another example with multiplication: 5 × 12 = 12 × 5. Ask 'Can you think of other rules to help you with calculations?' Write the ideas for later."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 17.1, question 2 (page 188)",
-     "mins": 15,
-     "do": "Sofia wrote four statements: 88 + 16 = 16 + 88, 18 ÷ 6 = 6 ÷ 18, 34 × 16 = 16 × 34, 56 - 6 = 6 - 56. Ask your child to write true or false for each and to explain the false ones. 18 ÷ 6 is 3 but 6 ÷ 18 is a small fraction, 1/3. 56 - 6 is 50 but 6 - 56 is below zero, minus 50. Ask 'What is the pattern? Which two operations can be swapped?' (adding and multiplying)."
-    },
-    {
-     "kind": "think",
-     "title": "Does order matter in life?",
-     "mins": 15,
-     "do": "Ask your child: 'Does it matter if you put your socks on before your shoes? If you add milk to tea or tea to milk? If you pour water into rice or rice into water when cooking?' Talk about when the order changes the result and when it does not. Then say 'Adding and multiplying numbers can be swapped. Subtracting and dividing cannot. This is a rule of the number system we made, and mathematicians have also made systems where even multiplying cannot be swapped.' Ask 'Why might anybody want a system like that?' Leave it open; you will meet it again on day 7."
-    }
-   ],
-   "need": [
-    "Textbook pages 187-188",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "The associative law",
-   "goal": "Learn to regroup multiplications to make them easier.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Make a hundred",
-     "mins": 4,
-     "do": "Ask for 25 × 4 (100) and then 25 × 4 × 7 (700). Ask 'Which two did you do first?' Say 'You regrouped.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 17.1, question 1 (page 188)",
-     "mins": 12,
-     "do": "Question 1 asks your child to use the digits 2, 5, 6 and 7, each once, to make a multiplication in four different ways, and work out each answer. Let them try. Every order of 2 × 5 × 6 × 7 gives 420, because multiplying can be regrouped: for example (2 × 5) × (6 × 7) = 10 × 42 = 420, and (2 × 6) × (5 × 7) = 12 × 35 = 420. Ask 'What do you notice?' Listen for 'they are all the same'. Say 'This is the associative law: we can group the multiplying in any way.'"
-    },
-    {
-     "kind": "do",
-     "title": "Questions 3 and 5 (page 189)",
-     "mins": 10,
-     "do": "Question 3b: 25 × 9 × 4 = 25 × 4 × 9 = 100 × 9 = 900. Question 3a: 17 × 2 by splitting 17 into 10 and 7. Question 5: use the associative law to work out 50 × 16 × 2 (1 600), 25 × 17 × 4 (1 700) and 15 × 17 × 6 (1 530). Ask your child to say which two numbers they multiplied first each time, and why."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: mental sums at the shop (Activity a3)",
-     "mins": 11,
-     "do": "Do Activity a3: play shop and use friendly pairs, like 25 and 4 or 2 and 5, to work out prices in your head.",
-     "ref": "a3"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 8,
-     "do": "Give your child Worksheet 1. Ask them to say the law they used as they go.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 188-189",
-    "paper and pencil",
-    "price cards and coins (optional)"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "The distributive law",
-   "goal": "Break a multiplication into two easier ones and see why it works with an area model.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Seven eights",
-     "mins": 5,
-     "do": "Ask 'What is 7 × 8?' Then ask 'If you did not know it, how could you work it out from 7 × 5 and 7 × 3?' Listen for 35 + 21 = 56. Say 'You broke 8 into 5 and 3. That is the distributive law.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Cut a rectangle (Experiment e1)",
-     "mins": 20,
-     "do": "Do Experiment e1: draw a rectangle on squared paper, cut it into two parts and see that the two small areas add up to the whole. Ask them to predict before cutting. Let them write each as a multiplication.",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 17.1, question 4 (page 189)",
-     "mins": 15,
-     "do": "Use the distributive law to work out 36 × 8 (30 × 8 + 6 × 8 = 240 + 48 = 288), 48 × 7 (40 × 7 + 8 × 7 = 280 + 56 = 336) and 19 × 6 (10 × 6 + 9 × 6 = 60 + 54 = 114, or 20 × 6 - 1 × 6 = 120 - 6 = 114). Ask for the working to be written. If stuck, draw the rectangle and cut it."
-    },
-    {
-     "kind": "think",
-     "title": "Marcus's mistake (Check your progress question 2, page 191)",
-     "mins": 5,
-     "do": "Marcus works out 19 × 4 by doing 20 × 4 = 80 and then 80 - 1 = 79. Ask your child to find his mistake: he took away 1, but 20 × 4 has one extra 4, not one extra 1. The correct answer is 80 - 4 = 76. Ask them to draw it with a rectangle."
-    }
-   ],
-   "need": [
-    "Textbook pages 189, 191",
-    "1 cm squared paper",
-    "scissors",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Which first? The order of operations",
-   "goal": "Learn the agreed order: multiplication and division first, then addition and subtraction.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Two answers",
-     "mins": 4,
-     "do": "Write 4 + 9 × 5 on paper. Ask two answers: someone adds first (13 × 5 = 65), someone multiplies first (4 + 45 = 49). Ask 'Which do you think is right? Who decides?' Listen without judging."
-    },
-    {
-     "kind": "read",
-     "title": "Worked example 1 (page 188)",
-     "mins": 8,
-     "do": "Read Worked example 1 on page 188: Sofia writes 4 + 9 × 5 = 65 and the book says no, because the rule is to do multiplication and division first, then addition and subtraction, so 4 + 45 = 49. Ask your child 'Why can we not decide for ourselves?' Say 'So that everyone gets the same answer from the same sum. People agreed this rule.'"
-    },
-    {
-     "kind": "do",
-     "title": "Questions 6 and 7 (page 189)",
-     "mins": 12,
-     "do": "Question 6: 6 + 7 × 9 = 69, 14 - 2 × 7 = 0 and 54 + 9 ÷ 3 = 57. Question 7: put +, -, × or ÷ in the gaps to make number sentences true. The four answers are 4 + 6 ÷ 3 = 6, 5 × 6 - 2 = 28, 5 + 9 ÷ 3 = 8 and 8 - 2 × 4 = 0. Let your child try the signs, check by the rule, and cross out the ones that fail. Say 'You are looking for the signs that make a puzzle true.'"
-    },
-    {
-     "kind": "exp",
-     "title": "What does your calculator say? (Experiment e2)",
-     "mins": 13,
-     "do": "Do Experiment e2 with every calculator you can find: a phone, a simple shop calculator, a computer. Type 4 + 9 × 5 and record each answer. Ask why different calculators might give different answers.",
-     "ref": "e2"
-    },
-    {
-     "kind": "talk",
-     "title": "Brahmagupta and zero (Voice v2)",
-     "mins": 8,
-     "do": "Read Voice v2 in your own words. Ask 'Today we found that the order of operations is an agreement. Is zero an agreement too, or did someone find it?' Listen. Say 'People have argued about this for centuries.' Then ask the Ask question.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Textbook pages 188-189",
-    "several calculators",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Choose your method, and a number trick",
-   "goal": "Pick the best law for each calculation, then find out why a number trick always works.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Pick a method",
-     "mins": 6,
-     "do": "Ask 'How would you work out 41 × 5 in your head?' Let them tell you. Accept any method. Then offer one more: 40 × 5 + 1 × 5 = 205. Say 'Different roads, same place.'"
-    },
-    {
-     "kind": "do",
-     "title": "Questions 8 and 9 (pages 189-190)",
-     "mins": 12,
-     "do": "Question 8 gives five multiplications: 54 × 6, 22 × 3, 41 × 5, 19 × 4 and 37 × 6. Ask your child to say which method they chose for each (distributive: 54 × 6 = 300 + 24 = 324; 22 × 3 = 60 + 6 = 66; 41 × 5 = 205; 19 × 4 = 80 - 4 = 76; 37 × 6 = 180 + 42 = 222). Question 9: three children multiply a card number by 5 by different methods, and your child must work out which card each chose. Sofia multiplied by 10 to get 210, so her number is 21. Arun halved his number to get 21, so it is 42. Zara found 40 × 5 and took off 2 lots of 5, so it is 38. Ask which method they prefer and why."
-    },
-    {
-     "kind": "act",
-     "title": "Number trick (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1, the 'Think like a mathematician' task on page 190. Choose two different 2-digit numbers and do the steps: multiply the first by 5, add 36, multiply by 20, add the other number, subtract 720. Try several pairs. Ask 'What do you notice? Does it always work?' Do not tell them. When they spot it, ask them to explain why.",
-     "ref": "a1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 12,
-     "do": "Give your child Worksheet 2. It has order-of-operations puzzles and mental methods.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 189-190",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Check your progress, rules we choose, and teach it back",
-   "goal": "Review all three laws and the order of operations, and think about which rules are found and which are chosen.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Check your progress (page 191)",
-     "mins": 6,
-     "do": "Question 1: Arun works out 6 × 5 × 9 × 2 by saying 'multiply 54 by 10'. Ask how he knows: 6 × 9 = 54 and 5 × 2 = 10, because we can multiply in any order. Question 2 you did on day 4. Question 3: 16 + 8 ÷ 4 = 18, 16 - 3 × 2 = 10 and 8 × 7 - 2 = 54. Question 4: 24 × 7 = 20 × 7 + 4 × 7 = 140 + 28 = 168."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 11,
-     "do": "Give your child Worksheet 3. For the writing items, ask them to say their idea aloud before writing.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: do bees count? (Activity a2)",
-     "mins": 8,
-     "do": "Do Activity a2: a short look at what scientists have found about honeybees and numbers. Say honestly that how far bees really count is still being studied.",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "Emmy Noether and other rules (Voice v1)",
-     "mins": 7,
-     "do": "Read Voice v1 in your own words and ask the Ask question. Link to day 2: a system where multiplying cannot be swapped.",
-     "ref": "v1"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 5,
-     "do": "Ask the check questions aloud. If an answer is wrong, ask 'Which law did you use?'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 8,
-     "do": "Ask your child to teach a soft toy or another person: the commutative law (swap), the associative law (regroup), the distributive law (split) and the order of operations, each with an example. Then ask the big question: 'Which of these rules do you think were found, and which were agreed?' Listen. Say 'The laws are true for all numbers whenever we use the usual rules. The order of operations is an agreement. People chose it so we all read a sum the same way.'"
-    }
-   ],
-   "need": [
-    "Textbook page 191",
-    "paper and pencil",
-    "a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Swapping, regrouping and splitting",
-   "day": 3,
-   "sections": [
-    [
-     "A. Commutative and associative",
-     [
-      {
-       "t": "mcq",
-       "p": "Which is NOT always true?",
-       "opts": [
-        "a + b = b + a",
-        "a × b = b × a",
-        "a - b = b - a",
-        "a × b × c = a × c × b"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "36 + 19 = 19 + ____",
-       "a": [
-        "36"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "25 × 7 × 4 = 25 × ____ × 7 = ____",
-       "a": [
-        "4",
-        "700"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which two numbers are easiest to multiply first in 2 × 17 × 5?",
-       "opts": [
-        "2 and 17",
-        "17 and 5",
-        "2 and 5",
-        "any pair"
-       ],
-       "a": 2
-      },
-      {
-       "t": "sort",
-       "p": "Is each statement true or false?",
-       "items": [
-        "108 + 6 = 6 + 108",
-        "108 - 6 = 6 - 108",
-        "108 × 6 = 6 × 108",
-        "108 ÷ 6 = 6 ÷ 108",
-        "20 + 5 + 3 = 3 + 5 + 20"
-       ],
-       "cats": [
-        "True",
-        "False"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "50 × 16 × 2 = ____",
-       "a": [
-        "1600"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Distributive",
-     [
-      {
-       "t": "fill",
-       "p": "17 × 2 = 10 × 2 + 7 × 2 = ____",
-       "a": [
-        "34"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "36 × 8 = 30 × 8 + 6 × 8 = ____ + ____ = ____",
-       "a": [
-        "240",
-        "48",
-        "288"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is equal to 48 × 7?",
-       "opts": [
-        "40 × 7 + 8 × 7",
-        "40 × 7 + 8",
-        "48 + 7",
-        "4 × 7 + 8 × 7"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "19 × 6 = 20 × 6 - 1 × 6 = ____",
-       "a": [
-        "114"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Explain why 25 × 17 × 4 is easier to work out as 25 × 4 × 17.",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Order of operations and mental methods",
-   "day": 6,
-   "sections": [
-    [
-     "A. Which first?",
-     [
-      {
-       "t": "fill",
-       "p": "6 + 7 × 9 = ____",
-       "a": [
-        "69"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "14 - 2 × 7 = ____",
-       "a": [
-        "0"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "54 + 9 ÷ 3 =",
-       "opts": [
-        "21",
-        "57",
-        "18",
-        "63"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "What is the first step in 20 - 4 × 3?",
-       "opts": [
-        "20 - 4",
-        "4 × 3",
-        "20 × 3",
-        "3 - 20"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Noor wrote 5 + 3 × 2 = 16. What did she do?",
-       "opts": [
-        "Added first, then multiplied",
-        "Multiplied first",
-        "Divided",
-        "Nothing is wrong"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which signs make 8 ? 2 ? 4 = 0 true?",
-       "opts": [
-        "8 + 2 × 4",
-        "8 - 2 × 4",
-        "8 × 2 - 4",
-        "8 - 2 + 4"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Mental methods and a trick",
-     [
-      {
-       "t": "fill",
-       "p": "42 × 5: halve 42 to get 21, then multiply by 10 to get ____",
-       "a": [
-        "210"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "38 × 5 = 40 × 5 - 2 × 5 = ____",
-       "a": [
-        "190"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "6 × 5 × 9 × 2 = 54 × ____",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "37 × 6 = 30 × 6 + 7 × 6 = ____",
-       "a": [
-        "222"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Number trick with 23 and 47: 23 × 5 = 115, + 36 = 151, × 20 = 3020, + 47 = 3067, - 720 = ____",
-       "a": [
-        "2347"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why does the trick give your two numbers side by side? (Hint: the first number times 5, plus 36, times 20 is 100 times that number plus 720.)",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles and reasons",
-   "day": 7,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "fill",
-       "p": "3 + 4 × 5 - 6 ÷ 2 = ____",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Marcus works out 19 × 4 as 20 × 4 - 1 = 79. The correct answer is ____.",
-       "a": [
-        "76"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Which statements are true for all numbers?",
-       "items": [
-        "a + b = b + a",
-        "a - b = b - a",
-        "a × b = b × a",
-        "a ÷ b = b ÷ a",
-        "(a + b) + c = a + (b + c)",
-        "(a - b) - c = a - (b - c)"
-       ],
-       "cats": [
-        "Always true",
-        "Not always true"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "25 × 36 = 25 × 4 × ____ = ____",
-       "a": [
-        "9",
-        "900"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is equal to 15 × 18?",
-       "opts": [
-        "15 × 20 - 15 × 2",
-        "15 × 20 - 2",
-        "15 × 10 + 8",
-        "15 × 9 × 9"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A calculator that works left to right shows 4 + 9 × 5 = 65. A calculator that follows the order rule shows ____.",
-       "a": [
-        "49"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Reason it out",
-     [
-      {
-       "t": "write",
-       "p": "Is the rule 'multiply before you add' a fact about numbers or an agreement? Explain.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Try the number trick with 31 and 12. What do you get? Does it always work?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Show two ways to work out 16 × 25 and say which you prefer.",
-       "lines": 3
-      },
-      {
-       "t": "draw",
-       "p": "Draw a grid or array to show why 7 × 8 = 7 × 5 + 7 × 3."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Cut a rectangle: the distributive law",
-   "day": 4,
-   "question": "If you cut a rectangle into two parts, how are the areas of the parts related to the area of the whole?",
-   "need": [
-    "1 cm squared paper",
-    "scissors",
-    "pencil"
-   ],
-   "steps": [
-    "Draw a rectangle 7 cm by 8 cm on squared paper. Count the squares or multiply to find its area.",
-    "Draw a line to cut it into a 7 by 5 part and a 7 by 3 part.",
-    "Find the area of each part. Add them. Compare with the whole.",
-    "Cut along the line and slide the parts apart to check that you have all the squares.",
-    "Do the same for 12 by 7: cut it into 10 by 7 and 2 by 7."
-   ],
-   "predict": "Ask: 'Will the two small areas add to the big one? How can you be sure without counting every square?'",
-   "observe": "7 × 8 = 56, and 7 × 5 + 7 × 3 = 35 + 21 = 56. 12 × 7 = 84, and 10 × 7 + 2 × 7 = 70 + 14 = 84. The parts always add up to the whole.",
-   "why": "A rectangle's area is length times width. Cutting a rectangle's width into two parts makes two smaller rectangles with the same length. They together fill exactly the first rectangle, so their areas add up. This is the distributive law: a × (b + c) = a × b + a × c.",
-   "safety": "Use safe scissors.",
-   "time": "20 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "What does your calculator say?",
-   "day": 5,
-   "question": "Do all calculators follow the rule that multiplication comes before addition?",
-   "need": [
-    "as many calculators as you can find: a phone, a shop calculator, a computer",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Write the sum 4 + 9 × 5. Predict what each calculator will show.",
-    "Press the keys in order: 4, +, 9, ×, 5, =. Write the answer from each calculator.",
-    "Try 20 - 4 × 3 and 6 + 8 ÷ 2 in the same way.",
-    "Make a table of the calculator, the sum and its answer.",
-    "Say which calculators follow the rule and which do not."
-   ],
-   "predict": "Ask: 'Will every calculator give the same answer? Which would you trust?'",
-   "observe": "Many scientific calculators and computer programs give 49, 8 and 10. Some simple calculators work from left to right as keys are pressed and give 65, 48 and 7. The results depend on the calculator.",
-   "why": "The calculator is programmed by people. Some simple calculators carry out each step the moment you press the next key. Others store the whole sum and follow the agreed order. The order rule is a convention that people agreed so that the same sum has the same answer everywhere. A program must be told it.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Number trick (page 190)",
-   "day": 6,
-   "mins": 15,
-   "need": [
-    "paper and pencil"
-   ],
-   "steps": [
-    "Write two different 2-digit numbers, for example 23 and 47. Call them first and second.",
-    "Multiply the first by 5. Add 36. Multiply the answer by 20. Add the second number. Subtract 720.",
-    "Write the answer. Look at it next to your two numbers.",
-    "Try three more pairs. Does the answer always show your two numbers next to each other?",
-    "Try to explain why: the first number times 5, plus 36, times 20 is 100 times the first number plus 720. Adding the second and taking away 720 leaves 100 times the first plus the second."
-   ],
-   "outcome": "A trick that works for any pair of 2-digit numbers, with a reason found using the laws of arithmetic."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: do bees count?",
-   "day": 7,
-   "mins": 8,
-   "need": [
-    "paper and pencil"
-   ],
-   "steps": [
-    "Read: in a 1995 study, Lars Chittka and Karl Geiger trained honeybees to find sugar water after a number of landmarks, and the bees seemed able to count up to about four.",
-    "Read: in 2018 a group of scientists in Australia and France reported that honeybees can treat zero as a number smaller than one. In 2019 a similar group reported that bees could learn to add or subtract one.",
-    "Draw 1, 2, 3 and 4 dots on cards. Ask your child to say which cards they can see the number of without counting.",
-    "Say what you think a bee does: counts, or sees patterns?",
-    "Say what is not known: scientists still argue about how bees do this, and whether it is counting as we do it."
-   ],
-   "outcome": "A look at what scientists have reported about honeybees and number, with honest doubts."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: mental sums at the shop",
-   "day": 3,
-   "mins": 11,
-   "need": [
-    "price cards",
-    "coins or paper money",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make six price cards, such as pencils 4 rupees each, pens 5 each, notebooks 25 each, ghee sachets 15 each.",
-    "Buy these: 25 pencils, 18 pens, 4 notebooks, 6 sachets. Work out each bill in your head. Which friendly pairs helped (25 and 4, 2 and 5)?",
-    "Check each bill with the distributive or associative law and write the working.",
-    "Swap roles. The shopkeeper says a price; the buyer finds the cost of 19 of them using 20 minus 1.",
-    "Ask: which method was fastest? Why?"
-   ],
-   "outcome": "Shop bills worked out by using laws of arithmetic, in your head."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Emmy Noether (1882 to 1935), Germany, later the United States",
-   "idea": "Noether studied which rules a system of numbers or objects must follow. She was a leader in the area of mathematics called abstract algebra. In some systems, such as the ones the Irish mathematician William Rowan Hamilton found in 1843 or those of matrices, multiplying in a different order gives a different answer, so the commutative law fails. Noether showed how to study what is left when laws are changed or dropped.",
-   "then": "As a woman she was not allowed to be a paid lecturer at the University of Göttingen for several years; some of her lectures were announced under a male colleague's name. Many leading mathematicians, including David Hilbert and Albert Einstein, praised her work. In 1933 she lost her post because she was Jewish, and moved to the United States.",
-   "now": "Her ideas are central to modern algebra and physics. Laws of arithmetic are now seen as choices of rules, and mathematicians study many different systems with different laws.",
-   "status": "accepted",
-   "ask": "If the commutative law were dropped, what ordinary jobs, like putting on socks and shoes, would then be better described? Who might have decided Noether's work should not be paid, and what could that tell us about whose work is counted?",
-   "day": 7
-  },
-  {
-   "id": "v2",
-   "who": "Brahmagupta (born 598 CE, died about 668 CE), India",
-   "idea": "In 628 CE Brahmagupta wrote the Brahmasphutasiddhanta, one of the first books known to give rules for arithmetic with zero and with negative numbers, called debts and fortunes. For example, he wrote that a debt taken from zero is a fortune, and a fortune taken from zero is a debt.",
-   "then": "His rules were studied in India and the Arab world, and later in Europe. Some of his rules are still correct. He also said zero divided by zero is zero, which is not accepted today.",
-   "now": "Zero and negative numbers are used everywhere. Mathematicians now say that dividing by zero is not defined, because no answer fits the rules we want numbers to follow.",
-   "status": "accepted",
-   "ask": "Brahmagupta's rules are agreements about how zero and debts behave. What would you need to check to be sure an agreement about numbers is a good one?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "What is the commutative law? Give one example with adding and one with multiplying.",
-   "a": "We can swap the numbers and get the same answer. 7 + 38 = 38 + 7, and 5 × 12 = 12 × 5."
-  },
-  {
-   "q": "Do subtracting and dividing follow the commutative law? Show an example.",
-   "a": "No. 10 - 4 is 6 but 4 - 10 is not 6. 12 ÷ 4 is 3 but 4 ÷ 12 is not 3."
-  },
-  {
-   "q": "Use the associative law to work out 25 × 17 × 4.",
-   "a": "25 × 4 × 17 = 100 × 17 = 1 700."
-  },
-  {
-   "q": "Use the distributive law to work out 36 × 8.",
-   "a": "30 × 8 + 6 × 8 = 240 + 48 = 288."
-  },
-  {
-   "q": "Work out 6 + 7 × 9 and say which operation comes first.",
-   "a": "69. Multiplication comes first: 6 + 63."
-  },
-  {
-   "q": "Marcus works out 19 × 4 as 80 - 1. What mistake did he make?",
-   "a": "He took away 1, but the extra is one lot of 4, so the answer is 80 - 4 = 76."
-  },
-  {
-   "q": "Is the order of operations a fact about numbers or an agreement?",
-   "a": "An agreement, so everyone reads a sum the same way."
-  },
-  {
-   "q": "Why does 12 × 7 = 10 × 7 + 2 × 7?",
-   "a": "Cutting the rectangle into two gives two smaller rectangles whose areas add up to the whole."
-  }
- ]
 }

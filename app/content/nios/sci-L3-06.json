@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Sun-Moon-Stars, Day-Night and Seasons",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 6 (pages 81–92), 2016",
-  "summary": "Through a classroom story where Sarika, Raju, Mahesh and their friends ask about Chanda Mama, Sheshnag and the Saptarishi, your child learns what the Sun, Moon, stars, planets and satellites really are, and how the spinning Earth gives us day and night while its yearly trip round the Sun gives us seasons. Hands-on models, a scale walk and night-sky watching test each idea, and the lesson honestly corrects two places where the book itself has slipped: the direction the Earth spins and the real cause of seasons.",
+  "summary": "Through a classroom story where children ask about Chanda Mama, Sheshnag and the Saptarishi, the book teaches what the Sun, Moon, stars, planets and satellites are. It explains day and night from the spinning Earth and seasons from its yearly trip round the Sun. Hands-on models, a scale walk and night-sky watching test each idea, and the book itself has two slips to correct: the direction the Earth spins, and the cause of seasons.",
   "goals": [
     "By the end your child can tell a star from a planet and a satellite, name the eight planets in order from the Sun, and explain why Pluto is now called a dwarf planet.",
     "By the end your child can explain, with a ball and torch, that day and night happen because the Earth spins on its axis once in about 24 hours, from west to east.",
@@ -16,19 +16,58 @@
     "By the end your child can explain how scientists like Galileo and Meghnad Saha changed what people believed about the sky, and why scientists still argue about Pluto."
   ],
   "words": [
-    ["star", "a huge ball of very hot glowing gas that shines with its own light; the Sun is our nearest star"],
-    ["planet", "a large round body that goes round a star and shines only by reflecting the star's light, like the Earth"],
-    ["satellite", "a body that goes round a planet; the Moon is the Earth's natural satellite"],
-    ["solar system", "the Sun and everything that goes round it: eight planets, their moons, dwarf planets, asteroids and comets"],
-    ["axis", "an imaginary line through the Earth from the North Pole to the South Pole, around which it spins"],
-    ["rotation", "the Earth spinning on its axis, once in about 24 hours; it causes day and night"],
-    ["revolution", "the Earth's journey round the Sun, once in about 365 and a quarter days; with the tilted axis, it causes seasons"],
-    ["orbit", "the path a planet or moon follows as it goes round"],
-    ["constellation", "a group of stars that people see as a pattern, like the Saptarishi (Ursa Major)"],
-    ["Milky Way", "our galaxy, a huge family of billions of stars; we see it as a faint white band called Akash Ganga"],
-    ["Shukla Paksha", "the bright fortnight, from Amavasya to Poornima, when the Moon grows each night"],
-    ["Krishna Paksha", "the dark fortnight, from Poornima to Amavasya, when the Moon shrinks each night"],
-    ["superstition", "a belief that is not based on evidence, like the Earth resting on a cow's horns"]
+    [
+      "star",
+      "a huge ball of very hot glowing gas that shines with its own light; the Sun is our nearest star"
+    ],
+    [
+      "planet",
+      "a large round body that goes round a star and shines only by reflecting the star's light, like the Earth"
+    ],
+    [
+      "satellite",
+      "a body that goes round a planet; the Moon is the Earth's natural satellite"
+    ],
+    [
+      "solar system",
+      "the Sun and everything that goes round it: eight planets, their moons, dwarf planets, asteroids and comets"
+    ],
+    [
+      "axis",
+      "an imaginary line through the Earth from the North Pole to the South Pole, around which it spins"
+    ],
+    [
+      "rotation",
+      "the Earth spinning on its axis, once in about 24 hours; it causes day and night"
+    ],
+    [
+      "revolution",
+      "the Earth's journey round the Sun, once in about 365 and a quarter days; with the tilted axis, it causes seasons"
+    ],
+    [
+      "orbit",
+      "the path a planet or moon follows as it goes round"
+    ],
+    [
+      "constellation",
+      "a group of stars that people see as a pattern, like the Saptarishi (Ursa Major)"
+    ],
+    [
+      "Milky Way",
+      "our galaxy, a huge family of billions of stars; we see it as a faint white band called Akash Ganga"
+    ],
+    [
+      "Shukla Paksha",
+      "the bright fortnight, from Amavasya to Poornima, when the Moon grows each night"
+    ],
+    [
+      "Krishna Paksha",
+      "the dark fortnight, from Poornima to Amavasya, when the Moon shrinks each night"
+    ],
+    [
+      "superstition",
+      "a belief that is not based on evidence, like the Earth resting on a cow's horns"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -71,8 +110,73 @@
           "ref": "e3"
         }
       ],
-      "need": ["NIOS EVS Level A book, pages 81–83", "a straight stick, a pot of soil or a bottle of sand", "a big sheet of paper, tape, ruler and pencil", "a phone compass and clock"],
-      "prep": [{"task": "Find a spot that stays sunny from morning to afternoon for the shadow clock", "when": "night before"}]
+      "need": [
+        "NIOS EVS Level A book, pages 81–83",
+        "a straight stick, a pot of soil or a bottle of sand",
+        "a big sheet of paper, tape, ruler and pencil",
+        "a phone compass and clock"
+      ],
+      "prep": [
+        {
+          "task": "Find a spot that stays sunny from morning to afternoon for the shadow clock",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 81–83",
+      "book": "A classroom story where children share old tales about the Sun, Moon and Earth, and the teacher begins to correct them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the Sun go at night? Why does the Moon change shape? What are stars made of?\"",
+          "why": "Your child says what they think before learning anything. They will check these answers at the end and see how their ideas changed.",
+          "good": "Any answer is welcome. Many children say the Sun goes behind a mountain or to sleep.",
+          "next": "Write the answers down without correcting. Say: \"Keep these. At the end you will check them yourself.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people made up stories about the sky, like the Earth standing on a cow's horns or Sheshnag?\"",
+          "why": "Long ago people had no telescopes or spacecraft, so stories explained the sky and comforted children. Your child learns that stories can be about love or meaning without being science.",
+          "good": "\"They had no way to find out, so they told stories.\"",
+          "next": "Say gently: \"Stories about grandparents watching us from the stars are about love. The Earth does not stand on anything. It moves through space.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees the Sun's shadow change through the day and starts to guess whether the Sun moves or something else does."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the Sun moving across the sky, or is something else moving?\"",
+          "why": "Your child looks at the three shadow marks and has to explain them. Seeming to move is not the same as moving, and for thousands of years most people believed the Sun went round a still Earth.",
+          "good": "\"The Sun looks like it moves.\"",
+          "next": "Keep the question open until you have done the globe and torch.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Did the Earth break off from the Sun?",
+          "mins": 9,
+          "why": "Your child learns that even books carry old ideas and that good scientists check. In 1749 the French scientist Buffon suggested the planets were made from material knocked out of the Sun. Later evidence showed this was wrong. Today scientists think the Sun and planets formed together, about four and a half billion years ago, from a huge spinning cloud of gas and dust.",
+          "steps": [
+            "Tell the story of Buffon.",
+            "Say: \"Even books can carry old ideas. Good scientists check.\"",
+            "Ask: \"Buffon's idea was clever but wrong. How do telescopes that see dust discs around young stars help us decide how our own solar system was born?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Sun never stops shining. When it is night for us, where is the Sun?\"",
+          "why": "The Sun is always shining on one half of the Earth. Night is the half turned away, with the body of the Earth between us and the Sun.",
+          "good": "\"It is shining on the other side of the Earth.\"",
+          "next": "Say: \"When it sets for us, it is rising for someone else.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -106,8 +210,75 @@
           "ref": "v2"
         }
       ],
-      "need": ["NIOS EVS book pages 83–84", "a ball for the Sun and 8 paper chits with planet names", "a long open space of about 40 steps", "notebook and pencil"],
-      "prep": [{"task": "Write the 8 planet chits and find a corridor, lane or park where you can walk 30–40 steps in a straight line", "when": "morning"}]
+      "need": [
+        "NIOS EVS book pages 83–84",
+        "a ball for the Sun and 8 paper chits with planet names",
+        "a long open space of about 40 steps",
+        "notebook and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Write the 8 planet chits and find a corridor, lane or park where you can walk 30–40 steps in a straight line",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 83–84",
+      "book": "Says the Sun is a star, tells stars from planets, and names the planets.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is the Sun called a star? Why is the Earth called a planet?\"",
+          "why": "Your child learns that a star shines with its own light and a planet goes round the Sun and only reflects its light. The Sun shines because deep inside, hydrogen is squeezed into helium and gives out enormous heat and light.",
+          "good": "\"The Sun makes its own light. The Earth goes round the Sun.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Planet order rhyme",
+          "mins": 5,
+          "why": "Your child learns the eight planets in order from the Sun, with one fact each.",
+          "steps": [
+            "Teach: \"My Very Educated Mother Just Served Us Noodles\" (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune).",
+            "Your child says it three times, then writes the planets in order.",
+            "Add one fact each: Mercury is closest and fastest, Venus is hottest and the bright evening star, Earth is the only planet where we know life exists, Mars looks red, Jupiter is the biggest, Saturn has bright rings, Uranus spins tipped on its side, Neptune is farthest and windy."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child feels how far apart the planets are, and sees that the Sun's family is mostly empty space."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which planets are close together and which are far apart? Why does it take years to send a spacecraft to Neptune?\"",
+          "why": "Your child reads the scale walk: the four rocky planets are crowded near the Sun and the four giants are spread far out.",
+          "good": "\"The small ones are close to the Sun and the big ones far out. Neptune is very far.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says the Earth spins from east to west. Which way do you think it really spins?\"",
+          "why": "The Earth spins from west to east, and that is why the Sun seems to rise in the east. Your child learns that even a book can slip, and you will test it with a globe.",
+          "good": "\"West to east.\"",
+          "next": "Keep the answer until you do the globe and torch test."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Is Pluto a planet?",
+          "mins": 10,
+          "why": "Your child learns that scientists agree on what Pluto is like but not on what to call it. Pluto was found in 1930. From 1992 astronomers found many icy bodies beyond Neptune, and in 2005 one about Pluto's size, later named Eris. In 2006 the International Astronomical Union voted that a planet must go round the Sun, be round, and have cleared its path of other bodies. Pluto shares its path, so it was called a dwarf planet. Some planetary scientists, such as Alan Stern, still disagree.",
+          "steps": [
+            "Read the book's line on page 84 about Pluto.",
+            "Tell both sides.",
+            "Ask: \"Which rule for a planet do you think is best, and would Pluto pass your rule?\"",
+            "Do not give an answer. Praise reasons. Pluto would be about 40 steps from the Sun on your scale walk."
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -140,8 +311,76 @@
           "do": "Ask aloud and let your child answer from today's model: 1. 'Does the Moon make its own light?' (No, it reflects sunlight.) 2. 'About how many days from Amavasya to Poornima?' (About 15: the book says fifteen; the full cycle is about 29 and a half days.) 3. 'Why do we see only part of the Moon on most nights?' (We see only part of its sunlit half.) 4. 'Name a festival on Poornima and one on Amavasya.' (Holi or Guru Nanak Jayanti; Deepawali.) 5. 'Is Chanda Mama really angry if you do not drink milk?' (No, the Moon is a rocky ball with no feelings, but drinking milk is still good for you.) Write the answers in the notebook."
         }
       ],
-      "need": ["NIOS EVS book pages 84–85", "a lamp or phone torch, a ball or an orange on a pencil", "a room that can be darkened", "binoculars if you have them"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 84–85",
+        "a lamp or phone torch, a ball or an orange on a pencil",
+        "a room that can be darkened",
+        "binoculars if you have them"
+      ],
+      "prep": [],
+      "pages": "Pages 84–85",
+      "book": "Explains satellites and the Moon, and Shukla and Krishna Paksha.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a satellite? How many natural satellites does the Earth have?\"",
+          "why": "Your child learns that a satellite goes round a planet, and that the Earth has one, the Moon. Mars has 2, and astronomers keep finding more moons round the giant planets, with Saturn now having well over a hundred.",
+          "good": "\"A body that goes round a planet. The Moon.\"",
+          "next": "Say India also launches satellites for weather forecasts, and Chandrayaan-3 landed near the Moon's south pole in August 2023."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ball-and-lamp Moon phases",
+          "mins": 12,
+          "need": "A lamp, a ball or orange, a pencil",
+          "why": "Your child sees that half of the Moon is always lit by the Sun, and that we see different amounts of the lit half as the Moon goes round the Earth.",
+          "steps": [
+            "Darken a room. Put a lamp without a shade (or a phone torch on books) on one side: the Sun.",
+            "Your child holds a ball or orange on a pencil at arm's length, a little above their head. Their head is the Earth.",
+            "They turn slowly to the left and watch the lit part: dark (Amavasya), thin crescent, half, nearly full, full (Poornima) when the lamp is behind them, then shrinking.",
+            "Ask: \"Does the ball ever stop being half-lit?\" (No.)",
+            "Ask: \"From Amavasya to Poornima, which Paksha?\" (Shukla Paksha, then Krishna Paksha the other way.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the Moon make its own light? About how many days from Amavasya to Poornima?\"",
+          "why": "Your child recalls what the model showed: the Moon only reflects sunlight, and the full cycle is about 29 and a half days (about 15 from Amavasya to Poornima).",
+          "good": "\"No, it reflects sunlight. About 15 days.\"",
+          "next": "Ask them to name a festival on Poornima (Holi, Guru Nanak Jayanti) and one on Amavasya (Deepawali)."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is Chanda Mama really angry if you do not drink milk?\"",
+          "why": "Your child separates a loving story from science: the Moon is a rocky ball with no feelings, though drinking milk is still good for you.",
+          "good": "\"No, the Moon is just a rocky ball.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Galileo and the moons of Jupiter",
+          "mins": 10,
+          "why": "Your child learns how one man's evidence changed what people believed. In January 1610 Galileo pointed his home-made telescope at Jupiter and saw four small points of light that changed position night after night. He worked out they were moons going round Jupiter, proof that not everything goes round the Earth. Some people doubted what he saw.",
+          "steps": [
+            "Tell the story.",
+            "Ask: \"Some people doubted what Galileo saw through his telescope. Why might someone doubt new evidence? What would you do if what you saw went against what everyone told you?\"",
+            "If you have binoculars, look at Jupiter on a clear night. It looks like a bright steady star, and held still on a wall, binoculars can show its biggest moons as tiny dots."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aryabhata wrote in India in 499 CE that the Earth turns, a thousand years before Copernicus. Why do you think we are often told only one name?\"",
+          "why": "Many science books credit Copernicus (1543) alone, but Aryabhata gave the example of a man in a moving boat who sees the shore move backwards. Your child learns that Indian thinkers were ahead of the usual story, and that good ideas are sometimes forgotten for a long time.",
+          "good": "\"The stories were written by other people.\"",
+          "next": "Ask: \"Was the boat a proof or a good argument?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -176,8 +415,70 @@
           "ref": "a2"
         }
       ],
-      "need": ["NIOS EVS book page 85", "two identical torches", "a candle or gas burner (adult use)", "a dark place to view the sky, a sky-map phone app if possible", "notebook, pencil and a red cloth over a torch for reading in the dark"],
-      "prep": [{"task": "Check the weather and a sky-map app to see when the Saptarishi is above the horizon tonight, and find a dark viewing spot", "when": "morning"}]
+      "need": [
+        "NIOS EVS book page 85",
+        "two identical torches",
+        "a candle or gas burner (adult use)",
+        "a dark place to view the sky, a sky-map phone app if possible",
+        "notebook, pencil and a red cloth over a torch for reading in the dark"
+      ],
+      "prep": [
+        {
+          "task": "Check the weather and a sky-map app to see when the Saptarishi is above the horizon tonight, and find a dark viewing spot",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 85, 91",
+      "book": "Explains why stars look small, constellations, the Saptarishi and the Milky Way.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If many stars are bigger than the Sun, why do they look so small?\"",
+          "why": "Your child learns that stars look small because they are extremely far away.",
+          "good": "\"They are very far away.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees with two torches that how bright or big a light looks depends on how far away it is."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Were the Saptarishi really seven rishis? What is the Milky Way?\"",
+          "why": "Your child learns that the seven stars are at different distances and only look close together from Earth, and that the Milky Way (Akash Ganga) is our galaxy, with billions of stars whose light blurs into a white band.",
+          "good": "\"No, that is a story. They are seven stars.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds the Saptarishi and Dhruv Tara in the real sky and learns how people use stars to find direction."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Meghnad Saha: reading starlight",
+          "mins": 8,
+          "why": "Your child learns how an Indian scientist worked out what stars are like without going near one. Meghnad Saha was born in a poor family in a village near Dhaka and had to fight hard to study. In 1920 he worked out an equation that lets astronomers read a star's temperature from its light.",
+          "steps": [
+            "Tell the story.",
+            "Show a candle or gas flame (adult): the blue part is hotter than the yellow part. Stars are like this too: bluish-white stars are hottest and reddish stars are cooler.",
+            "Ask: \"Saha learnt about stars only from their light. How can light from something so far away tell us what it is made of and how hot it is?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Sun you see at sunset is already just below the horizon, and its light left the Sun 8 minutes ago. Do we ever see things exactly as they are right now?\"",
+          "why": "Light takes time to travel, so we see the Sun and the stars as they were, not as they are. Your child begins to think about what seeing really is.",
+          "good": "\"No, we see old light.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -217,8 +518,80 @@
           "do": "Read out your child's Day 1 answer to 'Where does the Sun go at night?' and ask: 'Would you change it now? What is your new answer, and what showed you?' A good answer: 'The Sun doesn't go anywhere. Our side of the Earth turns away from it; the globe and torch showed me.' Praise the change of mind: that is what scientists do when they get new evidence."
         }
       ],
-      "need": ["NIOS EVS book pages 86–87", "a globe, or a ball, a long pin or knitting needle and a small sticker", "a torch or lamp", "worksheet ws1", "the Day 1 answers"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 86–87",
+        "a globe, or a ball, a long pin or knitting needle and a small sticker",
+        "a torch or lamp",
+        "worksheet ws1",
+        "the Day 1 answers"
+      ],
+      "prep": [],
+      "pages": "Pages 86–87",
+      "book": "Explains that the spinning Earth gives day and night, and where weekday names come from.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the Sun really rise and set? How long does the Earth take to spin once?\"",
+          "why": "Your child learns that the Sun stays in place and shines all the time, and the Earth spins once in about 24 hours so the Sun only seems to rise and set.",
+          "good": "\"No, we turn. About 24 hours.\"",
+          "next": "The book says on page 81 that day and night come from the Earth going round the Sun. The book is right on page 87: it is the spin."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child works out with a globe and torch which way the Earth must spin for the Sun to rise in the east, and sees why it is day in India when it is night in the USA."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weekdays named after the sky",
+          "mins": 5,
+          "why": "Your child learns that the seven days are named after the seven moving lights ancient people could see: the Sun, the Moon and five planets.",
+          "steps": [
+            "Make a table: Ravivar (Sun), Somvar (Moon), Mangalvar (Mars), Budhvar (Mercury), Guruvar (Jupiter), Shukravar (Venus), Shanivar (Saturn).",
+            "Ask: \"Why are Uranus and Neptune not in the week?\" (They are too faint to see easily without a telescope.)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Would you change your first answer about where the Sun goes at night? What showed you?\"",
+          "why": "Your child compares what they said at the start with what they know now and sees how their ideas changed, which is what scientists do with new evidence.",
+          "good": "\"The Sun doesn't go anywhere. Our side of the Earth turns away from it.\"",
+          "next": "Praise the change of mind."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You are moving at nearly 1,500 kilometres an hour right now and notice nothing. What else might be true that you do not notice?\"",
+          "why": "Your child thinks about things that are real but cannot be felt, like the Earth's spin, the air pressing on them and the light from stars.",
+          "good": "\"Many things.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Somewhere on the Earth it is always sunrise. Is there ever a moment when the whole world is asleep?\"",
+          "why": "Your child tests the idea with the globe and torch: there is always a place on the day-night line.",
+          "good": "\"No, because the Earth is always turning.\"",
+          "next": "Ask: \"Who is awake at night so that our milk, bread and medicine are ready in the morning?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We still say 'the Sun rises'. Are there other things we say that are not really true?\"",
+          "why": "Your child notices words from older ideas, such as 'the Moon follows our car' or 'a shooting star'.",
+          "good": "\"A shooting star is a rock burning up.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -258,8 +631,73 @@
           "ref": "ws2"
         }
       ],
-      "need": ["NIOS EVS book pages 87–89, 92", "a torch, squared paper and a pencil", "2 small pieces of chocolate or ghee, 2 steel plates", "the globe or ball with a pin from Day 5", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 87–89, 92",
+        "a torch, squared paper and a pencil",
+        "2 small pieces of chocolate or ghee, 2 steel plates",
+        "the globe or ball with a pin from Day 5",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 87–89, 92",
+      "book": "Explains seasons (with a slip in the book about distance) and names India's six seasons.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says summer comes when the Earth is nearest to the Sun. But the Earth is nearest in early January. Is it summer in India in January?\"",
+          "why": "Your child checks the book's reason against a fact and finds it does not fit: it is winter in India in January and summer in Australia. If distance caused seasons, both halves of the world would be hot together.",
+          "good": "\"No, it is winter. So distance cannot be the reason.\"",
+          "next": "Say: \"Scientists know the real reason is the tilt of the Earth's axis. Let's test it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that slanting light spreads over a bigger area and warms less, which is why tilt gives us seasons."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "India's six seasons",
+          "mins": 7,
+          "why": "Your child names the six traditional seasons of India and ties them to what they see around them.",
+          "steps": [
+            "Make a ring of six: Vasant (spring, mid-March to mid-May), Grishma (summer, mid-May to mid-July), Varsha (monsoon, mid-July to mid-September), Sharad (early autumn, mid-September to mid-November), Hemant (pre-winter, mid-November to mid-January), Shishir (winter, mid-January to mid-March).",
+            "Add festivals: Holi, Dussehra, Deepawali, Makar Sankranti.",
+            "Months differ across India. Kerala's monsoon starts in early June, Rajasthan's much later.",
+            "Ask: \"Which season is it now? What clues do you see: clothes, fruits, festivals?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it night on the far side of the Earth? How many days does the Earth take to go round the Sun?\"",
+          "why": "Your child ties together spin and orbit: the spin gives day and night, and the trip round the Sun takes about 365 and a quarter days, which is why we add a leap day every four years.",
+          "good": "\"Because sunlight cannot reach it. About 365 days.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which way does the Earth spin? Water in a sink swirls one way in India and the other way in Australia. True?\"",
+          "why": "The Earth's spin does turn huge storms like cyclones, but a sink is far too small for it to matter. The sink's shape and how the water was poured decide the swirl.",
+          "good": "\"No, the sink is too small.\"",
+          "next": "Say a common belief can be partly true and still wrong in a small case."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the Sun straight overhead at noon everywhere?\"",
+          "why": "In most of the world the Sun is never exactly overhead. In places between the equator and the Tropic of Cancer, like Bengaluru and Chennai, there are only two days a year with no noon shadow. People in India call them Zero Shadow Days.",
+          "good": "\"No.\"",
+          "next": "Ask them to guess what day it would be where you live."
+        }
+      ]
     },
     {
       "n": 7,
@@ -292,8 +730,75 @@
           "do": "Your child is now the teacher, like the teacher with the globe in the book. Using the globe and torch, the ball and lamp, the shadow clock paper and the night-sky drawing, they teach you (or a grandparent) in 5 minutes: star, planet and satellite; the eight planets; day and night; phases of the Moon; and the real reason for seasons. Ask two 'student' questions, the kind the children in the book asked: 'Does the Earth stand on a cow's horns?' and 'Is it summer because we are close to the Sun?' Finally, read your child's Day 1 answers aloud and let them correct each one."
         }
       ],
-      "need": ["NIOS EVS book pages 89–91", "worksheet ws3", "the globe and torch, ball and lamp, shadow clock paper and night-sky drawing", "the Day 1 answers"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 89–91",
+        "worksheet ws3",
+        "the globe and torch, ball and lamp, shadow clock paper and night-sky drawing",
+        "the Day 1 answers"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Revises the lesson with a summary and practice questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the Moon's light its own? Is a satellite a body that goes round the Sun? Do seasons come from distance?\"",
+          "why": "Your child sorts true from false using what they have tested this week. The Moon reflects light, a satellite goes round a planet, and seasons come from the tilt, not distance.",
+          "good": "\"No, no, and no.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When are day and night equal, and when is the longest day?\"",
+          "why": "Your child learns that day and night are about equal around 21 March and 23 September, the longest day is about 21 June, and the longest night about 21–22 December.",
+          "good": "\"21 March and 23 September; 21 June.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and teaches you or a grandparent for 5 minutes using the globe and torch, ball and lamp, shadow paper and night-sky drawing.",
+            "Ask two student questions: \"Does the Earth stand on a cow's horns?\" and \"Is it summer because we are close to the Sun?\"",
+            "Then read their first answers aloud and let them correct each one."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you lived on the Moon, where one day lasts about a month, how would you know when to sleep?\"",
+          "why": "Your child thinks about body clocks and why we sleep when it is dark, and about astronauts who see 16 sunrises a day.",
+          "good": "\"By a clock.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The night is when owls, bats, moths and many frogs live their busiest lives. When we light up the night, whose world are we changing?\"",
+          "why": "Your child thinks about other living beings who need the dark, and can look at the insects around a street lamp tonight.",
+          "good": "\"The night animals'.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aryabhata believed the Earth turns but could not prove it. When is it right to believe something before it is proved?\"",
+          "why": "Your child thinks about good reasons and proof. Most people around Aryabhata disagreed, yet he gave a careful argument.",
+          "good": "\"When you have good reasons.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -303,21 +808,114 @@
       "title": "Sun, Moon and planets",
       "day": 5,
       "sections": [
-        ["A. Stars, planets and satellites", [
-          {"t": "match", "p": "Match each word to its meaning.", "pairs": [["Star", "Shines with its own light"], ["Planet", "Goes round a star and reflects its light"], ["Satellite", "Goes round a planet"], ["Constellation", "A group of stars seen as a pattern"]]},
-          {"t": "fill", "p": "The Earth's only natural satellite is the ____.", "a": ["Moon", "moon"]},
-          {"t": "mcq", "p": "Which is the correct order of the first four planets from the Sun?", "opts": ["Earth, Mars, Venus, Mercury", "Mercury, Venus, Earth, Mars", "Venus, Mercury, Mars, Earth", "Mars, Earth, Mercury, Venus"], "a": 1}
-        ]],
-        ["B. The Moon", [
-          {"t": "mcq", "p": "The night when we cannot see the Moon at all is called:", "opts": ["Poornima", "Amavasya", "Shukla Paksha", "Sankranti"], "a": 1},
-          {"t": "fill", "p": "The bright fortnight, when the Moon grows each night, is called ____ Paksha.", "a": ["Shukla"]},
-          {"t": "mcq", "p": "Where does the Moon's light come from?", "opts": ["Its own fire", "Sunlight reflected from it", "The stars", "The Earth's lamps"], "a": 1}
-        ]],
-        ["C. Day and night", [
-          {"t": "fill", "p": "The Earth spins once on its axis in about ____ hours.", "a": ["24", "twenty-four"]},
-          {"t": "mcq", "p": "Why do we have day and night?", "opts": ["The Sun goes round the Earth", "The Earth spins on its axis, so each place turns towards and away from the Sun", "Clouds cover the Sun at night", "The Sun switches off"], "a": 1},
-          {"t": "draw", "p": "Draw the Earth with the Sun on one side. Colour the day side yellow and the night side dark blue, and mark India on the day side."}
-        ]]
+        [
+          "A. Stars, planets and satellites",
+          [
+            {
+              "t": "match",
+              "p": "Match each word to its meaning.",
+              "pairs": [
+                [
+                  "Star",
+                  "Shines with its own light"
+                ],
+                [
+                  "Planet",
+                  "Goes round a star and reflects its light"
+                ],
+                [
+                  "Satellite",
+                  "Goes round a planet"
+                ],
+                [
+                  "Constellation",
+                  "A group of stars seen as a pattern"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The Earth's only natural satellite is the ____.",
+              "a": [
+                "Moon",
+                "moon"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the correct order of the first four planets from the Sun?",
+              "opts": [
+                "Earth, Mars, Venus, Mercury",
+                "Mercury, Venus, Earth, Mars",
+                "Venus, Mercury, Mars, Earth",
+                "Mars, Earth, Mercury, Venus"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. The Moon",
+          [
+            {
+              "t": "mcq",
+              "p": "The night when we cannot see the Moon at all is called:",
+              "opts": [
+                "Poornima",
+                "Amavasya",
+                "Shukla Paksha",
+                "Sankranti"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The bright fortnight, when the Moon grows each night, is called ____ Paksha.",
+              "a": [
+                "Shukla"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Where does the Moon's light come from?",
+              "opts": [
+                "Its own fire",
+                "Sunlight reflected from it",
+                "The stars",
+                "The Earth's lamps"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Day and night",
+          [
+            {
+              "t": "fill",
+              "p": "The Earth spins once on its axis in about ____ hours.",
+              "a": [
+                "24",
+                "twenty-four"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do we have day and night?",
+              "opts": [
+                "The Sun goes round the Earth",
+                "The Earth spins on its axis, so each place turns towards and away from the Sun",
+                "Clouds cover the Sun at night",
+                "The Sun switches off"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "Draw the Earth with the Sun on one side. Colour the day side yellow and the night side dark blue, and mark India on the day side."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -326,20 +924,103 @@
       "title": "Spin, tilt and orbit",
       "day": 6,
       "sections": [
-        ["A. Shadows and spinning", [
-          {"t": "write", "p": "In our shadow clock, the shadow pointed west in the morning and east in the afternoon. Explain why, using the spinning Earth.", "lines": 3},
-          {"t": "mcq", "p": "The Sun rises in the east because the Earth spins:", "opts": ["From east to west", "From west to east", "From north to south", "It does not spin"], "a": 1},
-          {"t": "write", "p": "It is 8 pm in Delhi. Is it day or night in New York, on the other side of the Earth? How do you know?", "lines": 2}
-        ]],
-        ["B. Seasons", [
-          {"t": "mcq", "p": "In the torch test, the slanting torch made a bigger, dimmer patch. What does this tell us about winter sunlight?", "opts": ["It is closer", "It comes at a slant, so the same light is spread over more ground and warms it less", "It is a different colour", "It is brighter"], "a": 1},
-          {"t": "write", "p": "The Earth is nearest the Sun in early January. Use this fact to show that distance is not the cause of India's seasons.", "lines": 3},
-          {"t": "table", "p": "Fill in India's six seasons.", "cols": ["Season", "Months (about)", "One clue: weather, fruit or festival"], "rows": 6, "prefill": ["Vasant", "Grishma", "Varsha", "Sharad", "Hemant", "Shishir"]}
-        ]],
-        ["C. Far and near", [
-          {"t": "mcq", "p": "Many stars are bigger than the Sun. They look tiny because:", "opts": ["They are made of ice", "They are very far away", "They are behind clouds", "They are planets"], "a": 1},
-          {"t": "sort", "p": "Sort these into what makes its own light and what reflects light.", "items": ["Sun", "Moon", "Venus", "Pole Star", "Jupiter", "Saptarishi stars"], "cats": ["Makes its own light", "Reflects light"]}
-        ]]
+        [
+          "A. Shadows and spinning",
+          [
+            {
+              "t": "write",
+              "p": "In our shadow clock, the shadow pointed west in the morning and east in the afternoon. Explain why, using the spinning Earth.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "The Sun rises in the east because the Earth spins:",
+              "opts": [
+                "From east to west",
+                "From west to east",
+                "From north to south",
+                "It does not spin"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "It is 8 pm in Delhi. Is it day or night in New York, on the other side of the Earth? How do you know?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Seasons",
+          [
+            {
+              "t": "mcq",
+              "p": "In the torch test, the slanting torch made a bigger, dimmer patch. What does this tell us about winter sunlight?",
+              "opts": [
+                "It is closer",
+                "It comes at a slant, so the same light is spread over more ground and warms it less",
+                "It is a different colour",
+                "It is brighter"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "The Earth is nearest the Sun in early January. Use this fact to show that distance is not the cause of India's seasons.",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Fill in India's six seasons.",
+              "cols": [
+                "Season",
+                "Months (about)",
+                "One clue: weather, fruit or festival"
+              ],
+              "rows": 6,
+              "prefill": [
+                "Vasant",
+                "Grishma",
+                "Varsha",
+                "Sharad",
+                "Hemant",
+                "Shishir"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Far and near",
+          [
+            {
+              "t": "mcq",
+              "p": "Many stars are bigger than the Sun. They look tiny because:",
+              "opts": [
+                "They are made of ice",
+                "They are very far away",
+                "They are behind clouds",
+                "They are planets"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into what makes its own light and what reflects light.",
+              "items": [
+                "Sun",
+                "Moon",
+                "Venus",
+                "Pole Star",
+                "Jupiter",
+                "Saptarishi stars"
+              ],
+              "cats": [
+                "Makes its own light",
+                "Reflects light"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -348,19 +1029,65 @@
       "title": "Sky puzzles",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "fill", "p": "A year is about 365 and a quarter days. After 4 years the extra quarters add up to ____ whole day, which we add in a leap year.", "a": ["1", "one"]},
-          {"t": "write", "p": "On our scale walk, Earth was 1 step from the Sun and Neptune 30 steps. If light takes about 8 minutes to reach us from the Sun, roughly how long does it take to reach Neptune? Show your thinking.", "lines": 3},
-          {"t": "mcq", "p": "The Pole Star hardly moves all night while other stars move. Why?", "opts": ["It is stuck to the sky", "It lies almost exactly above the North Pole, in line with the Earth's spinning axis", "It is the biggest star", "It is a planet"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if the Earth's axis were not tilted at all? Would India have seasons? Explain.", "lines": 3},
-          {"t": "write", "p": "What if the Earth spun once a week instead of once a day? How would days and nights feel?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "In 2006 astronomers voted that Pluto is a dwarf planet; some scientists still call it a planet. What rule would you choose for what counts as a planet, and would Pluto pass?", "lines": 4},
-          {"t": "write", "p": "Some old stories say that animals hold up the Earth. What evidence would you show that the Earth floats in space?", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A year is about 365 and a quarter days. After 4 years the extra quarters add up to ____ whole day, which we add in a leap year.",
+              "a": [
+                "1",
+                "one"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "On our scale walk, Earth was 1 step from the Sun and Neptune 30 steps. If light takes about 8 minutes to reach us from the Sun, roughly how long does it take to reach Neptune? Show your thinking.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "The Pole Star hardly moves all night while other stars move. Why?",
+              "opts": [
+                "It is stuck to the sky",
+                "It lies almost exactly above the North Pole, in line with the Earth's spinning axis",
+                "It is the biggest star",
+                "It is a planet"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the Earth's axis were not tilted at all? Would India have seasons? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if the Earth spun once a week instead of once a day? How would days and nights feel?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "In 2006 astronomers voted that Pluto is a dwarf planet; some scientists still call it a planet. What rule would you choose for what counts as a planet, and would Pluto pass?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some old stories say that animals hold up the Earth. What evidence would you show that the Earth floats in space?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -370,7 +1097,12 @@
       "title": "Globe and torch: day, night and sunrise",
       "day": 5,
       "question": "Why do we have day and night, and which way must the Earth spin for the Sun to rise in the east?",
-      "need": ["a globe, or a ball with a long pin or knitting needle through it as the axis", "a small sticker to mark India", "a torch or lamp", "a room that can be darkened"],
+      "need": [
+        "a globe, or a ball with a long pin or knitting needle through it as the axis",
+        "a small sticker to mark India",
+        "a torch or lamp",
+        "a room that can be darkened"
+      ],
       "steps": [
         "Darken the room. Hold the torch still, pointing at the globe from about 1 metre: this is the Sun.",
         "Stick a small sticker on India.",
@@ -390,7 +1122,14 @@
       "title": "Torch-angle test: why winter sunlight is weaker",
       "day": 6,
       "question": "Does sunlight warm the ground more when it comes straight down or when it comes at a slant?",
-      "need": ["a torch", "squared paper (or paper ruled into 1 cm squares)", "a pencil and ruler", "2 small equal pieces of chocolate or ghee", "2 steel plates", "a sunny spot at about noon"],
+      "need": [
+        "a torch",
+        "squared paper (or paper ruled into 1 cm squares)",
+        "a pencil and ruler",
+        "2 small equal pieces of chocolate or ghee",
+        "2 steel plates",
+        "a sunny spot at about noon"
+      ],
       "steps": [
         "Hold the torch straight down, 20 cm above the squared paper. Draw round the bright patch and count the squares inside.",
         "Keep the torch 20 cm away but tilt it so the light falls at a slant. Draw round the patch and count again.",
@@ -410,7 +1149,12 @@
       "title": "The sun-shadow clock",
       "day": 1,
       "question": "How do the length and direction of a shadow change through one day?",
-      "need": ["a straight stick", "a pot of soil or a bottle of sand", "a big sheet of paper and tape", "a ruler, pencil, clock and phone compass"],
+      "need": [
+        "a straight stick",
+        "a pot of soil or a bottle of sand",
+        "a big sheet of paper and tape",
+        "a ruler, pencil, clock and phone compass"
+      ],
       "steps": [
         "Tape the paper flat on a sunny floor and stand the stick upright at its centre.",
         "Mark north on the paper using the compass.",
@@ -430,7 +1174,12 @@
       "title": "Near torch, far torch",
       "day": 4,
       "question": "Why do stars, many of which are bigger and brighter than the Sun, look like tiny dots?",
-      "need": ["two identical torches (or one torch moved)", "a long dark room, corridor or open space after dusk", "a helper", "notebook"],
+      "need": [
+        "two identical torches (or one torch moved)",
+        "a long dark room, corridor or open space after dusk",
+        "a helper",
+        "notebook"
+      ],
       "steps": [
         "Your child stands at one end. One torch is held 2 steps away, pointed at them.",
         "A helper holds the identical torch 15 to 20 steps away, also pointed at them.",
@@ -451,7 +1200,11 @@
       "title": "Scale walk of the solar system",
       "day": 2,
       "mins": 16,
-      "need": ["a ball for the Sun", "8 paper chits with planet names", "an open straight path of 30–40 steps"],
+      "need": [
+        "a ball for the Sun",
+        "8 paper chits with planet names",
+        "an open straight path of 30–40 steps"
+      ],
       "steps": [
         "Put the Sun ball at the start. One big step (about 1 m) is the distance from the Sun to the Earth.",
         "Drop Mercury at 0.4 m, Venus at 0.7 m, Earth at 1 m, Mars at 1.5 m.",
@@ -467,7 +1220,13 @@
       "title": "Night sky watch: Saptarishi and Dhruv Tara (Let's do and learn 4, page 91)",
       "day": 4,
       "mins": 15,
-      "need": ["a dark viewing place", "a sky-map phone app if possible", "a torch covered with red cloth", "notebook and pencil", "a warm shawl"],
+      "need": [
+        "a dark viewing place",
+        "a sky-map phone app if possible",
+        "a torch covered with red cloth",
+        "notebook and pencil",
+        "a warm shawl"
+      ],
       "steps": [
         "Go to the darkest spot you can and switch off nearby lights.",
         "Wait 10 minutes for your eyes to get used to the dark.",
@@ -522,13 +1281,37 @@
     }
   ],
   "check": [
-    {"q": "What is the difference between a star, a planet and a satellite?", "a": "A star shines with its own light, like the Sun. A planet goes round a star and reflects its light, like the Earth. A satellite goes round a planet, like the Moon round the Earth."},
-    {"q": "Name the eight planets in order from the Sun.", "a": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Pluto is now called a dwarf planet."},
-    {"q": "Why do we have day and night?", "a": "The Earth spins on its axis once in about 24 hours. The side facing the Sun has day; the side turned away has night."},
-    {"q": "Which way does the Earth spin, and how do you know?", "a": "From west to east. That is why the Sun appears to rise in the east and set in the west, as the globe-and-torch model showed."},
-    {"q": "Why does the Moon change shape, and what are Amavasya and Poornima?", "a": "The Moon is lit by the Sun, and as it goes round the Earth we see different amounts of its lit half. Amavasya is the new moon (we see none of the lit half); Poornima is the full moon (we see all of it)."},
-    {"q": "What really causes seasons?", "a": "The Earth's axis is tilted. As the Earth goes round the Sun, each half leans towards the Sun for part of the year (straighter sunlight and longer days: summer) and away for another part (slanting sunlight, shorter days: winter). It is not because the Earth comes nearer the Sun; it is actually nearest in January."},
-    {"q": "Why do stars bigger than the Sun look so small?", "a": "They are very much farther away, and far-away lights look smaller and dimmer."},
-    {"q": "How can you find the Pole Star, and why is it useful?", "a": "Find the Saptarishi (Ursa Major) and follow the two end stars of its bowl to the Pole Star (Dhruv Tara). It stays almost still above the north, so it shows the direction north at night."}
+    {
+      "q": "What is the difference between a star, a planet and a satellite?",
+      "a": "A star shines with its own light, like the Sun. A planet goes round a star and reflects its light, like the Earth. A satellite goes round a planet, like the Moon round the Earth."
+    },
+    {
+      "q": "Name the eight planets in order from the Sun.",
+      "a": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Pluto is now called a dwarf planet."
+    },
+    {
+      "q": "Why do we have day and night?",
+      "a": "The Earth spins on its axis once in about 24 hours. The side facing the Sun has day; the side turned away has night."
+    },
+    {
+      "q": "Which way does the Earth spin, and how do you know?",
+      "a": "From west to east. That is why the Sun appears to rise in the east and set in the west, as the globe-and-torch model showed."
+    },
+    {
+      "q": "Why does the Moon change shape, and what are Amavasya and Poornima?",
+      "a": "The Moon is lit by the Sun, and as it goes round the Earth we see different amounts of its lit half. Amavasya is the new moon (we see none of the lit half); Poornima is the full moon (we see all of it)."
+    },
+    {
+      "q": "What really causes seasons?",
+      "a": "The Earth's axis is tilted. As the Earth goes round the Sun, each half leans towards the Sun for part of the year (straighter sunlight and longer days: summer) and away for another part (slanting sunlight, shorter days: winter). It is not because the Earth comes nearer the Sun; it is actually nearest in January."
+    },
+    {
+      "q": "Why do stars bigger than the Sun look so small?",
+      "a": "They are very much farther away, and far-away lights look smaller and dimmer."
+    },
+    {
+      "q": "How can you find the Pole Star, and why is it useful?",
+      "a": "Find the Saptarishi (Ursa Major) and follow the two end stars of its bowl to the Pole Star (Dhruv Tara). It stays almost still above the north, so it shows the direction north at night."
+    }
   ]
 }

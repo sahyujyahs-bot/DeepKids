@@ -6,7 +6,7 @@
   "n": 10,
   "title": "Our Sky",
   "source": "NCERT Our Wondrous World, Class 4, Unit 5 'Our Environment', Chapter 10 (pages 152–163), Reprint 2026-27",
-  "summary": "Your child watches how the sky, the Sun and the behaviour of plants, animals and people change from morning to night, follows the Sun's apparent path from east to west, and discovers how shadows change in length and direction because of it, using a torch, a stick and a home-made sundial. At night they look for star patterns, keep a Moon diary to see its shapes change from Amavasya to Poornima, connect these shapes to calendars and festivals, and learn about India's Chandrayaan landing on the Moon.",
+  "summary": "The book shows how the sky, the Sun and the life around us change from morning to night, and how shadows change as the Sun seems to cross the sky. It then turns to the night sky, the Moon's changing shapes and how they link to festivals and calendars, and India's Chandrayaan mission to the Moon. The activities use sky pictures, a shadow stick, a sundial, hand shadows and puppets, star watching and a month-long Moon diary.",
   "goals": [
     "By the end your child can describe how the sky, the Sun's colour and the activities of birds, animals, plants and people change from morning to afternoon to night.",
     "By the end your child can explain that the Sun appears to rise in the east, climb highest around noon and set in the west, and that this is because the Earth spins, not because the Sun goes round us.",
@@ -16,18 +16,54 @@
     "By the end your child can find at least one star pattern such as the Saptarishi, and say what India's Chandrayaan missions have found out about the Moon."
   ],
   "words": [
-    ["sunrise", "the time in the morning when the Sun appears above the horizon in the east"],
-    ["sunset", "the time in the evening when the Sun goes down below the horizon in the west"],
-    ["horizon", "the line far away where the land or sea seems to meet the sky"],
-    ["shadow", "a dark shape made where an object blocks light; light travels in straight lines, so it cannot bend round the object"],
-    ["light source", "something that gives out its own light, like the Sun, a torch or a candle"],
-    ["sundial", "a device that tells the time from the position of a shadow cast by the Sun"],
-    ["star pattern", "a group of stars that seem to make a shape, like the Saptarishi (Seven Sages); astronomers call these constellations"],
-    ["phases of the Moon", "the changing shapes of the bright part of the Moon that we see over about a month"],
-    ["Poornima", "full Moon, when the whole round face of the Moon is lit and visible"],
-    ["Amavasya", "new Moon, when the Moon cannot be seen in the sky"],
-    ["rotate", "to spin around an imaginary line through the middle; the Earth rotates once a day"],
-    ["lander", "a spacecraft that lands gently on a moon or planet, like India's Vikram lander"]
+    [
+      "sunrise",
+      "the time in the morning when the Sun appears above the horizon in the east"
+    ],
+    [
+      "sunset",
+      "the time in the evening when the Sun goes down below the horizon in the west"
+    ],
+    [
+      "horizon",
+      "the line far away where the land or sea seems to meet the sky"
+    ],
+    [
+      "shadow",
+      "a dark shape made where an object blocks light; light travels in straight lines, so it cannot bend round the object"
+    ],
+    [
+      "light source",
+      "something that gives out its own light, like the Sun, a torch or a candle"
+    ],
+    [
+      "sundial",
+      "a device that tells the time from the position of a shadow cast by the Sun"
+    ],
+    [
+      "star pattern",
+      "a group of stars that seem to make a shape, like the Saptarishi (Seven Sages); astronomers call these constellations"
+    ],
+    [
+      "phases of the Moon",
+      "the changing shapes of the bright part of the Moon that we see over about a month"
+    ],
+    [
+      "Poornima",
+      "full Moon, when the whole round face of the Moon is lit and visible"
+    ],
+    [
+      "Amavasya",
+      "new Moon, when the Moon cannot be seen in the sky"
+    ],
+    [
+      "rotate",
+      "to spin around an imaginary line through the middle; the Earth rotates once a day"
+    ],
+    [
+      "lander",
+      "a spacecraft that lands gently on a moon or planet, like India's Vikram lander"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -52,15 +88,15 @@
           "kind": "act",
           "title": "Pictures and table of the sky (pages 152–153)",
           "mins": 15,
-          "do": "Start Activity a1. Your child draws the sky as it looks now in the right box on page 152 (Morning, Afternoon or Night Sky). Then copy the page 153 table into the notebook (Morning Sky, Afternoon Sky, Night Sky) with the book's examples: morning, orange colour of the sky, orange Sun; afternoon, sunlight is strong; night, Moon and stars. Your child adds two of their own points for now. Plan with them: tomorrow morning, this afternoon and tonight they will look again and complete the other two pictures and add to each column (colour of sky, where the Sun is, how warm it feels, clouds, birds, sounds). Stick the table on the fridge."
-          ,"ref": "a1"
+          "do": "Start Activity a1. Your child draws the sky as it looks now in the right box on page 152 (Morning, Afternoon or Night Sky). Then copy the page 153 table into the notebook (Morning Sky, Afternoon Sky, Night Sky) with the book's examples: morning, orange colour of the sky, orange Sun; afternoon, sunlight is strong; night, Moon and stars. Your child adds two of their own points for now. Plan with them: tomorrow morning, this afternoon and tonight they will look again and complete the other two pictures and add to each column (colour of sky, where the Sun is, how warm it feels, clouds, birds, sounds). Stick the table on the fridge.",
+          "ref": "a1"
         },
         {
           "kind": "act",
           "title": "Start the Moon diary",
           "mins": 10,
-          "do": "Start Activity a2 now, because the Moon's shapes take a month to see. Look up today's Moon phase in a calendar or panchang (many Indian calendars mark Poornima and Amavasya) or a free Moon app, and tell your child roughly where and when to look tonight. Make a diary page with columns: Date, Time, Where in the sky (east, overhead, west; above which building or tree), Draw the shape, Notes (clouds, colour). Your child fills in the first entry tonight with you. If the Moon is not up at bedtime, look before school the next morning; a waning Moon is visible in the morning sky."
-          ,"ref": "a2"
+          "do": "Start Activity a2 now, because the Moon's shapes take a month to see. Look up today's Moon phase in a calendar or panchang (many Indian calendars mark Poornima and Amavasya) or a free Moon app, and tell your child roughly where and when to look tonight. Make a diary page with columns: Date, Time, Where in the sky (east, overhead, west; above which building or tree), Draw the shape, Notes (clouds, colour). Your child fills in the first entry tonight with you. If the Moon is not up at bedtime, look before school the next morning; a waning Moon is visible in the morning sky.",
+          "ref": "a2"
         },
         {
           "kind": "talk",
@@ -69,8 +105,58 @@
           "do": "Read the question on page 153: 'Have you observed any change in the activities and behaviour of animals and plants at different times of a day?' Make a list together: crows and sparrows busy in the morning; dogs sleeping in the hot afternoon; bats and owls come out after dark; mosquitoes bite most at dusk; crickets chirp at night; lotus flowers open in the day; touch-me-not and tamarind leaves fold at night; raat ki rani (night jasmine) smells strongest at night. Tell your child to add to the list over the next days."
         }
       ],
-      "need": ["Textbook pages 152–153", "notebook, pencil and colour pencils", "a calendar or panchang showing Poornima and Amavasya, or a Moon app"],
-      "prep": []
+      "need": [
+        "Textbook pages 152–153",
+        "notebook, pencil and colour pencils",
+        "a calendar or panchang showing Poornima and Amavasya, or a Moon app"
+      ],
+      "prep": [],
+      "pages": "Pages 152–153",
+      "book": "The book asks your child to look at the sky at different times and starts a table and a Moon diary.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can you see in the sky right now? What colour is it? Are there clouds, birds, an aeroplane or the Moon? Is the sky the same colour all day?\"",
+          "when": "Go to a window, balcony or terrace.",
+          "why": "Your child learns to look carefully at the sky and to notice that it changes. Remind them never to look straight at the Sun, even for a second, and never through glasses, binoculars or a camera, because it can damage the eyes for ever.",
+          "good": "\"The Moon can be seen in the day too. The sky is a different colour at bedtime.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child draws and records the sky at different times, so they see the changes themselves."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "The Moon takes about a month to go through all its shapes, so your child starts the diary now and adds to it through the chapter."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do animals and plants do at different times of the day?\"",
+          "why": "Your child notices that living beings follow the day. Make a list together and add to it over the next days.",
+          "good": "Crows and sparrows busy in the morning, bats and owls out after dark, crickets chirping at night, lotus flowers open by day, tamarind leaves folding at night, night jasmine (raat ki rani) smelling strongest at night."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Sun is a star. If the other stars are still there in the daytime, why can't we see them?\"",
+          "why": "Your child learns that the Sun's light brightens the whole sky and hides the faint stars, like a candle in a bright room.",
+          "good": "\"The Sun's light is so bright it hides them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Moon has no light of its own, but it lights up the night. Is it right to call the Moon bright?\"",
+          "why": "Your child thinks about where brightness comes from, like a steel plate next to a lamp.",
+          "open": true,
+          "next": "Do not give an answer. Come back to it when you do the ball-and-lamp test."
+        }
+      ]
     },
     {
       "n": 2,
@@ -105,8 +191,81 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 152–154", "chalk", "a tall clear glass or bottle, water, milk, a spoon", "a torch", "white paper", "the sky log and Moon diary"],
-      "prep": [{"task": "Check tomorrow's sunrise or sunset time and find a spot with a view of the eastern or western sky", "when": "night before"}]
+      "need": [
+        "Textbook pages 152–154",
+        "chalk",
+        "a tall clear glass or bottle, water, milk, a spoon",
+        "a torch",
+        "white paper",
+        "the sky log and Moon diary"
+      ],
+      "prep": [
+        {
+          "task": "Check tomorrow's sunrise or sunset time and find a spot with a view of the eastern or western sky",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 154",
+      "book": "The book describes what happens when the Sun rises and sets and asks six questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Watch a sunrise or sunset",
+          "mins": 15,
+          "need": "Notebook, chalk",
+          "why": "Your child watches the sky, birds and home life change minute by minute and finds east or west from where the Sun is.",
+          "steps": [
+            "Be outside 10 minutes before. Never stare at the Sun once it is up.",
+            "Note the colours (grey, pink, orange, yellow, pale blue), the clouds, the birds and sounds, and what changes at home (milk delivery, temple bells, azaan, lights coming on).",
+            "Mark the side where the Sun rose or set with chalk. That side is East (or West)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When the Sun rises, how does the sky look, what do birds do, and what changes at home? What about when it sets?\"",
+          "why": "Your child answers from what they just watched.",
+          "good": "Rises: pink and orange, birds call and fly out, people wake and cook. Sets: orange then red then dark blue, birds fly home to roost, lights go on and dinner is cooked."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees with milk and water why the daytime sky is blue and sunsets are orange."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"At sunset, does sunlight pass through more air or less air to reach us?\"",
+          "why": "Your child connects the orange colour of sunset to the long path of the light through air.",
+          "good": "\"More, because it comes in low and slanting.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Was the Moon in the same place in the sky at the same time as yesterday?\"",
+          "when": "When you fill in the Moon diary.",
+          "why": "Your child learns that the Moon rises about 50 minutes later each day and moves farther east.",
+          "good": "\"It was a bit farther east.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the sky blue, or does it only look blue?\"",
+          "why": "Sunlight has all the rainbow colours. Air scatters blue light much more than red, so blue reaches our eyes from every part of the sky. Your child learns that what we see depends on what light reaches our eyes.",
+          "open": true,
+          "next": "Remind them of the glass of milk water."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bee sees marks on a flower that you cannot see, and you see red that she cannot. Is there one true way the flower looks?\"",
+          "why": "Your child thinks about how seeing depends on the eyes that see, and that other beings see a different world.",
+          "open": true,
+          "next": "Do not give an answer. Ask what the word looks needs in order to mean anything."
+        }
+      ]
     },
     {
       "n": 3,
@@ -140,8 +299,67 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 155–156", "a sunny outdoor space", "a torch", "a pencil or stick and a lump of dough or clay", "white paper and pencil", "a room that can be made dark"],
-      "prep": []
+      "need": [
+        "Textbook pages 155–156",
+        "a sunny outdoor space",
+        "a torch",
+        "a pencil or stick and a lump of dough or clay",
+        "white paper and pencil",
+        "a room that can be made dark"
+      ],
+      "prep": [],
+      "pages": "Pages 155–156",
+      "book": "The book plays with shadows and uses a torch and a stick to find how distance and direction of light change a shadow.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shadow play outside",
+          "mins": 10,
+          "why": "Your child discovers how their own shadow behaves, which prepares them for the experiment.",
+          "steps": [
+            "In the sun, run, jump and pose while watching your shadow.",
+            "Ask: \"Can you run away from your shadow? Can you stand so you have no shadow at all? Which side of you is it on?\" (Only in the shade. Always away from the Sun.)",
+            "Play shadow tag: you are out if someone steps on your shadow."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests how the distance and direction of a light change the size and direction of a shadow."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of the Sun as a giant torch. Where is the Sun in the morning? Where does your shadow point and how long is it? And at noon? And in the evening?\"",
+          "why": "Your child applies the torch test to the real Sun.",
+          "good": "Morning: the Sun is low in the east, so the shadow is long and points west. Noon: high, so short. Evening: low in the west, so long and pointing east."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are shadows made only in sunlight?\"",
+          "why": "Your child learns that any light, such as a torch, a tube light or the full Moon, makes shadows.",
+          "good": "\"No, any light makes them.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you step out of the light, where does your shadow go?\"",
+          "why": "Your child thinks about whether a shadow is a thing that moves or only a place where light does not reach.",
+          "open": true,
+          "next": "Ask: did the shadow move away, or did the light just reach that place again?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A shadow is made of missing light, yet you can draw round it and measure it. Is a shadow something, or nothing?\"",
+          "why": "Your child plays with the idea of absence, like a gap in a row of teeth that is empty yet can be seen and counted.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 4,
@@ -183,8 +401,93 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 157–158", "a straight stick about 30 cm long", "a pot of soil or a lump of clay", "a big sheet of chart paper and stones", "a thread with a small weight", "a ruler, pencil and chalk", "a watch"],
-      "prep": [{"task": "Choose a sunny holiday or weekend day when someone can step out every hour from 9 am to 4 pm", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 157–158",
+        "a straight stick about 30 cm long",
+        "a pot of soil or a lump of clay",
+        "a big sheet of chart paper and stones",
+        "a thread with a small weight",
+        "a ruler, pencil and chalk",
+        "a watch"
+      ],
+      "prep": [
+        {
+          "task": "Choose a sunny holiday or weekend day when someone can step out every hour from 9 am to 4 pm",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 157–158",
+      "book": "The book follows a shadow through the day and shows how the Sun seems to move from east to west.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child measures a stick's shadow through a whole day and finds when it is shortest and which way it points."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When will the shadow be shortest? Which way will it point at 4 pm?\"",
+          "when": "Before you start the shadow stick.",
+          "why": "Your child makes a prediction and later checks it against their own data.",
+          "next": "Write the guesses on the paper."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When was the shadow shortest? Was it exactly at 12:00?\"",
+          "why": "Your child learns that clock time is the same across India but the Sun's highest point comes earlier in the east and later in the west.",
+          "good": "\"A little before or after 12.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the Sun and its shadows",
+          "mins": 10,
+          "why": "Your child connects the Sun's position to the shadow it makes, using their own results.",
+          "steps": [
+            "For morning, noon and evening, draw where the Sun is and the shadow that matches.",
+            "Compare with the pictures on page 158.",
+            "Tell them that in most of India the noon Sun is high in the southern sky but not exactly overhead, so the noon shadow is short but not zero."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is brighter or bigger tonight, the bright part of the Moon, compared with last week? Which side is lit, left or right?\"",
+          "when": "At the evening Moon diary entry.",
+          "why": "Your child keeps watching the Moon and records what changes.",
+          "next": "Write the answer under the drawing."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Is the Sun moving, or are we?",
+          "mins": 8,
+          "why": "Your child feels how a spinning Earth makes the Sun seem to move. The Earth spins once a day from west to east, so the Sun appears to cross the sky from east to west.",
+          "steps": [
+            "Ask: \"The book says the Sun appears to move. Why does it say appears?\"",
+            "Your child stands in the middle of the room and slowly turns on the spot, looking straight ahead.",
+            "Ask: \"What did the room seem to do?\" (It seemed to move the other way.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"From the ground, how could you tell whether the Earth is spinning or the whole sky is turning around us? What would you need to observe?\"",
+          "why": "Aryabhata wrote in India in 499 CE, at the age of 23, that the Earth spins, and compared it to a person in a moving boat who sees the trees on the bank moving backwards. This was more than a thousand years before Copernicus. Your child learns that an idea can be argued from careful watching.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For thousands of years most people believed the Sun goes round a still Earth. It is exactly what we see. Why was that a sensible thing to believe?\"",
+          "why": "Your child learns that old ideas came from honest looking, and that new ideas had to be argued against what we see. Ptolemy, a Greek astronomer in Egypt, argued that a spinning Earth would throw birds and clouds off, and people believed this for a long time.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -226,8 +529,62 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook page 158", "the chart paper from the shadow-stick day", "a photo of Jantar Mantar's Samrat Yantra (phone)", "a circle of thick card, a pencil or stick, clay", "chalk, ruler, marker", "a watch"],
-      "prep": []
+      "need": [
+        "Textbook page 158",
+        "the chart paper from the shadow-stick day",
+        "a photo of Jantar Mantar's Samrat Yantra (phone)",
+        "a circle of thick card, a pencil or stick, clay",
+        "chalk, ruler, marker",
+        "a watch"
+      ],
+      "prep": [],
+      "pages": "Page 158",
+      "book": "The book says people can tell time from shadows and describes the Jantar Mantar.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"At what time was the shadow shortest? Longest? Which way did it point in the morning and in the afternoon? If I showed you only the shadow without a clock, could you tell me the time?\"",
+          "when": "Looking at the shadow stick chart.",
+          "why": "Your child reads their own data and sees that a shadow can tell the time.",
+          "good": "\"Roughly, yes. That is what a sundial does.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a sundial and checks how close it is to the clock."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How close was our sundial to the clock? Why might it be a few minutes off?\"",
+          "why": "Your child thinks about what limits accuracy.",
+          "good": "Thick shadow edges, a card that is not quite flat, and the Sun's path changing with the seasons."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Could you tell the time on a full Moon night with the sundial?\"",
+          "why": "Your child thinks about light sources. A bright full Moon does make shadows, but the Moon moves differently from the Sun, so the reading would be wrong.",
+          "good": "\"Roughly, but it would not be right.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Raja Jai Singh built huge stone sundials at Jaipur, Delhi, Ujjain, Varanasi and Mathura. Is a bigger instrument always more accurate? What else decides how accurate a sundial is?\"",
+          "why": "Maharaja Sawai Jai Singh II built the Jantar Mantars in the early 1700s because he thought bigger instruments give finer readings. The Samrat Yantra in Jaipur is about 27 metres tall and its shadow moves visibly. Your child learns to think about what makes a measurement good.",
+          "open": true,
+          "next": "Show a photo of the Samrat Yantra. Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets credit for the clever instruments in India's observatories: the king, the astronomers or the stone workers?\"",
+          "why": "Your child thinks about how big works are made by many hands and how credit gets given.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -262,8 +619,66 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 158–159", "a torch or lamp and a plain wall", "thick card, scissors, ice-cream sticks, tape", "a white bedsheet or dupatta", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 158–159",
+        "a torch or lamp and a plain wall",
+        "thick card, scissors, ice-cream sticks, tape",
+        "a white bedsheet or dupatta",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 158–159",
+      "book": "The book plays with hand shadows and shadow puppets, which people in India have used for a very long time.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hand shadows",
+          "mins": 8,
+          "need": "Torch or lamp, plain wall",
+          "why": "Your child uses the torch results to control the size and sharpness of a shadow.",
+          "steps": [
+            "In a dark room, shine a torch on a wall from about 2 metres away.",
+            "Make a dog, bird, rabbit, deer and elephant with your hands.",
+            "Ask: \"How can you make your bird bigger?\" (Move your hands closer to the torch.) \"How can you make it sharper?\" (Move your hands closer to the wall.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes puppets and performs a shadow show, using what they learned about light and shadows."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the audience see the shadows but not you?\"",
+          "when": "After the puppet show.",
+          "why": "Your child sees that the puppets block the light and the screen shows the shadow.",
+          "good": "\"You were behind the screen and the puppets blocked the light.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India has old shadow-puppet traditions: Tholu Bommalata in Andhra Pradesh, Togalu Gombeyaata in Karnataka and Ravanachhaya in Odisha. Why would a story be told with shadows?\"",
+          "why": "Your child learns that people in India told great stories with light and leather, and that the puppets of Ravanachhaya make only black shadows.",
+          "open": true,
+          "next": "Tell them these puppets are made of leather and held against a lit white cloth, so the audience sees their shadows."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who does your shadow belong to: you, the Sun or the ground?\"",
+          "why": "Your child takes each away in their mind and sees what is left of the shadow.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -296,8 +711,84 @@
           "do": "Do the page 159 task: share your child's star-pattern drawing with a friend or cousin on the phone and compare with theirs. Ask: 'Did you both see the same patterns? Why might they differ?' (Different places have different amounts of light; people see different shapes; they looked at different times.)"
         }
       ],
-      "need": ["Textbook page 159", "a dark terrace or open ground", "a torch covered with red paper", "a star-map app (optional)", "4–5 postcards with star dot patterns", "pencil"],
-      "prep": [{"task": "Check the weather for a clear evening and draw the star dot cards for the game", "when": "morning"}]
+      "need": [
+        "Textbook page 159",
+        "a dark terrace or open ground",
+        "a torch covered with red paper",
+        "a star-map app (optional)",
+        "4–5 postcards with star dot patterns",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Check the weather for a clear evening and draw the star dot cards for the game",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 159",
+      "book": "The book invites your child to look at the night sky, draw a pattern and compare it with a friend.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can we see only a few dozen stars in a city but thousands in a village?\"",
+          "why": "Your child learns that street lights, dust and smoke brighten the sky and hide faint stars, so the darker the place the more stars you see. Each star is a sun, many bigger than ours, but very far away.",
+          "good": "\"The lights hide the faint stars.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Star-watching",
+          "mins": 20,
+          "need": "Pencil, notebook, red paper over a torch",
+          "why": "Your child watches the sky, draws a pattern they notice and learns to find the Saptarishi and the Pole Star.",
+          "steps": [
+            "Go to the darkest spot you can reach about an hour after sunset. Wait 10 minutes for your eyes to adjust. No phone screens.",
+            "Your child draws any pattern they see. It need not be a known one.",
+            "Find the Saptarishi (Seven Sages), a big ladle or question mark in the north. The two stars at the end of the cup point to Dhruva Tara, the Pole Star, which stays almost still all night.",
+            "In winter, find Kalpurush (Orion) with three bright stars in a row as its belt.",
+            "Ask: \"Which stars are brightest? Do any look a different colour?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Constellation Connect game",
+          "mins": 15,
+          "need": "Postcards, pencils",
+          "why": "Your child learns to find patterns in the stars and that the stars of a pattern are not close to each other.",
+          "steps": [
+            "Draw dot cards for Saptarishi, Kalpurush and Vrishchik (Scorpius) and one with the Saptarishi and Dhruva together. Turn them face down.",
+            "Each player turns one over, joins the dots and names it.",
+            "Read its story card: the Saptarishi are seven sages, and Dhruva was a boy whose steadfast devotion won him a place as the unmoving star.",
+            "Ask: \"Are the stars of a pattern really close to each other in space?\" (Not necessarily. Some are far farther than others.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did you and your friend see the same patterns? Why might they differ?\"",
+          "when": "After sharing the star drawing with a friend or cousin by phone.",
+          "why": "Your child notices that what we see depends on place, light and time.",
+          "good": "\"Different places have different light and people see different shapes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"One people sees a hunter in Orion, another a deer, another an emu made of dark gaps. Is any of them wrong?\"",
+          "why": "Star pictures are made by people for telling stories and finding the way. Your child learns that no one view is the only right one.",
+          "open": true,
+          "next": "Ask what a sky picture is for before you ask if it is correct."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The stars of Orion are not near one another, and their light left in different centuries. So where does the hunter exist?\"",
+          "why": "Your child learns that the picture exists only when we put the stars together from where we stand.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 8,
@@ -339,8 +830,83 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 160–162", "the Moon diary", "a lamp without a shade or a bright torch", "a white ball or an orange and a pencil", "a ₹1 coin", "a dark room"],
-      "prep": []
+      "need": [
+        "Textbook pages 160–162",
+        "the Moon diary",
+        "a lamp without a shade or a bright torch",
+        "a white ball or an orange and a pencil",
+        "a ₹1 coin",
+        "a dark room"
+      ],
+      "prep": [],
+      "pages": "Pages 160–162",
+      "book": "The book reads the Moon diary, explains the Moon's shapes, Poornima and Amavasya, and links the Sun and Moon to festivals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there a pattern to the way the shape of the Moon changes? Are there days when the Moon is not visible?\"",
+          "when": "Looking at the Moon diary so far.",
+          "why": "Your child finds the monthly pattern from their own drawings.",
+          "good": "It grows from a thin curve to a half to a full circle, then shrinks back over about a month. At Amavasya it cannot be seen."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child makes the Moon's shapes with a ball and a lamp and sees that the Moon itself does not change, only how much of its sunlit half we see."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did the ball itself change shape?\"",
+          "why": "Your child understands that the Moon is always round and only our view of its lit half changes.",
+          "good": "\"No, only how much of the lit half we could see.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Predict the Moon in one week",
+          "mins": 5,
+          "why": "Your child uses the ball-and-lamp model to predict and then checks the prediction.",
+          "steps": [
+            "Using the model, predict the shape of the Moon in one week.",
+            "Write the prediction under today's diary entry.",
+            "Check it in a week."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you celebrate a festival of the Sun or the Moon in your family? What do you call it in your language?\"",
+          "when": "After reading the festival paragraph.",
+          "why": "Your child links the sky to their own family's customs.",
+          "next": "Diwali is on Amavasya. Raksha Bandhan, Guru Poornima and Buddha Poornima are on full-Moon days. Eid is on the day after the new Moon when the thin crescent is first seen. Chhath Puja honours the setting and rising Sun, and Pongal thanks the Sun at the harvest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do Diwali, Eid and Holi fall on different dates every year in the ordinary calendar?\"",
+          "why": "Your child learns that they follow the Moon's month of about 29 and a half days, which does not fit neatly into the 365-day Sun calendar.",
+          "good": "\"They follow the Moon, not the Sun calendar.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"One calendar follows the Moon, one follows the Sun, and one follows both. Is one of them the right calendar?\"",
+          "why": "Your child learns that each calendar is good for a different purpose, such as festivals or the seasons for farming.",
+          "open": true,
+          "next": "Ask what each calendar is good for and who needs that."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Have you seen a huge Moon rising behind buildings? Is it really bigger than the Moon high in the sky?\"",
+          "why": "Almost everyone sees the Moon larger near the horizon, but scientists say it is the same size and the effect is in our brains. Ptolemy and later Ibn al-Haytham argued it happens in our minds, and scientists still argue about the reason. Your child plans a test with a coin at arm's length.",
+          "open": true,
+          "next": "Plan the test for the next evening near Poornima, then see part 10."
+        }
+      ]
     },
     {
       "n": 9,
@@ -380,8 +946,68 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 162–163", "a phone to watch an ISRO video (optional)", "a torch, a stick and clay", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 162–163",
+        "a phone to watch an ISRO video (optional)",
+        "a torch, a stick and clay",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 162–163",
+      "book": "The book tells about India's Chandrayaan landing and asks questions on day and night and shadows.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did Vikram need to land gently on the Moon?\"",
+          "when": "After reading the Chandrayaan box.",
+          "why": "Your child learns that Chandrayaan-3 landed near the Moon's south pole on 23 August 2023. A crash would break the instruments, and with no air for a parachute it used rockets to slow down. The rover Pragyan drove about 100 metres and tested the soil.",
+          "good": "\"A crash would break it and there is no air for a parachute.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Give two differences between day and night, between the morning sky and the evening sky, and between what people and animals do by day and by night.\"",
+          "why": "Your child pulls together what they saw in their sky log and sunrise watching.",
+          "good": "Day: Sun up, light, warm, stars hidden. Night: dark, cooler, stars visible. Morning Sun is in the east and evening Sun is in the west, and shadows point west in the morning and east in the evening."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Meera's teacher says the Sun appears to move from east to west. What two questions could Meera ask?\"",
+          "why": "Your child practises asking good science questions.",
+          "good": "\"Is the Sun really moving or are we?\" \"Does it rise exactly in the east every day?\"",
+          "next": "Answer the first with the spinning demonstration."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You stand at the same spot in the morning and afternoon and your shadow points in different directions. Why? Is the length the same?\"",
+          "why": "Your child uses the torch and stick to explain shadow direction and length.",
+          "good": "\"In the morning my shadow points west and in the afternoon it points east. The length depends on how high the Sun is.\"",
+          "next": "Show it with the torch and stick."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For many years scientists thought the Moon was bone dry. Then India's Chandrayaan-1 carried a NASA instrument that found signs of water. What does this tell us about drawing conclusions from just a few samples? Where would you send the next rover?\"",
+          "why": "After the Apollo samples looked dry, most scientists believed the Moon had no water. In 2008 and 2009 India's first Moon mission found signs of water, and later studies reported ice in deep craters near the poles that never see sunlight. This is still debated, and your child learns that new tools can change what we know.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets to explore space, and who decides where we go and why?\"",
+          "why": "India became the fourth country to land softly on the Moon. Your child thinks about who pays for and benefits from space work.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 10,
@@ -416,8 +1042,73 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook page 163", "a ₹1 coin or a phone camera", "worksheet ws3", "the Moon diary", "a ball and a lamp"],
-      "prep": []
+      "need": [
+        "Textbook page 163",
+        "a ₹1 coin or a phone camera",
+        "worksheet ws3",
+        "the Moon diary",
+        "a ball and a lamp"
+      ],
+      "prep": [],
+      "pages": "Page 163",
+      "book": "The book asks your child to write a sky poem and to finish a shadow riddle.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A sky poem and a shadow riddle",
+          "mins": 15,
+          "why": "Your child puts what they really saw into words and answers why a shadow is one colour.",
+          "steps": [
+            "Write a poem about the sky using at least three things you really saw: the orange sunrise, birds flying home, a crescent Moon, the Saptarishi or your long shadow. It need not rhyme.",
+            "Finish the riddle \"Only one colour, but not one size / Appears with light, looks very nice\" with two more clue lines. The answer is a shadow.",
+            "Ask: \"Why is a shadow only one colour?\" (It is just a place where light is blocked, so it is dark.)",
+            "Read the poem aloud to the family."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child tests whether the Moon is really the same size near the horizon and high in the sky."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did the coin at arm's length cover the same amount of the Moon near the horizon and high in the sky? If the Moon was the same size, why did it look so much bigger?\"",
+          "why": "Your child learns that the Moon illusion happens in our brains, not in the sky.",
+          "good": "\"The same. It looks bigger because of trees and buildings near it.\"",
+          "next": "If you could not measure, take two photos with the same phone zoom and compare."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What shape did you predict last week? Was it right?\"",
+          "when": "At the Moon diary check.",
+          "why": "Your child checks their prediction against the model and sees why it was right or wrong.",
+          "next": "If not, use the ball and lamp to work out why."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your coin test showed the Moon is the same size. How could you check if trees and buildings near the horizon make it look bigger?\"",
+          "why": "Your child plans a test, such as looking at the rising Moon through a rolled-up paper tube or upside down between their legs. Scientists have still not fully agreed on the reason.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Nothing in the light marks where visible ends. So is visible light a fact about light, or a fact about us?\"",
+          "why": "Your child thinks about whose eyes the word was made for. Light has a family we cannot see, such as infrared and ultraviolet.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "n": 11,
@@ -444,8 +1135,58 @@
           "do": "Your child is now the teacher, and you (or a grandparent or sibling) are the student. Using the torch, stick, ball and lamp, the shadow chart and the Moon diary, they teach in 5–7 minutes: why the Sun seems to cross the sky; why shadows are long in the morning and evening, short at noon, and point opposite ways; how a sundial tells time; and why the Moon's shape changes over a month. As the student, ask two tricky questions: 'If the Moon has no light of its own, why does it shine?' (It reflects sunlight, like a mirror or a white wall.) and 'Why can't we see stars in the afternoon?' (The Sun's light brightens the whole sky and hides them.) End by going out together tonight to fill one more Moon diary entry and find the Saptarishi if it is up."
         }
       ],
-      "need": ["the sky log, shadow chart, sundial, Moon diary and star drawing", "a torch, a stick, a ball and a lamp"],
-      "prep": []
+      "need": [
+        "the sky log, shadow chart, sundial, Moon diary and star drawing",
+        "a torch, a stick, a ball and a lamp"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "This part checks the whole chapter and has your child teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me three things you found out that you did not know before, and show me the record that proves each.\"",
+          "why": "Your child links their own claims to evidence from their sky log, shadow chart or Moon diary.",
+          "good": "\"The shadow was shortest around 12:20, not 12:00.\" \"The Moon rose later each night.\"",
+          "next": "Keep the Moon diary going until you have a full month from Amavasya to Amavasya."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If the Moon has no light of its own, why does it shine? Why can't we see stars in the afternoon?\"",
+          "when": "Ask as the student while your child teaches.",
+          "why": "Your child shows that they understand reflected light and the bright daytime sky, and can explain them in their own words.",
+          "good": "\"It reflects sunlight, like a white wall.\" \"The Sun's light brightens the whole sky and hides them.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 20,
+          "need": "Torch, stick, ball and lamp, shadow chart, Moon diary",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent or sibling are the student.",
+            "In 5 to 7 minutes they teach why the Sun seems to cross the sky, why shadows are long in the morning and evening, short at noon and point opposite ways, how a sundial tells time, and why the Moon's shape changes.",
+            "End by going out tonight to fill in one more Moon diary entry and find the Saptarishi if it is up."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Everyone thought Copernicus was the first to say the Earth spins. But Aryabhata wrote it in India in 499 CE. Why do you think the credit goes the way it does?\"",
+          "why": "Copernicus wrote about it in his famous book of 1543, but Aryabhata wrote it more than a thousand years earlier. Your child learns that credit in history is sometimes given by who is heard, not by who came first.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aryabhata also said the Moon shines by reflected sunlight and that eclipses happen from shadows, not from the demons Rahu and Ketu. Why might people keep older stories even when there is a better explanation?\"",
+          "why": "Your child learns that stories and science can sit side by side, and that people have many ways of making sense of the sky.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -455,21 +1196,103 @@
       "title": "Sky, Sun and shadows",
       "day": 6,
       "sections": [
-        ["A. The sky and the Sun", [
-          {"t": "fill", "p": "The brightest object in the sky is the ____.", "a": ["Sun", "sun"]},
-          {"t": "mcq", "p": "In which direction does the Sun appear to rise?", "opts": ["North", "South", "East", "West"], "a": 2},
-          {"t": "sort", "p": "Sort these by when they usually happen.", "items": ["Owls hunting", "Crows calling and flying out to feed", "Birds flying back to roost", "Crickets chirping", "Lotus flowers open", "Diyas lit at home"], "cats": ["Morning", "Evening or night", "Daytime"]}
-        ]],
-        ["B. Shadows", [
-          {"t": "mcq", "p": "When is your shadow shortest on a sunny day?", "opts": ["Early morning", "Around noon", "Evening", "It is always the same"], "a": 1},
-          {"t": "mcq", "p": "In the torch experiment, what happened when the stick moved closer to the torch?", "opts": ["The shadow got bigger", "The shadow got smaller", "The shadow disappeared", "Nothing changed"], "a": 0},
-          {"t": "fill", "p": "A shadow always falls on the side ____ from the light source.", "a": ["away", "opposite"]},
-          {"t": "draw", "p": "Draw a tree in the evening, with the Sun in the west and the tree's shadow in the right place."}
-        ]],
-        ["C. Telling time", [
-          {"t": "fill", "p": "A device that tells time from a shadow is called a ____.", "a": ["sundial"]},
-          {"t": "write", "p": "Some old sundials were built as big as a building. Why would a very big sundial tell the time more exactly than a small one?", "lines": 2}
-        ]]
+        [
+          "A. The sky and the Sun",
+          [
+            {
+              "t": "fill",
+              "p": "The brightest object in the sky is the ____.",
+              "a": [
+                "Sun",
+                "sun"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In which direction does the Sun appear to rise?",
+              "opts": [
+                "North",
+                "South",
+                "East",
+                "West"
+              ],
+              "a": 2
+            },
+            {
+              "t": "sort",
+              "p": "Sort these by when they usually happen.",
+              "items": [
+                "Owls hunting",
+                "Crows calling and flying out to feed",
+                "Birds flying back to roost",
+                "Crickets chirping",
+                "Lotus flowers open",
+                "Diyas lit at home"
+              ],
+              "cats": [
+                "Morning",
+                "Evening or night",
+                "Daytime"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Shadows",
+          [
+            {
+              "t": "mcq",
+              "p": "When is your shadow shortest on a sunny day?",
+              "opts": [
+                "Early morning",
+                "Around noon",
+                "Evening",
+                "It is always the same"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "In the torch experiment, what happened when the stick moved closer to the torch?",
+              "opts": [
+                "The shadow got bigger",
+                "The shadow got smaller",
+                "The shadow disappeared",
+                "Nothing changed"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A shadow always falls on the side ____ from the light source.",
+              "a": [
+                "away",
+                "opposite"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a tree in the evening, with the Sun in the west and the tree's shadow in the right place."
+            }
+          ]
+        ],
+        [
+          "C. Telling time",
+          [
+            {
+              "t": "fill",
+              "p": "A device that tells time from a shadow is called a ____.",
+              "a": [
+                "sundial"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Some old sundials were built as big as a building. Why would a very big sundial tell the time more exactly than a small one?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -478,20 +1301,103 @@
       "title": "The sky in new situations",
       "day": 9,
       "sections": [
-        ["A. Shadows and the Sun", [
-          {"t": "table", "p": "Copy three readings from your shadow-stick day.", "cols": ["Time", "Shadow length (cm)", "Direction the shadow pointed"], "rows": 3},
-          {"t": "write", "p": "Your friend in Kolkata and your cousin in Mumbai both measure a stick's shadow at exactly 12:00 by the clock. Whose shadow is more likely to be already past its shortest? Why? (Hint: the Sun rises earlier in the east of India.)", "lines": 3},
-          {"t": "mcq", "p": "A cricket match is played under four floodlights at night. Each player will have:", "opts": ["No shadow", "One shadow", "Up to four shadows, pointing different ways", "A shadow only on the side facing the pitch"], "a": 2}
-        ]],
-        ["B. The Moon", [
-          {"t": "mcq", "p": "Why does the Moon shine?", "opts": ["It burns like the Sun", "It reflects sunlight", "It is full of electric lights", "It glows in the dark like a toy"], "a": 1},
-          {"t": "fill", "p": "The night when the Moon cannot be seen is called ____.", "a": ["Amavasya", "new Moon", "new moon"]},
-          {"t": "write", "p": "Today the Moon is a half. In about 7 days will it be full or not visible? How could you find out using your Moon diary and the ball-and-lamp model?", "lines": 3}
-        ]],
-        ["C. Festivals and calendars", [
-          {"t": "match", "p": "Match each festival to the Sky event it follows.", "pairs": [["Diwali", "No Moon (Amavasya)"], ["Buddha Poornima", "Full Moon"], ["Eid", "First thin crescent after the new Moon"], ["Pongal", "The Sun's journey northward in mid-January"], ["Chhath Puja", "Offerings to the setting and rising Sun"]]},
-          {"t": "write", "p": "Why does Diwali come on a different date in the ordinary calendar every year?", "lines": 2}
-        ]]
+        [
+          "A. Shadows and the Sun",
+          [
+            {
+              "t": "table",
+              "p": "Copy three readings from your shadow-stick day.",
+              "cols": [
+                "Time",
+                "Shadow length (cm)",
+                "Direction the shadow pointed"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "write",
+              "p": "Your friend in Kolkata and your cousin in Mumbai both measure a stick's shadow at exactly 12:00 by the clock. Whose shadow is more likely to be already past its shortest? Why? (Hint: the Sun rises earlier in the east of India.)",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A cricket match is played under four floodlights at night. Each player will have:",
+              "opts": [
+                "No shadow",
+                "One shadow",
+                "Up to four shadows, pointing different ways",
+                "A shadow only on the side facing the pitch"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. The Moon",
+          [
+            {
+              "t": "mcq",
+              "p": "Why does the Moon shine?",
+              "opts": [
+                "It burns like the Sun",
+                "It reflects sunlight",
+                "It is full of electric lights",
+                "It glows in the dark like a toy"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The night when the Moon cannot be seen is called ____.",
+              "a": [
+                "Amavasya",
+                "new Moon",
+                "new moon"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Today the Moon is a half. In about 7 days will it be full or not visible? How could you find out using your Moon diary and the ball-and-lamp model?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Festivals and calendars",
+          [
+            {
+              "t": "match",
+              "p": "Match each festival to the Sky event it follows.",
+              "pairs": [
+                [
+                  "Diwali",
+                  "No Moon (Amavasya)"
+                ],
+                [
+                  "Buddha Poornima",
+                  "Full Moon"
+                ],
+                [
+                  "Eid",
+                  "First thin crescent after the new Moon"
+                ],
+                [
+                  "Pongal",
+                  "The Sun's journey northward in mid-January"
+                ],
+                [
+                  "Chhath Puja",
+                  "Offerings to the setting and rising Sun"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why does Diwali come on a different date in the ordinary calendar every year?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -500,21 +1406,72 @@
       "title": "Sky puzzles and scientists who disagreed",
       "day": 10,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "In the ball-and-lamp model, the ball looked full when your back was to the lamp. Why don't we have an eclipse every full Moon? (Hint: remember you held the ball a little above your head.)", "lines": 3},
-          {"t": "write", "p": "Your sundial was right last week but is a few minutes off now. Give two possible reasons.", "lines": 3},
-          {"t": "mcq", "p": "You see the Saptarishi at 8 pm. At 11 pm it has moved. What has really moved?", "opts": ["The stars", "The Earth, by spinning", "The Moon", "Nothing, it is an illusion of tiredness"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if the Earth stopped spinning? What would happen to day and night and to shadows in your town?", "lines": 3},
-          {"t": "write", "p": "What if the Moon gave out its own light like the Sun? Would we still see phases? Explain.", "lines": 2},
-          {"t": "write", "p": "What if you lived on the Moon, where there is no air? Would the sky be blue in the daytime? Use the milk-in-water experiment to explain.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Aryabhata said the Earth spins; many later astronomers said the Earth stands still and the sky turns. Both explain sunrise. What observation could tell them apart?", "lines": 3},
-          {"t": "write", "p": "Scientists still argue about why the Moon looks bigger near the horizon. Your coin test showed it is the same size. Write one idea that might explain it and a test for your idea.", "lines": 3},
-          {"t": "write", "p": "Some scientists hope astronauts can use ice from the Moon's dark craters for water. Others say we do not yet know how much is there. What should the next Moon mission measure?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "In the ball-and-lamp model, the ball looked full when your back was to the lamp. Why don't we have an eclipse every full Moon? (Hint: remember you held the ball a little above your head.)",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Your sundial was right last week but is a few minutes off now. Give two possible reasons.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "You see the Saptarishi at 8 pm. At 11 pm it has moved. What has really moved?",
+              "opts": [
+                "The stars",
+                "The Earth, by spinning",
+                "The Moon",
+                "Nothing, it is an illusion of tiredness"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the Earth stopped spinning? What would happen to day and night and to shadows in your town?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if the Moon gave out its own light like the Sun? Would we still see phases? Explain.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "What if you lived on the Moon, where there is no air? Would the sky be blue in the daytime? Use the milk-in-water experiment to explain.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Aryabhata said the Earth spins; many later astronomers said the Earth stands still and the sky turns. Both explain sunrise. What observation could tell them apart?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Scientists still argue about why the Moon looks bigger near the horizon. Your coin test showed it is the same size. Write one idea that might explain it and a test for your idea.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Some scientists hope astronauts can use ice from the Moon's dark craters for water. Others say we do not yet know how much is there. What should the next Moon mission measure?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -524,7 +1481,15 @@
       "title": "Why is the sky blue and the sunset orange?",
       "day": 2,
       "question": "Why does the sky look blue in the day and orange-red at sunrise and sunset?",
-      "need": ["a tall clear glass or transparent bottle", "water", "milk", "a spoon", "a torch", "white paper", "a dark room"],
+      "need": [
+        "a tall clear glass or transparent bottle",
+        "water",
+        "milk",
+        "a spoon",
+        "a torch",
+        "white paper",
+        "a dark room"
+      ],
       "steps": [
         "Fill the glass with water and stir in half a teaspoon of milk.",
         "In a dark room, shine the torch through the glass from one side.",
@@ -544,7 +1509,13 @@
       "title": "Torch and stick shadows (page 156)",
       "day": 3,
       "question": "How does a shadow change when the light source moves closer, farther, or to a different side?",
-      "need": ["a torch", "a pencil or stick", "a lump of dough or clay", "white paper and pencil", "a dark room"],
+      "need": [
+        "a torch",
+        "a pencil or stick",
+        "a lump of dough or clay",
+        "white paper and pencil",
+        "a dark room"
+      ],
       "steps": [
         "Stand the stick upright in the clay on the white paper.",
         "Darken the room and shine the torch on the stick from one side.",
@@ -563,7 +1534,14 @@
       "title": "A day of shadows: the shadow stick",
       "day": 4,
       "question": "How do the length and direction of a stick's shadow change from morning to evening, and when is it shortest?",
-      "need": ["a straight stick about 30 cm long", "a pot of soil or a lump of clay", "a big sheet of chart paper and stones to hold it down", "a thread with a small weight", "a ruler and pencil", "a watch"],
+      "need": [
+        "a straight stick about 30 cm long",
+        "a pot of soil or a lump of clay",
+        "a big sheet of chart paper and stones to hold it down",
+        "a thread with a small weight",
+        "a ruler and pencil",
+        "a watch"
+      ],
       "steps": [
         "At about 9 am, fix the stick upright on the chart paper in full sun; check it is upright with the weighted thread.",
         "Mark east (from your sunrise chalk mark) and the other directions on the paper.",
@@ -583,7 +1561,12 @@
       "title": "Moon phases with a ball and a lamp",
       "day": 8,
       "question": "Why does the Moon seem to change shape over a month when it is always a round ball?",
-      "need": ["a lamp without a shade or a bright torch", "a white ball or an orange", "a pencil to push into it", "a dark room"],
+      "need": [
+        "a lamp without a shade or a bright torch",
+        "a white ball or an orange",
+        "a pencil to push into it",
+        "a dark room"
+      ],
       "steps": [
         "Put the lamp at one side of the darkened room; it is the Sun.",
         "Stick the ball on the pencil. Hold it at arm's length, a little above your head; your head is the Earth.",
@@ -603,7 +1586,11 @@
       "title": "Is the rising Moon really bigger?",
       "day": 10,
       "question": "Is the Moon really bigger near the horizon than when it is high in the sky?",
-      "need": ["a ₹1 coin or a pea", "a clear evening near full Moon", "a phone camera (optional)"],
+      "need": [
+        "a ₹1 coin or a pea",
+        "a clear evening near full Moon",
+        "a phone camera (optional)"
+      ],
       "steps": [
         "When the Moon has just risen, hold the coin at arm's length with your arm fully straight.",
         "Close one eye and note how much of the Moon the coin covers (just covers it, covers half of it, etc.).",
@@ -624,7 +1611,11 @@
       "title": "Sky pictures and sky log (pages 152–154)",
       "day": 1,
       "mins": 15,
-      "need": ["Textbook pages 152–154", "notebook", "colour pencils"],
+      "need": [
+        "Textbook pages 152–154",
+        "notebook",
+        "colour pencils"
+      ],
       "steps": [
         "Draw the sky in the morning, afternoon and night boxes on page 152, each at its real time.",
         "Copy the page 153 table and add your observations: sky colour, where the Sun or Moon is, clouds, how warm it feels, birds and sounds.",
@@ -639,7 +1630,10 @@
       "title": "One-month Moon diary (pages 160–161)",
       "day": 1,
       "mins": 10,
-      "need": ["a notebook page with columns: Date, Time, Where in the sky, Shape, Notes", "a calendar or panchang showing Poornima and Amavasya"],
+      "need": [
+        "a notebook page with columns: Date, Time, Where in the sky, Shape, Notes",
+        "a calendar or panchang showing Poornima and Amavasya"
+      ],
       "steps": [
         "Look for the Moon at about the same time each evening, or in the morning when it is waning.",
         "Note where it is: low in the east, high, or low in the west, and above which landmark.",
@@ -655,7 +1649,14 @@
       "title": "Make a sundial (page 158)",
       "day": 5,
       "mins": 20,
-      "need": ["a circle of thick card about 25 cm across", "a pencil or straight stick", "clay", "chalk, ruler and marker", "a sunny flat spot that gets sun all day", "a watch"],
+      "need": [
+        "a circle of thick card about 25 cm across",
+        "a pencil or straight stick",
+        "clay",
+        "chalk, ruler and marker",
+        "a sunny flat spot that gets sun all day",
+        "a watch"
+      ],
       "steps": [
         "Push the stick upright through the centre of the card and fix it with clay.",
         "Place it on a sunny flat spot and mark the spot and which way it faces with chalk.",
@@ -671,7 +1672,13 @@
       "title": "Shadow puppet show (pages 158–159)",
       "day": 6,
       "mins": 20,
-      "need": ["thick card", "scissors", "ice-cream sticks and tape", "a white bedsheet or dupatta", "a lamp or torch"],
+      "need": [
+        "thick card",
+        "scissors",
+        "ice-cream sticks and tape",
+        "a white bedsheet or dupatta",
+        "a lamp or torch"
+      ],
       "steps": [
         "Choose a short story with 2 or 3 characters.",
         "Draw and cut out the characters from card; cut eye holes for detail.",
@@ -726,13 +1733,37 @@
     }
   ],
   "check": [
-    {"q": "How does the sky change from morning to afternoon to night?", "a": "Morning: orange-pink sky and an orange Sun low in the east. Afternoon: bright blue sky, strong sunlight, Sun high. Evening: orange-red sky in the west, then dark. Night: Moon and stars visible."},
-    {"q": "Why can't we see stars in the daytime?", "a": "The Sun is so bright that its light fills the whole sky and hides the much fainter stars. The stars are still there."},
-    {"q": "Does the Sun really move across the sky from east to west?", "a": "It only appears to. The Earth spins once a day from west to east, so the Sun seems to rise in the east, climb highest at noon and set in the west."},
-    {"q": "Why are shadows long in the morning and evening and short at noon? Why do morning and evening shadows point opposite ways?", "a": "When the Sun is low, light comes in at a slant and makes long shadows; when it is high at noon, shadows are short. Shadows fall away from the Sun, so they point west in the morning (Sun in the east) and east in the evening (Sun in the west)."},
-    {"q": "In the torch and stick test, how did the shadow change when the stick moved closer to the torch, and when the torch moved?", "a": "Closer to the torch, the shadow got bigger. When the torch moved, the shadow moved to the opposite side; a low torch made a long shadow, a high torch a short one."},
-    {"q": "How does a sundial tell time? Name a famous one in India.", "a": "A stick or edge casts a shadow that moves as the Sun moves across the sky; marks show where the shadow falls at each hour. The Samrat Yantra at Jantar Mantar, Jaipur, built by Raja Jai Singh."},
-    {"q": "Why does the Moon seem to change shape? What are Poornima and Amavasya?", "a": "The Moon shines by reflected sunlight and the Sun always lights half of it; as the Moon goes round the Earth in about a month, we see different amounts of that lit half. Poornima is full Moon (all of the lit face visible); Amavasya is new Moon (none visible)."},
-    {"q": "Name a festival linked to the Moon and one linked to the Sun. Why do Moon festivals move around in the ordinary calendar, while Sun festivals come on about the same date every year?", "a": "Moon: Diwali (Amavasya), Buddha Poornima (full Moon), Eid (first crescent). Sun: Pongal, Makar Sankranti. Moon festivals follow the Moon's phases, and twelve Moon months are about 11 days shorter than a year, so they shift. Sun festivals follow the Sun's yearly path, which matches the ordinary calendar."}
+    {
+      "q": "How does the sky change from morning to afternoon to night?",
+      "a": "Morning: orange-pink sky and an orange Sun low in the east. Afternoon: bright blue sky, strong sunlight, Sun high. Evening: orange-red sky in the west, then dark. Night: Moon and stars visible."
+    },
+    {
+      "q": "Why can't we see stars in the daytime?",
+      "a": "The Sun is so bright that its light fills the whole sky and hides the much fainter stars. The stars are still there."
+    },
+    {
+      "q": "Does the Sun really move across the sky from east to west?",
+      "a": "It only appears to. The Earth spins once a day from west to east, so the Sun seems to rise in the east, climb highest at noon and set in the west."
+    },
+    {
+      "q": "Why are shadows long in the morning and evening and short at noon? Why do morning and evening shadows point opposite ways?",
+      "a": "When the Sun is low, light comes in at a slant and makes long shadows; when it is high at noon, shadows are short. Shadows fall away from the Sun, so they point west in the morning (Sun in the east) and east in the evening (Sun in the west)."
+    },
+    {
+      "q": "In the torch and stick test, how did the shadow change when the stick moved closer to the torch, and when the torch moved?",
+      "a": "Closer to the torch, the shadow got bigger. When the torch moved, the shadow moved to the opposite side; a low torch made a long shadow, a high torch a short one."
+    },
+    {
+      "q": "How does a sundial tell time? Name a famous one in India.",
+      "a": "A stick or edge casts a shadow that moves as the Sun moves across the sky; marks show where the shadow falls at each hour. The Samrat Yantra at Jantar Mantar, Jaipur, built by Raja Jai Singh."
+    },
+    {
+      "q": "Why does the Moon seem to change shape? What are Poornima and Amavasya?",
+      "a": "The Moon shines by reflected sunlight and the Sun always lights half of it; as the Moon goes round the Earth in about a month, we see different amounts of that lit half. Poornima is full Moon (all of the lit face visible); Amavasya is new Moon (none visible)."
+    },
+    {
+      "q": "Name a festival linked to the Moon and one linked to the Sun. Why do Moon festivals move around in the ordinary calendar, while Sun festivals come on about the same date every year?",
+      "a": "Moon: Diwali (Amavasya), Buddha Poornima (full Moon), Eid (first crescent). Sun: Pongal, Makar Sankranti. Moon festivals follow the Moon's phases, and twelve Moon months are about 11 days shorter than a year, so they shift. Sun festivals follow the Sun's yearly path, which matches the ordinary calendar."
+    }
   ]
 }

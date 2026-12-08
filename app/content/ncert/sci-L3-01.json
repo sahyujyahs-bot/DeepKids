@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Family and Friends",
   "source": "NCERT Our Wondrous World, Class 3, Unit 1, Chapter 1 (pages 3–18), Reprint 2026-27",
-  "summary": "Bela tells us about her family: Banku Bhaiya, little Bishu, her parents, Dadiji, Dadaji and their dog Shiru, and about Munni and Kusum Mausi next door. Your child learns that families are big and small and come in many shapes, that family members share work and care for each other, for animals and for plants, and that we learn from elders and friends. Along the way they measure their own family, make flower colours like Munni, and meet scientists who study families and friendships in elephants, chimpanzees and people.",
+  "summary": "The book introduces Bela's family, her brothers, grandparents, the dog Shiru and her neighbours, and shows that families are big and small and share work and care. Children fill in family tables, do activities from the book, learn the words for relatives and meet friends playing pitthoo. They also make flower colours and a leaf rangoli.",
   "goals": [
     "By the end your child can name the members of their own family and of Bela's family, and say what they call each one (mausi, chacha, bua, mama, dadi, nani and so on) and how each is related.",
     "By the end your child can explain that families can be big or small and come in many shapes, and that pets, plants and neighbours can be part of a family's life.",
@@ -16,17 +16,50 @@
     "By the end your child can say what scientists have found about animal families and friendships, and what evidence would convince them that an animal has a friend."
   ],
   "words": [
-    ["family", "a group of people who live together or are related, and who love, care for and support each other"],
-    ["relative", "a person who belongs to your family through your mother or father, even if they live far away, like your nani, chacha or cousin"],
-    ["relationship", "how two people are connected, for example 'my mother's sister' is the relationship, 'Mausi' is what you call her"],
-    ["joint family", "a big family where grandparents, parents, uncles, aunts and cousins live together in one home"],
-    ["nuclear family", "a small family of parents (or one parent) and their children living together"],
-    ["generation", "all the people in a family born around the same time: grandparents are one generation, parents the next, children the next"],
-    ["neighbour", "a person who lives near your home"],
-    ["pet", "an animal that lives with a family and is cared for by them, like Shiru the dog"],
-    ["elder", "an older person in the family or community, like Dadaji or Dadiji, from whom we learn"],
-    ["rangoli", "a pattern made on the floor with coloured powder, rice, flowers or leaves, often at the door of a home"],
-    ["survey", "asking or measuring many people the same way and writing the answers in a table so you can compare them"]
+    [
+      "family",
+      "a group of people who live together or are related, and who love, care for and support each other"
+    ],
+    [
+      "relative",
+      "a person who belongs to your family through your mother or father, even if they live far away, like your nani, chacha or cousin"
+    ],
+    [
+      "relationship",
+      "how two people are connected, for example 'my mother's sister' is the relationship, 'Mausi' is what you call her"
+    ],
+    [
+      "joint family",
+      "a big family where grandparents, parents, uncles, aunts and cousins live together in one home"
+    ],
+    [
+      "nuclear family",
+      "a small family of parents (or one parent) and their children living together"
+    ],
+    [
+      "generation",
+      "all the people in a family born around the same time: grandparents are one generation, parents the next, children the next"
+    ],
+    [
+      "neighbour",
+      "a person who lives near your home"
+    ],
+    [
+      "pet",
+      "an animal that lives with a family and is cared for by them, like Shiru the dog"
+    ],
+    [
+      "elder",
+      "an older person in the family or community, like Dadaji or Dadiji, from whom we learn"
+    ],
+    [
+      "rangoli",
+      "a pattern made on the floor with coloured powder, rice, flowers or leaves, often at the door of a home"
+    ],
+    [
+      "survey",
+      "asking or measuring many people the same way and writing the answers in a table so you can compare them"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -67,8 +100,72 @@
           "do": "Look at the table on page 6 with the example 'Urmila, Mother's sister, Mausi'. Show your child the three columns: Name, Relationship with you, You call them. Fill in three rows together in the book or notebook, using people from this morning's list. For example: 'Sunita, Father's mother, Dadi.' If your child writes 'aunty' for both a mausi and a bua, ask: 'Is she your mother's sister or your father's sister?' We will come back to these words on Day 7."
         }
       ],
-      "need": ["Textbook pages 3–6", "notebook and pencil", "a sheet of newspaper and 2 notebook pages", "wax crayons", "a bucket or big basin of water", "a phone timer"],
-      "prep": [{"task": "Keep an old newspaper and fill a bucket with water; practise folding one paper boat if you have not done it for a while", "when": "morning"}]
+      "need": [
+        "Textbook pages 3–6",
+        "notebook and pencil",
+        "a sheet of newspaper and 2 notebook pages",
+        "wax crayons",
+        "a bucket or big basin of water",
+        "a phone timer"
+      ],
+      "prep": [
+        {
+          "task": "Keep an old newspaper and fill a bucket with water; practise folding one paper boat if you have not done it for a while",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 3–6",
+      "book": "Bela introduces her brothers, the family's games, a rain song and a table of relatives.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who lives in our home? Count them on your fingers. Who else is in our family but does not live here?\"",
+          "why": "Your child names their own family, including people who live far away.",
+          "good": "\"Nani lives in Pune\" or \"Chacha lives in Dubai\".",
+          "next": "If they forget someone, give a clue: \"Who sends you a rakhi?\" Write two lists in a notebook: \"Lives with us\" and \"Lives somewhere else\"."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you and your family do when it rains? Do you know a rain song in your own language?\"",
+          "why": "Your child connects the book to their own home, and shares songs from their own language and family.",
+          "next": "Sing the song together."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do birds huddle together in the rain?\"",
+          "why": "Your child learns that sitting close keeps birds warmer, and that leaves can shelter them.",
+          "good": "\"To keep warm\" or \"under leaves\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes a guess, tests it, and sees why some paper boats sink sooner than others."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My family table",
+          "mins": 5,
+          "need": "Notebook",
+          "why": "Your child practises the exact word for each relative, such as mausi or bua, and who they are related to.",
+          "steps": [
+            "Make three columns: Name, Relationship with you, You call them.",
+            "Fill three rows from your list. For example: \"Sunita, Father's mother, Dadi.\"",
+            "If your child writes \"aunty\" for both a mausi and a bua, ask: \"Is she your mother's sister or your father's sister?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we play peek-a-boo with a baby and not hide and seek?\"",
+          "why": "Your child learns that games suit the age and abilities of each person, and that bigger children can adapt a game to include a baby.",
+          "good": "\"A baby cannot run and hide yet.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -101,8 +198,69 @@
           "do": "Ask: 'When you are a Dadaji or Dadiji, which game will you teach your grandchildren? How will you explain the rules?' Let your child explain the rules of one game they love in four sentences, as if to a much younger child. Write it in the notebook under 'Games I will pass on'."
         }
       ],
-      "need": ["Textbook page 7", "a phone to call a grandparent or an elder nearby", "Activity a1 table copied into the notebook", "chalk and a flat stone"],
-      "prep": [{"task": "Fix a time with a grandparent or elderly neighbour for a 15-minute call or visit", "when": "2 days before"}]
+      "need": [
+        "Textbook page 7",
+        "a phone to call a grandparent or an elder nearby",
+        "Activity a1 table copied into the notebook",
+        "chalk and a flat stone"
+      ],
+      "prep": [
+        {
+          "task": "Fix a time with a grandparent or elderly neighbour for a 15-minute call or visit",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 7",
+      "book": "Dadaji teaches Bela and Banku the games of his childhood, and Shiru the dog is part of the family.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book say Shiru is a member of the family? How can you tell a dog is happy?\"",
+          "why": "Your child learns to read an animal's feelings from what they do, and that animals can be family.",
+          "good": "Wagging tail, running, jumping, soft eyes. Shiru lives with them, shares food and is never hurt."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child asks an elder about their childhood and learns that games, food and chores change over time."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Play Dadaji's game",
+          "mins": 15,
+          "need": "Chalk and a flat stone for hopscotch",
+          "why": "Your child learns a game from an elder by playing it, not watching it.",
+          "steps": [
+            "Play the game the grandparent described, in the compound, terrace or corridor.",
+            "If nothing is playable, play stapu: draw 8 boxes with chalk, throw a stone into box 1, hop through all boxes on one foot and back, and pick up the stone on the way.",
+            "Ask: \"How is this game different from a phone or video game?\" You need only stones or chalk, you play with people, you move your body, and people pass the rules on."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Games I will pass on",
+          "mins": 4,
+          "need": "Notebook",
+          "why": "Your child practises explaining rules clearly to a younger child.",
+          "steps": [
+            "Ask: \"When you are a Dadaji or Dadiji, which game will you teach your grandchildren?\"",
+            "Your child explains the rules of one game they love in four sentences.",
+            "Write it in the notebook under \"Games I will pass on\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who taught this game to Dadaji? And who taught them?\"",
+          "why": "Your child sees that games like gilli-danda, kancha, lagori and kho-kho are passed on by people over many generations, and nobody owns them.",
+          "good": "\"His friends or elders\", so \"it is very old\".",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -141,8 +299,75 @@
           "do": "Go to a window, balcony or the gate and watch one group of animals for 8 minutes: pigeons on a ledge, crows on a wire, street dogs, or sparrows. Your child writes in the notebook: 'How many? Do some always stay close together? Does one chase others away? Does any animal feed or groom another?' Ask at the end: 'Did any two seem to be friends? What did you see that makes you think so?' Good answer gives evidence: 'Those two dogs lay together and the brown one let the black one eat first.'"
         }
       ],
-      "need": ["Textbook pages 7–9", "notebook and pencil", "a window, balcony or gate where birds or dogs can be seen"],
-      "prep": []
+      "need": [
+        "Textbook pages 7–9",
+        "notebook and pencil",
+        "a window, balcony or gate where birds or dogs can be seen"
+      ],
+      "prep": [],
+      "pages": "Pages 7–9",
+      "book": "A poem and boxes show that families come in many sizes, and that animals can be part of family life.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"There are parents, children and grandparents, and others too. Can you tell who?\"",
+          "why": "Your child learns that families include many people, such as uncles, aunts, cousins, step-parents, adopted children or a helper who has lived with the family for years.",
+          "next": "Ask: \"Would you call Bela's family big or small?\" It is big: three children, parents, two grandparents and a dog."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Four kinds of families",
+          "mins": 7,
+          "need": "Notebook",
+          "why": "Your child learns that many kinds of families are real families.",
+          "steps": [
+            "Draw four quick stick-figure houses.",
+            "Talk through a joint family, a nuclear family (parents and children), a single-parent family and grandparents raising grandchildren.",
+            "Ask: \"Which one is the real family?\" Listen for \"all of them\".",
+            "Ask: \"Is our family joint or nuclear? Was it always like this?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which animals come to our home or neighbourhood? Why should we not hurt or tease them?\"",
+          "why": "Your child learns to treat animals with care and to notice who lives around them.",
+          "good": "\"They feel pain and fear like us\" or \"a scared animal can bite\".",
+          "next": "Ask: \"Should we give a street dog biscuits or chocolate?\" No: chocolate is poisonous to dogs. Plain roti and clean water are better."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ten-minute animal watch",
+          "mins": 8,
+          "need": "Notebook",
+          "why": "Your child watches animals closely and gives evidence for what they say.",
+          "steps": [
+            "Watch one group of animals from a window, balcony or gate for 8 minutes: pigeons, crows, street dogs or sparrows.",
+            "Write: how many? Do some stay close together? Does one chase others? Does any animal feed or groom another?",
+            "Ask: \"Did any two seem to be friends? What did you see that makes you think so?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v1",
+          "q": "\"Jane Goodall gave chimpanzees names like David Greybeard and Flo. Why might it matter whether you call an animal number 7 or Flo?\"",
+          "why": "In 1960 Jane Goodall watched chimpanzees at Gombe in Tanzania and found they have families, friendships and different personalities. Many scientists said she should use numbers, and that she was imagining their feelings. Your child thinks about both sides.",
+          "next": "Ask: \"Could names help her notice more, or make her imagine things? How could she check what she saw was real?\" Let your child answer fully first.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a family with only one parent a real family?\"",
+          "why": "Your child learns that a family is made by care, not by its shape.",
+          "next": "Do not give your answer first. Ask them to explain their reason.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -182,8 +407,61 @@
           "do": "Ask the question on page 12: 'Some people in the family need special care, like grandparents, small children or someone who is sick. How do you help them?' Good answers: 'I bring Dadi her glasses', 'I play with my baby cousin so Mummy can rest', 'I stay quiet when Papa has fever.'"
         }
       ],
-      "need": ["Textbook pages 9–10, 12, 15–16", "colour pencils", "2 pieces of cardboard, scissors, a split pin or pencil", "worksheet ws1"],
-      "prep": [{"task": "Find a cereal box or carton to cut two circles from", "when": "night before"}]
+      "need": [
+        "Textbook pages 9–10, 12, 15–16",
+        "colour pencils",
+        "2 pieces of cardboard, scissors, a split pin or pencil",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Find a cereal box or carton to cut two circles from",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 9–10, 12 and 15–16",
+      "book": "Bela's family shares the housework, and the book asks the child to list jobs at home.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who does what?",
+          "mins": 8,
+          "need": "The table in the book or a notebook",
+          "why": "Your child sees all the work that keeps a home running and who does it.",
+          "steps": [
+            "For each job, ask who does it: cooking, watering plants, mending, cleaning, buying from the market.",
+            "Add three rows: washing clothes, looking after the youngest or oldest person, paying bills or earning money.",
+            "Ask: \"Which job is done by the most people? Which by only one person? Is that fair?\" Ask for a reason."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who looks after people in our family who need special care, like grandparents, small children or someone who is sick? How do you help?\"",
+          "why": "Your child thinks of ways they already help others.",
+          "good": "\"I bring Dadi her glasses\" or \"I stay quiet when Papa has fever\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child takes a turn at each job in the home, so the work is shared fairly."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who does the work in our home that nobody pays for? Do we notice it?\"",
+          "why": "Your child begins to see that cooking, cleaning and caring are real work even when nobody pays for it.",
+          "next": "Ask: \"What would happen if nobody did it for a week?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -217,8 +495,68 @@
           "do": "Do Activity 2 on page 12. Go out together and collect only leaves and flowers that have already fallen on the ground (marigold, bougainvillea, neem, peepal, hibiscus). At home, on a clean patch of floor near the door or on a tray, your child makes a rangoli: a flower in the centre, then rings of leaves outward. Add a border of the hibiscus and haldi paints from e2 on paper if you like. Ask: 'Why did we only take fallen leaves?' (Picking living ones hurts the plant, and fallen ones are free.) Take a photo and send it to the grandparent you interviewed."
         }
       ],
-      "need": ["Textbook pages 11–12", "5 red hibiscus flowers (or fallen petals)", "haldi powder", "1 lemon", "soap water or baking soda", "6 small cups or katoris and 2 bowls", "white paper and a paintbrush or cotton bud", "fallen leaves and flowers", "a phone for a photo"],
-      "prep": [{"task": "Find a hibiscus plant nearby or buy 5 red hibiscus flowers from a flower seller", "when": "morning"}]
+      "need": [
+        "Textbook pages 11–12",
+        "5 red hibiscus flowers (or fallen petals)",
+        "haldi powder",
+        "1 lemon",
+        "soap water or baking soda",
+        "6 small cups or katoris and 2 bowls",
+        "white paper and a paintbrush or cotton bud",
+        "fallen leaves and flowers",
+        "a phone for a photo"
+      ],
+      "prep": [
+        {
+          "task": "Find a hibiscus plant nearby or buy 5 red hibiscus flowers from a flower seller",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 11–12",
+      "book": "Munni and her mother Kusum Mausi live next door and make rangoli from flower colours.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is Kusum Mausi Bela's mother's real sister? Do you call anyone Mausi, Chacha or Aunty who is not related to you?\"",
+          "why": "Your child learns that we call close friends by family names, so family can include people we are not related to.",
+          "good": "\"No, she is a close friend like a sister.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What have you learnt from your family, and from whom? Has anyone learnt anything from you?\"",
+          "why": "Your child sees that learning goes both ways, from elders to children and from children to elders."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child makes colours from flowers and haldi, and sees them change with something sour or soapy."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fallen-leaf rangoli",
+          "mins": 15,
+          "need": "Fallen leaves and flowers, a tray or clean floor",
+          "why": "Your child makes art from fallen leaves and flowers, and learns to take only what is already on the ground.",
+          "steps": [
+            "Collect only leaves and flowers that have fallen: marigold, bougainvillea, neem, peepal, hibiscus.",
+            "Make a rangoli on a clean patch near the door or on a tray: a flower in the centre, then rings of leaves outward.",
+            "Ask: \"Why did we only take fallen leaves?\" Picking living ones hurts the plant.",
+            "Take a photo and send it to the grandparent you interviewed."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did people make colours from flowers and spices before factory dyes? What can we still learn from them?\"",
+          "why": "Your child learns that people in India and elsewhere made rangoli and cloth colours from plants long before factories, and that this knowledge belongs to ordinary families.",
+          "next": "Ask them to find what colours are in your kitchen.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -252,8 +590,58 @@
           "do": "Look at the e3 table together. Your child writes three true sentences that start with a number, such as: 'Dadi is the oldest at 68 years but Papa is the tallest at 172 cm', 'My hand span is 13 cm, half of Papa's', 'Mummy's arm span was only 2 cm more than her height.' Ask: 'Can you be sure arm span equals height for everyone in the world from just our family?' (No; we measured only a few people; we would need many more.)"
         }
       ],
-      "need": ["Textbook pages 12–13", "a measuring tape (cloth tailor's tape or steel tape)", "a pencil for marking the wall", "the e3 table in the notebook", "a book to hold flat on the head while marking"],
-      "prep": [{"task": "Ask family members to be home at the same time for 15 minutes of measuring", "when": "night before"}]
+      "need": [
+        "Textbook pages 12–13",
+        "a measuring tape (cloth tailor's tape or steel tape)",
+        "a pencil for marking the wall",
+        "the e3 table in the notebook",
+        "a book to hold flat on the head while marking"
+      ],
+      "prep": [
+        {
+          "task": "Ask family members to be home at the same time for 15 minutes of measuring",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 12–13",
+      "book": "The book asks who is oldest, youngest and tallest in the family.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who is the oldest person in your family? The youngest? The tallest? Is the oldest always the tallest?\"",
+          "why": "Your child compares family members and makes a guess before measuring.",
+          "next": "Let them guess, then check with the tape."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child measures their family and sees if arm span matches height."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What do the numbers tell us?",
+          "mins": 6,
+          "need": "The measuring table",
+          "why": "Your child learns to say what a table of numbers shows, and what it cannot show.",
+          "steps": [
+            "Look at the table together.",
+            "Your child writes three true sentences that start with a number, such as: \"My hand span is 13 cm, half of Papa's.\"",
+            "Ask: \"Can you be sure arm span equals height for everyone in the world from just our family?\" No: we measured only a few people."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v2",
+          "q": "\"Why might the oldest elephant know more than a younger one? What does your Dadaji or Nani know that nobody else in your family knows?\"",
+          "why": "Elephant families are led by the oldest female. In 2001 Karen McComb and her team played recorded calls to elephant families in Amboseli, Kenya. Families with older leaders told friends from strangers better. In India, Raman Sukumar of the Indian Institute of Science has studied Asian elephants and found their herds are also related females.",
+          "next": "Let your child answer first.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -299,8 +687,76 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 13–15", "colour pencils", "a strip of paper for the railway", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 13–15",
+        "colour pencils",
+        "a strip of paper for the railway",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 13–15",
+      "book": "The child writes Bela's relationships, draws their own family, and fills in a table of relatives who visit.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw our family",
+          "mins": 10,
+          "need": "Paper, pencils",
+          "why": "Your child names each relationship and sees how the family is connected.",
+          "steps": [
+            "Write Bela's relationship with each person in the book's pictures.",
+            "Draw everyone in your family and write the relationship under each. Include family who live far away and any pet.",
+            "Ask: \"Who is in your picture who is not related to you by birth?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is your mama related to you through Mummy or Papa? And your bua?\"",
+          "why": "Your child learns that relatives are related through the mother or the father.",
+          "good": "Mama is Mummy's brother. Bua is Papa's sister."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One English word, many Hindi words",
+          "mins": 6,
+          "need": "Paper",
+          "why": "Your child learns the exact names for each kind of uncle and aunt.",
+          "steps": [
+            "Write \"uncle\" in the middle. Around it write chacha (father's younger brother), tau or taya (father's elder brother), mama (mother's brother), fufa (father's sister's husband), mausa (mother's sister's husband).",
+            "Do the same for \"aunt\": chachi, tai, mami, bua, mausi.",
+            "If your home language is Tamil, Bengali, Marathi or another, use its words."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Relation Railway",
+          "mins": 9,
+          "need": "A strip of paper",
+          "why": "Your child practises relationship words in a game.",
+          "steps": [
+            "Draw an engine labelled \"Me Station\".",
+            "Take turns with riddles: \"My father's sister's son is my…\" (cousin), \"My mother's mother is my…\" (nani), \"My father's brother's wife is my…\" (chachi or tai).",
+            "Answer in 10 seconds to draw a new coach. A wrong answer stops the train for one turn. Bonus coach for the word in a third language."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think Hindi has five words where English has one word, uncle?\"",
+          "why": "Your child learns that languages reflect what a society finds important, such as whose side someone is on and whether they are older or younger. Tamil also has different words for an elder brother (annan) and a younger brother (thambi).",
+          "good": "\"It mattered whose side someone was from.\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -334,8 +790,58 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 13, 16–17", "7 flat stones or small steel plates and a soft ball", "worksheet ws3", "a friend or two if possible"],
-      "prep": [{"task": "Invite a neighbour's child or two cousins to play pitthoo", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 13, 16–17",
+        "7 flat stones or small steel plates and a soft ball",
+        "worksheet ws3",
+        "a friend or two if possible"
+      ],
+      "prep": [
+        {
+          "task": "Invite a neighbour's child or two cousins to play pitthoo",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 13 and 16–17",
+      "book": "Bela and her friends play pitthoo in the park.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the names of the friends who play with you at home or in your neighbourhood?\"",
+          "why": "Your child names their friends and thinks about who they are.",
+          "next": "Ask: \"How many people could you invite to your birthday and know all their names?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Play pitthoo (lagori)",
+          "mins": 15,
+          "need": "7 flat stones or small plates, a soft ball, at least 3 players",
+          "why": "Your child plays a traditional game that needs teamwork.",
+          "steps": [
+            "Pile the 7 stones into a tower.",
+            "Team A throws a soft ball from 3 big steps away to knock the tower down.",
+            "Team A rebuilds the tower while Team B tags them with the ball by touching or rolling it at their feet. No hard throws at heads.",
+            "If Team A rebuilds the pile and shouts \"Pitthoo!\", they win the round.",
+            "Ask: \"What did you need to do together to win?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v3",
+          "q": "\"If you wanted to find out how many friends a person can really keep, what would you measure? Would counting a child's friends work the same as counting a grandparent's?\"",
+          "why": "Robin Dunbar, a British scientist, noticed that monkeys and apes with bigger front parts of the brain live in bigger groups. In the 1990s he said a person can keep about 150 relationships. In 2021 Swedish scientists said his numbers could be much smaller or larger. Your child thinks about how to measure friendship.",
+          "next": "Both sides have reasons. Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -374,8 +880,68 @@
           "do": "Tell your child an old Sanskrit saying from the Maha Upanishad, 'Vasudhaiva Kutumbakam', which means 'the whole world is one family'. Ask: 'If you go back far enough in your family tree, to your grandparents' grandparents' grandparents, how many people would there be?' (Every generation doubles: 2 parents, 4 grandparents, 8, 16, 32… very soon thousands.) 'So who might be your relative?' Let them wonder."
         }
       ],
-      "need": ["Textbook pages 17–18", "colour pencils", "the family drawing, e3 table, hibiscus paints and chore wheel", "a shoebox for the museum"],
-      "prep": [{"task": "Find an empty shoebox for the Family Museum Box", "when": "night before"}]
+      "need": [
+        "Textbook pages 17–18",
+        "colour pencils",
+        "the family drawing, e3 table, hibiscus paints and chore wheel",
+        "a shoebox for the museum"
+      ],
+      "prep": [
+        {
+          "task": "Find an empty shoebox for the Family Museum Box",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 17–18 and whole chapter",
+      "book": "The book's reflection questions and a word grid ask what the child has learnt about family and friends.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do family members show their love and care for each other?\"",
+          "why": "Your child names real ways of caring that they see at home.",
+          "good": "Cooking, oiling hair, helping with homework, sharing work, looking after the sick."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We care for many others who are not in our family. Who are they? How do we care for them?\"",
+          "why": "Your child learns that care reaches beyond family to neighbours, animals, plants and workers.",
+          "good": "Neighbours, pets, street animals, plants, the vegetable seller, the watchman. We help, share food, and keep water for birds."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find and circle",
+          "mins": 4,
+          "why": "Your child finds game words in a letter grid and talks about games they play with elders.",
+          "steps": [
+            "Circle five game words in the grid on page 18: TOP, BALL, LUDO, BAT and CHESS. CHESS runs downward.",
+            "Ask: \"Which of these games do you play with elders? Which needs no equipment at all?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child collects objects over two weeks that show who their family is."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me what makes a family, and what you found when we measured ours.\"",
+          "why": "Teaching it back shows your child has understood, using the family drawing, the measuring table, the flower colours and the chore wheel.",
+          "next": "Ask: \"Why did the hibiscus juice turn pink with lemon?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Vasudhaiva Kutumbakam means the whole world is one family. If you go back to your grandparents' grandparents' grandparents, how many people would there be? Who might be your relative?\"",
+          "why": "Your child learns an old saying from the Maha Upanishad. Each generation doubles: 2 parents, 4 grandparents, 8, 16, 32, and soon thousands. So we may be related to far more people than we think.",
+          "next": "Let them wonder. There is no answer to give.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -385,22 +951,114 @@
       "title": "My family and our work",
       "day": 4,
       "sections": [
-        ["A. Bela's family", [
-          {"t": "fill", "p": "Your father's mother is your ____.", "a": ["dadi", "dadiji", "grandmother", "paternal grandmother"]},
-          {"t": "mcq", "p": "Which of these can be part of a family?", "opts": ["Only parents", "Only people born in the same house", "Grandparents, cousins, close friends who are like family, and even pets", "Only children"], "a": 2},
-          {"t": "mcq", "p": "Many children call their mother's close friend 'Mausi', though she is not a relative. What does this show?", "opts": ["Mausi always means mother's real sister", "Families can include people who are not related by birth", "The child is confused", "Friends can never be like family"], "a": 1},
-          {"t": "fill", "p": "Your father's father is your ____.", "a": ["dada", "dadaji", "grandfather", "paternal grandfather"]}
-        ]],
-        ["B. My family", [
-          {"t": "table", "p": "Write the names of your family members.", "cols": ["Name", "Relationship with you", "What you call them"], "rows": 5},
-          {"t": "write", "p": "Is your family big or small? How many people live in your home?", "lines": 2},
-          {"t": "draw", "p": "Draw one thing your family does together on a rainy day."}
-        ]],
-        ["C. Sharing the work", [
-          {"t": "table", "p": "Who does it in your home?", "cols": ["Work", "Who does it?"], "rows": 5, "prefill": ["Cooking food", "Watering plants", "Mending things", "Cleaning the house", "Buying things from the market"]},
-          {"t": "mcq", "p": "Who should do the housework at home?", "opts": ["Only the mother", "Only the grandmother", "Everyone helps each other, grown-ups and children too", "Nobody"], "a": 2},
-          {"t": "write", "p": "Write two ways you help someone in your family who needs special care.", "lines": 2}
-        ]]
+        [
+          "A. Bela's family",
+          [
+            {
+              "t": "fill",
+              "p": "Your father's mother is your ____.",
+              "a": [
+                "dadi",
+                "dadiji",
+                "grandmother",
+                "paternal grandmother"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these can be part of a family?",
+              "opts": [
+                "Only parents",
+                "Only people born in the same house",
+                "Grandparents, cousins, close friends who are like family, and even pets",
+                "Only children"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Many children call their mother's close friend 'Mausi', though she is not a relative. What does this show?",
+              "opts": [
+                "Mausi always means mother's real sister",
+                "Families can include people who are not related by birth",
+                "The child is confused",
+                "Friends can never be like family"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Your father's father is your ____.",
+              "a": [
+                "dada",
+                "dadaji",
+                "grandfather",
+                "paternal grandfather"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. My family",
+          [
+            {
+              "t": "table",
+              "p": "Write the names of your family members.",
+              "cols": [
+                "Name",
+                "Relationship with you",
+                "What you call them"
+              ],
+              "rows": 5
+            },
+            {
+              "t": "write",
+              "p": "Is your family big or small? How many people live in your home?",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw one thing your family does together on a rainy day."
+            }
+          ]
+        ],
+        [
+          "C. Sharing the work",
+          [
+            {
+              "t": "table",
+              "p": "Who does it in your home?",
+              "cols": [
+                "Work",
+                "Who does it?"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Cooking food",
+                "Watering plants",
+                "Mending things",
+                "Cleaning the house",
+                "Buying things from the market"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Who should do the housework at home?",
+              "opts": [
+                "Only the mother",
+                "Only the grandmother",
+                "Everyone helps each other, grown-ups and children too",
+                "Nobody"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Write two ways you help someone in your family who needs special care.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -409,20 +1067,116 @@
       "title": "Relations puzzle and family numbers",
       "day": 7,
       "sections": [
-        ["A. What do I call them?", [
-          {"t": "match", "p": "Match each relative to the Hindi word.", "pairs": [["Mother's brother", "Mama"], ["Father's sister", "Bua"], ["Mother's sister", "Mausi"], ["Father's younger brother", "Chacha"], ["Mother's mother", "Nani"], ["Father's father", "Dada"]]},
-          {"t": "fill", "p": "My mother's sister's husband is my ____.", "a": ["mausa", "mausaji", "uncle"]},
-          {"t": "mcq", "p": "Your mother's mother's daughter could be:", "opts": ["Your mother or your mausi", "Your bua", "Your chachi", "Your cousin"], "a": 0}
-        ]],
-        ["B. Sort the family", [
-          {"t": "sort", "p": "Sort these people.", "items": ["Nani", "Brother", "Chachi", "Fufa", "Best friend", "A neighbour who looks after you", "Cousin", "Mami"], "cats": ["Related by birth", "Related by marriage", "Chosen family"]},
-          {"t": "mcq", "p": "You, your parents and your grandparents make how many generations?", "opts": ["One", "Two", "Three", "Four"], "a": 2}
-        ]],
-        ["C. Family numbers", [
-          {"t": "write", "p": "In our survey, Papa's height was 170 cm and his arm span was 172 cm. Are they nearly the same? What is the difference?", "lines": 2},
-          {"t": "write", "p": "The oldest person in a family is not always the tallest. Give a reason why.", "lines": 2},
-          {"t": "write", "p": "Hindi has chacha, tau, mama, fufa and mausa where English says only 'uncle'. Which way do you prefer, and why?", "lines": 3}
-        ]]
+        [
+          "A. What do I call them?",
+          [
+            {
+              "t": "match",
+              "p": "Match each relative to the Hindi word.",
+              "pairs": [
+                [
+                  "Mother's brother",
+                  "Mama"
+                ],
+                [
+                  "Father's sister",
+                  "Bua"
+                ],
+                [
+                  "Mother's sister",
+                  "Mausi"
+                ],
+                [
+                  "Father's younger brother",
+                  "Chacha"
+                ],
+                [
+                  "Mother's mother",
+                  "Nani"
+                ],
+                [
+                  "Father's father",
+                  "Dada"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "My mother's sister's husband is my ____.",
+              "a": [
+                "mausa",
+                "mausaji",
+                "uncle"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Your mother's mother's daughter could be:",
+              "opts": [
+                "Your mother or your mausi",
+                "Your bua",
+                "Your chachi",
+                "Your cousin"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Sort the family",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these people.",
+              "items": [
+                "Nani",
+                "Brother",
+                "Chachi",
+                "Fufa",
+                "Best friend",
+                "A neighbour who looks after you",
+                "Cousin",
+                "Mami"
+              ],
+              "cats": [
+                "Related by birth",
+                "Related by marriage",
+                "Chosen family"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "You, your parents and your grandparents make how many generations?",
+              "opts": [
+                "One",
+                "Two",
+                "Three",
+                "Four"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. Family numbers",
+          [
+            {
+              "t": "write",
+              "p": "In our survey, Papa's height was 170 cm and his arm span was 172 cm. Are they nearly the same? What is the difference?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "The oldest person in a family is not always the tallest. Give a reason why.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Hindi has chacha, tau, mama, fufa and mausa where English says only 'uncle'. Which way do you prefer, and why?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -431,20 +1185,70 @@
       "title": "Family puzzles and animal friends",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Riddle: Ravi's father has three children: Asha, Bala and one more. What is the name of the third child?", "lines": 1},
-          {"t": "fill", "p": "Each person has 2 parents and 4 grandparents. So they have ____ great-grandparents.", "a": ["8", "eight"]},
-          {"t": "write", "p": "Your chacha's son and your mama's son are both your cousins. How are they different?", "lines": 2}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if only one person in your family did all the work at home for a whole month? What would happen to them and to the family?", "lines": 3},
-          {"t": "write", "p": "Our crayon-coated paper boat floated much longer than the newspaper boat. What if you coated it with oil instead of wax? Guess, and give a reason.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some people say only humans truly have friends. Jane Goodall saw chimpanzees groom, hug and share food with the same partners for years. What would you need to see to believe an animal has a friend?", "lines": 4},
-          {"t": "mcq", "p": "A scientist says every person can keep about 150 friends and relatives. Why might the real number be different for different people?", "opts": ["It is exactly 150 for everyone", "People and their lives are different, so the number cannot be fixed so exactly", "People can have only 5 friends", "Friends can never be counted"], "a": 1},
-          {"t": "write", "p": "Elephant herds with older leaders did better at telling friends from strangers. Why might an older leader help a family, among elephants or people?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Riddle: Ravi's father has three children: Asha, Bala and one more. What is the name of the third child?",
+              "lines": 1
+            },
+            {
+              "t": "fill",
+              "p": "Each person has 2 parents and 4 grandparents. So they have ____ great-grandparents.",
+              "a": [
+                "8",
+                "eight"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Your chacha's son and your mama's son are both your cousins. How are they different?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if only one person in your family did all the work at home for a whole month? What would happen to them and to the family?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Our crayon-coated paper boat floated much longer than the newspaper boat. What if you coated it with oil instead of wax? Guess, and give a reason.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some people say only humans truly have friends. Jane Goodall saw chimpanzees groom, hug and share food with the same partners for years. What would you need to see to believe an animal has a friend?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "A scientist says every person can keep about 150 friends and relatives. Why might the real number be different for different people?",
+              "opts": [
+                "It is exactly 150 for everyone",
+                "People and their lives are different, so the number cannot be fixed so exactly",
+                "People can have only 5 friends",
+                "Friends can never be counted"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Elephant herds with older leaders did better at telling friends from strangers. Why might an older leader help a family, among elephants or people?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -454,7 +1258,13 @@
       "title": "Which paper boat floats longest?",
       "day": 1,
       "question": "Why do paper boats sink in the end, and can we make one float longer?",
-      "need": ["a sheet of newspaper", "2 pages from an old notebook", "wax crayons", "a bucket or big basin of water", "a phone timer"],
+      "need": [
+        "a sheet of newspaper",
+        "2 pages from an old notebook",
+        "wax crayons",
+        "a bucket or big basin of water",
+        "a phone timer"
+      ],
       "steps": [
         "Colour one notebook page all over on one side with wax crayon, pressing hard.",
         "Fold three boats the same way: one from newspaper, one from a plain notebook page, one from the crayon page (crayon side outside).",
@@ -474,7 +1284,16 @@
       "title": "Magic flower and haldi colours",
       "day": 5,
       "question": "Can we make colours from flowers and spices like Munni, and do they change colour with lemon or soap?",
-      "need": ["5 red hibiscus (gudhal) flowers or petals", "half a teaspoon of haldi (turmeric)", "warm water", "1 lemon", "soap water or a pinch of baking soda", "6 small cups and 2 bowls", "a spoon", "white paper and a cotton bud or brush"],
+      "need": [
+        "5 red hibiscus (gudhal) flowers or petals",
+        "half a teaspoon of haldi (turmeric)",
+        "warm water",
+        "1 lemon",
+        "soap water or a pinch of baking soda",
+        "6 small cups and 2 bowls",
+        "a spoon",
+        "white paper and a cotton bud or brush"
+      ],
       "steps": [
         "Tear the hibiscus petals into a bowl with 3 tablespoons of warm water. Crush and stir with a spoon for 2 minutes until the water is purple-red. Pour it into 3 small cups.",
         "Mix half a teaspoon of haldi in a second bowl with 3 tablespoons of water. Pour it into 3 small cups.",
@@ -494,7 +1313,13 @@
       "title": "Family hand-span and arm-span survey",
       "day": 6,
       "question": "How do our heights, hand spans and arm spans compare across the family, and is a person's arm span about the same as their height?",
-      "need": ["a measuring tape", "a pencil", "a book to hold flat on the head", "a wall with space", "a table in the notebook with columns: Name, Age, Height (cm), Hand span (cm), Arm span (cm)"],
+      "need": [
+        "a measuring tape",
+        "a pencil",
+        "a book to hold flat on the head",
+        "a wall with space",
+        "a table in the notebook with columns: Name, Age, Height (cm), Hand span (cm), Arm span (cm)"
+      ],
       "steps": [
         "Each person stands with their back to the wall, heels touching it, without shoes. Hold a book flat on their head, mark the wall under it and measure from the floor.",
         "Measure the hand span: spread the fingers wide on paper and measure from the tip of the thumb to the tip of the little finger.",
@@ -516,7 +1341,10 @@
       "title": "Then-and-Now interview with a grandparent",
       "day": 2,
       "mins": 15,
-      "need": ["a phone call or visit with a grandparent or elderly neighbour", "a table in the notebook with columns: Question, Them at age 8, Me now"],
+      "need": [
+        "a phone call or visit with a grandparent or elderly neighbour",
+        "a table in the notebook with columns: Question, Them at age 8, Me now"
+      ],
       "steps": [
         "Copy five questions into the first column: favourite game, favourite food, how they got to school, a toy, a chore they did at home.",
         "Greet the elder and explain the project: 'I am finding out how life was when you were my age.'",
@@ -532,7 +1360,14 @@
       "title": "Chore Wheel Week",
       "day": 4,
       "mins": 10,
-      "need": ["2 pieces of cardboard", "a plate and a small bowl to trace circles", "scissors", "a split pin or a pencil for the centre", "a marker", "a table on paper: Job, Who did it, Mon, Tue, Wed, Thu, Fri, Sat, Sun"],
+      "need": [
+        "2 pieces of cardboard",
+        "a plate and a small bowl to trace circles",
+        "scissors",
+        "a split pin or a pencil for the centre",
+        "a marker",
+        "a table on paper: Job, Who did it, Mon, Tue, Wed, Thu, Fri, Sat, Sun"
+      ],
       "steps": [
         "Trace and cut a big circle and a smaller circle from the cardboard.",
         "Divide the big circle into 6 slices and write one home job in each.",
@@ -548,7 +1383,13 @@
       "title": "Family Museum Box (two-week project)",
       "day": 9,
       "mins": 12,
-      "need": ["a shoebox", "paper strips for labels", "5 family objects (an old photo, a utensil, a letter, a coin, a piece of clothing)", "the family drawing from page 14", "a phone to record an elder"],
+      "need": [
+        "a shoebox",
+        "paper strips for labels",
+        "5 family objects (an old photo, a utensil, a letter, a coin, a piece of clothing)",
+        "the family drawing from page 14",
+        "a phone to record an elder"
+      ],
       "steps": [
         "Decorate the shoebox and write 'The ____ Family Museum' on the lid.",
         "Over two weeks, ask elders for 5 objects that have a family story. Collect one every two or three days.",
@@ -593,12 +1434,33 @@
     }
   ],
   "check": [
-    {"q": "Name three ways families can be different from each other.", "a": "Some families are big and some are small. Some have grandparents living with them and some do not. Some have one parent, some have pets, and families may speak different languages and follow different customs."},
-    {"q": "Is a small family a real family? Why?", "a": "Yes. Families can be big or small and have different members; what makes a family is that they love, care for and support each other."},
-    {"q": "Who is your mama, your bua and your mausi?", "a": "Mama is your mother's brother, bua is your father's sister, and mausi is your mother's sister."},
-    {"q": "Name three jobs done in your home and who does them. Why should work be shared?", "a": "For example cooking (Mummy and Papa), watering plants (Dadaji and me), buying vegetables (Papa). Sharing is fair, gets work done faster and stops one person getting too tired."},
-    {"q": "How can you make colours for rangoli from flowers and leaves, and what happens when you add lemon juice to hibiscus juice?", "a": "Dry and crush flowers and leaves to get colours. Hibiscus juice turns bright pink with lemon (an acid) and green with soap or baking soda (a base), because some flower colours change with acids and bases."},
-    {"q": "Why do we not hurt or tease animals? Name two ways a family can look after a pet well.", "a": "Animals feel pain and fear, and they are part of our families and neighbourhoods. A family can give a pet food, water and a safe place, play with it gently, and take it to a vet when it is ill."},
-    {"q": "Why might the oldest female be the best leader of an elephant family?", "a": "She has the longest memory: she knows friends from strangers and where to find water and food, and scientists found families with older matriarchs reacted better to strangers and raised more calves."}
+    {
+      "q": "Name three ways families can be different from each other.",
+      "a": "Some families are big and some are small. Some have grandparents living with them and some do not. Some have one parent, some have pets, and families may speak different languages and follow different customs."
+    },
+    {
+      "q": "Is a small family a real family? Why?",
+      "a": "Yes. Families can be big or small and have different members; what makes a family is that they love, care for and support each other."
+    },
+    {
+      "q": "Who is your mama, your bua and your mausi?",
+      "a": "Mama is your mother's brother, bua is your father's sister, and mausi is your mother's sister."
+    },
+    {
+      "q": "Name three jobs done in your home and who does them. Why should work be shared?",
+      "a": "For example cooking (Mummy and Papa), watering plants (Dadaji and me), buying vegetables (Papa). Sharing is fair, gets work done faster and stops one person getting too tired."
+    },
+    {
+      "q": "How can you make colours for rangoli from flowers and leaves, and what happens when you add lemon juice to hibiscus juice?",
+      "a": "Dry and crush flowers and leaves to get colours. Hibiscus juice turns bright pink with lemon (an acid) and green with soap or baking soda (a base), because some flower colours change with acids and bases."
+    },
+    {
+      "q": "Why do we not hurt or tease animals? Name two ways a family can look after a pet well.",
+      "a": "Animals feel pain and fear, and they are part of our families and neighbourhoods. A family can give a pet food, water and a safe place, play with it gently, and take it to a vet when it is ill."
+    },
+    {
+      "q": "Why might the oldest female be the best leader of an elephant family?",
+      "a": "She has the longest memory: she knows friends from strangers and where to find water and food, and scientists found families with older matriarchs reacted better to strangers and raised more calves."
+    }
   ]
 }

@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Ourselves",
   "source": "Cambridge Primary Science Learner's Book 1 (Cambridge University Press, 2014), Unit 3 'Ourselves' (pages 24–33)",
-  "summary": "Your child finds out how people are similar (we all eat, play, grow and have the same body parts) and how each of us is a little different (hair, skin, height, eyes, fingerprints, likes and dislikes). They learn to name the main parts of the body, and discover the five senses (seeing, hearing, smelling, tasting and touching) and the body part used for each, and how animals use their senses too. They collect data about the family in a tally chart and test their own senses.",
+  "summary": "The book teaches your child how people are alike and how each person is a little different, and the names of the main body parts. It then introduces the senses and the body part used for each, and how animals use their senses. It uses mirror and sorting activities, a tally chart, a life-size body poster, a blindfold game and a feely bag.",
   "goals": [
     "By the end your child can say at least four ways in which people are similar and four ways in which they are different.",
     "By the end your child can sort family members into groups by one feature and read a simple tally chart to find the most common.",
@@ -103,7 +103,42 @@
         "a mirror",
         "paper and crayons"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 24-25",
+      "book": "Page 24 shows children talking about how they are similar. Activity 3.1a asks your child to look in a mirror and find ways they and another person are alike.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the same about everyone in this photo? Is anyone exactly the same as someone else?\"",
+          "when": "Looking at a family photo from a wedding, festival or birthday.",
+          "why": "Your child notices that people share many things but that no two people are exactly alike, not even twins.",
+          "good": "\"Everyone has a head, two eyes, a nose and a mouth.\" \"No, nobody is exactly the same.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In what other ways are the children in the picture similar?\"",
+          "when": "Looking at page 24.",
+          "why": "Your child practises the word similar and finds more ways in which people are alike.",
+          "good": "\"They all have arms and legs, hair and two eyes. They all drink water and play.\"",
+          "next": "Ask them to say: \"Dadi and I are similar because...\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child looks closely at themselves and a family member and finds real ways they are alike."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do all people need to stay alive, in Kerala or Kashmir or Kenya?\"",
+          "why": "Your child learns that the needs of every person in the world are the same, wherever they live.",
+          "good": "Food, water, air, sleep, a home, clothes, and people who love and care for them.",
+          "next": "Say \"In these important ways, every person in the world is similar.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -138,7 +173,38 @@
         "a tape measure or string and a ruler",
         "a pencil or sticky notes"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 25",
+      "book": "Activity 3.1b on page 25 asks your child to find things they and another person both like.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds things they share with another person and things only one of them likes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child measures arm span and height and finds a pattern that is almost true for every person."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Papa is tall and you are short. How were your measurements similar?\"",
+          "why": "Your child sees that the pattern holds for people of different sizes.",
+          "good": "\"For both of us, arm span was about the same as height.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do scientists say 'about the same' and not 'exactly the same'?\"",
+          "why": "For some people the arm span is a little longer than their height and for others a little shorter. Your child learns that real patterns in nature are close, not perfect, and that this is one more way we are different.",
+          "good": "\"Because some people are a bit different.\"",
+          "next": "Say that scientists look for patterns that are true for most people, even when people look different."
+        }
+      ]
     },
     {
       "n": 3,
@@ -171,7 +237,49 @@
         "2 bowls",
         "a sheet for a tally chart"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 26-27",
+      "book": "Pages 26 and 27 show learners who are alike and different, and ask your child to describe hair, eyes and more. Activity 3.2 asks your child to sort people into groups.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The learners in the picture are all a little different. What is different about them?\"",
+          "when": "Looking at page 26.",
+          "why": "Your child names differences such as hair, skin, height, glasses or a wheelchair, and learns that being different is normal.",
+          "good": "Different hair, skin, height; one wears glasses; one uses a wheelchair.",
+          "next": "Say \"Being different is normal and good. A child in a wheelchair still loves to play, learn and laugh.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one thing that is the same about all four children in the photos?\"",
+          "when": "Looking at the four photos on page 27.",
+          "why": "Your child looks for what is alike even among people who look different.",
+          "good": "\"They are all young children with two eyes, and they are smiling or playing.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sorts people by one feature at a time and reads a tally chart to find the largest group."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which group has the most people?\"",
+          "when": "Looking at the tally chart.",
+          "why": "Your child reads a simple chart and compares numbers.",
+          "next": "Keep the chart to use again later."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you always tell what someone likes or feels just by how they look or what they wear?\"",
+          "why": "Your child learns that we cannot always tell things about a person from looking, so we look and ask.",
+          "good": "\"No. You have to ask.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -205,7 +313,42 @@
         "white paper",
         "a magnifying glass"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book says we are all different in small ways. Fingerprints are an extra way to show it.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child makes fingerprints, sorts them into loops, whorls and arches, and sees that every print is different."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen fingerprints used? Why does that work?\"",
+          "why": "Your child links fingerprints to phone locks, Aadhaar registration and attendance machines, and sees that they work because every person's fingerprint is different.",
+          "good": "\"The phone lock and the Aadhaar card. Everyone's fingerprint is different.\"",
+          "next": "Say that even identical twins have different fingerprints."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Haque and Bose did much of the work on the fingerprint filing system in Kolkata, but it was named after their English boss. Why does it matter who gets the credit?\"",
+          "why": "In the 1890s Azizul Haque and Hem Chandra Bose worked out ways to sort and file fingerprints at the police bureau in Kolkata. For many years the system was named only after Edward Henry, their boss. Your child thinks about fairness in who is remembered.",
+          "good": "Any reason, such as \"because they did the work\".",
+          "next": "Ask: \"How could we find out who really did the work?\" Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will Papa's thumbprint look the same as yours? Will your own two thumbs be the same?\"",
+          "when": "Before making prints.",
+          "why": "Your child makes a guess, then checks it by looking.",
+          "next": "Look with a magnifying glass at the loops, whorls and arches."
+        }
+      ]
     },
     {
       "n": 5,
@@ -237,7 +380,41 @@
         "a torch",
         "the Day 3 tally chart"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book is about how people are alike and different. This part looks at a difference we cannot see: how people sense colour.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Colour-sorting test",
+          "mins": 12,
+          "need": "15 small things in similar colours: red, green, brown, orange and pink (beads, buttons, crayons, cloth scraps)",
+          "why": "Your child learns that people can see colours a little differently, and that this is a difference, not something wrong with a person.",
+          "steps": [
+            "Your child sorts the items by colour. Then each family member sorts them.",
+            "Compare: \"Did everyone put them in the same groups?\"",
+            "If one person mixes up reds and greens, explain kindly that some people are colour blind, which means some colours look alike to them. It is a difference, not something wrong with them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"John Dalton could not tell some colours apart that other people could. He guessed the jelly in his eye was blue and asked for his eyes to be checked after he died. It was not blue. Was his idea still useful?\"",
+          "why": "In 1794 Dalton wrote one of the first scientific descriptions of colour blindness, using himself and his brother as examples. His guess about his eyes was wrong, but it could be tested. Your child learns that a wrong idea that can be checked still helps science along.",
+          "good": "Any answer with a reason.",
+          "next": "Ask: \"Why is it good for a scientist to say how their idea could be checked?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What colour is the coloured ring (the iris) of each eye? Is it the same in both eyes? Which colour is most common in our family?\"",
+          "when": "Looking at each family member with a torch held to the side. Never shine it straight into the eye.",
+          "why": "Your child looks carefully, records what they see and finds the most common colour.",
+          "next": "Add an eye colour row to the tally chart from earlier."
+        }
+      ]
     },
     {
       "n": 6,
@@ -275,7 +452,53 @@
         "a mirror",
         "Worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 28-29",
+      "book": "Page 28 names the main parts of the body. Page 29 asks your child to count body parts and look at three hands.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which other parts of the body can you name?\"",
+          "when": "After naming the parts on page 28, touching each on themselves.",
+          "why": "Your child learns more body words, such as elbow, wrist, neck, chin, ankle and heel, by pointing to each.",
+          "good": "Elbow, wrist, neck, chin, eyebrow, cheek, tummy, back, heel, ankle, thumb, nails, teeth, tongue."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Head, shoulders, knees and toes, and Simon says",
+          "mins": 6,
+          "why": "Your child practises body words with the whole body, which helps them remember.",
+          "steps": [
+            "Sing 'Head, shoulders, knees and toes' together, getting faster each time.",
+            "Then play 'Dadi says': \"Dadi says touch your elbow. Dadi says touch your ankle. Touch your ear.\" If you do not say 'Dadi says', do not move.",
+            "Use at least ten body words, including wrist, heel and chin."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many fingers do you have? How many ears? Toes? Elbows? Teeth?\"",
+          "when": "Counting on themselves, with a mirror for teeth.",
+          "why": "Your child counts real body parts and learns that some come in pairs.",
+          "good": "\"Ten fingers, two ears, ten toes, two elbows.\"",
+          "next": "A child aged 6 has about 20 milk teeth."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How are the three hands in the picture similar? How are they different?\"",
+          "when": "Looking at page 29.",
+          "why": "Your child compares people using the words similar and different.",
+          "good": "\"All have five fingers. They are different sizes and colours.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -313,6 +536,47 @@
         {
           "task": "Write label slips: head, hair, ear, eye, nose, mouth, shoulder, arm, hand, fingers, leg, knee, foot, toes",
           "when": "night before"
+        }
+      ],
+      "pages": "Page 29",
+      "book": "Activity 3.3 on page 29 asks your child to label the parts of a body and say which are the most important.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child labels the body parts on a life-size picture of themselves."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"What are the most important body parts? Could a person live without a leg? Without a heart?\"",
+          "when": "After making the body poster.",
+          "why": "The book asks which parts are most important and there is no single right answer. Your child gives reasons, and learns that some parts are needed to stay alive and others to live the way we want.",
+          "good": "\"The head, because the brain controls everything.\" \"The heart, because it pumps blood.\" \"Legs, so I can run.\" People live full lives without a leg, but no one can live without a working heart.",
+          "next": "Praise the reasons. Do not give one right answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might seeing for yourself be better than reading about it?\"",
+          "why": "The 'Sushruta Samhita' is an ancient Indian book of medicine and surgery named after Sushruta. It says a surgeon must learn the body by looking at its parts carefully with their own eyes, not only by reading. It describes surgical tools and operations, including a way to rebuild a damaged nose using skin from the cheek. Your child learns that Indian doctors long ago valued careful looking.",
+          "good": "\"You can really see how it is and not just imagine it.\"",
+          "next": "Ask: \"What did you learn this week by looking that was not in the book?\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Inside parts we cannot see",
+          "mins": 5,
+          "why": "Your child learns that there are parts inside the body that we cannot see but can sense, such as the heart.",
+          "steps": [
+            "Your child jumps 20 times, then puts a hand on their chest and feels the heartbeat.",
+            "Tell them the brain is in the head, the heart and lungs in the chest, the stomach in the tummy, and bones everywhere.",
+            "Ask: \"How do doctors see inside without cutting?\" They use X-rays, and a stethoscope to hear the heart.",
+            "Add the heart, lungs and brain to the body poster."
+          ]
         }
       ]
     },
@@ -352,6 +616,45 @@
         {
           "task": "Boil one sweet potato; cut all the cubes the same size",
           "when": "morning"
+        }
+      ],
+      "pages": "Page 30",
+      "book": "Page 30 shows a blindfolded child playing pin the tail and teaches the senses of seeing, hearing, smelling, tasting and touching, and the body part for each.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can the blindfolded girl hear? What can she feel? Which sense is she missing?\"",
+          "when": "Looking at page 30.",
+          "why": "Your child learns that when one sense is blocked we use the others, and links each sense to a body part.",
+          "good": "\"She can hear her friends giggling. She can feel the paper and tail. She is missing sight.\"",
+          "next": "Act out the senses together: eyes see, ears hear, nose smells, tongue tastes, skin feels."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Blindfold game",
+          "mins": 8,
+          "need": "A dupatta, paper, tape",
+          "why": "Your child notices which senses they use when they cannot see.",
+          "steps": [
+            "Draw a cow or an elephant on paper and stick it on the wall. Make a paper tail with tape.",
+            "Blindfold your child with a dupatta, turn them around once gently and let them try. Then swap.",
+            "Ask: \"What did you use when you could not see?\" They used touch to feel the wall and hearing to follow voices."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds out that smell is a big part of how food tastes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does food taste dull when you have a blocked nose from a cold?\"",
+          "why": "The tongue senses only a few basic tastes such as sweet, salty and sour. Most of the flavour of a mango comes from smell. Your child learns that senses work together.",
+          "good": "\"Because I cannot smell it.\""
         }
       ]
     },
@@ -395,7 +698,50 @@
         "2 toothpicks and tape",
         "Worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 31",
+      "book": "Activity 3.4 on page 31 is a touch and feel game. The page then shows how a bee, an owl, an elephant and a wolf use their senses.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child uses touch and describing words to work out what is in a bag."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child finds out which parts of the skin are best at feeling, and why we feel things with our fingertips."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do these animals use their senses? What can they find out?\"",
+          "when": "Looking at the bee, owl, elephants and wolf on page 31.",
+          "why": "Your child links each sense to what an animal needs: finding food and staying safe.",
+          "good": "\"The bee sees colours and smells flowers. The owl sees in the dark and hears a mouse. The elephant smells water far away. The wolf follows a smell.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of our street dog's senses is strongest?\"",
+          "why": "Your child learns that animals can sense things that people cannot.",
+          "good": "\"Smell. Dogs can smell far better than people.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Animals have senses too. What do you think the world smells like to a dog?\"",
+          "why": "Your child thinks about an animal's own world and not only ours.",
+          "good": "Any imaginative answer with a reason."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 10,
@@ -428,7 +774,42 @@
         "the Day 3 tally chart",
         "Worksheet ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 32",
+      "book": "Page 32 asks your child to compare three hands and read a chart of hair colours.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Close your eyes and touch your nose. How did your hand know where your nose was? Stand on one leg with eyes closed. What helps you balance? Is that part of the five senses?\"",
+          "why": "The book teaches five senses, a list that Aristotle wrote about 2,400 years ago. But we also sense where our body is, balance, and feeling hungry. Scientists do not agree on the exact number of senses. Your child learns that the list is a useful start and not the whole story.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Ask: \"Is feeling hot part of touch, or a sense of its own? Why might two scientists count the senses differently?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How are these three hands the same? How are they different?\"",
+          "when": "Question 1 on page 32.",
+          "why": "Your child compares using similar and different.",
+          "good": "\"Each has five fingers and nails. They are different sizes and skin colours.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which hair colour is most common in the chart? How many children are there in all?\"",
+          "when": "Question 2 on page 32.",
+          "why": "Your child reads a tally chart and adds up the ticks to check them.",
+          "good": "\"Dark hair, with 5 ticks. 5 + 1 + 4 = 10 children.\"",
+          "next": "Compare with your own family chart."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "n": 11,
@@ -464,7 +845,48 @@
         "Learner's Book page 33",
         "the body poster, fingerprint page and feely bag"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 33",
+      "book": "The Check your progress page asks your child to name body parts, say which senses work with eyes closed, and say how a cat and a bird use their senses.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Lina has her eyes closed and cannot see. Can she hear? Taste? Smell? Touch?\"",
+          "when": "Question 4 on page 33.",
+          "why": "Your child learns that closing the eyes blocks only sight.",
+          "good": "\"Yes to all four. Only seeing is blocked.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do the senses help the cat? How do they help the bird?\"",
+          "when": "Question 5 on page 33.",
+          "why": "Your child explains how senses help an animal find food and stay safe.",
+          "good": "\"The cat sees and hears the bird and creeps up quietly. The bird hears or sees the cat and flies away.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "The body poster and the feely bag",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher. In 5 minutes they teach how people are similar and different, the main body parts, and the senses with the body part for each.",
+            "Ask: \"If I hold my nose, can I still taste a mango properly?\" and \"Why do we feel things best with our fingertips?\"",
+            "Then they blindfold you and test you with the feely bag."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"How should we treat someone who looks different, speaks differently, or uses a wheelchair or glasses?\"",
+          "why": "Your child brings together what they found: people are alike in many ways and a little different in others.",
+          "good": "\"Kindly, like anyone else. They also like to play and learn.\""
+        }
+      ]
     }
   ],
   "worksheets": [

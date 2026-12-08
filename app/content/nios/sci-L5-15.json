@@ -6,7 +6,7 @@
   "n": 15,
   "title": "Garbage and Waste Disposal",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 15 (lesson pages 224–233)",
-  "summary": "Every home makes waste every day. Your child learns to tell degradable (organic) waste that rots from non-degradable (inorganic) waste that does not, finds out what happens when waste is dumped, burnt or thrown in rivers, and learns proper disposal: segregating at home into separate bins, composting wet waste, and sending dry waste to the kabadiwala and recyclers. Through a household waste audit, a see-through rot jar, a rain-on-garbage test and a street litter survey, they see the problem and the solutions with their own eyes, and meet Rachel Carson, Almitra Patel and a live debate about burning waste for energy.",
+  "summary": "The book teaches the difference between waste that rots (degradable, organic) and waste that does not (non-degradable, inorganic), and why dumping or burning waste harms soil, water and air. It then covers proper disposal: separate bins, compost for wet waste and recycling for dry waste, and keeping public places clean. It uses pictures, questions after each section and a practice task to set up two bins and a compost pot.",
   "goals": [
     "By the end your child can sort household waste into degradable (organic, wet) and non-degradable (inorganic, dry) and give reasons.",
     "By the end your child can explain why dumping waste in the open, in ponds and rivers, or burning it harms soil, water, air and health.",
@@ -16,18 +16,54 @@
     "By the end your child can take part in keeping public places clean and argue, with evidence, about what a city should do with its waste."
   ],
   "words": [
-    ["waste", "anything we throw away because we no longer need it: peels, paper, plastic, glass, metal, old clothes, broken things"],
-    ["degradable (organic) waste", "waste from once-living things, such as peels, leftover food, leaves, paper and cotton, which tiny microbes break down so it rots and becomes part of the soil; also called wet waste when it is food and garden waste"],
-    ["non-degradable (inorganic) waste", "waste that does not rot for a very long time, such as plastic, polythene, glass and metal; also called dry waste"],
-    ["segregation", "keeping different kinds of waste apart, in separate bins, from the start"],
-    ["disposal", "getting rid of waste in a proper, safe way"],
-    ["compost", "dark, crumbly manure made when wet waste and leaves rot with the help of microbes and small creatures"],
-    ["recycling", "melting, pulping or breaking down used materials in factories to make new things, like new paper from old newspaper or new bottles from old glass"],
-    ["reuse", "using a thing again, as it is or for a new job, like using a glass jar to store dal or old cloth as a duster"],
-    ["kabadiwala", "a scrap dealer who buys old newspapers, bottles, metal and plastic from homes and sends them for recycling"],
-    ["landfill", "a large area of land where a city's waste is dumped and covered, such as the Ghazipur and Deonar dumping grounds"],
-    ["pollution", "harmful things in the air, water or soil that make them dirty and unsafe for living things"],
-    ["hazardous waste", "waste that can harm people or the environment, such as batteries, medicines, paint, broken tube lights, used needles and electronic waste"]
+    [
+      "waste",
+      "anything we throw away because we no longer need it: peels, paper, plastic, glass, metal, old clothes, broken things"
+    ],
+    [
+      "degradable (organic) waste",
+      "waste from once-living things, such as peels, leftover food, leaves, paper and cotton, which tiny microbes break down so it rots and becomes part of the soil; also called wet waste when it is food and garden waste"
+    ],
+    [
+      "non-degradable (inorganic) waste",
+      "waste that does not rot for a very long time, such as plastic, polythene, glass and metal; also called dry waste"
+    ],
+    [
+      "segregation",
+      "keeping different kinds of waste apart, in separate bins, from the start"
+    ],
+    [
+      "disposal",
+      "getting rid of waste in a proper, safe way"
+    ],
+    [
+      "compost",
+      "dark, crumbly manure made when wet waste and leaves rot with the help of microbes and small creatures"
+    ],
+    [
+      "recycling",
+      "melting, pulping or breaking down used materials in factories to make new things, like new paper from old newspaper or new bottles from old glass"
+    ],
+    [
+      "reuse",
+      "using a thing again, as it is or for a new job, like using a glass jar to store dal or old cloth as a duster"
+    ],
+    [
+      "kabadiwala",
+      "a scrap dealer who buys old newspapers, bottles, metal and plastic from homes and sends them for recycling"
+    ],
+    [
+      "landfill",
+      "a large area of land where a city's waste is dumped and covered, such as the Ghazipur and Deonar dumping grounds"
+    ],
+    [
+      "pollution",
+      "harmful things in the air, water or soil that make them dirty and unsafe for living things"
+    ],
+    [
+      "hazardous waste",
+      "waste that can harm people or the environment, such as batteries, medicines, paint, broken tube lights, used needles and electronic waste"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +105,73 @@
           "ref": "a1"
         }
       ],
-      "need": ["NIOS Environmental Studies Level B, Lesson 15 (lesson pages 224–225, 231)", "old newspaper and clean waste samples (peel, tea leaves, dry leaf, newspaper, cardboard, cotton rag, polythene, bottle cap, chips packet, glass jar, tin or nail, old pen)", "a large clear jar, damp garden soil, a cloth and rubber band", "banana peel, dry leaf, newspaper strip, polythene, foil, cotton thread", "2 bags or boxes labelled Wet and Dry, a tally sheet"],
-      "prep": []
+      "need": [
+        "NIOS Environmental Studies Level B, Lesson 15 (lesson pages 224–225, 231)",
+        "old newspaper and clean waste samples (peel, tea leaves, dry leaf, newspaper, cardboard, cotton rag, polythene, bottle cap, chips packet, glass jar, tin or nail, old pen)",
+        "a large clear jar, damp garden soil, a cloth and rubber band",
+        "banana peel, dry leaf, newspaper strip, polythene, foil, cotton thread",
+        "2 bags or boxes labelled Wet and Dry, a tally sheet"
+      ],
+      "prep": [],
+      "pages": "Pages 224–225",
+      "book": "The book opens with the waste every home makes and explains degradable and non-degradable waste.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did we throw away today? Name everything from morning until now. After the dustbin is emptied, where does it all go?\"",
+          "why": "Your child starts from their own waste and guesses where it ends up, so they can compare with what they find out later.",
+          "next": "Write the list (tea leaves, milk packet, peels, a biscuit wrapper, dust). Let them guess: the garbage van, the big dump, a river, it gets burnt. Say: this week we follow our waste."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is degradable waste? What is non-degradable waste?\"",
+          "why": "Your child learns that degradable (organic) waste rots in a few days and mixes with soil, and non-degradable (inorganic) waste does not rot for a long time.",
+          "good": "\"Peels, leaves and paper rot. Iron, glass and plastic do not.\"",
+          "next": "The book says plastic never rots. More exactly, it takes hundreds of years, and sunlight and rubbing break it into tiny pieces called microplastics. Cotton cloth rots, but polyester and nylon are plastic and do not."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Wet or dry? Sort the real thing",
+          "mins": 9,
+          "need": "Newspaper, and clean examples: peel, eggshell or tea leaves, dry leaf, newspaper, cardboard, cotton rag, polythene bag, bottle cap, chips packet, glass jar, tin can or nail, old pen",
+          "why": "Your child handles real waste and learns to sort it, including the tricky things.",
+          "steps": [
+            "Your child sorts the items into Rots (degradable) and Does not rot (non-degradable).",
+            "Talk about the tricky ones: the chips packet looks like paper but is plastic with a thin metal layer, a paper cup has a plastic lining, an old pen is plastic.",
+            "Then do Exercise III on page 231 aloud: dry leaves, green grass, shreds of cotton cloth, cardboard and newspaper are degradable; polythene bags, plastic buttons, broken switches and glass bottles are not."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "A see-through jar shows your child with their own eyes which things rot in soil and which stay the same."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we put all the items in the same soil?\"",
+          "why": "Your child learns that a fair test changes only one thing, which here is the material.",
+          "good": "\"So only the material is different.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Collecting a day's waste in two bags shows your child how much their family throws away and what kinds."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A newspaper is waste in our home and goods in the kabadiwala's shop. So is 'waste' a kind of thing, or a decision someone makes?\"",
+          "why": "Your child sees that something called waste can be useful to someone else, so waste is partly a matter of who is deciding.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What was waste in our home last week that someone else would want?\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -111,8 +212,79 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 225–226 and 232", "the audit bags and tally sheet", "a kitchen or luggage scale (optional)", "a bucket or clay pot with holes, or a corner of the garden and a trowel", "dry leaves or shredded newspaper, soil, water", "the rot jar"],
-      "prep": []
+      "need": [
+        "Lesson pages 225–226 and 232",
+        "the audit bags and tally sheet",
+        "a kitchen or luggage scale (optional)",
+        "a bucket or clay pot with holes, or a corner of the garden and a trowel",
+        "dry leaves or shredded newspaper, soil, water",
+        "the rot jar"
+      ],
+      "prep": [],
+      "pages": "Pages 225–226",
+      "book": "The book asks whether throwing waste here and there is right, and explains proper disposal.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which bag was heavier, wet or dry? What was the most common dry item? How much waste do we make in a year? What could we have avoided?\"",
+          "why": "Your child reads their own results and sees where the family can reduce waste. In many Indian homes wet kitchen waste is more than half.",
+          "good": "\"The wet bag was heavier. Mostly milk packets and wrappers.\"",
+          "next": "Multiply the daily weight by 365. Ask about a cloth bag instead of polythene and a steel bottle instead of plastic."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We throw waste here and there, in piles, wells, ponds and rivers. Is that the right way? What does disposal mean? What is the first step?\"",
+          "why": "Your child learns that proper disposal means getting rid of waste so that it causes no harm, and that the first step is segregation, keeping things that rot apart from things that do not.",
+          "good": "\"No. Getting rid of it properly. Keeping wet and dry apart.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to wet waste? What happens to dry waste?\"",
+          "why": "Your child learns that wet waste goes to compost and becomes manure, and scrap collectors take dry waste to factories where it is melted or pulped to make new things.",
+          "good": "\"Wet waste becomes compost. Dry waste is melted or pulped into new things.\"",
+          "next": "In Delhi's Ghazipur and Mumbai's Deonar, mixed waste has piled into huge hills, which is why segregation matters."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes manure from the family's own wet waste and sees how microbes and earthworms do the work."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who does the work of turning waste into manure?\"",
+          "why": "Your child learns that microbes like bacteria and fungi, and small creatures such as earthworms, are the real workers in compost.",
+          "good": "\"Microbes and earthworms.\"",
+          "next": "Stir it once a week. It should be ready in about 6 to 8 weeks."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Have you seen the kabadiwala who buys old newspapers and bottles? Where does he take them? Why should we treat waste pickers with respect?\"",
+          "why": "Homes sell paper, bottles and metal to the kabadiwala, who sells to bigger dealers and then to factories. Waste pickers, many of them women, keep our cities clean and save materials. In Pune a cooperative called SWaCH, owned by the waste pickers themselves, collects waste door to door. Your child learns to credit people the usual story leaves out.",
+          "good": "\"They keep our city clean and save materials.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is the work of a kabadiwala like the work of earthworms in compost?\"",
+          "why": "Your child sees that both turn what looks like useless waste into something useful, and both are easy to overlook.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Who else does work like this that we do not notice?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can we make from wet waste? What happens to non-degradable waste in a factory?\"",
+          "why": "Your child checks the book's 'Let's see 15.2' questions.",
+          "good": "\"Compost. It is melted and made into useful things.\"",
+          "next": "Look at the rot jar from the outside and draw it with the date."
+        }
+      ]
     },
     {
       "n": 3,
@@ -153,8 +325,72 @@
           "ref": "v2"
         }
       ],
-      "need": ["Lesson pages 227 and 232", "2 old buckets, tins or boxes and a marker, plus a small box for hazardous waste", "old newspaper, glue, scissors"],
-      "prep": [{"task": "Find two containers to use as home dustbins", "when": "night before"}]
+      "need": [
+        "Lesson pages 227 and 232",
+        "2 old buckets, tins or boxes and a marker, plus a small box for hazardous waste",
+        "old newspaper, glue, scissors"
+      ],
+      "prep": [
+        {
+          "task": "Find two containers to use as home dustbins",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 227",
+      "book": "The book explains why we keep two dustbins and suggests tasks to practise at home.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why keep two dustbins?\"",
+          "why": "Your child learns that one bin is for waste that rots and one for waste that does not, so each can be dealt with properly.",
+          "good": "\"So each kind can be handled the right way.\"",
+          "next": "Today's rules say homes keep wet waste (often a green bin) and dry waste (often a blue bin) apart, and hand over hazardous waste separately."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sets up two bins at home and the family agrees who looks after them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should hospital waste never mix with home waste?\"",
+          "why": "Your child learns that hospital waste can carry germs and cut people, so it is kept apart in coloured bags: yellow for body waste and soiled dressings, red for contaminated plastic, a white box for needles and blades, and blue for glass.",
+          "good": "\"It can carry germs and cut people.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things at home should not go into either bin?\"",
+          "why": "Your child finds hazardous waste: used batteries, an old phone or charger, a fused CFL or tube light, expired medicines, paint or pesticide tins and used blades. Batteries and electronics have metals like lead and mercury that poison soil and water, and medicines can harm animals and water.",
+          "good": "\"Batteries, phones, tube lights, medicines.\"",
+          "next": "Some shops and city centres accept e-waste and batteries. Never touch broken glass, needles or leaking batteries with bare hands. Call an adult."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a useful bag from old newspaper and sees the difference between reusing and recycling."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between reuse and recycling? Which uses less energy?\"",
+          "why": "Your child learns that reuse uses a thing again as it is or for a new job, while recycling breaks it down in a factory to make something new. Reuse usually takes less energy.",
+          "good": "\"Reuse is using it again. Recycling is making something new. Reuse takes less energy.\"",
+          "next": "Name three more reuse ideas: glass jars for dal, old cloth as dusters, plastic bottles as plant pots."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the 1990s an engineer named Almitra Patel saw cities dumping and burning waste. In 1996 she took the matter to the Supreme Court of India, and it led to India's first national rules on city waste in 2000. Why could one person change rules for the whole country? What makes people change their habits: rules, fines, education, or seeing others do it?\"",
+          "why": "Your child learns that one person can bring change, and that the rules say every home must separate waste but many homes do not. They think about what really works.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Which worked in our own home this week?\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -196,8 +432,74 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 227–228", "a pot or cut bottle with holes, garden soil, a clear glass", "tissue pieces soaked in food colour, a used tea bag, turmeric, a few drops of oil", "a bottle with holes in the cap and a mug of water", "Worksheet ws1", "the rot jar"],
-      "prep": []
+      "need": [
+        "Lesson pages 227–228",
+        "a pot or cut bottle with holes, garden soil, a clear glass",
+        "tissue pieces soaked in food colour, a used tea bag, turmeric, a few drops of oil",
+        "a bottle with holes in the cap and a mug of water",
+        "Worksheet ws1",
+        "the rot jar"
+      ],
+      "prep": [],
+      "pages": "Pages 227–228",
+      "book": "The book explains how waste thrown in the open, burnt or put in rivers harms soil, air and water.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does waste thrown in fields or parks harm the soil? What happens when tyres, plastic and polythene are burnt?\"",
+          "why": "Your child learns that waste can make soil barren, and burning plastic and tyres makes poisonous smoke that we breathe. Burning garbage in the open is against the rules in India.",
+          "good": "\"The soil becomes barren. The smoke is poisonous.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does waste reach rivers and crops?\"",
+          "why": "Your child follows the path: factories discharge waste, households dump into drains, rain carries waste from open dumps into soil and water, and polluted water used for irrigation reaches crops.",
+          "good": "\"Rain washes it into the soil and water, and water used on crops carries it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Rain on a model garbage heap shows how dumps pollute the water that runs out below."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen to a well or a stream under a real garbage dump?\"",
+          "why": "Your child links the test to real life: its water would get polluted.",
+          "good": "\"The water would be polluted.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1962 Rachel Carson wrote 'Silent Spring'. She showed that sprayed chemicals like DDT washed into rivers, poisoned fish and built up in birds, whose eggshells became thin. Chemical companies called her alarmist. How is her story like our rain test? How does putting many pieces of evidence together make a case stronger?\"",
+          "why": "Things we throw or spray do not disappear. They travel through soil and water into living beings. Carson could not show every step at once, but dying birds, chemicals found in them and thinning eggshells together made a strong case, and later studies supported many of her warnings.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Who gains when people say there is no problem?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If atoms are never destroyed, where are the atoms of a peel you threw out a year ago? Could some be in you?\"",
+          "why": "Your child sees that matter only moves from one place to another. Burning does not make waste disappear. It moves it into the air.",
+          "open": true,
+          "next": "Do not give an answer. Say some went into the air, and plants take in air."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Has the peel changed colour or shrunk? Is there white fuzz? What about the polythene and foil?\"",
+          "why": "Your child watches the rot jar and sees that living things in the soil slowly break down only some materials.",
+          "next": "Draw the jar with the date. Add a few drops of water if the soil looks dry."
+        }
+      ]
     },
     {
       "n": 5,
@@ -238,8 +540,72 @@
           "do": "Ask the three questions of 'Let's see, what you have learnt 15.3' on lesson page 229 aloud. Good answers: two dustbins keep organic and inorganic waste apart; waste pollutes water when factory waste and household waste go into rivers and drains and rain washes dumped waste into water sources; the environment includes everything around us, made by nature or by people."
         }
       ],
-      "need": ["Lesson pages 228–229", "a notebook and tally sheet for the litter survey", "Worksheet ws2"],
-      "prep": []
+      "need": [
+        "Lesson pages 228–229",
+        "a notebook and tally sheet for the litter survey",
+        "Worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 228–229",
+      "book": "The book says our public places are dirty, and that each of us can help keep them clean.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the book say we see dirt? Who spreads it? Why is spitting in public a problem?\"",
+          "why": "Your child sees that litter in roads, bazaars, bus stands and even temples comes from people, and that spitting spreads germs such as TB.",
+          "good": "\"Roads, bazaars, stations and parks. You and I. It spreads germs.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Counting real litter shows your child what is actually thrown away near home and where a change would help most."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What was the most common litter? Why do you think people throw it here? What one change would help most?\"",
+          "why": "Your child uses their survey results to suggest a fix: more bins, fewer single-use packets, fines or changing habits.",
+          "next": "Do not pick litter up with bare hands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Indore in Madhya Pradesh has been named India's cleanest city in the government's survey many years in a row, largely because homes separate waste and it is collected door to door. Why do you think that works there?\"",
+          "why": "Your child sees that a clean city comes from homes, workers and the city doing their parts together.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What would our own lane need?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Cities argue about what to do with mixed waste. Some burn it to make electricity and say this saves land. Others say burning mixed, wet waste works badly and pollutes the air, so cities should separate, compost and recycle. Scientists estimated in 2017 that only about 9 in 100 parts of all the plastic ever made had been recycled. If you were the mayor, what would you want to measure about your city's waste before deciding?\"",
+          "why": "Supporters say burning shrinks waste a lot and gives power, and modern plants burning dry, sorted waste with strong filters run with tight controls. Critics say it pollutes and that sorting and composting is better. Your child learns to ask for evidence before choosing a side.",
+          "open": true,
+          "next": "Do not give an answer. Let your child pick a side with reasons, then argue the other side."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Litter is dropped by people, but people can only choose among the packets they are given. Should the person who drops it fix it, or the company that made the packet?\"",
+          "why": "Some say every wrapper was dropped by someone. Others say a person can only pick from what is sold and that companies and cities share responsibility. Your child weighs both.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Who has the power to change the packet?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we keep two dustbins? How does waste pollute water? What does the environment include?\"",
+          "why": "Your child checks the book's 'Let's see 15.3' questions.",
+          "good": "\"To keep organic and inorganic waste apart. Waste from factories and homes goes into rivers and drains, and rain washes dumped waste into water. Everything around us, natural or made by people.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -279,8 +645,79 @@
           "do": "Your child runs a 'family waste meeting'. Using the audit results, the two bins, the compost pot, the rot jar results and the litter survey, they explain in 5–7 minutes: wet and dry waste and which bin each goes in; why dumping and burning are harmful; what happens to compost and to dry waste; and what hazardous waste is. The family asks: 'Can a chips packet go in the wet bin, it's light like paper?' (No, it is plastic with a metal layer: dry bin.) and 'Why not just burn the dry leaves?' (Smoke pollutes the air; leaves make good compost.) End by writing three family waste rules on a chart above the bins, chosen by your child, for example 'cloth bag for shopping', 'rinse milk packets', 'stir compost every Sunday'."
         }
       ],
-      "need": ["Lesson pages 229–231", "the rot jar, a spoon, newspaper", "Worksheet ws3", "the waste audit sheet, home bins, compost pot and litter survey", "chart paper and markers"],
-      "prep": []
+      "need": [
+        "Lesson pages 229–231",
+        "the rot jar, a spoon, newspaper",
+        "Worksheet ws3",
+        "the waste audit sheet, home bins, compost pot and litter survey",
+        "chart paper and markers"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book gives a revision page, exercises and an answer key.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these belong in the wet bin and which in the dry bin?\"",
+          "why": "Your child opens the rot jar and sees which items rotted. The peel is dark, soft and partly gone, the leaf and newspaper are breaking, the thread is weaker, and the polythene and foil look the same.",
+          "good": "\"The peel, leaf and paper are wet. The polythene and foil are dry.\"",
+          "next": "Put the rotting bits in the compost pot and throw the polythene and foil in the dry bin. Wash hands."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let's Revise and the exercises",
+          "mins": 7,
+          "why": "Your child checks their learning and finds a slip in the book.",
+          "steps": [
+            "Read 'Let's Revise' on pages 229–230 together.",
+            "Fix one slip: the second point says non-degradable waste can be called organic. It should say inorganic.",
+            "Exercise II, right or wrong: compost from rotten things (right); waste in the open does not pollute (wrong); keep organic and inorganic separate (right); factory waste pollutes rivers (right); proper disposal means dump it in the open (wrong).",
+            "Exercise IV: organic, pollutes, sources of water, barren."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a chips packet go in the wet bin, since it is light like paper? Why not just burn the dry leaves?\"",
+          "why": "Your child applies what they learnt: the chips packet is plastic with a metal layer and goes in the dry bin, and burning leaves pollutes the air while the leaves make good compost.",
+          "good": "\"No, it is plastic. The smoke pollutes the air and the leaves make compost.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The family waste meeting",
+          "mins": 14,
+          "why": "Your child shows they understand by running a meeting and choosing the family's waste rules.",
+          "steps": [
+            "Using the audit results, the two bins, the compost pot, the rot jar results and the litter survey, your child explains in 5 to 7 minutes: wet and dry waste and where each goes, why dumping and burning are harmful, what happens to compost and to dry waste, and what hazardous waste is.",
+            "The family asks the two questions above.",
+            "Write three family rules on a chart above the bins, chosen by your child. For example: cloth bag for shopping, rinse milk packets, stir compost every Sunday."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plastic is made from oil, and oil formed from beings who died in the sea millions of years ago. Is plastic natural?\"",
+          "why": "Your child questions what 'natural' means: where the atoms came from or who put them together. In 2016 scientists in Japan found a bacterium that slowly eats the plastic of drink bottles, but nobody yet knows if it can work for whole cities.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Why can most microbes eat a peel but almost none can eat a plastic packet?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A paper bag rots and does not choke a cow. But making it takes more water and energy than a plastic bag. A cloth bag lasts for years, but growing cotton takes a lot of water. So which bag is best?\"",
+          "why": "Studies show that each choice has a cost, so the best choice depends on how many times we reuse the bag. Your child learns that simple answers can hide real trade-offs.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What would you want to measure to decide?\""
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -290,18 +727,94 @@
       "title": "Kinds of waste and their disposal",
       "day": 4,
       "sections": [
-        ["A. Degradable or not?", [
-          {"t": "sort", "p": "Sort these.", "items": ["Dry leaves", "Polythene bag", "Green grass", "Plastic button", "Cotton rag", "Broken switch", "Cardboard", "Old newspaper", "Glass bottle", "Vegetable peels"], "cats": ["Degradable (organic)", "Non-degradable (inorganic)"]},
-          {"t": "fill", "p": "Waste that rots and mixes with the soil is called ____ waste.", "a": ["degradable", "organic"]},
-          {"t": "fill", "p": "We make compost manure using ____ waste.", "a": ["organic", "degradable", "wet"]}
-        ]],
-        ["B. Proper disposal", [
-          {"t": "mcq", "p": "What is the first step for proper disposal of waste?", "opts": ["Burn it", "Throw it in the river", "Segregate it into separate bins", "Pile it by the road"], "a": 2},
-          {"t": "mcq", "p": "What happens to old iron, glass and paper that the kabadiwala takes?", "opts": ["It is thrown in the sea", "It is melted or pulped in factories to make new things", "It is buried", "It is burnt in the street"], "a": 1},
-          {"t": "fill", "p": "Smoke from burning plastic ____ the air.", "a": ["pollutes"]},
-          {"t": "fill", "p": "Polythene makes the soil ____.", "a": ["barren"]},
-          {"t": "write", "p": "Write how you would make compost from kitchen waste, in three or four steps.", "lines": 4}
-        ]]
+        [
+          "A. Degradable or not?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "Dry leaves",
+                "Polythene bag",
+                "Green grass",
+                "Plastic button",
+                "Cotton rag",
+                "Broken switch",
+                "Cardboard",
+                "Old newspaper",
+                "Glass bottle",
+                "Vegetable peels"
+              ],
+              "cats": [
+                "Degradable (organic)",
+                "Non-degradable (inorganic)"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Waste that rots and mixes with the soil is called ____ waste.",
+              "a": [
+                "degradable",
+                "organic"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "We make compost manure using ____ waste.",
+              "a": [
+                "organic",
+                "degradable",
+                "wet"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Proper disposal",
+          [
+            {
+              "t": "mcq",
+              "p": "What is the first step for proper disposal of waste?",
+              "opts": [
+                "Burn it",
+                "Throw it in the river",
+                "Segregate it into separate bins",
+                "Pile it by the road"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "What happens to old iron, glass and paper that the kabadiwala takes?",
+              "opts": [
+                "It is thrown in the sea",
+                "It is melted or pulped in factories to make new things",
+                "It is buried",
+                "It is burnt in the street"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Smoke from burning plastic ____ the air.",
+              "a": [
+                "pollutes"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Polythene makes the soil ____.",
+              "a": [
+                "barren"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write how you would make compost from kitchen waste, in three or four steps.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     },
     {
@@ -310,15 +823,67 @@
       "title": "Waste in new situations",
       "day": 5,
       "sections": [
-        ["A. Which bin?", [
-          {"t": "sort", "p": "Where does each go?", "items": ["Mango peel", "Rinsed milk packet", "Old AA battery", "Tea leaves", "Chips packet", "Expired tablets", "Broken glass bangle (wrapped)", "Flower garland", "Old mobile charger"], "cats": ["Wet bin", "Dry bin", "Keep apart: hazardous"]},
-          {"t": "mcq", "p": "After a wedding, there are hundreds of plates made of dried leaves (pattal) and plastic cups. What is best?", "opts": ["Burn everything together", "Compost the leaf plates and send clean plastic cups for recycling", "Throw it all in the nearby pond", "Bury the plastic cups"], "a": 1}
-        ]],
-        ["B. Think it through", [
-          {"t": "table", "p": "Your street litter survey results.", "cols": ["Type of litter", "Count", "How it could be avoided"], "rows": 5},
-          {"t": "write", "p": "A colony throws all its waste into an old pond. Write two problems this causes and one better plan.", "lines": 4},
-          {"t": "write", "p": "Rinku says: 'Plastic is fine, it doesn't rot so it can't make things dirty.' What would you tell her?", "lines": 3}
-        ]]
+        [
+          "A. Which bin?",
+          [
+            {
+              "t": "sort",
+              "p": "Where does each go?",
+              "items": [
+                "Mango peel",
+                "Rinsed milk packet",
+                "Old AA battery",
+                "Tea leaves",
+                "Chips packet",
+                "Expired tablets",
+                "Broken glass bangle (wrapped)",
+                "Flower garland",
+                "Old mobile charger"
+              ],
+              "cats": [
+                "Wet bin",
+                "Dry bin",
+                "Keep apart: hazardous"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "After a wedding, there are hundreds of plates made of dried leaves (pattal) and plastic cups. What is best?",
+              "opts": [
+                "Burn everything together",
+                "Compost the leaf plates and send clean plastic cups for recycling",
+                "Throw it all in the nearby pond",
+                "Bury the plastic cups"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Think it through",
+          [
+            {
+              "t": "table",
+              "p": "Your street litter survey results.",
+              "cols": [
+                "Type of litter",
+                "Count",
+                "How it could be avoided"
+              ],
+              "rows": 5
+            },
+            {
+              "t": "write",
+              "p": "A colony throws all its waste into an old pond. Write two problems this causes and one better plan.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Rinku says: 'Plastic is fine, it doesn't rot so it can't make things dirty.' What would you tell her?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -327,17 +892,57 @@
       "title": "Thinking like a waste scientist",
       "day": 6,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "In our rot jar, the peel rotted but the polythene did not. Explain why, using the word microbes.", "lines": 3},
-          {"t": "write", "p": "Why does a huge mixed garbage dump sometimes catch fire on its own and smell so bad? (Hint: rotting wet waste makes gases and heat when air cannot reach it.)", "lines": 3},
-          {"t": "write", "p": "What if every home in your town segregated waste perfectly from tomorrow? Write three things that would change.", "lines": 4},
-          {"t": "mcq", "p": "Which uses the least energy and materials?", "opts": ["Recycling a glass jar into a new jar", "Reusing the jar to store dal", "Burning the jar", "Throwing it in a landfill"], "a": 1}
-        ]],
-        ["B. Weighing the voices", [
-          {"t": "write", "p": "A scientist warns that a spray used on crops is harming birds. The company that makes the spray says she is just scaring people. What kind of evidence would show who is right?", "lines": 3},
-          {"t": "write", "p": "Almitra Patel used the courts to change rules. Can rules alone make a city clean? What else is needed?", "lines": 3},
-          {"t": "write", "p": "Should a city burn its waste for electricity, or put its money into segregation, composting and recycling? Give one argument for each, then your decision.", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "In our rot jar, the peel rotted but the polythene did not. Explain why, using the word microbes.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Why does a huge mixed garbage dump sometimes catch fire on its own and smell so bad? (Hint: rotting wet waste makes gases and heat when air cannot reach it.)",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if every home in your town segregated waste perfectly from tomorrow? Write three things that would change.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Which uses the least energy and materials?",
+              "opts": [
+                "Recycling a glass jar into a new jar",
+                "Reusing the jar to store dal",
+                "Burning the jar",
+                "Throwing it in a landfill"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing the voices",
+          [
+            {
+              "t": "write",
+              "p": "A scientist warns that a spray used on crops is harming birds. The company that makes the spray says she is just scaring people. What kind of evidence would show who is right?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Almitra Patel used the courts to change rules. Can rules alone make a city clean? What else is needed?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Should a city burn its waste for electricity, or put its money into segregation, composting and recycling? Give one argument for each, then your decision.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -347,7 +952,18 @@
       "title": "See-through rot jar",
       "day": 1,
       "question": "Which kinds of waste rot in soil, and which stay as they are?",
-      "need": ["a large clear glass or plastic jar", "damp garden soil", "a piece of banana or vegetable peel", "a dry leaf", "a strip of newspaper", "a piece of polythene", "a scrap of aluminium foil", "a cotton thread", "a cloth and rubber band", "a spoon"],
+      "need": [
+        "a large clear glass or plastic jar",
+        "damp garden soil",
+        "a piece of banana or vegetable peel",
+        "a dry leaf",
+        "a strip of newspaper",
+        "a piece of polythene",
+        "a scrap of aluminium foil",
+        "a cotton thread",
+        "a cloth and rubber band",
+        "a spoon"
+      ],
       "steps": [
         "Put a layer of damp soil at the bottom of the jar.",
         "Press each item against the side of the jar so it can be seen from outside.",
@@ -367,7 +983,17 @@
       "title": "Rain on a garbage heap",
       "day": 4,
       "question": "What happens to rainwater that falls on a garbage dump?",
-      "need": ["a pot or cut plastic bottle with holes in the bottom", "garden soil", "a clear glass", "tissue pieces soaked in food colour", "a used tea bag", "a pinch of turmeric", "a few drops of cooking oil", "a bottle with holes in the cap", "a mug of water"],
+      "need": [
+        "a pot or cut plastic bottle with holes in the bottom",
+        "garden soil",
+        "a clear glass",
+        "tissue pieces soaked in food colour",
+        "a used tea bag",
+        "a pinch of turmeric",
+        "a few drops of cooking oil",
+        "a bottle with holes in the cap",
+        "a mug of water"
+      ],
       "steps": [
         "Fill the pot with soil and stand it over the clear glass.",
         "Make a small heap on top with the coloured tissue, tea bag, turmeric and oil.",
@@ -388,7 +1014,11 @@
       "title": "24-hour household waste audit",
       "day": 1,
       "mins": 10,
-      "need": ["2 bags or boxes labelled Wet and Dry", "a tally sheet with rows: peels and food, paper and cardboard, plastic and polythene, glass, metal, cloth, other", "a kitchen or luggage scale (optional)"],
+      "need": [
+        "2 bags or boxes labelled Wet and Dry",
+        "a tally sheet with rows: peels and food, paper and cardboard, plastic and polythene, glass, metal, cloth, other",
+        "a kitchen or luggage scale (optional)"
+      ],
       "steps": [
         "Put the two labelled bags in the kitchen and tell everyone to use them.",
         "For 24 hours, every bit of waste goes into the right bag.",
@@ -404,7 +1034,11 @@
       "title": "Two home bins (lesson page 232)",
       "day": 3,
       "mins": 10,
-      "need": ["2 old buckets, tins or boxes", "a marker and paper for labels", "a small box or bag for hazardous waste"],
+      "need": [
+        "2 old buckets, tins or boxes",
+        "a marker and paper for labels",
+        "a small box or bag for hazardous waste"
+      ],
       "steps": [
         "Label one bin 'WET / ORGANIC' and the other 'DRY / INORGANIC'.",
         "Draw pictures on each label of what goes in.",
@@ -420,7 +1054,14 @@
       "title": "Compost pit or pot (lesson page 232)",
       "day": 2,
       "mins": 15,
-      "need": ["a corner of the garden and a trowel, or a bucket or clay pot with a few holes in the bottom", "dry leaves or shredded newspaper", "wet kitchen waste (raw peels, tea leaves, vegetable scraps)", "garden soil", "water", "a lid, sack or cloth to cover"],
+      "need": [
+        "a corner of the garden and a trowel, or a bucket or clay pot with a few holes in the bottom",
+        "dry leaves or shredded newspaper",
+        "wet kitchen waste (raw peels, tea leaves, vegetable scraps)",
+        "garden soil",
+        "water",
+        "a lid, sack or cloth to cover"
+      ],
       "steps": [
         "Dig a small pit or set up the pot in a shady place.",
         "Add a layer of dry leaves or shredded paper.",
@@ -436,7 +1077,11 @@
       "title": "Newspaper bag",
       "day": 3,
       "mins": 12,
-      "need": ["2 sheets of old newspaper", "glue", "scissors"],
+      "need": [
+        "2 sheets of old newspaper",
+        "glue",
+        "scissors"
+      ],
       "steps": [
         "Lay the two sheets together and fold them in half.",
         "Glue the long open edge to make a tube.",
@@ -452,7 +1097,11 @@
       "title": "Street litter survey",
       "day": 5,
       "mins": 15,
-      "need": ["a notebook", "a tally sheet: wrappers and packets, polythene bags, plastic bottles and cups, paper, cigarette butts and gutkha sachets, food and peels, other", "a pencil"],
+      "need": [
+        "a notebook",
+        "a tally sheet: wrappers and packets, polythene bags, plastic bottles and cups, paper, cigarette butts and gutkha sachets, food and peels, other",
+        "a pencil"
+      ],
       "steps": [
         "Choose one stretch of lane, market or park.",
         "Walk it slowly for 10 minutes and tally every piece of litter you see (do not pick it up with bare hands).",
@@ -497,12 +1146,33 @@
     }
   ],
   "check": [
-    {"q": "What is the difference between degradable and non-degradable waste? Give two examples of each.", "a": "Degradable (organic) waste rots and mixes with the soil, like peels and leaves (also paper, leftover food). Non-degradable (inorganic) waste does not rot for a very long time, like plastic and glass (also polythene and iron)."},
-    {"q": "Why should we keep two dustbins at home?", "a": "To segregate wet organic waste from dry inorganic waste, so the wet waste can be composted and the dry waste can be recycled; mixed waste cannot be handled properly."},
-    {"q": "How do we make compost from waste?", "a": "Put layers of wet kitchen waste, dry leaves or paper and a little soil in a pit or pot, keep it damp, cover and stir it; microbes turn it into compost in a few weeks."},
-    {"q": "What happens to dry waste like iron, glass and paper?", "a": "It is collected by kabadiwalas or waste collectors and sent to factories where it is melted or pulped to make new things (recycling)."},
-    {"q": "How does waste harm the environment?", "a": "Dumped waste makes soil barren and its liquid seeps into water; burning plastic and tyres pollutes the air and makes us ill; waste in rivers and drains pollutes water that we drink and use for crops."},
-    {"q": "Name two kinds of hazardous household waste and why they must be kept apart.", "a": "Any two: batteries, old phones and chargers (e-waste), broken tube lights or CFLs, expired medicines, paint or pesticide tins, used blades. They contain poisons or can cut people, and harm soil and water if mixed with other waste."},
-    {"q": "Give four things we can do to keep our surroundings clean.", "a": "Any four: throw waste only in dustbins, segregate wet and dry waste, use cloth bags instead of polythene, not burn plastic or tyres, compost organic waste, not spit in public, teach younger children."}
+    {
+      "q": "What is the difference between degradable and non-degradable waste? Give two examples of each.",
+      "a": "Degradable (organic) waste rots and mixes with the soil, like peels and leaves (also paper, leftover food). Non-degradable (inorganic) waste does not rot for a very long time, like plastic and glass (also polythene and iron)."
+    },
+    {
+      "q": "Why should we keep two dustbins at home?",
+      "a": "To segregate wet organic waste from dry inorganic waste, so the wet waste can be composted and the dry waste can be recycled; mixed waste cannot be handled properly."
+    },
+    {
+      "q": "How do we make compost from waste?",
+      "a": "Put layers of wet kitchen waste, dry leaves or paper and a little soil in a pit or pot, keep it damp, cover and stir it; microbes turn it into compost in a few weeks."
+    },
+    {
+      "q": "What happens to dry waste like iron, glass and paper?",
+      "a": "It is collected by kabadiwalas or waste collectors and sent to factories where it is melted or pulped to make new things (recycling)."
+    },
+    {
+      "q": "How does waste harm the environment?",
+      "a": "Dumped waste makes soil barren and its liquid seeps into water; burning plastic and tyres pollutes the air and makes us ill; waste in rivers and drains pollutes water that we drink and use for crops."
+    },
+    {
+      "q": "Name two kinds of hazardous household waste and why they must be kept apart.",
+      "a": "Any two: batteries, old phones and chargers (e-waste), broken tube lights or CFLs, expired medicines, paint or pesticide tins, used blades. They contain poisons or can cut people, and harm soil and water if mixed with other waste."
+    },
+    {
+      "q": "Give four things we can do to keep our surroundings clean.",
+      "a": "Any four: throw waste only in dustbins, segregate wet and dry waste, use cloth bags instead of polythene, not burn plastic or tyres, compost organic waste, not spit in public, teach younger children."
+    }
   ]
 }
