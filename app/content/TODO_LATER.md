@@ -13,3 +13,9 @@ The Unschooling Today board is per subject today (Science only): 2 interests a d
 
 ## Lists to keep for every track
 Interest units (everything searched, added as an interest, class, outing or activity), outside-interest units, ongoing, finished, and "Not for me" (`S.ux.no`). Today shows them only for Unschooling so far.
+
+## Founder's decisions on content gaps (interests report)
+- History is the next subject: History of Civilizations and Languages wait for it.
+- Quantum Physics: write it deep. The curriculum already plans ten Level 5 units in `the-very-small` (quantum, light-as-particles, waves-of-matter, antimatter, particle-zoo, unfinished-theories, and atoms, inside-the-atom, molecules, nucleus at L5). Ask the founder the model, helper count and cost before any writing.
+- Maths: not yet. When it opens, include the subjectivity of maths: not a plain objective language, abstraction with choices hidden underneath (axioms, geometries, logics), Gödel's incompleteness ("truth beyond proof"), all views given fairly (Platonist, formalist, intuitionist, structuralist, Indian logic), with where science and maths run out said plainly.
+- Activity content (Drama, Chess, Trivia, Coding, Origami and similar): on hold. Do not write it yet.
