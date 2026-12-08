@@ -4504,7 +4504,6 @@ const CPTAG = { stick: "Make it stick", deep: "Go deeper" };
 const CPKIND = { ask: "💬 Ask", do: "🛠️ Do", ws: "📝 Worksheet" };
 // the tabs at the top of a chapter: the kinds of item, then the extras (other views, videos, links) shown in place
 const CPFILTER = {
-  "": ["All", () => true],
   ask: ["Questions", (it) => it.k === "ask"],
   do: ["Activities", (it) => it.k === "do"],
   ws: ["Worksheets", (it) => it.k === "ws"],
@@ -4567,7 +4566,7 @@ function pathBody(u, f) {
   if (f === "ws") return parts + `<h2>More worksheets for this topic</h2>${printSheets(u)}`;
   return (
     parts +
-    (!f && P.check?.length
+    (f === "ask" && P.check?.length
       ? `<details class="cpcheckbox"><summary>🧠 Check what stuck</summary><p>Ask these any time. Tap to see the answer.</p><ol class="cpcheck">${P.check.map((c) => `<li>${esc(c.q)}<details class="cpread"><summary>Show the answer</summary><p class="sm">${esc(c.a)}</p></details></li>`).join("")}</ol></details>`
       : "")
   );
@@ -4578,7 +4577,7 @@ function pathHome(u) {
       g.replace(/^By the end your child can\s*/i, "").replace(/^./, (c) => c.toUpperCase()),
     ),
     all = cpItems(P),
-    f = ui.cpf[u.k] || "",
+    f = ui.cpf[u.k] || "ask",
     U = u.c.units || [],
     shelf = shelfFor(u),
     unit = DATA.units?.[U[0]?.id],
@@ -4601,7 +4600,7 @@ function pathHome(u) {
    <details class="cptagkey"><summary>🏷️ What do the tags mean?</summary><p>Everything below is extra. It is made by DeepKids and is not in the book. It is based on what the book teaches. Do it before, during or after the chapter, in any order.</p><p><span class="cptag stick">Make it stick</span> helps your child remember and use what the chapter teaches.</p><p><span class="cptag deep">Go deeper</span> takes your child further than the book goes.</p></details>
    <div class="cpfilter">${[
      ...Object.entries(CPFILTER)
-       .filter(([k]) => !k || n(k))
+       .filter(([k]) => n(k))
        .map(([k, [label]]) => [k, label, n(k)]),
      ...Object.entries(CPEXTRA)
        .filter(([k]) => extra[k])
@@ -20625,6 +20624,7 @@ const navSnap = () => ({
   sheet: ui.sheet ? JSON.parse(JSON.stringify(ui.sheet)) : null,
   ctab: ui.sheet?.k ? ui.ctab[ui.sheet.k] : undefined,
   y: scrollY,
+  sy: sheet.open ? sheet.scrollTop : 0,
 });
 let navHist = [],
   navRestoring = false;
@@ -20659,7 +20659,10 @@ function navBack() {
     if (sheet.open) sheet.close();
     else render();
   }
-  requestAnimationFrame(() => scrollTo(0, s.y || 0));
+  requestAnimationFrame(() => {
+    scrollTo(0, s.y || 0);
+    if (s.sheet) sheet.scrollTop = s.sy || 0;
+  });
   navRestoring = false;
   updBack();
 }

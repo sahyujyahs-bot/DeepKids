@@ -80,6 +80,7 @@ const navSnap = () => ({
   sheet: ui.sheet ? JSON.parse(JSON.stringify(ui.sheet)) : null,
   ctab: ui.sheet?.k ? ui.ctab[ui.sheet.k] : undefined,
   y: scrollY,
+  sy: sheet.open ? sheet.scrollTop : 0,
 });
 let navHist = [],
   navRestoring = false;
@@ -114,7 +115,10 @@ function navBack() {
     if (sheet.open) sheet.close();
     else render();
   }
-  requestAnimationFrame(() => scrollTo(0, s.y || 0));
+  requestAnimationFrame(() => {
+    scrollTo(0, s.y || 0);
+    if (s.sheet) sheet.scrollTop = s.sy || 0;
+  });
   navRestoring = false;
   updBack();
 }
