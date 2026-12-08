@@ -64,6 +64,11 @@ const { chromium } = require("playwright");
   );
   if (s.board !== "combined" || !s.unschool || s.subjects.join() !== "sci")
     bad.push("saved set-up is wrong: " + JSON.stringify(s));
+  // Unschooling's Today is a board of widgets, with no calendar, and the first visit leads with the best matches
+  const uw = await p.evaluate(
+    "({ w: document.querySelectorAll('.uw').length, cal: !!document.querySelector('.calhead, .tt'), units: document.querySelectorAll('.uw-unit').length, joke: !!document.querySelector('.uw-joke') })",
+  );
+  if (uw.cal || uw.w < 6 || uw.units < 3 || !uw.joke) bad.push("Unschooling Today is wrong: " + JSON.stringify(uw));
   const saved = s.interests.map((x) => x.t).join();
   if (saved !== "Animals,Stitching,Comics,volcanoes") bad.push("interests not saved: " + saved);
   // a family already on Waldorf keeps its button; nobody else sees it
