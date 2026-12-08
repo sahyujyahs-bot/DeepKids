@@ -81,7 +81,8 @@ def question_page(q, unit):
          'mainEntity': {'@type': 'Question', 'name': q['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': (lead + ' ' + body).strip(), 'url': SITE + path}}},
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs)]}]},
         ensure_ascii=False).replace('</', '<\\/')
-    return path, page(f'{q["q"]} · DeepKids Gurukul', cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share, body_class='mid')
+    cls = f'{q["q"]} (Class {unit["level"]} {"Maths" if subj == "math" else "Science"})'
+    return path, page(cls + (' · DeepKids' if len(cls) <= 49 else ''), cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share, body_class='mid')
 
 def build(pub):
     """Write web/public/learn/howandwhy/. Returns the page paths, for the sitemap."""

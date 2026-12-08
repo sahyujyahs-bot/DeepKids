@@ -39,7 +39,7 @@ head = head.replace('<meta name="claude:viewport-fit-sides" content="cover">', '
 
 # the welcome screen is drawn by script, so the same words also sit in the page as plain text for crawlers that don't run script
 LANDING = open(os.path.join(WEB, 'src/landing.html')).read()
-head = head.replace('<title>DeepKids Gurukul</title>', '<title>DeepKids Gurukul: the homeschooling app for Indian families</title>')
+head = head.replace('<title>DeepKids Gurukul</title>', '<title>Homeschooling in India: Classes 1 to 5, NCERT, Cambridge, NIOS · DeepKids Gurukul</title>')
 
 app_hash = hashlib.sha256(script.encode()).hexdigest()[:10]
 data_hash = hashlib.sha256(DATA.encode()).hexdigest()[:10]
@@ -118,7 +118,7 @@ index = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#FFF6EC">
-<meta name="description" content="DeepKids Gurukul, THE homeschooling app: a planner and lesson guide for Indian families with children aged 6 to 10. NCERT, Cambridge and NIOS.">
+<meta name="description" content="Homeschooling in India, Classes 1 to 5: a daily plan, lessons and free printable worksheets for children aged 6 to 10. NCERT, Cambridge and NIOS. Free for the first week.">
 <link rel="canonical" href="https://app.deepkids.in/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepKids Gurukul">
@@ -126,7 +126,7 @@ index = f'''<!doctype html>
 <meta property="og:description" content="A planner and lesson guide for children aged 6 to 10: NCERT, Cambridge and NIOS, and the DeepKids track.">
 <meta property="og:url" content="https://app.deepkids.in/">
 <meta property="og:image" content="https://app.deepkids.in/icons/icon-512.png">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"DeepKids Gurukul","url":"https://app.deepkids.in/","description":"A homeschooling app for Indian families with children aged 6 to 10: a daily plan, lessons and activities for NCERT, Cambridge and NIOS, and the DeepKids topic track.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","inLanguage":"en-IN","publisher":{{"@type":"Organization","name":"DeepKids","url":"https://www.deepkids.in/"}}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebApplication","name":"DeepKids Gurukul","alternateName":["Deep Kids Gurukul","Deepkids Gurukul","Deep Kids"],"url":"https://app.deepkids.in/","description":"A homeschooling app for Indian families with children aged 6 to 10: a daily plan, lessons and activities for NCERT, Cambridge and NIOS, and the DeepKids topic track.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","inLanguage":"en-IN","publisher":{{"@type":"Organization","name":"DeepKids","url":"https://www.deepkids.in/"}}}}</script>
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/icons/favicon-48.png" type="image/png" sizes="48x48">
@@ -166,8 +166,8 @@ manifest = {
 open(os.path.join(PUB, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: https://app.deepkids.in/sitemap.xml\n')
 # a public preview page for every unit (web/unit_pages.py) and a hub at /learn/, then the 50 how-and-why question pages (web/howandwhy_pages.py); all of them go in the sitemap
 sys.path.insert(0, WEB)
-import unit_pages, howandwhy_pages, printables_pages, curriculum_pages
-SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB) + curriculum_pages.build(PUB) + howandwhy_pages.build(PUB) + printables_pages.build(PUB)
+import unit_pages, howandwhy_pages, printables_pages, curriculum_pages, seo_pages
+SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB) + curriculum_pages.build(PUB) + seo_pages.build(PUB) + howandwhy_pages.build(PUB) + printables_pages.build(PUB)
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://app.deepkids.in{u}</loc></url>' for u in SITEMAP) + '</urlset>\n')
 open(os.path.join(PUB, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, indent=1))
 
