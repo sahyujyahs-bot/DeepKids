@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Life cycles of flowering plants",
   "source": "Cambridge Primary Science Learner's Book 5 (2nd edition), Unit 1 'Life cycles of flowering plants' (pages 2–30): 1.1 Flowering and non-flowering plants (pages 2–8), 1.2 Pollination, fruits and seeds (pages 9–14), 1.3 How seeds are spread (pages 15–21), 1.4 Seed germination (pages 22–26), Project: Pollinators and pesticides (pages 27–28), Check your progress (pages 29–30)",
-  "summary": "Your child learns that some plants flower and others (ferns, mosses, conifers) do not, and follows the full life cycle of a flowering plant: flower, pollination, fertilisation, fruit and seed, seed dispersal and germination. They take a real flower apart, watch insects visit flowers and graph what they see, test how seeds travel, build a key, and run an eight-day fair test on what seeds need to germinate. The unit ends with the real-world question of how pesticides affect bees.",
+  "summary": "The book teaches that some plants have flowers and others (ferns, mosses, conifers) do not, and follows the life cycle of a flowering plant: flower, pollination, fertilisation, fruit and seed, seed dispersal and germination. Children take a flower apart, watch insects visit flowers and draw a bar chart, sort seeds by how they travel, make a key, and run an eight-day fair test on what seeds need to germinate. A project asks how pesticides affect bees.",
   "goals": [
     "By the end your child can say how flowering plants differ from non-flowering plants (ferns and mosses make spores; pines make seeds in cones) and give Indian examples of each.",
     "By the end your child can draw the life cycle of a flowering plant as a circle with the stages in order: germination, growth, flowering, pollination, fertilisation, fruit and seed formation, seed dispersal.",
@@ -16,18 +16,54 @@
     "By the end your child can plan and run a fair test on germination, keep a results table over eight days, and write a conclusion about the conditions seeds need."
   ],
   "words": [
-    ["life cycle", "all the changes in a living thing's life, from seed to adult plant to new seeds, that happen over and over again; we draw it as a circle"],
-    ["reproduce", "to make new living things of the same kind; flowers help plants reproduce"],
-    ["spores", "tiny specks, too small to see one by one, that ferns and mosses make instead of seeds; each can grow into a new plant"],
-    ["stamen", "the male part of a flower, made of a stalk (filament) with a head (anther) that makes pollen"],
-    ["carpel", "the female part of a flower, made of the sticky stigma on top, a neck (style) and the ovary at the bottom, which holds the tiny eggs"],
-    ["pollen", "the fine powder made in the anthers; it carries the male cells a plant needs to make seeds"],
-    ["pollination", "the movement of pollen from the anther of a flower to the stigma of a flower of the same kind, by insects, birds, bats or wind"],
-    ["fertilisation", "the joining of the male cell from pollen with an egg inside the ovary; this starts a seed"],
-    ["nectar", "the sweet liquid inside many flowers that pollinators come to drink"],
-    ["adaptation", "a feature that helps a living thing survive and reproduce where it lives, like bright petals to attract bees or wings on a seed"],
-    ["seed dispersal", "the spreading of seeds away from the parent plant, so the new plants do not crowd each other"],
-    ["germination", "the moment a seed starts to grow: it absorbs water, swells, splits its coat and sends out a root and then a shoot"]
+    [
+      "life cycle",
+      "all the changes in a living thing's life, from seed to adult plant to new seeds, that happen over and over again; we draw it as a circle"
+    ],
+    [
+      "reproduce",
+      "to make new living things of the same kind; flowers help plants reproduce"
+    ],
+    [
+      "spores",
+      "tiny specks, too small to see one by one, that ferns and mosses make instead of seeds; each can grow into a new plant"
+    ],
+    [
+      "stamen",
+      "the male part of a flower, made of a stalk (filament) with a head (anther) that makes pollen"
+    ],
+    [
+      "carpel",
+      "the female part of a flower, made of the sticky stigma on top, a neck (style) and the ovary at the bottom, which holds the tiny eggs"
+    ],
+    [
+      "pollen",
+      "the fine powder made in the anthers; it carries the male cells a plant needs to make seeds"
+    ],
+    [
+      "pollination",
+      "the movement of pollen from the anther of a flower to the stigma of a flower of the same kind, by insects, birds, bats or wind"
+    ],
+    [
+      "fertilisation",
+      "the joining of the male cell from pollen with an egg inside the ovary; this starts a seed"
+    ],
+    [
+      "nectar",
+      "the sweet liquid inside many flowers that pollinators come to drink"
+    ],
+    [
+      "adaptation",
+      "a feature that helps a living thing survive and reproduce where it lives, like bright petals to attract bees or wings on a seed"
+    ],
+    [
+      "seed dispersal",
+      "the spreading of seeds away from the parent plant, so the new plants do not crowd each other"
+    ],
+    [
+      "germination",
+      "the moment a seed starts to grow: it absorbs water, swells, splits its coat and sends out a root and then a shoot"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -67,8 +103,74 @@
           "do": "Pick one flowering plant at home or in the compound (hibiscus, rose, marigold, chilli or a tomato plant are ideal). Your child draws one bud and one open flower on it today and writes the date. Explain: 'Over this unit we will watch what happens to the flower after it opens.' Tie a loose thread around the stalk of one open flower so you can find it again on Day 5 and Day 9 and see whether it has turned into a fruit."
         }
       ],
-      "need": ["Learner's Book pages 2–4", "notebook and coloured pencils", "a tomato or bhindi and a knife (adult use)", "3 flowers or flower pictures", "a piece of thread", "sticky notes"],
-      "prep": [{"task": "Find a flowering plant your child can visit every few days (home pot, compound, neighbour's garden)", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 2–4",
+        "notebook and coloured pencils",
+        "a tomato or bhindi and a knife (adult use)",
+        "3 flowers or flower pictures",
+        "a piece of thread",
+        "sticky notes"
+      ],
+      "prep": [
+        {
+          "task": "Find a flowering plant your child can visit every few days (home pot, compound, neighbour's garden)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 2–4",
+      "book": "The book asks children to draw a plant, look at flowers, and introduces the plant life cycle.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did you see flowers this week?\"",
+          "why": "Your child links flowers to their own life: marigold garlands, mogra in hair, tulsi, hibiscus in puja, a banana flower sold as a vegetable, and cauliflower, which is a tight bunch of flower buds.",
+          "good": "Any real flower they have seen.",
+          "next": "Ask: \"Why does a plant bother to make a flower? It does not need it to eat or drink.\" Write their idea on a sticky note to come back to."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a whole plant from memory",
+          "mins": 10,
+          "need": "Notebook, colours",
+          "why": "Your child shows what they already know about plant parts and why each matters, before the chapter changes or adds to it.",
+          "steps": [
+            "Draw a whole plant and label the root, stem, leaf and any flower, fruit or seed.",
+            "For each label, ask: \"Why does the plant need this part?\" (Roots hold the plant and take in water and minerals. The stem holds it up and carries water. Leaves make food using sunlight. Flowers make seeds.)",
+            "Ask: \"Do all plants have flowers?\" Do not correct them yet. Say: \"Let's find out.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"This tomato (or bhindi) was a flower once. Where are its seeds? Why do we call it a cycle?\"",
+          "why": "Your child sees that a fruit grows from a flower, and that a life cycle goes round: seeds grow into plants that make seeds again.",
+          "good": "\"The seeds are inside. It goes round and round.\"",
+          "next": "Cut the fruit open and look together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Start a flower diary",
+          "mins": 6,
+          "need": "Notebook, thread",
+          "why": "Your child will watch what happens to a flower after it opens, which is how a fruit starts.",
+          "steps": [
+            "Pick one flowering plant at home, such as hibiscus, rose, marigold, chilli or tomato.",
+            "Draw one bud and one open flower and write the date.",
+            "Tie a loose thread around the stalk of one open flower so you can find it again and see whether it turns into a fruit."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Why do you think some flowers are bright and have a strong scent?\"",
+          "why": "Your child's own favourite flowers already hint that flowers are for something. There is no need to say the answer yet; they will find it as the chapter goes on.",
+          "next": "Write their idea and look at it again later."
+        }
+      ]
     },
     {
       "n": 2,
@@ -102,8 +204,73 @@
           "ref": "e1"
         }
       ],
-      "need": ["Learner's Book pages 5–6 and 25", "a fern leaf if you can find one, white paper", "5 clear jars or cut plastic bottles", "soil or sawdust", "25 dry rajma or kabuli chana seeds", "a measuring cup", "labels, marker"],
-      "prep": [{"task": "Collect 5 clear jars or cut bottles and some garden soil; buy rajma or kabuli chana", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 5–6 and 25",
+        "a fern leaf if you can find one, white paper",
+        "5 clear jars or cut plastic bottles",
+        "soil or sawdust",
+        "25 dry rajma or kabuli chana seeds",
+        "a measuring cup",
+        "labels, marker"
+      ],
+      "prep": [
+        {
+          "task": "Collect 5 clear jars or cut bottles and some garden soil; buy rajma or kabuli chana",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 5–6",
+      "book": "The book shows that mosses, ferns and cone-bearing plants do not have flowers, and asks children to order a bean's life cycle.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen moss? Where have you seen ferns? What trees have cones?\"",
+          "why": "Your child links non-flowering plants to places they know: moss on walls in the monsoon, ferns in pots and on damp walls, pine and deodar in the hills. Ferns and mosses make tiny spores, not seeds. Pines make seeds in cones.",
+          "good": "Green velvet on old steps, ferns on damp walls, pines in the hills.",
+          "next": "If you find a fern, turn a leaf over. The brown dots are spore cases. Tap one over white paper to see the spores."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why don't we find flowers and fruits on a mango tree at the same time?\"",
+          "why": "Your child learns that the fruit grows from the flower after the petals fall, so flowers come first and fruits come later. A mango tree has flowers (baur) in March and mangoes in May.",
+          "good": "\"The fruit grows from the flower, so the flower comes first.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bean life cycle in a circle",
+          "mins": 6,
+          "why": "Your child draws a life cycle as a circle, because the last stage makes the first stage again.",
+          "steps": [
+            "Write the stages in order: seed, seedling, adult plant, flower, bean pod, seed.",
+            "Draw them in a circle with arrows.",
+            "Ask: \"Why do we draw life cycles in a circle?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sets up an eight-day fair test on what seeds need to germinate. Predict for each jar, and keep every jar the same except one thing."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must every jar have the same kind of seed, the same number and the same amount of water?\"",
+          "why": "Your child learns that a fair test changes only one thing, so any difference in the results can be explained.",
+          "good": "\"So only one thing is different each time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Ferns grew on Earth long before any flower. How can a fossil in a rock show that? What would you need to find to prove it wrong?\"",
+          "why": "Birbal Sahni (1891–1949) was born in Bhera and became India's best-known palaeobotanist, a scientist who studies fossil plants. He studied fossil ferns and seed plants from India, including the Rajmahal Hills in Jharkhand, that lived long before flowering plants appeared. He founded the Birbal Sahni Institute of Palaeosciences in Lucknow. Your child learns that fossils are evidence about the past.",
+          "next": "Let your child answer fully first."
+        }
+      ]
     },
     {
       "n": 3,
@@ -143,8 +310,57 @@
           "do": "Ask question 2: 'Which part of the flower do you think makes scent?' (Mostly the petals; smell your jasmine petals after taking them off.) Then question 3 with the photo on page 8: 'Why are some flowers dark reddish-brown with a smell like rotting meat?' Help your child reason: such flowers attract flies and beetles that lay eggs in rotting meat, so the flower 'pretends' to be meat to get its pollen carried. The giant rafflesia of South-East Asia and the elephant-foot yam flower (suran or jimikand, Amorphophallus, grown in India for its tuber) both do this."
         }
       ],
-      "need": ["Learner's Book pages 6–8", "6–8 different flowers (fallen or bought)", "one big hibiscus flower", "tweezers, a hand lens or phone camera", "a blade (adult use)", "white paper"],
-      "prep": [{"task": "Buy or collect one large fresh hibiscus (and a spare)", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 6–8",
+        "6–8 different flowers (fallen or bought)",
+        "one big hibiscus flower",
+        "tweezers, a hand lens or phone camera",
+        "a blade (adult use)",
+        "white paper"
+      ],
+      "prep": [
+        {
+          "task": "Buy or collect one large fresh hibiscus (and a spare)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 6–8",
+      "book": "The book has children sort flowers and learn the parts of a flower.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Collect and group flowers",
+          "mins": 10,
+          "need": "6 to 8 different flowers (fallen ones or with permission)",
+          "why": "Your child sorts flowers in different ways, and sees that one flower can fit many groups.",
+          "steps": [
+            "Collect flowers such as hibiscus, marigold, rose, sadabahar, ixora, jasmine, a grass flower head, a tulsi spike.",
+            "Group them by size, then by colour, then by scent.",
+            "Ask: \"Does a flower ever fit more than one group?\" Wash hands afterwards."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which ring is on the outside of a flower? Which is in the middle?\"",
+          "why": "Your child learns the four rings: sepals outside, then petals, then stamens (the anther makes pollen on a stalk called the filament), and the carpel in the middle (the sticky stigma on top, and the ovary at the bottom with tiny eggs).",
+          "good": "\"Sepals outside. The carpel in the middle.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child takes apart a real flower and finds every part, including pollen and tiny eggs inside the ovary. An adult cuts the ovary."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which part of the flower makes the scent? Why are some flowers dark red-brown and smell like rotting meat?\"",
+          "why": "Your child reasons that such flowers attract flies and beetles that lay eggs in rotting meat, so the flower \"pretends\" to be meat to get its pollen carried. The rafflesia of South-East Asia and the elephant-foot yam flower (suran or jimikand) both do this.",
+          "good": "\"The petals make the scent. Flies are fooled.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -183,8 +399,71 @@
           "do": "Do Think like a scientist 1 on page 11 in the compound or park, with a hand lens, paper and pencils. Look at 5 different flowers. For each one your child draws and labels it, decides 'insect' or 'wind', and writes the evidence: colour, scent, nectar (pull a flower such as ixora or lantana and taste the drop at the base), size of petals, and how much loose pollen. Sort them into two groups in the notebook. At the end ask: 'Which type of scientific enquiry did we use?' Answer: identifying and classifying (sorting things into groups by their features)."
         }
       ],
-      "need": ["Learner's Book pages 9–11", "a maize tassel or grass flower head if possible", "black paper", "hand lens or phone camera", "notebook and coloured pencils"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 9–11",
+        "a maize tassel or grass flower head if possible",
+        "black paper",
+        "hand lens or phone camera",
+        "notebook and coloured pencils"
+      ],
+      "prep": [],
+      "pages": "Pages 9–11",
+      "book": "The book explains pollination by insects and by wind.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seed jars: count",
+          "mins": 5,
+          "why": "Your child records how many seeds have germinated in each jar and compares with their prediction.",
+          "steps": [
+            "Count the seeds with a white root in each jar and write the number in the table.",
+            "Ask: \"Which jar is ahead? Is that what you predicted?\"",
+            "Top up the moist jars with the same small amount of water."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are flowers different colours? Why do flowers need pollen?\"",
+          "why": "Your child guesses before reading. Pollination is the movement of pollen from the stamen to the stigma of the same kind of flower, mainly by insects or wind. Insect flowers have bright petals, scent, nectar and marks that guide the insect inside.",
+          "good": "Accept any reason, then check against the book."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a wind-pollinated flower need so much pollen? Why do some people sneeze in certain seasons?\"",
+          "why": "Your child learns that grass, rice and maize flowers have small dull petals and make lots of light pollen, because the wind blows it everywhere and most is wasted. Pollen in the air causes pollen allergy in some people.",
+          "good": "\"Most gets lost. Only a little lands on the right stigma.\"",
+          "next": "Shake a grass head over black paper and look for the dust."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Design a flower",
+          "mins": 10,
+          "need": "Paper, colours",
+          "why": "Your child uses what they know to design flowers for different pollinators.",
+          "steps": [
+            "Design and draw a flower that would attract insects. Label each feature and give a reason: bright colour, scent, nectar deep inside, nectar guide lines, a landing petal.",
+            "Now design the opposite: a wind-pollinated flower with dangling anthers outside and feathery stigmas to catch pollen.",
+            "Explain both drawings to you."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Insect or wind?",
+          "mins": 13,
+          "need": "Hand lens, paper, pencil",
+          "why": "Your child decides how a flower is pollinated from evidence such as colour, scent, nectar and petal size. This is identifying and classifying.",
+          "steps": [
+            "Look at 5 different flowers outdoors. Draw and label each.",
+            "For each, write \"insect\" or \"wind\" and the evidence.",
+            "Sort them into two groups in the notebook."
+          ]
+        }
+      ]
     },
     {
       "n": 5,
@@ -218,8 +497,56 @@
           "ref": "v2"
         }
       ],
-      "need": ["Learner's Book pages 12–13", "4 flowering plants close together", "a watch or phone timer", "notebook with the page 13 table copied in", "a hat and water bottle"],
-      "prep": [{"task": "Find four flowering plants near each other where insects come, and plan to be there between 9 and 11 a.m.", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 12–13",
+        "4 flowering plants close together",
+        "a watch or phone timer",
+        "notebook with the page 13 table copied in",
+        "a hat and water bottle"
+      ],
+      "prep": [
+        {
+          "task": "Find four flowering plants near each other where insects come, and plan to be there between 9 and 11 a.m.",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 12–13",
+      "book": "The book explains why flowers must be pollinated and has children watch pollinators and make a bar chart.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between pollination and fertilisation?\"",
+          "why": "Your child learns that pollination is the journey of the pollen to the stigma, and fertilisation is the joining of the pollen's male cell with the egg inside the ovary, which happens afterwards. The ovary then grows into the fruit and the seeds form inside.",
+          "good": "\"Pollination is pollen reaching the stigma. Fertilisation is the pollen joining the egg.\"",
+          "next": "Use a comparison: pollination is the letter reaching the right house, and fertilisation is the letter being opened and read."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the thread flower",
+          "mins": 5,
+          "why": "Your child sees a real flower turn into a fruit.",
+          "steps": [
+            "Find the flower with the thread. Have its petals fallen? Is a small fruit swelling?",
+            "Draw it next to the first drawing."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child watches real insects visit flowers and records what they see in a tally. Go between 9 and 11 in the morning, when insects are busiest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Sprengel used only his eyes and patience, just like your pollinator watch. Why do you think people did not believe him? What other evidence could he have collected?\"",
+          "why": "Christian Konrad Sprengel (1750–1816) was a school headmaster in Germany who spent summers watching insects on flowers. In 1793 he wrote that colours, scents, nectar and petal marks bring insects to carry pollen. Hardly anyone believed him for over sixty years. Your child learns that careful watching is real science, even when others do not listen.",
+          "next": "Let your child use their own tally sheet as evidence."
+        }
+      ]
     },
     {
       "n": 6,
@@ -261,8 +588,71 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 13–14", "yesterday's tally sheet", "squared paper, ruler, coloured pencils", "worksheet ws1", "a night-scented flower if one grows nearby"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 13–14",
+        "yesterday's tally sheet",
+        "squared paper, ruler, coloured pencils",
+        "worksheet ws1",
+        "a night-scented flower if one grows nearby"
+      ],
+      "prep": [],
+      "pages": "Pages 13–14",
+      "book": "The book has children make a bar chart, find patterns, and think about moths and birds as pollinators.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the bar chart",
+          "mins": 12,
+          "need": "Squared paper, yesterday's tally",
+          "why": "Your child turns tally marks into a bar chart and finds a pattern.",
+          "steps": [
+            "Put insect types along the bottom and \"Number of visits\" up the side.",
+            "Make each bar the same width with a gap between.",
+            "Ask: \"Which flowers got most visits? Why? What pattern do you see?\" (Bright, scented flowers got the most. Grass flowers got none.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Moths pollinate flowers at night. What colour flowers do you think they pollinate? What else would those flowers have?\"",
+          "why": "Your child uses reasoning: pale or white flowers show up in the dark and have a strong scent. Raat ki rani, parijat (harsingar) and mogra are white and smell strongest at night.",
+          "good": "\"White ones, with a strong smell, opening in the evening.\"",
+          "next": "Go outside after sunset and smell the flowers."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do birds visit red flowers?\"",
+          "why": "Birds see red well and have little sense of smell, while bees see red poorly. In India, sunbirds visit red and orange flowers such as palash, coral tree (pangara) and silk cotton (semal), and get pollen on their heads.",
+          "good": "\"Birds can see red.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Darwin saw an orchid with a nectar tube about 30 cm long. He had never seen the moth, but he predicted one existed. What did he know that let him predict it? If no such moth was ever found, what would that mean?\"",
+          "why": "In 1862 Charles Darwin (1809–1882) was sent the Madagascar star orchid. He predicted that a moth with a tongue long enough to reach the nectar must exist and pollinate it. Your child uses what they know about flowers and pollinators to make predictions.",
+          "next": "Do not give an answer. Let them reason first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seed jars: third look",
+          "mins": 5,
+          "why": "Your child records results over time and notices which way roots grow.",
+          "steps": [
+            "Count the germinated seeds in each jar.",
+            "Ask: \"Which way is the first root growing?\" (Down.)",
+            "Look at the dark jar, write what you see, and do not explain it yet."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -300,8 +690,77 @@
           "do": "Your child pulls an old pair of thick socks over their shoes (or wears an old woollen sock on one hand) and walks slowly through a patch of long grass or a vacant plot. Back home, pick off everything stuck to the socks onto white paper and look with the hand lens. Count the seeds and look for the tiny hooks or barbs that made them stick. Keep the best ones in a labelled envelope for Day 8. If you are in a city with no long grass, brush a sock along the edges of a park path."
         }
       ],
-      "need": ["Learner's Book pages 15–17", "2 different fruits (guava and mango, or papaya and pea pods)", "a knife (adult use), a plate", "an old pair of thick socks", "hand lens, white paper, envelopes"],
-      "prep": [{"task": "Buy two contrasting fruits", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 15–17",
+        "2 different fruits (guava and mango, or papaya and pea pods)",
+        "a knife (adult use), a plate",
+        "an old pair of thick socks",
+        "hand lens, white paper, envelopes"
+      ],
+      "prep": [
+        {
+          "task": "Buy two contrasting fruits",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 15–17",
+      "book": "The book shows fruits and why seeds must be spread, and begins with seed dispersal by animals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a tomato a fruit? Is a bhindi? Is a pea pod?\"",
+          "why": "Your child learns that a fruit is the part of a flowering plant that holds the seeds, and has two jobs: to protect the seeds and to help spread them. A tomato, bhindi and pea pod all grew from a flower's ovary.",
+          "good": "\"Yes, to all three, because they hold seeds.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cut open two fruits",
+          "mins": 15,
+          "need": "Two different fruits (guava and mango, or papaya and a pea pod), knife, notebook",
+          "why": "Your child compares real fruits and links seed number and size to the animals that eat them.",
+          "steps": [
+            "Draw each cut fruit. Label skin, flesh and seeds.",
+            "Ask: Is the skin smooth or rough? Is the flesh firm or soft, dry or juicy? How many seeds? Big or small?",
+            "Ask: \"Which fruit has many small seeds and which has one big one? Which animals would eat each?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must seeds be spread away from the parent plant?\"",
+          "why": "Your child learns that seedlings need room, light and water, and cannot all grow healthy under the parent. Spreading is called seed dispersal.",
+          "good": "\"They need their own space, light and water.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do peepal seedlings grow on walls and roofs?\"",
+          "why": "Birds eat the tiny figs and drop the seeds in their droppings, so seeds land in cracks. Your child sees that animals spread seeds and help plants grow in unexpected places.",
+          "good": "\"Birds drop the seeds there.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Chillies and tomatoes came to India from the Americas only a few hundred years ago. How do people spread seeds?\"",
+          "why": "Your child learns that people spread seeds by planting them, trading them across the world, and carrying them on shoes and clothes.",
+          "good": "\"By planting, trading, and carrying them.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sock walk",
+          "mins": 8,
+          "need": "Old thick socks, white paper, hand lens",
+          "why": "Your child finds seeds with hooks that stick to fur and clothes, and sees how they are adapted.",
+          "steps": [
+            "Pull old thick socks over your shoes and walk slowly through long grass or a vacant plot.",
+            "Pick everything stuck to the socks onto white paper. Look with a hand lens for tiny hooks.",
+            "Keep the best ones in a labelled envelope."
+          ]
+        }
+      ]
     },
     {
       "n": 8,
@@ -341,8 +800,69 @@
           "do": "Do Think like a scientist 1 on page 19. Lay out at least five different seeds or fruits: the sock-walk seeds, a coconut husk fibre, a drumstick seed, a dry pea or moong pod, a jamun or tomato seed, a tamarind pod, a cotton or madar fluff seed. Your child looks at each with the hand lens, draws and labels it, writes how they think it is dispersed and which feature is the adaptation (wing, fluff, hook, spongy coat, juicy flesh, pod that splits). Then they sort them into groups on the table: animal, wind, water, explode, drop and roll."
         }
       ],
-      "need": ["Learner's Book pages 17–19", "the sock-walk seeds from Day 7", "5 or more seeds and fruits (drumstick seed, pea pod, tamarind, coconut husk, cotton fluff)", "paper, scissors, paper clips", "a chair, phone stopwatch, table fan", "hand lens"],
-      "prep": [{"task": "Collect a few seeds and pods: drumstick, tamarind, dried moong or pea pods, a coconut husk, cotton or madar fluff", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 17–19",
+        "the sock-walk seeds from Day 7",
+        "5 or more seeds and fruits (drumstick seed, pea pod, tamarind, coconut husk, cotton fluff)",
+        "paper, scissors, paper clips",
+        "a chair, phone stopwatch, table fan",
+        "hand lens"
+      ],
+      "prep": [
+        {
+          "task": "Collect a few seeds and pods: drumstick, tamarind, dried moong or pea pods, a coconut husk, cotton or madar fluff",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 17–19",
+      "book": "The book shows seeds spread by wind, water, explosion, and dropping and rolling.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seed jars: measure the shoots",
+          "mins": 4,
+          "need": "Ruler",
+          "why": "Your child measures how the seedlings are growing and sees how light changes the colour and shape of a shoot.",
+          "steps": [
+            "Count germinated seeds in each jar and record.",
+            "Measure the longest shoot in the warm jar and the dark jar. Ask: \"What colour is the shoot in the dark jar?\" (Usually pale yellow and long.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which way does each of these seeds travel: silk cotton, coconut, balsam pod, mango?\"",
+          "why": "Your child matches seeds to ways of travelling. Silk cotton (semal) and madar have white fluff for wind. Drumstick seeds have three papery wings. Coconuts float on the Kerala coast and mangroves float in the Sundarbans. Balsam (gulmehendi) pods pop when touched. Mangoes and jackfruit drop and roll, and animals carry them further.",
+          "good": "\"Wind, water, explode, drop and roll.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do farmers pick bean pods before hot dry weather?\"",
+          "why": "Your child uses what they know about dispersal: dry pods split and shoot the seeds onto the ground, where they would be lost.",
+          "good": "\"The dry pods would split and throw the seeds away.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests how wings slow a falling seed, which gives wind more time to carry it away from the parent."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort real seeds",
+          "mins": 10,
+          "need": "At least five seeds or fruits, hand lens",
+          "why": "Your child looks closely at real seeds and links each feature to how it travels.",
+          "steps": [
+            "Lay out at least five seeds or fruits, such as the sock-walk seeds, coconut husk fibre, a drumstick seed, a dry pea or moong pod, a tamarind pod, a madar seed.",
+            "Draw each, label it, and write how it is spread and which feature is the adaptation.",
+            "Sort them into groups: animal, wind, water, explode, drop and roll."
+          ]
+        }
+      ]
     },
     {
       "n": 9,
@@ -377,8 +897,60 @@
           "ref": "e1"
         }
       ],
-      "need": ["Learner's Book pages 20–24", "pencil and eraser", "2 rajma or broad beans soaked overnight and 1 dry bean", "a saucer, hand lens", "the seed jars"],
-      "prep": [{"task": "Soak 2–3 rajma or broad beans in a saucer of water", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 20–24",
+        "pencil and eraser",
+        "2 rajma or broad beans soaked overnight and 1 dry bean",
+        "a saucer, hand lens",
+        "the seed jars"
+      ],
+      "prep": [
+        {
+          "task": "Soak 2–3 rajma or broad beans in a saucer of water",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 20–24",
+      "book": "The book has children make a key for seed dispersal and explains how seeds grow.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child builds a key of yes and no questions that sorts seeds by how they are spread, and tests it on you."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The oldest seed known to have grown was a 1300-year-old lotus seed. How could a seed stay alive that long?\"",
+          "why": "Your child learns that a seed is a tiny resting plant with a food store. It stayed dry, cool and sealed in mud, so the plant inside rested and used almost no food.",
+          "good": "\"It was dry and cool and resting.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child opens a soaked bean to find the tiny plant and its food store."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is dal such good food for us?\"",
+          "why": "Dals are the food stores of seeds, the two halves packed with starch and protein that would feed the tiny plant until it can make its own food. Your child sees why seeds are so useful to people.",
+          "good": "\"Because it is the seed's own food store.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seed jars: final count",
+          "mins": 5,
+          "why": "Your child finishes the results and learns which way roots and shoots grow.",
+          "steps": [
+            "Do the final count and record it.",
+            "Ask: \"Which grows first, the root or the shoot? Which way does each go, and why?\" (The root grows first and down, to find water and hold the plant. The shoot grows up, towards the light and air.)"
+          ]
+        }
+      ]
     },
     {
       "n": 10,
@@ -413,8 +985,58 @@
           "ref": "a4"
         }
       ],
-      "need": ["Learner's Book pages 24–28", "the seed jars and results table", "A4 paper, coloured pens, old magazines", "phone to call a grower for Part 3"],
-      "prep": [{"task": "If doing Part 3, ask a neighbour, gardener or farming relative if your child can interview them", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 24–28",
+        "the seed jars and results table",
+        "A4 paper, coloured pens, old magazines",
+        "phone to call a grower for Part 3"
+      ],
+      "prep": [
+        {
+          "task": "If doing Part 3, ask a neighbour, gardener or farming relative if your child can interview them",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 24–28",
+      "book": "The book analyses the germination test and has a project on pollinators and pesticides.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did we change, and what did we keep the same? Why ten seeds and not five? Why eight days?\"",
+          "why": "Your child learns what makes the test fair and reliable: some seeds are dead or damaged, so more seeds give a more reliable result, and germination is slow.",
+          "good": "\"We changed one thing. More seeds makes it more reliable.\"",
+          "next": "Write a conclusion: \"Seeds need water and warmth to germinate.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do seeds need light to germinate? What did the dark jar show?\"",
+          "why": "Your child learns that seeds germinate without light because they use their food store, but the shoots are pale and thin, because a seedling needs light to make its own food when the store runs out.",
+          "good": "\"They grew, but pale and thin.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If pollinators disappeared, what would happen to our food?\"",
+          "why": "Your child sees that many fruits, vegetables, dals and oilseeds depend on animal pollinators. Rice and wheat are wind-pollinated. The book says 80% of food plants are pollinated by bees, but scientists give different figures. What is well agreed is that most food crops need or benefit from animal pollinators.",
+          "good": "\"Many foods would become rare and costly. We would still have rice and wheat.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"If you had to decide whether to ban a pesticide, what would you want to know first? Would one experiment be enough?\"",
+          "why": "Neonicotinoids are insecticides often coated on seeds so the whole plant poisons sap-sucking pests. Studies showed small amounts can reach nectar and pollen and harm bees, for example by making them lose their way home. Farmers want to protect crops and beekeepers want to protect bees, and scientists and countries have argued over the evidence. Both have real interests.",
+          "next": "Do not give an answer. Help them see both sides."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes an information sheet for people in your area, or interviews someone who grows plants such as a mali or a relative who farms. Neem oil spray, hand-picking pests, sticky traps and marigolds between vegetables are safer ways to control pests."
+        }
+      ]
     },
     {
       "n": 11,
@@ -455,8 +1077,63 @@
           "ref": "a4"
         }
       ],
-      "need": ["Learner's Book pages 29–30", "worksheets ws2 and ws3", "all the drawings, charts and jars from the unit", "a pot of soil for the seedlings"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 29–30",
+        "worksheets ws2 and ws3",
+        "all the drawings, charts and jars from the unit",
+        "a pot of soil for the seedlings"
+      ],
+      "prep": [],
+      "pages": "Pages 29–30",
+      "book": "The book ends with Check your progress.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put these in order: pollination, fertilisation, fruit and seed formation, seed dispersal, germination.\"",
+          "why": "Your child checks they can say the whole life cycle in order, and then goes round again to growth and flowering.",
+          "good": "\"Pollination, fertilisation, fruit and seed formation, seed dispersal, germination.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are two ways a fern is different from a tomato plant?\"",
+          "why": "Your child checks the difference between flowering and non-flowering plants.",
+          "good": "\"A fern has no flowers or fruit, and makes spores, not seeds.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Hibiscus drawing, bar chart, paper helicopters, seed key, the five jars",
+          "why": "Teaching shows what your child really understands and what they have yet to learn.",
+          "steps": [
+            "Your child teaches you the life cycle in 6 minutes, going round the circle and saying what happens at each stage and why.",
+            "Then they present their pollinator sheet or interview report.",
+            "Ask: \"Is pollination the same as fertilisation?\" and \"Why did the dark jar's seeds still germinate?\"",
+            "Plant the healthiest seedlings in a pot so the life cycle continues."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Sahni, Sprengel and Darwin each worked out something about plants that nobody had seen. Which kind of work would you like to do?\"",
+          "why": "Your child looks back at a fossil hunter from India, a patient flower watcher from Germany, and a thinker from England who made a bold prediction.",
+          "next": "Do not give an answer. Let them choose and say why."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -466,21 +1143,126 @@
       "title": "Flowers, pollination and the life cycle",
       "day": 6,
       "sections": [
-        ["A. Flowering or not?", [
-          {"t": "sort", "p": "Sort these plants.", "items": ["Mango", "Fern", "Moss", "Hibiscus", "Pine", "Rice", "Deodar", "Mustard"], "cats": ["Flowering plant", "Non-flowering plant"]},
-          {"t": "mcq", "p": "Ferns and mosses make new plants from:", "opts": ["Seeds in cones", "Spores", "Fruits", "Pollen"], "a": 1},
-          {"t": "fill", "p": "Pine trees make seeds, but in a ____ instead of a flower.", "a": ["cone"]}
-        ]],
-        ["B. Parts of a flower", [
-          {"t": "match", "p": "Match each part to its job.", "pairs": [["Petals", "Brightly coloured to attract insects"], ["Sepals", "Protect the flower bud"], ["Anther", "Makes pollen"], ["Stigma", "Sticky, catches pollen"], ["Ovary", "Contains the eggs and becomes the fruit"]]},
-          {"t": "draw", "p": "Draw the hibiscus you took apart. Label sepals, petals, stamen (anther and filament) and carpel (stigma and ovary)."}
-        ]],
-        ["C. Pollination and the life cycle", [
-          {"t": "fill", "p": "The movement of pollen from an anther to a stigma is called ____.", "a": ["pollination"]},
-          {"t": "mcq", "p": "Which flower is most likely to be wind pollinated?", "opts": ["A big red flower with nectar", "A scented white jasmine", "A small dull grass flower with lots of light pollen", "A marigold"], "a": 2},
-          {"t": "table", "p": "Write the stages of the bean plant's life cycle in order.", "cols": ["Stage number", "Stage"], "rows": 5, "prefill": ["1", "2", "3", "4", "5"]},
-          {"t": "write", "p": "Why do we draw a life cycle as a circle?", "lines": 2}
-        ]]
+        [
+          "A. Flowering or not?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these plants.",
+              "items": [
+                "Mango",
+                "Fern",
+                "Moss",
+                "Hibiscus",
+                "Pine",
+                "Rice",
+                "Deodar",
+                "Mustard"
+              ],
+              "cats": [
+                "Flowering plant",
+                "Non-flowering plant"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Ferns and mosses make new plants from:",
+              "opts": [
+                "Seeds in cones",
+                "Spores",
+                "Fruits",
+                "Pollen"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Pine trees make seeds, but in a ____ instead of a flower.",
+              "a": [
+                "cone"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Parts of a flower",
+          [
+            {
+              "t": "match",
+              "p": "Match each part to its job.",
+              "pairs": [
+                [
+                  "Petals",
+                  "Brightly coloured to attract insects"
+                ],
+                [
+                  "Sepals",
+                  "Protect the flower bud"
+                ],
+                [
+                  "Anther",
+                  "Makes pollen"
+                ],
+                [
+                  "Stigma",
+                  "Sticky, catches pollen"
+                ],
+                [
+                  "Ovary",
+                  "Contains the eggs and becomes the fruit"
+                ]
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw the hibiscus you took apart. Label sepals, petals, stamen (anther and filament) and carpel (stigma and ovary)."
+            }
+          ]
+        ],
+        [
+          "C. Pollination and the life cycle",
+          [
+            {
+              "t": "fill",
+              "p": "The movement of pollen from an anther to a stigma is called ____.",
+              "a": [
+                "pollination"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which flower is most likely to be wind pollinated?",
+              "opts": [
+                "A big red flower with nectar",
+                "A scented white jasmine",
+                "A small dull grass flower with lots of light pollen",
+                "A marigold"
+              ],
+              "a": 2
+            },
+            {
+              "t": "table",
+              "p": "Write the stages of the bean plant's life cycle in order.",
+              "cols": [
+                "Stage number",
+                "Stage"
+              ],
+              "rows": 5,
+              "prefill": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why do we draw a life cycle as a circle?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -489,20 +1271,98 @@
       "title": "Seeds on the move",
       "day": 11,
       "sections": [
-        ["A. How does it travel?", [
-          {"t": "sort", "p": "Sort these by how their seeds are dispersed.", "items": ["Coconut", "Drumstick (moringa) seed", "Balsam (gulmehendi) pod", "Jamun", "Prickly 'chor kanta' seed", "Silk cotton (semal) fluff", "Jackfruit", "Mangrove 'sea pencil'"], "cats": ["Animals", "Wind", "Water", "Explode", "Drop and roll"]},
-          {"t": "mcq", "p": "A seed has a spongy, air-filled covering. It is most likely spread by:", "opts": ["Wind", "Water", "Explosion", "Sticking to fur"], "a": 1},
-          {"t": "write", "p": "Peepal seedlings often grow out of cracks high up on old walls and temple roofs. Explain how the seeds got there.", "lines": 3}
-        ]],
-        ["B. Apply it", [
-          {"t": "write", "p": "Ravi plants 50 mango seeds all in one small pot. Predict what will happen and explain why, using the words light, water and space.", "lines": 3},
-          {"t": "write", "p": "A farmer in Punjab sees that his moong pods split open in the hot sun before harvest. What should he do and why?", "lines": 2},
-          {"t": "draw", "p": "Design a new seed that would be spread by BOTH wind and water. Label its adaptations."}
-        ]],
-        ["C. Germination results", [
-          {"t": "table", "p": "Copy your own germination results for day 8.", "cols": ["Jar", "Seeds germinated (out of 5)", "What the shoot looked like"], "rows": 5, "prefill": ["Dry", "Moist", "Moist, cold", "Moist, warm", "Moist, dark"]},
-          {"t": "fill", "p": "A seed gets the energy to start growing from its ____.", "a": ["food store", "food stores", "cotyledons"]}
-        ]]
+        [
+          "A. How does it travel?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these by how their seeds are dispersed.",
+              "items": [
+                "Coconut",
+                "Drumstick (moringa) seed",
+                "Balsam (gulmehendi) pod",
+                "Jamun",
+                "Prickly 'chor kanta' seed",
+                "Silk cotton (semal) fluff",
+                "Jackfruit",
+                "Mangrove 'sea pencil'"
+              ],
+              "cats": [
+                "Animals",
+                "Wind",
+                "Water",
+                "Explode",
+                "Drop and roll"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A seed has a spongy, air-filled covering. It is most likely spread by:",
+              "opts": [
+                "Wind",
+                "Water",
+                "Explosion",
+                "Sticking to fur"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Peepal seedlings often grow out of cracks high up on old walls and temple roofs. Explain how the seeds got there.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Apply it",
+          [
+            {
+              "t": "write",
+              "p": "Ravi plants 50 mango seeds all in one small pot. Predict what will happen and explain why, using the words light, water and space.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A farmer in Punjab sees that his moong pods split open in the hot sun before harvest. What should he do and why?",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Design a new seed that would be spread by BOTH wind and water. Label its adaptations."
+            }
+          ]
+        ],
+        [
+          "C. Germination results",
+          [
+            {
+              "t": "table",
+              "p": "Copy your own germination results for day 8.",
+              "cols": [
+                "Jar",
+                "Seeds germinated (out of 5)",
+                "What the shoot looked like"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Dry",
+                "Moist",
+                "Moist, cold",
+                "Moist, warm",
+                "Moist, dark"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A seed gets the energy to start growing from its ____.",
+              "a": [
+                "food store",
+                "food stores",
+                "cotyledons"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -511,19 +1371,62 @@
       "title": "Thinking like a plant scientist",
       "day": 11,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Junaid's results (page 30): warm and dark 15 seeds, warm and light 10. Meera says this proves darkness helps seeds germinate. What would you need to do to be more sure?", "lines": 4},
-          {"t": "mcq", "p": "A flower has a nectar tube 15 cm long. Which visitor is most likely to pollinate it?", "opts": ["A honeybee", "A moth or bird with a very long tongue or beak", "The wind", "An ant"], "a": 1},
-          {"t": "write", "p": "Pollination is not the same as fertilisation. Write a short comparison that a younger child would understand.", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all the bees in your district disappeared for one year? Name three foods that would become rare and one that would not, and say why.", "lines": 4},
-          {"t": "write", "p": "Some plants (like many bananas we eat) make no seeds at all. How do you think farmers grow new banana plants? What problem might this cause if a disease arrives?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "A farmer says, 'Without pesticides, insects eat my crop and my family has no income.' A beekeeper says, 'Pesticides are killing my bees.' Write one sentence agreeing with each, then suggest a plan that helps both.", "lines": 5},
-          {"t": "write", "p": "Sprengel was not believed for over sixty years. What kind of evidence finally convinced scientists that insects carry pollen?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Junaid's results (page 30): warm and dark 15 seeds, warm and light 10. Meera says this proves darkness helps seeds germinate. What would you need to do to be more sure?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "A flower has a nectar tube 15 cm long. Which visitor is most likely to pollinate it?",
+              "opts": [
+                "A honeybee",
+                "A moth or bird with a very long tongue or beak",
+                "The wind",
+                "An ant"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Pollination is not the same as fertilisation. Write a short comparison that a younger child would understand.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the bees in your district disappeared for one year? Name three foods that would become rare and one that would not, and say why.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some plants (like many bananas we eat) make no seeds at all. How do you think farmers grow new banana plants? What problem might this cause if a disease arrives?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "A farmer says, 'Without pesticides, insects eat my crop and my family has no income.' A beekeeper says, 'Pesticides are killing my bees.' Write one sentence agreeing with each, then suggest a plan that helps both.",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "Sprengel was not believed for over sixty years. What kind of evidence finally convinced scientists that insects carry pollen?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -533,7 +1436,15 @@
       "title": "What do seeds need to germinate? (Think like a scientist 2, page 25)",
       "day": 2,
       "question": "Do seeds need water, warmth and light to germinate?",
-      "need": ["5 clear glass jars or cut plastic bottles", "soil or sawdust", "25 dry rajma or kabuli chana seeds", "a measuring cup and water", "labels and marker", "space in the fridge and in a dark cupboard", "a ruler"],
+      "need": [
+        "5 clear glass jars or cut plastic bottles",
+        "soil or sawdust",
+        "25 dry rajma or kabuli chana seeds",
+        "a measuring cup and water",
+        "labels and marker",
+        "space in the fridge and in a dark cupboard",
+        "a ruler"
+      ],
       "steps": [
         "Fill all 5 jars with the same amount of soil or sawdust.",
         "Push 5 seeds against the glass in each jar, at the same depth, so they can be seen from outside.",
@@ -555,7 +1466,15 @@
       "title": "Paper helicopter seeds: do wings slow a fall?",
       "day": 8,
       "question": "Does a seed with longer wings fall more slowly and travel further in the wind?",
-      "need": ["3 strips of paper about 4 cm wide and 20 cm long", "scissors", "3 identical paper clips", "a chair to stand on (adult holds it)", "a phone stopwatch", "a table fan", "a measuring tape"],
+      "need": [
+        "3 strips of paper about 4 cm wide and 20 cm long",
+        "scissors",
+        "3 identical paper clips",
+        "a chair to stand on (adult holds it)",
+        "a phone stopwatch",
+        "a table fan",
+        "a measuring tape"
+      ],
       "steps": [
         "Make a 'helicopter': cut a strip 4 cm wide and 20 cm long. Cut down the middle from the top for 8 cm to make two wings. Fold one wing forward and one backward. Fold the bottom end up twice and add a paper clip as the 'seed'.",
         "Make a second helicopter the same way but with wings only 4 cm long (cut the strip shorter at the top).",
@@ -575,7 +1494,12 @@
       "title": "Observe a seed (Think like a scientist 1, page 24)",
       "day": 9,
       "question": "How does a seed change when it soaks in water, and what is inside it?",
-      "need": ["3 rajma or broad beans", "a saucer of water", "a hand lens", "notebook"],
+      "need": [
+        "3 rajma or broad beans",
+        "a saucer of water",
+        "a hand lens",
+        "notebook"
+      ],
       "steps": [
         "The night before, put 2 beans in a saucer of water. Keep 1 bean dry.",
         "Before going to bed, your child writes a prediction of how the soaked beans will change, and why.",
@@ -597,7 +1521,13 @@
       "title": "Take a hibiscus apart (Think like a scientist 2, page 7)",
       "day": 3,
       "mins": 20,
-      "need": ["one large hibiscus flower", "tweezers", "a hand lens or phone camera", "a blade (adult use)", "white paper and pencil"],
+      "need": [
+        "one large hibiscus flower",
+        "tweezers",
+        "a hand lens or phone camera",
+        "a blade (adult use)",
+        "white paper and pencil"
+      ],
       "steps": [
         "Draw the whole flower and label the parts you know.",
         "Count the petals, sepals and stamens and record them in a table. (A single hibiscus has 5 petals and 5 sepals; its many stamens grow on a long tube around the style.)",
@@ -614,7 +1544,12 @@
       "title": "Pollinator watch and bar chart (Think like a scientist 2, page 13)",
       "day": 5,
       "mins": 22,
-      "need": ["4 flowering plants close together", "a phone timer", "notebook with the page 13 table", "squared paper for the bar chart"],
+      "need": [
+        "4 flowering plants close together",
+        "a phone timer",
+        "notebook with the page 13 table",
+        "squared paper for the bar chart"
+      ],
       "steps": [
         "Choose 4 plants: at least 3 with bright flowers and one with dull flowers such as grass.",
         "Fill in the first three columns of the table: name, description, prediction of how it is pollinated.",
@@ -630,7 +1565,11 @@
       "title": "Build a seed dispersal key (Think like a scientist 2, pages 20–21)",
       "day": 9,
       "mins": 18,
-      "need": ["Learner's Book page 20 photos A–F", "the real seeds from Day 8", "pencil, eraser and paper"],
+      "need": [
+        "Learner's Book page 20 photos A–F",
+        "the real seeds from Day 8",
+        "pencil, eraser and paper"
+      ],
       "steps": [
         "Look at photos A–F and the real seeds. Note shape and size, wings, spines or hooks, smoothness and the fruit each comes from.",
         "Write a first yes/no question that splits them into two groups (the book suggests 'Is the seed almost round?').",
@@ -646,7 +1585,10 @@
       "title": "Pollinators and pesticides project (pages 27–28)",
       "day": 10,
       "mins": 13,
-      "need": ["A4 paper, coloured pens, magazine pictures", "a phone or a visit to someone who grows plants (Part 3)"],
+      "need": [
+        "A4 paper, coloured pens, magazine pictures",
+        "a phone or a visit to someone who grows plants (Part 3)"
+      ],
       "steps": [
         "Choose Part 2 (information sheet) or Part 3 (interview).",
         "Part 2: plan three headings: Why pollinators matter; How pesticides harm them; How to use pesticides safely and what to use instead. Add pictures.",
@@ -700,13 +1642,37 @@
     }
   ],
   "check": [
-    {"q": "How are ferns and pine trees different from flowering plants?", "a": "They have no flowers. Ferns (and mosses) make tiny spores instead of seeds; pine trees make seeds, but inside cones, not inside fruits from flowers."},
-    {"q": "Say the stages of the life cycle of a flowering plant in order.", "a": "Seed germinates, plant grows, plant flowers, pollination, fertilisation, fruit and seeds form, seeds are dispersed, and the seeds germinate again."},
-    {"q": "Name the male and female parts of a flower and say what each part does.", "a": "Male: the stamen, with the anther (makes pollen) on a filament (stalk). Female: the carpel, with the stigma (sticky, catches pollen) and the ovary (contains eggs and becomes the fruit)."},
-    {"q": "What is the difference between pollination and fertilisation?", "a": "Pollination is pollen being carried from an anther to a stigma; fertilisation happens afterwards inside the ovary, when the male cell from the pollen joins with an egg to start a seed."},
-    {"q": "Give two ways an insect-pollinated flower differs from a wind-pollinated one.", "a": "Insect flowers have bright petals, scent, nectar and nectar guides; wind flowers have small dull petals, no scent or nectar, and lots of light, smooth pollen."},
-    {"q": "Why do plants need to spread their seeds? Name three ways they do it with an example of each.", "a": "So the seedlings are not crowded under the parent and can get enough light, water and space. Animals (jamun eaten by birds, hooked seeds on socks), wind (drumstick wings, silk cotton fluff), water (coconut), exploding pods (balsam, bean pods), drop and roll (mango)."},
-    {"q": "What happens to a seed when it germinates?", "a": "It absorbs water and swells, the seed coat splits, the root grows first and downwards, then the shoot grows upwards and the first leaves open; the seed uses its food store and shrivels."},
-    {"q": "In our jars, what did seeds need to germinate? Did they need light?", "a": "Water and warmth. They germinated in the dark because they use their food store, but the shoots grew pale and thin; seedlings need light later to make their own food."}
+    {
+      "q": "How are ferns and pine trees different from flowering plants?",
+      "a": "They have no flowers. Ferns (and mosses) make tiny spores instead of seeds; pine trees make seeds, but inside cones, not inside fruits from flowers."
+    },
+    {
+      "q": "Say the stages of the life cycle of a flowering plant in order.",
+      "a": "Seed germinates, plant grows, plant flowers, pollination, fertilisation, fruit and seeds form, seeds are dispersed, and the seeds germinate again."
+    },
+    {
+      "q": "Name the male and female parts of a flower and say what each part does.",
+      "a": "Male: the stamen, with the anther (makes pollen) on a filament (stalk). Female: the carpel, with the stigma (sticky, catches pollen) and the ovary (contains eggs and becomes the fruit)."
+    },
+    {
+      "q": "What is the difference between pollination and fertilisation?",
+      "a": "Pollination is pollen being carried from an anther to a stigma; fertilisation happens afterwards inside the ovary, when the male cell from the pollen joins with an egg to start a seed."
+    },
+    {
+      "q": "Give two ways an insect-pollinated flower differs from a wind-pollinated one.",
+      "a": "Insect flowers have bright petals, scent, nectar and nectar guides; wind flowers have small dull petals, no scent or nectar, and lots of light, smooth pollen."
+    },
+    {
+      "q": "Why do plants need to spread their seeds? Name three ways they do it with an example of each.",
+      "a": "So the seedlings are not crowded under the parent and can get enough light, water and space. Animals (jamun eaten by birds, hooked seeds on socks), wind (drumstick wings, silk cotton fluff), water (coconut), exploding pods (balsam, bean pods), drop and roll (mango)."
+    },
+    {
+      "q": "What happens to a seed when it germinates?",
+      "a": "It absorbs water and swells, the seed coat splits, the root grows first and downwards, then the shoot grows upwards and the first leaves open; the seed uses its food store and shrivels."
+    },
+    {
+      "q": "In our jars, what did seeds need to germinate? Did they need light?",
+      "a": "Water and warmth. They germinated in the dark because they use their food store, but the shoots grew pale and thin; seedlings need light later to make their own food."
+    }
   ]
 }

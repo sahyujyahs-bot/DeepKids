@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Rhythms of Nature",
   "source": "NCERT Our Wondrous World, Class 5, Unit 5 'Our Amazing Planet', Chapter 9 (pages 145–160), Reprint 2026-27",
-  "summary": "Saba and Aparna meet after a year and notice how much has changed. Your child learns that change happens on many time scales, from seconds to years, and that some changes repeat in rhythms. They model day and night with a globe and torch to see that the Earth spins while the Sun stays put, track a shadow through the day, build a family seasons chart, learn India's six seasons (ritus), find out why winter in Kerala differs from Kashmir and why the monsoon differs in Assam and Rajasthan, and connect seasons to crops, festivals, birds and our own body clocks.",
+  "summary": "The chapter looks at changes in us and around us, and finds the rhythms behind them: the spin of the Earth gives day and night, and the lean of the Earth gives seasons. The child plays a Sun and Earth game, uses a globe and torch, tracks a shadow, records their own body clock, builds a seasons chart and learns India's six ritus. It ends with songs, festivals and the birds that travel through India with the seasons.",
   "goals": [
     "By the end your child can sort changes by how long they take (seconds, days, years) and say which ones repeat in a rhythm.",
     "By the end your child can show with a globe and torch that day and night happen because the Earth rotates, and say why the Sun only seems to move from east to west.",
@@ -16,18 +16,54 @@
     "By the end your child can weigh evidence about rhythms, such as whether plants keep time in the dark and whether the monsoon is changing."
   ],
   "words": [
-    ["rhythm", "a pattern that repeats again and again, like day and night or the seasons"],
-    ["rotate", "spin around on its own middle; the Earth rotates once about every 24 hours"],
-    ["axis", "the imaginary line through the North and South Poles that the Earth spins around; it is tilted"],
-    ["globe", "a ball-shaped model of the Earth showing land, seas and oceans"],
-    ["ocean", "a huge, open body of salt water, like the Indian Ocean; oceans and seas cover about three-fourths of the Earth"],
-    ["sea", "a body of salt water, smaller than an ocean and partly enclosed by land, like the Arabian Sea"],
-    ["season", "a part of the year with its own weather and changes in nature, which comes back every year"],
-    ["ritu", "the Sanskrit word for season; the traditional Indian calendar has six ritus"],
-    ["monsoon", "the season of heavy rain brought by moist winds from the sea, in India mostly from June to September"],
-    ["migration", "a long journey that animals make at the same time every year, such as birds flying to India for the winter"],
-    ["body clock", "the timekeeper inside living things that makes us sleepy at night and alert in the day, even without a clock"],
-    ["kharif and rabi", "kharif crops are sown with the monsoon rains and harvested in autumn (like rice); rabi crops are sown after the rains and harvested in spring (like wheat)"]
+    [
+      "rhythm",
+      "a pattern that repeats again and again, like day and night or the seasons"
+    ],
+    [
+      "rotate",
+      "spin around on its own middle; the Earth rotates once about every 24 hours"
+    ],
+    [
+      "axis",
+      "the imaginary line through the North and South Poles that the Earth spins around; it is tilted"
+    ],
+    [
+      "globe",
+      "a ball-shaped model of the Earth showing land, seas and oceans"
+    ],
+    [
+      "ocean",
+      "a huge, open body of salt water, like the Indian Ocean; oceans and seas cover about three-fourths of the Earth"
+    ],
+    [
+      "sea",
+      "a body of salt water, smaller than an ocean and partly enclosed by land, like the Arabian Sea"
+    ],
+    [
+      "season",
+      "a part of the year with its own weather and changes in nature, which comes back every year"
+    ],
+    [
+      "ritu",
+      "the Sanskrit word for season; the traditional Indian calendar has six ritus"
+    ],
+    [
+      "monsoon",
+      "the season of heavy rain brought by moist winds from the sea, in India mostly from June to September"
+    ],
+    [
+      "migration",
+      "a long journey that animals make at the same time every year, such as birds flying to India for the winter"
+    ],
+    [
+      "body clock",
+      "the timekeeper inside living things that makes us sleepy at night and alert in the day, even without a clock"
+    ],
+    [
+      "kharif and rabi",
+      "kharif crops are sown with the monsoon rains and harvested in autumn (like rice); rabi crops are sown after the rains and harvested in spring (like wheat)"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -77,7 +113,59 @@
         "a phone or clock for reminders"
       ],
       "prep": [
-        {"task": "Find a photo of your child from Grade 3 and a recent one", "when": "night before"}
+        {
+          "task": "Find a photo of your child from Grade 3 and a recent one",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 147–149",
+      "book": "Saba and Aparna meet after a year and notice what has changed in themselves and around them, and the book sorts changes into fast and slow.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at these two photos of you, from two years ago and now. What has changed?\"",
+          "why": "Your child notices their own growth and begins to sort changes into body, skills and surroundings.",
+          "good": "Taller, new teeth, bigger feet, new things they can do.",
+          "next": "Ask which changes were quick and which were slow."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child records what changed in themselves, their home and their surroundings over three years."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name something that takes many years to change, something that takes a day, and something that takes only a moment.\"",
+          "why": "Your child sorts changes by how long they take, which gives a first sense of time and rhythm.",
+          "good": "A tree growing tall or a hill wearing down; a day turning to night; a clap or a spill.",
+          "next": "Ask for one change that happens again and again."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child starts a three-day record of how awake or sleepy they feel, to find their own body's rhythm."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You change every day, and so does your body. Are you still the same person as in the photo from two years ago?\"",
+          "why": "Your child thinks about what stays the same when almost everything changes, such as their name, their memories and who loves them.",
+          "good": "\"Yes, because I remember things, and I am still me.\"",
+          "next": "Do not give an answer. Ask what has changed and what has not.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which changes do you wish would go faster, and which would you slow down? Who decides how fast things change?\"",
+          "why": "Your child sees that some changes follow nature's own pace while others are chosen by people.",
+          "good": "Waiting for a plant to grow, growing up, summer holidays.",
+          "next": "Ask which changes people can speed up, and which cannot be hurried."
+        }
       ]
     },
     {
@@ -132,7 +220,77 @@
         "a map of India"
       ],
       "prep": [
-        {"task": "Borrow a globe or prepare a ball with India marked; check the torch batteries", "when": "night before"}
+        {
+          "task": "Borrow a globe or prepare a ball with India marked; check the torch batteries",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 149–150",
+      "book": "The book asks whether the Sun is moving, and shows with a game and a globe that day and night come from the Earth spinning.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Sun seems to rise in the east, cross the sky and set in the west. So is the Sun moving?\"",
+          "why": "Your child meets a common mistake and sees that how things look is not always how they are.",
+          "good": "\"It looks like it, but really the Earth is spinning.\"",
+          "next": "Do not correct them yet. Let them guess, then do the Sun and Earth game."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The Sun and Earth game",
+          "mins": 8,
+          "need": "A torch or lamp.",
+          "why": "Your child acts out the Earth spinning and feels how day and night arrive.",
+          "steps": [
+            "You stand still in the middle of the room as the Sun, holding a lit torch pointing at your child.",
+            "Your child stands a few steps away as the Earth and slowly turns round.",
+            "Ask: \"When is it day for you? When does night begin? Is the Sun moving?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Globe and torch",
+          "mins": 12,
+          "need": "A globe, or a ball or orange with a toothpick for an axis, and a torch.",
+          "why": "Your child sees how half the Earth is always lit and half dark, and why India has day when other places have night.",
+          "steps": [
+            "Darken the room and shine a torch steadily at the globe from about a metre away.",
+            "Mark India with a sticker.",
+            "Turn the globe slowly. Ask: \"When does India get light? When does it go dark?\"",
+            "Ask: \"How long does one full turn take?\" (One day.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Explain day and night to your grandparent or sibling in two minutes, using the globe.\"",
+          "why": "Your child shows they understand by teaching, and finds what is still unclear.",
+          "good": "\"The Earth spins; the half facing the Sun has day; the other half has night; the Sun does not go round us.\"",
+          "next": "If they say the Sun goes round us, repeat the torch demonstration."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Aryabhata and the spinning Earth",
+          "mins": 10,
+          "why": "Your child hears how an Indian astronomer explained the spinning Earth about 1,500 years ago, and why it was hard for others to believe.",
+          "steps": [
+            "Tell the story: Aryabhata worked at Kusumapura, near today's Patna. In his book the Aryabhatiya, written in 499 CE when he was 23, he said the stars do not move round the Earth each day, but the Earth spins.",
+            "He explained it with a picture: a man in a boat moving forward sees the trees on the shore moving backwards. He also gave a correct explanation of eclipses as shadows.",
+            "Ask: \"When you sit in a train at a station and the train next to you moves, sometimes you feel your own train is moving. How could you tell which is really moving?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Everyone could see the Sun moving across the sky, yet Aryabhata said the Earth was spinning. Why do you think it was hard for people to believe him?\"",
+          "why": "Your child sees that what seems obvious can be wrong, and that a new idea needs a good explanation and evidence.",
+          "good": "\"Because it looks like the Sun moves and we cannot feel the Earth spin.\"",
+          "next": "Ask what would convince them."
+        }
       ]
     },
     {
@@ -188,7 +346,66 @@
         "a sunny spot that gets sun for several hours",
         "a phone world clock (optional)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 151",
+      "book": "The book shows a globe with its land and ocean, and children find out which places have night when India has day.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who is asleep when we are awake?",
+          "mins": 8,
+          "why": "Your child sees that day and night happen in different places at the same moment.",
+          "steps": [
+            "Shine the torch on India on the globe.",
+            "Your child turns the globe slowly and lists countries on the dark side while India is in full light: the USA, Canada, Mexico, Brazil.",
+            "Ask: \"What would the people there be doing now?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tracks a shadow through the day and sees how the Earth's spin moves it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What colour are the seas and oceans on the globe? How much of the Earth is covered by water?\"",
+          "why": "Your child reads the globe: about three-fourths of the Earth is sea and ocean.",
+          "good": "Blue; about three-fourths.",
+          "next": "Ask them to find the biggest ocean."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Do plants keep time in the dark?",
+          "mins": 10,
+          "why": "Your child learns that living beings have an inner clock that keeps time even without sunlight.",
+          "steps": [
+            "Tell the story: in 1729 the French astronomer Jean-Jacques d'Ortous de Mairan put a Mimosa plant, which opens its leaves in the day and folds them at night, in a dark cupboard. Its leaves still opened and closed on a daily rhythm.",
+            "Much later, Jeffrey Hall, Michael Rosbash and Michael Young studied fruit flies and found the genes and proteins that make this clock tick. They won the Nobel Prize in 2017.",
+            "Ask: \"De Mairan's plant kept time in the dark, but maybe it felt the warmth of the day through the cupboard. How would you design a better experiment?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our body has a clock inside it that runs in the dark too. Who or what set it?\"",
+          "why": "Your child learns that the body clock is reset each day by light, and that living beings have kept to the Earth's day for a very long time.",
+          "good": "\"The Sun, because of day and night.\"",
+          "next": "Do not give an answer. Ask what happens to a person who flies to a very far country.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in different places have day at different times. Who decides what 'o'clock' it is?\"",
+          "why": "Your child learns that time zones are a choice made by people, based on where the Sun is.",
+          "good": "\"People decided together.\"",
+          "next": "Say that India uses one time for the whole country, even though the Sun reaches the east before the west."
+        }
+      ]
     },
     {
       "n": 4,
@@ -230,7 +447,55 @@
         "a notebook for the tree record"
       ],
       "prep": [
-        {"task": "Ask two family members to give 15 minutes to be interviewed about each season; look through phone photos from the past year", "when": "night before"}
+        {
+          "task": "Ask two family members to give 15 minutes to be interviewed about each season; look through phone photos from the past year",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 151–154",
+      "book": "Saba and Aparna keep a seasons' journal, and the book invites the child to build a seasons chart for five themes across four periods.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child builds a chart of how the year looks across five themes, from memory, photos and family talk."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the chart for patterns",
+          "mins": 10,
+          "why": "Your child reads one theme across the year and finds a pattern.",
+          "steps": [
+            "Your child picks one theme row, for example water and water bodies.",
+            "They read it across the year aloud: \"In April to June the lake was low, July to September it was full…\"",
+            "Ask: \"What do you notice? What comes back every year?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child watches one tree through the year and records its leaves, flowers and fruit."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your grandparent may say 'the seasons are not like they used to be.' How could we find out if that is true?\"",
+          "why": "Your child sees that memory and records are two different ways of knowing, and that both can be useful.",
+          "good": "\"We could look at records of rain and heat over many years.\"",
+          "next": "Say that scientists use records of many years, and that a grandparent's memory can also give clues."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a season something in the sky, something in the weather, or something people agree to name?\"",
+          "why": "Your child compares the way different groups divide the year, such as the astronomers' four seasons and the six ritus, and sees that a season is something people draw lines around.",
+          "good": "\"People decide where to draw the lines.\"",
+          "next": "Do not give an answer. Ask what each group was looking at.",
+          "open": true
+        }
       ]
     },
     {
@@ -279,7 +544,78 @@
         "the seasons chart from Day 4",
         "the body-clock chart"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 155–156",
+      "book": "The book explains that seasons repeat, introduces India's six ritus and asks the child to write a season story.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What changes as the year goes round? What comes back the same each year?\"",
+          "why": "Your child sees that seasons are a repeating pattern, and not a one-time change.",
+          "good": "Heat, rain, cold; trees leaf and flower again; birds come back.",
+          "next": "Ask what they expect next month."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "India's six seasons",
+          "mins": 8,
+          "why": "Your child learns the six ritus and when they come in their region.",
+          "steps": [
+            "Copy the table on page 156: Season and months for your region.",
+            "Fill it using the traditional calendar: Vasanta (spring, about mid-March to mid-May), Grishma (summer), Varsha (monsoon), Sharad (autumn), Hemanta (early winter), Shishira (winter and cool).",
+            "Adjust to your region and ask which one your family notices most."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees why summer is hot, by comparing a torch shone straight and at a slant."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Body-clock results",
+          "mins": 6,
+          "why": "Your child reads their own three-day record and finds their pattern.",
+          "steps": [
+            "Draw a line graph of the three days: time along the bottom, energy 1 to 5 up the side.",
+            "Ask: \"When were you sharpest? Was it the same each day? Did it match your guess?\"",
+            "Ask: \"What could change your pattern?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A story of one time period",
+          "mins": 12,
+          "why": "Your child links the five themes to people's lives and writes about them.",
+          "steps": [
+            "Pick one time period from the chart, for example January to March.",
+            "Write a story of 8 to 10 sentences linking the five themes: weather, plants, animals, food and festivals, and how people live."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"It is winter in Srinagar and summer in Sydney at the same time. So what season is the Earth in?\"",
+          "why": "The Earth leans, so the north and south have opposite seasons. Your child sees that a season belongs to a place and not to the whole Earth.",
+          "good": "\"Different parts have different seasons.\"",
+          "next": "Do not give an answer. Ask them to use the torch and globe to show it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People once felt sure that summer means the Earth is nearer the Sun. What else do we feel sure about, only because it sounds sensible?\"",
+          "why": "Many people believe that the seasons come from the Earth's changing distance. Your child learns that a sensible idea can be tested and found wrong.",
+          "good": "Any real idea of their own.",
+          "next": "Say that the seasons come from the lean of the Earth, and ask which of their sure ideas could be tested.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -327,7 +663,67 @@
         "Worksheet ws1"
       ],
       "prep": [
-        {"task": "Tell a grandparent or elder you will call to ask how seasons were when they were young", "when": "2 days before"}
+        {
+          "task": "Tell a grandparent or elder you will call to ask how seasons were when they were young",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 156–157",
+      "book": "The book asks why the same season feels different in Kerala and Kashmir, and mentions nature's weather signs.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Winter in Kerala is different from winter in Kashmir. The monsoon in Assam is different from the monsoon in Rajasthan. Why?\"",
+          "why": "Your child uses the globe and map to see that distance from the equator, mountains and the sea change what a season feels like.",
+          "good": "\"Kerala is near the equator and warm; Kashmir is far north, high and cold.\"",
+          "next": "Find each place on the map."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ants carry their eggs to higher ground before it rains. What other signs from nature tell us about weather?\"",
+          "why": "Your child learns that people have watched nature closely to read the weather, and that animals sense changes.",
+          "good": "Frogs call before rain, snakes leave flooded burrows, dragonflies fly low.",
+          "next": "Ask which signs their grandparents know."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Season tree, week two",
+          "mins": 4,
+          "why": "Your child adds a new row to the tree record or notes the season outside.",
+          "steps": [
+            "Visit the tree and add a row: date, leaves, flowers, fruit.",
+            "If a week has not passed, look out of the window for three minutes and write one sign of the current season."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Is the monsoon changing?",
+          "mins": 10,
+          "why": "Your child hears how scientists use long records to find out whether something is changing, and how that differs from memory.",
+          "steps": [
+            "Tell the story: Roxy Mathew Koll and his colleagues at the Indian Institute of Tropical Meteorology in Pune studied daily rainfall records for central India from 1950 to 2015.",
+            "In a 2017 paper they reported that widespread extreme rain events, days when very heavy rain falls over large areas at once, had become about three times more common. They linked this to a warmer Arabian Sea sending more moisture in sudden bursts.",
+            "Ask: \"Why are records from many years more reliable than one person's memory? When might a grandparent's memory still be useful?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How will India's monsoon change as the Earth warms?\"",
+          "why": "Warmer air holds more water, so many models expect heavier bursts of rain, but they disagree about the dates, the dry breaks and the total rain. Your child sees that science still has open questions that matter to farmers.",
+          "good": "\"Nobody knows exactly.\"",
+          "next": "Ask who would need to know most.",
+          "open": true
+        }
       ]
     },
     {
@@ -376,7 +772,71 @@
         "Worksheet ws2"
       ],
       "prep": [
-        {"task": "Write the 12 Nature's Clock event cards", "when": "night before"}
+        {
+          "task": "Write the 12 Nature's Clock event cards",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 157–158",
+      "book": "The book connects seasons with songs, crops and festivals, and asks the child to match festivals to seasons.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you know any songs about seasons or rain? Sing one.\"",
+          "why": "Your child links seasons to the songs and sayings they know.",
+          "good": "A monsoon song, a children's rain rhyme in your language, a Bihu song.",
+          "next": "Ask what the song says about the season."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Festival and season match",
+          "mins": 7,
+          "why": "Your child links festivals to seasons and harvests.",
+          "steps": [
+            "Do the matching on page 158: Pongal and Makar Sankranti (winter harvest), Holi (spring), Diwali (autumn).",
+            "Add festivals your family celebrates and ask which season each belongs to."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nature's Clock game",
+          "mins": 12,
+          "why": "Your child places natural events on a day wheel and a year wheel, which shows rhythms at two different scales.",
+          "steps": [
+            "Draw two big circles: a day wheel (sunrise, noon, sunset, midnight) and a year wheel (the 12 months).",
+            "Make cards for events: the koel calls, mango trees flower, the first rain, cranes arrive, the harvest festival.",
+            "Take turns placing each card on the right wheel."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The Amur falcons of Nagaland",
+          "mins": 9,
+          "why": "Your child hears how a bird's yearly journey brought it to a village, and how villagers changed from hunting it to protecting it.",
+          "steps": [
+            "Tell the story: Amur falcons are small birds of prey, a little bigger than a pigeon, that breed in eastern Russia and northern China and fly to southern Africa for the winter, one of the longest migrations of any bird of prey.",
+            "Every October and November huge numbers rest for a few weeks around the Doyang reservoir in Wokha district, Nagaland, to feed on flying termites. In 2012 conservationists reported that tens of thousands were being netted for food each year, and the villagers of Pangti later became protectors.",
+            "Ask: \"The falcons come back at the same time every year. Why might a bird's yearly rhythm make it easy to protect, and also easy to hunt?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should a festival stay on its old star date, or move to stay with the season it once marked?\"",
+          "why": "Pongal was once tied to a season, but the calendar drifts. Your child thinks about what would be gained or lost by moving it.",
+          "good": "Reasons for both.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -418,7 +878,60 @@
         "Worksheet ws3",
         "a large circle of chart paper for the Year Wheel, colours"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 159–160",
+      "book": "The chapter ends with local names for seasons, a season table and drawing, and a task to teach the chapter back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Local names for the seasons",
+          "mins": 12,
+          "why": "Your child learns how their own language names the seasons.",
+          "steps": [
+            "With an elder, write the local names of the six seasons in your language. In Hindi, for example: Basant, Garmi, Barsaat, Sharad, Hemant, Sardi.",
+            "Add what happens in each: food, clothes, festivals.",
+            "Make the season table and drawing from the book."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a Year Wheel poster that puts the chapter's rhythms into one picture."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we have day and night, why does the shadow move, and why is summer hotter?\"",
+          "why": "Your child pulls the chapter together in their own words.",
+          "good": "The Earth spins; the Sun seems to move, so the shadow moves; in summer the Sun's light falls more directly.",
+          "next": "Use the globe and torch for any answer they miss."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If your city needed its own season calendar, how many seasons would you give it, and what would start each one?\"",
+          "why": "Your child thinks about what they can see, smell and hear changing, and sees that a season calendar is a human choice.",
+          "good": "A list of signs: a tree, a wind, a fruit in the market.",
+          "next": "Do not give an answer. Compare with the six ritus.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would there be as many kinds of living beings on an Earth that stood upright, with no seasons?\"",
+          "why": "Seasons make living beings travel, store food, flower and wait. Your child thinks about how rhythms shape life.",
+          "good": "\"Maybe fewer, because they would not need to adapt.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -428,20 +941,133 @@
       "title": "Day, night and seasons",
       "day": 6,
       "sections": [
-        ["A. Day and night", [
-          {"t": "mcq", "p": "Day and night happen because:", "opts": ["The Sun goes round the Earth", "The Earth rotates (spins)", "Clouds cover the Sun", "The Moon blocks the Sun"], "a": 1},
-          {"t": "fill", "p": "The Sun seems to rise in the ____ and set in the west.", "a": ["east"]},
-          {"t": "fill", "p": "The Sun rises first in the part of India that is furthest to the ____.", "a": ["east"]},
-          {"t": "mcq", "p": "Seas and oceans cover about how much of the Earth?", "opts": ["One-fourth", "Half", "Three-fourths", "All of it"], "a": 2}
-        ]],
-        ["B. Changes", [
-          {"t": "sort", "p": "Sort these changes by how long they take.", "items": ["Milk boiling over", "A sapling becoming a big tree", "Day turning to night", "A child growing up", "Ice melting in a glass", "The seasons repeating", "A puppy becoming a dog", "Lightning flashing"], "cats": ["Seconds or minutes", "Hours to a year", "Many years"]},
-          {"t": "write", "p": "Name one change that repeats every year and one that happens only once.", "lines": 2}
-        ]],
-        ["C. Seasons of India", [
-          {"t": "match", "p": "Match the ritu to its English name.", "pairs": [["Vasanta", "Spring"], ["Grishma", "Summer"], ["Varsha", "Monsoon"], ["Sharad", "Autumn"], ["Hemant", "Pre-winter"], ["Shishir", "Winter"]]},
-          {"t": "match", "p": "Match the festival to its season.", "pairs": [["Holi", "Spring, when flowers bloom"], ["Diwali", "Autumn, after the harvest"], ["Pongal, Makar Sankranti", "Winter"], ["Baisakhi, Vishu, Rongali Bihu", "New year and harvest"]]}
-        ]]
+        [
+          "A. Day and night",
+          [
+            {
+              "t": "mcq",
+              "p": "Day and night happen because:",
+              "opts": [
+                "The Sun goes round the Earth",
+                "The Earth rotates (spins)",
+                "Clouds cover the Sun",
+                "The Moon blocks the Sun"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The Sun seems to rise in the ____ and set in the west.",
+              "a": [
+                "east"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The Sun rises first in the part of India that is furthest to the ____.",
+              "a": [
+                "east"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Seas and oceans cover about how much of the Earth?",
+              "opts": [
+                "One-fourth",
+                "Half",
+                "Three-fourths",
+                "All of it"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Changes",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these changes by how long they take.",
+              "items": [
+                "Milk boiling over",
+                "A sapling becoming a big tree",
+                "Day turning to night",
+                "A child growing up",
+                "Ice melting in a glass",
+                "The seasons repeating",
+                "A puppy becoming a dog",
+                "Lightning flashing"
+              ],
+              "cats": [
+                "Seconds or minutes",
+                "Hours to a year",
+                "Many years"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name one change that repeats every year and one that happens only once.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Seasons of India",
+          [
+            {
+              "t": "match",
+              "p": "Match the ritu to its English name.",
+              "pairs": [
+                [
+                  "Vasanta",
+                  "Spring"
+                ],
+                [
+                  "Grishma",
+                  "Summer"
+                ],
+                [
+                  "Varsha",
+                  "Monsoon"
+                ],
+                [
+                  "Sharad",
+                  "Autumn"
+                ],
+                [
+                  "Hemant",
+                  "Pre-winter"
+                ],
+                [
+                  "Shishir",
+                  "Winter"
+                ]
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the festival to its season.",
+              "pairs": [
+                [
+                  "Holi",
+                  "Spring, when flowers bloom"
+                ],
+                [
+                  "Diwali",
+                  "Autumn, after the harvest"
+                ],
+                [
+                  "Pongal, Makar Sankranti",
+                  "Winter"
+                ],
+                [
+                  "Baisakhi, Vishu, Rongali Bihu",
+                  "New year and harvest"
+                ]
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -450,20 +1076,91 @@
       "title": "Explaining rhythms",
       "day": 7,
       "sections": [
-        ["A. Shadows and sunlight", [
-          {"t": "mcq", "p": "In our shadow clock, when was the stick's shadow shortest?", "opts": ["Early morning", "Around midday", "Evening", "It never changed"], "a": 1},
-          {"t": "write", "p": "In the morning the shadow pointed west. Why? (Hint: where was the Sun?)", "lines": 2},
-          {"t": "write", "p": "In the torch test, the slanting light made a bigger, dimmer patch. Use this to explain why noon in summer is hotter than noon in winter.", "lines": 3}
-        ]],
-        ["B. Different places, different seasons", [
-          {"t": "write", "p": "Give two reasons why winter in Kashmir is much colder than winter in Kerala.", "lines": 3},
-          {"t": "mcq", "p": "Why does Assam get much more monsoon rain than western Rajasthan?", "opts": ["Assam is closer to the Moon", "Moist winds from the Bay of Bengal hit Assam's hills and drop their rain", "Rajasthan has more rivers", "It never rains in Rajasthan"], "a": 1},
-          {"t": "fill", "p": "When it is noon in India, it is night in the ____ (name a country).", "a": ["USA", "United States", "America", "Canada", "Mexico", "Brazil"]}
-        ]],
-        ["C. Crops and creatures", [
-          {"t": "sort", "p": "Sort these crops.", "items": ["Wheat", "Rice", "Mustard", "Maize", "Gram (chana)", "Cotton"], "cats": ["Winter (rabi) crop", "Monsoon (kharif) crop"]},
-          {"t": "write", "p": "The koel's call tells Odisha farmers the rains are coming. Name another sign in nature that tells people about a season or the weather.", "lines": 2}
-        ]]
+        [
+          "A. Shadows and sunlight",
+          [
+            {
+              "t": "mcq",
+              "p": "In our shadow clock, when was the stick's shadow shortest?",
+              "opts": [
+                "Early morning",
+                "Around midday",
+                "Evening",
+                "It never changed"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "In the morning the shadow pointed west. Why? (Hint: where was the Sun?)",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "In the torch test, the slanting light made a bigger, dimmer patch. Use this to explain why noon in summer is hotter than noon in winter.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Different places, different seasons",
+          [
+            {
+              "t": "write",
+              "p": "Give two reasons why winter in Kashmir is much colder than winter in Kerala.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Why does Assam get much more monsoon rain than western Rajasthan?",
+              "opts": [
+                "Assam is closer to the Moon",
+                "Moist winds from the Bay of Bengal hit Assam's hills and drop their rain",
+                "Rajasthan has more rivers",
+                "It never rains in Rajasthan"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "When it is noon in India, it is night in the ____ (name a country).",
+              "a": [
+                "USA",
+                "United States",
+                "America",
+                "Canada",
+                "Mexico",
+                "Brazil"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Crops and creatures",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these crops.",
+              "items": [
+                "Wheat",
+                "Rice",
+                "Mustard",
+                "Maize",
+                "Gram (chana)",
+                "Cotton"
+              ],
+              "cats": [
+                "Winter (rabi) crop",
+                "Monsoon (kharif) crop"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "The koel's call tells Odisha farmers the rains are coming. Name another sign in nature that tells people about a season or the weather.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -472,19 +1169,66 @@
       "title": "Clocks, puzzles and what ifs",
       "day": 8,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if the Earth stopped spinning but still went round the Sun? How long would one 'day' and 'night' be in India?", "lines": 3},
-          {"t": "write", "p": "What if the Earth's axis was not tilted at all? Would we still have hot and cold seasons? Explain.", "lines": 3},
-          {"t": "mcq", "p": "In Australia, south of the equator, December is:", "opts": ["Winter, like India", "Summer, the opposite of India", "Always the monsoon", "The same temperature all year"], "a": 1}
-        ]],
-        ["B. Weighing evidence", [
-          {"t": "write", "p": "De Mairan's plant opened and closed its leaves even in a dark cupboard. Someone says, 'Maybe it felt the warmth of the day through the cupboard.' How could you change the experiment to test this?", "lines": 3},
-          {"t": "write", "p": "Your grandmother says the summers are hotter now than when she was young. What records would you need to check if she is right?", "lines": 3}
-        ]],
-        ["C. Make it", [
-          {"t": "draw", "p": "Draw a 'year wheel' for your city with the 12 months around the edge. Add at least 8 nature events in the right places (a flower, a bird, a fruit, the first rain, a festival, a crop)."},
-          {"t": "table", "p": "Plan a test of the 'ants carry eggs before rain' sign.", "cols": ["Date", "Did ants carry eggs?", "Did it rain within a day?"], "rows": 5}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the Earth stopped spinning but still went round the Sun? How long would one 'day' and 'night' be in India?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if the Earth's axis was not tilted at all? Would we still have hot and cold seasons? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In Australia, south of the equator, December is:",
+              "opts": [
+                "Winter, like India",
+                "Summer, the opposite of India",
+                "Always the monsoon",
+                "The same temperature all year"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing evidence",
+          [
+            {
+              "t": "write",
+              "p": "De Mairan's plant opened and closed its leaves even in a dark cupboard. Someone says, 'Maybe it felt the warmth of the day through the cupboard.' How could you change the experiment to test this?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Your grandmother says the summers are hotter now than when she was young. What records would you need to check if she is right?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Make it",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a 'year wheel' for your city with the 12 months around the edge. Add at least 8 nature events in the right places (a flower, a bird, a fruit, the first rain, a festival, a crop)."
+            },
+            {
+              "t": "table",
+              "p": "Plan a test of the 'ants carry eggs before rain' sign.",
+              "cols": [
+                "Date",
+                "Did ants carry eggs?",
+                "Did it rain within a day?"
+              ],
+              "rows": 5
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -494,7 +1238,15 @@
       "title": "The shadow clock",
       "day": 3,
       "question": "How does a stick's shadow change through the day, and what does it tell us about the Sun and the Earth?",
-      "need": ["a pencil or straight stick", "a lump of clay or dough", "a sheet of chart paper", "4 stones or tape", "a marker", "a sunny spot that gets sun for several hours", "a clock"],
+      "need": [
+        "a pencil or straight stick",
+        "a lump of clay or dough",
+        "a sheet of chart paper",
+        "4 stones or tape",
+        "a marker",
+        "a sunny spot that gets sun for several hours",
+        "a clock"
+      ],
       "steps": [
         "Place the chart paper flat in a sunny spot and weigh down the corners so it cannot move.",
         "Stand the stick upright in the clay in the middle of the paper.",
@@ -514,7 +1266,12 @@
       "title": "My body clock",
       "day": 1,
       "question": "Does my energy rise and fall in a pattern through the day, and is the pattern the same each day?",
-      "need": ["a chart for 3 days with times every 2 hours", "a pencil", "a phone or clock reminder", "optional: a four o'clock plant (gulbas, Mirabilis jalapa)"],
+      "need": [
+        "a chart for 3 days with times every 2 hours",
+        "a pencil",
+        "a phone or clock reminder",
+        "optional: a four o'clock plant (gulbas, Mirabilis jalapa)"
+      ],
       "steps": [
         "Make the chart: times 7 am, 9 am, 11 am, 1 pm, 3 pm, 5 pm, 7 pm, 9 pm, with columns for Energy (1–5) and Hungry/Sleepy.",
         "Every 2 hours, your child rates their energy honestly and notes if they feel hungry or sleepy.",
@@ -534,7 +1291,14 @@
       "title": "The slanting torch test: why summer is hotter",
       "day": 5,
       "question": "Does sunlight that falls straight down heat the ground more than sunlight that comes in at a slant?",
-      "need": ["squared paper or a 1 cm grid drawn on paper", "a torch", "a ruler", "a pencil", "tape", "the globe with a tilted axis"],
+      "need": [
+        "squared paper or a 1 cm grid drawn on paper",
+        "a torch",
+        "a ruler",
+        "a pencil",
+        "tape",
+        "the globe with a tilted axis"
+      ],
       "steps": [
         "Tape the squared paper to the table in a darkened room.",
         "Hold the torch 20 cm above the paper, pointing straight down. Your child traces round the bright patch.",
@@ -556,7 +1320,11 @@
       "title": "My Grades 3, 4 and 5 changes table (pages 147–148)",
       "day": 1,
       "mins": 12,
-      "need": ["notebook", "pencil", "old photos (optional)"],
+      "need": [
+        "notebook",
+        "pencil",
+        "old photos (optional)"
+      ],
       "steps": [
         "Copy the table from page 148 with columns Grade 3, Grade 4, Grade 5.",
         "Rows: Yourself and your friends; School (or home learning space); Surrounding area.",
@@ -571,7 +1339,13 @@
       "title": "Family seasons chart and season story (pages 152–155)",
       "day": 4,
       "mins": 25,
-      "need": ["large chart paper", "ruler", "sketch pens", "family members to interview", "phone photos from the past year"],
+      "need": [
+        "large chart paper",
+        "ruler",
+        "sketch pens",
+        "family members to interview",
+        "phone photos from the past year"
+      ],
       "steps": [
         "Draw the page 153 template: 4 time periods across, 5 themes down.",
         "Interview family members for each box, using phone photos to jog memory.",
@@ -587,7 +1361,11 @@
       "title": "The season tree",
       "day": 4,
       "mins": 5,
-      "need": ["a tree near home", "notebook", "a phone camera"],
+      "need": [
+        "a tree near home",
+        "notebook",
+        "a phone camera"
+      ],
       "steps": [
         "Choose one tree you can visit every week.",
         "Each visit, write the date, the weather, and the state of leaves, flowers and fruit.",
@@ -602,7 +1380,11 @@
       "title": "Year Wheel poster",
       "day": 8,
       "mins": 15,
-      "need": ["a large circle of chart paper", "a pencil and colours", "the seasons chart, season tree record and Nature's Clock cards"],
+      "need": [
+        "a large circle of chart paper",
+        "a pencil and colours",
+        "the seasons chart, season tree record and Nature's Clock cards"
+      ],
       "steps": [
         "Divide the circle into 12 slices for the months, and colour bands for the six ritus.",
         "Add festivals, crops, flowers, fruits, birds and weather events in the right months.",
@@ -656,13 +1438,37 @@
     }
   ],
   "check": [
-    {"q": "What causes day and night?", "a": "The Earth rotates (spins) on its axis about once every 24 hours. The half facing the Sun has day and the other half has night."},
-    {"q": "If the Sun is not moving across the sky, why does it seem to rise in the east and set in the west?", "a": "Because the Earth spins from west to east, so places turn towards the Sun from the east side; the Sun seems to move the opposite way, like trees seem to move backwards from a moving train."},
-    {"q": "How did the stick's shadow change through the day?", "a": "Long and pointing west in the morning, shortest around midday, long and pointing east in the evening, because a shadow always points away from the Sun."},
-    {"q": "What are seasons?", "a": "A pattern of changes in weather and nature that repeats every year, such as hot, rainy and cool times."},
-    {"q": "Name India's six seasons.", "a": "Vasanta (spring), Grishma (summer), Varsha (monsoon), Sharad (autumn), Hemant (pre-winter), Shishir (winter)."},
-    {"q": "Why is it hotter in summer than in winter in India?", "a": "In summer our half of the tilted Earth leans towards the Sun, so the Sun is higher and its light falls more directly, concentrating its heat, and days are longer. In winter the light slants and spreads out and days are shorter."},
-    {"q": "Why is winter in Kerala so different from winter in Kashmir?", "a": "Kerala is far south near the equator and beside the sea, so it stays warm; Kashmir is far north and high in the mountains, where the winter Sun is low and the air is cold, so it snows."},
-    {"q": "Give one example each of a crop and a festival linked to a season.", "a": "For example: rice is sown in the monsoon (kharif) and wheat in winter (rabi); Holi in spring, Diwali in autumn after the harvest, Pongal or Makar Sankranti in winter, Baisakhi or Vishu as the new year and harvest."}
+    {
+      "q": "What causes day and night?",
+      "a": "The Earth rotates (spins) on its axis about once every 24 hours. The half facing the Sun has day and the other half has night."
+    },
+    {
+      "q": "If the Sun is not moving across the sky, why does it seem to rise in the east and set in the west?",
+      "a": "Because the Earth spins from west to east, so places turn towards the Sun from the east side; the Sun seems to move the opposite way, like trees seem to move backwards from a moving train."
+    },
+    {
+      "q": "How did the stick's shadow change through the day?",
+      "a": "Long and pointing west in the morning, shortest around midday, long and pointing east in the evening, because a shadow always points away from the Sun."
+    },
+    {
+      "q": "What are seasons?",
+      "a": "A pattern of changes in weather and nature that repeats every year, such as hot, rainy and cool times."
+    },
+    {
+      "q": "Name India's six seasons.",
+      "a": "Vasanta (spring), Grishma (summer), Varsha (monsoon), Sharad (autumn), Hemant (pre-winter), Shishir (winter)."
+    },
+    {
+      "q": "Why is it hotter in summer than in winter in India?",
+      "a": "In summer our half of the tilted Earth leans towards the Sun, so the Sun is higher and its light falls more directly, concentrating its heat, and days are longer. In winter the light slants and spreads out and days are shorter."
+    },
+    {
+      "q": "Why is winter in Kerala so different from winter in Kashmir?",
+      "a": "Kerala is far south near the equator and beside the sea, so it stays warm; Kashmir is far north and high in the mountains, where the winter Sun is low and the air is cold, so it snows."
+    },
+    {
+      "q": "Give one example each of a crop and a festival linked to a season.",
+      "a": "For example: rice is sown in the monsoon (kharif) and wheat in winter (rabi); Holi in spring, Diwali in autumn after the harvest, Pongal or Makar Sankranti in winter, Baisakhi or Vishu as the new year and harvest."
+    }
   ]
 }
