@@ -39,7 +39,7 @@ head = head.replace('<meta name="claude:viewport-fit-sides" content="cover">', '
 
 # the welcome screen is drawn by script, so the same words also sit in the page as plain text for crawlers that don't run script
 LANDING = open(os.path.join(WEB, 'src/landing.html')).read()
-head = head.replace('<title>DeepKids Gurukul</title>', '<title>DeepKids Gurukul: the homeschooling app for Indian families</title>')
+head = head.replace('<title>DeepKids Gurukul</title>', '<title>Homeschooling in India: Classes 1 to 5, NCERT, Cambridge, NIOS · DeepKids Gurukul</title>')
 
 app_hash = hashlib.sha256(script.encode()).hexdigest()[:10]
 data_hash = hashlib.sha256(DATA.encode()).hexdigest()[:10]
@@ -118,7 +118,7 @@ index = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#FFF6EC">
-<meta name="description" content="DeepKids Gurukul, THE homeschooling app: a planner and lesson guide for Indian families with children aged 6 to 10. NCERT, Cambridge and NIOS.">
+<meta name="description" content="Homeschooling in India, Classes 1 to 5: a daily plan, lessons and free printable worksheets for children aged 6 to 10. NCERT, Cambridge and NIOS. Free for the first week.">
 <link rel="canonical" href="https://app.deepkids.in/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepKids Gurukul">

@@ -75,12 +75,12 @@ def class_nav(current=None):
 def class_page(c, topics, plan, soon, written_all):
     path = hub_path(c)
     lessons = sum(len(us) for us in topics.values())
-    title = f'Class {c} Science Homeschool Curriculum India: topics and lessons'
+    title = f'Class {c} Science (EVS) Homeschool India: NCERT Lessons, Free Worksheets'
     desc = cut(f'Class {c} science homeschool curriculum for India: {lessons} lessons in {len(topics)} topics, matched to NCERT, Cambridge Primary and NIOS chapters. Preview any lesson.', 158)
     nsoon = sum(len(v) for v in soon[c].values())
     cov = coverage(plan, c, {u['id'] for us in written_all.values() for t in us.values() for u in t})
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › <a href="{CURRICULUM}">Curriculum</a> › Class {c} science</p>', class_pills(c),
-         f'<header class="chero"><p class="eyebrow">Science · Class {c}</p><h1>Class {c} science homeschool curriculum for India</h1>'
+         f'<header class="chero"><p class="eyebrow">Science · Class {c}</p><h1>Class {c} science (EVS) homeschool curriculum for India</h1>'
          f'<p class="lead">Each lesson has a story, activities, experiments and big questions to talk over, planned into days in the app. '
          f'The topics cover {covers(plan, c)}, so your child is ready for any board, with or without a textbook.</p>'
          f'<div class="cstats"><div><b>{lessons}</b><small>lessons ready</small></div>' + (f'<div><b>{nsoon}</b><small>coming soon</small></div>' if nsoon else '')
