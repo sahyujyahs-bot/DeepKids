@@ -594,7 +594,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"For about 1,400 years many doctors followed Galen, who taught that blood is made fresh in the liver and soaks into the body. In the 1200s Ibn al-Nafis in Cairo wrote that there were no holes in the heart wall and that blood goes through the lungs. In 1628 William Harvey showed blood goes round and round. If the heart beats about 70 times a minute, could the liver really make that much new blood every day?\"",
+          "q": "\"For about 1,400 years many doctors followed Galen, who taught that blood is made fresh in the liver and soaks into the body. In the 1200s Ibn al-Nafis wrote that there were no holes in the heart wall and that blood goes through the lungs. In 1628 William Harvey showed blood goes round and round. If the heart beats about 70 times a minute, could the liver really make that much new blood every day?\"",
           "why": "Harvey's sums showed the heart pumps far more blood in an hour than a person could eat or drink. Your child learns that a calculation can be strong evidence, and that an Arab physician saw part of this long before Harvey.",
           "good": "\"No, it would be far too much.\"",
           "next": "Ask: \"Why is a calculation like that strong evidence against Galen's idea?\""
@@ -710,7 +710,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"The Sushruta Samhita is an ancient Indian book of surgery. It describes over a hundred tools, and a way to rebuild a damaged nose with skin from the cheek. It says a surgeon must study the inside of a dead body. Why would a surgeon need to see inside a real body, not just read about it? Some of the book's ideas modern doctors agree with and some they do not. How can we use an old book wisely?\"",
-          "why": "Historians think Sushruta's book was written over several centuries, and its oldest parts are more than 2,000 years old. Your child learns that Indian doctors did surgery and careful study, and that we keep what has been tested and question the rest.",
+          "why": "Historians think Sushruta's book was written over several centuries, and its oldest parts may be about 2,000 years old. Your child learns that Indian doctors did surgery and careful study, and that we keep what has been tested and question the rest.",
           "open": true,
           "next": "Do not give an answer. Let your child say how to tell which ideas have been tested."
         },
