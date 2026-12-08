@@ -704,7 +704,8 @@
     },
     {
      "item": "a ruler with centimetre marks, 30 cm long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil and an eraser",
@@ -983,7 +984,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "2 strips of coloured paper, each cut exactly 3 cm long and 1 cm wide",
@@ -1532,7 +1534,8 @@
    "materials": [
     {
      "item": "sheets of paper or chart paper",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "pencils, sketch pens and a ruler",

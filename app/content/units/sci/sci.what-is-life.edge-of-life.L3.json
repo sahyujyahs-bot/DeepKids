@@ -1594,7 +1594,8 @@
    "materials": [
     {
      "item": "dry whole moong seeds",
-     "qty": 12
+     "qty": 12,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "small pebbles from a plant pot, about the size of a moong seed (or small buttons or beads)",
@@ -1606,7 +1607,8 @@
     },
     {
      "item": "cotton wool or tissue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "water in a cup",
@@ -1614,7 +1616,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a hand lens",
@@ -1828,7 +1831,8 @@
     },
     {
      "item": "a funnel or a rolled paper cone",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "a piece of string and a ruler",
@@ -1980,7 +1984,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a dark steel plate or a black paper",
@@ -2321,7 +2326,8 @@
     },
     {
      "item": "a dropper or a straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     },
     {
      "item": "a phone microscope clip, or a strong hand lens",
@@ -2668,7 +2674,8 @@
    "materials": [
     {
      "item": "a big sheet of chart paper or a tray for each exhibit",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "your crystal thread, sprouted seeds, a candle (unlit), a toy robot and drawings of a virus and a water bear",
@@ -2676,7 +2683,8 @@
     },
     {
      "item": "colour pencils and small paper label cards",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     }
    ],
    "schedule": [

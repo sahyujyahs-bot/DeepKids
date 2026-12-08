@@ -686,7 +686,8 @@
     },
     {
      "item": "a thin white cloth, a white hanky, or butter paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "a white wall or a sheet of white paper",

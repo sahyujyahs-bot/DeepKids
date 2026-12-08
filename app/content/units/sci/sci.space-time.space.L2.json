@@ -526,7 +526,8 @@
     },
     {
      "item": "a small hand mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a bindi or a small sticker",

@@ -1067,7 +1067,8 @@
     },
     {
      "item": "4 small pieces of kitchen tissue or a clean cloth, dampened with a few drops of water (damp, not dripping), one for each box",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a quarter teaspoon of haldi powder",

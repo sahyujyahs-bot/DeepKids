@@ -1069,7 +1069,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a pencil",
@@ -1197,7 +1198,8 @@
     },
     {
      "item": "2 tablespoons of mixed dal, such as moong and chana, in a bowl",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dal"
     },
     {
      "item": "two small empty bowls",
@@ -1324,7 +1326,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a copy of the table of three towns, drawn by hand",
@@ -1423,7 +1426,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a paper strip about 20 centimetres long",
@@ -1623,7 +1627,8 @@
     },
     {
      "item": "a clock with a second hand, such as a wall clock, an analogue desk clock or a wrist watch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clock"
     },
     {
      "item": "paper and a pencil for the log",
@@ -1772,8 +1777,14 @@
    ],
    "materials": [
     "two clear plastic cups or two cut plastic bottles with straight sides",
-    "a needle for a grown-up",
-    "a ruler with millimetres",
+    {
+     "item": "a needle for a grown-up",
+     "buy": "b-needle"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "buy": "b-ruler"
+    },
     "a phone with a stopwatch",
     "a tray or a sink",
     "a waterproof marker or tape for level marks"

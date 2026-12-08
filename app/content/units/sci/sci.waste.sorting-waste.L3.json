@@ -2072,7 +2072,8 @@
    "materials": [
     {
      "item": "a large sheet of chart paper, or four A4 sheets taped together",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "crayons or sketch pens, a ruler, glue, and old newspaper or magazine pictures to cut out",

@@ -1094,7 +1094,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera zoomed in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a map of South India, on a phone or in a school atlas",
@@ -1539,7 +1540,8 @@
     },
     {
      "item": "a magnifying glass or a phone camera zoomed in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "dust swept from a balcony corner or a window ledge",
@@ -1749,9 +1751,15 @@
     "1 paper cup",
     "paper and tape",
     "rubber bands",
-    "cotton wool or bits of old cloth",
+    {
+     "item": "cotton wool or bits of old cloth",
+     "buy": "b-cotton-wool"
+    },
     "a tray or steel thali",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Add soft feet, such as cotton wool or folded cloth, so the lander does not spring back up.",
@@ -1823,8 +1831,14 @@
    ],
    "materials": [
     "2 or 3 ordinary stones (a pebble from a plant pot, or a stone from outside the building)",
-    "a magnet",
-    "a kitchen scale, if you have one",
+    {
+     "item": "a magnet",
+     "buy": "b-a-bar-magnet-or-two--and-a-f"
+    },
+    {
+     "item": "a kitchen scale, if you have one",
+     "buy": "b-a-kitchen-or-weighing-scale"
+    },
     "paper and pencil"
    ],
    "general": [

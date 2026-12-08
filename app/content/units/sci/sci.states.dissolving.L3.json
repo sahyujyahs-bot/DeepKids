@@ -1246,7 +1246,8 @@
     },
     {
      "item": "two tablespoons of lemon juice or vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "one drop of dish-washing liquid",
@@ -1729,7 +1730,10 @@
    ],
    "materials": [
     "a glass of water with a spoon of potting soil or mud, a spoon of rava and a spoon of salt stirred in",
-    "a cotton cloth, tissue paper, a tea strainer, cotton wool, a cut plastic bottle, clean sand and small stones if you have them",
+    {
+     "item": "a cotton cloth, tissue paper, a tea strainer, cotton wool, a cut plastic bottle, clean sand and small stones if you have them",
+     "buy": "b-cotton-wool"
+    },
     "two clear glasses"
    ],
    "general": [

@@ -978,7 +978,8 @@
     },
     {
      "item": "a funnel or a rolled-up paper cone",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     }
    ],
    "safety": "Do not drink the mixture. Pull the balloons off over a sink.",
@@ -1157,7 +1158,8 @@
     },
     {
      "item": "cotton wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a small pan to boil 5 seeds, for a grown-up",
@@ -1349,7 +1351,8 @@
     },
     {
      "item": "a hand mirror, or any shiny steel plate",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "safety": "Stop if you feel dizzy. A child with asthma can march on the spot gently instead.",

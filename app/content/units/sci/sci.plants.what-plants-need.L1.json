@@ -489,7 +489,8 @@
     },
     {
      "item": "kitchen tissue or an old cotton hanky, folded to fit each plate",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "an upturned steel bowl or dabba that covers plate 3 completely",

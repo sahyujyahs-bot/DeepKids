@@ -750,11 +750,13 @@
    "materials": [
     {
      "item": "a sheet of dark paper, such as black chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-darkpaper"
     },
     {
      "item": "a pin or a push-pin, for a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pin"
     },
     {
      "item": "a pencil",
@@ -887,7 +889,8 @@
     },
     {
      "item": "a small ball of clay or a lump of dough to hold the pencil upright",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clay"
     },
     {
      "item": "a sheet of white paper",
@@ -911,7 +914,8 @@
     },
     {
      "item": "10 paper clips, to measure the shadow",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-clips"
     },
     {
      "item": "a room that can be made dim",
@@ -1303,7 +1307,8 @@
    "materials": [
     {
      "item": "a notebook or folded paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "a pencil and a crayon",
@@ -1446,7 +1451,10 @@
    ],
    "materials": [
     "a piece of string about 1 metre long",
-    "30 beads, buttons, or knots",
+    {
+     "item": "30 beads, buttons, or knots",
+     "buy": "b-beads"
+    },
     "a clip or a pin to mark the night",
     "paper and a pencil",
     "two small bowls and 30 pebbles or dal grains"

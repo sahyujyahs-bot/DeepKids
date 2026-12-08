@@ -730,7 +730,8 @@
     },
     {
      "item": "optional: a digital kitchen scale",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-kitchen-scale"
     }
    ],
    "schedule": [
@@ -1541,7 +1542,10 @@
     "a glass of sugar water and a glass of plain water that look the same",
     "a steel plate or a sheet of black paper",
     "kitchen paper",
-    "a kitchen scale, if you have one"
+    {
+     "item": "a kitchen scale, if you have one",
+     "buy": "b-kitchen-scale"
+    }
    ],
    "general": [
     "Weigh it, if you have a kitchen scale. Take two glasses of the same kind. Fill each to the same mark, one with sugar water and one with plain water. Put them on the scale one at a time. The sugar water weighs a few grams more. Fill both glasses carefully to exactly the same mark, because a small mistake in the amount of water can hide that difference.",

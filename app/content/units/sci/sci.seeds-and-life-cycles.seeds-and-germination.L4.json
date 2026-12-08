@@ -1802,7 +1802,8 @@
     },
     {
      "item": "a ruler, a marker, masking tape and a spoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a cup of water and a teaspoon",
@@ -2026,7 +2027,8 @@
     },
     {
      "item": "kitchen tissue paper to line the cups, two layers in each cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "10 whole moong seeds, soaked overnight",
@@ -3012,7 +3014,10 @@
     "400 grams of dry chana, in four portions of 100 grams",
     "salt and paper napkins, for six salt packets (four for the containers, one for the damp box and one for the cupboard)",
     "four containers to test, such as an open bowl, a jar with a lid, a plastic bag, a katori covered with cloth",
-    "a kitchen scale that weighs in grams (optional, see the shopping list)"
+    {
+     "item": "a kitchen scale that weighs in grams (optional, see the shopping list)",
+     "buy": "b-scale"
+    }
    ],
    "context": "This is a design challenge about keeping seeds dry. Seed banks keep seeds dry because water makes seeds age faster. You will find out which container design keeps damp air out best.",
    "general": [
@@ -3106,7 +3111,10 @@
    ],
    "materials": [
     "6 clear cups or cut bottles about 12 centimetres tall",
-    "dry sand or dry fine soil, about 1 litre. If the sand is damp, dry it in a tray in the sun for a day before you start. Clean sand costs under Rs 20 at a hardware shop.",
+    {
+     "item": "dry sand or dry fine soil, about 1 litre. If the sand is damp, dry it in a tray in the sun for a day before you start. Clean sand costs under Rs 20 at a hardware shop.",
+     "buy": "b-clean-sand--a-small-bag"
+    },
     "paper tissues and 6 dry moong seeds",
     "a tablespoon and a cup for measuring water",
     "a ruler",

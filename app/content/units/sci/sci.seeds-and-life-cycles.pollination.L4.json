@@ -974,15 +974,18 @@
    "materials": [
     {
      "item": "2 cotton buds for each try, or 2 small balls of cotton wool tied to sticks",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-buds"
     },
     {
      "item": "1 spoon of haldi powder in a bottle cap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-haldi"
     },
     {
      "item": "clear sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a sheet of white paper for each try",
@@ -990,7 +993,8 @@
     },
     {
      "item": "an old toothbrush or a dry finger",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-brush"
     },
     {
      "item": "old newspaper to cover the table",
@@ -1125,7 +1129,8 @@
    "materials": [
     {
      "item": "a cotton bud as a hairy bee",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-buds"
     },
     {
      "item": "the back of a steel spoon as a smooth bee",
@@ -1133,7 +1138,8 @@
     },
     {
      "item": "a soft old toothbrush as a bee with bristles",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-brush"
     },
     {
      "item": "a plastic straw cut flat at one end as another smooth bee",
@@ -1141,11 +1147,13 @@
     },
     {
      "item": "1 spoon of haldi powder in a bottle cap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-haldi"
     },
     {
      "item": "clear sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "2 sheets of white paper",
@@ -1461,7 +1469,8 @@
     },
     {
      "item": "a pencil and coloured pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "a table knife (grown-up use only)",
@@ -1549,7 +1558,8 @@
     },
     {
      "item": "coloured pens and squared paper for a bar chart",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     }
    ],
    "schedule": [
@@ -1654,10 +1664,19 @@
     "Test at least three times and write what happened each time."
    ],
    "materials": [
-    "a small plastic bottle cap, or a small plastic box with a lid, such as a spice or medicine box",
+    {
+     "item": "a small plastic bottle cap, or a small plastic box with a lid, such as a spice or medicine box",
+     "buy": "b-box"
+    },
     "a pin or needle for a grown-up to use",
-    "1 spoon of fine haldi powder",
-    "a sheet of white paper and a cotton bud",
+    {
+     "item": "1 spoon of fine haldi powder",
+     "buy": "b-haldi"
+    },
+    {
+     "item": "a sheet of white paper and a cotton bud",
+     "buy": "b-buds"
+    },
     "paper, tape and a piece of tissue",
     "a pencil and a marker"
    ],

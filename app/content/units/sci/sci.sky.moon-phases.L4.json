@@ -1024,7 +1024,8 @@
     },
     {
      "item": "a bright torch, or a phone torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a dark room",
@@ -1032,7 +1033,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "paper and a pencil",
@@ -1437,7 +1439,8 @@
    "materials": [
     {
      "item": "a round bindi or a round sticker, between 5 and 8 millimetres wide (a packet of bindis costs about Rs 10), stuck on a window glass or on a clear polythene sheet taped to a stick",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bindi"
     },
     {
      "item": "a long tape measure, or a string and a ruler",
@@ -1636,11 +1639,13 @@
     },
     {
      "item": "a torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a few books to rest the torch on",
@@ -1971,7 +1976,8 @@
    "materials": [
     {
      "item": "binoculars, if you can borrow a pair (optional, see the shopping list), or a phone with a zoom camera",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-binoc"
     },
     {
      "item": "a drawing notebook and a pencil",

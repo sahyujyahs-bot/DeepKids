@@ -1046,7 +1046,8 @@
     },
     {
      "item": "a clean finger, or a small blob of modelling clay or a rubber eraser to press the tip into, to seal the end of the syringe",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a few drops of cooking oil on a cloth, in case the plunger leaks",
@@ -1787,7 +1788,10 @@
     "a bowl or a bucket of water",
     "a clear plastic glass or tumbler (plastic will not break)",
     "a plastic carry bag",
-    "a balloon (a packet is a few rupees at a stationery shop)",
+    {
+     "item": "a balloon (a packet is a few rupees at a stationery shop)",
+     "buy": "b-balloons--a-packet"
+    },
     "a ruler, a large flat sheet of newspaper, and a few tissues or a crumpled piece of paper"
    ],
    "general": [

@@ -993,11 +993,13 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a long rubber band, or thin round elastic cord, that stretches along the ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bands"
     },
     {
      "item": "3 pencils",
@@ -1009,7 +1011,8 @@
     },
     {
      "item": "a helper who can hum a steady note, or a free drone app on a phone",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-drone"
     }
    ],
    "safety": "A stretched rubber band can snap. Keep your face to one side of it and do not over-stretch.",
@@ -1231,7 +1234,8 @@
     },
     {
      "item": "a helper who can hum, or a free drone app",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-drone"
     }
    ],
    "schedule": [
@@ -1379,7 +1383,8 @@
    "materials": [
     {
      "item": "a phone with a free spectrum or frequency analyser app",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spectrum"
     }
    ],
    "schedule": [
@@ -1506,7 +1511,8 @@
    "materials": [
     {
      "item": "8 steel or china bowls or cups of about the same shape",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-bowls"
     },
     {
      "item": "a jug of water",
@@ -1522,7 +1528,8 @@
     },
     {
      "item": "a helper who can sing the scale, or a free drone app",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-drone"
     }
    ],
    "schedule": [
@@ -1617,11 +1624,20 @@
     "Both strings must be stretched equally."
    ],
    "materials": [
-    "an empty shoe box or a tissue box",
-    "2 long rubber bands of the same kind",
+    {
+     "item": "an empty shoe box or a tissue box",
+     "buy": "b-shoebox"
+    },
+    {
+     "item": "2 long rubber bands of the same kind",
+     "buy": "b-bands"
+    },
     "2 pencils",
     "sticky tape",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-ruler"
+    }
    ],
    "setup": [
     {

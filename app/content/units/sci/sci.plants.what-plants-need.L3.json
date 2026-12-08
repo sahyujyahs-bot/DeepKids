@@ -3008,7 +3008,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [
@@ -3704,7 +3705,10 @@
     "a potted plant, or a cup of seedlings",
     "plastic bottles, cotton string or a strip of old cloth, a small clay pot or matka if you have one",
     "a nail for a grown-up to make small holes",
-    "a measuring jug"
+    {
+     "item": "a measuring jug",
+     "buy": "b-a-measuring-jug-or-syringe--"
+    }
    ],
    "general": [
     "Fill a plastic bottle with water, make a tiny hole in the cap, and push it upside down into the soil. It drips slowly.",

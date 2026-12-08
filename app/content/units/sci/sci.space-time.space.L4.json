@@ -930,7 +930,8 @@
    "materials": [
     {
      "item": "a smooth ball about the size of a football or bigger, or a round steel pot turned upside down",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ball"
     },
     {
      "item": "sewing thread or thin string, about 1.5 metres, for the tight lines",
@@ -938,7 +939,8 @@
     },
     {
      "item": "washable marker, chalk, or small bindis or bits of paper tape for marking",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "a second piece of string or thick thread, about 1 metre, for measuring the way round the ball",
@@ -946,7 +948,8 @@
     },
     {
      "item": "sticky notes or thin paper for corner tools",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-notes"
     },
     {
      "item": "a ruler",
@@ -1383,7 +1386,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-measure"
     },
     {
      "item": "two chappals or two soft toys to mark the start and the stop",
@@ -1480,7 +1484,8 @@
     },
     {
      "item": "narrow paper masking tape, about 1 centimetre wide and 2 metres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a bindi or a small sticker",
@@ -1587,7 +1592,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-measure"
     },
     {
      "item": "a pencil and a notebook",
@@ -1716,9 +1722,18 @@
     "A grown-up does any cutting with scissors."
    ],
    "materials": [
-    "a ball about the size of a football, or a round steel pot",
-    "sheets of plain paper or sticky notes",
-    "paper masking tape",
+    {
+     "item": "a ball about the size of a football, or a round steel pot",
+     "buy": "b-ball"
+    },
+    {
+     "item": "sheets of plain paper or sticky notes",
+     "buy": "b-notes"
+    },
+    {
+     "item": "paper masking tape",
+     "buy": "b-tape"
+    },
     "a ruler",
     "a pencil",
     "scissors, used by a grown-up"

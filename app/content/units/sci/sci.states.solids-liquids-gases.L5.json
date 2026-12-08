@@ -840,15 +840,18 @@
     },
     {
      "item": "white vinegar",
-     "qty": "150 ml, which is three-quarters of a 200 ml tumbler"
+     "qty": "150 ml, which is three-quarters of a 200 ml tumbler",
+     "buy": "b-vinegar"
     },
     {
      "item": "baking soda (cooking soda, not baking powder)",
-     "qty": "3 level teaspoons"
+     "qty": "3 level teaspoons",
+     "buy": "b-baking-soda"
     },
     {
      "item": "a sheet of paper rolled into a funnel",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "a coat hanger, and a door handle, hook or nail to hang it from",
@@ -1073,11 +1076,13 @@
     },
     {
      "item": "white vinegar",
-     "qty": "200 ml"
+     "qty": "200 ml",
+     "buy": "b-vinegar"
     },
     {
      "item": "baking soda (cooking soda)",
-     "qty": "4 level teaspoons"
+     "qty": "4 level teaspoons",
+     "buy": "b-baking-soda"
     },
     {
      "item": "a tall steel tumbler, a small katori, a teaspoon and a steel plate with a rim",
@@ -1215,7 +1220,8 @@
     },
     {
      "item": "a phone timer, a measuring tape and a chair",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a room with a ceiling fan or a table fan, and a door and windows that close",
@@ -1431,7 +1437,8 @@
     },
     {
      "item": "a stiff card, such as a postcard",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a katori of water, to put the agarbatti out",
@@ -1518,7 +1525,8 @@
     },
     {
      "item": "a 500 ml bottle or a measuring jug, and a marker pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "a bucket or tub half full of water",
@@ -1710,7 +1718,8 @@
     },
     {
      "item": "a 30 cm ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a clear patch of floor, a little over 1 metre square",
@@ -1997,7 +2006,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera to zoom in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a sheet of white paper",
@@ -2213,9 +2223,18 @@
     "a small plastic bottle of 250 to 500 ml with its cap",
     "a two-litre bottle marked every 250 ml",
     "a bucket half full of water",
-    "a flexible tube about 50 cm long",
-    "atta dough or modelling clay, to seal the tube into the cap",
-    "100 ml of vinegar, 2 level teaspoons of baking soda and some tissue paper"
+    {
+     "item": "a flexible tube about 50 cm long",
+     "buy": "b-tube"
+    },
+    {
+     "item": "atta dough or modelling clay, to seal the tube into the cap",
+     "buy": "b-modelling-clay-or-plasticine"
+    },
+    {
+     "item": "100 ml of vinegar, 2 level teaspoons of baking soda and some tissue paper",
+     "buy": "b-baking-soda"
+    }
    ],
    "safety": "A grown-up makes the hole in the bottle cap. Keep faces away from the bottle mouth.",
    "general": [

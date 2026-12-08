@@ -800,7 +800,8 @@
     },
     {
      "item": "cello tape or masking tape, a roll",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a door frame, a window grill bar or a high shelf edge to hang the thread from",
@@ -808,7 +809,8 @@
     },
     {
      "item": "a measuring tape or a metre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a phone with a stopwatch (a separate stopwatch is not needed)",
@@ -1036,7 +1038,8 @@
     },
     {
      "item": "a 30 centimetre ruler to dip in the water, and another ruler or tape to measure the gaps",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a phone with a free metronome app, set to 120, 180 and 240 beats a minute (any free metronome website on a computer also works)",
@@ -1323,7 +1326,8 @@
    "materials": [
     {
      "item": "squared paper, such as a page of a squared maths notebook, or plain paper and a ruler to draw grids of squares about 1 centimetre wide",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil or crayon to colour with",
@@ -1335,7 +1339,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -1841,7 +1846,8 @@
     },
     {
      "item": "graph paper or squared paper for a line graph",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph-paper"
     },
     {
      "item": "a jug or mug to pour the water, and a ruler to check the depth",
@@ -1978,7 +1984,10 @@
     "a strong cotton thread about 1 metre long",
     "a steel washer or nut",
     "cello tape",
-    "a measuring tape or ruler",
+    {
+     "item": "a measuring tape or ruler",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a phone stopwatch to check your result",
     "a door frame or window grill to hang the pendulum from"
    ],

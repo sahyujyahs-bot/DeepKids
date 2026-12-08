@@ -1840,7 +1840,8 @@
     },
     {
      "item": "a ruler and a measuring tape (a tailor's tape works)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "NEVER look at the Sun, and never look through the pinhole at the Sun. Not with sunglasses, and not for a second. Stand with your back to the Sun and look only at the paper. A grown-up stays with the child for the whole experiment.",
@@ -2052,7 +2053,8 @@
     },
     {
      "item": "a ruler, and a measuring tape or a long corridor to pace in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "schedule": [
@@ -2436,7 +2438,8 @@
     },
     {
      "item": "a sheet of black chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a pin and a thicker needle or a sharp pencil point",
@@ -2562,9 +2565,15 @@
    ],
    "materials": [
     "a long cardboard box or a tube",
-    "aluminium foil, white paper, card and tape",
+    {
+     "item": "aluminium foil, white paper, card and tape",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "a pin",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "A long box with a pinhole in foil at one end and white paper at the other. You look in through a side window, with your back to the Sun.",

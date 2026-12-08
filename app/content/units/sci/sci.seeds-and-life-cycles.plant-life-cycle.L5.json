@@ -1835,7 +1835,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a mug for watering",
@@ -2124,7 +2125,10 @@
    "materials": [
     "squared notebook paper",
     "two coloured pencils",
-    "ruler"
+    {
+     "item": "ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Count on by 12 from 2018 for neelakurinji: 2030, 2042, 2054, and so on.",

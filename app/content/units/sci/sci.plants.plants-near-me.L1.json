@@ -1854,7 +1854,8 @@
    "materials": [
     {
      "item": "a pot plant with a hole in the bottom of the pot, or a money plant cutting in a bottle of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pot"
     },
     {
      "item": "a small cup of water",
@@ -2002,7 +2003,8 @@
    "materials": [
     {
      "item": "2 tablespoons of whole moong seeds",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-moong"
     },
     {
      "item": "a steel bowl for soaking",
@@ -2220,7 +2222,10 @@
    ],
    "materials": [
     "4 postcard-sized pieces of thick paper or card",
-    "a stub of candle, to rub (no flame)",
+    {
+     "item": "a stub of candle, to rub (no flame)",
+     "buy": "b-candle"
+    },
     "a little cooking oil on a cloth",
     "a piece of foil and a piece of a plastic bag",
     "turmeric powder or atta",

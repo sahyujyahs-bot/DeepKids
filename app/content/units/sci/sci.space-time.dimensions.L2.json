@@ -845,7 +845,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a sheet of paper and a pencil",
@@ -1018,11 +1019,13 @@
     },
     {
      "item": "about 20 playing cards or old postcards",
-     "qty": 20
+     "qty": 20,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "record": "Write how many pieces were in each tower, and how tall each tower was. Take a photo of the two towers, or draw them.",
@@ -1192,7 +1195,10 @@
     "one sheet of paper",
     "sticky tape",
     "a small steel plate",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Roll the paper into a wide, short tube, with the long side going round, and stand it on its end.",

@@ -1093,7 +1093,8 @@
    "materials": [
     {
      "item": "whole moong seeds, counted into a tumbler",
-     "qty": 100
+     "qty": 100,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "small steel katori, about 7 centimetres across",
@@ -1593,7 +1594,8 @@
     },
     {
      "item": "ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "record": "Keep both drawings side by side. On the second drawing, label seven parts: pollen grain, stigma, style, pollen tube, ovary, ovule and egg cell. Write the scale sum under it.",

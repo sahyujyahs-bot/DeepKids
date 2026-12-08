@@ -1272,7 +1272,8 @@
     },
     {
      "item": "a marker",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-markers"
     }
    ],
    "schedule": [
@@ -1431,7 +1432,8 @@
     },
     {
      "item": "coloured pencils",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-markers"
     }
    ],
    "schedule": [
@@ -1503,7 +1505,8 @@
     },
     {
      "item": "a notebook for the debate",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "a grown-up or friend to talk to each day",

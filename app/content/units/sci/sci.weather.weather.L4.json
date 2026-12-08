@@ -888,7 +888,8 @@
    "materials": [
     {
      "item": "an old thin cotton cloth, such as a worn handkerchief or dupatta, cut into 3 squares of about 20 centimetres each by a grown-up",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-cloth"
     },
     {
      "item": "a teaspoon",
@@ -1046,7 +1047,8 @@
    "materials": [
     {
      "item": "steel tumblers of the same size, or similar plastic tumblers",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-tumblers"
     },
     {
      "item": "water from the tap, left in the room for an hour",
@@ -1168,7 +1170,8 @@
     },
     {
      "item": "dry chana or whole moong, about 2 cupfuls",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chana"
     },
     {
      "item": "a spoon for counting out",
@@ -1255,7 +1258,8 @@
    "materials": [
     {
      "item": "a plastic tumbler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tumblers"
     },
     {
      "item": "a postcard or a piece of a stiff file cover, bigger than the mouth of the tumbler",
@@ -1263,7 +1267,8 @@
     },
     {
      "item": "a drinking straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-straws"
     },
     {
      "item": "a sink or a large basin",
@@ -1458,7 +1463,8 @@
     },
     {
      "item": "a string and a clothes clip, or a hook by a window",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clips"
     },
     {
      "item": "a clock or a phone timer",
@@ -1601,7 +1607,10 @@
     "a shallow dish or a plate with a rim",
     "tap water",
     "a folded newspaper to use as a fan",
-    "a thermometer, only if you already have a digital kitchen one, never a mercury one",
+    {
+     "item": "a thermometer, only if you already have a digital kitchen one, never a mercury one",
+     "buy": "b-thermo"
+    },
     "paper and a pencil"
    ],
    "setup": [

@@ -2179,7 +2179,8 @@
     },
     {
      "item": "a jug of water and a measuring cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "a steel spoon and a wooden spoon",
@@ -2540,7 +2541,8 @@
    "materials": [
     {
      "item": "things from home: boxes, tins, tumblers, rubber bands, balloons, straws, bottles, dried beans or rice, sticks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons"
     },
     {
      "item": "tape, string and scissors used by a grown-up",
@@ -2633,7 +2635,10 @@
     "No shouting, no banging, no phones: only the plucked band."
    ],
    "materials": [
-    "one rubber band",
+    {
+     "item": "one rubber band",
+     "buy": "b-bands"
+    },
     "things from home: boxes, tins, tumblers, a tiffin, a plate, a cardboard tube, a plastic bucket"
    ],
    "general": [

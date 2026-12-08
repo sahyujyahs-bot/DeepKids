@@ -870,7 +870,8 @@
     },
     {
      "item": "a measuring tape, or a string marked at 50 cm and 150 cm",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a table fan, pedestal fan or wall fan",
@@ -1232,7 +1233,8 @@
     },
     {
      "item": "a kitchen scale that shows single grams",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "a steel bowl, so the ball does not roll off the scale",

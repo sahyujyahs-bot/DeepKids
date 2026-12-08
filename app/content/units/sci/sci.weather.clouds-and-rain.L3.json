@@ -1558,7 +1558,8 @@
     },
     {
      "item": "a cup with millilitre marks, or a 500 millilitre bottle with marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jug"
     },
     {
      "item": "a calculator",
@@ -1752,7 +1753,8 @@
    "materials": [
     {
      "item": "graph paper or plain paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph"
     },
     {
      "item": "a ruler and a pencil",
@@ -1845,11 +1847,13 @@
    "materials": [
     {
      "item": "a potted plant with plenty of leaves, such as tulsi or a money plant (or fresh mint or coriander stems in a glass of water)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-plant"
     },
     {
      "item": "2 clear plastic bags and 2 rubber bands or strings",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-bags"
     },
     {
      "item": "a steel tumbler, ice cubes and cold water",
@@ -1993,10 +1997,16 @@
    ],
    "materials": [
     "a plastic bottle with a small pin hole made in its cap by a grown-up, for the rain",
-    "a sheet of plastic, foil or stiff paper for the roof, about 30 by 30 centimetres",
+    {
+     "item": "a sheet of plastic, foil or stiff paper for the roof, about 30 by 30 centimetres",
+     "buy": "b-foil"
+    },
     "tape and a few books to prop the roof",
     "a plastic cup or a cut bottle for the tank",
-    "a measuring cup with millilitre marks",
+    {
+     "item": "a measuring cup with millilitre marks",
+     "buy": "b-jug"
+    },
     "a tray or a sink",
     "paper and a pencil"
    ],

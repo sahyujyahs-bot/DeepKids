@@ -291,7 +291,8 @@
     },
     {
      "item": "soil from a pot plant, or kitchen tissue folded into 4 layers and wetted",
-     "qty": "enough for 2 cm in each cup"
+     "qty": "enough for 2 cm in each cup",
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a spoon and a cup of water",
@@ -542,7 +543,8 @@
     },
     {
      "item": "kitchen tissue or cotton wool, enough for 4 layers in the other cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a spoon and water",
@@ -1196,7 +1198,8 @@
     },
     {
      "item": "kitchen tissue folded into 4 layers and wetted, or clean cocopeat",
-     "qty": "enough for 2 cm in each tray"
+     "qty": "enough for 2 cm in each tray",
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a spoon and water",

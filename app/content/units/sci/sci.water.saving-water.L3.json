@@ -1655,7 +1655,8 @@
    "materials": [
     {
      "item": "a chart paper and markers",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a bucket and a mug",
@@ -1745,9 +1746,15 @@
    ],
    "materials": [
     "a jug of muddy water made with red soil or multani mitti",
-    "a little phitkari",
+    {
+     "item": "a little phitkari",
+     "buy": "b-alum"
+    },
     "a plastic bottle cut in half by a grown-up",
-    "clean cotton cloth, cotton wool, and washed sand and small washed stones (from a hardware shop or a plant pot; if you have none, use more layers of cloth and cotton wool)",
+    {
+     "item": "clean cotton cloth, cotton wool, and washed sand and small washed stones (from a hardware shop or a plant pot; if you have none, use more layers of cloth and cotton wool)",
+     "buy": "b-cotton-wool"
+    },
     "two clear glasses and a paper with a big word written on it"
    ],
    "general": [

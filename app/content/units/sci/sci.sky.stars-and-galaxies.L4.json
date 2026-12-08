@@ -1194,7 +1194,8 @@
    "materials": [
     {
      "item": "a grain or two of rava or fine sooji",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-rava"
     },
     {
      "item": "a ruler",
@@ -1539,10 +1540,16 @@
     "Try at least three ways and write what you changed each time."
    ],
    "materials": [
-    "a paper cup that does not let light through, or a cardboard tube",
+    {
+     "item": "a paper cup that does not let light through, or a cardboard tube",
+     "buy": "b-cups"
+    },
     "a phone torch or small torch that runs on cells",
     "a pencil tip and a thin pin, used by a grown-up",
-    "red and blue sweet wrappers or coloured plastic, and sticky tape",
+    {
+     "item": "red and blue sweet wrappers or coloured plastic, and sticky tape",
+     "buy": "b-cellophane"
+    },
     "black paper and a ruler"
    ],
    "setup": [
@@ -2825,7 +2832,8 @@
     },
     {
      "item": "a second light that is clearly brighter or dimmer than the first, such as a phone torch and a small keychain torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a pencil and paper for the results table",

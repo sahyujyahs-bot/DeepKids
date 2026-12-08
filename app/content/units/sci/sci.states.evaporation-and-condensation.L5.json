@@ -789,7 +789,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mm-ruler"
     },
     {
      "item": "a steel plate with a rim, about 20 cm across",
@@ -1207,7 +1208,8 @@
     },
     {
      "item": "clothes clips",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-clothes-clips"
     },
     {
      "item": "cotton handkerchiefs of the same kind, or two equal squares cut from an old cotton cloth",
@@ -2160,7 +2162,10 @@
     "steel tumblers, bowls, plates and lids",
     "two dry trays or large plates to stand the designs on",
     "two dry handkerchiefs of the same kind",
-    "the hanger balance from The Tilting Hanger, or a coat hanger and two clothes clips",
+    {
+     "item": "the hanger balance from The Tilting Hanger, or a coat hanger and two clothes clips",
+     "buy": "b-clothes-clips"
+    },
     "tap water and salt",
     "a clock"
    ],

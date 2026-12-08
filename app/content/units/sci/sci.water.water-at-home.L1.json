@@ -1635,7 +1635,8 @@
     },
     {
      "item": "a kitchen thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermometer"
     }
    ],
    "record": "Fill in the table. Draw the two tumblers and mark which one felt cooler. Then say what you think, what you saw and why.",
@@ -1807,7 +1808,8 @@
     },
     {
      "item": "a pinch of turmeric powder",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-turmeric"
     },
     {
      "item": "a long-handled ladle or spoon",
@@ -2042,7 +2044,8 @@
    "materials": [
     {
      "item": "a bucket with a lid or a plate to cover it",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bucket"
     },
     {
      "item": "a steel tumbler",
@@ -2182,13 +2185,22 @@
     "Test it twice, and write how much water you used."
    ],
    "materials": [
-    "a one-litre plastic bottle with a cap",
-    "a push pin or a thick needle, used by a grown-up",
+    {
+     "item": "a one-litre plastic bottle with a cap",
+     "buy": "b-bottle"
+    },
+    {
+     "item": "a push pin or a thick needle, used by a grown-up",
+     "buy": "b-pin"
+    },
     "string and sticky tape",
     "a bucket to catch the water",
     "a mug",
     "soap",
-    "turmeric powder, a pinch",
+    {
+     "item": "turmeric powder, a pinch",
+     "buy": "b-turmeric"
+    },
     "a towel"
    ],
    "safety": "A grown-up pierces the bottle with the pin. Do the test over a bucket, and wipe up spills.",

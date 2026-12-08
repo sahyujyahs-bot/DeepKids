@@ -1381,7 +1381,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a notebook and a pencil",
@@ -1523,7 +1524,8 @@
     },
     {
      "item": "a wooden ice-cream stick or a piece of coconut shell, and a clean eggshell",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a glass jar, a steel spoon and a piece of aluminium foil",
@@ -2380,7 +2382,10 @@
    "materials": [
     "one roasted papad broken into 12 pieces",
     "a steel box or a glass jar with a lid",
-    "newspaper, butter paper or a brown paper bag",
+    {
+     "item": "newspaper, butter paper or a brown paper bag",
+     "buy": "b-butter-paper-or-tracing-pape"
+    },
     "a banana leaf, a dry leaf plate or a cotton cloth",
     "string or a rubber band",
     "an empty chips packet and a clip, for the control"

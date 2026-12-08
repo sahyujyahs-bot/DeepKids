@@ -1197,7 +1197,8 @@
     },
     {
      "item": "a few drops of food colour (or a pinch of turmeric) for the syrup, and a few drops of a different colour for the water if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "about 100 millilitres of plain water",
@@ -1584,7 +1585,10 @@
     "a square of kitchen foil, 20 centimetres by 20 centimetres",
     "a basin of water",
     "about 60 identical coins or steel nuts",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a pencil and paper"
    ],
    "general": [

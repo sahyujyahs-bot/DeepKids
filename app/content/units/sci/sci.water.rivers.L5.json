@@ -1110,11 +1110,13 @@
    "materials": [
     {
      "item": "a baking tray with a rim, a large steel thali or a big plastic lid, at least 25 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tray"
     },
     {
      "item": "about 2 kilograms of fine sand, or sandy garden soil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sand"
     },
     {
      "item": "a plastic bottle with a screw cap, with one small hole in the cap made by a grown-up with a pin or a needle",
@@ -1126,7 +1128,8 @@
     },
     {
      "item": "a large plastic tub, a bucket or a bath mat in a bathroom, to catch water and sand",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tub"
     },
     {
      "item": "old newspapers, folded into stacks about 2 centimetres thick",
@@ -1361,7 +1364,8 @@
    "materials": [
     {
      "item": "plastic cups of about 200 millilitres, two with holes and two to catch the drips",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-cups"
     },
     {
      "item": "a pin or a needle, for a grown-up to make the holes",
@@ -1369,7 +1373,8 @@
     },
     {
      "item": "clean sand, about one cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sand"
     },
     {
      "item": "a small piece of thin cloth to line the bottom of the sand cup",
@@ -1553,7 +1558,8 @@
    "materials": [
     {
      "item": "plastic cups of about 200 millilitres, two with holes and two to catch the drips",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-cups"
     },
     {
      "item": "a pin or a needle, for a grown-up to make the holes",
@@ -1658,7 +1664,8 @@
     },
     {
      "item": "a rope or a long strip of old cloth about 6 metres long, tied firmly round the neck of the bottle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-rope"
     },
     {
      "item": "a mat, a thali or a hoop as the target on the floor",

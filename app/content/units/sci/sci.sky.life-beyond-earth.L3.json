@@ -933,7 +933,8 @@
     },
     {
      "item": "optional: two drops of food colour, to see where the colour goes",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a spoon, a clean katori and a glass of plain drinking water",

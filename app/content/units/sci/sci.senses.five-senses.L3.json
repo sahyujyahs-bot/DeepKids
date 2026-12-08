@@ -1986,7 +1986,8 @@
     },
     {
      "item": "a small ball of cotton wool, to block one ear",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a pencil and the results table",
@@ -2166,7 +2167,8 @@
    "materials": [
     {
      "item": "a balloon, blown up and tied",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     },
     {
      "item": "a phone playing music with a strong beat",
@@ -2716,7 +2718,8 @@
     },
     {
      "item": "masking tape and a pen, to number the jars",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a dupatta or soft cloth, folded, to use as a blindfold",
@@ -2853,9 +2856,15 @@
     "Measure, in footsteps, the furthest distance where you can still hear the word clearly."
    ],
    "materials": [
-    "newspaper or chart paper",
+    {
+     "item": "newspaper or chart paper",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "sticky tape",
-    "a plastic funnel and a piece of plastic pipe or a rubber tube, if you have them",
+    {
+     "item": "a plastic funnel and a piece of plastic pipe or a rubber tube, if you have them",
+     "buy": "b-a-small-funnel"
+    },
     "scissors, used by a grown-up"
    ],
    "general": [

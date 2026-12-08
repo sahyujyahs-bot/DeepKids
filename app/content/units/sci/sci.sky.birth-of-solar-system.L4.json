@@ -1004,7 +1004,8 @@
     },
     {
      "item": "puffed rice (pori or murmura), about 2 cups",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pori"
     },
     {
      "item": "a ruler or a 30 centimetre strip of paper to mark the rolling path",
@@ -1140,7 +1141,8 @@
    "materials": [
     {
      "item": "a bicycle hand pump",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pump"
     },
     {
      "item": "a bicycle tyre or a football that can take more air",
@@ -1468,11 +1470,13 @@
    "materials": [
     {
      "item": "4.6 metres of string, a strip of paper tape or old newspaper strips taped end to end",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-string"
     },
     {
      "item": "a measuring tape or a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "small paper flags or sticky notes",
@@ -1702,11 +1706,13 @@
     },
     {
      "item": "about 1 kilogram of flour or rava, enough for a layer 2 to 3 centimetres deep",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-flour"
     },
     {
      "item": "a tablespoon of cocoa powder or turmeric to dust over the top",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cocoa"
     },
     {
      "item": "3 marbles, round pebbles or round dry chana of the same size",
@@ -1912,7 +1918,8 @@
     },
     {
      "item": "binoculars, if you have them (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-binoc"
     }
    ],
    "schedule": [
@@ -2069,12 +2076,21 @@
     "A grown-up holds the capsule at 1 metre, because the height is above a child's reach."
    ],
    "materials": [
-    "3 plain biscuits, such as Marie biscuits, or dry crackers",
+    {
+     "item": "3 plain biscuits, such as Marie biscuits, or dry crackers",
+     "buy": "b-biscuit"
+    },
     "a small plastic tub with a lid, about the size of a cup",
-    "cotton wool, tissue, crumpled paper, an old cloth",
+    {
+     "item": "cotton wool, tissue, crumpled paper, an old cloth",
+     "buy": "b-cotton"
+    },
     "rubber bands, thread and sticky tape",
     "a plastic bag or a cloth for a parachute",
-    "a measuring tape or a metre ruler"
+    {
+     "item": "a measuring tape or a metre ruler",
+     "buy": "b-tape"
+    }
    ],
    "setup": [
     {

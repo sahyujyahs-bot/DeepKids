@@ -1533,7 +1533,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a magnifying glass, or a phone camera zoomed in",
@@ -2303,7 +2304,8 @@
     },
     {
      "item": "or: two balloons, two threads and dry hair or a woollen sweater",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     }
    ],
    "safety": "Pick up every bit of a popped balloon, as it is a choking risk for small children.",
@@ -2553,7 +2555,8 @@
     },
     {
      "item": "a handful of cotton wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a black or blue sketch pen and labels",
@@ -2655,7 +2658,10 @@
     "Each test must be safe to do indoors."
    ],
    "materials": [
-    "a balloon",
+    {
+     "item": "a balloon",
+     "buy": "b-balloons--a-packet"
+    },
     "a clear glass, a bucket or bowl of water and a dry tissue",
     "a plastic bottle",
     "an orange or rose water"

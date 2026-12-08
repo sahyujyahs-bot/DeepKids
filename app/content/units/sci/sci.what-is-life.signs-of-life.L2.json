@@ -518,7 +518,8 @@
     },
     {
      "item": "chuna, the plain white lime paste sold at paan shops and grocery shops, about half a teaspoon",
-     "qty": "half a teaspoon"
+     "qty": "half a teaspoon",
+     "buy": "b-chuna"
     },
     {
      "item": "a jug or bottle of about half a litre of water, and a plate to cover the jug",
