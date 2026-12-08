@@ -8,7 +8,7 @@ import json, os
 from unit_pages import ROOT, SITE, esc, slug, cut, page
 from curriculum_pages import load, covers, hub_path, CLASSES
 
-GUIDE = '/homeschooling-in-india/'          # the start page: choose, then open the app
+GUIDE = '/homeschooling-in-india/'          # the start page: a welcome, then the app's set-up
 GUIDE_PAGE = '/homeschooling-guide/'        # the long read: law, boards, a day
 DEEP = '/deep-learning-for-kids/'
 ages = {c: c + 5 for c in CLASSES}            # the age a child usually is when they start the class
@@ -127,42 +127,23 @@ def age_page(a, by_class, plan):
     keys = f'homeschooling {a} year old india, homeschool {a} year old, homeschooling age {a}, what to teach {an(a)} {a} year old, class {c} homeschool'
     return path, page(title, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='wide')
 
-BOARDS = [('ncert', 'NCERT / CBSE', 'The national textbooks, used in CBSE schools.'),
-          ('cambridge', 'Cambridge', 'Cambridge Primary books and exams.'),
-          ('nios', 'NIOS', 'Open schooling, with its own books, exams and certificates.'),
-          ('none', 'Not sure yet', 'Start without a board. You can add one later.')]
-WAYS = [('book', 'By the book', 'Structured. Follow your board\'s textbooks, chapter by chapter, with deeper questions and activities alongside.'),
-        ('deep', 'Deep and structured', 'Structured days with DeepKids: 590+ science ideas, each told in full, with every view side by side. No textbook needed.'),
-        ('unschool', 'Unschooling, guided', 'Not structured. Follow your child\'s curiosity, and we suggest what to try next.')]
-START_JS = """<script>(function(){var s={board:"",way:"",cls:""},steps=[].slice.call(document.querySelectorAll(".start .step")),
-go=document.getElementById("startGo"),sum=document.getElementById("startSum"),names={};
-[].forEach.call(document.querySelectorAll(".start .pick button"),function(b){names[b.dataset.k+b.dataset.v]=b.dataset.n});
-function show(n){steps.forEach(function(e,i){e.hidden=i>n})}
-function pick(b){var k=b.dataset.k,v=b.dataset.v;s[k]=v;
-[].forEach.call(b.parentNode.children,function(x){x.setAttribute("aria-pressed",x===b)});
-if(k==="board"){var bk=document.querySelector('.start [data-k="way"][data-v="book"]');bk.disabled=v==="none";
-if(v==="none"&&s.way==="book"){s.way="";[].forEach.call(bk.parentNode.children,function(x){x.setAttribute("aria-pressed","false")})}}
-var n=!s.board?0:!s.way?1:!s.cls?2:3;show(n);
-if(n===3){sum.textContent=[names["board"+s.board],names["way"+s.way],"Class "+s.cls].join(" \u00b7 ");
-go.href="/?board="+s.board+"&way="+s.way+"&class="+s.cls}
-var t=steps[Math.min(n,3)];if(t&&t.scrollIntoView)t.scrollIntoView({behavior:"smooth",block:"start"})}
-document.querySelector(".start").addEventListener("click",function(e){var b=e.target.closest(".pick button");if(b&&!b.disabled)pick(b)});
-show(0)})();</script>"""
-
 def start_page():
-    title = 'Homeschooling in India: Start Here, Step by Step'
-    desc = cut("So you've decided to homeschool in India. Choose your board (NCERT, Cambridge, NIOS), how you want to learn, and your child's class, and get a plan. Free for the first week.", 158)
-    btn = lambda k, v, n, d: f'<button type="button" aria-pressed="false" data-k="{k}" data-v="{v}" data-n="{esc(n)}"><b>{esc(n)}</b><span>{esc(d)}</span></button>'
-    b = [f'<div class="start"><header class="chero"><p class="eyebrow">Homeschooling in India</p><h1>So you\'ve decided to homeschool. Now what?</h1>'
-         '<p class="lead">Three quick choices, then we set up your plan.</p></header>',
-         '<section class="step"><h2>1. Choose your board</h2><div class="pick">' + ''.join(btn('board', k, n, d) for k, n, d in BOARDS) + '</div></section>',
-         '<section class="step" hidden><h2>2. Choose how you will learn</h2><div class="pick">' + ''.join(btn('way', k, n, d) for k, n, d in WAYS) + '</div></section>',
-         '<section class="step" hidden><h2>3. Which class is your child in?</h2><div class="pick classes">' + ''.join(btn('cls', str(c), f'Class {c}', f'About age {ages[c]}') for c in CLASSES) + '</div></section>',
-         '<section class="step go" hidden><h2>Your start</h2><p class="sum" id="startSum"></p>'
-         '<ul class="pts"><li>Your first week planned, day by day.</li><li>A lesson, an activity and a worksheet ready for each day.</li><li>Free for the first week.</li></ul>'
-         '<a class="btn" id="startGo" href="/">Build my plan</a></section></div>',
-         f'<p class="note startmore">Want to read first? <a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a> · '
-         + ' · '.join(f'<a href="{class_path(c)}">Class {c}</a>' for c in CLASSES) + '</p>', START_JS]
+    title = 'Homeschooling in India: Start Here (Any Board, Any Method)'
+    desc = cut("Congratulations on choosing to homeschool. DeepKids Gurukul has the tools and content for any board and any method, structured or unschooling. Free for the first week.", 158)
+    b = ['<div class="start"><header class="chero"><p class="eyebrow">Homeschooling in India</p>'
+         '<h1>Congratulations on deciding to homeschool your child</h1>'
+         '<p class="lead">It will be a fulfilling journey for your family. DeepKids Gurukul has the tools and content you need for any board of your choice and for any method of learning, structured or unschooling. Let us hold your hand through the process.</p>'
+         '<p><a class="btn" href="/">Start your free week</a></p></header>',
+         '<section><h2>How we help you start</h2><ol class="pts">'
+         '<li><b>Tell us about your child.</b> Name, age and class, and what they love.</li>'
+         '<li><b>Choose your way.</b> Follow a board (NCERT / CBSE, Cambridge or NIOS) chapter by chapter, learn with DeepKids\' deep, structured units, or unschool and follow your child\'s curiosity with gentle suggestions.</li>'
+         '<li><b>Get your first week planned.</b> A lesson, an activity and a worksheet ready for each day, and you are in the app.</li></ol>'
+         '<p><a class="btn" href="/">Build my plan</a></p></section>',
+         '<section><h2>Any board, any method</h2>'
+         '<p>You do not need to decide everything today. Start with a board, or with none, and change it later. Structured days and unschooling can sit side by side, and every family\'s week looks different.</p>'
+         '<p>Each idea is told in full, with the different ways people have understood it side by side, so your child learns to think, not only to remember.</p></section>',
+         f'<p class="note startmore">Want to read first? <a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a> (the law, the boards, common questions) · '
+         + ' · '.join(f'<a href="{class_path(c)}">Class {c}</a>' for c in CLASSES) + '</p></div>']
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'WebPage', 'name': title, 'description': desc, 'url': SITE + GUIDE, 'inLanguage': 'en-IN', 'isPartOf': {'@type': 'WebSite', 'name': 'DeepKids Gurukul', 'url': SITE + '/'}},
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Homeschooling in India', 'item': SITE + GUIDE}]}]},

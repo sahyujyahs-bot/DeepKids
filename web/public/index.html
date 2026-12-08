@@ -363,7 +363,19 @@ main {
   transition: width 0.5s var(--ease-out);
 }
 #main.enter .track span {
-  animation: fillin 1.1s var(--ease-out) 0.3s both;
+  animation: fillin 1.4s var(--ease-out) 0.3s both;
+}
+#main.enter .track span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.7) 50%, transparent 70%) 130% 0 / 250% 100%;
+  animation: barshine 1s 1.3s ease-out both;
+}
+@keyframes barshine {
+  to {
+    background-position: -30% 0;
+  }
 }
 @keyframes fillin {
   0% {
@@ -3420,15 +3432,21 @@ a.btn {
 .exopt,
 .offer,
 .chip,
-.tcard {
+.tcard,
+.uw,
+button.card,
+.tile {
   transition: transform var(--t-fast) var(--ease-spring);
 }
 .iopt:active,
 .exopt:active,
 .menurow:active,
 .chip:active,
-.tcard:active {
-  transform: scale(0.97);
+.tcard:active,
+.uw:active,
+button.card:active,
+.tile:active {
+  transform: scale(0.95);
 }
 .tr.done .ck {
   animation: pop 0.35s ease;
@@ -5351,6 +5369,7 @@ strong {
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
 /* buttons: red = the one main action, .line = a second action, .green = done, .sm and .xs = sizes */
 .btn {
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -5397,9 +5416,10 @@ strong {
   border: 1.5px solid var(--ink) !important;
 }
 .btn:active {
-  transform: scale(0.96);
+  transform: scale(0.9);
 }
 .link {
+  white-space: nowrap;
   background: 0 0;
   border: 0;
   padding: 0;
@@ -6040,18 +6060,6 @@ header.top #backTop {
 .rsbody b {
   font: 600 var(--fs-5) / 1.25 var(--display);
 }
-.rslike {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  width: 40px;
-  height: var(--tap);
-  border: 0;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.92);
-  font-size: var(--fs-6);
-  cursor: pointer;
-}
 .rstop {
   display: grid;
   gap: 6px;
@@ -6468,8 +6476,7 @@ header.top #backTop {
 }
 .thero p {
   display: flex;
-  flex-wrap: nowrap;
-  overflow: hidden;
+  flex-wrap: wrap;
   font: 700 var(--fs-3) / 1.5 var(--body);
   color: var(--ink);
   margin-top: 4px;
@@ -7776,21 +7783,41 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 104px minmax(0, 1fr);
+  grid-template-columns: 28px minmax(0, 1fr) auto;
   align-items: center;
   gap: 8px;
   padding: 8px 0;
   border-bottom: 1px solid var(--line);
 }
 .lvrow .row {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+.lvlrow {
   flex-wrap: nowrap;
   gap: 4px;
 }
-.lvrow .chip {
+.lvlrow .chip {
   flex: 1 1 0;
   min-width: 0;
   padding-inline: 0;
+}
+.lvlchip {
+  flex-direction: column;
+  gap: 0;
+  height: auto;
+  padding: 8px 10px;
   justify-content: center;
+  line-height: 1.2;
+  border-radius: 10px !important;
+}
+.lvlchip small {
+  font-weight: 500;
+  font-size: var(--fs-2);
+}
+.lvrow > .xs {
+  grid-column: 3;
+  grid-row: 1;
 }
 /* sign-up: subjects and classes stand out as the one thing to check */
 .obcard {
@@ -7805,6 +7832,28 @@ select.inp {
 }
 .obct {
   font-size: var(--fs-6);
+}
+.obset {
+  display: grid;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.obsethead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 0;
+  text-align: left;
+  font: 600 var(--fs-4) var(--body);
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.obgrp {
+  margin-top: 4px;
 }
 .subjtick {
   display: grid;
@@ -8151,11 +8200,17 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 @keyframes navhop {
   0% {
-    transform: scale(0.6);
+    transform: scale(0.4);
   }
-  45% {
-    transform: translateY(-8px) scale(1.3) rotate(-8deg);
+  40% {
+    transform: translateY(-14px) scale(1.5) rotate(-12deg);
   }
+  70% {
+    transform: translateY(2px) scale(0.95) rotate(4deg);
+  }
+}
+.nav button:active svg {
+  transform: scale(0.7);
 }
 .chero::before {
   content: "";
@@ -8215,6 +8270,397 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     background-position: -30% 0;
   }
 }
+
+/* Today for Unschooling: a board of widgets in two columns, each a different height */
+.uwhi {
+  font-size: var(--fs-6);
+}
+.uwall {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: start;
+  margin-top: 12px;
+}
+.uwcol {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.uw {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  text-align: left;
+  overflow: hidden;
+  border: 0;
+  border-left: 6px solid var(--c, transparent);
+  background: color-mix(in srgb, var(--c, var(--surface)) 11%, var(--surface));
+}
+.uw b {
+  font: 700 var(--fs-5) / 1.2 var(--body);
+}
+.uw-unit {
+  position: relative;
+  padding: 0;
+  gap: 0;
+}
+.uw-unit img {
+  width: 100%;
+  object-fit: cover;
+}
+.uw-unit.shape0 img {
+  aspect-ratio: 4 / 3;
+}
+.uw-unit.shape1 img {
+  aspect-ratio: 1;
+}
+.uw-unit.shape2 img {
+  aspect-ratio: 4 / 5;
+}
+.uwb {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px 14px;
+}
+.uw-more {
+  background: var(--sunk);
+  box-shadow: none;
+}
+.uw-joke {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  border-left: 0;
+}
+.uw-joke .joke {
+  width: 100%;
+}
+.uw-paper {
+  padding: 0;
+}
+.uwchip {
+  gap: 4px;
+}
+.uwlist {
+  display: grid;
+  gap: 12px;
+}
+.uwdays {
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+/* the interests bar: sits above the menu while the board scrolls, and opens the list */
+.uwbar {
+  position: sticky;
+  bottom: calc(92px + env(safe-area-inset-bottom, 0));
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 16px 0 90px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: 0 10px 26px -10px rgba(43, 35, 64, 0.45);
+  font: inherit;
+  color: var(--ink);
+}
+.uwbarbtn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  color: var(--aqua);
+  font-weight: 700;
+}
+.intbox .inp {
+  flex: 1;
+  min-width: 0;
+}
+
+.uwtools {
+  align-items: center;
+  margin-top: 12px;
+}
+.uwopen {
+  display: grid;
+  width: 100%;
+  text-align: left;
+}
+.uwno {
+  justify-self: end;
+  padding: 0 14px 10px;
+}
+.uwacts {
+  gap: 8px;
+}
+.uwacts .uwno {
+  align-self: center;
+  padding: 4px 0 0;
+}
+
+/* Build my plan: shown the moment the button is pressed, while the plan is made */
+.building {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: var(--bg);
+}
+.buildmsgs {
+  display: grid;
+  height: 1.6em;
+  color: var(--muted);
+}
+.buildmsgs span {
+  grid-area: 1 / 1;
+  opacity: 0;
+  animation: buildmsg 6s infinite;
+}
+.buildmsgs span:first-child {
+  opacity: 1;
+}
+.buildmsgs span:nth-child(2) {
+  animation-delay: 2s;
+}
+.buildmsgs span:nth-child(3) {
+  animation-delay: 4s;
+}
+@keyframes buildmsg {
+  0%,
+  33% {
+    opacity: 1;
+  }
+  38%,
+  100% {
+    opacity: 0;
+  }
+}
+.buildbar {
+  width: min(260px, 70vw);
+  height: 8px;
+  border-radius: 8px;
+  background: var(--sunk);
+  overflow: hidden;
+}
+.buildbar::after {
+  content: "";
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: 8px;
+  background: var(--sun);
+  animation: buildslide 1.2s ease-in-out infinite;
+}
+@keyframes buildslide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(260%);
+  }
+}
+
+/* the Unschooling board and day list: widgets pop in one after another, and answer a touch */
+#main.enter :is(.uwcol, .uwlist) > * {
+  animation: dkpop 0.75s var(--ease-spring) both;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(2) {
+  animation-delay: 0.14s;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(3) {
+  animation-delay: 0.28s;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(4) {
+  animation-delay: 0.42s;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(n + 5) {
+  animation-delay: 0.56s;
+}
+@keyframes dkpop {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.82) rotate(-2.5deg);
+  }
+  60% {
+    transform: translateY(-6px) scale(1.04) rotate(0.5deg);
+  }
+}
+.uwacts .btn:not(.soft) {
+  animation: dkbeat 2.2s ease-in-out infinite;
+}
+@keyframes dkbeat {
+  0%,
+  55%,
+  100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.07);
+  }
+}
+.uwbarbtn svg {
+  animation: dknudge 1.3s ease-in-out infinite;
+}
+@keyframes dknudge {
+  50% {
+    transform: translateX(5px);
+  }
+}
+[data-act="uwshuffle"] svg {
+  transition: transform 0.5s var(--ease-spring);
+}
+[data-act="uwshuffle"]:active svg {
+  transform: rotate(360deg);
+}
+/* the Build my plan screen: three cards stack up while sparkles twinkle */
+.buildgfx {
+  position: relative;
+  width: 150px;
+  height: 120px;
+}
+.buildgfx i {
+  position: absolute;
+  left: 25px;
+  width: 100px;
+  height: 62px;
+  border-radius: 14px;
+  background: var(--c);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  animation: buildcard 3s ease-in-out infinite;
+}
+.buildgfx i:nth-child(1) {
+  --c: var(--sun);
+  top: 48px;
+}
+.buildgfx i:nth-child(2) {
+  --c: var(--aqua);
+  top: 26px;
+  animation-delay: 0.4s;
+}
+.buildgfx i:nth-child(3) {
+  --c: var(--peri);
+  top: 4px;
+  animation-delay: 0.8s;
+}
+@keyframes buildcard {
+  0% {
+    opacity: 0;
+    transform: translateY(46px) scale(0.7) rotate(-8deg);
+  }
+  20%,
+  70% {
+    opacity: 1;
+    transform: none;
+  }
+  90%,
+  100% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+.buildgfx span {
+  position: absolute;
+  color: var(--sun);
+  font-size: var(--fs-6);
+  animation: twinkle 1.4s ease-in-out infinite;
+}
+.buildgfx span:nth-child(4) {
+  left: 4px;
+  top: 8px;
+}
+.buildgfx span:nth-child(5) {
+  right: 2px;
+  top: 30px;
+  animation-delay: 0.5s;
+}
+.buildgfx span:nth-child(6) {
+  left: 12px;
+  bottom: 4px;
+  animation-delay: 0.9s;
+}
+/* turned off in App settings */
+.still *,
+.still *::before,
+.still *::after {
+  animation: none !important;
+  transition: none !important;
+}
+.wbopen {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+}
+
+/* the heart: plain, no circle. White with a soft shadow over a picture; red and filled when liked */
+.likebtn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+}
+.likebtn svg {
+  width: 30px;
+  height: 30px;
+  fill: rgba(0, 0, 0, 0.2);
+  stroke-width: 2.2;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.55));
+  transition: transform var(--t-med) var(--ease-spring);
+}
+.likebtn[aria-pressed="true"] svg {
+  fill: var(--tang);
+  animation: heartpop 0.5s var(--ease-spring);
+}
+.likebtn:active svg {
+  transform: scale(0.7);
+}
+@keyframes heartpop {
+  0% {
+    transform: scale(0.5);
+  }
+  60% {
+    transform: scale(1.35);
+  }
+}
+.fxhd .fxlike {
+  top: calc(env(safe-area-inset-top, 0) + 24px);
+  right: 82px;
+}
+/* beside the read-aloud button in a sheet's header: on plain paper, so ink, not white */
+.likebtn.inkheart {
+  position: static;
+  color: var(--ink);
+}
+.likebtn.inkheart svg {
+  fill: none;
+  filter: none;
+}
+.likebtn.inkheart[aria-pressed="true"] svg {
+  fill: var(--tang);
+  stroke: var(--tang);
+}
 </style>
 <style>html,body{margin:0;background:var(--bg,#FFF6EC)}#dkLoading{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}</style>
 </head>
@@ -8247,9 +8693,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="4540003ed859d02b11";window.DK_APPV="4540003ed8";window.DK_DATAV="59d0c7c69e";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=4540003ed859d02b11"></script>
+<script>window.DK_BUILD="0d72ea9a495283055e";window.DK_APPV="0d72ea9a49";window.DK_DATAV="528315131a";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=0d72ea9a495283055e"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=4540003ed859d02b11"></script>
+<script src="/platform.js?v=0d72ea9a495283055e"></script>
 </body>
 </html>

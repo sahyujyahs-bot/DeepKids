@@ -90,15 +90,5 @@ ul.pts { margin: 6px 0; padding-left: 22px; }
   body.mid .inside { grid-template-columns: 1fr 1fr; }
   body.mid .qlist { columns: 2; column-gap: 28px; }
 }
-/* The start page, /homeschooling-in-india/: three choices, then the app */
-.pick { display: grid; gap: 10px; margin-top: 10px; }
-.pick button { display: block; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--surface); border: 2px solid var(--rule); border-radius: 14px; padding: 12px 16px; cursor: pointer; }
-.pick button b { display: block; font-size: 18px; }
-.pick button span { color: var(--muted); font-size: 15px; }
-.pick button[aria-pressed="true"] { border-color: var(--margin); background: #fff3f1; }
-.pick button:disabled { opacity: 0.45; cursor: not-allowed; }
-.pick.classes { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
-.step[hidden] { display: none; }
-.step.go { background: var(--surface); border: 1px solid var(--rule); border-radius: 18px; padding: 18px 20px; }
-.sum { font-weight: 700; font-size: 19px; margin: 0 0 6px; }
+/* The start page, /homeschooling-in-india/ */
 .startmore { margin-top: 36px; }
