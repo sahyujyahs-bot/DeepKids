@@ -325,7 +325,7 @@
           "kind": "do",
           "title": "Add lengths (page 90)",
           "mins": 10,
-          "do": "Read 6.9 on page 90. Add 15 m 45 cm and 14 m 20 cm: centimetres first (65), then metres (29). Answer 29 m 65 cm. Then try 23 m 35 cm + 44 m 55 cm: 67 m 90 cm. Then a carry: 45 m 56 cm + 66 m 25 cm: centimetres 81, metres 111. Ask 'When do we carry?' (When the centimetres are 100 or more.) Ask 'Why 100, not 10?' (100 cm make a metre.)"
+          "do": "Read 6.9 on page 90. Add 15 m 45 cm and 14 m 20 cm: centimetres first (65), then metres (29). Answer 29 m 65 cm. Then try 23 m 35 cm + 44 m 55 cm: 67 m 90 cm. Then a carry: 45 m 56 cm + 66 m 75 cm: centimetres 131, so write 31 and carry 1 metre; metres 112. Answer 112 m 31 cm. Ask 'When do we carry?' (When the centimetres are 100 or more.) Ask 'Why 100, not 10?' (100 cm make a metre.)"
         },
         {
           "kind": "do",
@@ -371,7 +371,7 @@
           "why": "Your child adds metres and centimetres, centimetres first, and sees when to carry.",
           "steps": [
             "Add 15 m 45 cm and 14 m 20 cm: 29 m 65 cm.",
-            "Try 23 m 35 cm + 44 m 55 cm: 67 m 90 cm. Then with a carry: 45 m 56 cm + 66 m 25 cm: 112 m 81 cm.",
+            "Try 23 m 35 cm + 44 m 55 cm: 67 m 90 cm. Then with a carry: 45 m 56 cm + 66 m 75 cm: 112 m 31 cm.",
             "Ask: \"When do we carry? Why 100, not 10?\""
           ]
         },
@@ -495,7 +495,7 @@
           "kind": "do",
           "title": "Add weights (page 93)",
           "mins": 10,
-          "do": "Read 6.12 on page 93. Add 25 kg 150 g and 45 kg 450 g: grams first, 600; then kilograms, 70. Answer 70 kg 600 g. Then with a carry: 37 kg 350 g + 42 kg 275 g = 79 kg 625 g. Ask 'When do we carry?' (When grams reach 1000.) Ask 'Why 1000?' (1000 g make a kilogram.)"
+          "do": "Read 6.12 on page 93. Add 25 kg 150 g and 45 kg 450 g: grams first, 600; then kilograms, 70. Answer 70 kg 600 g. Then with a carry: 37 kg 350 g + 42 kg 775 g = 80 kg 125 g. Ask 'When do we carry?' (When grams reach 1000.) Ask 'Why 1000?' (1000 g make a kilogram.)"
         },
         {
           "kind": "do",
@@ -534,7 +534,7 @@
           "why": "Your child adds kilograms and grams, grams first, and sees when to carry.",
           "steps": [
             "Add 25 kg 150 g and 45 kg 450 g: 70 kg 600 g.",
-            "Then with a carry: 37 kg 350 g + 42 kg 275 g = 79 kg 625 g.",
+            "Then with a carry: 37 kg 350 g + 42 kg 775 g = 80 kg 125 g.",
             "Ask: \"When do we carry? Why 1000?\""
           ]
         },
@@ -667,7 +667,7 @@
           "kind": "do",
           "title": "Add litres (page 96)",
           "mins": 8,
-          "do": "Read 6.15 on page 96. Add 45 L 250 mL and 22 L 125 mL: millilitres first, 375; litres, 67. Answer 67 L 375 mL. Then with a carry: 47 L 475 mL + 37 L 290 mL = 84 L 765 mL. Ask 'When do we carry?' (When millilitres reach 1000.)"
+          "do": "Read 6.15 on page 96. Add 45 L 250 mL and 22 L 125 mL: millilitres first, 375; litres, 67. Answer 67 L 375 mL. Then with a carry: 47 L 475 mL + 37 L 790 mL = 85 L 265 mL. Ask 'When do we carry?' (When millilitres reach 1000.)"
         },
         {
           "kind": "do",
@@ -707,7 +707,7 @@
           "why": "Your child adds litres and millilitres, millilitres first.",
           "steps": [
             "Add 45 L 250 mL and 22 L 125 mL: 67 L 375 mL.",
-            "Then with a carry: 47 L 475 mL + 37 L 290 mL = 84 L 765 mL.",
+            "Then with a carry: 47 L 475 mL + 37 L 790 mL = 85 L 265 mL.",
             "Ask: \"When do we carry?\" (When millilitres reach 1000.)"
           ]
         },

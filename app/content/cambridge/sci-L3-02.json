@@ -251,7 +251,7 @@
           "k": "do",
           "tag": "stick",
           "ref": "e1",
-          "why": "Your child starts a seven-day test of what sugary and fizzy drinks do to an eggshell, which is like a tooth."
+          "why": "Your child starts a seven-day test of what sugary and fizzy drinks do to an eggshell, which is a bit like a tooth."
         },
         {
           "k": "do",
@@ -524,7 +524,7 @@
             "Put 5 raisins in a glass of water and 5 on a dry plate.",
             "Ask: \"What will happen to the raisins in water?\"",
             "Look after 30 minutes and before bed.",
-            "Say: a raisin is a grape that has lost almost all its water."
+            "Say: a raisin is a grape that has lost much of its water."
           ]
         },
         {
@@ -882,7 +882,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"What is a good time to go to bed?\"",
-          "why": "Your child works it out: school children need 10 to 12 hours of sleep, so count back from the time they must wake up.",
+          "why": "Your child works it out: school children need 9 to 12 hours of sleep, so count back from the time they must wake up.",
           "good": "\"If I wake at 6:30, I should be asleep by 8:30.\""
         },
         {

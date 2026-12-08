@@ -416,14 +416,14 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Where does our food come from?\"",
-          "why": "Your child traces food back to plants: rice, dal and vegetables come from plants, and milk, eggs and fish from animals that ate plants.",
+          "why": "Your child traces food back to plants: rice, dal and vegetables come from plants, and milk, eggs and fish from animals that ate plants or other animals.",
           "good": "\"From plants, and from animals that ate plants.\""
         },
         {
           "k": "ask",
           "tag": "deep",
           "q": "\"Plants make their own food. Who makes the food that people and animals eat?\"",
-          "why": "Your child sees that all our food starts with plants using sunlight, so living things depend on each other.",
+          "why": "Your child sees that nearly all the food we eat starts with plants using sunlight, so living things depend on each other.",
           "open": true,
           "next": "Follow one meal, such as dal rice, back to the sun."
         }
@@ -941,7 +941,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Woese grouped microbes by what was inside them, not by what they looked like. Why might two things that look alike belong in different groups? Can you think of an animal that looks like a fish but is not one?\"",
-          "when": "Tell them: in 1977 Carl Woese compared a molecule found inside the cells of many tiny living things. He and George Fox found that some, which lived in places like hot springs and the mud of rice fields and looked just like bacteria, were completely different inside.",
+          "when": "Tell them: in 1977 Carl Woese compared a molecule found inside the cells of many tiny living things. He and George Fox found that some, which lived in places like swamps and the mud of rice fields and looked just like bacteria, were completely different inside.",
           "why": "Your child sees that looks can fool us, and that new evidence can change the groups scientists use. A whale or a dolphin looks like a fish but is a mammal.",
           "open": true
         }
