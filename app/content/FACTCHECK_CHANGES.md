@@ -1,0 +1,263 @@
+# Fact-check changes to board chapter items
+
+One line per change: file | day | was | now | why
+
+- math-L1-04.json | day 7 | was: "by about 500 CE" (place-value writing with zero in India) | now: "by about 600 CE" | earlier date not certain for zero with places; 600 is safe
+- math-L1-06.json | day 1 | was: "Farmers, many of them women, grow most of the food in India" | now: "grow the food we eat in India" | "most" is a contested claim
+- app/content/ncert/math-L1-11.json | day 5 | was: "Each kind of being grows a number of legs that stays the same... The animals do not do the sums" | now: insects grow six legs; "We cannot say whether the animals know the number" | open question, so the why must not settle it; "each kind of being" was too broad (millipedes vary)
+- math-L1-13.json | day 2 | was: 3 cycles or 2 autos, autos have 8 wheels | now: 3 cycles or 2 cars, cars have 8 | autos have 3 wheels, so 2 autos = 6 (answer was wrong)
+- math-L2-01.json | day 1 | was: chappal why asserted eight single and four pairs | now: "If there are eight chappals..." | count unknown
+- math-L2-02.json | day 5 | was: "In 2016 a review said the question was still not settled" | now: "Scientists are still studying it" | unsure of the 2016 review
+- math-L2-02.json | day 5 | was: Birkhead found circle often wider than ledge; in 2018 pointed eggs sit steadier | now: tested, does not explain shape well; pointed eggs may sit steadier | details not certain
+- math-L2-05.json | day 6 | was: counts creases... number doubles | now: new creases double each time: 1, 2, 4 | total creases go 1, 3, 7; only the new ones double
+- math-L2-05.json | day 5 | was: straight spokes and curved spirals in a spider's web | now: straight spokes and a spiral thread | web's capture spiral is made of straight segments; avoid false claim
+- math-L2-06.json | day 11 | was: wrote the Lilavati in 1150 CE | now: wrote the Siddhanta Shiromani in 1150 CE; its first part, the Lilavati | matches linked voice, exact
+- math-L2-07.json | day 4 | was: Why do people all over the world use the same metre? (why: anywhere we measure) | now: so many countries; wherever the same measure is used | not every country uses the metre
+- math-L2-07.json | day 3 | was: nobody knows how it feels to be an ant | now: nobody knows what being an ant is like | living being not "it"
+- math-L2-09.json | day 2 | was: Koothir (the early cool season) | now: Koothir (autumn) | uncertain season gloss
+- math-L2-11.json | day 7 | was: wheel that makes all vehicles run | now: many vehicles | false generalisation
+- math-L3-01.json | day 1 | was: matched one to one for tens of thousands of years | now: for a very long time | cannot vouch for figure
+- math-L3-01.json | day 6 | was: The longest village name is Venkatanarasimharajuvaripeta | now: One very long place name is ... | superlative unsure
+- math-L3-02.json | day 5 | was: bricks are square | now: bricks have flat faces | bricks are cuboids
+- math-L3-02.json | day 6 | was: a cube needs 8 small cubes | now: a cube bigger than one die needs 8 | exactness
+- math-L3-03.json | day 4 | was: "Why did almost all peoples choose ten" | now: "Why did so many peoples choose ten" | contradicts the note that some peoples chose 20
+- math-L3-03.json | day 8 | was: "the whole world uses it" | now: "most of the world uses it" | overstated
+- math-L3-05.json | day 1 | was: "first makers of kolam were women" | now: "kolam has long been drawn by women" | origin cannot be vouched for
+- math-L3-05.json | day 7 | was: Mundurukú "about two times in three" | now: "well above chance" | exact figure not certain
+- math-L3-05.json | day 8 | was: "A 2016 review said the question is not settled." | now: "Researchers still do not agree." | citation not certain
+- math-L3-12.json | day 6 | was: "worth of a coin is a promise people keep with each other, not something in the metal" | now: "worth of a coin depends on people agreeing to trust it, not only on the metal" | silver punch-marked coins had metal value, so "not in the metal" was too absolute
+- math-L3-13.json | day 8 | was: Sun, Moon, water and sand for thousands of years | now: Sun, Moon and water, and in more recent times sand | sand glasses are not thousands of years old
+- math-L3-14.json | day 2 | was: in a symmetrical string the beads match in pairs | now: ...string laid out in a row... | a round mala can have beads on the line of symmetry
+- math-L3-14.json | day 3 | was: later scholars who wrote the rules are better known | now: their names are rarely written down | unsure claim
+- math-L3-14.json | day 6 | was: biologists still asking why | now: have ideas, still working out whole story | not to imply no explanations exist
+- math-L4-03.json | day 3 | was: fewest: 3 tens, 1 five, 1 one | now: fewest with Rs 1, 2, 5, 10: ... | a Rs 20 note would need fewer
+- math-L4-03.json | day 3 | was: people chose values so any amount can be made with few pieces | now: values let us make most amounts with few pieces | unsure claim about why chosen
+- math-L4-04.json | day 6 | was: Aryabhata ... "who lived near modern Patna" | now: "who, by tradition, lived near modern Patna" | his home is traditional, not certain
+- math-L4-05.json | day 8 | was: Bakhshali "Experts date it to the first centuries CE" | now: radiocarbon tests in 2017 dated its pages from about 3rd to 10th century CE, still argued | first-centuries dating is not certain
+- math-L4-06.json | day 7 | was: "every builder used his own foot" | now: "their own foot" | gendered wording
+- math-L4-10.json | day 5 | was: living beings that find their way home by counting steps | now: ...that seem to find their way home by counting steps | counting is the leading explanation, not settled
+- math-L4-13.json | day 7 | was: snake boats (vallam kali) 30 to 35 metres long, rowed by 64 to 128 people | now: snake boats (chundan vallam) are very long boats rowed by dozens of people | vallam kali is the race not the boat; numbers not certain
+- math-L4-13.json | day 9 | was: first journey on 12 October 1912 | now: first journey, in 1912 | exact date not certain
+- math-L5-01.json | day 4 | was: "17 is close to 0 in hundreds, and 17 hundreds are close to 4,000." | now: 17 is less than 50, so nearest hundred is 4,000; closer to 4,000 than 5,000 | 17 hundreds was wrong
+- math-L5-01.json | day 6 | was: "Why do all the differences end at 9?" | now: "...are all in the 9 times table?" | differences (27, 36...) do not end in 9
+- math-L5-01.json | day 8 | was: "why can't we make it with 18?" | now: what happens to the count if a corner horse is not used | 18 is not shown impossible; total 20 = horses + corner horses
+- math-L5-02.json | day 5 | was: "how many halves make one whole? (3 and 1/2.)" | now: "how many whole parathas is that? (3 and 1/2.)" | question did not match answer
+- math-L5-03.json | day 8 | was: "table of chord lengths ... jya" | now: "half-chord lengths" | jya is the half-chord
+- math-L5-04.json | day 5 | was: "longest road in the world ... Talon-Sagres" | now: "The book describes a very long road..." | cannot vouch for "longest in the world"
+- math-L5-04.json | day 9 | was: "first Indian woman to climb five Himalayan peaks above 8,000 m" | now: "Indian mountaineer who has climbed several Himalayan peaks above 8,000 m" | unsure of "first"/"five"
+- math-L5-05.json | day 1 | was: "his own foot" | now: their own foot | gender-neutral
+- math-L5-05.json | day 4 | was: "Most seeds grow slowly at first and then faster" | now: growth can change day to day | unsettled generalisation
+- math-L5-05.json | day 8 | was: bat brain does not count in numbers | now: Say honestly that we do not know whether the bat's brain counts in num | unsettled claim stated as fact
+- math-L5-06.json | day 3 | was: "most zeros" (all have 3) | now: How many zeros will each answer have: | all five answers have three zeros
+- math-L5-07.json | day 1 | was: weaver "her"/"she" | now: A weaver must remember the pattern row after row. How do you think the | gender-neutral
+- math-L5-07.json | day 5 | was: "she" with no name | now: Why do you think Marjorie Rice, who was not a professional, found thin | pronoun had no referent
+- math-L5-07.json | day 9 | was: "a living thing" for a virus | now: Why would a virus use a shape like that? | whether viruses are living is debated
+- math-L5-07.json | day 9 | was: "the reason is something scientists are still studying" | now: Scientists have ideas, for example that a few kinds of protein can rep | more exact
+- math-L5-08.json | day 1 | was: 4 small marks = 250 g | now: If there are 3 small marks between 0 and 1 kg then each is 250 g (4 eq | 4 marks make 5 parts = 200 g
+- math-L5-08.json | day 8 | was: "which was changed in 2019" (the block?) | now: and in 2019 the kilogram was redefined from a constant of nature | definition changed, not the block
+- math-L5-12.json | day 4 | was: "The clock gives the same seconds to everyone" | now: "In daily life a clock gives the same seconds to everyone" | relativity, avoid false absolute
+- math-L5-13.json | day 2 | was: "10 are left: 2, 3, ... 29" | now: added that 1 is also left but not prime | sieve leaves 1 too
+- math-L5-13.json | day 3 | was: common multiples "go up in steps of the first one" | now: equal steps, each the size of the first common multiple | false for 2 and 3 (steps of 6)
+- math-L5-13.json | day 6 | was: "Cicadas stay under the ground for many years and come out together" | now: some kinds in North America, 13 or 17 years | only periodical cicadas do this
+- math-L5-15.json | day 6 | was: "first woman elected to the Royal Statistical Society, in 1858" | now: "...Statistical Society of London (now the Royal Statistical Society), in 1858" | the society was not yet "Royal" in 1858
+- sci-L3-03.json | day 3 | was: tulip bulb needs winter cold "so its flowers are not killed by frost and bees are out" | now: "so it flowers only after the winter has passed" | the purpose was a guess stated as fact
+- sci-L3-04.json | day 7 | was: "buds grow only on stems" | now: "buds are found on stems" | false absolute (a root such as sweet potato can also bear buds)
+- sci-L3-05.json | day 3 | was: Darwin "showed that they turn dead leaves into soil, when many gardeners thought worms were pests" | now: "showed how worms pull dead leaves underground and slowly mix and make soil" | gardener claim unvouched, wording made exact
+- sci-L3-05.json | day 7 | was: good answer "The air is still and cool so sound carries far..." | now: "Some think the still, cool air lets sound carry far..." | cause of dawn chorus is debated, not settled
+- sci-L3-06.json | day 2 | was: "Animals mostly do not hurt others unless they feel threatened." | now: "Animals that share our homes mostly do not hurt us unless they feel threatened." | false generalisation (predators)
+- sci-L3-08.json | day 3 | was: "For a hundred years people did not agree it was a taste." | now: "For many years many scientists did not agree it was a taste." | exact claim not certain
+- sci-L3-10.json | day 7 | was: scientists still argue / have not decided what glass is | now: amorphous solid, how it forms still studied | overstated as undecided
+- sci-L3-11.json | day 6 | was: scientists have not tested this much | now: we do not know how well this works | untrue-able claim about research
+- sci-L3-11.json | day 7 | was: People thought it must be weaker | now: question | unverifiable claim
+- sci-L3-12.json | day 5 | was: People called her ideas impractical, but today they are the law | now: court order led to 2000 MSW Rules | unverifiable story
+- sci-L3-12.json | day 7 | was: by one measure more than 50 | now: dozens to thousands depending on measure | exact figure not certain
+- sci-L4-01.json | day 3 | was: gives everyone the right to choose their work | now: every citizen, any profession | Article 19(1)(g) wording
+- sci-L4-01.json | day 4 | was: bamboo and stone bridge in two days...in a year | now: bamboo bridge together | invented specifics
+- sci-L4-02.json | day 4 | was: People said cheap surgery could not be good surgery | now: question only | unverifiable claim
+- sci-L4-03.json | day 2 | was: Fish and frogs live in water | now: Fish live in water, frogs both in water and on land | frogs are amphibious
+- sci-L4-03.json | day 2 | was: compare it with the palm squirrel | now: compare the two squirrels | living being called "it"
+- sci-L4-03.json | day 4 | was: Salim Ali never got a job he applied for | now: turned down for a government zoology job (no degree) | overstated, he held other jobs
+- sci-L4-03.json | day 4 | was: India's greatest bird scientist | now: one of India's greatest bird scientists | superlative
+- sci-L4-03.json | day 4 | was: its 'horn' / see what it eats | now: the 'horn' / what the crow eats | living beings called "it"
+- sci-L4-03.json | day 5 | was: will its mother leave it? / touched it | now: will the mother bird leave her chick? / touched the chick | living being "it"
+- sci-L4-03.json | day 8 | was: Carson showed in 1962 DDT thinned eggshells | now: warned in Silent Spring (1962) that pesticides such as DDT were harming birds | eggshell proof came from later work
+- sci-L4-04.json | day 2 | was: Jangarh Singh Shyam made Gond painting famous | now: helped make | overstated
+- sci-L4-04.json | day 5 | was: soaking wormwood in cold water | now: soaking in water and wringing out the juice | exact to the old text
+- sci-L4-04.json | day 6 | was: team led by Kathryn Nelson | now: team including Kathryn Nelson | she was first author, not leader
+- sci-L4-05.json | day 2 | was: umami foods incl. paneer | now: aged cheese (also good answer: mushrooms) | paneer is not a known umami food
+- sci-L4-05.json | day 3 | was: good answer "bajra keeps you warm" | now: removed | folk belief stated as fact
+- sci-L4-05.json | day 7 | was: idli and vada from the same batter | now: both from urad dal batter | idli batter has rice too
+- sci-L4-06.json | day 2 | was: What do you think it does for the grain? (earthworm) | now: she | living being "it"
+- sci-L4-07.json | day 8 | was: Sort the 14 objects (13 listed) | now: Sort the objects | inconsistent count
+- sci-L4-09.json | day 3 | was: Jaisalmer gets about 25 centimetres of rain | now: about 20 centimetres | Jaisalmer's yearly rain is about 20 cm, not 25
+- sci-L4-10.json | day 6 | was: puppets (Ravanachhaya) are made of thin, coloured leather | now: made of leather held against a lit white cloth, audience sees shadows | Ravanachhaya puppets are not coloured; it contradicted the "black shadows" line
+- sci-L5-01.json | day 7 | was: Kaibab: after hunters killed the hunters of the deer, deer ... starved | now: killed the deer's predators, ... many starved, other things changed too, details argued | the Kaibab story is oversimplified and disputed
+- sci-L5-02.json | day 4 | was: More than 900 dams store the Godavari's water | now: Many dams store the Godavari's water | number could not be vouched for
+- sci-L5-03.json | day 3 | was: a yeast cannot live in it | now: most microbes cannot live in it | some sugar-loving yeasts grow in honey
+- sci-L5-04.json | day 5 | was: first of its kind in India | now: first of its kind in South Asia | Ahmedabad plan was South Asia's first
+- sci-L5-06.json | day 1 | was: Andaman hornbill | now: Narcondam hornbill | no species named Andaman hornbill; Narcondam hornbill is endemic
+- sci-L5-07.json | day 4 | was: dirtiest city streets (ask+steps) | now: busy city streets | unsure of superlative
+- sci-L5-07.json | day 7 | was: clean energy does not make smoke or harmful waste | now: makes little smoke or harmful gas | absolute claim too strong
+- sci-L5-07.json | day 8 | was: It confirmed Sun surface 5,500 C | now: Using such methods, astronomers found... | overstated Saha's role
+- sci-L5-08.json | day 1 | was: Scientists have not yet followed wild bayas closely enough to say | now: still studying inborn vs learned | unsure claim
+- sci-L5-08.json | day 3 | was: India was the first country to grow cotton | now: book says..., others grew cotton early | contested first
+- sci-L5-08.json | day 4 | was: ahimsa silk in the early 2000s | now: 1990s | wrong date
+- sci-L5-09.json | day 7 | was: a little bigger than a pigeon | now: about the size of a pigeon | size
+- sci-L5-09.json | day 7 | was: tens of thousands were being netted for food each year | now: well over a hundred thousand were being netted for food in a | understated figure
+- sci-L5-10.json | day 3 | was: Potato, tomato, cashew, peanut, tea. | now: Potato, tomato, cashew, peanut. | tea is native to Assam
+- sci-L5-10.json | day 4 | was: near Peshawar in today's Pakistan | now: in a village near Mardan in today's Pakistan | wrong place
+- sci-L5-10.json | day 5 | was: Portuguese traders took Indian cows to Brazil, where | now: Indian cows were shipped to Brazil, mostly in the last 150 y | unsupported Portuguese traders claim
+- sci-L5-10.json | day 5 | was: tea (China), coffee (Ethiopia). | now: coffee (Ethiopia). | tea native to Assam
+- sci-L5-10.json | day 5 | was: Ask which things began in India: rice, mango, banana, pepper | now: Ask which things began in India: mango, black pepper, turmer | rice, banana, sugarcane origins not India alone
+- sci-L5-10.json | day 6 | was: Your child sees that the air under a glass jar traps heat, a | now: Your child sees that the air under a glass jar traps heat, w | jar and atmosphere work differently
+- sci-L5-10.json | day 6 | was: Say that carbon dioxide in the air traps heat in a similar w | now: Say that carbon dioxide in the air also traps heat, though i | jar blocks air flow, CO2 absorbs heat
+- sci-L5-08 | day 3 | NOTE: item title 'The 8,000-year-old cotton thread' not edited (titles out of scope); Mehrgarh thread is dated about 7,000 years, 6th millennium BCE.
+- math-L1-05.json | day 7 | was: first woman made a member of the Royal Statistical Society, in 1858 | now: ...the Statistical Society of London (now the Royal Statistical Society), in 1858 | the society was not yet "Royal" in 1858
+- math-L1-06.json | day 4 | was: good answer listed "A cloud, a feather, a pillow" as big and light | now: feather, pillow | a cloud is very heavy in total; not true as "light"
+- math-L2-01.json | day 2 | was: good "Because we have ten fingers" (settled) | now: "...or any other reason" | the origin of base ten is not settled
+- math-L2-01.json | day 9 | was: good "Because of our fingers" on an open question | now: "A common idea is our ten fingers, but any reason..." plus note that people also counted in other groups | open question must not be settled
+- math-L2-02.json | day 2 | was: The wheel is very old and people in many places ma | now: The wheel is very old, and nobody knows who made t | unsure that many places invented it
+- math-L2-02.json | day 4 | was: Your child learns that every flat shape is the fac | now: Your child learns that the flat faces of solids gi | overgeneralised
+- math-L2-02.json | day 7 | was: people everywhere choose symmetry | now: people in many places choose symmetry | overgeneralised
+- math-L2-03.json | day 3 | was: Say: nobody found the metre in nature. People agre | now: Say: people chose the size of the metre and agreed | the first metre was based on the Earth, so 'not in nature' misleads
+- math-L2-04.json | day 4 | was: A spoon's handle is its whole body, so it is hard  | now: A spoon's handle runs into its bowl, so it is hard | unclear false-ish claim
+- math-L2-06.json | day 1 | was: Say: that is how money began. | now: Say: many people think money began something like  | settled claim on open origin
+- math-L2-06.json | day 1 | was: Your child sees how money began as an agreement. | now: Your child sees how money can work as an agreement | settled claim on open origin
+- math-L2-06.json | day 6 | was: was always someone with power | now: was often someone with power | 'always' overclaim
+- math-L2-07.json | day 6 | was: Sawai Jai Singh II... built huge stone instruments to measure time more exactly than anyone before | now: ...to measure time and watch the sky | unprovable superlative
+- math-L2-07.json | day 6 | was: hour has 60 minutes... came from people in Babylon | now: comes from the sixties that people in Babylon counted in | the hour/minute split was made later; only the counting in sixties is Babylonian
+- math-L2-12.json | day 1 | was: Babylonians counted in twelves and sixties, "their choice" | now: Babylonians and the Egyptians, "their choices" | twelves came from Egypt as well; sixties from Babylon
+- math-L2-13.json | day 2 | was: Split a 1 kg bag in two and weigh two parts for 500 g | now: Split into four equal parts, weigh two together | halves alone gave 500 g each; step contradicted itself
+- math-L2-14.json | day 5 | was: Do not explain why. Say scientists are still finding out. | now: Say how a plant grows makes many of these numbers; look it up together | contradicted day 8 (growth explains many patterns); false "settled/unknown" claim
+- math-L3-01.json | day 8 | was: good "10, 20, 30" (twos only to 20) | now: "10 and 20." | 30 is not in the twos list counted to 20
+- math-L3-02.json | day 5 | was: "real living things are nearly symmetrical" | now: "many living things, such as butterflies, are nearly symmetrical" | overgeneralised
+- math-L3-02.json | day 5 | was: "Faces, hands and leaves are nearly symmetrical" | now: "Faces, leaves and butterfly wings are..." | a single hand is not mirror-symmetrical
+- math-L3-03.json | day 5 | was: good "mango or a banana plant" (slow growers) | now: "mango or a peepal" | banana plants fruit within a year, not slow
+- math-L3-04.json | day 13 | was: "digits of multiples of 9 always add up to 9" | now: "...multiples of 9 up to 90 always add up to 9" | false beyond 90 (99 gives 18); matches the activity's steps
+- math-L3-07.json | day 13 | was: "...and mathematicians are still finding new kinds of numbers." | now: "There are infinitely many." | unvouched claim removed
+- math-L3-08.json | day 2 | was: kolams "made by women at home every morning... passed from mother to daughter" | now: "made at home every morning, mostly by women... passed from one generation to the next" | over-generalised
+- math-L4-01.json | day 5 | was: "cicadas come up... every 13 or 17 years" | now: "some cicadas in North America come up..." | only periodical cicadas do this
+- math-L4-03.json | day 5 | was: swarm flies to the place with most dancers | now: place that more and more scouts dance for | bee decision is by growing support/quorum, not a simple count of dancers
+- math-L4-04.json | day 3 | was: numbers for debts, calling them negative | now: numbers for debts and numbers for fortunes | Brahmagupta's terms were debt and fortune, not "negative"
+- math-L4-08.json | day 1 | was: "5 marks between 500 and 1000, each is 100" | now: "4 marks, 5 gaps" (good: "5 gaps") | 5 marks make 6 gaps, so 100 mL each was wrong
+- math-L5-01.json | day 5 | was: desert ants "happy with rounded answers" | now: "keep track of their steps" | unsupported claim
+- math-L5-01.json | day 8 | was: "Ten is a choice that fits our ten fingers" | now: "probably because we have ten fingers" | origin is a hypothesis
+- math-L5-02.json | day 2 | was: "Most people find an equilateral triangle the hardest to draw" | now: "Why can an equilateral triangle be hard to draw exactly?" | unsupported claim
+- math-L5-03.json | day 8 | was: big primes "hard to find from their product" | now: multiplying is easy, finding the two primes again is hard | accuracy
+- math-L5-03.json | day 10 | was: Ramanujan "no university degree" | now: "when he began" | he received a BA by research in 1916
+- math-L5-04.json | day 4 | was: good "The median, because most months had some rain." | now: added "But the mode is true too: it was dry more often than any other amount." | question is open; good answer must not settle it
+- math-L5-04.json | day 6 | was: good "The median, because most raised less than $9." | now: "The median is fairer... The mode is true too: more children raised $9 than any other amount." | open question; good answer must not settle it
+- app/content/cambridge/math-L5-12.json | day 5 | was: Crimean War (1854 to 1856); most soldiers died of disease | now: (1853 to 1856); most of the soldiers who died, died of disease | war began 1853; not most soldiers died, most deaths were from disease
+- app/content/cambridge/math-L5-16.json | day 7 | was: "Greenwich was chosen by a vote of countries that were then powerful." | now: "Greenwich was chosen in 1884 by a vote of countries at a conference, and most of them were powerful then." | not all voters were powerful; date added
+- app/content/cambridge/math-L5-17.json | day 1 | was: "The abacus is the earliest recorded calculating device" | now: "The abacus is one of the oldest calculating tools" | earliest claim not certain
+- app/content/cambridge/math-L5-17.json | day 3 | was: "multiplying in any order gives the same answer, which is the associative law" | now: "multiplying in any grouping ..." | associative law is about grouping, not order
+- sci-L1-01.json | day 10 | was: A virus cannot eat, grow or breathe on its own. But inside a living ce | now: Viruses cannot eat, grow or breathe on their own. But inside a living  | viruses are not 'it'
+- sci-L1-01.json | day 10 | was: such as "it cannot do anything on its own" or "it makes copies, so it  | now: such as "viruses cannot do anything on their own" or "they make copies | viruses are not 'it'
+- sci-L1-01.json | day 11 | was: "Why can't a frog live in the desert?" | now: "Why are frogs hard to find in a desert?" | some desert frogs exist; premise was false
+- sci-L1-01.json | day 11 | was: "Its skin must stay damp and it lays its eggs in water." | now: "Most frogs need damp skin and lay their eggs in water." | true for most frogs only
+- sci-L1-01.json | day 11 | was: Some snakes do live in ponds. Accept that if your child explains it. | now: A few frogs live in deserts: they dig down and wait underground for th | true fact replaces odd note
+- sci-L1-02.json | day 5 | was: It grows from a seed smaller than a mustard seed. | now: It grows from a tiny seed. | size comparison not certain
+- sci-L1-02.json | day 5 | was: with a willow in about 1600 | now: with a willow tree in the 1600s | date not certain
+- sci-L1-04.json | day 7 | was: "No. It only tells us if something has iron in it." | now: "No. It only tells us if something has iron in it, or a few other magn | nickel and cobalt are magnetic too
+- sci-L1-06.json | day 7 | was: "in Rome in the 1640s a bell was hung in a tube" | now: "around 1650 in Rome a bell..." | Kircher's bell experiment is dated about 1650, not the 1640s
+- sci-L2-03.json | day 13 | was: "(It used up the oxygen in the jar.)" | now: "(The air left in the jar had too little oxygen to keep it burning.)" | a flame goes out before all oxygen is used up
+- sci-L2-05.json | day 0 | was: ...fireworks, the Moon. | now: ...fireworks. | the Moon makes no light, contradicts the lesson
+- sci-L2-05.json | day 10 | was: Some thought it was a kind of air.  | now:  | unvouched claim removed
+- sci-L3-02.json | day 4 | was: a grape that has lost almost all its water | now: a grape that has lost much of its water | raisins keep some water; "almost all" overstated
+- sci-L3-02.json | day 8 | was: 10 to 12 hours | now: 9 to 12 hours | recommended range for ages 6-12 is 9-12 hours
+- sci-L3-02.json | day 1 | was: which is like a tooth | now: which is a bit like a tooth | eggshell is not the same material as tooth enamel
+- sci-L3-03.json | day 3 | was: all our food starts with plants using sunlight | now: nearly all the food we eat starts with plants using sunlight | not all food (e.g. fungi, deep-sea life) starts with plants
+- sci-L3-03.json | day 3 | was: from animals that ate plants. | now: from animals that ate plants or other animals. | fish and some animals eat other animals
+- sci-L3-03.json | day 9 | was: hot springs and the mud of rice fields | now: swamps and the mud of rice fields | the 1977 microbes were methane-makers from muddy places, not hot springs
+- sci-L3-04.json | day 6 | was: far galaxy light left "before there were any people" | now: "long before humans like us existed" | Andromeda light is ~2.5 million years old, so "any people" was not certain
+- sci-L3-04.json | day 5 | was: Ikeda "noticed this taste first" | now: "named this taste in 1908" | "first" cannot be vouched for
+- sci-L3-05.json | day 9 | was: capillary action "is also how plants pull water up their stems" | now: "also helps plants move water up their stems" | plants' main driver is transpiration pull, so too simple
+- sci-L4-01.json | day 12 | was: vaccines tested "on adult volunteers" | now: "on volunteers who agree, and for children a parent agrees too" | children's vaccines are tested on children
+- sci-L4-02.json | day 1 | was: good "Yes, stored energy." for still ball/biscuits/matchstick | now: biscuits and matchstick have stored energy; still ball little unless lifted | a still ball on the ground has little stored energy
+- sci-L4-03 | day 3 | was: look at milk with a magnifier | now: microscope | a hand magnifier cannot show the jiggling fat droplets
+- sci-L4-04 | day 3 | was: "once thought ~5000 C, new tests ~6000 C" | now: estimates have ranged 5000-6000 C and changed | the old/new claim was not certain
+- sci-L4-04 | day 5 | was: no volcanoes in much of Africa and northern Europe | now: most of Australia and most of Brazil | East Africa and Iceland have volcanoes
+- sci-L4-04 | day 7 | was: Nepal 2015 killed more than 9000 | now: nearly 9000 | official toll is about 8,960
+- sci-L4-04 | day 8 | was: Haicheng quake struck the next day | now: that evening | it struck the same day as the evacuation order
+- sci-L4-04 | day 12 | was: money plant from South-East Asia | now: South-East Asia and the Pacific islands | native range
+- sci-L4-04 | day 14 | was: "It reaches deep inside flowers" (beak) | now: "The beak reaches..." | unclear pronoun for a living bird
+- sci-L4-05 | day 4 | was: mirror reverses left and right | now: image is flipped, writing looks backwards | false simplification
+- sci-L4-05 | day 6 | was: Earth takes 365 1/4 days | now: about 365 1/4 days | not exact
+- sci-L4-05 | day 13 | was: Venus phases can only happen if Venus orbits the Sun | now: fits Venus orbiting the Sun, not the old Earth-centred model | Tycho's model also allowed phases
+- sci-L4-06 | day 2 | was: Gray's damp hemp thread; "Damp thread conducts" | now: hemp thread; "The thread carries it" | damp detail not certain
+- sci-L5-01 | day 1 | was: plant "It does not need it" | now: "The plant does not need flowers..." | living being not "it"
+- sci-L5-01 | day 9 | was: oldest seed known to have grown is a 1300-year-old lotus; sealed in mud | now: a lotus seed about 1300 years old has grown; inside its hard coat | older seeds (Silene, ~32,000 yr tissue) exist; mud detail unsure
+- sci-L5-01 | day 9 | was: "until it can make its own food" (tiny plant) | now: "until the seedling..." | living being not "it"
+- sci-L5-01 | day 10 | was: rice and wheat are wind-pollinated | now: do not need animal pollinators | both are mostly self-pollinating
+- sci-L5-02.json | day 8 | was: "with Sivakami Kumar" | now: "with his colleagues" | co-author name not certain
+- sci-L5-03.json | day 1 | was: LPG in the cylinder (solid/liquid/gas sort) | now: LPG gas from the burner | LPG in cylinder is liquid
+- sci-L5-03.json | day 2 | was: CO2 made when acid meets bicarbonate (idli implied) | now: also microbes ferment idli batter | idli rises by fermentation
+- sci-L5-03.json | day 5 | was: tap water probably did not boil at 100 / impurities | now: thermometer reading; height, impurities, thermometer | impurity effect is tiny
+- sci-L5-03.json | day 11 | was: most salt comes from sea water | now: much salt, especially in India, from sea/salty underground water | rock salt is mined too
+- sci-L5-04.json | day 5 | was: rabbit appendix large | now: large pouch it hangs from is full of microbes | caecum, not appendix
+- sci-L5-04.json | day 8 | was: after 14 days only oranges/lemons pair had no scurvy | now: improved fastest, one fit for duty after six days | matches Lind's account
+- sci-L5-05.json | day 1 | was: forces come in matching pairs when still | now: forces can balance | gravity/normal force are not a third-law pair
+- sci-L5-05.json | day 3 | was: Earth pulls harder on Moon | now: pulls are equal (good, why) | Newton's third law
+- sci-L5-05.json | day 9 | was: flies when thrust bigger than air resistance | now: thrust and lift big enough to balance drag and gravity | steady flight is balanced
+- sci-L5-06.json | day 5 | was: chlorophyll breaks down leaving yellow and red | now: yellow/orange revealed, some trees make new red | red is newly made
+- sci-L5-06.json | day 5 | was: chinar in dry-season-bare list | now: removed | chinar sheds for cold, contradicts question
+- sci-L5-06.json | day 7 | was: cactus deep roots | now: wide, shallow roots | cacti mostly have shallow roots
+- math-L3-06.json | day 4 | was: 45 m 56 cm + 66 m 25 cm: 112 m 81 cm | now: 45 m 56 cm + 66 m 75 cm: 112 m 31 cm | sum was wrong (111 m 81 cm) and had no carry though labelled "with a carry"
+- math-L3-06.json | day 6 | was: 37 kg 350 g + 42 kg 275 g = 79 kg 625 g | now: 37 kg 350 g + 42 kg 775 g = 80 kg 125 g | example had no carry though labelled "with a carry"
+- math-L3-06.json | day 8 | was: 47 L 475 mL + 37 L 290 mL = 84 L 765 mL | now: 47 L 475 mL + 37 L 790 mL = 85 L 265 mL | example had no carry though labelled "with a carry"
+- NOTE | math-L3-06 parts' own 'do' text (not in scope) still has the old wrong sums at days 4, 6, 8
+- math-L3-07.json | day 1 | was: Egypt, India and other places ... after floods | now: in places such as Egypt, people measured land ... after river floods | India claim not certain
+- math-L3-07.json | day 3 | was: 12 cards / Draw 12 shapes (10 listed) | now: 10 cards / Draw 10 shapes | count matched the list
+- math-L5-01.json | day 1 | was: good "...ten fingers." "That's how everyone does it." | now: good "Because we have ten fingers." | "everyone" is false, open question
+- math-L5-02.json | day 6 | was: fractions come from wanting to share the leftovers | now: fractions are one way to share the leftovers | unsure origin claim
+- math-L5-02.json | day 9 | was: good "High, so I never run short." | now: good removed | open question must not have settled answer
+- math-L5-03.json | day 5 | was: Moroccan mathematician al-Hassar | now: North African mathematician al-Hassar | not certain of Morocco
+- math-L5-04.json | day 3 | was: the world in millions | now: many other countries use millions | false generalising
+- math-L5-05.json | day 3 | was: good "The square, 5 by 5, has the most." | now: "The square has the most." | no 5 by 5 in this question
+- math-L5-05.json | day 5 | was: bees have found a clever answer | now: added "How bees come to build it is still being studied." | origin of hexagon cells not settled
+- math-L5-06.json | day 2 | was: "The book says symmetry means 'same shape'" | now: "Some people say symmetry means 'same shape'" | book line says two parts that fit exactly; claim about the book was inconsistent
+- sci-L3-01.json | day 4 | was: Savitribai "carried a spare sari to change into" | now: removed that clause | cannot vouch for the detail
+- sci-L3-03.json | day 5 | was: Buddha Purnima "for the birth of the Buddha" | now: added "Many Buddhists also remember his enlightenment and passing on this day." | incomplete, festival marks all three
+- sci-L3-03.json | day 6 | was: noon sun climbs higher / shadows shorter late Dec to late June, longer after | now: shadows get shorter for the next weeks, later sun sinks and they get longer | false in much of India where the sun passes overhead before June
+- sci-L3-04.json | day 3 | was: virus asked as "does it eat..." and "A virus makes copies of itself" | now: "does a virus eat?..." and "Viruses make copies of themselves" | viruses never "it"
+- sci-L3-05.json | day 3 | was: plants "only living beings" who make own food | now: plants, algae and some bacteria | false simplifying
+- sci-L3-05.json | day 4 | was: "(Only green plants make their own food.)" | now: green plants, and algae | same
+- sci-L3-05.json | day 4 | was: tiger/grass "grass still grows if tiger goes"; good "grass does not need the tiger" | now: deer can multiply and eat grass bare; "maybe the grass needs the tiger too" | open question must not be settled
+- sci-L3-05.json | day 4 | was: elephants and deer come into fields if tigers vanish | now: deer and wild pigs | elephants are not tiger prey
+- sci-L3-05.json | day 6 | was: soil took "crores of years" (q and why) | now: hundreds to thousands of years for a few cm | not accurate
+- sci-L3-06.json | day 3 | was: people "refused to look" through Galileo's telescope (why, q) | now: "doubted what he saw" | story not certain
+- sci-L3-06.json | day 5 | was: Uranus/Neptune "cannot be seen without a telescope" | now: too faint to see easily | Uranus is barely visible in dark skies
+- sci-L3-07.json | day 2 | was: "Oxygen, pran vayu" | now: "Oxygen" | pran vayu is not the same as oxygen
+- sci-L3-09.json | day 3 | was: Sushruta Samhita compiled "in the first millennium BCE" | now: several centuries, age still debated | dating uncertain
+- sci-L3-10.json | day 1 | was: wheel "arisen in different places" | now: debated whether one place or several | not settled
+- sci-L3-10.json | day 2 | was: "must" signs red circles | now: "must not" red circles, "must" blue circles (day 2 item steps) | Indian mandatory signs are blue
+- sci-L3-10.json | day 4 | was: boats first used to catch fish | now: to cross water and catch fish | unsure of single use
+- sci-L3-11 | day 2 | was: emblem base animals "in which directions" (elephant east, bull west, lion north, horse south) | now: animals named with a wheel between each, no compass directions | direction assignment not certain
+- sci-L3-11 | day 2 | was: D. Udaya Kumar "then a young design teacher" (item and why) | now: "a young designer" | job at the time not certain
+- sci-L3-11 | day 5 | was: first sung "the same week King George V visited India" | now: "the same winter King George V was visiting India" | dates not the same week
+- sci-L3-12 | day 1 | was: Indian things loved abroad included cricket | now: cricket removed | cricket did not originate in India
+- sci-L3-12 | day 3 | was: "GST charges everyone the same rate" | now: GST on an item is the same for every buyer | GST has several rates
+- sci-L3-12 | day 2 | was: people threw mud/dung, she carried spare sari (as fact) | now: "The story is told that..." | traditional account, hedged
+- sci-L5-01 | day 5 | was: Asiatic lions in "only one forest" | now: only one region, the Gir area of Gujarat | range extends beyond Gir forest
+- sci-L5-03 | day 3 | was: gap 27 points in 1961 and 1971 | now: biggest in 1981, about 27 points | census literacy gaps 1961 ~25, 1971 ~24, 1981 ~27
+- sci-L5-03 | day 3 | was: act out spare sari as fact | now: "the story told of her" | hedged
+- sci-L5-03 | day 6 | was: Dowry Prohibition Act passed "on 9 May 1961" | now: "in 1961" | exact date not certain
+- sci-L5-04 | day 4 | was: Manchester machines spun "thousands of times faster" | now: "far faster" | unverified figure
+- sci-L5-04 | day 6 | was: Aruna Asaf Ali raised flag on 8 Aug 1942 | now: "The next day, 9 August" | she hoisted it on 9 August
+- sci-L5-05.json | day 7 | was: "Tiny trees called mangroves" | now: "Trees called mangroves" | mangroves are not tiny (many are tall)
+- sci-L5-06.json | day 1 | was: "...picture symbols, separate ballot boxes and ink on the finger" | now: "...picture symbols and a separate ballot box for each candidate" | indelible finger ink began in 1962, not 1951-52
+- sci-L5-06.json | day 4 | was: "gram sabha meets at least four times a year, on 26 January, 1 May..." | now: "in many states ... on days such as..." | meeting rules differ by state
+- sci-L5-06.json | day 7 | was: "income tax, which only richer people pay" | now: "only people with higher incomes pay" | false simplifying
+- sci-L5-07.json | day 1 | was: plants/algae "make more oxygen by day than all living beings use" | now: "keep making oxygen, so the air is refilled as living beings use it" | overstated claim
+- sci-L5-07.json | day 1 | was: "Many families find twenty or more kinds in one day" | now: lists grains, dals, vegetables, fruit, spices, milk, oil | unverifiable number
+- sci-L5-07.json | day 3 | was: "Why does every food chain start with a green plant?" Only green plants... | now: "What does every one of these chains start with?" Something green, a plant or algae... | the pond chain starts with algae; not only plants make food from sunlight
+- sci-L5-10.json | day 3 | was: Mouchot's machine "ran a small printing press" at 1878 fair | now: "won a gold medal" | printing press was Pifre's 1882 demo, not certain for 1878
+- nios/sci-L5-11.json | day 1 | was: Sun as wide as a person is tall (Earth = seed) | now: more than a hundred times as wide as the seed | why: 109 Earths across; a seed times 109 is not person-sized
+- nios/sci-L5-11.json | day 3 | was: Aryabhata "said it first" | now: "wrote this clearly long ago" | why: earlier Greek thinkers also proposed a spinning Earth
+- nios/sci-L5-12.json | day 2 | was: nail press pink means plenty of red cells | now: blood flows back quickly; checks cannot show anaemia | why: capillary refill does not measure red cells
+- nios/sci-L5-12.json | day 2 | was: kwashiorkor treatment is just food | now: a doctor should see such a child, plus food | why: severe malnutrition is medical
+- nios/sci-L5-13.json | day 2 | was: top ten ribs join breastbone | now: reach it directly or through cartilage | why: only top 7 join directly
+- nios/sci-L5-13.json | day 8 | was: "body was made fresh each time" | now: "blood was made fresh in the liver" | why: vague false claim; matches Galen item
+- nios/sci-L5-14.json | day 4 | was: being wet and cold can make you feel worse with a cold | now: getting wet does not put a virus in the body | why: unsupported claim
+- nios/sci-L5-15.json | day 2 | was: "In most Indian homes" wet waste over half | now: "In many" | why: hedge unsure generalisation
+- nios/sci-L5-15.json | day 6 | was: why can a microbe eat a peel but not plastic | now: most microbes ... almost none | why: contradicted the Japanese bacterium in the same item
