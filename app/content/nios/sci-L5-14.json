@@ -6,7 +6,7 @@
   "n": 14,
   "title": "Common Diseases: their Reasons, Prevention and Protection",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 14 (lesson pages 206–223)",
-  "summary": "Some diseases spread from person to person (infectious) and some do not (non-infectious). Your child learns how cholera, typhoid and diarrhoea spread through dirty water and food, how mosquitoes carry malaria, dengue and elephantiasis, how TB, colds, flu and pneumonia travel through the air, and, in a calm and age-appropriate way, how HIV does and does not spread. They then learn about heart attack, stroke, diabetes and cancer, which are linked to lifestyle, age and family history, and the everyday protections in the book: handwashing, clean water and food, clean surroundings, vaccination and avoiding tobacco and alcohol. Home tests with bread, glitter and a spray bottle make germs visible, and the stories of John Snow, Ronald Ross, Ignaz Semmelweis and Linus Pauling show how science found out what works, and corrected itself.",
+  "summary": "The book teaches that some diseases spread from person to person and some do not. It covers how germs travel through water and food, mosquitoes, the air and blood, then diabetes, heart attack, stroke and cancer, and finally how to protect against disease. It uses stories, a table of diseases, and sections with check questions. At home the family tests germs on bread, makes ORS, hunts for mosquito breeding spots and washes glitter off their hands.",
   "goals": [
     "By the end your child can explain the difference between infectious and non-infectious diseases and sort common diseases into the two groups.",
     "By the end your child can explain how diseases spread through dirty water and food, through mosquitoes, through the air and through blood, with examples of each.",
@@ -16,18 +16,54 @@
     "By the end your child can list and practise the main ways to protect against disease: handwashing with soap, clean water and food, clean surroundings, no stagnant water, vaccination and avoiding smoke."
   ],
   "words": [
-    ["infectious disease", "a disease caused by a germ that can pass from one person to another, through air, water, food, insects, blood or touch"],
-    ["non-infectious disease", "a disease that does not pass from person to person, such as diabetes, heart disease, cancer, asthma or cataract"],
-    ["germ", "a tiny living thing, too small to see without a microscope, that can cause disease; germs include bacteria, viruses, parasites and fungi"],
-    ["bacteria", "tiny one-celled living things; most are harmless or helpful, but some cause diseases like cholera, typhoid and TB and can be treated with antibiotics"],
-    ["virus", "an even tinier germ that can only multiply inside living cells; viruses cause colds, flu, dengue, measles and HIV, and antibiotics do not work on them"],
-    ["parasite", "a living thing that lives on or in another and harms it; malaria is caused by a tiny parasite carried by mosquitoes"],
-    ["epidemic", "when a disease spreads to many people in an area at the same time"],
-    ["dehydration", "when the body loses too much water and salts, for example through diarrhoea or vomiting; it can be dangerous, especially for small children"],
-    ["ORS", "oral rehydration solution: clean water with the right amounts of salt and sugar, which replaces the water and salts lost in diarrhoea"],
-    ["vaccine", "a medicine, usually an injection or drops, that trains the body's defence system to fight a germ before it ever meets it"],
-    ["immunity", "the body's power to fight off a disease"],
-    ["lifestyle disease", "a non-infectious disease made more likely by how we live: what we eat, how active we are, and whether we smoke or drink alcohol, such as type 2 diabetes and heart disease"]
+    [
+      "infectious disease",
+      "a disease caused by a germ that can pass from one person to another, through air, water, food, insects, blood or touch"
+    ],
+    [
+      "non-infectious disease",
+      "a disease that does not pass from person to person, such as diabetes, heart disease, cancer, asthma or cataract"
+    ],
+    [
+      "germ",
+      "a tiny living thing, too small to see without a microscope, that can cause disease; germs include bacteria, viruses, parasites and fungi"
+    ],
+    [
+      "bacteria",
+      "tiny one-celled living things; most are harmless or helpful, but some cause diseases like cholera, typhoid and TB and can be treated with antibiotics"
+    ],
+    [
+      "virus",
+      "an even tinier germ that can only multiply inside living cells; viruses cause colds, flu, dengue, measles and HIV, and antibiotics do not work on them"
+    ],
+    [
+      "parasite",
+      "a living thing that lives on or in another and harms it; malaria is caused by a tiny parasite carried by mosquitoes"
+    ],
+    [
+      "epidemic",
+      "when a disease spreads to many people in an area at the same time"
+    ],
+    [
+      "dehydration",
+      "when the body loses too much water and salts, for example through diarrhoea or vomiting; it can be dangerous, especially for small children"
+    ],
+    [
+      "ORS",
+      "oral rehydration solution: clean water with the right amounts of salt and sugar, which replaces the water and salts lost in diarrhoea"
+    ],
+    [
+      "vaccine",
+      "a medicine, usually an injection or drops, that trains the body's defence system to fight a germ before it ever meets it"
+    ],
+    [
+      "immunity",
+      "the body's power to fight off a disease"
+    ],
+    [
+      "lifestyle disease",
+      "a non-infectious disease made more likely by how we live: what we eat, how active we are, and whether we smoke or drink alcohol, such as type 2 diabetes and heart disease"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,81 @@
           "do": "Draw four boxes in the notebook titled 'Water and food', 'Insects', 'Air', 'Blood and touch'. Ask your child to put one disease they already know in each box. Good first answers: diarrhoea in water and food; malaria in insects; cold in air; a cut that gets infected in touch. Say: 'Each day this week we will fill one box properly and learn how to block that road.'"
         }
       ],
-      "need": ["NIOS Environmental Studies Level B, Lesson 14 (lesson pages 206–208)", "paper slips and a pen", "4 slices of plain bread, 4 zip-bags, labels, a clean spoon", "soap, water and a clean towel", "a dark cupboard", "notebook"],
-      "prep": []
+      "need": [
+        "NIOS Environmental Studies Level B, Lesson 14 (lesson pages 206–208)",
+        "paper slips and a pen",
+        "4 slices of plain bread, 4 zip-bags, labels, a clean spoon",
+        "soap, water and a clean towel",
+        "a dark cupboard",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 206–208",
+      "book": "The book opens with Seema catching flu from her daughter, and explains infectious and non-infectious diseases.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When were you last ill? What did it feel like? Did anyone else at home get it after you, or before you?\"",
+          "why": "Your child starts from their own experience of illness and notices that some illnesses pass between people.",
+          "next": "Keep your tone calm. Say: most of these diseases can be prevented, and most can be treated if caught early."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you catch a broken leg from a friend? Can you catch a cold? So what is the difference?\"",
+          "why": "Your child learns that infectious diseases pass from person to person and non-infectious ones do not.",
+          "good": "\"A cold can spread, a broken leg cannot.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Bacteria and viruses are both germs, but different. Which germs do antibiotics work against?\"",
+          "why": "Your child learns that antibiotics kill some bacteria and do nothing against viruses like colds and flu. The book talks about them as if they were the same.",
+          "good": "\"Some bacteria, not viruses.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort the book's disease list",
+          "mins": 9,
+          "need": "Paper slips",
+          "why": "Your child sorts diseases into those that spread and those that do not, and fixes the book's mistakes.",
+          "steps": [
+            "Write on slips: tuberculosis, tetanus, polio, cholera, flu, measles, malaria, dengue, typhoid, mumps, scabies, diabetes, heart attack, epilepsy, cancer, cataract, asthma, anaemia, goitre.",
+            "Your child sorts them into Can spread and Does not spread, using the table on page 207.",
+            "Fix two things: eczema is not infectious, and scabies is the itchy skin disease that spreads by touch.",
+            "Say smallpox has been wiped out of the whole world since 1980, thanks to vaccination.",
+            "Then ask 'Let's see 14.1' on pages 207–208 aloud."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees germs from their own hands grow on bread, and sees how washing changes it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How do germs travel?",
+          "mins": 8,
+          "why": "Your child makes a chart of the four roads germs take, which the whole week will fill in.",
+          "steps": [
+            "Draw four boxes in the notebook: Water and food, Insects, Air, Blood and touch.",
+            "Your child puts one disease they know in each. For example diarrhoea in water and food, malaria in insects, a cold in air, an infected cut in touch.",
+            "Say: each day this week we fill one box properly and learn how to block that road."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You can catch a cold from a friend. Can you 'catch' being very overweight from your friends? Some scientists in 2007 said you can. Others said it may be that friends choose to be alike. How would you tell the difference?\"",
+          "why": "Your child learns that a pattern among friends does not by itself show that something spreads like a germ. People who study this are still arguing about it.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What would we need to count to find out?\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -110,8 +219,74 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 208, 210–211 and 217", "an ORS packet if available", "1 litre boiled and cooled water, sugar, salt, level measuring teaspoons, a clean jug and spoon", "the bread bags", "notebook"],
-      "prep": [{"task": "Boil 1 litre of water and let it cool, covered, for the ORS", "when": "morning"}]
+      "need": [
+        "Lesson pages 208, 210–211 and 217",
+        "an ORS packet if available",
+        "1 litre boiled and cooled water, sugar, salt, level measuring teaspoons, a clean jug and spoon",
+        "the bread bags",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Boil 1 litre of water and let it cool, covered, for the ORS",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 208–211",
+      "book": "The book describes cholera and diarrhoea and their prevention.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the signs of cholera? Why can it kill?\"",
+          "why": "Your child learns that cholera is caused by a bacterium in water or food dirtied with an infected person's stool, and kills by drying out the body (dehydration).",
+          "good": "\"Many watery stools and vomiting. The body loses so much water.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which protections block the water road? The fly road? The hands road?\"",
+          "why": "Your child links each way germs travel to the step that stops it: clean or boiled water, covered food, and washing hands with soap.",
+          "good": "\"Boiled water. Cover food. Wash hands with soap.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between diarrhoea and dysentery? Why is it so dangerous for small children?\"",
+          "why": "Your child learns that dysentery has mucus and blood in the stool, and that small children dry out fast. The best home treatment is ORS sip by sip, with continued eating and breastfeeding.",
+          "good": "\"Dysentery has blood and mucus. Small children dry out fast.\"",
+          "next": "See a doctor at once for blood in the stool, a child who will not drink, very sleepy or floppy, sunken eyes, no urine for hours, or high fever."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns to make ORS correctly, because too much salt can harm a child and too little does not work."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does ORS work?\"",
+          "why": "Your child learns that sugar helps the gut take in salt, and water follows the salt into the body.",
+          "good": "\"The sugar helps the salt go in, and the water follows.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1854 many people in London died of cholera. Most doctors blamed bad air. Dr John Snow marked every death on a map and they crowded round one water pump. A map shows a pattern, but is it proof? What else would you want to know to be sure the water caused it?\"",
+          "why": "Snow found that people who drank from other places mostly escaped, and he had the pump's handle removed. Your child learns how a map of cases can point to a cause, and that more evidence is needed to be sure.",
+          "open": true,
+          "next": "Draw a quick map of a pump and houses. Ask: \"If bad air caused cholera, would the deaths cluster round one pump?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How could germs from someone's stool end up in a village well? Who is most at risk when there is no clean water or toilet?\"",
+          "why": "If people defecate near the water or dirty water seeps in, the well is affected. Your child links disease to fairness: the people who lack clean water and toilets fall ill most.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Whose job is it to build toilets and wells?\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -145,8 +320,65 @@
           "do": "Read the book's protection points on lesson page 209 again: avoid bites, cooperate with the malaria control workers, get blood tested for fever, do not let water stand. Together, write a family plan in the notebook: one day a week as 'dry day' when all containers are emptied and scrubbed; nets or screens at night; full sleeves in the evening; repellent if needed. Ask: 'Why do we need to protect ourselves in the daytime too?' (Dengue mosquitoes bite in the day.) Ask: 'Why does it help if the whole street does this, not just us?' (Mosquitoes fly from house to house.)"
         }
       ],
-      "need": ["Lesson page 209", "a torch, notebook and pencil", "gloves and a scrubbing brush for emptying containers"],
-      "prep": []
+      "need": [
+        "Lesson page 209",
+        "a torch, notebook and pencil",
+        "gloves and a scrubbing brush for emptying containers"
+      ],
+      "prep": [],
+      "pages": "Page 209",
+      "book": "The book describes malaria, dengue and elephantiasis carried by mosquitoes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What signs does the book give for malaria? What should you do if you have a fever?\"",
+          "why": "Your child learns that fever with shivering and headache, which may come on alternate days, needs a blood test and not waiting. The book says mosquitoes carry bacteria. In fact malaria is caused by a parasite called Plasmodium carried by the female Anopheles mosquito, which bites mostly at night.",
+          "good": "\"Fever with shivering and headache. Get a blood test.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which mosquito carries dengue, and when does she bite? Where does she breed?\"",
+          "why": "Your child learns that dengue is caused by a virus carried by the Aedes mosquito, who has black and white stripes, bites in the daytime and breeds in clean still water in coolers, pots, tyres and vases. Elephantiasis comes from tiny worms carried by the Culex mosquito, who breeds in dirty drains.",
+          "good": "\"Aedes, in the daytime, in clean still water.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds the real places where mosquitoes breed at home, and learns that emptying water once a week breaks their life cycle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our anti-mosquito plan",
+          "mins": 10,
+          "why": "Your child plans how the family protects itself, and sees that one house alone is not enough.",
+          "steps": [
+            "Reread the book's protection points on page 209: avoid bites, cooperate with the malaria control workers, get a blood test for fever, do not let water stand.",
+            "Write a family plan: one dry day a week when all containers are emptied and scrubbed, nets or screens at night, full sleeves in the evening, repellent if needed.",
+            "Ask: \"Why do we need protection in the daytime too?\" (Dengue mosquitoes bite in the day.)",
+            "Ask: \"Why does it help if the whole street does this?\" (Mosquitoes fly from house to house.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People used to think malaria came from bad marsh air: 'mal aria' means bad air in Italian. Why does living near marshes fit both ideas? In 1897 in Secunderabad, Ronald Ross found the malaria parasite inside a mosquito. Why was that stronger evidence than noticing that malaria and mosquitoes are both common near marshes?\"",
+          "why": "Marshes smell bad and also have many mosquitoes, so two ideas can seem to fit the same facts. Ross, a doctor in the Indian Medical Service, showed the parasite's life in a mosquito and then in birds in Kolkata. Your child learns how a clear test separates two ideas that look alike. 20 August is remembered as World Mosquito Day.",
+          "open": true,
+          "next": "Ask: \"What would you test to tell the two ideas apart?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Mosquitoes are living beings too, and they have their own place in nature. Should we try to get rid of every mosquito, or only stop them from carrying disease?\"",
+          "why": "Only some kinds of mosquitoes carry these diseases. Your child thinks about people and other living beings, and about a bigger idea than fighting everything that bites.",
+          "open": true,
+          "next": "Do not give an answer. Say scientists are still weighing the options."
+        }
+      ]
     },
     {
       "n": 4,
@@ -187,8 +419,68 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 209–213", "a spray bottle, water, food colour", "2 metres of newspaper or chart paper, tape, a measuring tape", "a tissue and an old sleeve", "the bread bags"],
-      "prep": []
+      "need": [
+        "Lesson pages 209–213",
+        "a spray bottle, water, food colour",
+        "2 metres of newspaper or chart paper, tape, a measuring tape",
+        "a tissue and an old sleeve",
+        "the bread bags"
+      ],
+      "prep": [],
+      "pages": "Pages 209–213",
+      "book": "The book describes typhoid, TB, colds, flu and pneumonia, and gives check questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When should someone get checked for TB?\"",
+          "why": "Your child learns that TB spreads through the air when a person with lung TB coughs. A cough for more than two weeks, weight loss, fever or breathing difficulty needs a test. Treatment takes many months and must not be stopped early. In India TB tests and medicines are free at government health centres, and children get the BCG vaccine at birth.",
+          "good": "\"A cough for more than two weeks, weight loss, fever.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does getting wet in the rain give you a cold?\"",
+          "why": "Your child clears up a common belief: colds and flu are caused by viruses, so antibiotics do not help. Being wet and cold can make you feel worse if you already have one.",
+          "good": "\"No, a virus does. Antibiotics do not work on it.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the signs of pneumonia?\"",
+          "why": "Your child learns that pneumonia is an infection deep in the lungs, dangerous for babies and old people. Babies in India now get vaccines against some causes.",
+          "good": "\"Fast breathing, chest pain, high fever and coughing up yellow or green phlegm.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees how far a sneeze can send droplets, and which way of covering stops the most."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is the elbow better than the hand?\"",
+          "why": "Your child learns that hands touch door handles and food and carry germs onward, but the elbow does not.",
+          "good": "\"Hands then touch things and spread germs. The elbow does not.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The famous scientist Linus Pauling won two Nobel Prizes. In 1970 he wrote that large doses of vitamin C would prevent colds, and many believed him. Careful trials later found vitamin C pills do not stop most colds, though they may shorten a cold a little. What should matter more when deciding if a claim is true: who says it, or what the tests show?\"",
+          "why": "Pauling was one of the greatest scientists of his time, yet wrong about this. Your child learns that evidence matters more than fame. Fruits are still good for many other reasons.",
+          "good": "\"What the tests show.\"",
+          "next": "Ask: \"Who else do people believe because they are famous?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"True or false: flies spread dengue and malaria. No blood test is needed with a high fever. Children should be vaccinated against TB. We should cover our mouth when coughing.\"",
+          "why": "Your child checks the book's questions. The first is false (mosquitoes spread them), the second is false, the last two are true. Vomiting and watery stools is cholera, shivering and fever is malaria, and a mild cough with continuous fever is TB.",
+          "good": "\"False, false, true, true.\"",
+          "next": "Check the bread bags and draw them."
+        }
+      ]
     },
     {
       "n": 5,
@@ -233,8 +525,77 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 212–214", "3 food packets with nutrition labels", "a tablespoon of oil and a teaspoon of salt on a plate", "the bread bags", "notebook"],
-      "prep": [{"task": "Read lesson pages 212–213 yourself first and decide how to answer questions about 'physical relations' simply and calmly", "when": "night before"}]
+      "need": [
+        "Lesson pages 212–214",
+        "3 food packets with nutrition labels",
+        "a tablespoon of oil and a teaspoon of salt on a plate",
+        "the bread bags",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Read lesson pages 212–213 yourself first and decide how to answer questions about 'physical relations' simply and calmly",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 212–214",
+      "book": "The book explains HIV and AIDS, then the first non-infectious diseases, heart attack and stroke.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you heard of HIV or AIDS? What have you heard?\"",
+          "why": "Your child's own words show what they have heard and any fears you can correct.",
+          "next": "Listen first. Pages 212–213 are written for adults, so for a 10-year-old focus on how HIV does and does not spread, and kindness. If they ask about 'physical relations', say it is the close relationship grown-ups can have, which is how babies are made, and you will talk more as they grow older."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is HIV spread? What does AIDS mean?\"",
+          "why": "Your child learns that AIDS is when the body loses its power to fight other diseases, caused by the virus HIV, which spreads through certain body fluids, mainly blood, from a mother to her baby, and through sexual contact between grown-ups. They learn never to touch used needles or blades and to tell an adult if they find one. The book says no medicine helps, but medicines called ART now keep HIV under control so people can live long, healthy lives. There is still no cure.",
+          "good": "\"A virus that weakens the body's defence. It spreads through blood and certain body fluids.\"",
+          "next": "In India HIV tests and medicines are free at government centres, and results are kept private."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Can HIV spread this way?",
+          "mins": 7,
+          "why": "Your child learns that HIV does not spread through everyday contact, and that people with HIV deserve kindness.",
+          "steps": [
+            "Read each one aloud. Your child says Yes or No: hugging a friend with HIV (no); sharing a tiffin or a glass of water (no); shaking hands or playing together (no); the same chair or toilet (no); a mosquito bite (no, the virus cannot live and grow in mosquitoes); sharing a used injection needle (yes); untested blood given in hospital (yes, which is why all blood is tested); from a mother to her baby (yes, but medicines can prevent it in most cases).",
+            "Ask: \"If a classmate had HIV, how should we treat them?\" (Like anyone else, with kindness, and keeping it private.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a heart attack, and what is a stroke? What does FAST stand for?\"",
+          "why": "Your child learns that a heart attack is a blocked vessel feeding the heart (chest pain spreading to the arm, jaw or back, sweating, breathlessness), and a stroke is a blocked or burst vessel in the brain. FAST means Face drooping, Arm weakness, Speech slurred, Time to call an ambulance, which is 108 in most of India. The book calls it a 'heart stroke', which mixes the two up.",
+          "good": "\"Face, Arm, Speech, Time.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much oil and salt?",
+          "mins": 10,
+          "need": "Three packets (namkeen, biscuits, noodles or chips)",
+          "why": "Your child reads food labels and sees how much fat and salt goes into a heart-friendly or heart-unfriendly diet.",
+          "steps": [
+            "Find 'Total fat' and 'Sodium' on each label, per serving or per 100 g. Your child writes the numbers and ranks the packets.",
+            "Measure a tablespoon of oil and a teaspoon of salt on a plate. Talk about how much your family uses in a day.",
+            "Ask: \"What small changes could our family make for our hearts?\" (Less fried food, less salt and pickles, more walking and play, no smoking.) Write two on the fridge."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do many people still fear someone with HIV, even though it cannot spread by touch? What can we do to change that?\"",
+          "why": "Your child learns that fear and teasing hurt people who are already unwell, and that the facts help us treat them fairly.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"How would you want others to treat you?\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -280,8 +641,76 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 214–215", "a cold drink, juice packet or flavoured milk (or their labels)", "sugar, a teaspoon, plates", "Worksheet ws1", "the bread bags"],
-      "prep": []
+      "need": [
+        "Lesson pages 214–215",
+        "a cold drink, juice packet or flavoured milk (or their labels)",
+        "sugar, a teaspoon, plates",
+        "Worksheet ws1",
+        "the bread bags"
+      ],
+      "prep": [],
+      "pages": "Pages 214–215",
+      "book": "The book describes diabetes and cancer, and has check questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does insulin do? What goes wrong in diabetes? What signs does the book give?\"",
+          "why": "Your child learns that insulin, made by the pancreas, lets sugar from the blood into the body's cells, and in diabetes the body does not make enough or cannot use it well. There are two main types. Type 1 usually starts in children, is not caused by eating sweets and is treated with insulin injections. Type 2 is more common, usually in adults, and is linked to weight, inactivity and family history.",
+          "good": "\"Sugar stays in the blood. Slow healing, thirst, lots of urine, blurred eyes.\"",
+          "next": "Ancient Indian doctors called it madhumeha, 'honey urine', because ants gathered at the sweet urine."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sugar in a bottle",
+          "mins": 10,
+          "need": "Labels from a cold drink, a juice and a flavoured milk",
+          "why": "Your child sees how much sugar hides in drinks.",
+          "steps": [
+            "Find 'Total sugars' in grams per bottle.",
+            "Divide by 4 to get teaspoons. One level teaspoon is about 4 g.",
+            "Spoon that much sugar onto a plate beside each bottle.",
+            "Ask: \"Did you expect this much?\" and \"What could we drink instead?\" (Water, chaas, nimbu-paani with little sugar, plain milk, coconut water.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the book say increases the risk of cancer?\"",
+          "why": "Your child learns that in cancer some cells grow out of control and form a lump, and that it does not spread from person to person. Smoking bidis and cigarettes, and chewing tobacco, gutkha and paan masala, raise the risk. Many cancers can be treated when found early, so any lump or mouth sore that does not heal should be shown to a doctor.",
+          "good": "\"Smoking and chewing tobacco. It does not spread between people.\"",
+          "next": "If someone in your family has had cancer, let your child ask questions and say it is not their fault and not catching."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People of South Asian ancestry tend to get type 2 diabetes younger and at lower body weight. Some people said it is a 'thrifty gene' left from famines. But no such gene has been found. What else could explain it?\"",
+          "why": "Scientists have suggested genes, the nourishment a baby gets before birth, and the way fat is stored, and no single cause has been confirmed. Your child learns that real questions about our own people are still open.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What would you want to measure?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cold drink company can spend a lot on advertising. A farmer growing vegetables cannot. How does that affect what children choose to drink?\"",
+          "why": "Your child sees that choices are shaped by who has money to advertise, not only by what is good for us.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Who benefits when we buy it?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are three reasons for non-infectious diseases? Is diabetes catching? What happens to a diabetic person's wound?\"",
+          "why": "Your child checks the book's questions: lifestyle and food habits, growing age and heredity cause non-infectious diseases, diabetes is not catching, and a diabetic person's wound heals slowly. Chewing tobacco can cause cancer.",
+          "good": "\"Lifestyle, age, and heredity. No. It heals slowly.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 7,
@@ -322,8 +751,81 @@
           "do": "Read parts (e) to (g) on lesson pages 217–218 aloud. Then take out your child's vaccination card (or the MCP card from the health centre or hospital). Together, find the names: BCG (TB), polio drops, DPT (diphtheria, whooping cough, tetanus), measles-rubella, hepatitis B and others. Tell them that because of polio drops given to every child, India was declared polio-free in 2014. Check if any booster is due and note it for the doctor. Then talk about tobacco and alcohol: smoke harms everyone nearby, especially children (more pneumonia and asthma); chewing tobacco causes mouth cancer; alcohol damages the liver and can harm the whole family. Point out the book's last point: money spent on tobacco and alcohol could buy nutritious food. Ask: 'What would you say if a friend offered you a cigarette or gutkha?'"
         }
       ],
-      "need": ["Lesson pages 216–218", "the bread bags", "coconut oil, glitter or turmeric, soap, a door handle and a cup", "your child's vaccination card"],
-      "prep": [{"task": "Find your child's vaccination card", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 216–218",
+        "the bread bags",
+        "coconut oil, glitter or turmeric, soap, a door handle and a cup",
+        "your child's vaccination card"
+      ],
+      "prep": [
+        {
+          "task": "Find your child's vaccination card",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 216–218",
+      "book": "The book lists ways to protect against disease: clean hands, food and surroundings, vaccines, and avoiding tobacco and alcohol.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the bread test prove about soap?\"",
+          "why": "Your child counts spots on the four slices and sees that soap, not just water, removes the most germs.",
+          "good": "\"Soap washes germs away best. Water alone leaves many.\"",
+          "next": "Throw the sealed bags away in the dustbin and wash hands with soap."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"For each protection in the book, what does our family already do and what can we improve?\"",
+          "why": "Your child sees that personal cleanliness, clean food and drink, clean surroundings and care around a patient are already part of daily life.",
+          "next": "The book says to keep children away from pets. Pets can be good friends: wash hands after touching animals and keep pets vaccinated. If an animal bites or scratches, wash the wound with soap and running water for 15 minutes and see a doctor the same day for the rabies vaccine."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees how germs spread from hands to everything we touch, and why proper washing needs soap and 20 seconds."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When must we wash hands with soap?\"",
+          "why": "Your child learns the moments that matter most.",
+          "good": "\"Before eating and cooking, after the toilet, after coughing into hands, after touching animals or rubbish, and after coming home.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1847 in Vienna, Dr Semmelweis saw that mothers died far more often in the ward where doctors worked, who came straight from cutting open dead bodies. He made them wash with chlorine and deaths fell sharply. Many doctors refused to believe him. Why might they not want to believe they were spreading disease? Is a result enough even without an explanation others accept?\"",
+          "why": "Semmelweis had numbers but no explanation others accepted, and many doctors were offended. Your child learns that people can resist good evidence when it makes them feel blamed.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What would have helped convince them?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our vaccination card",
+          "mins": 11,
+          "need": "Your child's vaccination card",
+          "why": "Your child sees which diseases they are protected from and why vaccines matter.",
+          "steps": [
+            "Find the names on the card: BCG (TB), polio drops, DPT (diphtheria, whooping cough, tetanus), measles-rubella, hepatitis B and others.",
+            "Say that because of polio drops given to every child, India was declared polio-free in 2014.",
+            "Check if any booster is due.",
+            "Talk about tobacco and alcohol: smoke harms everyone nearby, especially children, chewing tobacco causes mouth cancer, and alcohol damages the liver and can harm the whole family. The book points out the money could buy nutritious food.",
+            "Ask: \"What would you say if a friend offered you a cigarette or gutkha?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Vaccines protect not only you but also babies who are too young to be vaccinated. Is it fair to ask everyone to be vaccinated?\"",
+          "why": "When most people in a place are vaccinated, germs find it harder to spread to those who cannot be. Your child weighs one person's choice against everyone's safety.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Who is protected, and who might be left out?\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -363,8 +865,65 @@
           "do": "Your child gives a 'health worker talk' to the family, like the ASHA didi or ANM in a village. Using the four-roads chart, the ORS recipe, the sneeze paper and the mosquito-hunt list, they explain in 5–7 minutes: two diseases on each road and how to block them; how to make ORS; FAST for stroke; and why vaccines matter. The 'family' asks: 'My cold has lasted 3 days, should I take an antibiotic?' (No; colds are viral; see a doctor if it is severe or long.) and 'Can I catch diabetes from my friend?' (No; it is non-infectious.) End by doing the book's 'Come on, let us practise' task on lesson page 221: your child asks one grandparent or neighbour which illness they have had and what they did to protect themselves, and writes it down."
         }
       ],
-      "need": ["Lesson pages 218–221", "Worksheets ws2 and ws3", "the four-roads chart, ORS recipe, sneeze paper and mosquito-hunt list"],
-      "prep": []
+      "need": [
+        "Lesson pages 218–221",
+        "Worksheets ws2 and ws3",
+        "the four-roads chart, ORS recipe, sneeze paper and mosquito-hunt list"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book gives a revision page, exercises and a practise task.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let's Revise and Let's see 14.4",
+          "mins": 7,
+          "why": "Your child ties each point to the test or activity that showed it.",
+          "steps": [
+            "Read 'Let's Revise' on pages 219–220 together.",
+            "After each point, your child names the test that matched it: bread bags, ORS, mosquito hunt, sneeze spray, glitter hands.",
+            "Ask 'Let's see 14.4' aloud: two habits of personal cleanliness; germs reach the air when people cough or sneeze; three diseases from dirty water (typhoid, cholera, diarrhoea, also jaundice from hepatitis A, and polio); the vaccines children get; two harms of smoking."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"My cold has lasted 3 days. Should I take an antibiotic? Can I catch diabetes from my friend?\"",
+          "why": "Your child answers as a health worker: colds are viral so antibiotics do not help, and see a doctor if it is severe or long. Diabetes is not catching.",
+          "good": "\"No, a cold is a virus. No, diabetes does not spread.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The family health talk",
+          "mins": 12,
+          "why": "Your child shows they understand by explaining it like an ASHA didi or ANM in a village.",
+          "steps": [
+            "Using the four-roads chart, the ORS recipe, the sneeze paper and the mosquito-hunt list, your child explains in 5 to 7 minutes: two diseases on each road and how to block them; how to make ORS; FAST for stroke; and why vaccines matter.",
+            "The family asks the two questions above.",
+            "Then do the book's 'Come on, let us practise' task on page 221: your child asks a grandparent or neighbour which illness they have had and what they did to protect themselves, and writes it down."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"John Snow, Ronald Ross, Semmelweis and Pauling all made claims. Which of them were right, and how did anyone find out?\"",
+          "why": "Your child compares four stories: three were backed by evidence and the fourth was a famous scientist who was wrong. They see that tests, not names, decide what is true.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What did each one count or compare?\""
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -374,27 +933,123 @@
       "title": "Infectious and non-infectious diseases",
       "day": 6,
       "sections": [
-        ["A. Two kinds of disease", [
-          {"t": "sort", "p": "Sort these diseases.", "items": ["Tetanus", "Cancer", "Diabetes", "Flu", "Malaria", "HIV/AIDS", "Heart attack", "Anaemia", "Glaucoma", "Cholera", "Tuberculosis", "Asthma"], "cats": ["Infectious", "Non-infectious"]},
-          {"t": "write", "p": "What is an infectious disease?", "lines": 2}
-        ]],
-        ["B. How they spread", [
-          {"t": "match", "p": "Match each disease to how it spreads.", "pairs": [
-            ["Cholera", "Dirty water and food"],
-            ["Malaria", "Bite of an Anopheles mosquito"],
-            ["Dengue", "Bite of a daytime Aedes mosquito"],
-            ["Tuberculosis", "Air, when a patient coughs"],
-            ["HIV", "Blood, mother to baby, and sexual contact between adults"]
-          ]},
-          {"t": "fill", "p": "Passing many watery stools can cause loss of water from the body, called ____.", "a": ["dehydration"]},
-          {"t": "mcq", "p": "Which of these does NOT spread HIV?", "opts": ["Sharing a used injection needle", "Hugging a friend", "Untested blood", "Mother to baby without medicine"], "a": 1},
-          {"t": "mcq", "p": "A cough that lasts more than two weeks should be:", "opts": ["Ignored", "Treated with sweets", "Checked by a doctor for TB", "Treated with cold water"], "a": 2}
-        ]],
-        ["C. Non-infectious diseases", [
-          {"t": "fill", "p": "In diabetes the level of ____ in the blood is too high.", "a": ["sugar", "glucose"]},
-          {"t": "fill", "p": "Chewing tobacco increases the danger of ____ in the mouth.", "a": ["cancer"]},
-          {"t": "write", "p": "Write two things that make a heart attack more likely.", "lines": 2}
-        ]]
+        [
+          "A. Two kinds of disease",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these diseases.",
+              "items": [
+                "Tetanus",
+                "Cancer",
+                "Diabetes",
+                "Flu",
+                "Malaria",
+                "HIV/AIDS",
+                "Heart attack",
+                "Anaemia",
+                "Glaucoma",
+                "Cholera",
+                "Tuberculosis",
+                "Asthma"
+              ],
+              "cats": [
+                "Infectious",
+                "Non-infectious"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "What is an infectious disease?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. How they spread",
+          [
+            {
+              "t": "match",
+              "p": "Match each disease to how it spreads.",
+              "pairs": [
+                [
+                  "Cholera",
+                  "Dirty water and food"
+                ],
+                [
+                  "Malaria",
+                  "Bite of an Anopheles mosquito"
+                ],
+                [
+                  "Dengue",
+                  "Bite of a daytime Aedes mosquito"
+                ],
+                [
+                  "Tuberculosis",
+                  "Air, when a patient coughs"
+                ],
+                [
+                  "HIV",
+                  "Blood, mother to baby, and sexual contact between adults"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Passing many watery stools can cause loss of water from the body, called ____.",
+              "a": [
+                "dehydration"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these does NOT spread HIV?",
+              "opts": [
+                "Sharing a used injection needle",
+                "Hugging a friend",
+                "Untested blood",
+                "Mother to baby without medicine"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A cough that lasts more than two weeks should be:",
+              "opts": [
+                "Ignored",
+                "Treated with sweets",
+                "Checked by a doctor for TB",
+                "Treated with cold water"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. Non-infectious diseases",
+          [
+            {
+              "t": "fill",
+              "p": "In diabetes the level of ____ in the blood is too high.",
+              "a": [
+                "sugar",
+                "glucose"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Chewing tobacco increases the danger of ____ in the mouth.",
+              "a": [
+                "cancer"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write two things that make a heart attack more likely.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -403,17 +1058,74 @@
       "title": "Block the germ's road",
       "day": 8,
       "sections": [
-        ["A. What would you do?", [
-          {"t": "write", "p": "Your little cousin has had watery diarrhoea since morning. What should the family do at once, and what danger signs mean going to the doctor?", "lines": 4},
-          {"t": "write", "p": "During the monsoon, three neighbours get dengue. Suggest three things your building should do.", "lines": 3},
-          {"t": "mcq", "p": "A street stall sells cut fruit uncovered, with flies on it. Which disease could you risk?", "opts": ["Typhoid or diarrhoea", "Diabetes", "Cataract", "Asthma"], "a": 0},
-          {"t": "mcq", "p": "Dadi suddenly cannot lift one arm and her speech is slurred. What should you do?", "opts": ["Let her sleep it off", "Call an ambulance (108) at once: these are signs of a stroke", "Give her a cold drink", "Wait until tomorrow"], "a": 1}
-        ]],
-        ["B. Correct the mistake", [
-          {"t": "write", "p": "Raju says: 'I got wet in the rain, so I caught a cold. I'll take antibiotics.' Correct both of his mistakes.", "lines": 3},
-          {"t": "write", "p": "Priya says: 'Don't sit next to Arjun, his uncle has HIV, you'll catch it.' What would you tell her?", "lines": 3},
-          {"t": "table", "p": "Our bread test results.", "cols": ["Slice", "Number of spots", "What it shows"], "rows": 4, "prefill": ["Untouched", "Dirty hands", "Washed with water", "Washed with soap"]}
-        ]]
+        [
+          "A. What would you do?",
+          [
+            {
+              "t": "write",
+              "p": "Your little cousin has had watery diarrhoea since morning. What should the family do at once, and what danger signs mean going to the doctor?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "During the monsoon, three neighbours get dengue. Suggest three things your building should do.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A street stall sells cut fruit uncovered, with flies on it. Which disease could you risk?",
+              "opts": [
+                "Typhoid or diarrhoea",
+                "Diabetes",
+                "Cataract",
+                "Asthma"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Dadi suddenly cannot lift one arm and her speech is slurred. What should you do?",
+              "opts": [
+                "Let her sleep it off",
+                "Call an ambulance (108) at once: these are signs of a stroke",
+                "Give her a cold drink",
+                "Wait until tomorrow"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Correct the mistake",
+          [
+            {
+              "t": "write",
+              "p": "Raju says: 'I got wet in the rain, so I caught a cold. I'll take antibiotics.' Correct both of his mistakes.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Priya says: 'Don't sit next to Arjun, his uncle has HIV, you'll catch it.' What would you tell her?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Our bread test results.",
+              "cols": [
+                "Slice",
+                "Number of spots",
+                "What it shows"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Untouched",
+                "Dirty hands",
+                "Washed with water",
+                "Washed with soap"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -422,21 +1134,69 @@
       "title": "Thinking like a disease detective",
       "day": 8,
       "sections": [
-        ["A. Detective puzzles", [
-          {"t": "write", "p": "In one colony, ten families get diarrhoea in the same week. Six of them are on one water pipeline. What would you check first, and why?", "lines": 4},
-          {"t": "write", "p": "Why must TB patients keep taking medicine for months even after they feel well?", "lines": 3},
-          {"t": "write", "p": "Smallpox has been wiped out of the world, but malaria and dengue have not. Why might a disease carried by mosquitoes be much harder to wipe out?", "lines": 4}
-        ]],
-        ["B. Weighing the voices", [
-          {"t": "match", "p": "Match each person to what they showed.", "pairs": [
-            ["John Snow", "Cholera spread through one water pump"],
-            ["Ronald Ross", "Mosquitoes carry the malaria parasite"],
-            ["Ignaz Semmelweis", "Handwashing saved mothers' lives"],
-            ["Linus Pauling", "Claimed vitamin C pills prevent colds; trials did not support it"]
-          ]},
-          {"t": "write", "p": "Semmelweis was right but ignored; Pauling was famous but wrong about colds. What does this teach us about believing an idea because of who says it?", "lines": 4},
-          {"t": "mcq", "p": "Which is the best way to find out whether a medicine really prevents colds?", "opts": ["Ask a famous scientist", "Give it to one person", "Compare many people who take it with many who take a dummy pill, without them knowing which", "Read the advertisement"], "a": 2}
-        ]]
+        [
+          "A. Detective puzzles",
+          [
+            {
+              "t": "write",
+              "p": "In one colony, ten families get diarrhoea in the same week. Six of them are on one water pipeline. What would you check first, and why?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Why must TB patients keep taking medicine for months even after they feel well?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Smallpox has been wiped out of the world, but malaria and dengue have not. Why might a disease carried by mosquitoes be much harder to wipe out?",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "B. Weighing the voices",
+          [
+            {
+              "t": "match",
+              "p": "Match each person to what they showed.",
+              "pairs": [
+                [
+                  "John Snow",
+                  "Cholera spread through one water pump"
+                ],
+                [
+                  "Ronald Ross",
+                  "Mosquitoes carry the malaria parasite"
+                ],
+                [
+                  "Ignaz Semmelweis",
+                  "Handwashing saved mothers' lives"
+                ],
+                [
+                  "Linus Pauling",
+                  "Claimed vitamin C pills prevent colds; trials did not support it"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Semmelweis was right but ignored; Pauling was famous but wrong about colds. What does this teach us about believing an idea because of who says it?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the best way to find out whether a medicine really prevents colds?",
+              "opts": [
+                "Ask a famous scientist",
+                "Give it to one person",
+                "Compare many people who take it with many who take a dummy pill, without them knowing which",
+                "Read the advertisement"
+              ],
+              "a": 2
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -446,7 +1206,13 @@
       "title": "Bread and hands",
       "day": 1,
       "question": "Do our hands carry germs, and does washing with soap remove them better than water alone?",
-      "need": ["4 slices of plain bread (preservative-free if possible)", "4 zip-bags and labels", "a clean spoon", "soap, water and a clean towel", "a dark cupboard"],
+      "need": [
+        "4 slices of plain bread (preservative-free if possible)",
+        "4 zip-bags and labels",
+        "a clean spoon",
+        "soap, water and a clean towel",
+        "a dark cupboard"
+      ],
       "steps": [
         "Label the bags: 'Untouched', 'Dirty hands', 'Washed with water', 'Washed with soap'.",
         "Use a clean spoon to put slice 1 into its bag without touching it.",
@@ -466,7 +1232,14 @@
       "title": "How far does a sneeze go?",
       "day": 4,
       "question": "How far do droplets from a sneeze travel, and which way of covering the mouth stops them best?",
-      "need": ["a spray bottle", "water with a few drops of food colour", "a 2-metre strip of newspaper or chart paper", "tape and a measuring tape", "a tissue", "an old sleeve or cloth"],
+      "need": [
+        "a spray bottle",
+        "water with a few drops of food colour",
+        "a 2-metre strip of newspaper or chart paper",
+        "tape and a measuring tape",
+        "a tissue",
+        "an old sleeve or cloth"
+      ],
       "steps": [
         "Tape the paper strip on the floor.",
         "Hold the spray bottle at mouth height at one end and give one quick spray along the paper. Mark the furthest drop.",
@@ -486,7 +1259,14 @@
       "title": "Glitter germs",
       "day": 7,
       "question": "How easily do germs spread from hands, and how long does it take to wash them off properly?",
-      "need": ["a little coconut oil", "glitter or a pinch of turmeric", "soap", "water", "a door handle and a cup", "a timer"],
+      "need": [
+        "a little coconut oil",
+        "glitter or a pinch of turmeric",
+        "soap",
+        "water",
+        "a door handle and a cup",
+        "a timer"
+      ],
       "steps": [
         "Rub a little oil on your child's hands and sprinkle glitter or turmeric on them as 'germs'.",
         "Your child shakes your hand, touches a door handle and holds a cup.",
@@ -508,7 +1288,13 @@
       "title": "Making ORS",
       "day": 2,
       "mins": 12,
-      "need": ["an ORS packet if available", "1 litre of boiled and cooled drinking water", "sugar and salt", "level measuring teaspoons", "a clean jug and a clean spoon"],
+      "need": [
+        "an ORS packet if available",
+        "1 litre of boiled and cooled drinking water",
+        "sugar and salt",
+        "level measuring teaspoons",
+        "a clean jug and a clean spoon"
+      ],
       "steps": [
         "Wash hands with soap.",
         "If using a packet, read and follow its instructions exactly: usually one packet in one litre of clean water.",
@@ -524,7 +1310,11 @@
       "title": "Mosquito breeding-spot hunt",
       "day": 3,
       "mins": 18,
-      "need": ["a torch", "a notebook with columns: Place, Water? (yes/no), Larvae seen? (yes/no), What we did", "gloves and a scrubbing brush"],
+      "need": [
+        "a torch",
+        "a notebook with columns: Place, Water? (yes/no), Larvae seen? (yes/no), What we did",
+        "gloves and a scrubbing brush"
+      ],
       "steps": [
         "List every place in and around your home where water can collect.",
         "Check each with the torch: is there water? Are there tiny wriggling larvae?",
@@ -579,13 +1369,37 @@
     }
   ],
   "check": [
-    {"q": "What is the difference between infectious and non-infectious diseases? Give two examples of each.", "a": "Infectious diseases pass from person to person through air, water, food, insects or blood, like cholera and flu. Non-infectious ones do not spread, like diabetes and cancer."},
-    {"q": "How does cholera spread, and why is it dangerous?", "a": "Through water and food dirtied with germs from an infected person's stool (flies can carry it too). It causes huge loss of water through watery stools and vomiting, called dehydration, which can kill."},
-    {"q": "How do you make home ORS?", "a": "1 litre of clean boiled and cooled water, 6 level teaspoons of sugar and half a level teaspoon of salt, stirred well, given in small sips; or an ORS packet as the instructions say."},
-    {"q": "Which mosquitoes carry malaria and dengue, and how can we stop them?", "a": "Anopheles mosquitoes carry malaria (bite at night); Aedes mosquitoes carry dengue (bite by day). Empty standing water every week, cover tanks, use nets and screens, wear full sleeves, and get a blood test for fever."},
-    {"q": "How do TB, colds and flu spread, and what can patients do to protect others?", "a": "Through the air in droplets when patients cough or sneeze. They should cover their mouth and nose with a tissue or elbow, not spit in public, and get treated."},
-    {"q": "Name two ways HIV spreads and two ways it does not.", "a": "It spreads through infected blood or shared needles, from mother to baby, and through sexual contact between adults. It does not spread through hugging, touching, sharing food or mosquito bites."},
-    {"q": "What are the warning signs of a stroke?", "a": "FAST: Face drooping on one side, Arm weakness, Speech slurred, Time to call an ambulance at once."},
-    {"q": "Name five ways to protect ourselves from disease.", "a": "Any five: wash hands with soap before eating and after the toilet, drink clean water, keep food covered and eat fresh well-cooked food, keep surroundings clean and use a toilet, do not let water stand, get vaccinated, cover coughs and sneezes, eat nutritious food, avoid tobacco and alcohol."}
+    {
+      "q": "What is the difference between infectious and non-infectious diseases? Give two examples of each.",
+      "a": "Infectious diseases pass from person to person through air, water, food, insects or blood, like cholera and flu. Non-infectious ones do not spread, like diabetes and cancer."
+    },
+    {
+      "q": "How does cholera spread, and why is it dangerous?",
+      "a": "Through water and food dirtied with germs from an infected person's stool (flies can carry it too). It causes huge loss of water through watery stools and vomiting, called dehydration, which can kill."
+    },
+    {
+      "q": "How do you make home ORS?",
+      "a": "1 litre of clean boiled and cooled water, 6 level teaspoons of sugar and half a level teaspoon of salt, stirred well, given in small sips; or an ORS packet as the instructions say."
+    },
+    {
+      "q": "Which mosquitoes carry malaria and dengue, and how can we stop them?",
+      "a": "Anopheles mosquitoes carry malaria (bite at night); Aedes mosquitoes carry dengue (bite by day). Empty standing water every week, cover tanks, use nets and screens, wear full sleeves, and get a blood test for fever."
+    },
+    {
+      "q": "How do TB, colds and flu spread, and what can patients do to protect others?",
+      "a": "Through the air in droplets when patients cough or sneeze. They should cover their mouth and nose with a tissue or elbow, not spit in public, and get treated."
+    },
+    {
+      "q": "Name two ways HIV spreads and two ways it does not.",
+      "a": "It spreads through infected blood or shared needles, from mother to baby, and through sexual contact between adults. It does not spread through hugging, touching, sharing food or mosquito bites."
+    },
+    {
+      "q": "What are the warning signs of a stroke?",
+      "a": "FAST: Face drooping on one side, Arm weakness, Speech slurred, Time to call an ambulance at once."
+    },
+    {
+      "q": "Name five ways to protect ourselves from disease.",
+      "a": "Any five: wash hands with soap before eating and after the toilet, drink clean water, keep food covered and eat fresh well-cooked food, keep surroundings clean and use a toilet, do not let water stand, get vaccinated, cover coughs and sneezes, eat nutritious food, avoid tobacco and alcohol."
+    }
   ]
 }
