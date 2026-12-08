@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Geometrical Figures",
   "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 7 (pages 105 to 115; Assessment Sheet 3 pages 116 to 120 and the model paper pages 121 to 125 are for practice)",
-  "summary": "Your child goes on a shape hunt, learns what geometry means, and meets points, line segments, open and closed figures, triangles, quadrilaterals, rectangles, squares and circles. They find that the straight path is the shortest, draw shapes with ropes, pegs and rulers, name the cuboid, cube, cylinder, cone and sphere, and make designs. They meet spider webs, rope rules from ancient India, and the women who draw kolam.",
+  "summary": "The book shows that geometry is about drawing and measuring shapes. Your child meets points, line segments, open and closed figures, triangles, quadrilaterals, rectangles, squares, circles and five solid shapes. They hunt for shapes at home, draw with ropes and rulers, and make designs.",
   "goals": [
     "By the end your child can say what geometry is about and find shapes in the home.",
     "By the end your child can say what a point and a line segment are, and that a straight line segment is the shortest way between two points.",
@@ -102,6 +102,43 @@
         "Textbook pages 105 and 106",
         "notebook and pencil",
         "things from around the home"
+      ],
+      "pages": "Pages 105–106",
+      "book": "The book says what geometry is and shows shapes in buildings and objects.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns to spot rectangles, squares, triangles, circles and boxes in the home, so shapes become real things they know."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who in our town measures land or builds with shapes?\"",
+          "why": "Your child sees that geometry is a working skill used by masons, tailors and carpenters. The word geometry comes from old Greek words meaning land and measure.",
+          "good": "\"A mason\", \"a tailor\", \"a carpenter\", \"a farmer\".",
+          "next": "Say that people in Egypt, India and other places learnt to measure shapes to mark fields again after floods."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these shapes are flat, like a drawing, and which are solid, like a box you can hold?\"",
+          "why": "Your child learns that flat shapes have length and breadth, and solid shapes also have height and take up space.",
+          "next": "Sort the things from the shape hunt into two piles on a mat."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw five shapes",
+          "mins": 8,
+          "why": "Drawing shapes and writing their names helps your child remember what each one looks like.",
+          "steps": [
+            "Ask your child to draw five shapes from the shape hunt in a notebook.",
+            "Write the name under each one.",
+            "Ask: \"Which was the hardest to draw? Why?\""
+          ]
+        }
       ]
     },
     {
@@ -139,6 +176,54 @@
         "Textbook page 107",
         "ruler, pencil, paper",
         "string, two pegs or sticks"
+      ],
+      "pages": "Page 107",
+      "book": "The book explains a point and a line segment, and shows figures made of straight and curved lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees by measuring that the straight path between two points is the shortest."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you walk straight to the gate when you are late?\"",
+          "why": "Your child connects the shortest path to something they do every day.",
+          "good": "\"Because the straight way is shorter.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Straight, curved and both",
+          "mins": 10,
+          "need": "Paper, pencil, ruler",
+          "why": "Your child practises drawing figures made of straight lines, curved lines, and both.",
+          "steps": [
+            "Ask your child to draw a triangle (straight lines only).",
+            "Ask them to draw a circle or a loop (curved only).",
+            "Ask them to draw a letter D or a half circle (both).",
+            "Ask: \"Can you make a closed shape with only one line segment? With two?\" A closed shape needs at least three straight sides."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you draw a point so small that it has no size?\"",
+          "open": true,
+          "why": "Every dot you draw has some size, so a point is an idea in the mind and the dot is only a picture of it. Your child learns that maths uses agreed ideas that we draw pictures to think with.",
+          "good": "\"No, my dot always has a size.\"",
+          "next": "Say that people agree on a rule, such as a point has no size, and then see what follows."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says a line segment can be straight or bendy. Mathematicians today say line segment only for the straight one. Which do you think is better?\"",
+          "open": true,
+          "why": "Your child learns that words in maths are chosen by people and can change over time. Both ways work if we say which one we mean.",
+          "next": "Do not give an answer. Let your child choose and give a reason."
+        }
       ]
     },
     {
@@ -177,6 +262,51 @@
         "paper, pencil, ruler",
         "cards",
         "a web picture or a real spider's web outdoors"
+      ],
+      "pages": "Pages 108–109",
+      "book": "The book tells open figures from closed figures and looks at how spiders build webs.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which one is closed all round, a circle or the letter C? Where does the number 8 belong?\"",
+          "why": "Your child learns that a closed figure is shut all the way round with no gaps, and an open figure has an end somewhere else.",
+          "good": "\"The circle is closed. The 8 is closed too, with two closed parts.\"",
+          "next": "Let them trace a bangle and a horseshoe with a finger."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort open and closed",
+          "mins": 12,
+          "need": "12 cards",
+          "why": "Sorting many shapes helps your child decide for themselves whether a figure is open or closed.",
+          "steps": [
+            "Draw 12 shapes and lines on cards: triangle, square, circle, letter C, wavy line, straight line, heart, the number 8, horseshoe, ring.",
+            "Ask your child to sort them into open and closed.",
+            "Ask for a reason each time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can an open figure hold water? Can a closed one?\"",
+          "why": "Your child links open and closed figures to real things: a closed figure shuts something in and an open one lets it out."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees shapes made by a living spider, and that straight lines and a spiral can come from how a spider moves."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does the spider measure with a ruler? Do you need the word triangle to see that a roof is strong?\"",
+          "open": true,
+          "why": "Scientists study how spiders build webs and think the spider's body and habits help make the shapes. How much a spider plans is still being studied. Your child learns that shapes can work well without anyone naming them.",
+          "next": "Do not give an answer. Let your child think about it."
+        }
       ]
     },
     {
@@ -217,6 +347,44 @@
         "string or rope about 12 steps long, 3 pegs or sticks",
         "chalk or a stick",
         "a book (to check square corners)"
+      ],
+      "pages": "Page 108",
+      "book": "The book gives the names and rules for triangle, quadrilateral, rectangle, square and circle.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a square also a rectangle? Check it against the rule: opposite sides equal and square corners.\"",
+          "why": "Your child practises checking a shape against a rule, instead of going by how it looks.",
+          "good": "\"Yes, a square has opposite sides equal and square corners.\"",
+          "next": "Say that a square corner is also called a right angle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a rectangle and a circle on the ground and sees why the rules for them work."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rope and a few pegs can make a square corner. Why is a rope better than guessing by eye? What do builders use today to check a corner?\"",
+          "why": "Baudhayana is the name given to the author of one of the Sulba Sutras, old Indian rules for building altars with ropes and pegs. Your child learns that careful measuring in India goes back thousands of years and is still used.",
+          "good": "\"A rope is the same every time.\" \"A set square.\"",
+          "next": "Say the rope rules were written in Sanskrit and mathematicians still read them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many sides and corners does a triangle have? A quadrilateral?\"",
+          "why": "Your child fixes the link between the name of a shape and its number of sides.",
+          "good": "\"Three sides and three corners. Four sides and four corners.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -256,6 +424,56 @@
         "matchboxes or small boxes, a dice, a tumbler, a paper cone, a ball",
         "paper, pencil, rice flour or chalk",
         "ruler"
+      ],
+      "pages": "Pages 109–110",
+      "book": "The book introduces the cuboid, cube, cylinder, cone and sphere, and shows designs made from shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five solids at home",
+          "mins": 10,
+          "need": "Matchbox, dice, steel tumbler, ice-cream cone, marble",
+          "why": "Your child learns the five solid shapes by holding household things.",
+          "steps": [
+            "Collect a matchbox (cuboid), dice or sugar cube (cube), steel tumbler (cylinder), paper cone (cone) and marble (sphere).",
+            "Ask: \"Which can roll? Which can stand on a flat surface? Which can do both?\"",
+            "Say: a cube and a cuboid have six flat faces, a cylinder has two flat faces and one curved, a cone has one flat and one curved, a sphere has only a curved face."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Matchbox model",
+          "mins": 12,
+          "need": "Empty matchboxes or boxes",
+          "why": "Your child uses solid shapes to build something and names each part.",
+          "steps": [
+            "Make a house, a bus or a bullock cart from boxes.",
+            "Ask: \"Which part is a cuboid? Which solid would you use for a wheel? For a roof?\"",
+            "Ask: \"Which solid can you not build with boxes?\" A sphere or a cone.",
+            "Draw the model and name each shape."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sees that designs repeat shapes of the same size, and makes one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who first worked out the way to draw a kolam as one long line around the dots? Is the maths invented by the person who wrote it down, or by the person who drew it first?\"",
+          "open": true,
+          "why": "Kolam is drawn each morning with rice flour, mostly by women, who pass the patterns on by hand and memory. Mathematicians Gift Siromoney and Rani Siromoney at Madras Christian College were among those who described kolam with maths ideas in the 1970s. Your child thinks about who counts as a maker of maths.",
+          "next": "Do not give an answer. If someone at home draws kolam, ask to watch."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -301,6 +519,47 @@
         "ruler, pencil, paper",
         "household solids",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has questions and exercises to review the whole lesson, with answers at the end.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Figures with a ruler",
+          "mins": 6,
+          "need": "Ruler, paper",
+          "why": "Your child draws closed figures with 3, 4 and 5 or more sides and learns that the number of corners matches the number of sides.",
+          "steps": [
+            "Use a ruler to draw a figure with 3 straight sides, then 4, then 5 or more.",
+            "Ask: \"What is each one called?\" Triangle, quadrilateral, pentagon.",
+            "Say: pentagon comes from Greek, where pente means five."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Explaining to someone else shows what your child really understands.",
+          "steps": [
+            "Ask your child to teach a soft toy or another person how open and closed figures differ.",
+            "Then a rectangle and a square, then a cube and a sphere, using objects."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a square a different shape from a rectangle, or a special kind of rectangle?\"",
+          "open": true,
+          "why": "The book's rule makes a square a rectangle, because it has opposite sides equal and square corners. Some people choose the rule the other way. Your child learns that rules for shapes are agreed by people, who pick the ones that are useful.",
+          "next": "Do not give an answer. Say it is something to talk about, not fight about."
+        }
       ]
     }
   ],

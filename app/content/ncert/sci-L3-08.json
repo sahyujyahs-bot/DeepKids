@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Food We Eat",
   "source": "NCERT Our Wondrous World, Class 3, Chapter 8 (pages 100–108), Unit 3 'Gifts of Nature', Reprint 2026-27",
-  "summary": "Starting from your child's favourite dishes and the six tastes of a festive chhappan bhog, this chapter asks why we eat and drink. Through the story of Shirin the runner, your child learns that a strong, healthy body needs a balanced variety of home-cooked food and plenty of water; they then explore seasonal and regional foods, find out which part of a plant or animal each food comes from, and solve the puzzle of salt and water, which come from neither.",
+  "summary": "The book starts from favourite foods and the six tastes of a festive meal, then tells the story of Shirin the runner to show why we need a variety of home-cooked food and water. It looks at seasonal and regional foods, which part of a plant or animal each food comes from, and the puzzle of salt and water. It uses drawing, tables, discussion and cooking.",
   "goals": [
     "By the end your child can explain why we need to eat and drink: food gives energy to move and play, helps the body grow and repair, and keeps it well, and water keeps the body working.",
     "By the end your child can say what a balanced diet is, sort foods into energy-giving, body-building and protective foods, and build a balanced thali from Indian foods.",
@@ -16,18 +16,54 @@
     "By the end your child can suggest ways to share food and reduce food waste at home, and say why people still argue about how India grows its food."
   ],
   "words": [
-    ["balanced diet", "meals that have the right mix of different kinds of food (grains, dal, vegetables, fruits, milk, nuts) and water, so the body gets everything it needs"],
-    ["energy", "the power our body needs to move, play, think and keep warm; grains like rice, roti and ragi, and fats like ghee, give lots of it"],
-    ["grain", "the seed of a grass plant that we eat, like rice, wheat, ragi, jowar and bajra"],
-    ["pulses", "the dried seeds of bean and pea plants, such as moong, toor, masoor, chana and rajma; we cook them as dal"],
-    ["seasonal food", "food that grows and is fresh at a particular time of year, like mangoes in summer and carrots and sarson in winter"],
-    ["crop", "a plant grown in large amounts on a farm for food or other uses, like wheat, rice, sugarcane or cotton"],
-    ["sweat", "salty water that comes out through tiny holes in our skin when we are hot or busy playing; it cools the body as it dries"],
-    ["taste", "what the tongue tells us about food; scientists name five basic tastes: sweet, sour, salty, bitter and umami (savoury)"],
-    ["starch", "a kind of stored energy food made by plants; rice, potato, wheat and bread are full of it"],
-    ["sprout", "a seed that has soaked up water and started to grow a tiny root and shoot, like moong sprouts"],
-    ["umami", "a Japanese word for the savoury, meaty taste found in ripe tomatoes, mushrooms, cheese and soups"],
-    ["food waste", "food that is thrown away instead of being eaten"]
+    [
+      "balanced diet",
+      "meals that have the right mix of different kinds of food (grains, dal, vegetables, fruits, milk, nuts) and water, so the body gets everything it needs"
+    ],
+    [
+      "energy",
+      "the power our body needs to move, play, think and keep warm; grains like rice, roti and ragi, and fats like ghee, give lots of it"
+    ],
+    [
+      "grain",
+      "the seed of a grass plant that we eat, like rice, wheat, ragi, jowar and bajra"
+    ],
+    [
+      "pulses",
+      "the dried seeds of bean and pea plants, such as moong, toor, masoor, chana and rajma; we cook them as dal"
+    ],
+    [
+      "seasonal food",
+      "food that grows and is fresh at a particular time of year, like mangoes in summer and carrots and sarson in winter"
+    ],
+    [
+      "crop",
+      "a plant grown in large amounts on a farm for food or other uses, like wheat, rice, sugarcane or cotton"
+    ],
+    [
+      "sweat",
+      "salty water that comes out through tiny holes in our skin when we are hot or busy playing; it cools the body as it dries"
+    ],
+    [
+      "taste",
+      "what the tongue tells us about food; scientists name five basic tastes: sweet, sour, salty, bitter and umami (savoury)"
+    ],
+    [
+      "starch",
+      "a kind of stored energy food made by plants; rice, potato, wheat and bread are full of it"
+    ],
+    [
+      "sprout",
+      "a seed that has soaked up water and started to grow a tiny root and shoot, like moong sprouts"
+    ],
+    [
+      "umami",
+      "a Japanese word for the savoury, meaty taste found in ripe tomatoes, mushrooms, cheese and soups"
+    ],
+    [
+      "food waste",
+      "food that is thrown away instead of being eaten"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -69,8 +105,72 @@
           "ref": "e1"
         }
       ],
-      "need": ["Textbook pages 100–101", "drawing paper and crayons", "tasting plate: jaggery, green chilli or black pepper, raw guava or unripe banana or black tea, lemon, salt, a small piece of karela or a methi seed", "a glass of water", "50 g dry kala chana or whole moong", "a kitchen scale (or a katori)", "a bowl"],
-      "prep": [{"task": "Buy a small karela, a lemon and a raw guava or banana for the tasting plate", "when": "night before"}]
+      "need": [
+        "Textbook pages 100–101",
+        "drawing paper and crayons",
+        "tasting plate: jaggery, green chilli or black pepper, raw guava or unripe banana or black tea, lemon, salt, a small piece of karela or a methi seed",
+        "a glass of water",
+        "50 g dry kala chana or whole moong",
+        "a kitchen scale (or a katori)",
+        "a bowl"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small karela, a lemon and a raw guava or banana for the tasting plate",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 100–101",
+      "book": "The book asks your child to draw favourite dishes, say why they like them, and learn the six tastes of a festive meal.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you could choose just one dish for dinner tonight, what would it be? Who makes it best? What does it smell like when it is cooking?\"",
+          "why": "Your child talks about food in their own life, which makes the chapter personal.",
+          "next": "Ask: \"Is there any food you do not like? Why?\" Write it down; you will come back to it at the end."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw favourite dishes and say why",
+          "mins": 10,
+          "need": "Paper and pens",
+          "why": "Your child practises giving reasons for what they like, using taste, smell, texture and memories.",
+          "steps": [
+            "Your child draws two or three favourite home-made dishes and writes their names.",
+            "Ask: \"Why do you like these?\" Good reasons are taste, smell, crunch or softness, who cooks it, or a festival memory.",
+            "Ask the book's question: \"Have you wondered why we eat and drink?\" Do not answer yet. Say, \"Let's find out this week.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The six-taste plate",
+          "mins": 10,
+          "need": "Jaggery, black pepper or a slice of green chilli, raw banana or strong black tea, lemon, salt, karela or methi seed, water",
+          "why": "Your child tastes each of the six traditional tastes and names it.",
+          "steps": [
+            "Make a small plate with a pinch of each: sweet (jaggery), spicy (pepper or a touch of chilli, with an adult), astringent (raw banana or strong tea), sour (lemon), salty (salt), bitter (karela or methi).",
+            "Your child tastes each, sips water between, and names the taste.",
+            "Ask: \"Which was the hardest to name?\" Astringent is usually hardest, because it feels dry and puckery."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that a dry seed drinks water, gets heavier, and starts to grow into a plant."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The old Indian book Charaka Samhita named six tastes. Scientists today often say five. When you tasted chilli, was it a taste or more like heat?\"",
+          "open": true,
+          "why": "The Charaka Samhita, about 2,000 years old, listed six tastes and said a good meal should have all of them. Today many scientists count five basic tastes and treat chilli as a feeling, but people debate where to draw the line.",
+          "next": "Do not give an answer. Ask what you would look for on the tongue to decide something is a real taste."
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +209,69 @@
           "do": "Ask your child to plan one day of meals for Shirin using foods from all three circles: breakfast, lunch, snack and dinner. For example: ragi dosa with chutney and milk; rice, dal, palak sabzi and curd; a banana and peanuts; roti, rajma and salad. Ask: 'Which circle was hardest to fill? Why?' Write the menu in the notebook."
         }
       ],
-      "need": ["Textbook pages 101–103", "the soaked chana, a kitchen scale, a damp cotton cloth or sprout box", "a big sheet of paper and crayons", "real food samples from the kitchen (rice, dal, potato, milk, a vegetable, a fruit, nuts)"],
-      "prep": []
+      "need": [
+        "Textbook pages 101–103",
+        "the soaked chana, a kitchen scale, a damp cotton cloth or sprout box",
+        "a big sheet of paper and crayons",
+        "real food samples from the kitchen (rice, dal, potato, milk, a vegetable, a fruit, nuts)"
+      ],
+      "prep": [],
+      "pages": "Pages 101–103",
+      "book": "The book tells the story of Shirin the runner, who learns that she needs a variety of foods, not only rice and potatoes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Was it wrong for Shirin to eat rice and potatoes?\"",
+          "why": "Your child learns that foods are not good or bad on their own, but one or two foods are not enough for a strong body.",
+          "good": "No, they are good, but not enough on their own."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need to eat and drink?\"",
+          "why": "Your child names the three jobs of food and the job of water.",
+          "good": "Food gives energy to move and think, material to grow and heal, and helps keep us well. Water keeps the body working, and we lose some every day.",
+          "next": "Ask an elder too. Write three reasons in the notebook."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Go, Grow and Glow sort",
+          "mins": 13,
+          "need": "Real foods from the kitchen, a large sheet",
+          "why": "Your child learns three groups of food and what each does for the body.",
+          "steps": [
+            "Your child ticks the foods they eat regularly: vegetables, sweets, milk, dal, rice, lassi, fruits, roti, paneer.",
+            "Draw three big circles: Go foods (energy), Grow foods (body-building) and Glow foods (protective).",
+            "Sort real foods: rice, roti, ragi, potato, ghee, jaggery in Go; dal, chana, milk, curd, paneer, eggs, nuts in Grow; palak, carrot, tomato, guava, banana in Glow.",
+            "Say honestly that many foods do more than one job, so these are a helpful guide, not strict boxes."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Plan one day of meals for Shirin using foods from all three circles.\"",
+          "why": "Your child uses the groups to plan a balanced day of Indian meals.",
+          "good": "For example ragi dosa with chutney and milk; rice, dal, palak and curd; banana and peanuts; roti, rajma and salad.",
+          "next": "Ask which circle was hardest to fill."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our body is more than half water. How do we lose it every day?\"",
+          "why": "Your child learns that we lose water through sweat, breath and urine, so we must keep drinking.",
+          "good": "Sweat, breath and urine."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the champion told Shirin to eat food cooked at home?\"",
+          "open": true,
+          "why": "Home-cooked food usually has less sugar, salt and oil than packaged food and uses fresh things. Others say homes differ and a packaged food can be fine sometimes. Your child weighs both views.",
+          "next": "Do not give an answer. Ask what they would check on a packet."
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +313,70 @@
           "do": "Play the DeepKids game Thali Builder. Make about 30 food cards with a picture or name and a symbol: a sun for Go (energy), a brick for Grow (body-building), a star for Glow (protective). Include many Indian foods: roti, rice, ragi mudde, poha, dal, rajma, chana, curd, paneer, egg, fish, palak, bhindi, carrot, guava, banana, mango, peanuts, ghee, jalebi, chips. Deal 5 cards each; take turns drawing and discarding. The first to hold a thali with at least one sun, one brick and two stars, and say why, wins. Then play a twist round: draw a 'region card' (Kerala, Punjab, Bengal, Rajasthan) and build a balanced thali with foods from that place. Other players can challenge a card's region, and the player must explain."
         }
       ],
-      "need": ["the sprouted chana and the kitchen scale", "4 small cups: sugar water, salt water, lemon water, bitter methi or karela water", "a packet of cotton buds and plain water", "paper for a tongue drawing", "a ripe tomato (and clear soup or cheese if available)", "card paper and pens for 30 food cards"],
-      "prep": [{"task": "Make the 30 Thali Builder cards (or let your child help as a craft the day before)", "when": "night before"}]
+      "need": [
+        "the sprouted chana and the kitchen scale",
+        "4 small cups: sugar water, salt water, lemon water, bitter methi or karela water",
+        "a packet of cotton buds and plain water",
+        "paper for a tongue drawing",
+        "a ripe tomato (and clear soup or cheese if available)",
+        "card paper and pens for 30 food cards"
+      ],
+      "prep": [
+        {
+          "task": "Make the 30 Thali Builder cards (or let your child help as a craft the day before)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 101, 103",
+      "book": "The book asks your child to share why they like foods and tick which ones they eat.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the sprouts",
+          "mins": 5,
+          "why": "Your child sees that soaked seeds weigh more because they drink water, and that a seed becomes a baby plant.",
+          "steps": [
+            "Open the cloth. The chana should have tiny white roots.",
+            "Weigh them and draw one sprout next to the dry seed drawn on the first day. Fill in the table: dry, soaked, sprouted.",
+            "Ask: \"Why are the sprouts heavier than the dry seeds?\" Keep them for sprout chaat."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests an old claim on their own tongue and sees that every part of the tongue can taste every taste."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Thali Builder",
+          "mins": 12,
+          "need": "About 30 food cards, a sun, a brick and a star symbol",
+          "why": "Your child learns by playing how to build a balanced thali with foods from different parts of India.",
+          "steps": [
+            "Make cards with a picture or name and a symbol: a sun for Go, a brick for Grow, a star for Glow. Include roti, rice, ragi, poha, dal, rajma, chana, curd, paneer, egg, fish, palak, bhindi, carrot, guava, banana, mango, peanuts, ghee, jalebi, chips.",
+            "Deal 5 cards each. Take turns drawing and discarding. The first to hold at least one sun, one brick and two stars, and say why, wins.",
+            "Twist: draw a region card (Kerala, Punjab, Bengal or Rajasthan) and build a balanced thali with foods from that place."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The tongue map was in thousands of books, yet it was wrong. Why do you think so many people believed it without testing?\"",
+          "why": "In 1901 David Hänig found only small differences across the tongue. In 1942 Edwin Boring redrew them as separate zones, and the picture stayed in books for decades. Your child has just tested it themselves.",
+          "next": "Ask: \"What will you do next time you see a picture in a book?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is this tomato sweet, sour, salty or bitter? Or something else, a full, savoury taste?\"",
+          "when": "Give them a bit of very ripe tomato, clear soup or cheese.",
+          "why": "In 1908 a Japanese chemist named Kikunae Ikeda found the cause of a savoury taste in kombu soup and named it umami. Your child tastes a fifth basic taste found in tomatoes, mushrooms and cheese.",
+          "next": "Ask: \"For a hundred years people did not agree it was a taste. How would you convince someone?\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -186,8 +409,76 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook page 104", "a shopping bag and a little money for the sabzi shop", "a printed or hand-drawn outline map of India", "a phone to call a relative", "a small notebook for the family cookbook"],
-      "prep": [{"task": "Ask a grandparent or elder to be ready to talk about one family dish on the phone", "when": "2 days before"}]
+      "need": [
+        "Textbook page 104",
+        "a shopping bag and a little money for the sabzi shop",
+        "a printed or hand-drawn outline map of India",
+        "a phone to call a relative",
+        "a small notebook for the family cookbook"
+      ],
+      "prep": [
+        {
+          "task": "Ask a grandparent or elder to be ready to talk about one family dish on the phone",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 104",
+      "book": "The book says we eat different things in summer and winter and in different parts of India, and asks your child to fill a table.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we like to eat when it is very hot? What when it is cold?\"",
+          "why": "Your child links the foods they like to the weather and the time of year.",
+          "good": "Hot: kulfi, coconut water, buttermilk, watermelon, curd rice. Cold: soup, gajar halwa, til laddoo, bajra roti, sarson ka saag."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do mangoes come in summer and not in December?\"",
+          "why": "Your child learns that each plant has her own time to flower and fruit.",
+          "good": "Each plant flowers and gives fruit at her own time of year."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Summer and winter list at the sabzi shop",
+          "mins": 12,
+          "why": "Your child learns from the seller which foods are in season now and which are not, and sees that seasonal food is often fresher and cheaper.",
+          "steps": [
+            "Visit a vegetable cart, mandi or fruit shop. Ask the seller: \"Which are fresh now? Which come only in summer? Which only in winter?\"",
+            "Your child writes them in two columns.",
+            "Ask: \"Which is cheaper today, a fruit in season or one that is not?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food from other parts of India",
+          "mins": 10,
+          "need": "A rough outline map of India",
+          "why": "Your child learns how many different foods are eaten across India and why.",
+          "steps": [
+            "Ask: \"Which dishes have you heard about but never tasted?\" Call a relative in another state and ask what they eat every day.",
+            "On the map mark at least five dishes: for example Punjab makki di roti, Gujarat dhokla, Rajasthan dal baati, Bengal machher jhol, Kerala appam, Tamil Nadu idli, Assam masor tenga.",
+            "Ask: \"Why do people near the sea eat more fish, and people in dry Rajasthan more bajra?\" People cook what grows or lives near them, and bajra grows with little water."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns a family dish from an elder and records it, so a family story is kept."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which foods in our home are our own and which came from somewhere else?\"",
+          "open": true,
+          "why": "Food travels with people. Your child thinks about which dishes in your family came from a grandparent's village or from a move, and who taught them.",
+          "next": "Do not give an answer. Ask the elder in the recipe interview."
+        }
+      ]
     },
     {
       "n": 5,
@@ -234,8 +525,72 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook page 105", "a water bottle and tape", "small bowls of rice, wheat and ragi or bajra", "raw potato, cooked rice, bread or roti, cucumber, apple, sugar, a flour", "Betadine (povidone-iodine) or tincture of iodine, a dropper and a steel plate", "worksheet ws1"],
-      "prep": [{"task": "Buy or find a small bottle of Betadine or tincture of iodine from a chemist", "when": "2 days before"}]
+      "need": [
+        "Textbook page 105",
+        "a water bottle and tape",
+        "small bowls of rice, wheat and ragi or bajra",
+        "raw potato, cooked rice, bread or roti, cucumber, apple, sugar, a flour",
+        "Betadine (povidone-iodine) or tincture of iodine, a dropper and a steel plate",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Buy or find a small bottle of Betadine or tincture of iodine from a chemist",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 105",
+      "book": "The book shows summer drinks and sweating, and asks where food comes from and what crops are grown in fields.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we drink more in summer? Where else do we sweat?\"",
+          "why": "Your child learns that sweat is water leaving the body, and that it cools us as it dries.",
+          "good": "We sweat more in heat and when we run and play.",
+          "next": "Ask them to lick the back of their hand after running. It tastes a little salty, because sweat has a little salt in it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My water bottle chart",
+          "mins": 5,
+          "need": "A bottle and tape",
+          "why": "Your child tracks how much they drink and notices the link to play and heat.",
+          "steps": [
+            "Mark the bottle every quarter with tape.",
+            "Make a chart for today and tomorrow: Time, How much I drank, What I was doing.",
+            "Ask: \"Did you drink more after playing outside?\" and \"How do you know when your body needs water?\" Thirst, dry mouth, dark yellow urine, feeling tired."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which crops grow in fields? In what form do we cook each one?\"",
+          "why": "Your child links a crop to the food on their plate and to the farmer.",
+          "good": "Wheat as roti and puri; rice as chawal, idli, dosa; ragi as mudde; chana as dal and chole; sugarcane as sugar and jaggery.",
+          "next": "Ask: \"Who grows all this for us?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child learns that plants store energy as starch, and tests which foods have it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Growing a lot of rice and wheat fed millions of people but used a lot of water. If you were a farmer in a dry place, what would you grow, and how would you decide?\"",
+          "open": true,
+          "why": "In the 1960s, M. S. Swaminathan of Tamil Nadu worked with another scientist to bring short, high-yield wheat to India, and the country could feed itself. It used much water and fertiliser. Your child weighs both sides.",
+          "next": "Do not give an answer. Show the rice and ragi in your kitchen and ask which needs the most water."
+        }
+      ]
     },
     {
       "n": 6,
@@ -276,8 +631,59 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 106–107", "vegetables, masala box, grains and dals from the kitchen", "paper and pencil for the food-origin trail", "salt, warm water, a cup and a dark or steel plate", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 106–107",
+        "vegetables, masala box, grains and dals from the kitchen",
+        "paper and pencil for the food-origin trail",
+        "salt, warm water, a cup and a dark or steel plate",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 106–107",
+      "book": "The book shows which parts of a plant we eat, which foods come from animals, and a puzzle about two foods that come from neither.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A potato grows under the ground. Why is it a stem and not a root?\"",
+          "why": "Your child learns that a potato has eyes, which are buds that sprout into new shoots, and only stems have buds.",
+          "good": "It has eyes that sprout.",
+          "next": "Say honestly that an onion is fleshy leaves around a short stem, so some books call it a stem and some a bulb."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen plant-part hunt",
+          "mins": 8,
+          "need": "The vegetable basket and masala box",
+          "why": "Your child learns that the food we eat comes from different parts of a plant.",
+          "steps": [
+            "Find one food for each part and lay them in a row: root (carrot, radish), stem (potato, ginger), leaf (methi, palak), flower (cauliflower, banana flower, cloves), fruit (tomato, bhindi, brinjal), seed (rice, dal, jeera, peanuts).",
+            "Ask: \"Which part did you find most of?\" Tomato, bhindi and brinjal are fruits because they hold seeds.",
+            "Ask: \"Which animals do milk, curd, ghee, paneer, honey and eggs come from?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child traces dinner back to where it came from and sees that most food chains begin with a plant."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child solves the puzzle of where salt comes from and sees that it was in the water all along."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did every food chain on our dinner plate end at a plant?\"",
+          "why": "Even animal foods like curd come from animals who eat plants. Your child sees how living beings depend on each other for what we eat.",
+          "good": "Almost all of them. Even curd comes from a cow who eats grass.",
+          "next": "Ask: \"How many people helped bring this food to our plate?\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -319,8 +725,70 @@
           "ref": "ws3"
         }
       ],
-      "need": ["the salt plate from yesterday and a magnifying glass if available", "ingredients for the family recipe or sprout chaat", "Our Family Cookbook", "worksheets ws2 and ws3"],
-      "prep": [{"task": "Buy the ingredients for the family recipe", "when": "night before"}]
+      "need": [
+        "the salt plate from yesterday and a magnifying glass if available",
+        "ingredients for the family recipe or sprout chaat",
+        "Our Family Cookbook",
+        "worksheets ws2 and ws3"
+      ],
+      "prep": [
+        {
+          "task": "Buy the ingredients for the family recipe",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 107–108",
+      "book": "The book asks whether you would share your food, why we should avoid wasting food, and asks your child to write a recipe.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the water go? Where did the salt come from?\"",
+          "why": "Your child sees white salt crystals in the plate and learns that the water evaporated and the salt was left behind.",
+          "good": "The water went into the air. The salt was in the water all the time, dissolved.",
+          "next": "Ask: \"So where does sea salt come from?\" Sea water dried by the sun in shallow pans."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cook the family recipe",
+          "mins": 18,
+          "need": "Ingredients for the dish, or for sprout chaat",
+          "why": "Your child cooks a real dish and learns where each ingredient comes from.",
+          "steps": [
+            "Cook the dish your child collected, or sprout chaat with steamed sprouts, onion, tomato, lemon and salt.",
+            "Your child washes hands first and does safe jobs: washing vegetables, measuring, mixing, tearing coriander, setting the plate.",
+            "Ask: \"Which ingredients came from plants? Which from animals? Which from neither? Which tastes are in this dish?\"",
+            "Afterwards your child writes the recipe in Our Family Cookbook: name, who taught it, ingredients with amounts, and steps in order."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Would you share your food with a friend who did not bring lunch? Why is it important to avoid wasting food?\"",
+          "why": "Your child thinks about sharing and about how much work and water goes into food.",
+          "good": "Farmers worked hard, land and water were used, and many people go hungry. Take only what you can eat, use leftovers, store food well and compost peels.",
+          "next": "Ask them to count what is thrown away at dinner tonight."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should everyone get enough food, even if it means some foods cost more?\"",
+          "open": true,
+          "why": "Your child thinks about fairness: many people go hungry while others waste food. People disagree on how best to share food, and your child hears more than one view.",
+          "next": "Do not give an answer. Ask what one thing your family could do."
+        }
+      ]
     },
     {
       "n": 8,
@@ -359,8 +827,82 @@
           "do": "Your child is now the teacher; you or a grandparent are the student. Using the three-circle chart, the food-origin trail, the tongue drawing and the salt plate, they teach in 5 minutes: why we eat and drink, what a balanced diet is, which part of a plant our foods come from, and why salt and water are special. Ask two 'student' questions: 'If I only eat rice and potatoes, what will happen?' and 'Is it true we taste sweet only on the tip of the tongue?' End by looking back at Day 1's answer about the food they did not like, and ask: 'Would you try it once more, cooked a new way?'"
         }
       ],
-      "need": ["Textbook page 108", "3–4 seasonal fruits, lemon, chaat masala or black salt, a child-safe knife", "notebook and crayons", "the charts and drawings from this week"],
-      "prep": [{"task": "Buy 3–4 seasonal fruits for the fruit chaat", "when": "night before"}]
+      "need": [
+        "Textbook page 108",
+        "3–4 seasonal fruits, lemon, chaat masala or black salt, a child-safe knife",
+        "notebook and crayons",
+        "the charts and drawings from this week"
+      ],
+      "prep": [
+        {
+          "task": "Buy 3–4 seasonal fruits for the fruit chaat",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 108",
+      "book": "The book ends with questions about why we need different foods, why we eat seasonal foods, how to tell healthy food, and an activity on eating together.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need different kinds of food? Why do we eat seasonal foods?\"",
+          "why": "Your child pulls together the chapter in their own words.",
+          "good": "Each kind does a different job and no single food has everything, as Shirin found. Seasonal foods are fresh, tasty, cheaper and suit the weather."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell if a food is healthy or unhealthy?\"",
+          "why": "Your child learns to look for fresh, varied, home-cooked food and to watch for too much sugar, salt or oil.",
+          "good": "Home-cooked, fresh and varied. Very sweet, fried or packaged snacks are fine only sometimes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A guest arrives suddenly. What would you serve, and why?\"",
+          "why": "Your child uses what they know to plan a balanced meal for a real situation."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes food, names the plant part and the tastes, and shares it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three thalis",
+          "mins": 6,
+          "need": "Notebook and colours",
+          "why": "Your child checks whether their day of food is balanced.",
+          "steps": [
+            "Draw three plates for morning, afternoon and night, and label each food.",
+            "Colour a small sun, brick or star beside each food (Go, Grow, Glow).",
+            "Ask: \"Is each thali balanced? What would you add?\" Also list the fruits and vegetables your family eats."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "need": "The three-circle chart, food trail, tongue drawing and salt plate",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "In 5 minutes, your child teaches why we eat and drink, what a balanced diet is, which plant part our foods come from, and why salt and water are special.",
+            "Ask: \"If I only eat rice and potatoes, what will happen?\" and \"Is it true we taste sweet only on the tip of the tongue?\"",
+            "Go back to the food they did not like on the first day and ask: \"Would you try it once more, cooked a new way?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What does your family's thali say about where you come from?\"",
+          "open": true,
+          "why": "Each family's food comes from a place, a season and a story. Your child thinks about how food connects people to their home and to others.",
+          "next": "Do not give an answer. Ask what a friend's thali would say about them."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -370,20 +912,138 @@
       "title": "Why we eat and where food comes from",
       "day": 5,
       "sections": [
-        ["A. Why we eat", [
-          {"t": "mcq", "p": "A girl eats mostly rice and potatoes and often falls sick. What change would help her most?", "opts": ["Eat only rice and potatoes", "Eat many kinds of food: vegetables, fruits, different grains, dal and nuts, cooked at home", "Stop eating breakfast", "Eat more sweets"], "a": 1},
-          {"t": "sort", "p": "Sort these foods into the group they mostly belong to.", "items": ["Rice", "Roti", "Ghee", "Dal", "Paneer", "Egg", "Palak", "Guava", "Carrot"], "cats": ["Go (energy)", "Grow (body-building)", "Glow (protective)"]},
-          {"t": "fill", "p": "In summer we sweat a lot and lose ____ from our body, so we must drink more.", "a": ["water"]}
-        ]],
-        ["B. Parts of plants we eat", [
-          {"t": "sort", "p": "Which part of the plant do we eat?", "items": ["Carrot", "Radish", "Potato", "Ginger", "Methi", "Cabbage", "Mango", "Guava", "Toor dal", "Wheat"], "cats": ["Root", "Stem", "Leaf", "Fruit", "Seed"]},
-          {"t": "mcq", "p": "Why is a potato called a stem and not a root?", "opts": ["It is brown", "It has 'eyes' (buds) that sprout new shoots", "It grows in the soil", "It is round"], "a": 1}
-        ]],
-        ["C. Plants, animals and neither", [
-          {"t": "sort", "p": "Where does each food come from?", "items": ["Honey", "Paneer", "Rice", "Egg", "Spinach", "Ghee", "Salt", "Water"], "cats": ["Plant", "Animal", "Neither"]},
-          {"t": "match", "p": "Match the drink to the plant or animal it comes from.", "pairs": [["Tender coconut water", "Coconut tree"], ["Aam panna", "Raw mango"], ["Lassi", "Milk of a cow or buffalo"], ["Nimbu pani", "Lemon"]]},
-          {"t": "draw", "p": "Draw a balanced thali. Label each food and mark it Go, Grow or Glow."}
-        ]]
+        [
+          "A. Why we eat",
+          [
+            {
+              "t": "mcq",
+              "p": "A girl eats mostly rice and potatoes and often falls sick. What change would help her most?",
+              "opts": [
+                "Eat only rice and potatoes",
+                "Eat many kinds of food: vegetables, fruits, different grains, dal and nuts, cooked at home",
+                "Stop eating breakfast",
+                "Eat more sweets"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort these foods into the group they mostly belong to.",
+              "items": [
+                "Rice",
+                "Roti",
+                "Ghee",
+                "Dal",
+                "Paneer",
+                "Egg",
+                "Palak",
+                "Guava",
+                "Carrot"
+              ],
+              "cats": [
+                "Go (energy)",
+                "Grow (body-building)",
+                "Glow (protective)"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In summer we sweat a lot and lose ____ from our body, so we must drink more.",
+              "a": [
+                "water"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Parts of plants we eat",
+          [
+            {
+              "t": "sort",
+              "p": "Which part of the plant do we eat?",
+              "items": [
+                "Carrot",
+                "Radish",
+                "Potato",
+                "Ginger",
+                "Methi",
+                "Cabbage",
+                "Mango",
+                "Guava",
+                "Toor dal",
+                "Wheat"
+              ],
+              "cats": [
+                "Root",
+                "Stem",
+                "Leaf",
+                "Fruit",
+                "Seed"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why is a potato called a stem and not a root?",
+              "opts": [
+                "It is brown",
+                "It has 'eyes' (buds) that sprout new shoots",
+                "It grows in the soil",
+                "It is round"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Plants, animals and neither",
+          [
+            {
+              "t": "sort",
+              "p": "Where does each food come from?",
+              "items": [
+                "Honey",
+                "Paneer",
+                "Rice",
+                "Egg",
+                "Spinach",
+                "Ghee",
+                "Salt",
+                "Water"
+              ],
+              "cats": [
+                "Plant",
+                "Animal",
+                "Neither"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the drink to the plant or animal it comes from.",
+              "pairs": [
+                [
+                  "Tender coconut water",
+                  "Coconut tree"
+                ],
+                [
+                  "Aam panna",
+                  "Raw mango"
+                ],
+                [
+                  "Lassi",
+                  "Milk of a cow or buffalo"
+                ],
+                [
+                  "Nimbu pani",
+                  "Lemon"
+                ]
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a balanced thali. Label each food and mark it Go, Grow or Glow."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -392,20 +1052,111 @@
       "title": "Food detective",
       "day": 7,
       "sections": [
-        ["A. Hidden plant parts", [
-          {"t": "mcq", "p": "Cauliflower is which part of the plant?", "opts": ["Root", "Leaf", "Flower", "Seed"], "a": 2},
-          {"t": "mcq", "p": "Tomato, bhindi and brinjal are called vegetables in the kitchen. A scientist would call them:", "opts": ["Roots", "Fruits, because they hold seeds", "Stems", "Leaves"], "a": 1},
-          {"t": "sort", "p": "Sort these items from the masala box and kitchen.", "items": ["Jeera", "Cloves (laung)", "Turmeric (haldi)", "Cinnamon (dalchini)", "Mustard seeds", "Curry leaves", "Sugar"], "cats": ["Seed", "Flower bud", "Stem or bark", "Leaf", "Underground stem", "Made from a stem"]}
-        ]],
-        ["B. Seasons and places", [
-          {"t": "sort", "p": "When are these usually fresh and plentiful in most of India?", "items": ["Mango", "Watermelon", "Jamun", "Carrot", "Peas", "Sarson (mustard greens)", "Amla"], "cats": ["Summer", "Winter"]},
-          {"t": "write", "p": "People in coastal Kerala eat lots of fish and coconut, and people in dry Rajasthan eat lots of bajra. Explain why, in two sentences.", "lines": 3}
-        ]],
-        ["C. Experiments", [
-          {"t": "table", "p": "Write your sprouting results.", "cols": ["Stage", "Weight (g) or size", "What it looked like"], "rows": 3, "prefill": ["Dry seeds", "After soaking", "After sprouting"]},
-          {"t": "write", "p": "One drop of iodine turned potato and rice blue-black, but cucumber stayed brown. What does this tell you about these foods?", "lines": 2},
-          {"t": "write", "p": "We dissolved salt in water and left it in the sun. What was left behind next day, and where did the water go?", "lines": 2}
-        ]]
+        [
+          "A. Hidden plant parts",
+          [
+            {
+              "t": "mcq",
+              "p": "Cauliflower is which part of the plant?",
+              "opts": [
+                "Root",
+                "Leaf",
+                "Flower",
+                "Seed"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Tomato, bhindi and brinjal are called vegetables in the kitchen. A scientist would call them:",
+              "opts": [
+                "Roots",
+                "Fruits, because they hold seeds",
+                "Stems",
+                "Leaves"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Sort these items from the masala box and kitchen.",
+              "items": [
+                "Jeera",
+                "Cloves (laung)",
+                "Turmeric (haldi)",
+                "Cinnamon (dalchini)",
+                "Mustard seeds",
+                "Curry leaves",
+                "Sugar"
+              ],
+              "cats": [
+                "Seed",
+                "Flower bud",
+                "Stem or bark",
+                "Leaf",
+                "Underground stem",
+                "Made from a stem"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Seasons and places",
+          [
+            {
+              "t": "sort",
+              "p": "When are these usually fresh and plentiful in most of India?",
+              "items": [
+                "Mango",
+                "Watermelon",
+                "Jamun",
+                "Carrot",
+                "Peas",
+                "Sarson (mustard greens)",
+                "Amla"
+              ],
+              "cats": [
+                "Summer",
+                "Winter"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "People in coastal Kerala eat lots of fish and coconut, and people in dry Rajasthan eat lots of bajra. Explain why, in two sentences.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Experiments",
+          [
+            {
+              "t": "table",
+              "p": "Write your sprouting results.",
+              "cols": [
+                "Stage",
+                "Weight (g) or size",
+                "What it looked like"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Dry seeds",
+                "After soaking",
+                "After sprouting"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "One drop of iodine turned potato and rice blue-black, but cucumber stayed brown. What does this tell you about these foods?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "We dissolved salt in water and left it in the sun. What was left behind next day, and where did the water go?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -414,20 +1165,69 @@
       "title": "Taste puzzles and big food questions",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Green chilli feels 'hot' but it is not hot to touch. Scientists say we feel chilli with the same nerves that feel heat and pain. Is spicy a taste, then? Give your reason.", "lines": 3},
-          {"t": "write", "p": "Hold your nose and eat a small piece of apple, then a small piece of raw potato. Can you tell them apart? What does this tell you about smell and taste?", "lines": 3},
-          {"t": "fill", "p": "The fifth basic taste, found in ripe tomatoes and soups, is called ____.", "a": ["umami"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if you could eat only one food for a whole month? Which would you choose to stay healthiest, and what would your body still be missing?", "lines": 3},
-          {"t": "write", "p": "What if all the bees disappeared? Which foods on your plate might become rare? (Hint: bees help many plants make fruits and seeds.)", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "For many decades school books showed a 'tongue map'. How did scientists find out it was wrong? What does this teach us about pictures in books?", "lines": 3},
-          {"t": "write", "p": "The Green Revolution helped India grow much more wheat and rice so fewer people went hungry. Others say it used too much water and pushed out millets. Write one good point on each side, and what you would choose for your state.", "lines": 4},
-          {"t": "mcq", "p": "Ayurveda counts six tastes; modern taste scientists count five basic tastes. Which is the best way to describe this?", "opts": ["One must be lying", "They sort the same experiences in different ways; scientists explain spicy and astringent as feelings of heat and dryness rather than taste-bud tastes", "Tastes are not real", "Everyone agrees there are exactly six"], "a": 1}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Green chilli feels 'hot' but it is not hot to touch. Scientists say we feel chilli with the same nerves that feel heat and pain. Is spicy a taste, then? Give your reason.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Hold your nose and eat a small piece of apple, then a small piece of raw potato. Can you tell them apart? What does this tell you about smell and taste?",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "The fifth basic taste, found in ripe tomatoes and soups, is called ____.",
+              "a": [
+                "umami"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if you could eat only one food for a whole month? Which would you choose to stay healthiest, and what would your body still be missing?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if all the bees disappeared? Which foods on your plate might become rare? (Hint: bees help many plants make fruits and seeds.)",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "For many decades school books showed a 'tongue map'. How did scientists find out it was wrong? What does this teach us about pictures in books?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "The Green Revolution helped India grow much more wheat and rice so fewer people went hungry. Others say it used too much water and pushed out millets. Write one good point on each side, and what you would choose for your state.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Ayurveda counts six tastes; modern taste scientists count five basic tastes. Which is the best way to describe this?",
+              "opts": [
+                "One must be lying",
+                "They sort the same experiences in different ways; scientists explain spicy and astringent as feelings of heat and dryness rather than taste-bud tastes",
+                "Tastes are not real",
+                "Everyone agrees there are exactly six"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -437,7 +1237,13 @@
       "title": "How much heavier do sprouts get?",
       "day": 1,
       "question": "What happens to the weight of dry seeds when they are soaked and sprouted, and why?",
-      "need": ["50 g dry kala chana or whole moong", "a kitchen scale (or a small katori to measure volume)", "a bowl and water", "a damp cotton cloth or sprout box", "notebook"],
+      "need": [
+        "50 g dry kala chana or whole moong",
+        "a kitchen scale (or a small katori to measure volume)",
+        "a bowl and water",
+        "a damp cotton cloth or sprout box",
+        "notebook"
+      ],
       "steps": [
         "Weigh 50 g of dry seeds and draw one seed actual size.",
         "Soak the seeds overnight in three times their amount of water.",
@@ -457,7 +1263,12 @@
       "title": "Test the tongue map",
       "day": 3,
       "question": "Is it true that we taste sweet only at the tip of the tongue, salty and sour at the sides and bitter at the back?",
-      "need": ["4 small cups: sugar water, salt water, lemon water, bitter water (methi seeds or karela soaked in water)", "a packet of cotton buds", "a glass of plain water", "a big tongue drawing on paper"],
+      "need": [
+        "4 small cups: sugar water, salt water, lemon water, bitter water (methi seeds or karela soaked in water)",
+        "a packet of cotton buds",
+        "a glass of plain water",
+        "a big tongue drawing on paper"
+      ],
       "steps": [
         "Draw a big tongue and mark four places: tip, left side, right side, middle of the back.",
         "Your child sticks out their tongue. Dip a fresh cotton bud in sugar water and touch it to the tip.",
@@ -477,7 +1288,14 @@
       "title": "Which foods are full of starch?",
       "day": 5,
       "question": "Which of our everyday foods contain starch, the plant's stored energy food?",
-      "need": ["small pieces of raw potato, cooked rice, bread or roti, cucumber, apple", "a pinch of sugar and a pinch of besan or ragi flour", "Betadine (povidone-iodine) or tincture of iodine", "a dropper or a toothpick", "a spoon of water", "a steel plate"],
+      "need": [
+        "small pieces of raw potato, cooked rice, bread or roti, cucumber, apple",
+        "a pinch of sugar and a pinch of besan or ragi flour",
+        "Betadine (povidone-iodine) or tincture of iodine",
+        "a dropper or a toothpick",
+        "a spoon of water",
+        "a steel plate"
+      ],
       "steps": [
         "Arrange the foods on the plate, a little apart from each other, and label them.",
         "An adult mixes about 5 drops of iodine into a spoonful of water.",
@@ -497,7 +1315,14 @@
       "title": "Getting salt back from water",
       "day": 6,
       "question": "Where does salt go when it dissolves in water, and how do people get salt from the sea?",
-      "need": ["2 teaspoons of salt", "half a cup of warm water", "a spoon", "a dark-coloured or steel plate", "a sunny place", "a magnifying glass if available"],
+      "need": [
+        "2 teaspoons of salt",
+        "half a cup of warm water",
+        "a spoon",
+        "a dark-coloured or steel plate",
+        "a sunny place",
+        "a magnifying glass if available"
+      ],
       "steps": [
         "Stir 2 teaspoons of salt into half a cup of warm water until you cannot see any salt.",
         "Ask your child to taste a drop from a fingertip: is the salt still there?",
@@ -518,7 +1343,13 @@
       "title": "Our Family Cookbook",
       "day": 4,
       "mins": 30,
-      "need": ["a small notebook", "a phone to call an elder", "ingredients for one family dish", "coloured pens", "a phone camera"],
+      "need": [
+        "a small notebook",
+        "a phone to call an elder",
+        "ingredients for one family dish",
+        "coloured pens",
+        "a phone camera"
+      ],
       "steps": [
         "Interview a grandparent or elder about one dish they grew up eating: its name, where they learned it, what goes in, and when it was made.",
         "Write the answers on the first page of 'Our Family Cookbook'.",
@@ -535,7 +1366,10 @@
       "title": "Food-origin trail",
       "day": 6,
       "mins": 9,
-      "need": ["paper", "pencils and crayons"],
+      "need": [
+        "paper",
+        "pencils and crayons"
+      ],
       "steps": [
         "Choose five foods you will eat at dinner tonight.",
         "For each one, write it on the right side of the page.",
@@ -551,7 +1385,13 @@
       "title": "Fruit chaat to share (page 108)",
       "day": 8,
       "mins": 10,
-      "need": ["3–4 seasonal fruits", "a lemon", "chaat masala or black salt", "a child-safe knife and chopping board", "a bowl and small plates"],
+      "need": [
+        "3–4 seasonal fruits",
+        "a lemon",
+        "chaat masala or black salt",
+        "a child-safe knife and chopping board",
+        "a bowl and small plates"
+      ],
       "steps": [
         "Wash hands and fruits.",
         "Cut soft fruits like banana and papaya with a child-safe knife; an adult cuts hard fruits like apple or guava.",
@@ -606,13 +1446,37 @@
     }
   ],
   "check": [
-    {"q": "Why do we need to eat and drink?", "a": "Food gives us energy to move, play and think, helps our body grow and repair itself, and keeps us healthy; water keeps the body working and replaces water lost in sweat, breath and urine."},
-    {"q": "Why is it better to eat many kinds of food, not only rice and potatoes?", "a": "Different foods give the body different things: grains give energy, dal and nuts help us grow, and vegetables and fruits help keep us from falling sick. A mix of foods, cooked at home, keeps the body strong and full of energy."},
-    {"q": "What is a balanced diet? Give an example of a balanced meal.", "a": "Meals with a mix of energy-giving, body-building and protective foods, plus water. For example rice or roti, dal, a green vegetable, curd and a fruit."},
-    {"q": "Name the six tastes of chhappan bhog. Is it true we taste sweet only on the tip of the tongue?", "a": "Sweet, spicy, astringent, sour, salty and bitter. No: our tongue test showed every taste can be felt all over the tongue; the tongue map was a mistake."},
-    {"q": "Why do we eat seasonal food, and why do we drink more in summer?", "a": "Seasonal food is fresh, tasty, cheaper and suits the weather. In summer we sweat more, losing water, so we need to drink more."},
-    {"q": "Which part of the plant do we eat in carrot, potato, palak, mango and dal?", "a": "Carrot: root; potato: stem; palak: leaf; mango: fruit; dal: seed."},
-    {"q": "Which two common ingredients come from neither plants nor animals? Where does salt come from?", "a": "Water and salt. Salt is made by drying sea water in salt pans in the sun, or is dug from the ground as rock salt."},
-    {"q": "Give two ways to avoid wasting food at home.", "a": "For example: take only as much as you can eat, use leftovers in new dishes, store food properly, share extra food with someone who needs it, and compost peels."}
+    {
+      "q": "Why do we need to eat and drink?",
+      "a": "Food gives us energy to move, play and think, helps our body grow and repair itself, and keeps us healthy; water keeps the body working and replaces water lost in sweat, breath and urine."
+    },
+    {
+      "q": "Why is it better to eat many kinds of food, not only rice and potatoes?",
+      "a": "Different foods give the body different things: grains give energy, dal and nuts help us grow, and vegetables and fruits help keep us from falling sick. A mix of foods, cooked at home, keeps the body strong and full of energy."
+    },
+    {
+      "q": "What is a balanced diet? Give an example of a balanced meal.",
+      "a": "Meals with a mix of energy-giving, body-building and protective foods, plus water. For example rice or roti, dal, a green vegetable, curd and a fruit."
+    },
+    {
+      "q": "Name the six tastes of chhappan bhog. Is it true we taste sweet only on the tip of the tongue?",
+      "a": "Sweet, spicy, astringent, sour, salty and bitter. No: our tongue test showed every taste can be felt all over the tongue; the tongue map was a mistake."
+    },
+    {
+      "q": "Why do we eat seasonal food, and why do we drink more in summer?",
+      "a": "Seasonal food is fresh, tasty, cheaper and suits the weather. In summer we sweat more, losing water, so we need to drink more."
+    },
+    {
+      "q": "Which part of the plant do we eat in carrot, potato, palak, mango and dal?",
+      "a": "Carrot: root; potato: stem; palak: leaf; mango: fruit; dal: seed."
+    },
+    {
+      "q": "Which two common ingredients come from neither plants nor animals? Where does salt come from?",
+      "a": "Water and salt. Salt is made by drying sea water in salt pans in the sun, or is dug from the ground as rock salt."
+    },
+    {
+      "q": "Give two ways to avoid wasting food at home.",
+      "a": "For example: take only as much as you can eat, use leftovers in new dishes, store food properly, share extra food with someone who needs it, and compost peels."
+    }
   ]
 }

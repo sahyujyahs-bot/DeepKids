@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Unit 2C: Venn diagrams, Tallying, Pictograms and bar charts",
   "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 2C core activities 20.1 to 20.3 (pages 80-87). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child sorts things by a rule, draws Venn diagrams with an overlap, tallies real things in groups of five, and shows them in a pictogram and a bar chart. They run a survey of their own and ask 'who did we not ask?' The big ideas: a rule is a choice, one thing can fit two rules, and a chart shows only the people and things that were counted.",
+  "summary": "The book teaches sorting things by a rule into Venn diagrams with an overlap, tallying in groups of five, and showing counts in pictograms and bar charts. Children sort real things, tally what they see, run a small survey and read charts to answer how many more and how many altogether.",
   "goals": [
     "By the end your child can sort things into a Venn diagram with two rings, including the overlap and the outside.",
     "By the end your child can tally in groups of five and count a tally.",
@@ -87,7 +87,66 @@
         "paper and pencil",
         "picture cards or small toys (a dog, a cat, a pencil, a ball, a hen, a toy car)"
       ],
-      "n": 1
+      "n": 1,
+      "pages": "Pages 80–87",
+      "book": "The book begins with sorting things into groups by a rule.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort the shoe rack",
+          "mins": 8,
+          "need": "10 to 12 things from the house, such as chappals, spoons, steel cups, clothes pegs",
+          "why": "Your child sorts things into two groups by a rule they choose, and sees that the same things can be sorted in more than one way.",
+          "steps": [
+            "Ask your child to put the things in two groups using any rule.",
+            "Ask: \"What is your rule? Could someone else sort them a different way?\" (By colour, by size, by whether they are for feet.)",
+            "Sort the same things again with a new rule.",
+            "Say: \"A rule is a choice. The things stay the same; we choose how to see them.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does it fit the rule 'has four legs'? A chair? A cow? A snake? A table? A crow?\"",
+          "why": "Your child checks things against a rule one at a time and says yes or no.",
+          "next": "Then try the rule \"lives in water\" and ask which things fit both rules."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there anything that fits both rules, 'has four legs' and 'lives in water'?\"",
+          "why": "Your child learns that one thing can fit two rules at once, which leads to the Venn diagram.",
+          "good": "A frog, or a turtle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child places things in two loops of string, and sees that some things fit one rule, some both and some neither."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw two rules",
+          "mins": 8,
+          "need": "Paper, pencil",
+          "why": "Your child makes their own rules and checks that each thing really fits its ring.",
+          "steps": [
+            "Ask your child to draw two rules of their own as two separate rings.",
+            "Write three things in each ring.",
+            "Ask: \"Does every thing really fit its ring's rule? Is there anything you could not place?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a tomato a fruit or a vegetable? Who decides?\"",
+          "open": true,
+          "why": "A cook and a plant scientist sort the same tomato by different rules and get different answers. Your child sees that the group a thing belongs to depends on the rule chosen.",
+          "next": "Do not give an answer. Ask what rule each person is using."
+        }
+      ]
     },
     {
       "title": "Venn diagrams: the overlap",
@@ -126,7 +185,60 @@
         "paper and pencil",
         "book (core activity 20.1)"
       ],
-      "n": 2
+      "n": 2,
+      "pages": "Pages 80–87",
+      "book": "The book shows a Venn diagram with two overlapping rings and asks what goes in the middle and outside.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the rule for each ring? What goes in the middle? What goes outside both rings but still inside the box?\"",
+          "when": "Point to the Venn diagram in the book.",
+          "why": "Your child reads a Venn diagram and says what each region means.",
+          "good": "The middle holds things that fit both rules, and outside holds things that fit neither."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child overlaps the loops of string and places scooters, bicycles and other things where they fit."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a boat with a motor go in the middle of 'has wheels' and 'has a motor'? Why not?\"",
+          "why": "Your child checks both rules before placing a thing.",
+          "good": "\"It has no wheels.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our own Venn",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child makes a Venn diagram from real answers of people they know.",
+          "steps": [
+            "Draw a Venn diagram with the rules \"likes idli\" and \"likes dosa\".",
+            "Ask your family, a few neighbours or a friend on a video call, and write each person's name in the right place.",
+            "Ask: \"Who is in the middle? Is anyone outside both?\"",
+            "Count each region."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child meets John Venn, who made the overlapping circles standard, and hears that others before him, like Leonhard Euler, used circles for groups too."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the rings overlap rather than sit apart? What would a ring with nothing in the overlap tell us?\"",
+          "open": true,
+          "why": "Overlapping rings show what two groups share, and an empty overlap shows that nothing fits both rules. Your child sees that an empty space also gives information.",
+          "next": "Do not give an answer. Let them try to find a pair of rules with an empty overlap."
+        }
+      ]
     },
     {
       "title": "Tallying: marks in fives",
@@ -165,7 +277,47 @@
         "paper and pencil",
         "book (core activity 20.2)"
       ],
-      "n": 3
+      "n": 3,
+      "pages": "Pages 80–87",
+      "book": "The book shows how to tally: four lines with a fifth across them for each group of five.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could you count 23 beans faster next time, without losing your place?\"",
+          "when": "Put 23 dried beans on a plate and ask your child to count them first.",
+          "why": "Your child finds a need to count in groups, which leads to the tally.",
+          "good": "\"Put them in groups.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child times how long it takes to count loose marks and marks in fives, to see why tallies are grouped."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write tallies",
+          "mins": 10,
+          "need": "Paper or a slate",
+          "why": "Your child learns to write and count a tally in groups of five.",
+          "steps": [
+            "Show how a group of five is drawn: four straight lines with one line across them.",
+            "Ask your child to write tallies for 3, 5, 8 and 12.",
+            "Ask: \"How many groups of five in 12? How many are left?\" (2 groups and 2 more.)",
+            "Count in fives aloud: 5, 10, 15, 20."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we group marks in fives? Could we use tens or twelves?\"",
+          "open": true,
+          "why": "Five is a choice, partly because of our hand. People in different places have grouped marks in tens or twelves too. Your child sees that the way we count has been chosen by people.",
+          "next": "Do not give an answer. Try a tally in tens and compare."
+        }
+      ]
     },
     {
       "title": "Tally a real count",
@@ -203,7 +355,44 @@
           "when": "morning"
         }
       ],
-      "n": 4
+      "n": 4,
+      "pages": "Pages 80–87",
+      "book": "The book asks your child to collect data by tallying.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could we count at our gate or window in ten minutes: vehicles, crows, people, cats, rickshaws? How will we make sure we count each one only once?\"",
+          "why": "Your child plans a count and thinks about how to avoid counting the same thing twice.",
+          "good": "One person counts and one tallies, or count only what passes the lamp-post."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child tallies real things such as birds or vehicles for ten minutes and counts them in fives."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which had the most? Which the fewest?\"",
+          "why": "Your child reads the tally to compare amounts.",
+          "next": "Count the tallies together, saying the fives."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would change if we counted at 6 in the morning?\"",
+          "open": true,
+          "why": "Different times show different birds and traffic, so one count gives a picture of only one time. Your child learns that a count shows what happened when and where we counted.",
+          "next": "Do not give an answer. Plan to count again at another time and compare. Scientists tally birds in the same way, and many people in India join bird counts every year."
+        }
+      ]
     },
     {
       "title": "Pictograms",
@@ -240,7 +429,52 @@
         "squared or plain paper",
         "book (core activity 20.3)"
       ],
-      "n": 5
+      "n": 5,
+      "pages": "Pages 80–87",
+      "book": "The book shows pictograms, where one picture stands for a number, and a key that says how many.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the family's chappals",
+          "mins": 6,
+          "need": "Paper",
+          "why": "Your child makes a first pictogram, with one drawing for each pair.",
+          "steps": [
+            "Ask your child to draw a pictogram of your family's chappals, one small drawing for each pair by the door.",
+            "Ask: \"What does one drawing stand for?\" (One pair.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If one picture stands for 2 and a row has 4 pictures, how many? What would half a picture mean?\"",
+          "when": "Find the key in the book's pictogram.",
+          "why": "Your child reads a key and counts in twos.",
+          "good": "8, and 1 if the key is 2."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pictogram from the count",
+          "mins": 14,
+          "need": "Paper, coloured pencils",
+          "why": "Your child turns their own count into a pictogram with a title and a key.",
+          "steps": [
+            "Use the count of birds or vehicles. Draw one symbol for every 2.",
+            "Ask: \"What do we do with an odd number such as 7?\" (3 whole symbols and half a symbol.)",
+            "Colour the symbols and write a title and the key."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Draw the same data with 1 symbol for 1, and then 1 symbol for 5. Which picture is easier to draw? Which could mislead someone who does not read the key?\"",
+          "open": true,
+          "why": "A chart is made by a person who chose the key, and the same numbers can look very different. Your child learns to always read the key.",
+          "next": "Do not give an answer. Compare the two pictures side by side."
+        }
+      ]
     },
     {
       "title": "Bar charts",
@@ -279,7 +513,52 @@
         "the courtyard count tallies",
         "book (core activity 20.3)"
       ],
-      "n": 6
+      "n": 6,
+      "pages": "Pages 80–87",
+      "book": "The book shows bar charts with a title, labels for each bar and a scale up the side.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the scale go up in: ones, twos or fives? What does a bar that stops halfway between 4 and 6 show?\"",
+          "when": "Find the bar chart in the book.",
+          "why": "Your child reads a scale carefully and finds a value between two marks.",
+          "good": "5."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tallies into a bar chart",
+          "mins": 14,
+          "need": "Squared paper",
+          "why": "Your child draws a bar chart from their own count, with a title, labels and a scale.",
+          "steps": [
+            "Draw the scale up the side, in ones or twos.",
+            "Draw one bar for each kind, the same width, with equal gaps.",
+            "Label the bars and give a title.",
+            "Ask your child to say what the chart shows in a full sentence."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child picks a question, asks five to ten people and tallies each answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What question would you like to ask people, and why?\"",
+          "open": true,
+          "why": "Your child chooses what to find out, and sees that a survey begins with someone's curiosity and a choice of question.",
+          "next": "Do not give an answer. Ask whether a different question would give a different picture."
+        }
+      ]
     },
     {
       "title": "Asking questions of charts",
@@ -318,7 +597,43 @@
         "squared paper",
         "coloured pencils"
       ],
-      "n": 7
+      "n": 7,
+      "pages": "Pages 80–87",
+      "book": "The book asks your child to answer questions from charts, such as how many more and how many altogether.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which got the most? Which the least? How many more chose mango than guava? How many people did we ask altogether?\"",
+          "when": "Use the bar chart from the survey.",
+          "why": "Your child finds each answer on the chart and says how, and adds the bars to find the total."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finishes the bar chart and a pictogram of the survey and compares them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which one is easier to read at a glance, the pictogram or the bar chart? Which shows the exact number better?\"",
+          "why": "Your child compares two ways of showing the same data and sees that both are fine.",
+          "next": "Check that your child reads each key and scale before answering."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you see a question the chart cannot answer?\"",
+          "why": "A chart shows what people chose, not why. Your child sees the limit of what numbers can tell us.",
+          "good": "\"Why they chose it.\""
+        }
+      ]
     },
     {
       "title": "Who is missing? Review and check",
@@ -354,7 +669,45 @@
         "worksheets 1 to 3",
         "check questions"
       ],
-      "n": 8
+      "n": 8,
+      "pages": "Whole chapter",
+      "book": "The book ends with review questions on sorting, tallies and charts.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who did we not ask? Would the answer change if we asked grandparents, or children in another town?\"",
+          "open": true,
+          "why": "A chart tells the truth about the people counted, not about everyone. Your child learns to ask who is left out of any chart, as real surveys do.",
+          "next": "Do not give an answer. Say who is left out is something to ask of every chart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"People in both rings of a Venn diagram: how many times do we count them?\"",
+          "why": "Your child checks that someone in the middle is counted once and not twice.",
+          "good": "\"Once.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "why": "Your child shows they understand by teaching you as if you were a younger child.",
+          "steps": [
+            "Ask your child to teach you how to make a tally chart and read a bar chart.",
+            "Listen for the groups of five, the key, the scale and the title."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you saw a chart in a newspaper or on a phone, what questions would you ask before you believed it?\"",
+          "open": true,
+          "why": "Your child uses what they learned about keys, scales and who was counted to question charts they meet in real life.",
+          "next": "Do not give an answer. Write their questions down and use them on a real chart."
+        }
+      ]
     }
   ],
   "worksheets": [

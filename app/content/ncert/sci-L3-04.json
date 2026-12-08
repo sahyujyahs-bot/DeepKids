@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Getting to Know Plants",
   "source": "NCERT Our Wondrous World, Class 3, Chapter 4 (pages 47–61), Reprint 2026-27",
-  "summary": "Gopu, Simmi and Raj notice the plants on their walk to school and sort them into trees, shrubs, herbs, grasses, climbers and creepers, mostly by looking at the stem. Your child makes friends with one plant, studies leaves by sight, touch and smell, learns the parts of a plant and what each does, and finds out that our dals and grains are seeds of these very plants.",
+  "summary": "Gopu, Simmi and Raj notice the plants on their walk to school and sort them into trees, shrubs, herbs, grasses, climbers and creepers, mostly by looking at the stem. The book then covers leaves, the parts of a plant and what each does, and that dals and grains are seeds. Children do a seed test, grow methi, make friends with one plant and make bark rubbings.",
   "goals": [
     "By the end your child can sort plants they see into trees, shrubs, herbs, grasses, climbers and creepers, and say which feature of the stem told them.",
     "By the end your child can name and point to the root, stem, leaf, flower, fruit and seed of a real plant and say the job of each.",
@@ -16,18 +16,54 @@
     "By the end your child can explain that scientists still argue about some plant ideas, such as trees sharing food through fungi, and say what evidence would settle it."
   ],
   "words": [
-    ["tree", "a big plant with one thick, hard, woody stem called a trunk, with branches higher up"],
-    ["trunk", "the single thick woody stem of a tree"],
-    ["bark", "the hard outer covering of a tree trunk that protects it, like our skin"],
-    ["shrub", "a medium-sized bushy plant with several woody stems growing from close to the ground, like tulsi, rose and hibiscus"],
-    ["herb", "a small plant with a soft, green stem that never becomes woody, like mint, coriander and tomato"],
-    ["grass", "a kind of herb with long, thin, flat leaves and a hollow stem; rice, wheat, ragi, sugarcane and bamboo are grasses"],
-    ["climber", "a plant with a thin, bendy stem that grows upward by holding on to a wall, stick or another plant, like money plant and jasmine"],
-    ["creeper", "a plant with a thin, bendy stem that spreads along the ground, like pumpkin and watermelon"],
-    ["woody", "hard and stiff like wood; a woody stem does not bend or squash easily"],
-    ["root", "the part, usually under the ground, that holds the plant in place and takes in water and minerals from the soil"],
-    ["stem", "the part that holds the plant up and carries water up from the roots and food from the leaves to the rest of the plant"],
-    ["vein", "the thin lines in a leaf that carry water in and food out; net veins look like a fishing net (mango), parallel veins run side by side (grass, banana)"]
+    [
+      "tree",
+      "a big plant with one thick, hard, woody stem called a trunk, with branches higher up"
+    ],
+    [
+      "trunk",
+      "the single thick woody stem of a tree"
+    ],
+    [
+      "bark",
+      "the hard outer covering of a tree trunk that protects it, like our skin"
+    ],
+    [
+      "shrub",
+      "a medium-sized bushy plant with several woody stems growing from close to the ground, like tulsi, rose and hibiscus"
+    ],
+    [
+      "herb",
+      "a small plant with a soft, green stem that never becomes woody, like mint, coriander and tomato"
+    ],
+    [
+      "grass",
+      "a kind of herb with long, thin, flat leaves and a hollow stem; rice, wheat, ragi, sugarcane and bamboo are grasses"
+    ],
+    [
+      "climber",
+      "a plant with a thin, bendy stem that grows upward by holding on to a wall, stick or another plant, like money plant and jasmine"
+    ],
+    [
+      "creeper",
+      "a plant with a thin, bendy stem that spreads along the ground, like pumpkin and watermelon"
+    ],
+    [
+      "woody",
+      "hard and stiff like wood; a woody stem does not bend or squash easily"
+    ],
+    [
+      "root",
+      "the part, usually under the ground, that holds the plant in place and takes in water and minerals from the soil"
+    ],
+    [
+      "stem",
+      "the part that holds the plant up and carries water up from the roots and food from the leaves to the rest of the plant"
+    ],
+    [
+      "vein",
+      "the thin lines in a leaf that carry water in and food out; net veins look like a fishing net (mango), parallel veins run side by side (grass, banana)"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -68,8 +104,74 @@
           "do": "Ask your child to choose one tree they pass often (on the way to the market or the park) and describe it from memory: size, trunk, leaves, any flowers or fruit. Tell them they will visit it on Day 5 and may choose it as their 'plant friend'. End by asking: 'Raj had a special tree. If you had one, which would it be and why?' Write their answer in their notebook."
         }
       ],
-      "need": ["Textbook pages 47–49", "20 dry whole moong seeds", "4 small cups or katoris", "cotton wool or tissue", "a steel dabba or cupboard space", "paper and pencil for labels"],
-      "prep": [{"task": "Find 20 whole (not split) moong seeds and 4 small cups; clear a small space on a sunny windowsill and in the fridge", "when": "morning"}]
+      "need": [
+        "Textbook pages 47–49",
+        "20 dry whole moong seeds",
+        "4 small cups or katoris",
+        "cotton wool or tissue",
+        "a steel dabba or cupboard space",
+        "paper and pencil for labels"
+      ],
+      "prep": [
+        {
+          "task": "Find 20 whole (not split) moong seeds and 4 small cups; clear a small space on a sunny windowsill and in the fridge",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 47–49",
+      "book": "Three friends walk to school and talk about Raj's jamun tree, and the book shows trees with one thick woody trunk.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many different plants can you see from here? Which is the tallest? The tiniest? Is any plant growing in a crack in the wall?\"",
+          "why": "Your child learns to notice the plants around them, including weeds and grass, which are plants too.",
+          "good": "\"The big neem near the gate, the tulsi in the pot, the grass near the drain.\"",
+          "next": "If they say \"just trees\", point to a blade of grass and ask: \"Is this a plant too?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it cooler under a tree?\"",
+          "why": "Your child learns that leaves block the sunlight.",
+          "good": "\"The leaves block the sun.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the mango, khejri, coconut, banyan, amaltas, peepal, jackfruit and chinar have in common?\"",
+          "why": "Your child finds what makes a tree a tree: one thick woody trunk, tall, with branches high up.",
+          "next": "Tell them a little about each: khejri grows in the Rajasthan desert, amaltas has hanging yellow flowers in summer, chinar grows in Kashmir and turns red in autumn, banyan sends roots down from its branches."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child runs a fair test and finds what seeds need to sprout and to grow green."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Raj had a special tree. If you had one, which would it be and why?\"",
+          "why": "Your child chooses a tree they know and describes its size, trunk, leaves, flowers and fruit from memory.",
+          "next": "Write their answer in the notebook. This tree can become their plant friend."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we use the same seeds and the same number in every cup?\"",
+          "why": "Your child learns that a fair test changes only one thing, so that the result means something.",
+          "good": "\"So only one thing is different.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A tree is a living being. What does it do all day, even though it does not move?\"",
+          "why": "Your child begins to see trees as living beings that grow, drink and feed many other beings, not as things.",
+          "next": "Ask: \"Who lives in or on a tree you know?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -116,8 +218,72 @@
           "do": "Quick quiz aloud: 'Rose? (shrub) Mango? (tree) Hibiscus or gudhal? (shrub) Neem? (tree) Curry leaf? (shrub, though old ones can grow into small trees).' Ask your child to give the reason each time: 'one trunk' or 'many woody stems from the ground'."
         }
       ],
-      "need": ["Textbook pages 49–50", "a spoon each of toor, masoor, moong, urad dal and a few whole moong", "4 small plates", "a small potted plant", "a pot or cut bottle, soil, 1 tablespoon methi seeds", "an ice-cream stick and marker", "paper for a small flag"],
-      "prep": [{"task": "Get soil and a pot or bottle for methi; soak nothing", "when": "night before"}]
+      "need": [
+        "Textbook pages 49–50",
+        "a spoon each of toor, masoor, moong, urad dal and a few whole moong",
+        "4 small plates",
+        "a small potted plant",
+        "a pot or cut bottle, soil, 1 tablespoon methi seeds",
+        "an ice-cream stick and marker",
+        "paper for a small flag"
+      ],
+      "prep": [
+        {
+          "task": "Get soil and a pot or bottle for methi; soak nothing",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 49–50",
+      "book": "Shrubs have several woody stems growing close to the ground, and toor, masoor, moong and urad are seeds.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is a shrub different from a tree? What is the name of each shrub in our home language?\"",
+          "why": "Your child learns that a tree has one big trunk while a shrub has many woody stems from near the ground, and that plants have names in many languages.",
+          "good": "\"A tree has one big trunk, a shrub has many stems.\" Tulsi is holy basil; kadi patta in Hindi, karuveppilai in Tamil."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dal detectives",
+          "mins": 7,
+          "need": "Toor, masoor, moong and urad dal, four plates",
+          "why": "Your child learns that dal is the seed of a plant, and that split dal is a seed broken into two halves.",
+          "steps": [
+            "Put a spoonful of each dal on a plate. Match each to the pictures in the book and say its name.",
+            "Put a whole moong next to a split moong. Ask: \"How many halves make one seed?\" Two.",
+            "Say honestly: toor (arhar) is a woody shrub that can grow taller than Papa. Moong, urad and masoor plants are small and soft-stemmed, more like herbs.",
+            "Say: \"Let's watch our moong in the cups and decide for ourselves.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child predicts, then watches a plant lean towards the light."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child grows a plant they will eat, and measures how it grows."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Shrub or tree? Rose? Mango? Hibiscus? Neem? Curry leaf?\"",
+          "why": "Your child gives a reason for each: one trunk, or many woody stems from the ground.",
+          "good": "Rose, hibiscus and curry leaf are shrubs; mango and neem are trees. A very old curry leaf can grow into a small tree."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whose plants are the dals we eat every day? Who first learnt to grow them?\"",
+          "why": "Your child learns that farmers over thousands of years in India chose and grew these seeds, and that every dal on the plate came from their work.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -157,8 +323,68 @@
           "do": "Do the task at the bottom of page 52: your child writes the names of 4 herbs they have seen and where (for example: 'coriander - in the sabzi bag', 'tulsi - no, that's a shrub!', 'mint - in Nani's pot', 'grass - in the park'). Then sort aloud the plants from Days 1–3 into three columns in the notebook: Tree, Shrub, Herb/Grass. If they put tulsi under herbs, ask them to recall page 49 (Simmi called it a shrub because its older stems turn woody)."
         }
       ],
-      "need": ["Textbook pages 50–52", "a grass stalk or coriander/spring onion stalk", "small bowls of rice, wheat and any millet (ragi, bajra, jowar)", "sugarcane or a bamboo stick if available", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 50–52",
+        "a grass stalk or coriander/spring onion stalk",
+        "small bowls of rice, wheat and any millet (ragi, bajra, jowar)",
+        "sugarcane or a bamboo stick if available",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 50–52",
+      "book": "Herbs have soft green stems, and grasses are herbs with thin flat leaves and hollow stems; rice, wheat, bajra, ragi and jowar are seeds of grasses.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a tomato plant a herb and not a shrub, even though it can be quite big?\"",
+          "why": "Your child learns that the kind of stem decides the type of plant, not its size.",
+          "good": "\"Its stem stays soft and green and never turns to wood.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hollow stem and grain hunt",
+          "mins": 10,
+          "need": "Grass or a spring onion, small bowls of rice, wheat, ragi, bajra or jowar",
+          "why": "Your child sees that grains are seeds of grasses and finds that grass stems are hollow.",
+          "steps": [
+            "Pull one grass stalk and break it. Show the hollow middle, like a tiny pipe.",
+            "Show each grain you have and say: \"This is the seed of a ____ grass.\"",
+            "Show sugarcane or a piece of bamboo: these are grasses too.",
+            "Ask: \"Which seeds did we eat today?\" If you ate roti, rice or dosa, you ate grass seeds."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Herbs I have seen",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child names herbs they have seen and sorts plants by type.",
+          "steps": [
+            "Write the names of 4 herbs and where you saw them, such as coriander in the sabzi bag or mint in Nani's pot.",
+            "Sort the plants you have met so far into three columns: Tree, Shrub, Herb or Grass.",
+            "If they put tulsi under herbs, remind them that the book called it a shrub because its older stems turn woody."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part of the sugarcane holds the sugar?\"",
+          "why": "Your child learns that sugar is stored in the sugarcane stem.",
+          "good": "\"The stem.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v2",
+          "q": "\"Janaki Ammal mixed sugarcane with wild grasses to make a better plant. Why might a wild grass have something useful that a farm plant has lost?\"",
+          "why": "E. K. Janaki Ammal, from Thalassery in Kerala, earned a doctorate in botany in the USA in 1931, one of the first Indian women to do so. At the Sugarcane Breeding Institute in Coimbatore she crossed sugarcane with wild grasses to help make varieties that grew well and stayed sweet in India. Your child learns that wild plants hold things that farm plants may have lost.",
+          "next": "Let your child answer fully before you give your view.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -197,8 +423,61 @@
           "do": "Ask Question B2 from page 60 now, while the hunt is fresh: 'Which part of the plant helped you decide its type?' Good answer: 'The stem: how thick it is, whether it is woody or soft, and whether it stands, climbs or creeps.' Write it in the notebook in your child's words."
         }
       ],
-      "need": ["Textbook pages 52–54, 60", "notebook and pencil", "a place outdoors with mixed plants"],
-      "prep": []
+      "need": [
+        "Textbook pages 52–54, 60",
+        "notebook and pencil",
+        "a place outdoors with mixed plants"
+      ],
+      "prep": [],
+      "pages": "Pages 52–54",
+      "book": "Climbers and creepers have thin bendy stems; the book asks the child to spot plant types outdoors.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't a money plant stand up by itself like a tulsi?\"",
+          "why": "Your child learns that a climber's stem is thin and bendy, not woody, so it needs support.",
+          "good": "\"Its stem is thin and bendy.\"",
+          "next": "Say that climbers climb other plants or walls, and creepers creep along the ground. Jasmine and bottle gourd are climbers; watermelon and pumpkin are creepers."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a snake gourd a creeper or a climber?\"",
+          "why": "Your child learns that some plants can be either, depending on what they have to hold on to.",
+          "good": "\"A climber if it has a fence or pandal, a creeper if left on the ground.\"",
+          "next": "Ask for the name of marigold, neem and ber in your home language, and whether each is a tree, shrub, herb, climber or creeper."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many kinds can you spot?",
+          "mins": 18,
+          "need": "Notebook",
+          "why": "Your child sorts the real plants around them by looking at the stem.",
+          "steps": [
+            "Stand next to one tree or shrub. Look as far as you can see and also down near your feet.",
+            "Make six columns: Tree, Shrub, Herb, Grass, Climber, Creeper. Tally every kind you see.",
+            "For each, ask: \"Is the stem woody or soft? One trunk or many? Holding on to something? Lying on the ground?\"",
+            "Ask at the end: \"Which column has the most? Why do you think so?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part of the plant helped you decide its type?\"",
+          "why": "Your child names the stem as the clue: how thick it is, whether it is woody or soft, and whether it stands, climbs or creeps.",
+          "next": "Write the answer in their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some climbers, like amarbel (dodder), have no green leaves and take food from the plant they twine around. Is that fair? Can a plant be a thief?\"",
+          "why": "Your child meets a plant that lives off another, and thinks about whether words like \"thief\" suit a being that is only doing what it does to live.",
+          "next": "Do not give an answer. Ask what other beings take food from others.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -234,8 +513,51 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook pages 55–56", "a ruler", "a long string", "a mug of water", "printed or on-screen worksheet ws1", "notebook and pencil"],
-      "prep": []
+      "need": [
+        "Textbook pages 55–56",
+        "a ruler",
+        "a long string",
+        "a mug of water",
+        "printed or on-screen worksheet ws1",
+        "notebook and pencil"
+      ],
+      "prep": [],
+      "pages": "Pages 55–56",
+      "book": "The child chooses a plant friend and records its leaves, flowers and fruits in a table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child gets to know one plant closely by visiting, naming and measuring it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you see new leaves on your plant friend? Are the new leaves a different colour from the old ones?\"",
+          "why": "Your child learns to notice change in one plant over time.",
+          "good": "New leaves of mango and peepal are often reddish or light green."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What colour are the leaves in the dark seed cup? And in the light cup?\"",
+          "why": "Your child sees that seedlings in the dark come up pale and long, which will help them explain why light matters.",
+          "good": "Pale yellow or white and thin in the dark; green in the light."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did you give your plant a name? Does a name change how you look at it?\"",
+          "why": "Your child thinks about what happens when we give a name to a being, as Jane Goodall did with chimpanzees, instead of treating it as a thing.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -276,8 +598,75 @@
           "ref": "v4"
         }
       ],
-      "need": ["the 4 seed cups and a ruler", "fallen leaves (8–10 kinds)", "a dupatta for a blindfold", "2 fruits, for example guava and banana, and a knife (adult use)", "a touch-me-not plant if one grows nearby"],
-      "prep": [{"task": "Buy or keep aside 2 fruits for the smell test", "when": "night before"}]
+      "need": [
+        "the 4 seed cups and a ruler",
+        "fallen leaves (8–10 kinds)",
+        "a dupatta for a blindfold",
+        "2 fruits, for example guava and banana, and a knife (adult use)",
+        "a touch-me-not plant if one grows nearby"
+      ],
+      "prep": [
+        {
+          "task": "Buy or keep aside 2 fruits for the smell test",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 56–57",
+      "book": "Leaves differ in colour, shape and size, and many leaves smell when crushed.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Leaf Detective Bingo",
+          "mins": 13,
+          "need": "Paper, pencil, fallen leaves",
+          "why": "Your child describes leaves by shape, edge, veins, texture and smell.",
+          "steps": [
+            "Draw a 3×3 grid with: heart-shaped, long and pointed, round, toothed edge, smooth edge, net veins, parallel veins, compound (many small leaflets on one stalk, like neem or curry leaf), smells strong.",
+            "Collect fallen leaves. Mark a square only when holding a matching leaf. A full line wins.",
+            "Pick 3 leaves and describe each by colour, shape, size, texture and smell when rubbed.",
+            "Show net veins (mango, hibiscus) against parallel veins (grass, banana)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What statements can we make about every leaf?\"",
+          "why": "Your child makes true general statements from what they saw.",
+          "good": "\"Leaves are mostly green but shapes differ a lot.\" \"Veins are a net or parallel lines.\" \"Some leaves smell when crushed.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did a seed need to start growing? What did the seedling need to turn green and strong?\"",
+          "why": "Your child explains the results of the seed test: water and warmth to start, and light to turn green.",
+          "good": "\"Water and warmth.\" \"Light.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds how far a smell travels and why a cut fruit smells stronger."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does Raj's brother, who cannot see, know which fruit is near?\"",
+          "why": "Your child learns that smell is a way of knowing the world, and that a person who cannot see lives in a different but equally real world.",
+          "good": "\"By its smell.\"",
+          "next": "Ask: \"What do you know about our home only by smell?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v4",
+          "q": "\"If a chhui-mui plant stops folding after being dropped many times, is that learning or just getting used to it? What test would help you tell the difference?\"",
+          "why": "In 2014 Monica Gagliano dropped touch-me-not plants again and again. At first the leaves folded; later they stopped. When shaken a different way they still folded, so they were not just tired. She called this a form of learning, but scientists still debate that. Your child thinks like a scientist about what counts as learning.",
+          "next": "Show a chhui-mui if you can find one growing near a park. Touch a leaf and watch it fold.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -318,8 +707,72 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 58 and 60", "a small weed or moong seedling", "a bowl of water and white paper", "a white flower or celery/coriander bunch, a glass, food colour", "a potato, carrot, ginger or onion", "worksheet ws2"],
-      "prep": [{"task": "Buy a white flower (or celery) and food colour", "when": "night before"}]
+      "need": [
+        "Textbook pages 58 and 60",
+        "a small weed or moong seedling",
+        "a bowl of water and white paper",
+        "a white flower or celery/coriander bunch, a glass, food colour",
+        "a potato, carrot, ginger or onion",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Buy a white flower (or celery) and food colour",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 58–60",
+      "book": "The tomato plant is labelled with flower, leaf, stem, fruit, roots and seed.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does the root help a plant grow? What is the job of the stem?\"",
+          "why": "Your child learns that roots hold the plant and take in water and minerals, and the stem holds it up and carries water and food.",
+          "good": "\"The root holds it firmly and drinks.\" \"The stem lifts it to the light and carries water up and food to every part.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pull up a whole weed",
+          "mins": 7,
+          "need": "A small weed or moong seedling, a bowl of water, white paper",
+          "why": "Your child names the parts on a real plant and sees the two kinds of root.",
+          "steps": [
+            "Pull up a small weed gently and wash the soil off its roots.",
+            "Name each part you can see.",
+            "Show the two root types: one thick main root with thin side roots (a taproot, like a carrot or mustard) or a bunch of thin roots of the same size (fibrous, like grass or rice).",
+            "Ask: \"Does every plant have flowers?\" No. Ferns and mosses never flower and make spores instead."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child watches coloured water travel up a stem and sees the tubes that carry it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part do we eat in a potato, a carrot, spinach, cauliflower and an onion?\"",
+          "why": "Your child learns that we eat different parts of plants: potato is a stem, carrot a root, spinach a leaf.",
+          "next": "Show a potato's eyes: they are buds, and buds grow only on stems, so a potato is a stem."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v1",
+          "q": "\"Your window plant has no eyes. How did it know where the window was? Does it mean the plant saw the light? What is the difference between responding and knowing?\"",
+          "why": "Jagadish Chandra Bose, a physicist from Bengal working in Kolkata, built very sensitive instruments that showed plants respond to touch, light, heat and injury. His crescograph magnified a plant's growth thousands of times. He wrote that plants and animals are more alike than people thought. Your child thinks about what it means for a being to sense.",
+          "next": "Turn the pot so the plant leans away from the window and ask what will happen over the next two days.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -361,8 +814,44 @@
           "ref": "ws3"
         }
       ],
-      "need": ["the coloured-water flower and a knife (adult use)", "3 sheets of thin paper and wax crayons", "worksheet ws3", "notebook"],
-      "prep": []
+      "need": [
+        "the coloured-water flower and a knife (adult use)",
+        "3 sheets of thin paper and wax crayons",
+        "worksheet ws3",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Page 59",
+      "book": "Make bark rubbings, with a fact box on sugarcane, bamboo and Rafflesia.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child looks closely at bark, makes rubbings, and sees who lives on a tree."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which fact in the Did You Know box surprised you most? Where is the sugar stored in sugarcane?\"",
+          "why": "Your child recalls facts from the book: sugar is in the stem, bamboo is the tallest grass, and Rafflesia is the biggest flower, about a metre across.",
+          "good": "\"The stem.\""
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v3",
+          "q": "\"If you wanted to prove that one tree gives food to another through fungi, what would you need to see? How could you make sure the food did not just travel through the soil?\"",
+          "why": "Suzanne Simard, a forest scientist in Canada, showed in 1997 that carbon from a birch could reach a fir through threads of fungi joining their roots. Others have suggested that big \"mother trees\" share food with young trees. In 2023 Justine Karst and others argued the evidence does not show this. This is not settled. Your child learns how scientists test a bold claim.",
+          "next": "Ask: \"How many living things did you see on your tree today?\" Do not give an answer. Let your child design an experiment in words.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -402,8 +891,55 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook pages 60–61", "fallen leaves and flowers collected this week", "the seed cups, bark rubbings, coloured flower", "a phone to take a photo"],
-      "prep": [{"task": "Collect fallen leaves and flowers on a walk (or ask your child to)", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 60–61",
+        "fallen leaves and flowers collected this week",
+        "the seed cups, bark rubbings, coloured flower",
+        "a phone to take a photo"
+      ],
+      "prep": [
+        {
+          "task": "Collect fallen leaves and flowers on a walk (or ask your child to)",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 60–61 and whole chapter",
+      "book": "The book asks what would happen without plants, and makes a leaf rangoli.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if there were no plants?\"",
+          "why": "Your child names at least five ways life depends on plants, and gives a reason for each.",
+          "good": "No food (every dal, grain, vegetable and fruit, and the food of animals that give milk), no shade, no wood, no cotton, no homes for birds and insects, no oxygen."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes art from fallen leaves and says whether the veins are net or parallel."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me the six kinds of plants, the parts of a plant and their jobs, and what a seed needs to grow.\"",
+          "why": "Teaching it back shows your child can explain in order, using the seed cups, bark rubbings, coloured flower and a leaf.",
+          "next": "Ask: \"Is a tomato plant a shrub?\" and \"Why did your dark-cup moong go yellow?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Describe your favourite plant and why it is your favourite.\"",
+          "why": "Your child describes a plant in their own words, including what they have learnt about it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who looks after the plants in our lane, and who thanks them?\"",
+          "why": "Your child thinks about the people and beings who care for plants, and about what we owe plants for the food, shade and air they give.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -413,21 +949,133 @@
       "title": "Kinds of plants and their parts",
       "day": 5,
       "sections": [
-        ["A. What kind of plant?", [
-          {"t": "sort", "p": "Sort these plants by type.", "items": ["Mango", "Banyan", "Tulsi", "Hibiscus", "Mint", "Coriander", "Wheat", "Bamboo", "Money plant", "Pumpkin", "Jasmine", "Watermelon"], "cats": ["Tree", "Shrub", "Herb", "Grass", "Climber", "Creeper"]},
-          {"t": "fill", "p": "A tree has one thick, woody stem called a ____.", "a": ["trunk"]},
-          {"t": "fill", "p": "Plants with soft, green stems that never become woody are called ____.", "a": ["herbs", "herb"]},
-          {"t": "mcq", "p": "Simmi says their tulsi plant is a shrub. Why?", "opts": ["It has one thick trunk", "It has several woody stems growing close to the ground", "It climbs up the wall", "It has a hollow stem"], "a": 1}
-        ]],
-        ["B. Food from plants", [
-          {"t": "mcq", "p": "Rice, wheat, ragi and jowar are the seeds of:", "opts": ["Trees", "Climbers", "Grasses", "Creepers"], "a": 2},
-          {"t": "fill", "p": "Toor, moong, masoor and urad dal are the ____ of plants.", "a": ["seeds", "seed"]},
-          {"t": "mcq", "p": "A money plant cannot stand up by itself because:", "opts": ["Its stem is thin and bendy", "It has no leaves", "Its roots are too long", "It is a tree"], "a": 0}
-        ]],
-        ["C. Parts and jobs", [
-          {"t": "draw", "p": "Draw a tomato plant. Label: root, stem, leaf, flower, fruit, seed."},
-          {"t": "match", "p": "Match each part to its job.", "pairs": [["Root", "Holds the plant in the soil and takes in water"], ["Stem", "Holds the plant up and carries water up and food down"], ["Leaf", "Makes food using sunlight"], ["Flower", "Makes seeds"], ["Seed", "Grows into a new plant"]]}
-        ]]
+        [
+          "A. What kind of plant?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these plants by type.",
+              "items": [
+                "Mango",
+                "Banyan",
+                "Tulsi",
+                "Hibiscus",
+                "Mint",
+                "Coriander",
+                "Wheat",
+                "Bamboo",
+                "Money plant",
+                "Pumpkin",
+                "Jasmine",
+                "Watermelon"
+              ],
+              "cats": [
+                "Tree",
+                "Shrub",
+                "Herb",
+                "Grass",
+                "Climber",
+                "Creeper"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A tree has one thick, woody stem called a ____.",
+              "a": [
+                "trunk"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Plants with soft, green stems that never become woody are called ____.",
+              "a": [
+                "herbs",
+                "herb"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Simmi says their tulsi plant is a shrub. Why?",
+              "opts": [
+                "It has one thick trunk",
+                "It has several woody stems growing close to the ground",
+                "It climbs up the wall",
+                "It has a hollow stem"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Food from plants",
+          [
+            {
+              "t": "mcq",
+              "p": "Rice, wheat, ragi and jowar are the seeds of:",
+              "opts": [
+                "Trees",
+                "Climbers",
+                "Grasses",
+                "Creepers"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Toor, moong, masoor and urad dal are the ____ of plants.",
+              "a": [
+                "seeds",
+                "seed"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A money plant cannot stand up by itself because:",
+              "opts": [
+                "Its stem is thin and bendy",
+                "It has no leaves",
+                "Its roots are too long",
+                "It is a tree"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Parts and jobs",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a tomato plant. Label: root, stem, leaf, flower, fruit, seed."
+            },
+            {
+              "t": "match",
+              "p": "Match each part to its job.",
+              "pairs": [
+                [
+                  "Root",
+                  "Holds the plant in the soil and takes in water"
+                ],
+                [
+                  "Stem",
+                  "Holds the plant up and carries water up and food down"
+                ],
+                [
+                  "Leaf",
+                  "Makes food using sunlight"
+                ],
+                [
+                  "Flower",
+                  "Makes seeds"
+                ],
+                [
+                  "Seed",
+                  "Grows into a new plant"
+                ]
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -436,20 +1084,124 @@
       "title": "Which part do we eat? Leaves up close",
       "day": 7,
       "sections": [
-        ["A. Which part do we eat?", [
-          {"t": "sort", "p": "Sort these foods by the part of the plant we eat.", "items": ["Carrot", "Radish", "Potato", "Ginger", "Sugarcane", "Spinach (palak)", "Methi leaves", "Cauliflower", "Banana", "Mango", "Rice", "Moong"], "cats": ["Root", "Stem", "Leaf", "Flower", "Fruit", "Seed"]},
-          {"t": "mcq", "p": "A potato grows under the ground, but it is really a stem. What is the clue?", "opts": ["It is brown", "It has 'eyes' (buds) that sprout into new shoots", "It is round", "It is tasty"], "a": 1},
-          {"t": "mcq", "p": "Which one is the odd one out? Carrot, radish, beetroot, potato.", "opts": ["Carrot", "Radish", "Beetroot", "Potato"], "a": 3}
-        ]],
-        ["B. Leaf detective", [
-          {"t": "table", "p": "Collect five different leaves and fill in the table.", "cols": ["Plant", "Shape", "Edge (smooth / toothed)", "Veins (net / parallel)", "Smell when rubbed"], "rows": 5},
-          {"t": "match", "p": "Match the leaf to how its veins look.", "pairs": [["Mango", "Net veins"], ["Banana", "Parallel veins"], ["Grass", "Parallel veins"], ["Peepal", "Net veins"]]}
-        ]],
-        ["C. New plants, same rules", [
-          {"t": "mcq", "p": "Bougainvillea has a woody stem but it grows up a gate by leaning on it. It is best called a:", "opts": ["Herb", "Grass", "Climber", "Creeper"], "a": 2},
-          {"t": "write", "p": "A bottle gourd (lauki) plant has no pandal or fence to hold. What will it do, and what would you call it then?", "lines": 2},
-          {"t": "write", "p": "Our seeds sprouted in the dark cup but grew yellow. Write what this tells you about what a seedling needs.", "lines": 3}
-        ]]
+        [
+          "A. Which part do we eat?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these foods by the part of the plant we eat.",
+              "items": [
+                "Carrot",
+                "Radish",
+                "Potato",
+                "Ginger",
+                "Sugarcane",
+                "Spinach (palak)",
+                "Methi leaves",
+                "Cauliflower",
+                "Banana",
+                "Mango",
+                "Rice",
+                "Moong"
+              ],
+              "cats": [
+                "Root",
+                "Stem",
+                "Leaf",
+                "Flower",
+                "Fruit",
+                "Seed"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A potato grows under the ground, but it is really a stem. What is the clue?",
+              "opts": [
+                "It is brown",
+                "It has 'eyes' (buds) that sprout into new shoots",
+                "It is round",
+                "It is tasty"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which one is the odd one out? Carrot, radish, beetroot, potato.",
+              "opts": [
+                "Carrot",
+                "Radish",
+                "Beetroot",
+                "Potato"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. Leaf detective",
+          [
+            {
+              "t": "table",
+              "p": "Collect five different leaves and fill in the table.",
+              "cols": [
+                "Plant",
+                "Shape",
+                "Edge (smooth / toothed)",
+                "Veins (net / parallel)",
+                "Smell when rubbed"
+              ],
+              "rows": 5
+            },
+            {
+              "t": "match",
+              "p": "Match the leaf to how its veins look.",
+              "pairs": [
+                [
+                  "Mango",
+                  "Net veins"
+                ],
+                [
+                  "Banana",
+                  "Parallel veins"
+                ],
+                [
+                  "Grass",
+                  "Parallel veins"
+                ],
+                [
+                  "Peepal",
+                  "Net veins"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. New plants, same rules",
+          [
+            {
+              "t": "mcq",
+              "p": "Bougainvillea has a woody stem but it grows up a gate by leaning on it. It is best called a:",
+              "opts": [
+                "Herb",
+                "Grass",
+                "Climber",
+                "Creeper"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "A bottle gourd (lauki) plant has no pandal or fence to hold. What will it do, and what would you call it then?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Our seeds sprouted in the dark cup but grew yellow. Write what this tells you about what a seedling needs.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -458,21 +1210,81 @@
       "title": "Plant puzzles and scientists who disagree",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "mcq", "p": "Bamboo can grow taller than a house, yet it is called a grass. Why?", "opts": ["It is green", "Its stem is hollow with joints and its leaves are long and thin, like grass", "It grows in forests", "Pandas eat it"], "a": 1},
-          {"t": "write", "p": "Amarbel (dodder) has yellow threads and no green leaves, yet it stays alive wrapped around other plants. How does it get its food?", "lines": 2},
-          {"t": "fill", "p": "In a fair test, we change only ____ thing at a time.", "a": ["one", "1"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a tree's bark were peeled off all the way round the trunk? Think about the jobs of bark and stem. What would happen to the tree?", "lines": 3},
-          {"t": "write", "p": "What if the earth had no grasses at all? List what would be missing from your plate and from the animals' food.", "lines": 3},
-          {"t": "write", "p": "Your blindfolded friend smelled a cut mango from 5 steps away but a whole mango only from 1 step. Explain why.", "lines": 2}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Suzanne Simard says trees share food through fungus threads under the soil. Other scientists say the evidence is weaker than the stories. Write one experiment that could help decide who is right.", "lines": 4},
-          {"t": "mcq", "p": "Mimosa plants that were dropped many times stopped folding their leaves. Which check would best show they had not simply become too tired to fold?", "opts": ["Paint the leaves", "Shake them in a new way and see if they still fold", "Water them more", "Put them in a bigger pot"], "a": 1},
-          {"t": "write", "p": "J.C. Bose said plants respond to the world around them. Write two things you saw this week that support him.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Bamboo can grow taller than a house, yet it is called a grass. Why?",
+              "opts": [
+                "It is green",
+                "Its stem is hollow with joints and its leaves are long and thin, like grass",
+                "It grows in forests",
+                "Pandas eat it"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Amarbel (dodder) has yellow threads and no green leaves, yet it stays alive wrapped around other plants. How does it get its food?",
+              "lines": 2
+            },
+            {
+              "t": "fill",
+              "p": "In a fair test, we change only ____ thing at a time.",
+              "a": [
+                "one",
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a tree's bark were peeled off all the way round the trunk? Think about the jobs of bark and stem. What would happen to the tree?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if the earth had no grasses at all? List what would be missing from your plate and from the animals' food.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Your blindfolded friend smelled a cut mango from 5 steps away but a whole mango only from 1 step. Explain why.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Suzanne Simard says trees share food through fungus threads under the soil. Other scientists say the evidence is weaker than the stories. Write one experiment that could help decide who is right.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Mimosa plants that were dropped many times stopped folding their leaves. Which check would best show they had not simply become too tired to fold?",
+              "opts": [
+                "Paint the leaves",
+                "Shake them in a new way and see if they still fold",
+                "Water them more",
+                "Put them in a bigger pot"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "J.C. Bose said plants respond to the world around them. Write two things you saw this week that support him.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -482,7 +1294,16 @@
       "title": "What do seeds need? The four-cup test",
       "day": 1,
       "question": "Does a moong seed need water, light and warmth to sprout and grow?",
-      "need": ["20 whole dry moong seeds", "4 small cups or katoris", "cotton wool or tissue", "water", "a sunny windowsill", "a cupboard or upturned dabba for darkness", "space in the fridge", "labels and a pencil"],
+      "need": [
+        "20 whole dry moong seeds",
+        "4 small cups or katoris",
+        "cotton wool or tissue",
+        "water",
+        "a sunny windowsill",
+        "a cupboard or upturned dabba for darkness",
+        "space in the fridge",
+        "labels and a pencil"
+      ],
       "steps": [
         "Line each cup with cotton or tissue and place 5 moong seeds on top.",
         "Label the cups: 1 'Water + light', 2 'No water', 3 'Dark', 4 'Cold'.",
@@ -502,7 +1323,12 @@
       "title": "The coloured-water flower",
       "day": 7,
       "question": "How does water travel from the root end of a stem up to the leaves and flowers?",
-      "need": ["a white flower (chrysanthemum, sevanthi or white rose) or a celery stalk with leaves", "a glass of water", "food colour (blue or red works best)", "a knife or scissors (adult use)"],
+      "need": [
+        "a white flower (chrysanthemum, sevanthi or white rose) or a celery stalk with leaves",
+        "a glass of water",
+        "food colour (blue or red works best)",
+        "a knife or scissors (adult use)"
+      ],
       "steps": [
         "Ask an adult to cut the bottom of the stem freshly at a slant.",
         "Mix about 10 drops of food colour into half a glass of water.",
@@ -522,7 +1348,11 @@
       "title": "How far can your nose find a fruit?",
       "day": 6,
       "question": "From how far can we recognise a fruit by smell alone, and is cut fruit easier to smell than whole fruit? (Book Activity 5, page 57)",
-      "need": ["a dupatta or cloth for a blindfold", "2 or 3 fruits, for example guava, banana, orange or mango", "a knife and plate (adult use)"],
+      "need": [
+        "a dupatta or cloth for a blindfold",
+        "2 or 3 fruits, for example guava, banana, orange or mango",
+        "a knife and plate (adult use)"
+      ],
       "steps": [
         "Blindfold your child. Stand 3 big steps away holding a whole fruit.",
         "Move one step closer each time and ask, 'Can you smell it? What is it?'",
@@ -542,7 +1372,12 @@
       "title": "Does a plant turn towards the light?",
       "day": 2,
       "question": "If light comes from one side only, which way will a plant grow?",
-      "need": ["a small potted plant or a pot of young seedlings", "a windowsill with light from one side", "a small paper flag and tape", "notebook for drawings"],
+      "need": [
+        "a small potted plant or a pot of young seedlings",
+        "a windowsill with light from one side",
+        "a small paper flag and tape",
+        "notebook for drawings"
+      ],
       "steps": [
         "Put the pot on the windowsill and tape a paper flag to the rim on the side facing the window.",
         "Draw the plant from the side, showing which way the stem and leaves point.",
@@ -563,7 +1398,13 @@
       "title": "Make friends with a plant (Book Activities 2 and 3, pages 55–56)",
       "day": 5,
       "mins": 20,
-      "need": ["a tree or thick-stemmed shrub near home", "notebook with the table from page 56 copied in", "a long string", "a ruler", "a mug of water"],
+      "need": [
+        "a tree or thick-stemmed shrub near home",
+        "notebook with the table from page 56 copied in",
+        "a long string",
+        "a ruler",
+        "a mug of water"
+      ],
       "steps": [
         "Choose a tree or shrub you can visit often. Give it a name, like a pet.",
         "Write the date, time, month and weather (page 55).",
@@ -579,7 +1420,12 @@
       "title": "Bark and leaf rubbing book (Book Activity 6, page 59)",
       "day": 8,
       "mins": 13,
-      "need": ["5–10 sheets of thin paper", "wax crayons with paper peeled off", "a stapler or thread", "fallen leaves"],
+      "need": [
+        "5–10 sheets of thin paper",
+        "wax crayons with paper peeled off",
+        "a stapler or thread",
+        "fallen leaves"
+      ],
       "steps": [
         "Press a sheet of paper on a tree's bark and rub the side of a crayon over it until the pattern appears.",
         "Write the tree's name on the back (in English and your home language), with where you found it.",
@@ -595,7 +1441,11 @@
       "title": "Leaf rangoli and leaf zoo (page 61)",
       "day": 9,
       "mins": 10,
-      "need": ["fallen leaves, petals and flowers collected over the week", "a tray or a clean patch of floor", "a phone camera"],
+      "need": [
+        "fallen leaves, petals and flowers collected over the week",
+        "a tray or a clean patch of floor",
+        "a phone camera"
+      ],
       "steps": [
         "Sort the collected leaves and flowers by colour and shape.",
         "Make a rangoli pattern: start with a flower in the centre and add rings of leaves outward.",
@@ -610,7 +1460,13 @@
       "title": "Kitchen-garden methi pot",
       "day": 2,
       "mins": 10,
-      "need": ["a pot or a cut plastic bottle with holes in the bottom", "soil", "1 tablespoon methi (fenugreek) seeds", "an ice-cream stick marked in centimetres", "a growth-chart page"],
+      "need": [
+        "a pot or a cut plastic bottle with holes in the bottom",
+        "soil",
+        "1 tablespoon methi (fenugreek) seeds",
+        "an ice-cream stick marked in centimetres",
+        "a growth-chart page"
+      ],
       "steps": [
         "Fill the pot with soil to 2 cm below the rim.",
         "Sprinkle the methi seeds evenly and cover with a thin layer of soil.",
@@ -665,13 +1521,37 @@
     }
   ],
   "check": [
-    {"q": "How can you tell a tree from a shrub?", "a": "A tree has one thick woody trunk with branches higher up and is usually tall; a shrub is medium-sized with several woody stems growing from close to the ground."},
-    {"q": "What is a herb? Give two examples.", "a": "A small plant with a soft, green stem that does not become woody, such as mint, coriander, tomato or mustard."},
-    {"q": "Why do we say grasses are a kind of herb? Name two grasses we eat from.", "a": "They have soft stems that do not become woody (hollow inside) and long, thin, flat leaves. Rice, wheat, ragi, bajra, jowar and sugarcane are grasses."},
-    {"q": "What is the difference between a climber and a creeper?", "a": "Both have thin, bendy stems. A climber grows upward holding on to a support, like money plant or jasmine; a creeper spreads along the ground, like pumpkin or watermelon."},
-    {"q": "Name the parts of a plant and say the job of the root and the stem.", "a": "Root, stem, leaf, flower, fruit, seed. The root holds the plant in the soil and takes in water and minerals; the stem holds the plant up and carries water up and food to all parts."},
-    {"q": "In our seed test, the dark cup sprouted but the seedlings were yellow and thin. Why?", "a": "Seeds sprout using food stored inside them, so they do not need light to start. But a seedling needs light to turn green and make its own food, so without light it grows pale, tall and weak."},
-    {"q": "Which part of the plant do we eat in a potato, a carrot, palak and dal?", "a": "Potato is a stem (it has buds called eyes), carrot is a root, palak is a leaf, and dal is a seed."},
-    {"q": "Some scientists say trees share food through fungi under the ground. Is that proven?", "a": "Not fully. Fungi do connect tree roots, but scientists are still debating whether trees really share food or warnings this way; a 2023 review said the evidence is weaker than popular stories suggest."}
+    {
+      "q": "How can you tell a tree from a shrub?",
+      "a": "A tree has one thick woody trunk with branches higher up and is usually tall; a shrub is medium-sized with several woody stems growing from close to the ground."
+    },
+    {
+      "q": "What is a herb? Give two examples.",
+      "a": "A small plant with a soft, green stem that does not become woody, such as mint, coriander, tomato or mustard."
+    },
+    {
+      "q": "Why do we say grasses are a kind of herb? Name two grasses we eat from.",
+      "a": "They have soft stems that do not become woody (hollow inside) and long, thin, flat leaves. Rice, wheat, ragi, bajra, jowar and sugarcane are grasses."
+    },
+    {
+      "q": "What is the difference between a climber and a creeper?",
+      "a": "Both have thin, bendy stems. A climber grows upward holding on to a support, like money plant or jasmine; a creeper spreads along the ground, like pumpkin or watermelon."
+    },
+    {
+      "q": "Name the parts of a plant and say the job of the root and the stem.",
+      "a": "Root, stem, leaf, flower, fruit, seed. The root holds the plant in the soil and takes in water and minerals; the stem holds the plant up and carries water up and food to all parts."
+    },
+    {
+      "q": "In our seed test, the dark cup sprouted but the seedlings were yellow and thin. Why?",
+      "a": "Seeds sprout using food stored inside them, so they do not need light to start. But a seedling needs light to turn green and make its own food, so without light it grows pale, tall and weak."
+    },
+    {
+      "q": "Which part of the plant do we eat in a potato, a carrot, palak and dal?",
+      "a": "Potato is a stem (it has buds called eyes), carrot is a root, palak is a leaf, and dal is a seed."
+    },
+    {
+      "q": "Some scientists say trees share food through fungi under the ground. Is that proven?",
+      "a": "Not fully. Fungi do connect tree roots, but scientists are still debating whether trees really share food or warnings this way; a 2023 review said the evidence is weaker than popular stories suggest."
+    }
   ]
 }
