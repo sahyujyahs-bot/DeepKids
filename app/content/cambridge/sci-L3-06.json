@@ -660,7 +660,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Did 2 N stretch the band about twice as far as 1 N?\"",
-          "why": "In 1678 the English scientist Robert Hooke found that a spring stretches in proportion to the pull. Your child tests this on their own band. Rubber bands follow the rule only roughly, while metal springs follow it closely until they are overstretched.",
+          "why": "In 1678 the English scientist Robert Hooke published the rule that a spring stretches in proportion to the pull. Your child tests this on their own band. Rubber bands follow the rule only roughly, while metal springs follow it closely until they are overstretched.",
           "good": "\"About twice, but not exactly.\"",
           "next": "Show the spring in a ballpoint pen or a luggage scale if you have one."
         },
