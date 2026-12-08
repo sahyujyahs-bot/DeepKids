@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Our Freedom Struggle",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 4 (lesson pages 57–67)",
-  "summary": "India's riches in spices and cloth drew European traders by sea; the English East India Company won out, took Bengal after Plassey in 1757 and spread its rule, harming farmers, weavers and rulers. Your child follows the story through the great revolt of 1857, the founding of the Indian National Congress in 1885, Gandhiji's non-violent movements (Champaran, Non-Cooperation, the Salt March, Quit India), the revolutionaries and the Azad Hind Fauj, to Independence on 15 August 1947, and thinks about why freedom must be protected. They make salt from salt water, build a timeline to scale and weigh historians' debates.",
+  "summary": "The book tells how India's spices and cloth drew European traders, how the East India Company became a ruler, and how Indians resisted: the revolt of 1857, the Indian National Congress, Gandhiji's non-violent movements, the revolutionaries and the Azad Hind Fauj, to Independence on 15 August 1947. It uses reading aloud, \"Let's see\" questions, a revision list and an exercise.",
   "goals": [
     "By the end your child can explain why Europeans came to India (spices, cloth, trade) and how the East India Company went from trader to ruler, naming Plassey (1757).",
     "By the end your child can describe how British rule harmed Indian farmers, weavers and rulers, with examples such as forced indigo growing and the taking of Jhansi and Awadh.",
@@ -16,18 +16,54 @@
     "By the end your child can say what Independence on 15 August 1947 meant, that it came with the pain of Partition, and why citizens must protect freedom."
   ],
   "words": [
-    ["trade monopoly", "being the only one allowed to buy and sell something, so no one else can compete"],
-    ["East India Company", "a company of English traders set up in 1600 to trade with Asia, which later ruled large parts of India"],
-    ["factory (trading post)", "in Company times, a fortified warehouse and office where traders lived and stored goods"],
-    ["annex", "to take over another ruler's land and add it to your own"],
-    ["revolt", "a rising up of people against their rulers"],
-    ["sepoy", "an Indian soldier in the Company's or British army (from the Persian 'sipahi', soldier)"],
-    ["moderates and radicals", "two groups in the early Congress: moderates asked for reforms politely; radicals (often called extremists) demanded swaraj boldly, using boycott and protest"],
-    ["swaraj / Purna Swaraj", "self-rule / complete independence"],
-    ["ahimsa", "non-violence: not harming others in thought, word or deed"],
-    ["satyagraha", "Gandhiji's method of 'holding on to truth': peacefully refusing to obey unjust laws and accepting the punishment"],
-    ["civil disobedience", "openly and peacefully breaking an unjust law to protest against it"],
-    ["Partition", "the division of British India in 1947 into India and Pakistan"]
+    [
+      "trade monopoly",
+      "being the only one allowed to buy and sell something, so no one else can compete"
+    ],
+    [
+      "East India Company",
+      "a company of English traders set up in 1600 to trade with Asia, which later ruled large parts of India"
+    ],
+    [
+      "factory (trading post)",
+      "in Company times, a fortified warehouse and office where traders lived and stored goods"
+    ],
+    [
+      "annex",
+      "to take over another ruler's land and add it to your own"
+    ],
+    [
+      "revolt",
+      "a rising up of people against their rulers"
+    ],
+    [
+      "sepoy",
+      "an Indian soldier in the Company's or British army (from the Persian 'sipahi', soldier)"
+    ],
+    [
+      "moderates and radicals",
+      "two groups in the early Congress: moderates asked for reforms politely; radicals (often called extremists) demanded swaraj boldly, using boycott and protest"
+    ],
+    [
+      "swaraj / Purna Swaraj",
+      "self-rule / complete independence"
+    ],
+    [
+      "ahimsa",
+      "non-violence: not harming others in thought, word or deed"
+    ],
+    [
+      "satyagraha",
+      "Gandhiji's method of 'holding on to truth': peacefully refusing to obey unjust laws and accepting the punishment"
+    ],
+    [
+      "civil disobedience",
+      "openly and peacefully breaking an unjust law to protest against it"
+    ],
+    [
+      "Partition",
+      "the division of British India in 1947 into India and Pakistan"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,75 @@
           "do": "Ask: 'Who was the first European to reach India by sea, and where did he land?' (Vasco da Gama, Calicut, 1498.) 'Which spices were most wanted?' (Black pepper and cardamom.) 'What happened to the Mughal Empire after 1707?' (It became weak and broke into smaller kingdoms.)"
         }
       ],
-      "need": ["Lesson page 57", "peppercorns, cardamom, cinnamon, cloves, a cotton cloth", "a world map (atlas or printout)", "red and green pencils"],
-      "prep": [{"task": "Print or find a world map showing Europe, Africa and India", "when": "night before"}]
+      "need": [
+        "Lesson page 57",
+        "peppercorns, cardamom, cinnamon, cloves, a cotton cloth",
+        "a world map (atlas or printout)",
+        "red and green pencils"
+      ],
+      "prep": [
+        {
+          "task": "Print or find a world map showing Europe, Africa and India",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 57",
+      "book": "Opens with India as the golden bird, the sea route of Vasco da Gama and the arrival of Europeans.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Smell the treasure",
+          "mins": 7,
+          "need": "Black peppercorns, green cardamom, cinnamon, cloves, a piece of cotton cloth",
+          "why": "Your child smells what Europeans once paid huge prices for, and sees why India was called the golden bird.",
+          "steps": [
+            "Put the spices and cloth on a plate. Your child smells each and names it.",
+            "Say: \"Five hundred years ago, people in Europe paid huge prices for these. Black pepper was sometimes called black gold.\"",
+            "Ask: \"Why would pepper be so costly in Europe?\" (It does not grow there. It travelled thousands of kilometres, passing through many traders' hands.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child draws the sea route and the old overland route on a map, and sees why the Portuguese wanted a way that went round Africa."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the Portuguese want a route that went all the way round Africa?\"",
+          "why": "Your child understands that traders wanted to buy directly and not pay the Arab and Venetian middlemen.",
+          "good": "So they could buy directly and not pay middlemen.",
+          "next": "Say: Vasco da Gama reached Calicut (Kozhikode, in Kerala) in May 1498, after sailing round the southern tip of Africa."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a weak, divided India make it easier for outsiders to gain power?\"",
+          "why": "Your child learns that after Aurangzeb died in 1707 the Mughal Empire weakened and small kingdoms rose. Europeans could take sides when Indian rulers fought each other.",
+          "good": "Rulers fought each other, and some asked Europeans for help.",
+          "next": "Ask: \"Who was the first European to reach India by sea, and where did he land?\" (Vasco da Gama, Calicut, 1498.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India sold so much and bought little. Which way did the gold flow? Where have you seen something in our kitchen or wardrobe that came from far away?\"",
+          "why": "Your child sees that India sold pepper, cardamom, ginger, cinnamon, muslin from Bengal, printed calico (named after Calicut), indigo, silk and saltpetre, and that Europe paid mostly in silver and gold.",
+          "good": "Into India, which is part of why it was called the golden bird.",
+          "next": "Make two lists: what India sold, and what it bought.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book calls India the golden bird. Whose gold was it, and who was it for?\"",
+          "why": "Your child thinks about who gained from India's riches: the weavers and farmers who made them, or the traders and rulers who sold them.",
+          "good": "Any reason is good.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +212,70 @@
           "do": "Do 'Let's see, what you have learnt 4.1' aloud, with your child saying correct or incorrect and why: i correct; ii incorrect (the empire became weak after 1707); iii incorrect (English traders formed the East India Company); iv correct; v correct."
         }
       ],
-      "need": ["Lesson pages 58–59", "2 buckets, a nail, water, a mug (outdoors or in the bathroom)", "A4 sheets and tape for the timeline", "a ruler"],
-      "prep": []
+      "need": [
+        "Lesson pages 58–59",
+        "2 buckets, a nail, water, a mug (outdoors or in the bathroom)",
+        "A4 sheets and tape for the timeline",
+        "a ruler"
+      ],
+      "prep": [],
+      "pages": "Pages 58–59",
+      "book": "Explains how the East India Company became a ruler, how its rule hurt Indians, and how Haider Ali and Tipu Sultan resisted.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a trading company need cannons and soldiers?\"",
+          "why": "Your child learns how the East India Company, set up in 1600, grew from a trader to a ruler.",
+          "good": "To protect its goods and fight rivals, and later to rule.",
+          "next": "Say: it built trading posts at Surat, Madras, Bombay and Calcutta. The English won the fight for a monopoly. After Plassey (1757), and Buxar (1764), the Company got the right in 1765 to collect taxes in Bengal, Bihar and Orissa. Mir Jafar, the Nawab's army commander, made a secret deal with Robert Clive."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How were farmers and weavers hurt? What did the Company do to Jhansi and Awadh?\"",
+          "why": "Your child learns the harm done by Company rule and the unfairness of its laws.",
+          "good": "Farmers were forced to grow indigo, opium and cotton instead of food. Laws stopped Indians setting up factories. The Doctrine of Lapse took a kingdom if a ruler died without a son born to him (Jhansi, 1854). Awadh was taken in 1856 on a claim of bad government.",
+          "next": "Tipu Sultan was killed defending Srirangapatna in 1799. Mysore's iron-cased rockets alarmed the British, and captured rockets were studied in Britain."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child builds a timeline to scale, so they can see how long the Company waited before it became a ruler."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many years passed between the Company being set up and its winning at Plassey?\"",
+          "why": "Your child uses the timeline to see that the Company was a trader for a long time before it was a ruler.",
+          "good": "157 years.",
+          "next": "Do \"Let's see 4.1\": i correct; ii incorrect (the empire weakened after 1707); iii incorrect (English traders formed the Company); iv correct; v correct."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Dadabhai Naoroji's drain",
+          "mins": 10,
+          "need": "Two buckets, water, a nail, a mug",
+          "why": "Your child sees how steady loss of wealth can make people poor, however hard they work, and how numbers can make an argument stronger.",
+          "steps": [
+            "Tell the story: Dadabhai Naoroji (1825–1917), the Grand Old Man of India, collected figures on India's income and argued in Poverty and Un-British Rule in India (1901) that Britain was draining India's wealth through the salaries and pensions of British officials, profits sent home and Home Charges. In 1892 he became the first Indian elected to the British Parliament.",
+            "Fill a bucket with water (India's wealth) and make a small hole at the bottom with a nail, dripping into a second bucket labelled Britain. Pour a mug in each year from the top (Indians' work).",
+            "Ask: \"Even if Indians keep working hard, what happens to the first bucket if water keeps draining out?\"",
+            "Ask: \"Why would numbers convince people more than saying the British are unfair? How could someone argue back against his numbers?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Haider Ali and Tipu Sultan beat the British in some wars, yet Tipu lost his kingdom. What does that tell us about winning and losing?\"",
+          "why": "Your child sees that resistance came from many Indian rulers, and that winning a few battles is not the same as winning the war.",
+          "good": "Any reason is good, such as the British had allies, money or more troops.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -151,8 +316,78 @@
           "ref": "a2"
         }
       ],
-      "need": ["Lesson pages 59–60", "an outline map of India", "the timeline strip"],
-      "prep": [{"task": "Print or trace an outline map of India", "when": "night before"}]
+      "need": [
+        "Lesson pages 59–60",
+        "an outline map of India",
+        "the timeline strip"
+      ],
+      "prep": [
+        {
+          "task": "Print or trace an outline map of India",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 59–60",
+      "book": "Tells how the 1857 revolt began, why it failed and what changed.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why were farmers, weavers, nawabs and sepoys all angry? What was the spark?\"",
+          "why": "Your child learns that many groups had lost out, and the new rifle cartridges set off the revolt.",
+          "good": "They had all lost out, and Indian sepoys were paid less and treated worse than British soldiers. The Enfield rifle cartridges were rumoured to be greased with cow and pig fat, which offended Hindus and Muslims.",
+          "next": "Mangal Pandey attacked British officers at Barrackpore on 29 March 1857. The big uprising began at Meerut on 10 May 1857."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the sepoys choose Bahadur Shah, an old king with almost no power?\"",
+          "why": "Your child learns that a symbol can unite people from many places and faiths.",
+          "good": "He was a symbol that could unite Hindus and Muslims and people from many regions.",
+          "next": "The sepoys freed jailed comrades, marched to Delhi on 11 May and declared him emperor of Hindustan."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Map the revolt",
+          "mins": 10,
+          "need": "An outline map of India",
+          "why": "Your child marks where the revolt happened and who led it, and sees which places stayed quiet.",
+          "steps": [
+            "Continue Activity a1 on an outline map. Mark Meerut and Delhi (sepoys, Bahadur Shah Zafar), Kanpur (Nana Sahib), Jhansi (Rani Lakshmibai), Lucknow (Begum Hazrat Mahal), Bihar (Kunwar Singh, about 80 years old) and central India (Tantia Tope).",
+            "Ask: \"Which parts of India saw little fighting? What does that tell you?\" (Most of the south, Punjab, Bengal's countryside and the big Rajput states.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the revolt fail? What changed afterwards?\"",
+          "why": "Your child learns the reasons historians give, not only the book's single reason.",
+          "good": "The rebels had no single leader or plan. Some rulers and soldiers sided with the British, such as the Sikh regiments and the rulers of Hyderabad and Gwalior. The British had modern weapons, the telegraph and railways. In 1858 the British Crown took over, and the Company's rule ended.",
+          "next": "Add the timeline: 1799 Tipu killed; 1801 Ranjit Singh becomes Maharaja; 1839 his death; 1849 Punjab annexed; 1857 revolt; 1858 Crown rule. Ranjit Singh ruled Punjab before 1857, and signed the Treaty of Amritsar in 1809. Do \"Let's see 4.2\" aloud."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Mutiny or war of independence?",
+          "mins": 10,
+          "why": "Your child sees that the name we give an event changes how we think about it, and learns to weigh evidence from both sides.",
+          "steps": [
+            "Tell them: British writers of the time mostly called 1857 the Sepoy Mutiny, a soldiers' rebellion. In 1909 Vinayak Damodar Savarkar wrote a book calling it India's first war of independence, a planned national rising. The British banned the book.",
+            "Make two columns. Evidence it was a mutiny: it began among sepoys, and many regions stayed quiet. Evidence it was a people's war for freedom: kings, farmers and soldiers fought together, and Hindus and Muslims united behind Bahadur Shah.",
+            "Ask: \"What would you need to find out to decide? Does the name we choose change how we feel about it?\" Do not give an answer. Historians still argue."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most of the rulers and soldiers who sided with the British were Indian. Were they wrong?\"",
+          "why": "Your child sees that people in the past chose for many reasons, and that history is not only good against bad.",
+          "good": "They may have had reasons: fear, old quarrels, or their own hopes. Any reasoned answer is good.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -192,8 +427,61 @@
           "do": "Quick quiz: 'Gokhale?' (Moderate.) 'Tilak?' (Radical.) 'Naoroji?' (Moderate.) 'Lajpat Rai?' (Radical.) 'Which did Gandhiji's way most resemble?' (Neither exactly: he was peaceful like the moderates but demanded much more, and brought crores of ordinary people into the struggle.)"
         }
       ],
-      "need": ["Lesson pages 61–62", "a pencil, a potato slice or an old CD with a cork, cotton wool", "worksheet ws1", "the timeline strip"],
-      "prep": []
+      "need": [
+        "Lesson pages 61–62",
+        "a pencil, a potato slice or an old CD with a cork, cotton wool",
+        "worksheet ws1",
+        "the timeline strip"
+      ],
+      "prep": [],
+      "pages": "Pages 61–62",
+      "book": "Describes the birth of the Indian National Congress, the difference between moderates and radicals, and Gandhiji's ideas and Champaran.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Lal, Bal and Pal came from Punjab, Maharashtra and Bengal. What does that show?\"",
+          "why": "Your child learns that the freedom movement was spreading across all of India.",
+          "good": "People in every region wanted freedom.",
+          "next": "Say: the Congress was founded in 1885, with the help of A.O. Hume, a retired British official, and Indian leaders. W.C. Bonnerjee was the president at the first meeting in Bombay."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Moderate or radical? Gokhale, Tilak, Naoroji, Lajpat Rai.\"",
+          "why": "Your child learns the two paths: moderates asked for reforms by petitions, and radicals wanted boycott and swadeshi.",
+          "good": "Gokhale and Naoroji were moderates. Tilak and Lajpat Rai were radicals.",
+          "next": "Ask: \"Which was Gandhiji's way most like?\" Neither exactly: he was peaceful like the moderates but demanded much more, and brought crores of ordinary people into the struggle. The two groups split at Surat in 1907."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did Gandhiji think India's own social evils, like untouchability, had to be fought at the same time as the British?\"",
+          "why": "Your child learns that Gandhiji saw freedom as something for everyone.",
+          "good": "A people divided against itself cannot be strong, and freedom should be for everyone.",
+          "next": "Say: he lived in South Africa from 1893 to 1914, where he was thrown off a train for sitting in a whites-only compartment, and first developed satyagraha. He came back in 1915. In 1917 at Champaran in Bihar his peaceful inquiry won relief for indigo farmers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child spins their own thread, which shows why Gandhiji asked Indians to spin and wear khadi, and why machine-made cloth was so cheap."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How long did it take you to make 10 cm of thread? Why were British machine-made clothes so cheap?\"",
+          "why": "Your child links the effort of hand spinning to the machines in Manchester, which spun thousands of times faster, and sees why Indian spinners and weavers lost their work.",
+          "good": "Machines spun far faster than a hand. Cheap cloth ruined the Indian spinners and weavers.",
+          "next": "Ask: \"If you bought only khadi, who would the money go to?\"",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 5,
@@ -234,8 +522,73 @@
           "ref": "v2"
         }
       ],
-      "need": ["Lesson page 63", "salt, warm water, a cup", "a wide steel plate", "a steel spoon, a candle and matches (parent only)", "a toothpick, a magnifying glass if you have one", "the timeline strip"],
-      "prep": []
+      "need": [
+        "Lesson page 63",
+        "salt, warm water, a cup",
+        "a wide steel plate",
+        "a steel spoon, a candle and matches (parent only)",
+        "a toothpick, a magnifying glass if you have one",
+        "the timeline strip"
+      ],
+      "prep": [],
+      "pages": "Page 63",
+      "book": "Covers Jallianwala Bagh, the revolutionaries, Non-Cooperation, Purna Swaraj and the Salt March.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes salt from salt water as Gandhiji did at Dandi, and sees that salt stays behind when water evaporates."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why salt? Why not something bigger? Why could the British not stop people making salt, even with a law?\"",
+          "why": "Your child learns why the Salt March worked: everyone needs salt, a tax on it hurt the poorest, and anyone could break the law.",
+          "good": "Everyone, rich or poor, needs salt, and anyone could make it. The sun and the sea are free, and all you need is a shallow pan.",
+          "next": "Say: Gandhiji walked with 78 followers from Sabarmati Ashram to Dandi, about 385 km in 24 days. On 6 April 1930 he picked up salt to break the salt law."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put these in order: Chauri Chaura, Non-Cooperation, the Salt March, Purna Swaraj.\"",
+          "why": "Your child learns the right order, since the book mixes the events: Non-Cooperation (1920), Chauri Chaura (1922), Purna Swaraj (1929), the Salt March (1930).",
+          "good": "Non-Cooperation 1920, Chauri Chaura 1922, Purna Swaraj 1929, Salt March 1930.",
+          "next": "At Chauri Chaura, a crowd set fire to a police station and 22 policemen died, so Gandhiji called the movement off. On 26 January 1930 Independence Day was first celebrated, which is why the Constitution began on 26 January 1950."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Gandhiji and Bhagat Singh both wanted freedom but chose different ways. What were they?\"",
+          "why": "Your child learns that people chose different paths to freedom, and that revolutionaries are a part of the story too.",
+          "good": "Gandhiji chose non-violence. Bhagat Singh and other revolutionaries chose bold action.",
+          "next": "Name the revolutionaries: Chandrashekhar Azad, Bhagat Singh, Ram Prasad Bismil, Ashfaqulla Khan, Batukeshwar Dutt, Rajguru and Sukhdev. Bismil (a Hindu) and Ashfaqulla (a Muslim) were close friends, executed for the Kakori train action of 1925."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Jallianwala Bagh",
+          "mins": 8,
+          "why": "Your child learns what happened in Amritsar and how people responded, told calmly and without graphic detail.",
+          "steps": [
+            "Tell it calmly: in 1919 the Rowlatt Act let the government jail people without trial. On 13 April 1919 (Baisakhi) a crowd met in Jallianwala Bagh, Amritsar.",
+            "Say: \"General Dyer brought soldiers, blocked the narrow way out and ordered them to fire on the unarmed crowd. Hundreds of people were killed. The British count was 379, and Indian leaders believed it was many more.\"",
+            "Tell them Rabindranath Tagore gave back his knighthood in protest."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Does non-violence work?",
+          "mins": 12,
+          "why": "Your child hears evidence on whether non-violent movements succeed, and learns that evidence, not just a story, can test a belief.",
+          "steps": [
+            "Tell them: political scientists Erica Chenoweth and Maria Stephan studied 323 major campaigns against governments or occupiers between 1900 and 2006 for their 2011 book Why Civil Resistance Works. They found non-violent campaigns succeeded about 53% of the time, against about 26% for violent ones, mainly because they drew many more ordinary people.",
+            "Ask: \"Why might a crowd of crores of peaceful people be harder for a government to defeat than a small armed group? What evidence would convince you that non-violence, and not something else, made the difference?\" Do not give an answer.",
+            "Add to the timeline: 1885 Congress; 1907 Surat split; 1915 Gandhiji returns; 1917 Champaran; 1919 Jallianwala Bagh; 1920 Non-Cooperation; 1922 Chauri Chaura; 1929 Purna Swaraj; 1930 Salt March."
+          ]
+        }
+      ]
     },
     {
       "n": 6,
@@ -275,8 +628,80 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 63–64", "a phone with a map or timer", "comfortable shoes", "a phone to call an elder", "the timeline strip", "worksheet ws2"],
-      "prep": [{"task": "Plan a safe, measured 500 m walking route (use a phone map)", "when": "morning"}]
+      "need": [
+        "Lesson pages 63–64",
+        "a phone with a map or timer",
+        "comfortable shoes",
+        "a phone to call an elder",
+        "the timeline strip",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Plan a safe, measured 500 m walking route (use a phone map)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 63–64",
+      "book": "Covers Quit India, the Azad Hind Fauj and Independence on 15 August 1947.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Subhash Chandra Bose chose to fight with an army, and Gandhiji with non-violence. Both are honoured today. Why?\"",
+          "why": "Your child learns that many people with different methods worked for one goal.",
+          "good": "Both wanted freedom and gave their lives to it.",
+          "next": "Say: on 8 August 1942 in Bombay, Gandhiji gave the call \"Do or die\". Aruna Asaf Ali raised the Congress flag at Gowalia Tank maidan. Bose led the Azad Hind Fauj from 1943, with the slogan \"Delhi chalo\" and a women's regiment named after Rani Lakshmibai, led by Captain Lakshmi Sahgal."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened at midnight between 14 and 15 August 1947? Why did Gandhiji spend that day in Calcutta and not in Delhi?\"",
+          "why": "Your child learns that freedom came with Partition, and that Gandhiji was trying to stop the riots.",
+          "good": "India became independent, and Nehru gave his Tryst with Destiny speech. Gandhiji was in Calcutta trying to stop the riots.",
+          "next": "Say honestly: British India was divided into India and Pakistan. About 1.5 crore people had to leave their homes and many lakhs died in terrible violence."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures their own walking speed and works out how long the Dandi march would take, which turns a fact in the book into something they can feel."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ask an elder",
+          "mins": 7,
+          "why": "Your child hears what one family remembers about 1947, which is a way real history is kept.",
+          "steps": [
+            "Call a grandparent or older relative and ask: \"What did your parents or grandparents tell you about 1947, or about the freedom struggle? Did anyone in our family take part, or move because of Partition?\"",
+            "Your child writes one story in three sentences. If the story involves loss, let your child just listen. There is no need for details."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the Prime Minister raises the flag at the Red Fort every 15 August? Why do we need to protect freedom?\"",
+          "why": "Your child links the story to today. Nehru raised the tricolour at the Red Fort on 16 August 1947, and the book says: \"We gained this freedom after a lot of struggle. We should protect it.\"",
+          "good": "Freedom cost a lot and can be lost. Any reasoned answer is good.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whose stories are missing from the freedom story we hear? Who else may have helped?\"",
+          "why": "Your child learns that many farmers, women, tribal people and workers took part in the struggle, and that the usual story names only some of them.",
+          "good": "Any answer is good, such as women, tribal fighters, farmers and workers whose names are not in books.",
+          "next": "Do \"Let's see 4.3\" aloud: 1857; 1929; Mangal Pandey; Subhash Chandra Bose. Finish the timeline with 1942 Quit India, 1943 Bose leads the INA, 1947 Independence and Partition.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 7,
@@ -310,8 +735,58 @@
           "ref": "a2"
         }
       ],
-      "need": ["Lesson pages 64–67", "worksheets ws2 and ws3", "the timeline, maps, salt and thread"],
-      "prep": []
+      "need": [
+        "Lesson pages 64–67",
+        "worksheets ws2 and ws3",
+        "the timeline, maps, salt and thread"
+      ],
+      "prep": [],
+      "pages": "Whole lesson",
+      "book": "Revises the whole story with a list of key points and an exercise.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Match: Jhansi, the Congress, Mangal Pandey, Jallianwala Bagh, Independence Day.\"",
+          "why": "Your child recalls the main places, people and dates without the book.",
+          "good": "Jhansi: Rani Lakshmibai. Congress: 1885. Mangal Pandey: the 1857 revolt. Jallianwala Bagh: Amritsar. Independence Day: 15 August 1947.",
+          "next": "If a fact is missed, find the event on the timeline and in the book together."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me five things about Gandhiji.\"",
+          "why": "Your child retells his ideas and movements in their own words.",
+          "good": "Ahimsa, satyagraha, Champaran, Non-Cooperation, the Salt March, Quit India, fighting untouchability.",
+          "next": "Fix any mistakes: the Congress was founded with A.O. Hume's help and Indian leaders, and revolutionaries played a big part."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back with the timeline",
+          "mins": 13,
+          "need": "The timeline strip, the salt crystals, the spun thread and the maps",
+          "why": "Your child tells the whole story from 1498 to 1947, which shows how well they understand the order and causes.",
+          "steps": [
+            "Unroll the timeline. Your child walks along it and tells the story in five minutes, using the salt, thread and maps as props.",
+            "Ask two student questions: \"If the British had better guns, how did India win in the end?\" and \"Why do we have Independence Day on 15 August but Republic Day on 26 January?\" (26 January 1930 was the first Purna Swaraj day, so the Constitution began on 26 January 1950.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the British had better guns, how did India win in the end?\"",
+          "why": "Your child learns that freedom came from many kinds of effort, and weighs the evidence for what mattered most.",
+          "good": "Reasons with evidence: millions joined, non-violent protest, the INA, the revolt of 1857, and Britain being weak after the war.",
+          "next": "Do not give an answer. Praise reasons that use evidence and see more than one side.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -321,21 +796,122 @@
       "title": "From traders to the freedom struggle",
       "day": 4,
       "sections": [
-        ["A. Traders become rulers", [
-          {"t": "fill", "p": "In ancient times India was called the ____ bird.", "a": ["golden"]},
-          {"t": "fill", "p": "European traders came to India by ____, because the long land routes were slow and costly.", "a": ["sea", "ship", "ships", "boat"]},
-          {"t": "mcq", "p": "How could winning a battle help a trading company take control of a region?", "opts": ["It could collect taxes and put rulers who obeyed it on the throne", "It made the company's goods cheaper", "It ended all trade", "It made the people vote for the company"], "a": 0},
-          {"t": "mcq", "p": "Under British rule, many farmers were forced to grow indigo and cotton instead of food. Why did this hurt them?", "opts": ["They had less food to eat, and had to sell the crops cheaply", "Indigo grows too fast", "Cotton cannot be sold", "They had to stop farming"], "a": 0}
-        ]],
-        ["B. 1857", [
-          {"t": "match", "p": "Match the leader of 1857 to the place.", "pairs": [["Rani Lakshmibai", "Jhansi"], ["Begum Hazrat Mahal", "Lucknow"], ["Nana Sahib", "Kanpur"], ["Kunwar Singh", "Bihar"], ["Bahadur Shah Zafar", "Delhi"]]},
-          {"t": "fill", "p": "When a country is ruled from far away, the rulers often do not understand the ____ of the people they rule.", "a": ["needs", "lives", "problems"]}
-        ]],
-        ["C. Congress and Gandhiji", [
-          {"t": "fill", "p": "Leaders from many parts of India joined one group, the Indian National Congress, so that they could speak with one ____.", "a": ["voice"]},
-          {"t": "sort", "p": "Sort these ways of asking for change: moderate or radical?", "items": ["Writing polite requests to the rulers", "Asking for small changes, step by step", "Calling for full freedom now", "Refusing to buy British goods", "Holding huge public protests"], "cats": ["Moderate", "Radical"]},
-          {"t": "write", "p": "Farmers are forced to grow a crop that keeps them poor. How could they protest peacefully, without fighting? Why might that work?", "lines": 3}
-        ]]
+        [
+          "A. Traders become rulers",
+          [
+            {
+              "t": "fill",
+              "p": "In ancient times India was called the ____ bird.",
+              "a": [
+                "golden"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "European traders came to India by ____, because the long land routes were slow and costly.",
+              "a": [
+                "sea",
+                "ship",
+                "ships",
+                "boat"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How could winning a battle help a trading company take control of a region?",
+              "opts": [
+                "It could collect taxes and put rulers who obeyed it on the throne",
+                "It made the company's goods cheaper",
+                "It ended all trade",
+                "It made the people vote for the company"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Under British rule, many farmers were forced to grow indigo and cotton instead of food. Why did this hurt them?",
+              "opts": [
+                "They had less food to eat, and had to sell the crops cheaply",
+                "Indigo grows too fast",
+                "Cotton cannot be sold",
+                "They had to stop farming"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. 1857",
+          [
+            {
+              "t": "match",
+              "p": "Match the leader of 1857 to the place.",
+              "pairs": [
+                [
+                  "Rani Lakshmibai",
+                  "Jhansi"
+                ],
+                [
+                  "Begum Hazrat Mahal",
+                  "Lucknow"
+                ],
+                [
+                  "Nana Sahib",
+                  "Kanpur"
+                ],
+                [
+                  "Kunwar Singh",
+                  "Bihar"
+                ],
+                [
+                  "Bahadur Shah Zafar",
+                  "Delhi"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "When a country is ruled from far away, the rulers often do not understand the ____ of the people they rule.",
+              "a": [
+                "needs",
+                "lives",
+                "problems"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Congress and Gandhiji",
+          [
+            {
+              "t": "fill",
+              "p": "Leaders from many parts of India joined one group, the Indian National Congress, so that they could speak with one ____.",
+              "a": [
+                "voice"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these ways of asking for change: moderate or radical?",
+              "items": [
+                "Writing polite requests to the rulers",
+                "Asking for small changes, step by step",
+                "Calling for full freedom now",
+                "Refusing to buy British goods",
+                "Holding huge public protests"
+              ],
+              "cats": [
+                "Moderate",
+                "Radical"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Farmers are forced to grow a crop that keeps them poor. How could they protest peacefully, without fighting? Why might that work?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -344,18 +920,72 @@
       "title": "Order, causes and choices",
       "day": 6,
       "sections": [
-        ["A. Put it in order", [
-          {"t": "table", "p": "Write the year of each event, then number them 1 to 8 in order.", "cols": ["Event", "Year", "Order"], "rows": 8, "prefill": ["Salt March", "Battle of Plassey", "Quit India", "Revolt at Meerut", "Congress founded", "Jallianwala Bagh", "Vasco da Gama reaches Calicut", "Independence"]}
-        ]],
-        ["B. Causes and effects", [
-          {"t": "write", "p": "Give two reasons why the 1857 revolt failed, apart from weapons.", "lines": 3},
-          {"t": "mcq", "p": "A peaceful protest movement turns violent in one town. Why might its leader stop the whole movement, even though it is growing?", "opts": ["The rulers had agreed to leave", "He believed the movement must stay non-violent, or it would lose its meaning", "He fell ill", "Everybody had stopped protesting"], "a": 1},
-          {"t": "write", "p": "Why did Gandhiji choose salt to break the law? Give two reasons.", "lines": 3}
-        ]],
-        ["C. Your experiments", [
-          {"t": "write", "p": "Salty water is left in a plate in the sun. After a few days, only salt is left. Where did the water go, and why was the salt left behind?", "lines": 2},
-          {"t": "write", "p": "Your Dandi walk: at your speed, how many days would it take you to walk 385 km if you walked 6 hours a day? Show your working.", "lines": 3}
-        ]]
+        [
+          "A. Put it in order",
+          [
+            {
+              "t": "table",
+              "p": "Write the year of each event, then number them 1 to 8 in order.",
+              "cols": [
+                "Event",
+                "Year",
+                "Order"
+              ],
+              "rows": 8,
+              "prefill": [
+                "Salt March",
+                "Battle of Plassey",
+                "Quit India",
+                "Revolt at Meerut",
+                "Congress founded",
+                "Jallianwala Bagh",
+                "Vasco da Gama reaches Calicut",
+                "Independence"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Causes and effects",
+          [
+            {
+              "t": "write",
+              "p": "Give two reasons why the 1857 revolt failed, apart from weapons.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A peaceful protest movement turns violent in one town. Why might its leader stop the whole movement, even though it is growing?",
+              "opts": [
+                "The rulers had agreed to leave",
+                "He believed the movement must stay non-violent, or it would lose its meaning",
+                "He fell ill",
+                "Everybody had stopped protesting"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why did Gandhiji choose salt to break the law? Give two reasons.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Your experiments",
+          [
+            {
+              "t": "write",
+              "p": "Salty water is left in a plate in the sun. After a few days, only salt is left. Where did the water go, and why was the salt left behind?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Your Dandi walk: at your speed, how many days would it take you to walk 385 km if you walked 6 hours a day? Show your working.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -364,17 +994,52 @@
       "title": "Thinking like a historian",
       "day": 7,
       "sections": [
-        ["A. Different views", [
-          {"t": "write", "p": "A British officer in 1858 called 1857 'the Sepoy Mutiny'. Savarkar in 1909 called it 'the Indian War of Independence'. Why might each have chosen that name? What would each want people to believe about 1857?", "lines": 5},
-          {"t": "write", "p": "Gandhiji believed in non-violence; Bhagat Singh and Subhash Chandra Bose believed force was sometimes needed. Write one argument for each view, and say what you think and why.", "lines": 5}
-        ]],
-        ["B. Puzzles", [
-          {"t": "mcq", "p": "The East India Company was a trader for 157 years before Plassey. Which explains best how a company could become a ruler?", "opts": ["The Mughal emperor gave India away", "It had its own army, took sides in quarrels between weakened Indian rulers, and won the right to collect taxes", "Indians asked it to rule", "Queen Victoria sent it to conquer India"], "a": 1},
-          {"t": "write", "p": "What if the rulers of the Marathas, the Nizam and Ranjit Singh had united against the British? Write what might have been different.", "lines": 3}
-        ]],
-        ["C. Protecting freedom", [
-          {"t": "write", "p": "The book says we must protect our freedom. Name three ways a 10-year-old can help protect India's freedom and democracy today.", "lines": 3}
-        ]]
+        [
+          "A. Different views",
+          [
+            {
+              "t": "write",
+              "p": "A British officer in 1858 called 1857 'the Sepoy Mutiny'. Savarkar in 1909 called it 'the Indian War of Independence'. Why might each have chosen that name? What would each want people to believe about 1857?",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "Gandhiji believed in non-violence; Bhagat Singh and Subhash Chandra Bose believed force was sometimes needed. Write one argument for each view, and say what you think and why.",
+              "lines": 5
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "The East India Company was a trader for 157 years before Plassey. Which explains best how a company could become a ruler?",
+              "opts": [
+                "The Mughal emperor gave India away",
+                "It had its own army, took sides in quarrels between weakened Indian rulers, and won the right to collect taxes",
+                "Indians asked it to rule",
+                "Queen Victoria sent it to conquer India"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "What if the rulers of the Marathas, the Nizam and Ranjit Singh had united against the British? Write what might have been different.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Protecting freedom",
+          [
+            {
+              "t": "write",
+              "p": "The book says we must protect our freedom. Name three ways a 10-year-old can help protect India's freedom and democracy today.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -384,7 +1049,16 @@
       "title": "Make salt like the Dandi marchers",
       "day": 5,
       "question": "How can we get salt out of salt water, as people did at Dandi in 1930?",
-      "need": ["2 teaspoons of salt", "1 cup of warm water", "a spoon for stirring", "a wide steel plate", "a steel tablespoon", "a candle and matches (parent only) or a sunny windowsill", "a toothpick", "a magnifying glass (optional)"],
+      "need": [
+        "2 teaspoons of salt",
+        "1 cup of warm water",
+        "a spoon for stirring",
+        "a wide steel plate",
+        "a steel tablespoon",
+        "a candle and matches (parent only) or a sunny windowsill",
+        "a toothpick",
+        "a magnifying glass (optional)"
+      ],
       "steps": [
         "Stir 2 teaspoons of salt into the warm water until it disappears completely. Taste one drop: it is salty, but you can't see the salt.",
         "Pour a thin layer (about half the cup) into the wide steel plate and leave it in the sun or another warm, airy place.",
@@ -403,7 +1077,11 @@
       "title": "How long would the Dandi march take you?",
       "day": 6,
       "question": "How fast do we walk, and how long would it take us to walk the 385 km Gandhiji walked from Sabarmati to Dandi?",
-      "need": ["a measured route of 500 m (checked on a phone map) or a corridor of known length", "a phone timer", "paper and pencil"],
+      "need": [
+        "a measured route of 500 m (checked on a phone map) or a corridor of known length",
+        "a phone timer",
+        "paper and pencil"
+      ],
       "steps": [
         "Walk the 500 m route with your child at a steady, comfortable pace and time it in minutes.",
         "Work out the speed: if 500 m took 7 minutes, then 1 km takes 14 minutes, and in 60 minutes you would walk about 4.3 km.",
@@ -424,7 +1102,11 @@
       "title": "Maps of trade and revolt",
       "day": 1,
       "mins": 15,
-      "need": ["a world map", "an outline map of India", "red, green and blue pencils"],
+      "need": [
+        "a world map",
+        "an outline map of India",
+        "red, green and blue pencils"
+      ],
       "steps": [
         "Day 1, world map: draw Vasco da Gama's 1498 route from Lisbon round Africa to Calicut in red, and the older spice route through Arabia in green.",
         "Day 3, India map: mark the centres of the 1857 revolt (Meerut, Delhi, Kanpur, Lucknow, Jhansi, Bihar, Barrackpore) with each leader's name.",
@@ -438,7 +1120,11 @@
       "title": "Freedom struggle timeline to scale",
       "day": 2,
       "mins": 12,
-      "need": ["5 A4 sheets taped end to end (or a roll of paper)", "a ruler", "colour pens"],
+      "need": [
+        "5 A4 sheets taped end to end (or a roll of paper)",
+        "a ruler",
+        "colour pens"
+      ],
       "steps": [
         "Draw a long line, 46 cm, and mark it every 1 cm: each cm is 10 years, from 1490 to 1950.",
         "Day 2: add 1498, 1600, 1707, 1757, 1799, 1854, 1856.",
@@ -454,7 +1140,12 @@
       "title": "Spin a thread",
       "day": 4,
       "mins": 12,
-      "need": ["a pencil", "a slice of raw potato about 1 cm thick (or an old CD with a cork in the hole)", "a ball of cotton wool", "a ruler"],
+      "need": [
+        "a pencil",
+        "a slice of raw potato about 1 cm thick (or an old CD with a cork in the hole)",
+        "a ball of cotton wool",
+        "a ruler"
+      ],
       "steps": [
         "Push the pencil through the middle of the potato slice so it sits about 3 cm from the pencil's bottom. This is your spindle and its weight (whorl).",
         "Pull a thin wisp from the cotton wool and twist its end firmly round the top of the pencil.",
@@ -498,13 +1189,37 @@
     }
   ],
   "check": [
-    {"q": "Why did European traders want to come to India, and why did they want a sea route to get here?", "a": "For India's spices (especially pepper and cardamom), fine cotton cloth, indigo and silk, which sold for high prices in Europe. A sea route let them buy straight from India, without paying many traders along the long, slow land routes."},
-    {"q": "How did the East India Company become a ruler?", "a": "It set up armed trading posts, defeated other European companies, took sides among weakened Indian rulers, won the Battle of Plassey in 1757 and then got the right to collect taxes in Bengal, Bihar and Orissa, and kept taking more kingdoms."},
-    {"q": "Name two ways British rule harmed Indians.", "a": "Farmers were forced to grow indigo, opium and cotton instead of food; Indians were not free to set up industries or trade; kingdoms like Jhansi and Awadh were taken; wealth was drained to Britain."},
-    {"q": "What sparked the revolt of 1857, and name three of its leaders.", "a": "Anger at unfair treatment and losses, sparked by cartridges rumoured to be greased with cow and pig fat. Leaders: Mangal Pandey, Rani Lakshmibai, Nana Sahib, Tantia Tope, Begum Hazrat Mahal, Kunwar Singh, Bahadur Shah Zafar."},
-    {"q": "What changed after 1857?", "a": "The East India Company's rule ended and the British Crown (Queen Victoria) took over, ruling through a Viceroy."},
-    {"q": "What are ahimsa and satyagraha? Why can peacefully refusing to obey be powerful when lakhs of people do it together?", "a": "Ahimsa is non-violence; satyagraha is peacefully refusing to obey unjust laws and accepting punishment. When lakhs refuse together, the rulers cannot run the country, and the world sees who is being unfair."},
-    {"q": "Why did Gandhiji choose to break the salt law, and why did making a pinch of salt matter so much?", "a": "Everyone needs salt, so the salt tax hurt everyone, especially the poor. Making salt was a simple law-breaking that anyone could copy, so lakhs joined in, and it showed the law was unfair."},
-    {"q": "India's freedom came with Partition into two countries. Why did dividing a country cause so much suffering for ordinary people?", "a": "Crores of people found themselves on the 'wrong' side of a new border and had to leave their homes, land and friends. Fear and anger between groups led to terrible violence."}
+    {
+      "q": "Why did European traders want to come to India, and why did they want a sea route to get here?",
+      "a": "For India's spices (especially pepper and cardamom), fine cotton cloth, indigo and silk, which sold for high prices in Europe. A sea route let them buy straight from India, without paying many traders along the long, slow land routes."
+    },
+    {
+      "q": "How did the East India Company become a ruler?",
+      "a": "It set up armed trading posts, defeated other European companies, took sides among weakened Indian rulers, won the Battle of Plassey in 1757 and then got the right to collect taxes in Bengal, Bihar and Orissa, and kept taking more kingdoms."
+    },
+    {
+      "q": "Name two ways British rule harmed Indians.",
+      "a": "Farmers were forced to grow indigo, opium and cotton instead of food; Indians were not free to set up industries or trade; kingdoms like Jhansi and Awadh were taken; wealth was drained to Britain."
+    },
+    {
+      "q": "What sparked the revolt of 1857, and name three of its leaders.",
+      "a": "Anger at unfair treatment and losses, sparked by cartridges rumoured to be greased with cow and pig fat. Leaders: Mangal Pandey, Rani Lakshmibai, Nana Sahib, Tantia Tope, Begum Hazrat Mahal, Kunwar Singh, Bahadur Shah Zafar."
+    },
+    {
+      "q": "What changed after 1857?",
+      "a": "The East India Company's rule ended and the British Crown (Queen Victoria) took over, ruling through a Viceroy."
+    },
+    {
+      "q": "What are ahimsa and satyagraha? Why can peacefully refusing to obey be powerful when lakhs of people do it together?",
+      "a": "Ahimsa is non-violence; satyagraha is peacefully refusing to obey unjust laws and accepting punishment. When lakhs refuse together, the rulers cannot run the country, and the world sees who is being unfair."
+    },
+    {
+      "q": "Why did Gandhiji choose to break the salt law, and why did making a pinch of salt matter so much?",
+      "a": "Everyone needs salt, so the salt tax hurt everyone, especially the poor. Making salt was a simple law-breaking that anyone could copy, so lakhs joined in, and it showed the law was unfair."
+    },
+    {
+      "q": "India's freedom came with Partition into two countries. Why did dividing a country cause so much suffering for ordinary people?",
+      "a": "Crores of people found themselves on the 'wrong' side of a new border and had to leave their homes, land and friends. Fear and anger between groups led to terrible violence."
+    }
   ]
 }

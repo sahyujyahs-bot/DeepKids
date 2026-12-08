@@ -6,7 +6,7 @@
   "n": 10,
   "title": "Earth — Our Shared Home",
   "source": "NCERT Our Wondrous World, Class 5, Unit 5 'Our Amazing Planet', Chapter 10 (pages 161–176) and the Seasons' Journal at the end of the book, Reprint 2026-27",
-  "summary": "Seen from space, as astronauts Rakesh Sharma and Shubhanshu Shukla saw it, the Earth has no borders. Through six stories, rosy starlings flying from Russia to eat locusts in India, yoga travelling from India to the world, chillies arriving from South America, sugar travelling out from India, marigolds from Mexico and Gir cows in Brazil, your child learns that air, water, seeds, animals, foods and ideas move across the planet and connect us all. They test how seeds hitch rides, catch dust from the air, model the greenhouse effect in a jar, trace journeys on a globe and end with 'Vasudhaiva Kutumbakam', the world is one family, and a pledge to care for our shared home.",
+  "summary": "The chapter starts with the Earth seen from space, with no borders, and then follows things that cross borders: rosy starlings, yoga, chillies, sugar, zero, marigolds and cows. The child writes their address out to planet Earth, traces journeys on a globe, catches dust and seeds, and tests how air traps heat in a jar. It ends with the idea of one Earth, one family, and an Earth pledge for the whole family.",
   "goals": [
     "By the end your child can write their full address down to 'Planet: Earth' and show on a globe that all the oceans are connected and where India is.",
     "By the end your child can explain what 'nature has no boundaries' means, with examples of air, water, seeds and animals (like the rosy starling) crossing borders, backed by their own seed and dust experiments.",
@@ -16,18 +16,54 @@
     "By the end your child can explain 'Vasudhaiva Kutumbakam' in their own words and make and keep one pledge to care for the Earth."
   ],
   "words": [
-    ["planet", "a huge round body that travels around a star; the Earth is the planet we live on and goes around the Sun"],
-    ["astronaut", "a person trained to travel into space, like Rakesh Sharma and Shubhanshu Shukla"],
-    ["border", "a line on a map that separates one country or state from another; it cannot be seen from space"],
-    ["migrate", "to travel a long way at the same time every year, as rosy starlings do from Central Asia to India in winter"],
-    ["pest", "an animal, such as a locust, that damages crops"],
-    ["trade", "buying, selling and exchanging things between people and countries"],
-    ["origin", "the place where something first came from"],
-    ["breed", "a group of animals of one kind with special features, like Gir, Kankrej and Ongole cows"],
-    ["jaggery", "gur: a brown sweet made by boiling sugarcane juice until it thickens and sets"],
-    ["atmosphere", "the layer of air around the Earth that we breathe and that keeps the planet warm"],
-    ["greenhouse effect", "the way some gases in the air trap the Sun's heat near the Earth, like the glass of a closed jar or car"],
-    ["Vasudhaiva Kutumbakam", "a Sanskrit saying from ancient India meaning 'the world is one family'"]
+    [
+      "planet",
+      "a huge round body that travels around a star; the Earth is the planet we live on and goes around the Sun"
+    ],
+    [
+      "astronaut",
+      "a person trained to travel into space, like Rakesh Sharma and Shubhanshu Shukla"
+    ],
+    [
+      "border",
+      "a line on a map that separates one country or state from another; it cannot be seen from space"
+    ],
+    [
+      "migrate",
+      "to travel a long way at the same time every year, as rosy starlings do from Central Asia to India in winter"
+    ],
+    [
+      "pest",
+      "an animal, such as a locust, that damages crops"
+    ],
+    [
+      "trade",
+      "buying, selling and exchanging things between people and countries"
+    ],
+    [
+      "origin",
+      "the place where something first came from"
+    ],
+    [
+      "breed",
+      "a group of animals of one kind with special features, like Gir, Kankrej and Ongole cows"
+    ],
+    [
+      "jaggery",
+      "gur: a brown sweet made by boiling sugarcane juice until it thickens and sets"
+    ],
+    [
+      "atmosphere",
+      "the layer of air around the Earth that we breathe and that keeps the planet warm"
+    ],
+    [
+      "greenhouse effect",
+      "the way some gases in the air trap the Sun's heat near the Earth, like the glass of a closed jar or car"
+    ],
+    [
+      "Vasudhaiva Kutumbakam",
+      "a Sanskrit saying from ancient India meaning 'the world is one family'"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -79,7 +115,58 @@
         "a grassy or weedy patch nearby"
       ],
       "prep": [
-        {"task": "Find an old fuzzy sock and a tray or cut carton of soil, and choose a weedy patch for the sock walk", "when": "night before"}
+        {
+          "task": "Find an old fuzzy sock and a tray or cut carton of soil, and choose a weedy patch for the sock walk",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 161–163",
+      "book": "Astronauts describe the Earth with no borders, and the child writes their address all the way out to planet Earth.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at this photo of the whole Earth from space. Can you see India? Can you see lines between countries?\"",
+          "why": "Your child sees that from far away there are no borders drawn on the land, only land, water and cloud.",
+          "good": "\"I can see land and sea and clouds, but no lines.\"",
+          "next": "Say that the first Indian to reach the International Space Station, Group Captain Shubhanshu Shukla (2025), described the Earth as looking completely one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child writes their address from house to planet Earth and sees how they fit into a bigger world."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child catches dust on a sticky card and sees that air carries things around."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child collects seeds with an old sock and sees how plants travel."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you could draw only one line on the Earth, where would you put it, and who would it keep out?\"",
+          "why": "Your child thinks about why people draw borders and who they help and who they hurt, since no animal, bird or river follows one.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Ask what happens to the animals and rivers that cross it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where exactly do you end and the world begin: at your skin, or at the air you breathe out?\"",
+          "why": "Your child begins to see that air, water and food pass through them all the time, so they are connected to the whole Earth.",
+          "good": "\"The air goes in and out, so I am connected.\"",
+          "next": "Do not give an answer. Ask what has passed through them today.",
+          "open": true
+        }
       ]
     },
     {
@@ -135,7 +222,62 @@
         "the two dust cards, a magnifying glass",
         "the sock tray"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 163–165",
+      "book": "The book says nature has no boundaries and tells how rosy starlings fly to India each winter and help farmers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Air, water, clouds, seeds and animals move freely. Name something that crossed a border to reach you today.\"",
+          "why": "Your child links the idea of no boundaries to real things in their day.",
+          "good": "Air, rain, a bird, the food on the plate, a song.",
+          "next": "Write the list on the notebook page."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child names winter visitors, learns where they come from, and writes a postcard from a bird's point of view."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rosy starlings fly thousands of kilometres from Russia and Mongolia to India. What do they eat when they get here, and how does that help farmers?\"",
+          "why": "Your child learns that the birds eat locusts and grasshoppers, which helps crops.",
+          "good": "\"They eat locusts and grasshoppers that harm crops.\"",
+          "next": "Ask where else a visitor could help."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which card caught more dust, the one outside or the one inside? What colours and shapes can you see with the magnifying glass?\"",
+          "why": "Your child reads the dust catcher and sees that air carries dust and tiny things.",
+          "good": "The outside card has more dust, with many colours and shapes.",
+          "next": "Say that the smallest dust can travel very far."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Salim Ali and the secret of bird journeys",
+          "mins": 9,
+          "why": "Your child learns how scientists found out where birds go, and what a ring on a leg can and cannot show.",
+          "steps": [
+            "Tell the story: Salim Ali, often called the Birdman of India, wrote 'The Book of Indian Birds' (1941) and, with S. Dillon Ripley, the ten-volume 'Handbook of the Birds of India and Pakistan'.",
+            "He and the Bombay Natural History Society caught birds in nets at places like Bharatpur in Rajasthan and Point Calimere in Tamil Nadu, fitted each with a numbered metal ring and let it go. When a ringed bird was found in another country, the ring proved its journey.",
+            "Ask: \"A ring is found 4,000 km away. What does that prove, and what does it not prove? How many ringed birds would you want before saying 'rosy starlings come from Central Asia'?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A starling that flies to India every winter belongs to which country?\"",
+          "why": "Your child considers that living beings belong to the places they depend on, and not to one country, so protecting them needs many countries.",
+          "good": "\"To all the places it visits.\"",
+          "next": "Ask who should protect the places it rests.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -189,7 +331,68 @@
         "a little curd or dal, black pepper, red chilli powder, 2 small bowls, spoons",
         "the sock tray and dust cards"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 166–168",
+      "book": "The book tells how yoga travelled from India to the world and how chillies came to India from South America.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Try three poses",
+          "mins": 10,
+          "need": "A mat or durrie.",
+          "why": "Your child learns three simple poses and notices how each one feels, so they can say what yoga helps with.",
+          "steps": [
+            "Do tadasana (mountain pose) and two other simple poses from the book, holding each for five slow breaths.",
+            "Ask: \"What did you feel? Did your breath change?\"",
+            "Ask: \"Can you name a pose you have tried or seen, and what it helps with?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child traces the chilli's journey on a globe and learns how a food crossed oceans to become part of our kitchens."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pepper or chilli taste test",
+          "mins": 9,
+          "need": "Two bowls of plain curd or dal, black pepper, red chilli powder.",
+          "why": "Your child tastes what India used before chillies arrived and sees how a new spice changed our food.",
+          "steps": [
+            "Add a pinch of crushed black pepper to one bowl and a pinch of red chilli powder to the other.",
+            "Your child tastes a tiny amount of each, starting very small, and describes the difference.",
+            "Ask: \"What would we eat if chillies disappeared for a week?\" (No green chutney, a different tadka, more pepper, ginger and mustard.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ask a parent for a recipe that uses black pepper and not red chilli.\"",
+          "why": "Your child finds how older recipes in the family used spice before the chilli.",
+          "good": "Pepper rasam, pongal, kali mirch chicken, or a dish from a grandparent.",
+          "next": "Cook it this week if you can."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Yoga has been practised in India for more than 3,000 years and is now done all over the world. Who should be credited, and who benefits?\"",
+          "why": "Your child sees that knowledge can travel and change, and that those who first developed it deserve credit.",
+          "good": "\"The teachers and practitioners in India, and now everyone who benefits.\"",
+          "next": "Do not give an answer. Ask how we can respect where it came from.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Chillies came to India about 400 to 500 years ago and now we cannot imagine our food without them. What else seems 'always Indian' but came from somewhere else?\"",
+          "why": "Your child learns that food and culture have always been mixed, and that things we call our own may have come from far away.",
+          "good": "Potato, tomato, cashew, peanut, tea.",
+          "next": "Ask them to find one more at home."
+        }
+      ]
     },
     {
       "n": 4,
@@ -237,7 +440,59 @@
         "the globe and a second colour of string",
         "Worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 165, 168–169",
+      "book": "The book tells how jaggery and sugar-making spread from India, and notes that zero was first written in India.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jaggery and sugar side by side",
+          "mins": 7,
+          "need": "Jaggery, white sugar, brown sugar or mishri, a magnifying glass.",
+          "why": "Your child sees and tastes how jaggery and sugar differ.",
+          "steps": [
+            "Put a piece of jaggery, a spoon of white sugar and a spoon of mishri on a plate.",
+            "Look with a magnifying glass and taste a crumb of each.",
+            "Ask: \"Which looks like crystals? Which is soft and brown? Which tastes of something more than sweet?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Sanskrit word 'sharkara' became 'sukkar' in Arabic, 'zucchero' in Italian and 'sugar' in English. What does it tell you that so many languages use a word that started in India?\"",
+          "why": "Your child sees that when a thing travels, its name travels with it.",
+          "good": "\"The thing and its name travelled together.\"",
+          "next": "Ask them to think of another word that travelled."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Where was zero first written?",
+          "mins": 10,
+          "why": "Your child learns that people still debate which written zero is the oldest, and why it is wise to wait before calling something the oldest.",
+          "steps": [
+            "Read the fun fact on page 165: zero was first written down in India.",
+            "Tell the story: the Bakhshali manuscript is an old Indian mathematics text on birch bark, dug up in 1881 in a field at Bakhshali, near Peshawar in today's Pakistan, and now kept at the Bodleian Library in Oxford. It uses a dot as a placeholder zero, as in 101.",
+            "In 2017 the library announced that radiocarbon dating showed some leaves came from the 3rd or 4th century CE, and said this made it the oldest known written zero. Others disagree.",
+            "Ask: \"The bark may be very old but the writing might be younger. What else could tell you when something was written?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a food or an idea started in India and travelled to the world, should the world say thank you?\"",
+          "why": "Your child considers credit for knowledge that travelled, such as sugar-making, zero and chess.",
+          "good": "\"Yes, people should know where it came from.\"",
+          "next": "Do not give an answer. Ask who else deserves credit: the traders, the farmers, the teachers.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -286,7 +541,66 @@
         "notebook"
       ],
       "prep": [
-        {"task": "Buy or collect a few marigold flowers, including a dried one with seeds", "when": "morning"}
+        {
+          "task": "Buy or collect a few marigold flowers, including a dried one with seeds",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 170–172",
+      "book": "The book tells how the marigold came from Mexico and how Indian cows went to Brazil, and asks the child to find where things in their home came from.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The marigold (genda) came from Mexico. Where do we use it in India?\"",
+          "why": "Your child learns that a flower from far away became part of temples, weddings and Diwali.",
+          "good": "Garlands, rangoli, Diwali decoration, temples.",
+          "next": "If you have marigolds nearby, look at them together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child names Indian cow breeds and where each comes from, and finds where things in their home came from."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Travellers in one room",
+          "mins": 9,
+          "why": "Your child sees how many things in a kitchen began outside India.",
+          "steps": [
+            "Stand in the kitchen and name as many things as you can whose origin is outside India: tomato, potato, chilli, cashew (the Americas), tea (China), coffee (Ethiopia).",
+            "Find the place on the globe and put a sticker on it.",
+            "Ask which things began in India: rice, mango, banana, pepper, sugarcane."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Portuguese traders took Indian cows to Brazil, where three breeds, Gir, Kankrej and Ongole, are now very important. Why do you think those cows did well there?\"",
+          "why": "Your child learns that the cows were strong, gave good milk and handled the heat, and that Brazilian farmers crossed Gir cows with Holstein cows to make a breed called Girolando.",
+          "good": "\"They were suited to hot weather.\"",
+          "next": "Find Gujarat, Andhra Pradesh and Brazil on the globe."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Cows, chillies and marigolds all travelled across the sea. Did the cows have a say in where they went?\"",
+          "why": "Your child thinks about animals and plants that were moved by people, and asks whether this was fair to the living beings.",
+          "good": "\"No, people decided.\"",
+          "next": "Do not give an answer. Ask what we owe animals we move.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A seed on a sock grows in a new place. Is that good or bad for the plants that were there?\"",
+          "why": "Plants that arrive in a new place can help or can crowd out others. Your child sees that the same journey can be good or bad depending on who is there.",
+          "good": "\"It depends on the plant.\"",
+          "next": "Do not give an answer. Look at the sock tray together.",
+          "open": true
+        }
       ]
     },
     {
@@ -330,7 +644,55 @@
         "a clock"
       ],
       "prep": [
-        {"task": "Tell a grandparent or neighbour your child will call to interview them for 5 minutes; freeze a full ice tray", "when": "night before"}
+        {
+          "task": "Tell a grandparent or neighbour your child will call to interview them for 5 minutes; freeze a full ice tray",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 172–173",
+      "book": "The book describes a web of life in which people, animals, plants and ideas travel, mix and grow together.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child interviews an elder about something that came to their lifetime and draws journeys on a map."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that the air under a glass jar traps heat, as the Earth's air does."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In the jar test, which bowl's ice melted first? Why?\"",
+          "why": "Your child links the result to heat being trapped, which is the idea behind a greenhouse.",
+          "good": "\"The one under the jar, because the heat could not leave.\"",
+          "next": "Say that carbon dioxide in the air traps heat in a similar way."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Eunice Foote and the warm jar",
+          "mins": 10,
+          "why": "Your child hears how a woman scientist in 1856 found that carbon dioxide traps the Sun's heat, long before most people discussed warming.",
+          "steps": [
+            "Tell the story: Eunice Newton Foote was an amateur scientist and a campaigner for women's rights. In 1856 she put thermometers inside glass cylinders filled with different gases and set them in the sunlight.",
+            "The cylinder with carbon dioxide warmed most and cooled slowest.",
+            "Ask: \"Why do you think her work was forgotten for so long? How can we make sure such work is noticed?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The air that traps heat belongs to every country. Who should fix a problem that everyone shares?\"",
+          "why": "Your child sees that a shared problem needs every country, and that people who caused less of it often suffer more.",
+          "good": "\"Everyone, but those who made more should do more.\"",
+          "next": "Do not give an answer. Ask what one family can do.",
+          "open": true
+        }
       ]
     },
     {
@@ -373,7 +735,64 @@
         "Worksheet ws2"
       ],
       "prep": [
-        {"task": "Write the 10 event cards and 8 action cards for Planet Keepers", "when": "night before"}
+        {
+          "task": "Write the 10 event cards and 8 action cards for Planet Keepers",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 173–176",
+      "book": "The book explains Vasudhaiva Kutumbakam, the world as one family, and asks the child to write one way to care for the Earth.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does 'Vasudhaiva Kutumbakam' mean?\"",
+          "why": "Your child learns the old Indian saying that the world is one family, which includes people, animals, trees, rivers, air and sky.",
+          "good": "\"The whole world is one family.\"",
+          "next": "Ask who is in the family besides people."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Planet Keepers",
+          "mins": 17,
+          "need": "20 tokens such as coins or rajma beans, and event cards.",
+          "why": "Your child plays a game in which everyone wins or loses together, which shows why caring for the Earth needs everyone.",
+          "steps": [
+            "Start with 20 Earth-health tokens in a bowl. Everyone is on one team.",
+            "Make 10 event cards with gains and losses, such as a forest fire (minus 3), a new coal factory (minus 2), a tree-planting drive (plus 3).",
+            "Take turns drawing a card and following it. Ask what the team could do to keep the bowl from emptying."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your family chooses one change you can measure for four weeks, so the pledge becomes a habit."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Trees, rivers, air and animals are all part of the family. Do they have rights, like people?\"",
+          "why": "Your child considers that in India a river has been given legal rights, and that many communities see rivers and forests as relatives.",
+          "good": "\"Maybe they should, because they cannot speak for themselves.\"",
+          "next": "Do not give an answer. Ask who would speak for them.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a family only people who look the same or live nearby?\"",
+          "why": "Your child thinks about what it means to be one family, and who is included.",
+          "good": "\"No, it can include everyone.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -420,7 +839,70 @@
         "Worksheet ws3",
         "the pledge card and tick chart"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 176 and end of book",
+      "book": "The chapter ends with reflection questions, the year-long Seasons' Journal and a task to teach the chapter back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One idea that travelled",
+          "mins": 10,
+          "why": "Your child tells the journey of one idea or thing and what it changed.",
+          "steps": [
+            "Pick one idea that travelled: zero, chess, yoga, sugar-making, the charkha, Ayurveda, or paper from China.",
+            "Write 6 to 8 lines on where it started, how it moved and what it changed.",
+            "Say it aloud to the family."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Set up the Seasons' Journal",
+          "mins": 8,
+          "why": "Your child begins a year-long habit of watching one place across the seasons.",
+          "steps": [
+            "Open the Seasons' Journal pages at the end of the book.",
+            "Make four entries a year, once every term, observing the same place and recording five themes: plant life, birds and animals, weather, food and festivals, and how people live.",
+            "Make the first entry today."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: a tour of the globe",
+          "mins": 10,
+          "why": "Your child shows what they understand by teaching someone else.",
+          "steps": [
+            "Your child is a world guide. Using the globe with its coloured strings, the sock tray seedlings, the dust card and the bird postcard, they teach the chapter in five minutes.",
+            "They explain why astronauts see no borders, and tell three journeys of birds, foods or ideas.",
+            "Ask one question at the end."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If everything travels and mixes, what does it mean for something to be 'ours'?\"",
+          "why": "Your child thinks about what it means for a food, a song or an idea to belong to a place when it keeps moving and changing.",
+          "good": "\"It can be ours and also everyone's.\"",
+          "next": "Do not give an answer. Ask for one thing that is both.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would you want the Earth to look like for children who live 100 years from now?\"",
+          "why": "Your child thinks about people and beings who do not yet exist and what we owe them.",
+          "good": "Clean air and water, forests, animals.",
+          "next": "Ask what they can do now.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -430,20 +912,119 @@
       "title": "Our connected Earth",
       "day": 4,
       "sections": [
-        ["A. The blue planet", [
-          {"t": "fill", "p": "From space, you cannot see the ____ that people draw between countries on maps.", "a": ["borders", "lines"]},
-          {"t": "fill", "p": "Astronauts must carry their own ____ to breathe, because there is none in space.", "a": ["air", "oxygen"]},
-          {"t": "mcq", "p": "Are all the oceans on Earth connected to each other?", "opts": ["Yes, they are all joined", "No, each is separate", "Only the Indian and Pacific Oceans", "Only in the monsoon"], "a": 0},
-          {"t": "write", "p": "What does 'nature has no boundaries' mean? Give one example.", "lines": 2}
-        ]],
-        ["B. The travelling stories", [
-          {"t": "match", "p": "Match each traveller to its story.", "pairs": [["Rosy starling", "Flies from Russia and Mongolia to India and eats locusts"], ["Chilli", "Came from South America with Portuguese travellers"], ["Sugar-making", "Began in India and spread to the world"], ["Marigold", "Came from Mexico and is now used in Indian festivals"], ["Gir cow", "Went from India to Brazil and gives milk there"], ["Yoga", "Began in India and is now practised in almost every country"]]},
-          {"t": "mcq", "p": "Before chillies came to India, Indian food was spiced mainly with:", "opts": ["Tomato", "Black pepper", "Potato", "Marigold"], "a": 1}
-        ]],
-        ["C. Came or went?", [
-          {"t": "sort", "p": "Sort these.", "items": ["Chilli", "Sugar", "Potato", "Yoga", "Marigold", "Gir cows", "Tomato", "Black pepper"], "cats": ["Came to India", "Went from India"]},
-          {"t": "fill", "p": "'Vasudhaiva Kutumbakam' means 'the world is one ____'.", "a": ["family"]}
-        ]]
+        [
+          "A. The blue planet",
+          [
+            {
+              "t": "fill",
+              "p": "From space, you cannot see the ____ that people draw between countries on maps.",
+              "a": [
+                "borders",
+                "lines"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Astronauts must carry their own ____ to breathe, because there is none in space.",
+              "a": [
+                "air",
+                "oxygen"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Are all the oceans on Earth connected to each other?",
+              "opts": [
+                "Yes, they are all joined",
+                "No, each is separate",
+                "Only the Indian and Pacific Oceans",
+                "Only in the monsoon"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "What does 'nature has no boundaries' mean? Give one example.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. The travelling stories",
+          [
+            {
+              "t": "match",
+              "p": "Match each traveller to its story.",
+              "pairs": [
+                [
+                  "Rosy starling",
+                  "Flies from Russia and Mongolia to India and eats locusts"
+                ],
+                [
+                  "Chilli",
+                  "Came from South America with Portuguese travellers"
+                ],
+                [
+                  "Sugar-making",
+                  "Began in India and spread to the world"
+                ],
+                [
+                  "Marigold",
+                  "Came from Mexico and is now used in Indian festivals"
+                ],
+                [
+                  "Gir cow",
+                  "Went from India to Brazil and gives milk there"
+                ],
+                [
+                  "Yoga",
+                  "Began in India and is now practised in almost every country"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Before chillies came to India, Indian food was spiced mainly with:",
+              "opts": [
+                "Tomato",
+                "Black pepper",
+                "Potato",
+                "Marigold"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Came or went?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "Chilli",
+                "Sugar",
+                "Potato",
+                "Yoga",
+                "Marigold",
+                "Gir cows",
+                "Tomato",
+                "Black pepper"
+              ],
+              "cats": [
+                "Came to India",
+                "Went from India"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "'Vasudhaiva Kutumbakam' means 'the world is one ____'.",
+              "a": [
+                "family"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -452,19 +1033,95 @@
       "title": "Explaining our experiments and journeys",
       "day": 7,
       "sections": [
-        ["A. Our experiments", [
-          {"t": "write", "p": "Plants grew from the sock after our walk. What does this tell you about how seeds travel? Name two other ways seeds travel.", "lines": 3},
-          {"t": "write", "p": "The ice under the glass jar melted faster. Explain why, and say what in the Earth's air acts like the jar.", "lines": 3},
-          {"t": "mcq", "p": "The outside dust card was much dirtier than the inside one. Which is the best conclusion?", "opts": ["All the dust came from our house", "Air carries dust from many places, near and far", "Dust only falls when it rains", "Vaseline makes dust"], "a": 1}
-        ]],
-        ["B. Journeys", [
-          {"t": "table", "p": "Fill in the journeys.", "cols": ["Thing", "Came from", "Went to", "How it travelled"], "rows": 4, "prefill": ["Chilli", "Gir cow", "Rosy starling", "Sugar-making"]},
-          {"t": "write", "p": "Why might rosy starlings be called 'farmers' friends'?", "lines": 2}
-        ]],
-        ["C. Origins at home", [
-          {"t": "match", "p": "Match each food to where it first came from.", "pairs": [["Potato", "The Andes mountains of South America"], ["Cashew", "Brazil"], ["Tea", "China"], ["Mango", "India"], ["Marigold", "Mexico"]]},
-          {"t": "write", "p": "Write one thing in your home that came from another country and one thing from India that is now used around the world.", "lines": 2}
-        ]]
+        [
+          "A. Our experiments",
+          [
+            {
+              "t": "write",
+              "p": "Plants grew from the sock after our walk. What does this tell you about how seeds travel? Name two other ways seeds travel.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "The ice under the glass jar melted faster. Explain why, and say what in the Earth's air acts like the jar.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "The outside dust card was much dirtier than the inside one. Which is the best conclusion?",
+              "opts": [
+                "All the dust came from our house",
+                "Air carries dust from many places, near and far",
+                "Dust only falls when it rains",
+                "Vaseline makes dust"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Journeys",
+          [
+            {
+              "t": "table",
+              "p": "Fill in the journeys.",
+              "cols": [
+                "Thing",
+                "Came from",
+                "Went to",
+                "How it travelled"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Chilli",
+                "Gir cow",
+                "Rosy starling",
+                "Sugar-making"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why might rosy starlings be called 'farmers' friends'?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Origins at home",
+          [
+            {
+              "t": "match",
+              "p": "Match each food to where it first came from.",
+              "pairs": [
+                [
+                  "Potato",
+                  "The Andes mountains of South America"
+                ],
+                [
+                  "Cashew",
+                  "Brazil"
+                ],
+                [
+                  "Tea",
+                  "China"
+                ],
+                [
+                  "Mango",
+                  "India"
+                ],
+                [
+                  "Marigold",
+                  "Mexico"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write one thing in your home that came from another country and one thing from India that is now used around the world.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -473,19 +1130,73 @@
       "title": "Big questions about our shared home",
       "day": 8,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if all the rosy starlings stopped coming to India? What might happen to the crops and the farmers?", "lines": 3},
-          {"t": "write", "p": "What if every country put up a giant wall at its border? Which things would the wall NOT stop? Name three.", "lines": 3},
-          {"t": "mcq", "p": "Airports often do not allow travellers to bring in soil, seeds or fresh fruit from other countries. Based on our sock walk, the best reason is:", "opts": ["Fruit is too heavy for planes", "New plants, seeds and pests could spread and harm local crops", "Soil is too dirty to carry", "They want to sell their own fruit"], "a": 1}
-        ]],
-        ["B. Weighing evidence", [
-          {"t": "write", "p": "Oxford scientists dated the bark of some Bakhshali manuscript pages to the 3rd or 4th century. Other historians say the writing may be younger than the bark. How could writing be younger than the bark it is written on? What other clues could help?", "lines": 4},
-          {"t": "write", "p": "Eunice Foote did her experiment in 1856, but most people only learned her name after 2010. Why do you think good science is sometimes forgotten? What can we do so it is not?", "lines": 3}
-        ]],
-        ["C. Plan and design", [
-          {"t": "draw", "p": "Draw a poster for your family's Earth pledge: show the problem, your action and how you will measure it for 4 weeks."},
-          {"t": "table", "p": "Plan your 4-week pledge results chart.", "cols": ["Week", "What we did", "What we measured", "Did we keep the pledge?"], "rows": 4, "prefill": ["Week 1", "Week 2", "Week 3", "Week 4"]}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the rosy starlings stopped coming to India? What might happen to the crops and the farmers?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if every country put up a giant wall at its border? Which things would the wall NOT stop? Name three.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Airports often do not allow travellers to bring in soil, seeds or fresh fruit from other countries. Based on our sock walk, the best reason is:",
+              "opts": [
+                "Fruit is too heavy for planes",
+                "New plants, seeds and pests could spread and harm local crops",
+                "Soil is too dirty to carry",
+                "They want to sell their own fruit"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing evidence",
+          [
+            {
+              "t": "write",
+              "p": "Oxford scientists dated the bark of some Bakhshali manuscript pages to the 3rd or 4th century. Other historians say the writing may be younger than the bark. How could writing be younger than the bark it is written on? What other clues could help?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Eunice Foote did her experiment in 1856, but most people only learned her name after 2010. Why do you think good science is sometimes forgotten? What can we do so it is not?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Plan and design",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a poster for your family's Earth pledge: show the problem, your action and how you will measure it for 4 weeks."
+            },
+            {
+              "t": "table",
+              "p": "Plan your 4-week pledge results chart.",
+              "cols": [
+                "Week",
+                "What we did",
+                "What we measured",
+                "Did we keep the pledge?"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Week 1",
+                "Week 2",
+                "Week 3",
+                "Week 4"
+              ]
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -495,7 +1206,13 @@
       "title": "Greenhouse in a jar",
       "day": 6,
       "question": "Does a closed glass cover trap the Sun's heat, and how is this like the Earth's air?",
-      "need": ["2 identical small steel bowls", "6 ice cubes of the same size (or 2 thermometers)", "a clear glass jar big enough to cover one bowl", "a sunny spot", "a clock"],
+      "need": [
+        "2 identical small steel bowls",
+        "6 ice cubes of the same size (or 2 thermometers)",
+        "a clear glass jar big enough to cover one bowl",
+        "a sunny spot",
+        "a clock"
+      ],
       "steps": [
         "Put 3 ice cubes in each bowl (or lay a thermometer in each spot instead) side by side in full sunlight.",
         "Cover one bowl with the glass jar turned upside down. Leave the other open.",
@@ -514,7 +1231,13 @@
       "title": "Dust catcher",
       "day": 1,
       "question": "What does the air carry, and is there more outside than inside?",
-      "need": ["2 white cards or plastic lids", "Vaseline", "tape", "a magnifying glass", "a pen"],
+      "need": [
+        "2 white cards or plastic lids",
+        "Vaseline",
+        "tape",
+        "a magnifying glass",
+        "a pen"
+      ],
       "steps": [
         "Smear a thin, even layer of Vaseline on one side of each card.",
         "Label one 'Outside' and one 'Inside' with the date.",
@@ -534,7 +1257,13 @@
       "title": "The sock walk: how seeds travel",
       "day": 1,
       "question": "Do seeds hitch rides on clothes and fur, and will they grow somewhere new?",
-      "need": ["an old fuzzy sock", "a weedy or grassy patch", "a tray or cut carton of soil", "water", "a magnifying glass"],
+      "need": [
+        "an old fuzzy sock",
+        "a weedy or grassy patch",
+        "a tray or cut carton of soil",
+        "water",
+        "a magnifying glass"
+      ],
       "steps": [
         "Pull the sock over one shoe (or wear it over your foot in a chappal).",
         "Walk slowly for 5 minutes through tall grass and weeds.",
@@ -556,7 +1285,11 @@
       "title": "My address to Planet Earth (book Activity 1, pages 162–163)",
       "day": 1,
       "mins": 12,
-      "need": ["notebook", "a globe", "a phone to look up DIGIPIN (optional)"],
+      "need": [
+        "notebook",
+        "a globe",
+        "a phone to look up DIGIPIN (optional)"
+      ],
       "steps": [
         "Write the full address: name, house number or building, street, village/town/city, district, state or union territory, country, planet.",
         "Find your home's DIGIPIN online with an adult, if you can, and add it.",
@@ -571,7 +1304,11 @@
       "title": "Winter visitors poster and a bird's postcard (book Activity 2, page 165)",
       "day": 2,
       "mins": 15,
-      "need": ["drawing paper and colours", "the globe and string", "a bird book or phone to check facts"],
+      "need": [
+        "drawing paper and colours",
+        "the globe and string",
+        "a bird book or phone to check facts"
+      ],
       "steps": [
         "Draw 5 birds that visit India in winter and write where each comes from.",
         "Tie a string from southern Russia or Mongolia to India on the globe for the rosy starling's path.",
@@ -586,7 +1323,13 @@
       "title": "Journeys of chilli and other foods (book Activity 3, page 168)",
       "day": 3,
       "mins": 22,
-      "need": ["the globe", "red string and a second colour", "tape", "a book or phone for research", "notebook"],
+      "need": [
+        "the globe",
+        "red string and a second colour",
+        "tape",
+        "a book or phone for research",
+        "notebook"
+      ],
       "steps": [
         "Trace the chilli's route with red string: South America → Portugal → round Africa → Goa.",
         "Choose potato, tomato, peanut or cashew.",
@@ -601,7 +1344,11 @@
       "title": "Cow breeds and where our things came from (book Activity 4, page 172)",
       "day": 5,
       "mins": 16,
-      "need": ["notebook with the page 172 table", "an elder or a book", "a phone for research"],
+      "need": [
+        "notebook with the page 172 table",
+        "an elder or a book",
+        "a phone for research"
+      ],
       "steps": [
         "List at least 5 Indian cow breeds with their home states.",
         "Copy the page 172 table: Items, Names, Origin from.",
@@ -616,7 +1363,13 @@
       "title": "Interview and two-colour journey map (book Activity 5, page 173)",
       "day": 6,
       "mins": 15,
-      "need": ["a grandparent or neighbour to interview", "the globe or a world map", "two colours of string or wool", "tape", "the 'Came to India' and 'Went from India' lists"],
+      "need": [
+        "a grandparent or neighbour to interview",
+        "the globe or a world map",
+        "two colours of string or wool",
+        "tape",
+        "the 'Came to India' and 'Went from India' lists"
+      ],
       "steps": [
         "Ask an elder about a food, song, game or custom that was not there in their childhood but is common today, and where it came from.",
         "Write their answer.",
@@ -631,7 +1384,11 @@
       "title": "Our family Earth pledge",
       "day": 7,
       "mins": 10,
-      "need": ["a card", "pens", "a 4-week tick chart"],
+      "need": [
+        "a card",
+        "pens",
+        "a 4-week tick chart"
+      ],
       "steps": [
         "Choose one family change you can measure.",
         "Write the pledge on a card and have everyone sign it.",
@@ -675,13 +1432,37 @@
     }
   ],
   "check": [
-    {"q": "Why did astronaut Shubhanshu Shukla say no borders exist when he saw the Earth from space?", "a": "From space the Earth looks like one whole; borders are lines people draw on maps and cannot be seen. We are all part of one humanity living on one Earth."},
-    {"q": "What does 'nature has no boundaries' mean? Give two examples.", "a": "Air, water, clouds, seeds and animals move freely across countries. For example rosy starlings fly from Russia and Mongolia to India; rivers like the Brahmaputra flow through several countries; dust and smoke drift in the wind."},
-    {"q": "How do rosy starlings help Indian farmers?", "a": "They come to India in winter and eat locusts and grasshoppers, which are pests on crops."},
-    {"q": "Chillies first grew in South America, but now they are in almost every Indian kitchen. How do foods and plants travel from one part of the world to another?", "a": "People carry seeds and plants with them when they travel and trade. If the plants grow well in the new place, they become part of the food there."},
-    {"q": "Name two things that went from India to the world and two that came to India.", "a": "Went from India: sugar-making, yoga, rice, mangoes, bananas, black pepper, Gir cows, indigo, zero. Came to India: chilli, potato, tomato, peanut, cashew, marigold, paper (from China)."},
-    {"q": "Why did the ice under the glass jar melt faster? How is the Earth's air like the jar?", "a": "Sunlight came in through the glass but the warmth could not escape easily, so it got hotter inside. Gases in the Earth's air, like carbon dioxide, trap heat in a similar way, and burning fuels adds more, warming the whole planet."},
-    {"q": "How did our sock walk show that seeds travel?", "a": "Seeds stuck to the sock and grew into seedlings in the tray, showing that seeds hitch rides on clothes and animal fur and can grow in new places."},
-    {"q": "What does 'Vasudhaiva Kutumbakam' mean and what does it teach us?", "a": "'The world is one family.' It teaches us that all people, animals, plants, rivers and the air share one home, the Earth, so we should respect and care for one another and for the planet."}
+    {
+      "q": "Why did astronaut Shubhanshu Shukla say no borders exist when he saw the Earth from space?",
+      "a": "From space the Earth looks like one whole; borders are lines people draw on maps and cannot be seen. We are all part of one humanity living on one Earth."
+    },
+    {
+      "q": "What does 'nature has no boundaries' mean? Give two examples.",
+      "a": "Air, water, clouds, seeds and animals move freely across countries. For example rosy starlings fly from Russia and Mongolia to India; rivers like the Brahmaputra flow through several countries; dust and smoke drift in the wind."
+    },
+    {
+      "q": "How do rosy starlings help Indian farmers?",
+      "a": "They come to India in winter and eat locusts and grasshoppers, which are pests on crops."
+    },
+    {
+      "q": "Chillies first grew in South America, but now they are in almost every Indian kitchen. How do foods and plants travel from one part of the world to another?",
+      "a": "People carry seeds and plants with them when they travel and trade. If the plants grow well in the new place, they become part of the food there."
+    },
+    {
+      "q": "Name two things that went from India to the world and two that came to India.",
+      "a": "Went from India: sugar-making, yoga, rice, mangoes, bananas, black pepper, Gir cows, indigo, zero. Came to India: chilli, potato, tomato, peanut, cashew, marigold, paper (from China)."
+    },
+    {
+      "q": "Why did the ice under the glass jar melt faster? How is the Earth's air like the jar?",
+      "a": "Sunlight came in through the glass but the warmth could not escape easily, so it got hotter inside. Gases in the Earth's air, like carbon dioxide, trap heat in a similar way, and burning fuels adds more, warming the whole planet."
+    },
+    {
+      "q": "How did our sock walk show that seeds travel?",
+      "a": "Seeds stuck to the sock and grew into seedlings in the tray, showing that seeds hitch rides on clothes and animal fur and can grow in new places."
+    },
+    {
+      "q": "What does 'Vasudhaiva Kutumbakam' mean and what does it teach us?",
+      "a": "'The world is one family.' It teaches us that all people, animals, plants, rivers and the air share one home, the Earth, so we should respect and care for one another and for the planet."
+    }
   ]
 }
