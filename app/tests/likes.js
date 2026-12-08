@@ -68,6 +68,9 @@ const { chromium } = require("playwright");
   await p.evaluate("document.querySelector('.uw-unit .likebtn').click()");
   if (!(await p.evaluate("Object.keys(S.likes).some((k) => k.startsWith('unit|'))")))
     bad.push("a widget heart did not save");
+  await p.evaluate("S.likes['unit|sci.sky.moon-phases.L3'] = today; ui.lt = 'liked'; tab = 'library'; render()");
+  if (!(await p.evaluate("document.querySelector('#main')?.innerText.includes(' sessions')")))
+    bad.push("the Liked list does not show a liked unit");
   await b.close();
   console.log(bad.length ? "likes FAIL\n" + bad.join("\n") : "likes ok");
   process.exit(bad.length ? 1 : 0);
