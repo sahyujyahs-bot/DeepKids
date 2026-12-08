@@ -294,9 +294,9 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"We say lakh and crore. People in other countries say million. Same number, different name. Who decided?\"",
+          "q": "\"We say lakh and crore. People in many other countries say million. Why do different places count in different groups?\"",
           "open": true,
-          "why": "A lakh and a million are different amounts, and a crore is ten million. Your child learns that names and commas for numbers are choices people made in different places, and the amounts stay the same.",
+          "why": "A million is ten lakh, and a crore is ten million, so the amounts line up but the names and commas differ. Your child learns that names and commas for numbers are choices people made in different places.",
           "next": "Do not give an answer. Ask what name they would pick."
         }
       ]

@@ -1193,10 +1193,10 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Nobody ever sees a drop of water as 'new'. Is the rain that falls on your roof today older than the Earth's oceans or younger?\"",
-          "why": "Your child explores that the water cycle moves the same water around again and again, so rain today is very old water.",
+          "q": "\"When you drink a glass of water, where do you think that water was a year ago?\"",
+          "why": "Your child imagines the same water moving through sea, cloud, rain, river, ground and living bodies again and again, so no water is only ours.",
           "open": true,
-          "next": "Do not give an answer."
+          "next": "Do not give an answer. Let them tell the journey."
         }
       ]
     }

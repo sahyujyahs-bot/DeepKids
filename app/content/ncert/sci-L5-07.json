@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Energy — How Things Work",
   "source": "NCERT Our Wondrous World, Class 5, Unit 4 'Things Around Us', Chapter 7 (pages 112–130), Reprint 2026-27",
-  "summary": "Starting from a busy kitchen, your child learns that energy is what makes things move, light up, make sound, do work and get hotter or colder. They make a balloon rocket, a rubber band guitar, a pinwheel and a water wheel, test sunlight, food, oil, electricity, wind and flowing water as sources of energy, learn how to use electricity safely, and see why clean energy from the Sun, wind and water is better for the Earth than burning coal and wood.",
+  "summary": "The lesson shows how plants make food and oxygen using sunlight, how animals depend on plants for homes, pollination and seed travel, and how food chains and food webs join them. It explains natural balance and what happens when a link goes missing, then looks at the Bishnois and others who protect forests and animals. It uses short readings, 'Let's see' checks and an exercise.",
   "goals": [
     "By the end your child can say what energy does (makes things move, light up, make sound, do work, and change temperature) and spot each of these in the kitchen and on the road.",
     "By the end your child can name the main sources of energy in the chapter (the Sun, food, fuel, electricity, wind and flowing water) and give a household example of each.",
@@ -16,18 +16,54 @@
     "By the end your child can explain why burning coal and wood pollutes and why sunlight, wind and water are called clean energy, and how scientists found out where energy, and the Sun's energy, come from."
   ],
   "words": [
-    ["energy", "what makes things move, light up, make sound, do work and get hotter or colder"],
-    ["source of energy", "where energy comes from, such as the Sun, food, fuel, electricity, wind or flowing water"],
-    ["fuel", "something we burn to get heat and light, such as cooking gas, wood, coal, petrol, diesel or diya oil"],
-    ["vibrate", "move quickly back and forth; vibrating things make sound"],
-    ["electricity", "a form of energy that flows through wires and runs fans, lights, fridges and machines"],
-    ["energy efficiency", "using less energy to do the same work, like an LED bulb giving the same light as an old bulb with much less electricity"],
-    ["solar panel", "a flat panel that turns sunlight into electricity"],
-    ["windmill", "a machine with big blades that the wind turns; modern ones (wind turbines) make electricity"],
-    ["turbine", "a wheel with blades that is turned by moving wind, water or steam to make electricity"],
-    ["clean energy", "electricity made from sunlight, wind or flowing water without smoke or harmful gases"],
-    ["pollution", "harmful smoke, gases or waste that make air, water or land dirty"],
-    ["stored energy", "energy kept for later, like in food, a battery, a stretched rubber band or a wound-up toy"]
+    [
+      "energy",
+      "what makes things move, light up, make sound, do work and get hotter or colder"
+    ],
+    [
+      "source of energy",
+      "where energy comes from, such as the Sun, food, fuel, electricity, wind or flowing water"
+    ],
+    [
+      "fuel",
+      "something we burn to get heat and light, such as cooking gas, wood, coal, petrol, diesel or diya oil"
+    ],
+    [
+      "vibrate",
+      "move quickly back and forth; vibrating things make sound"
+    ],
+    [
+      "electricity",
+      "a form of energy that flows through wires and runs fans, lights, fridges and machines"
+    ],
+    [
+      "energy efficiency",
+      "using less energy to do the same work, like an LED bulb giving the same light as an old bulb with much less electricity"
+    ],
+    [
+      "solar panel",
+      "a flat panel that turns sunlight into electricity"
+    ],
+    [
+      "windmill",
+      "a machine with big blades that the wind turns; modern ones (wind turbines) make electricity"
+    ],
+    [
+      "turbine",
+      "a wheel with blades that is turned by moving wind, water or steam to make electricity"
+    ],
+    [
+      "clean energy",
+      "electricity made from sunlight, wind or flowing water without smoke or harmful gases"
+    ],
+    [
+      "pollution",
+      "harmful smoke, gases or waste that make air, water or land dirty"
+    ],
+    [
+      "stored energy",
+      "energy kept for later, like in food, a battery, a stretched rubber band or a wound-up toy"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -75,7 +111,69 @@
         "a slipper or chalk to mark distances"
       ],
       "prep": [
-        {"task": "Plan to cook or make tea together during the lesson so there is something to watch in the kitchen", "when": "morning"}
+        {
+          "task": "Plan to cook or make tea together during the lesson so there is something to watch in the kitchen",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 112–113",
+      "book": "The lesson opens by showing how animals depend on plants and explains photosynthesis.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who lives in this tree?",
+          "mins": 8,
+          "why": "Your child sees that one tree is home and food for many living beings.",
+          "steps": [
+            "Go to a big tree nearby: neem, peepal, banyan, mango or gulmohar.",
+            "Watch quietly for five minutes and list every animal you see using it: squirrels, crows, mynas, ants, spiders, bees, caterpillars.",
+            "Ask what each one gets from the tree."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees evidence that leaves make oxygen in light, by watching leaf discs float."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Our light cup and our dark cup were the same in everything except light. Why did that matter?\"",
+          "why": "Your child learns what a fair test is: change one thing and keep the rest the same, so you know what caused the result.",
+          "good": "\"So we know that light, and nothing else, made the difference.\"",
+          "next": "Ask what could go wrong if the cups were also different in temperature."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Explain photosynthesis to me, using the floating discs as your evidence.\"",
+          "why": "Your child explains what goes in (carbon dioxide, water, light) and what comes out (food and oxygen) using what they saw.",
+          "good": "\"In light the leaf made oxygen, so the discs floated. In the dark they stayed down.\"",
+          "next": "If they are stuck, ask what the leaf needed that the dark cup did not have."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Priestley, Ingenhousz and the candle",
+          "mins": 6,
+          "why": "Your child hears how scientists found out that plants change the air, and that results can be missed when small details are not recorded.",
+          "steps": [
+            "Tell the story: in 1771 Joseph Priestley found a candle burning in a closed jar soon went out, but with a sprig of mint in the jar, after some days the candle burned again.",
+            "In 1779 Jan Ingenhousz did over 500 experiments and showed that plants do this only in light, and only with their green parts. In the dark, plants use up the good air as animals do.",
+            "Ask: \"Some scientists could not repeat Priestley's results because they did not know light mattered. Why is it important to write down everything about how an experiment was done?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A leaf makes food from air and water. Where does the stuff in a plant's body come from: mostly the soil, or mostly the air?\"",
+          "why": "Most of the body of a plant is built from carbon dioxide taken from the air and water, which surprises many people. Your child learns to question what seems obvious.",
+          "good": "Most is from air and water.",
+          "next": "Say that people once believed plants ate soil, and ask what experiment could test it.",
+          "open": true
+        }
       ]
     },
     {
@@ -125,7 +223,73 @@
         "a sunny spot"
       ],
       "prep": [
-        {"task": "Check which spot gets direct sun at lesson time, and collect a box and rubber bands", "when": "night before"}
+        {
+          "task": "Check which spot gets direct sun at lesson time, and collect a box and rubber bands",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 114",
+      "book": "The lesson explains how plants shelter animals, how pollination works and how seeds travel.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look inside a flower",
+          "mins": 10,
+          "need": "A big flower such as hibiscus (gudhal), lily or rose.",
+          "why": "Your child sees the parts of a flower that make pollination happen.",
+          "steps": [
+            "Show the petals and say their colour and scent attract insects.",
+            "Find the stamens, the yellow powdery tips that carry pollen, and the pistil in the middle.",
+            "Touch the pollen and see it stick to a finger.",
+            "Ask: \"How does the pollen get from one flower to another?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out how seeds travel by walking through weeds and counting what sticks to a sock."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child buries four things and later sees which ones rot, to find out what the soil's decomposers eat."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things did we see living in our tree yesterday? What did each one get from the tree?\"",
+          "why": "Your child connects shelter, food and pollination to real animals they saw.",
+          "good": "Birds nest, squirrels eat fruit, bees take nectar, ants walk on the bark.",
+          "next": "Ask who needs whom."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part of a plant makes food, which part takes in water, and which part makes seeds?\"",
+          "why": "Your child rehearses the book's 7.1 check without a worksheet.",
+          "good": "Leaves make food; roots take in water; flowers make seeds.",
+          "next": "For any miss, look at a real plant together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bee is paid with nectar for carrying pollen. Is the bee working for the flower, or is the flower working for the bee?\"",
+          "why": "Your child sees that flower and bee help each other without planning to, and that who 'uses' whom is a matter of how you look at it.",
+          "good": "\"Both. They help each other.\"",
+          "next": "Do not give an answer. Ask what happens to flowers if bees disappear.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plants cannot walk. How do they travel?\"",
+          "why": "Your child learns that plants spread through animals, wind, water and people, and that seeds carry the plant's future to new places.",
+          "good": "Burrs stick to animals, wind blows seeds, birds eat fruit.",
+          "next": "Ask them to invent a seed that travels in a new way."
+        }
       ]
     },
     {
@@ -179,7 +343,61 @@
         "your latest electricity bill (optional)"
       ],
       "prep": [
-        {"task": "Find where your electricity meter is and check you can read it safely without opening any box", "when": "night before"}
+        {
+          "task": "Find where your electricity meter is and check you can read it safely without opening any box",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 114–116",
+      "book": "The lesson shows food chains and food webs, and groups animals as plant-eaters, meat-eaters, both, and cleaners.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds a food web with string and sees what happens when one living being is taken out."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In grass → deer → lion, what does the arrow mean?\"",
+          "why": "Your child learns that the arrow points to who eats, and shows which way the food and its energy go.",
+          "good": "\"It shows who is eaten by whom.\"",
+          "next": "Ask them to make a chain from their own meal."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who eats only plants, who eats only meat, who eats both, and who cleans up the dead?\"",
+          "why": "Your child learns herbivores, carnivores, omnivores and scavengers, and meets a fifth group the book mentions later: decomposers such as bacteria and fungi.",
+          "good": "Examples such as deer, tiger, crow and vulture; mushroom and mould.",
+          "next": "Do the book's check: sort 16 animals into groups."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a food web, and why is it better than a single chain?\"",
+          "why": "Your child sees that most living beings eat and are eaten by several kinds, so one chain is only a small part of the story.",
+          "good": "\"Many chains join together.\"",
+          "next": "Use the string web to show it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rat is a pest in a granary and food for an owl. Is being a pest a fact about the rat, or does it depend on who is looking?\"",
+          "why": "Your child sees that the same living being can look different from different sides, and that 'pest' is a word about people's needs.",
+          "good": "\"It depends on who is looking.\"",
+          "next": "Do not give an answer. Describe the rat as the owl would.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A leopard never eats grass, yet leopards change how much grass grows. Who else changes your life without ever meeting you?\"",
+          "why": "Your child sees how far links can reach, from a farmer to a cook to the beings that ate the pests on the farm.",
+          "good": "Farmers, cooks, drivers, bees.",
+          "next": "Ask them to trace one meal back as far as they can."
+        }
       ]
     },
     {
@@ -234,7 +452,72 @@
         "a phone to ask about vehicle mileage"
       ],
       "prep": [
-        {"task": "Ask a neighbour or relative with a scooter or car how many km it goes per litre, or arrange to phone them", "when": "2 days before"}
+        {
+          "task": "Ask a neighbour or relative with a scooter or car how many km it goes per litre, or arrange to phone them",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 116–118",
+      "book": "The lesson explains natural balance, what bacteria do, and what happens when animals are removed.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the cycle",
+          "mins": 7,
+          "why": "Your child sees that food and nutrients go round and round.",
+          "steps": [
+            "Draw a circle: plants → plant-eaters → meat-eaters → when they die, scavengers and bacteria → soil → plants again.",
+            "Ask: \"Where do the nutrients in a dead leaf go?\"",
+            "Dig up the rotting test and compare the banana peel, leaf, newspaper and plastic with your prediction."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If lions and tigers disappeared, what would happen next?\"",
+          "why": "Your child follows a chain of causes: more plant-eaters, then less plants, then hunger for everyone.",
+          "good": "\"More deer, then they eat all the plants, then they starve.\"",
+          "next": "Ask why prey animals have so many young."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Remove one animal: Paine's starfish",
+          "mins": 8,
+          "why": "Your child learns how one scientist tested what happens when a hunter is removed, and why a comparison matters.",
+          "steps": [
+            "Tell the story: on a rocky shore in Washington State, Robert Paine kept removing a purple starfish that eats mussels from one stretch, year after year, and left another stretch alone.",
+            "Ask your child to draw the chain, cross out the starfish and predict what changes before you tell them.",
+            "Ask: \"Why did he need the second stretch? What would his result mean without it?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Yellowstone's wolves: what really caused it?",
+          "mins": 10,
+          "why": "Your child hears a real scientific argument, in which many things changed at once and the cause is still debated.",
+          "steps": [
+            "Tell the story: wolves were wiped out in Yellowstone National Park in the USA by the 1920s. Elk increased and ate young willow and aspen along rivers. Wolves were brought back in 1995–96.",
+            "Ripple and Beschta argued wolves reduced elk and kept them off riverbanks, so trees grew back and beavers returned. Other scientists, including Arthur Middleton and Matthew Kauffman, argued that many other things changed too.",
+            "Ask: \"How could scientists find out how much was due to the wolves? What would a fair comparison look like?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If numbers in nature keep rising and falling, is there such a thing as a balance of nature?\"",
+          "why": "Counts over many years show that numbers move up and down. Your child sees that balance is more like a steady level of change than a still picture.",
+          "good": "\"Maybe balance is about staying around the same level.\"",
+          "next": "There is no single answer. Use a bottle with a small leak and a tap to show a level that stays steady while the water changes.",
+          "open": true
+        }
       ]
     },
     {
@@ -281,7 +564,58 @@
         "an old filament bulb and an LED bulb if you have them (adult to switch on)",
         "Worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 118–119",
+      "book": "The lesson describes the Bishnois, laws that protect wildlife and national parks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the Bishnois not allow the trees to be cut?\"",
+          "why": "Your child learns that the khejri gave shade, fodder, food and firewood in the desert, and that the Bishnoi faith teaches people to protect living beings.",
+          "good": "\"Because the trees were precious to them and their faith said to protect them.\"",
+          "next": "Say that the Bishnois follow 29 rules set by Guru Jambheshwar in the 15th century."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which national parks do you know? What is the difference between a national park and a sanctuary?\"",
+          "why": "Your child learns that a national park has stricter protection, while a sanctuary may allow some local use such as grazing.",
+          "good": "Corbett, Kaziranga, Dudhwa, Kanha.",
+          "next": "Mention that Project Tiger began in 1973 and the Wildlife (Protection) Act in 1972."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts and names the trees near home and learns how many are left."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Chipko: hugging the trees",
+          "mins": 8,
+          "why": "Your child hears how village women stopped a forest from being cut, and how those who live in a place can see dangers that officials miss.",
+          "steps": [
+            "Tell the story: in the 1970s in the Himalaya, forests were being auctioned to contractors while villagers were refused wood and fodder. Cut slopes led to landslides and floods, such as the Alaknanda flood of 1970.",
+            "On 26 March 1974 at Reni village, while the men were away, Gaura Devi and about 27 women stood before the loggers and refused to let them pass. Chandi Prasad Bhatt and Sunderlal Bahuguna also led the movement.",
+            "Ask: \"The women said cutting the forest would bring floods. What evidence from our experiments supports them? Why might local people notice dangers before officials far away?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Bishnoi story says a woman named Amrita Devi hugged a tree in 1730 at Khejarli. Why do you think stories like hers are told for hundreds of years?\"",
+          "why": "Your child sees that stories carry a community's values and that women from villages led some of India's earliest forest protection.",
+          "good": "\"Because people want to remember what is important.\"",
+          "next": "Tell the story as one of courage, without dwelling on the sad parts."
+        }
+      ]
     },
     {
       "n": 6,
@@ -328,7 +662,67 @@
         "a sunny spot outdoors"
       ],
       "prep": [
-        {"task": "Find or buy a magnifying glass (many stationery shops sell them for about ₹50)", "when": "2 days before"}
+        {
+          "task": "Find or buy a magnifying glass (many stationery shops sell them for about ₹50)",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 119–121",
+      "book": "The lesson ends with Let's Revise, an exercise on food chains and balance, and a set of check questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let's Revise and Exercise",
+          "mins": 10,
+          "why": "Your child pulls together the lesson using the book's exercise.",
+          "steps": [
+            "Read 'Let's Revise' together.",
+            "Do the exercise aloud, making food chains such as plant → rabbit → fox and grain → mouse → snake → eagle.",
+            "Ask them to explain one answer in their own words."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes slogans to protect forests, which turns what they learned into a message for others."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child shows what they understand by teaching someone else.",
+          "steps": [
+            "Your child is the teacher. Using the floating-disc results, the yarn web, the rotting-test items and the sock tray, they teach for five minutes how plants and animals depend on each other.",
+            "They explain what a food web is and what happens when one link goes missing.",
+            "Ask one question at the end."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Only two of a frog's thousands of young live to be parents. Were the other lives wasted?\"",
+          "why": "Your child follows where the other tadpoles went and sees that they fed fish, birds and other beings, and that nothing in a food web is simply wasted.",
+          "good": "\"They fed other animals.\"",
+          "next": "Do not give an answer. Ask who lived because of them.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People have removed some beings from webs and added others. Should people now try to manage every web, or leave webs alone?\"",
+          "why": "Your child thinks about how much we know and how much we do not, using examples such as the Yellowstone wolves.",
+          "good": "Reasons on both sides.",
+          "next": "Do not give an answer. Ask what we would need to know first.",
+          "open": true
+        }
       ]
     },
     {
@@ -378,7 +772,10 @@
         "chocolate or a cold roti for tomorrow's oven test"
       ],
       "prep": [
-        {"task": "Save a pizza box or shoebox and get foil, black chart paper and cling film", "when": "2 days before"}
+        {
+          "task": "Save a pizza box or shoebox and get foil, black chart paper and cling film",
+          "when": "2 days before"
+        }
       ]
     },
     {
@@ -434,7 +831,10 @@
         "a torch and batteries, a rubber band, a ruler, a wind-up toy if you have one"
       ],
       "prep": [
-        {"task": "Make the three sets of energy game slips (sources, types, uses)", "when": "night before"}
+        {
+          "task": "Make the three sets of energy game slips (sources, types, uses)",
+          "when": "night before"
+        }
       ]
     },
     {
@@ -493,21 +893,129 @@
       "title": "What energy does and where it comes from",
       "day": 5,
       "sections": [
-        ["A. What is energy?", [
-          {"t": "fill", "p": "Energy is what makes things move, light up, produce ____, do work and change temperature.", "a": ["sound"]},
-          {"t": "match", "p": "Match each thing to what its energy is doing.", "pairs": [["Ceiling fan", "Movement"], ["Tube light", "Light"], ["Pressure cooker whistle", "Sound"], ["Gas stove", "Heat"], ["Fridge", "Cooling"]]},
-          {"t": "mcq", "p": "When you pluck a rubber band on the guitar, it makes sound because it:", "opts": ["Gets hot", "Vibrates", "Lights up", "Stores water"], "a": 1}
-        ]],
-        ["B. Sources of energy", [
-          {"t": "sort", "p": "Sort by the source of energy.", "items": ["Clothes drying on the line", "A scooter moving", "A child running", "A pinwheel spinning", "A mixie grinding", "A gharaat grinding grain", "Papads drying", "A dog chasing a ball"], "cats": ["Sun", "Food", "Fuel", "Electricity", "Wind", "Flowing water"]},
-          {"t": "mcq", "p": "In the diya experiment, what was the fuel?", "opts": ["The clay diya", "The cotton wick", "The oil", "The matchstick"], "a": 2},
-          {"t": "fill", "p": "Petrol and diesel are ____ for vehicles, just as food is for us.", "a": ["fuels", "fuel"]}
-        ]],
-        ["C. Safe and clean", [
-          {"t": "mcq", "p": "You see a broken electric wire lying on the road after a storm. What should you do?", "opts": ["Pick it up and move it", "Poke it with a stick", "Stay away and tell an adult at once", "Step over it quickly"], "a": 2},
-          {"t": "fill", "p": "Electricity made from the Sun, wind or flowing water that does not pollute is called ____ energy.", "a": ["clean"]},
-          {"t": "write", "p": "Give two reasons why burning a lot of wood or coal is a problem.", "lines": 2}
-        ]]
+        [
+          "A. What is energy?",
+          [
+            {
+              "t": "fill",
+              "p": "Energy is what makes things move, light up, produce ____, do work and change temperature.",
+              "a": [
+                "sound"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each thing to what its energy is doing.",
+              "pairs": [
+                [
+                  "Ceiling fan",
+                  "Movement"
+                ],
+                [
+                  "Tube light",
+                  "Light"
+                ],
+                [
+                  "Pressure cooker whistle",
+                  "Sound"
+                ],
+                [
+                  "Gas stove",
+                  "Heat"
+                ],
+                [
+                  "Fridge",
+                  "Cooling"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When you pluck a rubber band on the guitar, it makes sound because it:",
+              "opts": [
+                "Gets hot",
+                "Vibrates",
+                "Lights up",
+                "Stores water"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Sources of energy",
+          [
+            {
+              "t": "sort",
+              "p": "Sort by the source of energy.",
+              "items": [
+                "Clothes drying on the line",
+                "A scooter moving",
+                "A child running",
+                "A pinwheel spinning",
+                "A mixie grinding",
+                "A gharaat grinding grain",
+                "Papads drying",
+                "A dog chasing a ball"
+              ],
+              "cats": [
+                "Sun",
+                "Food",
+                "Fuel",
+                "Electricity",
+                "Wind",
+                "Flowing water"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In the diya experiment, what was the fuel?",
+              "opts": [
+                "The clay diya",
+                "The cotton wick",
+                "The oil",
+                "The matchstick"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Petrol and diesel are ____ for vehicles, just as food is for us.",
+              "a": [
+                "fuels",
+                "fuel"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Safe and clean",
+          [
+            {
+              "t": "mcq",
+              "p": "You see a broken electric wire lying on the road after a storm. What should you do?",
+              "opts": [
+                "Pick it up and move it",
+                "Poke it with a stick",
+                "Stay away and tell an adult at once",
+                "Step over it quickly"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Electricity made from the Sun, wind or flowing water that does not pollute is called ____ energy.",
+              "a": [
+                "clean"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Give two reasons why burning a lot of wood or coal is a problem.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -516,21 +1024,92 @@
       "title": "Energy chains and changes",
       "day": 9,
       "sections": [
-        ["A. Follow the chain", [
-          {"t": "write", "p": "Write an energy chain from the Sun to a cricket ball flying through the air. Use at least four steps.", "lines": 2},
-          {"t": "mcq", "p": "When you rub your palms together they get warm. Which change is this?", "opts": ["Heat to light", "Movement to heat", "Sound to movement", "Light to sound"], "a": 1},
-          {"t": "mcq", "p": "Which of these has energy stored in it?", "opts": ["A flat, empty balloon", "A charged phone battery", "A switched-off bulb", "An empty diya"], "a": 1}
-        ]],
-        ["B. Explain our experiments", [
-          {"t": "write", "p": "In the Sun-powered water warmer, the tumbler wrapped in black was the warmest. Why?", "lines": 2},
-          {"t": "write", "p": "Why did the water wheel spin faster when water was poured from higher up?", "lines": 2},
-          {"t": "mcq", "p": "To make the balloon rocket go further, you should:", "opts": ["Blow the balloon up bigger", "Use a heavier string", "Let only a little air in", "Tie a stone to it"], "a": 0}
-        ]],
-        ["C. Using energy wisely", [
-          {"t": "table", "p": "From your vehicle survey, fill in the table.", "cols": ["Vehicle", "Fuel", "km per litre", "People it carries"], "rows": 3},
-          {"t": "write", "p": "An LED bulb gives the same light as an old bulb but uses much less electricity. Where does the old bulb's extra electricity go?", "lines": 2},
-          {"t": "fill", "p": "Using less energy to do the same work is called energy ____.", "a": ["efficiency"]}
-        ]]
+        [
+          "A. Follow the chain",
+          [
+            {
+              "t": "write",
+              "p": "Write an energy chain from the Sun to a cricket ball flying through the air. Use at least four steps.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "When you rub your palms together they get warm. Which change is this?",
+              "opts": [
+                "Heat to light",
+                "Movement to heat",
+                "Sound to movement",
+                "Light to sound"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these has energy stored in it?",
+              "opts": [
+                "A flat, empty balloon",
+                "A charged phone battery",
+                "A switched-off bulb",
+                "An empty diya"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Explain our experiments",
+          [
+            {
+              "t": "write",
+              "p": "In the Sun-powered water warmer, the tumbler wrapped in black was the warmest. Why?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Why did the water wheel spin faster when water was poured from higher up?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "To make the balloon rocket go further, you should:",
+              "opts": [
+                "Blow the balloon up bigger",
+                "Use a heavier string",
+                "Let only a little air in",
+                "Tie a stone to it"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Using energy wisely",
+          [
+            {
+              "t": "table",
+              "p": "From your vehicle survey, fill in the table.",
+              "cols": [
+                "Vehicle",
+                "Fuel",
+                "km per litre",
+                "People it carries"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "write",
+              "p": "An LED bulb gives the same light as an old bulb but uses much less electricity. Where does the old bulb's extra electricity go?",
+              "lines": 2
+            },
+            {
+              "t": "fill",
+              "p": "Using less energy to do the same work is called energy ____.",
+              "a": [
+                "efficiency"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -539,19 +1118,67 @@
       "title": "Think like an energy scientist",
       "day": 9,
       "sections": [
-        ["A. Puzzles and what ifs", [
-          {"t": "write", "p": "An electric scooter makes no smoke on the road. Is it always clean energy? Explain what it depends on.", "lines": 3},
-          {"t": "write", "p": "What if the Sun stopped shining? Trace what would happen to plants, then to cows, then to us, then to our electricity from coal (coal is made from plants that lived millions of years ago).", "lines": 4},
-          {"t": "mcq", "p": "Julius Robert Mayer said energy is never made or destroyed, only changed. When a diya burns, the energy in the oil:", "opts": ["Disappears", "Changes into light and heat", "Turns into more oil", "Goes into the clay"], "a": 1}
-        ]],
-        ["B. Weighing evidence", [
-          {"t": "write", "p": "Lord Kelvin calculated that the Sun was only tens of millions of years old. He was a great scientist but he was wrong. What did he not know about?", "lines": 2},
-          {"t": "write", "p": "Kirk Smith found that kitchen smoke harms health. What would you measure, and in which homes, to test whether it is worse for the cook than for other family members?", "lines": 3}
-        ]],
-        ["C. Design", [
-          {"t": "draw", "p": "Design a 'clean energy' village for a sunny, windy place in Rajasthan or Gujarat. Show how it gets electricity, cooks food, heats water and pumps water. Label each energy source."},
-          {"t": "table", "p": "Your solar oven test: record three days.", "cols": ["Day", "Weather", "Time in oven", "What happened to the food"], "rows": 3}
-        ]]
+        [
+          "A. Puzzles and what ifs",
+          [
+            {
+              "t": "write",
+              "p": "An electric scooter makes no smoke on the road. Is it always clean energy? Explain what it depends on.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if the Sun stopped shining? Trace what would happen to plants, then to cows, then to us, then to our electricity from coal (coal is made from plants that lived millions of years ago).",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Julius Robert Mayer said energy is never made or destroyed, only changed. When a diya burns, the energy in the oil:",
+              "opts": [
+                "Disappears",
+                "Changes into light and heat",
+                "Turns into more oil",
+                "Goes into the clay"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing evidence",
+          [
+            {
+              "t": "write",
+              "p": "Lord Kelvin calculated that the Sun was only tens of millions of years old. He was a great scientist but he was wrong. What did he not know about?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Kirk Smith found that kitchen smoke harms health. What would you measure, and in which homes, to test whether it is worse for the cook than for other family members?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Design",
+          [
+            {
+              "t": "draw",
+              "p": "Design a 'clean energy' village for a sunny, windy place in Rajasthan or Gujarat. Show how it gets electricity, cooks food, heats water and pumps water. Label each energy source."
+            },
+            {
+              "t": "table",
+              "p": "Your solar oven test: record three days.",
+              "cols": [
+                "Day",
+                "Weather",
+                "Time in oven",
+                "What happened to the food"
+              ],
+              "rows": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -561,7 +1188,14 @@
       "title": "Balloon air rocket (book Activity 1 and extension, page 116)",
       "day": 1,
       "question": "How does air rushing out of a balloon make it move, and what makes it go further?",
-      "need": ["3 balloons", "a drinking straw", "sticky tape", "about 4 m of thin string", "2 chairs", "a slipper or chalk to mark distances"],
+      "need": [
+        "3 balloons",
+        "a drinking straw",
+        "sticky tape",
+        "about 4 m of thin string",
+        "2 chairs",
+        "a slipper or chalk to mark distances"
+      ],
       "steps": [
         "Blow up a balloon, pinch the neck, then let go. Watch where it goes.",
         "Thread the string through the straw and tie the string tightly between two chair backs, as level as you can.",
@@ -581,7 +1215,15 @@
       "title": "Sun-powered water warmer and drying cloths (book Activity 3, page 117, and task on page 123)",
       "day": 2,
       "question": "Does sunlight heat water and dry clothes, and does a black covering help it heat faster?",
-      "need": ["3 identical steel tumblers", "tap water", "black paper or cloth and a rubber band", "2 handkerchiefs", "a sunny spot and a shady spot", "a timer", "a thermometer if available"],
+      "need": [
+        "3 identical steel tumblers",
+        "tap water",
+        "black paper or cloth and a rubber band",
+        "2 handkerchiefs",
+        "a sunny spot and a shady spot",
+        "a timer",
+        "a thermometer if available"
+      ],
       "steps": [
         "Fill all three tumblers with the same amount of tap water from the same tap.",
         "Wrap one tumbler in black paper or cloth.",
@@ -601,7 +1243,14 @@
       "title": "The two diyas: what is a fuel? (book Activity 4, page 120)",
       "day": 4,
       "question": "Does a wick burn by itself, or does it need oil as fuel?",
-      "need": ["2 clay diyas", "2 cotton wicks", "1 spoon cooking oil", "matches (adult use only)", "a steel plate", "a timer"],
+      "need": [
+        "2 clay diyas",
+        "2 cotton wicks",
+        "1 spoon cooking oil",
+        "matches (adult use only)",
+        "a steel plate",
+        "a timer"
+      ],
       "steps": [
         "Place both diyas on a steel plate on a table, away from curtains, papers and fans.",
         "Put a dry cotton wick in Diya 1. Put a wick in Diya 2 and pour oil around it; let the wick soak for one minute.",
@@ -620,7 +1269,13 @@
       "title": "Sunlight in focus (book Activity 7, page 124)",
       "day": 6,
       "question": "What happens when sunlight is gathered into one tiny spot?",
-      "need": ["a magnifying glass", "old newspaper (a dark printed area)", "a brick or steel plate", "a mug of water", "a sunny spot outdoors"],
+      "need": [
+        "a magnifying glass",
+        "old newspaper (a dark printed area)",
+        "a brick or steel plate",
+        "a mug of water",
+        "a sunny spot outdoors"
+      ],
       "steps": [
         "Go outside to a spot in direct sunlight, away from dry grass and anything that can catch fire.",
         "Put the newspaper on a brick or steel plate.",
@@ -640,7 +1295,18 @@
       "title": "Pizza-box solar oven",
       "day": 7,
       "question": "Can we trap enough of the Sun's energy in a box to melt chocolate or warm food?",
-      "need": ["a pizza box or shoebox with a lid", "aluminium foil", "black chart paper", "cling film", "tape", "scissors", "a pencil", "a small piece of chocolate and a cold roti", "a steel plate", "a thermometer if available"],
+      "need": [
+        "a pizza box or shoebox with a lid",
+        "aluminium foil",
+        "black chart paper",
+        "cling film",
+        "tape",
+        "scissors",
+        "a pencil",
+        "a small piece of chocolate and a cold roti",
+        "a steel plate",
+        "a thermometer if available"
+      ],
       "steps": [
         "On the lid, draw a square 2 cm in from the edges. Cut along three sides and fold the flap up.",
         "Glue or tape foil on the inside of the flap, shiny side out, as smooth as possible.",
@@ -662,7 +1328,12 @@
       "title": "Rubber band guitar (book Activity 2, page 117)",
       "day": 2,
       "mins": 14,
-      "need": ["a shoebox or tissue box", "4 rubber bands of different thickness", "a pencil or ruler", "scissors"],
+      "need": [
+        "a shoebox or tissue box",
+        "4 rubber bands of different thickness",
+        "a pencil or ruler",
+        "scissors"
+      ],
       "steps": [
         "Cut a round hole about 8 cm across in the top of the box.",
         "Stretch the rubber bands round the box so they cross the hole.",
@@ -678,7 +1349,14 @@
       "title": "Pinwheel (book Activity 6, pages 123–124)",
       "day": 6,
       "mins": 14,
-      "need": ["a square of stiff paper, 15–20 cm", "ruler and pencil", "scissors", "a pin", "a small bead or bit of eraser", "a pencil with an eraser end or a thin stick"],
+      "need": [
+        "a square of stiff paper, 15–20 cm",
+        "ruler and pencil",
+        "scissors",
+        "a pin",
+        "a small bead or bit of eraser",
+        "a pencil with an eraser end or a thin stick"
+      ],
       "steps": [
         "Draw both diagonals of the square with a ruler.",
         "Cut from each corner halfway towards the centre along the lines.",
@@ -694,7 +1372,14 @@
       "title": "Water wheel (book Activity 8, page 124)",
       "day": 7,
       "mins": 12,
-      "need": ["a paper cup", "5 plastic spoons", "a pencil", "a paper circle and tape", "a bucket or big dabba", "a mug of water"],
+      "need": [
+        "a paper cup",
+        "5 plastic spoons",
+        "a pencil",
+        "a paper circle and tape",
+        "a bucket or big dabba",
+        "a mug of water"
+      ],
       "steps": [
         "An adult makes five evenly spaced slits round the cup's middle with a knife point.",
         "Push the spoons in, all bowls facing the same way round.",
@@ -710,7 +1395,11 @@
       "title": "Energy flow and energy chains game (book Activity 9, page 128)",
       "day": 8,
       "mins": 12,
-      "need": ["18 paper slips", "a pen", "optional: 8 more slips for the long chain"],
+      "need": [
+        "18 paper slips",
+        "a pen",
+        "optional: 8 more slips for the long chain"
+      ],
       "steps": [
         "Write 6 source slips (Sun, wind, water, food, fuel, electricity), 6 type slips (heat, light, movement, sound, heat, movement) and 6 use slips (drying clothes, lighting a bulb, turning a turbine, cooking, running, ringing a doorbell).",
         "Shuffle each set face down.",
@@ -725,7 +1414,11 @@
       "title": "Home energy watch",
       "day": 3,
       "mins": 10,
-      "need": ["the electricity meter", "notebook", "the latest electricity bill"],
+      "need": [
+        "the electricity meter",
+        "notebook",
+        "the latest electricity bill"
+      ],
       "steps": [
         "Read the kWh number on the meter at about the same time each lesson day and write it down with the date.",
         "Each time, subtract the last reading to find the units used.",
@@ -780,13 +1473,37 @@
     }
   ],
   "check": [
-    {"q": "What is energy? Say the five things it makes happen.", "a": "Energy is what makes things move, light up, produce sound, do work and change temperature (get hotter or colder)."},
-    {"q": "Where do we and other animals get our energy from? Where did that energy come from first?", "a": "From food. Almost all of it first came from the Sun, caught by plants in their leaves."},
-    {"q": "In the diya experiment, which diya burned longer and what was the fuel?", "a": "The diya with oil burned much longer; the oil was the fuel, while the wick only carried it to the flame."},
-    {"q": "Why does a rubber band guitar make a sound?", "a": "Plucking makes the band vibrate (shake quickly back and forth), and vibrations make sound energy."},
-    {"q": "Name three sources of energy that do not cause pollution and say how each can make electricity.", "a": "The Sun (solar panels turn sunlight into electricity), wind (windmills or wind turbines spin), and flowing or falling water (turns turbines at dams)."},
-    {"q": "Why is it better to use solar or wind energy than coal?", "a": "Burning coal makes smoke and harmful gases that pollute the air and harm health, and coal will run out; sunlight and wind are clean and keep coming."},
-    {"q": "Give two electricity safety rules and say why they matter.", "a": "Never put fingers or things into sockets; never touch wires or plugged-in parts; stay away from broken wires and fallen poles and tell an adult; do not play near transformers. Electricity can flow through our bodies and badly hurt us."},
-    {"q": "Give two examples of stored energy.", "a": "A battery, food in our body, a stretched rubber band or catapult, a blown-up balloon, a wound-up toy, oil or gas before it is burned."}
+    {
+      "q": "What is energy? Say the five things it makes happen.",
+      "a": "Energy is what makes things move, light up, produce sound, do work and change temperature (get hotter or colder)."
+    },
+    {
+      "q": "Where do we and other animals get our energy from? Where did that energy come from first?",
+      "a": "From food. Almost all of it first came from the Sun, caught by plants in their leaves."
+    },
+    {
+      "q": "In the diya experiment, which diya burned longer and what was the fuel?",
+      "a": "The diya with oil burned much longer; the oil was the fuel, while the wick only carried it to the flame."
+    },
+    {
+      "q": "Why does a rubber band guitar make a sound?",
+      "a": "Plucking makes the band vibrate (shake quickly back and forth), and vibrations make sound energy."
+    },
+    {
+      "q": "Name three sources of energy that do not cause pollution and say how each can make electricity.",
+      "a": "The Sun (solar panels turn sunlight into electricity), wind (windmills or wind turbines spin), and flowing or falling water (turns turbines at dams)."
+    },
+    {
+      "q": "Why is it better to use solar or wind energy than coal?",
+      "a": "Burning coal makes smoke and harmful gases that pollute the air and harm health, and coal will run out; sunlight and wind are clean and keep coming."
+    },
+    {
+      "q": "Give two electricity safety rules and say why they matter.",
+      "a": "Never put fingers or things into sockets; never touch wires or plugged-in parts; stay away from broken wires and fallen poles and tell an adult; do not play near transformers. Electricity can flow through our bodies and badly hurt us."
+    },
+    {
+      "q": "Give two examples of stored energy.",
+      "a": "A battery, food in our body, a stretched rubber band or catapult, a blown-up balloon, a wound-up toy, oil or gas before it is burned."
+    }
   ]
 }

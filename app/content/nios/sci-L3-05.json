@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Conservation of Environment",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 5 (pages 61–80), 2016",
-  "summary": "Animals and plants give us food, work, wool, medicine, wood and the oxygen we breathe, so we must care for them. Your child learns how living things are joined in food chains and food webs, why removing one link upsets the balance of nature, how pollution harms air, water and soil, and how to protect soil, forests and water at home, with experiments on erosion, rotting, leaves and water use.",
+  "summary": "The book shows how animals and plants help us, how living things are joined in food chains and food webs, how pollution harms air, water and soil, and how to protect soil, forests and water. It uses experiments on rotting, leaves, erosion and water use, a string food web, a bird water bowl and a few counting games.",
   "goals": [
     "By the end your child can name at least eight useful animals and what we get from each, and say how to care for pets, farm animals and wild animals.",
     "By the end your child can name the main parts of a plant and their jobs, explain why leaves are called the plant's 'kitchen', and list things we get from plants.",
@@ -16,20 +16,62 @@
     "By the end your child can explain how Rachel Carson and the women of the Chipko movement stood up for the environment when many people disagreed."
   ],
   "words": [
-    ["conservation", "protecting and using something carefully so that it lasts, like soil, water and forests"],
-    ["domestic animal", "an animal that people keep and care for, like a cow, goat, dog or hen"],
-    ["wild animal", "an animal that lives on its own in nature, like a deer, tiger or squirrel"],
-    ["rabies", "a deadly disease spread by the bite of an infected dog, cat or other animal; a vaccine prevents it"],
-    ["pollination", "carrying pollen from one flower to another so that fruits and seeds can form; bees and butterflies do this"],
-    ["oxygen", "the gas in air that all living things need to breathe; green plants give it out when they make food"],
-    ["carbon dioxide", "the gas we breathe out; green plants take it in to make food"],
-    ["food chain", "the order in which one living thing is eaten by another, like grass, then grasshopper, then frog, then snake"],
-    ["food web", "many food chains joined together, because most animals eat, and are eaten by, more than one kind of living thing"],
-    ["scavenger", "an animal that eats dead animals, like a vulture, crab or ant"],
-    ["decomposer", "a tiny living thing, like bacteria or fungi, that breaks down dead plants and animals into soil"],
-    ["erosion", "the washing or blowing away of the top layer of soil by water or wind"],
-    ["compost", "rich manure made when kitchen and garden waste rots"],
-    ["rainwater harvesting", "collecting rain from roofs or land and storing it in tanks, ponds or the ground for later use"]
+    [
+      "conservation",
+      "protecting and using something carefully so that it lasts, like soil, water and forests"
+    ],
+    [
+      "domestic animal",
+      "an animal that people keep and care for, like a cow, goat, dog or hen"
+    ],
+    [
+      "wild animal",
+      "an animal that lives on its own in nature, like a deer, tiger or squirrel"
+    ],
+    [
+      "rabies",
+      "a deadly disease spread by the bite of an infected dog, cat or other animal; a vaccine prevents it"
+    ],
+    [
+      "pollination",
+      "carrying pollen from one flower to another so that fruits and seeds can form; bees and butterflies do this"
+    ],
+    [
+      "oxygen",
+      "the gas in air that all living things need to breathe; green plants give it out when they make food"
+    ],
+    [
+      "carbon dioxide",
+      "the gas we breathe out; green plants take it in to make food"
+    ],
+    [
+      "food chain",
+      "the order in which one living thing is eaten by another, like grass, then grasshopper, then frog, then snake"
+    ],
+    [
+      "food web",
+      "many food chains joined together, because most animals eat, and are eaten by, more than one kind of living thing"
+    ],
+    [
+      "scavenger",
+      "an animal that eats dead animals, like a vulture, crab or ant"
+    ],
+    [
+      "decomposer",
+      "a tiny living thing, like bacteria or fungi, that breaks down dead plants and animals into soil"
+    ],
+    [
+      "erosion",
+      "the washing or blowing away of the top layer of soil by water or wind"
+    ],
+    [
+      "compost",
+      "rich manure made when kitchen and garden waste rots"
+    ],
+    [
+      "rainwater harvesting",
+      "collecting rain from roofs or land and storing it in tanks, ponds or the ground for later use"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -64,8 +106,68 @@
           "ref": "e2"
         }
       ],
-      "need": ["NIOS EVS Level A book, pages 61–63", "paper slips and a pen", "a cut plastic bottle or a pot, garden soil, water", "a banana peel, a dry leaf, newspaper, a piece of plastic bag, vegetable peel, a metal bottle cap", "earthworms from garden soil if possible"],
-      "prep": [{"task": "Cut a big plastic bottle in half (adult) or find a pot, and collect garden soil", "when": "night before"}]
+      "need": [
+        "NIOS EVS Level A book, pages 61–63",
+        "paper slips and a pen",
+        "a cut plastic bottle or a pot, garden soil, water",
+        "a banana peel, a dry leaf, newspaper, a piece of plastic bag, vegetable peel, a metal bottle cap",
+        "earthworms from garden soil if possible"
+      ],
+      "prep": [
+        {
+          "task": "Cut a big plastic bottle in half (adult) or find a pot, and collect garden soil",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 61–63",
+      "book": "Lists the animals that help us and what each gives, and how people have used animals since farming began.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did animals give us today? Look around the kitchen and wardrobe.\"",
+          "why": "Your child links milk, curd, eggs, honey, wool, silk and leather to the animals they come from.",
+          "good": "Milk, curd and ghee from cows or buffaloes, eggs from hens, honey from bees, wool from sheep, silk from silkworms.",
+          "next": "Ask: \"Which animals help us without giving us anything to eat?\" (A guard dog, earthworms in soil, bees and butterflies at flowers.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Animal gift sort",
+          "mins": 9,
+          "need": "Small slips of paper",
+          "why": "Your child matches each gift or job to the animal who does it, and thinks about what would be lost without them.",
+          "steps": [
+            "Write on slips: honey, wool, silk, eggs, milk, ploughing, carrying loads, guarding the house, making soil fertile, pollination, eating rats.",
+            "Your child picks a slip and names the animal: honeybee, sheep or yak, silkworm, hen, cow or buffalo, bullock, camel or donkey, dog, earthworm, bee or butterfly, snake.",
+            "After each one ask: \"What would happen if this animal disappeared?\"",
+            "For the snake, tell them that most Indian snakes are not venomous and help farmers by eating rats."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why were people with many animals called rich?\"",
+          "why": "Before money and machines, animals gave milk, dung, wool and the strength to plough, so they were real wealth. Your child sees that animals were partners in farming, not only food.",
+          "good": "\"Animals gave work, milk, dung and wool.\"",
+          "next": "Ask: \"Who is giving work to whom today, the bullock or the farmer?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say cow urine is medicine. Some say scientists have not shown that it works. How could we find out who is right?\"",
+          "why": "Your child learns that a traditional practice can be respected and still be tested, and that some uses (like cow dung as manure and fuel) are clearly useful while others are not shown to work.",
+          "good": "\"We could test it, and compare people who use it with people who don't.\"",
+          "next": "Do not give a verdict. Say that testing fairly is how we find out.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child guesses what will rot and what will not, then watches soil creatures and tiny living things change peels into soil over the week."
+        }
+      ]
     },
     {
       "n": 2,
@@ -105,8 +207,73 @@
           "do": "Do the three questions on page 65 aloud and let your child write the answers. 1: goat, milk and meat; elephant, carries heavy loads; earthworm, makes soil fertile; honeybee, honey and beeswax; fish, food; hen, eggs and meat. 2: keep them in a clean airy place, give good food, treat them when ill, vaccinate pets against rabies. 3: never kill or hurt them without reason, do not tease them or put them in cages, give birds water, and tell the forest department about cruelty."
         }
       ],
-      "need": ["NIOS EVS book pages 63–65", "a shallow clay dish or a cut plastic bottle", "a flat stone", "paper for a bird-visit chart"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 63–65",
+        "a shallow clay dish or a cut plastic bottle",
+        "a flat stone",
+        "paper for a bird-visit chart"
+      ],
+      "prep": [],
+      "pages": "Pages 63–65",
+      "book": "Explains how to look after pets, farm animals and wild animals, and why cruelty and caging are wrong.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rotting test check",
+          "mins": 3,
+          "why": "Your child practises noticing small changes and recording them, as scientists do.",
+          "steps": [
+            "Gently scrape the soil aside at the side of the bottle so you can see each object.",
+            "Ask: \"Has anything changed colour or gone soft?\"",
+            "Draw it and write the date. Cover it again and keep the soil damp."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If any dog, cat or monkey bites or scratches you, what do we do?\"",
+          "why": "Your child knows exactly what to do after a bite or scratch, because rabies can be prevented by injections if you act the same day.",
+          "good": "\"Tell you at once, wash with soap and running water for 15 minutes, and go to the doctor the same day.\"",
+          "next": "Say it together once, so it is easy to remember when scared."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How should a pet or farm animal be kept?\"",
+          "why": "Your child names what living beings need: a clean airy place, good food and treatment when sick.",
+          "good": "\"Clean, airy place, nutritious food, a doctor when they are ill, and vaccines for pets.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is a parrot's life in a cage different from its life in a tree?\"",
+          "why": "Your child thinks about what a wild bird needs to live well: flying far, finding their own food, choosing a mate and being with their flock. Catching and selling India's wild birds such as parakeets (tota) and munias is banned by the Wildlife (Protection) Act of 1972.",
+          "good": "\"The bird cannot fly far, find food or be with their flock.\"",
+          "next": "Ask: \"Is a pet dog different?\" Dogs have lived with people for thousands of years and need them; a wild bird does not. Accept their reasoning.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bears, monkeys and lions are banned from circus shows. Why? Who do we tell if we see it?\"",
+          "why": "Your child learns that animals can be hurt by the way they are trained, and that anyone can speak up for them by telling the police or the forest department.",
+          "good": "\"They are trained cruelly.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child cares for wild birds every day and learns to watch who visits and what they do."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must we wash and refill the bird bowl every day?\"",
+          "why": "Your child learns that still water left for more than two or three days lets mosquitoes breed, so even a kind act needs care.",
+          "good": "\"Mosquitoes breed in old still water.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -147,8 +314,77 @@
           "ref": "e3"
         }
       ],
-      "need": ["NIOS EVS book pages 65–68", "a potted plant or a small weed", "2 fresh soft leaves, 2 clear glasses, water, baking soda", "a magnifying glass if you have one", "kitchen items for the hunt", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 65–68",
+        "a potted plant or a small weed",
+        "2 fresh soft leaves, 2 clear glasses, water, baking soda",
+        "a magnifying glass if you have one",
+        "kitchen items for the hunt",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 65–68",
+      "book": "Names the parts of a plant and their jobs, and lists what plants give us.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are leaves called the kitchen of the plant?\"",
+          "why": "Your child learns that leaves make food from air and water using sunlight.",
+          "good": "\"They make food from carbon dioxide and water in sunlight.\"",
+          "next": "Ask: \"What gas do they give out?\" Oxygen. Plants also breathe day and night, but in sunlight they make far more oxygen than they use."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the plant parts",
+          "mins": 5,
+          "need": "A potted plant or a weed pulled up",
+          "why": "Your child matches the names root, stem, branch, leaf, bud, flower, fruit and seed to a real plant.",
+          "steps": [
+            "Your child points to each part on the real plant and says its name.",
+            "Ask: \"What job does this part do?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees tiny bubbles of oxygen come from a leaf in sunlight and learns that leaves only make food when there is light."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen plant hunt",
+          "mins": 13,
+          "need": "Notebook",
+          "why": "Your child learns that most of what we eat, wear and use comes from some part of a plant.",
+          "steps": [
+            "Make a table: Thing, Plant, Part of the plant.",
+            "Hunt the kitchen and home for 12 things: atta (seed), rice (seed), moong dal (seed), mustard or groundnut oil (seed), haldi (underground stem), elaichi (fruit and seeds), laung (flower bud), dalchini (bark), tej patta (leaf), potato (stem), carrot (root), banana (fruit), tea (leaf), cotton towel (fibres around cotton seeds), wooden chair (wood from the stem).",
+            "Gently correct the book: jute comes from the jute plant, not from hemp."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Plants make food from sunlight. Is that a bit like magic? What is the plant really doing?\"",
+          "why": "Plants are the only living beings in a food chain who make their own food from light, air and water. Your child sees that all other life depends on this.",
+          "good": "\"They take light, air and water and put them together into food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do plants breathe? Do they sleep?\"",
+          "why": "Many people think only animals breathe. Plants take in oxygen too, all day and night, and your child learns that living beings can be very different yet share the same basics.",
+          "good": "\"Yes, they breathe all the time, but in sunlight they make more oxygen than they use.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -189,8 +425,96 @@
           "do": "Read the pond example on pages 70–71: insects, frogs, snakes, eagles and mongooses. Ask the book's question: 'If all the frogs vanish, what happens to the insects and the snakes?' (Mosquitoes and other insects increase, crops are harmed and malaria can spread; snakes must look for rats and small birds instead; eagles also get less food.) Then read the paragraph about lions and tigers: 'If tigers disappear, why might elephants and deer come into fields?' (Grass-eaters increase, eat up the forest and then look for food in fields.)"
         }
       ],
-      "need": ["NIOS EVS book pages 69–71", "12 cards and a marker", "a long ball of wool or string", "the rotting bottle"],
-      "prep": [{"task": "Write the 12 food-web cards", "when": "morning"}]
+      "need": [
+        "NIOS EVS book pages 69–71",
+        "12 cards and a marker",
+        "a long ball of wool or string",
+        "the rotting bottle"
+      ],
+      "prep": [
+        {
+          "task": "Write the 12 food-web cards",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 69–71",
+      "book": "Teaches food chains, food webs, scavengers, and what happens when one link disappears.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rotting test check",
+          "mins": 3,
+          "why": "Your child sees that soil creatures and tiny living things work on some things and not others.",
+          "steps": [
+            "Scrape the soil aside and look at each object.",
+            "The banana peel and vegetable peel should be dark and soft, maybe with white fungus threads. The plastic and metal cap look the same.",
+            "Draw it and write the date."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a food chain from our own surroundings",
+          "mins": 8,
+          "need": "Paper and pencil",
+          "why": "Your child learns that an arrow in a food chain means 'is eaten by', and that every chain starts with a plant.",
+          "steps": [
+            "Draw the book's chain with arrows: grass, grasshopper, rat, snake, eagle.",
+            "Ask: \"Where does the grass get its energy?\" (From sunlight.)",
+            "Ask: \"Why does almost every food chain start with a plant?\" (Only green plants make their own food.)",
+            "Your child draws a chain from your own surroundings, for example neem leaves, caterpillar, myna, cat."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who broke down the peels in our rotting bottle?\"",
+          "why": "Your child learns that bacteria, fungi and earthworms do the work at the end of every food chain, turning dead things back into soil.",
+          "good": "\"Bacteria and fungi and the earthworms.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees who eats whom in one big picture and what moves when one card is pulled."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If all the frogs vanish, what happens to the insects and to the snakes?\"",
+          "why": "Your child follows what happens along the strings when one link goes. Insects increase, crops are harmed and diseases like malaria can spread; snakes must look for rats and small birds; eagles get less food.",
+          "good": "\"More insects, and the snakes and eagles go hungry.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If tigers disappear, why might elephants and deer come into fields?\"",
+          "why": "Your child learns that when the hunters go, the grass-eaters increase, eat up the forest and then look for food in fields.",
+          "good": "\"There are more of them and the forest food runs out.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Robert Paine and the starfish",
+          "mins": 8,
+          "why": "Your child learns how a scientist tested whether one animal holds a whole shore together. Robert Paine, working on a rocky shore in Washington State, USA, removed one kind of starfish from some rocks again and again for years, and left other rocks alone. The mussels the starfish used to eat took over, and many seaweeds, snails and limpets disappeared.",
+          "steps": [
+            "Tell the story, and point to the string web: \"If we take away the snake, what happens to the rats?\"",
+            "Ask: \"Paine left one stretch of shore alone. Why was that stretch so important for believing his result?\" (It shows what happens without his interference.)",
+            "Say a word for this: Paine called such an animal a keystone species, after the stone at the top of an arch."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the top of the food chain the best place to be? Who needs whom more, the tiger or the grass?\"",
+          "why": "A tiger needs hundreds of prey animals, and those need huge meadows. If the grass fails the tiger starves; if the tiger goes, the grass still grows. Your child learns that the one at the top depends on every step below.",
+          "good": "\"The tiger needs the grass, but the grass does not need the tiger.\"",
+          "next": "Do not give an answer. Let them argue it.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -237,8 +561,85 @@
           "ref": "e2"
         }
       ],
-      "need": ["NIOS EVS book pages 71–72", "a bowl of dried rajma or chana and a few coins", "notebook for the game table", "the string web from Day 4", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 71–72",
+        "a bowl of dried rajma or chana and a few coins",
+        "notebook for the game table",
+        "the string web from Day 4",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Page 71–72",
+      "book": "Explains how hunters and the animals they eat keep each other in balance, and how growing food can upset it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If there are too many flesh-eating animals, what happens? What if there are fewer plants?\"",
+          "why": "Your child learns that the numbers of plants, plant-eaters and hunters rise and fall together.",
+          "good": "\"The hunters eat most of the plant-eaters and then go hungry. With fewer plants, the plant-eaters get less food and fewer survive.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Deer and tiger counting game",
+          "mins": 10,
+          "need": "20 dried rajma or chana (deer), a few coins (tigers), paper for a table",
+          "why": "Your child sees numbers rise and fall in a simple model of balance.",
+          "steps": [
+            "Start with 20 deer and 2 tigers.",
+            "Each round each tiger eats 3 deer (remove them).",
+            "Then add 1 new deer for every 2 deer left.",
+            "A tiger that could not eat 3 deer is removed. If more than 20 deer are left, add one tiger.",
+            "Play 6 rounds and write the numbers in a table.",
+            "Ask: \"What happened when there were too many tigers? When there were none?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can our need for more food upset the balance?\"",
+          "why": "Your child links growing crops, fertilisers and pesticides to polluted soil, water and air, and harm to useful creatures such as earthworms.",
+          "good": "\"Chemicals kill useful creatures and spoil soil and water.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rotting test check",
+          "mins": 3,
+          "why": "Your child sorts what is clearly rotting, what is changing slowly and what has not changed at all.",
+          "steps": [
+            "Check the bottle again and add a drawing to the table.",
+            "Ask your child to say which objects are clearly rotting, which are slow (leaf and newspaper), and which have not changed (plastic and metal)."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Did wolves change Yellowstone's rivers?",
+          "mins": 8,
+          "why": "Your child learns that a famous story about nature may be only partly true. Wolves were brought back to Yellowstone in the USA in 1995, after about 70 years. Scientists such as William Ripple and Robert Beschta argued that the wolves made elk eat fewer young trees along the rivers, so trees grew back and beavers returned. Others say that is too simple: there were also more bears, hunting by people and dry years.",
+          "steps": [
+            "Tell the story and both sides.",
+            "Ask: \"If you wanted to know whether the wolves, and not the bears or the weather, made the trees grow back, what would you need to measure, and where?\"",
+            "Do not give an answer. Praise their reasons."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a balance of nature, or does nature just keep changing?\"",
+          "why": "Some people see nature as a steady balance, others as always changing. Your child thinks about which fits what they saw in the counting game.",
+          "good": "\"The numbers go up and down, so it is always moving.\"",
+          "next": "Ask: \"Is our family exactly the same as five years ago? Is it still a family?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -279,8 +680,80 @@
           "ref": "ws1"
         }
       ],
-      "need": ["NIOS EVS book pages 72–73, 76", "two trays or shoe-box lids, plastic sheet", "soil, grass clumps or a thick layer of fallen leaves", "a brick, two steel bowls, a mug with holes or a watering can", "worksheet ws1 section C"],
-      "prep": [{"task": "Collect soil and some grass clumps or a bag of fallen leaves for the erosion test", "when": "night before"}]
+      "need": [
+        "NIOS EVS book pages 72–73, 76",
+        "two trays or shoe-box lids, plastic sheet",
+        "soil, grass clumps or a thick layer of fallen leaves",
+        "a brick, two steel bowls, a mug with holes or a watering can",
+        "worksheet ws1 section C"
+      ],
+      "prep": [
+        {
+          "task": "Collect soil and some grass clumps or a bag of fallen leaves for the erosion test",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 72–73, 76",
+      "book": "Explains pollution in air, water and soil, and how soil is formed and lost.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Air, water, soil columns",
+          "mins": 7,
+          "need": "Notebook",
+          "why": "Your child sorts causes of pollution and names pollution they can see from home.",
+          "steps": [
+            "Make three columns: Air, Water, Soil.",
+            "Under each, write one cause from the book (smoke from factories and vehicles; dirty water from factories; chemical fertilisers and pesticides) and one of your own (burning garbage; washing clothes in a pond; plastic thrown on land).",
+            "Ask: \"Which pollution can you see from our home?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What protects the fertile top layer of soil? What harms it?\"",
+          "why": "Your child learns that soil takes crores of years to form, grasses and forests protect it, and cutting forests and overgrazing let wind and water carry it away. This washing away is called erosion.",
+          "good": "\"Grasses and forests protect it; cutting trees and too much grazing harm it.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees with their own eyes how plant cover protects soil from rain."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Rachel Carson and the silent spring",
+          "mins": 8,
+          "need": "Paper and pencil",
+          "why": "Your child learns how one scientist stood up when many people disagreed. In 1962 Rachel Carson, a marine biologist, showed that pesticides such as DDT were killing birds, fish and other wildlife, not only pests, and that the poison built up along food chains.",
+          "steps": [
+            "Draw a chain: sprayed plants, insects, small fish, big fish, fish-eating bird.",
+            "Add more dots of poison at each step to show how it collects.",
+            "Tell them chemical companies attacked her and called her hysterical.",
+            "Ask: \"The company scientists and Rachel Carson disagreed. What evidence from birds, fish or eggs would help you decide who was right?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Rachel Carson was attacked for saying a useful chemical was harming birds. Why is it hard to listen to news we do not want to hear?\"",
+          "why": "Your child thinks about who gains from a product and who cannot speak for themselves, such as birds and fish.",
+          "good": "\"People who make money from it did not want to hear.\"",
+          "next": "Do not give an answer. Ask who could not speak for themselves.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Soil took crores of years to form. Who owns it?\"",
+          "why": "Your child thinks about soil as a gift of very slow work by rock, water, living beings and time, and not only as something to use.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -328,8 +801,75 @@
           "ref": "ws2"
         }
       ],
-      "need": ["NIOS EVS book pages 73–75, 78", "a bucket, a mug, a 1-litre bottle or measuring jug", "a toothbrush and toothpaste", "the rotting bottle and newspaper", "worksheet ws2 section C"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 73–75, 78",
+        "a bucket, a mug, a 1-litre bottle or measuring jug",
+        "a toothbrush and toothpaste",
+        "the rotting bottle and newspaper",
+        "worksheet ws2 section C"
+      ],
+      "prep": [],
+      "pages": "Pages 73–75, 78",
+      "book": "Explains why forests matter, how to look after forests and water, and how to make compost.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name five things we get from forests. How do trees stop floods and droughts?\"",
+          "why": "Your child learns that fallen leaves and roots soak up rain and let it seep slowly into the soil, so water does not rush off.",
+          "good": "\"Oxygen, wood, fodder, fuel, honey, lac, medicines. Roots and leaves hold the water.\"",
+          "next": "Read the book's list of practices and choose one your family will do this month."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is there a mesh at the mouth of the rainwater pipe?\"",
+          "why": "Your child understands the steps of rooftop rainwater harvesting: the mesh stops leaves and dirt getting into the tank.",
+          "good": "\"To keep leaves and dirt out.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child turns the idea \"save water\" into numbers they can see and multiply."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the rotting test and plan compost",
+          "mins": 6,
+          "need": "Newspaper",
+          "why": "Your child learns what can go into a compost pit and what must never go in.",
+          "steps": [
+            "Empty the bottle onto newspaper and find each object.",
+            "Fill in the table: rotted fully, rotting slowly, not changed.",
+            "Ask: \"Which can go in a compost pit and become manure?\" (Peels and leaves; paper slowly.)",
+            "Ask: \"What should never go in?\" (Plastic and metal.)",
+            "Decide on a compost pot or pit for kitchen peels, and put the rotted soil back in a plant pot."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Gaura Devi and the women of Chipko",
+          "mins": 7,
+          "why": "Your child learns that people who live in a forest every day may know it better than those with maps. In March 1974, in Reni village in the Himalayas (now Uttarakhand), contractors came to cut the forest while the men were away. Gaura Devi led the women into the forest; they stood in front of the trees and refused to move, and the cutters went away. Chipko means 'to cling'. Chandi Prasad Bhatt's village group had begun the movement the year before, and Sunderlal Bahuguna carried its message across India.",
+          "steps": [
+            "Tell the story.",
+            "Ask: \"Why would these women care so much about the trees?\" (They gave fodder, firewood and water, and held back landslides.)",
+            "Link back to the erosion test.",
+            "Ask: \"The women knew the forest from living in it. The contractors had maps and plans. Whose knowledge should count, and why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who built the baolis and stepwells? Who looked after them?\"",
+          "why": "Your child learns that rich and poor built stepwells together to collect rain. Anupam Mishra's book 'Aaj Bhi Khare Hain Talaab' (1993) showed how villages across India built and cared for their own ponds.",
+          "good": "\"The whole village did.\"",
+          "next": "Ask: \"Who looks after the water near us?\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -362,8 +902,72 @@
           "do": "Your child is now the teacher. Using the string food web, the erosion trays (or a drawing of them), the rotting test table and the brushing numbers, they teach you (or a grandparent) in 5 minutes: what animals and plants give us, food chains and webs, why balance matters, and how to save soil, forests and water. Ask two 'student' questions: 'Why are leaves called the plant's kitchen?' and 'What happens if all the frogs disappear?' End by agreeing on two habits for the family: refill the bird bowl daily and brush with a mug."
         }
       ],
-      "need": ["NIOS EVS book pages 76–78", "worksheet ws3", "the food web, erosion results, rotting table and water numbers from this week"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 76–78",
+        "worksheet ws3",
+        "the food web, erosion results, rotting table and water numbers from this week"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Revises the lesson with a summary and exercises.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do we get oxygen from?\"",
+          "why": "Your child ties together the whole chapter: green plants and trees make the air we breathe.",
+          "good": "\"From green plants and trees.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "String food web, erosion trays or a drawing, rotting table, brushing numbers",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher, and teaches you or a grandparent for 5 minutes: what animals and plants give us, food chains and webs, why balance matters, how to save soil, forests and water.",
+            "Ask two student questions: \"Why are leaves called the plant's kitchen?\" and \"What happens if all the frogs disappear?\"",
+            "End by agreeing on two family habits: refill the bird bowl daily and brush with a mug."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Every animal eats, and most are eaten. Is that cruel, or is it part of how life keeps going?\"",
+          "why": "Your child thinks about a hard question with no single answer: what would a forest look like if nothing ever died and nothing was ever eaten?",
+          "next": "Do not give an answer. Let them reason.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where are you in the food web? What eats you?\"",
+          "why": "Your child sees that people are inside nature, not above it: mosquitoes, tiny living things in the gut, and in the end every body returns to the soil.",
+          "good": "\"Mosquitoes, and tiny bacteria.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Vultures and decomposers do the work nobody wants to do. Who does that work among people? Do we thank them?\"",
+          "why": "Your child notices the people who clean streets, collect rubbish and clear drains, and thinks about whether their work is valued.",
+          "next": "Ask who does this near you.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a leaf has turned into soil and the soil becomes part of a new plant, is the old leaf gone?\"",
+          "why": "Your child thinks about how matter goes round and round through living beings, and about the dead leaf as part of new life.",
+          "next": "Do not give an answer. Link to the peels in the rotting bottle.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -373,20 +977,136 @@
       "title": "Animals, plants and pollution",
       "day": 3,
       "sections": [
-        ["A. Useful animals", [
-          {"t": "match", "p": "Match the animal to what it gives or does.", "pairs": [["Honeybee", "Honey and beeswax"], ["Sheep", "Wool"], ["Silkworm", "Silk"], ["Earthworm", "Makes soil fertile"], ["Bullock", "Ploughs fields"], ["Dog", "Guards the house"]]},
-          {"t": "fill", "p": "Pet dogs and cats must be vaccinated against ____.", "a": ["rabies"]},
-          {"t": "mcq", "p": "What should you do if you see bears made to dance on the road?", "opts": ["Pay to watch", "Tell the police or forest department", "Feed the bear sweets", "Take a photo and go home"], "a": 1}
-        ]],
-        ["B. Plants", [
-          {"t": "match", "p": "Match the part of the plant to its job.", "pairs": [["Root", "Takes in water and minerals from the soil"], ["Stem", "Carries water to all parts"], ["Leaf", "Makes food in sunlight"], ["Bud", "Grows into a flower"], ["Seed", "Grows into a new plant"]]},
-          {"t": "fill", "p": "Leaves are called the ____ of the plant because they make its food.", "a": ["kitchen"]},
-          {"t": "mcq", "p": "When leaves make food in sunlight, which gas do they give out?", "opts": ["Carbon dioxide", "Oxygen", "Smoke", "Steam"], "a": 1}
-        ]],
-        ["C. Pollution and soil", [
-          {"t": "match", "p": "Match each cause to what it pollutes.", "pairs": [["Smoke from factories", "Air"], ["Liquid waste from industries", "Water"], ["Chemical fertilisers", "Soil"]]},
-          {"t": "write", "p": "In our erosion test, which tray lost more soil? Why?", "lines": 2}
-        ]]
+        [
+          "A. Useful animals",
+          [
+            {
+              "t": "match",
+              "p": "Match the animal to what it gives or does.",
+              "pairs": [
+                [
+                  "Honeybee",
+                  "Honey and beeswax"
+                ],
+                [
+                  "Sheep",
+                  "Wool"
+                ],
+                [
+                  "Silkworm",
+                  "Silk"
+                ],
+                [
+                  "Earthworm",
+                  "Makes soil fertile"
+                ],
+                [
+                  "Bullock",
+                  "Ploughs fields"
+                ],
+                [
+                  "Dog",
+                  "Guards the house"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Pet dogs and cats must be vaccinated against ____.",
+              "a": [
+                "rabies"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What should you do if you see bears made to dance on the road?",
+              "opts": [
+                "Pay to watch",
+                "Tell the police or forest department",
+                "Feed the bear sweets",
+                "Take a photo and go home"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Plants",
+          [
+            {
+              "t": "match",
+              "p": "Match the part of the plant to its job.",
+              "pairs": [
+                [
+                  "Root",
+                  "Takes in water and minerals from the soil"
+                ],
+                [
+                  "Stem",
+                  "Carries water to all parts"
+                ],
+                [
+                  "Leaf",
+                  "Makes food in sunlight"
+                ],
+                [
+                  "Bud",
+                  "Grows into a flower"
+                ],
+                [
+                  "Seed",
+                  "Grows into a new plant"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Leaves are called the ____ of the plant because they make its food.",
+              "a": [
+                "kitchen"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When leaves make food in sunlight, which gas do they give out?",
+              "opts": [
+                "Carbon dioxide",
+                "Oxygen",
+                "Smoke",
+                "Steam"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Pollution and soil",
+          [
+            {
+              "t": "match",
+              "p": "Match each cause to what it pollutes.",
+              "pairs": [
+                [
+                  "Smoke from factories",
+                  "Air"
+                ],
+                [
+                  "Liquid waste from industries",
+                  "Water"
+                ],
+                [
+                  "Chemical fertilisers",
+                  "Soil"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In our erosion test, which tray lost more soil? Why?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -395,19 +1115,89 @@
       "title": "Webs, balance and saving",
       "day": 5,
       "sections": [
-        ["A. Make the chains", [
-          {"t": "write", "p": "Put these in order to make a food chain: snake, grass, eagle, grasshopper, frog.", "lines": 1},
-          {"t": "write", "p": "Make a food chain of four links from what you can see near your home.", "lines": 2},
-          {"t": "mcq", "p": "Why does almost every food chain start with a green plant?", "opts": ["Plants are the biggest", "Only green plants make their own food from sunlight", "Animals like the taste", "Plants live longest"], "a": 1}
-        ]],
-        ["B. What happens next?", [
-          {"t": "write", "p": "In a village, people kill all the snakes because they are afraid. What may happen to the rats and to the farmers' grain?", "lines": 3},
-          {"t": "mcq", "p": "In the deer and tiger game, what happened when there were too many tigers?", "opts": ["The deer increased", "The tigers ate most deer, then went hungry and their numbers fell", "Nothing changed", "The grass disappeared"], "a": 1}
-        ]],
-        ["C. Saving water and forests", [
-          {"t": "table", "p": "Fill in from our brushing test.", "cols": ["Way of brushing", "Litres each time", "Litres a day for our family", "Litres in a year"], "rows": 2, "prefill": ["Tap running", "With a mug"]},
-          {"t": "sort", "p": "Sort these into saving water and wasting water.", "items": ["Watering plants with used vegetable water", "Leaving the tap running while soaping", "Collecting rain from the roof", "Washing the car with a pipe every day", "Fixing a leaking tap", "Throwing garbage in the pond"], "cats": ["Saving water", "Wasting or spoiling water"]}
-        ]]
+        [
+          "A. Make the chains",
+          [
+            {
+              "t": "write",
+              "p": "Put these in order to make a food chain: snake, grass, eagle, grasshopper, frog.",
+              "lines": 1
+            },
+            {
+              "t": "write",
+              "p": "Make a food chain of four links from what you can see near your home.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Why does almost every food chain start with a green plant?",
+              "opts": [
+                "Plants are the biggest",
+                "Only green plants make their own food from sunlight",
+                "Animals like the taste",
+                "Plants live longest"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What happens next?",
+          [
+            {
+              "t": "write",
+              "p": "In a village, people kill all the snakes because they are afraid. What may happen to the rats and to the farmers' grain?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In the deer and tiger game, what happened when there were too many tigers?",
+              "opts": [
+                "The deer increased",
+                "The tigers ate most deer, then went hungry and their numbers fell",
+                "Nothing changed",
+                "The grass disappeared"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Saving water and forests",
+          [
+            {
+              "t": "table",
+              "p": "Fill in from our brushing test.",
+              "cols": [
+                "Way of brushing",
+                "Litres each time",
+                "Litres a day for our family",
+                "Litres in a year"
+              ],
+              "rows": 2,
+              "prefill": [
+                "Tap running",
+                "With a mug"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into saving water and wasting water.",
+              "items": [
+                "Watering plants with used vegetable water",
+                "Leaving the tap running while soaping",
+                "Collecting rain from the roof",
+                "Washing the car with a pipe every day",
+                "Fixing a leaking tap",
+                "Throwing garbage in the pond"
+              ],
+              "cats": [
+                "Saving water",
+                "Wasting or spoiling water"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -416,19 +1206,65 @@
       "title": "Thinking about balance",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "fill", "p": "A leaking tap wastes one drop each second. If 20 drops make 1 ml, in one hour (3,600 seconds) it wastes ____ ml.", "a": ["180", "180 ml"]},
-          {"t": "write", "p": "Vultures eat dead animals. In India, vulture numbers fell steeply after the 1990s. What do you think happened to dead animals left in the open, and to stray dogs?", "lines": 3},
-          {"t": "mcq", "p": "In our rotting test, which object would last the longest in soil?", "opts": ["Banana peel", "Dry leaf", "Newspaper", "Plastic bag"], "a": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if there were no bacteria and fungi anywhere? What would the world look like after a few years?", "lines": 3},
-          {"t": "write", "p": "What if all the bees disappeared? Think about pollination and the fruits and vegetables we eat.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some scientists say wolves brought back Yellowstone's trees; others say bears, people and dry years mattered too. What would you need to measure to decide?", "lines": 4},
-          {"t": "write", "p": "Farmers use pesticides to save their crops; Rachel Carson showed some pesticides harm birds and fish. How could a farmer protect crops and the food chain too?", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A leaking tap wastes one drop each second. If 20 drops make 1 ml, in one hour (3,600 seconds) it wastes ____ ml.",
+              "a": [
+                "180",
+                "180 ml"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Vultures eat dead animals. In India, vulture numbers fell steeply after the 1990s. What do you think happened to dead animals left in the open, and to stray dogs?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In our rotting test, which object would last the longest in soil?",
+              "opts": [
+                "Banana peel",
+                "Dry leaf",
+                "Newspaper",
+                "Plastic bag"
+              ],
+              "a": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if there were no bacteria and fungi anywhere? What would the world look like after a few years?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if all the bees disappeared? Think about pollination and the fruits and vegetables we eat.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some scientists say wolves brought back Yellowstone's trees; others say bears, people and dry years mattered too. What would you need to measure to decide?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Farmers use pesticides to save their crops; Rachel Carson showed some pesticides harm birds and fish. How could a farmer protect crops and the food chain too?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -438,7 +1274,15 @@
       "title": "Soil erosion: bare soil or covered soil?",
       "day": 6,
       "question": "When rain falls on a slope, does plant cover stop the soil from washing away?",
-      "need": ["2 identical trays or shoe-box lids lined with plastic", "soil", "grass clumps, moss or a thick layer of fallen leaves", "a brick to prop the trays", "2 steel bowls", "a mug with holes in its bottom or a watering can", "2 mugs of water"],
+      "need": [
+        "2 identical trays or shoe-box lids lined with plastic",
+        "soil",
+        "grass clumps, moss or a thick layer of fallen leaves",
+        "a brick to prop the trays",
+        "2 steel bowls",
+        "a mug with holes in its bottom or a watering can",
+        "2 mugs of water"
+      ],
       "steps": [
         "Fill both trays with the same amount of soil and press it down.",
         "Leave tray A bare. Cover tray B with grass clumps or a thick layer of leaves pressed into the soil.",
@@ -458,7 +1302,14 @@
       "title": "What rots? The rotting bottle",
       "day": 1,
       "question": "Which kinds of waste break down in soil into compost, and which do not?",
-      "need": ["a big cut plastic bottle or pot", "garden soil", "water", "a banana peel, a vegetable peel, a dry leaf, a piece of newspaper, a piece of plastic bag, a metal bottle cap", "a cloth cover", "earthworms if possible"],
+      "need": [
+        "a big cut plastic bottle or pot",
+        "garden soil",
+        "water",
+        "a banana peel, a vegetable peel, a dry leaf, a piece of newspaper, a piece of plastic bag, a metal bottle cap",
+        "a cloth cover",
+        "earthworms if possible"
+      ],
       "steps": [
         "Fill the bottle with damp soil.",
         "Bury each object near the side of the bottle so it can be seen, about 3 cm deep.",
@@ -478,7 +1329,14 @@
       "title": "Bubbles from a leaf in sunlight",
       "day": 3,
       "question": "Do green leaves give out a gas when they are in sunlight?",
-      "need": ["2 fresh soft green leaves (spinach or tulsi)", "2 clear glasses", "water", "a pinch of baking soda for each glass", "a sunny place and a dark cupboard", "a magnifying glass (optional)"],
+      "need": [
+        "2 fresh soft green leaves (spinach or tulsi)",
+        "2 clear glasses",
+        "water",
+        "a pinch of baking soda for each glass",
+        "a sunny place and a dark cupboard",
+        "a magnifying glass (optional)"
+      ],
       "steps": [
         "Fill both glasses to the top with water and stir a pinch of baking soda into each.",
         "Push one leaf under the water in each glass.",
@@ -497,7 +1355,13 @@
       "title": "How much water does brushing take?",
       "day": 7,
       "question": "How much water can we save by brushing with a mug instead of a running tap?",
-      "need": ["a bucket", "a mug", "a 1-litre bottle or measuring jug", "a toothbrush and toothpaste", "a timer"],
+      "need": [
+        "a bucket",
+        "a mug",
+        "a 1-litre bottle or measuring jug",
+        "a toothbrush and toothpaste",
+        "a timer"
+      ],
       "steps": [
         "Put the bucket under the tap.",
         "Brush for 2 minutes with the tap running into the bucket the whole time.",
@@ -519,7 +1383,12 @@
       "title": "Bird water bowl and visit chart",
       "day": 2,
       "mins": 14,
-      "need": ["a shallow clay dish or the cut bottom of a plastic bottle", "a flat stone", "clean water", "paper for a chart"],
+      "need": [
+        "a shallow clay dish or the cut bottom of a plastic bottle",
+        "a flat stone",
+        "clean water",
+        "paper for a chart"
+      ],
       "steps": [
         "Choose a shallow dish about 3 cm deep.",
         "Put a flat stone in the middle for small birds and insects to stand on.",
@@ -535,7 +1404,11 @@
       "title": "String food web",
       "day": 4,
       "mins": 15,
-      "need": ["12 cards: Sun, grass, neem tree, grasshopper, caterpillar, rat, frog, sparrow, snake, mongoose, eagle, bacteria and fungi", "a long ball of wool or string", "scissors"],
+      "need": [
+        "12 cards: Sun, grass, neem tree, grasshopper, caterpillar, rat, frog, sparrow, snake, mongoose, eagle, bacteria and fungi",
+        "a long ball of wool or string",
+        "scissors"
+      ],
       "steps": [
         "Lay the cards in a big circle on the floor.",
         "Join the Sun to the grass and the neem tree with string.",
@@ -590,13 +1463,37 @@
     }
   ],
   "check": [
-    {"q": "Name four useful animals and what each gives or does for us.", "a": "For example: cow or buffalo, milk and dung manure; honeybee, honey and wax; sheep, wool; silkworm, silk; bullock, ploughing; earthworm, makes soil fertile; dog, guards the house."},
-    {"q": "How should we care for domestic and wild animals?", "a": "Keep domestic animals in a clean, airy place with good food and treatment when ill, and vaccinate pets against rabies. Do not tease, hurt, cage or kill wild animals, and give birds water."},
-    {"q": "Why are leaves called the kitchen of the plant?", "a": "Because leaves make the plant's food from carbon dioxide and water using sunlight, and give out oxygen while doing it."},
-    {"q": "What is a food chain? Give an example. What is a food web?", "a": "The order in which one living thing is eaten by another, starting with a green plant, such as grass, grasshopper, frog, snake, eagle. A food web is many food chains joined together."},
-    {"q": "What would happen if all the frogs disappeared from a pond area?", "a": "Insects and mosquitoes would increase, harming crops and spreading malaria; snakes and eagles would have less food and would have to look for rats and small birds; the whole food web would be disturbed."},
-    {"q": "Rain falls on two trays of soil: one bare, and one covered with grass. What would you expect to happen, and why?", "a": "The bare soil washes away and makes muddy water. The soil covered by grass loses much less, because the plants and their roots hold the fertile top soil in place."},
-    {"q": "Name one cause each of air, water and soil pollution.", "a": "Air: smoke from factories, vehicles or burning garbage. Water: dirty water from factories, garbage in ponds. Soil: chemical fertilisers and pesticides, plastic."},
-    {"q": "Give three ways to save water at home.", "a": "Brush and bathe with a mug, water plants with used water (without soap), fix leaking taps, collect rainwater from the roof, never throw garbage into ponds."}
+    {
+      "q": "Name four useful animals and what each gives or does for us.",
+      "a": "For example: cow or buffalo, milk and dung manure; honeybee, honey and wax; sheep, wool; silkworm, silk; bullock, ploughing; earthworm, makes soil fertile; dog, guards the house."
+    },
+    {
+      "q": "How should we care for domestic and wild animals?",
+      "a": "Keep domestic animals in a clean, airy place with good food and treatment when ill, and vaccinate pets against rabies. Do not tease, hurt, cage or kill wild animals, and give birds water."
+    },
+    {
+      "q": "Why are leaves called the kitchen of the plant?",
+      "a": "Because leaves make the plant's food from carbon dioxide and water using sunlight, and give out oxygen while doing it."
+    },
+    {
+      "q": "What is a food chain? Give an example. What is a food web?",
+      "a": "The order in which one living thing is eaten by another, starting with a green plant, such as grass, grasshopper, frog, snake, eagle. A food web is many food chains joined together."
+    },
+    {
+      "q": "What would happen if all the frogs disappeared from a pond area?",
+      "a": "Insects and mosquitoes would increase, harming crops and spreading malaria; snakes and eagles would have less food and would have to look for rats and small birds; the whole food web would be disturbed."
+    },
+    {
+      "q": "Rain falls on two trays of soil: one bare, and one covered with grass. What would you expect to happen, and why?",
+      "a": "The bare soil washes away and makes muddy water. The soil covered by grass loses much less, because the plants and their roots hold the fertile top soil in place."
+    },
+    {
+      "q": "Name one cause each of air, water and soil pollution.",
+      "a": "Air: smoke from factories, vehicles or burning garbage. Water: dirty water from factories, garbage in ponds. Soil: chemical fertilisers and pesticides, plastic."
+    },
+    {
+      "q": "Give three ways to save water at home.",
+      "a": "Brush and bathe with a mug, water plants with used water (without soap), fix leaking taps, collect rainwater from the roof, never throw garbage into ponds."
+    }
   ]
 }

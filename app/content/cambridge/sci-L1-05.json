@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Pushes and pulls",
   "source": "Cambridge Primary Science Learner's Book 1 (Cambridge University Press, 2014), Unit 5 'Pushes and pulls' (pages 42–51)",
-  "summary": "Your child explores the many ways we move (swinging, running, jumping, turning), finds out that a push or a pull makes things move, and makes a push or pull toy. They spot pushes and pulls in machines and around the home, find out why some things do not move when pushed, and learn that pushes and pulls can make things go faster, go slower, change direction and stop. Simple tests with ramps, a balloon rocket and a rubber-band 'pull meter' show the ideas in action.",
+  "summary": "The book teaches your child the many ways we move, and that a push or a pull makes things move. It shows pushes and pulls in toys, machines and around the home, why some things do not move, and how pushes and pulls make things go faster, slower, turn and stop. It uses a playground, a toy your child makes, a ball game and simple tests.",
   "goals": [
     "By the end your child can name and show different ways of moving: swinging, running, jumping, turning, sliding, rolling.",
     "By the end your child can say whether a push or a pull is used to move a toy, open a door, ride a bicycle or move a cart.",
@@ -98,7 +98,52 @@
         "a park or play area",
         "a phone camera (optional)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 42-43",
+      "book": "Page 42 shows children moving in a playground. Activity 5.1 on page 43 asks your child to find different ways to move at a playground.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Move like...",
+          "mins": 5,
+          "why": "Your child uses their whole body to show different ways of moving, which helps them remember the words.",
+          "steps": [
+            "Call out and let your child act: \"Move like a snake! A kangaroo! A ceiling fan! A cheetah! A jhoola!\"",
+            "Ask: \"Which one was the fastest? Which one stayed in one place?\" Turning on the spot stays in one place."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How are the children in the picture moving? Who is pushing? Who is pulling?\"",
+          "when": "Looking at page 42.",
+          "why": "Your child names ways of moving and starts to tell pushes from pulls.",
+          "good": "\"The mother pushes the swing. The boy pulls the toy car. The girl pushes the roundabout.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child tries different ways of moving and says in a sentence how they are moving."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you jumped, what did your legs do to the ground? When you climbed, did your arms push or pull?\"",
+          "when": "On the way home from the playground.",
+          "why": "Your child links every way of moving to a push or a pull.",
+          "good": "\"My legs pushed down on the ground, and I went up.\" \"My arms pulled.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How can you make the swing go higher without anyone pushing you?\"",
+          "when": "While on the swing.",
+          "why": "Your child learns that your own body can make the pushes and pulls that move you.",
+          "good": "\"Kick my legs forward and lean back at the right time.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -135,7 +180,42 @@
         "2 chairs",
         "clothes pegs and a tape measure"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 43",
+      "book": "A photo on page 43 asks how an astronaut moves in space.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is the astronaut moving? Why is moving in space hard?\"",
+          "when": "Looking at the astronaut photo on page 43.",
+          "why": "Your child learns that in a spaceship going round the Earth, things float and do not fall to the floor.",
+          "good": "\"She is floating. She pushes on the wall or pulls on a handle.\"",
+          "next": "Say that astronauts push off a wall and keep drifting until they grab something to stop."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you were floating in a spaceship and wanted to go to the window, what would you do? How would you stop?\"",
+          "why": "Your child uses a push to start moving and a pull to stop, in a place where nothing slows you down.",
+          "good": "\"Push off the opposite wall. Grab a handle to stop.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees that air pushed out of a balloon pushes the balloon the other way."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Kalpana Chawla grew up in Karnal and became the first woman born in India to go into space. In space, if you push off a wall you keep floating until you hit something. On Earth, if you push a toy car it stops. What is different on Earth that stops the car?\"",
+          "why": "Kalpana Chawla studied aeronautical engineering in Chandigarh and flew on the space shuttle Columbia in 1997. Your child learns that on Earth something works against moving things, and thinks about what it could be.",
+          "good": "Any guess with a reason, such as \"the floor rubs against it\".",
+          "next": "Let them guess. This idea comes back later when you test surfaces."
+        }
+      ]
     },
     {
       "n": 3,
@@ -177,6 +257,43 @@
           "task": "Collect a small box, 4 bottle caps, 2 straws and 2 skewers; make holes in the bottle caps with a heated nail or a sharp tool",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 44-45",
+      "book": "Page 44 shows toys that are pushed or pulled. Activity 5.2 on page 45 asks your child to make a push or pull toy.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which toys do you pull? Which toys do you push?\"",
+          "when": "Looking at the four toys on page 44.",
+          "why": "Your child sorts what they see into pushes and pulls.",
+          "good": "\"The giraffe and the train are pulled with strings. The truck is pushed with its handle.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Toy box sort",
+          "mins": 7,
+          "need": "Your child's toys: a ball, a toy car, a lattu, a kite, a yo-yo, a skipping rope",
+          "why": "Your child learns that some toys need both a push and a pull.",
+          "steps": [
+            "Your child moves each toy and says \"push\", \"pull\" or \"both\". Make three piles.",
+            "Talk about the tricky ones: a lattu is pulled by its string to make it spin, a kite is pulled by the string and pushed by the wind, and a ball can be kicked or rolled back with a hand."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child builds a toy that moves with a push or a pull, which shows what they have learned."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A yo-yo is pulled up by the string and pulled down by its own weight. What is pulling it down?\"",
+          "why": "Your child learns that a pull can come from the Earth too, and not only from a hand or string.",
+          "good": "\"The Earth pulls everything down.\""
+        }
       ]
     },
     {
@@ -207,7 +324,46 @@
         "sticky notes or coins",
         "a tape measure"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 45",
+      "book": "Page 45 asks your child to finish the toy and say how it moves.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you make your toy move? What happens if you pull harder?\"",
+          "when": "Finishing and testing the toy.",
+          "why": "Your child describes how a push or a pull makes the toy move and what a bigger one does.",
+          "good": "\"I pull the string and the car comes towards me. If I pull harder it goes faster.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you push a pull toy with its string?\"",
+          "why": "Your child learns that strings can only pull.",
+          "good": "\"No. The string goes floppy.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that a bigger push makes a car go faster and further, and keeps the test fair by changing only the push."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should we use the same car and the same floor every time?\"",
+          "why": "Your child learns that a fair test changes only one thing.",
+          "good": "\"So the only difference is the push.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you let the car go with no push, why does it still move down the ramp?\"",
+          "why": "The Earth pulls everything down, and on a slope part of that pull points along the ramp. Your child learns that pulls can happen without anyone touching the car. A steeper ramp makes the car faster.",
+          "good": "\"The Earth pulls it down.\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -245,6 +401,35 @@
         {
           "task": "Write 10 sticky notes each of PUSH, PULL and BOTH",
           "when": "morning"
+        }
+      ],
+      "pages": "Pages 46-47",
+      "book": "Page 46 shows a bulldozer and asks what other machines push or pull. Activity 5.3 on page 47 asks your child to label things that can be pushed or pulled.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Push or pull? A JCB digger, a tractor with a trolley, a crane, a road roller, a train engine, a bullock cart, a thela.\"",
+          "why": "Your child decides whether familiar machines push or pull.",
+          "good": "\"The JCB pushes soil. The tractor and the train engine pull. The crane pulls up. The roller pushes the tar flat. The bullocks pull the cart. The seller pushes the thela.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child guesses and then checks whether things at home are pushed or pulled, and counts how many of each."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A main door opens with a push from one side and a pull from the other. Why do some doors say 'push' and some say 'pull'?\"",
+          "why": "Your child learns that the direction of the push or pull depends on where the hinge is and which side you stand on.",
+          "good": "\"It depends which way the door opens.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
         }
       ]
     },
@@ -286,7 +471,46 @@
         "a dupatta or rope",
         "a towel"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 47",
+      "book": "A photo on page 47 shows a huge boulder and asks why some things do not move when you push them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do some things not move when you push them?\"",
+          "when": "Looking at the boulder. Let your child try pushing a wall.",
+          "why": "Your child learns that to move something your push must be bigger than whatever holds it back.",
+          "good": "\"It is too heavy, my push is too small, or it is stuck in the ground.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child feels that heavier things need a bigger push to start moving."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tug of war",
+          "mins": 7,
+          "need": "A dupatta or thick rope",
+          "why": "Your child feels what happens when two pulls are the same size and when one is bigger.",
+          "steps": [
+            "Play you against your child (pull gently, then let them win), then your child and a sibling against you.",
+            "Ask: \"When we both pulled the same amount, what happened?\" Nobody moved.",
+            "Ask: \"What if two people pull together on one side?\" A bigger pull, so they win."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How did people long ago move huge stones for temples and forts? Why do wheels make pushing easier?\"",
+          "why": "People put logs underneath as rollers and pulled with ropes, elephants or many people together. Your child learns that things roll instead of rubbing along the ground.",
+          "good": "\"Many people pulled together, or put logs under it.\"",
+          "next": "Ask how people today move something heavy like a stuck car: more people, a crane, a jack or wheels."
+        }
+      ]
     },
     {
       "n": 7,
@@ -321,7 +545,42 @@
         "a marble",
         "a smooth floor and a carpet or mat"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 48-49",
+      "book": "Page 48 shows a child on roller skates being pulled along and asks what will happen. Activity 5.4 on page 49 asks how to make a ball go faster, slower, a different way and stop.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Adjo is being pulled along on roller skates. What is going to happen? How can he turn?\"",
+          "when": "Looking at page 48.",
+          "why": "Your child predicts how a pull can speed something up, and how a push or pull to one side changes where it goes.",
+          "good": "\"He will go faster. If his friend lets go he will slow down. He can turn if his friend pulls him to one side.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child uses pushes and pulls to make a ball go faster, slower, a different way and stop."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is each child doing with the ball? Is it a push to go, to change direction, or to stop?\"",
+          "when": "Looking at the four pictures at the bottom of page 49.",
+          "why": "Your child links kicking, heading, catching and throwing to the effect of the push.",
+          "good": "\"Kicking makes it go faster. Heading changes direction. Catching stops it.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Long ago people thought that a moving thing stops by itself unless something keeps pushing it. Galileo found that the smoother he made the surface, the further a ball rolled. What would happen on a perfectly smooth surface?\"",
+          "why": "Many people followed the Greek thinker Aristotle for almost 2,000 years. Galileo rolled balls on slopes and said a ball on a perfectly smooth flat surface would keep rolling for ever, and stops only because something rubs against it. Your child learns that a careful test can show something hidden.",
+          "good": "Any answer with a reason, such as \"it would keep rolling\".",
+          "next": "Roll a marble on a smooth tile and on a mat. Ask: \"Where did it roll further? What stopped it?\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -357,7 +616,46 @@
         "a towel, doormat, sandpaper or jute mat, newspaper and talcum powder",
         "Worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 48-49",
+      "book": "The book says a push or a pull can make things go slower and stop. This part tests what slows things down.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures how big a pull is needed on different surfaces and learns that rough surfaces slow things more."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did you need the biggest pull? Where was it easiest?\"",
+          "why": "Your child links the result to how rough the surface is.",
+          "good": "\"On the rough doormat. On the smooth or powdered surface.\"",
+          "next": "Say that the rubbing that stops things sliding is called friction, and rough surfaces have more of it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Which side of the pencil box needs a bigger pull, the big flat side or the narrow side? Why do you think so?\"",
+          "why": "Leonardo da Vinci noticed around 1500, and Guillaume Amontons found again in 1699, that the pull needed does not depend on how much area is touching. Your child tests this surprising idea themselves.",
+          "good": "Any guess with a reason. Usually the pull is about the same.",
+          "next": "Ask: \"If you got a different result from Amontons, what could you check before saying he was wrong?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Friction rubs and slows things. Where is friction useful?\"",
+          "why": "Friction lets our feet and tyres grip the ground and lets brakes stop a bicycle. Your child learns that it helps as well as slows.",
+          "good": "\"Walking without slipping. Brakes on a cycle.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 9,
@@ -388,7 +686,40 @@
         "Learner's Book pages 50–51",
         "Worksheet ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 50-51",
+      "book": "The Check your progress pages ask your child whether people are pushing or pulling, how people are moving, and how to make a bicycle go faster, slow down and turn.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How are these people moving? Can you find turning, swinging, pushing and pulling?\"",
+          "when": "Question 3 on page 51.",
+          "why": "Your child names the movements in new pictures.",
+          "good": "\"The dancer is turning. The horse is pulling the tonga. The person on the rope is swinging. The wheelchair racer is pushing the wheels.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can Chipo go faster on the bicycle? How can Vishni slow down? How can they turn?\"",
+          "when": "Question 4 on page 51.",
+          "why": "Your child uses push and pull to explain going faster, slowing and turning.",
+          "good": "\"Push harder on the pedals. Squeeze the brakes. Push one side of the handlebars and pull the other.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if the man stopped pushing the swing?\"",
+          "when": "Question 2 on page 50.",
+          "why": "Your child predicts that without a push the swing slows and stops.",
+          "good": "\"The swing would go less high and stop.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "n": 10,
@@ -417,7 +748,51 @@
       "need": [
         "the push or pull toy, ramp, toy car, ball and balloon rocket"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The unit ends with a check. These items bring the main ideas together.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Push-pull charades",
+          "mins": 7,
+          "why": "Your child shows push and pull with their body and says which one it is.",
+          "steps": [
+            "Take turns acting without words: drawing water from a well (pull), closing the fridge (push), flying a kite (pull), pushing a cycle uphill (push), kneading atta (push), opening an umbrella (push), skipping (both).",
+            "The other player guesses the action and says \"push\" or \"pull\"."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "need": "The toy, the ramp, a ball",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher. In 5 minutes they teach ways of moving, push and pull, how a bigger push makes things go faster and further, how pushes and pulls make things slow, turn and stop, and why rough surfaces slow things down.",
+            "Ask: \"Why can't I move the almirah on my own?\" and \"How does a cricket fielder stop the ball?\"",
+            "They set up the balloon rocket again and explain it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "Ask these one at a time, without the book: \"Name a push and a pull. What does a bigger push do? How do you stop a ball? What slows things down on rough ground?\"",
+          "why": "Your child recalls the main ideas from memory.",
+          "next": "For any miss, act it out with a ball or the toy, then ask again in different words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Aristotle saw that things stop when you stop pushing them, and it seemed obvious. Galileo found something hidden. What did he change in his tests to find it? What would you use to make a marble roll as far as possible?\"",
+          "why": "Your child thinks about how an idea that seems obvious can be changed by a careful test, and what makes things roll further.",
+          "good": "\"A smoother surface, a slope.\"",
+          "next": "Do not give an answer. Let them try rolling different things."
+        }
+      ]
     }
   ],
   "worksheets": [

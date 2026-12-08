@@ -6,7 +6,7 @@
   "n": 11,
   "title": "National Identity",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 11 (pages 142–151), 2016",
-  "summary": "India is a country of many religions, languages, foods and festivals, held together by shared national symbols. Your child learns about the Tricolour and how to respect it, the Lion Capital of Ashoka and 'Satyamev Jayate', the rupee symbol, the tiger, peacock, lotus and hockey, the national anthem and national song, and the three national days. Along the way they measure and build a flag, test why lotus-family leaves stay clean, see how peacock feathers make colour without blue paint, and check facts, such as whether India really has an official national game.",
+  "summary": "The book teaches the symbols that hold India together: the Tricolour and how to respect it, the Lion Capital and Satyamev Jayate, the rupee sign, the tiger, peacock, lotus and hockey, the anthem and national song, and the three national days. It uses reading aloud, \"Let's see\" questions, a revision list and an exercise.",
   "goals": [
     "By the end your child can describe the national flag exactly (3:2 ratio, saffron, white and green bands, a navy-blue Ashoka Chakra with 24 spokes), say what each part stands for, and list the main rules for respecting it.",
     "By the end your child can describe the national emblem from the Sarnath Lion Capital, explain 'Satyamev Jayate' and where it comes from, and recognise the ₹ symbol.",
@@ -16,18 +16,54 @@
     "By the end your child can check a claim (like 'hockey is our official national game') against evidence, and discuss people whose role in our national story was overlooked or argued about."
   ],
   "words": [
-    ["national identity", "the things that a whole country shares and that show who we are as a nation, like the flag, the anthem and the Constitution"],
-    ["Tricolour", "our national flag, called Tiranga, with three colours: saffron, white and green"],
-    ["Ashoka Chakra", "the navy-blue wheel with 24 spokes in the middle of the flag, taken from Emperor Ashoka's pillar"],
-    ["half mast", "flying the flag partway down the pole to show sadness when an important person dies"],
-    ["emblem", "an official sign of a country; India's emblem is the Lion Capital of Ashoka from Sarnath"],
-    ["Satyamev Jayate", "a Sanskrit line from the Mundaka Upanishad meaning 'truth alone triumphs'"],
-    ["anthem", "a country's official song, sung on special occasions; ours is 'Jana Gana Mana'"],
-    ["Constitution", "the book of the most important rules of a country, saying how it is governed and what rights people have"],
-    ["Republic", "a country where the head of state is chosen, not a king or queen; India became a republic on 26 January 1950"],
-    ["endangered", "in danger of disappearing for ever because very few are left in the wild"],
-    ["pugmark", "the footprint of a big cat such as a tiger"],
-    ["patriotism", "love for and pride in one's country"]
+    [
+      "national identity",
+      "the things that a whole country shares and that show who we are as a nation, like the flag, the anthem and the Constitution"
+    ],
+    [
+      "Tricolour",
+      "our national flag, called Tiranga, with three colours: saffron, white and green"
+    ],
+    [
+      "Ashoka Chakra",
+      "the navy-blue wheel with 24 spokes in the middle of the flag, taken from Emperor Ashoka's pillar"
+    ],
+    [
+      "half mast",
+      "flying the flag partway down the pole to show sadness when an important person dies"
+    ],
+    [
+      "emblem",
+      "an official sign of a country; India's emblem is the Lion Capital of Ashoka from Sarnath"
+    ],
+    [
+      "Satyamev Jayate",
+      "a Sanskrit line from the Mundaka Upanishad meaning 'truth alone triumphs'"
+    ],
+    [
+      "anthem",
+      "a country's official song, sung on special occasions; ours is 'Jana Gana Mana'"
+    ],
+    [
+      "Constitution",
+      "the book of the most important rules of a country, saying how it is governed and what rights people have"
+    ],
+    [
+      "Republic",
+      "a country where the head of state is chosen, not a king or queen; India became a republic on 26 January 1950"
+    ],
+    [
+      "endangered",
+      "in danger of disappearing for ever because very few are left in the wild"
+    ],
+    [
+      "pugmark",
+      "the footprint of a big cat such as a tiger"
+    ],
+    [
+      "patriotism",
+      "love for and pride in one's country"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -69,8 +105,75 @@
           "do": "Ask: 'It is only a piece of cloth. Why do people feel proud or sad when they see it?' Good answers: 'It stands for all the people of the country', 'soldiers protect it', 'it reminds us of the freedom struggle'. Ask: 'When an Indian athlete wins a medal and the flag goes up, how do people feel?' Put your child's flag on the wall where it will stay clean."
         }
       ],
-      "need": ["Textbook pages 142–143", "a ruler, pencil, white chart paper", "saffron, green and blue crayons or paint", "a sheet of white paper for the chakra, scissors, glue"],
-      "prep": []
+      "need": [
+        "Textbook pages 142–143",
+        "a ruler, pencil, white chart paper",
+        "saffron, green and blue crayons or paint",
+        "a sheet of white paper for the chakra, scissors, glue"
+      ],
+      "prep": [],
+      "pages": "Pages 142–143",
+      "book": "Explains what national identity is and describes the flag, its colours and its 24-spoke wheel.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of three people you know from different parts of India. What is different about them? What do we all share?\"",
+          "why": "Your child notices how different people in India are, and that one flag, one Constitution and one rupee are shared by everyone.",
+          "good": "Language, food, clothes and festivals differ. The flag, the rupee, the anthem and the Constitution are shared.",
+          "next": "Say: \"These shared things are our national identity.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do saffron, white and green stand for? How many spokes does the wheel have, and where is it from?\"",
+          "why": "Your child can say what each colour and the wheel stand for, without looking at the book.",
+          "good": "Saffron: giving things up for others. White: peace and truth. Green: greenery, prosperity and faith. 24 spokes, from Ashoka's pillar.",
+          "next": "Tell them the wheel's official colour is navy blue."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Measuring a 3:2 flag and folding 24 spokes shows your child exactly how the flag is made, and uses ratio in a real task."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a flag is 3 metres long, how high should it be?\"",
+          "why": "Your child uses the 3:2 ratio on a new size, which shows they understand it and did not just copy it.",
+          "good": "\"2 metres.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"It is only a piece of cloth. Why do people feel proud or sad when they see it?\"",
+          "why": "A flag is cloth and dye, yet it moves people. Your child thinks about how a symbol gets its power from what people remember.",
+          "good": "\"It stands for all of us\", \"it reminds us of the freedom struggle\", \"soldiers protect it\".",
+          "next": "Ask: \"Would a flag mean anything if nobody remembered what it stands for?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think every country has a different flag? Why might a country change its flag over the years?\"",
+          "why": "Your child sees that a flag is chosen by people and can change when a country's ideas change or when it wants to include more people.",
+          "good": "\"So we can tell countries apart\", \"to include more people\", \"because ideas change\".",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Meet Pingali Venkayya",
+          "mins": 8,
+          "why": "Your child learns that the flag was shaped by many hands, and that one teacher from Andhra Pradesh, whom few people remember, began the design.",
+          "steps": [
+            "Tell the story: Pingali Venkayya (1876–1963) was a teacher and freedom fighter from Andhra Pradesh. He studied flags from many countries and wrote a booklet of flag designs for India.",
+            "In 1921 he showed Mahatma Gandhi a red and green flag. White and a spinning wheel were added later. In 1931 Congress adopted a saffron, white and green flag with a spinning wheel. In July 1947 the wheel was replaced with the Ashoka Chakra.",
+            "Ask: \"The flag changed several times. Is it still Venkayya's flag if other people changed it? Who should get credit for a design that many people improve?\" Do not give an answer. There are good reasons on both sides."
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -108,8 +211,83 @@
           "do": "Put the flag from Day 1 next to a coin with the emblem. Ask: 'Where else have you seen this 24-spoke wheel?' (In the middle of the flag, and at the base of the Lion Capital.) Ask: 'The book says the wheel tells us to keep moving forward. What is one way you want to keep moving forward this year?'"
         }
       ],
-      "need": ["Textbook pages 143–144", "coins and notes of different values", "a passport, Aadhaar letter, certificate or postage stamp", "a magnifying glass", "paper and pencils", "the flag from Day 1"],
-      "prep": []
+      "need": [
+        "Textbook pages 143–144",
+        "coins and notes of different values",
+        "a passport, Aadhaar letter, certificate or postage stamp",
+        "a magnifying glass",
+        "paper and pencils",
+        "the flag from Day 1"
+      ],
+      "prep": [],
+      "pages": "Pages 143–144",
+      "book": "Lists the rules for respecting the flag, then describes the national emblem, its motto and the rupee symbol.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Right or wrong? Respecting the flag",
+          "mins": 7,
+          "why": "Your child learns the rules of flag respect by judging real situations and giving a reason for each.",
+          "steps": [
+            "Say each situation. Your child says \"right\" or \"wrong\" and why.",
+            "Flying a torn flag: wrong. Saffron at the bottom: wrong, saffron is always on top. Folding it neatly after taking it down: right.",
+            "A flag as a tablecloth or handkerchief: wrong. A flag at half mast: right, it shows national mourning when an important person dies. A paper flag left on the road after 15 August: wrong, pick it up and keep it or dispose of it with respect.",
+            "Tell them that insulting the flag is an offence under Indian law."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The emblem has four lions. How many can you see from one side? Which animals are on the base, and in which directions?\"",
+          "why": "Your child looks closely at a picture and works out what is hidden: four lions stand back to back, so only three show.",
+          "good": "Three lions are visible. Elephant in the east, bull in the west, lion in the north, horse in the south, with wheels between them.",
+          "next": "Show a coin and point to the base."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the words under the emblem say? What do they mean, and where do they come from?\"",
+          "why": "Your child learns the motto and its source, which is an ancient Indian text.",
+          "good": "\"Satyamev Jayate\": truth alone triumphs. It is from the Mundaka Upanishad.",
+          "next": "Tell them the real Lion Capital was carved about 2,250 years ago in Emperor Ashoka's time and can be seen in the museum at Sarnath, near Varanasi."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Emblem hunt on money and papers",
+          "mins": 9,
+          "need": "Coins, notes, a passport or Aadhaar letter, a magnifying glass",
+          "why": "Your child finds the emblem in everyday objects, and sees how many languages one banknote carries.",
+          "steps": [
+            "Collect coins and notes of different values, and a passport, Aadhaar letter, school certificate or stamp.",
+            "With a magnifying glass, find the Lion Capital and the words Satyamev Jayate on each.",
+            "On a note, find Gandhiji's picture, the ₹ symbol and the amount written in many Indian languages on the back panel.",
+            "Ask: \"Count how many languages you can find. Why would the government print so many?\" (So people across India can read it.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The story of the ₹ symbol",
+          "mins": 10,
+          "why": "Your child learns that a young design teacher won an open competition, and that a symbol is a design with a reason behind every line.",
+          "steps": [
+            "Tell the story: in 2010 the government held an open competition for a rupee symbol. D. Udaya Kumar, then a young design teacher, won, and his design was adopted on 15 July 2010.",
+            "It joins the Devanagari letter ra and the Roman letter R. The two lines at the top look like the flag and an equals sign.",
+            "Your child practises writing ₹, then designs a symbol for their family or school and explains what each part stands for, as with the flag colours."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where else have you seen the 24-spoke wheel? The book says it tells us to keep moving forward. What is one way you want to keep moving forward this year?\"",
+          "why": "Your child sees one symbol appear in many places, and links an old symbol to their own goals.",
+          "good": "The middle of the flag and the base of the Lion Capital. Any personal goal is a good answer.",
+          "next": "Put the flag from the activity next to a coin with the emblem.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -150,8 +328,92 @@
           "do": "Ask your child where they have seen peacocks in stories, art or religion: Lord Krishna's peacock feather, Kartikeya (Murugan) riding a peacock, the Mughal Peacock Throne, peacocks on saris, rangoli and temple walls. Tell them the book says the peacock has a special place in our literature and folk tales. Ask: 'Why might a country choose a bird that appears in so many stories?'"
         }
       ],
-      "need": ["Textbook page 144", "3 trays or plates with dry sand or atta, damp soil and wet mud", "a ruler", "a peacock feather (bought, not taken from a bird)", "a magnifying glass, a bright light", "a phone to look up two tiger photos"],
-      "prep": [{"task": "Buy or borrow a peacock feather; collect sand or soil for the trays", "when": "2 days before"}]
+      "need": [
+        "Textbook page 144",
+        "3 trays or plates with dry sand or atta, damp soil and wet mud",
+        "a ruler",
+        "a peacock feather (bought, not taken from a bird)",
+        "a magnifying glass, a bright light",
+        "a phone to look up two tiger photos"
+      ],
+      "prep": [
+        {
+          "task": "Buy or borrow a peacock feather; collect sand or soil for the trays",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 144",
+      "book": "Describes the tiger as our national animal and the peacock as our national bird, and says both are protected by law.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does a tiger help the forest? Is it allowed to hunt tigers or peacocks?\"",
+          "why": "Your child understands that tigers keep the forest in balance, and that hunting them is a crime under the Wildlife Protection Act.",
+          "good": "Tigers hunt deer and wild pigs, so forests are not over-grazed. Protecting tigers protects the whole forest, its rivers and all who live there. Hunting is a crime.",
+          "next": "Add: the tiger became our national animal in 1973, when Project Tiger began, and the peacock became national bird in 1963. The 2022 count found at least 3,167 tigers, about three-quarters of all wild tigers in the world."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that a footprint depends on the ground as well as the foot, so counting tigers by prints is not reliable."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If forest guards counted tigers only by looking at footprints, what mistakes could they make?\"",
+          "why": "Your child uses what they saw in the experiment to see why one print cannot say which tiger left it.",
+          "good": "The same tiger can leave different prints on different ground, so one tiger could be counted twice, or two tigers as one.",
+          "next": "Say that scientists now tell tigers apart by their stripes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out that a peacock feather's blue and green are made by tiny structures that bend light, not by paint."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the peacock dance and spread his tail in the rainy season?\"",
+          "why": "Your child links a peacock's display to the breeding season.",
+          "good": "To attract peahens.",
+          "next": "Add that scientists still argue about what peahens look for. Some studies found that males with more eye-spots were chosen more, and others found no clear link.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Ullas Karanth and counting tigers",
+          "mins": 9,
+          "why": "Your child learns that even official numbers must be checked, and that a scientist from Karnataka showed a better way.",
+          "steps": [
+            "Tell the story: for decades India counted tigers mainly from tracings of pugmarks. From the 1990s, K. Ullas Karanth, a wildlife scientist from Karnataka, argued with careful studies that this could not tell individual tigers apart.",
+            "He used hidden cameras that switch on with movement, in forests such as Nagarahole. He told each tiger apart by their stripes and estimated numbers with statistics.",
+            "In 2005 it was found that Sariska Tiger Reserve had no tigers left, though official counts had shown some.",
+            "Show two tiger photos online and ask your child to compare the stripes.",
+            "Ask: \"What should we learn about checking numbers, even when they come from officials?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The tiger doesn't know they are our national animal. Does a symbol belong to the animal, or to the people who chose it?\"",
+          "why": "Your child thinks about who a symbol really serves, and whether choosing a tiger changed anything for tigers.",
+          "good": "Reasons on both sides are good: it changed tigers' lives through protection, or it only changed how people feel.",
+          "next": "Do not give an answer. Ask: \"Did the choice change the tigers' lives? How?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where have you seen peacocks in stories, art or religion? Why might a country choose a bird that appears in so many stories?\"",
+          "why": "Your child links the national bird to the family's own culture and sees why a symbol is often one that people already love.",
+          "good": "Krishna's feather, Kartikeya (Murugan) on a peacock, the Mughal Peacock Throne, saris, rangoli, temple walls.",
+          "next": "Add that the tiger replaced the lion as national animal in 1973. Ask why a country would change its symbol."
+        }
+      ]
     },
     {
       "n": 4,
@@ -191,8 +453,77 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 145–146 and 151", "a lotus or arbi (colocasia) leaf and a mango or money-plant leaf", "a dropper or spoon of water, chalk dust or haldi", "a phone to call family", "worksheet ws1"],
-      "prep": [{"task": "Buy a bunch of arbi (colocasia) leaves from the vegetable market, or find a lotus leaf", "when": "night before"}]
+      "need": [
+        "Textbook pages 145–146 and 151",
+        "a lotus or arbi (colocasia) leaf and a mango or money-plant leaf",
+        "a dropper or spoon of water, chalk dust or haldi",
+        "a phone to call family",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Buy a bunch of arbi (colocasia) leaves from the vegetable market, or find a lotus leaf",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 145 and the \"Let's see 11.1\" questions on pages 145–146",
+      "book": "Describes the lotus as our national flower and hockey as our national game, and ends with seven review questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The lotus grows in muddy water. What message does the book take from this? Where have you seen a lotus?\"",
+          "why": "Your child links the national flower to a lesson about staying good in difficult places, and to the places they see it.",
+          "good": "Even in bad conditions we can stay good. In temples, in pictures of Lakshmi and Saraswati, and the Lotus Temple in Delhi.",
+          "next": "Say: \"Let's find out how a lotus leaf really stays clean.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that bumps and wax make water roll off a leaf and carry dust away, which is the science behind the book's lotus lesson."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Fact check: is hockey our official national game?",
+          "mins": 7,
+          "why": "Your child learns to check a famous claim against evidence, and finds out that a schoolgirl's question to the government showed it is not official.",
+          "steps": [
+            "Tell them that in 2012 a schoolgirl filed a question under the Right to Information law, asking when hockey was declared the national game.",
+            "The Ministry of Youth Affairs and Sports replied that India has not declared any sport as its official national game.",
+            "Hockey is often called our national game because of its great history: 8 Olympic gold medals (1928, 1932, 1936, 1948, 1952, 1956, 1964, 1980). The great player Dhyan Chand's birthday, 29 August, is celebrated as National Sports Day.",
+            "Ask: \"The book says hockey is our national game. How could we check if that is true?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Family survey: what is our national game?",
+          "mins": 6,
+          "why": "Your child collects real answers and sees how many people believe something that is not quite true.",
+          "steps": [
+            "Your child phones or asks 5 family members or neighbours: \"What is India's national game? Is it official?\"",
+            "Record each in a table: Name, Answer, Sure or not sure.",
+            "Count how many said hockey, cricket or kabaddi, and how many knew it is not official.",
+            "Ask: \"Why do so many people believe something that is not quite true?\" (It is printed in many books and repeated, and it sounds right.)",
+            "Your child tells each person the RTI answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is something true because many people say it? How would you check?\"",
+          "why": "Your child learns that many people repeating something does not make it true, and that we check with evidence.",
+          "good": "\"No\", \"look for an official record\", \"ask the person in charge\".",
+          "next": "Point out how the schoolgirl checked: she asked the government directly."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 5,
@@ -232,8 +563,78 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 146–147", "a map of India and of the subcontinent (printed or on a phone)", "a phone stopwatch", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 146–147",
+        "a map of India and of the subcontinent (printed or on a phone)",
+        "a phone stopwatch",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 146–147",
+      "book": "Gives the words of the national anthem and national song and says who wrote them.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the anthem and know what it means",
+          "mins": 8,
+          "why": "Your child understands the words they sing at school, line by line, and learns who wrote the anthem.",
+          "steps": [
+            "Read the words of Jana Gana Mana slowly, line by line, in your own language or script.",
+            "Explain: \"You are the ruler of the minds of all people, giver of India's destiny. Your name awakens Punjab, Sindh, Gujarat, Maratha land, the Dravida south, Odisha (Utkala) and Bengal (Banga). It echoes in the Vindhya and Himalaya mountains, mingles with the music of the Yamuna and the Ganga, and is chanted by the waves of the ocean. People pray for your blessing and sing your praise. Victory to you.\"",
+            "Tell them Rabindranath Tagore wrote it in Bengali. It was first sung in 1911 and adopted as the anthem on 24 January 1950."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Map the anthem and time it",
+          "mins": 9,
+          "need": "A map of India, a phone timer",
+          "why": "Your child finds every place the anthem names on a map, and practises standing properly while it is sung.",
+          "steps": [
+            "On a map of India (and the subcontinent for Sindh), mark each place in the anthem: Punjab, Sindh (now in Pakistan), Gujarat, Maharashtra, the southern states, Odisha, Bengal, the Vindhya hills, the Himalayas, the Yamuna and Ganga, and the oceans.",
+            "Ask: \"Why does the anthem name places from all directions?\" (To show every part of India together.)",
+            "Stand still, arms by your sides, no talking or moving, and sing it while someone times it. The book says it takes 52 seconds. How close were you?",
+            "Ask: \"When everyone sings it together, do you all finish at the same time?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who wrote Vande Mataram? How did it help the freedom movement? Which line describes your own town best?\"",
+          "why": "Your child learns the author and the use of the national song, and links its words about the land to the place they live.",
+          "good": "Bankim Chandra Chattopadhyay, in his 1882 novel Anandamath. Freedom fighters sang and shouted it in protests. Any line about water, fruits, crops, breezes or flowering trees is good.",
+          "next": "Tell them the anthem and the national song have equal honour."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Was the anthem written for a king?",
+          "mins": 8,
+          "why": "Your child learns to weigh a newspaper's claim against what the writer said himself, and sees that evidence can come from the song's own words.",
+          "steps": [
+            "Tell the story: Tagore, the first Asian to win the Nobel Prize for Literature (1913), wrote Bharoto Bhagyo Bidhata. Its first verse became our anthem. It was first sung on 27 December 1911 at the Congress session in Calcutta, the same week King George V visited India.",
+            "Some English newspapers then reported that it praised the King, and some people still repeat this.",
+            "Tagore wrote in a letter in 1937 that the giver of India's destiny in his song could never be a king.",
+            "Ask: \"A newspaper said one thing and Tagore said another. Whose word should count for more? What other evidence, like the full words of the song, could help decide?\" The song names the land, its rivers and its people."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tagore wrote the anthems of two countries, India and Bangladesh. Can one person's songs belong to two countries?\"",
+          "why": "Your child thinks about how a writer's work can belong to people on both sides of a border.",
+          "good": "Reasons about where Tagore lived and where people speak Bengali today are good.",
+          "next": "Do not give an answer. Ask: \"Where did Tagore live? Where do people speak Bengali today?\"",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 6,
@@ -273,8 +674,80 @@
           "do": "Ask the four 'Let's see, what you have learnt 11.2' questions aloud. (i) The national days and why (from today). (ii) Two states and two rivers in the anthem (for example Punjab and Gujarat; Ganga and Yamuna). (iii) The message of the national song (love for our land and pride in its beauty). (iv) How to behave during the anthem (stand at attention, quietly, with respect). Check with page 151. Then ask: 'How does our family celebrate 15 August and 26 January? How could we celebrate with our neighbours this year?'"
         }
       ],
-      "need": ["Textbook pages 148–149 and 151", "a long strip of paper and crayons", "the text of the Preamble (from a book or the government website)"],
-      "prep": []
+      "need": [
+        "Textbook pages 148–149 and 151",
+        "a long strip of paper and crayons",
+        "the text of the Preamble (from a book or the government website)"
+      ],
+      "prep": [],
+      "pages": "Page 148",
+      "book": "Explains why 15 August, 26 January and 2 October are national days, and asks four review questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened on 15 August 1947? On 26 January 1950? Whose birthday is 2 October?\"",
+          "why": "Your child can say what each national day celebrates.",
+          "good": "India became free from British rule. The Constitution came into force and India became a republic. Mahatma Gandhi, who led the freedom struggle by non-violence.",
+          "next": "Add: Lal Bahadur Shastri, India's second Prime Minister, was also born on 2 October, in 1904."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Constitution was adopted on 26 November 1949, but it came into force on 26 January 1950. What is the difference?\"",
+          "why": "Your child learns the difference between agreeing on a law and starting to use it, which the book does not explain.",
+          "good": "Adopted means finally agreed. In force means it began to work. 26 November is now called Constitution Day.",
+          "next": "If stuck, use a school example: a new rule is agreed on one day and starts the next week."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child puts the freedom story in order on a time-line, which shows how the national days connect."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the leaders chose 26 January for the Constitution to begin?\"",
+          "why": "Your child links a date to an earlier event, which is the 1930 Purna Swaraj day.",
+          "good": "To honour 26 January 1930, when Congress called for complete independence.",
+          "next": "If stuck, look at the first date on your time-line."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Read the Preamble together",
+          "mins": 8,
+          "why": "Your child hears the opening words of the Constitution and links four big words to their own home.",
+          "steps": [
+            "Read aloud: \"We, the people of India, having solemnly resolved to constitute India into a Sovereign Socialist Secular Democratic Republic and to secure to all its citizens: Justice, social, economic and political; Liberty of thought, expression, belief, faith and worship; Equality of status and of opportunity; and to promote among them all Fraternity assuring the dignity of the individual and the unity and integrity of the Nation...\"",
+            "Explain with examples from home: justice (fairness), liberty (freedom to think and pray as you choose), equality (the same chances for all), fraternity (feeling like brothers and sisters).",
+            "Ask: \"Who does the Preamble say gave India its Constitution?\" (We, the people.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Dr Ambedkar's warning",
+          "mins": 8,
+          "why": "Your child learns that equal votes are not enough if people are not treated equally in daily life, and hears from a man the usual story often shortens.",
+          "steps": [
+            "Tell the story: Dr B.R. Ambedkar was born into a caste then treated as untouchable. At school he was made to sit apart and could not drink from the common water tap.",
+            "He earned doctorates from Columbia University and the London School of Economics, and became chairman of the committee that drafted the Constitution.",
+            "On 25 November 1949 he warned that on 26 January 1950 India would enter a life of contradictions: equal votes, but great inequality in social and economic life.",
+            "Ask: \"Can you think of an example of fairness at school or at home that rules alone do not guarantee?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does our family celebrate 15 August and 26 January? How could we celebrate with our neighbours this year?\"",
+          "why": "Your child links the national days to their own life and thinks of sharing them with the people around them.",
+          "good": "Any real idea: flag hoisting, singing together, a drawing competition, cleaning a park.",
+          "next": "Pick one idea and write it on the family calendar.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -313,8 +786,68 @@
           "do": "Your child sets up a small 'museum' on a table: the flag they made, a coin and note with the emblem and ₹, the peacock feather, the arbi leaf, the anthem map and the freedom time-line. You (and other family members) are visitors. They explain each object: what it is, what it stands for, and one science or fact-check surprise (the lotus effect, structural colour of the feather, the RTI answer about hockey, 26 November versus 26 January). Ask two 'visitor' questions: 'How many spokes are in the chakra and why does it matter?' and 'Who wrote Vande Mataram?'"
         }
       ],
-      "need": ["Textbook pages 149–151", "all the things made this week for the museum table", "worksheet ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 149–151",
+        "all the things made this week for the museum table",
+        "worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Revises the chapter with a list of key points, an exercise and two \"Let's do and learn\" tasks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the colours of the flag, from the top? How many spokes in the wheel? Who wrote the national anthem?\"",
+          "why": "Your child recalls the main facts of the chapter without the book.",
+          "good": "Saffron, white, green, with a navy-blue wheel. 24. Rabindranath Tagore.",
+          "next": "If a fact is missed, look at the right page together and ask again in other words."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which symbol goes with each: the flag, an animal, a bird, a flower, a song, a game?\"",
+          "why": "Your child matches every national symbol to its meaning.",
+          "good": "Tricolour, tiger, peacock, lotus, Vande Mataram, and hockey (not official, as we checked).",
+          "next": "Ask them to say one fact about each."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you see someone hurting or catching a peacock or any wild animal, what should you do? Why tell a grown-up rather than ignore it?\"",
+          "why": "Your child learns to protect wild animals safely, by telling an adult who can call the police or the forest department, and not going near.",
+          "good": "Stay away, tell a grown-up at once. Ignoring it lets the animal be hurt.",
+          "next": "Plan with your child one thing to do with neighbours on the next 15 August or 26 January."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: our national identity museum",
+          "mins": 10,
+          "need": "The flag you made, a coin and note, a peacock feather, an arbi leaf, the anthem map, the time-line",
+          "why": "Your child explains what they learnt to others, which shows what they really understand.",
+          "steps": [
+            "Your child sets up a small museum on a table with the flag, a coin and note showing the emblem and ₹, the peacock feather, the arbi leaf, the anthem map and the time-line.",
+            "You and others are visitors. Your child explains what each object is and what it stands for.",
+            "Ask: \"How many spokes are in the chakra and why does it matter?\" and \"Who wrote Vande Mataram?\"",
+            "Your child shares one surprise from the chapter: the lotus effect, the peacock's colour, the RTI answer on hockey, or 26 November and 26 January."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which person in our national story was left out or argued about? What did you learn about them this week?\"",
+          "why": "Your child names the people the usual story shortens, such as Pingali Venkayya, D. Udaya Kumar, Ullas Karanth and Dr Ambedkar, and says why they matter.",
+          "good": "Any of them, with one fact and one reason.",
+          "next": "Ask: \"Who else might be missing?\"",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -324,21 +857,124 @@
       "title": "Our national symbols",
       "day": 4,
       "sections": [
-        ["A. The flag", [
-          {"t": "fill", "p": "The length and breadth of our flag are in the ratio ____ : 2.", "a": ["3"]},
-          {"t": "match", "p": "Match each part of the flag to what it stands for.", "pairs": [["Saffron", "Sacrifice and renunciation"], ["White", "Peace and truth"], ["Green", "Greenery, prosperity and faith"], ["Chakra", "Keep moving forward"]]},
-          {"t": "fill", "p": "A flag uses colours and shapes instead of words, so that people who speak ____ languages can all understand it.", "a": ["different", "many", "all"]},
-          {"t": "mcq", "p": "Which of these shows respect for the flag?", "opts": ["Flying it upside down", "Using it as a tablecloth", "Folding it neatly after taking it down", "Flying a torn flag"], "a": 2}
-        ]],
-        ["B. Emblem and money", [
-          {"t": "mcq", "p": "A country's motto says what it hopes to stand for. India's motto, 'Satyamev Jayate', means 'truth alone triumphs'. Which act fits this motto best?", "opts": ["Telling the truth even when it is hard", "Winning a game by cheating", "Hiding a mistake", "Shouting the loudest"], "a": 0},
-          {"t": "fill", "p": "The national emblem was copied from a stone carving more than 2,000 years old. Choosing such an old carving shows that the country is proud of its long ____.", "a": ["history", "past"]},
-          {"t": "draw", "p": "Draw the rupee symbol and the Lion Capital as you saw them on a coin."}
-        ]],
-        ["C. Animal, bird, flower", [
-          {"t": "match", "p": "Match.", "pairs": [["National animal", "Tiger"], ["National bird", "Peacock"], ["National flower", "Lotus"], ["National song", "Vande Mataram"], ["National anthem", "Jana Gana Mana"]]},
-          {"t": "write", "p": "Why is hunting tigers and peacocks a crime? Give two reasons.", "lines": 2}
-        ]]
+        [
+          "A. The flag",
+          [
+            {
+              "t": "fill",
+              "p": "The length and breadth of our flag are in the ratio ____ : 2.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each part of the flag to what it stands for.",
+              "pairs": [
+                [
+                  "Saffron",
+                  "Sacrifice and renunciation"
+                ],
+                [
+                  "White",
+                  "Peace and truth"
+                ],
+                [
+                  "Green",
+                  "Greenery, prosperity and faith"
+                ],
+                [
+                  "Chakra",
+                  "Keep moving forward"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A flag uses colours and shapes instead of words, so that people who speak ____ languages can all understand it.",
+              "a": [
+                "different",
+                "many",
+                "all"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these shows respect for the flag?",
+              "opts": [
+                "Flying it upside down",
+                "Using it as a tablecloth",
+                "Folding it neatly after taking it down",
+                "Flying a torn flag"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Emblem and money",
+          [
+            {
+              "t": "mcq",
+              "p": "A country's motto says what it hopes to stand for. India's motto, 'Satyamev Jayate', means 'truth alone triumphs'. Which act fits this motto best?",
+              "opts": [
+                "Telling the truth even when it is hard",
+                "Winning a game by cheating",
+                "Hiding a mistake",
+                "Shouting the loudest"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The national emblem was copied from a stone carving more than 2,000 years old. Choosing such an old carving shows that the country is proud of its long ____.",
+              "a": [
+                "history",
+                "past"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw the rupee symbol and the Lion Capital as you saw them on a coin."
+            }
+          ]
+        ],
+        [
+          "C. Animal, bird, flower",
+          [
+            {
+              "t": "match",
+              "p": "Match.",
+              "pairs": [
+                [
+                  "National animal",
+                  "Tiger"
+                ],
+                [
+                  "National bird",
+                  "Peacock"
+                ],
+                [
+                  "National flower",
+                  "Lotus"
+                ],
+                [
+                  "National song",
+                  "Vande Mataram"
+                ],
+                [
+                  "National anthem",
+                  "Jana Gana Mana"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is hunting tigers and peacocks a crime? Give two reasons.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -347,19 +983,82 @@
       "title": "Using what we know",
       "day": 5,
       "sections": [
-        ["A. Spot the mistake", [
-          {"t": "write", "p": "On 15 August you see a building with the flag hung green side up. What is wrong, and what should be done?", "lines": 2},
-          {"t": "write", "p": "After a school function, small paper flags are lying on the ground. What should you do and why?", "lines": 2},
-          {"t": "mcq", "p": "Printing the national flag on handkerchiefs is not allowed. What is the best reason?", "opts": ["Handkerchiefs are used for wiping and get dirty, which does not show respect for the flag", "Handkerchiefs are too small to print on", "Flags may only be made of paper", "Cloth cannot be printed"], "a": 0}
-        ]],
-        ["B. The anthem and the song", [
-          {"t": "sort", "p": "Sort these names from the anthem.", "items": ["Punjab", "Gujarat", "Utkala", "Banga", "Vindhya", "Himachal", "Yamuna", "Ganga"], "cats": ["Region or state", "Mountains", "River"]},
-          {"t": "write", "p": "You are at a cricket match and the national anthem starts. Your cousin keeps eating popcorn and talking. What will you tell him, kindly?", "lines": 2}
-        ]],
-        ["C. Science of the symbols", [
-          {"t": "mcq", "p": "On a lotus or arbi leaf, water drops roll off and carry dust away because:", "opts": ["The leaf is hot", "The leaf has tiny bumps and wax so water cannot stick", "The leaf is very thin", "The leaf drinks the water"], "a": 1},
-          {"t": "write", "p": "A peacock feather looks shining blue-green in sunlight but dull brown from behind. What does this tell you about where its colour comes from?", "lines": 3}
-        ]]
+        [
+          "A. Spot the mistake",
+          [
+            {
+              "t": "write",
+              "p": "On 15 August you see a building with the flag hung green side up. What is wrong, and what should be done?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "After a school function, small paper flags are lying on the ground. What should you do and why?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Printing the national flag on handkerchiefs is not allowed. What is the best reason?",
+              "opts": [
+                "Handkerchiefs are used for wiping and get dirty, which does not show respect for the flag",
+                "Handkerchiefs are too small to print on",
+                "Flags may only be made of paper",
+                "Cloth cannot be printed"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. The anthem and the song",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these names from the anthem.",
+              "items": [
+                "Punjab",
+                "Gujarat",
+                "Utkala",
+                "Banga",
+                "Vindhya",
+                "Himachal",
+                "Yamuna",
+                "Ganga"
+              ],
+              "cats": [
+                "Region or state",
+                "Mountains",
+                "River"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You are at a cricket match and the national anthem starts. Your cousin keeps eating popcorn and talking. What will you tell him, kindly?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Science of the symbols",
+          [
+            {
+              "t": "mcq",
+              "p": "On a lotus or arbi leaf, water drops roll off and carry dust away because:",
+              "opts": [
+                "The leaf is hot",
+                "The leaf has tiny bumps and wax so water cannot stick",
+                "The leaf is very thin",
+                "The leaf drinks the water"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A peacock feather looks shining blue-green in sunlight but dull brown from behind. What does this tell you about where its colour comes from?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -368,20 +1067,70 @@
       "title": "Thinking about national identity",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "You want to make a flag 60 cm long. How high must it be, and how high is each colour band?", "lines": 2},
-          {"t": "mcq", "p": "From any one side of the Lion Capital you can see only three lions. Why?", "opts": ["One lion is missing", "The four lions sit back to back, so one is always hidden behind", "One lion is very small", "The fourth lion is painted"], "a": 1},
-          {"t": "fill", "p": "The Constitution was adopted on 26 November 1949 and came into ____ on 26 January 1950.", "a": ["force", "effect"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if India had no national symbols at all: no flag, anthem or emblem? Would people still feel Indian? Explain.", "lines": 3},
-          {"t": "write", "p": "If you could choose a national insect or a national tree for India, what would you choose and why?", "lines": 3}
-        ]],
-        ["C. Weighing evidence", [
-          {"t": "write", "p": "Some people say Tagore wrote 'Jana Gana Mana' to praise King George V. Tagore said he did not. What evidence would help you decide who is right?", "lines": 3},
-          {"t": "write", "p": "Many books say hockey is India's national game, but the government said in 2012 there is no official national game. Which source would you trust more, and why?", "lines": 3},
-          {"t": "write", "p": "Counting tigers by footprints gave wrong numbers at Sariska. Why are camera photos of stripes better evidence?", "lines": 2}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "You want to make a flag 60 cm long. How high must it be, and how high is each colour band?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "From any one side of the Lion Capital you can see only three lions. Why?",
+              "opts": [
+                "One lion is missing",
+                "The four lions sit back to back, so one is always hidden behind",
+                "One lion is very small",
+                "The fourth lion is painted"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The Constitution was adopted on 26 November 1949 and came into ____ on 26 January 1950.",
+              "a": [
+                "force",
+                "effect"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if India had no national symbols at all: no flag, anthem or emblem? Would people still feel Indian? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "If you could choose a national insect or a national tree for India, what would you choose and why?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Weighing evidence",
+          [
+            {
+              "t": "write",
+              "p": "Some people say Tagore wrote 'Jana Gana Mana' to praise King George V. Tagore said he did not. What evidence would help you decide who is right?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Many books say hockey is India's national game, but the government said in 2012 there is no official national game. Which source would you trust more, and why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Counting tigers by footprints gave wrong numbers at Sariska. Why are camera photos of stripes better evidence?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -391,7 +1140,14 @@
       "title": "Pugmark puzzle",
       "day": 3,
       "question": "Does the same paw leave the same footprint on different ground?",
-      "need": ["3 trays or plates", "dry sand or dry atta", "damp sand or soil", "wet mud", "a ruler", "a cloth for wiping hands"],
+      "need": [
+        "3 trays or plates",
+        "dry sand or dry atta",
+        "damp sand or soil",
+        "wet mud",
+        "a ruler",
+        "a cloth for wiping hands"
+      ],
       "steps": [
         "Fill one tray with dry sand, one with damp soil and one with wet mud, each about 3 cm deep and smoothed flat.",
         "Make a soft fist like a paw and press it into each tray with the same push.",
@@ -410,7 +1166,12 @@
       "title": "Where does a peacock's blue come from?",
       "day": 3,
       "question": "Is a peacock feather blue and green because of coloured pigment, or something else?",
-      "need": ["a peacock feather (bought, not taken from a bird)", "a bright lamp or sunlight", "a magnifying glass", "a few drops of water"],
+      "need": [
+        "a peacock feather (bought, not taken from a bird)",
+        "a bright lamp or sunlight",
+        "a magnifying glass",
+        "a few drops of water"
+      ],
       "steps": [
         "Hold the feather in bright light and look at the 'eye'.",
         "Tilt it slowly and note how the colours change.",
@@ -429,7 +1190,13 @@
       "title": "The lotus-leaf effect",
       "day": 4,
       "question": "Why does a lotus leaf stay clean even in muddy water?",
-      "need": ["a lotus leaf or a colocasia (arbi/taro) leaf", "an ordinary leaf such as mango or money plant", "a dropper or spoon", "water", "a pinch of chalk dust or haldi"],
+      "need": [
+        "a lotus leaf or a colocasia (arbi/taro) leaf",
+        "an ordinary leaf such as mango or money plant",
+        "a dropper or spoon",
+        "water",
+        "a pinch of chalk dust or haldi"
+      ],
       "steps": [
         "Lay both leaves flat on a plate.",
         "Drip a few drops of water on each leaf. Watch the shape of the drops.",
@@ -450,7 +1217,12 @@
       "title": "Make an exact Tricolour",
       "day": 1,
       "mins": 15,
-      "need": ["white chart paper", "a ruler and pencil", "saffron, green and navy-blue crayons or paint", "a white paper circle, scissors and glue"],
+      "need": [
+        "white chart paper",
+        "a ruler and pencil",
+        "saffron, green and navy-blue crayons or paint",
+        "a white paper circle, scissors and glue"
+      ],
       "steps": [
         "Draw a rectangle 30 cm long and 20 cm high (ratio 3:2).",
         "Divide the height into three equal bands.",
@@ -466,7 +1238,10 @@
       "title": "Freedom story time-line",
       "day": 6,
       "mins": 9,
-      "need": ["a long strip of paper", "crayons and pencils"],
+      "need": [
+        "a long strip of paper",
+        "crayons and pencils"
+      ],
       "steps": [
         "Draw a line and mark the years 1930, 1947, 1949 and 1950.",
         "26 January 1930: draw people declaring 'Purna Swaraj'.",
@@ -521,13 +1296,37 @@
     }
   ],
   "check": [
-    {"q": "Describe our national flag. What do its colours and wheel stand for?", "a": "Length to breadth 3:2; saffron on top (sacrifice), white in the middle (peace and truth), green at the bottom (prosperity and faith); a navy-blue Ashoka Chakra with 24 spokes in the middle (keep moving forward)."},
-    {"q": "Name three rules for respecting the flag.", "a": "Keep it clean and don't fly a torn flag; saffron always on top; no other flag higher; don't use it as clothing, tablecloth or handkerchief; fold it and keep it safely after lowering; fly it at half mast for national mourning."},
-    {"q": "What is our national emblem, and what is written below it?", "a": "The four lions of the Lion Capital of Ashoka from Sarnath, with a wheel, horse and bull on the base. Below it is written 'Satyamev Jayate', truth alone triumphs, from the Mundaka Upanishad."},
-    {"q": "Name the national animal, bird and flower, and say why the tiger and peacock are protected.", "a": "Tiger, peacock, lotus. Hunting them is a crime because their numbers fell and they need protection; saving tigers also saves whole forests."},
-    {"q": "Why does a lotus leaf stay clean in muddy water?", "a": "Its surface has tiny waxy bumps, so water forms balls that roll off and carry dust away; this is called the lotus effect."},
-    {"q": "Who wrote the national anthem and the national song? Name two places mentioned in the anthem.", "a": "Rabindranath Tagore wrote 'Jana Gana Mana'; Bankim Chandra Chattopadhyay wrote 'Vande Mataram'. The anthem names Punjab, Sindh, Gujarat, Maratha, Dravida, Utkala, Banga, the Vindhya, the Himalaya, the Yamuna and the Ganga."},
-    {"q": "What are our three national days and why do we celebrate them?", "a": "15 August: Independence in 1947. 26 January: the Constitution came into force in 1950 and India became a republic (it was adopted on 26 November 1949). 2 October: Mahatma Gandhi's birthday."},
-    {"q": "Is hockey India's official national game? How do we know?", "a": "No. Hockey is often called our national game because of India's 8 Olympic golds, but in 2012 the sports ministry said, in reply to a Right to Information question, that no sport has been officially declared the national game."}
+    {
+      "q": "Describe our national flag. What do its colours and wheel stand for?",
+      "a": "Length to breadth 3:2; saffron on top (sacrifice), white in the middle (peace and truth), green at the bottom (prosperity and faith); a navy-blue Ashoka Chakra with 24 spokes in the middle (keep moving forward)."
+    },
+    {
+      "q": "Name three rules for respecting the flag.",
+      "a": "Keep it clean and don't fly a torn flag; saffron always on top; no other flag higher; don't use it as clothing, tablecloth or handkerchief; fold it and keep it safely after lowering; fly it at half mast for national mourning."
+    },
+    {
+      "q": "What is our national emblem, and what is written below it?",
+      "a": "The four lions of the Lion Capital of Ashoka from Sarnath, with a wheel, horse and bull on the base. Below it is written 'Satyamev Jayate', truth alone triumphs, from the Mundaka Upanishad."
+    },
+    {
+      "q": "Name the national animal, bird and flower, and say why the tiger and peacock are protected.",
+      "a": "Tiger, peacock, lotus. Hunting them is a crime because their numbers fell and they need protection; saving tigers also saves whole forests."
+    },
+    {
+      "q": "Why does a lotus leaf stay clean in muddy water?",
+      "a": "Its surface has tiny waxy bumps, so water forms balls that roll off and carry dust away; this is called the lotus effect."
+    },
+    {
+      "q": "Who wrote the national anthem and the national song? Name two places mentioned in the anthem.",
+      "a": "Rabindranath Tagore wrote 'Jana Gana Mana'; Bankim Chandra Chattopadhyay wrote 'Vande Mataram'. The anthem names Punjab, Sindh, Gujarat, Maratha, Dravida, Utkala, Banga, the Vindhya, the Himalaya, the Yamuna and the Ganga."
+    },
+    {
+      "q": "What are our three national days and why do we celebrate them?",
+      "a": "15 August: Independence in 1947. 26 January: the Constitution came into force in 1950 and India became a republic (it was adopted on 26 November 1949). 2 October: Mahatma Gandhi's birthday."
+    },
+    {
+      "q": "Is hockey India's official national game? How do we know?",
+      "a": "No. Hockey is often called our national game because of India's 8 Olympic golds, but in 2012 the sports ministry said, in reply to a Right to Information question, that no sport has been officially declared the national game."
+    }
   ]
 }

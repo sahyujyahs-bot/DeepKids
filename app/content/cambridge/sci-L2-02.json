@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Forces and movement",
   "source": "Cambridge Primary Science Learner's Book 2 (2nd edition), Unit 2 'Forces and movement' (pages 36–58)",
-  "summary": "Pushes and pulls are forces. Your child finds out that forces can make things start moving and stop, change their shape, speed them up or slow them down, and change the direction they move in. Along the way they launch paper rockets, drop clay balls, stretch rubber bands, measure carefully, look for patterns in results and learn to draw a diagram rather than a picture.",
+  "summary": "The book teaches that pushes and pulls are forces, and that forces can start and stop movement, change shape, speed things up or slow them down, and change direction. Children make a paper rocket, drop clay balls, stretch a rubber band with books, and learn to predict, measure, find patterns and draw simple diagrams.",
   "goals": [
     "By the end your child can say that a push is a force away from you and a pull is a force towards you, and give home examples of each.",
     "By the end your child can show that forces can make things move, make them stop, change their shape, change their speed and change their direction.",
@@ -16,18 +16,54 @@
     "By the end your child can explain that people once believed moving things stop by themselves, and why scientists changed their minds."
   ],
   "words": [
-    ["force", "a push or a pull"],
-    ["push", "a force away from you"],
-    ["pull", "a force towards you"],
-    ["stretch", "to pull something so that it gets longer, like a rubber band"],
-    ["squash", "to push on something so that it gets flatter or smaller"],
-    ["shape", "the outline or form of an object, such as round, flat or long"],
-    ["measure", "to find out how big, long, tall or heavy something is"],
-    ["pattern", "when there is a similar change in the result each time"],
-    ["speed", "how fast something is moving"],
-    ["speed up / slow down", "go faster / go slower; a force is needed for either"],
-    ["direction", "the way something is moving, such as left, right, up or down"],
-    ["diagram", "a simple drawing that shows only the important things, with labels and arrows"]
+    [
+      "force",
+      "a push or a pull"
+    ],
+    [
+      "push",
+      "a force away from you"
+    ],
+    [
+      "pull",
+      "a force towards you"
+    ],
+    [
+      "stretch",
+      "to pull something so that it gets longer, like a rubber band"
+    ],
+    [
+      "squash",
+      "to push on something so that it gets flatter or smaller"
+    ],
+    [
+      "shape",
+      "the outline or form of an object, such as round, flat or long"
+    ],
+    [
+      "measure",
+      "to find out how big, long, tall or heavy something is"
+    ],
+    [
+      "pattern",
+      "when there is a similar change in the result each time"
+    ],
+    [
+      "speed",
+      "how fast something is moving"
+    ],
+    [
+      "speed up / slow down",
+      "go faster / go slower; a force is needed for either"
+    ],
+    [
+      "direction",
+      "the way something is moving, such as left, right, up or down"
+    ],
+    [
+      "diagram",
+      "a simple drawing that shows only the important things, with labels and arrows"
+    ]
   ],
   "day_mins": 35,
   "days": [
@@ -62,8 +98,60 @@
           "do": "Ask: 'Can you see a force?' (No, we see what it does: things move, stop, squash or change direction.) 'How do you know a force is there?' (We feel it in our hands and muscles; we see the thing start or stop moving.) Tell them: 'This week we will find out four things a force can do.'"
         }
       ],
-      "need": ["Learner's Book pages 36–37", "a sheet of paper with two columns", "pencil"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 36–37",
+        "a sheet of paper with two columns",
+        "pencil"
+      ],
+      "prep": [],
+      "pages": "Pages 36–37",
+      "book": "The book introduces pushes and pulls as forces, with photos of a bike, a ball and a goalkeeper.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me five things you moved today. Did you push or pull each one?\"",
+          "why": "Your child sees that every movement they make with their hands or body is a push or a pull.",
+          "good": "Door, tap, school bag, chair, toothpaste tube, with a push or pull for each.",
+          "next": "If they say \"I lifted it\", say: lifting is pulling upwards."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts everyday actions at home into pushes, pulls and both."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is the goalkeeper's push different from the girl's push on the bike?\"",
+          "why": "Your child learns that a push can start something moving or stop it.",
+          "good": "\"The girl's push starts the bike. The goalkeeper's push stops the ball.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you see a force? How do you know one is there?\"",
+          "why": "Your child learns that we cannot see a force but we can see and feel what it does.",
+          "good": "\"We feel it in our hands and we see things start, stop or change shape.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a hug a push or a pull? What about holding hands?\"",
+          "open": true,
+          "why": "Some actions are both a push and a pull, or are not so clear. Your child learns to describe things carefully instead of fitting them into one box.",
+          "good": "Any answer with a reason, such as \"both, we pull each other close\".",
+          "next": "Do not give an answer. Ask what each person's arms are doing."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our hands and muscles make forces. What makes a force in a river, or the wind, or a falling mango?\"",
+          "why": "Your child learns that forces are not only made by people: flowing water, wind and gravity also push and pull.",
+          "good": "\"The wind pushes\", \"the Earth pulls the mango down\"."
+        }
+      ]
     },
     {
       "n": 2,
@@ -90,8 +178,74 @@
           "ref": "e1"
         }
       ],
-      "need": ["Learner's Book pages 38–39", "a soft ball", "a bowl of water", "a balloon", "a chair and a pencil", "a rubber band or piece of elastic", "an empty tiffin box, rice, a few books and string", "a ruler"],
-      "prep": [{"task": "Blow up a balloon and find a long rubber band or elastic", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 38–39",
+        "a soft ball",
+        "a bowl of water",
+        "a balloon",
+        "a chair and a pencil",
+        "a rubber band or piece of elastic",
+        "an empty tiffin box, rice, a few books and string",
+        "a ruler"
+      ],
+      "prep": [
+        {
+          "task": "Blow up a balloon and find a long rubber band or elastic",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 38–39",
+      "book": "The book shows how to move and stop a ball and other things, and how stretched elastic shows a bigger or smaller pull.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Move it, stop it",
+          "mins": 15,
+          "need": "Soft ball, bowl of water, blown-up balloon, chair, pencil",
+          "why": "Your child uses pushes and pulls to start and stop different things.",
+          "steps": [
+            "Use a soft ball indoors, away from glass, and be careful of other people.",
+            "Ball: ask how to make it move, and how to make it stop.",
+            "Push the water so it swishes, then hold your hand still. Tap the balloon up and then catch it.",
+            "Push and pull the chair. Roll the pencil and stop it with a finger."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which toy needs a big pull to move, and which needs a small pull? How can you tell from the elastic?\"",
+          "why": "Your child learns that the more the elastic stretches, the bigger the pull.",
+          "good": "\"The longer it stretches, the bigger the pull.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A man is pulling a big rock. Do you think it will move? Why?\"",
+          "why": "Your child learns that heavy things need a bigger force.",
+          "good": "\"No, the rock is too heavy and his pull is too small.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds that a heavier thing needs a bigger pull, and uses a rubber band to measure the pull."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it harder to push a full steel dabba than an empty one along the floor?\"",
+          "why": "Heavier things press harder on the floor, so there is more rubbing between them and the floor. Your child meets the idea of the rubbing force called friction.",
+          "good": "\"It is heavier\", \"it rubs more\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bullock cart and a tractor both pull loads. How can a small animal pull a heavy cart?\"",
+          "why": "Wheels reduce rubbing, so a smaller force can move a heavy load. Your child sees that people found clever ways to make work easier.",
+          "good": "\"Wheels help.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -119,8 +273,74 @@
           "do": "Read the green box on page 41: 'Which of your five senses can you use to observe forces? Can you use more than one sense?' Help your child find several: touch (feel the push in your hands), sight (see the rocket fly), hearing (hear the whoosh of air and the thud when it lands). Look at the boy on the swing on page 41 and ask: 'Who or what gives the pushes and pulls on a swing?' Then tick the 'Look what I can do!' list on page 41 together."
         }
       ],
-      "need": ["Learner's Book pages 40–41", "an empty 1-litre plastic bottle", "A4 paper", "a pencil", "sticky tape", "scissors"],
-      "prep": [{"task": "Rinse and dry an empty 1-litre plastic bottle (a thin, squashy one works best)", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 40–41",
+        "an empty 1-litre plastic bottle",
+        "A4 paper",
+        "a pencil",
+        "sticky tape",
+        "scissors"
+      ],
+      "prep": [
+        {
+          "task": "Rinse and dry an empty 1-litre plastic bottle (a thin, squashy one works best)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 40–41",
+      "book": "The book shows how to make a paper rocket launched by squashing a bottle.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child compares a small push with a big push and checks their predictions."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A real rocket pushes hot gas down. Which way does the rocket go? How is that like your bottle?\"",
+          "why": "Your child links the paper rocket to a real one: the squashed bottle pushes air out, and the air pushes the rocket up.",
+          "good": "\"The rocket goes up. The air pushed it.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell there is a force, using your eyes, ears and hands?\"",
+          "why": "Your child learns that we notice forces in more than one way: feeling the push, seeing the rocket fly, hearing the whoosh and the thud.",
+          "good": "Touch, sight and hearing, each with an example.",
+          "next": "Ask: \"Are there other ways our bodies notice forces?\" (balance, muscles)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who or what gives the pushes and pulls on a swing?\"",
+          "why": "Your child names the forces acting on a swing.",
+          "good": "A person's push, the pull of the Earth, the rope."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Rockets from Thumba",
+          "mins": 10,
+          "why": "Your child hears how Indian scientists started India's space work with very little.",
+          "steps": [
+            "Tell it in your own words: in 1963, scientists led by Vikram Sarabhai launched India's first rocket from Thumba, a fishing village near Thiruvananthapuram in Kerala.",
+            "A church building nearby became an office, and rocket parts were carried by bicycle.",
+            "Sarabhai believed India should use space science for its own needs, like weather forecasting and communication. He went on to found ISRO in 1969.",
+            "Long before that, in the late 1700s, the armies of Hyder Ali and Tipu Sultan of Mysore used iron-cased rockets in battle."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your paper rocket went higher with a bigger push. What would you need to change, and what to measure, to find the best way to make it go even higher?\"",
+          "open": true,
+          "why": "Your child practises planning a fair test, changing one thing and measuring the result.",
+          "good": "\"Change the push and measure the height\", or \"try a longer rocket\".",
+          "next": "Do not give an answer. Try their idea if you can."
+        }
+      ]
     },
     {
       "n": 4,
@@ -153,8 +373,70 @@
           "ref": "e3"
         }
       ],
-      "need": ["Learner's Book pages 42–44", "atta dough or play clay (enough for 5 balls)", "8 identical Lego bricks, matchboxes or small dabbas", "paper for a table"],
-      "prep": [{"task": "Knead a small bowl of atta dough and keep it covered", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 42–44",
+        "atta dough or play clay (enough for 5 balls)",
+        "8 identical Lego bricks, matchboxes or small dabbas",
+        "paper for a table"
+      ],
+      "prep": [
+        {
+          "task": "Knead a small bowl of atta dough and keep it covered",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 42–44",
+      "book": "The book shows how forces change the shape of dough, clay and wood, and starts a clay ball drop test.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do we change the shape of things? Is each one a push or a pull?\"",
+          "why": "Your child sees that kneading atta, rolling rotis, squeezing a lemon and folding paper are all forces changing shape.",
+          "good": "Kneading, rolling, squeezing, crushing, folding, stretching."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What forces does a potter use on the wheel? What force does a carpenter use to carve wood?\"",
+          "why": "Your child links shape-changing to people's work: pushes with fingers to widen a pot, pulls to make it taller, a push on a chisel.",
+          "good": "Pushes and pulls with fingers and thumbs; a push on the chisel."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dough shapes",
+          "mins": 10,
+          "need": "Fist-sized ball of atta dough or play clay",
+          "why": "Your child changes a shape in several ways and names the force, then sees that dough keeps its new shape.",
+          "steps": [
+            "Flatten it like a roti (push down). Roll a long snake (push and roll).",
+            "Pull it into two pieces (pull). Twist it into a spiral (push one way, pull the other). Poke holes with a finger (push).",
+            "Ask: \"Did the dough go back to its first shape by itself?\" Compare with a rubber band or sponge, which spring back."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child drops clay from different heights, compares the results and finds a pattern."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you change the shape of a steel spoon by pushing with your fingers? Why not?\"",
+          "why": "Some things need a much bigger force to change. Your child learns that different materials respond differently to the same push.",
+          "good": "\"No, it needs a much bigger force.\"",
+          "next": "Ask: \"What could change its shape?\" (a hammer, heat)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A blacksmith heats iron until it is red, then hammers it into shape. Why heat it first?\"",
+          "why": "Hot metal is softer, so a hammer can change its shape more easily. Your child links forces and materials to a real Indian craft.",
+          "good": "\"So it is soft enough to bend.\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -182,8 +464,70 @@
           "do": "Give your child a sponge, a rubber band, a pipe cleaner or wire twist-tie, and a piece of paper. For each, they show one way to change its shape (squash the sponge, stretch the band, bend the wire, crumple the paper) and say whether it goes back by itself. Make two piles: 'goes back' (sponge, rubber band) and 'stays changed' (wire, paper, clay). Ask: 'Why is it useful that a car tyre or a cricket ball goes back to its shape?'"
         }
       ],
-      "need": ["Learner's Book page 44", "dough or clay and the brick tower from Day 4", "a sturdy chair", "a steel spoon and a plastic spoon", "2 sheets of paper", "a sponge, a rubber band, a pipe cleaner or twist-tie"],
-      "prep": []
+      "need": [
+        "Learner's Book page 44",
+        "dough or clay and the brick tower from Day 4",
+        "a sturdy chair",
+        "a steel spoon and a plastic spoon",
+        "2 sheets of paper",
+        "a sponge, a rubber band, a pipe cleaner or twist-tie"
+      ],
+      "prep": [],
+      "pages": "Page 44",
+      "book": "The book asks the child to find a pattern in the clay ball results and use it to predict.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The higher I drop the ball, the ____ it gets. What would happen if I drop it from 10 bricks?\"",
+          "why": "Your child uses a pattern to predict, then tests the prediction.",
+          "good": "\"Flatter.\" Their prediction for 10 bricks, then the test.",
+          "next": "Write the prediction first, then test it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Squash, stretch, bend, twist",
+          "mins": 10,
+          "need": "Sponge, rubber band, pipe cleaner or wire, paper",
+          "why": "Your child sorts things into those that go back to their shape and those that stay changed.",
+          "steps": [
+            "For each one, show a way to change its shape: squash the sponge, stretch the band, bend the wire, crumple the paper.",
+            "Ask if it goes back by itself.",
+            "Make two piles: \"goes back\" and \"stays changed\".",
+            "Ask: \"Why is it useful that a car tyre or a cricket ball goes back to its shape?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Drop two things together",
+          "mins": 8,
+          "need": "Steel spoon, plastic spoon, two balls of dough (big and small), sheet of paper",
+          "why": "Your child tests whether heavy things fall faster, and finds when air makes a difference.",
+          "steps": [
+            "Stand on a sturdy chair with an adult holding you. Drop a steel spoon and a plastic spoon at exactly the same moment, while someone watches where they land.",
+            "Do the same with a big and a small ball of dough.",
+            "Drop a flat sheet of paper and a crumpled ball of the same paper. Ask: \"Why does the flat sheet float down slowly?\" (air pushes up on it)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nobody wrote down the tower drop at the time, how could historians decide whether it really happened? What kind of evidence would convince you?\"",
+          "open": true,
+          "why": "A famous story says Galileo dropped balls from the Leaning Tower of Pisa, but it comes from a biography written much later by his assistant, and historians still debate it. Your child learns that a good story is not the same as proof.",
+          "good": "Any answer with a reason, such as \"a letter from someone who was there\".",
+          "next": "Do not give an answer. Say that for 2,000 years many people believed heavy things fall faster, and testing changed that."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did people believe for so long that heavy things fall faster? What does a falling feather look like?\"",
+          "why": "A feather does fall slowly, so the old idea matched what people saw. Your child learns that air changes how things fall.",
+          "good": "\"Because feathers and paper fall slowly.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -210,8 +554,61 @@
           "do": "Do the page 45 'How am I doing?' task: you measure the band again with 2 books and your child checks whether you counted the notes correctly. Ask: 'Did we both get the same number? If not, why?' (Eyes at a different height, the band bounced, books not still yet.) Look at the blacksmith photo on page 46 and ask: 'What forces is the blacksmith using to change the shape of the hot metal?' (A push from the hammer.) Tick the 'Look what I can do!' list on page 46."
         }
       ],
-      "need": ["Learner's Book pages 44–46", "a big rubber band and 2 small rubber bands", "a paperclip", "3 notebooks of the same size", "a packet of sticky notes or same-sized paper squares", "sticky tape"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 44–46",
+        "a big rubber band and 2 small rubber bands",
+        "a paperclip",
+        "3 notebooks of the same size",
+        "a packet of sticky notes or same-sized paper squares",
+        "sticky tape"
+      ],
+      "prep": [],
+      "pages": "Pages 44–46",
+      "book": "The book stretches a rubber band with more books, finds a pattern, and asks why Lola's table has no pattern.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child adds one book at a time and finds the pattern in how far the rubber band stretches."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Lola wrote her results as books 0, 3, 1, 2 and said there is no pattern. Can you see why she is wrong?\"",
+          "why": "Your child learns that the pattern is easier to see when results are put in order.",
+          "good": "\"She wrote them in a jumbled order. In order, the band gets one note longer for each book.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it a good idea to add one book each time?\"",
+          "why": "Your child learns that equal steps make the test fair and the pattern easy to see.",
+          "good": "\"So each step is the same size.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We both counted the sticky notes. Did we get the same number? If not, why not?\"",
+          "why": "Your child learns that measuring can vary, and thinks about why.",
+          "good": "Eyes at a different height, the band bounced, the books were not still."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A blacksmith uses a hammer to change the shape of hot metal. What forces is the blacksmith using?\"",
+          "why": "Your child links shape change to a real craft.",
+          "good": "\"A push from the hammer.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would the band keep stretching the same amount forever if we added more and more books? What might happen?\"",
+          "why": "A rubber band follows the pattern only up to a point. If stretched too far it stops following the pattern, and may snap. Your child learns that patterns have limits.",
+          "good": "\"It might snap.\"",
+          "next": "Ask how we could find the limit safely."
+        }
+      ]
     },
     {
       "n": 7,
@@ -238,8 +635,68 @@
           "ref": "a2"
         }
       ],
-      "need": ["Learner's Book pages 47–49", "a bicycle or tricycle if you have one, and a helmet", "a ball", "sticky notes or small paper cards"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 47–49",
+        "a bicycle or tricycle if you have one, and a helmet",
+        "a ball",
+        "sticky notes or small paper cards"
+      ],
+      "prep": [],
+      "pages": "Pages 47–49",
+      "book": "The book uses a bicycle to show that a force speeds something up or slows it down, and asks the child to make science questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Mia has a new bike. How can she go faster? How can she go slower?\"",
+          "why": "Your child learns that pushing on the pedals speeds up and pulling on the brakes slows down.",
+          "good": "\"Push the pedals harder.\" \"Pull the brakes.\"",
+          "next": "Show the pedals and squeeze the brake so they see the brake blocks press on the wheel."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you make other things speed up or slow down: a swing, a scooter, an auto-rickshaw?\"",
+          "why": "Your child applies the idea of speeding up and slowing down to new things.",
+          "good": "Push a swing harder, put feet down on a scooter, the driver presses the accelerator or brake."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Speed it up, slow it down",
+          "mins": 12,
+          "need": "Safe open space, a ball",
+          "why": "Your child feels how their legs make the forces that speed up and slow down.",
+          "steps": [
+            "Your child runs, walks and stops when you call \"faster\", \"slower\", \"stop\".",
+            "Ask: \"What did your legs do to speed up? To stop?\"",
+            "Roll a ball. Your child runs after it and pushes it to make it faster, then pushes from the front to slow it down.",
+            "If they have a cycle or scooter, they practise speeding up and braking gently, wearing a helmet."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child practises making their own science questions."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you ask a new science question about movement that we could test?\"",
+          "open": true,
+          "why": "Asking questions is how science starts. Your child learns that a good question is one we can test.",
+          "good": "Any question, such as \"does a heavier ball roll further?\"",
+          "next": "Do not give an answer. Choose one and plan a test."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we wear helmets when we ride, and what force does a helmet help with?\"",
+          "why": "A helmet makes a stopping force gentler on the head in a fall. Your child links forces to staying safe.",
+          "good": "\"It protects my head when I fall.\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -267,8 +724,64 @@
           "do": "Read the bottom of page 50: a bowling ball needs to have lots of speed to knock over the pins. Ask question 2: 'How would you make a bowling ball go fast?' (Swing your arm back further and push it harder as you let go.) Set up 6 empty plastic bottles as pins in the corridor and let your child try with a ball: first a gentle roll, then a stronger push. Ask: 'Which knocked more down? Why?' Tick the 'Look what I can do!' list on page 51."
         }
       ],
-      "need": ["Learner's Book pages 49–51", "a ping-pong ball or foil ball", "a smooth table", "a book to make a ramp", "a carpet or durrie, a tiled floor and a steel thali or tray", "6 empty plastic bottles", "a ball"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 49–51",
+        "a ping-pong ball or foil ball",
+        "a smooth table",
+        "a book to make a ramp",
+        "a carpet or durrie, a tiled floor and a steel thali or tray",
+        "6 empty plastic bottles",
+        "a ball"
+      ],
+      "prep": [],
+      "pages": "Pages 49–51",
+      "book": "The book uses air to speed up and slow down a ball, and a bowling ball needs lots of speed.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child uses breath to slow down and speed up a ball without touching it, and finds the pattern: the bigger the push, the faster it goes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you make a bowling ball go fast enough to knock over the pins?\"",
+          "why": "Your child applies the idea that a bigger push gives a faster ball.",
+          "good": "\"Swing my arm back further and push harder.\"",
+          "next": "Set up six empty bottles and roll a ball gently, then harder."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Which surface lets a ball go furthest?",
+          "mins": 13,
+          "need": "Ball, a tilted book as a ramp, carpet or durrie, tiled floor, steel tray",
+          "why": "Your child tests why moving things slow down, with the same push each time.",
+          "steps": [
+            "Roll the same ball down the same ramp onto three surfaces in turn.",
+            "Measure with footsteps how far it goes each time.",
+            "Ask: \"Which surface let it go furthest?\" and \"What would happen on a surface so smooth that nothing rubbed the ball?\"",
+            "Say that the rubbing force is called friction."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aristotle said things only keep moving while something pushes them. Galileo said they stop because something slows them down. Which idea is true? What did our test show?\"",
+          "open": true,
+          "why": "Aristotle, in Greece long ago, said moving things stop by themselves, and this matched what people saw every day. Galileo, much later, said something slows them, and he was proved right. Your child sees why an idea can look right and still be wrong.",
+          "good": "\"The smoother the floor, the further it went, so something is slowing it down.\"",
+          "next": "Do not give the answer first. Ask: \"Why is it easy to believe an idea that looks right?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it hard to push a cart on a rough road but easy on smooth ice?\"",
+          "why": "Your child links friction to everyday life.",
+          "good": "\"The rough road rubs more.\""
+        }
+      ]
     },
     {
       "n": 9,
@@ -301,8 +814,74 @@
           "do": "Put your child's diagram next to the picture of Arun and Zara on page 54. Ask: 'What does the picture show that the diagram leaves out?' (Faces, clothes, the table, colours.) 'Why is the diagram better for showing what the ball did?' (It shows only the ball, the push and the path, with arrows and labels, so it is clear.) Read the green box on page 55: 'Sometimes, when a prediction is wrong you learn something new.' Ask: 'Was any of your predictions wrong today? What did you learn?'"
         }
       ],
-      "need": ["Learner's Book pages 52–55", "a ball", "a large sheet of paper (or chart paper)", "two coloured marker pens", "sticky tape"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 52–55",
+        "a ball",
+        "a large sheet of paper (or chart paper)",
+        "two coloured marker pens",
+        "sticky tape"
+      ],
+      "prep": [],
+      "pages": "Pages 52–55",
+      "book": "The book shows that forces change direction, with a boy on roller skates and a boat, and asks the child to draw a diagram.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A boy on roller skates is being pulled towards a wall. How can he avoid crashing?\"",
+          "why": "Your child learns that a force from the side, or a foot dragged, can change direction or slow him down.",
+          "good": "Pull him to the side, push his feet sideways, drag a foot."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does a boatman on the Ganga or in a Kerala backwater turn his boat?\"",
+          "why": "Your child applies change of direction to an Indian example: the oar or pole pushes the water or the riverbed on one side.",
+          "good": "\"He pushes the water with the oar on one side.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel the force",
+          "mins": 8,
+          "need": "Open space or big room",
+          "why": "Your child feels in their own legs the forces that change direction.",
+          "steps": [
+            "Your child runs. When you call \"Change!\" they must turn and run another way. Play for three minutes.",
+            "Ask: \"How did you change direction? Can you feel the forces?\"",
+            "Try it in socks on a smooth floor, carefully. Ask why it is harder to turn."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child predicts and checks which way a ball goes when pushed from the side, and draws it as a diagram."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does a picture show that a diagram leaves out? Why is a diagram better for showing what the ball did?\"",
+          "why": "Your child learns that a diagram shows only the important things, with labels and arrows.",
+          "good": "A picture has faces and clothes. The diagram shows the ball, the push and the path."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Was any of your predictions wrong today? What did you learn?\"",
+          "why": "Your child learns that a wrong prediction can teach us something new, and that scientists are often wrong at first.",
+          "good": "A real example and what it showed."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do cricketers make a ball curve or turn, even without touching it in the air?\"",
+          "open": true,
+          "why": "Spin and air can bend a ball's path. Your child connects forces to a game they love.",
+          "good": "Any answer, such as \"spin\" or \"the pitch\".",
+          "next": "Do not give an answer. Say that scientists studied this too."
+        }
+      ]
     },
     {
       "n": 10,
@@ -330,8 +909,51 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 55–56", "drawing paper", "red and black pens", "printed or on-screen ws1"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 55–56",
+        "drawing paper",
+        "red and black pens",
+        "printed or on-screen ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 55–56",
+      "book": "The book shows wheelchair basketball and a school caretaker using forces at work, and asks the child to make a poster.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can wheelchair basketball players turn, speed up and stop?\"",
+          "why": "Your child applies the idea of forces to a sport in which players push on wheels.",
+          "good": "Push one wheel harder to turn, push both to speed up, grip the wheels to stop."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child notices the forces used by people they know and shows them with push and pull arrows."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which of the people in your poster does the hardest work with forces? Is their work noticed and paid fairly?\"",
+          "open": true,
+          "why": "The people who sweep, cook, carry and dig use forces all day, but their work is often not noticed. Your child thinks about whose work is seen and valued.",
+          "good": "A thoughtful reason.",
+          "next": "Do not give an answer. Ask how we could thank them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many sports are played in India with a push, a pull or a hit: kabaddi, kho-kho, cricket. Which forces does each one use?\"",
+          "why": "Your child links forces to games they know.",
+          "good": "Pushing and pulling opponents in kabaddi, hitting in cricket."
+        }
+      ]
     },
     {
       "n": 11,
@@ -358,8 +980,64 @@
           "do": "Roll a ball slowly across in front of your child from left to right. Ask them to kick it straight 'forwards' as it passes. Where does it go? (Not straight forwards: it goes forwards and also carries on to the right, at a slant.) Ask: 'Why?' (It was already moving to the right; the kick adds a push forwards, so it ends up going between the two.) Tell them this will help with tomorrow's last question."
         }
       ],
-      "need": ["a park or playground", "a ball", "printed or on-screen ws2"],
-      "prep": []
+      "need": [
+        "a park or playground",
+        "a ball",
+        "printed or on-screen ws2"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book does not cover this part. These items add to it.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Playground forces walk",
+          "mins": 15,
+          "need": "A park or playground",
+          "why": "Your child names what a force does on each piece of equipment: move or stop, change shape, change speed, or change direction.",
+          "steps": [
+            "At each piece of equipment your child tries it and says what the force does.",
+            "Swing: a push starts it moving; feet on the ground slow it. Slide: speeds up going down. See-saw: a push down on one side makes the other go up. Roundabout: pushing makes it spin faster.",
+            "Squeeze a ball to change its shape. Ask them to say \"push\" or \"pull\" every time."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kick a moving ball",
+          "mins": 5,
+          "need": "Ball",
+          "why": "Your child sees that a moving ball does not go straight when kicked sideways: it goes between the old way and the new push.",
+          "steps": [
+            "Roll a ball slowly across in front of your child from left to right.",
+            "They kick it \"forwards\" as it passes.",
+            "Ask: \"Where does it go? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a moving ball keep going unless something stops it?\"",
+          "why": "A moving thing keeps its movement unless a force acts on it. Your child meets an idea that Galileo helped to show.",
+          "good": "\"Nothing is stopping it.\"",
+          "next": "Ask: \"What stops it in real life?\" (friction, air)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think a force is always something that makes things worse, like a crash? Or can forces be gentle?\"",
+          "open": true,
+          "why": "Forces can build things, hold things up and keep us safe, as well as break things. Your child thinks about forces as part of everything we do.",
+          "good": "Any answer, with a good example.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 12,
@@ -386,8 +1064,65 @@
           "do": "Your child becomes the teacher for a family member. Using the paper rocket, the squashed clay balls, the rubber band table and the direction diagram, they explain: what a force is; the difference between a push and a pull; and the four things a force can do (start or stop movement, change shape, change speed, change direction), with a demonstration of each. They should also explain Lola's mistake. The listener asks two 'why' questions. End by asking your child: 'Which force did you use first thing this morning?'"
         }
       ],
-      "need": ["Learner's Book pages 57–58", "printed or on-screen ws3", "the paper rocket, clay balls, rubber band table and diagram from earlier days", "a ball"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 57–58",
+        "printed or on-screen ws3",
+        "the paper rocket, clay balls, rubber band table and diagram from earlier days",
+        "a ball"
+      ],
+      "prep": [],
+      "pages": "Pages 57–58",
+      "book": "The book asks questions to check what the child has learnt, such as how to stop a ball and how Nico's kick will go.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The ball is bouncing towards Kamili. How can she stop it? How can she change its direction?\"",
+          "why": "Your child applies forces to stop and turn a ball.",
+          "good": "Catch it or put a foot in front. Hit or kick it from the side."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Chipo and Vishni are on bicycles. How can Chipo go faster, Vishni slow down and both change direction?\"",
+          "why": "Your child uses all they know about speed and direction.",
+          "good": "Push harder on the pedals, pull the brakes, turn the handlebars."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Nico will kick the fast-moving ball with a small force straight at the net. Will it go in?\"",
+          "why": "Your child applies what they found about a moving ball and a sideways push.",
+          "good": "\"No, the ball is already moving sideways, so it will go to the side of the net.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "Paper rocket, squashed clay balls, rubber band table, direction diagram",
+          "why": "Your child learns best by explaining. Teaching someone else shows what they truly understand.",
+          "steps": [
+            "Your child is the teacher. They explain what a force is, the difference between a push and a pull, and the four things a force can do, with a demonstration of each.",
+            "They also explain Lola's mistake.",
+            "The listener asks two \"why\" questions.",
+            "End by asking: \"Which force did you use first thing this morning?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which idea about forces surprised you most? Was it different from what you thought before?\"",
+          "why": "Your child looks back at how their thinking changed, which is how scientists learn.",
+          "good": "A real example.",
+          "next": "Write it in a notebook."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -397,20 +1132,105 @@
       "title": "Pushes, pulls and what forces do",
       "day": 10,
       "sections": [
-        ["A. Push or pull?", [
-          {"t": "sort", "p": "Is it a push or a pull?", "items": ["opening a fridge door", "kicking a football", "pulling up a bucket of water", "rolling a roti with a belan", "switching on a light", "opening a drawer"], "cats": ["Push", "Pull"]},
-          {"t": "fill", "p": "A push is a force ____ from you. A pull is a force towards you.", "a": ["away"]},
-          {"t": "mcq", "p": "Pushes and pulls are called:", "opts": ["forces", "patterns", "habitats", "diagrams"], "a": 0}
-        ]],
-        ["B. What can a force do?", [
-          {"t": "match", "p": "Match each action to what the force does.", "pairs": [["A goalkeeper catches the ball", "makes it stop"], ["Squeezing a ball of dough", "changes its shape"], ["Pushing harder on the pedals", "makes it speed up"], ["Turning the handlebars", "changes its direction"]]},
-          {"t": "mcq", "p": "Omar pulls three toys with elastic. Which one needs the biggest pull?", "opts": ["The one that stretches the elastic the most", "The one that stretches the elastic the least", "They all need the same pull", "The one that does not move"], "a": 0},
-          {"t": "fill", "p": "To slow down on a bike, you pull on the ____.", "a": ["brakes", "brake"]}
-        ]],
-        ["C. Draw it", [
-          {"t": "draw", "p": "Draw yourself pushing a door and pulling a drawer. Add an arrow to show the direction of each force and label it 'push' or 'pull'."},
-          {"t": "write", "p": "Your paper rocket went higher with a big squeeze. Finish: 'The bigger the push, the…'", "lines": 1}
-        ]]
+        [
+          "A. Push or pull?",
+          [
+            {
+              "t": "sort",
+              "p": "Is it a push or a pull?",
+              "items": [
+                "opening a fridge door",
+                "kicking a football",
+                "pulling up a bucket of water",
+                "rolling a roti with a belan",
+                "switching on a light",
+                "opening a drawer"
+              ],
+              "cats": [
+                "Push",
+                "Pull"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A push is a force ____ from you. A pull is a force towards you.",
+              "a": [
+                "away"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Pushes and pulls are called:",
+              "opts": [
+                "forces",
+                "patterns",
+                "habitats",
+                "diagrams"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. What can a force do?",
+          [
+            {
+              "t": "match",
+              "p": "Match each action to what the force does.",
+              "pairs": [
+                [
+                  "A goalkeeper catches the ball",
+                  "makes it stop"
+                ],
+                [
+                  "Squeezing a ball of dough",
+                  "changes its shape"
+                ],
+                [
+                  "Pushing harder on the pedals",
+                  "makes it speed up"
+                ],
+                [
+                  "Turning the handlebars",
+                  "changes its direction"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Omar pulls three toys with elastic. Which one needs the biggest pull?",
+              "opts": [
+                "The one that stretches the elastic the most",
+                "The one that stretches the elastic the least",
+                "They all need the same pull",
+                "The one that does not move"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "To slow down on a bike, you pull on the ____.",
+              "a": [
+                "brakes",
+                "brake"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Draw it",
+          [
+            {
+              "t": "draw",
+              "p": "Draw yourself pushing a door and pulling a drawer. Add an arrow to show the direction of each force and label it 'push' or 'pull'."
+            },
+            {
+              "t": "write",
+              "p": "Your paper rocket went higher with a big squeeze. Finish: 'The bigger the push, the…'",
+              "lines": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -419,20 +1239,92 @@
       "title": "Forces in new places",
       "day": 11,
       "sections": [
-        ["A. Sport and work", [
-          {"t": "mcq", "p": "A batter hits a cricket ball that was coming towards her. What does the force of the bat do?", "opts": ["Changes the ball's direction and speed", "Only changes the ball's shape", "Nothing", "Makes the ball stop forever"], "a": 0},
-          {"t": "write", "p": "In kabaddi, a raider runs in and the defenders try to hold her. Name one push and one pull you would see.", "lines": 3},
-          {"t": "mcq", "p": "A cycle-rickshaw puller carries two big sacks of rice. Compared with an empty rickshaw, he needs:", "opts": ["a bigger push on the pedals", "a smaller push on the pedals", "no push at all", "to pull the brakes to start"], "a": 0}
-        ]],
-        ["B. Patterns in results", [
-          {"t": "table", "p": "Rina hung more and more books on a rubber band. Fill in the number of sticky notes you think she got.", "cols": ["Number of books", "Number of sticky notes"], "rows": 5, "prefill": ["0", "1", "2", "3", "4"]},
-          {"t": "fill", "p": "Rina's band was 1 note long with no books and 4 notes with 3 books. With 5 books it will probably be ____ notes long.", "a": ["6", "six"]},
-          {"t": "mcq", "p": "Arjun dropped clay balls from 2, 4, 6 and 8 bricks. What pattern did he probably find?", "opts": ["The higher the drop, the flatter the ball", "The higher the drop, the rounder the ball", "Height makes no difference", "The ball got bigger"], "a": 0}
-        ]],
-        ["C. Direction", [
-          {"t": "draw", "p": "Draw a diagram (not a picture) of a ball rolling across a table and a push from the side. Use one colour for your prediction and another for the result. Add labels and arrows."},
-          {"t": "write", "p": "How is your diagram different from a photograph of the same thing?", "lines": 2}
-        ]]
+        [
+          "A. Sport and work",
+          [
+            {
+              "t": "mcq",
+              "p": "A batter hits a cricket ball that was coming towards her. What does the force of the bat do?",
+              "opts": [
+                "Changes the ball's direction and speed",
+                "Only changes the ball's shape",
+                "Nothing",
+                "Makes the ball stop forever"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "In kabaddi, a raider runs in and the defenders try to hold her. Name one push and one pull you would see.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A cycle-rickshaw puller carries two big sacks of rice. Compared with an empty rickshaw, he needs:",
+              "opts": [
+                "a bigger push on the pedals",
+                "a smaller push on the pedals",
+                "no push at all",
+                "to pull the brakes to start"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Patterns in results",
+          [
+            {
+              "t": "table",
+              "p": "Rina hung more and more books on a rubber band. Fill in the number of sticky notes you think she got.",
+              "cols": [
+                "Number of books",
+                "Number of sticky notes"
+              ],
+              "rows": 5,
+              "prefill": [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Rina's band was 1 note long with no books and 4 notes with 3 books. With 5 books it will probably be ____ notes long.",
+              "a": [
+                "6",
+                "six"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Arjun dropped clay balls from 2, 4, 6 and 8 bricks. What pattern did he probably find?",
+              "opts": [
+                "The higher the drop, the flatter the ball",
+                "The higher the drop, the rounder the ball",
+                "Height makes no difference",
+                "The ball got bigger"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Direction",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a diagram (not a picture) of a ball rolling across a table and a push from the side. Use one colour for your prediction and another for the result. Add labels and arrows."
+            },
+            {
+              "t": "write",
+              "p": "How is your diagram different from a photograph of the same thing?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -441,19 +1333,73 @@
       "title": "Thinking harder about forces",
       "day": 12,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if there were no friction at all on the floor? What would happen if you tried to walk? What would happen to a ball you rolled?", "lines": 4},
-          {"t": "write", "p": "The paper rocket goes up when the bottle is squashed. What would happen if the paper tube fitted too loosely on the bottle neck? Why?", "lines": 3}
-        ]],
-        ["B. Puzzles", [
-          {"t": "mcq", "p": "A ball is rolling fast from left to right across the goal. Nico kicks it gently straight towards the net. Where will it most likely go?", "opts": ["Into the middle of the net", "Off to the right of the net", "Straight back to Nico", "It will stop dead"], "a": 1},
-          {"t": "sort", "p": "After you push or pull them, which go back to their shape and which stay changed?", "items": ["sponge", "clay", "rubber band", "aluminium foil", "spring", "paper"], "cats": ["Goes back", "Stays changed"]},
-          {"t": "write", "p": "Lola's results were 0 books: 1 note, 3 books: 4 notes, 1 book: 2 notes, 2 books: 3 notes. She said 'There is no pattern.' Explain her mistake and write her results in a better order.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Aristotle said moving things stop because nothing is pushing them any more. Galileo said they stop because something like friction slows them. Describe an experiment that could help you decide. What would you expect it to show?", "lines": 4},
-          {"t": "write", "p": "Nobody is sure if Galileo really dropped balls from the Leaning Tower. Does it matter for the science whether the story is true? Why or why not?", "lines": 3}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if there were no friction at all on the floor? What would happen if you tried to walk? What would happen to a ball you rolled?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "The paper rocket goes up when the bottle is squashed. What would happen if the paper tube fitted too loosely on the bottle neck? Why?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "A ball is rolling fast from left to right across the goal. Nico kicks it gently straight towards the net. Where will it most likely go?",
+              "opts": [
+                "Into the middle of the net",
+                "Off to the right of the net",
+                "Straight back to Nico",
+                "It will stop dead"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "After you push or pull them, which go back to their shape and which stay changed?",
+              "items": [
+                "sponge",
+                "clay",
+                "rubber band",
+                "aluminium foil",
+                "spring",
+                "paper"
+              ],
+              "cats": [
+                "Goes back",
+                "Stays changed"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Lola's results were 0 books: 1 note, 3 books: 4 notes, 1 book: 2 notes, 2 books: 3 notes. She said 'There is no pattern.' Explain her mistake and write her results in a better order.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Aristotle said moving things stop because nothing is pushing them any more. Galileo said they stop because something like friction slows them. Describe an experiment that could help you decide. What would you expect it to show?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Nobody is sure if Galileo really dropped balls from the Leaning Tower. Does it matter for the science whether the story is true? Why or why not?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -463,7 +1409,14 @@
       "title": "Rubber band pull-o-meter",
       "day": 2,
       "question": "Do heavier things need a bigger pull to start them moving?",
-      "need": ["a long rubber band or elastic", "an empty steel tiffin box", "the same tiffin box filled with rice", "a few books tied with string", "a ruler", "paper and pencil"],
+      "need": [
+        "a long rubber band or elastic",
+        "an empty steel tiffin box",
+        "the same tiffin box filled with rice",
+        "a few books tied with string",
+        "a ruler",
+        "paper and pencil"
+      ],
       "steps": [
         "Tie or hook the rubber band to the front of the empty tiffin box.",
         "Your child holds the other end and pulls slowly along the floor until the box just starts to move.",
@@ -482,7 +1435,13 @@
       "title": "Paper rocket launcher",
       "day": 3,
       "question": "Does a bigger push make the rocket go higher?",
-      "need": ["an empty 1-litre plastic bottle without its cap", "A4 paper", "a pencil", "sticky tape", "scissors"],
+      "need": [
+        "an empty 1-litre plastic bottle without its cap",
+        "A4 paper",
+        "a pencil",
+        "sticky tape",
+        "scissors"
+      ],
       "steps": [
         "Roll a strip of paper round a pencil (or a marker a little wider than the bottle neck) to make a tube about 15 cm long and tape it.",
         "Pinch and fold one end shut and tape it to make the nose.",
@@ -503,7 +1462,12 @@
       "title": "Clay ball drop",
       "day": 4,
       "question": "Does the height we drop a clay ball from change how much its shape changes?",
-      "need": ["soft clay or atta dough for 5 equal balls", "8 identical Lego bricks, matchboxes or small dabbas", "a hard floor", "paper for a table"],
+      "need": [
+        "soft clay or atta dough for 5 equal balls",
+        "8 identical Lego bricks, matchboxes or small dabbas",
+        "a hard floor",
+        "paper for a table"
+      ],
       "steps": [
         "Make five balls of clay the same size.",
         "Stack 2 bricks and hold a ball level with the top; let go (do not throw).",
@@ -523,7 +1487,15 @@
       "title": "How forces change rubber bands",
       "day": 6,
       "question": "What happens to the length of a rubber band when the pull gets bigger?",
-      "need": ["a big rubber band", "2 small rubber bands", "a paperclip", "3 same-sized notebooks", "a heavy book", "sticky notes or same-sized paper squares", "sticky tape"],
+      "need": [
+        "a big rubber band",
+        "2 small rubber bands",
+        "a paperclip",
+        "3 same-sized notebooks",
+        "a heavy book",
+        "sticky notes or same-sized paper squares",
+        "sticky tape"
+      ],
       "steps": [
         "Hang the big rubber band over the edge of a table, held down on top by a heavy book.",
         "Make a hook from the paperclip and a cradle from the two small rubber bands to hold notebooks.",
@@ -543,7 +1515,10 @@
       "title": "Blow the ball",
       "day": 8,
       "question": "Can air push a ball to make it speed up or slow down?",
-      "need": ["a ping-pong ball or a tight ball of foil", "a smooth table"],
+      "need": [
+        "a ping-pong ball or a tight ball of foil",
+        "a smooth table"
+      ],
       "steps": [
         "Sit at opposite ends of a smooth table.",
         "The parent rolls the ball gently towards the child.",
@@ -562,7 +1537,11 @@
       "title": "This way or that way?",
       "day": 9,
       "question": "Which way does a rolling ball go when we push it from the side?",
-      "need": ["a ball", "a large sheet of paper taped down", "two coloured marker pens"],
+      "need": [
+        "a ball",
+        "a large sheet of paper taped down",
+        "two coloured marker pens"
+      ],
       "steps": [
         "Tape a large sheet of paper flat on the floor or a table.",
         "Roll the ball slowly across the paper from left to right and draw its path with an arrow.",
@@ -579,9 +1558,58 @@
     }
   ],
   "activities": [
-    {"id": "a1", "title": "Push or pull house hunt", "day": 1, "mins": 15, "need": ["paper with columns 'Push', 'Pull', 'Both'", "pencil"], "steps": ["Walk around the house and try at least ten things.", "For each, decide whether you pushed or pulled it.", "Write or draw it in the right column.", "Put things that need a push and a pull in 'Both'."], "outcome": "A three-column chart of household pushes and pulls."},
-    {"id": "a2", "title": "Speed question cards", "day": 7, "mins": 15, "need": ["sticky notes or small paper cards", "pencil"], "steps": ["Make starter cards: 'How do you make…', 'Go faster?', 'Go slower?'.", "Make object cards: a ball, a paper plane, a scooter, a swing.", "Mix and match cards to make at least four questions.", "For each question, say how you could find out the answer."], "outcome": "A set of question cards and at least four science questions about speed with ideas for testing them."},
-    {"id": "a3", "title": "How people use forces poster", "day": 10, "mins": 17, "need": ["drawing paper", "red and black pens", "a phone camera (optional)"], "steps": ["Choose four people you know who use forces in their work or play.", "Draw each person using a force.", "Add a red arrow to show each force and label it 'push' or 'pull'.", "Write one sentence under each: what the force does (moves, stops, changes shape, speed or direction)."], "outcome": "A labelled poster of how people around us use pushes and pulls."}
+    {
+      "id": "a1",
+      "title": "Push or pull house hunt",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "paper with columns 'Push', 'Pull', 'Both'",
+        "pencil"
+      ],
+      "steps": [
+        "Walk around the house and try at least ten things.",
+        "For each, decide whether you pushed or pulled it.",
+        "Write or draw it in the right column.",
+        "Put things that need a push and a pull in 'Both'."
+      ],
+      "outcome": "A three-column chart of household pushes and pulls."
+    },
+    {
+      "id": "a2",
+      "title": "Speed question cards",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "sticky notes or small paper cards",
+        "pencil"
+      ],
+      "steps": [
+        "Make starter cards: 'How do you make…', 'Go faster?', 'Go slower?'.",
+        "Make object cards: a ball, a paper plane, a scooter, a swing.",
+        "Mix and match cards to make at least four questions.",
+        "For each question, say how you could find out the answer."
+      ],
+      "outcome": "A set of question cards and at least four science questions about speed with ideas for testing them."
+    },
+    {
+      "id": "a3",
+      "title": "How people use forces poster",
+      "day": 10,
+      "mins": 17,
+      "need": [
+        "drawing paper",
+        "red and black pens",
+        "a phone camera (optional)"
+      ],
+      "steps": [
+        "Choose four people you know who use forces in their work or play.",
+        "Draw each person using a force.",
+        "Add a red arrow to show each force and label it 'push' or 'pull'.",
+        "Write one sentence under each: what the force does (moves, stops, changes shape, speed or direction)."
+      ],
+      "outcome": "A labelled poster of how people around us use pushes and pulls."
+    }
   ],
   "voices": [
     {
@@ -616,13 +1644,37 @@
     }
   ],
   "check": [
-    {"q": "What is a force?", "a": "A push or a pull."},
-    {"q": "What is the difference between a push and a pull?", "a": "A push is a force away from you; a pull is a force towards you."},
-    {"q": "Name four things a force can do.", "a": "Make something start moving or stop, change its shape, change its speed (speed up or slow down), change its direction."},
-    {"q": "Why did the clay ball dropped from 8 bricks look different from the one dropped from 2 bricks?", "a": "It fell from higher, so it was moving faster when it hit the floor, and the bigger push from the floor squashed it flatter."},
-    {"q": "Lola said there was no pattern in her rubber band results. What was wrong?", "a": "She wrote the number of books in a jumbled order. In order 0, 1, 2, 3 the notes go 1, 2, 3, 4, which is a pattern."},
-    {"q": "How do you make a bicycle speed up, slow down and turn?", "a": "Push harder on the pedals to speed up; pull the brakes to slow down; turn the handlebars to change direction."},
-    {"q": "How is a diagram different from a picture?", "a": "A diagram shows only the important things, with labels and arrows; a picture shows everything as it looks."},
-    {"q": "Why does a ball rolled on a carpet stop sooner than one on a smooth floor?", "a": "The carpet rubs on it more (more friction), which slows it down faster."}
+    {
+      "q": "What is a force?",
+      "a": "A push or a pull."
+    },
+    {
+      "q": "What is the difference between a push and a pull?",
+      "a": "A push is a force away from you; a pull is a force towards you."
+    },
+    {
+      "q": "Name four things a force can do.",
+      "a": "Make something start moving or stop, change its shape, change its speed (speed up or slow down), change its direction."
+    },
+    {
+      "q": "Why did the clay ball dropped from 8 bricks look different from the one dropped from 2 bricks?",
+      "a": "It fell from higher, so it was moving faster when it hit the floor, and the bigger push from the floor squashed it flatter."
+    },
+    {
+      "q": "Lola said there was no pattern in her rubber band results. What was wrong?",
+      "a": "She wrote the number of books in a jumbled order. In order 0, 1, 2, 3 the notes go 1, 2, 3, 4, which is a pattern."
+    },
+    {
+      "q": "How do you make a bicycle speed up, slow down and turn?",
+      "a": "Push harder on the pedals to speed up; pull the brakes to slow down; turn the handlebars to change direction."
+    },
+    {
+      "q": "How is a diagram different from a picture?",
+      "a": "A diagram shows only the important things, with labels and arrows; a picture shows everything as it looks."
+    },
+    {
+      "q": "Why does a ball rolled on a carpet stop sooner than one on a smooth floor?",
+      "a": "The carpet rubs on it more (more friction), which slows it down faster."
+    }
   ]
 }
