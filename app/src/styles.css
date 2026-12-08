@@ -7963,7 +7963,8 @@ select.inp {
   margin-left: auto;
   color: #fff;
 }
-/* A board-track chapter: one page (summary, every part with its questions and activities, the extras) instead of tabs */
+/* A board-track chapter: one page in the unit design (picture and title, what you will learn, then every part with its
+   questions and activities, then the extras) instead of tabs */
 .cp {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -7982,27 +7983,14 @@ select.inp {
   font: 700 var(--fs-5) var(--display);
   margin: 4px 0;
 }
-.cpsub {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-  font-size: var(--fs-3);
-  font-weight: 600;
-  color: var(--muted);
+.cp .fxcover {
+  padding-top: 0;
 }
-.cpchip {
-  padding: 2px 10px;
-  border-radius: 999px;
-  font-size: var(--fs-2);
-  font-weight: 700;
-  color: var(--c, var(--sky));
-  background: color-mix(in srgb, var(--c, var(--sky)) 16%, var(--surface));
+.cp .fximg.broken {
+  background: color-mix(in srgb, var(--c, var(--sky)) 22%, var(--surface));
 }
-.cpabout {
-  margin: 8px 0 0;
-  font-size: var(--fs-4);
-  line-height: 1.5;
+.cp .fxtitle {
+  padding-top: 12px;
 }
 .cpread {
   margin-top: 6px;
@@ -8021,41 +8009,67 @@ select.inp {
   font-weight: 700;
   color: var(--muted);
 }
-.cpextras {
+.cpmore summary {
+  list-style: none;
+  cursor: pointer;
+}
+.cpmorebox {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.cptagkey {
+  padding: 10px 14px;
+  border: 2px dashed var(--sun);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--sun) 12%, var(--surface));
+  font-size: var(--fs-3);
+}
+.cptagkey summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.cptagkey p {
+  margin: 8px 0 0;
+}
+.cpfilter {
   display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cpfilter .chip[aria-pressed="true"] {
+  color: #fff;
+  background: var(--ink);
+}
+.cpextras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 10px;
-  overflow-x: auto;
-  padding-bottom: 4px;
 }
 .cpcard {
-  flex: 0 0 auto;
   display: grid;
   gap: 2px;
-  min-width: 128px;
-  padding: 12px 14px;
+  padding: 14px;
   border: 0;
-  border-radius: 16px;
+  border-radius: 18px;
   text-align: left;
   font: inherit;
-  color: var(--ink);
-  background: var(--surface);
-  box-shadow: 0 1px 0 var(--line);
+  color: #fff;
+  background: var(--t, var(--aqua));
 }
 .cpcard span {
   font-size: var(--fs-6);
 }
 .cpcard b {
-  font-size: var(--fs-3);
+  font-size: var(--fs-4);
 }
 .cpcard small {
-  color: var(--muted);
   font-size: var(--fs-2);
-}
-.cpintro {
-  margin: 0;
-  font-size: var(--fs-3);
-  line-height: 1.6;
-  color: var(--muted);
+  opacity: 0.9;
 }
 .cptag {
   display: inline-block;
@@ -8074,13 +8088,24 @@ select.inp {
   display: grid;
   gap: 10px;
 }
-.cppg {
+.cpn {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
   margin-right: 8px;
+  border-radius: 50%;
+  font-size: var(--fs-3);
+  color: #fff;
+  background: var(--c, var(--sky));
+}
+.cppg {
+  margin-left: 8px;
   padding: 2px 9px;
   border-radius: 6px;
   font-size: var(--fs-2);
-  color: #fff;
-  background: var(--ink);
+  color: var(--muted);
+  background: var(--surface);
   white-space: nowrap;
 }
 .cpbook {
@@ -8094,10 +8119,27 @@ select.inp {
   padding: 12px 14px;
   border-radius: 14px;
   border: 1px solid var(--line);
+  border-left: 5px solid var(--aqua);
   background: var(--surface);
 }
 .cpi.deep {
+  color: #fff;
   border-color: var(--night);
+  background: var(--night);
+}
+.cpi.deep .cpk,
+.cpi.deep .cpread summary {
+  color: #ffd978;
+}
+.cpi.deep .cprow b {
+  color: #cfc8e6;
+}
+.cpi .pk {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--ink);
 }
 .cpih {
   display: flex;
@@ -8113,8 +8155,8 @@ select.inp {
   color: var(--c, var(--sky));
 }
 .cpq {
-  margin: 4px 0;
-  font-size: var(--fs-4);
+  margin: 6px 0;
+  font-size: var(--fs-5);
   font-weight: 700;
 }
 .cprow {
@@ -8124,14 +8166,41 @@ select.inp {
 .cprow b {
   color: var(--muted);
 }
+.cpcheckbox {
+  padding: 16px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--sun) 22%, var(--surface));
+}
+.cpcheckbox p {
+  margin: 0 0 8px;
+  font-size: var(--fs-3);
+}
 .cpcheck {
   margin: 0;
   padding-left: 22px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-4);
+  font-weight: 600;
 }
-.cpend {
+.cpunits {
   display: grid;
   gap: 10px;
+  padding: 16px;
+  border-radius: 18px;
+  color: #fff;
+  background: var(--night);
+}
+.cpunits h2 {
+  margin: 0;
+}
+.cpbox {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.cpbox summary {
+  cursor: pointer;
+  font-weight: 700;
 }
 
 /* motion: titles sweep in after the screen, the tab you open hops, subject headers glow, and on a mouse
