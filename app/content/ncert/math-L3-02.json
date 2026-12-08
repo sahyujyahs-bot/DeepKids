@@ -481,7 +481,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why can you stack boxes but not balls?\"",
-          "why": "A flat face lets a shape sit still and take weight. A curved one lets it turn, so it rolls. Your child sees why wheels are round and bricks are square.",
+          "why": "A flat face lets a shape sit still and take weight. A curved one lets it turn, so it rolls. Your child sees why wheels are round and bricks have flat faces.",
           "good": "\"Boxes have flat faces.\"",
           "next": "Hint: look at how much of each one touches the one below."
         }
@@ -561,7 +561,7 @@
           "title": "Six dice",
           "mins": 6,
           "need": "6 dice or cubes",
-          "why": "Your child learns that a cube needs 8 small cubes (2 by 2 by 2), not 6.",
+          "why": "Your child learns that a cube bigger than one die needs 8 small cubes (2 by 2 by 2), not 6.",
           "steps": [
             "Make (a) a cuboid, (b) a tower, (c) any shape you like.",
             "Ask: \"Is the tower a cuboid?\" (Yes: six in a column is a very tall, thin cuboid.)",

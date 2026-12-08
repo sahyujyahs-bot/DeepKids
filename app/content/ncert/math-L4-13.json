@@ -670,7 +670,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"The snake boats (vallam kali) of Kerala are 30 to 35 metres long and are rowed by 64 to 128 people. Who rows these boats? Who builds them? How are these skills passed on?\"",
+          "q": "\"The snake boats (chundan vallam) of Kerala are very long boats rowed by dozens of people. Who rows these boats? Who builds them? How are these skills passed on?\"",
           "open": true,
           "why": "Your child thinks about the people whose skills are in the boats. The book says the boat-making technique is about 800 years old. Such skills are often learned by working alongside someone, not from books, and the people who hold them often go unnamed.",
           "good": "Any answer with a reason.",
@@ -818,7 +818,7 @@
           "q": "\"Punjab Mail today runs with 24 coaches and each carries 72 people. How many in all? Check by splitting.\"",
           "why": "Your child multiplies and checks: 24 × 70 = 1680 and 24 × 2 = 48, so 1728.",
           "good": "1728.",
-          "next": "The book says its first journey was on 12 October 1912, between Mumbai and Peshawar, with 6 coaches, and 96 passengers shared equally in 3 coaches is 32 each."
+          "next": "The book says its first journey, in 1912, was between Mumbai and Peshawar, with 6 coaches, and 96 passengers shared equally in 3 coaches is 32 each."
         },
         {
           "k": "do",

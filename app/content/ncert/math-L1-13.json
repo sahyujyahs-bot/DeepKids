@@ -203,9 +203,9 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Which has more wheels: 3 cycles or 2 autos? How many more?\"",
+          "q": "\"Which has more wheels: 3 cycles or 2 cars? How many more?\"",
           "why": "Your child compares two counts that need working out first, and says how many more.",
-          "good": "\"Cycles have 6, autos have 8, so autos have 2 more.\"",
+          "good": "\"Cycles have 6, cars have 8, so cars have 2 more.\"",
           "next": "Draw it in the air or on paper if stuck."
         },
         {

@@ -271,14 +271,14 @@
           "tag": "stick",
           "q": "\"Can you make ₹36 a different way? With the fewest notes and coins? With the most?\"",
           "why": "Your child finds that one amount can be made in many ways.",
-          "good": "Fewest: 3 tens, 1 five and 1 one, which is 5 pieces."
+          "good": "Fewest with ₹1, ₹2, ₹5 and ₹10: 3 tens, 1 five and 1 one, which is 5 pieces."
         },
         {
           "k": "ask",
           "tag": "deep",
           "open": true,
           "q": "\"Which way of making ₹36 would a shopkeeper like? Who chose the values of our money?\"",
-          "why": "People chose the values ₹1, ₹2, ₹5 and ₹10 so that any amount can be made with few pieces. Your child learns that the values were chosen.",
+          "why": "The values ₹1, ₹2, ₹5 and ₹10 let us make most amounts with few pieces. Your child learns that the values were chosen.",
           "next": "Do not give one answer. Let them give reasons."
         },
         {

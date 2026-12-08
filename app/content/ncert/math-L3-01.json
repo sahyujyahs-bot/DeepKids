@@ -120,7 +120,7 @@
           "tag": "stick",
           "q": "\"The herders never said one, two, three. Why did the marks still tell them the truth?\"",
           "why": "Your child explains that each cow has its own mark, and each cow that returns takes one mark away, so what is left is exactly the cows that are not back.",
-          "next": "Say that people matched one to one for tens of thousands of years before they had number names. Ask: \"Where do we still do this?\" (Giving each child one chapati or one chair.)"
+          "next": "Say that people matched one to one for a very long time before they had number names. Ask: \"Where do we still do this?\" (Giving each child one chapati or one chair.)"
         },
         {
           "k": "ask",
@@ -531,7 +531,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Count the letters in Ib and Od. How many? What is the longest name in your own family or street?\"",
-          "why": "Your child counts the letters of the shortest place names, Ib in Odisha and Od in Gujarat, which have 2 each. The longest village name is Venkatanarasimharajuvaripeta in Andhra Pradesh.",
+          "why": "Your child counts the letters of the shortest place names, Ib in Odisha and Od in Gujarat, which have 2 each. One very long place name is Venkatanarasimharajuvaripeta in Andhra Pradesh.",
           "good": "\"2 each.\""
         },
         {

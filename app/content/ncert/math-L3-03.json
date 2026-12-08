@@ -422,7 +422,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Why did almost all peoples choose ten for their bundle?\"",
+          "q": "\"Why did so many peoples choose ten for their bundle?\"",
           "why": "Ten fingers is the best guess, but this happened before anyone wrote things down, so nobody can check. Some peoples chose twenty or other sizes. Your child learns that some questions have no sure answer.",
           "open": true,
           "next": "Do not give an answer. Ask them what they think."
@@ -796,7 +796,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Would twelve be a better bundle size than ten?\"",
-          "why": "Twelve can be shared equally among 2, 3, 4 or 6, but ten only among 2 or 5. Ten matches our fingers and the whole world uses it, so changing would mean everyone relearning numbers. Your child weighs both sides.",
+          "why": "Twelve can be shared equally among 2, 3, 4 or 6, but ten only among 2 or 5. Ten matches our fingers and most of the world uses it, so changing would mean everyone relearning numbers. Your child weighs both sides.",
           "open": true,
           "next": "Do not give an answer. Say both are good reasons."
         },

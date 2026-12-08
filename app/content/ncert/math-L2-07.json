@@ -275,7 +275,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"How does the ant keep count of its steps?\"",
-          "why": "Scientists think the desert ant keeps a count of steps in some way, but nobody knows how it feels to be an ant.",
+          "why": "Scientists think the desert ant keeps a count of steps in some way, but nobody knows what being an ant is like.",
           "open": true,
           "next": "Do not give an answer."
         },
@@ -376,8 +376,8 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Why do people all over the world use the same metre?\"",
-          "why": "A measure is a count of units that people agreed on, so anywhere we measure we get the same number.",
+          "q": "\"Why do so many countries use the same metre?\"",
+          "why": "A measure is a count of units that people agreed on, so wherever the same measure is used we get the same number.",
           "open": true,
           "next": "Do not give an answer. Ask what would happen if each country had its own."
         }

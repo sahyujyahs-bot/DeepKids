@@ -531,7 +531,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"How do honeybees make the six sides of each cell so even?\"",
-          "why": "Some scientists say the bees shape every wall themselves. Others say warm wax flows and pulls the walls straight. In 2016 a review said the question was still not settled.",
+          "why": "Some scientists say the bees shape every wall themselves. Others say warm wax flows and pulls the walls straight. Scientists are still studying it.",
           "next": "Do not give an answer.",
           "open": true
         },
@@ -539,7 +539,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why is a murre's egg pointed at one end?\"",
-          "why": "For a long time people said it rolls in a circle so it does not fall off the cliff. Tim Birkhead and his team found the circle is often wider than the ledge. In 2018 they found pointed eggs sit more steadily on a slope. Scientists are still studying it.",
+          "why": "For a long time people said it rolls in a circle so it does not fall off the cliff. Tim Birkhead and his team tested this and found it does not explain the shape well. They found pointed eggs may sit more steadily on a slope. Scientists are still studying it.",
           "next": "Do not give an answer.",
           "open": true
         }
