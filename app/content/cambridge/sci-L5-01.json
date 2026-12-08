@@ -126,7 +126,7 @@
           "q": "\"Where did you see flowers this week?\"",
           "why": "Your child links flowers to their own life: marigold garlands, mogra in hair, tulsi, hibiscus in puja, a banana flower sold as a vegetable, and cauliflower, which is a tight bunch of flower buds.",
           "good": "Any real flower they have seen.",
-          "next": "Ask: \"Why does a plant bother to make a flower? It does not need it to eat or drink.\" Write their idea on a sticky note to come back to."
+          "next": "Ask: \"Why does a plant bother to make a flower? The plant does not need flowers to eat or drink.\" Write their idea on a sticky note to come back to."
         },
         {
           "k": "do",
@@ -922,8 +922,8 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"The oldest seed known to have grown was a 1300-year-old lotus seed. How could a seed stay alive that long?\"",
-          "why": "Your child learns that a seed is a tiny resting plant with a food store. It stayed dry, cool and sealed in mud, so the plant inside rested and used almost no food.",
+          "q": "\"A lotus seed about 1300 years old has grown into a plant. How could a seed stay alive that long?\"",
+          "why": "Your child learns that a seed is a tiny resting plant with a food store. It stayed dry and cool inside its hard coat, so the plant inside rested and used almost no food.",
           "good": "\"It was dry and cool and resting.\""
         },
         {
@@ -936,7 +936,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why is dal such good food for us?\"",
-          "why": "Dals are the food stores of seeds, the two halves packed with starch and protein that would feed the tiny plant until it can make its own food. Your child sees why seeds are so useful to people.",
+          "why": "Dals are the food stores of seeds, the two halves packed with starch and protein that would feed the tiny plant until the seedling can make its own food. Your child sees why seeds are so useful to people.",
           "good": "\"Because it is the seed's own food store.\""
         },
         {
@@ -1019,7 +1019,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"If pollinators disappeared, what would happen to our food?\"",
-          "why": "Your child sees that many fruits, vegetables, dals and oilseeds depend on animal pollinators. Rice and wheat are wind-pollinated. The book says 80% of food plants are pollinated by bees, but scientists give different figures. What is well agreed is that most food crops need or benefit from animal pollinators.",
+          "why": "Your child sees that many fruits, vegetables, dals and oilseeds depend on animal pollinators. Rice and wheat do not need animal pollinators. The book says 80% of food plants are pollinated by bees, but scientists give different figures. What is well agreed is that most food crops need or benefit from animal pollinators.",
           "good": "\"Many foods would become rare and costly. We would still have rice and wheat.\""
         },
         {

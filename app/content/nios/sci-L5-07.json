@@ -142,7 +142,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Animals breathe all day and night, so why doesn't the air run out of oxygen?\"",
-          "why": "Your child learns that plants on land, and tiny algae in the sea, make more oxygen by day than all living beings use.",
+          "why": "Your child learns that plants on land, and tiny algae in the sea, keep making oxygen, so the air is refilled as living beings use it.",
           "good": "\"Plants and algae make oxygen.\"",
           "next": "Say that about half of the world's oxygen is made by tiny floating algae in the oceans. Plants breathe too, all day and night."
         },
@@ -178,7 +178,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Your body is built again every day from the food you eat. How many kinds of living beings fed you today?\"",
-          "why": "Many families find twenty or more kinds in one day, each growing in soil kept alive by many others. Your child sees that the variety of life is what they are made of.",
+          "why": "Grains, dals, vegetables, fruit, spices, milk and oil in one day's meals come from many kinds, each growing in soil kept alive by many others. Your child sees that the variety of life is what they are made of.",
           "next": "Ask them to guess first, then count them from today's meals.",
           "open": true
         }
@@ -360,7 +360,7 @@
           "steps": [
             "Write the book's chain with arrows meaning \"is eaten by\": grass to deer to lion.",
             "Your child makes three more from Indian places: a field (wheat, mouse, snake, eagle), a pond (algae, small fish, kingfisher) and a garden (leaf, caterpillar, myna).",
-            "Ask: \"Why does every food chain start with a green plant?\" Only green plants can make food from sunlight, and everything else eats plants or eats animals that ate plants."
+            "Ask: \"What does every one of these chains start with?\" Something green, a plant or algae, which makes food from sunlight; everything else eats them or eats animals that ate them."
           ]
         },
         {

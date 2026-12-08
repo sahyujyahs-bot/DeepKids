@@ -506,7 +506,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Why do leaves change colour and fall in autumn?\"",
-          "why": "Your child learns that in autumn there is less sunlight, so the leaves can no longer make food. The green chlorophyll breaks down, leaving yellow and red and then brown, and the leaves fall.",
+          "why": "Your child learns that in autumn there is less sunlight, so the leaves can no longer make food. The green chlorophyll breaks down, leaving the yellow and orange that were hidden (some trees also make new red colours), and then brown, and the leaves fall.",
           "good": "\"The days get shorter, the chlorophyll breaks down, and the leaves change colour and fall.\""
         },
         {
@@ -526,7 +526,7 @@
           "tag": "deep",
           "q": "\"In much of India, trees go bare in the dry season, not the cold. Can you name some trees that do?\"",
           "why": "Your child learns that for many Indian trees, scarce water, not cold, is the reason, such as teak, palash, semal and the Indian coral tree. The peepal sheds its leaves and grows pink-red new ones in spring. The chinar of Kashmir turns red and gold in autumn.",
-          "good": "Teak, palash, semal, peepal, chinar.",
+          "good": "Teak, palash, semal, peepal.",
           "next": "Say that in the USA autumn is called fall because the leaves fall."
         },
         {
@@ -694,7 +694,7 @@
           "mins": 8,
           "why": "Your child learns that an adaptation is a feature that helps a plant or animal live in its environment.",
           "steps": [
-            "A cactus has thorns instead of leaves (loses less water), a waxy coating (stops water escaping), a fat stem (stores water) and deep roots (find water).",
+            "A cactus has thorns instead of leaves (loses less water), a waxy coating (stops water escaping), a fat stem (stores water) and wide, shallow roots (soak up rain fast).",
             "A camel has long eyelashes (keep sand out), thick lips (eat thorny plants), humps that store fat for energy, and wide tough feet for hot sand.",
             "Small animals such as rats and lizards dig burrows and come out at night when it is cooler.",
             "In India: the one-humped camel in the Thar Desert, the two-humped camel in Ladakh's Nubra Valley, the khejri tree with very deep roots, the desert fox and the spiny-tailed lizard."

@@ -148,7 +148,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"People who doubted universal voting said voters must be able to read to choose wisely. What evidence from India's elections would you use to answer them? What does a voter really need to know to vote well?\"",
-          "why": "The Constitution gave every adult the right to vote from the first election in 1951–52, rich or poor, man or woman, able to read or not. Sukumar Sen, the first Chief Election Commissioner, organised it for about 17 crore voters, most of whom could not read, using picture symbols, separate ballot boxes and ink on the finger. Your child learns that trust in ordinary people was a bold choice.",
+          "why": "The Constitution gave every adult the right to vote from the first election in 1951–52, rich or poor, man or woman, able to read or not. Sukumar Sen, the first Chief Election Commissioner, organised it for about 17 crore voters, most of whom could not read, using picture symbols and a separate ballot box for each candidate. Your child learns that trust in ordinary people was a bold choice.",
           "next": "Show a party symbol and ask why symbols were used.",
           "open": true
         },
@@ -422,7 +422,7 @@
           "q": "\"Why have a gram sabha of everyone, not just the elected panches?\"",
           "why": "Your child learns that ordinary villagers can question the panchayat and check how money is spent.",
           "good": "\"So everyone can question and check.\"",
-          "next": "Tell them the gram sabha meets at least four times a year, on 26 January, 1 May, 15 August and 2 October."
+          "next": "Tell them that in many states the gram sabha meets at least four times a year, on days such as 26 January, 1 May, 15 August and 2 October."
         },
         {
           "k": "do",
@@ -748,7 +748,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"GST charges everyone the same rate, so it takes a bigger share of a poor family's money. What is the fairest way to collect tax?\"",
-          "why": "People disagree about how to balance this with income tax, which only richer people pay. Your child thinks about fairness.",
+          "why": "People disagree about how to balance this with income tax, which only people with higher incomes pay. Your child thinks about fairness.",
           "next": "Do not give an answer.",
           "open": true
         },

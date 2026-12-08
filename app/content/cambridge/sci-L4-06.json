@@ -257,9 +257,9 @@
           "tag": "deep",
           "open": true,
           "q": "\"If you were Stephen Gray, how would you test lots of materials fairly to find out which ones carry electricity?\"",
-          "why": "In 1729 Stephen Gray, a cloth dyer in England, sent electricity along a damp hemp thread hundreds of feet long. When he hung it on silk loops, the electricity reached the end. When he hung it on brass wire, it leaked away. He found that some materials carry electricity and others do not. Your child thinks about how to test fairly.",
+          "why": "In 1729 Stephen Gray, a cloth dyer in England, sent electricity along a hemp thread hundreds of feet long. When he hung it on silk loops, the electricity reached the end. When he hung it on brass wire, it leaked away. He found that some materials carry electricity and others do not. Your child thinks about how to test fairly.",
           "good": "\"Use the same tester and change only the material.\"",
-          "next": "Ask: \"What did Gray find out about thread and silk?\" (Damp thread conducts. Silk does not.)"
+          "next": "Ask: \"What did Gray find out about thread and silk?\" (The thread carries it. Silk does not.)"
         }
       ]
     },

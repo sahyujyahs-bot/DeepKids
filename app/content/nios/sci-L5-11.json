@@ -151,7 +151,7 @@
           "need": "A peppercorn or mustard seed, a big ball or watermelon, a one-rupee coin",
           "why": "Your child sees that the Sun is huge and that things look small only because they are far away.",
           "steps": [
-            "Put the seed next to the big ball. Say: \"If Earth were this seed, the Sun would be as wide as a person is tall. More than a million Earths fit inside the Sun.\"",
+            "Put the seed next to the big ball. Say: \"If Earth were this seed, the Sun would be more than a hundred times as wide as the seed. More than a million Earths fit inside the Sun.\"",
             "Your child holds the coin at arm's length and covers your face with it from across the room.",
             "Ask: \"Is the coin bigger than my face? Why does it cover it?\" (It is closer.)",
             "Ask: \"So why do stars look like dots?\" (They are suns too, but very far away.)"
@@ -407,7 +407,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"When you sit in a moving train and look out, what seems to move? So how do we know it is the Earth that turns, and not the sky?\"",
-          "why": "About 1,500 years ago in Kusumapura (near today's Patna), Aryabhata wrote that the Earth spins and the stars only seem to move, like trees seem to move backwards from a boat. He wrote this in 499 CE, more than a thousand years before Copernicus. Your child learns that an Indian thinker said it first, even if he could not prove it.",
+          "why": "About 1,500 years ago in Kusumapura (near today's Patna), Aryabhata wrote that the Earth spins and the stars only seem to move, like trees seem to move backwards from a boat. He wrote this in 499 CE, more than a thousand years before Copernicus. Your child learns that an Indian thinker wrote this clearly long ago, even if he could not prove it.",
           "open": true,
           "next": "Do not give an answer. Ask: \"Was the boat example a proof, or a good argument?\""
         },

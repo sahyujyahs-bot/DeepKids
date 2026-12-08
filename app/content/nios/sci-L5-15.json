@@ -228,7 +228,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Which bag was heavier, wet or dry? What was the most common dry item? How much waste do we make in a year? What could we have avoided?\"",
-          "why": "Your child reads their own results and sees where the family can reduce waste. In most Indian homes wet kitchen waste is more than half.",
+          "why": "Your child reads their own results and sees where the family can reduce waste. In many Indian homes wet kitchen waste is more than half.",
           "good": "\"The wet bag was heavier. Mostly milk packets and wrappers.\"",
           "next": "Multiply the daily weight by 365. Ask about a cloth bag instead of polythene and a steel bottle instead of plastic."
         },
@@ -707,7 +707,7 @@
           "q": "\"Plastic is made from oil, and oil formed from beings who died in the sea millions of years ago. Is plastic natural?\"",
           "why": "Your child questions what 'natural' means: where the atoms came from or who put them together. In 2016 scientists in Japan found a bacterium that slowly eats the plastic of drink bottles, but nobody yet knows if it can work for whole cities.",
           "open": true,
-          "next": "Do not give an answer. Ask: \"Why can a microbe eat a peel but not a plastic packet?\""
+          "next": "Do not give an answer. Ask: \"Why can most microbes eat a peel but almost none can eat a plastic packet?\""
         },
         {
           "k": "ask",

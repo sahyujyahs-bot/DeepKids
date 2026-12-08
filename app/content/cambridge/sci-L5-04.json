@@ -524,7 +524,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"What is the appendix, and what does it do in different animals?\"",
-          "why": "Your child finds out with you, from a book or a reliable website: it is a small pouch where the small and large intestines meet. In rabbits it is large and full of microbes that help digest plants. In humans it is small, and if it gets infected it can swell and must often be removed.",
+          "why": "Your child finds out with you, from a book or a reliable website: it is a small pouch where the small and large intestines meet. In rabbits the large pouch it hangs from is full of microbes that help digest plants. In humans it is small, and if it gets infected it can swell and must often be removed.",
           "next": "Do not give a final answer for humans yet."
         },
         {
@@ -818,7 +818,7 @@
           "steps": [
             "Say: sailors on long voyages got scurvy, with sores, bleeding gums and teeth falling out. No one knew why. Some doctors blamed badly digested food, bad water, hard work or damp.",
             "In 1747 James Lind, a Scottish ship's doctor, tested 6 treatments on 12 sailors with scurvy: two each got an apple drink, seawater, a mix of garlic, mustard and dried radish root, vinegar, weak sulfuric acid, or oranges and lemons.",
-            "After 14 days only the oranges and lemons pair had no signs of scurvy. The apple drink pair improved a little.",
+            "The oranges and lemons pair improved fastest: after six days one was fit for duty and the other was well enough to nurse the sick. The apple drink pair improved a little.",
             "He did not know why. Only in the 1930s did scientists find the substance, vitamin C."
           ]
         },

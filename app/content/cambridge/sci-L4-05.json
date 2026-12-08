@@ -414,7 +414,7 @@
           "title": "Look in a mirror",
           "mins": 7,
           "need": "A mirror, paper, pen",
-          "why": "Your child sees that a mirror's image reverses left and right.",
+          "why": "Your child sees that a mirror image is flipped, so writing looks backwards.",
           "steps": [
             "Stand in front of the mirror. Raise your right hand. Ask: \"Which hand does your image raise?\"",
             "Write their name and hold it up to the mirror. The letters look reversed.",
@@ -616,7 +616,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why do we have a leap year with 29 February every four years?\"",
-          "why": "The Earth takes 365¼ days to go round the Sun. Four quarter-days add up to one extra day. Your child links the calendar to the movement of the Earth.",
+          "why": "The Earth takes about 365¼ days to go round the Sun. Four quarter-days add up to one extra day. Your child links the calendar to the movement of the Earth.",
           "good": "\"Four extra quarters make one day.\""
         }
       ]
@@ -1240,7 +1240,7 @@
           "tag": "deep",
           "open": true,
           "q": "\"Galileo's evidence came from a telescope. Why might some people refuse to look through a new instrument? How can scientists check a new tool is telling the truth?\"",
-          "why": "Nicolaus Copernicus (1473–1543, Poland) argued in 1543 that the Sun is at the centre. In 1610 Galileo Galilei (1564–1642, Italy) saw four moons orbit Jupiter and saw Venus go through phases like our Moon, which can only happen if Venus orbits the Sun.",
+          "why": "Nicolaus Copernicus (1473–1543, Poland) argued in 1543 that the Sun is at the centre. In 1610 Galileo Galilei (1564–1642, Italy) saw four moons orbit Jupiter and saw Venus go through phases like our Moon, which fits Venus orbiting the Sun and not the old Earth-centred model.",
           "next": "Link to the Moon diary: Galileo saw Venus change shape in the same way."
         },
         {

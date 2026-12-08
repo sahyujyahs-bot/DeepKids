@@ -441,7 +441,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Does getting wet in the rain give you a cold?\"",
-          "why": "Your child clears up a common belief: colds and flu are caused by viruses, so antibiotics do not help. Being wet and cold can make you feel worse if you already have one.",
+          "why": "Your child clears up a common belief: colds and flu are caused by viruses, so antibiotics do not help. Getting wet does not put a virus in the body. You catch it from someone who has it.",
           "good": "\"No, a virus does. Antibiotics do not work on it.\""
         },
         {

@@ -312,7 +312,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Scientists once thought the inner core was about 5000 °C. New laboratory tests suggest about 6000 °C. What does that tell us about science?\"",
+          "q": "\"Estimates of the inner core's temperature have ranged from about 5000 °C to 6000 °C, and have changed as measurements improved. What does that tell us about science?\"",
           "why": "Your child learns that what we know about the Earth changes as people measure better. Lehmann's discovery in 1936 changed the picture too.",
           "good": "\"Science can change when there is new evidence.\""
         },
@@ -495,7 +495,7 @@
           "steps": [
             "Find the Pacific Ocean. Trace round it with a finger and name the countries: Chile, Mexico, USA, Japan, the Philippines, Indonesia, New Zealand.",
             "Ask: \"Why is it called the Pacific Ring of Fire?\" (A ring of volcanoes around the Pacific.)",
-            "Find places unlikely to have volcanoes, such as most of Australia, much of Africa and northern Europe, and say why (no big cracks in the crust).",
+            "Find places unlikely to have volcanoes, such as most of Australia and most of Brazil, and say why (no big cracks in the crust).",
             "Ask: \"Why are Indonesia, the Philippines and Japan at high risk?\" (They sit on the Ring of Fire.)",
             "Point to India. Mainland India has a low risk. The Andaman and Nicobar Islands are near a crack."
           ]
@@ -692,7 +692,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Does India have earthquakes? Where?\"",
-          "why": "Your child learns that India has earthquakes too, along the Himalayas and in Kutch, Gujarat. The Bhuj earthquake on 26 January 2001 killed many thousands of people, and the 2015 Nepal earthquake killed more than 9000.",
+          "why": "Your child learns that India has earthquakes too, along the Himalayas and in Kutch, Gujarat. The Bhuj earthquake on 26 January 2001 killed many thousands of people, and the 2015 Nepal earthquake killed nearly 9000.",
           "good": "\"Yes, in the Himalayas and Kutch.\""
         },
         {
@@ -795,7 +795,7 @@
           "tag": "deep",
           "open": true,
           "q": "\"A prediction worked once in Haicheng in 1975 but there was no warning at Tangshan in 1976. If a method works once, does that prove it works? How many times would you need to test it?\"",
-          "why": "In February 1975 officials in Haicheng, China, saw many small shocks and ordered people out of buildings. A large earthquake struck the next day and many lives are thought to have been saved. Some scientists believe earthquakes can be predicted from such signs, but this is a minority view. Your child learns that one success is not proof.",
+          "why": "In February 1975 officials in Haicheng, China, saw many small shocks and ordered people out of buildings. A large earthquake struck that evening and many lives are thought to have been saved. Some scientists believe earthquakes can be predicted from such signs, but this is a minority view. Your child learns that one success is not proof.",
           "next": "Do not give an answer. Then ask: \"If we cannot predict exactly, what can we do?\" (Strong buildings, drills, tsunami warning systems. India set up a tsunami warning centre in Hyderabad after 2004.)"
         }
       ]
@@ -1118,7 +1118,7 @@
           "steps": [
             "Walk round your plants: money plant, tulsi, aloe vera, tomato, chilli.",
             "For each, say what the family does to help it survive.",
-            "Money plant comes from tropical forests of South-East Asia. Aloe vera comes from dry places, so it needs little water. Tomato and chilli came originally from the Americas."
+            "Money plant comes from tropical forests of South-East Asia and the Pacific islands. Aloe vera comes from dry places, so it needs little water. Tomato and chilli came originally from the Americas."
           ]
         }
       ]
@@ -1261,7 +1261,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"A sunbird has a long, thin, curved beak. How does it help? What if its flowers disappeared?\"",
-          "why": "Your child links beak shape to food. It reaches deep inside flowers for nectar. The purple sunbird of India feeds this way, and could use other flowers, feeders or small insects.",
+          "why": "Your child links beak shape to food. The beak reaches deep inside flowers for nectar. The purple sunbird of India feeds this way, and could use other flowers, feeders or small insects.",
           "good": "\"The beak reaches nectar. It could use other flowers or eat insects.\""
         },
         {

@@ -124,7 +124,7 @@
           "why": "Your child sorts everyday things into solid, liquid and gas, and notices that gases are the hardest to spot.",
           "steps": [
             "In the kitchen, make three columns in the notebook: Solid, Liquid, Gas.",
-            "Your child names as many things as they can and puts each in a column: steel tumbler, rice, atta, ghee, oil, milk, water, steam from the cooker, LPG in the cylinder, bubbles in a soda, the smell of tadka.",
+            "Your child names as many things as they can and puts each in a column: steel tumbler, rice, atta, ghee, oil, milk, water, steam from the cooker, LPG gas from the burner, bubbles in a soda, the smell of tadka.",
             "Ask about ghee: \"Is it a solid or a liquid?\" (Solid in winter, liquid in summer.)",
             "Ask: \"Which column was hardest to fill? Why?\" (Gases, because most are invisible.)"
           ]
@@ -281,7 +281,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"The same gas that fizzes in a soda also makes idli and dhokla batter rise. How can the same thing be in both?\"",
-          "why": "Carbon dioxide is made when an acid meets a bicarbonate, as in vinegar and baking soda or lemon and fruit salt. Your child links a kitchen science trick to the gas in their own food.",
+          "why": "Carbon dioxide is made when microbes ferment idli batter, and when an acid meets a bicarbonate, as in vinegar and baking soda or lemon and fruit salt. Your child links a kitchen science trick to the gas in their own food.",
           "good": "\"The batter makes the gas and the bubbles make it fluffy.\""
         }
       ]
@@ -570,9 +570,9 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Pure water boils at 100 °C, but your tap water probably did not. Is the 100 °C rule wrong?\"",
-          "why": "Your child learns that a rule in a book is for pure water, and that real water has other things in it, so measurements can differ.",
-          "next": "Do not give an answer too fast. Ask what else might be in tap water."
+          "q": "\"Pure water boils at 100 °C, but your thermometer probably did not read exactly 100 °C. Is the 100 °C rule wrong?\"",
+          "why": "Your child learns that a rule in a book is for pure water at sea level, and that real readings can differ because of height, other things in the water and the thermometer itself.",
+          "next": "Do not give an answer too fast. Ask what else might change the reading."
         }
       ]
     },
@@ -1163,7 +1163,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Where does the salt we eat come from?\"",
-          "why": "Your child learns that most salt comes from sea water that the sun evaporates, and that dissolving can be undone.",
+          "why": "Your child learns that much salt, especially in India, is made by the sun evaporating sea water or salty underground water, and that dissolving can be undone.",
           "good": "\"From sea water, left in the sun.\"",
           "next": "Say that dissolving is a reversible change because the solute can be separated again by evaporation."
         },

@@ -166,7 +166,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"If gravity pulls you down all the time, why don't you fall through the floor?\"",
-          "why": "Your child learns that forces come in matching pairs when something is still, so a pull down and a push up can be equal.",
+          "why": "Your child learns that forces can balance when something is still, so a pull down and a push up can be equal.",
           "good": "\"The floor pushes up as hard as gravity pulls down.\""
         },
         {
@@ -331,8 +331,8 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Which pulls harder: the Earth on the Moon or the Moon on the Earth? Why?\"",
-          "why": "Your child learns that every object pulls on every other object, and that the larger one pulls harder.",
-          "good": "\"The Earth pulls harder because it is much bigger, about 80 times heavier.\"",
+          "why": "Your child learns that every object pulls on every other object, and that the two pulls are equal in size, though the lighter one is the one that moves more.",
+          "good": "\"They pull equally hard. The Moon is the one that moves round because the Earth is much bigger, about 80 times heavier.\"",
           "next": "Say the Moon's gravity pulls on the sea and causes tides at Mumbai and Chennai twice a day."
         },
         {
@@ -918,7 +918,7 @@
           "steps": [
             "Pick one change: bigger wings, wing tips folded up slightly, a paper clip on the nose, or lighter paper.",
             "Throw three times from the same line and measure each distance. Compare the mean with the first design.",
-            "Write a conclusion: \"An aeroplane flies when its thrust is bigger than air resistance and its lift is as big as gravity.\""
+            "Write a conclusion: \"An aeroplane keeps flying while its thrust and lift are big enough to balance air resistance and gravity.\""
           ]
         },
         {

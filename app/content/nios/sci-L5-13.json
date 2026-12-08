@@ -230,7 +230,7 @@
           "q": "\"What does the skull protect? What runs inside the spine? What does the ribcage protect?\"",
           "why": "Your child links each part of the skeleton to what it guards: the brain, the spinal cord that carries messages, and the heart and lungs.",
           "good": "\"The brain. The spinal cord. The heart and lungs.\"",
-          "next": "The book says ten ribs are joined to the spine. In fact all 12 pairs join the spine at the back, the top ten join the breastbone at the front, and the last two are floating ribs. Your child counts their ribs from the side."
+          "next": "The book says ten ribs are joined to the spine. In fact all 12 pairs join the spine at the back, the top ten reach the breastbone at the front, directly or through cartilage, and the last two are floating ribs. Your child counts their ribs from the side."
         },
         {
           "k": "do",
@@ -939,7 +939,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"People once believed the body was made fresh each time, or that stress caused ulcers. Which idea about the body do you think we might find wrong in the future?\"",
+          "q": "\"People once believed that blood was made fresh in the liver, or that stress caused ulcers. Which idea about the body do you think we might find wrong in the future?\"",
           "why": "Your child learns that the story of the body keeps changing as people test and correct each other, including doctors who were not believed at first.",
           "open": true,
           "next": "Do not give an answer. Ask: \"How would we find out?\""

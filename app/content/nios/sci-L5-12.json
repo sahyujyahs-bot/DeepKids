@@ -246,7 +246,7 @@
           "steps": [
             "In daylight, both of you gently pull down the lower eyelid in a mirror. Healthy is pink or red.",
             "Press a fingernail for 2 seconds. It turns white, then pink again.",
-            "Say: pink means blood is flowing with plenty of red cells. We cannot diagnose anaemia at home.",
+            "Say: the colour coming back means blood flows back into the fingertip quickly. These checks cannot show anaemia, and we cannot diagnose it at home.",
             "Hunt in the kitchen for ragi, bajra, jaggery, spinach, chana, rajma and eggs.",
             "Tell them: vitamin C foods like lemon, amla or guava help the body take in iron, and tea with meals makes it harder."
           ]
@@ -256,7 +256,7 @@
           "tag": "stick",
           "q": "\"Why can a child become very sick from not having enough protein, or enough food at all?\"",
           "why": "Your child learns that kwashiorkor (swollen face, hands and feet, growth stops) comes from too little protein, and that the disease the book calls rickets here is really marasmus, from too little food of every kind. Real rickets is a bone disease, which comes next. These illnesses come from poverty, not from anything a child did.",
-          "next": "Talk calmly. Say we never tease anyone for being thin or small. Treatment is more dal, milk, eggs and greens, at least three meals a day."
+          "next": "Talk calmly. Say we never tease anyone for being thin or small. A doctor should see a child who is this ill. Food that helps is more dal, milk, eggs and greens, at least three meals a day."
         },
         {
           "k": "ask",
