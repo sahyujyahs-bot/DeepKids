@@ -405,6 +405,8 @@ const ICONS = {
   warm: '<circle cx="12" cy="12" r="9"/><path d="M8.5 14a4 4 0 0 0 7 0M9 9.5h.01M15 9.5h.01" stroke-width="2.2"/>',
   brk: '<path d="M5 9h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10.5h1.5a2 2 0 0 1 0 4H16M8.5 3.5v2.5M12 3.5v2.5"/>',
   exps: '<path d="M12 21v-8M12 13c0-4-3-6.5-7.5-6.5 0 4.2 3 6.5 7.5 6.5zM12 11c0-3.5 2.4-6.5 7-6.5 0 3.5-2.4 6.5-7 6.5z"/>',
+  shuffle:
+    '<path d="M4 7h3c3.5 0 5 10 9 10h4M4 17h3c1.5 0 2.6-1.4 3.5-3M20 7h-4c-1.5 0-2.6 1.4-3.5 3M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
@@ -1236,6 +1238,7 @@ function orderUnits(s, base, extra, every) {
   const later = (S.later || {})[s] || [],
     nx = (S.next || {})[s] || [];
   let b = (S.shuffle || {})[s] ? smartShuffle(base, s) : base;
+  if (S.unschool) b = uwReorder(b); // interests first, a new idea after every two
   const out = [];
   if (!b.length || !extra.length) out.push(...b, ...extra);
   else {
@@ -9444,6 +9447,8 @@ function fxDaySteps(u, n) {
 }
 // On the board track, a family opens the DeepKids units linked to their own boards' chapters; the rest show, locked.
 // The DeepKids track opens every unit (TRACKS.md "Who can see what").
+// a family on a board (not DeepKids, Unschooling or Waldorf): only they see board chapters in searches and interest matches
+const onBoardTrack = () => ["ncert", "cambridge", "nios"].includes(S.board);
 const onDkTrack = () => ["combined", "none"].includes(S.board);
 function dkUnitOpen(id) {
   if (onDkTrack() || tab === "newunits") return true;
@@ -10679,9 +10684,20 @@ function topicHits(q) {
   q = q.trim().toLowerCase();
   if (!q) return [];
   const words = q.split(/\s+/).filter((w) => w.length > 2);
+  const chapterBoards = ["ncert", "cambridge", "nios", "combined"];
   return allUnits()
+    .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
     .map((u) => {
-      const hay = (u.title + " " + (u.c?.covers || "") + " " + (u.gen?.summary || "")).toLowerCase();
+      const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null,
+        hay = (
+          u.title +
+          " " +
+          (u.c?.covers || "") +
+          " " +
+          (u.gen?.summary || "") +
+          " " +
+          [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
+        ).toLowerCase();
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
         if (hay.includes(w)) sc++;
@@ -10746,6 +10762,7 @@ function findTopic(q) {
   ui.fq = q;
   render();
   noteGap(q);
+  searchInterest(q);
 }
 // lessons the family asked for that are now ready (shown on Today until they are opened or put away)
 async function loadReady() {
@@ -11207,6 +11224,7 @@ Object.assign(ACT, {
     sfx("tap");
     render();
     noteGap(ui.libq);
+    searchInterest(ui.libq);
   },
   tsearch(b, e, a, k) {
     ui.libq = b.dataset.q;
@@ -12252,6 +12270,7 @@ function wbOpen(x) {
    match what the child is curious about, what was started, a paper, one new idea outside their interests, and what the
    plan would have held (refresher, projects, check-ins). interests.json says which topics and words each interest means. */
 const uxSt = () => (S.ux = S.ux || { skip: [] });
+const uxNo = () => (uxSt().no = uxSt().no || []); // units marked "Not for me": never offered again
 const ixHas = (text, words) =>
   words.some((w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(text.toLowerCase()));
 // the unit-id topic (the middle part of sci.<topic>.<subtopic>.L3) of a ladder topic by its name
@@ -12264,10 +12283,10 @@ function ixMap(name) {
   return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
 }
 const _ixUnits = {};
-// the units for an interest, the child's own level first, its own topics before looser matches
+// the units for an interest, whatever their level: its own topics before looser matches, the child's level first within each
 function ixUnits(name) {
   const lvl = S.levels?.sci || 3,
-    key = name + "|" + lvl;
+    key = name + "|" + lvl + "|" + (S.levels?.math || 3);
   if (_ixUnits[key]) return _ixUnits[key];
   const m = ixMap(name),
     L = (id) => +id.split(".L")[1],
@@ -12281,85 +12300,141 @@ function ixUnits(name) {
         const p = id.split("."),
           own = (p[0] === "sci" && m.t.includes(p[1])) || m.s?.includes(p[0]),
           tier = own ? 0 : life.has(id) || ixHas(u.title + " " + (u.subtopic || ""), m.w) ? 1 : 2;
-        return { id, tier, gap: Math.abs(L(id) - lvl), order: u.order };
+        return { id, tier, gap: Math.abs(L(id) - (S.levels?.[p[0]] || 3)), order: u.order };
       })
       .filter((r) => r.tier < 2)
-      .sort((a, b) => a.gap - b.gap || a.tier - b.tier || a.order - b.order);
+      .sort((a, b) => a.tier - b.tier || a.gap - b.gap || a.order - b.order);
   return (_ixUnits[key] = rows.map((r) => r.id));
 }
 // a paper is nearer to an interest when its topics are the interest's topics, or its words match
 const ixPaperScore = (p) =>
-  intSt().reduce((n, x) => {
-    const m = ixMap(x.t);
+  ixSources().reduce((n, x) => {
+    const m = ixMap(x.name);
     return (
       n +
       3 * p.topics.filter((t) => m.t.includes(t.split(".")[1])).length +
       (ixHas(p.title + " " + p.tags.join(" "), m.w) ? 2 : 0)
     );
   }, 0);
+/* What feeds a child's topics: the interests, and what the family tells the Planner: things they did, said, places they went,
+   classes they take. Each is a name (words are matched to units, and a moment's own topics come with it). */
+function ixSources() {
+  const own = intSt().map((x) => ({ name: x.t, why: x.t, ids: [] })),
+    moments = lifeSt()
+      .slice(-12)
+      .map((m) => ({
+        name: m.title || m.text || "",
+        why: (LIFEK[m.kind]?.[1] || "Something they did") + ": " + (m.title || m.text || ""),
+        ids: (m.links || []).map((l) => l.k.replace(/^unit\|/, "")).filter((id) => DATA.units?.[id]),
+      })),
+    classes = [...new Set((S.events || []).map((e) => e.title))]
+      .slice(0, 6)
+      .map((t) => ({ name: t, why: t + " class", ids: [] }));
+  return [...own, ...moments, ...classes].filter((x) => x.name);
+}
 const uwState = (id) => fxUnitSt("unit|" + id);
-// units to offer: one from each interest in turn, not yet begun; the first visit shows the closest, later days move along
-function uwPicks(n) {
-  const lists = intSt().map((x) => ({ name: x.t, ids: ixUnits(x.t).filter((id) => uwState(id) === "none") })),
+const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
+// the day's seed: the date, moved on each time Shuffle is pressed (only for today)
+const uwSeed = (day) => day + (day === dayNo ? (ui.shuf || 0) * 17 : 0);
+const uwTopicOf = (id) => id.split(".")[1];
+/* The two lists behind the board. Interest units: what matches what they are curious about (the interests, and what the
+   Planner knows), nearest level first but every level. Outside units: the rest, in the old order, with what a board
+   covers first and our own "beyond" topics now and then. Neither list offers a unit that is started, done or disliked. */
+let _uwSeq = { key: "", ids: [], out: [] };
+function uwLists() {
+  const src = ixSources(),
+    key = src.map((x) => x.name + x.ids.length).join("|") + "|" + uxNo().length + "|" + (S.levels?.sci || 3);
+  if (_uwSeq.key === key) return _uwSeq;
+  const no = new Set(uxNo()),
+    lists = src.map((x) => ({
+      why: x.why,
+      ids: [...new Set([...x.ids, ...ixUnits(x.name)])].filter((id) => !no.has(id)),
+    })),
+    mine = new Set(lists.flatMap((l) => l.ids)),
+    own = new Set(src.flatMap((x) => ixMap(x.name).t)),
+    lvl = S.levels?.sci || 3,
+    board = [],
+    beyond = [];
+  (DATA.ladder?.sci || []).forEach((t) =>
+    t.levels.forEach(([, us]) =>
+      us.forEach(([id, , onBoard]) => {
+        if (!DATA.units?.[id] || no.has(id) || mine.has(id) || own.has(uwTopicOf(id))) return;
+        (onBoard ? board : beyond).push(id);
+      }),
+    ),
+  );
+  const near = (L) => L.slice().sort((a, b) => Math.abs(+a.split(".L")[1] - lvl) - Math.abs(+b.split(".L")[1] - lvl)),
     out = [];
-  lists.forEach((l) => {
-    const k = ui.uxFirst ? 0 : (dayNo * 3) % Math.max(1, l.ids.length);
-    l.ids = [...l.ids.slice(k), ...l.ids.slice(0, k)];
-  });
-  for (let i = 0; out.length < n && lists.some((l) => l.ids[i]); i++)
-    lists.forEach((l) => {
-      const id = l.ids[i];
-      if (id && out.length < n && !out.some((o) => o.id === id)) out.push({ id, why: l.name });
-    });
+  // three that a board covers, then one of our own
+  for (let i = 0, B = near(board), Y = near(beyond); B[i] || Y[Math.floor(i / 3)]; i++) {
+    if (B[i]) out.push(B[i]);
+    if (i % 3 === 2 && Y[Math.floor(i / 3)]) out.push(Y[Math.floor(i / 3)]);
+  }
+  const ids = [];
+  for (let i = 0; lists.some((l) => l.ids[i]); i++)
+    lists.forEach((l) => l.ids[i] && !ids.includes(l.ids[i]) && ids.push(l.ids[i]));
+  return (_uwSeq = { key, lists, ids, out });
+}
+// the Planner's order of units for an Unschooling family: interests first, a new idea after every two
+function uwReorder(list) {
+  const { ids, out } = uwLists(),
+    seq = [];
+  for (let i = 0; ids[i * 2] || out[i]; i++) seq.push(ids[i * 2], ids[i * 2 + 1], out[i]);
+  const at = new Map(seq.filter(Boolean).map((id, i) => ["unit|" + id, i]));
+  return [
+    ...list.filter((u) => at.has(u.k)).sort((a, b) => at.get(a.k) - at.get(b.k)),
+    ...list.filter((u) => !at.has(u.k)),
+  ];
+}
+// two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
+function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
+  const seed = uwSeed(day),
+    L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
+    out = [];
+  for (let i = 0; i < Math.min(2, L.length); i++) {
+    const l = L[(first ? i : seed * 2 + i) % L.length],
+      free = l.ids.filter((id) => uwState(id) === "none" && !out.some((o) => o.id === id));
+    if (free.length) out.push({ id: free[first ? 0 : (seed * 3) % free.length], why: l.why });
+  }
   return out;
 }
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<button class="uw uw-unit ${["shape0", "shape1", "shape2"][i % 3]}" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${why ? "Because of " + esc(why) : esc(u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${why ? "Because of " + esc(why) : esc(u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></div>`;
 }
-// started and not finished
-function uwGoing() {
-  return Object.keys(DATA.units || {})
+// what was started and is not finished: one widget, to the list
+const uwGoingIds = () =>
+  Object.keys(DATA.units || {})
     .filter((id) => uwState(id) === "learning")
-    .sort((a, b) => uwTime(b) - uwTime(a))
-    .slice(0, 2)
-    .map((id) => {
-      const X = fxStates(id),
-        pct = Math.round((100 * X.filter((z) => z === "done").length) / Math.max(1, X.length));
-      return `<button class="uw uw-go" data-act="fxopen" data-u="${esc(id)}"><span class="eyebrow">Finish what you started</span><b>${esc(DATA.units[id].title)}</b><span class="fxbar"><i style="width:${pct}%"></i></span><span class="xs muted">${pct}% done · Continue</span></button>`;
-    });
-}
-const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
-// a game from one of the units that match: opens the unit
-function uwGame(picks) {
-  const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
-    g = u?.games[dayNo % u.games.length];
-  return g
-    ? `<button class="uw uw-game" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
+    .sort((a, b) => uwTime(b) - uwTime(a));
+function uwFinish() {
+  const g = uwGoingIds();
+  return g.length
+    ? `<button class="uw uw-finish k-finish" data-act="tofinish"><span class="eyebrow">Finish what you started</span><b>${g.length} topic${g.length > 1 ? "s" : ""} going</b><span class="xs muted">${g
+        .slice(0, 2)
+        .map((id) => esc(DATA.units[id].title))
+        .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
     : "";
 }
-// one idea outside what they chose; if they take to it, it becomes an interest
-function uwNew() {
-  const own = new Set(intSt().flatMap((x) => ixMap(x.t).t)),
-    skip = uxSt().skip,
-    lvl = S.levels?.sci || 3,
-    T = (DATA.ladder?.sci || []).filter((t) => {
-      const s = ixSlugOf(t);
-      return (
-        s && !own.has(s) && !skip.includes(s) && Object.keys(DATA.units).some((id) => id.startsWith("sci." + s + "."))
-      );
-    });
-  if (!T.length) return "";
-  const t = T[(dayNo * 7) % T.length],
-    slug = ixSlugOf(t),
-    id = Object.keys(DATA.units)
-      .filter((x) => x.startsWith("sci." + slug + ".") && uwState(x) === "none")
-      .sort((a, b) => Math.abs(+a.split(".L")[1] - lvl) - Math.abs(+b.split(".L")[1] - lvl))[0];
-  if (!id) return "";
-  const u = DATA.units[id];
-  return `<div class="uw uw-new"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(t.name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(t.name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(slug)}">Not now</button></span></div>`;
+// a game from one of today's units: opens the unit
+function uwGame(picks) {
+  const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
+    g = u?.games[uwSeed(dayNo) % u.games.length];
+  return g
+    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
+    : "";
+}
+// one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests
+function uwNew(day = dayNo) {
+  const pool = uwLists().out.filter((id) => !uxSt().skip.includes(uwTopicOf(id)) && uwState(id) === "none");
+  if (!pool.length) return "";
+  const id = pool[uwSeed(day) % Math.min(pool.length, 12)],
+    u = DATA.units[id],
+    t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
+    name = t?.name || u.topic;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Not now</button></span></div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -12370,57 +12445,127 @@ function uwBite() {
   save();
   toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
 }
-// what the plan would have held that is not a lesson: refresher, a paper, projects, check-ins, notes
+// one research paper, the closest to their interests; Shuffle moves on to the next
+function uwPaper() {
+  const L = rsForYou(),
+    p = L[(ui.shuf || 0) % Math.max(1, L.length)];
+  return p ? `<div class="uw uw-paper k-paper">${rsCard(p)}</div>` : "";
+}
+const DAYLABEL = { refresh: "Refresher", project: "Project", exps: "Check-ins", mynote: "Your notes" };
+// what the plan holds that is not a unit: the refresher, one project, the experiments they check on each day
 function uwPlan() {
+  const seen = new Set();
   return dayPlan(today)
-    .filter((i) => ["refresh", "paper", "finish", "project", "exps", "mynote"].includes(i.kind) && !i.done)
+    .filter((i) => DAYLABEL[i.kind] && !i.done && !seen.has(i.kind) && seen.add(i.kind))
     .map((it) => {
       const [act, label] = itemAction(it, `data-id="${it.id}" data-date="${today}"`);
-      return it.kind === "paper" && it.p
-        ? `<div class="uw uw-paper">${rsCard(it.p)}</div>`
-        : `<button class="uw uw-plan" ${act}><span class="eyebrow">${esc(DAYLABEL[it.kind] || "Today")}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
+      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
     });
 }
-const DAYLABEL = {
-  refresh: "Refresher",
-  finish: "Finish",
-  project: "Project",
-  exps: "Check-ins",
-  mynote: "Your notes",
-};
-function uwInterests() {
-  return `<div class="uw uw-int"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
-    .map(
-      (x) =>
-        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
-    )
-    .join(
-      "",
-    )}</span><span class="row nowrap"><input class="inp" id="uwAdd" maxlength="40" placeholder="Add one, like volcanoes"><button class="btn soft sm" data-act="uwadd">Add</button></span></div>`;
+/* Parent prep for Unschooling: what to gather for the two units on the board today and the two tomorrow */
+const uwDay = (day) => uwPicks(day);
+function uwPrep(day) {
+  const ids = [...(day === dayNo ? uwGoingIds().slice(0, 2) : []), ...uwDay(day).map((p) => p.id)],
+    seen = new Set();
+  return ids.flatMap((id) => {
+    const u = unitBy("unit|" + id);
+    return (u ? fxPrep(u, 1) : [])
+      .filter((p) => !seen.has(p.id) && seen.add(p.id))
+      .map((p) => ({ ...p, unit: DATA.units[id].title }));
+  });
+}
+// the plan's sessions for the shopping list: a family's lessons, or for Unschooling each day's two units
+const planSessions = () =>
+  S.unschool
+    ? [0, 1, 2, 3, 4, 5, 6].flatMap((d) =>
+        uwDay(dayNo + d).map((p) => ({
+          date: addDays(today, d),
+          subj: p.id.split(".")[0],
+          u: unitBy("unit|" + p.id),
+          n: 1,
+          tot: 1,
+        })),
+      )
+    : upcoming();
+// Up next for Unschooling: the units in the order the Planner will bring them, not a dated queue
+const uwQueue = () =>
+  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="uwlist">${uwReorder(
+    Object.keys(DATA.units)
+      .map((id) => unitBy("unit|" + id))
+      .filter((u) => u && uwState(u.c.unit) === "none"),
+  )
+    .slice(0, 12)
+    .map((u, i) => uwUnit({ id: u.c.unit }, i))
+    .join("")}</div></section>`;
+const uwPrepLeft = (L) => L.filter((p) => !S.prep[p.id]).length;
+function uwPrepCard() {
+  const a = uwPrep(dayNo),
+    b = uwPrep(dayNo + 1),
+    n = uwPrepLeft(a),
+    m = uwPrepLeft(b);
+  return `<button class="uw uw-prep k-prep" data-act="uwprep"><span class="eyebrow">Parent prep</span><b>${n ? n + " thing" + (n > 1 ? "s" : "") + " to get ready for today" : "Today is ready"}</b><span class="xs muted">${m ? m + " for tomorrow" : "Nothing for tomorrow yet"} · See the list</span></button>`;
+}
+function uwPrepView() {
+  setSheetTitle("Parent prep");
+  const part = (title, L) =>
+    `<section class="card r-you tint"><div class="sech"><h3>${title}</h3><span class="pill">${L.length - uwPrepLeft(L)} of ${L.length}</span></div>${
+      L.length
+        ? `<div class="col" style="gap:0">${L.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${esc(p.unit)} · ${esc(p.where)}</p></div></div>`).join("")}</div>`
+        : `<p class="note">Nothing to get ready.</p>`
+    }</section>`;
+  return part("For today's units", uwPrep(dayNo)) + part("For tomorrow's units", uwPrep(dayNo + 1));
+}
+const uwInterests = () => `<div class="uw uw-int">${intBox()}</div>`;
+// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a paper, the plan's extras, something new
+function uwWidgets(picks) {
+  return [
+    ...dayJokes(1).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
+    uwGame(picks),
+    uwPrepCard(),
+    uwFinish(),
+    ...picks.map((p, i) => uwUnit(p, i)),
+    uwPaper(),
+    ...uwPlan(),
+    uwNew(),
+    uwInterests(),
+    `<button class="uw uw-more" data-act="moresheet">${icon("grid")}<b>More for today</b><span class="xs muted">quiz, photos, your reading</span></button>`,
+  ].filter(Boolean);
+}
+// Plan, for Unschooling: the same widgets as one list, one under another, with tomorrow's units after them
+function uwPlanList() {
+  return `<section class="sec"><div class="sech"><h3>Planned for today</h3></div><div class="uwlist">${uwWidgets(uwDay(dayNo)).join("")}</div></section>
+   <section class="sec"><div class="sech"><h3>Coming tomorrow</h3></div><div class="uwlist">${uwDay(dayNo + 1)
+     .map(uwUnit)
+     .join("")}${uwNew(dayNo + 1)}${uwPrepCard()}</div></section>`;
 }
 function unschoolToday() {
   ui.uxFirst = ui.uxFirst ?? !uxSt().seen;
   uwBite();
-  const picks = uwPicks(ui.uxFirst ? 6 : 4),
-    W = [
-      ...dayJokes(2).map((j, i) => `<div class="uw uw-joke">${jokeCard(j, i)}</div>`),
-      uwGame(picks),
-      ...uwGoing(),
-      ...picks.map((p, i) => uwUnit(p, i)),
-      ...uwPlan(),
-      uwNew(),
-      uwInterests(),
-      `<button class="uw uw-more" data-act="moresheet">${icon("grid")}<b>More for today</b><span class="xs muted">quiz, photos, your reading</span></button>`,
-    ].filter(Boolean);
+  const W = uwWidgets(uwPicks());
   uxSt().seen = 1;
   save();
   return `${lessonLinkCard()}${findBar()}${
-    ui.uxFirst
+    ui.uxFirst && !ui.shuf
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>`;
+  }<div class="row uwtools"><button class="btn soft sm" data-act="uwshuffle">${icon("shuffle")}Shuffle</button><span class="xs muted">Something different, except what you have started</span></div><div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>`;
 }
 Object.assign(ACT, {
+  uwprep() {
+    sfx("flip");
+    openSheet({ mode: "uwprep" });
+  },
+  uwshuffle() {
+    ui.shuf = (ui.shuf || 0) + 1;
+    sfx("flip");
+    render();
+  },
+  uwno(b) {
+    uxNo().push(b.dataset.u);
+    sfx("flip");
+    toast("Okay, we won't suggest that one again");
+    commit();
+  },
   uwtry(b) {
     uxSt().trial = { id: b.dataset.u, name: b.dataset.t };
     save();
@@ -12429,13 +12574,6 @@ Object.assign(ACT, {
   uwskip(b) {
     uxSt().skip.push(b.dataset.t);
     sfx("flip");
-    commit();
-  },
-  uwadd() {
-    const v = (document.getElementById("uwAdd")?.value || "").trim().slice(0, 40);
-    if (!v) return;
-    addInterest(v);
-    sfx("ok");
     commit();
   },
 });
@@ -13805,7 +13943,7 @@ const trackName = () => {
 };
 function trackCard() {
   const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${S.unschool ? intBox() : bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -13823,7 +13961,7 @@ function subjCard() {
 function prepAhead(days) {
   const end = addDays(today, days),
     out = [];
-  upcoming().forEach((x) => {
+  planSessions().forEach((x) => {
     if (x.date < today || x.date > end) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       if (LEARNK.has(p.kind)) return;
@@ -14253,7 +14391,7 @@ function grouped(list, empty, rowFn) {
   return by
     .map(
       ([t, l]) =>
-        `<section class="sec"><div class="sech"><h3 class="fs5">${WORK_TYPES[t][1]} ${WORK_TYPES[t][0]}</h3><span class="pill">${l.length}</span></div><div class="col" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
+        `<section class="sec"><div class="sech"><h3 class="fs5">${WORK_TYPES[t][1]} ${workName(t)}</h3><span class="pill">${l.length}</span></div><div class="col" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
     )
     .join("");
 }
@@ -14300,11 +14438,13 @@ function newView() {
   );
 }
 // the kinds of work (Lessons, Projects…) as tabs, each with how many are in the list, and the subject filter under them
+// Unschooling families have topics, not lessons
+const workName = (k) => (S.unschool && k === "les" ? "Topics" : WORK_TYPES[k][0]);
 const workTabs = (t, count) =>
   `<div class="seg qtypes">${Object.entries(WORK_TYPES)
     .map(
-      ([k, [n, ic]]) =>
-        `<button aria-pressed="${k === t}" data-act="tqt" data-t="${k}">${ic} ${n}${count(k) == null ? "" : ` <small>${count(k)}</small>`}</button>`,
+      ([k, [, ic]]) =>
+        `<button aria-pressed="${k === t}" data-act="tqt" data-t="${k}">${ic} ${workName(k)}${count(k) == null ? "" : ` <small>${count(k)}</small>`}</button>`,
     )
     .join("")}</div>`;
 // what comes next in a kind of work: what you queued, then what the planned units hold, in plan order
@@ -14347,7 +14487,7 @@ function finishView() {
     ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, x.state === "going" ? "" : queueExtra(x))).join("")}</div>`
     : Q
       ? ""
-      : `<p class="note">Nothing to finish in ${WORK_TYPES[t][0].toLowerCase()}${qfOf() === "all" ? "" : " for " + SUBJ[qfOf()]}.</p>`;
+      : `<p class="note">Nothing to finish in ${workName(t).toLowerCase()}${qfOf() === "all" ? "" : " for " + SUBJ[qfOf()]}.</p>`;
   return h + `</section>`;
 }
 function queuesView() {
@@ -14361,10 +14501,11 @@ function queuesView() {
       subjChips() +
       (L.length
         ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, queueExtra(x))).join("")}</div>`
-        : `<p class="note">No ${WORK_TYPES[t][0].toLowerCase()} coming up${qfOf() === "all" ? "" : " in " + SUBJ[qfOf()]}.</p>`) +
+        : `<p class="note">No ${workName(t).toLowerCase()} coming up${qfOf() === "all" ? "" : " in " + SUBJ[qfOf()]}.</p>`) +
       `</section>`
     );
   }
+  if (S.unschool) return h + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
   h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
   const L = qItems("les", s),
     first = {},
@@ -14716,6 +14857,7 @@ const qPos = (u) =>
     .filter((z) => rank[statusOf(z.k)] < 2 || z.k === u.k)
     .findIndex((z) => z.k === u.k) + 1;
 function queueCard() {
+  if (S.unschool) return uwQueue();
   const s = S.subjects.includes(ui.qs) ? ui.qs : S.subjects[0];
   if (!s) return "";
   const extra = (S.extra || {})[s] || [],
@@ -15043,21 +15185,19 @@ function shopItems(r) {
     from = r === "tomorrow" ? addDays(today, 1) : today,
     to = addDays(today, days),
     G = new Map();
-  S.subjects.forEach((s) =>
-    schedule(s, days + 1).forEach((x) => {
-      if (x.date < from || x.date > to) return;
-      prepFor(x.u, x.n, x.tot).forEach((p) => {
-        if (LEARNK.has(p.kind) || p.kind === "print") return;
-        const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
-          key = shopKey(name) || name.toLowerCase(),
-          g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
-        g.ids.push(p.id);
-        g.buy = g.buy || p.kind === "buy";
-        g.lessons.add(chT(x.u));
-        G.set(key, g);
-      });
-    }),
-  );
+  (S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))).forEach((x) => {
+    if (x.date < from || x.date > to) return;
+    prepFor(x.u, x.n, x.tot).forEach((p) => {
+      if (LEARNK.has(p.kind) || p.kind === "print") return;
+      const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
+        key = shopKey(name) || name.toLowerCase(),
+        g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
+      g.ids.push(p.id);
+      g.buy = g.buy || p.kind === "buy";
+      g.lessons.add(chT(x.u));
+      G.set(key, g);
+    });
+  });
   return [...G.values()].map((g) => ({ ...g, got: g.ids.every((id) => S.prep[id]) }));
 }
 function shopView() {
@@ -15091,6 +15231,7 @@ function viewPlanner() {
       planPart("add") +
       `<details class="sec fxfold"><summary><b>To-dos and other plans</b></summary>${planPart("todo")}</details>`
     );
+  if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
     ui.pv = ui.pv || "week";
     return head + planPart("cal");
@@ -15752,6 +15893,25 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// what a family searches for becomes an interest, with its units: any track, from Today or the Library
+function searchInterest(q) {
+  q = (q || "").trim().slice(0, 40);
+  if (q.length < 3 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (!lifeGuess(q).links.length && !topicHits(q).length) return;
+  addInterest(q);
+  save();
+  toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
+}
+// the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
+const intBox = () =>
+  `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
+    .map(
+      (x) =>
+        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+    )
+    .join(
+      "",
+    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span></div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -15797,7 +15957,7 @@ const lifeBy = (id) => lifeSt().find((m) => m.id === id);
 function lifePool() {
   return [
     ...Object.entries(DATA.units || {}).map(([id, x]) => ({ k: "unit|" + id, s: id.split(".")[0], t: x.title })),
-    ...(DATA.life?.tags || []).map((t) => ({ k: t.id, s: t.subj, t: t.name })),
+    ...(onBoardTrack() ? DATA.life?.tags || [] : []).map((t) => ({ k: t.id, s: t.subj, t: t.name })),
   ];
 }
 // what a link points to: a unit, or a tag and the chapter that teaches it on the family's board, nearest the child's level
@@ -15877,7 +16037,14 @@ function lifeGuess(text) {
       .slice(0, 2)
       .map((x) => x.a),
     links = [];
-  A.forEach((a) => a.links.forEach((l) => links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })));
+  // a board's chapters are matched only for a family on a board; everyone else gets DeepKids units
+  A.forEach((a) =>
+    a.links.forEach(
+      (l) =>
+        (onBoardTrack() || l.k.startsWith("unit|")) &&
+        (links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })),
+    ),
+  );
   if (links.length < 3)
     lifeUnitsFor(shelfWords(text), links, 3 - links.length).forEach((k) => links.push({ k, why: "" }));
   return {
@@ -16162,6 +16329,13 @@ Object.assign(ACT, {
     commit();
     if (ui.sheet?.mode === "interest") renderSheet();
   },
+  intadd(b) {
+    const v = (b.closest(".intbox")?.querySelector("input")?.value || "").trim().slice(0, 40);
+    if (!v) return;
+    addInterest(v);
+    sfx("ok");
+    commit();
+  },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);
     sfx("flip");
@@ -16437,9 +16611,13 @@ function onTrackView() {
        ${extras.length ? `<details><summary class="sm">Extra topics done: ${extras.length}</summary>${extras.map((u) => `<button class="plain ylrow" data-act="chapter" data-k="${u.k}">✓ ${esc(chT(u))}</button>`).join("")}</details>` : ""}</div>`;
     })
     .join("");
-  return rows
+  const out = rows
     ? `<section class="sec"><div class="sech"><h3>How we compare with school</h3></div><div class="card ontrack"><p class="sm">This compares what ${esc(S.child || "your child")} has finished with what a child at school in the same class would have covered by today. Whenever you started, it is always measured against the whole school year. A topic here is one unit of the class, and each takes several lessons.</p><div class="yearstrip"><div class="ys-top"><b>${Math.round(Y.gone * 100)}%</b><span class="sm">of the school year has gone</span></div><div class="ysbar"><i style="width:${Math.round(Y.gone * 100)}%"></i>${[...Array(12)].map((_, k) => `<span>${MN[((S.yearStartMonth ?? 3) + k) % 12][0]}</span>`).join("")}</div><p class="xs muted">${fmt(Y.start)} to ${fmt(Y.end)} · Each subject below is measured against the class your child is working at.</p><label class="xs muted">School year starts in <select class="inp" style="width:auto" data-yearstart="1">${MN.map((n, i) => `<option value="${i}" ${(S.yearStartMonth ?? 3) === i ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>${rows}</div></section>`
     : "";
+  // Unschooling has no school year to keep up with: the comparison is there for a curious moment, folded away
+  return S.unschool && out
+    ? `<details class="sec fxfold"><summary><b>How we compare with school</b></summary>${out}</details>`
+    : out;
 }
 function viewJourneyTabs() {
   const k = seg("journey"),
@@ -18138,16 +18316,11 @@ function skyTile(s) {
         ? `<circle class="glow" cx="${f(px)}" cy="${f(py)}" r="5"/><circle class="on" cx="${f(px)}" cy="${f(py)}" r="2.4"/>`
         : `<circle class="${half ? "half" : "off"}" cx="${f(px)}" cy="${f(py)}" r="${half ? 2 : 1.5}"/>`,
     ).join(""),
-    what = x.units ? "units" : "chapters",
+    what = x.units ? "topics" : "chapters",
     lv = x.levels.length
       ? ` · Level${x.levels.length > 1 ? `s ${x.levels[0]}–${x.levels.at(-1)}` : " " + x.levels[0]}`
       : "",
-    more =
-      x.units && x.D.length
-        ? `<small>${x.topicsDone} of ${x.topics} topics${lv}</small>`
-        : x.started
-          ? `<small>${x.started} started</small>`
-          : "";
+    more = `<small>${x.started} started${x.units && x.D.length ? ` · ${x.topicsDone} of ${x.topics} themes${lv}` : ""}</small>`;
   return `<button class="skyt ${subjClass(s)}" data-act="jsub" data-s="${s}"><b>${SUBJ[s]}</b><em class="num">${n ? Math.round((100 * x.D.length) / n) : 0}%</em><svg viewBox="0 0 120 100" aria-hidden="true"><g class="ln">${lines}</g>${stars}</svg><span>${x.D.length} of ${n} ${what} done</span>${more}</button>`;
 }
 function viewJourney0() {
@@ -18520,7 +18693,7 @@ const obSubjClass = (d) =>
        const on = d.subjects.includes(x),
          open = subjOpen(d.board, d.boards, x),
          st = d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
-       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="${obLvlWord(d)} ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
+       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="${obLvlWord(d)} ${l}">${obLvlPill(d, l)}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join("")}</div></section>`;
 // Unschooling asks what the child is curious about, in three sets: one open at a time, at least one pick from each
@@ -18594,13 +18767,16 @@ function obAddInterest() {
 const OB_AGES = { 1: 6, 2: 7, 3: 8, 4: 9, 5: 10 };
 // DeepKids and Unschooling say Level, a board says Class; each button shows the age it suits
 const obLvlWord = (d) => (d.board === "combined" ? "Level" : "Class");
-const obLvlPill = (d, l) => `<b>${obLvlWord(d)} ${l}</b><small>age ${OB_AGES[l]}</small>`;
+// a class or level button; Unschooling also shows the age each level suits, since a level means little by itself
+const obLvlPill = (d, l, age) => `<b>${obLvlWord(d)} ${l}</b>${age ? `<small>age ${OB_AGES[l]}</small>` : ""}`;
 const obInterests = (d) => {
   const mine = d.interests || [],
     open = ob.set ?? 0,
     chip = (n) =>
       `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" data-obint="${esc(n)}">${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
-  return `<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
+  const level = `<section class="obcard"><h2 class="obct">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
+   <div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l, true)}</button>`).join("")}</div></section>`;
+  return `${level}<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
    ${OB_SETS.map((set, i) => {
      const n = obSetNames(set).filter((x) => mine.includes(x)).length;
      return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" data-obcat="${i}"><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
@@ -18620,9 +18796,7 @@ const obInterests = (d) => {
        ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
        : "";
    })()}
-   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div>
-   <h2 class="obct mt8">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
-   <div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div></section>`;
+   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
 function viewOnboarding() {
   const d = ob.d;
@@ -20439,7 +20613,7 @@ const seg = (k) => {
 function segBar(k) {
   const cur = seg(k),
     L = SEGS[k];
-  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${n}</button>`).join("")}</div>`;
+  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Widgets" : n}</button>`).join("")}</div>`;
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -20640,6 +20814,7 @@ function renderSheetBody(top) {
     settings: settingsView,
     billing: billingView,
     night: nightView,
+    uwprep: uwPrepView,
     parent: parentView,
     swap: swapView,
     jsub: jsubView,
@@ -21857,8 +22032,12 @@ document.addEventListener(
     if (cat) {
       e.preventDefault();
       e.stopPropagation();
+      // the set above closes as this one opens: keep the header where the finger was
+      const top = cat.getBoundingClientRect().top;
       ob.set = +cat.dataset.obcat;
       render();
+      const now = document.querySelector(`[data-obcat="${ob.set}"]`);
+      if (now) scrollBy({ top: now.getBoundingClientRect().top - top, behavior: "instant" });
       return;
     }
     if (t.closest("[data-obintadd]")) {

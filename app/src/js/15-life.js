@@ -20,6 +20,25 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// what a family searches for becomes an interest, with its units: any track, from Today or the Library
+function searchInterest(q) {
+  q = (q || "").trim().slice(0, 40);
+  if (q.length < 3 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (!lifeGuess(q).links.length && !topicHits(q).length) return;
+  addInterest(q);
+  save();
+  toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
+}
+// the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
+const intBox = () =>
+  `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
+    .map(
+      (x) =>
+        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+    )
+    .join(
+      "",
+    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span></div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -65,7 +84,7 @@ const lifeBy = (id) => lifeSt().find((m) => m.id === id);
 function lifePool() {
   return [
     ...Object.entries(DATA.units || {}).map(([id, x]) => ({ k: "unit|" + id, s: id.split(".")[0], t: x.title })),
-    ...(DATA.life?.tags || []).map((t) => ({ k: t.id, s: t.subj, t: t.name })),
+    ...(onBoardTrack() ? DATA.life?.tags || [] : []).map((t) => ({ k: t.id, s: t.subj, t: t.name })),
   ];
 }
 // what a link points to: a unit, or a tag and the chapter that teaches it on the family's board, nearest the child's level
@@ -145,7 +164,14 @@ function lifeGuess(text) {
       .slice(0, 2)
       .map((x) => x.a),
     links = [];
-  A.forEach((a) => a.links.forEach((l) => links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })));
+  // a board's chapters are matched only for a family on a board; everyone else gets DeepKids units
+  A.forEach((a) =>
+    a.links.forEach(
+      (l) =>
+        (onBoardTrack() || l.k.startsWith("unit|")) &&
+        (links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })),
+    ),
+  );
   if (links.length < 3)
     lifeUnitsFor(shelfWords(text), links, 3 - links.length).forEach((k) => links.push({ k, why: "" }));
   return {
@@ -429,6 +455,13 @@ Object.assign(ACT, {
     if (msg) toast(msg, 4500);
     commit();
     if (ui.sheet?.mode === "interest") renderSheet();
+  },
+  intadd(b) {
+    const v = (b.closest(".intbox")?.querySelector("input")?.value || "").trim().slice(0, 40);
+    if (!v) return;
+    addInterest(v);
+    sfx("ok");
+    commit();
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);

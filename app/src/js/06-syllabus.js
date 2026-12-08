@@ -109,6 +109,7 @@ function orderUnits(s, base, extra, every) {
   const later = (S.later || {})[s] || [],
     nx = (S.next || {})[s] || [];
   let b = (S.shuffle || {})[s] ? smartShuffle(base, s) : base;
+  if (S.unschool) b = uwReorder(b); // interests first, a new idea after every two
   const out = [];
   if (!b.length || !extra.length) out.push(...b, ...extra);
   else {

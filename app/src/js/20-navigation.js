@@ -68,7 +68,7 @@ const seg = (k) => {
 function segBar(k) {
   const cur = seg(k),
     L = SEGS[k];
-  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${n}</button>`).join("")}</div>`;
+  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Widgets" : n}</button>`).join("")}</div>`;
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -269,6 +269,7 @@ function renderSheetBody(top) {
     settings: settingsView,
     billing: billingView,
     night: nightView,
+    uwprep: uwPrepView,
     parent: parentView,
     swap: swapView,
     jsub: jsubView,

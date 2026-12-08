@@ -7754,21 +7754,26 @@ select.inp {
 .lvrow .row {
   grid-column: 1 / -1;
   grid-row: 2;
+}
+.lvlrow {
   flex-wrap: nowrap;
   gap: 4px;
 }
-.lvrow .chip {
+.lvlrow .chip {
   flex: 1 1 0;
   min-width: 0;
+  padding-inline: 0;
+}
+.lvlchip {
   flex-direction: column;
   gap: 0;
   height: auto;
-  padding: 4px 0;
+  padding: 8px 10px;
   justify-content: center;
   line-height: 1.2;
+  border-radius: 10px !important;
 }
-.lvrow .chip small,
-.obcard .chip small {
+.lvlchip small {
   font-weight: 500;
   font-size: var(--fs-2);
 }
@@ -8329,6 +8334,8 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   text-align: left;
   overflow: hidden;
   border: 0;
+  border-left: 6px solid var(--c, transparent);
+  background: color-mix(in srgb, var(--c, var(--surface)) 11%, var(--surface));
 }
 .uw b {
   font: 700 var(--fs-5) / 1.2 var(--body);
@@ -8355,32 +8362,40 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 4px;
   padding: 12px 14px 14px;
 }
-.uw-go {
-  background: color-mix(in srgb, var(--sun) 18%, var(--surface));
-}
-.uw-game {
-  background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
+.uw-more,
+.uw-int {
+  background: var(--sunk);
+  box-shadow: none;
 }
 .uw-joke {
   padding: 0;
   background: none;
   box-shadow: none;
+  border-left: 0;
 }
 .uw-joke .joke {
   width: 100%;
-}
-.uw-new {
-  background: color-mix(in srgb, var(--sky) 14%, var(--surface));
-}
-.uw-plan,
-.uw-more,
-.uw-int {
-  background: var(--sunk);
-  box-shadow: none;
 }
 .uw-paper {
   padding: 0;
 }
 .uwchip {
   gap: 4px;
+}
+.uwlist {
+  display: grid;
+  gap: 12px;
+}
+.uwtools {
+  align-items: center;
+  margin-top: 12px;
+}
+.uwopen {
+  display: grid;
+  width: 100%;
+  text-align: left;
+}
+.uwno {
+  justify-self: end;
+  padding: 0 14px 10px;
 }
