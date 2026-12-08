@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Soil and Crops",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 8 (lesson pages 123–136)",
-  "summary": "The book explains why we need food (energy, growth and repair, and protection from disease), the five components of food and what each does, the diseases caused by missing nutrients, why water matters and how to make it safe, and the rules for clean food. It uses a one-week food diary, a balanced thali, a starch test, a grease-spot test, home ORS, an alum test and a bottle filter.",
+  "summary": "The book explains why soil matters, the four soil types, and the steps a farmer takes to grow a crop: sowing on time, preparing the field, treating seeds, weeding, watering, adding manure and compost, protecting crops and harvesting. It then teaches the rabi, kharif and zaid seasons. It uses a soil jar, a water-holding test, a moisture test, a seed bed, a compost pot and a crop calendar.",
   "goals": [
     "By the end your child can explain why topsoil and humus matter, and separate a soil sample into its parts with a jar test.",
     "By the end your child can describe clay, sandy, alluvial and acidic soil, test which holds water best, and match crops to soils.",
@@ -117,66 +117,66 @@
           "when": "2 days before"
         }
       ],
-      "pages": "Pages 100–102",
-      "book": "The book gives three reasons we need food: energy, growth and repair, and protection from diseases.",
+      "pages": "Pages 123–125",
+      "book": "The book says soil is priceless, describes the top layer as the farmer's wealth, and describes clay, sandy, alluvial and acidic soils.",
       "items": [
-        {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"What happens to a scooter when the petrol runs out? Is there anything that is the petrol for your body? When you are fast asleep, does your body still need energy?\"",
-          "why": "Your child links food to energy and learns that even sleeping uses energy, because the heart beats and the lungs breathe all night.",
-          "good": "\"The scooter stops. Food. Yes, my heart is still working.\"",
-          "next": "Ask them to put a hand on their chest and feel their heart."
-        },
-        {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"How does food give energy? Why do children need more nutritious food than grown-ups? When you scrape your knee, what does food do?\"",
-          "why": "Your child learns that food is burnt in the body with the oxygen we breathe in, that growing bodies need more, and that food helps make new skin.",
-          "good": "\"Food is burnt with the help of oxygen. Children are growing fast. It helps make new skin.\""
-        },
         {
           "k": "do",
           "tag": "stick",
-          "title": "Growth mark and repair hunt",
+          "title": "Three soils in your hand",
           "mins": 8,
-          "need": "A door frame, a ruler, a pencil",
-          "why": "Your child sees growth and repair in their own body and learns that food built every centimetre of them.",
+          "need": "Garden soil, sand, and sticky clay soil from a pond edge or a potter's shop",
+          "why": "Your child learns to tell soils apart by touch.",
           "steps": [
-            "Stand your child against a door frame with heels, back and head touching it. Put a ruler flat on their head, mark the height with today's date and measure it.",
-            "Compare with an older photo or a baby outfit if you have one.",
-            "Hunt for repair on the body: a healed scratch, a scab, new nails after cutting, a new tooth coming.",
-            "Ask: \"What did your body use to make the new skin, nail or tooth?\" Food: mostly protein and minerals."
+            "Your child rubs a pinch of each, slightly wet, between finger and thumb.",
+            "Ask: \"Which feels gritty? Which feels smooth and sticky? Which can you roll into a long sausage?\" Sand is gritty and falls apart. Clay is smooth, sticky and rolls into a sausage. Garden soil is in between.",
+            "Ask: \"What would we have to eat if there were no soil?\" Almost nothing."
           ]
         },
         {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book call the top layer of soil the farmer's wealth?\"",
+          "why": "Your child learns that the top layer has the most humus and plant food, so without it crops grow poorly.",
+          "good": "\"It has the most food for plants.\"",
+          "next": "Say that nature may take hundreds of years to make a few centimetres of topsoil, but heavy rain can wash it away in a few monsoons if the land is bare."
+        },
+        {
           "k": "do",
           "tag": "stick",
-          "ref": "a1",
-          "why": "Your child records everything they eat for a week so they can later check whether the week was balanced."
+          "ref": "e1",
+          "why": "Your child separates soil into sand, silt, clay and floating plant bits, and sees what soil is made of."
         },
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Did this food come from a plant or an animal? What does a cow eat, and what does a plant use as its food?\"",
-          "when": "Go through the food diary entries one by one.",
-          "why": "Your child learns that all food comes from living beings, and that plants make their own food in their leaves from sunlight, air and water.",
-          "good": "\"Roti is from the wheat plant, milk from a cow, egg from a hen. A cow eats grass. A plant makes its own food.\""
+          "q": "\"Which of the soils on our table would be best for rice, and which for groundnut?\"",
+          "why": "Your child links a soil type to a crop: clay holds water long and suits rice, cotton and sugarcane, while sandy soil drains fast and suits groundnut and potato.",
+          "good": "\"Clay for rice, sandy for groundnut.\"",
+          "next": "Mention that Indian scientists also name alluvial, black (regur), red, laterite, desert and mountain soils."
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"If your body is rebuilt from your food, are you the same person you were a year ago?\"",
-          "why": "Your red blood cells last about four months and the lining of your gut a few days, yet you remember last year. Your child thinks about what stays the same when the body is always being rebuilt.",
+          "q": "\"Soil takes hundreds of years to form and one storm to lose. Who should look after the soil: the farmer, everyone who eats, or someone else?\"",
+          "why": "Your child thinks about who eats the rice from a field and who will farm it in a hundred years.",
           "next": "Do not give an answer.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Is there one best diet for everyone?\"",
-          "why": "Very different traditional diets have kept people healthy, and scientists still argue about whether general rules or personal plans are best.",
-          "next": "Do not give an answer. Ask what your family's elders ate.",
+          "q": "\"Your body is built from food grown in soil, and one day it will go back to soil. Is there a clear line between you and the soil?\"",
+          "why": "Your child follows the rice in their lunch back to the soil and sees that the ground under every crop is old rock and old life mixed together.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a handful of soil holds billions of living beings, where does the soil stop and the life begin?\"",
+          "why": "Most soil bacteria and fungi have never been grown or named in a laboratory, so scientists still find new ones every year.",
+          "next": "Do not give an answer.",
           "open": true
         }
       ]
@@ -238,62 +238,64 @@
           "when": "2 days before"
         }
       ],
-      "pages": "Pages 102–104",
-      "book": "The book names the five components of food and lists foods that give carbohydrates and fats.",
+      "pages": "Pages 126–127 and 135",
+      "book": "The book explains sowing on time and preparing the field, with the right moisture, called oat, for ploughing.",
       "items": [
-        {
-          "k": "do",
-          "tag": "stick",
-          "title": "Five components on five fingers",
-          "mins": 7,
-          "why": "Your child learns the five components of food and what each does.",
-          "steps": [
-            "Teach one finger each: carbohydrates, fats, proteins, minerals, vitamins.",
-            "Ask: \"Why do we need food?\" For energy, for growth and repair, and for protection from disease.",
-            "Match: carbohydrates and fats give energy, proteins help growth and repair, minerals and vitamins protect from disease and make the body strong."
-          ]
-        },
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Which foods give carbohydrates? What do they turn into in the body? Which foods give fats? What else does fat do besides give energy?\"",
-          "why": "Your child learns where energy foods come from and that extra fat is stored under the skin and helps keep us warm.",
-          "good": "\"Wheat, rice, potato, sugar. They turn into glucose. Ghee, oil, groundnut. Fat keeps us warm.\""
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "ref": "e1",
-          "why": "Your child finds which foods carry starch and sees that sugar is a carbohydrate that is not starch."
+          "q": "\"What layers can you see in the jar? How tall is each one?\"",
+          "why": "Your child measures the sand, silt, clay and floating humus and works out about what fraction of the soil each is.",
+          "good": "\"Sand at the bottom, then silt, then clay, with humus floating on top.\""
         },
         {
           "k": "do",
           "tag": "stick",
           "ref": "e2",
-          "why": "Your child finds which foods carry fat by the see-through spot they leave on paper."
+          "why": "Your child finds which soil holds water best and links it to the crops grown on it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns how a farmer can tell by touch when soil is ready to plough."
         },
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Which result surprised you?\"",
-          "when": "After the grease-spot test.",
-          "why": "Your child compares their guesses with the results and learns from what they got wrong.",
-          "good": "Many children are surprised by the biscuit and the groundnut."
+          "q": "\"Why must a farmer plough, hoe and level the field before sowing?\"",
+          "why": "Your child learns that this makes the soil crumbly, lets air in, helps water soak in, and kills weeds and insects.",
+          "good": "\"So the soil is loose and the seeds can grow.\"",
+          "next": "Say the saying of the farmer-poet Ghagh: \"Kacha khet na jote koi, nahi beej na ankur hoi\", which means do not plough a raw field."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sows six crops side by side in the same bed and sees which ones come up in this season."
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Some foods are good and some foods are bad. Is that true?\"",
-          "why": "Nutrition scientists look at the whole diet, not one food. A laddoo at Deepavali does no harm in a balanced diet, and a diet of only spinach would miss protein and energy. Calling foods bad can also make children feel ashamed of what their family can afford.",
-          "next": "Do not give an answer. Ask for one food and its good and not-so-good side.",
+          "q": "\"A farmer's squeeze test and a laboratory's moisture meter both say whether a field is ready. Is one of them more scientific than the other?\"",
+          "why": "Your child thinks about what makes something science: the instrument, the testing, or something else.",
+          "next": "Do not give an answer.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Fat does not mix with water. Your body uses fat to build the thin skin around every cell. So some of the fat you eat becomes the skin of your cells. What else in your body is made from your food?\"",
-          "why": "Your child learns that food does not only give energy: it also becomes the body itself.",
+          "q": "\"Earthworms come up after rain. Why do you think they do?\"",
+          "why": "Some say they would drown in wet soil, but they can live for days in water that has air. Other scientists think wet ground is easy and safe to travel on. None of the ideas is proved for every kind of worm.",
           "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a weed a kind of plant, or a plant in the wrong place?\"",
+          "why": "Bathua grows unsown in a wheat field and is eaten as a green. Your child sees that 'weed' describes what a farmer wants, not what a plant is.",
+          "next": "Do not give an answer. Ask for an example from a pot, a roadside or a field.",
           "open": true
         }
       ]
@@ -358,65 +360,66 @@
           "when": "night before"
         }
       ],
-      "pages": "Page 104",
-      "book": "The book lists foods that give proteins, minerals and vitamins, and explains what a balanced food is.",
+      "pages": "Pages 127–128",
+      "book": "The book explains seed treatment, weeding and hoeing, irrigation, and organic manures such as compost and vermicompost.",
       "items": [
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Which foods give proteins, and what do proteins do? Do we need minerals in big amounts or small? Which foods give vitamins?\"",
-          "why": "Your child learns the body-builders and protectors, and where our skin makes vitamin D from sunlight.",
-          "good": "\"Milk, paneer, dal, eggs, fish help us grow and repair. Small amounts of minerals. Lemon, papaya, mango and green leaves have vitamins. Sunlight too.\"",
-          "next": "The book leaves out fibre from grains, fruit and vegetables: it keeps the gut working."
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "title": "Kitchen sort into five groups",
-          "mins": 10,
-          "need": "Five labelled sheets and 12–15 kitchen items",
-          "why": "Your child sorts real foods by what they give most of and learns that most foods have several components.",
-          "steps": [
-            "Make five sheets: Carbohydrates, Fats, Proteins, Minerals, Vitamins.",
-            "Your child collects items such as atta, rice, poha, gur, oil, ghee, groundnuts, moong dal, rajma, milk, eggs, iodised salt, a lemon, a carrot, palak, a banana.",
-            "They put each one in the group it gives most of and say why. When they say \"milk could go in three places!\", praise it."
-          ]
+          "q": "\"Why do weeds often win against crops?\"",
+          "why": "Your child learns that weeds are wild plants suited to the place, so they grow fast and steal water, manure and light.",
+          "good": "\"They are wild plants that grow fast.\"",
+          "next": "Tell them hoeing loosens soil so air reaches roots and moisture stays longer. Treated seeds and pesticides are poisonous: children must never touch them."
         },
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"What is a balanced food? The book says milk lacks iron and vitamin C. What could you add to a glass of milk to fill the gap?\"",
-          "why": "Your child learns that a balanced meal has all five components in the right amounts, and practises fixing a gap.",
-          "good": "\"A guava or an orange for vitamin C, and green vegetables or gur for iron.\""
+          "q": "\"Which needs more water, rice or bajra? What can happen if you give a crop too much water?\"",
+          "why": "Your child learns that every crop needs a different amount of water and too much is harmful.",
+          "good": "\"Rice. The roots can rot.\"",
+          "next": "Tell them water dripped through pipes right at the roots, called drip irrigation, saves a lot of water."
         },
         {
           "k": "do",
           "tag": "stick",
           "ref": "a2",
-          "why": "Your child plans a balanced lunch from foods your family really eats."
+          "why": "Your child makes a compost pot and learns how kitchen waste becomes food for soil."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spadeful of worms",
+          "mins": 7,
+          "need": "A spade and moist garden soil",
+          "why": "Your child counts the worms in a spadeful of soil and meets the animals that make topsoil.",
+          "steps": [
+            "Dig a spadeful of moist garden soil and look for earthworms.",
+            "Count them and put them back gently.",
+            "Say that Charles Darwin studied earthworms for about 40 years and found that they mix, air and make soil."
+          ]
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Eijkman found the right clue but gave the wrong explanation at first. What experiment could tell apart 'white rice has a poison' from 'white rice is missing something'?\"",
-          "why": "In the 1890s Christiaan Eijkman saw that chickens fed polished white rice became ill and recovered with unpolished rice. His colleague Gerrit Grijns argued that the outer layer holds something the body needs. Your child learns how to tell two explanations apart and that Grijns is often forgotten.",
-          "next": "Show white rice next to brown or hand-pounded rice. The outer layer has B vitamins, minerals and fibre. The book says it has vitamin A, which is not right.",
+          "q": "\"Darwin studied worms patiently for about 40 years. What could he find out by watching for years that he could not learn in a week?\"",
+          "why": "Your child learns that some truths show up only through patient, long watching, and that earthworms swallow soil and dead leaves and leave rich castings.",
+          "next": "Ask how many worms were in your spadeful.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Who decides what a healthy plate looks like, and could they be wrong?\"",
-          "why": "The food pyramids of the 1990s told people to eat 6 to 11 servings of grain a day, and the advice later changed. Your child learns that food advice can change as evidence grows.",
+          "q": "\"How is a proverb different from a tested result? Can both be right?\"",
+          "why": "Albert and Gabrielle Howard worked in India from 1905, learned from Indian farmers' traditions of returning dung and waste to the soil, then tested them and developed the Indore method of making compost. Ghagh's sayings, such as \"Khad pade to khet, nahi to kooda ret\", also praise manure. Your child sees that old wisdom and testing can agree.",
           "next": "Do not give an answer.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Grandparents in many places ate ragi, jowar and bajra. Why did many families stop, and why are some now starting again?\"",
-          "why": "The United Nations called 2023 the International Year of Millets after India asked for it. Your child learns that food habits change with prices, taste and knowledge.",
-          "next": "Ask an elder in your family what they used to eat.",
+          "q": "\"An earthworm eats soil and what comes out is richer soil. Can an animal eat the place they live in and build it at the same time?\"",
+          "why": "Your child thinks about how living beings shape the ground they live on. In some northern forests of North America, though, worms brought from Europe and Asia eat the fallen leaves that other beings depend on, so even good helpers can cause harm in the wrong place.",
+          "next": "Do not give an answer.",
           "open": true
         }
       ]
@@ -467,42 +470,30 @@
         "worksheet ws1"
       ],
       "prep": [],
-      "pages": "Pages 104–106",
-      "book": "The book describes what happens when children do not get enough food or nutrients: marasmus, anaemia, weak bones, weak eyes, bleeding gums and goitre.",
+      "pages": "Pages 128–130",
+      "book": "The book explains testing soil before adding fertiliser, protecting crops from pests, and harvesting, sorting and storing grain.",
       "items": [
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"What is marasmus? What causes anaemia, and what can we eat? What do we need for strong bones, healthy eyes and healthy gums? What causes goitre?\"",
-          "why": "Your child links each missing nutrient to a disease and to foods that prevent it.",
-          "good": "\"Marasmus: too little food overall. Anaemia: too little iron, so eat green vegetables, gur, black chana, eggs. Bones: calcium and vitamin D, milk, curd and sunlight. Eyes: vitamin A, carrot and mango. Gums: vitamin C, amla and lemon. Goitre: too little iodine.\""
+          "q": "\"Why not just add lots of every fertiliser to be safe?\"",
+          "why": "Your child learns that too much fertiliser wastes money, can burn crops, and washes into wells and rivers and pollutes them, so soil should be tested first.",
+          "good": "\"It wastes money and harms crops and water.\"",
+          "next": "Say that N, P and K on a fertiliser bag are nitrogen for leaves, phosphorus for roots and seeds, and potassium for stems and fruits."
         },
         {
-          "k": "do",
+          "k": "ask",
           "tag": "stick",
-          "title": "Salt packet and nutrition labels",
-          "mins": 7,
-          "need": "A salt packet, a milk or biscuit packet",
-          "why": "Your child learns why salt has iodine and how to read a nutrition label.",
-          "steps": [
-            "Find the word \"iodised\" on the salt packet.",
-            "Ask: \"Why did the government want all cooking salt to have iodine?\" Every family buys salt, so everyone gets a little iodine every day and does not get goitre.",
-            "On a milk or biscuit packet, find the Nutrition information box and read protein, carbohydrate, fat and any vitamin or mineral named.",
-            "Tell them a national survey (NFHS-5, 2019–21) found that more than half of Indian women and most young children had anaemia, so iron-rich food matters in every home."
-          ]
+          "q": "\"Why do we keep neem leaves in our grain dabba?\"",
+          "why": "Your child links a home habit to safe storage: neem helps keep insects away, and grain must be sun-dried or it gets mouldy.",
+          "good": "\"Neem keeps insects away.\""
         },
         {
-          "k": "do",
+          "k": "ask",
           "tag": "stick",
-          "title": "Lind's lemons: a fair test",
-          "mins": 9,
-          "need": "6 pairs of toys or spoons, 6 treatment slips",
-          "why": "Your child sees why a fair test changes only one thing.",
-          "steps": [
-            "Line up 6 pairs of toys or spoons as sailors.",
-            "Give each pair a treatment slip: cider, vinegar, sea water, a spice paste, dilute acid, oranges and lemons.",
-            "Ask: \"Why did Lind give all the sailors the same food otherwise?\" So only the treatment was different."
-          ]
+          "q": "\"What happens if a crop is harvested too early, and what if it is harvested too late?\"",
+          "why": "Your child learns that grain harvested too early spoils and ripe grain left too late drops and is lost.",
+          "good": "\"Too early it spoils. Too late it falls on the ground.\""
         },
         {
           "k": "ws",
@@ -512,17 +503,33 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"James Lind had only two sailors in each group. Would you trust the result more with 2 sailors or with 200? Why?\"",
-          "why": "In 1747 James Lind, a ship's doctor, gave six pairs of sailors with scurvy six different treatments, and the pair given oranges and lemons got better fastest. Your child learns that more people tested gives a stronger result.",
+          "q": "\"The Green Revolution fed crores of hungry people but used up groundwater. How should we judge a solution that fixes one big problem but creates another? What would you want to measure?\"",
+          "why": "In 1963 M.S. Swaminathan brought Norman Borlaug's short, high-yielding wheat to India and, with Indian breeders, adapted it. Wheat rose from about 1.2 crore tonnes in 1964–65 to about 2 crore tonnes by 1970. But groundwater fell in Punjab and Haryana and soils lost humus. Your child lists the gains and the costs in two columns.",
           "next": "Do not give an answer.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"The vitamins are said to be found by a few famous men. Who else helped?\"",
-          "why": "Gerrit Grijns first said clearly that a missing nutrient caused the illness. Lucy Wills, working in Bombay from 1928, found a cure for anaemia in pregnant women that led to folate. Kamala Sohonie, the first Indian woman to earn a PhD in science, studied the food value of neera. Your child learns that many people make a discovery and not all are remembered.",
-          "next": "Ask who else might have been left out of a story you know.",
+          "q": "\"Sikkim became fully organic over about ten years, and Sri Lanka banned fertilisers almost overnight. Why might the speed of change matter as much as the idea itself?\"",
+          "why": "In 2016 Sikkim became India's first fully organic state, after slowly phasing out chemicals with training for farmers. Your child learns that most experts suggest a balance: compost and organic manure to keep soil healthy, plus measured fertiliser where a soil test shows a shortage.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bt cotton was made to cut down the use of sprays, and spending on sprays rose again after some years. How would you find out if it worked?\"",
+          "why": "In the first years farmers sprayed less against the bollworm and harvests rose. In 2020 K. R. Kranthi and Glenn Davis Stone reviewed twenty years of records and found that the bollworm had become resistant and other insects had increased. Your child learns that a result can change over time.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A spray may save this year's crop and may also harm bees, frogs and the person spraying. Who should decide whether to spray?\"",
+          "why": "Your child thinks about who gains, who is harmed, and who has no voice in the decision.",
+          "next": "Do not give an answer.",
           "open": true
         }
       ]
@@ -567,64 +574,56 @@
         "worksheet ws2"
       ],
       "prep": [],
-      "pages": "Pages 107–108",
-      "book": "The book explains why water is part of our food, how to make ORS, and five ways to make dirty water safe: alum, filters, chlorine, boiling and purifiers.",
+      "pages": "Pages 130–131",
+      "book": "The book explains how each crop needs a certain temperature, and describes the rabi, kharif and zaid seasons.",
       "items": [
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Why does the body need water to move food around? What happens in vomiting and diarrhoea? Which diseases come from dirty water?\"",
-          "why": "Your child learns that food is digested in dissolved form, that diarrhoea loses a lot of water, and that dirty water carries disease.",
-          "good": "\"Everything moves dissolved in water. The body loses a lot of water. Jaundice, typhoid, cholera and diarrhoea.\"",
-          "next": "Stir a spoon of sugar into a glass of water and ask where it went. It dissolved and spread through the water."
+          "q": "\"Which crop came up best in our seed bed? Which hasn't come up at all? Is it the season, the soil, the water, or the seed?\"",
+          "why": "Your child counts how many seeds came up out of ten in each row and reasons about why, as a real farmer would.",
+          "good": "\"Peas and wheat came up in the cold and watermelon did not.\"",
+          "next": "Keep watering and weeding the bed and watch it for some weeks."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which season is it right now? Which of our seed-bed crops should grow best now?\"",
+          "why": "Your child links the crops they sowed to the season: rabi crops such as wheat, gram, peas and mustard are sown as winter begins, kharif crops such as rice, maize, jowar and cotton with the monsoon, and zaid crops such as watermelon, cucumber and pumpkin in March and April.",
+          "good": "\"It is rabi season, so wheat and peas.\""
         },
         {
           "k": "do",
           "tag": "stick",
           "ref": "a3",
-          "why": "Your child makes a safe home drink for diarrhoea and learns why the amounts must be measured exactly."
+          "why": "Your child draws the three crop seasons on a calendar wheel and marks harvest festivals."
         },
         {
-          "k": "ask",
+          "k": "ws",
           "tag": "stick",
-          "q": "\"Why measure exactly and not use a fistful?\"",
-          "when": "While making ORS.",
-          "why": "Your child learns that too much salt can harm a sick child, and the right mix helps the gut take in water fastest.",
-          "next": "Tell them packets of ORS from a chemist are even better, and a child with diarrhoea should still see a doctor."
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "ref": "e3",
-          "why": "Your child sees that alum clumps fine mud so it sinks, and learns that clear water can still carry germs."
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "ref": "a4",
-          "why": "Your child builds a small filter and sees which layer catches big bits and which catches finer ones."
-        },
-        {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"Which methods kill germs? Which only remove mud? Is clear water always safe?\"",
-          "why": "Your child learns that chlorine, boiling and proper purifiers kill germs, while alum and cloth or sand filters only remove mud.",
-          "good": "\"Chlorine, boiling and purifiers kill germs. Alum and filters only remove mud. No, clear water can still carry germs.\"",
-          "next": "The book says boil for ten minutes. Health agencies say even one minute at a full rolling boil kills the germs, so boil well."
+          "ref": "ws2"
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"How much water does each person really need in a day?\"",
-          "why": "It depends on size, the weather, food and activity, and scientists still disagree about the best advice for healthy people. Your child learns that the rule of eight glasses for everyone is not based on strong evidence.",
-          "next": "Do not give an answer. Say that drinking when thirsty, and more in hot weather, is a good guide.",
+          "q": "\"Most people in cities have never sown or harvested, yet they celebrate Pongal, Bihu and Baisakhi. What does a harvest festival mean to someone who has never seen a harvest?\"",
+          "why": "Your child thinks about why a festival lives on when the work behind it is far away.",
+          "next": "Ask what the festival would be for if it is no longer for their own crop.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Many people in India do not have safe drinking water. What would it take for everyone to have it?\"",
-          "why": "Your child thinks about wells, pipes, filters, money and who decides.",
+          "q": "\"How will changing monsoons shift the kharif and rabi seasons?\"",
+          "why": "Records show more heavy-rain days in many regions and the timing of rains is changing, but climate models disagree about the details for each district. Farmers and scientists cannot yet say what the crop calendar will be in fifty years.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Rice needs heavy rain, yet people grow rice in dry places with pumped water. Does a crop have a true home?\"",
+          "why": "Your child compares what the plant needs with where its ancestors grew and with what people can supply.",
           "next": "Do not give an answer.",
           "open": true
         }
@@ -668,71 +667,63 @@
         "the seed bed, soil jar, water-test bottles, compost pot and crop calendar"
       ],
       "prep": [],
-      "pages": "Pages 108–110",
-      "book": "The book gives rules for clean food and for handwashing, and asks questions on the whole food lesson.",
+      "pages": "Pages 132–135",
+      "book": "The book revises with a list of key points, farmers' sayings and an exercise on soil, field work and seasons.",
       "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back in the garden",
+          "mins": 13,
+          "need": "The seed bed, the jar, the water-test bottles, the compost pot, the crop calendar",
+          "why": "Your child teaches you, which shows what they know and where they are unsure.",
+          "steps": [
+            "Your child is the farmer-teacher. In five minutes they explain what soil is made of, which soil holds water, the steps of growing a crop in order, the three crop seasons, and why compost matters.",
+            "Ask two student questions: \"Why did some of your seeds not come up?\" and \"Why not just pour lots of urea on everything?\"",
+            "Agree who will water the seed bed and turn the compost each day, and check the compost in two weeks."
+          ]
+        },
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Why is it better to eat smaller meals through the day than one huge one? Why should we not talk with food in our mouth?\"",
-          "why": "Your child learns that a huge meal is hard to digest, and that talking with food in the mouth can make it go down the windpipe and make us choke.",
-          "good": "\"A huge meal is hard to digest. Food could go down the wrong way and make us choke.\"",
-          "next": "Ask them to say the seven clean-food rules on their fingers: clean kitchen, wash dal and rice, wash vegetables before cutting, cover food, avoid stale food, wash hands before cooking and serving, and wash hands before eating."
+          "q": "\"The Ramcharitmanas says: 'Ka barsa jab krishi sukhane, samay chuke puni ka pachhitane.' What do you think it means for a farmer?\"",
+          "why": "Your child links the saying to the idea that a farmer must do every job on time.",
+          "good": "\"What use is rain when the crop has dried? Once the moment is missed, regret is useless.\""
         },
         {
-          "k": "do",
+          "k": "ask",
           "tag": "stick",
-          "title": "Pretend germs handwash",
-          "mins": 9,
-          "need": "Oil, glitter or turmeric, soap",
-          "why": "Your child sees why soap works better than water alone.",
-          "steps": [
-            "Rub a little oil on your child's hands and sprinkle on glitter, turmeric or atta as pretend germs.",
-            "Rinse with plain water for 5 seconds. Ask: \"Are the germs gone?\" Most stay.",
-            "Wash with soap for 20 seconds: palms, backs, between the fingers, thumbs, fingertips and nails, and wrists.",
-            "Ask: \"Why does soap work better than water alone?\" Soap grabs on to oil and dirt and lets water wash them away."
-          ]
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "title": "How much sugar is in a drink?",
-          "mins": 9,
-          "need": "A cola or packaged juice bottle, a plate, a teaspoon",
-          "why": "Your child sees how much sugar is in a packaged drink.",
-          "steps": [
-            "Find the word \"sugars\" on the label and read the grams per serving or bottle.",
-            "Count out that many grams as teaspoons of sugar on a plate. One teaspoon is about 4 grams.",
-            "Ask: \"How many teaspoons are in one bottle?\""
-          ]
+          "q": "\"What do weeding and hoeing do for a crop?\"",
+          "why": "Your child learns that they remove weeds that steal food and water, let air into soil, keep moisture longer and help roots grow.",
+          "good": "\"They take away weeds, let air in and help roots grow.\""
         },
         {
           "k": "ws",
           "tag": "stick",
-          "ref": "ws2"
+          "ref": "ws3"
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"One scientist says fat is the problem and another says sugar. What kind of study would you need to find out? Why might it matter who paid for a study?\"",
-          "why": "In the 1960s and 70s Ancel Keys argued that saturated fat causes heart disease, and John Yudkin argued that sugar was a bigger danger. In 2016 researchers found that a sugar industry group had paid scientists in the 1960s to play down sugar's role. Today most scientists think the kind of fat matters, and added sugar matters too.",
+          "q": "\"Cash crops usually earn more than food crops. If every farmer grew only what pays best, who would grow the ragi and the dal?\"",
+          "why": "Your child follows what would happen to prices and then what farmers would do next.",
           "next": "Do not give an answer.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Why do adverts and labels make some foods look so tempting? Who earns money when you buy a packet, and who when you buy a bunch of methi?\"",
-          "why": "Your child learns to ask who gains from the way a food is sold.",
+          "q": "\"Does adding charcoal to soil make it fertile for hundreds of years?\"",
+          "why": "Indigenous peoples of the Amazon made deep, fertile black soils, called terra preta, from about 2,000 years ago by adding charcoal, broken pots, bones and waste. Modern trials of charcoal give mixed results: it helps most in poor, acid soils, and the Amazon soils were built with much more than charcoal.",
           "next": "Do not give an answer.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Is breakfast the most important meal of the day?\"",
-          "why": "Many children who eat breakfast pay attention better, and school meal schemes help hungry children. But in studies of adults, skipping breakfast has not clearly made people less healthy, and the saying was spread partly by companies selling cereal.",
-          "next": "Do not give an answer. Ask what matters most: breakfast, or the whole day's food.",
+          "q": "\"A field has a fence and an owner. The soil moves downhill past the fence and the water moves under it. What does it mean to own land?\"",
+          "why": "Your child lists what stays inside the fence over a hundred years and what does not.",
+          "next": "Do not give an answer.",
           "open": true
         }
       ]

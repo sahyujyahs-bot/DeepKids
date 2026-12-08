@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Life of Plants and Animals",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 7 (lesson pages 112–122)",
-  "summary": "The book names five basic needs: air, water, food, clothing and shelter, and says we cannot live without the first three. It explains oxygen and carbon dioxide, why the body is two-thirds water, how food gives energy, why cotton cools and wool warms, and what makes a good house. It uses a needs-or-wants sort, a family water diary, a lime-water test, a warm-bottle test and a house survey.",
+  "summary": "The book shows how plants and animals depend on each other: plants make food and oxygen by photosynthesis, animals pollinate flowers and carry seeds, and food chains and webs link them all. It explains natural balance and what happens when predators or forests disappear, and tells of the Bishnois and Chipko who protected trees. It uses a floating-leaf test, a sock walk, a rotting test, a yarn food web and a tree survey.",
   "goals": [
     "By the end your child can explain photosynthesis (what goes in, what comes out, and why light is needed) and how plants and animals together keep the air's oxygen and carbon dioxide balanced.",
     "By the end your child can describe three ways animals help plants (pollination, carrying seeds, enriching soil) and two ways plants help animals (food, shelter).",
@@ -121,68 +121,65 @@
           "when": "night before"
         }
       ],
-      "pages": "Page 92",
-      "book": "The book names the five basic needs: air, water, food, clothes and a house, and says we cannot survive without air, water and food.",
+      "pages": "Pages 112–113",
+      "book": "The book says plants and animals need each other, and explains how plants make food and oxygen by photosynthesis.",
       "items": [
         {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"Imagine you will live on an empty island for one month and can take only five things. What will you take? Would you die without each one, or would life just be less fun?\"",
-          "why": "Your child sorts what they truly need from what they like, using their own list.",
-          "next": "Write the list without comment. If they are stuck, ask: \"What do you do every minute without thinking?\" The answer is breathe."
-        },
-        {
           "k": "do",
           "tag": "stick",
-          "ref": "a3",
-          "why": "Your child practises telling a need from a want and giving a reason for each."
-        },
-        {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"Which of the five things on your island list were needs?\"",
-          "when": "After the sort.",
-          "why": "Your child looks back at their own list with a new idea of what a need is.",
-          "good": "\"Water and food were needs. The toy was a want.\""
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "title": "Basic needs treasure hunt",
+          "title": "Who lives in this tree?",
           "mins": 8,
-          "why": "Your child finds each basic need in your own home and says how it helps us live.",
+          "need": "A big tree near home",
+          "why": "Your child sees how many animals depend on one tree and what each uses it for.",
           "steps": [
-            "Give your child 5 minutes to walk around the house and bring back, or point to, one thing for each need: something that gives us air (an open window, a fan, a plant), something that holds drinking water (a matka or bottle), some food, a piece of clothing, and one part of the house that protects us.",
-            "For each, ask: \"How does this help us live?\""
+            "Go to a big tree such as neem, peepal, banyan, mango or gulmohar. Watch quietly for 5 minutes.",
+            "List every animal you see: squirrels, crows, mynas, ants, spiders, caterpillars, bees, lizards, people in the shade.",
+            "For each, ask: \"What is it using the tree for: food, home, shade or a place to hunt?\"",
+            "Ask: \"Can you think of any place in nature with plants but no animals, or animals but no plants?\" Almost nowhere."
           ]
         },
         {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Animals breathe all day and night, so why doesn't the air run out of oxygen?\"",
+          "why": "Your child learns that plants on land, and tiny algae in the sea, make more oxygen by day than all living beings use.",
+          "good": "\"Plants and algae make oxygen.\"",
+          "next": "Say that about half of the world's oxygen is made by tiny floating algae in the oceans. Plants breathe too, all day and night."
+        },
+        {
           "k": "do",
           "tag": "stick",
-          "ref": "a1",
-          "why": "Your child counts the family's water use for a day and finds out how much water the family really uses."
+          "ref": "e1",
+          "why": "Your child sees that leaves make oxygen in light, with a fair test that changes only the light."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Our light cup and our dark cup were the same in everything except light. Why did that matter?\"",
+          "why": "Your child learns that a fair test changes only one thing, so we know that one thing caused the difference.",
+          "good": "\"So we know light, and nothing else, made the difference.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Explain photosynthesis to me using the floating discs: what went in, what came out, and why did the dark discs stay down?\"",
+          "why": "Your child says the whole idea in their own words, with the experiment as evidence.",
+          "good": "\"Carbon dioxide and water go in, with light caught by the green chlorophyll. Sugar and oxygen come out. In the dark there was no light, so no oxygen bubbles.\""
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Why do we breathe all the time but eat only a few times a day?\"",
-          "why": "Your child learns that the body can last weeks without food but only minutes without air, so air is the need we have soonest.",
-          "good": "\"The body uses up air faster than food.\""
-        },
-        {
-          "k": "ask",
-          "tag": "deep",
-          "q": "\"A sweater is a need in Shimla and a want in Chennai. Is anything a need everywhere, for everyone?\"",
-          "why": "Your child learns that some needs depend on the place, while air and water are needed by every living being.",
-          "next": "Do not give an answer. Ask if any person or place does not need air or water.",
+          "q": "\"Some scientists could not repeat Priestley's results because they did not know light mattered. What does that tell us about why it is important to record everything about how an experiment was done?\"",
+          "why": "In 1771 Joseph Priestley found that a sprig of mint made air in a jar good again. In 1779 Jan Ingenhousz did over 500 experiments and showed that plants do this only in light and only with their green parts. Your child learns that a missing detail can make a result impossible to repeat.",
+          "next": "Do not give an answer. Ask what else they would write down.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Is sleep a basic need, like food and water?\"",
-          "why": "Every animal studied so far sleeps or rests, but scientists still argue about everything sleep does for the body.",
-          "next": "Do not give an answer. Say that scientists have not settled it.",
+          "q": "\"Your body is built again every day from the food you eat. How many kinds of living beings fed you today?\"",
+          "why": "Many families find twenty or more kinds in one day, each growing in soil kept alive by many others. Your child sees that the variety of life is what they are made of.",
+          "next": "Ask them to guess first, then count them from today's meals.",
           "open": true
         }
       ]
@@ -240,71 +237,62 @@
           "when": "morning"
         }
       ],
-      "pages": "Page 93",
-      "book": "The book explains that we breathe in air for oxygen and breathe out carbon dioxide, and that blood carries oxygen round the body.",
+      "pages": "Page 114",
+      "book": "The book says plants give animals homes and food, that animals carry pollen from flower to flower, and that animals spread seeds.",
       "items": [
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Will you breathe faster, slower or the same after running up and down the stairs?\"",
-          "why": "Your child makes a guess before a fair test.",
-          "next": "Write the guess, then do the breath count."
+          "q": "\"Why are so many flowers bright and sweet-smelling, but grass flowers small and green?\"",
+          "why": "Your child learns that bright, scented flowers attract insects, while grass is pollinated by wind and does not need to.",
+          "good": "\"Bright flowers call insects. Grass uses the wind.\""
         },
         {
           "k": "do",
           "tag": "stick",
-          "ref": "e1",
-          "why": "Your child counts their breaths at rest and after exercise and finds out why the body needs more air when working hard."
-        },
-        {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"What is the special gas in air that we need? What gas do we breathe out? What carries oxygen to your toes?\"",
-          "why": "Your child follows the path of air from the nose to the lungs and the blood.",
-          "good": "\"Oxygen, or pran vayu. Carbon dioxide. Blood.\"",
-          "next": "If they think we breathe out no air, say our out-breath is still mostly air, just with less oxygen and more carbon dioxide."
+          "title": "Look inside a flower",
+          "mins": 10,
+          "need": "A big flower such as a hibiscus (gudhal), and a cotton bud",
+          "why": "Your child sees the parts of a flower and does the job of a bee.",
+          "steps": [
+            "Show the petals, the long middle tube with yellow powdery tips (stamens, which carry pollen), and the sticky top (stigma, which receives pollen).",
+            "Your child touches a stamen with a cotton bud to pick up yellow pollen, then dabs it on the sticky stigma. Say: \"You have just done what a bee does.\"",
+            "Tell them that many foods such as mango, cucumber, pumpkin, cardamom and almond need animal pollinators, mostly bees."
+          ]
         },
         {
           "k": "do",
           "tag": "stick",
           "ref": "e2",
-          "why": "Your child sees that their own breath makes lime water turn milky, which shows it holds carbon dioxide."
+          "why": "Your child finds out how many seeds one walk can carry and whether any of them grow."
         },
         {
           "k": "do",
           "tag": "stick",
-          "title": "Fresh air check at home",
-          "mins": 8,
-          "need": "A strip of tissue or a thread",
-          "why": "Your child learns that a home needs fresh air to come in and stale air to go out.",
-          "steps": [
-            "Go room by room. In each, ask: \"Where can fresh air come in? Where can stale air go out?\" Look for windows, doors, vents, an exhaust fan or a jaali.",
-            "Hold a strip of tissue near a slightly open window to watch it flutter.",
-            "Your child draws a quick map of the house and marks each window and vent with an arrow.",
-            "Ask: \"Which room has the least fresh air? What could we do about it?\""
-          ]
+          "ref": "e3",
+          "why": "Your child sees what rots in soil and what does not, and learns who does the work."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the four things in the soil will disappear first? Which will not change at all?\"",
+          "why": "Your child makes a guess before a fair test.",
+          "next": "Write down the guesses and date the pot."
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Priestley and Lavoisier saw the same experiments but explained them differently. What kind of measurement helped decide who was right? Can a famous scientist be wrong about his own discovery?\"",
-          "why": "In 1774 Joseph Priestley made a gas that made a candle blaze and a mouse live longer, but he explained it with an idea called phlogiston. Antoine Lavoisier weighed carefully and showed it was a gas of its own, which he named oxygen. Your child learns that careful measuring can settle an argument and that even a famous scientist can be wrong.",
-          "next": "Tell them Priestley also found that a sprig of mint could refresh air that a candle had used up.",
+          "q": "\"A plant cannot walk, so how does a plant send her seeds away from the parent?\"",
+          "why": "Plants need their young to be far enough away that they do not compete for light and water. Your child learns that seeds travel on fur, feathers and clothes, inside fruits, or in the wind.",
+          "next": "Do not give an answer. Look at the sock afterwards.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"A cool room with the air conditioner on and the windows shut: does it have fresh air?\"",
-          "why": "Most home air conditioners cool the same room air again and again, so carbon dioxide from everyone's breath builds up. Your child learns that cool does not mean fresh.",
-          "good": "\"No, the same air goes round. Opening a window brings in fresh air.\""
-        },
-        {
-          "k": "ask",
-          "tag": "deep",
-          "q": "\"The water you breathe out is already leaving you with every breath. Where do you think your breath goes after it leaves you?\"",
-          "why": "Your child learns that air goes in and out of living beings all the time, and that plants take in the carbon dioxide we breathe out.",
-          "next": "Do not give an answer. Link to the book's line about planting more trees.",
+          "q": "\"A bee, a bat and a bird each visit a flower. Who is helping whom?\"",
+          "why": "Your child sees that insects and birds get nectar and flowers get pollen carried, so both gain.",
+          "next": "Do not give an answer. Ask whether the flower is paying the bee.",
           "open": true
         }
       ]
@@ -359,75 +347,61 @@
           "when": "night before"
         }
       ],
-      "pages": "Pages 93–94",
-      "book": "The book says two-thirds of the body is water, explains what water does inside us, and warns that still water breeds mosquitoes.",
+      "pages": "Pages 114–116",
+      "book": "The book explains food chains, food webs, and the groups of animals: plant-eaters, meat-eaters, mixed-eaters and cleaners.",
       "items": [
         {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"What does water do inside the body? Who else needs water?\"",
-          "why": "Your child learns that water makes blood able to flow and carries wastes out as urine and sweat, and that animals and plants need it too.",
-          "good": "\"Blood is mostly water so it can flow. It carries wastes out.\"",
-          "next": "A child of 8 usually needs about 6 to 8 glasses a day, more on hot days or after playing. The book says 8 to 10."
-        },
-        {
           "k": "do",
           "tag": "stick",
-          "title": "How much of you is water?",
-          "mins": 6,
-          "need": "A 1-litre bottle and a marker",
-          "why": "Your child pictures what two-thirds means by filling a bottle.",
+          "title": "Make food chains",
+          "mins": 8,
+          "need": "Paper and pen",
+          "why": "Your child learns that arrows show which way the food's energy goes.",
           "steps": [
-            "Divide the bottle into 3 equal parts with two marks and fill it to the second mark.",
-            "Say: \"If you were this bottle, this much of you would be water.\"",
-            "If you have a bathroom scale, weigh your child. About two-thirds of that number is the kilograms of water in their body.",
-            "Ask: \"Then why don't we slosh when we walk?\" The water is held in tiny cells and in the blood."
+            "Write the book's chain with arrows meaning \"is eaten by\": grass to deer to lion.",
+            "Your child makes three more from Indian places: a field (wheat, mouse, snake, eagle), a pond (algae, small fish, kingfisher) and a garden (leaf, caterpillar, myna).",
+            "Ask: \"Why does every food chain start with a green plant?\" Only green plants can make food from sunlight, and everything else eats plants or eats animals that ate plants."
           ]
         },
         {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sees how a food web holds together, and what happens to everyone when one animal is removed."
+        },
+        {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Which use took the most water in our diary? Which use do we truly need to stay alive?\"",
-          "when": "After adding up the family water diary.",
-          "why": "Your child compares the family's real water use with the amount they guessed, and sees which uses are needs and which could be saved.",
-          "good": "\"Bathing or washing clothes took the most. Drinking is the one we must have.\"",
-          "next": "Choose two ways the family can save water this week and write them on the diary."
+          "q": "\"What would the forest look like if nothing ever rotted?\"",
+          "why": "Your child learns about decomposers, the bacteria and fungi, such as mushrooms and mould, that break dead things into soil.",
+          "good": "\"It would be piled with dead leaves and bodies, and there would be no food left for new plants.\""
         },
         {
           "k": "do",
           "tag": "stick",
-          "title": "Still-water patrol",
-          "mins": 9,
-          "why": "Your child learns where mosquitoes breed and how to stop them.",
+          "title": "Sort the animals",
+          "mins": 10,
+          "why": "Your child sorts animals by what they eat and finds that nature does not always fit our boxes.",
           "steps": [
-            "Walk around the house, balcony, roof and yard looking for still water: the cooler tray, flower-pot saucers, an old tyre, coconut shells, an uncovered bucket, a blocked drain.",
-            "Your child counts each one found. Empty or cover what is safe to touch. An adult handles the cooler water and drains.",
-            "Say: \"Mosquitoes lay eggs on still water, and in about a week the eggs become new mosquitoes. Some spread dengue and malaria.\"",
-            "Check that the drinking water is kept covered and the matka or filter tap is clean."
+            "Sort these 16: horse, buffalo, elephant, deer, tiger, leopard, lion, frog, cat, man, mouse, dog, fox, kite, vulture, jackal.",
+            "Plant-eaters: horse, buffalo, elephant, deer. Meat-eaters: tiger, leopard, lion, frog, cat. Mixed eaters: man, mouse, dog, fox. Cleaners who eat dead animals: kite, vulture, jackal.",
+            "Point out that some animals fit two groups: a jackal also hunts and a fox also eats fruit."
           ]
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"John Snow could not see the cholera germ. What evidence did he use instead? Would a map alone convince you?\"",
-          "why": "In 1854 John Snow, a London doctor, marked deaths on a map and found they clustered around one water pump, while most doctors blamed bad air. Officials removed the pump handle on his advice. Your child learns that patterns in evidence can find a cause before the germ is seen.",
-          "next": "Draw a quick map: a cross for the pump and dots for sick houses. Ask what the map tells them.",
+          "q": "\"India's vultures fell by more than 95% in the 1990s and 2000s. Why did a painkiller given to cattle poison them, and why does it matter if vultures disappear?\"",
+          "why": "Vultures ate dead cattle treated with a painkiller called diclofenac, which poisoned them. It was banned for veterinary use in 2006 and vultures are now slowly being bred and protected. Your child sees how one link failing can hurt a whole web.",
+          "next": "Ask who cleans up dead animals if vultures are gone.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Many people in the world do not have safe drinking water. What would it take for everyone to have it?\"",
-          "why": "Your child thinks about wells, pipes, filters, money and who decides, and sees that clean water is a shared problem.",
+          "q": "\"A species can lose nine of every ten members and still be on the list of species. So what exactly is lost when the last one dies that was not lost before?\"",
+          "why": "Your child thinks about the difference between something rare and something that can never come back.",
           "next": "Do not give an answer.",
-          "open": true
-        },
-        {
-          "k": "ask",
-          "tag": "deep",
-          "q": "\"The water you drank this morning is already leaving you through your skin and breath. Is the water inside you part of you, or just passing through?\"",
-          "why": "Your child learns that the body never stops losing water, which is why we need it every day.",
-          "next": "Try this: put a clear plastic bag over a dry hand for a few minutes and watch it turn misty.",
           "open": true
         }
       ]
@@ -486,51 +460,48 @@
         "worksheet ws1"
       ],
       "prep": [],
-      "pages": "Pages 94–95",
-      "book": "The book says food gives energy for physical and mental work, and gives rules for cooking and eating clean food.",
+      "pages": "Pages 116–118",
+      "book": "The book explains natural balance, the cycle of nutrients with bacteria, and what happens when predators are removed or forests are cut.",
       "items": [
         {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"Think of a day you missed breakfast. How did you feel?\"",
-          "why": "Your child links hunger to how they feel and think.",
-          "good": "\"Tired, cranky, could not think.\"",
-          "next": "The book says: \"You cannot worship God on an empty stomach\", which means it is hard to do anything well when you are hungry."
-        },
-        {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"We do two kinds of work. What are they? Where does the energy for both come from?\"",
-          "why": "Your child learns that food gives the energy for physical work, like running, and mental work, like thinking.",
-          "good": "\"Physical work and mental work. From food.\"",
-          "next": "Say that the body also needs oxygen from air to get the energy out of food, a little like a fire needs wood and air."
-        },
-        {
           "k": "do",
           "tag": "stick",
-          "title": "My energy day",
-          "mins": 8,
-          "need": "Paper and pencils",
-          "why": "Your child links what they ate to when they had energy.",
+          "title": "Draw the cycle",
+          "mins": 7,
+          "need": "Paper",
+          "why": "Your child learns that nutrients go round and round in nature.",
           "steps": [
-            "Draw a long line across a page for yesterday, from waking to bedtime.",
-            "Above the line, draw every meal and snack. Below the line, draw what they did.",
-            "Ask: \"When did you have the most energy? Did it come after a meal?\"",
-            "Mark one physical job and one mental job."
+            "Draw a circle: plants to plant-eaters to meat-eaters, then, when they die, to cleaners and bacteria, then to soil, and back to plants.",
+            "If your phone zooms well, look at mould on old bread together without touching or smelling it. Say: \"This is a fungus, another decomposer.\""
           ]
         },
         {
           "k": "do",
           "tag": "stick",
-          "title": "Clean-cooking helper",
-          "mins": 9,
-          "why": "Your child practises clean food habits in a real job.",
+          "title": "Dig up the rotting test",
+          "mins": 7,
+          "why": "Your child compares what rotted with what they guessed and learns who does the work.",
           "steps": [
-            "Wash hands with soap for 20 seconds, singing \"Happy Birthday\" twice.",
-            "Wash vegetables such as tomatoes, potatoes or palak in a bowl of water before cutting.",
-            "Ask: \"Why wash before cutting and not after?\" Cutting first spreads dirt and germs onto the cut pieces.",
-            "Check the kitchen: is any food stale, smelly or mouldy? Is cooked food covered? An adult throws out what is spoiled."
+            "Dig up the four things from the soil pot with a spoon.",
+            "Compare with the guesses. The banana peel is usually brown and soft, the leaf a little softer, the newspaper soggy, and the plastic unchanged.",
+            "Explain: soil is full of bacteria, fungi, earthworms and tiny insects that eat dead things and feed new plants. Almost nothing can eat plastic, so it stays for hundreds of years.",
+            "Rebury them for a final check."
           ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If all the meat-eaters disappeared, what would happen, step by step?\"",
+          "why": "Your child follows a chain of effects: more plant-eaters, plants over-eaten, plant-eaters starve, and everyone suffers.",
+          "good": "\"More deer, no plants left, then the deer starve.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would an animal that is eaten a lot need to have many babies?\"",
+          "why": "Your child learns that enough must survive to keep the group going.",
+          "good": "\"So enough survive.\"",
+          "next": "A rabbit has 6 to 8 babies at a time. A lioness often has 2 to 4 cubs."
         },
         {
           "k": "ws",
@@ -540,17 +511,17 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"How much water does each person really need in a day?\"",
-          "why": "The amount depends on the heat, the person and the food they eat, and doctors still argue about exact numbers. Your child learns that the rule of 8 glasses for everyone is not based on strong evidence.",
-          "next": "Do not give an answer. Say that rice, fruit, curd and rasam give water too.",
+          "q": "\"Robert Paine kept removing a starfish from one stretch of shore and left another stretch alone. Why did he need the second stretch? What would his result mean without it?\"",
+          "why": "From 1963 the ecologist Robert Paine removed a starfish that eats mussels and watched what happened. Your child learns that a fair comparison needs something left alone, and that removing one predator can change a whole shore.",
+          "next": "Draw the chain, cross out the predator and let your child predict before you tell them. Compare with India: since Project Tiger began in 1973, tiger reserves protect whole forests, because a tiger needs a big healthy forest full of deer and plants.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Ants need food just as we do. When ants come for our sugar, whose food is it?\"",
-          "why": "Your child thinks about who made, bought and needs the sugar, and sees that other living beings have needs like ours.",
-          "next": "Do not give an answer.",
+          "q": "\"Wolves were brought back to Yellowstone in 1995–96, and many things changed at the same time. How could scientists find out how much was due to the wolves alone? What would a fair comparison look like?\"",
+          "why": "William Ripple and Robert Beschta argued that wolves made elk avoid open riverbanks so trees grew back and beavers returned. Other scientists, such as Arthur Middleton and Matthew Kauffman, say other things changed too. Your child sees that a big story can be debated.",
+          "next": "Do not give an answer. Let them suggest two similar valleys, one with wolves and one without, measured over the same years.",
           "open": true
         }
       ]
@@ -601,42 +572,30 @@
         "worksheet ws2"
       ],
       "prep": [],
-      "pages": "Pages 95–96",
-      "book": "The book explains why we wear clothes and describes cotton, wool and polyester.",
+      "pages": "Pages 118–119",
+      "book": "The book tells the story of the Bishnois, and explains how people can protect forests and animals with national parks and sanctuaries.",
       "items": [
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"After 30 minutes, which bottle will be warmest, and which will be coolest?\"",
-          "when": "With three bottles: one wrapped in wool, one in thin cotton, one bare.",
-          "why": "Your child makes a guess before a fair test.",
-          "next": "Write the guesses and the time."
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "ref": "e3",
-          "why": "Your child tests whether wool really keeps things warm and learns that it only stops heat escaping."
+          "q": "\"Why did the Bishnois not allow the trees to be cut?\"",
+          "why": "Your child learns that the khejri tree gave shade, fodder, food and firewood in the desert, and the Bishnoi faith teaches them to protect living beings.",
+          "good": "\"The trees gave them everything in the desert, and their faith asked them to protect them.\"",
+          "next": "Tell it as a story of courage: in 1730 at Khejarli near Jodhpur, Amrita Devi hugged a tree and said a chopped head is cheaper than a felled tree, and the Bishnois stood with her until the Maharaja stopped the cutting."
         },
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Why are cotton clothes good in summer? How does wool keep us warm? Does a sweater make heat?\"",
-          "why": "Your child learns that air passes through cotton so we feel cooler, and that air trapped between wool fibres stops body heat escaping.",
-          "good": "\"No, a sweater traps air that keeps our own body heat in.\""
+          "q": "\"What is the difference between a wildlife sanctuary and a national park?\"",
+          "why": "Your child learns that a sanctuary protects animals but may allow some local use such as grazing, while a national park has stricter protection.",
+          "good": "\"A national park is stricter.\"",
+          "next": "Mention the Wildlife (Protection) Act of 1972 and Project Tiger, which began in 1973."
         },
         {
           "k": "do",
           "tag": "stick",
-          "title": "Wardrobe fabric hunt",
-          "mins": 9,
-          "why": "Your child learns to read fabric labels and to match a fabric to a season.",
-          "steps": [
-            "Find the small label inside the collar or seam of 6 to 8 clothes and read what each is made of: cotton, wool, silk, polyester or a mix.",
-            "Sort them into piles.",
-            "Scrunch a cotton handkerchief and a polyester one in the fist for 30 seconds. Ask which one stayed wrinkled. It is usually cotton.",
-            "Ask which they would wear for a cricket match in May and which in a Delhi winter, and why."
-          ]
+          "ref": "a2",
+          "why": "Your child counts and names the trees in their colony and finds which gives the most shade and food to animals."
         },
         {
           "k": "ws",
@@ -646,16 +605,32 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Which of your clothes keep off the sun, and which keep you warm? Why do people in Rajasthan cover their heads in the heat?\"",
-          "why": "Your child learns that clothes can protect us from the sun as well as the cold, and that families in different places choose clothes to suit their weather.",
-          "next": "Do not give an answer. Ask about clothes people wear in Leh, Kerala and Delhi.",
+          "q": "\"The women of Reni said cutting the forest would bring floods. What evidence from your own experiments supports them? Why might local people notice such dangers before officials far away?\"",
+          "why": "In 1974 at Reni, Gaura Devi and about 27 women stood in front of loggers and refused to let them pass, saying the forest was like their mother's home. They were part of the Chipko movement, with leaders such as Chandi Prasad Bhatt and Sunderlal Bahuguna, and had seen landslides and floods such as the Alaknanda flood of 1970. Your child learns that people who live in a place often know it best.",
+          "next": "Chipko took inspiration partly from the Bishnoi story.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"A black cloth and a white cloth in the same sunshine get to different temperatures. Does that mean black clothes always make you hotter?\"",
-          "why": "A black cloth takes in more light and gets hotter. But when scientists tested loose black and white robes on people in the desert, moving air carried the extra heat away before it reached the skin, so the person inside gained about the same heat.",
+          "q": "\"A forest family has lived among tigers for many generations, and a tigress needs quiet forest to raise cubs. Who should decide whether the family stays?\"",
+          "why": "Your child lists everyone who has something to lose: the family, the tigress, the deer, and children in the city. The Bishnoi and the village of Pangti protect animals beside their own homes, so keeping people away is not the only way.",
+          "next": "Do not give an answer. Ask who is in the room when the decision is made.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a species is of no use to any person, is there still a reason to protect them?\"",
+          "why": "Your child notices whether their reason is about people after all, or about the species.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"African cheetahs were brought to India from 2022 to replace the ones we lost. Is that a good idea?\"",
+          "why": "Some scientists say it brings attention to neglected grasslands. Others say the space at Kuno is too small and India's own cheetahs are gone. Your child sees that experts disagree.",
           "next": "Do not give an answer.",
           "open": true
         }
@@ -708,41 +683,40 @@
         "chart paper and colours for slogans"
       ],
       "prep": [],
-      "pages": "Pages 96–97",
-      "book": "The book describes how houses developed from caves, why houses differ from place to place, and what makes a good house.",
+      "pages": "Pages 119–121",
+      "book": "The book revises with a list of key points and an exercise on food chains, balance and protecting forests and animals.",
       "items": [
         {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"Where did the first people live? What do houses protect us from?\"",
-          "why": "Your child learns that people lived in caves and on platforms in trees, and that houses protect us from rain, heat, cold, storms and animals.",
-          "good": "\"In caves, then in trees. Rain, heat, cold and wild animals.\""
-        },
-        {
           "k": "do",
           "tag": "stick",
-          "ref": "a2",
-          "why": "Your child sees why houses in snowy places have sloping roofs, and why roofs in rainy places slope too."
-        },
-        {
-          "k": "ask",
-          "tag": "stick",
-          "q": "\"Snow is heavy. What could happen to a flat roof after many days of snow? What about rain in Kerala or Assam: what roofs do you see there?\"",
-          "when": "After the roof model.",
-          "why": "Your child connects the model to real houses.",
-          "good": "\"A flat roof could leak or break. Sloping roofs let rain run off.\""
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "title": "Our house survey",
-          "mins": 9,
-          "need": "A clipboard and paper",
-          "why": "Your child checks their own home against the five marks of a good house.",
+          "title": "Final checks of the soil pot and the sock tray",
+          "mins": 6,
+          "why": "Your child records what happened over a week, and sees who planted the seedlings.",
           "steps": [
-            "Walk around your home and answer yes, no or partly: 1. Is the house airy, with fresh air and light in most rooms? 2. Is there a drain that carries used water away? 3. Does the kitchen have a window, chimney or exhaust fan so smoke goes out? 4. Is the house clean? 5. Is garbage kept in a covered bin and given to the garbage collector?",
-            "Ask: \"Why is kitchen smoke harmful?\" It hurts the eyes and lungs."
+            "Dig up the rotting-test items one last time and record what is left.",
+            "Count the seedlings in the sock tray and note how many different kinds there seem to be. If nothing has come up, keep watering for another week.",
+            "Ask: \"Who planted these?\" Animals and people who carried seeds, just like us on the sock walk."
           ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we kill all the snakes, won't the village be safer?\"",
+          "why": "Your child uses the food web to see that removing a predator can cause harm.",
+          "good": "\"No, the rats would multiply and eat the crops.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do plants need animals?\"",
+          "why": "Your child links pollination and seed travel to the plants' need for animals.",
+          "good": "\"Animals carry pollen and seeds, and their droppings and dead bodies feed the soil.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child writes two short slogans for protecting animals and forests."
         },
         {
           "k": "ws",
@@ -752,17 +726,25 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Laurie Baker said a wall with a hollow gap keeps a room cooler. How could you test that with two cardboard boxes and a sunny window?\"",
-          "why": "Laurie Baker came to India in 1945 and built cheap, cool houses in Kerala from local brick, with jaali walls for air and light and a hollow gap inside the wall. Your child learns to turn an idea into a fair test.",
-          "next": "Ask: \"How is a hollow wall like a woollen sweater?\" Both trap air, which slows heat moving through.",
+          "q": "\"Your grandparents' generation may remember more birds and fish than you see. If everyone takes what they grew up with as normal, how would people ever notice a slow loss?\"",
+          "why": "Your child thinks about what kind of record would be needed to notice slow change, and who could keep it.",
+          "next": "Ask a grandparent what they remember seeing.",
           "open": true
         },
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"A pigeon, an ant and you all need a home. Is a home a thing, or a safe place?\"",
-          "why": "Your child learns that every living being needs shelter, and that a home is about safety, not only walls.",
-          "next": "Do not give an answer. Think of a pigeon's calm ledge behind a water tank.",
+          "q": "\"Is a field of one crop, kept steady by a farmer's constant work, less natural than a forest kept steady by its own many species? Where is the line?\"",
+          "why": "Your child compares a field, a sacred grove and a city park, and sees that natural and made are not always clear boxes.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Humans are one species among about 2 million named ones. Does one species have the right to decide which others live?\"",
+          "why": "People already decide, every time land is cleared or protected. Your child thinks about how to decide well.",
+          "next": "Do not give an answer.",
           "open": true
         }
       ]
