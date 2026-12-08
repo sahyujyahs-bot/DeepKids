@@ -420,7 +420,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Ants, bees and beetles all have 6 legs. Does an ant know they have 6?\"",
-          "why": "Each kind of being grows a number of legs that stays the same. Counting legs is counting equal groups. The animals do not do the sums, but their bodies are built in groups.",
+          "why": "Ants, bees and beetles are insects, and an insect grows six legs. Counting legs is counting equal groups. We cannot say whether the animals know the number, but their bodies are built in groups.",
           "open": true,
           "next": "Do not give an answer. Let them say what knowing would need."
         }

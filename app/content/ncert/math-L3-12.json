@@ -536,7 +536,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why do you think kings put marks on coins? What would you put on a coin to make everyone trust it?\"",
-          "why": "Your child sees that the worth of a coin is a promise people keep with each other, not something in the metal.",
+          "why": "Your child sees that the worth of a coin depends on people agreeing to trust it, not only on the metal.",
           "open": true,
           "next": "Do not give an answer."
         },

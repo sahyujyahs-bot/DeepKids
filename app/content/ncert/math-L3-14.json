@@ -204,7 +204,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why can we not make a symmetrical mala with 3 red and 5 blue?\"",
-          "why": "In a symmetrical string the beads match in pairs. Your child learns that an odd number of one colour cannot be paired, so maths can show what cannot be done.",
+          "why": "In a symmetrical string laid out in a row, the beads match in pairs. Your child learns that an odd number of one colour cannot be paired, so maths can show what cannot be done.",
           "good": "\"Each bead needs a partner on the other side.\""
         }
       ]
@@ -269,7 +269,7 @@
           "tag": "deep",
           "open": true,
           "q": "\"Who were the first mathematicians of the kolam? Why were their names not written in books?\"",
-          "why": "The women who drew kolams for generations knew its patterns by heart, while the later scholars who wrote the rules down are better known. Your child thinks about whose knowledge gets credited.",
+          "why": "The women who drew kolams for generations knew its patterns by heart, and their names are rarely written down. Your child thinks about whose knowledge gets credited.",
           "next": "Do not give an answer. Let them think."
         },
         {
@@ -546,7 +546,7 @@
           "tag": "deep",
           "open": true,
           "q": "\"Why are so many living things nearly symmetrical but not exactly?\"",
-          "why": "Biologists are still asking why so many living things are nearly symmetrical. Your child learns that this question is not yet fully answered.",
+          "why": "Biologists have ideas, such as how bodies move and grow, but they are still working out the whole story. Your child learns that this question is not yet fully answered.",
           "next": "Do not give an answer. Say honestly that scientists are still working it out."
         }
       ]
