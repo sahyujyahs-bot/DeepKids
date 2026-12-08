@@ -118,7 +118,7 @@
           "q": "\"Who in our town measures land or builds with shapes?\"",
           "why": "Your child sees that geometry is a working skill used by masons, tailors and carpenters. The word geometry comes from old Greek words meaning land and measure.",
           "good": "\"A mason\", \"a tailor\", \"a carpenter\", \"a farmer\".",
-          "next": "Say that people in Egypt, India and other places learnt to measure shapes to mark fields again after floods."
+          "next": "Say that in places such as Egypt, people measured land to mark fields again after river floods."
         },
         {
           "k": "ask",
@@ -279,10 +279,10 @@
           "tag": "stick",
           "title": "Sort open and closed",
           "mins": 12,
-          "need": "12 cards",
+          "need": "10 cards",
           "why": "Sorting many shapes helps your child decide for themselves whether a figure is open or closed.",
           "steps": [
-            "Draw 12 shapes and lines on cards: triangle, square, circle, letter C, wavy line, straight line, heart, the number 8, horseshoe, ring.",
+            "Draw 10 shapes and lines on cards: triangle, square, circle, letter C, wavy line, straight line, heart, the number 8, horseshoe, ring.",
             "Ask your child to sort them into open and closed.",
             "Ask for a reason each time."
           ]

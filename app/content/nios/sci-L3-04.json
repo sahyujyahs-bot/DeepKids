@@ -404,8 +404,8 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Are viruses alive? Go through the signs of life card for a virus: does it eat? Breathe? Grow by itself? Make copies of itself?\"",
-          "why": "Germs that cause colds, flu and COVID-19 are viruses, far smaller than yeast. In 1935 Wendell Stanley made a virus into crystals, like a chemical, yet when the crystals were rubbed on a healthy plant, the virus multiplied and the plant fell sick. A virus makes copies of itself, but only inside a living cell. Scientists still disagree on whether viruses are alive.",
+          "q": "\"Are viruses alive? Go through the signs of life card for a virus: does a virus eat? Does a virus breathe? Does a virus grow by itself? Does a virus make copies of itself?\"",
+          "why": "Germs that cause colds, flu and COVID-19 are viruses, far smaller than yeast. In 1935 Wendell Stanley made a virus into crystals, like a chemical, yet when the crystals were rubbed on a healthy plant, the virus multiplied and the plant fell sick. Viruses make copies of themselves, but only inside a living cell. Scientists still disagree on whether viruses are alive.",
           "open": true,
           "next": "Do not give an answer. Praise any reason. Ask how many signs something should have before we call it alive."
         },

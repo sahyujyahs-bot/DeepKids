@@ -281,7 +281,7 @@
           "q": "\"If a farmer has a fixed length of fence, would he want a long thin field or a square one?\"",
           "open": true,
           "why": "For rectangles with a fixed perimeter, the square has the greatest area, and among all shapes a circle covers the most. Your child uses what they found to think about fields.",
-          "good": "\"The square, 5 by 5, has the most.\"",
+          "good": "\"The square has the most.\"",
           "next": "Do not give an answer. Ask what else a farmer would think about, such as where the water is."
         }
       ]
@@ -441,7 +441,7 @@
           "tag": "deep",
           "q": "\"Why would a bee prefer a shape with less wall for the same room?\"",
           "open": true,
-          "why": "Honeybees build six-sided cells, and a mathematician proved in 1999 that this shape uses the least wall for the same room. Your child sees that bees have found a clever answer to a perimeter and area problem.",
+          "why": "Honeybees build six-sided cells, and a mathematician proved in 1999 that this shape uses the least wall for the same room. Your child sees that bees have found a clever answer to a perimeter and area problem. How bees come to build it is still being studied.",
           "next": "Do not give an answer. Let them think about wax."
         }
       ]

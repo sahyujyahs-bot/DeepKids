@@ -160,7 +160,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Who first thought of the wheel? Do you think it was a person, a group, or many people in many places?\"",
-          "why": "Nobody knows exactly who invented the wheel, and it appears to have arisen in different places over time. Your child thinks about how big ideas often have no single named inventor.",
+          "why": "Nobody knows exactly who invented the wheel, and historians still debate whether it arose in one place and spread or in several places. Your child thinks about how big ideas often have no single named inventor.",
           "good": "\"Maybe many people.\"",
           "next": "Do not give an answer.",
           "open": true
@@ -197,7 +197,7 @@
           "kind": "outdoor",
           "title": "Road-sign hunt and traffic-light game",
           "mins": 15,
-          "do": "Walk to the nearest main road with your child, holding hands. Your child draws every road sign they see and guesses its meaning: school ahead, speed limit, no parking, no horn, hospital, zebra crossing, U-turn. Most warning signs are red triangles, most 'must' or 'must not' signs are red circles, and information signs are blue rectangles. At a signal, watch one full cycle of the lights and count the seconds of red and green. Practise the safe way to cross: at a zebra crossing, stop, look right, look left, look right again, and walk (do not run) when the road is clear. At home, play 'traffic lights': you call 'red', 'yellow', 'green' and your child stops, walks on the spot, or walks around the room.",
+          "do": "Walk to the nearest main road with your child, holding hands. Your child draws every road sign they see and guesses its meaning: school ahead, speed limit, no parking, no horn, hospital, zebra crossing, U-turn. Most warning signs are red triangles, 'must not' signs are mostly red circles, 'must' signs are blue circles, and information signs are blue rectangles. At a signal, watch one full cycle of the lights and count the seconds of red and green. Practise the safe way to cross: at a zebra crossing, stop, look right, look left, look right again, and walk (do not run) when the road is clear. At home, play 'traffic lights': you call 'red', 'yellow', 'green' and your child stops, walks on the spot, or walks around the room.",
           "ref": "a1"
         },
         {
@@ -246,7 +246,7 @@
           "why": "Your child reads real signs and sees how lights keep people safe.",
           "steps": [
             "Walk to the nearest main road, holding hands. Your child draws each sign they see and guesses its meaning: school ahead, speed limit, no parking, no horn, hospital, zebra crossing, U-turn.",
-            "Most warning signs are red triangles, most 'must' or 'must not' signs are red circles, and information signs are blue rectangles.",
+            "Most warning signs are red triangles, 'must not' signs are mostly red circles, 'must' signs are blue circles, and information signs are blue rectangles.",
             "At a signal, watch one full cycle and count the seconds of red and green.",
             "Practise the safe way to cross."
           ]
@@ -447,7 +447,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"What were boats first used for? Which Indian rivers carry goods and people? What travels in pipelines?\"",
-          "why": "Your child learns that boats were first used to catch fish, the Hooghly, Brahmaputra and Ganga carry goods and people, and pipelines carry water, oil, petrol, natural gas, CNG and cooking gas.",
+          "why": "Your child learns that boats were first used to cross water and to catch fish, the Hooghly, Brahmaputra and Ganga carry goods and people, and pipelines carry water, oil, petrol, natural gas, CNG and cooking gas.",
           "good": "\"Fishing. Ganga and Brahmaputra. Gas and petrol.\"",
           "next": "Correct one mistake: the Wright brothers flew an aeroplane with an engine on 17 December 1903 in the USA, not a balloon."
         },

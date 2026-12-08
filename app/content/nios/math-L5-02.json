@@ -545,7 +545,7 @@
           "tag": "deep",
           "q": "\"If 11 laddus are left, is a remainder a leftover or a new kind of number?\"",
           "open": true,
-          "why": "Your child sees that division can end in something that does not fit, and that fractions come from wanting to share the leftovers.",
+          "why": "Your child sees that division can end in something that does not fit, and that fractions are one way to share the leftovers.",
           "next": "Do not give an answer. Let them cut a bean or a paper laddus if they wish."
         }
       ]
@@ -799,7 +799,6 @@
           "q": "\"When you have a fixed amount in your purse, is it safer to estimate high or low?\"",
           "open": true,
           "why": "Estimating high means you never run short, but you might buy less than you could. Your child learns that the way we round is a choice that depends on what matters.",
-          "good": "\"High, so I never run short.\"",
           "next": "Do not give an answer. Ask when a low estimate would be better."
         },
         {

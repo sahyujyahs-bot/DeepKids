@@ -250,7 +250,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"The book says symmetry means 'same shape'. Is that the best way to say it? What would you say?\"",
+          "q": "\"Some people say symmetry means 'same shape'. Is that the best way to say it? What would you say?\"",
           "why": "Your child learns that a definition can be improved. Two matching halves is a clearer way to say it.",
           "good": "\"Two halves that match.\"",
           "open": true

@@ -287,7 +287,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"India writes numbers in lakhs and the world in millions. Here too different places write the decimal mark differently. Does the number change when the mark does?\"",
+          "q": "\"India writes numbers in lakhs and many other countries use millions. Here too different places write the decimal mark differently. Does the number change when the mark does?\"",
           "open": true,
           "why": "Scholars in the Islamic world used decimal fractions long before Europe did. al-Uqlidisi wrote about Indian arithmetic in Damascus in about 952 CE and used a mark that works like a decimal point, and al-Kashi in Samarkand used decimal fractions for his very accurate sums. In 1585 the Flemish scholar Simon Stevin explained them to the public in Europe in a book called De Thiende. Your child learns that decimals came from many places.",
           "next": "Do not give an answer. Say the number stays the same when the mark changes."

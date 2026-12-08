@@ -374,7 +374,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Plants make food from sunlight. Is that a bit like magic? What is the plant really doing?\"",
-          "why": "Plants are the only living beings in a food chain who make their own food from light, air and water. Your child sees that all other life depends on this.",
+          "why": "Plants, algae and some bacteria are the living beings that make their own food from light, air and water. Your child sees that all other life depends on this.",
           "good": "\"They take light, air and water and put them together into food.\""
         },
         {
@@ -422,7 +422,7 @@
           "kind": "talk",
           "title": "What if the frogs vanish? (pages 70–71)",
           "mins": 5,
-          "do": "Read the pond example on pages 70–71: insects, frogs, snakes, eagles and mongooses. Ask the book's question: 'If all the frogs vanish, what happens to the insects and the snakes?' (Mosquitoes and other insects increase, crops are harmed and malaria can spread; snakes must look for rats and small birds instead; eagles also get less food.) Then read the paragraph about lions and tigers: 'If tigers disappear, why might elephants and deer come into fields?' (Grass-eaters increase, eat up the forest and then look for food in fields.)"
+          "do": "Read the pond example on pages 70–71: insects, frogs, snakes, eagles and mongooses. Ask the book's question: 'If all the frogs vanish, what happens to the insects and the snakes?' (Mosquitoes and other insects increase, crops are harmed and malaria can spread; snakes must look for rats and small birds instead; eagles also get less food.) Then read the paragraph about lions and tigers: 'If tigers disappear, why might deer and wild pigs come into fields?' (Grass-eaters increase, eat up the forest and then look for food in fields.)"
         }
       ],
       "need": [
@@ -462,7 +462,7 @@
           "steps": [
             "Draw the book's chain with arrows: grass, grasshopper, rat, snake, eagle.",
             "Ask: \"Where does the grass get its energy?\" (From sunlight.)",
-            "Ask: \"Why does almost every food chain start with a plant?\" (Only green plants make their own food.)",
+            "Ask: \"Why does almost every food chain start with a plant?\" (Green plants, and algae, make their own food from sunlight.)",
             "Your child draws a chain from your own surroundings, for example neem leaves, caterpillar, myna, cat."
           ]
         },
@@ -489,7 +489,7 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"If tigers disappear, why might elephants and deer come into fields?\"",
+          "q": "\"If tigers disappear, why might deer and wild pigs come into fields?\"",
           "why": "Your child learns that when the hunters go, the grass-eaters increase, eat up the forest and then look for food in fields.",
           "good": "\"There are more of them and the forest food runs out.\""
         },
@@ -509,8 +509,8 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Is the top of the food chain the best place to be? Who needs whom more, the tiger or the grass?\"",
-          "why": "A tiger needs hundreds of prey animals, and those need huge meadows. If the grass fails the tiger starves; if the tiger goes, the grass still grows. Your child learns that the one at the top depends on every step below.",
-          "good": "\"The tiger needs the grass, but the grass does not need the tiger.\"",
+          "why": "A tiger needs hundreds of prey animals, and those need huge meadows. If the grass fails the tiger starves; if the tigers go, the deer can multiply and eat the grass bare. Your child learns that the one at the top depends on every step below, and the steps below also depend on it.",
+          "good": "\"The tiger needs the grass. Maybe the grass needs the tiger too, to keep the grass-eaters in check.\"",
           "next": "Do not give an answer. Let them argue it.",
           "open": true
         }
@@ -713,7 +713,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"What protects the fertile top layer of soil? What harms it?\"",
-          "why": "Your child learns that soil takes crores of years to form, grasses and forests protect it, and cutting forests and overgrazing let wind and water carry it away. This washing away is called erosion.",
+          "why": "Your child learns that soil takes hundreds to thousands of years to form a few centimetres, grasses and forests protect it, and cutting forests and overgrazing let wind and water carry it away. This washing away is called erosion.",
           "good": "\"Grasses and forests protect it; cutting trees and too much grazing harm it.\""
         },
         {
@@ -748,7 +748,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Soil took crores of years to form. Who owns it?\"",
+          "q": "\"Soil takes hundreds to thousands of years to form just a few centimetres. Who owns it?\"",
           "why": "Your child thinks about soil as a gift of very slow work by rock, water, living beings and time, and not only as something to use.",
           "next": "Do not give an answer.",
           "open": true

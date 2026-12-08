@@ -248,7 +248,7 @@
           "tag": "stick",
           "q": "\"Trace the path of air in your body. What is the special gas we need? What carries it to your toes?\"",
           "why": "Your child follows air from nose to windpipe to lungs, then oxygen into the blood, which carries it round the body and brings carbon dioxide back to be breathed out.",
-          "good": "\"Oxygen, pran vayu. Blood carries it.\"",
+          "good": "\"Oxygen. Blood carries it.\"",
           "next": "If they think we breathe out no air, say our out-breath is still mostly air with less oxygen and more carbon dioxide."
         },
         {
