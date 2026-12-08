@@ -6,7 +6,7 @@
   "n": 13,
   "title": "So Many Toys",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 13 (pages 120-128)",
-  "summary": "Your child counts toys and flowers in pictures, compares the counts with more than, less than and equal to, and finds the most and the least. They make a tally survey of names and then work through the book's puzzle pages: hidden numbers, grids, who-am-I clues, subtraction and number-chart puzzles. They also find that how we group things changes what the count shows.",
+  "summary": "The book asks your child to count toys and flowers in pictures, compare the counts with more than, less than and equal to, and find the most and the least. They make a tally survey of names, then work through puzzle pages: hidden numbers, grids, who-am-I clues, subtraction and number charts.",
   "goals": [
     "By the end your child can count each kind of thing in a picture or a pile without missing or repeating any.",
     "By the end your child can compare two counts using more than, less than and equal to, and say how many more.",
@@ -96,7 +96,56 @@
         "paper and pencil",
         "cards"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 120",
+      "book": "Your child counts four kinds of toys in a picture: elephants, teddy bears, cars and dolls.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many toys do you think there are? Which kind do you think there are most of?\"",
+          "why": "Your child makes a guess before counting, so they can later see how close they were.",
+          "when": "Tip out a box of toys, or shoes, steel bowls or books, on the floor. Do not count yet.",
+          "next": "Write their guess on a card."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts each kind without missing or repeating any, and compares the rows."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we count so we do not count a toy twice?\"",
+          "why": "Your child learns a way to keep track while counting, such as touching or crossing out each one.",
+          "good": "\"Cross it out or move it as I count.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We have 5 balls and 5 blocks. Are they equal?\"",
+          "why": "Your child learns that \"equal\" means the same number, but only when we say what we are comparing. If we compared weight, the answer could differ.",
+          "good": "\"Yes in number, but not in size.\"",
+          "next": "Do not give an answer. Take any answer that says what is being compared.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How could we sort these toys in another way? Does the number of toys in all change?\"",
+          "why": "Your child sees that the same heap can be sorted by kind, colour or size, and each way answers a different question. The total stays the same, and the biggest group can change with the rule.",
+          "good": "\"No, nothing was added or taken away.\"",
+          "next": "Sort again by colour and see which group is biggest now."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is your rule for where each toy goes when you put them away?\"",
+          "why": "Your child becomes aware that they sort by a rule they chose.",
+          "next": "Ask: \"Could another rule work as well?\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -128,7 +177,70 @@
         "30 beans or dry seeds",
         "paper and pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 120",
+      "book": "Your child completes four sentences comparing toys, using more than, less than or equal to.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that two groups are equal when every item pairs up with one from the other and nothing is left over."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say the comparison",
+          "mins": 10,
+          "why": "Your child practises more than, less than and equal to with real counts.",
+          "steps": [
+            "Use the counts from the toy picture. Pick a pair, such as dolls and cars.",
+            "Say: \"Dolls are ... cars.\" Fill in more than, less than or equal to.",
+            "Point at the toys in pairs. The kind with toys left over is more.",
+            "Ask your child to explain why in their own words."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which has more wheels: 3 cycles or 2 autos? How many more?\"",
+          "why": "Your child compares two counts that need working out first, and says how many more.",
+          "good": "\"Cycles have 6, autos have 8, so autos have 2 more.\"",
+          "next": "Draw it in the air or on paper if stuck."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you find out who has more without knowing any numbers at all? How?\"",
+          "why": "Your child learns that pairing things one to one tells us which group has more, even with no number words.",
+          "good": "\"Put them side by side and see what is left.\"",
+          "next": "Try it with spoons and beans."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 10 a big number or a small number?\"",
+          "why": "Your child learns that a number is big or small only next to another number. Ten laddus is a lot, but ten grains of rice is little.",
+          "good": "\"It depends what we compare it with.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would it help a fish to join the bigger group of fish?\"",
+          "why": "Small fish such as mosquitofish and guppies usually join the bigger group when they can choose, which is safer. Your child sees that other beings compare amounts too.",
+          "good": "\"More eyes watching for danger.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Honeybees can learn to count up to about four landmarks on the way to food. Do you think a bee knows the word four?\"",
+          "why": "Scientists found in 2008 that honeybees can do this. Your child thinks about whether counting needs words, which scientists are still finding out.",
+          "good": "\"Maybe not, but the bee can tell the difference.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -166,7 +278,62 @@
         "paper, crayons, card",
         "pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 121",
+      "book": "Your child counts flowers of four colours, finds the most and the fewest, and answers true or false.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which colour of flower do you see most in a garden?\"",
+          "why": "Your child makes a guess before counting, then checks it against the real count.",
+          "next": "Count each colour in the picture and see if the guess was right."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How did you count so you did not miss any?\"",
+          "why": "Your child explains a way to keep track, which helps them count carefully next time.",
+          "good": "\"I ticked each flower as I counted.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Most, least, true or false",
+          "mins": 9,
+          "why": "Your child uses the counts to find the most and the least and to decide if sentences are true.",
+          "steps": [
+            "Use your counts. Find the colour with the fewest flowers and the colour with the most.",
+            "Read each true or false sentence. Check it with your counts, such as: \"Red is 6 and blue is 4, so red is more.\"",
+            "If a sentence is false, ask your child to say the true one."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a pattern and counts each colour to compare them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tally marks",
+          "mins": 4,
+          "why": "Your child learns tally marks are a quick way to count, with groups of five that are easy to count.",
+          "steps": [
+            "Draw one line for each flower. Cross the fifth line over the four before it.",
+            "Count a row of tallies together: 5, 10, 15."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Three big brinjals take up more room than six small lemons. Which has more things?\"",
+          "why": "Your child learns that the group that takes up more room does not always have more things. Only counting or pairing tells us.",
+          "good": "\"The lemons, because 6 is more than 3.\"",
+          "next": "Try it with real vegetables if you have them."
+        }
+      ]
     },
     {
       "n": 4,
@@ -201,7 +368,54 @@
         "a list of 10 names",
         "worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 121",
+      "book": "Your child asks people their names and makes a tally of how many letters each name has.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child collects answers, records them with tallies and compares the groups."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which group is the most? Which is the least? Is any group equal?\"",
+          "why": "Your child reads their own tally chart and compares counts.",
+          "good": "Names the group and says how many more or fewer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Florence Nightingale was a nurse who counted. In the 1850s she showed that many more soldiers died from disease in dirty hospitals than from wounds. Why can a picture of counts persuade people more than a list of numbers?\"",
+          "why": "She drew coloured circle charts to show the counts at a glance, and in 1858 she became the first woman elected to the Royal Statistical Society. Her pictures helped persuade leaders to clean hospitals.",
+          "when": "Show your child the tally chart you made.",
+          "next": "Ask: \"Whose counts are missing from the usual picture?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we ask many people, not only our friends, in a survey?\"",
+          "why": "Your child learns that asking only friends can give a picture that is not true for everyone.",
+          "good": "\"Different people might say different things.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided that a tomato is a vegetable? Could it have been decided another way?\"",
+          "why": "Your child sees that groups depend on a rule people choose. A cook calls a tomato a vegetable, but it has seeds inside like a fruit.",
+          "next": "Ask a cook at home and look inside a tomato together.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -240,7 +454,73 @@
         "bowls",
         "worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 122–123",
+      "book": "Puzzles A to F: hidden numbers, counting logs, a glass pattern, number words in a grid, balance and Gillu's number eight.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hidden numbers and logs",
+          "mins": 9,
+          "need": "Number cards, a bowl",
+          "why": "Your child works out a hidden number from what they can see and explains how they counted.",
+          "steps": [
+            "Do A: Anaya hides some numbers with bowls. Work out each hidden number from what you can see.",
+            "Play the same game with number cards. Hide one under a bowl and ask which it is.",
+            "Do B: count the logs. Is it 3 or 4? Let your child explain how they counted."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a picture can be read two ways, how can we find out which is right?\"",
+          "why": "Your child learns ways to check when two people see something differently, instead of just arguing.",
+          "good": "\"Count again, point at each one, or ask someone else.\"",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Glasses, number words, balance",
+          "mins": 11,
+          "need": "Number cards",
+          "why": "Your child extends a pattern, searches for words in a grid, and tries different answers until the totals match.",
+          "steps": [
+            "C: Zarina sets glasses in a pattern. Draw what comes next.",
+            "D: Find the number words one to ten in the letter grid. They can run across, down or on a slant. Cross each off a list.",
+            "E: Put numbers 1 to 5 in the balls so both sides have equal totals. Use number cards and move them around."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it okay to move the numbers around and try again?\"",
+          "why": "Your child learns that trying and changing is how we find answers, and a wrong try is not a failure.",
+          "good": "\"That is how we find answers.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Gillu likes the number 8. Can you ask him questions whose answer is 8?\"",
+          "why": "Your child makes up their own number questions and practises adding, taking away and counting.",
+          "good": "For example: \"4 + 4\", \"one more than 7\", \"two less than 10\", \"how many legs does a spider have?\"",
+          "next": "Ask: \"How many different questions can you make?\" As many as they like."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a number like 7 a big number or a small number?\"",
+          "why": "Your child learns that 7 is bigger than 5 and smaller than 9. The word big always hides a second number we compare with.",
+          "next": "Play Bigger or Smaller with number cards.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -280,7 +560,69 @@
         "ice-cream sticks or straws",
         "a mirror"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 124–125",
+      "book": "Puzzles G to L: fitting shapes in grids, mystery numbers, matchsticks and a missing pot piece.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rows and columns without repeats",
+          "mins": 10,
+          "need": "Paper shapes or four kinds of small things (buttons, pebbles, seeds, clay balls)",
+          "why": "Your child plans and tries different arrangements until each shape appears once in every row and column.",
+          "steps": [
+            "G: Put three shapes in the boxes so each shape appears once in every row and every column.",
+            "H: Use 4 kinds of things, four of each, and place them in a 4 by 4 grid so each appears once in every row and column.",
+            "Ask: \"Can you fill it another way?\" Yes, there are many."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who am I?",
+          "mins": 9,
+          "need": "Number cards or a number line",
+          "why": "Your child uses clues about more, less and digits to find a number.",
+          "steps": [
+            "Read each clue aloud on page 125 and let your child find the number.",
+            "Answers: i is 6 (upside down it looks like 9, which is 3 more); ii is 11; iii is 52; iv is 39; v is 19; vi is 36; vii is 22.",
+            "Check each with number cards or a number line.",
+            "For I on page 124, hold the page up to a mirror and see how the numbers change."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child moves things to see that one change can make a different number."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A 3 by 3 square with numbers 1 to 9 has every row, column and long diagonal adding to 15. Check the first row: 2 + 7 + 6. And the first column: 2 + 9 + 4.\"",
+          "why": "A square of numbers where every line gives the same total is called a magic square. A 4 by 4 one, adding to 34, is carved at the Parshvanath Jain temple in Khajuraho about a thousand years ago, and is called the Chautisa Yantra. In 1356 Narayana Pandita wrote the book Ganita Kaumudi about how to make many kinds of magic squares.",
+          "when": "Draw the grid 2 7 6 / 9 5 1 / 4 3 8.",
+          "next": "Ask: \"Why do you think people liked such squares? Can you make another square with the same total on every line?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If no one had ever counted the stars, would there still be a number of stars?\"",
+          "why": "Some people say the number is there anyway. Others say a number needs a counter. Your child thinks about whether numbers are found or made.",
+          "next": "Do not give an answer. Ask what they think and why.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a heap of rice one thing or many things? Who decides?\"",
+          "why": "Your child learns that what we call one depends on what we are asked to count, a heap or a grain.",
+          "good": "\"Both. It depends what we count.\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -313,7 +655,61 @@
         "number cards",
         "coins or paper money"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 126–128",
+      "book": "Puzzles M to U: subtracting fives, a number chart with seeds, matching shadows and balls and coins.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Subtract five and the shadows",
+          "mins": 8,
+          "need": "25 beans",
+          "why": "Your child sees that taking away fives repeatedly is the same as counting by fives.",
+          "steps": [
+            "M: How many times can you subtract 5 from 25? Take away 5 beans at a time and count the turns: 25, 20, 15, 10, 5, 0. That is 5 times.",
+            "Ask: \"Is that the same as counting by fives up to 25?\"",
+            "O: Look for the identical shadow picture. Ask: \"How do you know which shadow matches?\" Shape and size."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child learns to find all the answers carefully by fixing one number and looking for the rest."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Balls and coins",
+          "mins": 10,
+          "need": "Number cards or coins",
+          "why": "Your child tries different combinations and explains what they tried.",
+          "steps": [
+            "Choose two or three puzzles from P to U.",
+            "P: Write the numbers 5 to 9 in the card so the row and column have the same total. Q: Find the centre number by adding or subtracting.",
+            "S: Sarita has four coins of different values and wants to spend exactly ₹49. Find the fewest coins. U: Choose 3 balls whose sum is 15.",
+            "If an answer is not found, say: \"There is no problem if we do not finish. Puzzles are for thinking.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A mango tree has fewer fruits than a neem tree has leaves. Does that make the neem tree better?\"",
+          "why": "Your child learns that a comparison only makes sense for the thing we choose to compare, and someone decides what is compared.",
+          "good": "\"More of what? It depends what we are comparing.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A lioness chooses not to fight three strangers. Is she doing maths?\"",
+          "why": "She has no number words. Your child thinks about whether comparing amounts needs words, and learns that scientists are still working out how animals do it. For example, scientists said in 2019 that they do not yet know how elephants can smell which bucket holds more seeds.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -345,7 +741,47 @@
         "number cards",
         "beans"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Your child does the challenge sheet, checks what they learned and teaches it back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If there are 5 red flowers and 7 blue, which is more, and how many more?\"",
+          "why": "Your child shows they can compare two counts and say how many more.",
+          "good": "\"Blue, 2 more.\"",
+          "next": "Use beans to show it if they miss."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you count a picture without missing any? And what do more than, less than and equal to mean?\"",
+          "why": "Your child explains counting and comparing in their own words, which shows what they understood.",
+          "next": "Ask them to show it with beans."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do other animals sort the world into the same groups as we do?\"",
+          "why": "A squirrel keeps kinds of nuts apart and a bee tells flowers apart. Your child learns that no one knows what their groups are like for them.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What might the person who cut 29 marks into the Border Cave bone have been counting?\"",
+          "why": "The bone is about 42,000 years old and is broken at one end. People have guessed days or moons, but there is no way to check. Your child learns that some questions about the past cannot be answered.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [

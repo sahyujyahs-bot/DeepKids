@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Playing with Lines",
   "source": "NCERT Joyful Mathematics, Class 2, Chapter 5 (pages 44–49)",
-  "summary": "Your child finds standing, sleeping, slanting and curved lines in yoga poses, in the home and in a picture, and checks a straight line with a tight thread, a plumb line and water. They make shapes on dots, draw a pulli kolam, design with two, three and all kinds of lines, and fold paper to count creases. The big ideas: a tight thread is a straight line and the shortest path, straight depends on the surface, and spiders and the women of Mithila both build wonderful things from lines.",
+  "summary": "The book teaches standing, sleeping, slanting and curved lines through yoga poses and a picture, and how to check a straight line with a tight thread. Children make shapes and designs on dots and from lines, and fold paper to count creases. Activities include yoga poses, a plumb line, a pulli kolam, a spider's web and Warli figures.",
   "goals": [
     "By the end your child can name vertical, horizontal, slanting and curved lines and find each at home.",
     "By the end your child can check whether a line is straight using a tight thread.",
@@ -88,6 +88,54 @@
         "a mat or a clean sheet",
         "loose clothes",
         "pencil"
+      ],
+      "pages": "Page 44",
+      "book": "The book shows yoga poses and asks children to sort them by the lines the body makes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Be a line",
+          "mins": 7,
+          "why": "Your child learns the names of the four kinds of lines by making them with their body.",
+          "steps": [
+            "Stand tall with arms down: a standing line.",
+            "Lie flat on the mat: a sleeping line.",
+            "Lean to one side with one arm up: a slanting line.",
+            "Bend like a bow or a rainbow: a curved line.",
+            "Take turns: your child calls a line and you make it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which line is easiest to hold? Which is hardest?\"",
+          "why": "Your child feels how different lines work in their own body.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes the lines with their body in a few gentle poses and says which lines they made."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What lines did your body make in that pose?\"",
+          "when": "After each pose.",
+          "why": "Your child names standing, sleeping, slanting and curved lines in a real pose, and learns that one pose can hold several kinds.",
+          "good": "\"My back was a standing line and my arms were slanting.\"",
+          "next": "Say that standing lines are called vertical and sleeping lines are called horizontal."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which pose felt steady and comfortable? Which did not? What lines did your body make in the most comfortable one?\"",
+          "why": "The Yoga Sutras of Patanjali, from India, say only that a posture should be steady and comfortable. The date of the Sutras is uncertain, with estimates from about 200 BCE to 400 CE. Your child links the idea to how their own body feels.",
+          "open": true,
+          "next": "Do not give an answer. Every body is different."
+        }
       ]
     },
     {
@@ -128,6 +176,50 @@
         "a small weight (nut, key or stone)",
         "a glass of water",
         "a table"
+      ],
+      "pages": "Page 45",
+      "book": "The book asks what is straight and uses thread, plumb line and water to find standing and sleeping lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that a tight thread is straight and is the shortest way between two points."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds a standing line with a hanging weight and a sleeping line with still water, the way masons check walls."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find lines at home",
+          "mins": 4,
+          "why": "Your child finds standing, sleeping and slanting lines in a real room.",
+          "steps": [
+            "Walk through one room.",
+            "Ask your child to touch one standing line, one sleeping line and one slanting line (door frame, floor edge, a leaning broom).",
+            "Ask: \"Which one was hardest to find?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do we know a line is straight?\"",
+          "why": "Your child learns that a tight thread is straight and gives the shortest way from one point to another.",
+          "good": "\"It does not bend\" or \"A tight thread is straight.\"",
+          "next": "Say: \"People agreed to call this a straight line.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"On a big round ball like the Earth, is a tight thread straight?\"",
+          "why": "On the curved Earth, the shortest path looks curved on a flat map. Your child learns that what counts as straight depends on the surface.",
+          "open": true,
+          "next": "Do not give an answer. Say: \"On a flat page, straight is a tight thread. On a ball, it is different.\""
+        }
       ]
     },
     {
@@ -164,6 +256,56 @@
         "Textbook page 45",
         "coloured pencils (4 colours)",
         "paper and pencil"
+      ],
+      "pages": "Page 45",
+      "book": "The book shows a picture with missing lines and asks children to trace them.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Trace the missing lines",
+          "mins": 12,
+          "need": "Four coloured pencils",
+          "why": "Your child sorts the lines in a picture into the four kinds.",
+          "steps": [
+            "Use one colour for each kind: blue vertical, red horizontal, green slanting, yellow curved.",
+            "Trace the missing lines in the picture.",
+            "Ask: \"Which colour did you use most? Which line is on the swing? The slide?\" (The slide is slanting.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Line hunt",
+          "mins": 12,
+          "need": "Paper and pencil",
+          "why": "Your child finds all four kinds of lines in the world outside.",
+          "steps": [
+            "Go outdoors or to a window.",
+            "Find three vertical lines (pole, tree trunk), three horizontal (roof, footpath edge, horizon), three slanting (ladder, roof slope, staircase rail) and three curved (wheel, hanging rope).",
+            "Write them in a table with four columns."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Letters and lines",
+          "mins": 5,
+          "why": "Your child looks at familiar letters as made of lines.",
+          "steps": [
+            "Write the letters A, E, L, O, S, T, V.",
+            "Sort them into only straight lines (A, E, L, T, V), only curved lines (O, S) and mixed.",
+            "Ask: \"Which letters have slanting lines?\" (A, V.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a coconut tree trunk straight? Is a river?\"",
+          "why": "Most lines in nature are only nearly straight. Your child learns that perfectly straight lines are mostly an idea we draw.",
+          "open": true,
+          "next": "Say a sunbeam in a dusty room or a tight spider thread is about as straight as nature gets. Ask where else nature is nearly straight."
+        }
       ]
     },
     {
@@ -202,6 +344,55 @@
         "a dot grid (draw on paper or use the book)",
         "pencil and crayons",
         "rice flour or chalk for a kolam (optional)"
+      ],
+      "pages": "Pages 46–47",
+      "book": "The book asks children to draw shapes joining dots and to draw curved pictures.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shapes on dots",
+          "mins": 10,
+          "why": "Your child makes shapes using only straight lines joined from dot to dot.",
+          "steps": [
+            "Draw a triangle (3 lines), a square (4), a house (5 or more) and a star on the dot grid.",
+            "Ask: \"How many lines did you need for each shape?\"",
+            "Ask: \"What is the fewest straight lines that make a closed shape?\" (3: a triangle.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child draws a kolam on dots and sees where lines are straight and where they curve."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Curved line pictures",
+          "mins": 8,
+          "why": "Your child learns what can and cannot be drawn with curved lines only.",
+          "steps": [
+            "Draw clouds, a rainbow and other figures with only curved lines on the dots.",
+            "Ask: \"What can you draw with only curved lines? What can you not draw?\" (Anything with corners.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We started with the same dots. How many different shapes did we make?\"",
+          "why": "Your child sees that a few simple rules can make endless shapes, in maths and in art.",
+          "open": true,
+          "next": "Count the shapes together and then try to make one more."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who draws kolams or rangoli at your home, and how did they learn?\"",
+          "when": "In Tamil Nadu a kolam begins with dots called pulli.",
+          "why": "Women in many homes draw these patterns every day, and they usually learn from each other without a book. Your child sees that this is maths done at home.",
+          "next": "Ask that person to show how they plan the dots."
+        }
       ]
     },
     {
@@ -240,6 +431,54 @@
         "Textbook pages 48–49",
         "paper, pencil and crayons",
         "a picture of a spider's web (optional)"
+      ],
+      "pages": "Pages 48–49",
+      "book": "The book asks children to draw designs using two, three and all four kinds of lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Designs with two and three kinds of lines",
+          "mins": 12,
+          "why": "Your child plans a picture using chosen kinds of lines and counts them.",
+          "steps": [
+            "Draw a design with any two kinds of lines, for example vertical and curved.",
+            "Draw another with three kinds.",
+            "Ask your child to say which kinds they used and how many of each.",
+            "If stuck, start with a house: walls are vertical, the floor horizontal, the roof slanting, and add a curved sun."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A design with all four lines",
+          "mins": 10,
+          "why": "Your child checks their own work by labelling each line.",
+          "steps": [
+            "Draw a design that uses all four kinds of lines.",
+            "Label the lines with V (vertical), H (horizontal), S (slanting) and C (curved).",
+            "Check that the labels are correct."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child sees straight spokes and curved spirals in a spider's web, a real animal's work built from lines."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does the spider decide where to put each thread?\"",
+          "why": "Scientists are still studying how spiders place each thread. Your child learns that there are real questions about animals that nobody has fully answered.",
+          "open": true,
+          "next": "Do not give an answer. Say that scientists are still studying it."
+        }
       ]
     },
     {
@@ -281,6 +520,43 @@
         "6 sheets of paper",
         "red and blue crayons",
         "a picture of Madhubani, Warli or Kalamkari art"
+      ],
+      "pages": "Page 49",
+      "book": "The book has a paper-folding project and a note about traditional art made from lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child counts creases after each fold and finds that the number doubles."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child draws people from simple shapes and lines, as Warli painters of Maharashtra do."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which lines do you see in this Madhubani, Warli or Kalamkari picture? Which are curved? Which are straight?\"",
+          "when": "Show a picture from a book or phone.",
+          "why": "Your child finds the four kinds of lines in traditional Indian art.",
+          "good": "\"The border is straight and the fish are curved.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who makes something beautiful at your home or street that nobody writes a name beside? What lines do you see in it?\"",
+          "why": "For many generations the women of Mithila in Bihar painted the walls and floors of their homes with lines, dots, fish and flowers, long before anyone asked for their names. Your child learns to notice makers who are not named.",
+          "open": true,
+          "next": "Do not give an answer. Ask your child to say a name if they know one."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -318,6 +594,53 @@
         "Textbook pages 44–49",
         "a thread",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The chapter closes with a review, a challenge worksheet and questions that ask the child to teach it back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick fire with your body",
+          "mins": 7,
+          "why": "Your child recalls the four kinds of lines and the shortest path.",
+          "steps": [
+            "Ask your child to show a standing line with their arm, then a sleeping line, a slanting line and a curved line.",
+            "Ask: \"Which line is the shortest way between two points?\" (A straight line.)",
+            "Ask for an example of each at home."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "why": "Explaining to a toy helps your child see what they know.",
+          "steps": [
+            "Ask your child to be the teacher for a toy.",
+            "They explain: \"What are the four kinds of lines? How do we check a line is straight? Where do we see lines in a yoga pose?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a perfectly straight line anywhere in the world?\"",
+          "why": "Lines in nature are only nearly straight. Your child learns that maths uses clean lines that we imagine and draw.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their reasons."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is a tight thread the shortest way between two points?\"",
+          "why": "A curved path goes sideways as well as forward, so it is longer. Your child reasons about why straight means shortest.",
+          "good": "\"A bent thread has to go sideways too, so it is longer.\""
+        }
       ]
     }
   ],

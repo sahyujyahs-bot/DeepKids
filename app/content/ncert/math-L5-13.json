@@ -6,7 +6,7 @@
   "n": 13,
   "title": "Animal Jumps",
   "source": "NCERT Maths Mela, Class 5, Chapter 13 (pages 164–170)",
-  "summary": "Your child finds missing multipliers, makes arrays to list the factors of a number, and learns that a factor divides a number exactly and a multiple comes from multiplying. They find common multiples with animals jumping along a number line and common factors with Mowgli's trail, test statements about odd and even factors, and meet prime numbers. The big ideas: factors and multiples are two views of the same multiplication, and prime numbers have only two factors.",
+  "summary": "The book teaches factors (numbers that divide a number exactly) and multiples (numbers you get by multiplying). Your child plays a hidden-multiplier game, makes arrays to list factors, and uses animals jumping along a number line to find common multiples and common factors. They test true or false statements and meet prime numbers.",
   "goals": [
     "By the end your child can say what a factor and a multiple are, and find the factors of numbers up to about 60 using arrays.",
     "By the end your child can list multiples of a number and find common multiples of two numbers.",
@@ -85,6 +85,61 @@
         "Textbook page 164",
         "paper strips",
         "paper and pencil"
+      ],
+      "pages": "Page 164",
+      "book": "A box multiplies every number put in by one hidden number, and you guess the hidden multiplier from the four numbers that come out.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Skip count to a target",
+          "mins": 8,
+          "need": "Paper strips",
+          "why": "Your child finds numbers that two skip counts share, which prepares the idea of common multiples.",
+          "steps": [
+            "Ask your child to count in 4s from 0 to 40, then in 6s from 0 to 60. Write the numbers on two strips of paper.",
+            "Ask: \"Which numbers are on both strips?\" (12, 24, 36)",
+            "Say: \"Keep these numbers. They will come back.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The box multiplies by a hidden number and four numbers come out: 28, 36, 48, 72. Can you guess the multiplier? Is there more than one? What might have been put in?\"",
+          "why": "Your child tests possible multipliers by dividing, and finds that 1, 2 and 4 all work.",
+          "when": "Page 164",
+          "good": "\"2 works: 14, 18, 24, 36 went in. 4 works too.\"",
+          "next": "Test 3: it does not work because 28 is not a multiple of 3. Then say that 1, 2 and 4 are the common factors of 28, 36, 48 and 72, and these four numbers are multiples of 1, 2 and 4."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Play the box game",
+          "mins": 15,
+          "why": "Your child uses division to find the hidden multiplier and explains how they know.",
+          "steps": [
+            "You are the box. Secretly choose a multiplier such as 3 or 5. Your child gives four numbers and you say what comes out. Then swap.",
+            "For each turn the guesser must name the multiplier and say how they know, by dividing the outputs.",
+            "Ask: \"What if the outputs are 18, 30 and 42?\" (the multiplier could be 1, 2, 3 or 6)",
+            "Ask: \"Can you make outputs with only one possible multiplier?\" (outputs 7, 14 and 21 can only come from 1 or 7)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a factor? What is a multiple? Give an example from the box game.\"",
+          "why": "Your child says both ideas in their own words and learns that factors and multiples are two views of the same multiplication.",
+          "good": "\"A factor divides a number exactly. A multiple is what we get by multiplying.\"",
+          "next": "Say: \"The product of two or more factors gives a multiple.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 1 a factor of every number? Is every number a multiple of itself? Why?\"",
+          "why": "Your child learns that 1 and the number itself are always factors, which is the start of seeing what makes primes special.",
+          "good": "\"Yes, because 1 times the number is the number.\"",
+          "next": "Test with three numbers of their choice."
+        }
       ]
     },
     {
@@ -124,6 +179,66 @@
         "15 to 54 counters or beans",
         "squared paper",
         "Worksheet 1"
+      ],
+      "pages": "Pages 164-165",
+      "book": "You make arrays with counters to list the factors of numbers, and notice numbers with only one array.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Arrays for 15 and 12",
+          "mins": 14,
+          "need": "Beans or counters",
+          "why": "Your child sees factors as the sides of arrays.",
+          "steps": [
+            "Make an array of 15 beans or counters: 3 rows of 5. Write 3 x 5 = 15.",
+            "Ask: \"Other arrays for 15?\" (1 x 15, 5 x 3, 15 x 1). So the factors of 15 are 1, 3, 5, 15.",
+            "Do 12 the same way: 1 x 12, 2 x 6, 3 x 4. Factors: 1, 2, 3, 4, 6, 12.",
+            "Fill 2 x __ = 12, 3 x __ = 12, 12 x __ = 12, 1 x __ = 12.",
+            "Say: \"The number itself is always a factor and a multiple of itself.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is 12 a multiple of 1, 2, 3, 4, 6 and 12?\"",
+          "why": "Your child sees that each factor times a whole number gives 12.",
+          "good": "\"Because each of them multiplied by something gives 12.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make more arrays",
+          "mins": 14,
+          "need": "Counters or squared paper",
+          "why": "Your child lists all the factors of a number by making every array.",
+          "steps": [
+            "Do Let Us Do on page 165 for 10, 14, 13, 20, 25, 32, 37, 46 and 54 with counters or squared paper.",
+            "Factors: 10 (1, 2, 5, 10); 14 (1, 2, 7, 14); 13 (1, 13); 20 (1, 2, 4, 5, 10, 20); 25 (1, 5, 25); 32 (1, 2, 4, 8, 16, 32); 37 (1, 37); 46 (1, 2, 23, 46); 54 (1, 2, 3, 6, 9, 18, 27, 54)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which numbers have only one array, a single row?\"",
+          "why": "Your child finds numbers with just two factors, which the book calls prime numbers.",
+          "good": "\"13 and 37.\"",
+          "next": "Say that the book calls these prime numbers. Then ask: \"Why only two factors?\" (nothing else divides them)"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Eratosthenes, a librarian in Alexandria, is said to have found a way to list the primes. Write 1 to 30, cross out multiples of 2, then 3, then 5. What is left? How many primes are there?\"",
+          "why": "Eratosthenes of Cyrene (about 276 to 194 BCE) was the chief librarian at Alexandria. The method is called the sieve of Eratosthenes. We know of it from a later writer, so we cannot be sure of every detail. Your child sees why primes survive: they are not multiples of smaller numbers.",
+          "good": "10 are left: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.",
+          "next": "Ask: \"Why do primes survive? In the sieve we cross out numbers that have more than two factors.\" Do not give an answer first.",
+          "open": true
+        }
       ]
     },
     {
@@ -161,6 +276,61 @@
         "Textbook pages 165–166",
         "a number line drawn to 30",
         "two colour pencils"
+      ],
+      "pages": "Pages 165-166",
+      "book": "A rabbit and a frog jump along a number line, and you find the numbers where both land.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rabbit and frog",
+          "mins": 13,
+          "need": "Paper, two colours",
+          "why": "Your child finds common multiples by marking two sets of jumps on one number line.",
+          "steps": [
+            "Draw a number line from 0 to 30. Mark the rabbit's jumps of 4 in one colour (4, 8, 12, 16, 20, 24, 28) and the frog's jumps of 3 in another (3, 6, 9, 12, 15, 18, 21, 24, 27, 30).",
+            "Ask: \"Where do they land together?\" (12 and 24, the common multiples of 3 and 4)",
+            "Ask: \"Which is the first? What do you notice about the others?\" (12 is first, and all others are multiples of 12)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spider and grasshopper, 4 and 6",
+          "mins": 12,
+          "why": "Your child sees what happens to common multiples when one number is a multiple of the other.",
+          "steps": [
+            "Repeat on page 166 for 3 and 6: the common multiples are 6, 12, 18 and so on, all multiples of 6. Then do 4 and 6: 12, 24, 36.",
+            "Ask: \"What do you notice when one number is a multiple of the other?\" (the common multiples are the multiples of the bigger number)",
+            "Write the multiples of 4 and 6 in two rows and circle the common ones."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five common multiples",
+          "mins": 10,
+          "why": "Your child finds common multiples of pairs and spots a pattern.",
+          "steps": [
+            "Do Let Us Do 1: find 5 common multiples for each pair: 2 and 3 (6, 12, 18, 24, 30); 5 and 8 (40, 80, 120, 160, 200); 2 and 4 (4, 8, 12, 16, 20); 3 and 9 (9, 18, 27, 36, 45). Do as many as time allows.",
+            "Ask: \"What do you notice?\" A good answer is that the common multiples go up in steps of the first one."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child claps one pattern every 3 beats and another every 4 beats, and hears when they meet."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A drummer plays every 3rd beat and a dancer stamps every 4th. When do they meet? Is music a kind of maths?\"",
+          "why": "Rhythm in song and dance has common multiples inside it. Your child links numbers to music and dance they know.",
+          "good": "They meet on beat 12, and again on 24.",
+          "next": "Let them try with a tabla or a plate and a spoon. Do not give an answer first.",
+          "open": true
+        }
       ]
     },
     {
@@ -197,6 +367,63 @@
         "Textbook pages 167–168",
         "paper and pencil",
         "squared paper"
+      ],
+      "pages": "Pages 167-168",
+      "book": "Robby, Deeku and Mowgli jump along a trail, and you learn what a common factor is.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Robby jumps 4, Deeku jumps 6, both from 0, and there is food at the end of the road. Will both reach the food? Who reaches first?\"",
+          "why": "Your child learns that it depends on where the food is. If the food is at 24 or 36 both reach it. Deeku gets to 24 in 4 jumps and Robby needs 6.",
+          "when": "Problem 2, page 167",
+          "good": "\"Only if the food is at a number in both lists, like 24 or 36.\"",
+          "next": "Ask: \"Explain your answer.\" The picture in the book shows the real distance."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mowgli's trail",
+          "mins": 15,
+          "why": "Your child learns that a common factor divides every one of the numbers exactly.",
+          "steps": [
+            "Do problem 3 on page 167. Mowgli starts at 0 and jumps by 2. Ask: \"Which numbers does he land on?\" (the even numbers)",
+            "The book says he meets the ant, frog, bird and rabbit at 4, 12, 14 and 50, so 2 is a common factor of these numbers.",
+            "Try jumps of 3 (9, 21, 39, 57), 5 and 10, and fill the blanks.",
+            "Ask: \"What does it mean to say 3 is a common factor of 9, 21, 39 and 57?\" A good answer is that 3 divides every one of them exactly.",
+            "Read the definition on page 168."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Common factors of 24 and 36",
+          "mins": 14,
+          "why": "Your child finds all common factors of two numbers and the greatest one.",
+          "steps": [
+            "Do question 4: can we jump by 2, 3 or 4 to land on both 24 and 36? (yes to all three)",
+            "Other jumps: 6 and 12, and also 1. So the common factors of 24 and 36 are 1, 2, 3, 4, 6, 12.",
+            "Ask: \"Which is the greatest?\" (12)",
+            "Draw all the factors of 24 and of 36 on paper and circle the common ones."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the common factors of 12 and 13? Why?\"",
+          "why": "Your child sees that 13 has only two factors, 1 and 13, and 13 does not divide 12.",
+          "when": "Question 5, page 168",
+          "good": "\"Only 1.\"",
+          "next": "Say: \"1 and the number itself are factors of any number.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Mowgli, Baloo and Sher Khan live in the forest in the Jungle Book stories. If a forest animal wants to meet all its friends, how would it plan its jumps?\"",
+          "why": "Your child sees that finding a jump that lands on many places is the idea of a common factor, and that the same idea can be used to plan a real walk.",
+          "good": "They find a jump that lands on every friend's place.",
+          "open": true
+        }
       ]
     },
     {
@@ -234,6 +461,56 @@
         "Textbook page 169",
         "a strip calendar",
         "Worksheet 2"
+      ],
+      "pages": "Page 169",
+      "book": "You test which numbers jumps of 4 reach, find common factors of pairs, and decide if statements are true or false.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jumps of 4 and common factors",
+          "mins": 15,
+          "why": "Your child finds common factors of many pairs and notices patterns.",
+          "steps": [
+            "Do question 6: which of 0, 10, 16, 27, 36, 48 can be reached by jumps of 4? (0, 16, 36, 48)",
+            "Do question 7, common factors of: (a) 12 and 16: 1, 2, 4; (b) 8 and 12: 1, 2, 4; (c) 4 and 16: 1, 2, 4; (d) 2 and 9: 1; (e) 3 and 5: 1; (f) 12 and 15: 1, 3; (g) 20 and 5: 1, 5; (h) 9 and 21: 1, 3; (i) 6 and 27: 1, 3.",
+            "Ask: \"What do you notice?\" (1 is always one; if one number is a factor of the other, it is a common factor)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "True or false?",
+          "mins": 13,
+          "why": "Your child learns that one example is enough to show a statement is false.",
+          "steps": [
+            "Go through statements (a) to (f) in question 8. (a) Factors of even numbers must be even: false (3 divides 6). (b) Multiples of odd numbers cannot be even: false (3 x 2 = 6). (c) Factors of odd numbers cannot be even: true. (d) A common multiple of two consecutive numbers is their product: true (for 3 and 4 it is 12). (e) The only common factor of two consecutive numbers is 1: true. (f) 0 cannot be a factor of any number: true, because we cannot divide by 0.",
+            "Ask your child to give an example or test for each.",
+            "Say: \"One example is enough to show a statement is false.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Sher Khan hunts every 3rd day and Bagheera every 5th, starting the same day. When do they hunt together? How did you find it?\"",
+          "why": "Your child uses common multiples of 3 and 5 on a calendar strip.",
+          "when": "Question 9",
+          "good": "\"Day 15, 30 and 45. They are common multiples of 3 and 5.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can 0 be a factor of a number? Why do mathematicians say no?\"",
+          "why": "We cannot divide by 0, so 0 is not a factor of any number. Your child sees that rules in maths have reasons that can be tested.",
+          "good": "\"Because we cannot divide by 0.\"",
+          "next": "Let them try to share 6 sweets among 0 children and say what happens.",
+          "open": true
+        }
       ]
     },
     {
@@ -271,6 +548,63 @@
         "Textbook pages 169–170",
         "strips of paper",
         "paper and pencil"
+      ],
+      "pages": "Pages 169-170",
+      "book": "You solve jump puzzles with Baloo, Sher Khan, Kaa and Akela, sort numbers into circles, and look at cicadas.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Baloo lives at 30 and Sher Khan at 25. Mowgli wants to reach 30 but avoid 25. Which jumps work?\"",
+          "why": "Your child finds jumps that reach 30 and rules out those that also reach 25.",
+          "when": "Question 10 (a)",
+          "good": "\"1, 2, 3, 5, 6, 10, 15, 30 reach 30. 1 and 5 also reach 25. So pick 2, 3, 6, 10, 15 or 30.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which jump lets him meet both Kaa at 21 and Akela at 35? Which is the best jump and why?\"",
+          "why": "Your child finds the common factors of 21 and 35 and picks the best one.",
+          "when": "Question 10 (b)",
+          "good": "\"1 and 7. 7 is faster.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort the numbers",
+          "mins": 13,
+          "why": "Your child sorts numbers by divisibility and learns the tests for 2 and 5.",
+          "steps": [
+            "Do question 11. Sort 90, 22, 38, 30, 75, 45, 66, 78, 62, 40, 84, 56, 25, 95, 55 into the circles.",
+            "Divisible by 2 only: 22, 38, 66, 78, 62, 84, 56. By 5 only: 75, 45, 25, 95, 55. By 2, 5 and 10: 90, 30, 40. Nothing goes in \"divisible by 10 only\".",
+            "Ask: \"Why is that circle empty?\" (any number divisible by 10 is also divisible by 2 and 5)",
+            "Say: \"A number is divisible by 2 if it ends in 0, 2, 4, 6 or 8, and by 5 if it ends in 0 or 5.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees why 13 years can be a better return time than 12 for an animal that wants to avoid meeting others too often."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you could choose how often a festival meets another festival on the same day, would you like it to meet often or rarely? Why?\"",
+          "why": "There is no single right answer. Your child links common multiples to festivals and calendars they know.",
+          "good": "A reason either way.",
+          "next": "Do not give an answer. Ask for a festival from each calendar they know.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Cicadas stay under the ground for many years and come out together. Why might it help them to come out after a prime number of years?\"",
+          "why": "A prime number of years has few common multiples with the years of other animals, so they meet less often. Your child sees that primes may matter to living beings, though scientists are still studying why.",
+          "good": "\"Because they meet others less often.\"",
+          "next": "Say that scientists have ideas and have not all agreed. Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -308,6 +642,47 @@
         "Worksheet 3",
         "number line",
         "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "A review part with a worksheet, a check and teaching back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"7 and 21: which is the factor and which is the multiple? How do you know?\"",
+          "why": "Your child practises the two words with pairs.",
+          "good": "\"7 is the factor. 21 is the multiple. 7 divides 21 exactly.\"",
+          "next": "Try 12 and 4 as well. Then ask for a common multiple of 6 and 9 (18, 36, ...) and a common factor of 18 and 27 (1, 3, 9)."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Using jumps on a number line, what are common multiples and common factors?\"",
+          "why": "Your child teaches both ideas with jumps, which shows they understand them.",
+          "good": "\"Jump from 0, land on, divides exactly, and an example such as 12 for 3 and 4.\"",
+          "next": "Accept answers with examples or arrays. Ask the check questions aloud one by one."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a prime number? Give three.\"",
+          "why": "Your child says the key idea in their own words, with examples.",
+          "good": "\"A number with only two factors, 1 and itself, like 13, 37, 7.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are there infinitely many primes? How would you know?\"",
+          "why": "The question has an answer in maths, but your child has not met it yet. Your child learns that a question can be big and still be fair to ask. Never hold an idea back for being too advanced.",
+          "good": "They guess and give a reason.",
+          "next": "Do not give the answer. Let them try to find the largest prime and see what happens.",
+          "open": true
+        }
       ]
     }
   ],

@@ -1,929 +1,1273 @@
 {
- "key": "ncert|math|2|11",
- "n": 11,
- "title": "Data Handling",
- "source": "NCERT Joyful Mathematics, Class 2, Chapter 11 (pages 123–137)",
- "summary": "Your child counts favourite colours, fruits, ways of coming to school and games, fills tables, and draws face charts. They say which is most and least and compare with more than, less than and equal to. They run small surveys on vegetables and family size, and try the puzzles at the end of the chapter. The big ideas: data is facts we collect, a chart makes answers easy to see, and who we ask changes what we find.",
- "goals": [
-  "By the end your child can count objects in a picture and fill in a table.",
-  "By the end your child can use tally marks and show counts with faces in a chart.",
-  "By the end your child can say which is most and least and compare two counts with more than, less than and equal to.",
-  "By the end your child can ask a small group a question with choices and record the answers in a table.",
-  "By the end your child can say why asking more people, from different homes, gives a better picture.",
-  "By the end your child can try puzzles and talk about how they found the answer."
- ],
- "words": [
-  [
-   "data",
-   "facts or numbers we collect, such as how many people like each fruit"
+  "key": "ncert|math|2|11",
+  "n": 11,
+  "title": "Data Handling",
+  "source": "NCERT Joyful Mathematics, Class 2, Chapter 11 (pages 123–137)",
+  "summary": "The book has your child count favourite colours, fruits, ways of coming to school and games from pictures, fill tables and draw face charts. They say which is most and least and compare with more than, less than and equal to. They then run small surveys on vegetables and family size, and finish with puzzles. Activities are sorting by colour, tallying traffic, keeping a kabaddi score and visiting a vegetable stall.",
+  "goals": [
+    "By the end your child can count objects in a picture and fill in a table.",
+    "By the end your child can use tally marks and show counts with faces in a chart.",
+    "By the end your child can say which is most and least and compare two counts with more than, less than and equal to.",
+    "By the end your child can ask a small group a question with choices and record the answers in a table.",
+    "By the end your child can say why asking more people, from different homes, gives a better picture.",
+    "By the end your child can try puzzles and talk about how they found the answer."
   ],
-  [
-   "table",
-   "rows and columns where we write data"
-  ],
-  [
-   "tally mark",
-   "a short line we draw to count one; four lines and one across make five"
-  ],
-  [
-   "chart",
-   "a picture of data, such as a row of faces for each thing"
-  ],
-  [
-   "most",
-   "the largest count"
-  ],
-  [
-   "least",
-   "the smallest count"
-  ],
-  [
-   "more than",
-   "a bigger count"
-  ],
-  [
-   "less than",
-   "a smaller count"
-  ],
-  [
-   "survey",
-   "asking many people the same question to find out what they like"
-  ],
-  [
-   "equal",
-   "the same count"
-  ]
- ],
- "days": [
-  {
-   "n": 1,
-   "title": "What do we like best?",
-   "goal": "Start from favourites in the child's own life, count them into a table and say which is most and least.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Whose favourite?",
-     "mins": 6,
-     "do": "Ask your child to name their favourite colour. Then ask each person at home. Write each name and colour on a page. Ask: 'Which colour was chosen by most people? Was anybody the only one to choose their colour?' Say that when we ask many people and write the answers down, we collect data."
-    },
-    {
-     "kind": "act",
-     "title": "Sort by colour",
-     "mins": 12,
-     "do": "Do Activity a1. Give your child a handful of buttons, beads or coloured paper bits (about 20) in four colours. Ask them to sort them into groups by colour, line each group up in a row, and count the row. Fill in a table with the colour and the number. Ask: 'Which colour has the most? The least? Do any have the same number?' If your child lines the objects up carefully the rows themselves look like a chart.",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Favourite colours (page 123)",
-     "mins": 10,
-     "do": "Open page 123. The picture shows children and the colours they like: red, green, blue and yellow. Let your child count each colour carefully, touching each child once, and fill in the table. Then ask the blanks on the page: the most liked colour, the least liked, yellow is liked more than which colour, which colour is liked more than green, and which is liked less than which. Ask: 'How do you know?' Listen for counting the children. If your child loses count, ask them to put a small tick on each child already counted."
-    },
-    {
-     "kind": "talk",
-     "title": "More than, less than, equal",
-     "mins": 7,
-     "do": "Ask: 'If 6 like red and 3 like green, which is more? How many more?' (3 more.) 'If 4 like yellow and 4 like pink, what do we say?' (Equal, the same.) Write the words more than, less than and equal to on a card. Ask your child to use each in a sentence about their family's colours."
-    }
-   ],
-   "need": [
-    "Textbook page 123",
-    "20 buttons or beads in four colours",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Fruit party",
-   "goal": "Fill a table from a picture and compare counts with more than, less than and equal to; meet the bees who count votes.",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Picnic day (page 124)",
-     "mins": 12,
-     "do": "Open page 124. Children are eating their favourite fruits at a fruit party. Ask your child to count the children eating each fruit, then fill in the table of fruits. Then go through the questions: how many children in all, how many like apples, the most liked fruit, the least liked, and compare pairs: guava with apple, apple with banana, orange with kiwi, using more than, less than or equal to. Ask your child to point to the children as they count. Ask: 'Did you count anyone twice?'"
-    },
-    {
-     "kind": "do",
-     "title": "Add up the whole",
-     "mins": 8,
-     "do": "Ask your child to add all the counts in the table to check that it equals the number of children they counted in the picture. Ask: 'Do the two numbers match? If not, what happened?' Say that when the counts do not match, we go back and count again."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: bees choose a home",
-     "mins": 10,
-     "do": "Do Activity a2. Read about how a swarm of honeybees chooses a new home. Scout bees fly off to look at holes in trees. Each scout comes back and dances to show others where she found a good place. More bees go to look, and when enough bees are at one place the swarm moves. Say clearly: the bees are not using numbers as we do, but their way of choosing works a little like a count of votes. Ask: 'What would be unfair about one bee choosing for all?'",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "Which fruit do we like?",
-     "mins": 5,
-     "do": "Ask: 'In our family which fruit would be at the top of a table? Which would be at the bottom? Why?' Listen. Ask: 'Would the table be the same if we asked 20 families?'"
-    }
-   ],
-   "need": [
-    "Textbook page 124",
-    "paper and pencil",
-    "2 or 3 fruits, for fun (optional)"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "How we come to school",
-   "goal": "Read a table and make a chart with faces, count the traffic outside, and do Worksheet 1.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Fill the table (page 125)",
-     "mins": 8,
-     "do": "Open page 125. The picture shows how students come to school: on foot, by autorickshaw, by bus, by bike or by bicycle. Ask your child to count the students for each way and fill in the table. The first row has a number already, 8. Check that the first count matches the picture. Ask: 'How many students in all?' Add the counts together."
-    },
-    {
-     "kind": "do",
-     "title": "Draw faces (page 126)",
-     "mins": 10,
-     "do": "On page 126, the table is shown as a chart with a row of faces. Each face stands for 1 student. Your child draws the faces for each mode and answers the blanks: the most, the least, bus compared with autorickshaw, bike compared with bicycle. Ask: 'Can you see the answer in the chart without counting again? Which is longer, the row for bus or the row for bike?' Say that a chart makes the answers easy to see."
-    },
-    {
-     "kind": "exp",
-     "title": "Tally the traffic",
-     "mins": 9,
-     "do": "Do Experiment e1. Sit by a window or a gate for 10 minutes, with an adult. For every auto, bike, car or bicycle, make a tally mark in its row. Make four marks in a line and cross them for the fifth. Then count the tallies and write the totals.",
-     "ref": "e1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: core",
-     "mins": 8,
-     "do": "Do the first half of Worksheet 1 (sections A and B). Read each question aloud and let your child answer by pointing to the table. Do the face chart last.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 125–126",
-    "paper and pencil",
-    "a window or gate with traffic (with an adult)"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Games we play",
-   "goal": "Make a table and a face chart for games, count a kabaddi score and meet Florence Nightingale.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Games table (page 127)",
-     "mins": 9,
-     "do": "Open page 127. The picture shows children playing games. Your child counts the children for each game and fills in the table of games and numbers. Then on page 128 they draw faces for gilli-danda, kabaddi, pithu, football and cricket. Ask: 'Which is the most liked game? The least? Is pithu liked more than football? Which is liked more than football?' Listen for reasons."
-    },
-    {
-     "kind": "act",
-     "title": "Kabaddi score",
-     "mins": 10,
-     "do": "Do Activity a3. Play a short game of kabaddi, or keep score for a cricket or kho-kho game on the TV or at home. Mark a point as a tally mark each time. At the end count the tallies. Ask: 'Who has more? How many more?' Say that the people who keep score in sports do data handling all the time.",
-     "ref": "a3"
-    },
-    {
-     "kind": "think",
-     "title": "Florence Nightingale",
-     "mins": 8,
-     "do": "Read Voice v1 to your child in your own words, showing that a drawing of numbers can be a way to persuade people. Ask the question at the end.",
-     "ref": "v1"
-    },
-    {
-     "kind": "talk",
-     "title": "Asking our own question",
-     "mins": 8,
-     "do": "Ask: 'What would you like to ask your friends? Favourite food? Favourite festival?' Write your question and what choices you will give. Ask: 'Why should we give a list of choices?' (So that answers are easy to count.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 127–128",
-    "paper and pencil",
-    "a ball or a game to keep score of"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Our own survey",
-   "goal": "Ask a group which vegetable they like, fill the table, and see whether another group would say the same.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Survey: favourite vegetable (pages 128–129)",
-     "mins": 12,
-     "do": "Open page 128. The page asks your child to ask friends which vegetable they like the most and fill in the table. If it is hard to find friends, ask 10 people at home and neighbours. Use tally marks as your child asks. Write the vegetables on a page: brinjal, okra, potato, tomato and others. Then fill the blanks: the most liked, the least liked and the 'liked more than' and 'liked less than' sentences on page 129."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: the vegetable stall",
-     "mins": 8,
-     "do": "Do Activity a4. If you can, visit a vegetable stall or look in your kitchen. Count how many of each vegetable are there and make a table. Ask: 'Which is most? Why would the seller keep more of it?' Talk about what a seller does with data: what sells fast, what is left over.",
-     "ref": "a4"
-    },
-    {
-     "kind": "exp",
-     "title": "Does the answer change?",
-     "mins": 8,
-     "do": "Do Experiment e2. Ask 5 people the same question, such as favourite vegetable, and then ask 10 more. See whether the winner changes. Ask: 'Which gives a better picture of what many people think?'",
-     "ref": "e2"
-    },
-    {
-     "kind": "think",
-     "title": "Mahalanobis and the sample",
-     "mins": 7,
-     "do": "Read Voice v2 to your child in your own words. Ask the question at the end.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Textbook pages 128–129",
-    "paper and pencil",
-    "a vegetable basket or stall (optional)"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Families at home",
-   "goal": "Survey how many people live in each home and which grandparents live with the family, with care for each family's situation.",
-   "steps": [
-    {
-     "kind": "talk",
-     "title": "Ask politely",
-     "mins": 5,
-     "do": "Before the survey, talk about how to ask kindly. Say: 'Some families are big, some small. Some children live with grandparents, some do not, and some have lost someone. We never say that one is better.' Agree on the questions to ask: how many people live in your home? Ask only people who are happy to answer."
-    },
-    {
-     "kind": "do",
-     "title": "Family members (page 129)",
-     "mins": 13,
-     "do": "Open page 129. The table asks how many people live together (1 person, 2 people, 3, 4, 5 or more) and how many families. Your child asks friends and neighbours (or relatives who have different family sizes) and puts a tally mark in the right row. Then answer the blanks: most families have how many people, the least number of people living in a home, the number of families having 4 people, and having more than 4 people. If you do not have enough families, use the examples of 12 families in Activity a5."
-    },
-    {
-     "kind": "act",
-     "title": "The grandparents project",
-     "mins": 8,
-     "do": "Do Activity a5. This is the Project Work on page 129: find how many families live with both grandparents, only a grandmother, only a grandfather or none. Visit or ask about 10 families with an adult. Write the counts and answer: how many families visited, how many with both grandparents, how many with one, how many with none. Ask: 'Why do grandparents live with some families and not with others?' Listen. There is no wrong answer. Add the groups at the end: do they equal the number of families you visited? If not, count again.",
-     "ref": "a5"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: stretch",
-     "mins": 10,
-     "do": "Do Worksheet 2. Ask your child to read each table aloud before answering. For the tally table, let them make the marks themselves. Finish by asking: 'What did you find out this week that you did not know before?'",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook page 129",
-    "paper and pencil",
-    "an adult to go with you"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Puzzle day",
-   "goal": "Try the puzzles at the end of the chapter and play a number trick.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Open the puzzles (page 130)",
-     "mins": 5,
-     "do": "Open page 130 where the puzzles begin. Look at the picture puzzles together: connect similar shapes with lines that do not cross, complete the pattern, and so on. Let your child choose three to try. Say that puzzles are about thinking and trying, not about being quick. If your child gets stuck, ask: 'What have you tried? What could you try next?'"
-    },
-    {
-     "kind": "act",
-     "title": "Number trick (puzzle D, page 131)",
-     "mins": 10,
-     "do": "Do Activity a6. Ask your child to think of a number, double it, add 8, take away half of the total, and take away the number they began with. The answer is always 4. Try with 3: double is 6, add 8 gives 14, take away half of 14, which is 7, leaves 7, take away 3 leaves 4. Now let your child try another number and then play it with a friend. Ask: 'Why does it always come out 4?' (Let them wonder; do not explain yet.)",
-     "ref": "a6"
-    },
-    {
-     "kind": "do",
-     "title": "Number puzzles",
-     "mins": 12,
-     "do": "Do puzzles F, K, T, U and V on pages 132–137. F: find the number words eleven to twenty in the letter grid. K: choose three balls from 1, 4, 5, 7, 9, 11, 13, 15 that make 30 (4 + 11 + 15 works). T: a cloth 6 metres long is cut into one-metre pieces: 5 cuts. U: a number doubled is 18, so it is 9. V: press 10 keys to make 28 on a calculator (for example 5 + 5 + 5 + 5 + 8 =). Let your child try before you help."
-    },
-    {
-     "kind": "talk",
-     "title": "Shape and finding the way",
-     "mins": 8,
-     "do": "Read puzzle J on page 134. The wheel that makes all vehicles run is a circle. Ask: 'Why is it round?' Then puzzle N asks questions about losing the way home: ask 'What do you do to remember the way home? Do you count turns or landmarks?' Link to Chapter 7 paths and Chapter 9 directions."
-    }
-   ],
-   "need": [
-    "Textbook pages 130–137",
-    "paper and pencil",
-    "a calculator (optional)"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Review and teach it back",
-   "goal": "Review data handling, do the last worksheet, and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 8,
-     "do": "Ask: 'What is a table? How do tally marks work? How do we find the most and the least? What is the difference between more than and less than?' Show a short table such as 5, 8, 3 and ask which is most, least and how many in all."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: challenge",
-     "mins": 12,
-     "do": "Do Worksheet 3. Let your child give a reason for each answer. For the write items accept any answer that has a reason.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 8,
-     "do": "Ask the check questions aloud. Let your child answer by pointing to the table or chart you made during the week."
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 7,
-     "do": "Ask your child to teach a soft toy: 'How do we make a table from a survey? How do we draw a chart? What does it tell us?' Then ask the big question: 'If we only ask our friends, is the chart the truth for everyone?' Listen. Say: 'It is true for the friends we asked. For a bigger group we should ask a wider mix of people.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 123–137",
-    "the tables and charts from this week",
-    "a soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Colours and ways to school",
-   "day": 3,
-   "sections": [
+  "words": [
     [
-     "A. Favourite colours",
-     [
-      {
-       "t": "mcq",
-       "p": "Red 6, green 3, blue 7, yellow 4. Which colour is liked most?",
-       "opts": [
-        "Red",
-        "Green",
-        "Blue",
-        "Yellow"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "Which colour is liked least?",
-       "opts": [
-        "Red",
-        "Green",
-        "Blue",
-        "Yellow"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "How many children in all like these four colours? ____",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Red is liked by ____ more children than green.",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Yellow is liked ____ red.",
-       "opts": [
-        "more than",
-        "less than",
-        "equal to",
-        "the same as"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "The children who like red or blue are ____ in all.",
-       "a": [
-        "13"
-       ]
-      }
-     ]
+      "data",
+      "facts or numbers we collect, such as how many people like each fruit"
     ],
     [
-     "B. Ways to school",
-     [
-      {
-       "t": "fill",
-       "p": "On foot 8, bus 6, auto 5, bike 2, bicycle 4. The total number of students is ____.",
-       "a": [
-        "25"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Most students come to school ____.",
-       "opts": [
-        "by bus",
-        "on foot",
-        "by auto",
-        "by bike"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "The fewest students come ____.",
-       "opts": [
-        "on foot",
-        "by bus",
-        "by bike",
-        "by bicycle"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "The bus brings ____ more students than the bike.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "draw",
-       "p": "Draw one face for each student, in a row for each way of coming to school. Use the numbers above."
-      }
-     ]
+      "table",
+      "rows and columns where we write data"
+    ],
+    [
+      "tally mark",
+      "a short line we draw to count one; four lines and one across make five"
+    ],
+    [
+      "chart",
+      "a picture of data, such as a row of faces for each thing"
+    ],
+    [
+      "most",
+      "the largest count"
+    ],
+    [
+      "least",
+      "the smallest count"
+    ],
+    [
+      "more than",
+      "a bigger count"
+    ],
+    [
+      "less than",
+      "a smaller count"
+    ],
+    [
+      "survey",
+      "asking many people the same question to find out what they like"
+    ],
+    [
+      "equal",
+      "the same count"
     ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Games, tallies and surveys",
-   "day": 6,
-   "sections": [
-    [
-     "A. Games table",
-     [
-      {
-       "t": "mcq",
-       "p": "In a group of 35 children, 3 like gilli-danda, 9 kabaddi, 5 pithu, 7 football and 11 cricket. Which game is liked most?",
-       "opts": [
-        "Gilli-danda",
-        "Football",
-        "Kabaddi",
-        "Cricket"
-       ],
-       "a": 3
-      },
-      {
-       "t": "mcq",
-       "p": "Which game is liked least?",
-       "opts": [
-        "Gilli-danda",
-        "Pithu",
-        "Football",
-        "Kabaddi"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Pithu is liked by ____ fewer children than football.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Cricket is liked by ____ more children than kabaddi.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which game is liked more than football but less than cricket?",
-       "opts": [
-        "Gilli-danda",
-        "Pithu",
-        "Kabaddi",
-        "None"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "The total number of children is ____.",
-       "a": [
-        "35"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Tally marks",
-     [
-      {
-       "t": "table",
-       "p": "Write the tally and the number for each game.",
-       "cols": [
-        "Game",
-        "Tally",
-        "Number"
-       ],
-       "rows": 5,
-       "prefill": [
-        "Gilli-danda",
-        "Kabaddi",
-        "Pithu",
-        "Football",
-        "Cricket"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "In a tally, five is made by four lines with one across. 3 bundles of five and 2 more lines make ____.",
-       "a": [
-        "17"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Which counts are more than 6?",
-       "items": [
-        "3",
-        "9",
-        "5",
-        "7",
-        "11",
-        "6"
-       ],
-       "cats": [
-        "More than 6",
-        "6 or less"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Asking questions",
-     [
-      {
-       "t": "mcq",
-       "p": "Which is the better question for a survey about favourite games?",
-       "opts": [
-        "Do you like football?",
-        "Which game do you like the best: pithu, kabaddi, football or cricket?",
-        "Is cricket good?",
-        "What do you do at home?"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "You asked only your friends in your class. Who did you leave out? Could that change the answer?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Reading data and thinking",
-   "day": 8,
-   "sections": [
-    [
-     "A. Families at home",
-     [
-      {
-       "t": "fill",
-       "p": "In a survey of families: 3 people in 4 homes, 4 people in 9 homes, 5 people in 6 homes, 6 people in 3 homes. The number of homes is ____.",
-       "a": [
-        "22"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Most families have ____ people.",
-       "opts": [
-        "3",
-        "4",
-        "5",
-        "6"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Homes with more than 4 people: ____.",
-       "a": [
-        "9"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The people living in the 4-person homes are 4 × 9 = ____.",
-       "a": [
-        "36"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is TRUE?",
-       "opts": [
-        "More homes have 3 people than 5 people",
-        "Homes with 6 people are the fewest",
-        "Homes with 4 and 5 people are equal in number",
-        "Most homes have 6 people"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "There are ____ more homes with 4 people than with 6 people.",
-       "a": [
-        "6"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Puzzles and thinking",
-     [
-      {
-       "t": "mcq",
-       "p": "A number doubled is 18. The number is ____.",
-       "opts": [
-        "8",
-        "9",
-        "10",
-        "36"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Start with 6. Double it, add 8, take away half of the total, take away 6. You get ____.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A cloth 6 metres long is cut into one-metre pieces. How many cuts?",
-       "opts": [
-        "4",
-        "5",
-        "6",
-        "7"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "A friend asked only girls which game they like and said: 'Everyone likes kho-kho.' What is wrong with this?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Is a chart of your class true for your whole town? Who is missing?",
-       "lines": 3
-      },
-      {
-       "t": "draw",
-       "p": "Draw a face chart for 3 people who like mango, 5 who like banana and 2 who like apple."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Tally the traffic",
-   "day": 3,
-   "question": "Which kind of vehicle passes the most in ten minutes?",
-   "need": [
-    "paper and pencil",
-    "a clock",
-    "a window or gate with traffic",
-    "an adult"
-   ],
-   "steps": [
-    "Draw a table with a row for each kind: auto, bicycle, bike, car.",
-    "Sit safely for 10 minutes.",
-    "For each one that passes, make a tally mark in its row. Make 4 lines, and cross for the fifth.",
-    "After 10 minutes count the tallies in each row. Write the number.",
-    "Which is most? Which is least? Is it the same at another time of day?"
-   ],
-   "predict": "Ask: 'Which kind will we see most? Write your guess.'",
-   "observe": "The counts show which kind of vehicle comes most often. The result changes at different times of day.",
-   "why": "A tally mark is a quick way to count as things happen, one at a time. Grouping in fives makes it easy to add up later. What we see in ten minutes is only a small piece of the day.",
-   "safety": "",
-   "time": "25 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Does the answer change?",
-   "day": 5,
-   "question": "If we ask more people, does the most liked thing change?",
-   "need": [
-    "paper and pencil",
-    "10 to 15 people to ask"
-   ],
-   "steps": [
-    "Choose a question with four choices, such as favourite vegetable.",
-    "Ask 5 people. Make a tally of their answers.",
-    "Ask 10 more people. Add their answers to the table.",
-    "Compare the first table with the full one. Is the winner the same?",
-    "Write what you notice."
-   ],
-   "predict": "Ask: 'Will the same vegetable win with 5 people and with 15?'",
-   "observe": "Sometimes the winner stays the same. Sometimes another choice takes over when more people are asked.",
-   "why": "A small group can give an odd answer by chance. More people, from different homes, give a better picture. This is why surveys try to ask many people.",
-   "safety": "",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Sort by colour",
-   "day": 1,
-   "mins": 12,
-   "need": [
-    "20 buttons, beads or paper bits in four colours",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Mix all of them in a heap.",
-    "Sort them into groups by colour.",
-    "Line each group up in a row.",
-    "Count each row and write the number in a table.",
-    "Say which colour is most and which is least."
-   ],
-   "outcome": "A table of colours and counts."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: bees choose a home",
-   "day": 2,
-   "mins": 10,
-   "need": [
-    "paper and pencil"
-   ],
-   "steps": [
-    "Read: when a honeybee colony outgrows its hive, a swarm hangs from a branch while scout bees search for a new home.",
-    "Each scout who finds a good place comes back and dances. A better place gets a longer dance, and more bees go to look.",
-    "When enough bees are at one place, the swarm flies there together.",
-    "Ask your child: is this like voting? Do we know if bees count? (We do not know exactly how they decide.)",
-    "Draw three possible homes and show how many bees went to each."
-   ],
-   "outcome": "An understanding that bees reach a group choice in a way a little like counting votes."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: kabaddi score",
-   "day": 4,
-   "mins": 10,
-   "need": [
-    "a game to play or watch",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Choose a game of kabaddi, kho-kho or cricket.",
-    "Draw two columns, one for each team.",
-    "Make a tally mark for each point.",
-    "At the end count the tallies and say who has more and by how many."
-   ],
-   "outcome": "A tally scoreboard."
-  },
-  {
-   "id": "a4",
-   "title": "Maths in life: the vegetable stall",
-   "day": 5,
-   "mins": 8,
-   "need": [
-    "a kitchen or market stall",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Count how many of each vegetable you see.",
-    "Write them in a table.",
-    "Say which is most and which is least.",
-    "Ask the seller or your parent why."
-   ],
-   "outcome": "A table of vegetables and counts."
-  },
-  {
-   "id": "a5",
-   "title": "The grandparents project",
-   "day": 6,
-   "mins": 10,
-   "need": [
-    "paper and pencil",
-    "an adult"
-   ],
-   "steps": [
-    "Draw a table with four columns: both grandparents, only grandmother, only grandfather, no grandparents.",
-    "Ask about 10 families you know. Ask only if they are happy to tell.",
-    "Make a tally mark in the right column for each family.",
-    "Count and answer: how many families? How many with both?",
-    "Say thank you."
-   ],
-   "outcome": "A table of families and grandparents."
-  },
-  {
-   "id": "a6",
-   "title": "The number trick",
-   "day": 7,
-   "mins": 10,
-   "need": [
-    "paper and pencil"
-   ],
-   "steps": [
-    "Think of a number.",
-    "Double it.",
-    "Add 8.",
-    "Take away half of the total.",
-    "Take away the number you began with.",
-    "Compare answers with a friend."
-   ],
-   "outcome": "A trick that always gives 4."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Florence Nightingale (1820–1910), England",
-   "idea": "Florence Nightingale nursed soldiers in the Crimean War (1854–1856) and counted how many died. In 1858 she published coloured diagrams that showed more soldiers died of disease in hospitals than of wounds in battle.",
-   "then": "Some officials did not like being told that so many deaths could be prevented. A picture of the numbers was harder to ignore than a long report.",
-   "now": "Her ideas on clean wards and clear charts were accepted and she became the first woman member of the Royal Statistical Society in 1859. Today charts are used in every hospital and newspaper.",
-   "status": "accepted",
-   "ask": "Why can a picture of numbers be more convincing than words alone? When have you seen a chart that made you change your mind?",
-   "day": 4
-  },
-  {
-   "id": "v2",
-   "who": "Prasanta Chandra Mahalanobis (1893–1972), India",
-   "idea": "Mahalanobis started the Indian Statistical Institute in Kolkata in 1931 and helped plan large surveys in India in which a carefully chosen sample of households stands for the whole country.",
-   "then": "Counting every household was slow and costly. Using samples was a new idea in many countries in those years.",
-   "now": "Sample surveys are used all over the world. How to choose the sample fairly is still a big topic in statistics.",
-   "status": "accepted",
-   "ask": "If you wanted to know what children in your town like to eat, how would you choose whom to ask?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "Red 6, green 3, blue 7: which is most liked and which least?",
-   "a": "Blue is most liked and green least."
-  },
-  {
-   "q": "How many more children like red than green when 6 like red and 3 like green?",
-   "a": "3 more."
-  },
-  {
-   "q": "What does a tally mark show? How do we show 5?",
-   "a": "One tally mark counts one. Four lines with one across make 5."
-  },
-  {
-   "q": "Eight students come on foot and 5 by bus. Which is more, and by how many?",
-   "a": "On foot, 3 more."
-  },
-  {
-   "q": "What does one face mean in a face chart?",
-   "a": "One student, or one person, as the chart says."
-  },
-  {
-   "q": "Why is it better to ask many people than a few?",
-   "a": "A few can give an unusual answer by chance. More people give a better picture."
-  },
-  {
-   "q": "Name two things that were left out if you only asked your friends.",
-   "a": "Other children, older and younger people, other families; they may like different things."
-  }
- ],
- "board": "ncert",
- "subj": "math",
- "level": 2,
- "day_mins": 35
+  ],
+  "days": [
+    {
+      "n": 1,
+      "title": "What do we like best?",
+      "goal": "Start from favourites in the child's own life, count them into a table and say which is most and least.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Whose favourite?",
+          "mins": 6,
+          "do": "Ask your child to name their favourite colour. Then ask each person at home. Write each name and colour on a page. Ask: 'Which colour was chosen by most people? Was anybody the only one to choose their colour?' Say that when we ask many people and write the answers down, we collect data."
+        },
+        {
+          "kind": "act",
+          "title": "Sort by colour",
+          "mins": 12,
+          "do": "Do Activity a1. Give your child a handful of buttons, beads or coloured paper bits (about 20) in four colours. Ask them to sort them into groups by colour, line each group up in a row, and count the row. Fill in a table with the colour and the number. Ask: 'Which colour has the most? The least? Do any have the same number?' If your child lines the objects up carefully the rows themselves look like a chart.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Favourite colours (page 123)",
+          "mins": 10,
+          "do": "Open page 123. The picture shows children and the colours they like: red, green, blue and yellow. Let your child count each colour carefully, touching each child once, and fill in the table. Then ask the blanks on the page: the most liked colour, the least liked, yellow is liked more than which colour, which colour is liked more than green, and which is liked less than which. Ask: 'How do you know?' Listen for counting the children. If your child loses count, ask them to put a small tick on each child already counted."
+        },
+        {
+          "kind": "talk",
+          "title": "More than, less than, equal",
+          "mins": 7,
+          "do": "Ask: 'If 6 like red and 3 like green, which is more? How many more?' (3 more.) 'If 4 like yellow and 4 like pink, what do we say?' (Equal, the same.) Write the words more than, less than and equal to on a card. Ask your child to use each in a sentence about their family's colours."
+        }
+      ],
+      "need": [
+        "Textbook page 123",
+        "20 buttons or beads in four colours",
+        "paper and pencil"
+      ],
+      "pages": "Page 123",
+      "book": "A picture of children with their favourite colours to count into a table.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is your favourite colour? Which colour did most people at home choose? Did anybody choose a colour nobody else chose?\"",
+          "when": "Ask each person at home and write each name and colour on a page.",
+          "why": "Your child collects answers and sees that asking many people and writing the answers down is collecting data.",
+          "next": "Count how many chose each colour."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts things into groups, counts each group and fills a table, so they see which group has the most and the least."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the favourite colours",
+          "mins": 10,
+          "why": "Your child counts carefully, touching each child once, and uses the table to answer questions.",
+          "steps": [
+            "Count the children for red, green, blue and yellow on page 123 and fill in the table.",
+            "Ask: which is liked most, which is liked least, yellow is liked more than which colour, which colour is liked more than green.",
+            "Ask: \"How do you know?\" If they lose count, put a small tick on each child already counted."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 6 like red and 3 like green, which is more? How many more? If 4 like yellow and 4 like pink, what do we say?\"",
+          "why": "Your child uses the words more than, less than and equal to for two counts.",
+          "good": "\"Red, 3 more.\" \"Equal, the same.\"",
+          "next": "Write the three words on a card. Ask them to use each in a sentence about their family's colours."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You sorted the buttons by colour. Could you sort them another way? Would a different group have the most then?\"",
+          "open": true,
+          "why": "The same things can be sorted by colour, size or what they are made of. Which group is biggest depends on the rule you pick, and nothing is added or taken away.",
+          "next": "Do not give an answer. Let them try a new rule and count again."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Fruit party",
+      "goal": "Fill a table from a picture and compare counts with more than, less than and equal to; meet the bees who count votes.",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Picnic day (page 124)",
+          "mins": 12,
+          "do": "Open page 124. Children are eating their favourite fruits at a fruit party. Ask your child to count the children eating each fruit, then fill in the table of fruits. Then go through the questions: how many children in all, how many like apples, the most liked fruit, the least liked, and compare pairs: guava with apple, apple with banana, orange with kiwi, using more than, less than or equal to. Ask your child to point to the children as they count. Ask: 'Did you count anyone twice?'"
+        },
+        {
+          "kind": "do",
+          "title": "Add up the whole",
+          "mins": 8,
+          "do": "Ask your child to add all the counts in the table to check that it equals the number of children they counted in the picture. Ask: 'Do the two numbers match? If not, what happened?' Say that when the counts do not match, we go back and count again."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees choose a home",
+          "mins": 10,
+          "do": "Do Activity a2. Read about how a swarm of honeybees chooses a new home. Scout bees fly off to look at holes in trees. Each scout comes back and dances to show others where she found a good place. More bees go to look, and when enough bees are at one place the swarm moves. Say clearly: the bees are not using numbers as we do, but their way of choosing works a little like a count of votes. Ask: 'What would be unfair about one bee choosing for all?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Which fruit do we like?",
+          "mins": 5,
+          "do": "Ask: 'In our family which fruit would be at the top of a table? Which would be at the bottom? Why?' Listen. Ask: 'Would the table be the same if we asked 20 families?'"
+        }
+      ],
+      "need": [
+        "Textbook page 124",
+        "paper and pencil",
+        "2 or 3 fruits, for fun (optional)"
+      ],
+      "pages": "Page 124",
+      "book": "A fruit party picture to count into a table, with questions comparing fruits.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the fruit party",
+          "mins": 12,
+          "why": "Your child counts children for each fruit, fills a table and compares counts.",
+          "steps": [
+            "Count the children eating each fruit on page 124 and fill in the table.",
+            "Ask: how many children in all, how many like apples, which fruit is liked most and least.",
+            "Compare guava with apple, apple with banana and orange with kiwi, using more than, less than or equal to.",
+            "Ask them to point to each child as they count. Ask: \"Did you count anyone twice?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Add all the counts in the table. Is it the same as the number of children you counted in the picture? If not, what happened?\"",
+          "why": "Your child checks their table by adding it up and learns to count again when numbers do not match.",
+          "good": "\"I counted someone twice or missed someone.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In our family, which fruit would be at the top of a table? Which would be at the bottom? Why?\"",
+          "why": "Your child uses data from their own home.",
+          "next": "Ask: \"Would the table be the same if we asked 20 families?\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "A swarm of honeybees picks a new home when enough scouts are at one place. The bees do not use numbers as we do, but their way of choosing works a little like a count of votes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would be unfair about one bee choosing for all?\"",
+          "open": true,
+          "why": "Your child sees why a choice that many make together can be better than one made by one.",
+          "next": "Do not give an answer. Listen to their ideas."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "How we come to school",
+      "goal": "Read a table and make a chart with faces, count the traffic outside, and do Worksheet 1.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fill the table (page 125)",
+          "mins": 8,
+          "do": "Open page 125. The picture shows how students come to school: on foot, by autorickshaw, by bus, by bike or by bicycle. Ask your child to count the students for each way and fill in the table. The first row has a number already, 8. Check that the first count matches the picture. Ask: 'How many students in all?' Add the counts together."
+        },
+        {
+          "kind": "do",
+          "title": "Draw faces (page 126)",
+          "mins": 10,
+          "do": "On page 126, the table is shown as a chart with a row of faces. Each face stands for 1 student. Your child draws the faces for each mode and answers the blanks: the most, the least, bus compared with autorickshaw, bike compared with bicycle. Ask: 'Can you see the answer in the chart without counting again? Which is longer, the row for bus or the row for bike?' Say that a chart makes the answers easy to see."
+        },
+        {
+          "kind": "exp",
+          "title": "Tally the traffic",
+          "mins": 9,
+          "do": "Do Experiment e1. Sit by a window or a gate for 10 minutes, with an adult. For every auto, bike, car or bicycle, make a tally mark in its row. Make four marks in a line and cross them for the fifth. Then count the tallies and write the totals.",
+          "ref": "e1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 8,
+          "do": "Do the first half of Worksheet 1 (sections A and B). Read each question aloud and let your child answer by pointing to the table. Do the face chart last.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 125–126",
+        "paper and pencil",
+        "a window or gate with traffic (with an adult)"
+      ],
+      "pages": "Pages 125–126",
+      "book": "A table of how students come to school and a chart that draws one face for each student.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the table",
+          "mins": 8,
+          "why": "Your child counts how students come to school and adds the counts.",
+          "steps": [
+            "Count students on foot, by autorickshaw, by bus, by bike and by bicycle on page 125 and fill in the table. The first row already has 8.",
+            "Check that the first count matches the picture.",
+            "Ask: \"How many students in all?\" Add the counts together."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the faces",
+          "mins": 10,
+          "why": "Your child sees that a chart shows the answers at once, without counting again.",
+          "steps": [
+            "On page 126, draw one face for each student in each row.",
+            "Answer the blanks: the most, the least, bus compared with autorickshaw, bike compared with bicycle.",
+            "Ask: \"Can you see the answer in the chart without counting again? Which is longer, the row for bus or the row for bike?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child counts real traffic with tally marks in fives, which makes a long count short."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We watched for only ten minutes. Would the numbers be the same at night? Or if we sat somewhere else?\"",
+          "open": true,
+          "why": "What we see in ten minutes is only a small piece of the day, so data depends on when and where we look.",
+          "next": "Do not give an answer. Let them suggest another time or place."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Games we play",
+      "goal": "Make a table and a face chart for games, count a kabaddi score and meet Florence Nightingale.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Games table (page 127)",
+          "mins": 9,
+          "do": "Open page 127. The picture shows children playing games. Your child counts the children for each game and fills in the table of games and numbers. Then on page 128 they draw faces for gilli-danda, kabaddi, pithu, football and cricket. Ask: 'Which is the most liked game? The least? Is pithu liked more than football? Which is liked more than football?' Listen for reasons."
+        },
+        {
+          "kind": "act",
+          "title": "Kabaddi score",
+          "mins": 10,
+          "do": "Do Activity a3. Play a short game of kabaddi, or keep score for a cricket or kho-kho game on the TV or at home. Mark a point as a tally mark each time. At the end count the tallies. Ask: 'Who has more? How many more?' Say that the people who keep score in sports do data handling all the time.",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "Florence Nightingale",
+          "mins": 8,
+          "do": "Read Voice v1 to your child in your own words, showing that a drawing of numbers can be a way to persuade people. Ask the question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "talk",
+          "title": "Asking our own question",
+          "mins": 8,
+          "do": "Ask: 'What would you like to ask your friends? Favourite food? Favourite festival?' Write your question and what choices you will give. Ask: 'Why should we give a list of choices?' (So that answers are easy to count.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 127–128",
+        "paper and pencil",
+        "a ball or a game to keep score of"
+      ],
+      "pages": "Pages 127–128",
+      "book": "A table and a face chart of the games children play.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the games",
+          "mins": 9,
+          "why": "Your child counts children for each game, fills a table and draws faces for gilli-danda, kabaddi, pithu, football and cricket.",
+          "steps": [
+            "Count the children for each game on page 127 and fill in the table.",
+            "On page 128 draw faces for each game.",
+            "Ask: which game is liked most and least, is pithu liked more than football, which is liked more than football?",
+            "Listen for reasons."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child keeps score with tally marks and says who has more and how many more."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would you like to ask your friends? Favourite food? Favourite festival? Why should we give a list of choices?\"",
+          "why": "Your child plans their own question and learns that a list of choices makes answers easy to count.",
+          "good": "\"So the answers are easy to count.\"",
+          "next": "Write the question and the choices on a page."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can a picture of numbers be more convincing than words alone? When have you seen a chart that made you change your mind?\"",
+          "open": true,
+          "why": "Florence Nightingale nursed soldiers in the Crimean War (1854–1856) and counted how many died. In 1858 she published coloured diagrams showing that more soldiers died of disease in hospitals than of wounds in battle. A woman used a drawing of numbers to persuade people to make hospitals cleaner.",
+          "next": "Do not give an answer. Listen to their ideas."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Our own survey",
+      "goal": "Ask a group which vegetable they like, fill the table, and see whether another group would say the same.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Survey: favourite vegetable (pages 128–129)",
+          "mins": 12,
+          "do": "Open page 128. The page asks your child to ask friends which vegetable they like the most and fill in the table. If it is hard to find friends, ask 10 people at home and neighbours. Use tally marks as your child asks. Write the vegetables on a page: brinjal, okra, potato, tomato and others. Then fill the blanks: the most liked, the least liked and the 'liked more than' and 'liked less than' sentences on page 129."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: the vegetable stall",
+          "mins": 8,
+          "do": "Do Activity a4. If you can, visit a vegetable stall or look in your kitchen. Count how many of each vegetable are there and make a table. Ask: 'Which is most? Why would the seller keep more of it?' Talk about what a seller does with data: what sells fast, what is left over.",
+          "ref": "a4"
+        },
+        {
+          "kind": "exp",
+          "title": "Does the answer change?",
+          "mins": 8,
+          "do": "Do Experiment e2. Ask 5 people the same question, such as favourite vegetable, and then ask 10 more. See whether the winner changes. Ask: 'Which gives a better picture of what many people think?'",
+          "ref": "e2"
+        },
+        {
+          "kind": "think",
+          "title": "Mahalanobis and the sample",
+          "mins": 7,
+          "do": "Read Voice v2 to your child in your own words. Ask the question at the end.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 128–129",
+        "paper and pencil",
+        "a vegetable basket or stall (optional)"
+      ],
+      "pages": "Pages 128–129",
+      "book": "Asking friends which vegetable they like most and filling a table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Survey: favourite vegetable",
+          "mins": 12,
+          "why": "Your child asks a question with choices, records the answers with tally marks and reads the table.",
+          "steps": [
+            "Ask friends which vegetable they like most. If that is hard, ask 10 people at home and neighbours.",
+            "Write the vegetables on a page: brinjal, okra, potato, tomato and others.",
+            "Make a tally mark for each answer.",
+            "Fill the blanks on page 129: the most liked, the least liked and the \"liked more than\" and \"liked less than\" sentences."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child counts the vegetables at a real stall or in the kitchen and sees how a seller uses data."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child sees that a small group can give an odd answer by chance and that more people from different homes give a better picture."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you wanted to know what children in your town like to eat, how would you choose whom to ask?\"",
+          "open": true,
+          "why": "Prasanta Chandra Mahalanobis started the Indian Statistical Institute in Kolkata in 1931 and helped plan large surveys in India in which a carefully chosen sample of households stands for the whole country. Your child thinks about who to ask so that the answer fits many people.",
+          "next": "Do not give an answer. Listen to how they would choose."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Families at home",
+      "goal": "Survey how many people live in each home and which grandparents live with the family, with care for each family's situation.",
+      "steps": [
+        {
+          "kind": "talk",
+          "title": "Ask politely",
+          "mins": 5,
+          "do": "Before the survey, talk about how to ask kindly. Say: 'Some families are big, some small. Some children live with grandparents, some do not, and some have lost someone. We never say that one is better.' Agree on the questions to ask: how many people live in your home? Ask only people who are happy to answer."
+        },
+        {
+          "kind": "do",
+          "title": "Family members (page 129)",
+          "mins": 13,
+          "do": "Open page 129. The table asks how many people live together (1 person, 2 people, 3, 4, 5 or more) and how many families. Your child asks friends and neighbours (or relatives who have different family sizes) and puts a tally mark in the right row. Then answer the blanks: most families have how many people, the least number of people living in a home, the number of families having 4 people, and having more than 4 people. If you do not have enough families, use the examples of 12 families in Activity a5."
+        },
+        {
+          "kind": "act",
+          "title": "The grandparents project",
+          "mins": 8,
+          "do": "Do Activity a5. This is the Project Work on page 129: find how many families live with both grandparents, only a grandmother, only a grandfather or none. Visit or ask about 10 families with an adult. Write the counts and answer: how many families visited, how many with both grandparents, how many with one, how many with none. Ask: 'Why do grandparents live with some families and not with others?' Listen. There is no wrong answer. Add the groups at the end: do they equal the number of families you visited? If not, count again.",
+          "ref": "a5"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 10,
+          "do": "Do Worksheet 2. Ask your child to read each table aloud before answering. For the tally table, let them make the marks themselves. Finish by asking: 'What did you find out this week that you did not know before?'",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook page 129",
+        "paper and pencil",
+        "an adult to go with you"
+      ],
+      "pages": "Page 129",
+      "book": "A table of how many people live in each home and a project on grandparents.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do we ask about families kindly?\"",
+          "when": "Before the survey.",
+          "why": "Some families are big, some small. Some children live with grandparents, some do not, and some have lost someone. Your child learns to ask politely, to ask only people who are happy to answer, and never to say one family is better.",
+          "next": "Agree on the question first: how many people live in your home?"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Family members table",
+          "mins": 13,
+          "why": "Your child collects data with tally marks and reads it.",
+          "steps": [
+            "Ask friends and neighbours how many people live in their home: 1, 2, 3, 4 or 5 or more. Put a tally mark in the right row.",
+            "Answer the blanks: most families have how many people, the least number of people in a home, the number of families having 4 people, and having more than 4 people.",
+            "If you do not have enough families, use the 12 families in the activity."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child collects data about grandparents in about 10 families and checks that the groups add up to the number of families visited."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do grandparents live with some families and not with others?\"",
+          "open": true,
+          "why": "Families live together for many reasons, such as work, distance or choice. Your child learns that the numbers in a table come from real lives.",
+          "next": "There is no wrong answer. Do not judge any family."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you find out this week that you did not know before?\"",
+          "why": "Your child says in their own words what the survey taught them.",
+          "next": "Ask them to read each table aloud before answering."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Puzzle day",
+      "goal": "Try the puzzles at the end of the chapter and play a number trick.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Open the puzzles (page 130)",
+          "mins": 5,
+          "do": "Open page 130 where the puzzles begin. Look at the picture puzzles together: connect similar shapes with lines that do not cross, complete the pattern, and so on. Let your child choose three to try. Say that puzzles are about thinking and trying, not about being quick. If your child gets stuck, ask: 'What have you tried? What could you try next?'"
+        },
+        {
+          "kind": "act",
+          "title": "Number trick (puzzle D, page 131)",
+          "mins": 10,
+          "do": "Do Activity a6. Ask your child to think of a number, double it, add 8, take away half of the total, and take away the number they began with. The answer is always 4. Try with 3: double is 6, add 8 gives 14, take away half of 14, which is 7, leaves 7, take away 3 leaves 4. Now let your child try another number and then play it with a friend. Ask: 'Why does it always come out 4?' (Let them wonder; do not explain yet.)",
+          "ref": "a6"
+        },
+        {
+          "kind": "do",
+          "title": "Number puzzles",
+          "mins": 12,
+          "do": "Do puzzles F, K, T, U and V on pages 132–137. F: find the number words eleven to twenty in the letter grid. K: choose three balls from 1, 4, 5, 7, 9, 11, 13, 15 that make 30 (4 + 11 + 15 works). T: a cloth 6 metres long is cut into one-metre pieces: 5 cuts. U: a number doubled is 18, so it is 9. V: press 10 keys to make 28 on a calculator (for example 5 + 5 + 5 + 5 + 8 =). Let your child try before you help."
+        },
+        {
+          "kind": "talk",
+          "title": "Shape and finding the way",
+          "mins": 8,
+          "do": "Read puzzle J on page 134. The wheel that makes all vehicles run is a circle. Ask: 'Why is it round?' Then puzzle N asks questions about losing the way home: ask 'What do you do to remember the way home? Do you count turns or landmarks?' Link to Chapter 7 paths and Chapter 9 directions."
+        }
+      ],
+      "need": [
+        "Textbook pages 130–137",
+        "paper and pencil",
+        "a calculator (optional)"
+      ],
+      "pages": "Pages 130–137",
+      "book": "Picture and number puzzles at the end of the chapter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What have you tried? What could you try next?\"",
+          "when": "Open page 130 and let your child choose three puzzles. Connect similar shapes with lines that do not cross, or complete a pattern.",
+          "why": "Your child learns that puzzles are about thinking and trying, not about being quick.",
+          "next": "Do not give the answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child tries the number trick on different numbers and sees that the answer is always 4."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number puzzles",
+          "mins": 12,
+          "need": "A calculator for V",
+          "why": "Your child thinks in numbers, with letters, sums, doubles and a calculator.",
+          "steps": [
+            "F: find the number words eleven to twenty in the letter grid.",
+            "K: choose three balls from 1, 4, 5, 7, 9, 11, 13, 15 that make 30 (4 + 11 + 15 works).",
+            "T: a cloth 6 metres long is cut into one-metre pieces. How many cuts? (5.)",
+            "U: a number doubled is 18. What is it? (9.)",
+            "V: press 10 keys to make 28 on a calculator, for example 5 + 5 + 5 + 5 + 8 =.",
+            "Let your child try before you help."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does the number trick always come out 4?\"",
+          "open": true,
+          "why": "Your child wonders why a trick always works, which is the start of a mathematical question.",
+          "next": "Do not explain yet. Let them wonder."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is a wheel round? What do you do to remember the way home? Do you count turns or landmarks?\"",
+          "why": "The wheel that makes all vehicles run is a circle. Your child links shape to use, and thinks about how people remember a way home, as in Chapters 7 and 9.",
+          "next": "Read puzzles J and N on page 134 together."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review data handling, do the last worksheet, and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask: 'What is a table? How do tally marks work? How do we find the most and the least? What is the difference between more than and less than?' Show a short table such as 5, 8, 3 and ask which is most, least and how many in all."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 12,
+          "do": "Do Worksheet 3. Let your child give a reason for each answer. For the write items accept any answer that has a reason.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 8,
+          "do": "Ask the check questions aloud. Let your child answer by pointing to the table or chart you made during the week."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 7,
+          "do": "Ask your child to teach a soft toy: 'How do we make a table from a survey? How do we draw a chart? What does it tell us?' Then ask the big question: 'If we only ask our friends, is the chart the truth for everyone?' Listen. Say: 'It is true for the friends we asked. For a bigger group we should ask a wider mix of people.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 123–137",
+        "the tables and charts from this week",
+        "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Review of data handling, a last worksheet and check questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a table? How do tally marks work? How do we find the most and the least? What is the difference between more than and less than?\"",
+          "why": "Your child says in their own words what they have learned about data.",
+          "next": "Show a short table such as 5, 8 and 3. Ask which is most, which is least and how many in all."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach your soft toy: How do we make a table from a survey? How do we draw a chart? What does it tell us?\"",
+          "why": "Teaching someone else shows what your child really understands.",
+          "next": "Let your child point to the table or chart you made during the week."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we only ask our friends, is the chart the truth for everyone?\"",
+          "open": true,
+          "why": "A chart is true for the friends we asked. For a bigger group we should ask a wider mix of people.",
+          "next": "Do not give an answer. Listen first."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Colours and ways to school",
+      "day": 3,
+      "sections": [
+        [
+          "A. Favourite colours",
+          [
+            {
+              "t": "mcq",
+              "p": "Red 6, green 3, blue 7, yellow 4. Which colour is liked most?",
+              "opts": [
+                "Red",
+                "Green",
+                "Blue",
+                "Yellow"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which colour is liked least?",
+              "opts": [
+                "Red",
+                "Green",
+                "Blue",
+                "Yellow"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "How many children in all like these four colours? ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Red is liked by ____ more children than green.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Yellow is liked ____ red.",
+              "opts": [
+                "more than",
+                "less than",
+                "equal to",
+                "the same as"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The children who like red or blue are ____ in all.",
+              "a": [
+                "13"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Ways to school",
+          [
+            {
+              "t": "fill",
+              "p": "On foot 8, bus 6, auto 5, bike 2, bicycle 4. The total number of students is ____.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Most students come to school ____.",
+              "opts": [
+                "by bus",
+                "on foot",
+                "by auto",
+                "by bike"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "The fewest students come ____.",
+              "opts": [
+                "on foot",
+                "by bus",
+                "by bike",
+                "by bicycle"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The bus brings ____ more students than the bike.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw one face for each student, in a row for each way of coming to school. Use the numbers above."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Games, tallies and surveys",
+      "day": 6,
+      "sections": [
+        [
+          "A. Games table",
+          [
+            {
+              "t": "mcq",
+              "p": "In a group of 35 children, 3 like gilli-danda, 9 kabaddi, 5 pithu, 7 football and 11 cricket. Which game is liked most?",
+              "opts": [
+                "Gilli-danda",
+                "Football",
+                "Kabaddi",
+                "Cricket"
+              ],
+              "a": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which game is liked least?",
+              "opts": [
+                "Gilli-danda",
+                "Pithu",
+                "Football",
+                "Kabaddi"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Pithu is liked by ____ fewer children than football.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Cricket is liked by ____ more children than kabaddi.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which game is liked more than football but less than cricket?",
+              "opts": [
+                "Gilli-danda",
+                "Pithu",
+                "Kabaddi",
+                "None"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The total number of children is ____.",
+              "a": [
+                "35"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Tally marks",
+          [
+            {
+              "t": "table",
+              "p": "Write the tally and the number for each game.",
+              "cols": [
+                "Game",
+                "Tally",
+                "Number"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Gilli-danda",
+                "Kabaddi",
+                "Pithu",
+                "Football",
+                "Cricket"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In a tally, five is made by four lines with one across. 3 bundles of five and 2 more lines make ____.",
+              "a": [
+                "17"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which counts are more than 6?",
+              "items": [
+                "3",
+                "9",
+                "5",
+                "7",
+                "11",
+                "6"
+              ],
+              "cats": [
+                "More than 6",
+                "6 or less"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Asking questions",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is the better question for a survey about favourite games?",
+              "opts": [
+                "Do you like football?",
+                "Which game do you like the best: pithu, kabaddi, football or cricket?",
+                "Is cricket good?",
+                "What do you do at home?"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "You asked only your friends in your class. Who did you leave out? Could that change the answer?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Reading data and thinking",
+      "day": 8,
+      "sections": [
+        [
+          "A. Families at home",
+          [
+            {
+              "t": "fill",
+              "p": "In a survey of families: 3 people in 4 homes, 4 people in 9 homes, 5 people in 6 homes, 6 people in 3 homes. The number of homes is ____.",
+              "a": [
+                "22"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Most families have ____ people.",
+              "opts": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Homes with more than 4 people: ____.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The people living in the 4-person homes are 4 × 9 = ____.",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is TRUE?",
+              "opts": [
+                "More homes have 3 people than 5 people",
+                "Homes with 6 people are the fewest",
+                "Homes with 4 and 5 people are equal in number",
+                "Most homes have 6 people"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "There are ____ more homes with 4 people than with 6 people.",
+              "a": [
+                "6"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Puzzles and thinking",
+          [
+            {
+              "t": "mcq",
+              "p": "A number doubled is 18. The number is ____.",
+              "opts": [
+                "8",
+                "9",
+                "10",
+                "36"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Start with 6. Double it, add 8, take away half of the total, take away 6. You get ____.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A cloth 6 metres long is cut into one-metre pieces. How many cuts?",
+              "opts": [
+                "4",
+                "5",
+                "6",
+                "7"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A friend asked only girls which game they like and said: 'Everyone likes kho-kho.' What is wrong with this?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Is a chart of your class true for your whole town? Who is missing?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a face chart for 3 people who like mango, 5 who like banana and 2 who like apple."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Tally the traffic",
+      "day": 3,
+      "question": "Which kind of vehicle passes the most in ten minutes?",
+      "need": [
+        "paper and pencil",
+        "a clock",
+        "a window or gate with traffic",
+        "an adult"
+      ],
+      "steps": [
+        "Draw a table with a row for each kind: auto, bicycle, bike, car.",
+        "Sit safely for 10 minutes.",
+        "For each one that passes, make a tally mark in its row. Make 4 lines, and cross for the fifth.",
+        "After 10 minutes count the tallies in each row. Write the number.",
+        "Which is most? Which is least? Is it the same at another time of day?"
+      ],
+      "predict": "Ask: 'Which kind will we see most? Write your guess.'",
+      "observe": "The counts show which kind of vehicle comes most often. The result changes at different times of day.",
+      "why": "A tally mark is a quick way to count as things happen, one at a time. Grouping in fives makes it easy to add up later. What we see in ten minutes is only a small piece of the day.",
+      "safety": "",
+      "time": "25 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Does the answer change?",
+      "day": 5,
+      "question": "If we ask more people, does the most liked thing change?",
+      "need": [
+        "paper and pencil",
+        "10 to 15 people to ask"
+      ],
+      "steps": [
+        "Choose a question with four choices, such as favourite vegetable.",
+        "Ask 5 people. Make a tally of their answers.",
+        "Ask 10 more people. Add their answers to the table.",
+        "Compare the first table with the full one. Is the winner the same?",
+        "Write what you notice."
+      ],
+      "predict": "Ask: 'Will the same vegetable win with 5 people and with 15?'",
+      "observe": "Sometimes the winner stays the same. Sometimes another choice takes over when more people are asked.",
+      "why": "A small group can give an odd answer by chance. More people, from different homes, give a better picture. This is why surveys try to ask many people.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Sort by colour",
+      "day": 1,
+      "mins": 12,
+      "need": [
+        "20 buttons, beads or paper bits in four colours",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Mix all of them in a heap.",
+        "Sort them into groups by colour.",
+        "Line each group up in a row.",
+        "Count each row and write the number in a table.",
+        "Say which colour is most and which is least."
+      ],
+      "outcome": "A table of colours and counts."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: bees choose a home",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Read: when a honeybee colony outgrows its hive, a swarm hangs from a branch while scout bees search for a new home.",
+        "Each scout who finds a good place comes back and dances. A better place gets a longer dance, and more bees go to look.",
+        "When enough bees are at one place, the swarm flies there together.",
+        "Ask your child: is this like voting? Do we know if bees count? (We do not know exactly how they decide.)",
+        "Draw three possible homes and show how many bees went to each."
+      ],
+      "outcome": "An understanding that bees reach a group choice in a way a little like counting votes."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: kabaddi score",
+      "day": 4,
+      "mins": 10,
+      "need": [
+        "a game to play or watch",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Choose a game of kabaddi, kho-kho or cricket.",
+        "Draw two columns, one for each team.",
+        "Make a tally mark for each point.",
+        "At the end count the tallies and say who has more and by how many."
+      ],
+      "outcome": "A tally scoreboard."
+    },
+    {
+      "id": "a4",
+      "title": "Maths in life: the vegetable stall",
+      "day": 5,
+      "mins": 8,
+      "need": [
+        "a kitchen or market stall",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Count how many of each vegetable you see.",
+        "Write them in a table.",
+        "Say which is most and which is least.",
+        "Ask the seller or your parent why."
+      ],
+      "outcome": "A table of vegetables and counts."
+    },
+    {
+      "id": "a5",
+      "title": "The grandparents project",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "paper and pencil",
+        "an adult"
+      ],
+      "steps": [
+        "Draw a table with four columns: both grandparents, only grandmother, only grandfather, no grandparents.",
+        "Ask about 10 families you know. Ask only if they are happy to tell.",
+        "Make a tally mark in the right column for each family.",
+        "Count and answer: how many families? How many with both?",
+        "Say thank you."
+      ],
+      "outcome": "A table of families and grandparents."
+    },
+    {
+      "id": "a6",
+      "title": "The number trick",
+      "day": 7,
+      "mins": 10,
+      "need": [
+        "paper and pencil"
+      ],
+      "steps": [
+        "Think of a number.",
+        "Double it.",
+        "Add 8.",
+        "Take away half of the total.",
+        "Take away the number you began with.",
+        "Compare answers with a friend."
+      ],
+      "outcome": "A trick that always gives 4."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820–1910), England",
+      "idea": "Florence Nightingale nursed soldiers in the Crimean War (1854–1856) and counted how many died. In 1858 she published coloured diagrams that showed more soldiers died of disease in hospitals than of wounds in battle.",
+      "then": "Some officials did not like being told that so many deaths could be prevented. A picture of the numbers was harder to ignore than a long report.",
+      "now": "Her ideas on clean wards and clear charts were accepted and she became the first woman member of the Royal Statistical Society in 1859. Today charts are used in every hospital and newspaper.",
+      "status": "accepted",
+      "ask": "Why can a picture of numbers be more convincing than words alone? When have you seen a chart that made you change your mind?",
+      "day": 4
+    },
+    {
+      "id": "v2",
+      "who": "Prasanta Chandra Mahalanobis (1893–1972), India",
+      "idea": "Mahalanobis started the Indian Statistical Institute in Kolkata in 1931 and helped plan large surveys in India in which a carefully chosen sample of households stands for the whole country.",
+      "then": "Counting every household was slow and costly. Using samples was a new idea in many countries in those years.",
+      "now": "Sample surveys are used all over the world. How to choose the sample fairly is still a big topic in statistics.",
+      "status": "accepted",
+      "ask": "If you wanted to know what children in your town like to eat, how would you choose whom to ask?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "Red 6, green 3, blue 7: which is most liked and which least?",
+      "a": "Blue is most liked and green least."
+    },
+    {
+      "q": "How many more children like red than green when 6 like red and 3 like green?",
+      "a": "3 more."
+    },
+    {
+      "q": "What does a tally mark show? How do we show 5?",
+      "a": "One tally mark counts one. Four lines with one across make 5."
+    },
+    {
+      "q": "Eight students come on foot and 5 by bus. Which is more, and by how many?",
+      "a": "On foot, 3 more."
+    },
+    {
+      "q": "What does one face mean in a face chart?",
+      "a": "One student, or one person, as the chart says."
+    },
+    {
+      "q": "Why is it better to ask many people than a few?",
+      "a": "A few can give an unusual answer by chance. More people give a better picture."
+    },
+    {
+      "q": "Name two things that were left out if you only asked your friends.",
+      "a": "Other children, older and younger people, other families; they may like different things."
+    }
+  ],
+  "board": "ncert",
+  "subj": "math",
+  "level": 2,
+  "day_mins": 35
 }

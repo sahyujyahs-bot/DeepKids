@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Far and Near",
   "source": "NCERT Maths Mela, Class 5, Chapter 5 (pages 57–69)",
-  "summary": "Your child chooses the right unit for different things, matches lengths in cm and m with double number lines, learns the kilometre by walking and planning a race, and meets the millimetre by measuring sprouts and small things. They convert between mm, cm, m and km, add, subtract, multiply and divide lengths, estimate heights, and meet feet and inches. The big ideas: every unit is a choice, and people agreed on standard units so that measures match.",
+  "summary": "The book teaches how to choose a unit (mm, cm, m or km) that gives a sensible number, and how to change between them with double number lines. It uses walking and counting steps, planning a race, a train route, measuring sprouts and small things, and sums with lengths.",
   "goals": [
     "By the end your child can choose the sensible unit (mm, cm, m or km) for different things.",
     "By the end your child can convert between mm, cm, m and km using multiplication or division by 10, 100 and 1,000.",
@@ -101,6 +101,57 @@
         "a ruler",
         "a measuring tape or a rope marked every 10 cm",
         "paper and pencil"
+      ],
+      "pages": "Page 57",
+      "book": "The book asks the child to pick metre or centimetre for different things, and shows a double number line.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess the unit",
+          "mins": 8,
+          "need": "A pencil, a door, a window, a bed, a cooking pot",
+          "why": "Your child learns to pick the unit that gives a sensible number, not just a correct one.",
+          "steps": [
+            "Point to things in the room and ask: \"Would you measure this in centimetres or metres?\"",
+            "Ask your child to hold their hands about 1 cm, 10 cm and 1 m apart.",
+            "Say: \"600 cm for a room is correct, but 6 m is easier to say.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The height of India Gate is written as 42. Is that metres or centimetres? How do you know?\"",
+          "why": "Your child checks whether a number looks right for the thing, which is how we choose a unit.",
+          "good": "\"Metres, because 42 cm is shorter than my ruler.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child measures real things at home and sees for themselves which unit fits which thing."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the double number line on page 57. What do you notice?\"",
+          "why": "Your child spots that 100 cm sits above 1 m and 200 cm above 2 m, before using it to match lengths.",
+          "good": "\"100 cm is above 1 m, 200 cm is above 2 m.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do equal marks on a ruler matter? What would go wrong if the marks were not equal?\"",
+          "why": "Your child understands that a ruler only works because every mark is the same size. People in the Indus Valley cities made rulers of shell and ivory with equal marks, and pieces have been found at Mohenjo-daro and Lothal. Measuring accurately is a very old skill, and it is also an Indian one.",
+          "next": "Show them a ruler and let them look closely at the fine marks."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If every builder in your town used his own foot as the unit, what would go wrong with the bricks? Why would a common ruler matter?\"",
+          "why": "Your child sees why people need to agree on a unit so that everyone's measures match. Bricks in many Harappan cities were made in the same proportions.",
+          "open": true
+        }
       ]
     },
     {
@@ -136,6 +187,75 @@
       "need": [
         "Textbook pages 57–58",
         "paper and pencil"
+      ],
+      "pages": "Pages 57–58",
+      "book": "The book uses the double number line to match cm and m, then compares lengths and works on the heights of tall statues.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the double number line",
+          "mins": 12,
+          "why": "Your child sees that centimetres and metres are two names for the same distance, and that we multiply by 100 to go from metres to centimetres.",
+          "steps": [
+            "Fill in the blanks: 100 cm = 1 m, 200 cm = 2 m, 400 cm = 4 m, 500 cm = 5 m, 700 cm = 7 m.",
+            "Ask: \"What do we multiply by to go from metres to centimetres?\" (100.)",
+            "Ask: \"Where would 250 cm be?\" (Halfway between 2 m and 3 m: 2 m 50 cm.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match saris and stoles",
+          "mins": 12,
+          "why": "Your child practises reading a length in centimetres as metres and centimetres.",
+          "steps": [
+            "Do the matching task at the top of page 58: pair each length in cm with the same length in m and cm.",
+            "Say: \"To read 540 cm, think 500 + 40, so 5 m 40 cm.\"",
+            "Ask: \"Is 404 cm the same as 4 m 4 cm or 4 m 40 cm?\" (4 m 4 cm, because 404 = 400 + 4.)",
+            "Draw the number line to check any pair you doubt."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which would you change if you had to compare 2 m 80 cm and 270 cm?\"",
+          "why": "Your child learns to change both lengths into the same unit before comparing them.",
+          "good": "\"Change 2 m 80 cm into 280 cm, then 280 is more than 270.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is 5 cm not the same as 50 cm? So which is longer, 6 m 5 cm or 6 m 50 cm?\"",
+          "why": "Your child practises the Let Us Compare task and learns not to mix up 5 cm and 50 cm.",
+          "good": "\"Both have 6 m, and 5 cm is less than 50 cm.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The world's tallest statues",
+          "mins": 11,
+          "why": "Your child chooses the right operation for each question about heights.",
+          "steps": [
+            "Look at the statues table on page 58 and read the heights aloud.",
+            "Do questions (a) to (d) together.",
+            "Ask: \"Which operation do you use for each? Why subtract for a difference and double for equal?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A length can be written as 540 cm or 5 m 40 cm. Which is the true name?\"",
+          "why": "Both names are right. People chose different units and the length stayed the same, so a unit is a choice, not a fact in the thing itself.",
+          "next": "Do not give an answer. Let your child say why both are fine."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Statue of Unity in Gujarat is in India. Why do you think people build such tall statues?\"",
+          "why": "Your child thinks about why people build huge things and what a height of this size tells us. There is no single answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -174,6 +294,60 @@
         "a long tape or a rope",
         "a pencil and paper",
         "a map of your area"
+      ],
+      "pages": "Page 59",
+      "book": "The book shows tools for long distances, introduces the kilometre, and asks the child to walk and count steps.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which would you use to measure a cricket pitch? A football ground? A road? A long tape, a laser meter or a measuring wheel?\"",
+          "why": "Your child picks a tool to suit the distance. A measuring wheel counts its turns, and one turn is a known distance.",
+          "next": "Look at the pictures on page 59 together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds their own step length and uses it to estimate real distances."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Places we have walked to",
+          "mins": 10,
+          "why": "Your child compares real distances from home and writes them in order.",
+          "steps": [
+            "Do (a) to (c) on page 59: the nearest place and the farthest place you have walked to, their distances in order, and a place 1,000 m or more away.",
+            "Ask: \"Which one did you walk by counting steps? Which one did you estimate?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "1 km and the ropes",
+          "mins": 10,
+          "why": "Your child learns that 1,000 m make 1 km and uses it to share a kilometre into equal ropes.",
+          "steps": [
+            "Say: 1,000 m = 1 km, and kilo means thousand.",
+            "Look at the rope table: how many 100 m ropes make 1 km? How many 250 m ropes? (10; 4.)",
+            "Ask: \"What other words begin with kilo?\" (kilogram, kilowatt.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A wheel can measure a road just by counting its turns. Why does that work?\"",
+          "why": "Your child understands that a repeating, known size can measure a long distance, just as their own step does.",
+          "good": "\"One turn is a known distance, so many turns add up.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Before tapes and wheels, how do you think people measured the distance between villages?\"",
+          "why": "Your child thinks about steps, travel time and landmarks as old measures, and how they can differ from person to person.",
+          "open": true
+        }
       ]
     },
     {
@@ -220,6 +394,54 @@
           "task": "Soak a handful of moong or chana seeds in water",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 60–61",
+      "book": "The book plans a 3 km race and uses a table of stations on the Vivek Express to practise differences of distance.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plans a race on a small model, which makes kilometres and half kilometres easy to see."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many water stations are there? Is the one at the finish line useful? Where is the last child?\"",
+          "why": "Your child reasons about whether a number makes sense in the real situation, and writes positions as a list."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the total distance of the Vivek Express route? Which two stations are far apart, and which are near?\"",
+          "why": "Your child reads a table of distances and finds the distance between two stations by subtracting.",
+          "next": "Do questions 1 to 5 on page 61 and ask each time: \"Which stations do you need to subtract?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child begins to measure small lengths in mm by following a sprout for four days."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think one seed grows at the same speed every day?\"",
+          "why": "Your child makes a guess about growth and keeps it to test with the sprout. Most seeds grow slowly at first and then faster, but the numbers depend on the seed and the temperature.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A train goes from one end of India to the other. How long do you think the trip takes, and why?\"",
+          "why": "Your child connects a long distance to time, and sees why the kilometre is the unit for such a trip.",
+          "open": true
+        }
       ]
     },
     {
@@ -265,6 +487,68 @@
         "thread",
         "small things to measure",
         "paper and pencil"
+      ],
+      "pages": "Pages 61–62",
+      "book": "The book introduces the millimetre, asks the child to measure and draw lines in mm, and begins the sprout record.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely at your ruler",
+          "mins": 8,
+          "why": "Your child sees that 1 cm is 10 equal parts of 1 mm, and that 1,000 mm make a metre.",
+          "steps": [
+            "Look at the ruler between 1 cm and 2 cm and count the small marks (10).",
+            "Say: \"Milli means thousandth. 1,000 mm make a metre.\"",
+            "Ask: \"How many mm in 1 cm? In 5 cm?\" (10; 50.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Measure the lines in the design on page 61. Can you write each one two ways, like 4 cm 3 mm and 43 mm?\"",
+          "why": "Your child learns to read a line in cm and mm and also in mm alone.",
+          "next": "Put the zero of the ruler at one end of each line.",
+          "good": "\"The same line has two names, like 4 cm 3 mm and 43 mm.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child measures tiny things in mm and sees why a smaller unit is useful."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw lines",
+          "mins": 10,
+          "why": "Your child draws exact lengths in mm and cm.",
+          "steps": [
+            "Draw lines of 5 cm 5 mm, 3 cm 6 mm, 8 cm 3 mm, 36 mm and 67 mm.",
+            "Ask: \"How did you draw 36 mm? Did you count 36 marks, or read 3 cm and 6 mm?\" Either is fine, and 3 cm 6 mm is faster."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the sprout (first time)",
+          "mins": 7,
+          "need": "A thread, a ruler",
+          "why": "Your child measures something living that bends, by laying a thread along it and then holding the thread to the ruler.",
+          "steps": [
+            "Take one sprouted seed from the cloth and lay a thread along its sprout.",
+            "Hold the thread to the ruler and write the length in mm.",
+            "Ask: \"What do you think it will be next time?\"",
+            "Put the others back in the damp cloth."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Scientists use even smaller units for what the eye cannot see. Why can't a ruler help there?\"",
+          "why": "Your child learns that every unit fits a size of thing, and that very small things need much smaller units.",
+          "open": true
+        }
       ]
     },
     {
@@ -302,6 +586,73 @@
         "Textbook pages 62–64",
         "a card to write the three relationships",
         "the sprout cloth and ruler"
+      ],
+      "pages": "Pages 62–64",
+      "book": "The book lists the three relationships between units and uses double number lines and conversion tasks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we multiply by to go from m to cm? From km to m? From cm to mm?\"",
+          "why": "Your child learns the three relationships and sees that changing to a smaller unit means multiplying, because there are more small units.",
+          "next": "Write them on a card. Ask: \"To change to a smaller unit, do we multiply or divide?\" (Multiply.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Double number lines",
+          "mins": 13,
+          "why": "Your child finds the multiplier first and uses it in both directions.",
+          "steps": [
+            "Do the three double number lines in task 1 on page 63.",
+            "In each line, find the multiplier: 10 for cm and mm, 100 for m and cm, 1,000 for km and m.",
+            "For each blank ask: \"Are we going from big to small or small to big?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Convert",
+          "mins": 15,
+          "why": "Your child practises changing lengths between units, including the tricky ones with a zero.",
+          "steps": [
+            "Do task 2 parts (a) to (n) on pages 63 and 64.",
+            "Try a few aloud first: 4 cm 5 mm = 45 mm; 6 m 34 cm = 634 cm; 34 km = 34,000 m; 6,870 m = 6 km 870 m.",
+            "Ask: \"How did you split the number? Which are the tricky ones?\" (Those with a zero, like 20 m 12 cm = 2,012 cm.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the sprout (second time)",
+          "mins": 3,
+          "why": "Your child keeps the measuring record going.",
+          "steps": [
+            "Measure the sprout with a thread laid along it, and write the length in mm.",
+            "Compare it with the last time you measured. Ask: \"Is it longer? What will it be next time?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why was a measure that every country could use better than the length of one king's foot?\"",
+          "why": "After the French Revolution, scientists proposed a measure for all people, and the metre was chosen as one ten-millionth of the distance from the North Pole to the equator. Your child learns that a metre was chosen by people, then checked.",
+          "next": "Do not give an answer. Let them argue both sides."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does it matter that everyone agrees on how long a metre is?\"",
+          "why": "Your child sees that a unit is a choice, and that agreement is what lets measures match across places.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Two astronomers, Delambre and Méchain, measured part of that distance on the ground from 1792 to 1798. Why is it important to tell others when we find a mistake in our own work? What might Méchain have felt?\"",
+          "why": "Your child thinks about honesty in checking work, and about how careful people can still make mistakes.",
+          "open": true
+        }
       ]
     },
     {
@@ -339,6 +690,66 @@
         "Textbook pages 64–66",
         "paper and pencil",
         "the sprout cloth and ruler"
+      ],
+      "pages": "Pages 64–66",
+      "book": "The book adds and subtracts lengths in two units, with examples of a walk and a cable.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Saji's walk",
+          "mins": 12,
+          "why": "Your child adds lengths in two units in two ways and sees that both give the same answer.",
+          "steps": [
+            "Saji walked 3 km 450 m in the morning and 4 km 650 m in the evening.",
+            "Add like units: 7 km + 1,100 m = 8 km 100 m. Or change to metres: 3,450 + 4,650 = 8,100 m.",
+            "Ask: \"Do the two ways agree? Which is easier for you?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The cable left",
+          "mins": 10,
+          "why": "Your child subtracts lengths by changing everything to one unit, or by regrouping a metre into centimetres.",
+          "steps": [
+            "A house needs 63 m of cable and the first room used 16 m 75 cm.",
+            "Change to cm: 6,300 − 1,675 = 4,625 cm = 46 m 25 cm.",
+            "Ask: \"Why do we regroup the metres into centimetres?\"",
+            "When numbers are friendly, calculate in your head."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is longer, 20 cm or 201 mm? How do you know?\"",
+          "why": "Your child learns to change both lengths into one unit before comparing.",
+          "good": "\"201 mm is 20 cm 1 mm, so it is longer by 1 mm.\"",
+          "next": "Then do tasks 1 to 4 on page 66, choosing the way you like and checking with the other if you can."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the sprout (third time)",
+          "mins": 3,
+          "why": "Your child keeps the measuring record going.",
+          "steps": [
+            "Measure the sprout with a thread laid along it, and write the length in mm.",
+            "Compare it with the last time you measured. Ask: \"Is it longer? What will it be next time?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we add metres to metres and kilometres to kilometres but not metres to kilometres?\"",
+          "why": "Your child sees that you can only add things that are counted in the same unit, an idea that comes up again with fractions and with money.",
+          "open": true
+        }
       ]
     },
     {
@@ -377,6 +788,81 @@
         "a wall or large hall for echo",
         "paper and pencil",
         "the sprout cloth and ruler"
+      ],
+      "pages": "Pages 66–67",
+      "book": "The book multiplies and divides lengths with cloth, thread and a road, and ends with a bat that finds distance by echo.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The cloth for shirts",
+          "mins": 10,
+          "why": "Your child multiplies a length in two units, and sees there are two ways to get the same answer.",
+          "steps": [
+            "1 m 80 cm of cloth for one shirt, and 20 children.",
+            "Break it up: 20 × 1 m = 20 m; 20 × 80 cm = 1,600 cm = 16 m; total 36 m.",
+            "Or change to 180 cm × 20 = 3,600 cm = 36 m. Ask: \"Which is easier?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cost of cloth",
+          "mins": 8,
+          "why": "Your child finds the cost for 1 m and uses a double number line to answer questions about other lengths.",
+          "steps": [
+            "A 5 m cloth costs ₹100, so 1 m costs 100 ÷ 5 = ₹20.",
+            "Do the double number line: 5 m, 10 m, 20 m, 40 m against ₹100, ₹200, ₹400, ₹800, and find the length for ₹2,000.",
+            "Ask: \"If the length doubles, what happens to the cost?\"",
+            "Ask: \"How can the line help when we need a length that is not in the table?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Thread and road",
+          "mins": 10,
+          "why": "Your child divides a length in two units by changing to the smaller unit.",
+          "steps": [
+            "Do tasks 3 and 4 on page 67.",
+            "Embroidery: 1 m of thread for each 50 cm of border, so 5 m = 500 cm needs 10 m of thread.",
+            "Road: 12 km 600 m in 6 days, so 12,600 m ÷ 6 = 2,100 m = 2 km 100 m each day.",
+            "Ask: \"Which would you do first, divide the km or change to m?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the sprout (fourth time)",
+          "mins": 3,
+          "why": "Your child keeps the measuring record going.",
+          "steps": [
+            "Measure the sprout with a thread laid along it, and write the length in mm.",
+            "Compare it with the last time you measured. Ask: \"Is it longer? What will it be next time?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child learns that a bat turns a time into a distance, and that scientists are still learning how the bat's brain does it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the bat using a ruler or a clock?\"",
+          "why": "Your child sees that measuring a distance by the time an echo takes uses a clock, turned into a distance.",
+          "good": "\"A clock, turned into a distance.\"",
+          "next": "Say honestly that the bat's brain does not count in numbers as we do."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a bat does this sum without numbers, is it doing maths?\"",
+          "why": "There are two views. Some say maths means using numbers and symbols, and some say any way of working out a quantity is maths. Your child thinks about what maths really is.",
+          "next": "Do not give an answer. Both views are held.",
+          "open": true
+        }
       ]
     },
     {
@@ -422,6 +908,72 @@
         "a ruler with inches",
         "pencil and a wall",
         "your sprout table"
+      ],
+      "pages": "Pages 68–69",
+      "book": "The book asks the child to estimate heights, meets feet and inches, and measure their own height.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let Us Estimate",
+          "mins": 12,
+          "why": "Your child learns to estimate a height with a reference, which is a good guess with a reason.",
+          "steps": [
+            "Estimate the height of the tallest building and tree nearby using a reference like \"one storey is about 3 m\" or \"a door is about 2 m\".",
+            "On page 68, how many door heights tall is the house and the electric pole?",
+            "Ask: \"What did you use as your reference? Is your estimate more than 5 m or less?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Inches and feet",
+          "mins": 8,
+          "need": "A ruler with inches",
+          "why": "Your child learns that 1 inch is about 2 cm 5 mm and 1 foot is 12 inches, about 30 cm.",
+          "steps": [
+            "Find the inches side of the ruler.",
+            "Ask: \"How many inches in 2 feet?\" (24.)",
+            "Ask: \"Why do some shops use feet and inches?\" (Old units still in use.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child measures a real height in cm and in feet and inches, and compares it with a parent's."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sprout results",
+          "mins": 5,
+          "why": "Your child reads their own table and finds which day showed the most growth.",
+          "steps": [
+            "Write the sprout lengths for the four measures in a table.",
+            "Ask: \"Which measure showed the most growth?\"",
+            "Ask: \"What does a plant need to grow?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Feet and inches came from other times and places. Why do you think they are still around us?\"",
+          "why": "Your child sees that units from many places and times are still used together, and that people keep using old units out of habit and custom.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you invented a unit from your own body, like a hand or a foot, what would be wrong with it?\"",
+          "why": "Your child sees that body units differ from person to person. This is why people in different places settled on a common unit.",
+          "next": "Do not give an answer. Let them test with two different hands."
+        }
       ]
     },
     {
@@ -458,6 +1010,59 @@
         "Textbook pages 57–69",
         "a ruler",
         "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has no part here. This is for the family to look back and check.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the four units we used? Which did we use for a sprout, a room, a road?\"",
+          "why": "Your child names the units and matches each to a size of thing.",
+          "good": "\"mm for the sprout, m for the room, km for the road.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which page did you like best, and why?\"",
+          "why": "Your child looks back at the sprout table, heights and step counts, and says what they enjoyed."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "why": "Your child shows they understand by teaching you how to change and add lengths.",
+          "steps": [
+            "Ask your child to teach you how to change 6 m 34 cm into cm.",
+            "Ask them to teach you how to add 3 km 450 m and 4 km 650 m.",
+            "Ask one question as a student: \"Why do we multiply by 100 here?\"",
+            "If they are stuck, ask: \"How many small units fit in one big one?\" Thank them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we have mm, cm, m and km? Why not use only one?\"",
+          "why": "Your child sees that each unit fits a size of thing, and that factors of 10, 100 and 1,000 make changing easy.",
+          "good": "\"Numbers would be too big or too small.\"",
+          "next": "People in other times used hand, foot or cubit."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you invented a unit for the length of your own step, what would you call it?\"",
+          "why": "Your child sees that every unit began as someone's choice, and gives their own.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Numbers are the same for everyone, but are units? Who chooses them?\"",
+          "why": "There are two views. One says numbers are the same everywhere, in Chennai and in London. The other says the base, the digits and the names were all chosen by people. Japan groups by ten-thousands and India by lakhs.",
+          "next": "Do not give an answer. Let your child say which view they like.",
+          "open": true
+        }
       ]
     }
   ],

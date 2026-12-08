@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Shadow Story",
   "source": "NCERT Joyful Mathematics, Class 2, Chapter 4 (pages 32–43)",
-  "summary": "Your child plays with shadows from a torch and the sun, sees how their length and size change with the light and the time of day, traces the flat faces of everyday objects, and learns the names of flat shapes with their corners and sides. They fold a paper dog from a square, make patterns by stamping, mehandi and leaf printing, and extend shape and number patterns. The big ideas: a shadow keeps part of a thing (its outline), what counts as the 'same' shape depends on where you look from, and bees use the sun's direction as a compass.",
+  "summary": "The book shows how shadows form and change with the light and the time of day. Children trace flat faces of objects, learn the names of flat shapes with their corners and sides, fold a paper dog, and make and extend patterns. Activities include shadow puppets, hide and seek with shapes, a corner game, stamping, mehandi and leaf printing.",
   "goals": [
     "By the end your child can say when a shadow forms, and that it is longest in the early morning and late afternoon and shortest around noon.",
     "By the end your child can say how a shadow changes when the torch or the object moves.",
@@ -97,6 +97,59 @@
           "task": "Cut a few thin cards and sticks for puppets",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 32–33",
+      "book": "The book shows a shadow puppet play and asks when we see shadows and when they vanish.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where is my shadow?",
+          "mins": 6,
+          "need": "A torch or phone light, a dim room",
+          "why": "Your child learns that a shadow forms when something stands between the light and the wall.",
+          "steps": [
+            "Shine the light on a wall in a dim room.",
+            "Ask your child to stand in front of the light and say what they see on the wall.",
+            "Let them wave, jump and shrink, and ask: \"Does the dark shape move when you move?\"",
+            "Ask: \"Where must the light be for the shadow to fall on the wall?\" (Behind them, so they stand between the light and the wall.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes shadows with their hands and cut-out puppets, and sees that a shadow is the shape of the thing that blocks the light."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which shapes did you use for the bird's body?\"",
+          "why": "Your child starts to see flat shapes inside everyday things.",
+          "good": "\"A circle for the body and a triangle for the beak.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do we see a shadow? When does a shadow vanish?\"",
+          "why": "Your child learns that a shadow forms when something blocks light, and goes when the light is gone or comes from everywhere.",
+          "good": "\"When something blocks the light.\" \"In the dark, or on a cloudy day.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you have a shadow at night?\"",
+          "why": "Your child learns that any light, such as a streetlight or lamp, can make a shadow, not only the sun.",
+          "good": "\"Yes, from a streetlight or a lamp.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Have you seen a puppet show? How did the puppets move on the screen?\"",
+          "when": "Togalu Gombeyaata is a puppet art of Karnataka.",
+          "why": "Your child learns that people in India told the Ramayana and Mahabharata with leather puppets and shadows on a lit cloth screen, long before films.",
+          "next": "Show them a photo of a shadow puppet from Karnataka if you can find one."
+        }
       ]
     },
     {
@@ -136,6 +189,66 @@
         "a plate, a coin, a spoon, a comb, a leaf",
         "a small toy",
         "paper and pencil"
+      ],
+      "pages": "Page 33",
+      "book": "The book asks whether a shadow's size changes when the torch moves.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that a shadow changes size and length when the torch moves closer, farther, higher or lower."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When was the shadow big? When was it small?\"",
+          "why": "Your child learns that the shadow is big when the torch is close and small when it is far.",
+          "good": "\"Big when the torch is close, small when it is far.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When the torch is low, where does the shadow go?\"",
+          "why": "Your child sees that a low light stretches the shadow long, which is the same reason shadows are long when the sun is low.",
+          "good": "\"It gets longer and stretches along the wall.\"",
+          "next": "Say: \"Light travels in straight lines. The toy blocks some of them, and the dark patch behind is the shadow.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Shape of a shadow",
+          "mins": 8,
+          "need": "A plate or coin, a torch",
+          "why": "Your child learns that the same thing can look like different shapes from different places, so being 'the same' depends on where you look from.",
+          "steps": [
+            "Hold a plate flat-face to the wall in front of the torch and ask: \"What is the shape of the shadow?\" (A circle.)",
+            "Tilt the plate slowly. The shadow becomes an oval.",
+            "Ask: \"Is it still the same plate?\" (Yes.)",
+            "Ask: \"What would a cuboid box's shadow be if light came from the top? From the side?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess the shadow",
+          "mins": 5,
+          "need": "A spoon, a comb, a leaf, a torch",
+          "why": "Your child learns that we can know a thing from its shadow without seeing it.",
+          "steps": [
+            "Cover your child's eyes and project one object on the wall.",
+            "Uncover and ask: \"What is it?\"",
+            "Swap places and let your child hold the object while you guess."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the shadow of a thing the same as the thing?\"",
+          "why": "A shadow keeps the shape but loses the colour and the inside. Your child learns that one view shows only part of a thing.",
+          "open": true,
+          "next": "Do not give an answer. Ask what the shadow tells us and what it hides."
+        }
       ]
     },
     {
@@ -183,6 +296,47 @@
           "task": "Find a sunny open patch of ground and a stick",
           "when": "morning"
         }
+      ],
+      "pages": "Page 33",
+      "book": "The book asks when shadows are long or short and when they vanish.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures a real shadow in the morning, at noon and in the evening, and sees how it changes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"At what time was the shadow longest? Shortest?\"",
+          "why": "Your child links the length of a shadow to where the sun is in the sky.",
+          "good": "\"Longest early morning and late afternoon, shortest around noon.\"",
+          "next": "Ask: \"Where was the sun at noon?\" (High in the sky.) Say: \"When the sun is low the shadow is long; when it is high the shadow is short.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a6",
+          "why": "Your child learns that honeybees use the sun like a compass, and that people are still finding out how they do it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How can a bee use the sun to know which way to fly?\"",
+          "why": "Your child thinks about direction from the sun, the same idea as the shadow of a stick.",
+          "open": true,
+          "next": "Say that scientists are still finding out how bees do it, even on cloudy days. Karl von Frisch won a Nobel Prize in 1973 for studying bee dances."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Maharaja Jai Singh built a giant shadow-clock at Jaipur. Who else made something you use but whose name you do not know? How could we remember them?\"",
+          "when": "If you can, show a photo of the Samrat Yantra at Jantar Mantar, Jaipur.",
+          "why": "Jai Singh II built large stone observatories called Jantar Mantar in Delhi, Jaipur, Ujjain, Varanasi and Mathura. The Samrat Yantra is a huge sundial using the same idea as the child's stick, but the builders who made it are mostly unnamed.",
+          "open": true,
+          "next": "Do not give an answer. Let your child name some people who make things around them."
+        }
       ]
     },
     {
@@ -222,6 +376,58 @@
         "bottle cap, eraser, leaf, matchbox, coin, sharpener",
         "pencil and crayons: red, green, yellow, blue",
         "a set square (optional)"
+      ],
+      "pages": "Pages 34–37",
+      "book": "The book asks children to trace flat faces of objects and has a story of shapes playing hide and seek.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Trace the flat faces",
+          "mins": 10,
+          "need": "Bottle cap, eraser, leaf, matchbox, sharpener, paper, pencil",
+          "why": "Your child learns that a flat face of an object has a shape, and different objects can have the same shape.",
+          "steps": [
+            "Press each object flat on paper and draw around it.",
+            "Ask: \"Which traces are the same?\"",
+            "Ask for objects that have the same trace as a bottle cap (coin, bangle, bottom of a glass).",
+            "Ask for objects that match an eraser's trace (matchbox face, book)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where would the Circle hide? Where would the Rectangle hide?\"",
+          "why": "Your child learns that each shape hides where it matches: a circle behind a clock, a rectangle behind a shoe box.",
+          "good": "\"A circle behind a clock; a rectangle behind a shoe box.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds circles, squares, rectangles and triangles around the home and names them."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you find a triangle in this room? Why are triangles so hard to find?\"",
+          "why": "Your child learns that many made things are rectangles because they fit together and stack well, and notices where triangles do appear, like roof ends.",
+          "open": true,
+          "next": "Do not give an answer. Look for a roof, a set square or a cut sandwich."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"No dosa is a perfect circle. So how do we all know what a perfect circle is?\"",
+          "why": "Your child meets an old question: we never see a perfect circle, yet we can spot a bumpy one. Thinkers have argued for over two thousand years whether a perfect circle is a real thing or an idea that minds make.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Have you ever seen a perfect one?\""
+        }
       ]
     },
     {
@@ -260,6 +466,63 @@
         "a rectangular table or mat",
         "paper and pencil",
         "a few flat objects"
+      ],
+      "pages": "Pages 38–39",
+      "book": "The book has a game about standing at corners and asks which edges are straight or curved.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child learns what a corner is by walking along an edge and stopping at the corners."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can the game be played at a round table?\"",
+          "why": "Your child learns that a round table has no corners.",
+          "good": "\"No, because a round table has no corners.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Straight and curved edges",
+          "mins": 10,
+          "why": "Your child learns to tell straight edges from curved ones and sees that some things have both.",
+          "steps": [
+            "Walk around the home and list things with straight edges (book, window, door).",
+            "List things with curved edges (plate, ball, bangle, coin).",
+            "Ask: \"Which things have both?\" (A cup with a handle, a half-moon biscuit.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count corners and sides",
+          "mins": 8,
+          "need": "A square tile, a book, a paper triangle, a coin, a leaf",
+          "why": "Your child counts corners and sides and learns that a corner is where two sides meet.",
+          "steps": [
+            "Write the five things in a table.",
+            "Count the corners and sides of each.",
+            "Ask: \"Which has corners but no curved edge? Which has neither?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do tables have corners and wheels do not? Why are school desk corners rounded?\"",
+          "why": "Your child learns that people choose edges and corners to suit the job: a wheel with corners would bump, and rounded corners keep us from getting hurt.",
+          "good": "\"A wheel with corners would bump.\" \"So we do not get hurt.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If wheels were square, what would a bus ride feel like?\"",
+          "why": "Your child uses what they know about corners to imagine why shape matters.",
+          "open": true,
+          "next": "Do not give an answer. Let them act out the bumps."
+        }
       ]
     },
     {
@@ -303,6 +566,58 @@
           "task": "Cut four squares from old paper",
           "when": "morning"
         }
+      ],
+      "pages": "Page 39",
+      "book": "The book has a paper-folding activity that turns a square into a dog.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child counts corners and edges as a square turns into a triangle and then a dog."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you fold the square sheet to get a shape with 4 sides?\"",
+          "why": "Your child learns that joining two opposite edges gives a rectangle with 4 sides and 4 corners that is smaller than the square.",
+          "good": "\"Yes, a rectangle. It has 4 corners.\"",
+          "next": "Ask what happens to the size. If they do not say 'half', say: \"It is smaller: it is half the size.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What shape do we get when we fold a square corner to corner? Why does it have 3 corners?\"",
+          "why": "Your child sees that a fold is a straight line and straight lines make the sides of a triangle.",
+          "good": "\"A triangle, because the fold makes one new side and leaves 3 corners.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sides and corners table",
+          "mins": 5,
+          "why": "Your child writes the number of sides and corners of the four shapes in one place.",
+          "steps": [
+            "Make a table for square, rectangle, triangle and circle.",
+            "Fill sides and corners: square 4 and 4, rectangle 4 and 4, triangle 3 and 3.",
+            "For the circle, write one curved edge and no corners."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can a shape have 3 sides and 4 corners? Try to draw one.\"",
+          "why": "Each time two sides meet there is one corner, so your child learns that the number of sides decides the number of corners.",
+          "open": true,
+          "next": "Let them try for a while. Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you turn a square on its corner, is it a new shape or the same shape?\"",
+          "why": "Your child learns that a shape's name comes from a rule we can check by counting, not from which way it points.",
+          "good": "\"The same, because it still has 4 equal sides and 4 corners.\""
+        }
       ]
     },
     {
@@ -343,6 +658,44 @@
         "leaves",
         "old card, scissors, string",
         "paper and pencil"
+      ],
+      "pages": "Pages 40–41",
+      "book": "The book asks children to stamp patterns, trace and decorate a hand, print with a leaf and make a wall hanging.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child makes patterns by stamping, mehandi-style drawing and leaf printing, and finds the rule that repeats."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What comes next? What is the rule?\"",
+          "when": "After the stamped row of circle, square, circle, square.",
+          "why": "Your child says the rule of a pattern and uses it to find what comes next.",
+          "good": "\"Circle, square, circle, square. Next is a circle.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does your design repeat?\"",
+          "when": "After the mehandi hand.",
+          "why": "Your child looks for repeats and matching left and right sides in their own design.",
+          "good": "They point to dots or leaves that repeat."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where have you seen patterns in mehandi or rangoli at home?\"",
+          "why": "Women in many parts of India have made mehandi patterns for centuries. Your child learns that pattern-making is a form of maths done by people at home.",
+          "next": "Ask who in the family makes them, and ask that person to show how they plan the design."
+        }
       ]
     },
     {
@@ -379,6 +732,66 @@
         "Textbook pages 42–43",
         "a number line on paper",
         "pencil, crayons"
+      ],
+      "pages": "Pages 42–43",
+      "book": "The book asks children to extend shape and letter patterns and number patterns with Kikku the rabbit.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Extend the shape patterns",
+          "mins": 10,
+          "why": "Your child says the repeating part first, then draws what comes next.",
+          "steps": [
+            "For each pattern, ask your child to say the repeating part, like \"circle, triangle, circle, triangle\".",
+            "For AB, BC, CD, say the pair moves forward one letter each time, so the next is DE.",
+            "For AA, BB, CC, DD, the next is EE.",
+            "Ask: \"How do you know?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kikku's jumps",
+          "mins": 12,
+          "why": "Your child finds how many tiles each jump skips and sees where two patterns meet.",
+          "steps": [
+            "Kikku lands on 1, 4, then 7, 10, 13, 16, 19, 22. Ask: \"How many tiles does he move each time?\" (3.)",
+            "His mother lands on 1, 6, 11, then 16, 21, 26.",
+            "Ask: \"Which tile did both land on after tile 1?\" (16.) Ask: \"Why?\"",
+            "If your child knows skip counting, say: \"Jumps of 3 and jumps of 5.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number patterns",
+          "mins": 8,
+          "why": "Your child finds what is added each time and extends the pattern.",
+          "steps": [
+            "Extend 5, 10, 15 (20, 25, 30, 35, 40).",
+            "Extend 7, 14, 21 (28, 35, 42, 49, 56).",
+            "Extend 1, 7, 13 (19, 25, 31, 37, 43).",
+            "Ask: \"What did you add each time?\" (5, 7, 6.)",
+            "Let your child make their own pattern and ask you to extend it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do patterns repeat in our home? A saree border, a rangoli, a drum beat, the days of the week?\"",
+          "why": "Your child learns that a pattern is a rule that repeats, and that once you know the rule you can say what comes a hundred steps later.",
+          "open": true,
+          "next": "Do not give an answer. Let them list as many as they can."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a pattern follows a rule, can you say what comes after 100 steps?\"",
+          "why": "Your child learns that a rule lets us know things we have not drawn yet.",
+          "open": true,
+          "next": "Try it with the days of the week: what day is it 100 days from now?"
+        }
       ]
     },
     {
@@ -417,6 +830,64 @@
         "a torch",
         "paper shapes",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The chapter closes with a review, a challenge worksheet and questions that ask the child to teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When is your shadow shortest? What shape is a coin's trace? How many corners does a triangle have? A circle?\"",
+          "why": "Your child recalls shadows, shapes and corners in a quick round.",
+          "good": "\"Around noon. A circle. 3. None.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Continue the pattern: red, red, blue, red, red, blue ...\"",
+          "why": "Your child uses the rule of a pattern to continue it.",
+          "good": "\"Red, red, blue again.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "why": "Explaining to a toy helps your child see what they truly know.",
+          "steps": [
+            "Ask your child to be the teacher for a toy.",
+            "They explain: \"Why do shadows change length in a day? How do we trace a shape? What is a corner?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A thin triangle and a wide triangle look very different. What is the same in both?\"",
+          "why": "Your child learns that a shape gets its name from a rule anyone can check: 3 straight sides and 3 corners, whatever its size or direction.",
+          "good": "\"They both have 3 sides and 3 corners.\"",
+          "next": "Say: \"Count something on each.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a square a rectangle?\"",
+          "why": "In everyday talk a rectangle has two long and two short sides, and Euclid listed square and oblong separately. Mathematicians today say a rectangle is any shape with 4 straight sides and 4 corners like a book's, so a square fits.",
+          "open": true,
+          "next": "Do not give an answer. Let them check by counting sides and corners."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does a pufferfish know it makes a circle in the sand?\"",
+          "why": "Your child thinks about whether we need a word to know something. Scientists can watch what he does but nobody has found a way to ask him.",
+          "open": true,
+          "next": "Do not give an answer. Ask if they know anything they have no word for."
+        }
       ]
     }
   ],

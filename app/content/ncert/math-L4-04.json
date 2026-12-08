@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Thousands Around Us",
   "source": "NCERT Maths Mela, Class 4, Chapter 4 (pages 39–61)",
-  "summary": "Your child writes numbers up to 1000 and beyond, using hundreds, tens and ones blocks and then tokens for thousands. They regroup ones into tens and tens into hundreds, read and write four-digit numbers with arrow cards, mark them on number lines, and compare and order them. They also see how India names large numbers (lakh and crore). The big ideas: the place of a digit gives its value, we count in tens by choice, and zero holds an empty place.",
+  "summary": "The book teaches how numbers are built from ones, tens, hundreds and thousands, and how the place of a digit gives its value. Children draw blocks, regroup, use tokens and arrow cards, mark numbers on number lines, and compare and order four-digit numbers. They also meet the Indian names lakh and crore.",
   "goals": [
     "By the end your child can write a number up to 999 from tens and ones, from words and from sums.",
     "By the end your child can say that 10 hundreds make 1000, and make 1000 in different ways.",
@@ -91,6 +91,53 @@
         "60 beans or lentils",
         "paper and pencil, coloured pencils",
         "small cups for sorting"
+      ],
+      "pages": "Pages 39–40",
+      "book": "A community lunch at a Gurudwara: write numbers said in different ways and draw them with hundred, ten and one blocks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of the biggest crowd you have been in: a wedding, a festival, a match, a langar. How many people do you think were there? How would we count so many?\"",
+          "why": "Your child sees that counting a big crowd needs groups, and that grouping in tens makes it easier.",
+          "good": "\"In groups\" or \"in tens\".",
+          "next": "Say: \"Today we meet a thousand: ten hundreds.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child turns amounts said in different ways, such as 4 tens and 7 ones, into numbers, and learns to check their own work."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw numbers with blocks",
+          "mins": 12,
+          "need": "Paper and pencil",
+          "why": "Your child sees that a number is made of hundreds, tens and ones, and that a zero means that place is empty.",
+          "steps": [
+            "Draw a flat square for a hundred, a stick for a ten and a dot for a one.",
+            "Draw 52, 145, 325 and 508.",
+            "Ask: \"Which number is the biggest? Which is the smallest?\"",
+            "Ask: \"Why are there no sticks in 508?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which way of saying a number was easiest, and which was trickiest? How did you decide?\"",
+          "why": "Your child learns that one amount can be said many ways, such as 'ten more than 312' or '7 tens and 4 ones'.",
+          "next": "If stuck, use beans: 7 tens is 7 groups of ten."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we were counting 1000 people at a langar, how could we be sure we did not miss anyone?\"",
+          "why": "Your child thinks about how real people count large crowds, by grouping, tallying and checking.",
+          "open": true,
+          "next": "Let them suggest ways. Do not give one answer."
+        }
       ]
     },
     {
@@ -127,6 +174,66 @@
         "Textbook pages 41–42",
         "paper slips for digit cards",
         "pencil and ruler"
+      ],
+      "pages": "Pages 41–42",
+      "book": "Make three-digit numbers from given digits, put them on a number line and fill in missing numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Numbers from 3 and 7",
+          "mins": 10,
+          "need": "Two small papers marked 3 and 7",
+          "why": "Your child learns to list all the possibilities in order and to know when none are missing.",
+          "steps": [
+            "Make every 3-digit number using only the digits 3 and 7. Digits can repeat.",
+            "Ask: \"How many did you make? How do you know you have all of them?\"",
+            "There are eight: each of the three places can be 3 or 7.",
+            "Circle the smallest and cross out the largest."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Digits 3, 5, 0 and 8 below 550",
+          "mins": 12,
+          "why": "Your child learns that the first digit decides the size of a number and that a number cannot start with zero.",
+          "steps": [
+            "Make six 3-digit numbers from 3, 5, 0 and 8, all less than 550. Digits can repeat.",
+            "Ask: \"Why can the first digit not be 8? Why not 0?\"",
+            "Mark your numbers on a line from 200 to 600.",
+            "Ask: \"Which is nearest to 500?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you tell if a number pattern goes up by 1, by 10 or by 100?\"",
+          "when": "While filling missing numbers.",
+          "why": "Your child learns to look at which digit changes to tell the size of the step.",
+          "good": "\"The ones digit changes for 1, the tens digit for 10, the hundreds digit for 100.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number detectives",
+          "mins": 9,
+          "why": "Your child uses place value as a code to find a number from clues.",
+          "steps": [
+            "Say: \"It has 3 digits, the tens digit is 0, the hundreds digit is 6, the ones digit is 2 more than the hundreds digit.\" The answer is 608.",
+            "Make up 3 clues of your own and let your child guess.",
+            "Swap roles.",
+            "Ask: \"Which clue helped most?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A number is like a secret code. Where does a digit get its worth from?\"",
+          "why": "Your child begins to see that the same digit is worth different amounts depending on where it sits.",
+          "good": "\"From its place.\"",
+          "next": "Show 6 in 600 and 6 in 60."
+        }
       ]
     },
     {
@@ -172,6 +279,50 @@
           "task": "Gather about 1000 beans or paper squares in a bowl",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 42–44",
+      "book": "Count one more than 999 using the chart to 1100, and make a thousand yourself.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What number comes after 999?\"",
+          "why": "Your child learns that after 999 the numbers go to 1000, and keep going with the same ten symbols.",
+          "good": "\"One thousand.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child feels how big a thousand is by making it from tens and hundreds. They see that 10 tens make 100 and 10 hundreds make 1000."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many? Choose the range",
+          "mins": 10,
+          "why": "Your child practises estimating big counts and giving reasons.",
+          "steps": [
+            "Pick things such as children in your village, books in a classroom, leaves on a tree, steps to school, ants in an anthill.",
+            "For each, choose a range: 2 to 5, 10 to 50, 50 to 100, 100 to 200, 200 to 500, 500 to 1000, or more than 1000.",
+            "Ask for their reasons.",
+            "Find 3 things at home that are more than 1000."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child learns that a honeybee colony can hold tens of thousands of bees, and that scientists estimate big counts by counting a small part and scaling up."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there one right answer for how many leaves are on a tree?\"",
+          "why": "Your child learns that some counts have one exact answer and some are only estimates, and both are useful.",
+          "open": true,
+          "next": "Let them argue it. Do not give an answer."
+        }
       ]
     },
     {
@@ -210,6 +361,65 @@
         "Textbook page 45",
         "paper and pencil",
         "household objects with numbers: receipts, bills, books"
+      ],
+      "pages": "Page 45",
+      "book": "Real thousands in India: the Thousand Pillars Temple, the rhinoceros, and facts about the country. Then the Indian names lakh and crore.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which number on the page is the biggest? Which is a thousand? Which is a lakh?\"",
+          "why": "Your child learns that a lakh is a hundred thousand and sees how big it is next to a thousand."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds large numbers around the house and reads them aloud the Indian way."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some numbers count things, like pages. Some only name things, like a ticket number. Which are which on your list?\"",
+          "why": "Your child learns that numbers are used for counting and also as labels.",
+          "next": "Sort the list into two piles."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is saving the rhinoceros a counting problem?\"",
+          "why": "Your child learns that to know if an animal is safe, people must count how many are left.",
+          "next": "The Indian rhinoceros was once down to about 200 and is now about 4000."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Read big numbers two ways",
+          "mins": 10,
+          "why": "Your child learns that the Indian way (lakh, crore) and the international way (million) cut the same number into different groups of words.",
+          "steps": [
+            "Write 1234567.",
+            "Read it the Indian way: twelve lakh thirty-four thousand five hundred sixty-seven.",
+            "Read it the international way: one million, two hundred thirty-four thousand, five hundred sixty-seven.",
+            "Say that the number is the same. Only the way of grouping the words differs. The words lakh and crore come from Sanskrit."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is one way of reading big numbers better than the other? What helps you read a big number quickly?\"",
+          "why": "Your child weighs two real systems, one that groups in twos after the thousands and one that groups in threes.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we count in tens? Would people with eight fingers count differently?\"",
+          "why": "Your child learns that ten was a choice, probably from our ten fingers. The Maya counted in twenties, and the Babylonians in sixties, which is why we still have 60 minutes in an hour.",
+          "open": true,
+          "next": "Nobody can check why ten was chosen, so let them guess."
+        }
       ]
     },
     {
@@ -248,6 +458,74 @@
         "bags of ten and hundred from Day 3",
         "paper and pencil",
         "play money"
+      ],
+      "pages": "Pages 46–47",
+      "book": "Blocks that show 10 ones, 10 tens and 10 hundreds, then breaking one thousand into parts.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ten bags of ten",
+          "mins": 10,
+          "need": "Bagged tens and hundreds from making a thousand",
+          "why": "Your child sees with their own hands that 10 ones make 1 ten, 10 tens make 1 hundred and 10 hundreds make 1 thousand.",
+          "steps": [
+            "Show ten bags of ten making a hundred.",
+            "Show ten hundreds making a thousand.",
+            "Say each out loud."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Break up one thousand",
+          "mins": 15,
+          "why": "Your child finds pairs that make 1000, which is the skill behind giving change.",
+          "steps": [
+            "Ask: \"900 and how many more make 1000?\" Try 800, 850 and 760.",
+            "Ask: \"1000 minus 600 is what?\"",
+            "Use a number line from 0 to 1000 with jumps of 100, then 10.",
+            "Ask: \"What happens to the missing part when the number goes up?\" It goes down."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shop with a thousand rupees",
+          "mins": 8,
+          "need": "Play money",
+          "why": "Your child uses 1000 as a whole to find change, as people do in real shops.",
+          "steps": [
+            "Your child has Rs 1000. Rice costs Rs 600, oil Rs 150, dal Rs 240.",
+            "Ask: \"Can you buy the oil and the dal? How much is left?\" (390 spent, 610 left)",
+            "Ask: \"Can you buy all three?\" (990, so Rs 10 left)",
+            "Ask: \"How did you find the change?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A thousand is one big cube, and it is also ten flats. Is it one thing or many things?\"",
+          "why": "Your child sees that a number can be one whole and also made of parts, and both are true.",
+          "open": true,
+          "next": "Do not give an answer. Let them hold the blocks or bags."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Who made the blocks?",
+          "mins": 5,
+          "why": "Your child learns that Zoltan Dienes, a Hungarian mathematician and teacher, made these blocks to help children see place value, and that ideas in maths come from people.",
+          "steps": [
+            "Tell them the blocks are named after Zoltan Dienes.",
+            "Ask: \"What would you invent to help a child see a number?\""
+          ]
+        }
       ]
     },
     {
@@ -292,6 +570,79 @@
         "beans, small cups",
         "paper and pencil",
         "play money"
+      ],
+      "pages": "Pages 48–50",
+      "book": "Circle groups of ten and ten tens, then regroup ones into tens and tens into hundreds.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Circle the groups",
+          "mins": 10,
+          "need": "Beans or drawn dots",
+          "why": "Your child learns to circle groups of ten ones and ten tens, then write the number they make.",
+          "steps": [
+            "Circle as many groups of 10 as you can and write the number.",
+            "Example: 3 tens and 4 ones is 34. 2 hundreds, 5 tens and 0 ones is 250.",
+            "Ask: \"Which digit is worth the most?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Regroup with beans",
+          "mins": 13,
+          "need": "Beans",
+          "why": "Your child learns that ten ones are swapped for one ten, and ten tens for one hundred.",
+          "steps": [
+            "14 ones is 1 ten and 4 ones: 14.",
+            "1 ten and 27 ones is 37.",
+            "10 tens and 6 ones is 106.",
+            "11 tens and 14 ones is 124.",
+            "Ask: \"When do we swap ten ones for one ten?\" (When there are ten or more.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let us solve",
+          "mins": 8,
+          "why": "Your child practises regrouping with bigger numbers.",
+          "steps": [
+            "Try 35 tens (350), 86 tens (860), 15 tens and 23 ones (173), 34 tens and 12 ones (352), 2 hundreds, 13 tens and 7 ones (337).",
+            "Give 3 and keep the rest for later.",
+            "If stuck, draw blocks.",
+            "Say: \"It is like changing ten Rs 1 coins for a Rs 10 note.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would happen if 106 was written without the zero?\"",
+          "why": "Your child learns that zero holds an empty place, so 106 is not 16 or 160.",
+          "good": "\"It would be 16, a very different number.\"",
+          "next": "Ask: \"What other things need an empty seat to keep order?\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Aryabhata and the places",
+          "mins": 8,
+          "why": "Your child learns that Aryabhata, a mathematician and astronomer who lived near modern Patna, gave names to the places in a number (eka, dasha, shata, sahasra) in his book of 499 CE and said each is ten times the one before.",
+          "steps": [
+            "Write eka, dasha, shata, sahasra with 1, 10, 100, 1000 beside them.",
+            "Say that each place is ten times the one before.",
+            "Say that the Babylonians and the Maya also marked empty places, and historians still discuss who did what first."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aryabhata said each place is ten times the one before. What would change if each place were twice the one before? Try writing 5 that way.\"",
+          "why": "Your child sees that the rule for places is a choice, and that a different rule would write numbers differently.",
+          "open": true,
+          "next": "Do not give an answer. Let them try."
+        }
       ]
     },
     {
@@ -333,6 +684,63 @@
         {
           "task": "Cut 12 paper circles and mark them 1, 10, 100, 1000 (3 each)",
           "when": "night before"
+        }
+      ],
+      "pages": "Pages 51–54",
+      "book": "Tokens for ones, tens, hundreds and thousands, a table with Th H T O columns, and counting forwards and backwards.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make and read tokens",
+          "mins": 10,
+          "need": "Paper circles marked 1, 10, 100, 1000",
+          "why": "Your child learns that the thousands place is the fourth place from the right.",
+          "steps": [
+            "Make 1001, 1100, 1010 and 1111 with the tokens.",
+            "Read each aloud.",
+            "Ask: \"Where is the zero in each?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the table",
+          "mins": 15,
+          "why": "Your child writes the digits, the number, its expanded form and its name.",
+          "steps": [
+            "Example: 1038 is 1000 + 30 + 8, one thousand thirty-eight.",
+            "Example: 3019 is 3000 + 0 + 10 + 9.",
+            "Do 3 together and 3 alone.",
+            "If they write 1038 as 138, show the 4 places with tokens."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count forwards and backwards",
+          "mins": 10,
+          "why": "Your child learns how numbers change when the ones, tens or hundreds roll over.",
+          "steps": [
+            "Count on from 1027, 2008, 4892 and 8002.",
+            "Ask: \"What comes after 1099? After 1999? After 9999?\" (1100, 2000, 10000)",
+            "Ask: \"Why does the thousands digit change after 999?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many different symbols did we use to write 8003? How many numbers can ten symbols write?\"",
+          "why": "Your child learns that ten symbols can write any number because the place tells the value.",
+          "good": "\"As many as we like.\"",
+          "next": "Show 8 in 8003 and in 3008."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if place meant nothing, as in tally marks? How long would 8003 be?\"",
+          "why": "Your child sees why the place-value idea, developed over many centuries and spread from India to the world, is so clever.",
+          "good": "\"8003 marks.\""
         }
       ]
     },
@@ -377,6 +785,59 @@
         {
           "task": "Cut four paper strips and a card with slits for the place value slider",
           "when": "night before"
+        }
+      ],
+      "pages": "Pages 54–55",
+      "book": "Make a place value slider, find mistakes, and put four-digit numbers on number lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sees which places change when a number goes up or down by 1, 10 or 100."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spot the mistake",
+          "mins": 10,
+          "why": "Your child learns to find and explain a place-value mistake.",
+          "steps": [
+            "Ram wrote 7 thousand 0 hundreds 2 tens 4 ones as 724. Is that right? (No: 7024.)",
+            "Richa wrote 5 thousand 6 hundreds 0 tens 3 ones as 563. (No: 5603.)",
+            "Ask: \"What went missing? Which place was skipped?\"",
+            "Ask your child to explain to you how to avoid it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Between 2226 and 3226",
+          "mins": 10,
+          "why": "Your child learns to check the thousands digit first, then mark numbers on a line.",
+          "steps": [
+            "Which are between 2226 and 3226: 3316, 3236, 2236, 2216, 3126, 3216? (2236, 3126 and 3216)",
+            "Mark 1043, 1069 and 1084 on a line from 1000 to 1100.",
+            "Ask: \"Where is 1043 compared with 1040?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "More number lines",
+          "mins": 10,
+          "why": "Your child learns to estimate where a number sits between two marks.",
+          "steps": [
+            "Mark 2025, 2080, 2175, 2245, 2295 on a line from 2000 to 2500.",
+            "Ask: \"How do you decide where to put 2175?\" (Between 2100 and 2200, a little over halfway.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is saying 'I made a mistake and here is why' a real part of maths?\"",
+          "why": "Your child learns that finding and explaining a mistake is how mathematicians improve their work.",
+          "open": true
         }
       ]
     },
@@ -423,6 +884,52 @@
           "task": "Cut out arrow cards: ones 1 to 9, tens 10 to 90, hundreds 100 to 900, thousands 1000 to 9000",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 56–57",
+      "book": "Arrow cards to build and read four-digit numbers, a number grid, and token puzzles.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child builds four-digit numbers from cards and reads them aloud correctly."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find me!",
+          "mins": 10,
+          "why": "Your child reads four-digit numbers correctly in words.",
+          "steps": [
+            "Find 3782, two thousand five hundred seventy-six, a number with all digits the same, and a number between 5000 and 5200.",
+            "If they say \"three seven eight two\", show with cards: three thousand seven hundred eighty-two."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Token puzzles",
+          "mins": 8,
+          "why": "Your child regroups mixed tokens into one number.",
+          "steps": [
+            "6 tens and 22 ones is 82. 3 hundreds, 14 tens and 8 ones is 448.",
+            "1 thousand, 5 hundreds, 10 tens and 17 ones is 1617.",
+            "Ask: \"Which is bigger, 30 or 300? 6000 or 600?\"",
+            "Ask: \"Why is 2 hundreds more than 9 tens?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which card is missing when you make 4085? Why?\"",
+          "why": "Your child learns that a zero means no card is used for that place.",
+          "good": "\"No hundreds card, because the hundreds are zero.\""
+        }
       ]
     },
     {
@@ -460,6 +967,62 @@
         "paper and pencil",
         "number cards",
         "a map of India (optional)"
+      ],
+      "pages": "Pages 58–60",
+      "book": "Compare and order four-digit numbers by looking at the places from the left, using plates, prices, runs and mountains.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 3012 or 3102? Which place decided?\"",
+          "why": "Your child learns to compare from the left, biggest place first.",
+          "good": "\"The hundreds place.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare and order",
+          "mins": 14,
+          "why": "Your child practises comparing and ordering with < and >.",
+          "steps": [
+            "Compare 2190 and 2910, 7087 and 7088, 1009 and 9001, 982 and 1024.",
+            "Order Rs 1986, Rs 1099 and Rs 1899 from smallest.",
+            "Ask: \"How do you decide when the thousands digit is the same?\" (Look at the next place.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mountains and expressions",
+          "mins": 12,
+          "why": "Your child orders real heights and compares sums using place value.",
+          "steps": [
+            "Order from highest: K2 (8611), Kangchenjunga (8586), Nanda Devi (7816), Chaukhamba I (7138), Mullayanagiri (1930), Kalsubai (1646), Bailadila (1276).",
+            "Compare 2 tens + 4 thousands + 3 hundreds with 2043. (4320 is bigger.)",
+            "Fill missing digits. There are many right answers."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"3102 and 3012 have the same digits. Why are they different numbers? What is the biggest number you can make from 1, 0, 3 and 2? The smallest 4-digit number?\"",
+          "why": "Your child learns that the place of a digit tells its worth.",
+          "good": "3210 is the biggest and 1023 is the smallest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The mountain heights are real. Which is the highest in Karnataka? Which is on the border of India and Nepal?\"",
+          "why": "Your child connects numbers to real places: Mullayanagiri is the highest in Karnataka, and Kangchenjunga is on the border of India and Nepal.",
+          "next": "Find them on a map."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A digit in the thousands place is worth ten times the same digit in the hundreds place. Why?\"",
+          "why": "Your child learns that each place is ten times the one to its right.",
+          "next": "Use blocks to show it."
+        }
       ]
     },
     {
@@ -498,6 +1061,59 @@
         "Textbook pages 39–61",
         "arrow cards and tokens",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Count all numbers from four digits, review, and teach it back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child learns to list in a system to count without missing any."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Challenge: 99 numbers",
+          "mins": 5,
+          "why": "Your child uses patterns to count large sets.",
+          "steps": [
+            "Ask: \"How many numbers are between 700 and 800?\" (99)",
+            "Ask: \"How many between 7000 and 8000?\" (999)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "A soft toy",
+          "why": "Your child checks their own understanding by teaching.",
+          "steps": [
+            "Ask them to teach the toy: What is a thousand? How do you write 4085? Which is bigger, 3012 or 3102?",
+            "If an answer is wrong, ask: \"Show me with the cards.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we write numbers with only ten symbols? Who decided that the place of a digit tells its value?\"",
+          "why": "Your child learns that this idea was developed over many centuries, with India central to it, and that nobody can name one inventor.",
+          "open": true,
+          "next": "Do not give a single name."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would a number system look like with eight fingers?\"",
+          "why": "Your child learns that the base of ten is a choice, not a law.",
+          "open": true
+        }
       ]
     }
   ],

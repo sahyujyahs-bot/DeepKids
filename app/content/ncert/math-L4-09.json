@@ -1,887 +1,1477 @@
 {
- "key": "ncert|math|4|9",
- "board": "ncert",
- "subj": "math",
- "level": 4,
- "n": 9,
- "title": "Equal Groups",
- "source": "NCERT Maths Mela, Class 4, Chapter 9 (pages 128–148)",
- "summary": "Your child follows animals jumping in equal steps to find multiples and the numbers two animals share, then writes multiplication statements for equal groups and arrays. They multiply 2-digit and 3-digit numbers by splitting them into tens and hundreds, divide by taking away groups, and look for patterns in the chart and in division by 10 and 100. The big ideas: multiplying and dividing are two sides of equal groups, and a pattern that holds for every number is stronger than one that holds only sometimes.",
- "goals": [
-  "By the end your child can list multiples of 3, 4, 6 and 8 and find common multiples of two numbers.",
-  "By the end your child can write a multiplication statement for equal groups or rows and columns and say what each number means.",
-  "By the end your child can multiply a 2-digit or 3-digit number by a 1-digit number by splitting it into tens, hundreds and ones.",
-  "By the end your child can divide by taking away groups and say what the remainder is.",
-  "By the end your child can use patterns such as '6 × 8 = 48, so 60 × 8 = 480' and say which statements are always, sometimes or never true."
- ],
- "words": [
-  [
-   "multiple",
-   "a number we land on when we jump in equal steps: 3, 6, 9 are multiples of 3"
+  "key": "ncert|math|4|9",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 9,
+  "title": "Equal Groups",
+  "source": "NCERT Maths Mela, Class 4, Chapter 9 (pages 128–148)",
+  "summary": "The book has animals hop in equal steps along a number line to find multiples, and the numbers two animals both land on. It then uses petals, plants and cupcakes to write multiplication for equal groups and rows and columns, multiplies by splitting numbers into hundreds, tens and ones, divides by taking away groups, and looks for patterns in the chart and in dividing by 10 and 100.",
+  "goals": [
+    "By the end your child can list multiples of 3, 4, 6 and 8 and find common multiples of two numbers.",
+    "By the end your child can write a multiplication statement for equal groups or rows and columns and say what each number means.",
+    "By the end your child can multiply a 2-digit or 3-digit number by a 1-digit number by splitting it into tens, hundreds and ones.",
+    "By the end your child can divide by taking away groups and say what the remainder is.",
+    "By the end your child can use patterns such as '6 × 8 = 48, so 60 × 8 = 480' and say which statements are always, sometimes or never true."
   ],
-  [
-   "common multiple",
-   "a number that is a multiple of two or more numbers"
-  ],
-  [
-   "multiplication statement",
-   "a way of writing equal groups, like 12 × 3 = 36"
-  ],
-  [
-   "product",
-   "the answer to a multiplication"
-  ],
-  [
-   "array",
-   "things arranged in equal rows and columns"
-  ],
-  [
-   "double",
-   "two times a number"
-  ],
-  [
-   "division",
-   "sharing into equal groups, or finding how many groups"
-  ],
-  [
-   "remainder",
-   "what is left over when the groups will not come out even"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Animal jumps: multiples",
-   "goal": "Hop along a number line to see multiples of 3, 4, 6 and 8, and find which numbers an animal lands on (pages 128 and 129).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Hop on the stairs",
-     "mins": 6,
-     "do": "Ask your child to climb the stairs, or hop on a line of floor tiles, taking 2 steps at a time, saying the number each time they land: 2, 4, 6, 8. Ask 'What are we counting?' Say 'The numbers you land on when you jump in equal steps are called multiples. These are multiples of 2.' Do it once with 3 steps."
-    },
-    {
-     "kind": "do",
-     "title": "Chalk number line from 0 to 60",
-     "mins": 14,
-     "do": "Draw a long number line on the floor with chalk, or use a strip of paper with the numbers 0 to 60 written about a hand apart. Let your child hop by 3s like the frog: 3, 6, 9, 12, 15, 18. Mark each landing with a bean. Ask 'Will the frog touch 67? How do you know?' (Counting by 3: 66 then 69, so no. Another clue: 67 is one more than 66.) Then hop by 4s with pebbles like the squirrel. Ask 'How many jumps to reach 60?' (15 jumps.)"
-    },
-    {
-     "kind": "read",
-     "title": "Frog, squirrel, rabbit and kangaroo (pages 128–129)",
-     "mins": 15,
-     "do": "Open page 128. Read problems 1 and 2 aloud. Let your child fill the blanks: the frog touches 3, 6, 9, 12, 15, 18...; the squirrel touches 4, 8, 12, 16... Say 'These are multiples of 3 and multiples of 4.' Then page 129, problem 3: the rabbit jumps 6. Ask 'What is the smallest 3-digit number the rabbit lands on?' (102: 6 times 17. Let your child count in sixes up from 96, or work out 100 divided by 6 is 16 and some left, so 17 jumps.) How many jumps? (17) Problem 4: the kangaroo jumps 8. Good answers: 8, 16, 24, 32, 40, 48..."
-    },
-    {
-     "kind": "talk",
-     "title": "Which numbers do two animals share?",
-     "mins": 10,
-     "do": "Problem 4 asks 'Are there numbers that both the rabbit and the kangaroo will touch?' Let your child list the rabbit's numbers (6, 12, 18, 24, 30, 36, 42, 48) and the kangaroo's (8, 16, 24, 32, 40, 48) and circle the same ones: 24 and 48. Do not name them yet; tomorrow we meet the name 'common multiples'. Ask 'Why do you think the rabbit and kangaroo meet at 24?' If stuck, ask 'How many 6s make 24? How many 8s?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 128–129",
-    "chalk or a strip of paper with numbers 0 to 60",
-    "beans and pebbles",
-    "pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Common multiples: who meets whom?",
-   "goal": "Discover where two hoppers land together and what the numbers have in common (pages 129 and 130).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Jumps to 48 and 60 (pages 129–130)",
-     "mins": 10,
-     "do": "Page 129, problem 5: to reach 48 how many times did the rabbit jump? (8.) The kangaroo? (6.) Problem 6: to reach 60, how many times did the frog jump (20) and the rabbit (10)? Ask 'What do you notice? When the jump is twice as long, what happens to the number of jumps?' (Half as many jumps.) Say that '60 is a multiple of 3 and of 6' and write 3 × 20 = 60, 6 × 10 = 60."
-    },
-    {
-     "kind": "exp",
-     "title": "Two hoppers on the number line",
-     "mins": 20,
-     "do": "Do Experiment e1 with the chalk line. Let your child hop by 3 and place a bean at every landing; then you hop by 4 and place a pebble. Find the places that have both. Then repeat with 6 and 8. Discuss the book's 'Common Multiples' box on page 130: 'A few common multiples of 3 and 4 are ___' (12, 24, 36, 48, 60) and 'of 6 and 8' (24, 48, 72).",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Cat and rat (page 130, problem 7)",
-     "mins": 10,
-     "do": "Read problem 7. The cat is on 6 and jumps 3 steps at a time. The rat is on 12 and jumps 2 at a time. Let your child write both lists side by side: cat 6, 9, 12, 15, 18, 21, 24; rat 12, 14, 16, 18, 20, 22, 24. Ask 'Where do they land on the same number?' (Both pass 18, but the cat gets there after 4 jumps and the rat after 3, so they are not there together.) The cat catches the rat only if both stand on the same number after the same number of jumps. After n jumps the cat is on 6 + 3 × n and the rat on 12 + 2 × n. Let your child try n = 1, 2, 3 and so on: after 6 jumps the cat is on 24 and the rat is on 24. So yes, the cat catches the rat, at 24. Say that reading a problem carefully (same number, same time) is part of maths."
-    },
-    {
-     "kind": "talk",
-     "title": "The same, but at the same time?",
-     "mins": 5,
-     "do": "Ask 'Why was 18 not the catch?' Listen for: 'they are not there at the same time'. Ask 'What if the rat jumped 4 steps instead? Would the cat ever catch it?' (Cat 6 + 3n, rat 12 + 4n: the rat runs away faster, so never.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 129–130",
-    "chalk number line from day 1",
-    "beans and pebbles of two colours",
-    "pencil and paper"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Gulabo's garden: equal groups",
-   "goal": "Write a multiplication statement for equal groups and see that division undoes it (pages 131 and 132).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Lilies and hibiscus (page 131)",
-     "mins": 12,
-     "do": "Open page 131. Read problem 1: each lily has 3 petals; how many petals in 12 lilies? Ask your child how they would work it out. Show the way in the book: 10 lilies have 10 × 3 = 30 petals, 2 lilies have 2 × 3 = 6, so 12 lilies have 36. Then read the boxed statement '12 × 3 = 36': 12 is the number of groups, 3 is the group size, 36 is the product. Say that this is a rule people agreed on: the first number says how many groups. Someone else might write 3 × 12; the answer is the same, but it tells a different story. Problem 2: a hibiscus has 5 petals; 80 petals; how many flowers? 5 petals is 1 flower, 10 petals 2, 50 petals 10. So 80 petals is 16 flowers (80 ÷ 5). Ask 'What did we do to 80?' (We took away groups of 5.)"
-    },
-    {
-     "kind": "do",
-     "title": "Rows and columns: saplings and strawberries (page 132)",
-     "mins": 13,
-     "do": "Page 132, problems 3 and 4. Look at the picture of marigold saplings in a box: count the rows and the number in each row, then write the multiplication statement. Ask 'Is it the same if we count by columns?' Do the strawberry boxes: columns times boxes in each column. Each time ask your child to write the statement and say it as a story: '4 rows of 6 plants, so 4 × 6.' If stuck, put real beans in rows on a plate."
-    },
-    {
-     "kind": "act",
-     "title": "Arrays on a plate",
-     "mins": 8,
-     "do": "Give your child 12 beans. Ask them to arrange them in equal rows in as many ways as they can: 1 × 12, 2 × 6, 3 × 4, 4 × 3, 6 × 2, 12 × 1. Draw each on paper. Ask 'Can you make 5 equal rows with 12? Why not?' (12 is not a multiple of 5.)"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: multiples and groups (core)",
-     "mins": 12,
-     "do": "Do Worksheet 1. Read the items aloud. Let your child use the number line or beans if they want. Praise each time they explain how they got the answer in a sentence.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 131–132",
-    "12 beans",
-    "a plate",
-    "pencil and paper"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Arrays: cupcakes and the doubling magic",
-   "goal": "Use rows and columns to see multiplication, meet doubling, and find arrays at home (pages 132 to 134).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Radha's cupcakes (pages 132–133)",
-     "mins": 12,
-     "do": "Open page 132, problem 5, and read it aloud. One tray holds 18 cupcakes (the picture shows the rows and columns). Ask 'If there are two trays in the oven at once, how many cupcakes?' (36.) Problem 5c: 108 cupcakes in all; how many trays of 18? (108 ÷ 18 = 6.) Let your child check by 6 × 18: 6 × 10 = 60, 6 × 8 = 48, 60 + 48 = 108. Then 5d on page 133: a square tray with 36 mini cupcakes (6 columns of 6; 6 × 6 = 36). Last, 'Find different ways of arranging 36, 8, 12 and 24 in rows and columns': let them do them on paper and keep the answers."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: arrays in our home",
-     "mins": 15,
-     "do": "Do Activity a1. Walk round the house and the street and find arrays: an idli stand, an egg tray, floor tiles, window grills, a calendar, a sheet of stamps. Write each as rows times columns.",
-     "ref": "a1"
-    },
-    {
-     "kind": "read",
-     "title": "The doubling magic (page 134)",
-     "mins": 12,
-     "do": "Read the little poem and the picture on page 134 yourself, then describe it in your own words: the magician Anvi doubles the number of flowers. Fill in the doubling table: where the number before the magic is given, double it (23 becomes 46, 51 becomes 102, 95 becomes 190, 150 becomes 300, 199 becomes 398, 425 becomes 850); where only the number after is given, halve it to find the number before (for example, if 46 flowers came out, there were 23). Then the doubles of 32 (64), 14 (28), 26 (52), 17 (34), 39 (78) and 45 (90). Ask 'What do you notice about the last digit of every double?' (It is always 0, 2, 4, 6 or 8: doubles are even.) Ask 'Can doubling ever end in 3, 5, 7, 9?' (No.) The book's questions on ones digits: 28 (6), 56 (2), 45 (0), 17 (4)."
-    },
-    {
-     "kind": "talk",
-     "title": "Why is a double always even?",
-     "mins": 6,
-     "do": "Ask 'If you have 17 and you double it you get two groups of 17. Why can you always share it into two equal groups?' Good answer: 'because there are two equal groups already'. Say that this is true for every number, a rule that holds for all numbers, not just the ones we tried."
-    }
-   ],
-   "need": [
-    "Textbook pages 132–134",
-    "an idli stand or egg tray if available",
-    "paper and pencil",
-    "a tape measure or ruler (optional)"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "The multiplication chart and cicadas",
-   "goal": "Colour a 10 by 10 chart and look for patterns, then meet an insect with a very long cycle (pages 135 and 136).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Fill the chart (page 135)",
-     "mins": 14,
-     "do": "Draw or use the 10 by 10 multiplication chart on page 135. Your child fills each square by multiplying the row number by the column number. Many squares they will know; others they work out. Ask 'What do you notice about the numbers in green?' If the green squares run down the diagonal, they are 1, 4, 9, 16, 25, 36, 49, 64, 81, 100: each is a number multiplied by itself. Look at the picture and tell your child what you see. If they do not notice that row 7 and column 7 are the same list, ask them to read both aloud. Then ask 'Why is row 7 the same as column 7?' (7 × 3 and 3 × 7 are the same product.)"
-    },
-    {
-     "kind": "think",
-     "title": "Even and odd in the chart (page 135)",
-     "mins": 9,
-     "do": "Questions 3 to 6 on page 135: which rows have only even products? (Rows 2, 4, 6, 8, 10, the even rows.) Is there a row of only odd products? (No: even row 1 has 2, 4, 6, 8, 10 in it, so every row has some even numbers.) Are there more even numbers or odd numbers in the whole chart? Let your child count a row, then reason: an even times anything is even, so odd products happen only when both numbers are odd. Count: 5 odd rows times 5 odd columns = 25 odd products out of 100. So even numbers win: 75."
-    },
-    {
-     "kind": "do",
-     "title": "Common multiples and last digits (page 136)",
-     "mins": 9,
-     "do": "Page 136, question 7: colour the common multiples of 2 and 3 (6, 12, 18...), 4 and 8 (8, 16, 24...), 7 and 9 (63). Use a different colour for each. Question 8 and 9: the ones digit of row 5 is 5, 0, 5, 0...; row 8 is 8, 6, 4, 2, 0, 8, 6, 4, 2, 0 and so on. Ask 'Guess the ones digit of 11 × 8 (8), 12 × 8 (6), 13 × 8 (4).' Check each by multiplying (88, 96, 104)."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the cicadas",
-     "mins": 13,
-     "do": "Do Activity a2. Tell the story of the periodical cicadas of North America, whose young live underground for 13 or 17 years and then come out together. Make a list of years to see when a 17-year cycle and a short cycle would meet.",
-     "ref": "a2"
-    }
-   ],
-   "need": [
-    "Textbook pages 135–136",
-    "a blank 10 by 10 grid and coloured pencils",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Multiplying with tens",
-   "goal": "Multiply by splitting a number into tens and ones (pages 137 to 139).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Wheels of tricycles and cars (page 137)",
-     "mins": 10,
-     "do": "Open page 137. Ten tricycles with 3 wheels each have 10 × 3 = 30 wheels. 20 tricycles have 60. Ask 'What happens when the number of groups is a multiple of 10?' (We can multiply by 1, 2, 3 and then add a zero: 2 tens of 3 are 6 tens.) Then 30 cars with 4 wheels: 30 × 4 = 120. Fill the line of products (10 × 6 = 60, 40 × 6 = 240, 10 × 8 = 80, 60 × 8 = 480, 6 × 8 = 48, 4 × 6 = 24, 40 × 8 = 320). Say the pattern: '6 × 8 = 48, so 60 × 8 is ten times as big: 480.'"
-    },
-    {
-     "kind": "do",
-     "title": "Cupcakes and bullock carts (pages 138–139)",
-     "mins": 14,
-     "do": "Page 138: Radha has packed 18 boxes with 4 cupcakes each. 10 boxes give 40, 8 boxes give 32, so 18 boxes give 72. Page 139, bullock carts: 23 carts, 8 bamboo rods each. 20 × 8 = 160, 3 × 8 = 24, so 184. Ask your child to draw the little table for each: row of '10' and '8' on the left, group size 4 on top. Ask 'Why do we split 18 into 10 and 8?' (Because 10 times a number is easy and we can do the rest.)"
-    },
-    {
-     "kind": "do",
-     "title": "Let Us Solve (page 139)",
-     "mins": 13,
-     "do": "Page 139, problems 1 to 4. Geese and sheep: 25 geese have 2 legs each, 12 sheep have 4 legs each. Legs: 25 × 2 = 50, 12 × 4 = 48, total 98. Auditorium: 15 rows, 8 children in each: 120. Books: 14 piles of 9: 126. The beads: look at the picture and count. Ask them to explain the steps out loud. If stuck on 25 × 2, say 'two 25s is the same as double 25'."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: tens, groups and division (stretch)",
-     "mins": 8,
-     "do": "Start Worksheet 2: do section A, the multiplying problems. Keep section B for another day.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 137–139",
-    "paper and pencil",
-    "coloured counters or beans (optional)"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Division: taking away groups",
-   "goal": "Divide by taking away groups of 10s and 5s until none are left (pages 140 and 141).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "The tempo factory (page 140)",
-     "mins": 15,
-     "do": "Open page 140. A factory has 58 wheels, each tempo needs 3 wheels. How many tempos? Show how the book takes away groups: 30 wheels make 10 tempos, 28 left; 15 wheels make 5 tempos, 13 left; 9 wheels make 3 tempos, 4 left; 3 wheels make 1 tempo, 1 left. So 10 + 5 + 3 + 1 = 19 tempos and 1 wheel left. Ask 'Can we make another tempo with 1 wheel?' (No; we need 3.) Say that the leftover has a name, the remainder. Good to say that your child could take away other groups too, such as 20 or 30 wheels at a time, and the answer would still be 19."
-    },
-    {
-     "kind": "do",
-     "title": "Cows and octopuses (page 141)",
-     "mins": 15,
-     "do": "Page 141. Chippi the lizard sees 88 legs on the cows. How many cows? Each cow has 4 legs. Take away 10 cows (40 legs), 48 left, take away another 10 cows (40), 8 left, take away 2 cows (8). So 22 cows. Do the same for 72 octopus legs (8 legs each): 9 octopuses. The shuttlecocks: 50 divided by 4 gives 12 boxes and 2 left. The 75 rose saplings, 5 in a row: 15 rows. Let your child choose their own groups to take away and notice they all end at the same answer."
-    },
-    {
-     "kind": "talk",
-     "title": "Share or measure?",
-     "mins": 8,
-     "do": "Say 'There are two kinds of division. In one, we know the number of groups and we share (108 people among 9 boats). In the other, we know the group size and find how many groups (88 legs, 4 each).' Ask your child to make a story of each kind for the number 24 ÷ 4. Good answers: 'share 24 sweets among 4 children' and 'pack 24 sweets, 4 in each box'."
-    },
-    {
-     "kind": "do",
-     "title": "Make a story (page 141, problem 4)",
-     "mins": 7,
-     "do": "Ask your child to choose one of 70 ÷ 5, 84 ÷ 7, 69 ÷ 3, 93 ÷ 6 and make up a story about it, then solve it. Answers: 14, 12, 23, 15 remainder 3. Let them choose the group they take away. If they chose 93 ÷ 6, ask what 'remainder 3' means in the story."
-    }
-   ],
-   "need": [
-    "Textbook pages 140–141",
-    "paper and pencil",
-    "beans (optional)"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Hundreds and bigger numbers",
-   "goal": "Multiply with hundreds, bigger numbers and share things equally (pages 142 to 145).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Bikes and cars: hundreds (pages 142–143)",
-     "mins": 12,
-     "do": "Open page 142. 100 bikes with 2 people each: 100 × 2 = 200; 200 bikes: 400. 100 cars with 4 people: 400; 500 cars with 4 people: 2000. Ask 'How did you find 500 × 4?' (5 × 4 = 20, and hundreds make it 2000.) Then the patterns on page 143: 1 × 3 = 3, 10 × 3 = 30, 100 × 3 = 300 and so on. Fill the lines. Say aloud: 'every time I multiply by 10, the number gets ten times bigger.'"
-    },
-    {
-     "kind": "do",
-     "title": "Autos and kulhads (pages 143–144)",
-     "mins": 13,
-     "do": "Page 143: 125 autorickshaws with 8 passengers each. 100 × 8 = 800, 20 × 8 = 160, 5 × 8 = 40; 800 + 160 + 40 = 1000. Ask 'Why did the book split 125 into 100, 20 and 5?' Page 144: Kahlu and Rabia pack 6 kulhads in a box and make 174 boxes: 100 × 6 = 600, 70 × 6 = 420, 4 × 6 = 24; the total is 1044. Then page 144, problem 1 and page 145, problem 2: 465 children get 2 pencils: 930; 234 children give ₹5 each: ₹1170."
-    },
-    {
-     "kind": "read",
-     "title": "Boats on the Cauvery: sharing 108 (page 145)",
-     "mins": 11,
-     "do": "Read the boat problem: 9 boats have to carry 108 people. Walk through the book's way: 5 people in each boat is 45 people; 5 more in each is 90 people; 18 are left, which is 2 more in each boat. So 5 + 5 + 2 = 12 in each. Ask 'Is this a share problem or a measure problem?' (Share: we know the number of boats.) Ask 'How can we check?' (12 × 9 = 108.)"
-    },
-    {
-     "kind": "think",
-     "title": "Make a story (page 145, problem 3)",
-     "mins": 9,
-     "do": "Ask your child to make a story for 439 × 4 (1756) or 356 × 5 (1780) and solve it by splitting into hundreds, tens and ones. Ask 'What was the biggest part? What was the smallest?' If they want, use a calculator only to check, not to find the answer first."
-    }
-   ],
-   "need": [
-    "Textbook pages 142–145",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Patterns in division, review and teach it back",
-   "goal": "Divide by 10, 100 and bigger numbers, review the chapter and teach it back (pages 146 to 148).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Money shared out and patterns (page 146)",
-     "mins": 12,
-     "do": "Open page 146. ₹30 shared among 3 children gives ₹10 each. ₹900 shared among 3 children gives ₹300 each. Ask 'How many times bigger is ₹300 than ₹10?' (30 times; the money to share was 30 times bigger too, so each share is 30 times bigger.) Fill the three columns: 3, 30, 300 divided by 3 gives 1, 10, 100; 9, 90, 900 divided by 3 gives 3, 30, 300; and so on. Say 'Look: if you take a number and make it ten times bigger, the answer after dividing becomes ten times bigger too.'"
-    },
-    {
-     "kind": "do",
-     "title": "Chippi counts legs and tyres (page 146)",
-     "mins": 9,
-     "do": "Problems 1 to 4: a truck has 6 tyres, 60 tyres means 10 trucks. 80 wheels in a car park mean 20 cars. 600 legs of ants (6 each) mean 100 ants. 800 rubber bands, 4 in a packet, mean 200 packets. Ask 'How did you find 600 ÷ 6?' (6 ÷ 6 = 1; 600 is 100 times bigger.)"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: patterns and 'always, sometimes, never' (challenge)",
-     "mins": 14,
-     "do": "Do Worksheet 3. Section B is on statements that are always true, sometimes true or never true. For each one, ask your child to try some numbers and hunt for one that makes it false. Say that one example that fails is enough to show a statement is not always true. After the worksheet, read page 148, question 7 together for a second look.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 5,
-     "do": "Ask the check questions aloud one at a time. Wait for the answer before you help. If your child is stuck, ask them to draw rows and columns."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 5,
-     "do": "Ask your child to teach you one thing from the chapter: how to multiply 23 × 8 by splitting, how the frog and squirrel meet, or why a double is always even. Listen for correct words: multiple, group, product, remainder."
-    }
-   ],
-   "need": [
-    "Textbook pages 146–148",
-    "Worksheet 3",
-    "paper and pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Multiples and equal groups",
-   "day": 3,
-   "sections": [
+  "words": [
     [
-     "A. Jumps and multiples",
-     [
-      {
-       "t": "fill",
-       "p": "The frog jumps 3 at a time: 3, 6, 9, 12, ____",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number does the frog land on?",
-       "opts": [
-        "25",
-        "27",
-        "31",
-        "40"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "The squirrel jumps 4 at a time. To reach 60 it jumps ____ times.",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number is a multiple of both 3 and 4?",
-       "opts": [
-        "6",
-        "8",
-        "12",
-        "10"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "The first three numbers after 0 that both 3 and 4 touch are 12, 24 and ____.",
-       "a": [
-        "36"
-       ]
-      }
-     ]
+      "multiple",
+      "a number we land on when we jump in equal steps: 3, 6, 9 are multiples of 3"
     ],
     [
-     "B. Groups, arrays and doubles",
-     [
-      {
-       "t": "fill",
-       "p": "A lily has 3 petals. 12 lilies have ____ petals.",
-       "a": [
-        "36"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A hibiscus has 5 petals. 80 petals make ____ flowers.",
-       "a": [
-        "16"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A tray has 6 rows of 5 cupcakes. There are ____ cupcakes.",
-       "a": [
-        "30"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "In 12 × 3, which number says how many groups?",
-       "opts": [
-        "12",
-        "3",
-        "36",
-        "15"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "The double of 17 is ____.",
-       "a": [
-        "34"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "When we double a whole number, we always get",
-       "opts": [
-        "an odd number",
-        "an even number",
-        "a number ending in 5",
-        "a number ending in 3"
-       ],
-       "a": 1
-      },
-      {
-       "t": "match",
-       "p": "Match each multiplication with its answer.",
-       "pairs": [
+      "common multiple",
+      "a number that is a multiple of two or more numbers"
+    ],
+    [
+      "multiplication statement",
+      "a way of writing equal groups, like 12 × 3 = 36"
+    ],
+    [
+      "product",
+      "the answer to a multiplication"
+    ],
+    [
+      "array",
+      "things arranged in equal rows and columns"
+    ],
+    [
+      "double",
+      "two times a number"
+    ],
+    [
+      "division",
+      "sharing into equal groups, or finding how many groups"
+    ],
+    [
+      "remainder",
+      "what is left over when the groups will not come out even"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Animal jumps: multiples",
+      "goal": "Hop along a number line to see multiples of 3, 4, 6 and 8, and find which numbers an animal lands on (pages 128 and 129).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Hop on the stairs",
+          "mins": 6,
+          "do": "Ask your child to climb the stairs, or hop on a line of floor tiles, taking 2 steps at a time, saying the number each time they land: 2, 4, 6, 8. Ask 'What are we counting?' Say 'The numbers you land on when you jump in equal steps are called multiples. These are multiples of 2.' Do it once with 3 steps."
+        },
+        {
+          "kind": "do",
+          "title": "Chalk number line from 0 to 60",
+          "mins": 14,
+          "do": "Draw a long number line on the floor with chalk, or use a strip of paper with the numbers 0 to 60 written about a hand apart. Let your child hop by 3s like the frog: 3, 6, 9, 12, 15, 18. Mark each landing with a bean. Ask 'Will the frog touch 67? How do you know?' (Counting by 3: 66 then 69, so no. Another clue: 67 is one more than 66.) Then hop by 4s with pebbles like the squirrel. Ask 'How many jumps to reach 60?' (15 jumps.)"
+        },
+        {
+          "kind": "read",
+          "title": "Frog, squirrel, rabbit and kangaroo (pages 128–129)",
+          "mins": 15,
+          "do": "Open page 128. Read problems 1 and 2 aloud. Let your child fill the blanks: the frog touches 3, 6, 9, 12, 15, 18...; the squirrel touches 4, 8, 12, 16... Say 'These are multiples of 3 and multiples of 4.' Then page 129, problem 3: the rabbit jumps 6. Ask 'What is the smallest 3-digit number the rabbit lands on?' (102: 6 times 17. Let your child count in sixes up from 96, or work out 100 divided by 6 is 16 and some left, so 17 jumps.) How many jumps? (17) Problem 4: the kangaroo jumps 8. Good answers: 8, 16, 24, 32, 40, 48..."
+        },
+        {
+          "kind": "talk",
+          "title": "Which numbers do two animals share?",
+          "mins": 10,
+          "do": "Problem 4 asks 'Are there numbers that both the rabbit and the kangaroo will touch?' Let your child list the rabbit's numbers (6, 12, 18, 24, 30, 36, 42, 48) and the kangaroo's (8, 16, 24, 32, 40, 48) and circle the same ones: 24 and 48. Do not name them yet; tomorrow we meet the name 'common multiples'. Ask 'Why do you think the rabbit and kangaroo meet at 24?' If stuck, ask 'How many 6s make 24? How many 8s?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 128–129",
+        "chalk or a strip of paper with numbers 0 to 60",
+        "beans and pebbles",
+        "pencil"
+      ],
+      "pages": "Pages 128–129",
+      "book": "A frog, squirrel, rabbit and kangaroo hop in equal steps, and the child fills in the numbers each one touches.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hop on the stairs",
+          "mins": 6,
+          "need": "Stairs or a line of floor tiles",
+          "why": "Your child feels that jumping in equal steps lands on a pattern of numbers, and learns that these numbers are called multiples.",
+          "steps": [
+            "Ask your child to climb the stairs, or hop along the tiles, 2 steps at a time, saying each number they land on: 2, 4, 6, 8.",
+            "Ask: \"What are we counting?\"",
+            "Say: \"The numbers you land on when you jump in equal steps are called multiples. These are multiples of 2.\"",
+            "Do it once more, 3 steps at a time."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chalk number line from 0 to 60",
+          "mins": 14,
+          "need": "Chalk or a paper strip, beans, pebbles",
+          "why": "Your child sees multiples of 3 and 4 as real landing places and counts how many jumps it takes to reach a number.",
+          "steps": [
+            "Draw a number line from 0 to 60 on the floor, with the numbers about a hand apart.",
+            "Let your child hop by 3s like the frog: 3, 6, 9, 12, 15, 18. Put a bean on each landing.",
+            "Hop by 4s like the squirrel and mark with pebbles.",
+            "Ask: \"How many jumps of 4 to reach 60?\" (15.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will the frog touch 67? How do you know?\"",
+          "when": "At the number line, after hopping by 3s",
+          "why": "Your child uses the pattern of multiples to decide about a number without hopping all the way.",
+          "good": "\"Counting by 3 gives 66 and then 69, so it skips 67.\"",
+          "next": "Ask them to check with 66, which is 22 jumps of 3."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The rabbit jumps 6 at a time. What is the smallest 3-digit number it lands on?\"",
+          "why": "Your child links multiples to division: they find how many 6s fit near 100.",
+          "good": "102, because 17 jumps of 6 make 102.",
+          "next": "If stuck, let them count in sixes up from 96, or ask how many sixes fit in 100."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The kangaroo jumps 8 at a time. Which numbers does it touch?\"",
+          "why": "Your child writes out a list of multiples of 8 and checks that each is 8 more than the one before.",
+          "good": "8, 16, 24, 32, 40, 48 and on."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rabbit lands on 6, 12, 18, 24 and so on. Kangaroo lands on 8, 16, 24 and so on. Which numbers do both touch?\"",
+          "why": "Your child compares two lists and finds the numbers that are in both, which prepares them for common multiples.",
+          "good": "24 and 48.",
+          "next": "Do not give the name yet. If stuck, ask: \"How many 6s make 24? How many 8s?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the rabbit and the kangaroo meet at 24?\"",
+          "open": true,
+          "why": "Your child starts to see that a meeting place has to be in both jump patterns, which is a first step towards seeing what two numbers share.",
+          "good": "\"24 is in both lists\", or \"4 jumps of 6 and 3 jumps of 8 both make 24\".",
+          "next": "Let them find the next meeting place and see if there is a pattern."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Common multiples: who meets whom?",
+      "goal": "Discover where two hoppers land together and what the numbers have in common (pages 129 and 130).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Jumps to 48 and 60 (pages 129–130)",
+          "mins": 10,
+          "do": "Page 129, problem 5: to reach 48 how many times did the rabbit jump? (8.) The kangaroo? (6.) Problem 6: to reach 60, how many times did the frog jump (20) and the rabbit (10)? Ask 'What do you notice? When the jump is twice as long, what happens to the number of jumps?' (Half as many jumps.) Say that '60 is a multiple of 3 and of 6' and write 3 × 20 = 60, 6 × 10 = 60."
+        },
+        {
+          "kind": "exp",
+          "title": "Two hoppers on the number line",
+          "mins": 20,
+          "do": "Do Experiment e1 with the chalk line. Let your child hop by 3 and place a bean at every landing; then you hop by 4 and place a pebble. Find the places that have both. Then repeat with 6 and 8. Discuss the book's 'Common Multiples' box on page 130: 'A few common multiples of 3 and 4 are ___' (12, 24, 36, 48, 60) and 'of 6 and 8' (24, 48, 72).",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Cat and rat (page 130, problem 7)",
+          "mins": 10,
+          "do": "Read problem 7. The cat is on 6 and jumps 3 steps at a time. The rat is on 12 and jumps 2 at a time. Let your child write both lists side by side: cat 6, 9, 12, 15, 18, 21, 24; rat 12, 14, 16, 18, 20, 22, 24. Ask 'Where do they land on the same number?' (Both pass 18, but the cat gets there after 4 jumps and the rat after 3, so they are not there together.) The cat catches the rat only if both stand on the same number after the same number of jumps. After n jumps the cat is on 6 + 3 × n and the rat on 12 + 2 × n. Let your child try n = 1, 2, 3 and so on: after 6 jumps the cat is on 24 and the rat is on 24. So yes, the cat catches the rat, at 24. Say that reading a problem carefully (same number, same time) is part of maths."
+        },
+        {
+          "kind": "talk",
+          "title": "The same, but at the same time?",
+          "mins": 5,
+          "do": "Ask 'Why was 18 not the catch?' Listen for: 'they are not there at the same time'. Ask 'What if the rat jumped 4 steps instead? Would the cat ever catch it?' (Cat 6 + 3n, rat 12 + 4n: the rat runs away faster, so never.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 129–130",
+        "chalk number line from day 1",
+        "beans and pebbles of two colours",
+        "pencil and paper"
+      ],
+      "pages": "Pages 129–130",
+      "book": "Problems about reaching 48 and 60, then the Common Multiples box and the cat and rat problem.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"To reach 60, the frog jumps 3 each time and the rabbit jumps 6. How many jumps does each need? What do you notice?\"",
+          "why": "Your child sees that when the step is twice as long, half as many jumps are needed, and that 60 is a multiple of both 3 and 6.",
+          "good": "20 jumps and 10 jumps. \"Twice the step, half the jumps.\"",
+          "next": "Write 3 × 20 = 60 and 6 × 10 = 60 together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds numbers that both hoppers touch and sees that these common multiples go on and on."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you name a few common multiples of 3 and 4? And of 6 and 8?\"",
+          "why": "Your child uses their hopping lists to name numbers that are multiples of both.",
+          "good": "12, 24, 36, 48, 60 for 3 and 4. And 24, 48, 72 for 6 and 8."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cat and rat",
+          "mins": 10,
+          "need": "Paper and pencil",
+          "why": "Your child reads a problem carefully and learns that two things must be on the same number at the same time to meet.",
+          "steps": [
+            "Read: a cat is on 6 and jumps 3 at a time. A rat is on 12 and jumps 2 at a time.",
+            "Write both lists side by side: cat 6, 9, 12, 15, 18, 21, 24. Rat 12, 14, 16, 18, 20, 22, 24.",
+            "Ask: \"Where do they land on the same number?\" Both pass 18, but the cat gets there after 4 jumps and the rat after 3, so they are not there together.",
+            "Let them try the number of jumps 1, 2, 3 and so on. After 6 jumps both are on 24. So the cat catches the rat at 24."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why was 18 not the place where the cat caught the rat?\"",
+          "why": "Your child learns that the same number is not enough: they must also arrive after the same number of jumps.",
+          "good": "\"They were not there at the same time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if the rat jumped 4 steps instead of 2? Would the cat ever catch it?\"",
+          "why": "Your child predicts what happens when one animal is faster, which is thinking about change, not just doing a sum. After n jumps the cat is on 6 + 3n and the rat on 12 + 4n, so the rat keeps running away.",
+          "good": "\"Never, the rat is faster and starts ahead.\"",
+          "next": "Let them test it with a few jumps before telling them."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Gulabo's garden: equal groups",
+      "goal": "Write a multiplication statement for equal groups and see that division undoes it (pages 131 and 132).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Lilies and hibiscus (page 131)",
+          "mins": 12,
+          "do": "Open page 131. Read problem 1: each lily has 3 petals; how many petals in 12 lilies? Ask your child how they would work it out. Show the way in the book: 10 lilies have 10 × 3 = 30 petals, 2 lilies have 2 × 3 = 6, so 12 lilies have 36. Then read the boxed statement '12 × 3 = 36': 12 is the number of groups, 3 is the group size, 36 is the product. Say that this is a rule people agreed on: the first number says how many groups. Someone else might write 3 × 12; the answer is the same, but it tells a different story. Problem 2: a hibiscus has 5 petals; 80 petals; how many flowers? 5 petals is 1 flower, 10 petals 2, 50 petals 10. So 80 petals is 16 flowers (80 ÷ 5). Ask 'What did we do to 80?' (We took away groups of 5.)"
+        },
+        {
+          "kind": "do",
+          "title": "Rows and columns: saplings and strawberries (page 132)",
+          "mins": 13,
+          "do": "Page 132, problems 3 and 4. Look at the picture of marigold saplings in a box: count the rows and the number in each row, then write the multiplication statement. Ask 'Is it the same if we count by columns?' Do the strawberry boxes: columns times boxes in each column. Each time ask your child to write the statement and say it as a story: '4 rows of 6 plants, so 4 × 6.' If stuck, put real beans in rows on a plate."
+        },
+        {
+          "kind": "act",
+          "title": "Arrays on a plate",
+          "mins": 8,
+          "do": "Give your child 12 beans. Ask them to arrange them in equal rows in as many ways as they can: 1 × 12, 2 × 6, 3 × 4, 4 × 3, 6 × 2, 12 × 1. Draw each on paper. Ask 'Can you make 5 equal rows with 12? Why not?' (12 is not a multiple of 5.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: multiples and groups (core)",
+          "mins": 12,
+          "do": "Do Worksheet 1. Read the items aloud. Let your child use the number line or beans if they want. Praise each time they explain how they got the answer in a sentence.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 131–132",
+        "12 beans",
+        "a plate",
+        "pencil and paper"
+      ],
+      "pages": "Pages 131–132",
+      "book": "Petals on lilies and hibiscus, then rows and columns of saplings and strawberries, written as multiplication.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Each lily has 3 petals. How many petals do 12 lilies have? How would you work it out?\"",
+          "why": "Your child makes their own method first, then sees that splitting 12 into 10 and 2 makes it easy: 30 + 6 = 36.",
+          "good": "Any method that works. The book splits 12 into 10 lilies and 2 lilies.",
+          "next": "Show 12 × 3 = 36: 12 is the number of groups, 3 is the size of each group, 36 is the product."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We write 12 × 3 for 12 lilies with 3 petals each. Someone could write 3 × 12. Is that the same?\"",
+          "open": true,
+          "why": "The answer is the same, but the two tell different stories (12 groups of 3, or 3 groups of 12). Your child learns that the order we write first-number-then-second is something people agreed on, and that it is fine to think about it both ways.",
+          "good": "\"Same answer, different story.\"",
+          "next": "Do not push for one right answer. Ask them to tell the story of each."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A hibiscus has 5 petals. If there are 80 petals, how many flowers is that?\"",
+          "why": "Your child learns that division means taking away equal groups: here, groups of 5.",
+          "good": "16 flowers, from 80 ÷ 5.",
+          "next": "Ask: \"What did we do to 80?\" (We took away groups of 5.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rows and columns of plants",
+          "mins": 13,
+          "need": "Beans and a plate, if needed",
+          "why": "Your child learns to write a multiplication sentence from rows and columns and to say it as a story.",
+          "steps": [
+            "Look at the pictures of marigold saplings and strawberry boxes.",
+            "Ask your child to count the rows and how many are in each row, then write the multiplication.",
+            "Ask them to say it as a story: \"4 rows of 6 plants, so 4 × 6.\"",
+            "Ask: \"Is it the same if we count by columns?\"",
+            "If stuck, put real beans in rows on a plate."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Arrays on a plate",
+          "mins": 8,
+          "need": "12 beans, paper",
+          "why": "Your child finds every way to make equal rows from 12 and sees which numbers of rows are possible.",
+          "steps": [
+            "Give your child 12 beans.",
+            "Ask them to arrange the beans in equal rows in as many ways as they can: 1 × 12, 2 × 6, 3 × 4, 4 × 3, 6 × 2, 12 × 1.",
+            "Draw each way on paper."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you make 5 equal rows with 12 beans? Why not?\"",
+          "why": "Your child sees that 12 is not a multiple of 5, so equal rows of 5 are not possible.",
+          "good": "\"12 is not in the 5 times table.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Arrays: cupcakes and the doubling magic",
+      "goal": "Use rows and columns to see multiplication, meet doubling, and find arrays at home (pages 132 to 134).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Radha's cupcakes (pages 132–133)",
+          "mins": 12,
+          "do": "Open page 132, problem 5, and read it aloud. One tray holds 18 cupcakes (the picture shows the rows and columns). Ask 'If there are two trays in the oven at once, how many cupcakes?' (36.) Problem 5c: 108 cupcakes in all; how many trays of 18? (108 ÷ 18 = 6.) Let your child check by 6 × 18: 6 × 10 = 60, 6 × 8 = 48, 60 + 48 = 108. Then 5d on page 133: a square tray with 36 mini cupcakes (6 columns of 6; 6 × 6 = 36). Last, 'Find different ways of arranging 36, 8, 12 and 24 in rows and columns': let them do them on paper and keep the answers."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: arrays in our home",
+          "mins": 15,
+          "do": "Do Activity a1. Walk round the house and the street and find arrays: an idli stand, an egg tray, floor tiles, window grills, a calendar, a sheet of stamps. Write each as rows times columns.",
+          "ref": "a1"
+        },
+        {
+          "kind": "read",
+          "title": "The doubling magic (page 134)",
+          "mins": 12,
+          "do": "Read the little poem and the picture on page 134 yourself, then describe it in your own words: the magician Anvi doubles the number of flowers. Fill in the doubling table: where the number before the magic is given, double it (23 becomes 46, 51 becomes 102, 95 becomes 190, 150 becomes 300, 199 becomes 398, 425 becomes 850); where only the number after is given, halve it to find the number before (for example, if 46 flowers came out, there were 23). Then the doubles of 32 (64), 14 (28), 26 (52), 17 (34), 39 (78) and 45 (90). Ask 'What do you notice about the last digit of every double?' (It is always 0, 2, 4, 6 or 8: doubles are even.) Ask 'Can doubling ever end in 3, 5, 7, 9?' (No.) The book's questions on ones digits: 28 (6), 56 (2), 45 (0), 17 (4)."
+        },
+        {
+          "kind": "talk",
+          "title": "Why is a double always even?",
+          "mins": 6,
+          "do": "Ask 'If you have 17 and you double it you get two groups of 17. Why can you always share it into two equal groups?' Good answer: 'because there are two equal groups already'. Say that this is true for every number, a rule that holds for all numbers, not just the ones we tried."
+        }
+      ],
+      "need": [
+        "Textbook pages 132–134",
+        "an idli stand or egg tray if available",
+        "paper and pencil",
+        "a tape measure or ruler (optional)"
+      ],
+      "pages": "Pages 132–134",
+      "book": "Cupcake trays as arrays, and Anvi the magician who doubles the flowers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One tray holds 18 cupcakes. Two trays are in the oven at once. How many cupcakes is that?\"",
+          "why": "Your child doubles 18 and sees a tray as an array of rows and columns.",
+          "good": "36."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Radha made 108 cupcakes in all, 18 to a tray. How many trays? How can you check?\"",
+          "why": "Your child sees that division can be checked by multiplying back: 6 × 18 = 60 + 48 = 108.",
+          "good": "6 trays. Check: 6 × 10 = 60, 6 × 8 = 48, 60 + 48 = 108."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A square tray has 36 mini cupcakes. How many rows and columns?\"",
+          "why": "Your child links a square array to a number multiplied by itself.",
+          "good": "6 rows of 6, since 6 × 6 = 36."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Different ways to make rows",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child finds all the ways to arrange numbers in rows and columns and sees that some numbers have many ways and others few.",
+          "steps": [
+            "Ask your child to find different ways to arrange 36, 8, 12 and 24 in rows and columns.",
+            "Let them draw them on paper and keep the answers."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds rows and columns in things around them, so multiplication feels part of real life."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The magician doubles the flowers. 23 flowers go in. How many come out? And if 46 came out, how many went in?\"",
+          "why": "Your child practises doubling and halving, which are the reverse of each other.",
+          "good": "46 come out. 23 went in. Doubles of 51, 95, 150, 199, 425 are 102, 190, 300, 398, 850.",
+          "next": "Then try doubles of 32, 14, 26, 17, 39 and 45: 64, 28, 52, 34, 78, 90."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you notice about the last digit of every double? Can a double end in 3, 5, 7 or 9?\"",
+          "why": "Your child spots that doubles always end in 0, 2, 4, 6 or 8.",
+          "good": "\"No, it is always 0, 2, 4, 6 or 8.\"",
+          "next": "Try the ones digits asked in the book: 28, 56, 45 and 17 give 6, 2, 0 and 4."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is a double always even? Is that true for every number, even ones we have not tried?\"",
+          "why": "Your child sees that a rule can be true for every number because of how it is built: a double is two equal groups, so it can always be shared into two. This is the idea of proof, not just checking examples.",
+          "good": "\"Because there are two equal groups already.\"",
+          "next": "Ask them to try to find a number that breaks the rule."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "The multiplication chart and cicadas",
+      "goal": "Colour a 10 by 10 chart and look for patterns, then meet an insect with a very long cycle (pages 135 and 136).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fill the chart (page 135)",
+          "mins": 14,
+          "do": "Draw or use the 10 by 10 multiplication chart on page 135. Your child fills each square by multiplying the row number by the column number. Many squares they will know; others they work out. Ask 'What do you notice about the numbers in green?' If the green squares run down the diagonal, they are 1, 4, 9, 16, 25, 36, 49, 64, 81, 100: each is a number multiplied by itself. Look at the picture and tell your child what you see. If they do not notice that row 7 and column 7 are the same list, ask them to read both aloud. Then ask 'Why is row 7 the same as column 7?' (7 × 3 and 3 × 7 are the same product.)"
+        },
+        {
+          "kind": "think",
+          "title": "Even and odd in the chart (page 135)",
+          "mins": 9,
+          "do": "Questions 3 to 6 on page 135: which rows have only even products? (Rows 2, 4, 6, 8, 10, the even rows.) Is there a row of only odd products? (No: even row 1 has 2, 4, 6, 8, 10 in it, so every row has some even numbers.) Are there more even numbers or odd numbers in the whole chart? Let your child count a row, then reason: an even times anything is even, so odd products happen only when both numbers are odd. Count: 5 odd rows times 5 odd columns = 25 odd products out of 100. So even numbers win: 75."
+        },
+        {
+          "kind": "do",
+          "title": "Common multiples and last digits (page 136)",
+          "mins": 9,
+          "do": "Page 136, question 7: colour the common multiples of 2 and 3 (6, 12, 18...), 4 and 8 (8, 16, 24...), 7 and 9 (63). Use a different colour for each. Question 8 and 9: the ones digit of row 5 is 5, 0, 5, 0...; row 8 is 8, 6, 4, 2, 0, 8, 6, 4, 2, 0 and so on. Ask 'Guess the ones digit of 11 × 8 (8), 12 × 8 (6), 13 × 8 (4).' Check each by multiplying (88, 96, 104)."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the cicadas",
+          "mins": 13,
+          "do": "Do Activity a2. Tell the story of the periodical cicadas of North America, whose young live underground for 13 or 17 years and then come out together. Make a list of years to see when a 17-year cycle and a short cycle would meet.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 135–136",
+        "a blank 10 by 10 grid and coloured pencils",
+        "paper and pencil"
+      ],
+      "pages": "Pages 135–136",
+      "book": "The 10 by 10 multiplication chart, even and odd patterns, last digits, and the cicadas.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the chart",
+          "mins": 14,
+          "need": "The 10 by 10 chart on page 135, pencil",
+          "why": "Your child multiplies row number by column number and starts to see patterns in the answers.",
+          "steps": [
+            "Let your child fill each square by multiplying the row number by the column number. Many they will know, others they work out.",
+            "Ask: \"What do you notice about the numbers in green?\" They run down the diagonal: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. Each is a number multiplied by itself.",
+            "Ask them to read row 7 and column 7 aloud."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is row 7 the same list as column 7?\"",
+          "why": "Your child sees that 7 × 3 and 3 × 7 give the same product.",
+          "good": "\"7 × 3 and 3 × 7 are the same.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which rows have only even products? Is there a row with only odd products?\"",
+          "why": "Your child sees that an even number times anything is even.",
+          "good": "Rows 2, 4, 6, 8 and 10 are all even. No row is all odd, because every row has an even number in it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are there more even numbers or more odd numbers in the whole chart? How could you tell without counting all 100?\"",
+          "why": "Your child reasons: a product is odd only when both numbers are odd, so there are 5 × 5 = 25 odd products and 75 even ones.",
+          "good": "\"Even wins: 75 against 25.\"",
+          "next": "Let them count one row first, then work out the whole chart."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour common multiples and ones digits",
+          "mins": 9,
+          "need": "Coloured pencils, the chart",
+          "why": "Your child spots common multiples in the chart and sees how the ones digit repeats in a pattern.",
+          "steps": [
+            "Colour the common multiples of 2 and 3 (6, 12, 18...), of 4 and 8 (8, 16, 24...), and of 7 and 9 (63), each in a different colour.",
+            "Look at row 5: the ones digits go 5, 0, 5, 0. Row 8 goes 8, 6, 4, 2, 0, 8, 6, 4, 2, 0.",
+            "Ask: \"Guess the ones digit of 11 × 8, 12 × 8 and 13 × 8.\" Then check by multiplying: 88, 96, 104."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees that a cycle length decides when two cycles meet, using real living beings, and thinks about why the numbers 13 and 17 might matter. Scientists have more than one idea about this, and it is not fully settled."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Multiplying with tens",
+      "goal": "Multiply by splitting a number into tens and ones (pages 137 to 139).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Wheels of tricycles and cars (page 137)",
+          "mins": 10,
+          "do": "Open page 137. Ten tricycles with 3 wheels each have 10 × 3 = 30 wheels. 20 tricycles have 60. Ask 'What happens when the number of groups is a multiple of 10?' (We can multiply by 1, 2, 3 and then add a zero: 2 tens of 3 are 6 tens.) Then 30 cars with 4 wheels: 30 × 4 = 120. Fill the line of products (10 × 6 = 60, 40 × 6 = 240, 10 × 8 = 80, 60 × 8 = 480, 6 × 8 = 48, 4 × 6 = 24, 40 × 8 = 320). Say the pattern: '6 × 8 = 48, so 60 × 8 is ten times as big: 480.'"
+        },
+        {
+          "kind": "do",
+          "title": "Cupcakes and bullock carts (pages 138–139)",
+          "mins": 14,
+          "do": "Page 138: Radha has packed 18 boxes with 4 cupcakes each. 10 boxes give 40, 8 boxes give 32, so 18 boxes give 72. Page 139, bullock carts: 23 carts, 8 bamboo rods each. 20 × 8 = 160, 3 × 8 = 24, so 184. Ask your child to draw the little table for each: row of '10' and '8' on the left, group size 4 on top. Ask 'Why do we split 18 into 10 and 8?' (Because 10 times a number is easy and we can do the rest.)"
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Solve (page 139)",
+          "mins": 13,
+          "do": "Page 139, problems 1 to 4. Geese and sheep: 25 geese have 2 legs each, 12 sheep have 4 legs each. Legs: 25 × 2 = 50, 12 × 4 = 48, total 98. Auditorium: 15 rows, 8 children in each: 120. Books: 14 piles of 9: 126. The beads: look at the picture and count. Ask them to explain the steps out loud. If stuck on 25 × 2, say 'two 25s is the same as double 25'."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: tens, groups and division (stretch)",
+          "mins": 8,
+          "do": "Start Worksheet 2: do section A, the multiplying problems. Keep section B for another day.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 137–139",
+        "paper and pencil",
+        "coloured counters or beans (optional)"
+      ],
+      "pages": "Pages 137–139",
+      "book": "Wheels of tricycles and cars, cupcake boxes and bullock carts, solved by splitting into tens and ones.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"10 tricycles have 3 wheels each, so 30 wheels. How many wheels do 20 tricycles have? What happens when the number of groups is a multiple of 10?\"",
+          "why": "Your child sees that multiplying by 10, 20, 30 is the same as multiplying by 1, 2, 3 and then making it tens.",
+          "good": "60. \"2 tens of 3 are 6 tens.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"30 cars have 4 wheels each. How many wheels? And if 6 × 8 = 48, what is 60 × 8?\"",
+          "why": "Your child uses a fact they know to find a bigger one: ten times as many groups gives ten times the answer.",
+          "good": "120. And 480.",
+          "next": "Try 10 × 6, 40 × 6, 10 × 8, 40 × 8, 4 × 6: 60, 240, 80, 320, 24."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cupcake boxes and bullock carts",
+          "mins": 14,
+          "need": "Paper",
+          "why": "Your child multiplies a 2-digit number by splitting it into tens and ones, and draws a little table to keep track.",
+          "steps": [
+            "Radha packed 18 boxes with 4 cupcakes each. 10 boxes give 40, 8 boxes give 32, so 18 boxes give 72.",
+            "23 bullock carts carry 8 bamboo rods each. 20 × 8 = 160 and 3 × 8 = 24, so 184.",
+            "Ask your child to draw a small table for each, with 10 and 8 on the left and the group size on top."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we split 18 into 10 and 8?\"",
+          "why": "Your child understands why splitting helps: ten times a number is easy, and the rest can be done separately.",
+          "good": "\"Because 10 times a number is easy.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Legs, rows and piles",
+          "mins": 13,
+          "need": "Paper",
+          "why": "Your child uses splitting on word problems and explains each step aloud.",
+          "steps": [
+            "25 geese have 2 legs each and 12 sheep have 4 legs each. Find the total legs: 50 + 48 = 98.",
+            "An auditorium has 15 rows of 8 children: 120.",
+            "14 piles of 9 books: 126.",
+            "Ask them to explain each step aloud. If stuck on 25 × 2, say: \"Two 25s is the same as double 25.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Long ago, people in India wrote books of sums in verse, and many ways of multiplying were invented. Do you think there is one best way to multiply, or many?\"",
+          "open": true,
+          "why": "Your child learns that the splitting method is one of many ways to multiply and that people in different times and places found their own. Some good ways: splitting into tens and ones, the grid or box method, and doubling.",
+          "good": "Any answer with a reason. They may say they prefer one way, or like to choose by the numbers.",
+          "next": "Do not give an answer. Ask them to try the same sum two ways and see if they agree."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Division: taking away groups",
+      "goal": "Divide by taking away groups of 10s and 5s until none are left (pages 140 and 141).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The tempo factory (page 140)",
+          "mins": 15,
+          "do": "Open page 140. A factory has 58 wheels, each tempo needs 3 wheels. How many tempos? Show how the book takes away groups: 30 wheels make 10 tempos, 28 left; 15 wheels make 5 tempos, 13 left; 9 wheels make 3 tempos, 4 left; 3 wheels make 1 tempo, 1 left. So 10 + 5 + 3 + 1 = 19 tempos and 1 wheel left. Ask 'Can we make another tempo with 1 wheel?' (No; we need 3.) Say that the leftover has a name, the remainder. Good to say that your child could take away other groups too, such as 20 or 30 wheels at a time, and the answer would still be 19."
+        },
+        {
+          "kind": "do",
+          "title": "Cows and octopuses (page 141)",
+          "mins": 15,
+          "do": "Page 141. Chippi the lizard sees 88 legs on the cows. How many cows? Each cow has 4 legs. Take away 10 cows (40 legs), 48 left, take away another 10 cows (40), 8 left, take away 2 cows (8). So 22 cows. Do the same for 72 octopus legs (8 legs each): 9 octopuses. The shuttlecocks: 50 divided by 4 gives 12 boxes and 2 left. The 75 rose saplings, 5 in a row: 15 rows. Let your child choose their own groups to take away and notice they all end at the same answer."
+        },
+        {
+          "kind": "talk",
+          "title": "Share or measure?",
+          "mins": 8,
+          "do": "Say 'There are two kinds of division. In one, we know the number of groups and we share (108 people among 9 boats). In the other, we know the group size and find how many groups (88 legs, 4 each).' Ask your child to make a story of each kind for the number 24 ÷ 4. Good answers: 'share 24 sweets among 4 children' and 'pack 24 sweets, 4 in each box'."
+        },
+        {
+          "kind": "do",
+          "title": "Make a story (page 141, problem 4)",
+          "mins": 7,
+          "do": "Ask your child to choose one of 70 ÷ 5, 84 ÷ 7, 69 ÷ 3, 93 ÷ 6 and make up a story about it, then solve it. Answers: 14, 12, 23, 15 remainder 3. Let them choose the group they take away. If they chose 93 ÷ 6, ask what 'remainder 3' means in the story."
+        }
+      ],
+      "need": [
+        "Textbook pages 140–141",
+        "paper and pencil",
+        "beans (optional)"
+      ],
+      "pages": "Pages 140–141",
+      "book": "A tempo factory, cows and octopuses, shuttlecocks and rose saplings, solved by taking away groups.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A factory has 58 wheels and each tempo needs 3 wheels. How many tempos can it make?\"",
+          "why": "Your child divides by taking away groups of 3 wheels again and again until not enough are left.",
+          "good": "19 tempos and 1 wheel left. (The book takes away 30, then 15, then 9, then 3.)",
+          "next": "Ask: \"Could we take away 20 or 30 wheels at a time instead?\" The answer stays 19."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can we make another tempo with 1 wheel?\"",
+          "why": "Your child meets the remainder and learns that what is left over is smaller than one group.",
+          "good": "\"No, we need 3.\"",
+          "next": "Say: \"The leftover is called the remainder.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Counting legs",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child divides by taking away groups of their own choice and finds that every path gives the same answer.",
+          "steps": [
+            "Chippi the lizard sees 88 legs on cows. Each cow has 4 legs. Take away 10 cows (40 legs), then another 10 (40), then 2 cows (8). So 22 cows.",
+            "72 octopus legs, 8 legs each: 9 octopuses.",
+            "50 shuttlecocks, 4 in a box: 12 boxes and 2 left.",
+            "75 rose saplings, 5 in a row: 15 rows.",
+            "Let your child choose their own groups to take away and check that all end at the same answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"There are two kinds of division. One shares: 108 people among 9 boats. One measures: 88 legs, 4 on each cow. Can you make one story of each kind for 24 ÷ 4?\"",
+          "why": "Your child learns that one sum can tell two different stories: sharing among a known number of groups, or finding how many groups of a known size.",
+          "good": "\"Share 24 sweets among 4 children\" and \"pack 24 sweets, 4 in each box\".",
+          "next": "Try another number and ask them to make both stories."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a story",
+          "mins": 7,
+          "need": "Paper",
+          "why": "Your child chooses a division, makes a story for it and solves it, which shows they understand it.",
+          "steps": [
+            "Ask your child to choose one of 70 ÷ 5, 84 ÷ 7, 69 ÷ 3, 93 ÷ 6.",
+            "Let them make up a story and solve it. Answers: 14, 12, 23, and 15 remainder 3.",
+            "Let them choose the group they take away."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In your story for 93 ÷ 6, what does 'remainder 3' mean?\"",
+          "why": "Your child ties the remainder to the story, for example 3 things left over after packing.",
+          "good": "A clear sentence such as \"3 left over that do not fill another box\"."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Hundreds and bigger numbers",
+      "goal": "Multiply with hundreds, bigger numbers and share things equally (pages 142 to 145).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Bikes and cars: hundreds (pages 142–143)",
+          "mins": 12,
+          "do": "Open page 142. 100 bikes with 2 people each: 100 × 2 = 200; 200 bikes: 400. 100 cars with 4 people: 400; 500 cars with 4 people: 2000. Ask 'How did you find 500 × 4?' (5 × 4 = 20, and hundreds make it 2000.) Then the patterns on page 143: 1 × 3 = 3, 10 × 3 = 30, 100 × 3 = 300 and so on. Fill the lines. Say aloud: 'every time I multiply by 10, the number gets ten times bigger.'"
+        },
+        {
+          "kind": "do",
+          "title": "Autos and kulhads (pages 143–144)",
+          "mins": 13,
+          "do": "Page 143: 125 autorickshaws with 8 passengers each. 100 × 8 = 800, 20 × 8 = 160, 5 × 8 = 40; 800 + 160 + 40 = 1000. Ask 'Why did the book split 125 into 100, 20 and 5?' Page 144: Kahlu and Rabia pack 6 kulhads in a box and make 174 boxes: 100 × 6 = 600, 70 × 6 = 420, 4 × 6 = 24; the total is 1044. Then page 144, problem 1 and page 145, problem 2: 465 children get 2 pencils: 930; 234 children give ₹5 each: ₹1170."
+        },
+        {
+          "kind": "read",
+          "title": "Boats on the Cauvery: sharing 108 (page 145)",
+          "mins": 11,
+          "do": "Read the boat problem: 9 boats have to carry 108 people. Walk through the book's way: 5 people in each boat is 45 people; 5 more in each is 90 people; 18 are left, which is 2 more in each boat. So 5 + 5 + 2 = 12 in each. Ask 'Is this a share problem or a measure problem?' (Share: we know the number of boats.) Ask 'How can we check?' (12 × 9 = 108.)"
+        },
+        {
+          "kind": "think",
+          "title": "Make a story (page 145, problem 3)",
+          "mins": 9,
+          "do": "Ask your child to make a story for 439 × 4 (1756) or 356 × 5 (1780) and solve it by splitting into hundreds, tens and ones. Ask 'What was the biggest part? What was the smallest?' If they want, use a calculator only to check, not to find the answer first."
+        }
+      ],
+      "need": [
+        "Textbook pages 142–145",
+        "paper and pencil"
+      ],
+      "pages": "Pages 142–145",
+      "book": "Bikes, cars, autorickshaws, kulhads and boats on the Cauvery, with hundreds and bigger numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"100 bikes have 2 people each. How many people? What about 200 bikes? And 500 cars with 4 people each?\"",
+          "why": "Your child multiplies by hundreds using a known fact: 5 × 4 = 20, so 500 × 4 = 2000.",
+          "good": "200, 400, 2000.",
+          "next": "Ask: \"How did you find 500 × 4?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"1 × 3 = 3, 10 × 3 = 30, 100 × 3 = 300. What will 1000 × 3 be? What happens each time we multiply by 10?\"",
+          "why": "Your child sees the pattern that multiplying by 10 makes the answer ten times bigger.",
+          "good": "3000. \"Every time I multiply by 10, the number gets ten times bigger.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Autos and kulhads",
+          "mins": 13,
+          "need": "Paper",
+          "why": "Your child multiplies a 3-digit number by splitting it into hundreds, tens and ones.",
+          "steps": [
+            "125 autorickshaws with 8 passengers each: 100 × 8 = 800, 20 × 8 = 160, 5 × 8 = 40. Total 1000.",
+            "Kahlu and Rabia pack 6 kulhads in a box and make 174 boxes: 600 + 420 + 24 = 1044.",
+            "465 children get 2 pencils each: 930. 234 children give ₹5 each: ₹1170."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the book split 125 into 100, 20 and 5?\"",
+          "why": "Your child sees that splitting by place value turns a hard sum into three easy ones.",
+          "good": "\"Because 100, 20 and 5 are easy to multiply by.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"9 boats on the Cauvery must carry 108 people, the same number in each boat. How many in each?\"",
+          "why": "Your child divides by sharing: 5 in each is 45, 5 more is 90, and 18 left is 2 more in each, so 12.",
+          "good": "12 in each boat.",
+          "next": "Ask: \"How can we check?\" (12 × 9 = 108.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the boat problem a share problem or a measure problem?\"",
+          "why": "Your child recognises the two kinds of division: here we know the number of boats, so it is sharing.",
+          "good": "\"Share, because we know the number of boats.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a story for a big sum",
+          "mins": 9,
+          "need": "Paper",
+          "why": "Your child makes a story and solves a 3-digit sum by splitting into hundreds, tens and ones.",
+          "steps": [
+            "Ask your child to make a story for 439 × 4 (1756) or 356 × 5 (1780).",
+            "Ask: \"What was the biggest part? What was the smallest?\"",
+            "A calculator is only for checking, after they have worked it out."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A calculator can multiply in a blink. Why do you think people still learn to multiply by splitting?\"",
+          "open": true,
+          "why": "Your child thinks about what understanding gives that a machine does not: knowing why an answer is right, noticing when it looks wrong, and making new methods. Some people say we should learn it, others say machines now do it for us.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Ask them to guess 100 × 6 before checking with a machine."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Patterns in division, review and teach it back",
+      "goal": "Divide by 10, 100 and bigger numbers, review the chapter and teach it back (pages 146 to 148).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Money shared out and patterns (page 146)",
+          "mins": 12,
+          "do": "Open page 146. ₹30 shared among 3 children gives ₹10 each. ₹900 shared among 3 children gives ₹300 each. Ask 'How many times bigger is ₹300 than ₹10?' (30 times; the money to share was 30 times bigger too, so each share is 30 times bigger.) Fill the three columns: 3, 30, 300 divided by 3 gives 1, 10, 100; 9, 90, 900 divided by 3 gives 3, 30, 300; and so on. Say 'Look: if you take a number and make it ten times bigger, the answer after dividing becomes ten times bigger too.'"
+        },
+        {
+          "kind": "do",
+          "title": "Chippi counts legs and tyres (page 146)",
+          "mins": 9,
+          "do": "Problems 1 to 4: a truck has 6 tyres, 60 tyres means 10 trucks. 80 wheels in a car park mean 20 cars. 600 legs of ants (6 each) mean 100 ants. 800 rubber bands, 4 in a packet, mean 200 packets. Ask 'How did you find 600 ÷ 6?' (6 ÷ 6 = 1; 600 is 100 times bigger.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: patterns and 'always, sometimes, never' (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3. Section B is on statements that are always true, sometimes true or never true. For each one, ask your child to try some numbers and hunt for one that makes it false. Say that one example that fails is enough to show a statement is not always true. After the worksheet, read page 148, question 7 together for a second look.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 5,
+          "do": "Ask the check questions aloud one at a time. Wait for the answer before you help. If your child is stuck, ask them to draw rows and columns."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 5,
+          "do": "Ask your child to teach you one thing from the chapter: how to multiply 23 × 8 by splitting, how the frog and squirrel meet, or why a double is always even. Listen for correct words: multiple, group, product, remainder."
+        }
+      ],
+      "need": [
+        "Textbook pages 146–148",
+        "Worksheet 3",
+        "paper and pencil"
+      ],
+      "pages": "Pages 146–148 and whole chapter",
+      "book": "Dividing by 10 and 100, Chippi counting legs and tyres, review questions and a chance to teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"₹30 shared among 3 children is ₹10 each. What if ₹900 is shared among 3 children?\"",
+          "why": "Your child sees that when the total is 30 times bigger, each share is 30 times bigger.",
+          "good": "₹300 each. \"The money was 30 times bigger, so each share is.\"",
+          "next": "Fill the columns: 3, 30, 300 ÷ 3 = 1, 10, 100. And 9, 90, 900 ÷ 3 = 3, 30, 300."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you make a number ten times bigger, what happens to the answer after dividing?\"",
+          "why": "Your child states the pattern in dividing: ten times bigger number gives a ten times bigger answer.",
+          "good": "\"The answer becomes ten times bigger too.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chippi counts legs and tyres",
+          "mins": 9,
+          "need": "Paper",
+          "why": "Your child divides tens and hundreds by using the fact they know.",
+          "steps": [
+            "A truck has 6 tyres. 60 tyres: 10 trucks.",
+            "80 wheels in a car park, 4 on each car: 20 cars.",
+            "600 ant legs, 6 each: 100 ants.",
+            "800 rubber bands, 4 in a packet: 200 packets.",
+            "Ask: \"How did you find 600 ÷ 6?\" (6 ÷ 6 = 1, and 600 is 100 times bigger.)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Someone says: 'a double is always even.' Another says: 'a number times 10 always ends in 0.' How can we be sure a statement is always true? Can one example prove it wrong?\"",
+          "open": true,
+          "why": "Your child learns that many examples do not prove a rule for all numbers, but one example that fails is enough to show it is not always true. This is how mathematicians think.",
+          "good": "\"Try lots of numbers and hunt for one that breaks it.\"",
+          "next": "Do not tell them which is true. Let them test with their own numbers."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me with rows and columns: what is 6 × 8?\"",
+          "why": "If your child is stuck on a review question, drawing rows and columns helps them see the answer.",
+          "good": "A drawing of 6 rows of 8, and 48.",
+          "next": "Use this to help with any review question where they are stuck. Wait for their answer before helping."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me one thing from this chapter: how to multiply 23 × 8 by splitting, how the frog and squirrel meet, or why a double is always even.\"",
+          "why": "Teaching shows what your child really understands and lets them use words like multiple, group, product and remainder.",
+          "good": "A clear explanation using the right words."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Multiples and equal groups",
+      "day": 3,
+      "sections": [
         [
-         "10 × 4",
-         "40"
+          "A. Jumps and multiples",
+          [
+            {
+              "t": "fill",
+              "p": "The frog jumps 3 at a time: 3, 6, 9, 12, ____",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number does the frog land on?",
+              "opts": [
+                "25",
+                "27",
+                "31",
+                "40"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The squirrel jumps 4 at a time. To reach 60 it jumps ____ times.",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is a multiple of both 3 and 4?",
+              "opts": [
+                "6",
+                "8",
+                "12",
+                "10"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The first three numbers after 0 that both 3 and 4 touch are 12, 24 and ____.",
+              "a": [
+                "36"
+              ]
+            }
+          ]
         ],
         [
-         "20 × 3",
-         "60"
-        ],
-        [
-         "30 × 4",
-         "120"
-        ],
-        [
-         "50 × 4",
-         "200"
+          "B. Groups, arrays and doubles",
+          [
+            {
+              "t": "fill",
+              "p": "A lily has 3 petals. 12 lilies have ____ petals.",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A hibiscus has 5 petals. 80 petals make ____ flowers.",
+              "a": [
+                "16"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A tray has 6 rows of 5 cupcakes. There are ____ cupcakes.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In 12 × 3, which number says how many groups?",
+              "opts": [
+                "12",
+                "3",
+                "36",
+                "15"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "The double of 17 is ____.",
+              "a": [
+                "34"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When we double a whole number, we always get",
+              "opts": [
+                "an odd number",
+                "an even number",
+                "a number ending in 5",
+                "a number ending in 3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match each multiplication with its answer.",
+              "pairs": [
+                [
+                  "10 × 4",
+                  "40"
+                ],
+                [
+                  "20 × 3",
+                  "60"
+                ],
+                [
+                  "30 × 4",
+                  "120"
+                ],
+                [
+                  "50 × 4",
+                  "200"
+                ]
+              ]
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Tens, groups and division",
-   "day": 6,
-   "sections": [
-    [
-     "A. Multiplying",
-     [
-      {
-       "t": "fill",
-       "p": "10 × 6 = ____",
-       "a": [
-        "60"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "40 × 6 = ____",
-       "a": [
-        "240"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "23 × 8: 20 × 8 = 160 and 3 × 8 = 24, so 23 × 8 = ____",
-       "a": [
-        "184"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Radha packs 18 boxes with 4 cupcakes each. There are ____ cupcakes.",
-       "a": [
-        "72"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "8 children sit in each row. There are 15 rows. There are ____ children.",
-       "a": [
-        "120"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A shop has 14 piles with 9 books each. It has ____ books.",
-       "a": [
-        "126"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A good way to find 25 × 4 is",
-       "opts": [
-        "20 × 4 and 5 × 4",
-        "25 + 4",
-        "20 × 4 and 5 × 5",
-        "25 × 25"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Division and thinking",
-     [
-      {
-       "t": "fill",
-       "p": "88 legs of cows, 4 legs each: ____ cows.",
-       "a": [
-        "22"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "72 legs of octopuses, 8 legs each: ____ octopuses.",
-       "a": [
-        "9"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "50 shuttlecocks, 4 in a box: ____ full boxes and ____ left over.",
-       "a": [
-        "12",
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "58 wheels, 3 wheels for each tempo. How many tempos, and how many wheels are left?",
-       "opts": [
-        "19 tempos, 1 left",
-        "18 tempos, 4 left",
-        "20 tempos, none left",
-        "19 tempos, 2 left"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Look at each answer. Does it end in 0 or in 5?",
-       "items": [
-        "10 × 7",
-        "20 × 3",
-        "25 × 4",
-        "15 × 3",
-        "12 × 5",
-        "8 × 5",
-        "6 × 5",
-        "9 × 5"
-       ],
-       "cats": [
-        "Ones digit 0",
-        "Ones digit 5"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Is 23 × 8 the same as 8 × 23? Show it with rows and columns, or say why.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Patterns, cycles and what is always true",
-   "day": 9,
-   "sections": [
-    [
-     "A. Patterns",
-     [
-      {
-       "t": "fill",
-       "p": "8 ÷ 4 = 2, so 800 ÷ 4 = ____",
-       "a": [
-        "200"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A truck has 6 tyres. 600 tyres belong to ____ trucks.",
-       "a": [
-        "100"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "If 12 × 5 = 60, then 12 × 50 =",
-       "opts": [
-        "600",
-        "6000",
-        "65",
-        "120"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which row of the multiplication chart has ones digits 8, 6, 4, 2, 0, 8, 6, 4, 2, 0?",
-       "opts": [
-        "row 5",
-        "row 6",
-        "row 7",
-        "row 8"
-       ],
-       "a": 3
-      },
-      {
-       "t": "fill",
-       "p": "The first five common multiples of 6 and 8 are 24, 48, 72, 96 and ____.",
-       "a": [
-        "120"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Always, sometimes or never true?",
-     [
-      {
-       "t": "mcq",
-       "p": "Any whole number times 10 ends in 0.",
-       "opts": [
-        "Always true",
-        "Sometimes true",
-        "Never true"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "A whole number times 2 is odd.",
-       "opts": [
-        "Always true",
-        "Sometimes true",
-        "Never true"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A whole number times 5 ends in 5.",
-       "opts": [
-        "Always true",
-        "Sometimes true",
-        "Never true"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Half of a whole number is a whole number.",
-       "opts": [
-        "Always true",
-        "Sometimes true",
-        "Never true"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "An odd number times an even number is even.",
-       "opts": [
-        "Always true",
-        "Sometimes true",
-        "Never true"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "C. Cycles",
-     [
-      {
-       "t": "fill",
-       "p": "A 17 year cycle and a 6 year cycle start together. They next meet after ____ years.",
-       "a": [
-        "102"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A 17 year cycle and a 4 year cycle next meet after ____ years.",
-       "a": [
-        "68"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Make your own story for 34 × 3 and solve it. Say how you split the numbers.",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Two hoppers on one number line",
-   "day": 2,
-   "question": "Where do two hoppers with different jump sizes land on the same number?",
-   "need": [
-    "a chalk number line or paper strip from 0 to 72",
-    "beans of one colour",
-    "pebbles or beans of another colour",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make the number line from 0 to 72 on the floor with chalk, or on a long strip of paper.",
-    "Hopper A jumps by 3. Put a bean on each landing from 3 to 72.",
-    "Hopper B jumps by 4. Put a pebble on each landing from 4 to 72.",
-    "List the numbers that have both a bean and a pebble. Write the list.",
-    "Look at the list. What do you notice about the gaps between the numbers? What is the first number in it?",
-    "Now do the same for jumps of 6 and 8, and write what you find. Then try 5 and 10."
-   ],
-   "predict": "Ask: 'Do you think the two hoppers will ever meet? How many times between 0 and 72? Do you think the first meeting is at 3 × 4?'",
-   "observe": "Jumps of 3 and 4 meet at 12, 24, 36, 48, 60, 72: every 12 steps, and 12 is 3 × 4. Jumps of 6 and 8 meet at 24, 48, 72: every 24 steps, not 6 × 8 = 48. Jumps of 5 and 10 meet at 10, 20, 30 and so on, every 10.",
-   "why": "A number touched by both hoppers is a multiple of both jump sizes, called a common multiple. The first common multiple is the 'lowest common multiple'. If the jump sizes share a factor (6 and 8 both divide by 2), they meet sooner than their product. If they share nothing (3 and 4), the first meeting is their product.",
-   "safety": "",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: arrays in our home",
-   "day": 4,
-   "mins": 15,
-   "need": [
-    "paper and pencil",
-    "an idli stand and an egg tray if you have",
-    "a tape measure (optional)"
-   ],
-   "steps": [
-    "Walk round your home and look for things arranged in equal rows and columns: an idli stand, an egg tray, tiles on the floor, a window grille, a packet of tablets, a calendar.",
-    "For each, count the rows, then the number in each row. Write the statement, such as '5 rows of 6, so 5 × 6 = 30'.",
-    "Turn the paper round or look at it from the side: now write columns times rows. Ask 'Is the total the same?'",
-    "Draw a pulli kolam: 5 rows of 5 dots. How many dots? Draw a loop round them. Now try 5 rows of 6 dots. How many?",
-    "Pick one array and double it: put a second one next to it. How many now?"
-   ],
-   "outcome": "A page of 5 arrays from home, each written as rows times columns, and a small kolam."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: cicadas and long cycles",
-   "day": 5,
-   "mins": 13,
-   "need": [
-    "paper and pencil",
-    "a number line or 100-chart"
-   ],
-   "steps": [
-    "Tell your child: in the eastern part of North America there are cicadas whose young live underground and all come out in the same year, either every 13 years or every 17 years. Each group is called a brood.",
-    "Say that 13 and 17 are prime numbers (they have no number between 1 and itself that goes into them). Scientists have suggested that this could keep them from meeting predators or rival broods whose cycles are short. This is an idea some scientists favour, and others question: it is not settled.",
-    "On a number line, list the years when a 17-year cycle and a 4-year cycle both show up: 17 is a multiple of 17. Write multiples of 17 (17, 34, 51, 68) and of 4 (4, 8, 12, ... 68). The first time they land in the same year is 68, after 4 × 17.",
-    "Do the same for a 16-year cycle and a 4-year cycle: they meet after 16 years, much sooner. Ask 'Which cycle meets the 4-year enemy less often?'",
-    "Say 'Cicadas do not count. But the pattern of their lives is a number pattern we can see with multiples.'"
-   ],
-   "outcome": "Two lists of multiples and the answer 68 against 16, with the sentence 'a cycle that is a prime number meets other cycles less often'."
-  }
- ],
- "voices": [],
- "check": [
-  {
-   "q": "The frog jumps 3 at a time. Will it land on 27? On 31?",
-   "a": "Yes on 27 (9 jumps). No on 31, because 30 and 33 are multiples of 3."
-  },
-  {
-   "q": "What are the first three common multiples of 3 and 4?",
-   "a": "12, 24 and 36."
-  },
-  {
-   "q": "A lily has 3 petals. How many petals do 12 lilies have? Write it as a multiplication statement.",
-   "a": "36 petals: 12 × 3 = 36 (12 groups of 3)."
-  },
-  {
-   "q": "Find 23 × 8 by splitting.",
-   "a": "20 × 8 = 160 and 3 × 8 = 24, so 184."
-  },
-  {
-   "q": "A factory has 58 wheels and each tempo needs 3. How many tempos can it make, and how many wheels are left?",
-   "a": "19 tempos and 1 wheel left."
-  },
-  {
-   "q": "If 6 × 8 = 48, what is 60 × 8? And 600 × 8?",
-   "a": "480 and 4800, each ten times bigger than the one before."
-  },
-  {
-   "q": "Why is the double of a whole number always even?",
-   "a": "Doubling makes two equal groups, so it can always be shared into two equal parts."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Tens, groups and division",
+      "day": 6,
+      "sections": [
+        [
+          "A. Multiplying",
+          [
+            {
+              "t": "fill",
+              "p": "10 × 6 = ____",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "40 × 6 = ____",
+              "a": [
+                "240"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "23 × 8: 20 × 8 = 160 and 3 × 8 = 24, so 23 × 8 = ____",
+              "a": [
+                "184"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Radha packs 18 boxes with 4 cupcakes each. There are ____ cupcakes.",
+              "a": [
+                "72"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8 children sit in each row. There are 15 rows. There are ____ children.",
+              "a": [
+                "120"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A shop has 14 piles with 9 books each. It has ____ books.",
+              "a": [
+                "126"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A good way to find 25 × 4 is",
+              "opts": [
+                "20 × 4 and 5 × 4",
+                "25 + 4",
+                "20 × 4 and 5 × 5",
+                "25 × 25"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Division and thinking",
+          [
+            {
+              "t": "fill",
+              "p": "88 legs of cows, 4 legs each: ____ cows.",
+              "a": [
+                "22"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "72 legs of octopuses, 8 legs each: ____ octopuses.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "50 shuttlecocks, 4 in a box: ____ full boxes and ____ left over.",
+              "a": [
+                "12",
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "58 wheels, 3 wheels for each tempo. How many tempos, and how many wheels are left?",
+              "opts": [
+                "19 tempos, 1 left",
+                "18 tempos, 4 left",
+                "20 tempos, none left",
+                "19 tempos, 2 left"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Look at each answer. Does it end in 0 or in 5?",
+              "items": [
+                "10 × 7",
+                "20 × 3",
+                "25 × 4",
+                "15 × 3",
+                "12 × 5",
+                "8 × 5",
+                "6 × 5",
+                "9 × 5"
+              ],
+              "cats": [
+                "Ones digit 0",
+                "Ones digit 5"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Is 23 × 8 the same as 8 × 23? Show it with rows and columns, or say why.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Patterns, cycles and what is always true",
+      "day": 9,
+      "sections": [
+        [
+          "A. Patterns",
+          [
+            {
+              "t": "fill",
+              "p": "8 ÷ 4 = 2, so 800 ÷ 4 = ____",
+              "a": [
+                "200"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A truck has 6 tyres. 600 tyres belong to ____ trucks.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "If 12 × 5 = 60, then 12 × 50 =",
+              "opts": [
+                "600",
+                "6000",
+                "65",
+                "120"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which row of the multiplication chart has ones digits 8, 6, 4, 2, 0, 8, 6, 4, 2, 0?",
+              "opts": [
+                "row 5",
+                "row 6",
+                "row 7",
+                "row 8"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "The first five common multiples of 6 and 8 are 24, 48, 72, 96 and ____.",
+              "a": [
+                "120"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Always, sometimes or never true?",
+          [
+            {
+              "t": "mcq",
+              "p": "Any whole number times 10 ends in 0.",
+              "opts": [
+                "Always true",
+                "Sometimes true",
+                "Never true"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "A whole number times 2 is odd.",
+              "opts": [
+                "Always true",
+                "Sometimes true",
+                "Never true"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A whole number times 5 ends in 5.",
+              "opts": [
+                "Always true",
+                "Sometimes true",
+                "Never true"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Half of a whole number is a whole number.",
+              "opts": [
+                "Always true",
+                "Sometimes true",
+                "Never true"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "An odd number times an even number is even.",
+              "opts": [
+                "Always true",
+                "Sometimes true",
+                "Never true"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Cycles",
+          [
+            {
+              "t": "fill",
+              "p": "A 17 year cycle and a 6 year cycle start together. They next meet after ____ years.",
+              "a": [
+                "102"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A 17 year cycle and a 4 year cycle next meet after ____ years.",
+              "a": [
+                "68"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Make your own story for 34 × 3 and solve it. Say how you split the numbers.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Two hoppers on one number line",
+      "day": 2,
+      "question": "Where do two hoppers with different jump sizes land on the same number?",
+      "need": [
+        "a chalk number line or paper strip from 0 to 72",
+        "beans of one colour",
+        "pebbles or beans of another colour",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make the number line from 0 to 72 on the floor with chalk, or on a long strip of paper.",
+        "Hopper A jumps by 3. Put a bean on each landing from 3 to 72.",
+        "Hopper B jumps by 4. Put a pebble on each landing from 4 to 72.",
+        "List the numbers that have both a bean and a pebble. Write the list.",
+        "Look at the list. What do you notice about the gaps between the numbers? What is the first number in it?",
+        "Now do the same for jumps of 6 and 8, and write what you find. Then try 5 and 10."
+      ],
+      "predict": "Ask: 'Do you think the two hoppers will ever meet? How many times between 0 and 72? Do you think the first meeting is at 3 × 4?'",
+      "observe": "Jumps of 3 and 4 meet at 12, 24, 36, 48, 60, 72: every 12 steps, and 12 is 3 × 4. Jumps of 6 and 8 meet at 24, 48, 72: every 24 steps, not 6 × 8 = 48. Jumps of 5 and 10 meet at 10, 20, 30 and so on, every 10.",
+      "why": "A number touched by both hoppers is a multiple of both jump sizes, called a common multiple. The first common multiple is the 'lowest common multiple'. If the jump sizes share a factor (6 and 8 both divide by 2), they meet sooner than their product. If they share nothing (3 and 4), the first meeting is their product.",
+      "safety": "",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: arrays in our home",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "paper and pencil",
+        "an idli stand and an egg tray if you have",
+        "a tape measure (optional)"
+      ],
+      "steps": [
+        "Walk round your home and look for things arranged in equal rows and columns: an idli stand, an egg tray, tiles on the floor, a window grille, a packet of tablets, a calendar.",
+        "For each, count the rows, then the number in each row. Write the statement, such as '5 rows of 6, so 5 × 6 = 30'.",
+        "Turn the paper round or look at it from the side: now write columns times rows. Ask 'Is the total the same?'",
+        "Draw a pulli kolam: 5 rows of 5 dots. How many dots? Draw a loop round them. Now try 5 rows of 6 dots. How many?",
+        "Pick one array and double it: put a second one next to it. How many now?"
+      ],
+      "outcome": "A page of 5 arrays from home, each written as rows times columns, and a small kolam."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: cicadas and long cycles",
+      "day": 5,
+      "mins": 13,
+      "need": [
+        "paper and pencil",
+        "a number line or 100-chart"
+      ],
+      "steps": [
+        "Tell your child: in the eastern part of North America there are cicadas whose young live underground and all come out in the same year, either every 13 years or every 17 years. Each group is called a brood.",
+        "Say that 13 and 17 are prime numbers (they have no number between 1 and itself that goes into them). Scientists have suggested that this could keep them from meeting predators or rival broods whose cycles are short. This is an idea some scientists favour, and others question: it is not settled.",
+        "On a number line, list the years when a 17-year cycle and a 4-year cycle both show up: 17 is a multiple of 17. Write multiples of 17 (17, 34, 51, 68) and of 4 (4, 8, 12, ... 68). The first time they land in the same year is 68, after 4 × 17.",
+        "Do the same for a 16-year cycle and a 4-year cycle: they meet after 16 years, much sooner. Ask 'Which cycle meets the 4-year enemy less often?'",
+        "Say 'Cicadas do not count. But the pattern of their lives is a number pattern we can see with multiples.'"
+      ],
+      "outcome": "Two lists of multiples and the answer 68 against 16, with the sentence 'a cycle that is a prime number meets other cycles less often'."
+    }
+  ],
+  "voices": [],
+  "check": [
+    {
+      "q": "The frog jumps 3 at a time. Will it land on 27? On 31?",
+      "a": "Yes on 27 (9 jumps). No on 31, because 30 and 33 are multiples of 3."
+    },
+    {
+      "q": "What are the first three common multiples of 3 and 4?",
+      "a": "12, 24 and 36."
+    },
+    {
+      "q": "A lily has 3 petals. How many petals do 12 lilies have? Write it as a multiplication statement.",
+      "a": "36 petals: 12 × 3 = 36 (12 groups of 3)."
+    },
+    {
+      "q": "Find 23 × 8 by splitting.",
+      "a": "20 × 8 = 160 and 3 × 8 = 24, so 184."
+    },
+    {
+      "q": "A factory has 58 wheels and each tempo needs 3. How many tempos can it make, and how many wheels are left?",
+      "a": "19 tempos and 1 wheel left."
+    },
+    {
+      "q": "If 6 × 8 = 48, what is 60 × 8? And 600 × 8?",
+      "a": "480 and 4800, each ten times bigger than the one before."
+    },
+    {
+      "q": "Why is the double of a whole number always even?",
+      "a": "Doubling makes two equal groups, so it can always be shared into two equal parts."
+    }
+  ]
 }

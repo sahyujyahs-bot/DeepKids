@@ -6,7 +6,7 @@
   "n": 12,
   "title": "Racing Seconds",
   "source": "NCERT Maths Mela, Class 5, Chapter 12 (pages 155–163)",
-  "summary": "Your child reads time in hours and minutes and meets the second, estimates and measures how long actions take, and compares durations such as painting times and race times. They convert between 12-hour and 24-hour times, hours and minutes, and minutes and seconds, and find elapsed time and finish times by hopping to the next hour. The big ideas: we chose 60 for seconds, minutes and hours, small units catch small differences, and living things keep time too.",
+  "summary": "The book teaches how to read time in hours, minutes and seconds. Your child estimates and times short actions, finds how long something took, writes times in the 12-hour and 24-hour forms, and converts hours to minutes and minutes to seconds. They compare race and painting times and solve problems with start and finish times.",
   "goals": [
     "By the end your child can say that 1 minute is 60 seconds and 1 hour is 60 minutes, and estimate whether an action takes seconds or minutes.",
     "By the end your child can time short actions and compare estimates with real times.",
@@ -85,6 +85,75 @@
         "Textbook page 155",
         "a clock or phone",
         "paper and pencil"
+      ],
+      "pages": "Page 155",
+      "book": "Raghav's yoga clocks and a table of painting times ask how long something took.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess a minute",
+          "mins": 8,
+          "need": "Clock or phone",
+          "why": "Your child learns how long a minute feels, and that the clock does not change when we are bored or busy.",
+          "steps": [
+            "Say: \"Close your eyes and put up your hand when you think one minute has passed.\" Check with a clock or phone.",
+            "Ask: \"Was it longer or shorter than you thought?\"",
+            "Say: \"Time feels long when we are bored and short when we are having fun, but the clock stays the same.\"",
+            "Try 30 seconds if there is time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Raghav started and finished yoga at the times on the clocks. How long did he practise? How did you work it out?\"",
+          "why": "Your child learns to find how long something took by counting up to the next full hour and then adding the rest.",
+          "when": "Page 155",
+          "good": "\"I counted up to the next hour and then added the minutes.\"",
+          "next": "Share another way: count the minutes on a number line."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find how long it took",
+          "mins": 15,
+          "why": "Your child practises finding elapsed time in three different cases.",
+          "steps": [
+            "1:15 p.m. to 1:42 p.m. is 27 minutes: count to 1:30 is 15, then 12 more.",
+            "3:18 p.m. to 8:18 p.m. is 5 hours, because the minutes match.",
+            "9:15 a.m. to 11:30 a.m. is 2 hours 15 minutes: 9:15 to 11:15 is 2 hours, then 15 more.",
+            "Draw a small timeline for each."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these is easiest and why?\"",
+          "why": "Your child notices that it is easiest when the minutes are the same.",
+          "good": "\"The one where the minutes match.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who took the longest?",
+          "mins": 7,
+          "why": "Your child compares times by hours and minutes.",
+          "steps": [
+            "Look at the painting times: Raghav 1 hour 20 minutes, Rani 2 hours 10 minutes, Ritu 1 hour 35 minutes.",
+            "Ask: \"Who took longest? Who took least?\" (Rani, Raghav)",
+            "Ask: \"How much more time did Rani take than Raghav?\" (50 minutes)",
+            "If stuck, change everything to minutes (130 and 80)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people all over the world agreed on 60 minutes in an hour?\"",
+          "why": "The number 60 for hours and minutes comes from old ways of counting that people long ago used. It is a choice, and the metre or the litre is a different kind of choice. Your child learns that units were chosen by people.",
+          "good": "They say that people chose it.",
+          "next": "Do not give an answer. Say that 60 divides by many numbers, which is easy to share.",
+          "open": true
+        }
       ]
     },
     {
@@ -121,6 +190,70 @@
         "Textbook page 156",
         "a train ticket or timetable picture",
         "paper and pencil"
+      ],
+      "pages": "Page 156",
+      "book": "A table and a matching task show how to write the same time in the 12-hour and 24-hour forms.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write times in two ways",
+          "mins": 14,
+          "why": "Your child learns to change times between the 12-hour and 24-hour forms.",
+          "steps": [
+            "Look at the table on page 156. In the 12-hour clock we add a.m. (before noon) or p.m. (after noon). In the 24-hour clock the hours go from 00 to 23 with no a.m. or p.m.",
+            "For a.m. times the numbers are the same: 05:30 a.m. is 05:30 hours. For p.m. times add 12 to the hour: 02:30 p.m. is 14:30 hours.",
+            "Fill the blanks: 08:35 hours is 08:35 a.m.; 11:55 a.m. is 11:55 hours; 05:30 p.m. is 17:30 hours; 09:35 p.m. is 21:35 hours."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How did you decide each pair in the matching?\"",
+          "why": "Your child says the rule in their own words instead of guessing.",
+          "when": "After the matching on page 156",
+          "good": "\"For p.m. I add 12.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What time is 12 noon in 24-hour time? And midnight?\"",
+          "why": "Your child learns the two times that often confuse people.",
+          "good": "\"12:00 for noon. 00:00 for midnight, or 24:00 at the end of a day.\"",
+          "next": "Say that this is a choice people made, so there are no a.m. and p.m. mix-ups."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What time do you go to bed? Write it both ways.\"",
+          "why": "Your child uses both forms for a time in their own day.",
+          "good": "They write both, such as 9:30 p.m. and 21:30."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think trains and aeroplanes use the 24-hour clock?\"",
+          "why": "With 24 hours, 7 in the morning and 7 in the evening can never be mixed up. Your child sees that a choice of notation can prevent mistakes.",
+          "when": "With a train ticket or timetable",
+          "good": "\"No confusion between morning and evening.\"",
+          "next": "Show a train ticket or a railway timetable with a time such as 22:40."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"6:15 a.m. in 24-hour time?\"",
+          "why": "Your child practises changing forms, and then quizzes you back to practise even more.",
+          "good": "\"06:15.\"",
+          "next": "Also ask: 3 p.m. (15:00), 18:45 (6:45 p.m.), 23:10 (11:10 p.m.), 09:05 (9:05 a.m.). Let your child quiz you back."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which clock does our home use, and which do older people in the family use?\"",
+          "why": "Your child learns that people use different ways of telling time in daily life, and that both are right.",
+          "good": "They name who uses what.",
+          "open": true
+        }
       ]
     },
     {
@@ -159,6 +292,66 @@
         "an analogue clock or watch with a second hand",
         "phone timer",
         "Worksheet 1"
+      ],
+      "pages": "Pages 156-157",
+      "book": "A school race shows the second as a new unit, and a table asks which actions take seconds and which take minutes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Each runner took one minute. How much more did each take? Who won? How do you know?\"",
+          "why": "Your child learns that 1 minute is 60 seconds and that the smallest time wins.",
+          "when": "On pages 156-157",
+          "good": "\"The one with the smallest time.\"",
+          "next": "Look at the three stopwatch pictures for Akira, Sunita and Mary on pages 156-157."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do races need seconds?\"",
+          "why": "Your child sees that the differences between runners are too small for minutes.",
+          "good": "\"Because the differences are too small.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seconds or minutes?",
+          "mins": 13,
+          "need": "Phone timer",
+          "why": "Your child sorts everyday actions by how long they take and tests two of them.",
+          "steps": [
+            "Do the table on page 157: for each action (blinking, switching a light on and off, counting 1 to 20, filling a glass at the tap, an ice cube melting, a phone call, sitting down on the floor, drinking a glass of water, snapping fingers, washing hands) tick seconds or minutes.",
+            "Test two of them with a phone timer.",
+            "Ask: \"Which were hard to decide?\" Say that some depend on the person: a phone call can be 20 seconds or 20 minutes."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Watch the second hand",
+          "mins": 10,
+          "need": "Clock with hands",
+          "why": "Your child sees that 60 seconds make a minute and 60 minutes make an hour.",
+          "steps": [
+            "Watch the second hand of a clock with hands for one minute.",
+            "Ask: \"How many small steps does the second hand take to go once round?\" (60)",
+            "Ask: \"When it has gone once round, what happens to the minute hand?\" (it moves one step)",
+            "Say: \"Sixty seconds make a minute, sixty minutes make an hour.\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a second a long time or a short time? For whom?\"",
+          "why": "A second is long for a runner who loses a race by a second and short for someone waiting for a bus. Your child sees that how long a time feels depends on who feels it.",
+          "good": "Examples from sport or waiting.",
+          "open": true
+        }
       ]
     },
     {
@@ -197,6 +390,57 @@
         "phone timer or watch with seconds",
         "rope for skipping (optional)",
         "paper and pencil"
+      ],
+      "pages": "Page 158",
+      "book": "Tables ask you to list short events, estimate and then measure what you can do in one minute.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What things take less than a minute? Which of your list takes the longest?\"",
+          "why": "Your child learns what a short time feels like.",
+          "good": "A sneeze, a clap, tying a lace, drinking a cup of water."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate, then check",
+          "mins": 15,
+          "need": "Phone timer",
+          "why": "Your child learns that an estimate is a good guess to check, not a mistake.",
+          "steps": [
+            "Do the table on page 158 for balloons blown, push-ups, breaths and hops on one leg in one minute. If there are no balloons, use any one safe activity.",
+            "Let your child write an estimate first. Then time one minute and count.",
+            "Ask: \"How close was your estimate? What makes the numbers differ?\"",
+            "Say: \"An estimate is a good guess. It can be wrong, and we learn from it.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Skips, FRIEND and 100 metres",
+          "mins": 7,
+          "need": "Skipping rope, phone timer",
+          "why": "Your child uses a short time to guess a long one.",
+          "steps": [
+            "Do Let Us Find: how many skips in 10 seconds, how long to write the word FRIEND, and how long to run 100 m if there is room. Record the times in seconds.",
+            "Ask: \"If you skipped for 60 seconds at this speed, how many skips?\" (multiply by 6)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child times real actions in the family's morning and uses them to plan the morning."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does time go the same speed for everyone?\"",
+          "why": "The clock gives the same seconds to everyone, but a long wait feels slow and a good game feels quick. Your child separates how time is measured from how time feels.",
+          "good": "\"The clock is the same but it feels different.\"",
+          "open": true
+        }
       ]
     },
     {
@@ -240,6 +484,57 @@
           "task": "Find a touch-me-not plant (lajwanti) growing nearby, or use a video or pictures",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 159-160",
+      "book": "You read the second hand on the clocks on page 159, draw it on page 160, and time the leaves of a touch-me-not plant.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the seconds",
+          "mins": 12,
+          "why": "Your child learns to read seconds by counting in fives round the clock face.",
+          "steps": [
+            "Look at the clocks on page 159. Rani, Raghav, Ritu and Raghu each took some seconds.",
+            "The second hand starts at 12. Each number on the clock face is 5 seconds: 1 is 5, 2 is 10, 3 is 15, 6 is 30, 9 is 45, 12 is 60.",
+            "Write the seconds in the blanks.",
+            "Ask: \"How can you read the seconds faster?\" (skip count by 5)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the second hand",
+          "mins": 10,
+          "why": "Your child practises placing the second hand and sees that 60 seconds is a full round.",
+          "steps": [
+            "On page 160 draw the missing second hand for 20 seconds (4 on the clock), 30 seconds (6), 60 seconds (back at 12) and 40 seconds (8).",
+            "Ask: \"Why does 60 seconds bring the hand back to 12?\" (one full round is one minute)",
+            "Let your child say how each is found."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child touches the leaves of a touch-me-not plant and times how fast the leaves close and open again."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does the plant know it is seconds?\"",
+          "why": "We do not say that a plant counts seconds. We say its leaves respond very quickly to touch, and scientists study how. Your child learns to describe what a plant does without giving it human thoughts.",
+          "good": "\"No. The leaves just respond.\"",
+          "next": "Say that plants also have a slow clock that follows day and night."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What other living things keep time?\"",
+          "why": "Many living beings follow day and night. Your child looks at life around them in terms of time.",
+          "good": "A rooster at dawn, flowers like jasmine that open at dusk.",
+          "open": true
+        }
       ]
     },
     {
@@ -279,6 +574,48 @@
         "paper and pencil",
         "a clock face (drawn or real)",
         "Worksheet 2"
+      ],
+      "pages": "Pages 161-162",
+      "book": "A double number line converts hours to minutes, and mixed conversions turn minutes to seconds and back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hours to minutes on a number line",
+          "mins": 12,
+          "why": "Your child sees that minutes are always 60 times the hours.",
+          "steps": [
+            "Read the Zainab and Remo speech bubbles: 2 hours is 2 x 60 = 120 minutes; 180 minutes is 3 hours.",
+            "Fill in the double number line on page 161: 1 hr 60 min, 2 hr 120, 4 hr 240, 7 hr 420, 8 hr 480, 9 hr 540, 11 hr 660, 12 hr 720.",
+            "Ask: \"What do you notice?\" (the minutes are always 60 times the hours)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mixed conversions",
+          "mins": 15,
+          "why": "Your child changes between hours, minutes and seconds in both directions.",
+          "steps": [
+            "Do (b) on page 161: 1 hr 10 min = 70 min; 2 hr 45 min = 165 min; 3 hr 15 min = 195; 4 hr 20 min = 260; 75 min = 1 hr 15 min; 150 = 2 hr 30; 220 = 3 hr 40; 390 = 6 hr 30.",
+            "Do (c) on page 162, minutes to seconds (x 60): 320 sec = 5 min 20 sec; 225 sec = 3 min 45 sec; 700 sec = 11 min 40 sec; 1000 sec = 16 min 40 sec; 10 min 13 sec = 613 sec; 4 min 8 sec = 248 sec; 15 min 40 sec = 940 sec.",
+            "Say: \"Find the full minutes first, then the rest.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Jantar Mantar in Jaipur has a huge stone sundial. Why would a sundial need to be so big to show seconds? What are the good and the bad things about telling time by a shadow?\"",
+          "why": "Maharaja Sawai Jai Singh II built five observatories in India in the early 1700s. The Jantar Mantar in Jaipur has large stone instruments such as the Samrat Yantra, a very large sundial, that tell time and the positions of stars and planets by the shadow of a pointer. Your child thinks about why a bigger instrument can show smaller steps of time.",
+          "good": "Good: it needs no battery. Bad: no use at night or in clouds.",
+          "next": "Do not give an answer. Let them ask what they would use at night.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -316,6 +653,66 @@
         "Textbook pages 162–163",
         "paper and pencil",
         "Worksheets 2 and 3"
+      ],
+      "pages": "Pages 162-163",
+      "book": "Oral problems about study hours, arrival times and finish times, then more problems on page 163.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Study hours and arrival times",
+          "mins": 15,
+          "why": "Your child practises elapsed time in stories, forward and backward, aloud.",
+          "steps": [
+            "Raghav studies 4 subjects for 50 minutes each: 200 minutes, which is 3 hours 20 minutes.",
+            "Raghu left at 08:00 and arrived at 09:05: 1 hour 5 minutes.",
+            "Jyoti left at 06:15 p.m. and returned after 1 hour 45 minutes: 08:00 p.m.",
+            "Ragini finished at 09:40 p.m. after 1 hour 10 minutes, so she started at 08:30 p.m.",
+            "The picnic left at 08:30 a.m. and returned after 4 hours 10 minutes: 12:40 p.m.",
+            "Ask: \"Which sums go forward, which go back?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "More time problems",
+          "mins": 10,
+          "why": "Your child finds a finish time by hopping to the next full hour first.",
+          "steps": [
+            "Do problems 7 to 10 on page 163: Raji 06:00 p.m. + 1 hr 30 min = 07:30 p.m.; Alya 05:30 p.m. + 1 hr 10 min = 06:40 p.m.; lunch 12:30 p.m. + 35 min = 01:05 p.m.; 08:35 p.m. + 8 hr 25 min = 05:00 a.m.",
+            "Ask your child to hop to the next full hour first."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If something starts at 3:40 p.m. and ends at 6:10 p.m., how long did it take?\"",
+          "why": "Your child explains how to find elapsed time by hopping to the next hour and adding the pieces.",
+          "good": "\"20 minutes to 4, then 2 hours to 6, then 10 minutes: 2 hours 30 minutes.\"",
+          "next": "Ask the check questions aloud, then ask your child to teach it back."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does an overnight train timetable need the 24-hour clock and a date as well?\"",
+          "why": "A journey that goes past midnight is easy to get wrong with a.m. and p.m. Your child sees why people made 24-hour time.",
+          "good": "\"Because the journey crosses midnight.\"",
+          "next": "Look at a real ticket if you have one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Long ago, people in India used units of time that were different from seconds and minutes. Why would different places use different units?\"",
+          "why": "Units come from what people need and what they can see, such as the Sun and the Moon. Your child learns that today's units are a choice and not the only one. The worksheet mentions an old Indian unit of time.",
+          "good": "They say that different needs lead to different units.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     }
   ],

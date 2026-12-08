@@ -6,7 +6,7 @@
   "n": 11,
   "title": "Filling and Lifting",
   "source": "NCERT Maths Mela, Class 3, Chapter 11 (pages 139–149)",
-  "summary": "Your child pours water to compare how much glasses and bowls hold, meets the litre, half litre and quarter litre, then feels weights, builds a pan balance and meets the kilogram. They solve two balance puzzles. The big ideas: to compare fairly we pour into the same vessel or use the same unit; a bigger vessel needs fewer fills; and shared measures make trade fair.",
+  "summary": "The book teaches how to compare how much glasses and bowls hold by pouring, then the litre, half litre and quarter litre. It then compares weights by feel and with a pan balance, meets the kilogram, and ends with two balance puzzles. Your child pours, builds a balance and plays with real vessels and packets.",
   "goals": [
     "By the end your child can compare how much two vessels hold by pouring.",
     "By the end your child can say that a bigger vessel needs fewer fills of a small one.",
@@ -86,6 +86,45 @@
         "a small cup, a big glass",
         "a clear jug",
         "water"
+      ],
+      "pages": "Page 139",
+      "book": "A juice poster offers a prize for drinking 6 bigger glasses of juice, and Chintu says he can drink 6 smaller ones.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I fill a small cup and a big glass to the top, which holds more? How could we prove it without just looking?\"",
+          "why": "Your child learns that pouring one vessel into the other is a way to compare how much they hold.",
+          "good": "\"Pour one into the other.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "6 small, 6 big",
+          "mins": 12,
+          "need": "Clear jug, 6 small cups, 6 big glasses, water",
+          "why": "Your child sees that the same number of glasses does not mean the same amount of juice.",
+          "steps": [
+            "Pour 6 small cups into the jug and mark the level. Empty it.",
+            "Pour 6 big glasses into the jug and mark the level.",
+            "Ask: \"Is it the same? How many small cups match one big glass?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does Chintu not take the challenge? Could you take it?\"",
+          "why": "Six big glasses hold much more than six small glasses, so the size of the glass matters.",
+          "good": "\"The big glasses hold much more.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gains when the glass is not mentioned? Do shops sometimes show things in a way that is hard to compare?\"",
+          "why": "Your child learns to ask \"how much, and in what?\" when a number is given without a unit.",
+          "open": true,
+          "next": "Do not give an answer. Praise the question."
+        }
       ]
     },
     {
@@ -125,6 +164,48 @@
         "3 different glasses",
         "3 identical glasses",
         "water and a tray"
+      ],
+      "pages": "Pages 140–141",
+      "book": "Nita, Monu and Ritu each say they drank more milk, and Ritu's sister pours each into same-sized glasses.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the clever idea in pouring each glass into three same-sized glasses?\"",
+          "why": "Your child learns that to compare fairly, you change nothing except the amount.",
+          "good": "\"Use the same container for all.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child pours three different glasses into identical glasses and finds which holds the most."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "More or less sentences",
+          "mins": 8,
+          "need": "Page 141 or paper",
+          "why": "Your child says what they found in words, with a reason.",
+          "steps": [
+            "Fill in the sentences about Nita's, Monu's and Ritu's glasses.",
+            "Ask your child to say each sentence aloud and give a reason."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sees why a milkman uses a fixed measure and counts four pours into a jug."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does the milkman use a measure and not a random cup?\"",
+          "why": "Your child links a fixed measure to fairness: everyone who pays gets the same amount.",
+          "good": "\"So everyone gets the same.\""
+        }
       ]
     },
     {
@@ -164,6 +245,45 @@
         "a small bowl, a glass and a bottle",
         "water and a tray",
         "a picture of a honeycomb"
+      ],
+      "pages": "Page 141",
+      "book": "A small bowl, a glass and a bottle are filled and counted, then the book asks about bigger vessels at home.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many bowls of water do you think fill the glass? Why?\"",
+          "why": "Your child makes a guess with a reason, such as \"the glass looks about three times as tall.\"",
+          "next": "Write the guess, then pour and count."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child pours a bowl into a glass and a glass into a bottle, and counts how many fills it takes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which vessels in our home hold more water than your bottle? Which is the biggest? How could we find out?\"",
+          "why": "Your child links pouring to things at home.",
+          "good": "A bucket, a drum, a pot or a kettle.",
+          "next": "Check by pouring."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child looks at honeycomb cells and hears that worker honeybees build thousands of six-sided cells of nearly the same size. Mathematician Thomas Hales proved in 1999 that six sides use the least wall for equal cells. Whether bees \"know\" this is still an open question."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think honeybees build six-sided cells and not round ones?\"",
+          "why": "Your child thinks about why a living being builds in a certain shape, using ideas like saving wax.",
+          "open": true,
+          "next": "Do not give an answer. Say that people still talk about this."
+        }
       ]
     },
     {
@@ -202,6 +322,46 @@
         "a jug, ladle, bowl and glasses",
         "lemon, sugar and water (optional)",
         "paper and pencil"
+      ],
+      "pages": "Page 142",
+      "book": "A lemonade picture with a jug, glasses, a ladle and a bowl shows that one amount can be poured in many ways.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child counts how many ladles fill a bowl, and how many bowls fill a jug, with real vessels."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If the ladle is smaller, do we need more ladles or fewer?\"",
+          "why": "Your child learns that a smaller vessel needs more pours to fill the same bowl.",
+          "good": "\"More.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a jug has 4 glasses of lemonade and I pour it into 8 smaller cups, is there more lemonade?\"",
+          "why": "Your child learns that the amount stays the same when it is poured into different vessels.",
+          "good": "\"No, it is the same.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which would you use to find how much a jug holds: a ladle, a bowl or a glass? Why?\"",
+          "why": "Your child learns that a smaller vessel gives a closer count but takes many pours.",
+          "open": true,
+          "good": "A small vessel gives a closer count but takes many pours."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which would you use to give out lemonade at a party, and why?\"",
+          "why": "Your child sees that the best unit depends on what you want to do.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -241,6 +401,54 @@
         "a half-litre mug and a quarter-litre glass",
         "a jug and bowl",
         "a bucket"
+      ],
+      "pages": "Pages 143–144",
+      "book": "Nita watches the milkman, then the book compares vessels with a litre.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do milkmen use measuring cups?\"",
+          "why": "Your child learns that a measure makes sure every customer gets the same amount.",
+          "next": "Ask grandparents or neighbours what measures they remember."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "More or less than a litre?",
+          "mins": 14,
+          "need": "A 1-litre bottle or marked jug, a mug, a glass, a bowl, a ladle, a bucket",
+          "why": "Your child learns to decide whether a vessel holds more than, less than or exactly a litre.",
+          "steps": [
+            "Fill the 1-litre bottle. Pour it into each vessel and decide: more, less or exactly a litre?",
+            "Ask: \"How can we know a vessel is exactly 1 litre?\" (Fill the litre bottle and pour: it fills exactly.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half litre and quarter litre",
+          "mins": 8,
+          "need": "A half-litre mug, a quarter-litre glass, a 1-litre bottle",
+          "why": "Your child links half and quarter to a real amount of water.",
+          "steps": [
+            "Pour 2 half-litre mugs into the 1-litre bottle. Then 4 quarter-litre glasses.",
+            "Ask: \"How many half litres in a litre? How many quarters?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a litre the same everywhere in the world? Who decided?\"",
+          "why": "Your child sees that a litre is something people agreed on so that trade is fair.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -286,6 +494,53 @@
           "task": "Fill matchboxes with sand and close them",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 145–146",
+      "book": "Chintu holds books in one hand and a pencil box in the other, then a pan balance is made.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare in both hands",
+          "mins": 8,
+          "need": "Lunch box, pencil box, school bag, an apple, a balloon, a ball",
+          "why": "Your child learns that we can feel which thing is heavier, but some pairs are too close to agree on.",
+          "steps": [
+            "Hold one thing in each hand: lunch box and pencil box, school bag and lunch bag, an apple and a watermelon.",
+            "Ask a family member to try too. Write both observations.",
+            "Say: \"Some things are close and we may not agree. That is why we need a measure.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child builds a pan balance and counts how many coins balance things."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which was heavier, the pencil box or the spoon? How do you know?\"",
+          "why": "Your child orders things from lightest to heaviest by how many coins or matchboxes balance them.",
+          "good": "\"More matchboxes were needed to balance it.\"",
+          "next": "Say that a different unit gives a different number."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a big thing always heavier than a small thing?\"",
+          "why": "A big thing is only heavier if both are made of the same stuff. A big empty bottle is lighter than a small potato. Your child learns to test it, not just look.",
+          "good": "\"No. It depends what it is made of.\"",
+          "next": "Test with a big bag of pori and a small block of jaggery."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you press a ball of dough flat, is it lighter?\"",
+          "why": "Nothing was added or taken away, so the weight stays the same. Your child learns that the shape can change while the weight does not.",
+          "good": "\"No, the same.\"",
+          "next": "Check on the balance."
+        }
       ]
     },
     {
@@ -324,6 +579,65 @@
         "1 kg salt or sugar packet",
         "packets with weights on the labels",
         "a bag with books"
+      ],
+      "pages": "Pages 147–148",
+      "book": "A weight hunt with school bags, finding a kilogram at home, and half and quarter kilogram packets on a balance.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weight hunt",
+          "mins": 10,
+          "need": "Two bags, books",
+          "why": "Your child learns that the weight of a bag is the sum of everything inside it.",
+          "steps": [
+            "Find a bag heavier than yours and one lighter. Count the books in each.",
+            "Ask: \"Can we move a book to make the bags about equal?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much is 1 kilogram?",
+          "mins": 12,
+          "need": "A 1 kg packet of salt or sugar, things with kg or g on the label",
+          "why": "Your child learns what a kilogram feels like and compares other things with it.",
+          "steps": [
+            "Hold a 1 kg packet in one hand.",
+            "Guess which other things are about 1 kg. Check against their labels.",
+            "Tick which things are likely to be more or less than 1 kg."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many half-kilogram packets balance 1 kg? How many quarter-kilogram packets?\"",
+          "when": "Look at the balance picture on page 148.",
+          "why": "Your child links half and quarter to weight, as with the litre.",
+          "good": "\"2 and 4.\"",
+          "next": "Find things at home that feel like half and quarter of a kilogram."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears that traders in the Indus cities about 4500 years ago used stone weights that doubled, and that people in Tamil Nadu and Kerala measured grain with the padi, marakkal, nazhi and para."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think traders agreed on the same weights? What would happen in a market if every seller used a different stone?\"",
+          "why": "Your child sees why shared measures make trade fair.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which is heavier, a kilogram of cotton or a kilogram of rice?\"",
+          "why": "Both weigh the same, though cotton takes up more room. Your child learns that size and weight are different.",
+          "good": "\"They are the same.\""
+        }
       ]
     },
     {
@@ -362,6 +676,57 @@
         "3 clay balls or 3 balls of about the same size",
         "a pan balance",
         "paper and pencil"
+      ],
+      "pages": "Page 149",
+      "book": "Two pan-balance puzzles ask your child to find the heavy ball among three, and to order three balls.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which ball is heavy?",
+          "mins": 14,
+          "need": "A pan balance, 3 same-sized balls of clay with one a little heavier",
+          "why": "Your child plans a way to find the heavy ball and learns that one weighing can be enough.",
+          "steps": [
+            "Ask first: \"How many times do you need to weigh?\"",
+            "Put one ball on each pan and keep one aside.",
+            "If the pans balance, the one aside is heavy. If not, the lower pan holds the heavy ball.",
+            "Let your child hide a ball for you to find."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three balls of different weights",
+          "mins": 12,
+          "need": "A pan balance, 3 same-sized balls (red, orange, green) of different weights",
+          "why": "Your child orders things by comparing two at a time.",
+          "steps": [
+            "Without weights, weigh pairs on the balance.",
+            "Find the heaviest and the lightest. You need at most 3 weighings.",
+            "Write the order from lightest to heaviest."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How did you know which was heaviest when you could not tell by holding?\"",
+          "why": "Your child learns that comparing two at a time is how people check weights in the market.",
+          "good": "\"By comparing two at a time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A small box felt heavier than a big box in my hands, but a balance said they were level. Which do you believe? Why?\"",
+          "why": "How heavy something feels comes from the thing and from you together, while a balance compares only the two things. Your child thinks about whom to trust.",
+          "open": true,
+          "next": "Do not give an answer. Ask whether the balance would change its answer for another person."
+        }
       ]
     },
     {
@@ -400,6 +765,44 @@
         "vessels and a litre bottle",
         "a pan balance",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Check questions let your child show answers with vessels and packets.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many half litres make one litre? How many quarter kilograms make a kilogram? If a glass is bigger, do we need more or fewer to fill a jug?\"",
+          "why": "Your child recalls the main facts of the chapter in their own words.",
+          "good": "\"2. 4. Fewer.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy or sibling how to find which of three glasses holds the most, and the heaviest of three balls with a pan balance.\"",
+          "why": "Teaching it back shows what your child really understands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a litre or a kilogram the same everywhere in the world? Who decided?\"",
+          "why": "People agreed on them so that shops and homes everywhere could trade fairly. Your child sees that units are agreed on by people.",
+          "open": true,
+          "next": "Do not give an answer. Say that people agreed on them for fair trade."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nothing pulled things down, would anything be heavy?\"",
+          "why": "Astronauts and their spoons float because they fall around the Earth, and the Earth still pulls on them. Your child starts to think about what weight is.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     }
   ],

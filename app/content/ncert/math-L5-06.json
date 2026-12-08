@@ -6,7 +6,7 @@
   "n": 6,
   "title": "The Dairy Farm",
   "source": "NCERT Maths Mela, Class 5, Chapter 6 (pages 70–91)",
-  "summary": "Your child solves multiplication puzzles, learns that the order of two numbers does not change the product, finds the patterns of zeros when multiplying by 10, 100 and 1,000, and meets many ways to multiply: halving and doubling, the nearest multiple, and splitting by place value like Nida, Kanti and John. They use these on the dairy, compost and farm problems, check other children's work, and see how doubling, tripling and multiplying by 5 grow. The big ideas: there are many right ways to multiply, estimating tells us if an answer is sensible, and numbers can be split by place value.",
+  "summary": "The book teaches many ways to multiply: turning a fact round, patterns of zeros, halving and doubling, the nearest friendly number, and splitting numbers by place value in three children's ways (Nida, Kanti, John). It uses puzzles, arrays of pouches, dairy and compost problems, checking other children's work, and a story about growth by doubling, tripling and multiplying by 5.",
   "goals": [
     "By the end your child can say that the order of two numbers does not change a product, and show it with an array.",
     "By the end your child can multiply by 10, 100 and 1,000 and explain the zeros.",
@@ -93,6 +93,80 @@
         "60 beans or buttons",
         "a hundred chart",
         "paper and pencil"
+      ],
+      "pages": "Pages 70–71",
+      "book": "The book gives puzzles: hidden numbers, digits close to 100, pouch arrangements, a clue puzzle and making numbers from 0 to 20.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which multiplication fact do you find hardest? How do you work it out when you forget?\"",
+          "why": "Your child names their own hard facts and the way they get round them, which is the start of choosing a favourite way to multiply.",
+          "next": "Write the hard facts on a card. Ask quickly: 6 × 7, 8 × 9, 12 × 5, 25 × 4."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hidden shapes",
+          "mins": 8,
+          "why": "Your child solves a puzzle by finding one number first and then using it in the next problem.",
+          "steps": [
+            "Each shape stands for a number from 1 to 24, and the same shape is the same number each time.",
+            "Start with the problem that has the fewest unknowns, find one number, then use it in the next.",
+            "Ask: \"Which problem did you start with and why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put the digits 2, 5 and 3 in the boxes to make a product as close to 100 as you can. How can you tell a product will be too big or too small before multiplying?\"",
+          "why": "Your child learns to estimate before calculating.",
+          "next": "Try different arrangements and write each product. 53 × 2 = 106 is very close to 100."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pouches in rectangles",
+          "mins": 10,
+          "need": "60 beans",
+          "why": "Your child finds all the pairs of factors of 60 and notices which are the same pair turned round.",
+          "steps": [
+            "The dairy packs 60 buttermilk pouches in rows and columns. Make rectangles with 60 beans.",
+            "Find 1 × 60, 2 × 30, 3 × 20, 4 × 15, 5 × 12 and 6 × 10.",
+            "Ask: \"Which pairs did you find twice, with rows and columns swapped?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which number am I?",
+          "mins": 10,
+          "why": "Your child uses clues to cross out numbers on a hundred chart, and learns that a puzzle can have a clash in it.",
+          "steps": [
+            "Cross out numbers on the hundred chart as each clue is read (page 71).",
+            "Look at clue (d) \"odd\" and clue (g) \"ones digit even\": an odd number always has an odd ones digit, so they cannot both be true.",
+            "Ask: \"What would you change?\" Let your child rewrite clue (g) so there is exactly one answer."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make your own numbers",
+          "mins": 10,
+          "why": "Your child makes every number from 0 to 20 using two numbers from a grid and one operation.",
+          "steps": [
+            "Choose two numbers from the grid and one of +, −, ×, ÷ to make each number. For example 2 = 4 − 2.",
+            "Make a list. Ask: \"Which numbers could you make in more than one way? Which could you not make?\"",
+            "Using three numbers or two operations helps for the missing ones."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A puzzle had two clues that cannot both be true. Is the puzzle wrong, or can we make it better?\"",
+          "why": "Your child sees that even people who write puzzles can make a mistake, and that mathematicians sometimes find a clash and fix it.",
+          "open": true
+        }
       ]
     },
     {
@@ -130,6 +204,52 @@
         "Textbook page 72",
         "24 beans or buttons",
         "paper and pencil"
+      ],
+      "pages": "Page 72",
+      "book": "The book shows butter packets in groups, so that 3 × 2 and 2 × 3 are seen to be the same.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sees that turning an array does not change how many there are."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did the total change when we turned the array? What did change?\"",
+          "why": "Your child learns that the total stays the same and only the number of groups and the size of each group change.",
+          "good": "\"The total is the same. The number of groups and the size of each group swapped.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is it true for 9 × 0 and 0 × 9?\"",
+          "why": "Your child learns that zero groups of anything is nothing, and nine groups of nothing is also nothing.",
+          "good": "\"Yes, both are zero.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is easier: 8 groups of 25, or 25 groups of 8? And 5 × 18 or 18 × 5? 100 × 7 or 7 × 100?\"",
+          "why": "Your child learns that turning a fact the other way round can make it easier to work out.",
+          "next": "Write six facts, and for each write it the other way round."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think it is true for any two numbers, even big ones like 125 × 8 and 8 × 125?\"",
+          "why": "Your child meets the idea that a rectangle with 125 columns and 8 rows has the same number of squares when turned. Mathematicians have a proof that this works for all whole numbers, and it has a name, the commutative property.",
+          "next": "Draw the rectangle and turn it.",
+          "good": "\"Turning the rectangle does not change how many squares there are.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it also true for subtraction? Is 8 − 3 the same as 3 − 8?\"",
+          "why": "Your child learns that the order matters in some operations and not in others, so \"does the order matter?\" is a real question every time.",
+          "good": "\"No, 8 − 3 is 5 but 3 − 8 is below zero.\""
+        }
       ]
     },
     {
@@ -167,6 +287,62 @@
         "Textbook pages 72–75",
         "cards for digits and zero",
         "paper and pencil"
+      ],
+      "pages": "Pages 72–75",
+      "book": "The book shows the patterns of zeros when multiplying by 10, 100 and 1,000.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Revise by 10s and 100s",
+          "mins": 10,
+          "why": "Your child sees that multiplying by 10 moves each digit one place to the left.",
+          "steps": [
+            "Say each answer aloud: 4 × 10, 20 × 10, 10 × 40, 10 × 10, 20 × 50, 80 × 10, 3 × 100, 8 × 100, 10 × 100.",
+            "Ask: \"What happens to the digits when we multiply by 10?\" (Each moves one place to the left.)",
+            "×100 moves each digit two places left."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees why the zero is needed: it holds the other digits in the right column."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the table",
+          "mins": 15,
+          "why": "Your child learns to multiply numbers ending in zeros by multiplying the other digits first.",
+          "steps": [
+            "Fill the table on page 74 for 100 × 90, 400 × 10, 60 × 50, 30 × 20, 700 × 4 and 10 × 45.",
+            "For 30 × 20 think 3 × 2 = 6 then add two zeros: 600. Show it as (3 × 10) × (2 × 10) = 6 × 100.",
+            "For 60 × 50, 6 × 5 = 30, with two zeros: 3,000. Ask: \"Why are there three zeros when we only added two?\" (Because 6 × 5 = 30 already ends in a zero.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which will have the most zeros: 2 × 1,000, 3 × 5,000, 8 × 3,000, 60 × 300 or 80 × 900?\"",
+          "why": "Your child learns to count the zeros in the numbers and to look for an extra zero when the other digits multiply to a number like 10.",
+          "next": "Answers: 2,000; 15,000; 24,000; 18,000; 72,000."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many of us were taught: to multiply by ten, just add a zero. Does it always work?\"",
+          "why": "Adding a zero gives the right answer for whole numbers like 47 × 10 = 470. But it gives a wrong answer for 2.5, because 2.50 is the same as 2.5. What really happens is that every digit moves one place to the left, so 2.5 × 10 = 25.",
+          "next": "Do not give an answer. Let your child test it with 2.5.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a biggest place, so that a number can never be written with one more digit to the left?\"",
+          "why": "Your child sees that we can always put one more place on the left, so there is no biggest number.",
+          "good": "\"No, because we can always put a 1 in front.\""
+        }
       ]
     },
     {
@@ -205,6 +381,61 @@
         "Textbook pages 74–76",
         "paper discs marked ₹5",
         "paper and pencil"
+      ],
+      "pages": "Pages 74–76",
+      "book": "The book shows several children's ways to find 18 × 5, then halving and doubling.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "18 × 5 in many ways",
+          "mins": 12,
+          "why": "Your child sees that different ways give the same answer, 90, and that there is no single best way.",
+          "steps": [
+            "Read the children's ways at the bottom of page 74. One halves 18 and doubles 5. One doubles twice and adds. One splits 18 into 8 and 10. One uses 20 × 5 and takes away 2 × 5.",
+            "Ask your child to say each method in their own words and check that each gives 90.",
+            "Ask: \"Which would you use? Which is the quickest?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sees with money why halving one number and doubling the other keeps the answer the same."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Doubling and halving",
+          "mins": 15,
+          "why": "Your child uses halving and doubling to make multiplication easier.",
+          "steps": [
+            "3 × 18: double 3 to 6, halve 18 to 9: 6 × 9 = 54. 22 × 5: 11 × 10 = 110.",
+            "Do 14 × 3 (7 × 6), 38 × 5 (19 × 10), 16 × 4 (8 × 8) and 35 × 14 (70 × 7).",
+            "Ask: \"Why does it work well with 5 and 25?\" (Doubling 5 gives 10; doubling 25 twice gives 100.)",
+            "Do the problems on pages 75 and 76."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Make one problem where halving and doubling helps, and solve it. What do these have in common: 15 × 22 = 30 × 11 = 330, and 25 × 12 = 100 × 3 = 300?\"",
+          "why": "Your child learns to spot when halving and doubling will help.",
+          "good": "\"One number is even and the other is 5, 15, 25 or 50.\"",
+          "next": "Keep the other problems for another time."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If there is no single best way to multiply, how do you choose?\"",
+          "why": "Your child sees that the best way depends on the numbers, and that different people can reach the same answer by different roads.",
+          "open": true
+        }
       ]
     },
     {
@@ -240,6 +471,60 @@
       "need": [
         "Textbook pages 76–77",
         "paper and pencil"
+      ],
+      "pages": "Pages 76–77",
+      "book": "The book uses a friendly number close to the one you have, and then asks many mixed problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nearest multiple",
+          "mins": 12,
+          "why": "Your child learns to multiply by a number close to a friendly one and then to add or take away.",
+          "steps": [
+            "4 × 19 = 4 × 20 − 4 = 76. 14 × 21 = 14 × 20 + 14 = 294. Draw a rectangle for each.",
+            "Ask: \"Why do we take away in one and add in the other?\" (19 is below 20, 21 is above.)",
+            "Ask: \"How would you do 15 × 29?\" (15 × 30 − 15 = 435.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Try it",
+          "mins": 13,
+          "why": "Your child picks a friendly number each time and says why.",
+          "steps": [
+            "Do the six problems in (d) on page 76: 7 × 52, 12 × 28, 75 × 31, 99 × 15, 8 × 25, 22 × 42.",
+            "The answers are 364, 336, 2,325, 1,485, 200 and 924.",
+            "Then write five of your own."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let Us Solve",
+          "mins": 15,
+          "why": "Your child solves real problems with any strategy and checks if the answer is about right.",
+          "steps": [
+            "Do 1 to 6 on page 77: the auditorium of 35 rows of 42 seats, jogging 4 km for 31 days, 36 boxes of 48 books, 16 m of cloth for 4 and 8 kurtas, 29 cows with 5 litres, and 297 cows with 18 kg of fodder.",
+            "Ask before each: \"Which way will you use? Is the answer about right?\"",
+            "Estimate the last: 300 × 20 = 6,000."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which problems did halving and doubling help? Which did the nearest multiple help?\"",
+          "why": "Your child learns to look at the numbers first and choose the way that suits them.",
+          "good": "\"It depends on the numbers.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it cheating to use 20 × 5 and then take away, instead of working out 18 × 5 straight?\"",
+          "why": "Your child sees that any way that gives the right answer is real maths, and that many ways of multiplying were found by different people.",
+          "open": true
+        }
       ]
     },
     {
@@ -271,6 +556,54 @@
         "Textbook pages 77–78",
         "a bucket and a kitchen scale, if you have one",
         "paper and pencil"
+      ],
+      "pages": "Pages 77–78",
+      "book": "The book splits numbers by place value in three children's ways (Nida, Kanti and John) to find a family's yearly kitchen waste and the saving from compost.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The waste problem",
+          "mins": 10,
+          "why": "Your child learns that Nida, Kanti and John all multiply the tens and ones parts and add them, only written in a different order.",
+          "steps": [
+            "A family of 4 makes about 35 kg of kitchen waste a month. How much in a year? (12 × 35.)",
+            "Look at Nida's picture: 30 + 5 and 10 + 2. Each box is 10 × 30 = 300, 10 × 5 = 50, 2 × 30 = 60, 2 × 5 = 10. Total 420.",
+            "Read Kanti's and John's methods on page 78 and ask: \"How are all three the same? How are they different?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child measures real waste from your own kitchen and scales it up with multiplication."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compost savings",
+          "mins": 15,
+          "why": "Your child multiplies a 2-digit number by a 3-digit number in two ways and checks they agree.",
+          "steps": [
+            "150 kg of compost at ₹24 a kilo: 24 × 150.",
+            "Split 24 into 20 + 4 and 150 into 100 + 50 and add the four parts: 2,000 + 1,000 + 400 + 200 = 3,600. Or multiply directly in two lines.",
+            "Ask: \"Which is quicker?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do other living things do with leftovers?\"",
+          "why": "Kitchen waste can become compost, which is food for soil. Worms, fungi and bacteria break it down. Your child learns that this is how the Earth recycles, and that those living things are doing important work.",
+          "good": "\"Worms, fungi and bacteria break them down.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What do you do with your own waste? Is it waste to everyone, or food to someone?\"",
+          "why": "Your child connects maths to the way their own home treats waste, and sees that one thing's leftover is another's food.",
+          "open": true
+        }
       ]
     },
     {
@@ -300,6 +633,60 @@
       "need": [
         "Textbook pages 79–80",
         "paper and pencil"
+      ],
+      "pages": "Pages 79–80",
+      "book": "The book gives practice with Nida's, Kanti's and John's methods and word problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two worked examples",
+          "mins": 12,
+          "why": "Your child learns to split a number into parts by place value and add the parts.",
+          "steps": [
+            "32 × 8: 8 × 30 = 240 and 8 × 2 = 16; 240 + 16 = 256.",
+            "69 × 45: 60 × 40 = 2,400; 9 × 40 = 360; 60 × 5 = 300; 9 × 5 = 45; total 3,105.",
+            "Ask: \"Which place does each part belong to?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Practice in three ways",
+          "mins": 18,
+          "why": "Your child practises each of the three children's ways and checks each answer by estimating.",
+          "steps": [
+            "Nida's box on 78 × 4 and 67 × 28. Kanti's parts under each other on 94 × 5 and 37 × 53. John's two lines on 86 × 3 and 94 × 36.",
+            "Check each by estimating: 94 × 36 is about 100 × 36 = 3,600.",
+            "Ask: \"Is your answer a bit less than that?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Word problems",
+          "mins": 15,
+          "why": "Your child decides the steps in a problem and writes a number sentence for each step.",
+          "steps": [
+            "Do task 4 on page 80: the cinema, cricket runs, Anjali's bulbs and tube lights, rice bags and library shelves.",
+            "For the cricket problem, the 4s are 24 × 4 = 96 and the 6s are 18 × 6 = 108.",
+            "Ask: \"What do we need to find first? What must we add or take away at the end?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Three children found three different ways to multiply, and all are right. Can two different methods both be correct?\"",
+          "why": "Your child sees that in maths there can be many true routes to one answer. Many ancient Indian books on arithmetic show several ways of multiplying.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you had to invent your own way to multiply, how would you do it?\"",
+          "why": "Your child sees that methods are made by people who looked for an easier way.",
+          "open": true
+        }
       ]
     },
     {
@@ -338,6 +725,61 @@
         "Textbook pages 81–82",
         "a notebook to record milk",
         "paper and pencil"
+      ],
+      "pages": "Pages 81–82",
+      "book": "The book multiplies a 3-digit number by 1-digit and 2-digit numbers in a dairy cooperative, and shows Mili's father's carrying method.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "268 villagers",
+          "mins": 12,
+          "why": "Your child splits a 3-digit number by place value and meets carrying.",
+          "steps": [
+            "268 villagers each keep at least 4 milk cows. 268 × 4 = 1,072. Show: 800 + 240 + 32.",
+            "Ask: \"Why 'at least' and 'minimum'?\" (Some may have more than 4.)",
+            "Look at Mili's way: multiply the ones first and carry. Ask: \"What does the small carried number mean?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "453 Gir cows",
+          "mins": 13,
+          "why": "Your child multiplies by a 2-digit number in parts and checks by estimating.",
+          "steps": [
+            "453 Gir cows give 13 litres each every day. 453 × 3 = 1,359 and 453 × 10 = 4,530; total 5,889.",
+            "Ask: \"Why do we write a zero when we multiply by 10?\"",
+            "Check: 450 × 13 is about 450 × 10 + 450 × 3 = 5,850."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child multiplies real amounts from their own home and finds what milk costs for a family."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If each farmer sold milk alone, what could go wrong? What do farmers gain from joining together?\"",
+          "why": "In 1946, milk farmers in Kaira district, Gujarat, led by Tribhuvandas Patel with the support of Sardar Vallabhbhai Patel, formed a cooperative to sell milk themselves instead of selling cheaply to one buyer. It later became Amul, and Dr Verghese Kurien joined and helped to build it. Your child sees that small farmers can be strong together.",
+          "next": "Do not give an answer. Let them think of both sides."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who does the milk work in your area?\"",
+          "why": "In India, women do a large part of the work of looking after milk animals. Your child sees whose work is behind the milk in the home.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which cows have you seen near you?\"",
+          "why": "Gir is a cattle breed from Gujarat, known for good milk. Your child connects the maths to animals they may know.",
+          "open": true
+        }
       ]
     },
     {
@@ -374,6 +816,57 @@
       "need": [
         "Textbook pages 83–84",
         "paper and pencil"
+      ],
+      "pages": "Pages 83–84",
+      "book": "The book multiplies a 3-digit number by a 3-digit number using ghee, and gives practice.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ghee for sale",
+          "mins": 12,
+          "why": "Your child multiplies a 3-digit number by a 3-digit number in parts and checks it is sensible.",
+          "steps": [
+            "The cooperative sells ghee at ₹574 a kilo and makes about 125 kg a month. 574 × 125 = 71,750.",
+            "Parts: 5 × 574 = 2,870; 20 × 574 = 11,480; 100 × 574 = 57,400. Add.",
+            "Ask: \"Which of the three is the biggest? Why?\" (100 groups.)",
+            "Ask: \"574 is about 600 and 125 is about 100, so about 60,000. Is 71,750 sensible?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Like Nida",
+          "mins": 10,
+          "why": "Your child draws the box for each problem and writes each part inside.",
+          "steps": [
+            "Use Nida's box on 548 × 6, 682 × 3, 324 × 18, 507 × 23 and 190 × 65.",
+            "Ask: \"Which are easy because of a zero in the number?\" (507, 190.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Like John and Mili's father",
+          "mins": 13,
+          "why": "Your child practises two other ways on larger numbers and finds a quick check.",
+          "steps": [
+            "Do tasks 2 and 3 on page 84: choose three from each. John's way: 123 × 84, 368 × 32, 159 × 324, 239 × 401. Mili's father's way for those who are ready: 807 × 5, 143 × 28, 309 × 9, 450 × 38.",
+            "Ask: \"How can I check 239 × 401 quickly?\" (239 × 400 + 239 = 95,839.)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cooperative sells ghee at ₹574 a kilo. Where does that money go?\"",
+          "why": "Your child connects a multiplication to the farmers and workers behind it, and starts to ask who gets what share.",
+          "open": true
+        }
       ]
     },
     {
@@ -409,6 +902,65 @@
       "need": [
         "Textbook pages 85–87",
         "paper and pencil"
+      ],
+      "pages": "Pages 85–87",
+      "book": "The book asks the child to find mistakes in other children's multiplication and to find easy ways without calculating.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check, Check!",
+          "mins": 15,
+          "why": "Your child learns to find mistakes in someone else's working, which is a powerful way to learn.",
+          "steps": [
+            "Read the five solutions on page 85. If the working is correct, ask your child to explain why. If it is wrong, find the error and fix it.",
+            "Hint: look at the place value of each part, for example 40 × 9 is 360, not 36. Check each by estimating.",
+            "Ask: \"What kind of mistakes are the most common?\" (Wrong place value, a missing part, adding wrongly.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Same answer without calculating",
+          "mins": 12,
+          "why": "Your child learns to see that two problems have the same answer without working them out.",
+          "steps": [
+            "Task 1 on page 86: ask your child to say why before ticking. For example 26 × 11 = 26 × 10 + 26.",
+            "Task 2: easy ways for 16 × 25 (4 × 100), 12 × 125 (1,500), 36 × 25 (900), 300 × 15 (4,500), 199 × 63 (200 × 63 − 63 = 12,537).",
+            "Ask: \"Which trick did you use for each?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Using what you know",
+          "mins": 10,
+          "why": "Your child uses one known product to find others without multiplying again.",
+          "steps": [
+            "Given 17 × 23 = 391, find 17 × 24, 17 × 22, 16 × 23 and 18 × 23.",
+            "For 17 × 24 add one more 17 (408); for 18 × 23 add one more 23 (414). Draw the rectangle and show the extra strip.",
+            "Ask: \"To find 17 × 24, do we add 17 or 23?\" (17.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make 5 easy problems",
+          "mins": 8,
+          "why": "Your child writes problems with easy ways and tests them on a family member.",
+          "steps": [
+            "Write 5 problems of your own with easy ways, and solve them (page 86 task 3).",
+            "Trade with a family member and solve each other's.",
+            "Ask: \"Which trick did you use the most?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Even experts make mistakes. Why is finding mistakes a good way to learn?\"",
+          "why": "Your child sees that mistakes are part of how people learn, and that finding one in another person's work helps to understand the idea better.",
+          "open": true
+        }
       ]
     },
     {
@@ -446,6 +998,61 @@
         "Textbook pages 88–90",
         "counters",
         "paper and pencil"
+      ],
+      "pages": "Pages 88–90",
+      "book": "The book tells a story of a king's reward, where three ministers choose how their coins grow, then shows multiplication patterns.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Three ministers start with 5 coins and double, start with 3 and triple, or start with 1 and multiply by 5, for 7 days. Who will have the most? Guess first.\"",
+          "why": "Your child makes a guess before calculating, and then tests it.",
+          "next": "Read the story on pages 88 and 89 first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count each minister's coins",
+          "mins": 13,
+          "why": "Your child sees that the one who starts with the fewest has the most in the end.",
+          "steps": [
+            "Make a table for the 7 days. Choice 1: 5, 10, 20, 40, 80, 160, 320. Choice 2: 3, 9, 27, 81, 243, 729, 2,187. Choice 3: 1, 5, 25, 125, 625, 3,125, 15,625.",
+            "Ask: \"Why does starting small win here?\"",
+            "Ask: \"On which day did the third minister pass the others?\" (The fourth: 125 is more than 40 and 81.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a6",
+          "why": "Your child sees that doubling grows surprisingly fast, and that bacteria do this without calculating."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Multiplication patterns",
+          "mins": 10,
+          "why": "Your child learns to predict a new product from a known one before calculating.",
+          "steps": [
+            "16 × 44 = 704, so 8 × 88 is also 704 (halve one, double the other), 8 × 22 = 176 and 32 × 44 = 1,408.",
+            "Do tasks 1 and 2 on pages 89 and 90.",
+            "Ask: \"What happens when one number is halved? When both are halved?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Growth by doubling is very fast, but nothing in nature doubles for ever. What stops it?\"",
+          "why": "In nature doubling is limited by food and space. Your child sees that a maths pattern can be true for a while and then stop, because real things run out.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would you choose the king's reward by the size at the start, or by how it grows?\"",
+          "why": "Your child sees that growth rate can matter more than the starting size, and that many people are surprised by this.",
+          "open": true
+        }
       ]
     },
     {
@@ -488,6 +1095,65 @@
       "need": [
         "Textbook pages 90–91",
         "paper and pencil"
+      ],
+      "pages": "Pages 90–91 and whole chapter",
+      "book": "The book shows patterns with squares and the number 11, then mixed problems.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Squares and number tricks",
+          "mins": 10,
+          "why": "Your child finds patterns in squares of numbers ending in 5 and in multiplying by 11.",
+          "steps": [
+            "5 × 5 = 25, 15 × 15 = 225, 25 × 25 = 625, 35 × 35 = 1,225. Ask: \"What do you notice in the numbers ending in 5?\" (They end in 25; the front is the tens digit times the next number: 3 × 4 = 12.)",
+            "Predict 45 × 45 (2,025) and 55 × 55 (3,025).",
+            "11 × 54 = 594 and 11 × 82 = 902. Ask: \"Does the trick always work? What about 11 × 78?\" (858 works but there is a carry: 7 + 8 = 15.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let Us Solve",
+          "mins": 12,
+          "why": "Your child uses a known fact to solve a new product.",
+          "steps": [
+            "Do tasks 1 to 6 on page 91: the book exhibition (18 books at 3 for ₹150 is ₹900, plus ₹20 left, so ₹920), the women's football tournament, and the Republic Day rows.",
+            "For 5 and 6: 67 × 68 = 4,489 + 67 = 4,556; 99 × 99 = 9,900 − 99 = 9,801.",
+            "Ask: \"How did you use the first fact?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 7,
+          "why": "Your child shows they understand by teaching you two ways to find 36 × 25 and how to check by estimating.",
+          "steps": [
+            "Ask your child to be the teacher: two ways to find 36 × 25, and how to check by estimating.",
+            "Ask one question as a student: \"Why did you split the number there?\" Thank them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many ancient Indian books on arithmetic show several ways of multiplying. Why do you think they did not give only one?\"",
+          "why": "Your child sees that many ways of multiplying have been found over time by many people, and that today's methods are one choice among them.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Numbers are the same for everyone, but are the names and the digits? Who chose them?\"",
+          "why": "There are two views. One says numbers are the same in Chennai and London. The other says the base, the digits and the names were all chosen by people. Japan groups by ten-thousands and India by lakhs.",
+          "next": "Do not give an answer. Let your child say which view they like.",
+          "open": true
+        }
       ]
     }
   ],

@@ -6,7 +6,7 @@
   "n": 12,
   "title": "How Much Can We Spend?",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 12 (pages 115-119)",
-  "summary": "Riya and Sahil count coins and notes and shop at Rahim Kaka's toy stall. Your child learns the coins and notes in use, pays the same amount in different ways, adds amounts of money, and works out how much more is needed to buy something. They play shop, make a gullak and learn that money works because people agree on what it is worth.",
+  "summary": "The book follows Riya and Sahil as they count coins and notes and shop at Rahim Kaka's toy stall. Children name the coins and notes, pay the same amount in different ways, add amounts up to about ₹30, and work out how much more is needed. The book uses pictures, play shopping, matching and a gullak project.",
   "goals": [
     "By the end your child can name the coins and notes in the book and say their values.",
     "By the end your child can pay a small amount in more than one way.",
@@ -100,6 +100,64 @@
           "task": "Collect coins of ₹1, ₹2, ₹5, ₹10 and notes of ₹10 and ₹20 (borrow if needed)",
           "when": "night before"
         }
+      ],
+      "pages": "Page 115",
+      "book": "Riya counts coins and Sahil counts notes; your child writes the value under each one.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you ever bought something yourself, or gone with Amma or Appa to the kirana shop? What did we buy and how did we pay?\"",
+          "why": "Your child links money in the book to the shopping they already see, so coins and notes feel real.",
+          "good": "Names a shop, a thing bought, and coins, notes or phone payment.",
+          "next": "If they say we got something back, say: \"That is change. We will meet it later.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns to read the number on each coin and note instead of guessing from its size."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the biggest coin always worth the most? Look at our coins and tell me.\"",
+          "why": "Your child sees that the number on a coin tells its worth, not its size.",
+          "good": "\"No, we must read the number.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You have more coins than your friend. What else must you know before you can say who has more money?\"",
+          "why": "Many children think more coins always means more money. Your child learns that two ₹5 coins are ₹10 but seven ₹1 coins are only ₹7, so every coin must be read.",
+          "good": "\"What is written on each coin.\"",
+          "next": "Make two small piles, five ₹1 coins and two ₹5 coins, and count the rupees in each."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We cannot eat or wear a ₹10 note. Why will a shopkeeper give us a biscuit for it?\"",
+          "why": "Your child begins to see that money works because people agree on what it is worth. A note is only paper without that agreement.",
+          "good": "\"Because everyone agrees it is worth ten rupees.\"",
+          "next": "Do not rush to explain. Let them guess first.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would you swap for a pencil if there were no money?\"",
+          "why": "Your child feels how hard swapping is, since each person must want what the other has. Money was a way around this. Some scholars say people mostly shared and remembered who owed whom, so how money began is still an open question.",
+          "next": "Do not give an answer. Enjoy their ideas.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A ₹500 note and a ₹10 note are nearly the same paper. So what makes one worth more?\"",
+          "why": "Your child thinks about who decides what a note is worth, and learns that worth is a promise people keep with each other.",
+          "good": "\"People agree.\" or \"Someone decides.\"",
+          "open": true
+        }
       ]
     },
     {
@@ -144,6 +202,60 @@
           "task": "Make play money from paper: coins of ₹1, ₹2, ₹5, ₹10 and notes of ₹10, ₹20 (about 20 pieces)",
           "when": "night before"
         }
+      ],
+      "pages": "Page 116",
+      "book": "Rahim Kaka sells toys with price tags; Riya and Sahil pay for a ball with coins and notes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which toy costs the most? Which costs the least?\"",
+          "why": "Your child reads prices and compares them, which they need before paying.",
+          "good": "Points to the tags and says the numbers aloud."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pay for the ball",
+          "mins": 10,
+          "need": "Real coins",
+          "why": "Your child sees that one amount can be made with different coins and notes.",
+          "steps": [
+            "A ball costs ₹20. Ask: \"How many ₹5 coins make ₹20?\" Count out 5, 10, 15, 20 with real coins. The answer is 4.",
+            "Ask: \"How many ₹10 notes make ₹20?\" The answer is 2.",
+            "Ask: \"Which toys can we buy for ₹10? For ₹20?\" Read the price tags in the picture together."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child practises choosing, paying and checking coins in a play shop."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me another way to pay ₹10.\"",
+          "why": "Your child learns that the price stays the same while the coins can change.",
+          "good": "Two ₹5 coins; or ₹5, ₹2, ₹2 and ₹1; or ten ₹1 coins.",
+          "next": "Ask for one more way."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is there a ₹5 coin, but no ₹3 coin or ₹7 coin?\"",
+          "why": "Your child notices that a few well-chosen coins can make many amounts, so we do not need one for every number.",
+          "good": "\"We can make 3 and 7 with the coins we have.\"",
+          "next": "Try making 3 and 7 with coins and count how many coins each needs."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which would you rather have: ten ₹1 coins or one ₹10 coin? Why?\"",
+          "why": "Your child compares the same worth held in many pieces or one piece, and gives a reason.",
+          "next": "Both are worth the same. Let them say which is easier to carry or to count.",
+          "open": true
+        }
       ]
     },
     {
@@ -183,7 +295,65 @@
         "toys or snacks with prices",
         "play shop labels"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 116–117",
+      "book": "Your child finds how much more is needed for a toy and adds coins and notes to find a total.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much more?",
+          "mins": 9,
+          "need": "Real coins",
+          "why": "Your child learns to find the missing amount by counting on from what they have.",
+          "steps": [
+            "A car costs ₹14 and Riya has ₹10. Put 10 rupees on the table.",
+            "Add one rupee at a time to reach 14. Count aloud: 11, 12, 13, 14. That is ₹4 more.",
+            "Riya and Sahil have ₹30 together. Read the price tags and name toys they can buy for ₹30 or less. More than one answer is right."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the total",
+          "mins": 9,
+          "need": "Real coins",
+          "why": "Your child adds coins and notes of different values to get one total.",
+          "steps": [
+            "Look at the coins and notes in a picture. Ask your child to say each value.",
+            "Add the biggest first, then the smaller ones: \"Ten, then five, then two. Seventeen.\"",
+            "Check with real coins."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child adds and pays in a real-feeling shop and swaps roles to see both sides."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I have ₹7 and need ₹12, how much more do I need?\"",
+          "why": "Your child uses counting on to find the gap between what they have and what they need.",
+          "good": "\"Five.\" They count 8, 9, 10, 11, 12.",
+          "next": "If stuck, put 7 coins on the table and add one at a time."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did the shopkeeper give back today? Why did money come back?\"",
+          "why": "Your child begins to understand change as the gap between what we pay and what something costs.",
+          "next": "Next time you shop, let them count the change."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What costs about ₹10 in our street? What costs about ₹100?\"",
+          "why": "Your child links numbers of rupees to things they know, which builds a feel for what money can do.",
+          "next": "Accept any sensible guess and check it on your next walk."
+        }
+      ]
     },
     {
       "n": 4,
@@ -217,7 +387,52 @@
         "paper and pencil",
         "worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 118",
+      "book": "Your child fills or draws the same amount with different coins and notes: ₹20, ₹10, ₹13 and ₹8.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make each amount in different ways",
+          "mins": 9,
+          "need": "Real coins or paper money",
+          "why": "Your child learns that one amount has many correct coin combinations and checks each by adding.",
+          "steps": [
+            "Make ₹20. For example two ₹10 notes, or four ₹5 coins, or a ₹10 note and two ₹5 coins.",
+            "Make ₹10, ₹13 and ₹8 the same way. For ₹13 one way is ₹10, ₹2 and ₹1. For ₹8 one way is ₹5, ₹2 and ₹1.",
+            "Add aloud to check. Accept any combination that adds to the right amount."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child learns to search carefully for every way, starting with the biggest coin, which is how mathematicians make sure they missed none."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If everyone stopped trusting the ₹10 note, what would happen to it?\"",
+          "why": "Your child sees that a note only works while people trust it, so money depends on a shared promise.",
+          "good": "\"It would just be paper.\"",
+          "next": "Do not give an answer. Ask what else we trust each other about.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a grown-up pays with a phone, no coin moves. So where is the money?\"",
+          "why": "Your child thinks about money as a number that someone keeps count of. Many people still use only coins and notes, and no one knows how people will pay in fifty years.",
+          "next": "Do not give an answer. Ask who keeps count.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -256,7 +471,71 @@
         "paper, crayons",
         "scissors (adult)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 119",
+      "book": "Your child matches equal amounts, discusses saving, and makes a gullak for the project.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match the same amount",
+          "mins": 8,
+          "need": "Real coins",
+          "why": "Your child checks that two different groups of coins and notes can be worth the same.",
+          "steps": [
+            "For each pair, add the left picture, then the right, and compare.",
+            "If they match wrongly, add aloud: \"Ten, five, two, one. Eighteen. That does not match.\"",
+            "Let them fix it themselves."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you put ₹2 in your gullak each day for 5 days, how much do you have?\"",
+          "why": "Your child practises adding the same amount again and again and sees how saving grows.",
+          "good": "\"Ten rupees.\"",
+          "next": "Ask: \"And after 10 days?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a goal and a plan for saving and keeps a weekly record."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we save? What would you save for?\"",
+          "why": "Your child thinks about waiting for something bigger or keeping money for a time of need, and about what they value.",
+          "good": "A goal such as a book or kite, and a reason.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there something precious that you cannot buy with money?\"",
+          "why": "Your child learns that some things have a price and others do not, and that we choose what we value.",
+          "good": "Love, time, a clean river, a friend's help.",
+          "next": "Do not give an answer. Ask: \"Can something be worth a lot to you and still cost nothing?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Honeybees store honey and crows hide food to come back to. Why do they save?\"",
+          "why": "Your child sees that other beings also plan for tomorrow without using money, so saving is not only a human idea.",
+          "good": "\"For when there is less food.\"",
+          "next": "Ask what else they have seen animals save, such as squirrels burying nuts."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The sun and the rain helped to grow the banana. Why does nobody pay them?\"",
+          "why": "Your child notices that many things we depend on are not paid for with coins, and begins to think about other ways to give back.",
+          "next": "Do not give an answer. Ask what we could do to thank the sun and rain.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -295,6 +574,46 @@
           "task": "Plan a short trip to a nearby shop with an adult",
           "when": "morning"
         }
+      ],
+      "pages": "Whole chapter",
+      "book": "Your child hears where money came from in India and shops for real.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you know that India is one of the first places in the world to make coins? About 2,500 years ago they stamped silver coins with a sun, a tree or an animal.\"",
+          "why": "Your child learns that coins have a long history in India. The word rupee comes from rupiya, a silver coin issued by Sher Shah Suri, who ruled from 1540 to 1545. The ₹ sign was chosen in 2010 from a design by D. Udaya Kumar, a designer from Tamil Nadu.",
+          "when": "Hold a ₹5 or ₹10 coin and a note while you tell it.",
+          "next": "Ask: \"If you could stamp your own coin, what picture would you put?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think old rupee coins were made of silver? Do coins need to be made of something costly to work as money?\"",
+          "why": "Some people say real money needs silver or gold because it stays wanted when trust fails. Others say steel coins, paper notes and phone numbers work when people agree to take them. Your child learns that people disagree.",
+          "next": "Do not give an answer. Both views have good reasons.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child uses money for a real purchase and counts what they paid and what is left."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is something we use every day that nobody pays for?\"",
+          "why": "Your child notices things that matter a lot and have no price, like air, water from the rain or the shade of a tree.",
+          "next": "Make a list together of five such things.",
+          "open": true
+        }
       ]
     },
     {
@@ -326,7 +645,61 @@
         "worksheet ws3",
         "coins and paper money"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Your child reviews the chapter, finds the fewest coins and teaches it back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is each coin and note worth? Show me with real or play money.\"",
+          "why": "Your child shows they can name and use each coin and note without the book.",
+          "next": "For any miss, show with coins and ask again."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show me two different ways to pay ₹10.\"",
+          "why": "Your child shows that one amount can be paid in different ways.",
+          "good": "For example a ₹10 note, or two ₹5 coins."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A toy costs ₹14 and I have ₹10. How much more do I need? And if I have ₹3 and the toy is ₹8?\"",
+          "why": "Your child shows they can find how much more is needed by counting on.",
+          "good": "₹4 more, and ₹5 more.",
+          "next": "Use coins to show any answer they miss."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a ₹5 coin worth the same as five ₹1 coins?\"",
+          "why": "Your child shows they understand that different coins can have the same worth.",
+          "good": "\"Yes, both are five rupees.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Will coins and notes disappear one day?\"",
+          "why": "Your child thinks about the future of money. More people pay by phone, but many still use only coins and notes, and no one knows what people will choose.",
+          "next": "Do not give an answer. Ask what they would prefer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What makes money worth something: trust, the government's rule, or what it is made of?\"",
+          "why": "Your child thinks about a question that people who study money have argued about for more than two thousand years.",
+          "next": "Do not give an answer. Ask them to give a reason.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [

@@ -6,7 +6,7 @@
   "n": 10,
   "title": "Symmetrical Designs",
   "source": "NCERT Maths Mela, Class 5, Chapter 10 (pages 136–141)",
-  "summary": "Your child cuts out letters by folding paper, finds lines of symmetry in letters, digits and shapes, and makes a windmill firki to learn rotational symmetry (a shape that looks the same after turning). They make designs with both mirror and turn symmetry and look at the block printing of Rajasthan. The big ideas: a shape is symmetric when it looks the same after something is done to it, and living things are only roughly symmetric.",
+  "summary": "The book teaches symmetry. Your child cuts out letters from folded paper, finds lines of symmetry in letters, digits and shapes, and makes a windmill firki to learn that some shapes look the same after turning. They then make designs with mirror and turn symmetry and look at block printing from Rajasthan.",
   "goals": [
     "By the end your child can find lines of symmetry in letters, shapes and designs and test them by folding.",
     "By the end your child can cut out a symmetrical shape by drawing half or a quarter of it on a folded paper.",
@@ -86,6 +86,84 @@
         "paper",
         "scissors",
         "a small mirror (optional)"
+      ],
+      "pages": "Page 136",
+      "book": "The Alphabet Cutout story shows how to fold paper, draw half a letter and cut out the whole letter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The folded heart",
+          "mins": 8,
+          "need": "Paper, scissors",
+          "why": "Your child sees that a fold line makes two sides that match exactly, and learns the name line of symmetry.",
+          "steps": [
+            "Fold a sheet of paper in half. Draw half a heart against the fold, cut along the line and open it.",
+            "Ask: \"Why is the heart the same on both sides?\" A good answer is \"because I folded it\" or \"one side is a mirror of the other\".",
+            "Say: \"The fold line is called a line of symmetry. The two sides match exactly, like a mirror image.\"",
+            "Let your child cut one more shape of their choice: a leaf, a fish or a diya."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cut the letters A and H",
+          "mins": 15,
+          "need": "Paper, scissors",
+          "why": "Your child learns that the number of folds needed matches the number of lines of symmetry the letter has.",
+          "steps": [
+            "Fold paper in half. Draw half of the letter A along the fold, cut and open it.",
+            "Now fold once up-and-down and once sideways. Draw one quarter of H, cut and open it.",
+            "Tell them that reflection symmetry and the line of symmetry were met in Class 4 and are coming back."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did H need two folds and A only one?\"",
+          "why": "Your child connects the number of folds to the number of lines of symmetry.",
+          "good": "\"A has one line of symmetry and H has two.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which letters have a mirror line?",
+          "mins": 15,
+          "need": "Paper, small mirror",
+          "why": "Your child learns to test for a line of symmetry and to tell an up-and-down line from a sideways line.",
+          "steps": [
+            "Write E, N, X, T, K, V and O on paper in plain capital print, as in the book.",
+            "For each letter ask: \"Is there a mirror line? Is it up-and-down or sideways?\"",
+            "Let your child fold the paper letter, or hold a small mirror on it, to test.",
+            "In plain capitals: E and K have a sideways line, T and V have an up-and-down line, X and O have both, and N has none. A fancy font can change this.",
+            "Fill the three blanks in the book."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which letters of your own name can be cut by drawing only half or a quarter?\"",
+          "why": "Your child applies symmetry to something of their own and checks it by folding.",
+          "good": "They name the letters and then fold to check.",
+          "next": "Let them fold each letter before they decide."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can the letter N not be cut that way?\"",
+          "why": "Your child sees that a letter with no mirror line cannot be cut from a fold.",
+          "good": "\"It has no mirror line.\"",
+          "next": "Tell them N has another kind of symmetry. You will meet it in part 4."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the letter K always the same? What if a printer draws it in a fancy style?\"",
+          "why": "Symmetry belongs to the shape that is drawn, not to the letter's name, so a different style can change it. Your child learns to look at the shape in front of them rather than trust a rule.",
+          "good": "They say that a different font can lose a mirror line.",
+          "next": "Let them write K in two styles and test both by folding.",
+          "open": true
+        }
       ]
     },
     {
@@ -124,6 +202,66 @@
         "paper and scissors",
         "pencil",
         "Worksheet 1"
+      ],
+      "pages": "Page 136",
+      "book": "The Let Us Do task asks you to cut out the diya, the boat and other pictures from the border.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cut a diya, a boat and a design of your choice",
+          "mins": 18,
+          "need": "Paper, scissors",
+          "why": "Your child practises drawing half a shape on a fold and counting its lines of symmetry.",
+          "steps": [
+            "Fold paper, draw half of the diya against the fold, cut and open it. Do a boat next, then a design your child chooses.",
+            "For each one ask: \"Where is the line of symmetry? How many lines does it have?\"",
+            "A diya has one. A star shape folded in two ways can have more."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count lines of symmetry",
+          "mins": 9,
+          "need": "Paper, pencil",
+          "why": "Your child learns how many lines of symmetry a square, a rectangle and a triangle have, and why some folds do not work.",
+          "steps": [
+            "Cut a square, a rectangle that is not a square, and a triangle with 3 equal sides.",
+            "Let your child fold each one every way that makes the halves match and mark each fold with a pencil.",
+            "Answers: square 4 lines, rectangle 2 lines, triangle with equal sides 3 lines.",
+            "Say that a circle has as many lines as you like, all through the centre."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which folds do NOT work for the rectangle?\"",
+          "why": "Your child learns that a fold counts only when the two halves match exactly.",
+          "good": "\"The folds from corner to corner. The halves do not match.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you learn today that you did not know?\"",
+          "why": "Your child says one new idea in a full sentence, which helps it stay.",
+          "good": "One sentence in their own words.",
+          "next": "Write it on a sticky note for the maths notebook."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a circle a very symmetric shape, or the most symmetric one? What do you think?\"",
+          "why": "A circle has as many lines of symmetry as you like, so some people call it the most symmetric. Others say symmetry cannot be ranked. Your child practises giving a reason for an opinion.",
+          "good": "A reason, such as \"I can fold it any way and it matches\".",
+          "next": "Do not give an answer. Both views are fine if the reason is clear.",
+          "open": true
+        }
       ]
     },
     {
@@ -162,6 +300,72 @@
         "scissors",
         "a pin or drawing pin and a straw or pencil with an eraser",
         "a pen"
+      ],
+      "pages": "Page 137",
+      "book": "Nine steps show how to make a windmill firki and turn it to see where it looks the same.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a firki",
+          "mins": 20,
+          "need": "Square paper, scissors, pin, straw or stick, pen",
+          "why": "Your child makes a shape that spins, and uses it in the next activities to learn about turning.",
+          "steps": [
+            "Take a square paper and fold on both diagonals so an X shows.",
+            "Cut along the four lines of the X, but stop about halfway to the centre.",
+            "Fold every other corner to the centre.",
+            "Push a pin through the folded corners and the centre, then push the pin into a straw or stick.",
+            "Do the pinning yourself and keep the pin loose so it spins.",
+            "Put a dot on one blade with a pen."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quarter, half, three-quarter and full turns",
+          "mins": 12,
+          "why": "Your child learns that a shape has rotational symmetry when it looks the same after a turn of less than a full turn.",
+          "steps": [
+            "Turn the firki a quarter, a half, three-quarters and a full turn.",
+            "Each time ask: \"Does it look the same as at the start, if I ignore the dot?\"",
+            "It looks the same after every quarter turn, half turn, three-quarter turn and full turn. The dot tells you where you started.",
+            "Fill in the blank in the book.",
+            "Say: \"This is rotational symmetry. A shape that looks the same after turning it less than a full turn.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the firki have a mirror line? Try folding it.\"",
+          "why": "Your child learns that a shape can have turn symmetry without mirror symmetry.",
+          "good": "\"No. The folded halves do not match.\"",
+          "next": "Say: \"A shape can have turn symmetry without mirror symmetry.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at a spinning ceiling fan. How many times does it look the same in one full turn?\"",
+          "why": "Your child sees that the number of times a shape looks the same in a full turn depends on the number of identical parts.",
+          "good": "\"It depends on the blades. Three blades means three times.\"",
+          "next": "Draw a fan with 3 blades and then 4 and count with them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do windmills and fans have blades that all look the same?\"",
+          "why": "Equal blades spread the weight evenly, so the fan spins smoothly. Your child links a shape idea to how things work.",
+          "good": "Ideas about balance and spinning evenly.",
+          "next": "Let them blow on the firki or hold it in the wind and watch it spin."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What things in your day look the same after you turn them?\"",
+          "why": "Your child looks for turn symmetry in everyday things such as a wheel, a plate or a bottle cap.",
+          "good": "A wheel, a steel plate, a ceiling fan.",
+          "open": true
+        }
       ]
     },
     {
@@ -200,6 +404,62 @@
         "paper letters, pin and board",
         "a small mirror",
         "leaves and flowers"
+      ],
+      "pages": "Page 138",
+      "book": "The book has a table to fill in for turning letters, and a task to find symmetry in digits.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Do letters look the same when turned?",
+          "mins": 15,
+          "need": "Paper, pin, board",
+          "why": "Your child tests letters for turn symmetry by turning them, and learns that the book's table is for them to fill in with what they see.",
+          "steps": [
+            "Cut out paper letters or trace them. Mark a dot at the top of each.",
+            "Push a pin through the centre onto a board and turn each letter by a quarter, a half, three-quarters and a full turn.",
+            "Fill in the table in the book. In plain capitals H, N, S, Z, X and O look the same after a half turn. A, T, E and V do not.",
+            "Let your child decide for each letter."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find symmetry in digits and numbers",
+          "mins": 12,
+          "need": "Small mirror",
+          "why": "Your child learns to test digits and numbers for mirror lines and half-turn symmetry.",
+          "steps": [
+            "Test each digit with a mirror and by turning the page.",
+            "In plain print 0, 1 and 8 have both a mirror line and half-turn symmetry. The digit 3 has only a sideways mirror line.",
+            "Look at || and |00|. Both have an up-and-down line, a sideways line, and look the same after a half turn.",
+            "Ask for a 2, 3 and 4-digit number with turn symmetry. For example 88, 101 and 1881."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds mirror and turn symmetry in a leaf, a flower and a creature."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is your face exactly the same on the left and the right?\"",
+          "why": "Living things are only roughly symmetric. A drawn shape can be exact, but in nature there are small differences, which are part of being alive.",
+          "when": "In front of a mirror",
+          "good": "\"No. It is close but not exactly the same.\"",
+          "next": "Look in a mirror and cover one half of the face with a paper."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think living things are only roughly symmetric?\"",
+          "why": "There is no single answer. Your child thinks about how a living being grows, and that each one is a little different.",
+          "good": "Ideas about growing, or each one being different.",
+          "next": "Do not give an answer. Let them look at two leaves from the same tree.",
+          "open": true
+        }
       ]
     },
     {
@@ -239,6 +499,80 @@
         "tracing paper (or thin paper)",
         "colour pencils",
         "Worksheet 2"
+      ],
+      "pages": "Page 139",
+      "book": "Making Designs and Let Us Think ask you to add shapes to a design and to colour a square so that it looks the same after every quarter turn.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a design that turns",
+          "mins": 15,
+          "need": "Notebook, tracing paper",
+          "why": "Your child learns to build turn symmetry, first for a half turn and then for a quarter turn.",
+          "steps": [
+            "Look at the printed design on page 139 and decide whether it looks the same after a half turn.",
+            "In the notebook, draw more shapes so that it looks the same after a half turn. Then draw more so that it looks the same after a quarter turn.",
+            "If stuck, draw the new shape in one corner and copy it into the other corners by turning tracing paper."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does your new design have a mirror line as well?\"",
+          "why": "Your child checks the same design for two kinds of symmetry.",
+          "good": "They draw the lines they find.",
+          "next": "Fold or use a mirror to test."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour a square so it looks the same after every quarter turn",
+          "mins": 10,
+          "need": "Paper, two colours",
+          "why": "Your child practises making a pattern that stays the same under turning.",
+          "steps": [
+            "Draw a small plus sign to cut the square into four smaller squares.",
+            "In each small square colour the same part, for example the corner that touches the middle.",
+            "Turn the paper a quarter turn and check that it looks the same."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many times does the shape look the same in a full turn?\"",
+          "why": "Your child counts how many turns in a full turn make the shape look the same, which is the idea of turn symmetry.",
+          "good": "\"Four times.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A woman called Emmy Noether was a mathematician who for years was not allowed to be paid as a professor. Why do you think that was?\"",
+          "why": "Emmy Noether (1882-1935) was a German mathematician. In 1918 she proved a result about symmetry that physicists use today. Your child hears about someone the usual story leaves out.",
+          "good": "Ideas about people not being treated fairly.",
+          "next": "Say plainly that her idea is used today. Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A shape has symmetry if it looks the same after we do something to it, like turning. What things in your day look the same when you do something to them?\"",
+          "why": "Your child learns that symmetry is about what stays the same when something is done to a shape.",
+          "good": "A plate, a window, a wheel.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What stays the same when you turn a square a quarter turn?\"",
+          "why": "Your child separates what changes (the position of a corner) from what stays (the shape).",
+          "good": "\"It still looks like a square.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -283,6 +617,58 @@
           "task": "Buy okra and a potato (bhindi and aloo)",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 140-141",
+      "book": "A box on page 140 describes block printing from Rajasthan. You match wooden blocks to prints, and look at designs A and B.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match the block to the print",
+          "mins": 12,
+          "why": "Your child learns that one block pressed many times makes a whole pattern with repeats and turns.",
+          "steps": [
+            "Read the box on page 140 about block printing in Rajasthan. Artisans have practised this craft for centuries.",
+            "Do the matching in the book: each wooden block matches the part of the print it made.",
+            "For each match ask: \"How did you decide? What did you look for?\" A good answer names shape, repeats or turns."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Design A and design B",
+          "mins": 8,
+          "why": "Your child names the turn after which a design looks the same and tells mirror symmetry from turn symmetry.",
+          "steps": [
+            "Look at design A on page 141. It is made by pressing the block 4 times and looks the same after every quarter turn.",
+            "For design B, fill the blank with the turn after which it looks the same, and say which kind of symmetry it has.",
+            "Do the last Let Us Do: put a tick on shapes with a mirror line and a star on shapes with turn symmetry."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a print block from a vegetable and prints a repeating pattern."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who carved the blocks and who printed the cloth? Do we know their names?\"",
+          "why": "Many craftspeople are not named in books, even though they use deep ideas about symmetry and repeating every day. Your child learns to notice who is left out of the story.",
+          "good": "\"No. Their names are not in the book.\"",
+          "next": "Ask if they know a person in the family or street who makes things by hand.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think making a pattern with a block is maths? Why or why not?\"",
+          "why": "There is no single answer. Your child thinks about who counts as a mathematician.",
+          "good": "A reason with an example.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -320,6 +706,64 @@
         "Textbook pages 140–141",
         "designs made this week",
         "Worksheet 3"
+      ],
+      "pages": "Whole chapter",
+      "book": "A review part with a check, a worksheet and teaching back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort your designs into piles",
+          "mins": 12,
+          "why": "Your child decides which kind of symmetry each design has and explains the choice.",
+          "steps": [
+            "Take the designs your child made this week: cutouts, the firki, the prints.",
+            "Make three piles: only mirror symmetry, only turn symmetry, and both.",
+            "Ask: \"Where does the diya go? The firki? Print A?\" Let your child explain each choice.",
+            "Say that some designs fit in no pile, and that is fine."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you prove a design has symmetry without folding it?\"",
+          "why": "Your child learns two ways to test a design: tracing and turning, or using a mirror.",
+          "good": "\"Trace it and turn the tracing\", or \"use a mirror\".",
+          "next": "Accept either. Let them show you on a real design."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a line of symmetry?\"",
+          "why": "Your child says the key idea in their own words.",
+          "good": "\"A line where the two sides match exactly.\"",
+          "next": "Listen for the words line of symmetry."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When does a shape look the same after a quarter turn?\"",
+          "why": "Your child says the key idea about turning in their own words.",
+          "good": "\"When I turn it a quarter of the way round and it looks as it did before.\"",
+          "next": "Listen for the words looks the same after a quarter turn."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: cut out the letter H",
+          "mins": 8,
+          "why": "Your child explains why H takes two folds, which shows they understand lines of symmetry.",
+          "steps": [
+            "Ask your child to teach you how to cut out the letter H with the fewest cuts and why it works.",
+            "Listen for: fold twice, draw a quarter, cut, open. H has two lines of symmetry.",
+            "Ask them to show you a shape with turn symmetry but no mirror line. The firki is one."
+          ]
+        }
       ]
     }
   ],

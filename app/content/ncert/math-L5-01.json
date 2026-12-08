@@ -6,7 +6,7 @@
   "n": 1,
   "title": "We the Travellers – I",
   "source": "NCERT Maths Mela, Class 5, Chapter 1 (pages 1–16)",
-  "summary": "Your child starts from the trips the family has taken and learns to read, write, compare and round numbers beyond 10,000 using the new ten thousands place. They also meet travelling speeds, vehicle problems and three train-journey puzzles, and see that our number writing came from India. The big ideas: numbers are built from places, ten is a human choice of grouping, and a good strategy can beat guessing.",
+  "summary": "The book starts from the trips a family has taken and teaches the ten thousands place, so children can read, write, compare and round numbers up to 99,999. It also uses travel speeds and vehicle problems, and three pastime puzzles: the river crossing, the pebble game and the king's horses.",
   "goals": [
     "By the end your child can read and write numbers up to 99,999 in figures and in words.",
     "By the end your child can compare and order numbers by their digits, place by place.",
@@ -90,6 +90,55 @@
         "10 small slips of paper and a pen",
         "a map or an atlas",
         "paper and pencil"
+      ],
+      "pages": "Page 1",
+      "book": "The chapter opens with how people have travelled long ago and asks questions about duration and distance.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Counting up in thousands",
+          "mins": 12,
+          "need": "Ten slips of paper, pen",
+          "why": "Your child discovers that ten 1,000s make a new number, ten thousand, by adding one slip at a time.",
+          "steps": [
+            "Write 1,000 on ten small slips of paper and put them face down in a pile.",
+            "Turn them over one at a time and say the total aloud: 1,000, 2,000, 3,000 and so on.",
+            "At 9,000, stop and ask: what do we get if we add one more thousand?",
+            "Ask: how many digits does it need? Which digit is new? (1 followed by four zeros, 10,000.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do duration and distance mean? Think of our last long trip.\"",
+          "why": "Your child learns that duration is how long a trip takes and distance is how far it is, and starts to put numbers on both.",
+          "good": "\"Duration is how long. Distance is how far.\"",
+          "next": "Ask where you went, how you travelled, how long it took and how far. If nobody knows the distance in km, look at a map or a ticket."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Would the distance of that trip be written with 3 digits, 4 digits or 5?\"",
+          "why": "Your child links the size of a real distance to the number of digits it needs.",
+          "good": "They give a reason, such as \"Kanyakumari to Kashmir by road is several thousand km, so four digits.\"",
+          "next": "Let them guess first, then check on the map."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child collects real numbers from an elder's journey and writes them in a table."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How did people travel before cars? What would you take on a trip with a bullock cart?\"",
+          "open": true,
+          "why": "Your child thinks about how long trips worked when there were no engines, and how people planned for them.",
+          "good": "Any answer with a reason, such as food, water or rest for the animals.",
+          "next": "The book says boats were probably the first transport. Ask what trips by boat would be like."
+        }
       ]
     },
     {
@@ -129,6 +178,47 @@
         "paper tokens (or the tokens at the end of the book)",
         "scissors",
         "pencil"
+      ],
+      "pages": "Pages 2–4",
+      "book": "The place value chart gets a new column, ten thousands, and the child reads and writes numbers like 10,458 and 45,867.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to the value every time we move one place to the left?\"",
+          "when": "Point to the place value chart and the arrows marked ×10.",
+          "why": "Your child sees that ten ones make a ten, ten tens make a hundred, and so on, so each place is ten times the one on its right.",
+          "good": "\"The value becomes ten times bigger.\"",
+          "next": "If stuck, say: slide the 1 one place left and fill the gap with 0."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child builds big numbers from paper tokens and sees how each digit sits in its place."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we write a 0 in an empty place?\"",
+          "why": "Your child learns that a zero holds the place, so the other digits stay in the right column.",
+          "good": "\"So the other digits keep their value.\"",
+          "next": "Ask them to write 10,024 without the zeros and say what changes."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we count in tens? If we had eight fingers, what would we count in?\"",
+          "open": true,
+          "why": "Counting in tens was a human choice, probably because we have ten fingers. The Maya counted in twenties, the Babylonians used sixties (we still have 60 minutes in an hour), and all of them could write any number. Your child learns that the number is the same whatever the grouping.",
+          "good": "\"Because of ten fingers\", and an answer with a reason about eight.",
+          "next": "There is no single right answer. Do not give one."
+        }
       ]
     },
     {
@@ -171,6 +261,55 @@
         "Textbook pages 5–7",
         "paper slips",
         "pencil and eraser"
+      ],
+      "pages": "Pages 5–7",
+      "book": "The child continues number patterns, writes number names, orders numbers and swaps digits.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Counting in jumps",
+          "mins": 5,
+          "why": "Your child sees which digit changes when we count by 100s or 1,000s.",
+          "steps": [
+            "Count aloud in 100s from 1,250: 1,250, 1,350, 1,450 and on.",
+            "Then count in 1,000s from 45,300.",
+            "Ask: which digit changes and which stay the same?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How much does this row go up or down each time?\"",
+          "when": "For each row of number patterns, before filling the blanks.",
+          "why": "Your child learns to find the gap between the first two numbers and use it to fill in the rest.",
+          "good": "\"It goes up by 100 each time.\"",
+          "next": "Ask them to make a row for you to complete."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many digits will 'twenty thousand nine' have? Which places are empty?\"",
+          "why": "Your child avoids the common mistake of dropping a zero: twenty thousand nine is 20,009, not 2,009.",
+          "good": "\"Five digits, and the hundreds and tens places are empty, so zeros.\"",
+          "next": "Let them write number names in their own handwriting both ways, in words and in figures."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Swap only two digits to make the biggest number you can. Which digit goes in the biggest place?\"",
+          "why": "Your child practises thinking about the value of each place when they change digits.",
+          "good": "\"The biggest digit goes in the biggest place.\"",
+          "next": "Ask: is your swap the best? How do you know? Let them try with digit slips of paper."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A student says 9,990 is bigger than 49,014 because 9 is bigger than 4. Is she right?\"",
+          "why": "Your child learns that a number with more digits is bigger, if the first digit is not zero, and that we compare place by place from the left.",
+          "good": "\"No. 9,990 has 4 digits and 49,014 has 5.\"",
+          "next": "Then ask: what if both have the same number of digits? How do you decide? (Compare from the left.)"
+        }
       ]
     },
     {
@@ -209,6 +348,48 @@
         "string, chalk or masking tape",
         "a small toy or coin",
         "paper and pencil"
+      ],
+      "pages": "Pages 7–9",
+      "book": "A hungry rabbit on a number line shows how to round to the nearest ten, hundred and thousand.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sees rounding as finding which mark the rabbit is nearest to on a line."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"To find the nearest ten, which digit do we look at? When do we go up?\"",
+          "why": "Your child learns to look at the digit to the right of the place they are rounding.",
+          "good": "\"The ones digit. If it is 5 or more, go up. If less than 5, stay.\"",
+          "next": "Ask them to check by counting the jumps on the number line."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"For 4,017, why are the nearest hundred and the nearest thousand both 4,000?\"",
+          "why": "Your child practises rounding the same number in different places and sees why answers can be the same.",
+          "good": "\"17 is close to 0 in hundreds, and 17 hundreds are close to 4,000.\"",
+          "next": "Let them fill the rounding table on page 8 and say the number of jumps for each."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you find two numbers with the same nearest hundred? How about the same nearest hundred and thousand?\"",
+          "why": "Your child makes their own examples and then asks why they work, which is how mathematicians play.",
+          "good": "Any two numbers that fit, and a reason.",
+          "next": "You are not looking for one answer. You are looking for examples."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A halfway number like 5 is just as near the lower ten as the higher one. Why does everyone need to go up?\"",
+          "why": "Going up at 5 is a rule people chose, so everyone gets the same answer. Your child learns that some maths rules are agreements.",
+          "good": "\"So that everyone gets the same answer.\"",
+          "next": "Ask: what could go wrong if every person chose their own rule?"
+        }
       ]
     },
     {
@@ -247,6 +428,55 @@
         "Textbook pages 9–10",
         "paper and pencil",
         "a toy car, optional"
+      ],
+      "pages": "Pages 9–10",
+      "book": "The child reads about travel speeds, solves vehicle problems, and meets desert ants.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which travel speed on page 10 is the fastest and which is the slowest? How far does a cyclist go in 4 hours?\"",
+          "why": "Your child compares speeds and uses them to work out how far a trip goes in a given time.",
+          "good": "They point to the fastest and slowest and multiply the hourly speed by 4.",
+          "next": "If stuck, use a friendly number first, such as 300 km in 6 hours."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"36 people need to travel. We have a 4-seat car, a 6-seat big car and a 25-seat minibus. Why do we round up the number of vehicles?\"",
+          "why": "Your child learns that we cannot use part of a vehicle, so we always round up.",
+          "good": "\"36 ÷ 4 = 9 cars. 36 ÷ 25 is 1 full minibus and 11 left over, so 2 minibuses.\"",
+          "next": "Let them solve it with the other vehicles too."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which animals were used for travel in your own state? Which ones are still used? What do the animals think about it?\"",
+          "open": true,
+          "why": "Your child thinks about animals as beings who carry loads and people on journeys, not only as tools. Bullocks, horses and elephants are used in many places and camels in Rajasthan.",
+          "good": "They name animals from their region and say how those animals are treated.",
+          "next": "Do not give an answer. Let them say what they feel the animals deserve."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child learns that the Sahara desert ants seem to count their steps, and that scientists are still finding out how."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does your phone know how many steps you took? How does a desert ant keep track of hers?\"",
+          "open": true,
+          "why": "Nobody has yet found out what happens inside the ant that keeps the tally. Your child thinks about counting as something living beings do in different ways.",
+          "good": "Any idea with a reason.",
+          "next": "Do not give an answer. Say scientists are still studying this."
+        }
       ]
     },
     {
@@ -281,6 +511,44 @@
         "toy boat or plate and 3 small objects",
         "14 pebbles or beans",
         "paper and pencil"
+      ],
+      "pages": "Pages 11–13",
+      "book": "Three pastime puzzles for a train ride: the river crossing, the pebble game and Mira's digit subtraction.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child plans a safe crossing and learns that going backwards can help."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child plays a game with a hidden plan and tests who has the advantage."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests digit pairs and sees that the differences are all in the 9 times table."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who has the advantage in the pebble game, the first player or the second? What plan did the second player find?\"",
+          "why": "If the piles are equal, the second player copies the first player's move on the other pile, so the piles stay equal and the second player takes the last pebble. This is a strategy, a plan that works whatever the other player does.",
+          "good": "\"Copy what the other player takes from the other pile.\"",
+          "next": "Let them try the plan with different piles of 1, 2 and 3 pebbles each."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do all the differences end at 9?\"",
+          "why": "A number with tens digit a and ones digit b equals 10a + b, and swapping gives 10b + a. The difference is 9 times (a − b), so it is always in the 9 times table. At this age your child can say it by testing examples.",
+          "good": "\"They are all in the 9 times table.\"",
+          "next": "Let them try a new pair of digits and see if it holds."
+        }
       ]
     },
     {
@@ -319,6 +587,54 @@
         "Textbook pages 13–15",
         "toy or paper notes",
         "paper and pencil"
+      ],
+      "pages": "Pages 13–15",
+      "book": "Practice tasks on ordering numbers, expanded form and notes of money.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a number between these two. How can we check?\"",
+          "when": "For the 'between' tasks on pages 13 and 14.",
+          "why": "Your child practises placing numbers and checking that they are more than the smaller and less than the bigger.",
+          "good": "\"It is more than the smaller one and less than the bigger one.\"",
+          "next": "For the electric bike prices and the towns, write each number on a card and sort the cards. Ascending means going up, descending means going down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Expanded form and notes",
+          "mins": 12,
+          "need": "Toy notes or drawn notes",
+          "why": "Your child splits numbers into their places and counts money to make this real.",
+          "steps": [
+            "Write 4,203 as 4,000 + 200 + 3, and try other numbers the same way.",
+            "Ask: how many ₹100 notes make ₹7,900? ₹7,934?",
+            "Ask: which digits do we look at? For ₹500 notes, the answer comes from the hundreds."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What does a zero do in 10,005? What would we do if we had no zero?\"",
+          "open": true,
+          "why": "Our way of writing numbers, with ten digits and a zero that holds an empty place, was developed in India. The Bakhshali manuscript, a birch bark book of maths problems found in 1881 by a farmer in the village of Bakhshali, uses a dot as a placeholder, an early form of zero. People once thought a number for nothing was strange.",
+          "good": "\"Without a zero, 10,005 would look like 105.\"",
+          "next": "The historians still debate this, so do not give a final answer. The names of the people who first worked it out were not recorded."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there only one right way to place commas? Who chose?\"",
+          "why": "1,00,000 is one lakh, the same number as 100,000 written the international way. Your child learns that people agreed on the commas but the number is the same.",
+          "good": "\"People agreed. The number is the same.\"",
+          "next": "Ask which way the family uses on prices and why."
+        }
       ]
     },
     {
@@ -357,6 +673,55 @@
         "counters or coins (20)",
         "paper",
         "pencil"
+      ],
+      "pages": "Pages 15–16 and whole chapter",
+      "book": "The king's horses puzzle ends the chapter, with a review.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child finds the mistake in the counting and learns why corner horses were counted twice."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the fewest horses for five along each side of a square?\"",
+          "why": "Your child uses the corner-counting idea to count correctly.",
+          "good": "\"16, with all four corners used.\"",
+          "next": "Ask: why can't we make it with 18? Let them try with counters."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the biggest number we can write with five digits? What do we get when we add one to 9,999?\"",
+          "why": "Your child checks that they understand how a new place appears when ten of the place before it are full.",
+          "good": "\"99,999, and 10,000.\"",
+          "next": "Ask them to choose the task they found hardest and show it again. Praise their effort, not being smart."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "Paper tokens or the place value chart",
+          "why": "Your child shows they understand place value by teaching it to someone else.",
+          "steps": [
+            "Ask your child to be the teacher.",
+            "They show you how to write 23,406 and how to find its nearest hundred.",
+            "Ask one question as a student: why is there a zero there?",
+            "If they are stuck, ask: what would you tell a younger child?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would twelve be a better bundle size than ten?\"",
+          "open": true,
+          "why": "Twelve can be shared equally in more ways than ten, and some people have argued for it for a long time. But changing would mean everyone in the world learning numbers again. Your child sees that any size works, as long as everyone agrees.",
+          "good": "An answer with a reason on either side.",
+          "next": "Do not give an answer. Both views have good points."
+        }
       ]
     }
   ],

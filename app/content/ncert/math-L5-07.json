@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Shapes and Patterns",
   "source": "NCERT Maths Mela, Class 5, Chapter 7 (pages 92–103)",
-  "summary": "Your child weaves paper mats by rules, learns which regular shapes fit around a point without gaps (tessellation), and cuts a rhombus into triangles to explore isosceles, equilateral and scalene triangles, kites, parallelograms and rectangles. They play with tangrams, circles, a thread design, painted cubes and solid shapes. The big ideas: a pattern is a rule that repeats, shapes that fit together share the full turn at a point, and the same shapes appear in craft, honeycombs and viruses.",
+  "summary": "The book teaches patterns as rules that repeat, first by weaving paper mats, then by finding which regular shapes fit around a point with no gaps. It cuts a rhombus into triangles to make kinds of triangles, kites and parallelograms, and uses tangrams, circles, a thread design, a painted cube and solids.",
   "goals": [
     "By the end your child can describe a weaving pattern as a repeating rule and weave a pattern from a rule.",
     "By the end your child can say which regular shapes tessellate and why, using the idea of fitting around a point.",
@@ -100,6 +100,45 @@
         "8 strips of paper, 3 cm wide, in two colours",
         "scissors and a ruler",
         "a woven mat or basket at home"
+      ],
+      "pages": "Page 92",
+      "book": "The book weaves a paper mat and asks the child to describe its pattern in words.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at something woven at home: a basket, a mat, a bamboo tray, a cane stool or a charpoy. What goes over and what goes under? Does the pattern repeat? How do you know?\"",
+          "why": "Your child sees that a woven thing follows a repeating rule, which is what a pattern is.",
+          "next": "Let them trace a strip with a finger. Say: \"A pattern is something that repeats by a rule. Let us find the rule.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child weaves a mat and sees that every strip follows a rule of over and under."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Describe the first two rows in words. What is the rule for Row 3? How many different rows are there?\"",
+          "why": "Your child learns to write a long pattern as a short rule.",
+          "good": "\"Row 3 is the same as Row 1. There are two different rows that repeat.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if two strips in a row were woven the same way?\"",
+          "why": "Your child sees that the alternating rule is what makes the strips lock in place.",
+          "good": "\"They would slide and there would be no crossing pattern.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A weaver must remember her pattern row after row. How do you think she does it? Who in your family or town makes something by hand, and what rules do they follow?\"",
+          "why": "In Pattamadai near Tirunelveli in Tamil Nadu, families, many of them women, weave very fine mats called Pattamadai pai from korai grass by hand, and the crossing of the strips follows a repeating pattern like the mat your child wove. Your child sees craft as skilled maths.",
+          "open": true,
+          "next": "Show a real mat if you have one and ask how they would find its pattern."
+        }
       ]
     },
     {
@@ -138,6 +177,54 @@
         "paper for a second mat and strips",
         "scissors",
         "grid paper and two colours of pencils"
+      ],
+      "pages": "Page 93",
+      "book": "The book gives longer weaving rules and a grid pattern to finish.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "2 over, 1 under",
+          "mins": 12,
+          "why": "Your child reads a rule for two rows and sees that where one strip goes over, the other goes under.",
+          "steps": [
+            "Look at the mat in task 2 on page 93. Row 1: 2 over, 1 under, repeat. Row 2: 2 under, 1 over, repeat.",
+            "Ask: \"In which place does the first strip go under? In which does the second strip go over?\"",
+            "Ask: \"Do the two rows ever do the same thing in the same place?\" (No: where one is over, the other is under.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child weaves from a written rule and finds how many rows pass before the pattern repeats."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the grid pattern",
+          "mins": 10,
+          "need": "Grid paper, two colours",
+          "why": "Your child copies a rule shown in a half-done pattern and sees a grid as a map of the weave.",
+          "steps": [
+            "Look at the half-done pattern at the bottom of page 93. Ask: \"Which square comes next in this row?\"",
+            "Finish it, then colour a sheet of grid paper with two colours to match. A coloured square is where the strip goes over."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a mat stay together with only strips going over and under, and no glue?\"",
+          "why": "Your child sees that crossing strips hold each other in place, an idea used in weaving a sari or a basket.",
+          "good": "\"The strips hold each other by crossing.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you invent your own weaving rule that nobody has used? Write the steps in your notebook.\"",
+          "why": "Your child makes a new pattern from a rule of their own, which is how new designs come about.",
+          "open": true
+        }
       ]
     },
     {
@@ -178,6 +265,50 @@
         "card, scissors and a ruler",
         "regular shapes cut from card",
         "a picture of a honeycomb, if you can find one"
+      ],
+      "pages": "Page 94",
+      "book": "The book shows tiles and asks which regular shapes fit around a point.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do tilers want no gaps between tiles?\"",
+          "why": "Your child learns that shapes which cover a flat surface with no gaps and no overlaps are said to tessellate.",
+          "good": "\"Dirt gets in and the tiles crack.\"",
+          "next": "Look at the tiled floor of pentagons on page 94. Three regular pentagons round a point leave a gap that a fourth does not fill."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child discovers by trying which regular shapes fit around a point."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which shapes do you guess will tile? Did you guess right?\"",
+          "why": "Your child makes a prediction before testing, then sees the result, which is how scientists and mathematicians work.",
+          "next": "Ask this before the cutouts go on the paper."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child sees that bees fit hexagons together with no gaps, and that how they do it is still being discussed."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do bees build the hexagons carefully, or does the wax soften and settle into hexagons by itself? How would you test it?\"",
+          "why": "There are two views among scientists. Some say the bees build the shapes carefully. Others say the wax softens and settles into hexagons by itself. Your child thinks about how to find out.",
+          "next": "Do not give an answer. Both views are held.",
+          "open": true
+        }
       ]
     },
     {
@@ -216,6 +347,56 @@
         "cutouts of squares, triangles and octagons",
         "grid paper",
         "coloured pencils"
+      ],
+      "pages": "Pages 95–96",
+      "book": "The book makes tessellating patterns with more than one shape.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name the shapes in the pattern on page 95. What shape comes at the points where the corners meet? Is it the same set of shapes at each point?\"",
+          "why": "Your child sees that at every point the angles of the shapes must fill a full turn.",
+          "next": "Fill in the blanks in the book."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Octagons need squares",
+          "mins": 8,
+          "need": "Paper, scissors",
+          "why": "Your child sees that regular octagons alone leave gaps, and that a square fits the gap.",
+          "steps": [
+            "Draw or cut octagons and try to fit them round a point. Two fit and leave a gap the shape of a small square.",
+            "Ask: \"What shape fits into that gap?\" (A square.)",
+            "Ask: \"Have you seen this on a floor?\" (Often in old tile floors.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Marked points",
+          "mins": 10,
+          "need": "Grid paper",
+          "why": "Your child checks each marked point and tests whether triangles are equilateral by measuring.",
+          "steps": [
+            "Do the two patterns on page 96. At each marked point ask: \"What shapes come together here? Are the same shapes at each point?\"",
+            "Ask: \"Are the triangles equilateral? How do you check?\" (All sides equal.)",
+            "Continue each pattern on grid paper and colour it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes their own pattern with two shapes and finds the rule for how it repeats."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Floors, saris and kolams are often tessellations. Where have you seen one at home or in your town?\"",
+          "why": "Your child links shapes that fit together to craft and art they already know, and may draw one they find.",
+          "open": true
+        }
       ]
     },
     {
@@ -255,6 +436,57 @@
         "a rhombus from the end of the book, or paper to fold",
         "scissors",
         "pencil and paper for tracing"
+      ],
+      "pages": "Pages 96–98",
+      "book": "The book cuts a rhombus into four triangles and makes kinds of triangles and four-sided shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child cuts a rhombus into four triangles and discovers which shapes two triangles can make."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kinds of triangles",
+          "mins": 10,
+          "why": "Your child names triangles by their sides: isosceles, equilateral and scalene.",
+          "steps": [
+            "Do tasks 1, 2 and 3 on page 97: join pieces to make triangles and measure their sides.",
+            "A triangle with two equal sides is isosceles. Fold it in half: the two equal angles fit on each other.",
+            "Ask: \"Can you make a triangle with all 3 sides equal? With no equal sides?\" One piece cut from the rhombus has no equal sides, so it is scalene.",
+            "Check that all angles of an equilateral triangle are equal."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kite and parallelogram",
+          "mins": 12,
+          "why": "Your child tells a kite from a parallelogram by which sides are equal.",
+          "steps": [
+            "Do tasks 4 and 5 on page 98: make four-sided shapes with 3 or 4 pieces and trace them.",
+            "A kite has two pairs of equal sides that sit next to each other.",
+            "Measure shapes A and B. Ask: \"Which sides are equal: next to each other, or opposite each other?\"",
+            "Four-sided shapes whose opposite sides are equal are parallelograms. A rectangle is a parallelogram with all right angles."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says regular pentagons cannot tessellate. How could a pentagon tile if it is not regular? Why do you think she found things that professionals had missed?\"",
+          "why": "Marjorie Rice was a homemaker in San Diego with no university training in maths. In the 1970s she read about a puzzle: which five-sided shapes, not regular, can tile a flat surface? She made up her own way of drawing and checking, and found four new types of pentagon that tile the plane. Pentagons that are not regular can tile.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who else might be doing maths who is not in a university?\"",
+          "why": "Your child sees that new discoveries can come from people the usual story leaves out.",
+          "open": true
+        }
       ]
     },
     {
@@ -300,6 +532,62 @@
         "the 4 triangles from the rhombus",
         "the tangram from the end of the book, or a square of paper",
         "a ruler and pencil"
+      ],
+      "pages": "Pages 98–100",
+      "book": "The book draws kites and parallelograms on a grid, makes shapes from pieces, plays with a tangram and matches clues to shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kites and parallelograms on the grid",
+          "mins": 8,
+          "need": "Grid paper, ruler",
+          "why": "Your child draws and checks shapes by their sides.",
+          "steps": [
+            "Do task 6 on page 99: draw two different kites and two different parallelograms on the grid.",
+            "Check each with a ruler for equal sides in the right places.",
+            "Ask: \"Can a kite also be a parallelogram?\" (Only if all four sides are equal; that shape is a rhombus.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shapes from 3 and 4 pieces",
+          "mins": 10,
+          "why": "Your child finds which shapes can be made from the pieces and says which cannot, and why.",
+          "steps": [
+            "Do tasks 7 and 8 on page 99. With 3 pieces make a 3-sided shape, a 4-sided shape and a 5-sided shape.",
+            "With all 4 pieces try a square, rectangle, triangle, pentagon, hexagon and octagon.",
+            "It is fine if some are impossible. Ask: \"Which are impossible and why do you think so? Which had the most ways?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child names the tangram shapes and builds pictures from all seven pieces."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"All my angles are right angles but my sides are not all equal. Which shape am I? Which statements fit more than one shape?\"",
+          "why": "Your child matches a description to a shape and learns that one shape can belong to more than one name.",
+          "good": "\"A rectangle that is not a square.\"",
+          "next": "Use the list on page 100: square, rectangle, rhombus, parallelogram, kite."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a square a rectangle? Is a rectangle a parallelogram?\"",
+          "why": "Your child sees that a square meets all the rules for a rectangle, so the names can overlap. Mathematicians choose the names, and not everyone divides shapes the same way.",
+          "next": "Do not give an answer straight away. Let them test with the rules.",
+          "open": true
+        }
       ]
     },
     {
@@ -338,6 +626,55 @@
         "a square paper",
         "a compass and ruler",
         "thick card, needle and thread, or pencil and ruler"
+      ],
+      "pages": "Pages 100–101",
+      "book": "The book folds a paper kite, makes shapes from diameters of a circle, and makes a thread design.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold a kite",
+          "mins": 8,
+          "need": "Square paper",
+          "why": "Your child sees the triangles inside a kite and measures its equal sides.",
+          "steps": [
+            "Fold a square paper along a diagonal. Open it and fold the two corners at one end in so the edges meet along the crease.",
+            "Ask: \"What shapes do you see in it?\" Measure: \"Which sides are equal?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Diameters of a circle",
+          "mins": 10,
+          "need": "Compass, ruler",
+          "why": "Your child finds that two diameters of a circle always make a rectangle.",
+          "steps": [
+            "Draw a circle, mark the centre and draw two diameters. Join the four end points.",
+            "Ask: \"What shape do you see?\" (A rectangle.) Measure the sides and angles.",
+            "Try different pairs of diameters. Ask: \"Can you make a 4-sided shape that is not a rectangle?\" (No. A square is a rectangle when the diameters are at right angles.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a7",
+          "why": "Your child makes a thread design from a rule of jumps and finds the symmetry in it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What was the rule for the thread design? How is it like the mat rule? If we changed the jump from 10 to 9, what would change?\"",
+          "why": "Your child sees that both the weaving and the thread design are step rules that repeat.",
+          "next": "Try it on paper with 12 points."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"This works for every circle you draw, even a huge one. Does it need to be tested on all circles?\"",
+          "why": "A mathematician can prove that this is true for all circles, not just the ones we draw. Your child meets the idea that proof is different from trying many cases.",
+          "open": true
+        }
       ]
     },
     {
@@ -376,6 +713,67 @@
         "a die or small box",
         "a 3 × 3 × 3 Rubik's cube, or 27 small blocks",
         "7 paper shapes"
+      ],
+      "pages": "Page 102",
+      "book": "The book looks at views and frames of a cube, a painted cube and a puzzle about a line of shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three views of a cube",
+          "mins": 12,
+          "need": "A die or a small box",
+          "why": "Your child learns which faces of a cube touch each other and which are on opposite sides.",
+          "steps": [
+            "Look at task 1 on page 102 and mark each face on a real die or small box.",
+            "Ask: \"Which faces touch each other? Which are on opposite sides?\"",
+            "Put the faces on a flat net and check by folding."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cube frames",
+          "mins": 8,
+          "why": "Your child counts layers to find how many small cubes are in a big cube and how many are missing.",
+          "steps": [
+            "Look at the cube frames in task 2. A 3 by 3 by 3 cube is made of 27 small cubes.",
+            "Count the cubes that remain in each frame and take away from 27."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a8",
+          "why": "Your child predicts and counts how many small cubes have 3, 2, 1 or no painted faces."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do 8 corner cubes, 12 edge cubes, 6 face cubes and 1 hidden cube add up to 27?\"",
+          "why": "Your child checks an answer by adding up the parts.",
+          "good": "\"8 + 12 + 6 + 1 = 27.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tanu's shapes",
+          "mins": 10,
+          "need": "7 paper shapes",
+          "why": "Your child uses clues one at a time to place shapes in a line.",
+          "steps": [
+            "Use two squares, two triangles, a circle, a hexagon and a rectangle in a line and follow the clues on page 102.",
+            "One way: circle, square, rectangle, triangle, square, triangle, hexagon.",
+            "Check each clue against the line."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cube hides one small cube in the middle that nobody can see. Can we be sure it is there?\"",
+          "why": "Your child learns that we can be sure of something we cannot see, by counting and by reasoning.",
+          "open": true
+        }
       ]
     },
     {
@@ -414,6 +812,53 @@
         "Textbook page 103",
         "the nets from the end of the book, or straws and clay",
         "your cutouts"
+      ],
+      "pages": "Page 103 and whole chapter",
+      "book": "The book counts faces, vertices and edges of an icosahedron and a dodecahedron.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a9",
+          "why": "Your child counts faces, vertices and edges of two solids and finds how to count the edges without missing any."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you count edges without missing or double counting?\"",
+          "why": "Your child learns to count the edges at each vertex and halve, since each edge has two ends.",
+          "good": "\"Count the edges at each vertex and halve it.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "why": "Your child shows they understand by teaching you which regular shapes fit round a point and why pentagons do not.",
+          "steps": [
+            "Ask your child to be the teacher and use the cutouts.",
+            "Ask one question as a student: \"Why do six triangles fit?\" Thank them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A virus such as the adenovirus has a protein shell shaped like an icosahedron. Why would a living thing use a shape like that?\"",
+          "why": "Your child sees that the same shapes appear in craft, honeycombs and in viruses. The reason is something scientists are still studying, so there is no single answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which pattern from this chapter will you look for at home or in the street?\"",
+          "why": "Your child links the shapes that fit together, from weaving to honeycombs to viruses, to what they see around them.",
+          "open": true
+        }
       ]
     }
   ],

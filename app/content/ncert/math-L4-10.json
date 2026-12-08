@@ -1,858 +1,1460 @@
 {
- "key": "ncert|math|4|10",
- "board": "ncert",
- "subj": "math",
- "level": 4,
- "n": 10,
- "title": "Elephants, Tigers, and Leopards",
- "source": "NCERT Maths Mela, Class 4, Chapter 10 (pages 149–163)",
- "summary": "Your child plays a race game of adding 1 or 2 and works out how to win it every time. They read the addition chart for patterns, play with a number and its reverse, and add and subtract 4-digit numbers using the counts of elephants, tigers and leopards in Indian states. They fill bank slips with notes and coins, find clever ways to add and subtract, and meet Kaprekar's number routine. The big ideas: estimates tell us if an answer is sensible, and patterns can be explained, not only noticed.",
- "goals": [
-  "By the end your child can say which totals to land on to win the race game and explain why they are three apart.",
-  "By the end your child can add 4-digit numbers with carrying and estimate before they add.",
-  "By the end your child can subtract 4-digit numbers with regrouping and check with addition.",
-  "By the end your child can make the same amount of money in different ways with notes and coins.",
-  "By the end your child can use quick ways, such as adding 100 and taking away 1, and say why a number plus its reverse is a multiple of 11."
- ],
- "words": [
-  [
-   "strategy",
-   "a plan that helps you win a game or solve a problem"
+  "key": "ncert|math|4|10",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 10,
+  "title": "Elephants, Tigers, and Leopards",
+  "source": "NCERT Maths Mela, Class 4, Chapter 10 (pages 149–163)",
+  "summary": "The book starts with a race game where two players add 1 or 2 to reach 10, and asks your child to find a way to win every time. It then reads the addition chart, plays with a number and its reverse, and adds and subtracts 4-digit numbers using counts of elephants, tigers and leopards in Indian states. It ends with money in notes and coins, clever ways to add and subtract, and Kaprekar's number routine.",
+  "goals": [
+    "By the end your child can say which totals to land on to win the race game and explain why they are three apart.",
+    "By the end your child can add 4-digit numbers with carrying and estimate before they add.",
+    "By the end your child can subtract 4-digit numbers with regrouping and check with addition.",
+    "By the end your child can make the same amount of money in different ways with notes and coins.",
+    "By the end your child can use quick ways, such as adding 100 and taking away 1, and say why a number plus its reverse is a multiple of 11."
   ],
-  [
-   "estimate",
-   "a close guess found with easy numbers"
+  "words": [
+    [
+      "strategy",
+      "a plan that helps you win a game or solve a problem"
+    ],
+    [
+      "estimate",
+      "a close guess found with easy numbers"
+    ],
+    [
+      "carry",
+      "to move 10 of one place to 1 of the next place when adding"
+    ],
+    [
+      "regroup",
+      "to break 1 of a place into 10 of the next lower place when subtracting"
+    ],
+    [
+      "reverse",
+      "the number written with the digits backwards"
+    ],
+    [
+      "sum",
+      "the answer to an addition"
+    ],
+    [
+      "difference",
+      "the answer to a subtraction; how much more one number is than another"
+    ],
+    [
+      "place value",
+      "what a digit is worth because of where it sits: ones, tens, hundreds, thousands"
+    ]
   ],
-  [
-   "carry",
-   "to move 10 of one place to 1 of the next place when adding"
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "The race to ten",
+      "goal": "Play the adding game on page 149 and begin to see why one player can win every time.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Race to 10",
+          "mins": 8,
+          "do": "Draw a line of 10 boxes on paper and put a pebble at the start. Play the game on page 149 with your child: take turns to move the pebble forward 1 or 2 boxes. Whoever lands on box 10 wins. Play 3 rounds, swap who starts, and keep a tally of wins. Ask 'Did anyone win by luck, or can you tell how?' Do not explain yet."
+        },
+        {
+          "kind": "read",
+          "title": "The NIM game rules (page 149)",
+          "mins": 10,
+          "do": "Open page 149 and read the rules together: players take turns adding 1 or 2 to a running total, and the player who reaches the target number 10 first wins. Write the running total on paper after each move, like 1, 3, 4, 6, 7, 9, 10. Explain that this is a two-player game of strategy with numbers. Say that 'strategy' means a plan that helps you win."
+        },
+        {
+          "kind": "think",
+          "title": "Can you win from 6, 7 or 8? (page 149)",
+          "mins": 15,
+          "do": "Ask the three questions on page 149. The other player has reached 6 and it is your turn: can you win? Let your child try each choice: 6 + 1 = 7, 6 + 2 = 8. Say 'If I make it 7, can the other player stop me reaching 10?' (They can go to 8 or 9; then I add 2 or 1 and reach 10. So at 6 you win by adding 1.) At 7, any move you make leaves 8 or 9, and the other player reaches 10 next, so you lose if they play well. At 8, you add 2 and win at once. Ask 'Which totals are safe to land on?' (7, and 4, and 1.)"
+        },
+        {
+          "kind": "do",
+          "title": "Play again with a plan",
+          "mins": 12,
+          "do": "Play 3 more rounds. This time your child tries to land on the totals they found, 7 and 4 and 1. Ask 'Who goes first and has the plan? Who wins?' (The player who starts by choosing 1 and then always makes the total 4, 7, then 10.) Note which of you started. Tomorrow we try other target numbers."
+        }
+      ],
+      "need": [
+        "Textbook page 149",
+        "paper, pencil and a pebble or button",
+        "a ruler"
+      ],
+      "pages": "Pages 149",
+      "book": "The race game: two players take turns adding 1 or 2, and the first to reach 10 wins.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Race to 10",
+          "mins": 8,
+          "need": "Paper and a pebble",
+          "why": "Your child plays the game and starts to feel that winning is not only luck.",
+          "steps": [
+            "Draw a line of 10 boxes and put a pebble at the start.",
+            "Take turns to move the pebble 1 or 2 boxes forward. Whoever lands on box 10 wins.",
+            "Play 3 rounds, swap who starts, and keep a tally of wins.",
+            "Write the running total after each move, like 1, 3, 4, 6, 7, 9, 10."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did anyone win by luck, or can you tell how?\"",
+          "why": "Your child starts to look for a plan behind the game.",
+          "good": "Any guess is fine, such as \"landing on 7 is good\".",
+          "next": "Do not explain yet. Let them play again and look."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The other player has reached 6 and it is your turn. Can you win? What do you add?\"",
+          "why": "Your child works through the choices 6 + 1 and 6 + 2 and sees that adding 1 to make 7 wins, because from 8 or 9 the other player cannot stop you.",
+          "good": "\"Add 1 to make 7, then they go to 8 or 9, and I reach 10.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What if the total is 7 and it is your turn? Can you win? What if it is 8?\"",
+          "why": "Your child sees that at 7, whatever you add leaves 8 or 9, so a good opponent wins. At 8, you add 2 and win at once.",
+          "good": "\"At 7 I lose if they play well. At 8 I add 2.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which totals are safe to land on?\"",
+          "why": "Your child names the safe totals: 7, 4 and 1.",
+          "good": "7, 4 and 1.",
+          "next": "Ask: \"Why is 4 safe?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Play again with a plan",
+          "mins": 12,
+          "need": "The same paper game",
+          "why": "Your child tests their plan by landing on the safe totals and sees it work.",
+          "steps": [
+            "Play 3 more rounds. This time your child tries to land on 1, then 4, then 7, then 10.",
+            "Ask: \"Who goes first and has the plan? Who wins?\" The player who starts with 1 and then always lands on 4, 7, 10 wins.",
+            "Note who started."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Solving the game",
+      "goal": "Find the winning plan for every target number (page 149 and Experiment e1).",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Which targets can the first player always win?",
+          "mins": 25,
+          "do": "Do Experiment e1. Play the game with target 11, then 12, then 8, 9, 13. For each target, work out which totals are 'safe' and who should win if both play well. Fill a table: target, first safe total, who wins. Look for the pattern. Page 149 asks 'Can you find a number in each case when you are sure that you can win?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "The pattern of threes",
+          "mins": 10,
+          "do": "Ask 'What do you notice about the safe totals?' (They are 3 apart: 1, 4, 7, 10; or 2, 5, 8, 11; or 3, 6, 9, 12.) Ask 'Why 3?' Good answer: 'because if you add 1, the other adds 2, and together you add 3; if you add 2, they add 1, again 3.' Say that a player who always matches the other player to make a total of 3 each round controls the game."
+        },
+        {
+          "kind": "do",
+          "title": "Play with a new rule",
+          "mins": 10,
+          "do": "Change the rule: add 1, 2 or 3 (target 20). Ask your child to predict the safe totals. (4 apart: 4, 8, 12, 16, 20.) Play two rounds to test the guess. Ask 'What would the safe totals be if you could add 1 to 4?' (5 apart.)"
+        }
+      ],
+      "need": [
+        "Textbook page 149",
+        "paper and pencil",
+        "pebbles or buttons",
+        "a strip of paper numbered 0 to 20"
+      ],
+      "pages": "Page 149",
+      "book": "The book asks \"Can you find a number in each case when you are sure that you can win?\" for different targets.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child solves the game for many targets and fills in a table, which shows who can always win and why."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you notice about the safe totals?\"",
+          "why": "Your child sees that the safe totals are 3 apart: 1, 4, 7, 10 or 2, 5, 8, 11 or 3, 6, 9, 12.",
+          "good": "\"They go up by 3 each time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it 3?\"",
+          "why": "Your child reasons that if one player adds 1 the other can add 2, and if one adds 2 the other adds 1, so each round adds 3 together. A mathematician calls a game solved when we know who wins if both play perfectly. This game is solved. Chess is not.",
+          "good": "\"Because if you add 1, I add 2. Together it is 3.\"",
+          "next": "Ask: \"Who controls the game?\" (The player who keeps making each round add 3.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Play with a new rule",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child changes the rule and predicts the new pattern, which shows they understand why it works.",
+          "steps": [
+            "Change the rule: add 1, 2 or 3, with target 20.",
+            "Ask your child to predict the safe totals. They are 4 apart: 4, 8, 12, 16, 20.",
+            "Play two rounds to test the guess."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you could add 1, 2, 3 or 4, how far apart would the safe totals be?\"",
+          "why": "Your child carries the pattern to a new rule: they are 5 apart, one more than the biggest number you can add.",
+          "good": "5 apart.",
+          "next": "Let them test it with a short game before telling them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is this game fair if one player knows the plan and the other does not?\"",
+          "open": true,
+          "why": "Your child thinks about whether a game is fair when one player knows more, and about whether it is still fun once you know the secret. Some people say it stops being a game, others say knowing the secret is the fun.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Ask what they could change to make it fair again."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "The addition chart and reverse-and-add",
+      "goal": "Read the addition chart for patterns and play with a number and its reverse (pages 150 and 151).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Make the chart (page 150)",
+          "mins": 14,
+          "do": "Open page 150. Look at the addition chart from 0 to 12 across and down. Ask your child how the table is made: each cell is the number at the top plus the number at the side. Cover the answers and let your child write a few cells themselves. Then question 2: where does 9 appear? Let them count: 0+9, 1+8, 2+7, 3+6, 4+5, 5+4, 6+3, 7+2, 8+1 and 9+0: 10 times, along a slanting line. Ask 'Where else do equal numbers sit in a line?' (Sums on the same slanting line are all the same.)"
+        },
+        {
+          "kind": "think",
+          "title": "Window frames (page 150)",
+          "mins": 11,
+          "do": "Question 4: a window frame covers four cells in a 2 by 2 block. Ask your child to put the frame over any four cells and add the numbers in each row, each column and then the two slanting pairs. Ask 'What do you notice about the two diagonal sums?' (They are equal.) Try this in three places. Ask 'Why?' Good answer: 'the number on the right is one more and the one below is one more, so the two corners balance'. Question 3: is there a row that is all even or all odd? (No: the numbers alternate along every row.)"
+        },
+        {
+          "kind": "do",
+          "title": "Reverse and add (page 151)",
+          "mins": 12,
+          "do": "Take 27. Reverse it to 72. Add: 99. Do the same with 35 (53, sum 88), 14 (41, sum 55), 56 (65, sum 121). Ask 'What do you notice?' Let your child look at the sums: 99, 88, 55, 121 are all in the 11 times table. Then c) on page 151: which numbers added to their reverse give 55? (14, 23, 32, 41; and 50 as well if you let its reverse be 05: that is a choice to talk about.) Which give 88? (17, 26, 35, 44, 53, 62, 71.) Can the sum be a 3-digit number? Yes: the smallest is 110 from 19 + 91."
+        },
+        {
+          "kind": "talk",
+          "title": "A school teacher who loved numbers",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words, about Kaprekar. Ask the 'ask' question. Say that we will try his routine on day 9.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 150–151",
+        "paper and pencil",
+        "coloured pencils to colour the nines in the chart"
+      ],
+      "pages": "Pages 150–151",
+      "book": "The addition chart from 0 to 12, a window frame on four cells, and a number added to its reverse.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make the chart",
+          "mins": 14,
+          "need": "Paper, the chart on page 150",
+          "why": "Your child sees how an addition chart is built and finds the patterns in it.",
+          "steps": [
+            "Look at the chart: each cell is the number at the top plus the number at the side.",
+            "Cover the answers and let your child write a few cells themselves.",
+            "Ask: \"Where does 9 appear?\" Count: 0+9, 1+8, 2+7, 3+6, 4+5, 5+4, 6+3, 7+2, 8+1, 9+0. It lies along a slanting line."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where else do equal numbers sit in a line?\"",
+          "why": "Your child sees that sums on the same slanting line are all the same.",
+          "good": "\"The same sums are in a slanting line.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there a row that is all even or all odd?\"",
+          "why": "Your child sees that even and odd numbers alternate along every row.",
+          "good": "\"No, they take turns.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Window frame",
+          "mins": 11,
+          "need": "The chart on page 150",
+          "why": "Your child tests a pattern in three places and starts to ask why it works.",
+          "steps": [
+            "Put a frame over any four cells in a 2 by 2 block.",
+            "Add the numbers in each row and each column, then the two slanting pairs.",
+            "Ask: \"What do you notice about the two diagonal sums?\" They are equal.",
+            "Try it in three places."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are the two slanting sums always equal?\"",
+          "why": "Your child explains the pattern, not only notices it. The number to the right is one more and the number below is one more, so the two corners balance.",
+          "good": "\"One goes up by 1 and the other goes down by 1.\"",
+          "next": "Ask them to find a place where it does not work. They cannot."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Reverse and add",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child adds a number to its reverse and sees that the answer is always in the 11 times table.",
+          "steps": [
+            "Take 27. Reverse it to 72. Add: 99.",
+            "Do the same with 35 (53, sum 88), 14 (41, sum 55) and 56 (65, sum 121).",
+            "Ask: \"What do you notice?\" Let them see that 99, 88, 55 and 121 are all in the 11 times table."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which numbers added to their reverse make 55? Which make 88? Can the sum be a 3-digit number?\"",
+          "why": "Your child works backwards from the sum and finds all the numbers that fit.",
+          "good": "For 55: 14, 23, 32, 41. For 88: 17, 26, 35, 44, 53, 62, 71. Yes, the smallest 3-digit sum is 110 from 19 + 91.",
+          "next": "50 has reverse 05. Whether that counts is a choice to talk about."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"D. R. Kaprekar was a school teacher in Devlali, Maharashtra, who spent his life playing with numbers. What would you ask a number if you could play with it every day?\"",
+          "open": true,
+          "why": "Your child meets a teacher from India who found a surprising pattern just by playing, and thinks about whether playing with numbers is real maths.",
+          "good": "Any question, such as \"why do you always end in 0?\"",
+          "next": "Do not give an answer. Say you will try his routine soon."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Counting animals: adding big numbers",
+      "goal": "Add 4-digit numbers, estimating first, using the elephant, leopard and tiger numbers (pages 152 to 154).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Estimate first (page 152)",
+          "mins": 8,
+          "do": "Open page 152 and read the box about India and its animals. Say that the numbers are counted by teams who do surveys; they are estimates. Then elephants in Karnataka (6049) and Kerala (3054): ask your child to estimate first. Round to 6000 and 3000: 9000. Say 'We are close to 9000.' Note that estimating tells us if the answer we get later makes sense."
+        },
+        {
+          "kind": "do",
+          "title": "Add with tokens and carrying (page 152)",
+          "mins": 14,
+          "do": "Use the number tokens from the end of the book (1, 10, 100, 1000) or paper tokens. Show 6049 as 6 thousands, 0 hundreds, 4 tens, 9 ones, and 3054 as 3 thousands, 0 hundreds, 5 tens, 4 ones. Add the ones: 9 + 4 = 13: that is 10 + 3, so 1 ten and 3 ones. Write 3 and carry 1 ten. Tens: 4 + 5 + 1 = 10: 1 hundred, 0 tens. Hundreds: 0 + 0 + 1 = 1. Thousands: 6 + 3 = 9. Total 9103. Ask 'Why do we carry?' Good answer: 'ten ones make one ten, and we have a place for one ten'. Say that carrying at ten is our choice because we count in tens; if we counted in twelves, as in a dozen, we would carry at twelve."
+        },
+        {
+          "kind": "do",
+          "title": "Leopards and tigers (pages 153–154)",
+          "mins": 13,
+          "do": "Page 153: leopards in three states: 1355 + 1131 + 1817. Estimate first (1000 + 1000 + 2000 is about 4000), then add with tokens or on paper. 4303. Page 154: Maharashtra has 444 tigers; MP has 341 more (785); Uttarakhand has 116 more than Maharashtra (560). Ask 'How many do MP and Uttarakhand have together?' (1345.) 'How many in all three states?' (1789). Let your child write each step in the box with H, T and O columns."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: adding and reversing (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1. Read each item aloud. Ask your child to say the estimate before the exact answer in the addition items.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 152–154",
+        "number tokens from the book's last pages or paper tokens: 1, 10, 100, 1000",
+        "paper and pencil"
+      ],
+      "pages": "Pages 152–154",
+      "book": "Adding the numbers of elephants, leopards and tigers in Indian states, with estimating and carrying.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Karnataka has 6049 elephants and Kerala has 3054. About how many is that together, before we add?\"",
+          "why": "Your child learns to round and estimate first, so they can tell if the exact answer is sensible.",
+          "good": "\"About 9000, from 6000 + 3000.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add with tokens and carrying",
+          "mins": 14,
+          "need": "Tokens (1, 10, 100, 1000) from the end of the book, or paper tokens",
+          "why": "Your child sees why we carry, by building 6049 and 3054 from thousands, hundreds, tens and ones.",
+          "steps": [
+            "Show 6049 as 6 thousands, 0 hundreds, 4 tens and 9 ones. Show 3054 as 3 thousands, 0 hundreds, 5 tens and 4 ones.",
+            "Add the ones: 9 + 4 = 13, which is 1 ten and 3 ones. Write 3 and carry 1 ten.",
+            "Tens: 4 + 5 + 1 = 10, so 1 hundred and 0 tens. Hundreds: 0 + 0 + 1 = 1. Thousands: 6 + 3 = 9.",
+            "The total is 9103."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we carry?\"",
+          "why": "Your child understands carrying as swapping ten ones for one ten.",
+          "good": "\"Ten ones make one ten, and we have a place for one ten.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We carry when we reach ten. What if we counted in twelves, like a dozen? When would we carry?\"",
+          "open": true,
+          "why": "Your child sees that carrying at ten is a choice, because people count in tens. Some cultures counted differently, and a dozen is still used in shops today.",
+          "good": "\"At twelve.\"",
+          "next": "Do not push for more. Let them imagine how a 12-ones place would look."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Leopards and tigers",
+          "mins": 13,
+          "need": "Paper",
+          "why": "Your child estimates first and then adds with 3 and 4-digit numbers.",
+          "steps": [
+            "Leopards in three states: 1355 + 1131 + 1817. Estimate first: 1000 + 1000 + 2000 is about 4000. Then add: 4303.",
+            "Maharashtra has 444 tigers. MP has 341 more (785). Uttarakhand has 116 more than Maharashtra (560).",
+            "Ask: \"How many do MP and Uttarakhand have together?\" (1345.) \"How many in all three states?\" (1789.)",
+            "Write each step in a box with H, T and O columns."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The numbers in the book are counts of real animals. Why do we count them? Who gains if we know?\"",
+          "open": true,
+          "why": "Your child connects numbers to living beings and thinks about why counting tigers, leopards and elephants matters. The animals do not count themselves, so the people who do the counting decide which animals we know about.",
+          "good": "Any answer with a reason, such as \"to see if they are in trouble\".",
+          "next": "Do not give an answer. Ask whose home the forest is."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "More or less? Taking away large numbers",
+      "goal": "Subtract 4-digit numbers with regrouping and meet an ant that counts steps (pages 155 and 156).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Assam and Meghalaya elephants (page 155)",
+          "mins": 12,
+          "do": "Open page 155. Assam has 5719 elephants, which is 3965 more than Meghalaya. How many in Meghalaya? Say 'More than' means Meghalaya has fewer. Estimate: 6000 − 4000 = about 2000. Draw tokens for 5719 and take away 3965. Ones: 9 − 5 = 4. Tens: 1 − 6 cannot be done, so regroup: take 1 hundred (10 tens) from the 7 hundreds: 11 − 6 = 5, and 6 hundreds are left. Hundreds: 6 − 9 needs regrouping: take 1 thousand from 5 thousands (10 hundreds): 16 − 9 = 7; 4 thousands are left. Thousands: 4 − 3 = 1. So 1754. Ask 'Check by adding: 1754 + 3965?' (5719.)"
+        },
+        {
+          "kind": "do",
+          "title": "Leopards before and after (pages 155–156)",
+          "mins": 10,
+          "do": "Problem 2: the 2022 count of leopards was 8820 in Central India and the Eastern Ghats, 749 more than in 2018. Ask 'Was 2018 more or less than 2022?' (Less.) Subtract: 8820 − 749 = 8071. Check: 8071 + 749 = 8820. Then page 156: fill the map with the numbers of tigers, leopards and elephants you found in the earlier problems, in the right states. Ask 'Which state has the most elephants in our list? Which the fewest?'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the ant that counts steps",
+          "mins": 13,
+          "do": "Do Activity a2. Tell your child about desert ants that find their way home across sand by counting steps. Do the stilt experiment in your mind and then with a paper model.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "How do we count wild tigers?",
+          "mins": 10,
+          "do": "Ask 'How would you count tigers in a forest? You cannot ask them to stand in a line.' Say that in India, teams set up cameras in the forest that take pictures of tigers walking by; each tiger's stripes are different, like a fingerprint, so the same tiger is not counted twice. The numbers in the book are estimates from such work. Ask 'What could go wrong with a count like this?' (Missed animals, the same tiger counted twice, the forest not fully covered.) 'Who does the counting, and who lives with the tigers?' Listen to what your child thinks."
+        }
+      ],
+      "need": [
+        "Textbook pages 155–156",
+        "paper tokens for 1, 10, 100, 1000",
+        "a paper strip 20 cm long for the ant model",
+        "pencil"
+      ],
+      "pages": "Pages 155–156",
+      "book": "Subtracting 4-digit numbers with regrouping, elephants in Assam and Meghalaya, leopards in 2022 and 2018.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Assam has 5719 elephants, which is 3965 more than Meghalaya. Does Meghalaya have more or fewer? About how many?\"",
+          "why": "Your child sees that \"more than\" means the other has fewer, and estimates 6000 − 4000 = 2000.",
+          "good": "\"Fewer, about 2000.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Take away 3965 from 5719",
+          "mins": 12,
+          "need": "Tokens or paper",
+          "why": "Your child subtracts with regrouping and sees why we borrow.",
+          "steps": [
+            "Draw tokens for 5719 and take away 3965.",
+            "Ones: 9 − 5 = 4. Tens: 1 − 6 cannot be done, so take 1 hundred (10 tens): 11 − 6 = 5, and 6 hundreds are left.",
+            "Hundreds: 6 − 9 needs regrouping. Take 1 thousand (10 hundreds): 16 − 9 = 7, and 4 thousands are left.",
+            "Thousands: 4 − 3 = 1. The answer is 1754."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we check that 1754 is right?\"",
+          "why": "Your child learns to check subtraction by adding back.",
+          "good": "\"1754 + 3965 = 5719.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Leopards before and after",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child works out which number is bigger and subtracts to find the other.",
+          "steps": [
+            "In 2022, there were 8820 leopards in Central India and the Eastern Ghats, 749 more than in 2018.",
+            "Ask: \"Was 2018 more or less than 2022?\" (Less.)",
+            "Subtract: 8820 − 749 = 8071. Check: 8071 + 749 = 8820.",
+            "Fill the map on page 156 with the numbers from earlier problems. Ask: \"Which state has the most elephants in our list? Which the fewest?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child meets desert ants, living beings that find their way home by counting steps, and sees that counting is not only for people."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How would you count wild tigers in a forest? You cannot ask them to stand in a line.\"",
+          "why": "Your child thinks about how counts are made. In India, teams set up cameras in the forest, and each tiger has different stripes, so the same tiger is not counted twice. The numbers in the book are estimates.",
+          "good": "Any idea, such as cameras or footprints.",
+          "next": "Ask: \"What could go wrong?\" (A tiger missed, the same tiger counted twice, parts of the forest not covered.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who does the counting, and who lives with the tigers?\"",
+          "open": true,
+          "why": "Your child thinks about the people who live near the forest and know the animals, and whether their knowledge should count too. Different people have different views about how to live with tigers.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Listen to what your child thinks."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Visitors, juices and vehicles",
+      "goal": "Solve word problems with 'more than' and 'less than' using box diagrams (pages 157 and 158).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Box diagrams: seeing the sum (page 157 and the end of the book)",
+          "mins": 10,
+          "do": "Open the 'Note for Teachers' at the end of the book (box diagrams) or draw your own: a long box with the total and two smaller boxes underneath for the parts. Show a combine problem (two groups added) and a compare problem (one number is more than another). Say 'The picture tells us whether to add or subtract.' Do this for the Kaziranga problem on page 157: December had 8591 visitors, November 6415. Draw two boxes of different lengths; the difference is the gap (8591 − 6415 = 2176). If October had 1587 fewer than November, draw the box shorter by 1587: 6415 − 1587 = 4828."
+        },
+        {
+          "kind": "do",
+          "title": "Juices, page 157–158",
+          "mins": 14,
+          "do": "Page 157–158, problem 2. Pineapple 1348 bottles. Guava is 759 more: 1348 + 759 = 2107. Orange is 1257 more than guava (3364) and 1417 less than passion fruit (4781: check, 4781 − 1417 = 3364). Ask 'Do the two ways agree? Why would they?' Is guava plus orange (5471) more or less than passion fruit (4781)? More, by 690. Note that the book says women make the juices in this factory; ask 'Who makes the things we buy?'"
+        },
+        {
+          "kind": "do",
+          "title": "Vehicles registered (page 158)",
+          "mins": 8,
+          "do": "Problem 3. Jeeps 6304. Buses are 253 more: 6557. Tractors are 5247 fewer than buses: 1310. Taxis are 1579 more than tractors: 2889. Arrange from fewest to most: tractors 1310, taxis 2889, jeeps 6304, buses 6557. Ask 'Was there a quick way to see which would be the largest?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: money and quick ways (stretch)",
+          "mins": 13,
+          "do": "Do the first two sections of Worksheet 2 (take away and compare, money and notes). Keep section C for day 8.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 157–158 and the box diagram pages at the end of the book",
+        "paper and pencil",
+        "coloured pencils"
+      ],
+      "pages": "Pages 157–158",
+      "book": "Word problems about visitors, juice bottles and vehicles, using more than and less than with box diagrams.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Box diagrams",
+          "mins": 10,
+          "need": "Paper, the Note for Teachers at the end of the book if you wish",
+          "why": "Your child draws a picture of a problem to see whether to add or subtract.",
+          "steps": [
+            "Draw a long box with the total and two smaller boxes under it for the parts.",
+            "Show a combine problem (two groups added) and a compare problem (one number is more than another).",
+            "Say: \"The picture tells us whether to add or subtract.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Kaziranga had 8591 visitors in December and 6415 in November. How many more in December? If October had 1587 fewer than November, how many in October?\"",
+          "why": "Your child uses two boxes of different lengths and sees that the gap is the difference.",
+          "good": "2176 more. October had 4828.",
+          "next": "Draw two boxes, one longer than the other, and mark the gap."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Juice bottles",
+          "mins": 14,
+          "need": "Paper",
+          "why": "Your child solves a chain of more-than and less-than clues and checks them two ways.",
+          "steps": [
+            "Pineapple: 1348 bottles. Guava is 759 more: 2107.",
+            "Orange is 1257 more than guava: 3364. Orange is also 1417 less than passion fruit, so passion fruit is 4781.",
+            "Check: 4781 − 1417 = 3364.",
+            "Ask: \"Is guava plus orange (5471) more or less than passion fruit (4781)?\" More, by 690."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The two ways of finding orange agree. Why would they?\"",
+          "why": "Your child sees that adding and taking away undo each other.",
+          "good": "\"Because adding and taking away go back and forth.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says women make the juices in this factory. Who makes the things we buy?\"",
+          "open": true,
+          "why": "Your child thinks about the people behind the things we use, who often go unnamed, and about whose work counts.",
+          "good": "Any answer, such as naming a person who made something at home.",
+          "next": "Do not give an answer. Ask about a thing in your house and who made it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Vehicles registered",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child follows a chain of clues and puts the results in order.",
+          "steps": [
+            "Jeeps: 6304. Buses are 253 more: 6557. Tractors are 5247 fewer than buses: 1310. Taxis are 1579 more than tractors: 2889.",
+            "Arrange from fewest to most: tractors 1310, taxis 2889, jeeps 6304, buses 6557.",
+            "Ask: \"Was there a quick way to see which would be the largest?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Money in notes and coins",
+      "goal": "Make the same amount in different ways and fill deposit slips (pages 159 to 161).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Maths in life: our money, our notes",
+          "mins": 18,
+          "do": "Do Activity a1. Use play notes or paper notes, and make amounts in different ways. Then use real bills from home.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Deposit slip for Raju (page 159)",
+          "mins": 12,
+          "do": "Open page 159, the bank slip for Raju (₹2045) for the school mela. The example uses 3 notes of 500, 3 of 100, 2 of 50, 14 of 10 and 1 coin of 5: 1500 + 300 + 100 + 140 + 5 = 2045. Ask your child to check each line: how much is 14 notes of 10? Let them add. Ask 'Can you make 2045 in a different way?' (Yes, many ways.) Say that notes and coins in India come in 500, 200, 100, 50, 20, 10 rupees and coins of 1, 2, 5, 10. The book uses 500, 100, 50, 10 and coins."
+        },
+        {
+          "kind": "do",
+          "title": "Slips for Rani and Roja (page 160)",
+          "mins": 10,
+          "do": "Ask your child to fill the slip for Rani (₹3578): one way is 6 notes of 500, 5 of 100, 1 of 50, 2 of 10, 1 coin of 5, 1 of 2, 1 of 1. For Roja (₹1240): one way is 2 notes of 500, 2 of 100, 0 of 50, 4 of 10 (2 × 500 = 1000, + 200 = 1200, + 40). Ask them to add up each column to check. Write the amount in words: 'three thousand five hundred and seventy-eight rupees'. If they get stuck, start with the biggest note."
+        },
+        {
+          "kind": "do",
+          "title": "Let Us Solve (page 161)",
+          "mins": 5,
+          "do": "Do the four column sums at the top of page 161 slowly. Write in boxes: ones, tens, hundreds, thousands. Answers: 7903, 9354, 2831, 3077. Ask your child to check each by the opposite operation."
+        }
+      ],
+      "need": [
+        "Textbook pages 159–161",
+        "play notes or paper notes for 500, 100, 50, 10 and coins",
+        "bills or receipts from the kitchen or shop",
+        "pencil"
+      ],
+      "pages": "Pages 159–161",
+      "book": "Making amounts in notes and coins, deposit slips for Raju, Rani and Roja, and four column sums.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes the same amount in different ways with notes and coins, which they use in real life."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Deposit slip for Raju",
+          "mins": 12,
+          "need": "Page 159, paper",
+          "why": "Your child checks each line of a bank slip and sees that one amount can be made in many ways.",
+          "steps": [
+            "Raju has ₹2045. The example is 3 notes of 500, 3 of 100, 2 of 50, 14 of 10 and 1 coin of 5.",
+            "Ask: \"How much is 14 notes of 10?\" Let them add: 1500 + 300 + 100 + 140 + 5 = 2045.",
+            "Ask: \"Can you make 2045 in a different way?\" Yes, many ways."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which notes and coins have you seen? Which does the book use?\"",
+          "why": "Your child learns that Indian notes come in 500, 200, 100, 50, 20 and 10 rupees, and coins in 1, 2, 5 and 10. The book uses 500, 100, 50, 10 and coins.",
+          "good": "Any notes they know from shops."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Slips for Rani and Roja",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child makes a big amount from the biggest note down, and adds up each column to check.",
+          "steps": [
+            "Rani has ₹3578. One way is 6 notes of 500, 5 of 100, 1 of 50, 2 of 10, 1 coin of 5, 1 of 2 and 1 of 1.",
+            "Roja has ₹1240. One way is 2 notes of 500, 2 of 100, 0 of 50 and 4 of 10.",
+            "Add each column to check. Write the amount in words: three thousand five hundred and seventy-eight rupees.",
+            "If stuck, start with the biggest note."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Four column sums",
+          "mins": 5,
+          "need": "Paper",
+          "why": "Your child adds slowly in ones, tens, hundreds and thousands columns and checks by the opposite operation.",
+          "steps": [
+            "Do the four column sums at the top of page 161. Answers: 7903, 9354, 2831, 3077.",
+            "Ask them to check each by the opposite operation."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Money is a thing people agreed on. Before notes and coins, how did people trade? Do you think money is fair?\"",
+          "open": true,
+          "why": "Your child thinks that money is a shared agreement and that people have traded in many ways, such as swapping goods. People disagree about whether money is fair to everyone.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Ask what they would swap if there were no money."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Clever ways to add and subtract",
+      "goal": "Add and subtract by thinking, not only by the column method (pages 162 and 163).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Compare without calculating (page 162)",
+          "mins": 12,
+          "do": "Open page 162, question 2. Write 54 + 97 and 54 + 90. Ask 'Which is bigger? Do we need to add?' (54 + 97 is bigger, because 97 is more than 90.) Then 84 − 68 and 90 − 68 (the second is bigger, because 90 is more than 84). And 76 + 85 compared with 80 + 86 (the second: both parts are bigger). And 73 − 54 compared with 73 − 56 (the first is bigger: taking away less leaves more). Ask your child to say 'because' each time."
+        },
+        {
+          "kind": "do",
+          "title": "Easy ways (page 162, question 1)",
+          "mins": 15,
+          "do": "Question 1: 8787 − 99: subtract 100 and add 1: 8688. 4596 + 104: add 100 then 4: 4700. 3459 + 21: 3480. 5010 + 95: 5105. 4990 + 310: 5300. 7844 − 15: 7829. 260 + 240: 500. 1575 − 125: 1450. 3999 + 290: add 300, take 11: 4289. Ask 'What helped you? Making numbers round (like 100 or 5000)?' Say that round numbers like 100 are easy because we count in tens."
+        },
+        {
+          "kind": "think",
+          "title": "If I know this, then I know that (page 162, question 3)",
+          "mins": 8,
+          "do": "Question 3: 139 + 175 = 314, so 314 − 175 = 139. 845 − 394 = 451, so 845 − 395 = 450 (we took away one more, so one less is left). 354 + 167 = 521, so 354 + 168 = 522. Ask 'What happens to the answer when one of the numbers goes up by 1?'"
+        },
+        {
+          "kind": "do",
+          "title": "Column sums and a puzzle (page 163)",
+          "mins": 10,
+          "do": "Choose 4 of the add and 4 of the subtract sums from page 163 (for example 2783 + 378 = 3161, 5300 − 467 = 4833). Estimate before each. Then try the squares puzzle at the bottom: numbers 1 to 9 in the squares so that neighbouring squares differ by an odd number. Hint: an odd number minus an even number is odd, so neighbours must be one odd and one even. Let your child try on paper and keep trying."
+        }
+      ],
+      "need": [
+        "Textbook pages 162–163",
+        "paper and pencil",
+        "number cards 1 to 9 (optional)"
+      ],
+      "pages": "Pages 162–163",
+      "book": "Comparing sums without working them out, easy ways to add and subtract, and a squares puzzle.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 54 + 97 or 54 + 90? Do we need to add?\"",
+          "why": "Your child compares without calculating, which builds a feel for how numbers behave.",
+          "good": "\"54 + 97, because 97 is more than 90.\"",
+          "next": "Ask them to say \"because\" each time."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 84 − 68 or 90 − 68? And 76 + 85 or 80 + 86? And 73 − 54 or 73 − 56?\"",
+          "why": "Your child reasons with parts: a bigger start leaves more, bigger parts add to more, and taking away less leaves more.",
+          "good": "The second, the second, the first, each with a reason."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Easy ways",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child uses round numbers to make a hard sum easy.",
+          "steps": [
+            "8787 − 99: subtract 100 and add 1: 8688.",
+            "4596 + 104: add 100, then 4: 4700. Also 3459 + 21 = 3480, 5010 + 95 = 5105, 4990 + 310 = 5300.",
+            "7844 − 15 = 7829, 260 + 240 = 500, 1575 − 125 = 1450.",
+            "3999 + 290: add 300, take away 11: 4289."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What helped you? Why are round numbers like 100 easy?\"",
+          "why": "Your child sees that round numbers are easy because we count in tens.",
+          "good": "\"Because we count in tens.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 139 + 175 = 314, what is 314 − 175? If 845 − 394 = 451, what is 845 − 395? If 354 + 167 = 521, what is 354 + 168?\"",
+          "why": "Your child uses a known fact to find a new one, and sees that changing one number by 1 changes the answer by 1.",
+          "good": "139, 450, 522.",
+          "next": "Ask: \"What happens to the answer when one of the numbers goes up by 1?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Column sums",
+          "mins": 6,
+          "need": "Page 163",
+          "why": "Your child estimates before each sum and checks the answer is close.",
+          "steps": [
+            "Choose 4 of the add and 4 of the subtract sums from page 163, for example 2783 + 378 = 3161 and 5300 − 467 = 4833.",
+            "Estimate before each one."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The squares puzzle",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child solves a puzzle by reasoning about odd and even numbers and keeps trying when it is hard.",
+          "steps": [
+            "Put the numbers 1 to 9 in the squares so that neighbouring squares differ by an odd number.",
+            "Hint: an odd number minus an even number is odd, so neighbours must be one odd and one even.",
+            "Let them try on paper and keep trying."
+          ]
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Kaprekar's constant, review and teach it back",
+      "goal": "Try a famous number routine, review the chapter and teach it back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Kaprekar's routine",
+          "mins": 12,
+          "do": "Do Voice v1's routine. Pick a 4-digit number with different digits, like 3524. Arrange its digits biggest first (5432) and smallest first (2345). Subtract: 5432 − 2345 = 3087. Do the same with 3087: 8730 − 0378 = 8352. Again with 8352: 8532 − 2358 = 6174. Again: 7641 − 1467 = 6174. Ask 'What happens now?' (It stays at 6174.) Try another number like 8201 (8210 − 0128 = 8082; 8820 − 0288 = 8532; 8532 − 2358 = 6174). Ask 'Do all numbers reach 6174?' (Every 4-digit number with at least two different digits reaches it in at most 7 steps.)",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: strategy and patterns (challenge)",
+          "mins": 15,
+          "do": "Do Worksheet 3. Section A returns to the race game. Let your child use paper strips or pebbles to check each answer.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 9,
+          "do": "Ask the check questions aloud one at a time. Wait for your child to answer before helping."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 9,
+          "do": "Ask your child to teach you how to win the race game and how to add 4-digit numbers by carrying. Listen for 'ten ones make one ten' and 'land on 1, 4, 7, 10'. End by asking 'What was the most surprising number pattern?'"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "paper and pencil",
+        "a calculator (optional, only to check)"
+      ],
+      "pages": "Whole chapter",
+      "book": "Kaprekar's number routine, then a review of the whole chapter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Kaprekar's routine",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child meets a surprising pattern found by an Indian school teacher: many starting numbers all end at 6174.",
+          "steps": [
+            "Pick a 4-digit number with different digits, like 3524.",
+            "Arrange its digits biggest first (5432) and smallest first (2345). Subtract: 5432 − 2345 = 3087.",
+            "Do the same with 3087: 8730 − 0378 = 8352. Again with 8352: 8532 − 2358 = 6174. Again with 6174: 7641 − 1467 = 6174.",
+            "Try another number such as 8201: 8210 − 0128 = 8082, then 8820 − 0288 = 8532, then 6174."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What happens when you reach 6174? Do you think every number gets there?\"",
+          "why": "Your child sees that 6174 stays the same, and learns that any 4-digit number with at least two different digits reaches it in at most 7 steps. This is a result found by checking many numbers.",
+          "good": "\"It stays at 6174.\"",
+          "next": "Ask them to try a number of their own."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is playing with numbers real maths?\"",
+          "open": true,
+          "why": "Kaprekar learnt maths by playing and never stopped. Your child thinks about whether play is a way of finding real ideas, or whether maths is only for tests.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the plan to win the race game? How do you add 4-digit numbers by carrying?\"",
+          "why": "Teaching shows what your child really understands. Listen for \"land on 1, 4, 7, 10\" and \"ten ones make one ten\".",
+          "good": "A clear explanation using their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What was the most surprising number pattern?\"",
+          "why": "Your child names a pattern they found and says why it surprised them.",
+          "good": "Any pattern, with a reason."
+        }
+      ]
+    }
   ],
-  [
-   "regroup",
-   "to break 1 of a place into 10 of the next lower place when subtracting"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Adding and reversing",
+      "day": 4,
+      "sections": [
+        [
+          "A. Adding big numbers",
+          [
+            {
+              "t": "fill",
+              "p": "Estimate: 6049 + 3054 is close to 6000 + 3000 = ____",
+              "a": [
+                "9000"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "6049 + 3054 = ____",
+              "a": [
+                "9103"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1355 + 1131 + 1817 = ____",
+              "a": [
+                "4303"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "10 tens make 1 ____.",
+              "opts": [
+                "one",
+                "hundred",
+                "thousand",
+                "ten"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A good estimate for 4985 + 3012 is",
+              "opts": [
+                "6000",
+                "8000",
+                "9000",
+                "10000"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Reverse and add",
+          [
+            {
+              "t": "fill",
+              "p": "27 + 72 = ____",
+              "a": [
+                "99"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "35 + 53 = ____",
+              "a": [
+                "88"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Reverse each number and add.",
+              "cols": [
+                "Number",
+                "Reverse",
+                "Sum"
+              ],
+              "rows": 4,
+              "prefill": [
+                "12",
+                "34",
+                "45",
+                "56"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "14 plus its reverse makes ____.",
+              "a": [
+                "55"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "19 + 91 = ____",
+              "a": [
+                "110"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A 2-digit number plus its reverse is always a multiple of",
+              "opts": [
+                "9",
+                "11",
+                "10",
+                "5"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "In the addition chart (0 to 12 across and down), how many times does 9 appear?",
+              "opts": [
+                "9",
+                "10",
+                "12",
+                "13"
+              ],
+              "a": 1
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Money, take away and quick ways",
+      "day": 6,
+      "sections": [
+        [
+          "A. Take away and compare",
+          [
+            {
+              "t": "fill",
+              "p": "A park had 7240 visitors in March and 5385 in April. March had ____ more.",
+              "a": [
+                "1855"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A school has 4096 books. 1378 are lent out. ____ are left on the shelves.",
+              "a": [
+                "2718"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A group must pay ₹2005. It has paid ₹1688. It still owes ₹____.",
+              "a": [
+                "317"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7003 − 4586 = ____",
+              "a": [
+                "2417"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Money and notes",
+          [
+            {
+              "t": "fill",
+              "p": "₹3578 is made of 6 notes of 500, 5 notes of 100, 1 note of 50, ____ notes of 10 and coins of 5, 2 and 1.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Roja has ₹1240 and Rani has ₹3578. Together they have ₹____.",
+              "a": [
+                "4818"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Rani has ₹____ more than Roja.",
+              "a": [
+                "2338"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Raju has ₹2045, Rani ₹3578 and Roja ₹1240. All three together have",
+              "opts": [
+                "₹6863",
+                "₹6763",
+                "₹5863",
+                "₹7863"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Quick ways",
+          [
+            {
+              "t": "fill",
+              "p": "3998 + 25 = ____",
+              "a": [
+                "4023"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7000 − 99 = ____",
+              "a": [
+                "6901"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which sign makes this true without adding? 63 + 48 ___ 63 + 50",
+              "opts": [
+                ">",
+                "<",
+                "="
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "If 250 + 130 = 380, then 250 + 131 = ____",
+              "a": [
+                "381"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Find 6000 − 5875 by counting up from 5875. Say each step you take.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Strategy and patterns",
+      "day": 9,
+      "sections": [
+        [
+          "A. The race game",
+          [
+            {
+              "t": "mcq",
+              "p": "In the race to 10 (add 1 or 2), you land on 7. Can you always reach 10 next, whatever the other player does?",
+              "opts": [
+                "Yes",
+                "No"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Target 10: the safe totals are 1, 4, 7 and ____.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Target 11: the safe totals are 2, 5, 8 and ____.",
+              "a": [
+                "11"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Target 12, adding 1 or 2: the safe totals are 3, 6, 9, 12. The first player can only reach 1 or 2 on the first move. With perfect play, who wins?",
+              "opts": [
+                "The first player",
+                "The second player",
+                "Nobody"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Target 20, adding 1 or 2: the first player should begin by making the total ____.",
+              "a": [
+                "2"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Kaprekar's routine",
+          [
+            {
+              "t": "fill",
+              "p": "5432 − 2345 = ____",
+              "a": [
+                "3087"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8730 − 0378 = ____",
+              "a": [
+                "8352"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "8532 − 2358 = ____",
+              "a": [
+                "6174"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7641 − 1467 = ____",
+              "a": [
+                "6174"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Pick your own 4-digit number with different digits. Write each step of the routine. Where do you end up?",
+              "lines": 5
+            }
+          ]
+        ],
+        [
+          "C. Reverse and add: why?",
+          [
+            {
+              "t": "fill",
+              "p": "The digits of a 2-digit number add up to 7. The number plus its reverse is ____.",
+              "a": [
+                "77"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these plus its reverse equals 121?",
+              "opts": [
+                "29",
+                "31",
+                "52",
+                "44"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "A 2-digit number has a tens digit a and a ones digit b. It is 10 × a + b. Its reverse is 10 × b + a. Add them. Why is the sum a multiple of 11?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "reverse",
-   "the number written with the digits backwards"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Solving the race game",
+      "day": 2,
+      "question": "For which target numbers can the first player always win, and what is the winning plan?",
+      "need": [
+        "paper and pencil",
+        "a strip of paper numbered 0 to 20",
+        "a pebble",
+        "a table drawn on paper"
+      ],
+      "steps": [
+        "Play the game with target 11 (add 1 or 2). Play 3 rounds, swapping who starts. Write who won each round.",
+        "Now work backwards. To reach 11, you need to be on 9 or 10 first. But if you are on 9 or 10, the other player might get there. So the winning place to land on is 8: from 8, the other player must move to 9 or 10, and then you reach 11.",
+        "Keep going backwards in steps of 3 from the target: 11, 8, 5, 2. Mark these on the number strip.",
+        "Do the same for targets 12, 13, 9 and 8. Mark the safe totals each time.",
+        "Fill the table: target, safe totals, who should start with what move, and who wins if both play well."
+      ],
+      "predict": "Ask: 'Do you think the player who starts always has an advantage? Can you guess which targets are good for the first player?'",
+      "observe": "The safe totals are always 3 apart, counting back from the target. For target 10 they are 1, 4, 7, 10; for 11 they are 2, 5, 8, 11; for 12 they are 3, 6, 9, 12. The first player wins when they can reach a safe total on the first move: target 10 (start with 1) and 11 (start with 2). For target 12 the first safe total is 3, which cannot be reached with 1 or 2, so the second player wins. When the target is a multiple of 3, the second player wins with perfect play; otherwise the first player does.",
+      "why": "Each round, the two players together add 3 if the second player answers a 1 with a 2 and a 2 with a 1. So whoever controls the 'threes' controls the game. Mathematicians call a game solved when we know who wins with perfect play. Real games like this one are solved; chess is not.",
+      "safety": "",
+      "time": "25 minutes"
+    }
   ],
-  [
-   "sum",
-   "the answer to an addition"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: our family's money",
+      "day": 7,
+      "mins": 18,
+      "need": [
+        "play notes or paper notes of 500, 100, 50, 10 and coins",
+        "2 or 3 real bills or receipts from the kitchen or a shop",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Make ₹1240 with the play notes in one way. Make it again in a different way. How many ways can you find?",
+        "Put 3 bills (grocery, milk, vegetables) in a pile. Estimate the total by rounding each to the nearest hundred. Then add them exactly in columns.",
+        "Ask 'Is the exact total close to the estimate? How close?'",
+        "Choose one bill. Which item cost the most? Which the least? How much more is the dearest than the cheapest?",
+        "Ask a grown-up where the money for these bills comes from, and who did the work to earn it. Talk about what 'enough' means for a family."
+      ],
+      "outcome": "Two different ways to make the same amount, a bill total with an estimate beside it, and a talk about money in your home."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the desert ant that counts",
+      "day": 5,
+      "mins": 13,
+      "need": [
+        "paper and pencil",
+        "a paper strip 20 cm long",
+        "a ruler"
+      ],
+      "steps": [
+        "Tell your child: some desert ants in Tunisia walk far from their nest to find food, then walk home in a nearly straight line, even though the sand has no landmarks. Scientists think they keep a running count of their steps and also use the sun to know direction.",
+        "In a famous experiment, published in 2006, scientists glued short stilts to some ants' legs and cut others' legs shorter. Ants on stilts walked past their nest. Ants with shorter legs stopped short of it. This fits the idea that the ants count steps, but steps on stilts are longer.",
+        "Make a paper model: draw a nest dot at 0 and a food dot at 20 steps on a strip. Each normal step is 1 cm. Suppose the ant walks 20 steps out and counts 20. On stilts each step is 2 cm. Where is the ant after 20 steps? (40 cm, past the nest line.) Draw it.",
+        "Ask: 'If the ant counts steps back, how many steps does it walk? How far is that with long steps?' Do the sum with your child.",
+        "Say plainly that scientists still study how these ants count, and that this is the leading explanation, not the last word."
+      ],
+      "outcome": "A paper strip showing the ant's path with normal and long steps, and an understanding that adding steps is a way to find the way home."
+    }
   ],
-  [
-   "difference",
-   "the answer to a subtraction; how much more one number is than another"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "D. R. Kaprekar (1905–1986), India",
+      "idea": "Dattatreya Ramchandra Kaprekar was a school teacher in Devlali, Maharashtra, who spent his life playing with numbers. He found that if you take any 4-digit number whose digits are not all the same, arrange its digits biggest first and smallest first and subtract, and repeat, you always reach 6174 in at most seven steps. We now call 6174 Kaprekar's constant.",
+      "then": "Kaprekar was a school teacher, not a university researcher, and he published much of his work in small magazines and booklets. Many professional mathematicians treated number games like his as recreation rather than serious research. His work reached a wide audience after the American writer Martin Gardner wrote about it in Scientific American in 1975.",
+      "now": "His results are true, and have been proved by checking every case. His numbers are now taught and studied as examples of patterns in number systems, and there are Kaprekar numbers and a Kaprekar routine in other bases too.",
+      "status": "accepted",
+      "ask": "Kaprekar learnt maths by playing with numbers and never stopped. What would you ask a number if you could play with it every day? Is playing with numbers real maths?",
+      "day": 3
+    }
   ],
-  [
-   "place value",
-   "what a digit is worth because of where it sits: ones, tens, hundreds, thousands"
+  "check": [
+    {
+      "q": "In the race to 10 (add 1 or 2), which totals should you land on to win?",
+      "a": "1, 4, 7 and 10 (every third number back from 10)."
+    },
+    {
+      "q": "Estimate 6049 + 3054, then find it.",
+      "a": "About 9000; the exact answer is 9103."
+    },
+    {
+      "q": "Why do we carry 1 ten when the ones add up to 13?",
+      "a": "10 ones make one ten, and the ten goes to the tens place; 3 ones stay."
+    },
+    {
+      "q": "Assam has 5719 elephants, 3965 more than Meghalaya. How many in Meghalaya?",
+      "a": "1754 (5719 − 3965); check by adding 1754 + 3965 = 5719."
+    },
+    {
+      "q": "What is 27 plus its reverse? What do you notice about the sum?",
+      "a": "99, and it is a multiple of 11. Any 2-digit number plus its reverse is a multiple of 11."
+    },
+    {
+      "q": "How can you work out 8787 − 99 quickly?",
+      "a": "Take away 100 (8687) and add back 1: 8688."
+    },
+    {
+      "q": "Is a number we estimate for wild tigers exact? Say why.",
+      "a": "No. Teams use cameras and surveys, so the number is an estimate. Some animals are missed and the count can change."
+    }
   ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "The race to ten",
-   "goal": "Play the adding game on page 149 and begin to see why one player can win every time.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Race to 10",
-     "mins": 8,
-     "do": "Draw a line of 10 boxes on paper and put a pebble at the start. Play the game on page 149 with your child: take turns to move the pebble forward 1 or 2 boxes. Whoever lands on box 10 wins. Play 3 rounds, swap who starts, and keep a tally of wins. Ask 'Did anyone win by luck, or can you tell how?' Do not explain yet."
-    },
-    {
-     "kind": "read",
-     "title": "The NIM game rules (page 149)",
-     "mins": 10,
-     "do": "Open page 149 and read the rules together: players take turns adding 1 or 2 to a running total, and the player who reaches the target number 10 first wins. Write the running total on paper after each move, like 1, 3, 4, 6, 7, 9, 10. Explain that this is a two-player game of strategy with numbers. Say that 'strategy' means a plan that helps you win."
-    },
-    {
-     "kind": "think",
-     "title": "Can you win from 6, 7 or 8? (page 149)",
-     "mins": 15,
-     "do": "Ask the three questions on page 149. The other player has reached 6 and it is your turn: can you win? Let your child try each choice: 6 + 1 = 7, 6 + 2 = 8. Say 'If I make it 7, can the other player stop me reaching 10?' (They can go to 8 or 9; then I add 2 or 1 and reach 10. So at 6 you win by adding 1.) At 7, any move you make leaves 8 or 9, and the other player reaches 10 next, so you lose if they play well. At 8, you add 2 and win at once. Ask 'Which totals are safe to land on?' (7, and 4, and 1.)"
-    },
-    {
-     "kind": "do",
-     "title": "Play again with a plan",
-     "mins": 12,
-     "do": "Play 3 more rounds. This time your child tries to land on the totals they found, 7 and 4 and 1. Ask 'Who goes first and has the plan? Who wins?' (The player who starts by choosing 1 and then always makes the total 4, 7, then 10.) Note which of you started. Tomorrow we try other target numbers."
-    }
-   ],
-   "need": [
-    "Textbook page 149",
-    "paper, pencil and a pebble or button",
-    "a ruler"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Solving the game",
-   "goal": "Find the winning plan for every target number (page 149 and Experiment e1).",
-   "steps": [
-    {
-     "kind": "exp",
-     "title": "Which targets can the first player always win?",
-     "mins": 25,
-     "do": "Do Experiment e1. Play the game with target 11, then 12, then 8, 9, 13. For each target, work out which totals are 'safe' and who should win if both play well. Fill a table: target, first safe total, who wins. Look for the pattern. Page 149 asks 'Can you find a number in each case when you are sure that you can win?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "The pattern of threes",
-     "mins": 10,
-     "do": "Ask 'What do you notice about the safe totals?' (They are 3 apart: 1, 4, 7, 10; or 2, 5, 8, 11; or 3, 6, 9, 12.) Ask 'Why 3?' Good answer: 'because if you add 1, the other adds 2, and together you add 3; if you add 2, they add 1, again 3.' Say that a player who always matches the other player to make a total of 3 each round controls the game."
-    },
-    {
-     "kind": "do",
-     "title": "Play with a new rule",
-     "mins": 10,
-     "do": "Change the rule: add 1, 2 or 3 (target 20). Ask your child to predict the safe totals. (4 apart: 4, 8, 12, 16, 20.) Play two rounds to test the guess. Ask 'What would the safe totals be if you could add 1 to 4?' (5 apart.)"
-    }
-   ],
-   "need": [
-    "Textbook page 149",
-    "paper and pencil",
-    "pebbles or buttons",
-    "a strip of paper numbered 0 to 20"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "The addition chart and reverse-and-add",
-   "goal": "Read the addition chart for patterns and play with a number and its reverse (pages 150 and 151).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Make the chart (page 150)",
-     "mins": 14,
-     "do": "Open page 150. Look at the addition chart from 0 to 12 across and down. Ask your child how the table is made: each cell is the number at the top plus the number at the side. Cover the answers and let your child write a few cells themselves. Then question 2: where does 9 appear? Let them count: 0+9, 1+8, 2+7, 3+6, 4+5, 5+4, 6+3, 7+2, 8+1 and 9+0: 10 times, along a slanting line. Ask 'Where else do equal numbers sit in a line?' (Sums on the same slanting line are all the same.)"
-    },
-    {
-     "kind": "think",
-     "title": "Window frames (page 150)",
-     "mins": 11,
-     "do": "Question 4: a window frame covers four cells in a 2 by 2 block. Ask your child to put the frame over any four cells and add the numbers in each row, each column and then the two slanting pairs. Ask 'What do you notice about the two diagonal sums?' (They are equal.) Try this in three places. Ask 'Why?' Good answer: 'the number on the right is one more and the one below is one more, so the two corners balance'. Question 3: is there a row that is all even or all odd? (No: the numbers alternate along every row.)"
-    },
-    {
-     "kind": "do",
-     "title": "Reverse and add (page 151)",
-     "mins": 12,
-     "do": "Take 27. Reverse it to 72. Add: 99. Do the same with 35 (53, sum 88), 14 (41, sum 55), 56 (65, sum 121). Ask 'What do you notice?' Let your child look at the sums: 99, 88, 55, 121 are all in the 11 times table. Then c) on page 151: which numbers added to their reverse give 55? (14, 23, 32, 41; and 50 as well if you let its reverse be 05: that is a choice to talk about.) Which give 88? (17, 26, 35, 44, 53, 62, 71.) Can the sum be a 3-digit number? Yes: the smallest is 110 from 19 + 91."
-    },
-    {
-     "kind": "talk",
-     "title": "A school teacher who loved numbers",
-     "mins": 8,
-     "do": "Read Voice v1 in your own words, about Kaprekar. Ask the 'ask' question. Say that we will try his routine on day 9.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook pages 150–151",
-    "paper and pencil",
-    "coloured pencils to colour the nines in the chart"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Counting animals: adding big numbers",
-   "goal": "Add 4-digit numbers, estimating first, using the elephant, leopard and tiger numbers (pages 152 to 154).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Estimate first (page 152)",
-     "mins": 8,
-     "do": "Open page 152 and read the box about India and its animals. Say that the numbers are counted by teams who do surveys; they are estimates. Then elephants in Karnataka (6049) and Kerala (3054): ask your child to estimate first. Round to 6000 and 3000: 9000. Say 'We are close to 9000.' Note that estimating tells us if the answer we get later makes sense."
-    },
-    {
-     "kind": "do",
-     "title": "Add with tokens and carrying (page 152)",
-     "mins": 14,
-     "do": "Use the number tokens from the end of the book (1, 10, 100, 1000) or paper tokens. Show 6049 as 6 thousands, 0 hundreds, 4 tens, 9 ones, and 3054 as 3 thousands, 0 hundreds, 5 tens, 4 ones. Add the ones: 9 + 4 = 13: that is 10 + 3, so 1 ten and 3 ones. Write 3 and carry 1 ten. Tens: 4 + 5 + 1 = 10: 1 hundred, 0 tens. Hundreds: 0 + 0 + 1 = 1. Thousands: 6 + 3 = 9. Total 9103. Ask 'Why do we carry?' Good answer: 'ten ones make one ten, and we have a place for one ten'. Say that carrying at ten is our choice because we count in tens; if we counted in twelves, as in a dozen, we would carry at twelve."
-    },
-    {
-     "kind": "do",
-     "title": "Leopards and tigers (pages 153–154)",
-     "mins": 13,
-     "do": "Page 153: leopards in three states: 1355 + 1131 + 1817. Estimate first (1000 + 1000 + 2000 is about 4000), then add with tokens or on paper. 4303. Page 154: Maharashtra has 444 tigers; MP has 341 more (785); Uttarakhand has 116 more than Maharashtra (560). Ask 'How many do MP and Uttarakhand have together?' (1345.) 'How many in all three states?' (1789). Let your child write each step in the box with H, T and O columns."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: adding and reversing (core)",
-     "mins": 10,
-     "do": "Do Worksheet 1. Read each item aloud. Ask your child to say the estimate before the exact answer in the addition items.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 152–154",
-    "number tokens from the book's last pages or paper tokens: 1, 10, 100, 1000",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "More or less? Taking away large numbers",
-   "goal": "Subtract 4-digit numbers with regrouping and meet an ant that counts steps (pages 155 and 156).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Assam and Meghalaya elephants (page 155)",
-     "mins": 12,
-     "do": "Open page 155. Assam has 5719 elephants, which is 3965 more than Meghalaya. How many in Meghalaya? Say 'More than' means Meghalaya has fewer. Estimate: 6000 − 4000 = about 2000. Draw tokens for 5719 and take away 3965. Ones: 9 − 5 = 4. Tens: 1 − 6 cannot be done, so regroup: take 1 hundred (10 tens) from the 7 hundreds: 11 − 6 = 5, and 6 hundreds are left. Hundreds: 6 − 9 needs regrouping: take 1 thousand from 5 thousands (10 hundreds): 16 − 9 = 7; 4 thousands are left. Thousands: 4 − 3 = 1. So 1754. Ask 'Check by adding: 1754 + 3965?' (5719.)"
-    },
-    {
-     "kind": "do",
-     "title": "Leopards before and after (pages 155–156)",
-     "mins": 10,
-     "do": "Problem 2: the 2022 count of leopards was 8820 in Central India and the Eastern Ghats, 749 more than in 2018. Ask 'Was 2018 more or less than 2022?' (Less.) Subtract: 8820 − 749 = 8071. Check: 8071 + 749 = 8820. Then page 156: fill the map with the numbers of tigers, leopards and elephants you found in the earlier problems, in the right states. Ask 'Which state has the most elephants in our list? Which the fewest?'"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the ant that counts steps",
-     "mins": 13,
-     "do": "Do Activity a2. Tell your child about desert ants that find their way home across sand by counting steps. Do the stilt experiment in your mind and then with a paper model.",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "How do we count wild tigers?",
-     "mins": 10,
-     "do": "Ask 'How would you count tigers in a forest? You cannot ask them to stand in a line.' Say that in India, teams set up cameras in the forest that take pictures of tigers walking by; each tiger's stripes are different, like a fingerprint, so the same tiger is not counted twice. The numbers in the book are estimates from such work. Ask 'What could go wrong with a count like this?' (Missed animals, the same tiger counted twice, the forest not fully covered.) 'Who does the counting, and who lives with the tigers?' Listen to what your child thinks."
-    }
-   ],
-   "need": [
-    "Textbook pages 155–156",
-    "paper tokens for 1, 10, 100, 1000",
-    "a paper strip 20 cm long for the ant model",
-    "pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Visitors, juices and vehicles",
-   "goal": "Solve word problems with 'more than' and 'less than' using box diagrams (pages 157 and 158).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Box diagrams: seeing the sum (page 157 and the end of the book)",
-     "mins": 10,
-     "do": "Open the 'Note for Teachers' at the end of the book (box diagrams) or draw your own: a long box with the total and two smaller boxes underneath for the parts. Show a combine problem (two groups added) and a compare problem (one number is more than another). Say 'The picture tells us whether to add or subtract.' Do this for the Kaziranga problem on page 157: December had 8591 visitors, November 6415. Draw two boxes of different lengths; the difference is the gap (8591 − 6415 = 2176). If October had 1587 fewer than November, draw the box shorter by 1587: 6415 − 1587 = 4828."
-    },
-    {
-     "kind": "do",
-     "title": "Juices, page 157–158",
-     "mins": 14,
-     "do": "Page 157–158, problem 2. Pineapple 1348 bottles. Guava is 759 more: 1348 + 759 = 2107. Orange is 1257 more than guava (3364) and 1417 less than passion fruit (4781: check, 4781 − 1417 = 3364). Ask 'Do the two ways agree? Why would they?' Is guava plus orange (5471) more or less than passion fruit (4781)? More, by 690. Note that the book says women make the juices in this factory; ask 'Who makes the things we buy?'"
-    },
-    {
-     "kind": "do",
-     "title": "Vehicles registered (page 158)",
-     "mins": 8,
-     "do": "Problem 3. Jeeps 6304. Buses are 253 more: 6557. Tractors are 5247 fewer than buses: 1310. Taxis are 1579 more than tractors: 2889. Arrange from fewest to most: tractors 1310, taxis 2889, jeeps 6304, buses 6557. Ask 'Was there a quick way to see which would be the largest?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: money and quick ways (stretch)",
-     "mins": 13,
-     "do": "Do the first two sections of Worksheet 2 (take away and compare, money and notes). Keep section C for day 8.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 157–158 and the box diagram pages at the end of the book",
-    "paper and pencil",
-    "coloured pencils"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Money in notes and coins",
-   "goal": "Make the same amount in different ways and fill deposit slips (pages 159 to 161).",
-   "steps": [
-    {
-     "kind": "act",
-     "title": "Maths in life: our money, our notes",
-     "mins": 18,
-     "do": "Do Activity a1. Use play notes or paper notes, and make amounts in different ways. Then use real bills from home.",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Deposit slip for Raju (page 159)",
-     "mins": 12,
-     "do": "Open page 159, the bank slip for Raju (₹2045) for the school mela. The example uses 3 notes of 500, 3 of 100, 2 of 50, 14 of 10 and 1 coin of 5: 1500 + 300 + 100 + 140 + 5 = 2045. Ask your child to check each line: how much is 14 notes of 10? Let them add. Ask 'Can you make 2045 in a different way?' (Yes, many ways.) Say that notes and coins in India come in 500, 200, 100, 50, 20, 10 rupees and coins of 1, 2, 5, 10. The book uses 500, 100, 50, 10 and coins."
-    },
-    {
-     "kind": "do",
-     "title": "Slips for Rani and Roja (page 160)",
-     "mins": 10,
-     "do": "Ask your child to fill the slip for Rani (₹3578): one way is 6 notes of 500, 5 of 100, 1 of 50, 2 of 10, 1 coin of 5, 1 of 2, 1 of 1. For Roja (₹1240): one way is 2 notes of 500, 2 of 100, 0 of 50, 4 of 10 (2 × 500 = 1000, + 200 = 1200, + 40). Ask them to add up each column to check. Write the amount in words: 'three thousand five hundred and seventy-eight rupees'. If they get stuck, start with the biggest note."
-    },
-    {
-     "kind": "do",
-     "title": "Let Us Solve (page 161)",
-     "mins": 5,
-     "do": "Do the four column sums at the top of page 161 slowly. Write in boxes: ones, tens, hundreds, thousands. Answers: 7903, 9354, 2831, 3077. Ask your child to check each by the opposite operation."
-    }
-   ],
-   "need": [
-    "Textbook pages 159–161",
-    "play notes or paper notes for 500, 100, 50, 10 and coins",
-    "bills or receipts from the kitchen or shop",
-    "pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Clever ways to add and subtract",
-   "goal": "Add and subtract by thinking, not only by the column method (pages 162 and 163).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Compare without calculating (page 162)",
-     "mins": 12,
-     "do": "Open page 162, question 2. Write 54 + 97 and 54 + 90. Ask 'Which is bigger? Do we need to add?' (54 + 97 is bigger, because 97 is more than 90.) Then 84 − 68 and 90 − 68 (the second is bigger, because 90 is more than 84). And 76 + 85 compared with 80 + 86 (the second: both parts are bigger). And 73 − 54 compared with 73 − 56 (the first is bigger: taking away less leaves more). Ask your child to say 'because' each time."
-    },
-    {
-     "kind": "do",
-     "title": "Easy ways (page 162, question 1)",
-     "mins": 15,
-     "do": "Question 1: 8787 − 99: subtract 100 and add 1: 8688. 4596 + 104: add 100 then 4: 4700. 3459 + 21: 3480. 5010 + 95: 5105. 4990 + 310: 5300. 7844 − 15: 7829. 260 + 240: 500. 1575 − 125: 1450. 3999 + 290: add 300, take 11: 4289. Ask 'What helped you? Making numbers round (like 100 or 5000)?' Say that round numbers like 100 are easy because we count in tens."
-    },
-    {
-     "kind": "think",
-     "title": "If I know this, then I know that (page 162, question 3)",
-     "mins": 8,
-     "do": "Question 3: 139 + 175 = 314, so 314 − 175 = 139. 845 − 394 = 451, so 845 − 395 = 450 (we took away one more, so one less is left). 354 + 167 = 521, so 354 + 168 = 522. Ask 'What happens to the answer when one of the numbers goes up by 1?'"
-    },
-    {
-     "kind": "do",
-     "title": "Column sums and a puzzle (page 163)",
-     "mins": 10,
-     "do": "Choose 4 of the add and 4 of the subtract sums from page 163 (for example 2783 + 378 = 3161, 5300 − 467 = 4833). Estimate before each. Then try the squares puzzle at the bottom: numbers 1 to 9 in the squares so that neighbouring squares differ by an odd number. Hint: an odd number minus an even number is odd, so neighbours must be one odd and one even. Let your child try on paper and keep trying."
-    }
-   ],
-   "need": [
-    "Textbook pages 162–163",
-    "paper and pencil",
-    "number cards 1 to 9 (optional)"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Kaprekar's constant, review and teach it back",
-   "goal": "Try a famous number routine, review the chapter and teach it back.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Kaprekar's routine",
-     "mins": 12,
-     "do": "Do Voice v1's routine. Pick a 4-digit number with different digits, like 3524. Arrange its digits biggest first (5432) and smallest first (2345). Subtract: 5432 − 2345 = 3087. Do the same with 3087: 8730 − 0378 = 8352. Again with 8352: 8532 − 2358 = 6174. Again: 7641 − 1467 = 6174. Ask 'What happens now?' (It stays at 6174.) Try another number like 8201 (8210 − 0128 = 8082; 8820 − 0288 = 8532; 8532 − 2358 = 6174). Ask 'Do all numbers reach 6174?' (Every 4-digit number with at least two different digits reaches it in at most 7 steps.)",
-     "ref": "v1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: strategy and patterns (challenge)",
-     "mins": 15,
-     "do": "Do Worksheet 3. Section A returns to the race game. Let your child use paper strips or pebbles to check each answer.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 9,
-     "do": "Ask the check questions aloud one at a time. Wait for your child to answer before helping."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 9,
-     "do": "Ask your child to teach you how to win the race game and how to add 4-digit numbers by carrying. Listen for 'ten ones make one ten' and 'land on 1, 4, 7, 10'. End by asking 'What was the most surprising number pattern?'"
-    }
-   ],
-   "need": [
-    "Worksheet 3",
-    "paper and pencil",
-    "a calculator (optional, only to check)"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Adding and reversing",
-   "day": 4,
-   "sections": [
-    [
-     "A. Adding big numbers",
-     [
-      {
-       "t": "fill",
-       "p": "Estimate: 6049 + 3054 is close to 6000 + 3000 = ____",
-       "a": [
-        "9000"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "6049 + 3054 = ____",
-       "a": [
-        "9103"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "1355 + 1131 + 1817 = ____",
-       "a": [
-        "4303"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "10 tens make 1 ____.",
-       "opts": [
-        "one",
-        "hundred",
-        "thousand",
-        "ten"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "A good estimate for 4985 + 3012 is",
-       "opts": [
-        "6000",
-        "8000",
-        "9000",
-        "10000"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Reverse and add",
-     [
-      {
-       "t": "fill",
-       "p": "27 + 72 = ____",
-       "a": [
-        "99"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "35 + 53 = ____",
-       "a": [
-        "88"
-       ]
-      },
-      {
-       "t": "table",
-       "p": "Reverse each number and add.",
-       "cols": [
-        "Number",
-        "Reverse",
-        "Sum"
-       ],
-       "rows": 4,
-       "prefill": [
-        "12",
-        "34",
-        "45",
-        "56"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "14 plus its reverse makes ____.",
-       "a": [
-        "55"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "19 + 91 = ____",
-       "a": [
-        "110"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A 2-digit number plus its reverse is always a multiple of",
-       "opts": [
-        "9",
-        "11",
-        "10",
-        "5"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "In the addition chart (0 to 12 across and down), how many times does 9 appear?",
-       "opts": [
-        "9",
-        "10",
-        "12",
-        "13"
-       ],
-       "a": 1
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Money, take away and quick ways",
-   "day": 6,
-   "sections": [
-    [
-     "A. Take away and compare",
-     [
-      {
-       "t": "fill",
-       "p": "A park had 7240 visitors in March and 5385 in April. March had ____ more.",
-       "a": [
-        "1855"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A school has 4096 books. 1378 are lent out. ____ are left on the shelves.",
-       "a": [
-        "2718"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A group must pay ₹2005. It has paid ₹1688. It still owes ₹____.",
-       "a": [
-        "317"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "7003 − 4586 = ____",
-       "a": [
-        "2417"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Money and notes",
-     [
-      {
-       "t": "fill",
-       "p": "₹3578 is made of 6 notes of 500, 5 notes of 100, 1 note of 50, ____ notes of 10 and coins of 5, 2 and 1.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Roja has ₹1240 and Rani has ₹3578. Together they have ₹____.",
-       "a": [
-        "4818"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Rani has ₹____ more than Roja.",
-       "a": [
-        "2338"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Raju has ₹2045, Rani ₹3578 and Roja ₹1240. All three together have",
-       "opts": [
-        "₹6863",
-        "₹6763",
-        "₹5863",
-        "₹7863"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "C. Quick ways",
-     [
-      {
-       "t": "fill",
-       "p": "3998 + 25 = ____",
-       "a": [
-        "4023"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "7000 − 99 = ____",
-       "a": [
-        "6901"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which sign makes this true without adding? 63 + 48 ___ 63 + 50",
-       "opts": [
-        ">",
-        "<",
-        "="
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "If 250 + 130 = 380, then 250 + 131 = ____",
-       "a": [
-        "381"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Find 6000 − 5875 by counting up from 5875. Say each step you take.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Strategy and patterns",
-   "day": 9,
-   "sections": [
-    [
-     "A. The race game",
-     [
-      {
-       "t": "mcq",
-       "p": "In the race to 10 (add 1 or 2), you land on 7. Can you always reach 10 next, whatever the other player does?",
-       "opts": [
-        "Yes",
-        "No"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Target 10: the safe totals are 1, 4, 7 and ____.",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Target 11: the safe totals are 2, 5, 8 and ____.",
-       "a": [
-        "11"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Target 12, adding 1 or 2: the safe totals are 3, 6, 9, 12. The first player can only reach 1 or 2 on the first move. With perfect play, who wins?",
-       "opts": [
-        "The first player",
-        "The second player",
-        "Nobody"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Target 20, adding 1 or 2: the first player should begin by making the total ____.",
-       "a": [
-        "2"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Kaprekar's routine",
-     [
-      {
-       "t": "fill",
-       "p": "5432 − 2345 = ____",
-       "a": [
-        "3087"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "8730 − 0378 = ____",
-       "a": [
-        "8352"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "8532 − 2358 = ____",
-       "a": [
-        "6174"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "7641 − 1467 = ____",
-       "a": [
-        "6174"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Pick your own 4-digit number with different digits. Write each step of the routine. Where do you end up?",
-       "lines": 5
-      }
-     ]
-    ],
-    [
-     "C. Reverse and add: why?",
-     [
-      {
-       "t": "fill",
-       "p": "The digits of a 2-digit number add up to 7. The number plus its reverse is ____.",
-       "a": [
-        "77"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these plus its reverse equals 121?",
-       "opts": [
-        "29",
-        "31",
-        "52",
-        "44"
-       ],
-       "a": 0
-      },
-      {
-       "t": "write",
-       "p": "A 2-digit number has a tens digit a and a ones digit b. It is 10 × a + b. Its reverse is 10 × b + a. Add them. Why is the sum a multiple of 11?",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Solving the race game",
-   "day": 2,
-   "question": "For which target numbers can the first player always win, and what is the winning plan?",
-   "need": [
-    "paper and pencil",
-    "a strip of paper numbered 0 to 20",
-    "a pebble",
-    "a table drawn on paper"
-   ],
-   "steps": [
-    "Play the game with target 11 (add 1 or 2). Play 3 rounds, swapping who starts. Write who won each round.",
-    "Now work backwards. To reach 11, you need to be on 9 or 10 first. But if you are on 9 or 10, the other player might get there. So the winning place to land on is 8: from 8, the other player must move to 9 or 10, and then you reach 11.",
-    "Keep going backwards in steps of 3 from the target: 11, 8, 5, 2. Mark these on the number strip.",
-    "Do the same for targets 12, 13, 9 and 8. Mark the safe totals each time.",
-    "Fill the table: target, safe totals, who should start with what move, and who wins if both play well."
-   ],
-   "predict": "Ask: 'Do you think the player who starts always has an advantage? Can you guess which targets are good for the first player?'",
-   "observe": "The safe totals are always 3 apart, counting back from the target. For target 10 they are 1, 4, 7, 10; for 11 they are 2, 5, 8, 11; for 12 they are 3, 6, 9, 12. The first player wins when they can reach a safe total on the first move: target 10 (start with 1) and 11 (start with 2). For target 12 the first safe total is 3, which cannot be reached with 1 or 2, so the second player wins. When the target is a multiple of 3, the second player wins with perfect play; otherwise the first player does.",
-   "why": "Each round, the two players together add 3 if the second player answers a 1 with a 2 and a 2 with a 1. So whoever controls the 'threes' controls the game. Mathematicians call a game solved when we know who wins with perfect play. Real games like this one are solved; chess is not.",
-   "safety": "",
-   "time": "25 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: our family's money",
-   "day": 7,
-   "mins": 18,
-   "need": [
-    "play notes or paper notes of 500, 100, 50, 10 and coins",
-    "2 or 3 real bills or receipts from the kitchen or a shop",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Make ₹1240 with the play notes in one way. Make it again in a different way. How many ways can you find?",
-    "Put 3 bills (grocery, milk, vegetables) in a pile. Estimate the total by rounding each to the nearest hundred. Then add them exactly in columns.",
-    "Ask 'Is the exact total close to the estimate? How close?'",
-    "Choose one bill. Which item cost the most? Which the least? How much more is the dearest than the cheapest?",
-    "Ask a grown-up where the money for these bills comes from, and who did the work to earn it. Talk about what 'enough' means for a family."
-   ],
-   "outcome": "Two different ways to make the same amount, a bill total with an estimate beside it, and a talk about money in your home."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: the desert ant that counts",
-   "day": 5,
-   "mins": 13,
-   "need": [
-    "paper and pencil",
-    "a paper strip 20 cm long",
-    "a ruler"
-   ],
-   "steps": [
-    "Tell your child: some desert ants in Tunisia walk far from their nest to find food, then walk home in a nearly straight line, even though the sand has no landmarks. Scientists think they keep a running count of their steps and also use the sun to know direction.",
-    "In a famous experiment, published in 2006, scientists glued short stilts to some ants' legs and cut others' legs shorter. Ants on stilts walked past their nest. Ants with shorter legs stopped short of it. This fits the idea that the ants count steps, but steps on stilts are longer.",
-    "Make a paper model: draw a nest dot at 0 and a food dot at 20 steps on a strip. Each normal step is 1 cm. Suppose the ant walks 20 steps out and counts 20. On stilts each step is 2 cm. Where is the ant after 20 steps? (40 cm, past the nest line.) Draw it.",
-    "Ask: 'If the ant counts steps back, how many steps does it walk? How far is that with long steps?' Do the sum with your child.",
-    "Say plainly that scientists still study how these ants count, and that this is the leading explanation, not the last word."
-   ],
-   "outcome": "A paper strip showing the ant's path with normal and long steps, and an understanding that adding steps is a way to find the way home."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "D. R. Kaprekar (1905–1986), India",
-   "idea": "Dattatreya Ramchandra Kaprekar was a school teacher in Devlali, Maharashtra, who spent his life playing with numbers. He found that if you take any 4-digit number whose digits are not all the same, arrange its digits biggest first and smallest first and subtract, and repeat, you always reach 6174 in at most seven steps. We now call 6174 Kaprekar's constant.",
-   "then": "Kaprekar was a school teacher, not a university researcher, and he published much of his work in small magazines and booklets. Many professional mathematicians treated number games like his as recreation rather than serious research. His work reached a wide audience after the American writer Martin Gardner wrote about it in Scientific American in 1975.",
-   "now": "His results are true, and have been proved by checking every case. His numbers are now taught and studied as examples of patterns in number systems, and there are Kaprekar numbers and a Kaprekar routine in other bases too.",
-   "status": "accepted",
-   "ask": "Kaprekar learnt maths by playing with numbers and never stopped. What would you ask a number if you could play with it every day? Is playing with numbers real maths?",
-   "day": 3
-  }
- ],
- "check": [
-  {
-   "q": "In the race to 10 (add 1 or 2), which totals should you land on to win?",
-   "a": "1, 4, 7 and 10 (every third number back from 10)."
-  },
-  {
-   "q": "Estimate 6049 + 3054, then find it.",
-   "a": "About 9000; the exact answer is 9103."
-  },
-  {
-   "q": "Why do we carry 1 ten when the ones add up to 13?",
-   "a": "10 ones make one ten, and the ten goes to the tens place; 3 ones stay."
-  },
-  {
-   "q": "Assam has 5719 elephants, 3965 more than Meghalaya. How many in Meghalaya?",
-   "a": "1754 (5719 − 3965); check by adding 1754 + 3965 = 5719."
-  },
-  {
-   "q": "What is 27 plus its reverse? What do you notice about the sum?",
-   "a": "99, and it is a multiple of 11. Any 2-digit number plus its reverse is a multiple of 11."
-  },
-  {
-   "q": "How can you work out 8787 − 99 quickly?",
-   "a": "Take away 100 (8687) and add back 1: 8688."
-  },
-  {
-   "q": "Is a number we estimate for wild tigers exact? Say why.",
-   "a": "No. Teams use cameras and surveys, so the number is an estimate. Some animals are missed and the count can change."
-  }
- ]
 }

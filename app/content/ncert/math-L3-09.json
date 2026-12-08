@@ -6,7 +6,7 @@
   "n": 9,
   "title": "House of Hundreds – II",
   "source": "NCERT Maths Mela, Class 3, Chapter 9 (pages 117–127)",
-  "summary": "Your child shows three-digit numbers with hundred, ten and one tiles, finds them on number lines, and counts on and back in jumps of 10, 15, 25 and 30. They play tambola, solve number riddles, hunt for patterns, and meet an Indian tradition of writing numbers in words. The big ideas: place value is a choice to group in tens and hundreds; an estimate needs a reason; and other beings, like crows, track numbers too.",
+  "summary": "The book shows three-digit numbers with hundred, ten and one tiles, places them on number lines, and counts on and back in jumps of 10, 15, 25 and 30. Your child estimates a big count, plays tambola, solves number riddles, hunts for number patterns and meets Indian word numerals.",
   "goals": [
     "By the end your child can show and read any number to 999 using hundreds, tens and ones.",
     "By the end your child can place numbers between 500 and 900 on a number line and say which hundreds they lie between.",
@@ -87,6 +87,46 @@
         "Textbook page 117",
         "a bowl of dry beans or peanuts",
         "paper and pencil"
+      ],
+      "pages": "Page 117–118",
+      "book": "The story of Akbar, Birbal and the crows opens the chapter and asks how to guess a big count.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts a big pile in tens and sees that grouping makes counting easier."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When do we need the exact number, and when is a good guess enough?\"",
+          "why": "Your child learns that money and laddoos for guests need exact counts, while people at a mela or stars can be guessed.",
+          "good": "Exact for money and food for guests. A guess for a big crowd.",
+          "next": "Ask them to guess the windows or pots in the next-door building, then check by counting."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Birbal said there are exactly 963 crows. Did he really count? Can anyone show he was wrong?\"",
+          "why": "This is a folk story about wit, not a recorded fact. Your child learns that a number nobody can check is a claim, not an estimate.",
+          "good": "\"Nobody can check it.\"",
+          "next": "Say: \"An estimate needs a reason and a way to check.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a crow need to count?\"",
+          "why": "Your child thinks about why other living beings keep track of numbers.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their ideas."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child learns that researchers have found carrion crows can follow small numbers. Scientists still argue about whether this is like our counting."
+        }
       ]
     },
     {
@@ -124,6 +164,55 @@
         "squared paper or card",
         "scissors",
         "a dice"
+      ],
+      "pages": "Page 118",
+      "book": "A lorry driver shows his rice sacks with hundred, ten and one tiles.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make the tiles",
+          "mins": 10,
+          "need": "Paper or squared sheets, scissors",
+          "why": "Your child sees that ten ones make a ten and ten tens make a hundred.",
+          "steps": [
+            "Cut 10 big squares (hundreds), 20 strips of 10 boxes (tens) and 20 small squares (ones).",
+            "Ask: \"How many ones in a hundred?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Show a number with tiles",
+          "mins": 14,
+          "need": "Paper tiles, notebook",
+          "why": "Your child makes a number with real tiles first, then draws it, so hundreds, tens and ones make sense.",
+          "steps": [
+            "Make 832 with the tiles, then draw it. Do the same for 947, 726, 504, 620 and 700.",
+            "For 504 ask: \"How many tens?\" (None.) \"Why do we still write 0 in the middle?\" (So it is not mistaken for 54.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tile numbers game",
+          "mins": 8,
+          "need": "A dice, paper tiles",
+          "why": "Your child practises making and reading three-digit numbers and sees which digit matters most.",
+          "steps": [
+            "Roll a dice three times. The first is hundreds, the second tens, the third ones.",
+            "Make the number with tiles, write it and read it aloud. Play 5 rounds.",
+            "Ask: \"Which was the biggest number? Which digit mattered most?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we group in tens and hundreds, not in nines or sevens?\"",
+          "why": "People chose to group in tens, perhaps because we have ten fingers. Other peoples chose other ways. Your child learns that place value is a choice.",
+          "open": true,
+          "next": "Say that the number system we write came from India and travelled across the world. Show how ten hundreds make 1,000."
+        }
       ]
     },
     {
@@ -162,6 +251,47 @@
         "a long string",
         "ribbons or clothes-pegs",
         "index cards with numbers"
+      ],
+      "pages": "Page 118",
+      "book": "Number lines from 500 to 700 and from 695 to 900, with numbers to place.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many hundreds are in 1000?\"",
+          "when": "Count 100, 200 up to 1000 and back.",
+          "why": "Your child links counting in hundreds to the number 1000.",
+          "good": "\"Ten.\"",
+          "next": "Show the hundreds on a mala or string of beads if you have one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find a number on a number line",
+          "mins": 12,
+          "need": "The number line on page 118 or a drawn one",
+          "why": "Your child learns to find the nearest label and count steps from it.",
+          "steps": [
+            "Work out what each mark stands for by counting the steps between two labels.",
+            "Find 530, 540, 590, 628 and 696.",
+            "Ask: \"Is 628 nearer to 600 or to 700?\"",
+            "Do the second line: find 703, 721, 759, 810, 855 and 887. Ask which is closest to 700 and to 900."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child walks a number line, stands at numbers and finds the spot halfway between 600 and 700 (650)."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where is the exact middle of 600 and 700? How do you know?\"",
+          "why": "Your child thinks about halfway as something they can reason out, not only read off a line.",
+          "good": "\"650, because 50 and 50 make 100.\"",
+          "next": "Ask for the middle of 500 and 900."
+        }
       ]
     },
     {
@@ -199,6 +329,56 @@
         "Textbook page 119",
         "a string number line",
         "pencil"
+      ],
+      "pages": "Page 119",
+      "book": "Neighbouring hundreds, fifties and tens, and cranes that must reach their food.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"468 is between which two hundreds? Which two fifties? Which two tens?\"",
+          "why": "Your child finds neighbours of a number at three sizes.",
+          "good": "400 and 500. 450 and 500. 460 and 470.",
+          "next": "Show them on a string number line from 400 to 500."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Neighbours table",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child practises neighbouring hundreds, fifties and tens.",
+          "steps": [
+            "Find the neighbours of 183, 345, 693, 734 and 899.",
+            "If 899 is hard, ask: \"What is one more than 899?\" (900.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cranes reach their food",
+          "mins": 12,
+          "need": "The number line on page 119",
+          "why": "Your child counts the steps back or forward to a number and sees that jumps of different sizes can give the same answer.",
+          "steps": [
+            "A crane stands at 667. It can go back to 650 for a worm or forward to 700 for a fish.",
+            "Ask: \"How many steps back? How many forward?\" (17 and 33.)",
+            "Accept any jump sizes, such as 7 to 660, then 10 to 650."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the crane picks the closer food, which one does it pick? Is closest always best?\"",
+          "why": "Your child links numbers to a choice and sees that other things, like how hungry the crane is, may matter too.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -236,6 +416,43 @@
         "Textbook page 120",
         "paper and pencil",
         "number cards 570 to 630"
+      ],
+      "pages": "Page 120",
+      "book": "A tambola game with clues, and different ways to make 368.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child reads clues about digits and numbers and strikes out the ones that fit, to build number sense."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Many ways to make 368",
+          "mins": 12,
+          "need": "Paper tiles, paper",
+          "why": "Your child sees that the same number can be made in different ways.",
+          "steps": [
+            "Show 368 as 3 hundreds, 6 tens and 8 ones; as 68 more than 300; and as 400 minus 32. Check each with tiles.",
+            "Ask your child to find three ways to make 555, then 736.",
+            "Examples for 555: 5 hundreds, 5 tens, 5 ones; 500 + 55; 600 − 45. Write them as number sentences."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which way of writing 368 did you like best? Why?\"",
+          "why": "Your child chooses a way that makes sense to them.",
+          "next": "Say: \"All are true. The number is the same, however we get there.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do these ways all give the same number?\"",
+          "why": "Your child sees that a quantity stays the same even when we write it in different ways.",
+          "good": "\"Because they all add up to the same amount.\""
+        }
       ]
     },
     {
@@ -273,6 +490,56 @@
         "Textbook pages 121–122",
         "a number line from 0 to 1000 drawn on a long paper",
         "coloured pencils"
+      ],
+      "pages": "Pages 121–122",
+      "book": "Skip patterns of +10, +15, +25 and +30, and number sentences.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When we add 10, what changes and what stays the same?\"",
+          "when": "Count 940, 950, 960.",
+          "why": "Your child notices that the tens digit goes up by one and the ones digit stays the same.",
+          "good": "\"The tens digit goes up. The ones stay.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Skip and solve",
+          "mins": 12,
+          "need": "Page 121 or paper",
+          "why": "Your child fills in a pattern by adding the same jump again and again, and says it in words.",
+          "steps": [
+            "Do the +10, +25, +30 and +15 patterns.",
+            "Ask them to say each pattern in words: \"We add 25 each time: 750, 775, 800.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number sentences",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child writes more than one number sentence for the same number.",
+          "steps": [
+            "Write sentences for numbers on page 122, such as 290 + 110 = 400 and 750 + 25 = 775.",
+            "Ask for another sentence for 400 (390 + 10, or 500 − 100)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child sees that jump size times number of jumps stays at 1000: when one gets bigger, the other gets smaller."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If your jump doubles, what happens to the number of jumps?\"",
+          "why": "Your child links half and double to jumps and sees that the total stays the same.",
+          "good": "\"The number of jumps is half.\"",
+          "next": "Check with jumps of 50 and then 100 to reach 1000."
+        }
       ]
     },
     {
@@ -309,6 +576,55 @@
       "need": [
         "Textbook page 123",
         "paper and pencil"
+      ],
+      "pages": "Page 123",
+      "book": "Match quantities with number ranges and solve riddles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many people live in our street?\"",
+          "why": "Your child makes a guess with a reason, like 20 houses with 4 people each is about 80.",
+          "next": "Write the guess, then check one part by counting."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match quantities to ranges",
+          "mins": 10,
+          "need": "Page 123, task 5",
+          "why": "Your child picks a sensible size for children in a school, books in a classroom, steps in a day and flowers in a garland, and gives a reason.",
+          "steps": [
+            "Match each thing to a range and ask for a reason.",
+            "More than one thing can fit one range.",
+            "Ask them to think of another thing that fits each range."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number riddles",
+          "mins": 10,
+          "need": "Page 123, task 6",
+          "why": "Your child uses clues to rule out wrong numbers.",
+          "steps": [
+            "Say each clue aloud, such as \"3 hundreds, 6 tens and 7 ones\" (367) or \"a century plus half a century\" (150).",
+            "Let your child rule out wrong numbers.",
+            "Make one new riddle for the family."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can anyone count all the stars in the sky? Why or why not?\"",
+          "why": "A person can see only a few thousand stars at a time on a dark night, but there are far more. Your child learns that some counts are too big to do one by one, so we estimate.",
+          "open": true
+        }
       ]
     },
     {
@@ -346,6 +662,47 @@
         "Textbook pages 124–125",
         "18 paper slips cut from card",
         "pencil"
+      ],
+      "pages": "Pages 124–125",
+      "book": "The Number Detective hunts for patterns in numbers, and six paper slips make different numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number detective",
+          "mins": 10,
+          "need": "Page 124, paper",
+          "why": "Your child spots patterns in numbers: hundreds, counting up or down (123, 321), twins (22), triplets (111), numbers that read the same both ways (353) and numbers with zeros.",
+          "steps": [
+            "Find two more of each kind.",
+            "Write them in an organised list."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many read the same both ways?",
+          "mins": 8,
+          "need": "Paper",
+          "why": "Your child learns to list numbers in order to count them.",
+          "steps": [
+            "List the numbers with hundreds digit 1: 101, 111, 121 up to 191.",
+            "Ask: \"How many are there?\" (10 for each of the nine starting digits, 90 in all.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child makes numbers with exactly six slips and finds which cannot be made."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could we make 1000 with six slips? Could we make 7?\"",
+          "why": "Maths asks what cannot be done, as well as what can.",
+          "good": "\"No, 1000 needs more slips and 7 needs seven 1-slips.\""
+        }
       ]
     },
     {
@@ -383,6 +740,45 @@
         "Textbook pages 126–127",
         "paper and pencil",
         "coloured pencils"
+      ],
+      "pages": "Pages 126–127",
+      "book": "Make numbers from the digits 3 and 8, and meet word numerals (bhutasankhya).",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Numbers from the digits 3 and 8",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child makes all the two-digit and three-digit numbers from 3 and 8 and sees why there are 4 and 8.",
+          "steps": [
+            "Make two-digit numbers: 33, 38, 83, 88.",
+            "Make three-digit numbers: 333, 338, 383, 388, 833, 838, 883, 888.",
+            "Ask: \"How many in each? Can you see why?\" (Two choices for each place.)",
+            "Put them in order from smallest to largest."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Teji shows the blue cards and says 12, and the yellow cards and says 14. What could the pictures stand for?\"",
+          "when": "Look at the picture cards on page 126.",
+          "why": "Your child works out that each picture stands for a digit, read in order.",
+          "good": "\"Each picture is a number.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Sanskrit scholars of maths and astronomy often wrote numbers with words from the world around them, such as moon for 1 or eyes for 2. Your child makes their own word cards."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you had to write your birth year using things you can see in your house, which words would you pick? Would your friends guess them?\"",
+          "why": "Your child makes up their own word numerals and sees that a number can be written with pictures or words.",
+          "next": "Make cards for 15, 27 and 94 as page 127 asks. For 15 you can use a moon (1) and a hand (5)."
+        }
       ]
     },
     {
@@ -421,6 +817,44 @@
         "paper tiles",
         "a string number line",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Check questions, and your child teaches the ideas back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Show 507 with tiles. Which two hundreds is 683 between? What comes after 899? Count by 25 from 750.\"",
+          "why": "Your child recalls the main skills of the chapter.",
+          "next": "Let them use tiles and a string number line to check."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy or a sibling how to make 648 with tiles and find it on a number line from 600 to 700.\"",
+          "why": "Teaching it back shows what your child really understands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is Birbal's number a good estimate, or just a trick?\"",
+          "why": "An estimate should have a reason and a way to check it. Your child decides whether Birbal's number meets that.",
+          "open": true,
+          "next": "Say: \"An estimate should have a reason and a way to check it.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would a crow count like we do? How could we find out?\"",
+          "why": "Scientists have shown that crows follow numbers but still argue about what this means. Your child practises thinking about what we can and cannot know.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     }
   ],

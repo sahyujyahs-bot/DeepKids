@@ -1,766 +1,1110 @@
 {
- "key": "ncert|math|4|14",
- "board": "ncert",
- "subj": "math",
- "level": 4,
- "n": 14,
- "title": "Data Handling",
- "source": "NCERT Maths Mela, Class 4, Chapter 14 (pages 203–208)",
- "summary": "Your child learns to ask a question that has one clear answer, collect answers with tally marks, put them in a table, and read and draw pictographs and bar graphs. They run their own polls and a two-way chess and cricket survey, and ask who was and who was not asked. The big ideas: the question we ask shapes what we find, and a graph can make numbers clearer or can mislead.",
- "goals": [
-  "By the end your child can choose a question that gives one clear answer for each person.",
-  "By the end your child can record answers with tally marks and fill a table of counts that adds to the number of people asked.",
-  "By the end your child can read a pictograph using its key and find the most and least.",
-  "By the end your child can draw a bar graph from a table and read it.",
-  "By the end your child can say whom a survey missed and why that matters."
- ],
- "words": [
-  [
-   "data",
-   "facts or numbers that we collect"
+  "key": "ncert|math|4|14",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 14,
+  "title": "Data Handling",
+  "source": "NCERT Maths Mela, Class 4, Chapter 14 (pages 203–208)",
+  "summary": "The book teaches how to ask a question that gives one clear answer, count answers with tally marks, and show them in a table, a pictograph and a bar graph. Children run their own polls, including a two-way survey of chess and cricket, and think about who was asked and who was missed.",
+  "goals": [
+    "By the end your child can choose a question that gives one clear answer for each person.",
+    "By the end your child can record answers with tally marks and fill a table of counts that adds to the number of people asked.",
+    "By the end your child can read a pictograph using its key and find the most and least.",
+    "By the end your child can draw a bar graph from a table and read it.",
+    "By the end your child can say whom a survey missed and why that matters."
   ],
-  [
-   "survey",
-   "asking many people the same question and recording the answers"
+  "words": [
+    [
+      "data",
+      "facts or numbers that we collect"
+    ],
+    [
+      "survey",
+      "asking many people the same question and recording the answers"
+    ],
+    [
+      "tally marks",
+      "strokes used to count, with the fifth stroke across the first four"
+    ],
+    [
+      "table",
+      "rows and columns that show counts"
+    ],
+    [
+      "pictograph",
+      "a graph that uses pictures, each standing for a number"
+    ],
+    [
+      "key",
+      "the note that says what one picture stands for"
+    ],
+    [
+      "bar graph",
+      "a graph that shows counts as bars of different heights"
+    ],
+    [
+      "most and least",
+      "the biggest and the smallest count"
+    ]
   ],
-  [
-   "tally marks",
-   "strokes used to count, with the fifth stroke across the first four"
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Asking a good question",
+      "goal": "Learn that the way we ask decides what we can count, using Rohan's and Anjali's questions (pages 203 and 204).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "What shall we cook?",
+          "mins": 7,
+          "do": "Ask your family, aloud, 'What would you like for dinner tonight?' and write down each answer. Ask your child 'Can we tell which dish is the favourite? Did everyone give just one answer?' Some will say two or three dishes. Say 'Today we learn how to ask a question so that we can count the answers fairly.'"
+        },
+        {
+          "kind": "read",
+          "title": "Rohan and Anjali (pages 203–204)",
+          "mins": 13,
+          "do": "Open page 203. Two children want to find the most liked subject in their class. Rohan asks 'Which subjects do you like?' and Anjali asks 'Which subject do you like the most?' Ask your child to tick the more suitable question and say why. Good answer: 'With Rohan's question, a child can name three subjects, so we cannot tell which is the favourite. With Anjali's, each child names one.' If your child ticks Rohan's, ask 'How many answers would we get from 45 children? Would it be 45?' (No, more.) Read the part on the page where they record answers using letters: M for Mathematics, L for Languages, T for The World Around Us, A for Arts and P.E. for Physical Education."
+        },
+        {
+          "kind": "exp",
+          "title": "Does the way we ask change the answer?",
+          "mins": 17,
+          "do": "Do Experiment e1. Ask 10 people two different questions about fruit, count the answers, and see what changes.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Words matter",
+          "mins": 8,
+          "do": "Ask 'What other questions could be unclear? 'What do you like?' 'Do you like sports?' How could we make them clearer?' Listen for 'ask for one answer', 'give choices'. Say that a good question has: one clear answer, a list of choices, and a way to count."
+        }
+      ],
+      "need": [
+        "Textbook pages 203–204",
+        "paper and pencil",
+        "10 people to ask (family, neighbours, friends)"
+      ],
+      "pages": "Pages 203–204",
+      "book": "Rohan and Anjali ask two different questions to find the most liked subject, and the child picks the better one.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would you like for dinner tonight?\"",
+          "when": "Ask the whole family aloud and write down each answer.",
+          "why": "Your child sees that people give one, two or three answers, so it is hard to count a favourite fairly.",
+          "good": "\"Some people said more than one dish.\"",
+          "next": "Say: today we learn how to ask so the answers can be counted fairly."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is a better question: 'Which subjects do you like?' or 'Which subject do you like the most?' Why?\"",
+          "why": "Your child learns that a good question gives each person one answer, so the answers can be counted.",
+          "good": "\"With the first, a child can name three subjects. With the second, each child names one.\"",
+          "next": "If they pick the first, ask: if 45 children answer, will we get exactly 45 answers?"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that two different questions on the same topic give different counts."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we make 'What do you like?' or 'Do you like sports?' clearer?\"",
+          "why": "Your child practises making a question that has one clear answer and a list of choices.",
+          "good": "\"Ask for one answer\", or \"give choices to pick from\".",
+          "next": "Say a good question has one clear answer, a list of choices and a way to count."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Both of our fruit questions were fair, but they gave different numbers. Which one is right?\"",
+          "open": true,
+          "why": "Asking who likes a fruit at all counts something different from asking for a first choice. Your child learns that reading data means asking what question was asked.",
+          "good": "\"Neither is wrong. They answer different questions.\"",
+          "next": "Do not give an answer. Let them say which question they would want if they were planning a party."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Tallies and tables",
+      "goal": "Count the 45 answers in the book using tally marks and fill a table (pages 204 and 205).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Count the answers (page 204)",
+          "mins": 15,
+          "do": "Look at the list of 45 answers on page 204: T, A, P.E., A, M, ... Ask your child how they would count how many children chose Mathematics. Show tally marks: draw one stroke for each, and the fifth stroke goes across the four to make a bundle of five. Let your child go through the list once, saying the letter and drawing a stroke under the right heading. By our count of the printed list the numbers are: Mathematics 10, Languages 8, The World Around Us 7, Physical Education 11, Arts 9. Ask 'Do they add up to 45?' (10 + 8 + 7 + 11 + 9 = 45.) If your count differs, count again, and keep the habit of checking totals."
+        },
+        {
+          "kind": "do",
+          "title": "Fill the table (page 205)",
+          "mins": 12,
+          "do": "Fill in the table on page 205 with the counts. Ask 'What is the most common favourite subject? And the least?' (Physical Education with 11, and The World Around Us with 7.) Ask 'How many more children like P.E. than The World Around Us?' (4.) Say that these are the answers for one class only, and in another class the answer could be different."
+        },
+        {
+          "kind": "think",
+          "title": "List or table: which is easier? (page 205)",
+          "mins": 10,
+          "do": "The page shows two ways to display the answers: a long list of letters, and a table with counts. Ask 'Which is easier to understand and why?' Listen for 'the table shows the totals at once'. Ask 'What does the table not show?' (Which child liked what.) Say that choosing how to show data is a choice, and each way hides some things and shows others."
+        },
+        {
+          "kind": "do",
+          "title": "Practise tallies",
+          "mins": 8,
+          "do": "Give your child five numbers and ask for tally marks: 3, 5, 8, 12, 17. Then give tally marks and ask for the number. 17 is three bundles of five and two strokes. Ask 'Why do we bundle in fives?' (Easy to count in fives.) Say we have five fingers on a hand, which is one reason we may have chosen five."
+        }
+      ],
+      "need": [
+        "Textbook pages 204–205",
+        "paper and pencil",
+        "coloured pencils"
+      ],
+      "pages": "Pages 204–205",
+      "book": "The child counts 45 answers with tally marks and fills a table, then compares a list with a table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tally the answers",
+          "mins": 15,
+          "need": "Paper and pencil",
+          "why": "Your child learns to count a long list by making tally marks, one stroke for each answer, and checks that the totals add up.",
+          "steps": [
+            "Look at the list of 45 answers on page 204 together.",
+            "Show tally marks: one stroke for each, and the fifth stroke goes across the four to make a bundle of five.",
+            "Let your child go through the list once, saying each letter and drawing a stroke under the right heading.",
+            "The counts should be Mathematics 10, Languages 8, The World Around Us 7, Physical Education 11, Arts 9.",
+            "Ask: do they add up to 45? (10 + 8 + 7 + 11 + 9 = 45.) If not, count again."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which subject is the favourite? Which is liked least? How many more children like P.E. than The World Around Us?\"",
+          "when": "After filling the table on page 205.",
+          "why": "Your child practises reading a table to find the most, the least and the difference.",
+          "good": "\"P.E. with 11, The World Around Us with 7, and 4 more.\"",
+          "next": "Say these are answers for one class only. Another class could give a different answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tally practice",
+          "mins": 8,
+          "why": "Your child gets quick at turning numbers into tally marks and back again.",
+          "steps": [
+            "Ask your child to draw tally marks for 3, 5, 8, 12 and 17.",
+            "Then draw tally marks yourself and ask them to say the number.",
+            "For 17, they should see three bundles of five and two strokes."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we bundle tally marks in fives?\"",
+          "why": "Your child sees that counting in fives is quicker than counting one by one.",
+          "good": "\"It is easy to count in fives.\"",
+          "next": "Mention that we have five fingers on a hand, which may be one reason people chose five."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which is easier to understand, the long list of letters or the table? What does the table not show?\"",
+          "why": "Your child learns that the way we show data is a choice, and each way shows some things and hides others.",
+          "good": "\"The table shows totals at once, but it does not show which child liked what.\"",
+          "next": "If stuck, ask what the list tells us that the table does not."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Colourful golas",
+      "goal": "Read data about ice golas, collect your own, and build a table (pages 206 and 207).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Golas at the break (page 206)",
+          "mins": 12,
+          "do": "Open page 206. Rohan and Anjali record which golas children eat in the lunch break. Look at the two records on the page (the pictures show the counts). Ask your child to colour the line drawings to match the colours in the records. Questions 1 and 2: which colour was eaten most, which least, and how do you know? Which would Anjali and Rohan have bought? (The one eaten most.) Ask your child to point to the part of the picture that tells the answer."
+        },
+        {
+          "kind": "do",
+          "title": "Boys, girls, and how you know (pages 206–207)",
+          "mins": 8,
+          "do": "Questions 3 to 5 on page 207: which colour did the boys eat most, and which did the girls? Ask your child to look at the part of the record for boys, then the girls. Then question 5: which way of showing the data did you use (the picture counts or the table) and why? If the record is hard to read, ask your child to count and write the numbers in a small table first."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: our own poll",
+          "mins": 15,
+          "do": "Do Activity a1. Ask at least 20 people, in the family, the lane or among friends, which sweet or gola flavour they like best (one answer each), and record the answers with tally marks.",
+          "ref": "a1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: questions, tallies and tables (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1. Read each item aloud and let your child answer. Ask them to explain the table item in their own words.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 206–207",
+        "at least 20 people to ask",
+        "coloured pencils",
+        "paper and pencil"
+      ],
+      "pages": "Pages 206–207",
+      "book": "Rohan and Anjali record which golas children eat at break, and the child reads the records and answers questions about boys and girls.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which gola colour was eaten the most, and which the least? How do you know?\"",
+          "why": "Your child practises reading a record and pointing to the part that gives the answer.",
+          "good": "They point to the longest and shortest record and count.",
+          "next": "Ask: which colour would Rohan and Anjali buy more of? Why?"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which colour did the boys eat most, and which did the girls? Did you use the pictures or a table, and why?\"",
+          "why": "Your child learns to read one group of data at a time and to pick the way of showing it that suits them.",
+          "good": "They look at the boys' record, then the girls', and explain their choice.",
+          "next": "If the record is hard to read, let them count and write the numbers in a small table first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child runs a real poll of 20 people, asking one question with one answer each, and records it with tally marks."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we only asked the people in our own family about golas, would the answer be the same for the whole street?\"",
+          "open": true,
+          "why": "Your child starts to see that who we ask changes what we find, which is the first step to thinking about fair surveys.",
+          "good": "\"Maybe not. Other people may like other flavours.\"",
+          "next": "Do not tell them the answer. Suggest asking someone from another house and compare."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Chess or cricket: two things at once",
+      "goal": "Collect data about two games at once and put it in a table, then see why we ask only some people (page 207).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Ask your people (page 207)",
+          "mins": 15,
+          "do": "Open page 207, 'Chess or Cricket'. Ask at least 20 people (relatives, neighbours, friends or a group class) which of these they play: only chess, only cricket, both, or neither. Write one line for each person: name, girl or boy, answer. Use tally marks in a table with the headings 'Chess but not cricket', 'Cricket but not chess', 'Both' and 'Neither', with columns for girls and boys."
+        },
+        {
+          "kind": "do",
+          "title": "Fill the table and answer (page 207)",
+          "mins": 12,
+          "do": "Count each box and fill the table. Then answer: who plays chess the most (girls or boys)? Who plays cricket the most? How many play both? Ask 'How can we check that we have counted everyone?' (Add all the boxes: the total must equal the number of people we asked.) If it does not match, ask 'Who was missed or counted twice?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Asking a few, not all",
+          "mins": 8,
+          "do": "Ask 'We asked 20 people. Could we ask all the people in the city?' (It would take too long.) Read Voice v2 about Mahalanobis, who showed that asking a carefully chosen part of the people can tell us about all of them. Ask the 'ask' question.",
+          "ref": "v2"
+        },
+        {
+          "kind": "think",
+          "title": "Whom did we miss?",
+          "mins": 10,
+          "do": "Ask 'Who did we not ask? Were they different from the people we asked? Would the answer change?' If everyone you asked was a child in your own family, you may have missed grandparents, people in other places or people who do not play any game. Say that the people we ask change the answer, so we should always say who was asked."
+        }
+      ],
+      "need": [
+        "Textbook page 207",
+        "at least 20 people to ask",
+        "paper and pencil"
+      ],
+      "pages": "Page 207",
+      "book": "The child surveys at least 20 people about chess and cricket, fills a two-way table and answers questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chess or cricket survey",
+          "mins": 15,
+          "need": "Paper, pencil",
+          "why": "Your child collects data about two things at once and sorts each person into one box of a table.",
+          "steps": [
+            "Ask at least 20 people (relatives, neighbours, friends) which they play: only chess, only cricket, both, or neither.",
+            "Write one line for each person: name, girl or boy, answer.",
+            "Make a table with the headings 'Chess but not cricket', 'Cricket but not chess', 'Both' and 'Neither', with columns for girls and boys.",
+            "Make tally marks in the right box for each person."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who plays chess the most, girls or boys? Who plays cricket the most? How many play both?\"",
+          "why": "Your child practises reading a two-way table and comparing two groups.",
+          "good": "They name the group with the larger count and give the numbers.",
+          "next": "If the numbers look odd, ask them to count the boxes again."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we check that we counted everyone?\"",
+          "why": "Your child learns that all the boxes must add up to the number of people asked, and uses this to check their work.",
+          "good": "\"Add all the boxes. The total must match the number of people we asked.\"",
+          "next": "If it does not match, ask: who was missed or counted twice?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We asked 20 people. Could we ask everyone in the city? What if we could only ask a few?\"",
+          "why": "Prasanta Chandra Mahalanobis, a scientist from Kolkata, started the Indian Statistical Institute in 1931 and showed that asking a carefully chosen part of the people can tell us about all of them. He also helped set up the National Sample Survey in 1950, which collects facts about how people in India live and work.",
+          "good": "\"It would take too long, so we ask a few.\"",
+          "next": "Then ask: whom must you make sure to include? Who would be easy to leave out?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who did we not ask? Were they different from the people we asked? Would the answer change?\"",
+          "open": true,
+          "why": "If everyone you asked is in your own family, you may have missed grandparents, people in other places, or people who play no game. Your child learns to say who was asked.",
+          "good": "They name a group that was missed and say why it could change the answer.",
+          "next": "Do not give an answer. Suggest saying clearly who was asked whenever they show data."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Pictographs: the Bal Mela",
+      "goal": "Read and make a picture graph, where a picture stands for one or more people (page 208).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Fruit chaat and sandwiches (page 208)",
+          "mins": 13,
+          "do": "Open page 208. Rohan and Anjali recorded how many people ate fruit chaat and sandwiches on three days of the Bal Mela. The records are pictographs: a row of small pictures for each day. Ask your child 'What does one picture stand for?' (Check the key, if there is one, or the note beside it.) Ask them to read each row by counting the pictures and writing the number. Then do the questions: complete the table of items, on which day were most sandwiches sold, which item sold the most on day 2. Complete the table of total sales by day and circle the best day."
+        },
+        {
+          "kind": "do",
+          "title": "Make your own pictograph",
+          "mins": 14,
+          "do": "Use the counts from your own poll (golas, sweets or games). Draw a row for each choice. Choose a key, say one star stands for 2 people, and draw the stars. Ask 'What if the number is odd?' (Draw half a star.) Ask 'What if one star stood for 5 people? Would the graph be easier or harder to read?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: pictographs and two-way tables (stretch)",
+          "mins": 14,
+          "do": "Do Worksheet 2. Let your child use the numbers in the question text and not guess.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "talk",
+          "title": "Which picture graph is fair?",
+          "mins": 4,
+          "do": "Ask 'If I draw the stars very big for one choice and small for another, is the graph fair?' (No: each star must be the same size, because the size looks like the count.) Say that anyone can make a graph look unfair on purpose, so we read graphs carefully."
+        }
+      ],
+      "need": [
+        "Textbook page 208",
+        "your poll data from days 3 and 4",
+        "paper, pencil, coloured pencils",
+        "a ruler"
+      ],
+      "pages": "Page 208",
+      "book": "Rohan and Anjali record fruit chaat and sandwiches sold on three days of the Bal Mela as pictographs, and the child reads them and completes tables.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does one picture stand for in this pictograph?\"",
+          "why": "Your child learns to read the key first, so they can turn pictures into numbers.",
+          "good": "They point to the key and say how many people one picture stands for.",
+          "next": "Ask them to count each row and write the number, then answer which day sold the most sandwiches."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make your own pictograph",
+          "mins": 14,
+          "need": "Paper, pencil, counts from your own poll",
+          "why": "Your child turns their own counts into a picture graph and picks a key that suits the numbers.",
+          "steps": [
+            "Use the counts from your own poll (golas, sweets or games).",
+            "Draw a row for each choice.",
+            "Choose a key, for example one star stands for 2 people.",
+            "Draw the stars for each row. Draw half a star if a number is odd."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What if one star stood for 5 people instead of 2? Would the graph be easier or harder to read?\"",
+          "why": "Your child sees how the key changes how a graph looks and how exact it can be.",
+          "good": "\"Fewer stars, but harder to show small numbers.\"",
+          "next": "Let them try it on their own poll and see."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If I draw the stars very big for one choice and small for another, is the graph fair?\"",
+          "why": "Your child learns that each picture must be the same size, because a bigger picture looks like a bigger count. Anyone can make a graph look unfair on purpose, so we read graphs carefully.",
+          "good": "\"No. The big stars make it look like more.\"",
+          "next": "Draw one unfair graph together and ask them to spot the trick."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Bar graphs, and a nurse who drew a picture",
+      "goal": "Turn the table of 45 into a bar graph and meet someone who used a picture to change minds (the bar-graph topic of this chapter).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Draw a bar graph",
+          "mins": 15,
+          "do": "On squared paper, draw two lines for the sides: across for the subjects and up for the number of children. Mark 0, 2, 4, ... 12 up the side. Draw a bar for each subject with its height equal to its count: Mathematics 10, Languages 8, The World Around Us 7, Physical Education 11, Arts 9. Ask 'Which bar is tallest? Which is shortest?' Ask 'How is a bar graph like the pictograph? How is it different?' (Both show the same counts; bars show them as heights.)"
+        },
+        {
+          "kind": "think",
+          "title": "Read the bars",
+          "mins": 8,
+          "do": "Ask: 'How many more children chose P.E. than Languages?' (3.) 'How many children chose Languages or Arts?' (17.) 'Is the total 45? Show me.' (Add the five bars.) Ask 'If we started the side numbers at 6 instead of 0, would the graph look different? Would it be fair?' (The bars would look more different than they are, a trick.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: Florence Nightingale",
+          "mins": 9,
+          "do": "Read Voice v1 in your own words. Ask the 'ask' question. Say that a picture of numbers can make people see what a table of numbers does not.",
+          "ref": "v1"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: bees vote",
+          "mins": 13,
+          "do": "Do Activity a2. Play a game where 'scout bees' vote for a new home, and see how scientists think real honeybees decide.",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Squared paper and pencil",
+        "a ruler",
+        "colours",
+        "family members to be scout bees"
+      ],
+      "pages": "Whole chapter",
+      "book": "The bar-graph topic: the child turns a table into a bar graph and reads it.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a bar graph",
+          "mins": 15,
+          "need": "Squared paper, pencil",
+          "why": "Your child turns a table into a bar graph and learns that the height of a bar shows the count.",
+          "steps": [
+            "On squared paper, draw two lines for the sides: across for the subjects and up for the number of children.",
+            "Mark 0, 2, 4 and so on up to 12 up the side.",
+            "Draw a bar for each subject with its height equal to its count: Mathematics 10, Languages 8, The World Around Us 7, Physical Education 11, Arts 9.",
+            "Ask: which bar is tallest? Which is shortest?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is a bar graph like the pictograph, and how is it different?\"",
+          "why": "Your child sees that both show the same counts, but one uses pictures and the other uses heights.",
+          "good": "\"Both show counts. The bars show them as heights.\"",
+          "next": "Ask them which one they find easier to read."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many more children chose P.E. than Languages? How many chose Languages or Arts? Is the total 45? Show me.\"",
+          "why": "Your child practises reading a bar graph and adding bars to check the total.",
+          "good": "\"3 more. 17 children. 45 when we add all five bars.\"",
+          "next": "If unsure, let them point to the bars and add."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we started the numbers on the side at 6 instead of 0, would the graph look different? Would it be fair?\"",
+          "open": true,
+          "why": "Your child learns that the bars would look more different than they really are, which can be used as a trick to mislead.",
+          "good": "\"The bars would look very different, but the counts are the same.\"",
+          "next": "Do not say yes or no. Draw it both ways and let them decide."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a picture of numbers changed people's minds when a table did not? Could a picture also be used to make people believe something false?\"",
+          "open": true,
+          "why": "Florence Nightingale is known as a nurse, but she was also a pioneer of statistics. After the Crimean War she drew army records as a coloured diagram to show that far more soldiers died of disease in dirty hospitals than of wounds. Your child thinks about how a picture can show the truth, and also how it could be used to mislead.",
+          "good": "\"A picture is quick to see.\" and \"A picture can be made to look unfair.\"",
+          "next": "There are two sides to this, so do not give an answer."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child plays scout bees voting for a new home and sees how scientists think real honeybees decide, so that voting and counting are seen in other living beings too."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review, think harder, teach it back",
+      "goal": "Put the chapter together with the challenge worksheet and a final check.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick review",
+          "mins": 8,
+          "do": "Ask aloud: 'What makes a question good for counting? What is a tally? What does a key in a pictograph tell us? What is a bar graph?' Let your child answer without looking."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: bars, bias and questions (challenge)",
+          "mins": 17,
+          "do": "Do Worksheet 3. For the writing items about a fair sample, ask 'Who might we leave out?' and listen. Let your child draw the bar graph on squared paper.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud one at a time. If your child is unsure, let them draw the table or the graph."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you how to collect data on a question of their choice, count it with tallies, put it in a table and draw a graph. Listen for 'one clear question', 'tally', 'total', 'key'. End by asking 'What is one question you would like to find out from people near you?'"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "squared paper",
+        "a ruler",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "A review of the chapter, with a challenge worksheet and a check.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What makes a question good for counting? What is a tally? What does a key in a pictograph tell us? What is a bar graph?\"",
+          "why": "Your child recalls the main ideas of the chapter in their own words, without looking.",
+          "good": "\"One clear answer.\", \"A stroke for each, bundled in fives.\", \"How many each picture stands for.\", \"Bars whose height shows the count.\"",
+          "next": "If unsure, let them draw a table or graph to explain."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "Paper, pencil",
+          "why": "Your child shows they understand by teaching the steps of collecting data to someone else.",
+          "steps": [
+            "Ask your child to pick a question and teach you how to collect data on it.",
+            "They count the answers with tallies, put them in a table and draw a graph.",
+            "Listen for 'one clear question', 'tally', 'total' and 'key'."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is one question you would like to find out from people near you?\"",
+          "open": true,
+          "why": "Your child thinks of a real question from their own life that data could help answer.",
+          "good": "Any question with one clear answer, such as a favourite food or game.",
+          "next": "Offer to help them run the poll this week."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For a fair survey, who might we leave out? Does it matter?\"",
+          "open": true,
+          "why": "Your child practises thinking about whom a survey misses and why that can change the result.",
+          "good": "They name a group, such as older people, people in other places or people who do not play.",
+          "next": "Do not give an answer. Ask how we could include them."
+        }
+      ]
+    }
   ],
-  [
-   "table",
-   "rows and columns that show counts"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Questions, tallies and tables",
+      "day": 3,
+      "sections": [
+        [
+          "A. Asking and counting",
+          [
+            {
+              "t": "mcq",
+              "p": "Which question is best for finding the most liked subject?",
+              "opts": [
+                "Which subjects do you like?",
+                "Which one subject do you like the most?",
+                "Do you like school?",
+                "What is your name?"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Every child answers 'Which one subject do you like the most?' The total number of answers is",
+              "opts": [
+                "the same as the number of children",
+                "twice as many",
+                "always 10",
+                "more than the number of children"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "In the list M, L, M, A, M, L, P.E., M the letter M appears ____ times.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Count each code in the list M, L, M, A, M, L, P.E., M.",
+              "cols": [
+                "Code",
+                "Count"
+              ],
+              "rows": 4,
+              "prefill": [
+                "M",
+                "L",
+                "A",
+                "P.E."
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A tally with four strokes and one stroke across them stands for ____.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Two bundles of five and three more strokes make ____.",
+              "a": [
+                "13"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reading a table",
+          [
+            {
+              "t": "fill",
+              "p": "In a class of 45: P.E. 11, Mathematics 10, Arts 9, Languages 8, The World Around Us 7. Check: 11 + 10 + 9 + 8 + 7 = ____.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which subject is liked the most in that class?",
+              "opts": [
+                "Physical Education",
+                "Mathematics",
+                "Arts",
+                "Languages"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which subject is liked the least?",
+              "opts": [
+                "Languages",
+                "Arts",
+                "The World Around Us",
+                "Mathematics"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "How many more children like P.E. than The World Around Us? ____",
+              "a": [
+                "4"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Pictographs and two-way tables",
+      "day": 5,
+      "sections": [
+        [
+          "A. Pictograph",
+          [
+            {
+              "t": "fill",
+              "p": "Each star stands for 2 children. Mango has 4 stars, so ____ children chose mango.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Banana has 3 stars, so ____ children chose banana.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The stars are: Mango 4, Banana 3, Guava 2, Apple 5. Which fruit is the favourite?",
+              "opts": [
+                "Mango",
+                "Banana",
+                "Guava",
+                "Apple"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "Total children, with each star standing for 2: 8 + 6 + 4 + 10 = ____.",
+              "a": [
+                "28"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many more children chose apple than guava? ____",
+              "a": [
+                "6"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Two-way table",
+          [
+            {
+              "t": "fill",
+              "p": "Among 20 children, 6 play only chess, 8 play only cricket, 4 play both and 2 play neither. Children who play chess (only or both): ____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Children who play cricket (only or both): ____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Check the table: 6 + 8 + 4 + 2 = ____",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many children play at least one of the two games?",
+              "opts": [
+                "12",
+                "18",
+                "14",
+                "20"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Good questions and fair graphs",
+          [
+            {
+              "t": "sort",
+              "p": "Which questions are good for counting?",
+              "items": [
+                "Which one fruit do you like the most?",
+                "Tell me about your day",
+                "Which colour of gola do you like best?",
+                "What do you like?",
+                "How are you?"
+              ],
+              "cats": [
+                "Good for counting",
+                "Not good for counting"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You want to know what everyone in your street likes. Why is it not fair to ask only your friends?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Why do we put a key beside a pictograph?",
+              "opts": [
+                "to tell what one picture stands for",
+                "to lock the graph",
+                "to make it pretty",
+                "to count the pictures twice"
+              ],
+              "a": 0
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Bars, bias and questions",
+      "day": 7,
+      "sections": [
+        [
+          "A. Reading bars",
+          [
+            {
+              "t": "mcq",
+              "p": "A bar graph shows: Mango 12, Banana 9, Guava 6, Apple 15, Papaya 3. Which fruit was chosen the most?",
+              "opts": [
+                "Mango",
+                "Banana",
+                "Apple",
+                "Papaya"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "How many more chose Apple than Mango? ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The total number of children is ____.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Apple has ____ times as many as Papaya.",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "After 5 more children choose Guava, which has more: Guava or Mango?",
+              "opts": [
+                "Guava",
+                "Mango",
+                "They are equal"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Think about the data",
+          [
+            {
+              "t": "write",
+              "p": "Anjali asks 'Which subjects do you like?' and gets 70 answers from 45 children. Why can we not easily tell the most liked subject?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "You want to know the favourite gola colour of everyone in a town of 5000 people. You cannot ask all of them. How could you choose about 50 people so that the answer is fair?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Ten people at a cricket match are asked 'Which sport do you like best?' and most say cricket. Is this a fair way to find the favourite sport of the town?",
+              "opts": [
+                "Yes, always",
+                "No, because they were at a cricket match",
+                "Yes, because 10 is enough"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "In a pictograph, one star stands for 5 children. A row with 7 stars shows ____ children.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a bar graph for: Tea 8, Coffee 5, Milk 10, Juice 2. Label the bars and the numbers on the side."
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "pictograph",
-   "a graph that uses pictures, each standing for a number"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Does the way we ask change the answer?",
+      "day": 1,
+      "question": "If we ask the same people two different questions about fruit, do we get different counts?",
+      "need": [
+        "10 people to ask (family, neighbours, friends)",
+        "paper and pencil",
+        "a table drawn on paper"
+      ],
+      "steps": [
+        "Write two questions. Question 1: 'Which fruits do you like?' Question 2: 'Which one fruit do you like the most?'",
+        "Ask five people Question 1 and five other people Question 2. If you can, ask the same ten people both, one after the other.",
+        "For each question, write down every answer. Make a tally of each fruit.",
+        "Count the total number of answers for each question and compare with the number of people you asked.",
+        "Say which fruit is the 'favourite' from each count. Are they the same?"
+      ],
+      "predict": "Ask: 'Will the two questions give the same number of answers? Will they give the same favourite fruit?'",
+      "observe": "With Question 1 a person can name several fruits, so the total answers may be more than the number of people, and the winner is the fruit named by the most people. With Question 2 each person gives one answer, so the total equals the number of people. The favourite may differ between the two questions.",
+      "why": "The question decides what we can learn from the answers. 'What do you like?' counts how many people like a fruit at all. 'What do you like the most?' counts first choices. Both are fair, but they answer different questions. Reading data means asking what question was asked.",
+      "safety": "",
+      "time": "20 minutes"
+    }
   ],
-  [
-   "key",
-   "the note that says what one picture stands for"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: our own poll",
+      "day": 3,
+      "mins": 15,
+      "need": [
+        "at least 20 people to ask",
+        "paper and pencil",
+        "a table drawn on paper"
+      ],
+      "steps": [
+        "Choose a question with one clear answer, such as 'Which sweet do you like the most: laddoo, jalebi, payasam, halwa or something else?'",
+        "List the choices on paper in a table. Ask each person and make one tally stroke for their answer.",
+        "Ask at least 20 people. Include some older people and some younger people.",
+        "Count each tally and write the number. Check that the numbers add to the number of people you asked.",
+        "Say which choice is the favourite and which is the least liked. Ask 'Would the answer change if I asked only children? Only grown-ups?'"
+      ],
+      "outcome": "A table of counts from your own poll, with the favourite and the least liked, and a note on who was asked."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: bees vote for a new home",
+      "day": 6,
+      "mins": 13,
+      "need": [
+        "5 or more family members to play scout bees",
+        "3 slips of paper marked A, B and C for three possible homes",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Tell your child: when a honeybee colony outgrows its hive, thousands of bees leave with the queen and hang in a cluster on a branch. A few hundred scouts fly off to look for a new home.",
+        "Scouts that find a good place come back and dance on the cluster. A good place gets a longer, livelier dance, and more bees go to see it. In studies led by the biologist Thomas Seeley on honeybees in North America, when about 10 to 15 scouts were at one site at once, the cluster decided to go there.",
+        "Play it: three homes, A, B and C. Each scout secretly chooses a home and tells the others by a 'dance' (a number of claps: more claps for a better home). Others may change their choice if they see a bigger dance.",
+        "Make a tally of how many scouts choose each home after three rounds. When one home has more than half of the scouts, the swarm moves.",
+        "Ask 'Did anyone count out loud? Did the bees need to?' Say that scientists are still studying how the dancers and followers judge.",
+        "Ask 'How is this like our poll? How is it different?' (It is a vote, but the bees follow evidence and can change their minds.)"
+      ],
+      "outcome": "A tally of the scouts' choices over three rounds and the idea that groups can decide by counting without anyone leading."
+    }
   ],
-  [
-   "bar graph",
-   "a graph that shows counts as bars of different heights"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820–1910), England",
+      "idea": "Florence Nightingale is known as a nurse, but she was also a pioneer of statistics. After the Crimean War (1853–1856) she used the army's records to show that far more soldiers died of disease in dirty hospitals than of wounds. To make officials look at it, she drew the numbers as a round, coloured diagram, in which a wedge for each month showed the deaths and its cause.",
+      "then": "Records of deaths had been kept, but few people read tables of numbers. Her diagrams made the point plain to people in power, and the army and government changed hospital rules. In 1858 she was elected the first woman member of the Royal Statistical Society.",
+      "now": "Her ideas about cleanliness in hospitals are accepted, and her way of drawing data is still taught. She did this work with others, including the statistician William Farr, and some of the early figures she used have since been corrected.",
+      "status": "accepted",
+      "ask": "Why do you think a picture of numbers changed people's minds when a table did not? Could a picture also be used to make people believe something false?",
+      "day": 6
+    },
+    {
+      "id": "v2",
+      "who": "Prasanta Chandra Mahalanobis (1893–1972), India",
+      "idea": "Mahalanobis was a Kolkata scientist who founded the Indian Statistical Institute in 1931. He worked on sample surveys: instead of asking every person or measuring every field, ask a carefully chosen part and learn about the whole. After independence he helped set up the National Sample Survey (1950), which collects facts about how people in India live and work.",
+      "then": "Counting every person in a huge country takes years and a lot of money. Sample surveys were a newer idea, and the main difficulty was choosing the sample so that it was fair to everyone.",
+      "now": "Sample surveys are used everywhere, from opinion polls to health and farming studies, and the National Sample Survey continues. Choosing the sample fairly and asking the right question are still the hardest parts.",
+      "status": "accepted",
+      "ask": "If you ask only 20 people instead of the whole town, whom must you make sure to include? Who would be easy to leave out?",
+      "day": 4
+    }
   ],
-  [
-   "most and least",
-   "the biggest and the smallest count"
+  "check": [
+    {
+      "q": "Why is 'Which one subject do you like the most?' better than 'Which subjects do you like?' for finding the favourite?",
+      "a": "Each person gives one answer, so we can count and compare. With several answers per person, the counts do not tell us the favourite."
+    },
+    {
+      "q": "Draw tally marks for 8. How many bundles of five are there?",
+      "a": "One bundle of five and three single strokes; one bundle."
+    },
+    {
+      "q": "Out of 45 children, 11 chose P.E., 10 Mathematics, 9 Arts, 8 Languages and 7 The World Around Us. Which is the favourite? How many chose Languages or Arts?",
+      "a": "P.E. is the favourite; 8 + 9 = 17."
+    },
+    {
+      "q": "What does the key in a pictograph tell us?",
+      "a": "What one picture stands for, such as 1 star is 2 children."
+    },
+    {
+      "q": "In a bar graph, which bar is the tallest and what does that tell us?",
+      "a": "The tallest bar is the choice with the biggest count, the most liked."
+    },
+    {
+      "q": "Why must we say who we asked when we report a survey?",
+      "a": "Different groups of people may answer differently, so the answer depends on who was asked."
+    },
+    {
+      "q": "How do you check that your table is correct?",
+      "a": "Add all the counts: the total must equal the number of people you asked."
+    }
   ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Asking a good question",
-   "goal": "Learn that the way we ask decides what we can count, using Rohan's and Anjali's questions (pages 203 and 204).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "What shall we cook?",
-     "mins": 7,
-     "do": "Ask your family, aloud, 'What would you like for dinner tonight?' and write down each answer. Ask your child 'Can we tell which dish is the favourite? Did everyone give just one answer?' Some will say two or three dishes. Say 'Today we learn how to ask a question so that we can count the answers fairly.'"
-    },
-    {
-     "kind": "read",
-     "title": "Rohan and Anjali (pages 203–204)",
-     "mins": 13,
-     "do": "Open page 203. Two children want to find the most liked subject in their class. Rohan asks 'Which subjects do you like?' and Anjali asks 'Which subject do you like the most?' Ask your child to tick the more suitable question and say why. Good answer: 'With Rohan's question, a child can name three subjects, so we cannot tell which is the favourite. With Anjali's, each child names one.' If your child ticks Rohan's, ask 'How many answers would we get from 45 children? Would it be 45?' (No, more.) Read the part on the page where they record answers using letters: M for Mathematics, L for Languages, T for The World Around Us, A for Arts and P.E. for Physical Education."
-    },
-    {
-     "kind": "exp",
-     "title": "Does the way we ask change the answer?",
-     "mins": 17,
-     "do": "Do Experiment e1. Ask 10 people two different questions about fruit, count the answers, and see what changes.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "Words matter",
-     "mins": 8,
-     "do": "Ask 'What other questions could be unclear? 'What do you like?' 'Do you like sports?' How could we make them clearer?' Listen for 'ask for one answer', 'give choices'. Say that a good question has: one clear answer, a list of choices, and a way to count."
-    }
-   ],
-   "need": [
-    "Textbook pages 203–204",
-    "paper and pencil",
-    "10 people to ask (family, neighbours, friends)"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Tallies and tables",
-   "goal": "Count the 45 answers in the book using tally marks and fill a table (pages 204 and 205).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Count the answers (page 204)",
-     "mins": 15,
-     "do": "Look at the list of 45 answers on page 204: T, A, P.E., A, M, ... Ask your child how they would count how many children chose Mathematics. Show tally marks: draw one stroke for each, and the fifth stroke goes across the four to make a bundle of five. Let your child go through the list once, saying the letter and drawing a stroke under the right heading. By our count of the printed list the numbers are: Mathematics 10, Languages 8, The World Around Us 7, Physical Education 11, Arts 9. Ask 'Do they add up to 45?' (10 + 8 + 7 + 11 + 9 = 45.) If your count differs, count again, and keep the habit of checking totals."
-    },
-    {
-     "kind": "do",
-     "title": "Fill the table (page 205)",
-     "mins": 12,
-     "do": "Fill in the table on page 205 with the counts. Ask 'What is the most common favourite subject? And the least?' (Physical Education with 11, and The World Around Us with 7.) Ask 'How many more children like P.E. than The World Around Us?' (4.) Say that these are the answers for one class only, and in another class the answer could be different."
-    },
-    {
-     "kind": "think",
-     "title": "List or table: which is easier? (page 205)",
-     "mins": 10,
-     "do": "The page shows two ways to display the answers: a long list of letters, and a table with counts. Ask 'Which is easier to understand and why?' Listen for 'the table shows the totals at once'. Ask 'What does the table not show?' (Which child liked what.) Say that choosing how to show data is a choice, and each way hides some things and shows others."
-    },
-    {
-     "kind": "do",
-     "title": "Practise tallies",
-     "mins": 8,
-     "do": "Give your child five numbers and ask for tally marks: 3, 5, 8, 12, 17. Then give tally marks and ask for the number. 17 is three bundles of five and two strokes. Ask 'Why do we bundle in fives?' (Easy to count in fives.) Say we have five fingers on a hand, which is one reason we may have chosen five."
-    }
-   ],
-   "need": [
-    "Textbook pages 204–205",
-    "paper and pencil",
-    "coloured pencils"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Colourful golas",
-   "goal": "Read data about ice golas, collect your own, and build a table (pages 206 and 207).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Golas at the break (page 206)",
-     "mins": 12,
-     "do": "Open page 206. Rohan and Anjali record which golas children eat in the lunch break. Look at the two records on the page (the pictures show the counts). Ask your child to colour the line drawings to match the colours in the records. Questions 1 and 2: which colour was eaten most, which least, and how do you know? Which would Anjali and Rohan have bought? (The one eaten most.) Ask your child to point to the part of the picture that tells the answer."
-    },
-    {
-     "kind": "do",
-     "title": "Boys, girls, and how you know (pages 206–207)",
-     "mins": 8,
-     "do": "Questions 3 to 5 on page 207: which colour did the boys eat most, and which did the girls? Ask your child to look at the part of the record for boys, then the girls. Then question 5: which way of showing the data did you use (the picture counts or the table) and why? If the record is hard to read, ask your child to count and write the numbers in a small table first."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: our own poll",
-     "mins": 15,
-     "do": "Do Activity a1. Ask at least 20 people, in the family, the lane or among friends, which sweet or gola flavour they like best (one answer each), and record the answers with tally marks.",
-     "ref": "a1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: questions, tallies and tables (core)",
-     "mins": 10,
-     "do": "Do Worksheet 1. Read each item aloud and let your child answer. Ask them to explain the table item in their own words.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 206–207",
-    "at least 20 people to ask",
-    "coloured pencils",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Chess or cricket: two things at once",
-   "goal": "Collect data about two games at once and put it in a table, then see why we ask only some people (page 207).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Ask your people (page 207)",
-     "mins": 15,
-     "do": "Open page 207, 'Chess or Cricket'. Ask at least 20 people (relatives, neighbours, friends or a group class) which of these they play: only chess, only cricket, both, or neither. Write one line for each person: name, girl or boy, answer. Use tally marks in a table with the headings 'Chess but not cricket', 'Cricket but not chess', 'Both' and 'Neither', with columns for girls and boys."
-    },
-    {
-     "kind": "do",
-     "title": "Fill the table and answer (page 207)",
-     "mins": 12,
-     "do": "Count each box and fill the table. Then answer: who plays chess the most (girls or boys)? Who plays cricket the most? How many play both? Ask 'How can we check that we have counted everyone?' (Add all the boxes: the total must equal the number of people we asked.) If it does not match, ask 'Who was missed or counted twice?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Asking a few, not all",
-     "mins": 8,
-     "do": "Ask 'We asked 20 people. Could we ask all the people in the city?' (It would take too long.) Read Voice v2 about Mahalanobis, who showed that asking a carefully chosen part of the people can tell us about all of them. Ask the 'ask' question.",
-     "ref": "v2"
-    },
-    {
-     "kind": "think",
-     "title": "Whom did we miss?",
-     "mins": 10,
-     "do": "Ask 'Who did we not ask? Were they different from the people we asked? Would the answer change?' If everyone you asked was a child in your own family, you may have missed grandparents, people in other places or people who do not play any game. Say that the people we ask change the answer, so we should always say who was asked."
-    }
-   ],
-   "need": [
-    "Textbook page 207",
-    "at least 20 people to ask",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Pictographs: the Bal Mela",
-   "goal": "Read and make a picture graph, where a picture stands for one or more people (page 208).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Fruit chaat and sandwiches (page 208)",
-     "mins": 13,
-     "do": "Open page 208. Rohan and Anjali recorded how many people ate fruit chaat and sandwiches on three days of the Bal Mela. The records are pictographs: a row of small pictures for each day. Ask your child 'What does one picture stand for?' (Check the key, if there is one, or the note beside it.) Ask them to read each row by counting the pictures and writing the number. Then do the questions: complete the table of items, on which day were most sandwiches sold, which item sold the most on day 2. Complete the table of total sales by day and circle the best day."
-    },
-    {
-     "kind": "do",
-     "title": "Make your own pictograph",
-     "mins": 14,
-     "do": "Use the counts from your own poll (golas, sweets or games). Draw a row for each choice. Choose a key, say one star stands for 2 people, and draw the stars. Ask 'What if the number is odd?' (Draw half a star.) Ask 'What if one star stood for 5 people? Would the graph be easier or harder to read?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: pictographs and two-way tables (stretch)",
-     "mins": 14,
-     "do": "Do Worksheet 2. Let your child use the numbers in the question text and not guess.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "talk",
-     "title": "Which picture graph is fair?",
-     "mins": 4,
-     "do": "Ask 'If I draw the stars very big for one choice and small for another, is the graph fair?' (No: each star must be the same size, because the size looks like the count.) Say that anyone can make a graph look unfair on purpose, so we read graphs carefully."
-    }
-   ],
-   "need": [
-    "Textbook page 208",
-    "your poll data from days 3 and 4",
-    "paper, pencil, coloured pencils",
-    "a ruler"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Bar graphs, and a nurse who drew a picture",
-   "goal": "Turn the table of 45 into a bar graph and meet someone who used a picture to change minds (the bar-graph topic of this chapter).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Draw a bar graph",
-     "mins": 15,
-     "do": "On squared paper, draw two lines for the sides: across for the subjects and up for the number of children. Mark 0, 2, 4, ... 12 up the side. Draw a bar for each subject with its height equal to its count: Mathematics 10, Languages 8, The World Around Us 7, Physical Education 11, Arts 9. Ask 'Which bar is tallest? Which is shortest?' Ask 'How is a bar graph like the pictograph? How is it different?' (Both show the same counts; bars show them as heights.)"
-    },
-    {
-     "kind": "think",
-     "title": "Read the bars",
-     "mins": 8,
-     "do": "Ask: 'How many more children chose P.E. than Languages?' (3.) 'How many children chose Languages or Arts?' (17.) 'Is the total 45? Show me.' (Add the five bars.) Ask 'If we started the side numbers at 6 instead of 0, would the graph look different? Would it be fair?' (The bars would look more different than they are, a trick.)"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: Florence Nightingale",
-     "mins": 9,
-     "do": "Read Voice v1 in your own words. Ask the 'ask' question. Say that a picture of numbers can make people see what a table of numbers does not.",
-     "ref": "v1"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: bees vote",
-     "mins": 13,
-     "do": "Do Activity a2. Play a game where 'scout bees' vote for a new home, and see how scientists think real honeybees decide.",
-     "ref": "a2"
-    }
-   ],
-   "need": [
-    "Squared paper and pencil",
-    "a ruler",
-    "colours",
-    "family members to be scout bees"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Review, think harder, teach it back",
-   "goal": "Put the chapter together with the challenge worksheet and a final check.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick review",
-     "mins": 8,
-     "do": "Ask aloud: 'What makes a question good for counting? What is a tally? What does a key in a pictograph tell us? What is a bar graph?' Let your child answer without looking."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: bars, bias and questions (challenge)",
-     "mins": 17,
-     "do": "Do Worksheet 3. For the writing items about a fair sample, ask 'Who might we leave out?' and listen. Let your child draw the bar graph on squared paper.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud one at a time. If your child is unsure, let them draw the table or the graph."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach you how to collect data on a question of their choice, count it with tallies, put it in a table and draw a graph. Listen for 'one clear question', 'tally', 'total', 'key'. End by asking 'What is one question you would like to find out from people near you?'"
-    }
-   ],
-   "need": [
-    "Worksheet 3",
-    "squared paper",
-    "a ruler",
-    "paper and pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Questions, tallies and tables",
-   "day": 3,
-   "sections": [
-    [
-     "A. Asking and counting",
-     [
-      {
-       "t": "mcq",
-       "p": "Which question is best for finding the most liked subject?",
-       "opts": [
-        "Which subjects do you like?",
-        "Which one subject do you like the most?",
-        "Do you like school?",
-        "What is your name?"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Every child answers 'Which one subject do you like the most?' The total number of answers is",
-       "opts": [
-        "the same as the number of children",
-        "twice as many",
-        "always 10",
-        "more than the number of children"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "In the list M, L, M, A, M, L, P.E., M the letter M appears ____ times.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "table",
-       "p": "Count each code in the list M, L, M, A, M, L, P.E., M.",
-       "cols": [
-        "Code",
-        "Count"
-       ],
-       "rows": 4,
-       "prefill": [
-        "M",
-        "L",
-        "A",
-        "P.E."
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A tally with four strokes and one stroke across them stands for ____.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Two bundles of five and three more strokes make ____.",
-       "a": [
-        "13"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Reading a table",
-     [
-      {
-       "t": "fill",
-       "p": "In a class of 45: P.E. 11, Mathematics 10, Arts 9, Languages 8, The World Around Us 7. Check: 11 + 10 + 9 + 8 + 7 = ____.",
-       "a": [
-        "45"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which subject is liked the most in that class?",
-       "opts": [
-        "Physical Education",
-        "Mathematics",
-        "Arts",
-        "Languages"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which subject is liked the least?",
-       "opts": [
-        "Languages",
-        "Arts",
-        "The World Around Us",
-        "Mathematics"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "How many more children like P.E. than The World Around Us? ____",
-       "a": [
-        "4"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Pictographs and two-way tables",
-   "day": 5,
-   "sections": [
-    [
-     "A. Pictograph",
-     [
-      {
-       "t": "fill",
-       "p": "Each star stands for 2 children. Mango has 4 stars, so ____ children chose mango.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Banana has 3 stars, so ____ children chose banana.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "The stars are: Mango 4, Banana 3, Guava 2, Apple 5. Which fruit is the favourite?",
-       "opts": [
-        "Mango",
-        "Banana",
-        "Guava",
-        "Apple"
-       ],
-       "a": 3
-      },
-      {
-       "t": "fill",
-       "p": "Total children, with each star standing for 2: 8 + 6 + 4 + 10 = ____.",
-       "a": [
-        "28"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many more children chose apple than guava? ____",
-       "a": [
-        "6"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Two-way table",
-     [
-      {
-       "t": "fill",
-       "p": "Among 20 children, 6 play only chess, 8 play only cricket, 4 play both and 2 play neither. Children who play chess (only or both): ____",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Children who play cricket (only or both): ____",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Check the table: 6 + 8 + 4 + 2 = ____",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "How many children play at least one of the two games?",
-       "opts": [
-        "12",
-        "18",
-        "14",
-        "20"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "C. Good questions and fair graphs",
-     [
-      {
-       "t": "sort",
-       "p": "Which questions are good for counting?",
-       "items": [
-        "Which one fruit do you like the most?",
-        "Tell me about your day",
-        "Which colour of gola do you like best?",
-        "What do you like?",
-        "How are you?"
-       ],
-       "cats": [
-        "Good for counting",
-        "Not good for counting"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "You want to know what everyone in your street likes. Why is it not fair to ask only your friends?",
-       "lines": 3
-      },
-      {
-       "t": "mcq",
-       "p": "Why do we put a key beside a pictograph?",
-       "opts": [
-        "to tell what one picture stands for",
-        "to lock the graph",
-        "to make it pretty",
-        "to count the pictures twice"
-       ],
-       "a": 0
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Bars, bias and questions",
-   "day": 7,
-   "sections": [
-    [
-     "A. Reading bars",
-     [
-      {
-       "t": "mcq",
-       "p": "A bar graph shows: Mango 12, Banana 9, Guava 6, Apple 15, Papaya 3. Which fruit was chosen the most?",
-       "opts": [
-        "Mango",
-        "Banana",
-        "Apple",
-        "Papaya"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "How many more chose Apple than Mango? ____",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The total number of children is ____.",
-       "a": [
-        "45"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Apple has ____ times as many as Papaya.",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "After 5 more children choose Guava, which has more: Guava or Mango?",
-       "opts": [
-        "Guava",
-        "Mango",
-        "They are equal"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Think about the data",
-     [
-      {
-       "t": "write",
-       "p": "Anjali asks 'Which subjects do you like?' and gets 70 answers from 45 children. Why can we not easily tell the most liked subject?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "You want to know the favourite gola colour of everyone in a town of 5000 people. You cannot ask all of them. How could you choose about 50 people so that the answer is fair?",
-       "lines": 4
-      },
-      {
-       "t": "mcq",
-       "p": "Ten people at a cricket match are asked 'Which sport do you like best?' and most say cricket. Is this a fair way to find the favourite sport of the town?",
-       "opts": [
-        "Yes, always",
-        "No, because they were at a cricket match",
-        "Yes, because 10 is enough"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "In a pictograph, one star stands for 5 children. A row with 7 stars shows ____ children.",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "draw",
-       "p": "Draw a bar graph for: Tea 8, Coffee 5, Milk 10, Juice 2. Label the bars and the numbers on the side."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Does the way we ask change the answer?",
-   "day": 1,
-   "question": "If we ask the same people two different questions about fruit, do we get different counts?",
-   "need": [
-    "10 people to ask (family, neighbours, friends)",
-    "paper and pencil",
-    "a table drawn on paper"
-   ],
-   "steps": [
-    "Write two questions. Question 1: 'Which fruits do you like?' Question 2: 'Which one fruit do you like the most?'",
-    "Ask five people Question 1 and five other people Question 2. If you can, ask the same ten people both, one after the other.",
-    "For each question, write down every answer. Make a tally of each fruit.",
-    "Count the total number of answers for each question and compare with the number of people you asked.",
-    "Say which fruit is the 'favourite' from each count. Are they the same?"
-   ],
-   "predict": "Ask: 'Will the two questions give the same number of answers? Will they give the same favourite fruit?'",
-   "observe": "With Question 1 a person can name several fruits, so the total answers may be more than the number of people, and the winner is the fruit named by the most people. With Question 2 each person gives one answer, so the total equals the number of people. The favourite may differ between the two questions.",
-   "why": "The question decides what we can learn from the answers. 'What do you like?' counts how many people like a fruit at all. 'What do you like the most?' counts first choices. Both are fair, but they answer different questions. Reading data means asking what question was asked.",
-   "safety": "",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: our own poll",
-   "day": 3,
-   "mins": 15,
-   "need": [
-    "at least 20 people to ask",
-    "paper and pencil",
-    "a table drawn on paper"
-   ],
-   "steps": [
-    "Choose a question with one clear answer, such as 'Which sweet do you like the most: laddoo, jalebi, payasam, halwa or something else?'",
-    "List the choices on paper in a table. Ask each person and make one tally stroke for their answer.",
-    "Ask at least 20 people. Include some older people and some younger people.",
-    "Count each tally and write the number. Check that the numbers add to the number of people you asked.",
-    "Say which choice is the favourite and which is the least liked. Ask 'Would the answer change if I asked only children? Only grown-ups?'"
-   ],
-   "outcome": "A table of counts from your own poll, with the favourite and the least liked, and a note on who was asked."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: bees vote for a new home",
-   "day": 6,
-   "mins": 13,
-   "need": [
-    "5 or more family members to play scout bees",
-    "3 slips of paper marked A, B and C for three possible homes",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Tell your child: when a honeybee colony outgrows its hive, thousands of bees leave with the queen and hang in a cluster on a branch. A few hundred scouts fly off to look for a new home.",
-    "Scouts that find a good place come back and dance on the cluster. A good place gets a longer, livelier dance, and more bees go to see it. In studies led by the biologist Thomas Seeley on honeybees in North America, when about 10 to 15 scouts were at one site at once, the cluster decided to go there.",
-    "Play it: three homes, A, B and C. Each scout secretly chooses a home and tells the others by a 'dance' (a number of claps: more claps for a better home). Others may change their choice if they see a bigger dance.",
-    "Make a tally of how many scouts choose each home after three rounds. When one home has more than half of the scouts, the swarm moves.",
-    "Ask 'Did anyone count out loud? Did the bees need to?' Say that scientists are still studying how the dancers and followers judge.",
-    "Ask 'How is this like our poll? How is it different?' (It is a vote, but the bees follow evidence and can change their minds.)"
-   ],
-   "outcome": "A tally of the scouts' choices over three rounds and the idea that groups can decide by counting without anyone leading."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Florence Nightingale (1820–1910), England",
-   "idea": "Florence Nightingale is known as a nurse, but she was also a pioneer of statistics. After the Crimean War (1853–1856) she used the army's records to show that far more soldiers died of disease in dirty hospitals than of wounds. To make officials look at it, she drew the numbers as a round, coloured diagram, in which a wedge for each month showed the deaths and its cause.",
-   "then": "Records of deaths had been kept, but few people read tables of numbers. Her diagrams made the point plain to people in power, and the army and government changed hospital rules. In 1858 she was elected the first woman member of the Royal Statistical Society.",
-   "now": "Her ideas about cleanliness in hospitals are accepted, and her way of drawing data is still taught. She did this work with others, including the statistician William Farr, and some of the early figures she used have since been corrected.",
-   "status": "accepted",
-   "ask": "Why do you think a picture of numbers changed people's minds when a table did not? Could a picture also be used to make people believe something false?",
-   "day": 6
-  },
-  {
-   "id": "v2",
-   "who": "Prasanta Chandra Mahalanobis (1893–1972), India",
-   "idea": "Mahalanobis was a Kolkata scientist who founded the Indian Statistical Institute in 1931. He worked on sample surveys: instead of asking every person or measuring every field, ask a carefully chosen part and learn about the whole. After independence he helped set up the National Sample Survey (1950), which collects facts about how people in India live and work.",
-   "then": "Counting every person in a huge country takes years and a lot of money. Sample surveys were a newer idea, and the main difficulty was choosing the sample so that it was fair to everyone.",
-   "now": "Sample surveys are used everywhere, from opinion polls to health and farming studies, and the National Sample Survey continues. Choosing the sample fairly and asking the right question are still the hardest parts.",
-   "status": "accepted",
-   "ask": "If you ask only 20 people instead of the whole town, whom must you make sure to include? Who would be easy to leave out?",
-   "day": 4
-  }
- ],
- "check": [
-  {
-   "q": "Why is 'Which one subject do you like the most?' better than 'Which subjects do you like?' for finding the favourite?",
-   "a": "Each person gives one answer, so we can count and compare. With several answers per person, the counts do not tell us the favourite."
-  },
-  {
-   "q": "Draw tally marks for 8. How many bundles of five are there?",
-   "a": "One bundle of five and three single strokes; one bundle."
-  },
-  {
-   "q": "Out of 45 children, 11 chose P.E., 10 Mathematics, 9 Arts, 8 Languages and 7 The World Around Us. Which is the favourite? How many chose Languages or Arts?",
-   "a": "P.E. is the favourite; 8 + 9 = 17."
-  },
-  {
-   "q": "What does the key in a pictograph tell us?",
-   "a": "What one picture stands for, such as 1 star is 2 children."
-  },
-  {
-   "q": "In a bar graph, which bar is the tallest and what does that tell us?",
-   "a": "The tallest bar is the choice with the biggest count, the most liked."
-  },
-  {
-   "q": "Why must we say who we asked when we report a survey?",
-   "a": "Different groups of people may answer differently, so the answer depends on who was asked."
-  },
-  {
-   "q": "How do you check that your table is correct?",
-   "a": "Add all the counts: the total must equal the number of people you asked."
-  }
- ]
 }

@@ -1,851 +1,1301 @@
 {
- "key": "ncert|math|3|3",
- "board": "ncert",
- "subj": "math",
- "level": 3,
- "n": 3,
- "title": "Double Century",
- "source": "NCERT Maths Mela, Class 3, Chapter 3 (pages 16-28)",
- "summary": "Your child hears how people began to count and how the ten symbols, including 0, let us write any number. They estimate and count, fill a snakes-and-ladders board to 100, make 100 in many ways with bundles of ten and on the number line, and then count on, read and write numbers from 101 to 200 using hundreds, tens and ones. The big ideas: a place tells a digit what it is worth, zero holds an empty place, and groups of ten are a choice that people made.",
- "goals": [
-  "By the end your child can estimate how many, then count in groups of ten.",
-  "By the end your child can fill the numbers from 1 to 100 on a board and say one more and one less.",
-  "By the end your child can find pairs of numbers that make 100, with sticks and on a number line.",
-  "By the end your child can read and write numbers from 101 to 200 in words and digits.",
-  "By the end your child can show a number with a bundle of 100, bundles of ten and loose sticks.",
-  "By the end your child can say what a zero does and that groups of ten are a choice."
- ],
- "words": [
-  [
-   "estimate",
-   "a good guess of how many, made before counting"
+  "key": "ncert|math|3|3",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 3,
+  "title": "Double Century",
+  "source": "NCERT Maths Mela, Class 3, Chapter 3 (pages 16-28)",
+  "summary": "The book tells how people began to count and how ten symbols, including 0, can write any number. Children estimate and count, fill a snakes-and-ladders board to 100, make 100 in many ways with bundles of ten and on a number line, then read, write and count from 101 to 200 using hundreds, tens and ones.",
+  "goals": [
+    "By the end your child can estimate how many, then count in groups of ten.",
+    "By the end your child can fill the numbers from 1 to 100 on a board and say one more and one less.",
+    "By the end your child can find pairs of numbers that make 100, with sticks and on a number line.",
+    "By the end your child can read and write numbers from 101 to 200 in words and digits.",
+    "By the end your child can show a number with a bundle of 100, bundles of ten and loose sticks.",
+    "By the end your child can say what a zero does and that groups of ten are a choice."
   ],
-  [
-   "hundred",
-   "ten bundles of ten; one more than 99"
+  "words": [
+    [
+      "estimate",
+      "a good guess of how many, made before counting"
+    ],
+    [
+      "hundred",
+      "ten bundles of ten; one more than 99"
+    ],
+    [
+      "bundle",
+      "ten sticks tied together"
+    ],
+    [
+      "ones, tens, hundreds",
+      "the places in a number; each place is worth ten times the one to its right"
+    ],
+    [
+      "zero",
+      "the symbol that holds an empty place, and the number for none"
+    ],
+    [
+      "number line",
+      "a line with numbers in order, where we show jumps"
+    ],
+    [
+      "one more, one less",
+      "the next number after, and the number before"
+    ],
+    [
+      "century",
+      "a hundred; 100 runs in cricket"
+    ],
+    [
+      "number name",
+      "the words for a number, such as one hundred twenty-three"
+    ]
   ],
-  [
-   "bundle",
-   "ten sticks tied together"
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "How many? Guess first",
+      "goal": "Read the story of our numbers (page 16), estimate and count, and meet the ten symbols.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess the steps",
+          "mins": 8,
+          "do": "Ask your child 'How many steps from our gate to the front door? Guess, and do not count yet.' Write the guess. Then walk it and count. Ask 'How close were you? Was it more or less?' Say 'Guessing a number before you count is called estimating. A good guess is close, not exact. We will do a lot of it in this chapter.'"
+        },
+        {
+          "kind": "read",
+          "title": "The story of our numbers (page 16)",
+          "mins": 10,
+          "do": "Read the box 'The Story of Our Numbers' on page 16 aloud. Ask 'Why did people make marks on cave walls and tree bark?' (To keep records of their things.) Ask 'What groups did people use?' (5, 10, 20 and 60.) Read the part about ten symbols and ask 'Which symbol is the odd one, the one that stands for nothing?' (0.) Say what the book says: Indian mathematicians worked out a way to write any number with only ten symbols, including 0. Add: other peoples also had clever number systems, such as the Babylonians who counted in 60s and the Maya who counted in 20s."
+        },
+        {
+          "kind": "do",
+          "title": "Estimate and count (page 16)",
+          "mins": 14,
+          "do": "Do question 1 on page 16. Look at the picture of oranges, bangles, laddoos, barfi, bindis and bananas. For each, your child writes an estimate first. Then they count each one properly: ring groups of ten with a pencil and count in tens. Ask 'Which estimate was closest? Which was furthest?' If they find it hard to count in tens, count the first ten together, ring it, and let them do the next."
+        },
+        {
+          "kind": "talk",
+          "title": "Why only ten symbols?",
+          "mins": 8,
+          "do": "Ask 'We use 0 1 2 3 4 5 6 7 8 9 and nothing else, yet we can write a lakh or a crore. How is that possible?' Listen. Good answer: the place a symbol stands in tells us how much it is worth; the 5 in 50 is not the same as the 5 in 5. Ask 'What if we had only used marks, like the herders? How would we write 100?' (100 marks, very long.) Say 'Zero lets us keep the places.'"
+        }
+      ],
+      "need": [
+        "Textbook page 16",
+        "pencil and paper"
+      ],
+      "pages": "Pages 16-17",
+      "book": "The book tells the story of our numbers and asks the child to estimate and count in groups of ten.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess the steps",
+          "mins": 8,
+          "why": "Your child learns that estimating means a close guess before counting, and checks how close they were.",
+          "steps": [
+            "Ask \"How many steps from our gate to the front door? Guess, and do not count yet.\"",
+            "Write the guess down.",
+            "Walk it and count the steps.",
+            "Ask \"How close were you? Was it more or less?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate, then count in tens",
+          "mins": 14,
+          "need": "Pencil and the picture of oranges, bangles, laddoos and bananas",
+          "why": "Your child practises guessing first and then counting quickly by ringing groups of ten.",
+          "steps": [
+            "For each group of things in the picture, your child writes a guess.",
+            "Then they ring groups of ten with a pencil and count in tens.",
+            "Ask \"Which guess was closest? Which was furthest?\"",
+            "If it is hard, ring the first ten together and let them do the next."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We use only 0 1 2 3 4 5 6 7 8 9, yet we can write a lakh or a crore. How is that possible?\"",
+          "why": "Your child begins to see that a digit is worth what its place says, so ten symbols are enough for every number.",
+          "good": "\"The place tells how much it is worth\", or \"the 5 in 50 is not the 5 in 5\".",
+          "next": "Listen first. Do not explain the answer straight away."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If people had only made marks like the herders, how would we write 100?\"",
+          "why": "Your child sees how long and hard it is to write big numbers with marks alone, and why zero holding a place is such a clever idea.",
+          "good": "\"100 marks, very long.\"",
+          "next": "Say that zero lets us keep the places."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did people make marks on cave walls and tree bark? What groups of things did they count in?\"",
+          "why": "Your child learns that counting began as keeping records, and that people used groups of 5, 10, 20 and 60 in different places.",
+          "good": "\"To remember how many they had.\"",
+          "next": "Tell them the Babylonians counted in 60s and the Maya in 20s. Many peoples found clever ways to count."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which symbol is the odd one, the one that stands for nothing?\"",
+          "why": "Your child notices that 0 is special: Indian mathematicians worked out how to write any number with ten symbols including 0.",
+          "good": "\"0.\"",
+          "next": "Say that people in India wrote numbers this way by about 500 CE, and the names of those who first worked it out were not recorded."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Numbers to 100 on a board",
+      "goal": "Fill the 1-100 board (page 17), play snakes and ladders, and hear about one of the oldest zeros.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fill the missing numbers (page 17)",
+          "mins": 12,
+          "do": "Open page 17 and look at the snakes and ladders board. Your child fills in the missing numbers. Do not tell them the pattern. Ask 'How do you know what goes here?' Listen for 'it is one more than the one before' and 'it is 10 more than the one below'. Notice that the board goes in a zigzag from 1 up to 100; ask 'Which way does the 11 row go? and the 21 row?' (The rows go in alternate directions.)"
+        },
+        {
+          "kind": "game",
+          "title": "Play snakes and ladders (page 17)",
+          "mins": 12,
+          "do": "Do Activity a1. Play the game on the board with a dice and two counters. After each throw, say aloud the number you land on. At each snake or ladder, say what you started at and where you finished. Ask 'Is the top of the ladder more or less than the bottom? How many more?' (Count on the board.)",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Questions on the board (page 17)",
+          "mins": 8,
+          "do": "Answer questions 1 to 4 on page 17: where does the ladder from 13 take you, where does the snake at 25 take you, which dice number from 96 reaches the snake's mouth, and show the number at the longest snake's tail with bundles and loose sticks (tens and ones). Draw bundles as vertical lines and loose sticks as small marks."
+        },
+        {
+          "kind": "talk",
+          "title": "The dot that means nothing",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Ask the ask-question at the end. Say that there is a place in the manuscript where a dot holds an empty place, as 0 does in 100.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook page 17",
+        "a dice and 2 counters",
+        "pencil"
+      ],
+      "pages": "Page 17",
+      "book": "The book gives a snakes-and-ladders board with missing numbers to fill and questions about snakes and ladders.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the missing numbers on the board",
+          "mins": 12,
+          "why": "Your child finds the pattern of numbers from 1 to 100 and says how they know what comes next.",
+          "steps": [
+            "Your child fills in the missing numbers. Do not tell them the pattern.",
+            "Ask \"How do you know what goes here?\" Listen for \"one more than the one before\" and \"10 more than the one below\".",
+            "Ask \"Which way does the 11 row go? And the 21 row?\" The rows go in alternate directions."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child practises reading numbers and counting on or back to find how far a ladder or snake takes you."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Questions on the board",
+          "mins": 8,
+          "why": "Your child uses the board to find where ladders and snakes lead and to show a number with tens and ones.",
+          "steps": [
+            "Where does the ladder from 13 take you?",
+            "Where does the snake at 25 take you?",
+            "Which dice number from 96 reaches the snake's mouth?",
+            "Show the number at the longest snake's tail with bundles and loose sticks. Draw bundles as lines and loose sticks as small marks."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a dot that holds an empty place the same idea as zero? What would you write in 100 if you had no dot?\"",
+          "why": "An old birch-bark manuscript found in 1881 near Peshawar uses a dot to hold an empty place, like the zero in 100. Some say a dot that holds a place and zero as a number you can add and subtract are the same idea, others say the second is new. Your child thinks about this.",
+          "open": true,
+          "next": "Do not give an answer. Say the question is still discussed."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "One more makes a hundred",
+      "goal": "Count to 100 with the Talking Pot (page 18), make bundles of ten, and meet a parrot that said how many.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Talking Pot (page 18)",
+          "mins": 10,
+          "do": "Open page 18. Play the Talking Pot game: you say a number, your child says the next (42, 43; 39, 40; 63, 64). Then swap: your child says a number and you say the next. Go to 99. Ask 'What does the Pot say after 99?' (100.) Ask 'What is 100? Ten bundles of ten.' Read the cricket line: 'Oh, he scored a century. That is 100 runs.'"
+        },
+        {
+          "kind": "act",
+          "title": "Bundles of ten (page 18)",
+          "mins": 14,
+          "do": "Do Activity a2. Your child puts 10 sticks (toothpicks, ice-cream sticks or coconut-leaf broom sticks, called eerkkuchi in Tamil) into one bundle with a rubber band. Make 10 bundles. Say 'This bundle of ten bundles is a hundred.' Pick up 4 bundles and 3 loose sticks. Ask 'How many sticks in all?' (43.) Do three or four more with different numbers.",
+          "ref": "a2"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: Alex the parrot",
+          "mins": 10,
+          "do": "Do Activity a4. Tell your child about Alex, a grey parrot who lived with Dr Irene Pepperberg. Alex learned to say how many objects there were, up to six. Then play 'How many?' with a plate of objects.",
+          "ref": "a4"
+        },
+        {
+          "kind": "talk",
+          "title": "A century in cricket",
+          "mins": 6,
+          "do": "Ask 'Why do we say a century? Where else do you see 100?' (100 paise in a rupee; century of years.) Say 'It is a round number. The word comes from the same root as centimetre: centum, Latin for 100.' Ask 'How many sticks would you need for 2 centuries?' (200, two bundles of 100.)"
+        }
+      ],
+      "need": [
+        "Textbook page 18",
+        "100 toothpicks, ice-cream sticks or coconut-leaf broom sticks",
+        "rubber bands",
+        "a plate of small objects"
+      ],
+      "prep": [
+        {
+          "task": "Collect 100 sticks and a few rubber bands",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 18",
+      "book": "The book plays the Talking Pot game to 100 and shows bundles of ten.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Talking Pot",
+          "mins": 10,
+          "why": "Your child says the next number fluently and sees that 100 comes after 99.",
+          "steps": [
+            "You say a number and your child says the next: 42, 43; 39, 40; 63, 64.",
+            "Swap: your child says a number and you say the next.",
+            "Go on to 99. Ask \"What does the Pot say after 99?\"",
+            "Ask \"What is 100? Ten bundles of ten.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child holds a hundred in their hands as ten bundles of ten, so tens and ones mean something real."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child learns that other beings, such as Alex the grey parrot, can also tell how many, so counting is not only for people."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we say a century in cricket? Where else do you see 100?\"",
+          "why": "Your child connects 100 to real life: 100 runs, 100 paise in a rupee, a century of years.",
+          "good": "\"100 paise in a rupee.\"",
+          "next": "Say the word comes from the Latin word for 100, the same root as in centimetre."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many sticks would you need for 2 centuries?\"",
+          "why": "Your child extends a hundred to two hundreds.",
+          "good": "\"200, two bundles of 100.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tie ten sticks into a bundle. Is that one thing or ten things?\"",
+          "why": "Your child sees that both are true: one bundle and ten sticks. This is the idea behind tens and ones.",
+          "good": "\"One bundle, and also ten sticks.\"",
+          "next": "Ask \"How many bundles?\" and then \"How many sticks?\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Ways to make 100",
+      "goal": "Find pairs that make 100 and do an experiment on how many are 100 (pages 19-20).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Making 100 (page 19)",
+          "mins": 10,
+          "do": "Open page 19. Look at the first table: 70 and 30 makes 100. Your child fills in the other two lines with pairs of their own. Use the bundles and the ginladi, the bead string in the book. If you have no ginladi, use your bundles of ten: put out 7 bundles, then add 3 bundles. Ask 'If I take 30 away from 100, what is left?' (70.)"
+        },
+        {
+          "kind": "do",
+          "title": "Jump to 100 on the number line (page 19)",
+          "mins": 8,
+          "do": "Read how Bholu made 100 by jumping to 65 and then 35 more. Your child draws the two jumps on the first number line, then makes 100 in two other ways on the second line, for example 40 then 60, or 25, then 25, then 50. Ask 'Does each way end at 100?' Say 'Different jumps, the same place.'"
+        },
+        {
+          "kind": "do",
+          "title": "Flower petals add up to 100 (page 20)",
+          "mins": 6,
+          "do": "Do the flower petal task on page 20. In each petal, two numbers must add to 100; some are given, and your child writes the missing one. Ask 'How can you check?' (Add the two: they should make 100.) If stuck, make the bigger number out of bundles and see what is left."
+        },
+        {
+          "kind": "exp",
+          "title": "How many are 100?",
+          "mins": 16,
+          "do": "Do Experiment e1 (page 20, 'How many are 100?'). Estimate the number of matchsticks in a box, then count. Do the same with a handful of seeds. Then work out how many boxes or handfuls would make about 100.",
+          "ref": "e1"
+        }
+      ],
+      "need": [
+        "Textbook pages 19-20",
+        "bundles of ten sticks",
+        "a box of toothpicks or matchsticks (do not strike any matches)",
+        "a bowl of dry beans or chickpeas",
+        "pencil and paper"
+      ],
+      "pages": "Pages 19-20",
+      "book": "The book asks the child to make 100 from pairs, jump to 100 on number lines, fill flower petals and count how many are in a handful.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Making 100",
+          "mins": 10,
+          "need": "Bundles of ten sticks",
+          "why": "Your child learns pairs of numbers that make 100 by putting out bundles.",
+          "steps": [
+            "Look at the first table: 70 and 30 makes 100.",
+            "Your child fills in the other two lines with pairs of their own.",
+            "Use 7 bundles and add 3 bundles if there is no bead string.",
+            "Ask \"If I take 30 away from 100, what is left?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jump to 100 on the number line",
+          "mins": 8,
+          "why": "Your child sees that different jumps can end at the same place, 100.",
+          "steps": [
+            "Read how Bholu jumped to 65 and then 35 more.",
+            "Your child draws the two jumps on the first number line.",
+            "On the second line they make 100 in two other ways, for example 40 then 60, or 25, 25, then 50.",
+            "Ask \"Does each way end at 100?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Flower petals that add to 100",
+          "mins": 6,
+          "why": "Your child finds the missing number in each pair and checks it by adding.",
+          "steps": [
+            "In each petal, two numbers must add to 100; some are given.",
+            "Your child writes the missing one.",
+            "Ask \"How can you check?\" They add the two to see if they make 100.",
+            "If stuck, make the bigger number with bundles and see what is left."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child practises estimating real things and learns that the answer depends on the size of the hand."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did almost all peoples choose ten for their bundle?\"",
+          "why": "Ten fingers is the best guess, but this happened before anyone wrote things down, so nobody can check. Some peoples chose twenty or other sizes. Your child learns that some questions have no sure answer.",
+          "open": true,
+          "next": "Do not give an answer. Ask them what they think."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Past a hundred (pages 21-23)",
+      "goal": "Say and write numbers from 101 to 150, with bundles and loose sticks.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "One hundred and one (page 21)",
+          "mins": 10,
+          "do": "Open page 21. Read the table together: 100 and 1 makes one hundred one, 100 and 2 makes one hundred two. Your child fills in the missing words and numbers. Say each one aloud. Ask 'Where does the 'and' go in our way of saying it?' Note: in everyday speech in India, people say 'one hundred and one'. Then fill in the number line 100 to 110."
+        },
+        {
+          "kind": "act",
+          "title": "Bundles and loose sticks: 123 (page 22)",
+          "mins": 12,
+          "do": "Do the table on page 22. First make 123 with your sticks: 1 bundle of 100, 2 bundles of 10 and 3 loose sticks. Say 'The 1 is hundreds, the 2 is tens, the 3 is ones.' Then your child fills in the other rows, making each number with sticks if needed. Ask 'What do you notice in all the numbers?' (They all start with a 1 in the hundreds place.)"
+        },
+        {
+          "kind": "do",
+          "title": "Match the numbers (page 23)",
+          "mins": 8,
+          "do": "Match 101, 116, 110, 100 and 140 with their bundles and loose sticks on page 23. Then play with the Pot again: 127 (128), 109 (110), 134, 105, 100. Ask 'What does the Pot always do?' (Says one more.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1. Let your child make the numbers with sticks before answering.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 21-23",
+        "bundles of ten sticks and loose sticks",
+        "pencil"
+      ],
+      "pages": "Pages 21-23",
+      "book": "The book says and writes numbers from 101 to 150 with bundles and loose sticks.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One hundred and one",
+          "mins": 10,
+          "why": "Your child reads and writes 101 onwards in words and digits.",
+          "steps": [
+            "Read the table together: 100 and 1 makes one hundred one, 100 and 2 makes one hundred two.",
+            "Your child fills in the missing words and numbers and says each aloud.",
+            "Ask \"Where does the 'and' go in our way of saying it?\" In India people say \"one hundred and one\".",
+            "Then fill in the number line 100 to 110."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make 123 with sticks",
+          "mins": 12,
+          "need": "Sticks and rubber bands",
+          "why": "Your child sees that a number is hundreds, tens and ones, and that the 1 in 123 means a whole bundle of a hundred.",
+          "steps": [
+            "Make 123: 1 bundle of 100, 2 bundles of 10 and 3 loose sticks.",
+            "Say \"The 1 is hundreds, the 2 is tens, the 3 is ones.\"",
+            "Your child fills in the other rows, making each number with sticks if needed.",
+            "Ask \"What do you notice in all the numbers?\" They all start with 1 in the hundreds place."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match the numbers, then the Pot",
+          "mins": 8,
+          "why": "Your child matches numbers with bundles and practises saying the next number.",
+          "steps": [
+            "Match 101, 116, 110, 100 and 140 with their bundles and loose sticks.",
+            "Play the Pot again: 127 (128), 109 (110), 134, 105, 100.",
+            "Ask \"What does the Pot always do?\" It says one more."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would go wrong if we had no zero and wrote forty as just 4?\"",
+          "why": "Your child sees why zero matters: without it, 4 and 40 look the same.",
+          "good": "\"You cannot tell 4 rupees from 40 rupees.\"",
+          "next": "Think of a price tag on soap."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Clap, snap, pat, and up to 200 (pages 23-25)",
+      "goal": "Show numbers with claps, snaps and pats, and count on past 150 up to 200.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Number line 100 to 150 (page 23)",
+          "mins": 8,
+          "do": "Fill in the blanks on the number line from 100 to 150 on page 23. Then show 125, 112, 149 and 137 on the second line with the arrow, tree, smiley and cross. Ask 'Is 125 nearer to 100 or to 150? How can you tell?' (It is 25 more than 100 and 25 less than 150: exactly halfway.)"
+        },
+        {
+          "kind": "game",
+          "title": "Clap, snap and pat (page 24)",
+          "mins": 12,
+          "do": "Do Activity a3. One clap is 100, one snap is 10, one pat is 1. Show 123 as one clap, two snaps and three pats. Your child guesses, then you swap. Try 105 (a clap, no snaps, five pats): ask 'What do we do for the zero in the middle?' (Skip the snaps: a pause.)",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Counting past 150 (page 24)",
+          "mins": 10,
+          "do": "Work through the table on page 24: 150, 151, 152 ... Your child fills in the bundles, number sentence and number name for each row. Ask 'What happens after 159?' (160: ten ones become another bundle of ten.) Then extend the table in the notebook up to 200 as the book asks. Ask 'How much is 200?' (Two hundreds.)"
+        },
+        {
+          "kind": "do",
+          "title": "200 on the number line (page 25)",
+          "mins": 10,
+          "do": "Do the activity at home on page 25 in a short form: fill a small bowl with beans, estimate, then count. Then look at the number line showing 200 as 150 plus 50 and 140 plus 60. Your child writes the numbers given on the page in order, from the smallest, on the stepping stones."
+        }
+      ],
+      "need": [
+        "Textbook pages 23-25",
+        "dry beans or seeds in a bowl",
+        "paper"
+      ],
+      "pages": "Pages 23-25",
+      "book": "The book fills number lines from 100 to 150, plays clap, snap and pat, and counts on to 200.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number line 100 to 150",
+          "mins": 8,
+          "why": "Your child places numbers on a line and judges how near each one is to 100 or 150.",
+          "steps": [
+            "Fill in the blanks on the number line.",
+            "Show 125, 112, 149 and 137 on the second line.",
+            "Ask \"Is 125 nearer to 100 or to 150? How can you tell?\" It is exactly halfway."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child feels hundreds, tens and ones with their body, including what a zero does."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Counting past 150",
+          "mins": 10,
+          "why": "Your child sees that ten ones make a new ten, and that two hundreds make 200.",
+          "steps": [
+            "Work through the table on page 24: 150, 151, 152 and on.",
+            "Your child fills in bundles, number sentence and number name for each row.",
+            "Ask \"What happens after 159?\" Ten ones become another bundle of ten: 160.",
+            "Extend the table in the notebook to 200. Ask \"How much is 200?\" Two hundreds."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "200 on the number line",
+          "mins": 10,
+          "need": "A small bowl of beans",
+          "why": "Your child estimates and counts a real heap and sees 200 as 150 plus 50 and 140 plus 60.",
+          "steps": [
+            "Fill a small bowl with beans, estimate, then count.",
+            "Look at the number line showing 200 as 150 plus 50 and 140 plus 60.",
+            "Your child writes the numbers given on the page in order, from the smallest."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If people had only eight fingers, how big do you think a bundle would be?\"",
+          "why": "Your child learns that the bundle size is a choice. Nobody knows for sure what people would have chosen.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they would count on if they had no sticks."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Jumping, one more, one less (pages 26-28)",
+      "goal": "Jump on the number line, find one more and one less, and make a number in two ways.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Jumping game (page 26)",
+          "mins": 10,
+          "do": "Do questions 1 and 2 on page 26. For jumps of 5 from 100: 100, 105, 110, ... Your child writes each number. Then jumps of 20 from 100 to 200: 100, 120, ... Ask 'Which jumps get to 200 faster?' (20, only 5 jumps.) Ask 'How many jumps of 5 to reach 200?' (20.)"
+        },
+        {
+          "kind": "do",
+          "title": "One less, one more (page 26)",
+          "mins": 6,
+          "do": "Do the table in question 3 on page 26. For each number write one less and one more: 160, 129, 187, 134, 158. Ask 'What does one more do to the ones place? What if the number ends in 9?' (129 then 130: the ones go back to 0 and the tens go up.)"
+        },
+        {
+          "kind": "do",
+          "title": "Different ways to make a number (page 27)",
+          "mins": 10,
+          "do": "Do questions 4 and 5 on page 27. Make 125 with bundles in two ways: 1 hundred, 2 tens, 5 ones; or 12 tens and 5 ones (12 bundles of ten and 5 loose). Make 145 with the ginladi and 170 on a number line. Ask 'Are both ways right?' (Yes.) Fill in the table: pictorial form, bundles, number sentence for 114, 172."
+        },
+        {
+          "kind": "do",
+          "title": "Mark numbers on lines (page 28)",
+          "mins": 6,
+          "do": "Do question 6 on page 28. Mark 109, 112, 124, 134, 146 on the first line. Then do the other two. Ask 'How did you decide where to put 198?' (Very near 200.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 8,
+          "do": "Do Worksheet 2. Let your child use the sticks and a number line drawn on paper to check each answer before saying it.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 26-28",
+        "sticks and bundles",
+        "pencil"
+      ],
+      "pages": "Pages 26-28",
+      "book": "The book plays jumping games, finds one more and one less, makes a number two ways and marks numbers on lines.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jumping game",
+          "mins": 10,
+          "why": "Your child counts on in fives and twenties and sees which is faster.",
+          "steps": [
+            "Jumps of 5 from 100: 100, 105, 110 and on. Your child writes each number.",
+            "Jumps of 20 from 100 to 200: 100, 120 and on.",
+            "Ask \"Which jumps get to 200 faster?\" Jumps of 20, only 5 jumps.",
+            "Ask \"How many jumps of 5 to reach 200?\" 20."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One less, one more",
+          "mins": 6,
+          "why": "Your child learns what one more does to the ones and tens places.",
+          "steps": [
+            "Write one less and one more for 160, 129, 187, 134, 158.",
+            "Ask \"What does one more do to the ones place? What if the number ends in 9?\"",
+            "Show 129 then 130: the ones go back to 0 and the tens go up."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Different ways to make a number",
+          "mins": 10,
+          "why": "Your child sees that 125 can be 1 hundred, 2 tens and 5 ones, or 12 tens and 5 ones, and both are right.",
+          "steps": [
+            "Make 125 with bundles in two ways.",
+            "Make 145 with a bead string and 170 on a number line.",
+            "Ask \"Are both ways right?\"",
+            "Fill in the table for 114 and 172."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mark numbers on lines",
+          "mins": 6,
+          "why": "Your child places numbers on a line by judging how near they are to 200.",
+          "steps": [
+            "Mark 109, 112, 124, 134, 146 on the first line, then do the other two.",
+            "Ask \"How did you decide where to put 198?\" It is very near 200."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can you not have 12 loose sticks in a two-digit number?\"",
+          "why": "Your child sees that as soon as there are ten loose sticks, they become a bundle, so the ones place never holds more than 9.",
+          "good": "\"Ten loose ones make a bundle.\""
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Review and teach it back",
+      "goal": "Review numbers to 200, do the challenge worksheet, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3. For the written items ask your child to say their idea aloud first. Do not hurry the 'why' answers.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "game",
+          "title": "Guess my number",
+          "mins": 6,
+          "do": "Think of a number between 100 and 200. Your child asks yes or no questions (Is it more than 150? Is it even?) and gets to guess. Count the questions. Then swap. Ask 'Which question helped most?' (More than 150?: it cuts the numbers in half.)"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Accept an answer in the child's own words if it is right. Use sticks if they are stuck."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach a sibling or a toy how to make 143 with sticks and say it in words. Ask 'What does the 4 mean? What if there were no zero in 100?' Do not correct small slips; ask 'Can you say that another way?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 16-28",
+        "sticks and bundles",
+        "pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book reviews numbers to 200 with a challenge worksheet and asks the child to teach it back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess my number",
+          "mins": 6,
+          "why": "Your child learns that good yes-or-no questions cut the possible numbers in half.",
+          "steps": [
+            "Think of a number between 100 and 200.",
+            "Your child asks yes or no questions, such as \"Is it more than 150?\" or \"Is it even?\".",
+            "Count the questions, then swap.",
+            "Ask \"Which question helped most?\" \"More than 150?\" cuts the numbers in half."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child shows they understand by teaching: they make 143 with sticks and say it in words.",
+          "steps": [
+            "Ask your child to teach a sibling or a toy how to make 143 with sticks and say it in words.",
+            "Ask \"What does the 4 mean? What if there were no zero in 100?\"",
+            "Do not correct small slips. Ask \"Can you say that another way?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Would twelve be a better bundle size than ten?\"",
+          "why": "Twelve can be shared equally among 2, 3, 4 or 6, but ten only among 2 or 5. Ten matches our fingers and the whole world uses it, so changing would mean everyone relearning numbers. Your child weighs both sides.",
+          "open": true,
+          "next": "Do not give an answer. Say both are good reasons."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is twelve still twelve if nobody writes it down?\"",
+          "why": "Your child thinks about whether numbers belong to things or to our writing. Twelve bananas on a plant in a forest are still twelve.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Read the number on the next bus or auto you see. How many hundreds, tens and ones?\"",
+          "why": "Your child uses place value on numbers seen in real life."
+        }
+      ]
+    }
   ],
-  [
-   "ones, tens, hundreds",
-   "the places in a number; each place is worth ten times the one to its right"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Making 100 and numbers past 100",
+      "day": 5,
+      "sections": [
+        [
+          "A. Up to 100",
+          [
+            {
+              "t": "mcq",
+              "p": "What comes after 99?",
+              "opts": [
+                "100",
+                "101",
+                "90",
+                "109"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "10 bundles of 10 sticks make ____ sticks.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "70 and ____ make 100.",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "65 and ____ make 100.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which pair makes 100?",
+              "opts": [
+                "60 and 40",
+                "60 and 50",
+                "45 and 65",
+                "80 and 30"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Past 100",
+          [
+            {
+              "t": "fill",
+              "p": "One hundred twenty-three is written ____.",
+              "a": [
+                "123"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "1 bundle of 100, 4 bundles of 10 and 6 loose sticks make ____.",
+              "a": [
+                "146"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In 135 the digit 3 stands for",
+              "opts": [
+                "3 tens",
+                "3 ones",
+                "3 hundreds",
+                "3"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "One more than 129 is ____.",
+              "a": [
+                "130"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One less than 140 is ____.",
+              "a": [
+                "139"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the pieces to the number.",
+              "pairs": [
+                [
+                  "100 + 20 + 5",
+                  "125"
+                ],
+                [
+                  "100 + 40",
+                  "140"
+                ],
+                [
+                  "100 + 3",
+                  "103"
+                ],
+                [
+                  "100 + 10 + 9",
+                  "119"
+                ]
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Jumps, lines and comparing",
+      "day": 7,
+      "sections": [
+        [
+          "A. Jumps",
+          [
+            {
+              "t": "fill",
+              "p": "Jumping 5 at a time from 100: 100, 105, ____, 115.",
+              "a": [
+                "110"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Jumping 20 at a time from 100: 100, 120, ____, 160.",
+              "a": [
+                "140"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "150 + 50 = ____.",
+              "a": [
+                "200"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "140 + ____ = 200.",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is halfway between 100 and 200?",
+              "opts": [
+                "120",
+                "150",
+                "175",
+                "180"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Place and compare",
+          [
+            {
+              "t": "mcq",
+              "p": "Which number lies between 130 and 140?",
+              "opts": [
+                "129",
+                "135",
+                "141",
+                "150"
+              ],
+              "a": 1
+            },
+            {
+              "t": "sort",
+              "p": "Put each number in the right group.",
+              "items": [
+                "139",
+                "161",
+                "150",
+                "148",
+                "172",
+                "149"
+              ],
+              "cats": [
+                "Less than 150",
+                "150 or more"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One less than 160 is ____.",
+              "a": [
+                "159"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One more than 187 is ____.",
+              "a": [
+                "188"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the number name to the number.",
+              "pairs": [
+                [
+                  "One hundred fifty",
+                  "150"
+                ],
+                [
+                  "One hundred two",
+                  "102"
+                ],
+                [
+                  "One hundred thirty-nine",
+                  "139"
+                ],
+                [
+                  "One hundred ninety",
+                  "190"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Show 125 in two different ways, using bundles of 100, bundles of 10 and loose sticks.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Thinking with hundreds",
+      "day": 8,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "I am one less than a hundred. Who am I?",
+              "opts": [
+                "99",
+                "101",
+                "90",
+                "110"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Meera jumps 48. How much more must she jump to reach 100?",
+              "opts": [
+                "42",
+                "52",
+                "58",
+                "62"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Lakshmi scores 37 runs in one game and 63 in the next. Together she scores ____ runs.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many bundles of ten make 150?",
+              "opts": [
+                "10",
+                "15",
+                "5",
+                "50"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "How many sticks are in 12 bundles of ten?",
+              "a": [
+                "120"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which number is NOT between 140 and 150?",
+              "opts": [
+                "141",
+                "147",
+                "150",
+                "145"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Why?",
+          [
+            {
+              "t": "write",
+              "p": "Why do we need the zero in 100? What would happen if we left it out?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "People have counted in groups of 5, 10, 20 and 60. Why do you think groups of ten are so common today? Could your family use a different size?",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Draw a way to show 130 with bundles and sticks, without drawing 130 separate sticks."
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "zero",
-   "the symbol that holds an empty place, and the number for none"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "How many are 100?",
+      "day": 4,
+      "question": "How good is our guess for a handful, and how many handfuls make about 100?",
+      "need": [
+        "a box of matchsticks or toothpicks (do not strike any matches)",
+        "a bowl of dry beans or chickpeas",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Look at the box of sticks and write a guess for how many are inside.",
+        "Count the sticks by making bundles of ten. Write the real number.",
+        "Find how close the guess was: how many more or fewer?",
+        "Take one handful of beans, guess how many, then count them in groups of ten.",
+        "Work out how many handfuls would make about 100. Try it."
+      ],
+      "predict": "Ask: 'How many handfuls will make 100? Write your guess before you test.'",
+      "observe": "The guess, the count and the difference each time. Is the second guess closer than the first? How many handfuls did it take to reach about 100?",
+      "why": "Guessing a number before counting is estimating. Counting in tens makes the count quick and keeps us from losing our place. The more we count real things, the better our guesses get, because we remember what a hundred looks like. A handful from a child's hand is smaller than an adult's, so the same bowl gives different numbers: the handful depends on the hand.",
+      "safety": "Do not strike any matches. Use unlit matchsticks only with an adult, or use toothpicks instead.",
+      "time": "20 minutes"
+    }
   ],
-  [
-   "number line",
-   "a line with numbers in order, where we show jumps"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: snakes and ladders (page 17)",
+      "day": 2,
+      "mins": 12,
+      "need": [
+        "the board on page 17 (or a board you draw)",
+        "a dice",
+        "2 counters"
+      ],
+      "steps": [
+        "Put both counters at 1 and take turns to throw the dice.",
+        "Move your counter that many squares and say the number you land on.",
+        "If you land on the foot of a ladder, climb. If you land on a snake's mouth, slide.",
+        "Say where you started and where you reached.",
+        "The first to reach 100 wins."
+      ],
+      "outcome": "A game that makes the 1 to 100 board familiar and gets children counting on and back."
+    },
+    {
+      "id": "a2",
+      "title": "Make bundles of ten and a hundred (page 18)",
+      "day": 3,
+      "mins": 14,
+      "need": [
+        "100 sticks (toothpicks, ice-cream sticks or coconut-leaf broom sticks)",
+        "rubber bands"
+      ],
+      "steps": [
+        "Count out 10 sticks and put a rubber band round them.",
+        "Make 10 bundles of ten.",
+        "Put the 10 bundles of ten together with a bigger band. That is 100.",
+        "Make 43: 4 bundles and 3 loose sticks. Say it aloud.",
+        "Make 3 more numbers and say them."
+      ],
+      "outcome": "Sticks in bundles of ten and a bundle of 100, which the child can use to see tens and ones."
+    },
+    {
+      "id": "a3",
+      "title": "Clap, snap and pat (page 24)",
+      "day": 6,
+      "mins": 12,
+      "need": [
+        "two or more players"
+      ],
+      "steps": [
+        "Agree: one clap = 100, one snap = 10, one pat = 1.",
+        "One player shows a number with claps, snaps and pats.",
+        "The other team says the number.",
+        "Swap teams and play ten rounds.",
+        "Try numbers with a zero, like 105. What do you do for the missing tens?"
+      ],
+      "outcome": "A game that makes the 3-digit place values (hundreds, tens, ones) something you can hear."
+    },
+    {
+      "id": "a4",
+      "title": "Everyone does maths: Alex the parrot",
+      "day": 3,
+      "mins": 10,
+      "need": [
+        "a plate",
+        "1 to 6 small things such as beans or buttons",
+        "paper"
+      ],
+      "steps": [
+        "Tell your child about Alex, a grey parrot. Dr Irene Pepperberg of the USA taught him words for colours, shapes and numbers from 1976 until he died in 2007.",
+        "Alex could look at a tray of mixed objects and say how many of one kind, up to six.",
+        "Play 'How many?' with a tray: put out 1 to 6 objects and ask your child to say how many without counting one by one.",
+        "Ask: 'Alex learned words for numbers. Did he understand them? How could we find out?'",
+        "Say plainly: scientists still discuss how much Alex understood, and how his mind compares with ours."
+      ],
+      "outcome": "A talk about number words and whether a bird can learn them."
+    }
   ],
-  [
-   "one more, one less",
-   "the next number after, and the number before"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "The Bakhshali manuscript, India (found in 1881)",
+      "idea": "The Bakhshali manuscript is a set of old birch-bark leaves found in 1881 in the village of Bakhshali near Peshawar, now in Pakistan. It has maths problems and uses a dot to hold an empty place in numbers, like the zero in 100.",
+      "then": "For a long time scholars argued about how old it was. Some placed it late, around the 12th century. In 2017 the University of Oxford ran a radiocarbon test on three of the leaves. They found that the leaves were made at different times, the oldest between about 224 and 383 CE, and the others later.",
+      "now": "The dating is accepted by many scholars, though some say a few details need more checking. Scholars also discuss whether the dot was only a placeholder (like the 0 in 100) or already a number on its own. Brahmagupta, in 628 CE, wrote the first rules we have for using zero as a number.",
+      "status": "debated",
+      "ask": "A dot can hold an empty place, but zero as a number can be added and subtracted. Is that the same idea or a new one? What would you write in 100 if you had no dot?",
+      "day": 2
+    }
   ],
-  [
-   "century",
-   "a hundred; 100 runs in cricket"
-  ],
-  [
-   "number name",
-   "the words for a number, such as one hundred twenty-three"
+  "check": [
+    {
+      "q": "What number comes after 99, and how do you make it with bundles?",
+      "a": "100: ten bundles of ten sticks."
+    },
+    {
+      "q": "What two numbers add to make 100? Give two different pairs.",
+      "a": "Any pairs such as 70 and 30, 65 and 35, 50 and 50, 99 and 1."
+    },
+    {
+      "q": "Make 143 with sticks. What does each digit stand for?",
+      "a": "1 bundle of a hundred, 4 bundles of ten and 3 loose sticks. 1 is hundreds, 4 tens, 3 ones."
+    },
+    {
+      "q": "What is one more than 159? One less than 200?",
+      "a": "160. 199."
+    },
+    {
+      "q": "What does a zero do in 100?",
+      "a": "It keeps the place: without it the 1 would look like 1 one."
+    },
+    {
+      "q": "150 + 50 = ? and 140 + ? = 200?",
+      "a": "200. 60."
+    },
+    {
+      "q": "People have counted in 5s, 10s, 20s and 60s. Is counting in 10s the only right way?",
+      "a": "No: it is a choice people made. Ten is the one most of the world uses now."
+    }
   ]
- ],
- "day_mins": 40,
- "days": [
-  {
-   "n": 1,
-   "title": "How many? Guess first",
-   "goal": "Read the story of our numbers (page 16), estimate and count, and meet the ten symbols.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Guess the steps",
-     "mins": 8,
-     "do": "Ask your child 'How many steps from our gate to the front door? Guess, and do not count yet.' Write the guess. Then walk it and count. Ask 'How close were you? Was it more or less?' Say 'Guessing a number before you count is called estimating. A good guess is close, not exact. We will do a lot of it in this chapter.'"
-    },
-    {
-     "kind": "read",
-     "title": "The story of our numbers (page 16)",
-     "mins": 10,
-     "do": "Read the box 'The Story of Our Numbers' on page 16 aloud. Ask 'Why did people make marks on cave walls and tree bark?' (To keep records of their things.) Ask 'What groups did people use?' (5, 10, 20 and 60.) Read the part about ten symbols and ask 'Which symbol is the odd one, the one that stands for nothing?' (0.) Say what the book says: Indian mathematicians worked out a way to write any number with only ten symbols, including 0. Add: other peoples also had clever number systems, such as the Babylonians who counted in 60s and the Maya who counted in 20s."
-    },
-    {
-     "kind": "do",
-     "title": "Estimate and count (page 16)",
-     "mins": 14,
-     "do": "Do question 1 on page 16. Look at the picture of oranges, bangles, laddoos, barfi, bindis and bananas. For each, your child writes an estimate first. Then they count each one properly: ring groups of ten with a pencil and count in tens. Ask 'Which estimate was closest? Which was furthest?' If they find it hard to count in tens, count the first ten together, ring it, and let them do the next."
-    },
-    {
-     "kind": "talk",
-     "title": "Why only ten symbols?",
-     "mins": 8,
-     "do": "Ask 'We use 0 1 2 3 4 5 6 7 8 9 and nothing else, yet we can write a lakh or a crore. How is that possible?' Listen. Good answer: the place a symbol stands in tells us how much it is worth; the 5 in 50 is not the same as the 5 in 5. Ask 'What if we had only used marks, like the herders? How would we write 100?' (100 marks, very long.) Say 'Zero lets us keep the places.'"
-    }
-   ],
-   "need": [
-    "Textbook page 16",
-    "pencil and paper"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Numbers to 100 on a board",
-   "goal": "Fill the 1-100 board (page 17), play snakes and ladders, and hear about one of the oldest zeros.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Fill the missing numbers (page 17)",
-     "mins": 12,
-     "do": "Open page 17 and look at the snakes and ladders board. Your child fills in the missing numbers. Do not tell them the pattern. Ask 'How do you know what goes here?' Listen for 'it is one more than the one before' and 'it is 10 more than the one below'. Notice that the board goes in a zigzag from 1 up to 100; ask 'Which way does the 11 row go? and the 21 row?' (The rows go in alternate directions.)"
-    },
-    {
-     "kind": "game",
-     "title": "Play snakes and ladders (page 17)",
-     "mins": 12,
-     "do": "Do Activity a1. Play the game on the board with a dice and two counters. After each throw, say aloud the number you land on. At each snake or ladder, say what you started at and where you finished. Ask 'Is the top of the ladder more or less than the bottom? How many more?' (Count on the board.)",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Questions on the board (page 17)",
-     "mins": 8,
-     "do": "Answer questions 1 to 4 on page 17: where does the ladder from 13 take you, where does the snake at 25 take you, which dice number from 96 reaches the snake's mouth, and show the number at the longest snake's tail with bundles and loose sticks (tens and ones). Draw bundles as vertical lines and loose sticks as small marks."
-    },
-    {
-     "kind": "talk",
-     "title": "The dot that means nothing",
-     "mins": 8,
-     "do": "Read Voice v1 in your own words. Ask the ask-question at the end. Say that there is a place in the manuscript where a dot holds an empty place, as 0 does in 100.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook page 17",
-    "a dice and 2 counters",
-    "pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "One more makes a hundred",
-   "goal": "Count to 100 with the Talking Pot (page 18), make bundles of ten, and meet a parrot that said how many.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Talking Pot (page 18)",
-     "mins": 10,
-     "do": "Open page 18. Play the Talking Pot game: you say a number, your child says the next (42, 43; 39, 40; 63, 64). Then swap: your child says a number and you say the next. Go to 99. Ask 'What does the Pot say after 99?' (100.) Ask 'What is 100? Ten bundles of ten.' Read the cricket line: 'Oh, he scored a century. That is 100 runs.'"
-    },
-    {
-     "kind": "act",
-     "title": "Bundles of ten (page 18)",
-     "mins": 14,
-     "do": "Do Activity a2. Your child puts 10 sticks (toothpicks, ice-cream sticks or coconut-leaf broom sticks, called eerkkuchi in Tamil) into one bundle with a rubber band. Make 10 bundles. Say 'This bundle of ten bundles is a hundred.' Pick up 4 bundles and 3 loose sticks. Ask 'How many sticks in all?' (43.) Do three or four more with different numbers.",
-     "ref": "a2"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: Alex the parrot",
-     "mins": 10,
-     "do": "Do Activity a4. Tell your child about Alex, a grey parrot who lived with Dr Irene Pepperberg. Alex learned to say how many objects there were, up to six. Then play 'How many?' with a plate of objects.",
-     "ref": "a4"
-    },
-    {
-     "kind": "talk",
-     "title": "A century in cricket",
-     "mins": 6,
-     "do": "Ask 'Why do we say a century? Where else do you see 100?' (100 paise in a rupee; century of years.) Say 'It is a round number. The word comes from the same root as centimetre: centum, Latin for 100.' Ask 'How many sticks would you need for 2 centuries?' (200, two bundles of 100.)"
-    }
-   ],
-   "need": [
-    "Textbook page 18",
-    "100 toothpicks, ice-cream sticks or coconut-leaf broom sticks",
-    "rubber bands",
-    "a plate of small objects"
-   ],
-   "prep": [
-    {
-     "task": "Collect 100 sticks and a few rubber bands",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Ways to make 100",
-   "goal": "Find pairs that make 100 and do an experiment on how many are 100 (pages 19-20).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Making 100 (page 19)",
-     "mins": 10,
-     "do": "Open page 19. Look at the first table: 70 and 30 makes 100. Your child fills in the other two lines with pairs of their own. Use the bundles and the ginladi, the bead string in the book. If you have no ginladi, use your bundles of ten: put out 7 bundles, then add 3 bundles. Ask 'If I take 30 away from 100, what is left?' (70.)"
-    },
-    {
-     "kind": "do",
-     "title": "Jump to 100 on the number line (page 19)",
-     "mins": 8,
-     "do": "Read how Bholu made 100 by jumping to 65 and then 35 more. Your child draws the two jumps on the first number line, then makes 100 in two other ways on the second line, for example 40 then 60, or 25, then 25, then 50. Ask 'Does each way end at 100?' Say 'Different jumps, the same place.'"
-    },
-    {
-     "kind": "do",
-     "title": "Flower petals add up to 100 (page 20)",
-     "mins": 6,
-     "do": "Do the flower petal task on page 20. In each petal, two numbers must add to 100; some are given, and your child writes the missing one. Ask 'How can you check?' (Add the two: they should make 100.) If stuck, make the bigger number out of bundles and see what is left."
-    },
-    {
-     "kind": "exp",
-     "title": "How many are 100?",
-     "mins": 16,
-     "do": "Do Experiment e1 (page 20, 'How many are 100?'). Estimate the number of matchsticks in a box, then count. Do the same with a handful of seeds. Then work out how many boxes or handfuls would make about 100.",
-     "ref": "e1"
-    }
-   ],
-   "need": [
-    "Textbook pages 19-20",
-    "bundles of ten sticks",
-    "a box of toothpicks or matchsticks (do not strike any matches)",
-    "a bowl of dry beans or chickpeas",
-    "pencil and paper"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Past a hundred (pages 21-23)",
-   "goal": "Say and write numbers from 101 to 150, with bundles and loose sticks.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "One hundred and one (page 21)",
-     "mins": 10,
-     "do": "Open page 21. Read the table together: 100 and 1 makes one hundred one, 100 and 2 makes one hundred two. Your child fills in the missing words and numbers. Say each one aloud. Ask 'Where does the 'and' go in our way of saying it?' Note: in everyday speech in India, people say 'one hundred and one'. Then fill in the number line 100 to 110."
-    },
-    {
-     "kind": "act",
-     "title": "Bundles and loose sticks: 123 (page 22)",
-     "mins": 12,
-     "do": "Do the table on page 22. First make 123 with your sticks: 1 bundle of 100, 2 bundles of 10 and 3 loose sticks. Say 'The 1 is hundreds, the 2 is tens, the 3 is ones.' Then your child fills in the other rows, making each number with sticks if needed. Ask 'What do you notice in all the numbers?' (They all start with a 1 in the hundreds place.)"
-    },
-    {
-     "kind": "do",
-     "title": "Match the numbers (page 23)",
-     "mins": 8,
-     "do": "Match 101, 116, 110, 100 and 140 with their bundles and loose sticks on page 23. Then play with the Pot again: 127 (128), 109 (110), 134, 105, 100. Ask 'What does the Pot always do?' (Says one more.)"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 10,
-     "do": "Do Worksheet 1. Let your child make the numbers with sticks before answering.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 21-23",
-    "bundles of ten sticks and loose sticks",
-    "pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Clap, snap, pat, and up to 200 (pages 23-25)",
-   "goal": "Show numbers with claps, snaps and pats, and count on past 150 up to 200.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Number line 100 to 150 (page 23)",
-     "mins": 8,
-     "do": "Fill in the blanks on the number line from 100 to 150 on page 23. Then show 125, 112, 149 and 137 on the second line with the arrow, tree, smiley and cross. Ask 'Is 125 nearer to 100 or to 150? How can you tell?' (It is 25 more than 100 and 25 less than 150: exactly halfway.)"
-    },
-    {
-     "kind": "game",
-     "title": "Clap, snap and pat (page 24)",
-     "mins": 12,
-     "do": "Do Activity a3. One clap is 100, one snap is 10, one pat is 1. Show 123 as one clap, two snaps and three pats. Your child guesses, then you swap. Try 105 (a clap, no snaps, five pats): ask 'What do we do for the zero in the middle?' (Skip the snaps: a pause.)",
-     "ref": "a3"
-    },
-    {
-     "kind": "do",
-     "title": "Counting past 150 (page 24)",
-     "mins": 10,
-     "do": "Work through the table on page 24: 150, 151, 152 ... Your child fills in the bundles, number sentence and number name for each row. Ask 'What happens after 159?' (160: ten ones become another bundle of ten.) Then extend the table in the notebook up to 200 as the book asks. Ask 'How much is 200?' (Two hundreds.)"
-    },
-    {
-     "kind": "do",
-     "title": "200 on the number line (page 25)",
-     "mins": 10,
-     "do": "Do the activity at home on page 25 in a short form: fill a small bowl with beans, estimate, then count. Then look at the number line showing 200 as 150 plus 50 and 140 plus 60. Your child writes the numbers given on the page in order, from the smallest, on the stepping stones."
-    }
-   ],
-   "need": [
-    "Textbook pages 23-25",
-    "dry beans or seeds in a bowl",
-    "paper"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Jumping, one more, one less (pages 26-28)",
-   "goal": "Jump on the number line, find one more and one less, and make a number in two ways.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Jumping game (page 26)",
-     "mins": 10,
-     "do": "Do questions 1 and 2 on page 26. For jumps of 5 from 100: 100, 105, 110, ... Your child writes each number. Then jumps of 20 from 100 to 200: 100, 120, ... Ask 'Which jumps get to 200 faster?' (20, only 5 jumps.) Ask 'How many jumps of 5 to reach 200?' (20.)"
-    },
-    {
-     "kind": "do",
-     "title": "One less, one more (page 26)",
-     "mins": 6,
-     "do": "Do the table in question 3 on page 26. For each number write one less and one more: 160, 129, 187, 134, 158. Ask 'What does one more do to the ones place? What if the number ends in 9?' (129 then 130: the ones go back to 0 and the tens go up.)"
-    },
-    {
-     "kind": "do",
-     "title": "Different ways to make a number (page 27)",
-     "mins": 10,
-     "do": "Do questions 4 and 5 on page 27. Make 125 with bundles in two ways: 1 hundred, 2 tens, 5 ones; or 12 tens and 5 ones (12 bundles of ten and 5 loose). Make 145 with the ginladi and 170 on a number line. Ask 'Are both ways right?' (Yes.) Fill in the table: pictorial form, bundles, number sentence for 114, 172."
-    },
-    {
-     "kind": "do",
-     "title": "Mark numbers on lines (page 28)",
-     "mins": 6,
-     "do": "Do question 6 on page 28. Mark 109, 112, 124, 134, 146 on the first line. Then do the other two. Ask 'How did you decide where to put 198?' (Very near 200.)"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 8,
-     "do": "Do Worksheet 2. Let your child use the sticks and a number line drawn on paper to check each answer before saying it.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 26-28",
-    "sticks and bundles",
-    "pencil"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Review and teach it back",
-   "goal": "Review numbers to 200, do the challenge worksheet, and teach it back.",
-   "steps": [
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Do Worksheet 3. For the written items ask your child to say their idea aloud first. Do not hurry the 'why' answers.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "game",
-     "title": "Guess my number",
-     "mins": 6,
-     "do": "Think of a number between 100 and 200. Your child asks yes or no questions (Is it more than 150? Is it even?) and gets to guess. Count the questions. Then swap. Ask 'Which question helped most?' (More than 150?: it cuts the numbers in half.)"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Accept an answer in the child's own words if it is right. Use sticks if they are stuck."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach a sibling or a toy how to make 143 with sticks and say it in words. Ask 'What does the 4 mean? What if there were no zero in 100?' Do not correct small slips; ask 'Can you say that another way?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 16-28",
-    "sticks and bundles",
-    "pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Making 100 and numbers past 100",
-   "day": 5,
-   "sections": [
-    [
-     "A. Up to 100",
-     [
-      {
-       "t": "mcq",
-       "p": "What comes after 99?",
-       "opts": [
-        "100",
-        "101",
-        "90",
-        "109"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "10 bundles of 10 sticks make ____ sticks.",
-       "a": [
-        "100"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "70 and ____ make 100.",
-       "a": [
-        "30"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "65 and ____ make 100.",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which pair makes 100?",
-       "opts": [
-        "60 and 40",
-        "60 and 50",
-        "45 and 65",
-        "80 and 30"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Past 100",
-     [
-      {
-       "t": "fill",
-       "p": "One hundred twenty-three is written ____.",
-       "a": [
-        "123"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "1 bundle of 100, 4 bundles of 10 and 6 loose sticks make ____.",
-       "a": [
-        "146"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "In 135 the digit 3 stands for",
-       "opts": [
-        "3 tens",
-        "3 ones",
-        "3 hundreds",
-        "3"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "One more than 129 is ____.",
-       "a": [
-        "130"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "One less than 140 is ____.",
-       "a": [
-        "139"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match the pieces to the number.",
-       "pairs": [
-        [
-         "100 + 20 + 5",
-         "125"
-        ],
-        [
-         "100 + 40",
-         "140"
-        ],
-        [
-         "100 + 3",
-         "103"
-        ],
-        [
-         "100 + 10 + 9",
-         "119"
-        ]
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Jumps, lines and comparing",
-   "day": 7,
-   "sections": [
-    [
-     "A. Jumps",
-     [
-      {
-       "t": "fill",
-       "p": "Jumping 5 at a time from 100: 100, 105, ____, 115.",
-       "a": [
-        "110"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Jumping 20 at a time from 100: 100, 120, ____, 160.",
-       "a": [
-        "140"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "150 + 50 = ____.",
-       "a": [
-        "200"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "140 + ____ = 200.",
-       "a": [
-        "60"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number is halfway between 100 and 200?",
-       "opts": [
-        "120",
-        "150",
-        "175",
-        "180"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Place and compare",
-     [
-      {
-       "t": "mcq",
-       "p": "Which number lies between 130 and 140?",
-       "opts": [
-        "129",
-        "135",
-        "141",
-        "150"
-       ],
-       "a": 1
-      },
-      {
-       "t": "sort",
-       "p": "Put each number in the right group.",
-       "items": [
-        "139",
-        "161",
-        "150",
-        "148",
-        "172",
-        "149"
-       ],
-       "cats": [
-        "Less than 150",
-        "150 or more"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "One less than 160 is ____.",
-       "a": [
-        "159"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "One more than 187 is ____.",
-       "a": [
-        "188"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match the number name to the number.",
-       "pairs": [
-        [
-         "One hundred fifty",
-         "150"
-        ],
-        [
-         "One hundred two",
-         "102"
-        ],
-        [
-         "One hundred thirty-nine",
-         "139"
-        ],
-        [
-         "One hundred ninety",
-         "190"
-        ]
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Show 125 in two different ways, using bundles of 100, bundles of 10 and loose sticks.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Thinking with hundreds",
-   "day": 8,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "mcq",
-       "p": "I am one less than a hundred. Who am I?",
-       "opts": [
-        "99",
-        "101",
-        "90",
-        "110"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Meera jumps 48. How much more must she jump to reach 100?",
-       "opts": [
-        "42",
-        "52",
-        "58",
-        "62"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Lakshmi scores 37 runs in one game and 63 in the next. Together she scores ____ runs.",
-       "a": [
-        "100"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "How many bundles of ten make 150?",
-       "opts": [
-        "10",
-        "15",
-        "5",
-        "50"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "How many sticks are in 12 bundles of ten?",
-       "a": [
-        "120"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which number is NOT between 140 and 150?",
-       "opts": [
-        "141",
-        "147",
-        "150",
-        "145"
-       ],
-       "a": 2
-      }
-     ]
-    ],
-    [
-     "B. Why?",
-     [
-      {
-       "t": "write",
-       "p": "Why do we need the zero in 100? What would happen if we left it out?",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "People have counted in groups of 5, 10, 20 and 60. Why do you think groups of ten are so common today? Could your family use a different size?",
-       "lines": 4
-      },
-      {
-       "t": "draw",
-       "p": "Draw a way to show 130 with bundles and sticks, without drawing 130 separate sticks."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "How many are 100?",
-   "day": 4,
-   "question": "How good is our guess for a handful, and how many handfuls make about 100?",
-   "need": [
-    "a box of matchsticks or toothpicks (do not strike any matches)",
-    "a bowl of dry beans or chickpeas",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Look at the box of sticks and write a guess for how many are inside.",
-    "Count the sticks by making bundles of ten. Write the real number.",
-    "Find how close the guess was: how many more or fewer?",
-    "Take one handful of beans, guess how many, then count them in groups of ten.",
-    "Work out how many handfuls would make about 100. Try it."
-   ],
-   "predict": "Ask: 'How many handfuls will make 100? Write your guess before you test.'",
-   "observe": "The guess, the count and the difference each time. Is the second guess closer than the first? How many handfuls did it take to reach about 100?",
-   "why": "Guessing a number before counting is estimating. Counting in tens makes the count quick and keeps us from losing our place. The more we count real things, the better our guesses get, because we remember what a hundred looks like. A handful from a child's hand is smaller than an adult's, so the same bowl gives different numbers: the handful depends on the hand.",
-   "safety": "Do not strike any matches. Use unlit matchsticks only with an adult, or use toothpicks instead.",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: snakes and ladders (page 17)",
-   "day": 2,
-   "mins": 12,
-   "need": [
-    "the board on page 17 (or a board you draw)",
-    "a dice",
-    "2 counters"
-   ],
-   "steps": [
-    "Put both counters at 1 and take turns to throw the dice.",
-    "Move your counter that many squares and say the number you land on.",
-    "If you land on the foot of a ladder, climb. If you land on a snake's mouth, slide.",
-    "Say where you started and where you reached.",
-    "The first to reach 100 wins."
-   ],
-   "outcome": "A game that makes the 1 to 100 board familiar and gets children counting on and back."
-  },
-  {
-   "id": "a2",
-   "title": "Make bundles of ten and a hundred (page 18)",
-   "day": 3,
-   "mins": 14,
-   "need": [
-    "100 sticks (toothpicks, ice-cream sticks or coconut-leaf broom sticks)",
-    "rubber bands"
-   ],
-   "steps": [
-    "Count out 10 sticks and put a rubber band round them.",
-    "Make 10 bundles of ten.",
-    "Put the 10 bundles of ten together with a bigger band. That is 100.",
-    "Make 43: 4 bundles and 3 loose sticks. Say it aloud.",
-    "Make 3 more numbers and say them."
-   ],
-   "outcome": "Sticks in bundles of ten and a bundle of 100, which the child can use to see tens and ones."
-  },
-  {
-   "id": "a3",
-   "title": "Clap, snap and pat (page 24)",
-   "day": 6,
-   "mins": 12,
-   "need": [
-    "two or more players"
-   ],
-   "steps": [
-    "Agree: one clap = 100, one snap = 10, one pat = 1.",
-    "One player shows a number with claps, snaps and pats.",
-    "The other team says the number.",
-    "Swap teams and play ten rounds.",
-    "Try numbers with a zero, like 105. What do you do for the missing tens?"
-   ],
-   "outcome": "A game that makes the 3-digit place values (hundreds, tens, ones) something you can hear."
-  },
-  {
-   "id": "a4",
-   "title": "Everyone does maths: Alex the parrot",
-   "day": 3,
-   "mins": 10,
-   "need": [
-    "a plate",
-    "1 to 6 small things such as beans or buttons",
-    "paper"
-   ],
-   "steps": [
-    "Tell your child about Alex, a grey parrot. Dr Irene Pepperberg of the USA taught him words for colours, shapes and numbers from 1976 until he died in 2007.",
-    "Alex could look at a tray of mixed objects and say how many of one kind, up to six.",
-    "Play 'How many?' with a tray: put out 1 to 6 objects and ask your child to say how many without counting one by one.",
-    "Ask: 'Alex learned words for numbers. Did he understand them? How could we find out?'",
-    "Say plainly: scientists still discuss how much Alex understood, and how his mind compares with ours."
-   ],
-   "outcome": "A talk about number words and whether a bird can learn them."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "The Bakhshali manuscript, India (found in 1881)",
-   "idea": "The Bakhshali manuscript is a set of old birch-bark leaves found in 1881 in the village of Bakhshali near Peshawar, now in Pakistan. It has maths problems and uses a dot to hold an empty place in numbers, like the zero in 100.",
-   "then": "For a long time scholars argued about how old it was. Some placed it late, around the 12th century. In 2017 the University of Oxford ran a radiocarbon test on three of the leaves. They found that the leaves were made at different times, the oldest between about 224 and 383 CE, and the others later.",
-   "now": "The dating is accepted by many scholars, though some say a few details need more checking. Scholars also discuss whether the dot was only a placeholder (like the 0 in 100) or already a number on its own. Brahmagupta, in 628 CE, wrote the first rules we have for using zero as a number.",
-   "status": "debated",
-   "ask": "A dot can hold an empty place, but zero as a number can be added and subtracted. Is that the same idea or a new one? What would you write in 100 if you had no dot?",
-   "day": 2
-  }
- ],
- "check": [
-  {
-   "q": "What number comes after 99, and how do you make it with bundles?",
-   "a": "100: ten bundles of ten sticks."
-  },
-  {
-   "q": "What two numbers add to make 100? Give two different pairs.",
-   "a": "Any pairs such as 70 and 30, 65 and 35, 50 and 50, 99 and 1."
-  },
-  {
-   "q": "Make 143 with sticks. What does each digit stand for?",
-   "a": "1 bundle of a hundred, 4 bundles of ten and 3 loose sticks. 1 is hundreds, 4 tens, 3 ones."
-  },
-  {
-   "q": "What is one more than 159? One less than 200?",
-   "a": "160. 199."
-  },
-  {
-   "q": "What does a zero do in 100?",
-   "a": "It keeps the place: without it the 1 would look like 1 one."
-  },
-  {
-   "q": "150 + 50 = ? and 140 + ? = 200?",
-   "a": "200. 60."
-  },
-  {
-   "q": "People have counted in 5s, 10s, 20s and 60s. Is counting in 10s the only right way?",
-   "a": "No: it is a choice people made. Ten is the one most of the world uses now."
-  }
- ]
 }
