@@ -164,7 +164,7 @@ const trackName = () => {
 };
 function trackCard() {
   const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}${S.unschool ? intBox() : ""}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(

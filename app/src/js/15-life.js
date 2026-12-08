@@ -20,6 +20,16 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
+const intBox = () =>
+  `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
+    .map(
+      (x) =>
+        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+    )
+    .join(
+      "",
+    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span></div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -429,6 +439,13 @@ Object.assign(ACT, {
     if (msg) toast(msg, 4500);
     commit();
     if (ui.sheet?.mode === "interest") renderSheet();
+  },
+  intadd(b) {
+    const v = (b.closest(".intbox")?.querySelector("input")?.value || "").trim().slice(0, 40);
+    if (!v) return;
+    addInterest(v);
+    sfx("ok");
+    commit();
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);

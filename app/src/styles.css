@@ -7754,21 +7754,26 @@ select.inp {
 .lvrow .row {
   grid-column: 1 / -1;
   grid-row: 2;
+}
+.lvlrow {
   flex-wrap: nowrap;
   gap: 4px;
 }
-.lvrow .chip {
+.lvlrow .chip {
   flex: 1 1 0;
   min-width: 0;
+  padding-inline: 0;
+}
+.lvlchip {
   flex-direction: column;
   gap: 0;
   height: auto;
-  padding: 4px 0;
+  padding: 8px 10px;
   justify-content: center;
   line-height: 1.2;
+  border-radius: 10px !important;
 }
-.lvrow .chip small,
-.obcard .chip small {
+.lvlchip small {
   font-weight: 500;
   font-size: var(--fs-2);
 }

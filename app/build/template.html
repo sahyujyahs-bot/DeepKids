@@ -7760,21 +7760,26 @@ select.inp {
 .lvrow .row {
   grid-column: 1 / -1;
   grid-row: 2;
+}
+.lvlrow {
   flex-wrap: nowrap;
   gap: 4px;
 }
-.lvrow .chip {
+.lvlrow .chip {
   flex: 1 1 0;
   min-width: 0;
+  padding-inline: 0;
+}
+.lvlchip {
   flex-direction: column;
   gap: 0;
   height: auto;
-  padding: 4px 0;
+  padding: 8px 10px;
   justify-content: center;
   line-height: 1.2;
+  border-radius: 10px !important;
 }
-.lvrow .chip small,
-.obcard .chip small {
+.lvlchip small {
   font-weight: 500;
   font-size: var(--fs-2);
 }
@@ -20534,18 +20539,37 @@ function ixUnits(name) {
 }
 // a paper is nearer to an interest when its topics are the interest's topics, or its words match
 const ixPaperScore = (p) =>
-  intSt().reduce((n, x) => {
-    const m = ixMap(x.t);
+  ixSources().reduce((n, x) => {
+    const m = ixMap(x.name);
     return (
       n +
       3 * p.topics.filter((t) => m.t.includes(t.split(".")[1])).length +
       (ixHas(p.title + " " + p.tags.join(" "), m.w) ? 2 : 0)
     );
   }, 0);
+/* What feeds a child's topics: the interests, and what the family tells the Planner: things they did, said, places they went,
+   classes they take. Each is a name (words are matched to units, and a moment's own topics come with it). */
+function ixSources() {
+  const own = intSt().map((x) => ({ name: x.t, why: x.t, ids: [] })),
+    moments = lifeSt()
+      .slice(-12)
+      .map((m) => ({
+        name: m.title || m.text || "",
+        why: (LIFEK[m.kind]?.[1] || "Something they did") + ": " + (m.title || m.text || ""),
+        ids: (m.links || []).map((l) => l.k.replace(/^unit\|/, "")).filter((id) => DATA.units?.[id]),
+      })),
+    classes = [...new Set((S.events || []).map((e) => e.title))]
+      .slice(0, 6)
+      .map((t) => ({ name: t, why: t + " class", ids: [] }));
+  return [...own, ...moments, ...classes].filter((x) => x.name);
+}
 const uwState = (id) => fxUnitSt("unit|" + id);
 // units to offer: one from each interest in turn, not yet begun; the first visit shows the closest, later days move along
 function uwPicks(n) {
-  const lists = intSt().map((x) => ({ name: x.t, ids: ixUnits(x.t).filter((id) => uwState(id) === "none") })),
+  const lists = ixSources().map((x) => ({
+      name: x.why,
+      ids: [...new Set([...x.ids, ...ixUnits(x.name)])].filter((id) => uwState(id) === "none"),
+    })),
     out = [];
   lists.forEach((l) => {
     const k = ui.uxFirst ? 0 : (dayNo * 3) % Math.max(1, l.ids.length);
@@ -20633,16 +20657,7 @@ const DAYLABEL = {
   exps: "Check-ins",
   mynote: "Your notes",
 };
-function uwInterests() {
-  return `<div class="uw uw-int"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
-    .map(
-      (x) =>
-        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
-    )
-    .join(
-      "",
-    )}</span><span class="row nowrap"><input class="inp" id="uwAdd" maxlength="40" placeholder="Add one, like volcanoes"><button class="btn soft sm" data-act="uwadd">Add</button></span></div>`;
-}
+const uwInterests = () => `<div class="uw uw-int">${intBox()}</div>`;
 function unschoolToday() {
   ui.uxFirst = ui.uxFirst ?? !uxSt().seen;
   uwBite();
@@ -20674,13 +20689,6 @@ Object.assign(ACT, {
   uwskip(b) {
     uxSt().skip.push(b.dataset.t);
     sfx("flip");
-    commit();
-  },
-  uwadd() {
-    const v = (document.getElementById("uwAdd")?.value || "").trim().slice(0, 40);
-    if (!v) return;
-    addInterest(v);
-    sfx("ok");
     commit();
   },
 });
@@ -22050,7 +22058,7 @@ const trackName = () => {
 };
 function trackCard() {
   const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}${S.unschool ? intBox() : ""}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -23997,6 +24005,16 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
+const intBox = () =>
+  `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
+    .map(
+      (x) =>
+        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+    )
+    .join(
+      "",
+    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span></div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -24406,6 +24424,13 @@ Object.assign(ACT, {
     if (msg) toast(msg, 4500);
     commit();
     if (ui.sheet?.mode === "interest") renderSheet();
+  },
+  intadd(b) {
+    const v = (b.closest(".intbox")?.querySelector("input")?.value || "").trim().slice(0, 40);
+    if (!v) return;
+    addInterest(v);
+    sfx("ok");
+    commit();
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);
@@ -26765,7 +26790,7 @@ const obSubjClass = (d) =>
        const on = d.subjects.includes(x),
          open = subjOpen(d.board, d.boards, x),
          st = d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
-       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="${obLvlWord(d)} ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
+       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="${obLvlWord(d)} ${l}">${obLvlPill(d, l)}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join("")}</div></section>`;
 // Unschooling asks what the child is curious about, in three sets: one open at a time, at least one pick from each
@@ -26839,13 +26864,16 @@ function obAddInterest() {
 const OB_AGES = { 1: 6, 2: 7, 3: 8, 4: 9, 5: 10 };
 // DeepKids and Unschooling say Level, a board says Class; each button shows the age it suits
 const obLvlWord = (d) => (d.board === "combined" ? "Level" : "Class");
-const obLvlPill = (d, l) => `<b>${obLvlWord(d)} ${l}</b><small>age ${OB_AGES[l]}</small>`;
+// a class or level button; Unschooling also shows the age each level suits, since a level means little by itself
+const obLvlPill = (d, l, age) => `<b>${obLvlWord(d)} ${l}</b>${age ? `<small>age ${OB_AGES[l]}</small>` : ""}`;
 const obInterests = (d) => {
   const mine = d.interests || [],
     open = ob.set ?? 0,
     chip = (n) =>
       `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" data-obint="${esc(n)}">${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
-  return `<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
+  const level = `<section class="obcard"><h2 class="obct">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
+   <div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l, true)}</button>`).join("")}</div></section>`;
+  return `${level}<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
    ${OB_SETS.map((set, i) => {
      const n = obSetNames(set).filter((x) => mine.includes(x)).length;
      return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" data-obcat="${i}"><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
@@ -26865,9 +26893,7 @@ const obInterests = (d) => {
        ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
        : "";
    })()}
-   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div>
-   <h2 class="obct mt8">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
-   <div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div></section>`;
+   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
 function viewOnboarding() {
   const d = ob.d;
@@ -30102,8 +30128,12 @@ document.addEventListener(
     if (cat) {
       e.preventDefault();
       e.stopPropagation();
+      // the set above closes as this one opens: keep the header where the finger was
+      const top = cat.getBoundingClientRect().top;
       ob.set = +cat.dataset.obcat;
       render();
+      const now = document.querySelector(`[data-obcat="${ob.set}"]`);
+      if (now) scrollBy({ top: now.getBoundingClientRect().top - top, behavior: "instant" });
       return;
     }
     if (t.closest("[data-obintadd]")) {

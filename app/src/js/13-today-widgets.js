@@ -39,18 +39,37 @@ function ixUnits(name) {
 }
 // a paper is nearer to an interest when its topics are the interest's topics, or its words match
 const ixPaperScore = (p) =>
-  intSt().reduce((n, x) => {
-    const m = ixMap(x.t);
+  ixSources().reduce((n, x) => {
+    const m = ixMap(x.name);
     return (
       n +
       3 * p.topics.filter((t) => m.t.includes(t.split(".")[1])).length +
       (ixHas(p.title + " " + p.tags.join(" "), m.w) ? 2 : 0)
     );
   }, 0);
+/* What feeds a child's topics: the interests, and what the family tells the Planner: things they did, said, places they went,
+   classes they take. Each is a name (words are matched to units, and a moment's own topics come with it). */
+function ixSources() {
+  const own = intSt().map((x) => ({ name: x.t, why: x.t, ids: [] })),
+    moments = lifeSt()
+      .slice(-12)
+      .map((m) => ({
+        name: m.title || m.text || "",
+        why: (LIFEK[m.kind]?.[1] || "Something they did") + ": " + (m.title || m.text || ""),
+        ids: (m.links || []).map((l) => l.k.replace(/^unit\|/, "")).filter((id) => DATA.units?.[id]),
+      })),
+    classes = [...new Set((S.events || []).map((e) => e.title))]
+      .slice(0, 6)
+      .map((t) => ({ name: t, why: t + " class", ids: [] }));
+  return [...own, ...moments, ...classes].filter((x) => x.name);
+}
 const uwState = (id) => fxUnitSt("unit|" + id);
 // units to offer: one from each interest in turn, not yet begun; the first visit shows the closest, later days move along
 function uwPicks(n) {
-  const lists = intSt().map((x) => ({ name: x.t, ids: ixUnits(x.t).filter((id) => uwState(id) === "none") })),
+  const lists = ixSources().map((x) => ({
+      name: x.why,
+      ids: [...new Set([...x.ids, ...ixUnits(x.name)])].filter((id) => uwState(id) === "none"),
+    })),
     out = [];
   lists.forEach((l) => {
     const k = ui.uxFirst ? 0 : (dayNo * 3) % Math.max(1, l.ids.length);
@@ -138,16 +157,7 @@ const DAYLABEL = {
   exps: "Check-ins",
   mynote: "Your notes",
 };
-function uwInterests() {
-  return `<div class="uw uw-int"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
-    .map(
-      (x) =>
-        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
-    )
-    .join(
-      "",
-    )}</span><span class="row nowrap"><input class="inp" id="uwAdd" maxlength="40" placeholder="Add one, like volcanoes"><button class="btn soft sm" data-act="uwadd">Add</button></span></div>`;
-}
+const uwInterests = () => `<div class="uw uw-int">${intBox()}</div>`;
 function unschoolToday() {
   ui.uxFirst = ui.uxFirst ?? !uxSt().seen;
   uwBite();
@@ -179,13 +189,6 @@ Object.assign(ACT, {
   uwskip(b) {
     uxSt().skip.push(b.dataset.t);
     sfx("flip");
-    commit();
-  },
-  uwadd() {
-    const v = (document.getElementById("uwAdd")?.value || "").trim().slice(0, 40);
-    if (!v) return;
-    addInterest(v);
-    sfx("ok");
     commit();
   },
 });
