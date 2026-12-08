@@ -132,7 +132,7 @@ BOARDS = [('ncert', 'NCERT / CBSE', 'The national textbooks, used in CBSE school
           ('nios', 'NIOS', 'Open schooling, with its own books, exams and certificates.'),
           ('none', 'Not sure yet', 'Start without a board. You can add one later.')]
 WAYS = [('book', 'By the book', 'Structured. Follow your board\'s textbooks, chapter by chapter, with deeper questions and activities alongside.'),
-        ('deep', 'Deep and structured', 'Structured, but not tied to one book. Learn each idea deeply, from many sources. Our own curriculum, no textbook needed.'),
+        ('deep', 'Deep and structured', 'Structured days with DeepKids: 590+ science ideas, each told in full, with every view side by side. No textbook needed.'),
         ('unschool', 'Unschooling, guided', 'Not structured. Follow your child\'s curiosity, and we suggest what to try next.')]
 START_JS = """<script>(function(){var s={board:"",way:"",cls:""},steps=[].slice.call(document.querySelectorAll(".start .step")),
 go=document.getElementById("startGo"),sum=document.getElementById("startSum"),names={};
