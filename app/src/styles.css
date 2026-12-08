@@ -8163,10 +8163,6 @@ select.inp {
   border-radius: 18px;
   background: color-mix(in srgb, var(--sun) 22%, var(--surface));
 }
-.cpcheckbox summary {
-  cursor: pointer;
-  font: 700 var(--fs-5) var(--display);
-}
 .cplink {
   display: grid;
   text-decoration: none;

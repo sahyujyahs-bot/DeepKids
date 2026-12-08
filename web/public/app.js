@@ -4509,7 +4509,7 @@ const CPFILTER = {
   ws: ["Worksheets", (it) => it.k === "ws"],
   deep: ["Go deeper", (it) => it.tag === "deep"],
 };
-const CPEXTRA = { voices: "Other views", vid: "Videos", res: "Links" };
+const CPEXTRA = { quiz: "Quiz", voices: "Other views", vid: "Videos", res: "Links" };
 const CPEMOJI = { math: "🔢", sci: "🔬", eng: "📖", hin: "📖" };
 const cpRow = (label, text) => (text ? `<p class="cprow"><b>${label}:</b> ${esc(text)}</p>` : "");
 const cpItems = (P) => P.days.flatMap((d) => d.items || []);
@@ -4559,17 +4559,14 @@ function pathBody(u, f) {
   const P = u.c.p,
     V = u.c.vids || [],
     T = u.c.tvids || [];
+  if (f === "quiz")
+    return `<section class="cpcheckbox"><p>Ask these any time. Tap to see the answer.</p><ol class="cpcheck">${P.check.map((c) => `<li>${esc(c.q)}<details class="cpread"><summary>Show the answer</summary><p class="sm">${esc(c.a)}</p></details></li>`).join("")}</ol></section>`;
   if (f === "voices") return packTab(u, "voices");
   if (f === "vid") return (V.length ? chapterVideos(V) : "") + (T.length ? topicVideos(T, !!V.length) : "");
   if (f === "res") return cpLinks(u);
   const parts = P.days.map((d, i) => pathPart(u, d, i, CPFILTER[f][1])).join("");
   if (f === "ws") return parts + `<h2>More worksheets for this topic</h2>${printSheets(u)}`;
-  return (
-    parts +
-    (f === "ask" && P.check?.length
-      ? `<details class="cpcheckbox"><summary>🧠 Check what stuck</summary><p>Ask these any time. Tap to see the answer.</p><ol class="cpcheck">${P.check.map((c) => `<li>${esc(c.q)}<details class="cpread"><summary>Show the answer</summary><p class="sm">${esc(c.a)}</p></details></li>`).join("")}</ol></details>`
-      : "")
-  );
+  return parts;
 }
 function pathHome(u) {
   const P = u.c.p,
@@ -4586,6 +4583,7 @@ function pathHome(u) {
       `<div class="fximg fxhero broken" data-e="${CPEMOJI[u.subj] || "📘"}"></div>`,
     n = (k) => all.filter(CPFILTER[k][1]).length,
     extra = {
+      quiz: (P.check || []).length,
       voices: (P.voices || []).length,
       vid: (u.c.vids || []).length + (u.c.tvids || []).length,
       res: resourcesFor(u).length + (u.c.more || []).length,

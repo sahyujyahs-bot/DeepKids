@@ -54,13 +54,15 @@ const { chromium } = require("playwright");
   await p.click('.cpfilter [data-f="ws"]');
   await p.evaluate(() => (sheet.scrollTop = 400));
   const before = await p.evaluate(() => sheet.scrollTop);
-  await p.click('.cpi [data-act="ws"]');
+  await p.evaluate(() => document.querySelector('.cpi [data-act="ws"]').click());
   await p.waitForTimeout(400);
   await p.click("#sheetClose");
   await p.waitForTimeout(600);
   const after = await p.evaluate(() => sheet.scrollTop);
   if (!before || Math.abs(after - before) > 40)
     bad.push(`going back from a worksheet lost the place (${before} to ${after})`);
+  await p.click('.cpfilter [data-f="quiz"]');
+  if (!(await on(".cpcheck details"))) bad.push("the Quiz tab shows no questions");
   await p.click('.cpfilter [data-f="res"]');
   if (!(await on(".cplink"))) bad.push("the Links tab shows no links");
   await p.click('.cpfilter [data-f="ask"]');
