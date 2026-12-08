@@ -36,6 +36,12 @@ const boardSay = (xs) => {
           : " · lesson plans coming soon")
   );
 };
+// units planned for a subject that are not written yet
+const unitsComing = (s) =>
+  (DATA.ladder?.[s] || []).reduce(
+    (n, t) => n + t.levels.reduce((m, [, us]) => m + us.filter(([id]) => !DATA.units?.[id]).length, 0),
+    0,
+  );
 // the words beside a subject: how much there is to teach from, or that this track has none yet
 const subjState = (board, boards, s) => {
   const bs = boards?.length ? boards : [board],
@@ -43,7 +49,7 @@ const subjState = (board, boards, s) => {
   if (subjOpen(board, boards, s))
     return [
       board === "combined"
-        ? `${units} in-depth units across levels`
+        ? `${units} in-depth units across levels${unitsComing(s) ? ` · ${unitsComing(s)} more on the way` : ""}`
         : boardSay(DATA.items.filter((i) => i.subj === s && bs.includes(i.board))),
       "full",
     ];
@@ -54,7 +60,12 @@ const subjState = (board, boards, s) => {
         : `${bs.map((b) => CBN[b]).join(" and ")} has none yet`,
       "soon",
     ];
-  return [units ? `${units} in-depth units · opening soon` : "Opening soon", "soon"];
+  return [
+    units
+      ? `${units} in-depth units${unitsComing(s) ? ` · ${unitsComing(s)} more on the way` : ""} · opening soon`
+      : "Opening soon",
+    "soon",
+  ];
 };
 const SUBJ = { ...DATA.subjects, sci: "Science", wml: "Main lesson", wart: "Arts & handwork" },
   SUBJ_KEYS = Object.keys(SUBJ),
