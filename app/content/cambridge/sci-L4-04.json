@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Earth and its habitats",
   "source": "Cambridge Primary Science Learner's Book 4 (2nd edition, 2021), Unit 4 'Earth and its habitats' (pages 70–95)",
-  "summary": "Your child uses a fruit model to explore the inside of the Earth (crust, mantle, outer and inner core) and thinks about why no model is a perfect copy. They learn how volcanoes form where magma rises through cracks in the crust, name the parts of a volcano, find the Pacific Ring of Fire on a map, and weigh up the good and bad effects of eruptions. They model how sudden movements of rock cause earthquakes and tsunamis, study real cases from Nepal, Japan and Chile (and India's Bhuj and 2004 tsunami), and finally see how animals such as fish, birds and tigers are suited to their habitats, watching real birds and recording beak types on a dot plot.",
+  "summary": "The book teaches the layers inside the Earth with a fruit model, how volcanoes form where magma rises through cracks, and how sudden movement of rock causes earthquakes and tsunamis. It then shows how birds, fish and tigers suit their habitats. Activities include cutting a fruit, labelling a volcano, using a world map, case studies from Nepal, Japan and Chile, and bird watching with a dot plot.",
   "goals": [
     "By the end your child can name and describe the crust, mantle, outer core and inner core (thickness, material, temperature, solid or liquid) and say how a fruit model is like and unlike the real Earth.",
     "By the end your child can label a volcano (magma, vent, crater, lava, ash cloud, secondary cone), explain how a volcano forms at a crack in the crust, and tell a composite volcano from a volcanic plateau.",
@@ -16,20 +16,62 @@
     "By the end your child can observe birds on different days, explain why repeating observations gives more reliable data, and present results on a dot plot."
   ],
   "words": [
-    ["crust", "the thin, rocky outer layer of the Earth that we live on: about 5 km thick under oceans and about 70 km under some land"],
-    ["mantle", "the very thick layer below the crust, about 3000 km deep, of extremely hot rock that can flow very slowly"],
-    ["core", "the centre of the Earth, made of iron and nickel: a liquid outer core and a solid inner core"],
-    ["internal structure", "the parts that make up the inside of something; external structure is the outside"],
-    ["magma", "melted rock under the ground"],
-    ["lava", "magma that has come out on to the Earth's surface"],
-    ["vent and crater", "the vent is the pipe magma travels up inside a volcano; the crater is the hole at the top where it erupts"],
-    ["erupt", "to burst or shoot out, as magma, ash and gases do from a volcano"],
-    ["volcanic plateau", "a wide, flat area of land made from many layers of lava that flowed, cooled and hardened, like the Deccan in India"],
-    ["earthquake", "a shaking of the ground caused by sudden movement of huge pieces of rock in the Earth's crust"],
-    ["focus and epicentre", "the focus is where an earthquake starts deep in the crust; the epicentre is the point on the surface right above it, where damage is usually worst"],
-    ["tsunami", "a huge sea wave caused by an earthquake or volcano under the sea, which grows taller as it reaches shallow water near the coast"],
-    ["habitat", "the place where a plant or animal lives and finds food, water and shelter"],
-    ["gills", "the parts of a fish that take in oxygen from water so it can breathe underwater"]
+    [
+      "crust",
+      "the thin, rocky outer layer of the Earth that we live on: about 5 km thick under oceans and about 70 km under some land"
+    ],
+    [
+      "mantle",
+      "the very thick layer below the crust, about 3000 km deep, of extremely hot rock that can flow very slowly"
+    ],
+    [
+      "core",
+      "the centre of the Earth, made of iron and nickel: a liquid outer core and a solid inner core"
+    ],
+    [
+      "internal structure",
+      "the parts that make up the inside of something; external structure is the outside"
+    ],
+    [
+      "magma",
+      "melted rock under the ground"
+    ],
+    [
+      "lava",
+      "magma that has come out on to the Earth's surface"
+    ],
+    [
+      "vent and crater",
+      "the vent is the pipe magma travels up inside a volcano; the crater is the hole at the top where it erupts"
+    ],
+    [
+      "erupt",
+      "to burst or shoot out, as magma, ash and gases do from a volcano"
+    ],
+    [
+      "volcanic plateau",
+      "a wide, flat area of land made from many layers of lava that flowed, cooled and hardened, like the Deccan in India"
+    ],
+    [
+      "earthquake",
+      "a shaking of the ground caused by sudden movement of huge pieces of rock in the Earth's crust"
+    ],
+    [
+      "focus and epicentre",
+      "the focus is where an earthquake starts deep in the crust; the epicentre is the point on the surface right above it, where damage is usually worst"
+    ],
+    [
+      "tsunami",
+      "a huge sea wave caused by an earthquake or volcano under the sea, which grows taller as it reaches shallow water near the coast"
+    ],
+    [
+      "habitat",
+      "the place where a plant or animal lives and finds food, water and shelter"
+    ],
+    [
+      "gills",
+      "the parts of a fish that take in oxygen from water so it can breathe underwater"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +111,65 @@
           "do": "Give your child two closed steel dabbas, one holding a few spoons and one holding cotton or rice, without saying which. Ask them to find out what is inside each without opening it. They will shake, tap, weigh in their hands and listen. Ask: 'How did you decide?' (By the sound and the weight.) Tell them that scientists do the same with the Earth: they 'listen' to the waves that earthquakes send through it, and the way the waves bend, speed up or stop tells them which layers are solid, liquid, rock or metal. You will meet the scientist who discovered the inner core this way tomorrow. Eat the fruit!"
         }
       ],
-      "need": ["Learner's Book pages 70–71", "a peach, aloo bukhara or small mango", "a knife (adult) and a plate", "2 steel dabbas with lids, a few spoons and some cotton or rice"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 70–71",
+        "a peach, aloo bukhara or small mango",
+        "a knife (adult) and a plate",
+        "2 steel dabbas with lids, a few spoons and some cotton or rice"
+      ],
+      "prep": [],
+      "pages": "Pages 70–71",
+      "book": "The book shows the Earth from space and uses a peach to introduce external and internal structure.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we dug straight down under our house, what would we find after 1 metre? 10 metres? 100 metres?\"",
+          "why": "Your child makes their own guesses about what is under their feet before they learn the answer. The deepest hole people have drilled, in Russia, is about 12 km, and the Earth is about 6,400 km from the surface to the centre.",
+          "next": "Write the guesses down. Then ask: \"How do scientists know what is inside if they cannot dig there?\" Keep this question for the week."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The ice in the picture is turning into water. Explain it with particles.\"",
+          "why": "Your child uses the particle model from earlier: heat makes the ice particles vibrate faster until they slide past each other.",
+          "good": "\"The Sun heats the ice. Its particles move faster and slide, so it melts.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cut the fruit",
+          "mins": 12,
+          "need": "A peach, aloo bukhara or small mango, a knife (adult), notebook",
+          "why": "Your child sees the difference between the outside (external structure) and the inside (internal structure) of a round thing, which is the model they use for the Earth.",
+          "steps": [
+            "Look at and feel the whole fruit. Describe its skin, shape and colour.",
+            "An adult cuts it in half through the stone.",
+            "Draw the cut fruit and label: skin, flesh, stone, seed.",
+            "Eat the fruit."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "What is in the dabba?",
+          "mins": 10,
+          "need": "Two closed steel dabbas, spoons, cotton or rice",
+          "why": "Your child learns that we can find out what is hidden by listening, weighing and reasoning. Scientists do the same with the Earth, using the waves from earthquakes.",
+          "steps": [
+            "Put a few spoons in one dabba and cotton or rice in the other. Do not say which.",
+            "Your child shakes, taps and weighs them to guess what is inside. Ask: \"How did you decide?\"",
+            "Tell them scientists \"listen\" to earthquake waves, and the way the waves bend, speed up or stop shows which layers are solid or liquid."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does a model help us do?\"",
+          "why": "Your child understands that a model lets us see something we cannot see in real life, like the inside of the Earth.",
+          "good": "\"It helps us understand something we cannot see.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -103,8 +202,64 @@
           "do": "Hard-boil an egg (done in the morning), cool it, and let your child gently crack and peel just a little of the shell: the thin shell is like the crust, and it cracks into pieces, just like the Earth's crust is broken into huge plates. Then you cut the egg in half. The white is like the mantle and the yolk like the core. Ask: 'Is the shell thicker or thinner than the white? Is that true of the Earth too?' (Thinner, yes: the crust is very thin compared to the mantle.) Ask: 'What is wrong with this model?' (The yolk isn't hot or made of metal, it has no outer and inner core, and the layers are not to scale: the real crust is even thinner compared with the rest.)"
         }
       ],
-      "need": ["Learner's Book pages 72–73", "a hard-boiled egg and a knife (adult)", "notebook, ruler and pencil"],
-      "prep": [{"task": "Hard-boil one egg and let it cool (or use a round fruit with a stone if you do not eat eggs)", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 72–73",
+        "a hard-boiled egg and a knife (adult)",
+        "notebook, ruler and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Hard-boil one egg and let it cool (or use a round fruit with a stone if you do not eat eggs)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 72–73",
+      "book": "The book names the layers of the Earth and has children fill in a summary table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill in the Earth table",
+          "mins": 12,
+          "need": "Notebook",
+          "why": "Your child collects the key facts about each layer in one place.",
+          "steps": [
+            "Draw a table. Rows: Crust, Mantle, Outer core, Inner core. Columns: Thickness, Material, Temperature, Solid or liquid.",
+            "Fill it from the book's diagram.",
+            "Check: Crust is about 5 km (under oceans) to 70 km (under land), rock, solid, 20 to 400 °C. Mantle is about 3000 km, very hot rock, mostly solid but flows very slowly, with melted magma in some places. Outer core is liquid iron and nickel. Inner core is solid iron and nickel, about 5000 to 6000 °C."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The mantle is about 3000 km deep. Think of the distance from Delhi to Kanyakumari. What does that tell you about how thin the crust is?\"",
+          "why": "Your child sees how thin the crust is, only a few kilometres to 70 km, compared with the thick layers below. Most of the mantle is solid, very hot rock that flows extremely slowly, like thick toffee over millions of years, and it melts into magma only in some places, such as under volcanoes.",
+          "good": "\"The crust is a very thin skin.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Egg model of the Earth",
+          "mins": 11,
+          "need": "A hard-boiled egg, cooled",
+          "why": "Your child uses a second model and finds where it is true and where it is not, which is how scientists judge models.",
+          "steps": [
+            "Gently crack the shell. The thin shell is like the crust, and it cracks into pieces like the Earth's crust, which is broken into huge plates.",
+            "Cut the egg in half. The white is like the mantle and the yolk like the core.",
+            "Ask: \"Is the shell thinner than the white? Is that true of the Earth?\" (Yes.)",
+            "Ask: \"What is wrong with this model?\" (The yolk is not hot or made of metal, there is no outer and inner core, and the layers are not to scale.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Lehmann never saw the inner core. What did she use instead of eyes? Why should scientists pay attention to a few small results that don't fit?\"",
+          "why": "Inge Lehmann (1888–1993, Denmark) studied earthquake records from stations all over the world. Scientists thought the core was all liquid, but she noticed faint waves where there should have been none. In 1936 she showed there is a solid inner core inside the liquid outer core. Your child learns that small results that do not fit can lead to big discoveries.",
+          "good": "\"She used earthquake waves and careful thinking.\"",
+          "next": "Link to the dabba game: she was \"listening\" to the Earth."
+        }
+      ]
     },
     {
       "n": 3,
@@ -137,8 +292,55 @@
           "do": "Do the 'How am I doing?' on page 73: your child explains the inside of the Earth to a younger sibling, cousin or neighbour (or a grandparent), using the clay model or a round fruit. They must name all four layers and say one fact about each. Then read and tick the 'Look what I can do!' list on page 74."
         }
       ],
-      "need": ["Learner's Book pages 73–74", "clay, plasticine or atta dough in 4 colours (use food colour)", "a knife or thread", "toothpicks and small paper flags"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 73–74",
+        "clay, plasticine or atta dough in 4 colours (use food colour)",
+        "a knife or thread",
+        "toothpicks and small paper flags"
+      ],
+      "prep": [],
+      "pages": "Pages 73–74",
+      "book": "The book asks whether a peach is a good model of the Earth and has children explain the Earth to someone else.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a whole peach a good model of the whole Earth? Which parts stand for the crust, mantle and inner core? Where does the peach go wrong?\"",
+          "why": "Your child names what the model gets right (round, thin skin, layers) and what it gets wrong (soft, fuzzy, small, no oceans, no liquid outer core, wrong proportions).",
+          "good": "Skin is the crust, flesh is the mantle, stone is the core."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Scientists once thought the inner core was about 5000 °C. New laboratory tests suggest about 6000 °C. What does that tell us about science?\"",
+          "why": "Your child learns that what we know about the Earth changes as people measure better. Lehmann's discovery in 1936 changed the picture too.",
+          "good": "\"Science can change when there is new evidence.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it very hot in a deep mine?\"",
+          "why": "The crust gets hotter the deeper you go. The Kolar Gold Fields in Karnataka went down more than 3 km, and the rock was hot enough that miners needed cooling.",
+          "good": "\"The deeper you go, the hotter the rock.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds the layers to scale, which shows how thin the crust is and how thick the mantle and core are."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach a younger child",
+          "mins": 8,
+          "why": "Explaining to someone else shows whether your child really knows the four layers.",
+          "steps": [
+            "Your child explains the inside of the Earth to a younger cousin, neighbour or grandparent, using the clay model or a round fruit.",
+            "They must name all four layers and give one fact about each."
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -176,8 +378,59 @@
           "do": "If you have access to black cotton soil (regur), from a farm, nursery or a trip to Maharashtra, Gujarat or Madhya Pradesh, show it. Tell them it formed over millions of years from the weathered lava rock of the Deccan, and that it holds water well and is excellent for growing cotton. Ask: 'So can a volcano be good for farmers, even millions of years later?' Keep this for Day 6."
         }
       ],
-      "need": ["Learner's Book pages 75–77", "plain paper, pencil, ruler and colour pencils", "a little black soil (optional)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 75–77",
+        "plain paper, pencil, ruler and colour pencils",
+        "a little black soil (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 75–77",
+      "book": "The book explains how volcanoes form and has children name the parts and draw a diagram.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the layer below the crust? What is it made of?\"",
+          "why": "Your child recalls that the mantle is very hot rock, with melted rock called magma in places.",
+          "good": "\"The mantle. Very hot rock, with magma in some places.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a volcano with its inside",
+          "mins": 13,
+          "need": "Paper, ruler, pencils",
+          "why": "A diagram can show what a photograph cannot: the hidden inside of a volcano.",
+          "steps": [
+            "Look at the volcano photograph in the book.",
+            "Draw it cut open. Add: magma chamber in the crust, vent, crater, lava flows, ash cloud, layers of ash and lava, and a secondary cone.",
+            "Label every part with a ruler line.",
+            "Ask: \"How did you decide what to include?\" (I added what is underneath, because a diagram can show the inside.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the path magma takes up? What is the hole where it comes out? What is the liquid rock called when it is outside?\"",
+          "why": "Your child learns the words vent, crater and lava, and a small hill on the side is a secondary cone.",
+          "good": "\"Vent. Crater. Lava.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Deccan, in Maharashtra and nearby states, is a giant volcanic plateau from about 66 million years ago. Did you know India has a volcano too?\"",
+          "why": "Your child learns that India has a volcanic past and present. Lava flows about 66 million years ago built the Deccan, and Barren Island in the Andaman Sea is India's only active volcano. The book calls ash \"burnt lava\", but volcanic ash is tiny broken bits of rock and natural glass, made when gas in the magma blasts it into powder.",
+          "next": "If you can, show black cotton soil (regur), made from weathered Deccan lava. It holds water well and grows cotton."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Can a volcano be good for farmers, even millions of years later?\"",
+          "why": "Your child links an old volcano to farming today: the lava rock weathered into rich black soil. Keep this thought for later, when you talk about good and bad effects.",
+          "good": "\"Yes, the soil from old lava is rich.\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -217,8 +470,58 @@
           "do": "Ask the questions on page 79: 'Did you enjoy finding places on a map? Did the map help you to see where most of the world's volcanoes are?' Ask your child to point to India on the map and say how far it is from the Ring of Fire."
         }
       ],
-      "need": ["Learner's Book pages 78–79", "a globe or atlas (optional)", "a printed or traced world map", "scissors"],
-      "prep": [{"task": "Print a simple outline world map for cutting out the continents", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 78–79",
+        "a globe or atlas (optional)",
+        "a printed or traced world map",
+        "scissors"
+      ],
+      "prep": [
+        {
+          "task": "Print a simple outline world map for cutting out the continents",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 78–79",
+      "book": "The book uses a world map to show where volcanoes are, and the Pacific Ring of Fire.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the Ring of Fire",
+          "mins": 14,
+          "need": "World map, atlas or globe",
+          "why": "Your child uses a map to see that volcanoes cluster along cracks in the crust, not just anywhere.",
+          "steps": [
+            "Find the Pacific Ocean. Trace round it with a finger and name the countries: Chile, Mexico, USA, Japan, the Philippines, Indonesia, New Zealand.",
+            "Ask: \"Why is it called the Pacific Ring of Fire?\" (A ring of volcanoes around the Pacific.)",
+            "Find places unlikely to have volcanoes, such as most of Australia, much of Africa and northern Europe, and say why (no big cracks in the crust).",
+            "Ask: \"Why are Indonesia, the Philippines and Japan at high risk?\" (They sit on the Ring of Fire.)",
+            "Point to India. Mainland India has a low risk. The Andaman and Nicobar Islands are near a crack."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child tries to fit the continents together like a jigsaw, as Wegener did, and asks what else they would need to check. The same ancient fern, Glossopteris, left fossils in India, Africa, South America, Australia and Antarctica."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Wegener had good evidence that continents move, but he could not explain how. Should scientists accept an idea before they know how it works? Was it fair for others to doubt him?\"",
+          "why": "Alfred Wegener (1880–1930, Germany) noticed the coasts of South America and Africa fit like a jigsaw, and found matching rocks and fossils on both sides. In 1912 he said the continents had once been joined in one land, Pangaea. One side: doubting is part of science. The other side: his evidence deserved to be taken seriously.",
+          "next": "Do not give an answer. Tell them the Indian plate is still moving north into Asia by about 4 to 5 cm a year, which is pushing up the Himalayas."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did the map help you see where most volcanoes are? How far is India from the Ring of Fire?\"",
+          "why": "Your child uses the map as evidence to answer a question about distance and place.",
+          "good": "\"Most volcanoes are around the Pacific. India is far from it.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -251,8 +554,54 @@
           "do": "Read the 'Look what I can do!' list on page 81. For each item, your child proves it: describe three features of a volcano; say how the model helped; show the Day 4 diagram; use the map to say where volcanoes happen. Tick the ones they can do."
         }
       ],
-      "need": ["Learner's Book pages 80–81", "a tray, damp sand or soil", "a small plastic bottle", "2 tablespoons baking soda, dish soap, red food colour", "half a cup of vinegar"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 80–81",
+        "a tray, damp sand or soil",
+        "a small plastic bottle",
+        "2 tablespoons baking soda, dish soap, red food colour",
+        "half a cup of vinegar"
+      ],
+      "prep": [],
+      "pages": "Pages 80–81",
+      "book": "The book asks about the good and bad effects of volcanoes, compares Mount Etna and Goma, and has children list what they can do.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Good and bad effects of volcanoes",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child learns that one event can be good for some things and bad for others.",
+          "steps": [
+            "Draw two columns: Negative and Positive.",
+            "Negative: people hurt by ash and lava; lava burns crops and buildings; ash covers buildings and crops; poisonous gases make people ill.",
+            "Positive: hot springs bring tourists; tourists mean jobs; underground hot water heats homes and makes electricity; lava and ash make rich soil."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Why do millions of people live near volcanoes, even though they know the risks?\"",
+          "why": "Your child thinks about why people make hard choices: the soil is rich, there are jobs, it is home, and eruptions are rare. There is no one right answer.",
+          "good": "Rich soil, jobs, it is their home, eruptions are rare.",
+          "next": "Link to the black soil from the Deccan."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which report is a composite volcano and which is a volcanic plateau? How can you tell?\"",
+          "why": "Your child tells two kinds of volcano apart: Mount Etna builds a cone with ash clouds, and Goma's lava poured from a long crack and spread flat.",
+          "good": "\"Etna has a cone and crater. Goma's lava spread out flat.\"",
+          "next": "Ask: \"Why does Sicily often erupt?\" Find it on the map: it is on a break in the crust."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes a model volcano erupt and then judges honestly where the model is good and where it is not."
+        }
+      ]
     },
     {
       "n": 7,
@@ -292,8 +641,66 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 82–83", "a brick or heavy book, a long rubber band, a rough mat or sandpaper", "dominoes or matchboxes", "a steel thali, water and a spoon", "Worksheet ws1"],
-      "prep": [{"task": "Print or copy Worksheet ws1", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 82–83",
+        "a brick or heavy book, a long rubber band, a rough mat or sandpaper",
+        "dominoes or matchboxes",
+        "a steel thali, water and a spoon",
+        "Worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws1",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 82–83",
+      "book": "The book explains that sudden movements of rock cause earthquakes, and teaches focus and epicentre.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rub your hands",
+          "mins": 4,
+          "why": "Your child feels how movement makes heat and sound, and how stuck surfaces suddenly jerk.",
+          "steps": [
+            "Rub your hands together hard. Ask: \"What do you feel?\" (Heat and a swishing sound.)",
+            "Press your palms very hard together and try to slide them. They stick, then jerk.",
+            "Say: \"That jerk is like an earthquake in your hands.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees how stuck rock stores energy and then slips suddenly, which is how an earthquake starts."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Focus and epicentre in a thali",
+          "mins": 5,
+          "need": "A steel thali, water, a spoon",
+          "why": "Your child sees that the shaking is strongest right above where it starts, and weaker farther away.",
+          "steps": [
+            "Fill the thali with water. Tap the underside once from below, in the middle.",
+            "Ripples spread from the point above the tap.",
+            "Ask: \"Where is the focus? Where is the epicentre?\" (The tap is the focus. The point on the surface right above it is the epicentre, where the ripples are strongest.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does India have earthquakes? Where?\"",
+          "why": "Your child learns that India has earthquakes too, along the Himalayas and in Kutch, Gujarat. The Bhuj earthquake on 26 January 2001 killed many thousands of people, and the 2015 Nepal earthquake killed more than 9000.",
+          "good": "\"Yes, in the Himalayas and Kutch.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 8,
@@ -333,8 +740,65 @@
           "do": "Practise the earthquake drill at home. Say 'Earthquake!' and your child must DROP to their knees, take COVER under a strong table, and HOLD ON to its leg until you say 'Stop' after 30 seconds. Talk about staying away from windows and almirahs that could fall, and not using the lift. Ask: 'If you are outside, what should you do?' (Move to an open space away from buildings, trees and electric poles.)"
         }
       ],
-      "need": ["Learner's Book pages 82–84", "a long plastic box or deep baking tray", "sand or a chopping board for a slope", "water, a flat ruler or lid", "small blocks or Lego"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 82–84",
+        "a long plastic box or deep baking tray",
+        "sand or a chopping board for a slope",
+        "water, a flat ruler or lid",
+        "small blocks or Lego"
+      ],
+      "prep": [],
+      "pages": "Page 84",
+      "book": "The book shows photos of earthquake damage in Nepal and Mexico, and explains tsunamis with a picture from Japan.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why were so many people killed in the Nepal earthquake?\"",
+          "why": "Your child links damage to causes: brick and stone buildings collapsed, mountain villages were hard to reach, and there were landslides.",
+          "good": "\"Buildings fell on people, and villages were hard to reach.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a tsunami grow taller when it reaches the coast?\"",
+          "why": "Your child learns that the wave's energy is squeezed into shallower water, so the water piles up. A tsunami is a huge sea wave caused by an earthquake or eruption under the sea.",
+          "good": "\"The water gets shallower, so the wave piles up.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"On 26 December 2004 an earthquake under the sea near Sumatra sent a tsunami across the Indian Ocean. Which coasts of India do you think it hit?\"",
+          "why": "Your child connects a faraway earthquake to their own country. The tsunami struck Tamil Nadu, Andhra Pradesh, Kerala and the Andaman and Nicobar Islands.",
+          "next": "Find these on a map of India."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child makes a model tsunami and sees it grow near the shore."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Drop, Cover, Hold On",
+          "mins": 5,
+          "why": "Your child practises what to do in an earthquake, which can save lives.",
+          "steps": [
+            "Say \"Earthquake!\". Your child drops to their knees, takes cover under a strong table, and holds on to its leg until you say \"Stop\" after 30 seconds.",
+            "Talk about staying away from windows and almirahs that could fall, and not using the lift.",
+            "Ask: \"What if you are outside?\" (Move to an open space away from buildings, trees and electric poles.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"A prediction worked once in Haicheng in 1975 but there was no warning at Tangshan in 1976. If a method works once, does that prove it works? How many times would you need to test it?\"",
+          "why": "In February 1975 officials in Haicheng, China, saw many small shocks and ordered people out of buildings. A large earthquake struck the next day and many lives are thought to have been saved. Some scientists believe earthquakes can be predicted from such signs, but this is a minority view. Your child learns that one success is not proof.",
+          "next": "Do not give an answer. Then ask: \"If we cannot predict exactly, what can we do?\" (Strong buildings, drills, tsunami warning systems. India set up a tsunami warning centre in Hyderabad after 2004.)"
+        }
+      ]
     },
     {
       "n": 9,
@@ -362,8 +826,54 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 85–86", "a tray and 4 marbles or round pencils", "matchboxes or blocks, ice-cream sticks or straws, tape or clay", "Worksheet ws2"],
-      "prep": [{"task": "Print or copy Worksheet ws2; collect 20 ice-cream sticks or straws", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 85–86",
+        "a tray and 4 marbles or round pencils",
+        "matchboxes or blocks, ice-cream sticks or straws, tape or clay",
+        "Worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws2; collect 20 ice-cream sticks or straws",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 85–86",
+      "book": "The book gives a case study of the 2010 Chile earthquake and asks questions on it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why was the Chile earthquake of 2010 followed by a tsunami? Why was it felt in Peru, California and Japan?\"",
+          "why": "Your child uses what they learned: the epicentre was under the sea so energy passed to the water, and the waves travel long distances, the tsunami right across the Pacific.",
+          "good": "\"The epicentre was under the sea. Waves travel far.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does Chile have a high risk of earthquakes and volcanoes?\"",
+          "why": "Your child uses the map: Chile is on the Pacific Ring of Fire, where the crust is cracked and moving.",
+          "good": "\"It is on the Ring of Fire.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why were there blackouts after the earthquake?\"",
+          "why": "Your child learns that earthquakes damage power lines and power stations as well as buildings.",
+          "good": "\"The power lines and stations were damaged.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child tests what makes a tower strong in a shake, and connects it to how engineers build in earthquake zones, with steel bars inside concrete."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 10,
@@ -403,8 +913,54 @@
           "ref": "v4"
         }
       ],
-      "need": ["Learner's Book pages 87–90", "tweezers, a clothes peg, kitchen tongs, a tea strainer and a straw", "rajma or chana, rubber bands or noodles, a tray of soil, sponge pieces, rice, bowls of water, juice in a narrow bottle", "a timer"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 87–90",
+        "tweezers, a clothes peg, kitchen tongs, a tea strainer and a straw",
+        "rajma or chana, rubber bands or noodles, a tray of soil, sponge pieces, rice, bowls of water, juice in a narrow bottle",
+        "a timer"
+      ],
+      "prep": [],
+      "pages": "Pages 87–90",
+      "book": "The book compares habitats, shows how fish and birds are suited to theirs, and matches beak shapes to food.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Describe our habitat outside the door: hot or cold, dry or wet, many plants or few?\"",
+          "why": "Your child describes a habitat in plain words and sees that the wetter, warmer places with many plants have more food, water and shelter.",
+          "good": "\"It is warm and dry, with few plants.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should a new fish stay in its bag of water first when you put it in a tank?\"",
+          "why": "Your child learns that fish can survive small changes in temperature if they happen slowly.",
+          "good": "\"So the water temperature changes slowly.\"",
+          "next": "If you can, visit a fish shop and watch the gills open and close."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child tests which beak tool suits which food, and sees that each beak is good at one kind of food."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which beak shape goes with which bird: pigeon, kingfisher, myna, flamingo?\"",
+          "why": "Your child matches beak to food: pigeons have small pointed beaks to crack seeds, mynas have longer pointed beaks to dig for insects and worms, kingfishers have large sharp beaks to catch fish, and flamingos have long flat beaks to strain tiny plants and animals from water.",
+          "next": "Huge flocks of flamingos visit the Rann of Kutch and Thane creek near Mumbai."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Salim Ali watched baya weaver birds for months. What can you learn by watching a bird for a week that you cannot learn from a picture?\"",
+          "why": "Salim Ali (1896–1987), often called the birdman of India, studied living birds in their habitats when most bird scientists collected dead specimens. His study of the baya weaver in the 1930s showed how males build nests and females choose among them. He wrote The Book of Indian Birds. Your child learns that patient watching is real science.",
+          "good": "\"How they behave, how they change over the seasons.\"",
+          "next": "Tell them tomorrow they will watch birds too."
+        }
+      ]
     },
     {
       "n": 11,
@@ -431,8 +987,51 @@
           "do": "Back home, ask the 'How am I doing?' questions on page 91: 'Were you patient enough? Did you keep still and quiet? How could you observe better?' (Binoculars, going earlier, sitting hidden.) Then ask: 'Do you think one visit tells us all the birds that live here?' (No.) Plan two more short watches at the same place and time on the next two days, to make the data more reliable, and copy the tally table so they are ready."
         }
       ],
-      "need": ["Learner's Book pages 90–91", "a park, garden, terrace or lake", "notebook and pencil", "binoculars and a phone camera (optional)", "a bird book or bird ID app"],
-      "prep": [{"task": "Choose a quiet bird-watching spot and check the best time (early morning is best)", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 90–91",
+        "a park, garden, terrace or lake",
+        "notebook and pencil",
+        "binoculars and a phone camera (optional)",
+        "a bird book or bird ID app"
+      ],
+      "prep": [
+        {
+          "task": "Choose a quiet bird-watching spot and check the best time (early morning is best)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 90–91",
+      "book": "The book asks how many birds share a habitat and has children go bird watching.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Many different birds live in our town. How do they all find enough food?\"",
+          "why": "Your child learns that birds eat different foods, so they do not all compete: pigeons eat grain, mynas eat insects and scraps, sunbirds drink nectar, crows eat almost anything.",
+          "good": "\"They eat different things.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child watches real birds, records what they see, and groups them by beak and food."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Were you patient and quiet? How could you observe better? Does one visit tell us all the birds that live here?\"",
+          "why": "Your child learns that one visit is not enough to know a place, and that watching more than once makes the results more reliable.",
+          "good": "\"No. Come back on other days. Binoculars or sitting hidden would help.\"",
+          "next": "Plan two more short watches at the same place and time."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Seagulls can survive far from the sea. What might they eat?\"",
+          "why": "Your child thinks about how an animal can adapt to a new place by using new food. In Indian cities, black kites and crows do something similar.",
+          "good": "\"Scraps from rubbish, worms in fields, fish from lakes.\""
+        }
+      ]
     },
     {
       "n": 12,
@@ -465,8 +1064,64 @@
           "do": "Read 'Plants can also survive in places that are not their normal habitat' on page 92 and ask the three questions. 1 How do orchids survive in pots? (People water them, keep them warm and give them indirect light, like their hot, wet forest.) 2 How does bamboo survive in gardens around the world? (It is watered and planted where it is warm enough; in India it grows naturally in the north-east and Western Ghats.) 3 Walk round your plants: money plant (from tropical forests of South-East Asia, survives indoors in a bottle of water), tomato and chilli (originally from the Americas), tulsi, aloe vera (from dry places, so it needs little water). For each, your child says what the family does to help it survive."
         }
       ],
-      "need": ["Learner's Book pages 91–92 and the Skills section at the back", "the bird tally table", "graph paper or squared notebook", "house plants to look at"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 91–92 and the Skills section at the back",
+        "the bird tally table",
+        "graph paper or squared notebook",
+        "house plants to look at"
+      ],
+      "prep": [],
+      "pages": "Pages 91–92",
+      "book": "The book has children repeat the bird watch and draw a dot plot, then looks at how tigers and plants suit their habitats.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the bird dot plot",
+          "mins": 10,
+          "need": "Squared paper, your tally marks",
+          "why": "Your child turns tally marks into a dot plot and learns to read it.",
+          "steps": [
+            "Along the bottom, write the bird types: seed eater, fruit eater, worm and insect eater, fish eater, water eater.",
+            "Above each, stack one dot for every bird seen.",
+            "Ask: \"What does the dot plot tell us about the food in this place?\" (Lots of seed eaters means plenty of seeds.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did you see the same birds as yesterday? Any new ones? Why is it better to watch on different days?\"",
+          "why": "Your child learns that repeating observations gives more reliable data.",
+          "good": "\"One day could be unusual. Many days show what is normal.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is a tiger suited to the forest?\"",
+          "why": "Your child learns that the stripes blend with light and shade and break up the tiger's shape so prey cannot see her easily, and that tigers hear well in the dim forest, have sharp claws and teeth, and padded paws to walk silently. In the Sundarbans, tigers swim well.",
+          "good": "\"The stripes hide her. She hears well and walks softly.\"",
+          "next": "Ask: \"How do zoo tigers survive?\" (Keepers give food, water, shade and shelter.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India has around three-quarters of the world's wild tigers. What does that mean for us?\"",
+          "why": "Your child links wild tigers to places in India, like Kanha, Ranthambore, Corbett and the Sundarbans, and sees that people in India share responsibility for them.",
+          "next": "Find these places on a map."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plants out of their home",
+          "mins": 11,
+          "why": "Your child sees that plants can live outside their natural habitat if people give them what they need.",
+          "steps": [
+            "Walk round your plants: money plant, tulsi, aloe vera, tomato, chilli.",
+            "For each, say what the family does to help it survive.",
+            "Money plant comes from tropical forests of South-East Asia. Aloe vera comes from dry places, so it needs little water. Tomato and chilli came originally from the Americas."
+          ]
+        }
+      ]
     },
     {
       "n": 13,
@@ -500,8 +1155,55 @@
           "do": "Your child presents the poster to the family in 2 minutes and answers one question from each listener. Stick it on the wall next to the clay Earth model."
         }
       ],
-      "need": ["Learner's Book page 93", "a phone or atlas for research (with an adult)", "chart paper, colour pens, glue, printed or magazine pictures", "the bird tally table"],
-      "prep": [{"task": "Look up two or three Indian hot springs together so your child can choose one", "when": "night before"}]
+      "need": [
+        "Learner's Book page 93",
+        "a phone or atlas for research (with an adult)",
+        "chart paper, colour pens, glue, printed or magazine pictures",
+        "the bird tally table"
+      ],
+      "prep": [
+        {
+          "task": "Look up two or three Indian hot springs together so your child can choose one",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 93",
+      "book": "The book has a project on how people use a hot spring or volcano.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is spring water hot if no one heats it?\"",
+          "why": "Your child links hot springs to the hot crust: water travels deep down through cracks into hot rock and comes back up.",
+          "good": "\"It goes deep underground and gets heated by hot rock.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child researches one Indian hot spring or volcano and presents it. At Manikaran in Himachal Pradesh, hot water from the ground is used to cook rice and dal in the gurudwara's langar."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"After three days of bird watching, are you more sure which bird type is most common? Why?\"",
+          "why": "Your child sees why three days that agree are more reliable than one day.",
+          "good": "\"Yes. One day could be unusual.\"",
+          "next": "Add the third day's tallies to the dot plot."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Present the poster",
+          "mins": 3,
+          "why": "Presenting helps your child sort out what they understood and speak about it clearly.",
+          "steps": [
+            "Your child presents the poster to the family in 2 minutes.",
+            "Each listener asks one question.",
+            "Stick the poster on the wall next to the clay Earth."
+          ]
+        }
+      ]
     },
     {
       "n": 14,
@@ -534,8 +1236,61 @@
           "do": "Your child is the teacher. Using the clay Earth, the volcano diagram, the rubber-band brick, the tsunami tray (or a drawing) and the bird dot plot, they teach you in 6 minutes: the four layers of the Earth; how a volcano forms and its parts; why earthquakes happen and how a tsunami forms; and how beaks suit birds to their habitats. Ask two 'student' questions: 'Why doesn't Delhi have volcanoes but the Andaman Islands do?' and 'Why does a kingfisher not eat seeds like a pigeon?'"
         }
       ],
-      "need": ["Learner's Book pages 94–95", "Worksheet ws3", "the clay Earth, volcano diagram, brick and rubber band, and bird dot plot"],
-      "prep": [{"task": "Print or copy Worksheet ws3", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 94–95",
+        "Worksheet ws3",
+        "the clay Earth, volcano diagram, brick and rubber band, and bird dot plot"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws3",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 94–95",
+      "book": "The book ends with Check your progress questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the point on the surface above the focus, and the sudden movement of rock that causes an earthquake, called?\"",
+          "why": "Your child checks they can use the key words: epicentre, and earthquake.",
+          "good": "\"The epicentre. Sudden movement of huge pieces of rock in the crust that releases energy as waves.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A sunbird has a long, thin, curved beak. How does it help? What if its flowers disappeared?\"",
+          "why": "Your child links beak shape to food. It reaches deep inside flowers for nectar. The purple sunbird of India feeds this way, and could use other flowers, feeders or small insects.",
+          "good": "\"The beak reaches nectar. It could use other flowers or eat insects.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Clay Earth, volcano diagram, dot plot",
+          "why": "Teaching the chapter shows what your child really knows.",
+          "steps": [
+            "Your child teaches you in 6 minutes: the four layers; how a volcano forms and its parts; why earthquakes happen and how a tsunami forms; how beaks suit birds.",
+            "Ask: \"Why doesn't Delhi have volcanoes, but the Andaman Islands do?\"",
+            "Ask: \"Why does a kingfisher not eat seeds like a pigeon?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Lehmann, Wegener and Salim Ali each found something by looking differently. Which way of looking would you choose?\"",
+          "why": "Your child looks back at three people who learned about the Earth and its living beings by paying attention to details others overlooked. Wegener was doubted for years before others agreed.",
+          "next": "Do not give an answer. Let them argue for their choice."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -545,21 +1300,114 @@
       "title": "Inside the Earth, volcanoes and earthquakes",
       "day": 7,
       "sections": [
-        ["A. Layers of the Earth", [
-          {"t": "draw", "p": "Draw a cut-open Earth and label the crust, mantle, outer core and inner core."},
-          {"t": "match", "p": "Match each layer to its description.", "pairs": [["Crust", "Thin rocky outer layer where we live"], ["Mantle", "About 3000 km of very hot rock that flows slowly"], ["Outer core", "Liquid iron and nickel"], ["Inner core", "Solid iron and nickel, about 6000 °C"]]},
-          {"t": "fill", "p": "The core is made of the metals iron and ____.", "a": ["nickel"]}
-        ]],
-        ["B. Volcanoes", [
-          {"t": "fill", "p": "Melted rock under the ground is called magma. When it comes out on the surface it is called ____.", "a": ["lava"]},
-          {"t": "match", "p": "Match the volcano part to its meaning.", "pairs": [["Vent", "The pipe magma travels up"], ["Crater", "The hole at the top where material erupts"], ["Secondary cone", "A small volcano on the side of the main one"]]},
-          {"t": "mcq", "p": "Around which ocean are most of the world's volcanoes?", "opts": ["Indian Ocean", "Atlantic Ocean", "Pacific Ocean", "Arctic Ocean"], "a": 2}
-        ]],
-        ["C. Earthquakes", [
-          {"t": "mcq", "p": "An earthquake happens when:", "opts": ["It rains heavily", "Rocks in the crust suddenly move", "The Moon pulls the sea", "A volcano gets cold"], "a": 1},
-          {"t": "fill", "p": "The point on the surface right above where an earthquake starts is called the ____.", "a": ["epicentre", "epicenter"]},
-          {"t": "write", "p": "Write one good effect and one bad effect of volcanoes on people.", "lines": 2}
-        ]]
+        [
+          "A. Layers of the Earth",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a cut-open Earth and label the crust, mantle, outer core and inner core."
+            },
+            {
+              "t": "match",
+              "p": "Match each layer to its description.",
+              "pairs": [
+                [
+                  "Crust",
+                  "Thin rocky outer layer where we live"
+                ],
+                [
+                  "Mantle",
+                  "About 3000 km of very hot rock that flows slowly"
+                ],
+                [
+                  "Outer core",
+                  "Liquid iron and nickel"
+                ],
+                [
+                  "Inner core",
+                  "Solid iron and nickel, about 6000 °C"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The core is made of the metals iron and ____.",
+              "a": [
+                "nickel"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Volcanoes",
+          [
+            {
+              "t": "fill",
+              "p": "Melted rock under the ground is called magma. When it comes out on the surface it is called ____.",
+              "a": [
+                "lava"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the volcano part to its meaning.",
+              "pairs": [
+                [
+                  "Vent",
+                  "The pipe magma travels up"
+                ],
+                [
+                  "Crater",
+                  "The hole at the top where material erupts"
+                ],
+                [
+                  "Secondary cone",
+                  "A small volcano on the side of the main one"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Around which ocean are most of the world's volcanoes?",
+              "opts": [
+                "Indian Ocean",
+                "Atlantic Ocean",
+                "Pacific Ocean",
+                "Arctic Ocean"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. Earthquakes",
+          [
+            {
+              "t": "mcq",
+              "p": "An earthquake happens when:",
+              "opts": [
+                "It rains heavily",
+                "Rocks in the crust suddenly move",
+                "The Moon pulls the sea",
+                "A volcano gets cold"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The point on the surface right above where an earthquake starts is called the ____.",
+              "a": [
+                "epicentre",
+                "epicenter"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write one good effect and one bad effect of volcanoes on people.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -568,19 +1416,92 @@
       "title": "New places, new problems",
       "day": 9,
       "sections": [
-        ["A. Using the map", [
-          {"t": "sort", "p": "Volcanoes and earthquakes happen most where pieces of the Earth's crust meet and move, like around the Pacific Ocean. Sort these places by their risk.", "items": ["Japan", "Chile", "Indonesia", "Most of Australia", "Northern Europe", "Philippines", "Mexico", "Central Africa away from the DRC"], "cats": ["High risk", "Low risk"]},
-          {"t": "write", "p": "Nepal is far from the Pacific Ring of Fire but has big earthquakes. Using what you know about the Indian plate, explain why.", "lines": 3}
-        ]],
-        ["B. Tsunami thinking", [
-          {"t": "mcq", "p": "A tsunami wave far out in the deep ocean is often only about 1 metre high. Near the coast it can be many metres high. Why?", "opts": ["The wind blows it higher", "As the water gets shallower, the wave's energy piles the water up", "It gets more energy from the beach", "Fish push it up"], "a": 1},
-          {"t": "write", "p": "An earthquake happens on land, far from the sea. Will it cause a tsunami? Explain.", "lines": 2},
-          {"t": "write", "p": "Suggest two ways a coastal village in Tamil Nadu can keep people safer from tsunamis.", "lines": 3}
-        ]],
-        ["C. Habitats and beaks", [
-          {"t": "match", "p": "Match the Indian bird to its beak and food.", "pairs": [["Purple sunbird", "Long, thin, curved: sips nectar"], ["House sparrow", "Short, thick, cone-shaped: cracks seeds"], ["Pied kingfisher", "Long, sharp, dagger-like: catches fish"], ["Greater flamingo", "Bent, sieve-like: strains tiny food from water"]]},
-          {"t": "write", "p": "A parakeet has a strong, hooked beak. Guess what it eats and explain how the beak helps.", "lines": 2}
-        ]]
+        [
+          "A. Using the map",
+          [
+            {
+              "t": "sort",
+              "p": "Volcanoes and earthquakes happen most where pieces of the Earth's crust meet and move, like around the Pacific Ocean. Sort these places by their risk.",
+              "items": [
+                "Japan",
+                "Chile",
+                "Indonesia",
+                "Most of Australia",
+                "Northern Europe",
+                "Philippines",
+                "Mexico",
+                "Central Africa away from the DRC"
+              ],
+              "cats": [
+                "High risk",
+                "Low risk"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Nepal is far from the Pacific Ring of Fire but has big earthquakes. Using what you know about the Indian plate, explain why.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Tsunami thinking",
+          [
+            {
+              "t": "mcq",
+              "p": "A tsunami wave far out in the deep ocean is often only about 1 metre high. Near the coast it can be many metres high. Why?",
+              "opts": [
+                "The wind blows it higher",
+                "As the water gets shallower, the wave's energy piles the water up",
+                "It gets more energy from the beach",
+                "Fish push it up"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "An earthquake happens on land, far from the sea. Will it cause a tsunami? Explain.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Suggest two ways a coastal village in Tamil Nadu can keep people safer from tsunamis.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Habitats and beaks",
+          [
+            {
+              "t": "match",
+              "p": "Match the Indian bird to its beak and food.",
+              "pairs": [
+                [
+                  "Purple sunbird",
+                  "Long, thin, curved: sips nectar"
+                ],
+                [
+                  "House sparrow",
+                  "Short, thick, cone-shaped: cracks seeds"
+                ],
+                [
+                  "Pied kingfisher",
+                  "Long, sharp, dagger-like: catches fish"
+                ],
+                [
+                  "Greater flamingo",
+                  "Bent, sieve-like: strains tiny food from water"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A parakeet has a strong, hooked beak. Guess what it eats and explain how the beak helps.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -589,19 +1510,62 @@
       "title": "Earth puzzles and comparing ideas",
       "day": 14,
       "sections": [
-        ["A. Models and evidence", [
-          {"t": "write", "p": "The egg, the peach and the clay ball were all models of the Earth. Which was the best model, and what does even the best one get wrong?", "lines": 4},
-          {"t": "write", "p": "Scientists have never drilled through the crust. Name one kind of evidence they use to know about the core.", "lines": 2},
-          {"t": "mcq", "p": "Earthquake waves of one kind cannot travel through liquids. They do not pass through the outer core. What does this tell us?", "opts": ["The outer core is solid", "The outer core is liquid", "The outer core is empty", "The waves are too weak"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if the Earth's crust were not broken into pieces at all? Would there still be volcanoes and earthquakes? Explain.", "lines": 3},
-          {"t": "write", "p": "What if all the flowers in a sunbird's habitat disappeared? Describe two things that might happen to the sunbirds.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Wegener was right that continents move, but he was laughed at for years. Lehmann's inner core was accepted within a few years. Why do you think one idea was accepted faster than the other?", "lines": 4},
-          {"t": "write", "p": "Some people say animals can sense earthquakes before they happen. What would you need to record, and for how long, to test this fairly?", "lines": 4}
-        ]]
+        [
+          "A. Models and evidence",
+          [
+            {
+              "t": "write",
+              "p": "The egg, the peach and the clay ball were all models of the Earth. Which was the best model, and what does even the best one get wrong?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Scientists have never drilled through the crust. Name one kind of evidence they use to know about the core.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Earthquake waves of one kind cannot travel through liquids. They do not pass through the outer core. What does this tell us?",
+              "opts": [
+                "The outer core is solid",
+                "The outer core is liquid",
+                "The outer core is empty",
+                "The waves are too weak"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the Earth's crust were not broken into pieces at all? Would there still be volcanoes and earthquakes? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if all the flowers in a sunbird's habitat disappeared? Describe two things that might happen to the sunbirds.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Wegener was right that continents move, but he was laughed at for years. Lehmann's inner core was accepted within a few years. Why do you think one idea was accepted faster than the other?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some people say animals can sense earthquakes before they happen. What would you need to record, and for how long, to test this fairly?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -611,7 +1575,15 @@
       "title": "Model volcano eruption",
       "day": 6,
       "question": "Can we model how lava comes up a vent, out of a crater and flows down the sides of a volcano?",
-      "need": ["a tray (outdoors)", "damp sand or soil", "a small plastic bottle", "2 tablespoons baking soda", "a squirt of dish soap", "red food colour", "half a cup of vinegar"],
+      "need": [
+        "a tray (outdoors)",
+        "damp sand or soil",
+        "a small plastic bottle",
+        "2 tablespoons baking soda",
+        "a squirt of dish soap",
+        "red food colour",
+        "half a cup of vinegar"
+      ],
       "steps": [
         "Stand the bottle in the middle of the tray and build a cone of damp sand around it up to its neck, leaving the mouth open.",
         "Put baking soda, dish soap and food colour into the bottle.",
@@ -631,7 +1603,12 @@
       "title": "Stick and slip: a model earthquake",
       "day": 7,
       "question": "Why do rocks in the crust move in sudden jerks instead of smoothly?",
-      "need": ["a brick or heavy book", "a long rubber band", "a rough mat, doormat or sandpaper", "dominoes or matchboxes"],
+      "need": [
+        "a brick or heavy book",
+        "a long rubber band",
+        "a rough mat, doormat or sandpaper",
+        "dominoes or matchboxes"
+      ],
       "steps": [
         "Tie or loop the rubber band to the brick or book and lay it on the rough surface.",
         "Pull the free end of the band very slowly and steadily along the ground.",
@@ -650,7 +1627,13 @@
       "title": "Tsunami in a tray",
       "day": 8,
       "question": "Why does a tsunami wave grow taller as it reaches the coast?",
-      "need": ["a long plastic storage box or deep baking tray", "sand or a chopping board to make a slope", "water", "a flat ruler or plastic lid", "small blocks or Lego houses"],
+      "need": [
+        "a long plastic storage box or deep baking tray",
+        "sand or a chopping board to make a slope",
+        "water",
+        "a flat ruler or plastic lid",
+        "small blocks or Lego houses"
+      ],
       "steps": [
         "Make a sloping 'beach' at one end with sand or a propped chopping board.",
         "Pour water to about 3 cm deep at the other end.",
@@ -669,7 +1652,19 @@
       "title": "Beak tools test",
       "day": 10,
       "question": "Which beak shape is best for which kind of food?",
-      "need": ["tweezers (long thin beak)", "a clothes peg (short strong beak)", "kitchen tongs (big beak)", "a tea strainer (straining beak)", "a straw (nectar beak)", "rajma or chana on a plate (seeds)", "rubber bands or cooked noodles hidden in soil (worms)", "sponge pieces floating in water (fish)", "rice grains in water (tiny water food)", "juice in a narrow bottle (nectar)", "a timer and a results table"],
+      "need": [
+        "tweezers (long thin beak)",
+        "a clothes peg (short strong beak)",
+        "kitchen tongs (big beak)",
+        "a tea strainer (straining beak)",
+        "a straw (nectar beak)",
+        "rajma or chana on a plate (seeds)",
+        "rubber bands or cooked noodles hidden in soil (worms)",
+        "sponge pieces floating in water (fish)",
+        "rice grains in water (tiny water food)",
+        "juice in a narrow bottle (nectar)",
+        "a timer and a results table"
+      ],
       "steps": [
         "Set out the five 'foods' in separate containers.",
         "Predict which beak will be best for each food and write it down.",
@@ -690,7 +1685,11 @@
       "title": "Clay Earth model",
       "day": 3,
       "mins": 20,
-      "need": ["clay, plasticine or coloured atta dough in yellow, orange, red and brown or green-blue", "a knife or thread", "toothpicks and paper flags"],
+      "need": [
+        "clay, plasticine or coloured atta dough in yellow, orange, red and brown or green-blue",
+        "a knife or thread",
+        "toothpicks and paper flags"
+      ],
       "steps": [
         "Roll a small yellow ball for the inner core.",
         "Wrap it in a layer of orange for the outer core.",
@@ -706,7 +1705,11 @@
       "title": "Continent jigsaw",
       "day": 5,
       "mins": 12,
-      "need": ["a printed or traced world map", "scissors", "glue (optional)"],
+      "need": [
+        "a printed or traced world map",
+        "scissors",
+        "glue (optional)"
+      ],
       "steps": [
         "Cut out South America, Africa, India, Antarctica and Australia.",
         "Try to fit them together like a jigsaw, starting with South America and Africa.",
@@ -721,7 +1724,12 @@
       "title": "Earthquake-proof tower challenge",
       "day": 9,
       "mins": 18,
-      "need": ["a tray on 4 marbles or round pencils (a shake table)", "matchboxes or blocks", "ice-cream sticks or straws", "tape or clay"],
+      "need": [
+        "a tray on 4 marbles or round pencils (a shake table)",
+        "matchboxes or blocks",
+        "ice-cream sticks or straws",
+        "tape or clay"
+      ],
       "steps": [
         "Build tower 1, 30 cm tall, from loosely stacked matchboxes or blocks.",
         "Build tower 2, 30 cm tall, from sticks or straws joined in triangles with a wide base.",
@@ -736,7 +1744,13 @@
       "title": "Bird watch and dot plot (Book 'Think like a scientist', pages 90–91)",
       "day": 11,
       "mins": 30,
-      "need": ["a park, garden, terrace or lake", "notebook and pencil", "binoculars or phone camera (optional)", "a bird book or bird ID app", "squared paper"],
+      "need": [
+        "a park, garden, terrace or lake",
+        "notebook and pencil",
+        "binoculars or phone camera (optional)",
+        "a bird book or bird ID app",
+        "squared paper"
+      ],
       "steps": [
         "Sit still and quiet for 20 minutes and observe at least three kinds of bird.",
         "For each, record beak shape, what it is eating, the habitat, and a beak drawing.",
@@ -752,7 +1766,12 @@
       "title": "Hot spring or volcano poster (Book project, page 93)",
       "day": 13,
       "mins": 26,
-      "need": ["phone or atlas for research with an adult", "chart paper", "colour pens", "glue and printed or magazine pictures"],
+      "need": [
+        "phone or atlas for research with an adult",
+        "chart paper",
+        "colour pens",
+        "glue and printed or magazine pictures"
+      ],
       "steps": [
         "Choose an Indian hot spring or volcano (for example Manikaran, Rajgir, Yumthang, Tattapani or Barren Island).",
         "Find out where it is and draw it on an outline map of India.",
@@ -806,12 +1825,33 @@
     }
   ],
   "check": [
-    {"q": "Name the four layers of the Earth from the outside in, and say one fact about each.", "a": "Crust: thin rocky outer layer, 5–70 km thick, where we live. Mantle: about 3000 km of very hot rock that can flow slowly, with magma in places. Outer core: liquid iron and nickel. Inner core: solid iron and nickel, about 5000–6000 °C, solid because of the huge pressure."},
-    {"q": "Why can a fruit be a good model of the Earth, and why can it never be a perfect one?", "a": "It is round with a thin skin, a thick middle and a hard centre, like crust, mantle and core. But it is not made of rock and metal, it is not hot, it has no liquid outer core, and its layers are not in the right proportions. No model is ever a true copy of the real thing."},
-    {"q": "How does a volcano form? Name three of its parts.", "a": "Magma from deep underground rises up a crack in the crust and erupts on the surface, where it is called lava. Parts include the vent (the pipe), the crater (the hole at the top), the cone of ash and lava layers, secondary cones and the ash cloud."},
-    {"q": "Why are most volcanoes and earthquakes found around the Pacific Ring of Fire?", "a": "There the Earth's crust is broken into pieces that are moving. Magma can rise up the cracks to make volcanoes, and sudden movements of the rocks cause earthquakes."},
-    {"q": "What causes an earthquake? What are the focus and the epicentre?", "a": "Huge pieces of rock in the crust that rub together get stuck, then suddenly slip, releasing energy as waves. The focus is where it starts inside the crust; the epicentre is the point on the surface directly above, where damage is usually worst."},
-    {"q": "How does a tsunami form, and why does it get taller at the coast?", "a": "An earthquake or eruption under the sea transfers energy to the water, making a huge wave. As it reaches shallow water near the coast, the water piles up, so the wave grows taller and floods the land."},
-    {"q": "Give two examples of how an animal is suited to its habitat.", "a": "For example: fish have gills to breathe underwater and fins to swim; a kingfisher's sharp beak catches fish; a pigeon's small beak cracks seeds; a flamingo's flat beak strains food from water; a tiger's stripes hide it in the forest and its good hearing helps in dim light."}
+    {
+      "q": "Name the four layers of the Earth from the outside in, and say one fact about each.",
+      "a": "Crust: thin rocky outer layer, 5–70 km thick, where we live. Mantle: about 3000 km of very hot rock that can flow slowly, with magma in places. Outer core: liquid iron and nickel. Inner core: solid iron and nickel, about 5000–6000 °C, solid because of the huge pressure."
+    },
+    {
+      "q": "Why can a fruit be a good model of the Earth, and why can it never be a perfect one?",
+      "a": "It is round with a thin skin, a thick middle and a hard centre, like crust, mantle and core. But it is not made of rock and metal, it is not hot, it has no liquid outer core, and its layers are not in the right proportions. No model is ever a true copy of the real thing."
+    },
+    {
+      "q": "How does a volcano form? Name three of its parts.",
+      "a": "Magma from deep underground rises up a crack in the crust and erupts on the surface, where it is called lava. Parts include the vent (the pipe), the crater (the hole at the top), the cone of ash and lava layers, secondary cones and the ash cloud."
+    },
+    {
+      "q": "Why are most volcanoes and earthquakes found around the Pacific Ring of Fire?",
+      "a": "There the Earth's crust is broken into pieces that are moving. Magma can rise up the cracks to make volcanoes, and sudden movements of the rocks cause earthquakes."
+    },
+    {
+      "q": "What causes an earthquake? What are the focus and the epicentre?",
+      "a": "Huge pieces of rock in the crust that rub together get stuck, then suddenly slip, releasing energy as waves. The focus is where it starts inside the crust; the epicentre is the point on the surface directly above, where damage is usually worst."
+    },
+    {
+      "q": "How does a tsunami form, and why does it get taller at the coast?",
+      "a": "An earthquake or eruption under the sea transfers energy to the water, making a huge wave. As it reaches shallow water near the coast, the water piles up, so the wave grows taller and floods the land."
+    },
+    {
+      "q": "Give two examples of how an animal is suited to its habitat.",
+      "a": "For example: fish have gills to breathe underwater and fins to swim; a kingfisher's sharp beak catches fish; a pigeon's small beak cracks seeds; a flamingo's flat beak strains food from water; a tiger's stripes hide it in the forest and its good hearing helps in dim light."
+    }
   ]
 }

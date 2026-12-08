@@ -6,7 +6,7 @@
   "n": 3,
   "title": "States and properties of matter",
   "source": "Cambridge Primary Science Learner's Book 5 (2nd edition), Unit 3 'States and properties of matter' (contents pages 58–93; the printed page numbers in this copy run 57–87): 3.1 Gases (printed pages 57–63), 3.2 Properties of water (pages 64–70), 3.3 Evaporation and condensation (pages 71–77), 3.4 Solutions (pages 78–84), Project: How do people use evaporation? (page 85), Check your progress (pages 86–87)",
-  "summary": "Your child finds the invisible air all around them, makes a gas in a jar, and uses the particle model to explain why solids keep their shape, liquids flow and gases spread out and can be squashed. They measure water melting and boiling with a thermometer and draw line graphs, watch water expand as it freezes, investigate evaporation and condensation and build a working model of the water cycle. Finally they dissolve solids to make solutions, learn the words solute and solvent, think about hidden water pollution and get salt back out of salty water, just as India's salt pans do.",
+  "summary": "The book teaches that matter is solid, liquid or gas, and uses the particle model to explain why gases spread out and can be squashed while solids keep their shape. It follows water through melting, boiling, freezing, evaporation and condensation, then the water cycle, and ends with dissolving, solutes and solvents. Children make a gas, measure temperatures and draw line graphs, test air pollution, build a water cycle model and get salt back from salt water.",
   "goals": [
     "By the end your child can name gases around us (air, the carbon dioxide in fizzy drinks, water vapour) and say what air is made of.",
     "By the end your child can draw and explain the particle model for solids, liquids and gases, and use it to explain why gases can be squashed but solids cannot.",
@@ -16,18 +16,54 @@
     "By the end your child can name causes of air and water pollution in India and identify variables and safety risks in an investigation."
   ],
   "words": [
-    ["gas", "a state of matter with no fixed shape or size; it spreads out to fill any container, like air or steam"],
-    ["particle model", "the idea that all solids, liquids and gases are made of tiny moving particles; how close they are and how they move explains how each state behaves"],
-    ["compress", "to squash something into a smaller space; gases can be compressed because their particles are far apart"],
-    ["atmosphere", "the layer of air that surrounds the Earth"],
-    ["pollution", "harmful substances such as smoke, dust and gases (in air) or chemicals and waste (in water) that make the environment dirty and unsafe"],
-    ["melting point", "the temperature at which a solid turns into a liquid; for ice it is 0 °C"],
-    ["boiling point", "the temperature at which a liquid boils and turns into a gas all through; for pure water at sea level it is 100 °C"],
-    ["expand", "to get bigger and take up more space; most things expand when heated, but water also expands when it freezes"],
-    ["evaporation", "a liquid changing into a gas at its surface, like a puddle drying up"],
-    ["condensation", "a gas cooling and turning back into a liquid, like the drops on a cold glass of nimbu pani; the reverse of evaporation"],
-    ["solution", "a mixture made when a solid dissolves in a liquid and spreads evenly through it, like sugar in chai"],
-    ["solute / solvent", "the solute is the substance that dissolves (sugar, salt); the solvent is the liquid it dissolves in (water, tea)"]
+    [
+      "gas",
+      "a state of matter with no fixed shape or size; it spreads out to fill any container, like air or steam"
+    ],
+    [
+      "particle model",
+      "the idea that all solids, liquids and gases are made of tiny moving particles; how close they are and how they move explains how each state behaves"
+    ],
+    [
+      "compress",
+      "to squash something into a smaller space; gases can be compressed because their particles are far apart"
+    ],
+    [
+      "atmosphere",
+      "the layer of air that surrounds the Earth"
+    ],
+    [
+      "pollution",
+      "harmful substances such as smoke, dust and gases (in air) or chemicals and waste (in water) that make the environment dirty and unsafe"
+    ],
+    [
+      "melting point",
+      "the temperature at which a solid turns into a liquid; for ice it is 0 °C"
+    ],
+    [
+      "boiling point",
+      "the temperature at which a liquid boils and turns into a gas all through; for pure water at sea level it is 100 °C"
+    ],
+    [
+      "expand",
+      "to get bigger and take up more space; most things expand when heated, but water also expands when it freezes"
+    ],
+    [
+      "evaporation",
+      "a liquid changing into a gas at its surface, like a puddle drying up"
+    ],
+    [
+      "condensation",
+      "a gas cooling and turning back into a liquid, like the drops on a cold glass of nimbu pani; the reverse of evaporation"
+    ],
+    [
+      "solution",
+      "a mixture made when a solid dissolves in a liquid and spreads evenly through it, like sugar in chai"
+    ],
+    [
+      "solute / solvent",
+      "the solute is the substance that dissolves (sugar, salt); the solvent is the liquid it dissolves in (water, tea)"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -67,8 +103,78 @@
           "do": "Do question 3: 'Talk about what you have learned about air from this activity.' Help your child make three sentences and write them: 'Air is all around us even when we cannot see it.' 'Air takes up space.' 'Air can be squashed into a balloon or a tyre, and it pushes back.' Then ask: 'Can you squash water into a smaller space? Try with a syringe or a plastic bottle full to the top with the lid on.' (Hardly at all.) 'And air?' (Yes, easily.) Tell them: 'Over the next days we will find out WHY, using particles.'"
         }
       ],
-      "need": ["the unit opener and the 'Gases around us' page", "an empty plastic bottle", "a bucket or big patila of water", "a balloon or paper bag", "a steel glass and a dry tissue", "a medical syringe without needle, if you have one", "notebook"],
-      "prep": []
+      "need": [
+        "the unit opener and the 'Gases around us' page",
+        "an empty plastic bottle",
+        "a bucket or big patila of water",
+        "a balloon or paper bag",
+        "a steel glass and a dry tissue",
+        "a medical syringe without needle, if you have one",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 56–57",
+      "book": "Children sort things into solids, liquids and gases and show that invisible air takes up space.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen states hunt",
+          "mins": 8,
+          "why": "Your child sorts everyday things into solid, liquid and gas, and notices that gases are the hardest to spot.",
+          "steps": [
+            "In the kitchen, make three columns in the notebook: Solid, Liquid, Gas.",
+            "Your child names as many things as they can and puts each in a column: steel tumbler, rice, atta, ghee, oil, milk, water, steam from the cooker, LPG in the cylinder, bubbles in a soda, the smell of tadka.",
+            "Ask about ghee: \"Is it a solid or a liquid?\" (Solid in winter, liquid in summer.)",
+            "Ask: \"Which column was hardest to fill? Why?\" (Gases, because most are invisible.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at a birthday party picture. Which things are solids, which liquids and which gases? How did you decide?\"",
+          "why": "Your child states the rules they use: a solid keeps its shape, a liquid flows and takes the shape of its container, a gas spreads out.",
+          "good": "\"A solid keeps its own shape; a liquid flows; a gas spreads out and you usually cannot see it.\"",
+          "next": "Ask: \"What does a hot-air balloon need?\" (Hot air, a gas.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we cannot see air, how do we know it is there?\"",
+          "why": "Your child finds proof of an invisible thing by its effects.",
+          "good": "Wind moves leaves, a fan blows on us, a tyre gets hard when pumped, a balloon swells."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where is the air?",
+          "mins": 15,
+          "why": "Your child shows that air takes up space and can be trapped.",
+          "steps": [
+            "Hold up an empty plastic bottle with the lid off and ask: \"Is this really empty?\"",
+            "Push it mouth first, straight down into a bucket of water, then tilt it slowly. Watch the big bubbles glug out.",
+            "Ask: \"Why could the water not get in until the bubbles left?\" (Air was in the bottle, taking up space.)",
+            "Blow into a paper bag or balloon and ask what is inside and how they know.",
+            "Extra: stuff a dry tissue in the bottom of a steel glass, turn it upside down, push it straight down into the water and lift it straight out. The tissue stays dry because trapped air kept the water out."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you squash water into a smaller space? Can you squash air?\"",
+          "why": "Your child feels that a gas can be squashed but a liquid hardly can, which sets up the question of why.",
+          "good": "\"Hardly at all for water; air easily.\"",
+          "next": "Try a syringe or a full bottle with the lid on. Say you will find out why using particles."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Air is invisible, so how do you know the wind is real? What else is real but cannot be seen?\"",
+          "why": "Your child learns that science often finds things from what they do, not from seeing them directly.",
+          "next": "Do not give an answer. Collect a few ideas, such as smell, heat and sound.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +215,76 @@
           "ref": "v1"
         }
       ],
-      "need": ["Learner's Book pages 58–60", "vinegar, baking soda (meetha soda)", "a wide-mouthed jar, a plastic bottle, a balloon, a small funnel", "a teaspoon", "a thali of chana or marbles (optional)", "notebook"],
-      "prep": [{"task": "Buy a bottle of white vinegar and baking soda", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 58–60",
+        "vinegar, baking soda (meetha soda)",
+        "a wide-mouthed jar, a plastic bottle, a balloon, a small funnel",
+        "a teaspoon",
+        "a thali of chana or marbles (optional)",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Buy a bottle of white vinegar and baking soda",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 58–60",
+      "book": "Children make a gas and use the particle model to explain solids, liquids and gases.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees a solid and a liquid make a new gas, carbon dioxide, which fills a balloon."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Explain the three states with particles",
+          "mins": 8,
+          "why": "Your child learns the particle picture: close and fixed in a solid, close and sliding in a liquid, far apart and fast in a gas.",
+          "steps": [
+            "Say: in a solid the particles are very close in a regular pattern and only vibrate in place, so bricks keep their shape.",
+            "In a liquid the particles are close but not in a pattern, so they slide past each other and water flows.",
+            "In a gas the particles are far apart and move very fast in all directions, so air has no shape of its own.",
+            "After each, ask: \"What can a solid not do? What can a liquid do that a solid cannot?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child acts out particles in a solid, a liquid and a gas, and sees why a gas has the most empty space."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw water, ice and water vapour",
+          "mins": 8,
+          "why": "Your child shows the particle model in drawings and uses it to explain why a gas can be squashed but a solid cannot.",
+          "steps": [
+            "Draw three boxes: ice (neat rows touching), water (touching but jumbled), water vapour (a few dots far apart with arrows).",
+            "Ask: \"In which state are the particles very close? Very far apart? Moving fast in all directions?\"",
+            "Ask: \"Why can we squash a gas but not a solid?\" (In a gas there are big spaces between particles; in a solid they are already touching.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"About 120 years ago many scientists did not believe in particles because no one could see them. What evidence could convince you that something too small to see is real?\"",
+          "why": "Ludwig Boltzmann in Austria used particles to explain how gases behave, and spent years defending his idea before experiments showed particles were real. Your child thinks about what counts as evidence for something unseen.",
+          "next": "Do not give an answer. Ask what they could measure that only particles would explain.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The same gas that fizzes in a soda also makes idli and dhokla batter rise. How can the same thing be in both?\"",
+          "why": "Carbon dioxide is made when an acid meets a bicarbonate, as in vinegar and baking soda or lemon and fruit salt. Your child links a kitchen science trick to the gas in their own food.",
+          "good": "\"The batter makes the gas and the bubbles make it fluffy.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -143,8 +317,72 @@
           "do": "Make a mind map called 'Air pollution near us'. Your child adds every source they can think of in your area, and next to each an idea to reduce it: auto-rickshaws and buses (CNG instead of diesel, electric vehicles), burning garbage (segregate and compost), construction dust (covering sites, sprinkling water), mosquito coils and agarbatti indoors (open a window), firecrackers (fewer, greener ones). Ask: 'Which of these could OUR family change this week?' Write one promise on the fridge."
         }
       ],
-      "need": ["Learner's Book pages 60–62", "5 pieces of clear plastic (old folder or box lid)", "petroleum jelly (Vaseline)", "marker, ruler, scissors, tape", "a phone with an AQI or weather app", "notebook"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 60–62",
+        "5 pieces of clear plastic (old folder or box lid)",
+        "petroleum jelly (Vaseline)",
+        "marker, ruler, scissors, tape",
+        "a phone with an AQI or weather app",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 60–63",
+      "book": "Children learn what air is made of, read about air pollution and set up a pollution test.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the air we breathe",
+          "mins": 7,
+          "why": "Your child learns that air is a mixture of gases, mostly nitrogen, and that we need only one of them to live.",
+          "steps": [
+            "Draw a circle. Colour about four-fifths for nitrogen and nearly all the rest for oxygen, which we need to live.",
+            "Add a tiny sliver for carbon dioxide (less than one part in two thousand) and note that there is some water vapour.",
+            "Ask: \"If we need oxygen, why is most of air nitrogen?\" Accept ideas. Our bodies do not use the nitrogen and breathe it out again."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the Air Quality Index today in our city? What does that number tell us?\"",
+          "why": "Your child links a number on the phone to the real air they breathe, including smoke, dust and gases.",
+          "next": "Look together at the AQI on a weather app and talk about Delhi's winter smog, crop-stubble burning, Diwali smoke and construction dust."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests which places have the dirtiest air by catching dust on sticky cards."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Air pollution near us mind map",
+          "mins": 10,
+          "why": "Your child names real sources of air pollution near home and an idea to reduce each.",
+          "steps": [
+            "Make a mind map called \"Air pollution near us\".",
+            "Your child adds each source: auto-rickshaws and buses, burning garbage, construction dust, mosquito coils and agarbatti indoors, firecrackers.",
+            "Next to each, write an idea: CNG or electric vehicles, segregate and compost, cover sites and sprinkle water, open a window, fewer or no crackers.",
+            "Ask: \"Which of these could OUR family change this week?\" Write one promise on the fridge."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Smoke from chulhas burning wood or dung harms many women and children in villages. Who should fix that, and how?\"",
+          "why": "Your child sees that air pollution is not equal: people who cook on open fires breathe the most smoke. Some answers are gas connections like the LPG scheme and some say better stoves, and both have costs.",
+          "next": "Do not give an answer. Ask whose voice is usually left out when pollution rules are made.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who breathes the dirtiest air in our city: the rich or the poor, the people inside cars or the people outside? Why?\"",
+          "why": "Your child links science of air to fairness: people who work outdoors, such as traffic police, rickshaw drivers and road workers, breathe much more of it.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -177,8 +415,70 @@
           "do": "Ask questions 1–5 on page 66. 1a: The temperature dropped quickly and then stayed close to 0 °C while ice was still there. 1b: The ice took heat from the water to melt, and as long as ice is melting the mixture stays near 0 °C. 2a and b: from your table. 3: If the water were heated, the ice would melt faster. 4: 'Ice melts at the same temperature at which water freezes. Why?' (It is the same change, just going the other way, at 0 °C.) 5: The type of enquiry is observing over time (and pattern seeking). Read the speech bubble on page 67: water freezes at 0 °C, so the melting point of ice is the same as the freezing point of water."
         }
       ],
-      "need": ["Learner's Book pages 64–67", "a thermometer that reads below 0 °C (kitchen, aquarium or digital probe)", "a cup of water, 4–5 ice cubes, a spoon", "a timer", "squared paper, ruler, pencil"],
-      "prep": [{"task": "Make a tray of ice cubes and get a thermometer that reads below 0 °C", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 64–67",
+        "a thermometer that reads below 0 °C (kitchen, aquarium or digital probe)",
+        "a cup of water, 4–5 ice cubes, a spoon",
+        "a timer",
+        "squared paper, ruler, pencil"
+      ],
+      "prep": [
+        {
+          "task": "Make a tray of ice cubes and get a thermometer that reads below 0 °C",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 64–67",
+      "book": "Children learn how water changes state when heated and measure ice melting, drawing a line graph.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you boil water for tea or rice, how do you know it is boiling? What is steam made of?\"",
+          "why": "Your child learns that steam is water as a gas and that bubbles form all through boiling water.",
+          "good": "\"Big bubbles all through it, and steam. Steam is water as a gas.\"",
+          "next": "Real steam is invisible. The white cloud is tiny drops that have already cooled. Look for the clear gap just above a kettle spout."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw boiling water",
+          "mins": 5,
+          "why": "Your child shows the heat, bubbles and steam in a drawing.",
+          "steps": [
+            "Your child draws and labels water boiling in a pan: flame, bubbles, steam.",
+            "Show a thermometer and how to read it at eye level. It measures in degrees centigrade (°C)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child measures the temperature of melting ice and draws a line graph from real readings.",
+          "need": "A thermometer that reads below 0 °C. A fever thermometer will not work."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The temperature stayed near 0 °C while ice was still there. Why?\"",
+          "why": "Your child learns that melting uses up the heat, so the water does not warm up until all the ice has gone.",
+          "good": "\"The ice took heat from the water to melt.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ice melts at the same temperature at which water freezes. Why?\"",
+          "why": "Your child sees melting and freezing as the same change going in opposite directions.",
+          "good": "\"It is the same change, just in the other direction, at 0 °C.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A line graph shows a pattern. Why is a graph of temperature against time better than just a list of numbers?\"",
+          "why": "Your child learns to see a story in data, such as a flat part, which is easy to miss in a list.",
+          "good": "\"You can see the flat part where the ice melted.\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -213,8 +513,68 @@
           "ref": "e2"
         }
       ],
-      "need": ["Learner's Book pages 67–69", "the thermometer, a small saucepan, the stove (adult only)", "tongs or a clip", "a timer, squared paper", "2 ice cubes, 2 saucers, salt, a thread"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 67–69",
+        "the thermometer, a small saucepan, the stove (adult only)",
+        "tongs or a clip",
+        "a timer, squared paper",
+        "2 ice cubes, 2 saucers, salt, a thread"
+      ],
+      "prep": [],
+      "pages": "Pages 67–69",
+      "book": "Children measure the boiling point of water safely and find out why it is not always 100 °C.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could go wrong when we heat water on the stove? What rules should we have?\"",
+          "why": "Your child learns to plan for safety before an experiment.",
+          "good": "Burns from the flame, pan or steam, spills, and a thermometer touching the hot bottom.",
+          "next": "Agree rules: stand back, handles turned inwards, only the adult holds the thermometer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child records the temperature of heating water and sees it stay flat once it boils.",
+          "need": "An adult heats the water and holds the thermometer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Does salt change melting ice?",
+          "mins": 12,
+          "why": "Your child finds that dissolved salt changes the melting point, using their own test.",
+          "steps": [
+            "Put an ice cube on each of two saucers. Sprinkle a teaspoon of salt on one.",
+            "Watch for 10 minutes. Ask: \"Which melts faster?\"",
+            "Put the thermometer in the salty slush: it often reads below 0 °C.",
+            "Trick: lay a thread on an ice cube, sprinkle salt on top, wait a minute and lift the thread. The ice cube comes up with it.",
+            "Say: salty water freezes below 0 °C, which is why sea water freezes at a lower temperature than lakes and why salt is spread on icy roads."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you see specks on the pollution cards yet? Which one has the most?\"",
+          "why": "Your child looks at the cards halfway through the test and records what they see.",
+          "next": "Do not touch the jelly. Leave the cards one more day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In Leh, about 3,500 metres up, water boils at around 88 °C and dal takes much longer to cook. Why do trekkers in the Himalayas carry pressure cookers?\"",
+          "why": "Higher up there is less air pressing on the water, so it boils at a lower temperature. A pressure cooker traps steam, raises the pressure and boils water at about 120 °C. Your child learns that the boiling point depends on where you are.",
+          "good": "\"The cooker makes the water hotter before it boils, so food cooks faster.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Pure water boils at 100 °C, but your tap water probably did not. Is the 100 °C rule wrong?\"",
+          "why": "Your child learns that a rule in a book is for pure water, and that real water has other things in it, so measurements can differ.",
+          "next": "Do not give an answer too fast. Ask what else might be in tap water."
+        }
+      ]
     },
     {
       "n": 6,
@@ -256,8 +616,73 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 62–63 and 69–70", "the 5 pollution cards and a box", "hand lens or phone camera", "an empty glass bottle, a balloon, bowls of hot and cold tap water", "a plastic bottle with a lid and a small plastic cup", "a freezer", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 62–63 and 69–70",
+        "the 5 pollution cards and a box",
+        "hand lens or phone camera",
+        "an empty glass bottle, a balloon, bowls of hot and cold tap water",
+        "a plastic bottle with a lid and a small plastic cup",
+        "a freezer",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 62–63 and 69–70",
+      "book": "Children read their pollution cards and learn that water expands when it freezes, unlike most substances.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the pollution cards",
+          "mins": 13,
+          "why": "Your child counts or compares dirt on each card and decides which place has the most pollution.",
+          "steps": [
+            "Take down the five plastic pieces and put them in a box without touching the jelly.",
+            "Look at each marked area with a hand lens or phone camera.",
+            "Draw each one and number them 1 (least) to 5 (most).",
+            "Draw a dot plot: the five places along the bottom and one dot for each level or speck.",
+            "Ask: \"Was your prediction right? Which place had the most pollution? Which had least, and why?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hot makes it expand",
+          "mins": 7,
+          "why": "Your child sees that heating makes particles move faster and spread out, and that cooling does the opposite.",
+          "steps": [
+            "Fit a balloon over the mouth of an empty glass bottle.",
+            "Stand the bottle in a bowl of hot water and watch the balloon lift. Then move it to cold water and watch it sag.",
+            "Ask: \"What happened to the air particles in the bottle?\" (They moved faster and spread out.)",
+            "Say: on hot days railway tracks expand, so gaps are left between the rails."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a prediction and tests whether water expands or contracts when it freezes."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1963 a schoolboy named Erasto Mpemba in Tanzania noticed that his hot ice-cream mix froze before his classmates' cool mix. His teacher laughed. If you wanted to test this at home, what would you keep exactly the same in the two cups? Why might two families get different answers?\"",
+          "why": "Mpemba kept testing and asked a visiting physicist, Denis Osborne. They published a paper in 1969 saying that hot water can sometimes freeze faster. Scientists still disagree about why, or whether it always happens. Your child learns that a schoolboy's question can start real science.",
+          "next": "Do not give an answer. They can try it with two identical cups and an adult's help.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most things shrink when they get cold, but water expands when it freezes. Why might that be good for fish in a pond?\"",
+          "why": "Ice floats because it takes up more space, so a pond freezes from the top and the water underneath stays liquid for living things. Your child sees how an odd property of water matters to living beings.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -297,8 +722,70 @@
           "do": "Feel the outside of a clay matka or surahi if you have one; it is slightly damp and cool. Explain: water seeps through tiny holes in the clay and evaporates from the outside. The fastest particles escape, taking heat energy with them, so the water left inside gets cooler. Test it: wrap a wet hanky round one steel glass of water and leave another glass dry, both under the fan, for 10 minutes, then compare with your thermometer. Ask: 'Why do we feel cold when we come out of a bath under a fan?' (The water on our skin is evaporating and taking heat from us.) This is why sweating cools us in summer."
         }
       ],
-      "need": ["Learner's Book pages 70–72", "the frozen bottle and cup from yesterday", "a paper towel or newspaper", "2 identical glasses, a measuring cup, a permanent marker", "a clay matka if you have one, 2 steel glasses, a hanky, the thermometer"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 70–72",
+        "the frozen bottle and cup from yesterday",
+        "a paper towel or newspaper",
+        "2 identical glasses, a measuring cup, a permanent marker",
+        "a clay matka if you have one, 2 steel glasses, a hanky, the thermometer"
+      ],
+      "prep": [],
+      "pages": "Pages 70–72",
+      "book": "Children look at what happened to frozen water, learn what evaporation is and set up a test in a warm and a cool place.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the ice above or below the line you drew? What happened to the cup that was full to the brim?\"",
+          "why": "Your child checks the freezing test and learns that water expands when it freezes.",
+          "good": "\"The ice is above the line and the cup's ice rose like a dome.\"",
+          "next": "Drop an ice cube in a glass of water to show it floats. Say a full glass bottle must never be frozen because it can burst."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The wet spot",
+          "mins": 7,
+          "why": "Your child sees that water on paper goes into the air as vapour.",
+          "steps": [
+            "Dip a finger in water and make a wet spot on a paper towel or newspaper. Leave it near a window or under the fan.",
+            "After a few minutes ask: \"Is the paper wet or dry? Where did the water go?\" (Into the air as water vapour.)",
+            "Ask: \"How is this useful to people?\" (Drying clothes, papad, pickles, salt pans, sweat cooling us.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between evaporation and boiling?\"",
+          "why": "Your child learns that evaporation happens only at the surface and at any temperature, while boiling happens all through the liquid at the boiling point.",
+          "good": "\"Evaporation is only at the top and slow. Boiling is bubbles all through.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child sets up a fair test of evaporation in a warm and a cool place and predicts the result."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Why does a matka keep water cool?",
+          "mins": 10,
+          "why": "Your child learns that evaporation takes heat away, which is why water in a clay pot stays cool.",
+          "steps": [
+            "Feel the outside of a clay matka or surahi: it is slightly damp and cool.",
+            "Wrap a wet hanky round one steel glass of water and leave another dry, both under the fan, for 10 minutes. Compare them with the thermometer.",
+            "Ask: \"Why do we feel cold when we come out of a bath under a fan?\" (The water on our skin is evaporating and taking heat from us.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The matka is an old Indian cooling tool with no electricity. What other old Indian ideas use evaporation to cool or dry?\"",
+          "why": "Your child sees that people were using the science of evaporation long before they could explain it, in clay pots, wet khus screens and sun-dried foods.",
+          "good": "Khus curtains, desert coolers, drying papad and pickles in the sun."
+        }
+      ]
     },
     {
       "n": 8,
@@ -338,8 +825,89 @@
           "do": "Ask your child to name three places at home where condensation happens: the inside of the lid when rice is cooking, the bathroom mirror after a hot bath, a cold bottle taken out of the fridge, the AC pipe dripping water outside, dew on grass on winter mornings. For each, ask: 'Where did the water vapour come from, and what cooled it?'"
         }
       ],
-      "need": ["Learner's Book pages 73–75", "the two evaporation glasses and the measuring cup", "a mirror", "2 identical tumblers, ice, water, a dry cloth", "notebook and coloured pens"],
-      "prep": [{"task": "Make plenty of ice", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 73–75",
+        "the two evaporation glasses and the measuring cup",
+        "a mirror",
+        "2 identical tumblers, ice, water, a dry cloth",
+        "notebook and coloured pens"
+      ],
+      "prep": [
+        {
+          "task": "Make plenty of ice",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 72–75",
+      "book": "Children learn that condensation is the reverse of evaporation, test drops on a cold glass and draw a flow chart of changes of state.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the evaporation test",
+          "mins": 10,
+          "why": "Your child reads the result of their fair test and suggests how to improve it.",
+          "steps": [
+            "Mark the new water levels and pour each glass back into the measuring cup.",
+            "Ask: \"Which glass has the most water left? Why?\" (The cool one, because in the warm place more particles gained enough energy to escape.)",
+            "Ask: \"How could we improve the test?\" (Use the measuring cup, repeat with more glasses, or record the temperature of each place.)",
+            "Ask: \"Why does washing dry faster on a hot day?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Breathe on a mirror",
+          "mins": 6,
+          "why": "Your child sees condensation happen from their own breath.",
+          "steps": [
+            "Breathe on a hand: is it warm or cold?",
+            "Breathe on a mirror or window and watch the misty patch appear and disappear.",
+            "Say: warm breath has water vapour. When it touches a cooler surface it cools and turns into drops of water. That is condensation, the reverse of evaporation."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Drops on a cold glass",
+          "mins": 15,
+          "why": "Your child tests where the drops on a cold glass come from and names the changed, measured and kept-the-same parts.",
+          "steps": [
+            "Fill one steel or glass tumbler with tap water and another with ice and water. Wipe the outsides dry.",
+            "Leave them for 15 minutes and look. Make labelled drawings.",
+            "Ask: \"What did we change? What did we measure? What stayed the same?\"",
+            "Ask: \"Did the water leak through the glass?\" (No. Water vapour from the air cooled and turned back to liquid. If you add food colour to the ice water, the drops stay clear.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Flow chart of changes of state",
+          "mins": 9,
+          "why": "Your child connects melting, freezing, evaporation and condensation and says which need heating and which need cooling.",
+          "steps": [
+            "Draw three boxes: SOLID, LIQUID, GAS.",
+            "Draw arrows labelled melting, freezing, evaporation and condensation.",
+            "Mark heating (red) or cooling (blue) on each arrow.",
+            "Add an example on each: ghee melting in a hot pan, kulfi freezing, clothes drying, drops on the lid of the dal pot."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does condensation happen at home?\"",
+          "why": "Your child finds real examples and asks where the vapour came from and what cooled it.",
+          "good": "The lid of the rice pot, a bathroom mirror, a cold bottle from the fridge, the AC pipe, dew on grass."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some dry places collect drinking water from fog or dew on nets and surfaces. Why might that work?\"",
+          "why": "Your child uses condensation to think about a real way people could find water from the air, and sees that water in the air is a resource.",
+          "next": "Do not give an answer. Ask what surface would need to be cold.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -380,8 +948,59 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 75–77", "a large glass or clear plastic bowl, a small katori", "cling film and a rubber band, a small stone", "water, salt, food colour", "a sunny place", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 75–77",
+        "a large glass or clear plastic bowl, a small katori",
+        "cling film and a rubber band, a small stone",
+        "water, salt, food colour",
+        "a sunny place",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 75–77",
+      "book": "Children explain the water cycle with evaporation and condensation and build a working model of it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Trace the water cycle with your finger. Where does the heat come from, where does the water go up, and where does it come down?\"",
+          "why": "Your child describes the cycle in their own words using evaporation, condensation and precipitation.",
+          "good": "\"The Sun heats the sea, water evaporates, vapour cools and makes clouds, and falls as rain or snow.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does the monsoon fit in the water cycle?\"",
+          "why": "Your child links the cycle to India: monsoon winds carry water vapour from the Arabian Sea and the Bay of Bengal, clouds rain as they rise over the Western Ghats and Himalayas, and melting snow feeds the Ganga and Brahmaputra.",
+          "good": "\"The sea water evaporates, the winds carry it over land, and it falls as rain.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child builds a working water cycle and predicts what will happen."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Anna Mani from Kerala worked with C.V. Raman and then led the building of weather instruments at the India Meteorological Department from 1948. Why do you think she wanted India to make its own instruments? What could go wrong if instruments were not accurate?\"",
+          "why": "Anna Mani built tools to measure rain, wind and sunshine across India, and an instrument to measure the ozone layer high in the atmosphere. Your child sees how weather forecasts depend on people who build accurate instruments, and why a country wants to make its own.",
+          "next": "Look at today's rainfall or forecast on a phone and ask who measured it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The same water has been going round the Earth for billions of years. Could the water you drank today once have been rain over a faraway place, or in a dinosaur's world?\"",
+          "why": "Your child learns that water is not used up, only moved, so everything that lives shares the same water.",
+          "good": "\"Yes, because the water just keeps going round.\""
+        }
+      ]
     },
     {
       "n": 10,
@@ -421,8 +1040,81 @@
           "do": "Do the 'Is it a solution?' activity on page 82 with real cups: coffee in hot water, sand in water, flour (atta) in water, and Rasna or Tang powder in water. Stir each and let them stand for 3 minutes. 1: Coffee and the cold-drink powder are solutions (clear, same colour throughout, nothing settles); sand settles at the bottom and atta makes the water cloudy and slowly sinks, so they are not solutions. 2: Water is the solvent. 3: Coffee and cold-drink powder are soluble; sand and flour are insoluble. 4: Other solutions: nimbu pani, ORS, salt water for gargling, sharbat. Then ask questions 1–8 on page 80 quickly aloud: 6, 'Why can't we always see water pollution?' (Dissolved chemicals are invisible.)"
         }
       ],
-      "need": ["Learner's Book pages 77–82", "the water cycle model", "a glass jar, a measuring cup", "2–3 potassium permanganate crystals (or coloured mishri or jelly crystals)", "4 glasses: coffee powder, sand, atta, a cold-drink powder", "spoons"],
-      "prep": [{"task": "Buy a small packet of potassium permanganate from a chemist, or use coloured jelly crystals", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 77–82",
+        "the water cycle model",
+        "a glass jar, a measuring cup",
+        "2–3 potassium permanganate crystals (or coloured mishri or jelly crystals)",
+        "4 glasses: coffee powder, sand, atta, a cold-drink powder",
+        "spoons"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small packet of potassium permanganate from a chemist, or use coloured jelly crystals",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 78–82",
+      "book": "Children check the water cycle bowl, learn about dissolving, solutes and solvents, and decide which mixtures are solutions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened in the bowl? Where did the drops come from? Is the water in the katori salty?\"",
+          "why": "Your child links the model to the real water cycle, with the sea, the sun, cold upper air, rain and a lake.",
+          "good": "\"The sun warmed the water, it evaporated, the vapour hit the cold film and became drops. The salt stayed behind.\"",
+          "next": "Let them taste a drop from the katori. It is clean water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you separate peanuts and raisins? Sand and water? Rice and flour? Tea leaves and water? Iron filings and rice? And the sugar from your chai?\"",
+          "why": "Your child matches each mixture to a method: picking, filtering, sieving, straining and using a magnet. The last one is a puzzle they can come back to.",
+          "next": "Leave the sugar-in-chai question open until they have learned about dissolving."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child watches a solid dissolve and names the solute and the solvent.",
+          "need": "An adult handles the crystals."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Is it a solution?",
+          "mins": 11,
+          "why": "Your child tests which mixtures are solutions and which are not.",
+          "steps": [
+            "Stir coffee in hot water, sand in water, flour (atta) in water, and Rasna or Tang powder in water. Let them stand for 3 minutes.",
+            "Ask: \"Which are clear and the same all through, with nothing settling?\" (Coffee and the powder drink: solutions.)",
+            "Ask: \"Which settled or made the water cloudy?\" (Sand and flour: not solutions, insoluble.)",
+            "Ask: \"What other solutions do we drink?\" (Nimbu pani, ORS, sharbat, gargling salt water.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't we always see water pollution?\"",
+          "why": "Your child learns that dissolved chemicals are invisible, so clear water is not always clean.",
+          "good": "\"Dissolved chemicals are invisible.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Foam is seen on the Yamuna in Delhi, and the clean-up of the Ganga and Yamuna has taken years. Who pollutes a river, and who should clean it?\"",
+          "why": "Dissolved chemicals from factories, fertilisers and pesticides, and insoluble things like waste, oil and plastic, all pollute water. Your child sees that rivers are shared by farmers, cities, factories and the living beings in the river, and that people disagree about who pays.",
+          "next": "Do not give an answer. Ask who needs the river most.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Water is called the universal solvent. What does that mean, and why might it be a problem as well as a gift?\"",
+          "why": "Many things dissolve in water, which is why living beings can use it to carry food and waste. It also means pollution spreads through water easily.",
+          "good": "\"Lots of things dissolve in water, including harmful ones.\""
+        }
+      ]
     },
     {
       "n": 11,
@@ -456,8 +1148,67 @@
           "ref": "a3"
         }
       ],
-      "need": ["Learner's Book pages 83–85", "salt, warm water, a shallow dark plate or thali, spoons", "a steel ladle and the stove (adult only), optional", "2 identical glasses, sugar, cold and warm water, a timer", "paper for the data sheet"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 83–85",
+        "salt, warm water, a shallow dark plate or thali, spoons",
+        "a steel ladle and the stove (adult only), optional",
+        "2 identical glasses, sugar, cold and warm water, a timer",
+        "paper for the data sheet"
+      ],
+      "prep": [],
+      "pages": "Pages 83–85",
+      "book": "Children plan how to get salt back from salt water, ask their own question about dissolving and survey how people use evaporation.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the salt we eat come from?\"",
+          "why": "Your child learns that most salt comes from sea water that the sun evaporates, and that dissolving can be undone.",
+          "good": "\"From sea water, left in the sun.\"",
+          "next": "Say that dissolving is a reversible change because the solute can be separated again by evaporation."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e7",
+          "why": "Your child plans and runs a test to get solid salt back from salty water by evaporation."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ask and test your own dissolving question",
+          "mins": 12,
+          "why": "Your child practises planning a fair test of their own question and explaining the answer.",
+          "steps": [
+            "Your child picks a question, for example: \"Does sugar dissolve faster in hot water or cold water?\"",
+            "Use two identical glasses with 100 ml each of cold and warm (not boiling) water. Add one teaspoon of sugar to each and stir the same number of times.",
+            "Time how long until no crystals are seen.",
+            "Other questions: \"Does stirring make salt dissolve faster?\" \"How many spoons of sugar can 100 ml of water dissolve?\" \"Does oil dissolve in water?\"",
+            "They present the answer to the family in one minute."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child gathers survey data from ten people, draws a bar chart and writes a short report."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Agariya families in the Little Rann of Kutch pump salty water into pans and let the sun evaporate it for months. Why do you think they do it this way?\"",
+          "why": "Salt farmers in Gujarat, and in Tamil Nadu near Thoothukudi, use the sun's heat for free, on a giant scale. Your child sees that people who work hardest to make our salt are often not the ones we hear about.",
+          "good": "\"The sun does the work, so it costs nothing.\"",
+          "next": "Mention that the work is hard, hot and often poorly paid."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1930 Gandhiji walked to Dandi to make salt from the sea. Why did making salt matter so much to millions of Indians?\"",
+          "why": "At that time the law made it a crime to make salt, and everyone needs salt every day. Your child sees how a plain science idea, evaporation, became an act of freedom.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 12,
@@ -498,8 +1249,63 @@
           "ref": "a3"
         }
       ],
-      "need": ["Learner's Book pages 83 and 86–87", "the salt plate, a hand lens", "worksheet ws3", "the flow chart, graphs, water cycle model and project from the unit"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 83 and 86–87",
+        "the salt plate, a hand lens",
+        "worksheet ws3",
+        "the flow chart, graphs, water cycle model and project from the unit"
+      ],
+      "prep": [],
+      "pages": "Pages 86–87",
+      "book": "Children look at the recovered salt, review the unit with Check your progress and teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the water go? Was the salt destroyed?\"",
+          "why": "Your child concludes that dissolving does not destroy the salt: the water became vapour and the salt crystals were left.",
+          "good": "\"The water went into the air as vapour. The salt was only spread out in the water.\"",
+          "next": "Let them look at the crystals with a hand lens. They are tiny cubes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name each change: wet clothes drying, mist on a mirror, ice turning to water, water turning to ice, and a pot of water bubbling.\"",
+          "why": "Your child names evaporation, condensation, melting, freezing and boiling in real situations.",
+          "good": "Evaporation, condensation, melting, freezing, boiling."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Jelly powder is mixed into hot water. Which is the solute and which is the solvent? Why is it a mixture? Draw what the particles look like.\"",
+          "why": "Your child uses the particle model to explain a solution.",
+          "good": "\"The powder is the solute, the water is the solvent. It is a mixture because they are not chemically joined. The dots are spread evenly.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 11,
+          "why": "Teaching shows your child what they truly understand and what they should look at again.",
+          "steps": [
+            "Using the flow chart, the line graphs, the water cycle bowl and the recovered salt, your child teaches you in 6 minutes: the particle model, what happens to particles when water melts, boils, evaporates and condenses, and what a solution is.",
+            "Then they present the evaporation survey and bar chart.",
+            "Ask two student questions: \"Why does a cold bottle get wet outside?\" and \"Has the sugar in my chai disappeared?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You cannot see particles, yet we say they are real. What evidence in this chapter showed you they were?\"",
+          "why": "Your child pulls together the chapter's evidence, such as the balloon, the dissolving crystal and evaporation, and sees why scientists believe in things too small to see.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -509,22 +1315,131 @@
       "title": "Solids, liquids, gases and water",
       "day": 6,
       "sections": [
-        ["A. States and particles", [
-          {"t": "match", "p": "Match each state to its particles.", "pairs": [["Solid", "Packed close in a regular pattern, only vibrate in place"], ["Liquid", "Close together but can slide past each other"], ["Gas", "Far apart, moving fast in all directions"]]},
-          {"t": "sort", "p": "Sort these.", "items": ["Ice", "Steam", "Ghee on a cold day", "Milk", "Air in a cycle tyre", "Brick", "Coconut oil in summer", "Bubbles in soda"], "cats": ["Solid", "Liquid", "Gas"]},
-          {"t": "mcq", "p": "We can squash air into a tyre but not a brick because:", "opts": ["Air is lighter", "Air particles have big spaces between them", "Bricks are hot", "Air has no particles"], "a": 1}
-        ]],
-        ["B. Air", [
-          {"t": "fill", "p": "About four-fifths of the air is a gas called ____.", "a": ["nitrogen"]},
-          {"t": "fill", "p": "The layer of air around the Earth is called the ____.", "a": ["atmosphere"]},
-          {"t": "write", "p": "Name two causes of air pollution in Indian cities and one way to reduce each.", "lines": 3}
-        ]],
-        ["C. Water and temperature", [
-          {"t": "fill", "p": "The melting point of ice is ____ °C.", "a": ["0", "zero"]},
-          {"t": "fill", "p": "Pure water at sea level boils at ____ °C.", "a": ["100"]},
-          {"t": "mcq", "p": "When water freezes it:", "opts": ["Contracts", "Expands", "Stays exactly the same size", "Turns into a gas"], "a": 1},
-          {"t": "table", "p": "Copy your ice-melting results.", "cols": ["Time in minutes", "Water temperature in °C"], "rows": 6, "prefill": ["0", "2", "4", "6", "8", "10"]}
-        ]]
+        [
+          "A. States and particles",
+          [
+            {
+              "t": "match",
+              "p": "Match each state to its particles.",
+              "pairs": [
+                [
+                  "Solid",
+                  "Packed close in a regular pattern, only vibrate in place"
+                ],
+                [
+                  "Liquid",
+                  "Close together but can slide past each other"
+                ],
+                [
+                  "Gas",
+                  "Far apart, moving fast in all directions"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "Ice",
+                "Steam",
+                "Ghee on a cold day",
+                "Milk",
+                "Air in a cycle tyre",
+                "Brick",
+                "Coconut oil in summer",
+                "Bubbles in soda"
+              ],
+              "cats": [
+                "Solid",
+                "Liquid",
+                "Gas"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "We can squash air into a tyre but not a brick because:",
+              "opts": [
+                "Air is lighter",
+                "Air particles have big spaces between them",
+                "Bricks are hot",
+                "Air has no particles"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Air",
+          [
+            {
+              "t": "fill",
+              "p": "About four-fifths of the air is a gas called ____.",
+              "a": [
+                "nitrogen"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The layer of air around the Earth is called the ____.",
+              "a": [
+                "atmosphere"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name two causes of air pollution in Indian cities and one way to reduce each.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Water and temperature",
+          [
+            {
+              "t": "fill",
+              "p": "The melting point of ice is ____ °C.",
+              "a": [
+                "0",
+                "zero"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Pure water at sea level boils at ____ °C.",
+              "a": [
+                "100"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When water freezes it:",
+              "opts": [
+                "Contracts",
+                "Expands",
+                "Stays exactly the same size",
+                "Turns into a gas"
+              ],
+              "a": 1
+            },
+            {
+              "t": "table",
+              "p": "Copy your ice-melting results.",
+              "cols": [
+                "Time in minutes",
+                "Water temperature in °C"
+              ],
+              "rows": 6,
+              "prefill": [
+                "0",
+                "2",
+                "4",
+                "6",
+                "8",
+                "10"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -533,19 +1448,92 @@
       "title": "Changes of state in daily life",
       "day": 9,
       "sections": [
-        ["A. Name the change", [
-          {"t": "match", "p": "Match each event to the change of state.", "pairs": [["Kulfi set in the freezer", "Freezing"], ["Papad drying in the sun", "Evaporation"], ["Drops inside the lid of the rice pot", "Condensation"], ["Ghee going runny in a hot kadhai", "Melting"], ["Bubbles all through a pan of water at 100 °C", "Boiling"]]},
-          {"t": "sort", "p": "Does each change need heating or cooling?", "items": ["Melting", "Freezing", "Evaporation", "Condensation", "Boiling"], "cats": ["Heating", "Cooling"]}
-        ]],
-        ["B. Explain it", [
-          {"t": "write", "p": "Meena's dal takes much longer to cook in Leh than in Chennai. Explain why, and how a pressure cooker helps.", "lines": 4},
-          {"t": "write", "p": "Why does the outside of a matka feel cool and slightly wet?", "lines": 3},
-          {"t": "mcq", "p": "Which clothes line will dry clothes fastest?", "opts": ["Indoors, no fan, humid day", "Outdoors, sunny and windy", "Outdoors, cloudy and still", "In a cupboard"], "a": 1}
-        ]],
-        ["C. The water cycle model", [
-          {"t": "draw", "p": "Draw your water cycle bowl. Label: sea, sun's heat, evaporation, condensation, rain, lake. Add arrows."},
-          {"t": "write", "p": "Why was the water in the katori not salty?", "lines": 2}
-        ]]
+        [
+          "A. Name the change",
+          [
+            {
+              "t": "match",
+              "p": "Match each event to the change of state.",
+              "pairs": [
+                [
+                  "Kulfi set in the freezer",
+                  "Freezing"
+                ],
+                [
+                  "Papad drying in the sun",
+                  "Evaporation"
+                ],
+                [
+                  "Drops inside the lid of the rice pot",
+                  "Condensation"
+                ],
+                [
+                  "Ghee going runny in a hot kadhai",
+                  "Melting"
+                ],
+                [
+                  "Bubbles all through a pan of water at 100 °C",
+                  "Boiling"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Does each change need heating or cooling?",
+              "items": [
+                "Melting",
+                "Freezing",
+                "Evaporation",
+                "Condensation",
+                "Boiling"
+              ],
+              "cats": [
+                "Heating",
+                "Cooling"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Explain it",
+          [
+            {
+              "t": "write",
+              "p": "Meena's dal takes much longer to cook in Leh than in Chennai. Explain why, and how a pressure cooker helps.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Why does the outside of a matka feel cool and slightly wet?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which clothes line will dry clothes fastest?",
+              "opts": [
+                "Indoors, no fan, humid day",
+                "Outdoors, sunny and windy",
+                "Outdoors, cloudy and still",
+                "In a cupboard"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. The water cycle model",
+          [
+            {
+              "t": "draw",
+              "p": "Draw your water cycle bowl. Label: sea, sun's heat, evaporation, condensation, rain, lake. Add arrows."
+            },
+            {
+              "t": "write",
+              "p": "Why was the water in the katori not salty?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -554,19 +1542,62 @@
       "title": "Thinking with particles",
       "day": 12,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Two steel tumblers are stuck one inside the other. Using what you know about expanding and contracting, how could you get them apart without breaking them?", "lines": 4},
-          {"t": "write", "p": "In the ice-melting test, the temperature stayed near 0 °C for several minutes even though the room was warm. Where was the heat from the room going?", "lines": 3},
-          {"t": "mcq", "p": "A lake in Kashmir freezes in winter. The fish survive because:", "opts": ["Ice sinks and fills the lake", "Ice floats and forms a lid, leaving liquid water below", "Fish can live inside ice", "Water never freezes"], "a": 1}
-        ]],
-        ["B. Plan it", [
-          {"t": "write", "p": "Plan a fair test to find out whether salt dissolves faster in hot or cold water. Write what you change, what you measure, what you keep the same, and one safety rule.", "lines": 5},
-          {"t": "write", "p": "River water looks clear but a factory is upstream. Why might it still be unsafe to drink? How could scientists find out?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Mpemba said hot ice-cream mix froze faster than cool mix. Some careful experiments found it does; others found it does not. Why might different scientists get different results? What would you need to keep the same?", "lines": 4},
-          {"t": "write", "p": "Boltzmann believed in particles before anyone could see them. Is it good science to believe in something invisible? What made it reasonable in his case?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Two steel tumblers are stuck one inside the other. Using what you know about expanding and contracting, how could you get them apart without breaking them?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "In the ice-melting test, the temperature stayed near 0 °C for several minutes even though the room was warm. Where was the heat from the room going?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A lake in Kashmir freezes in winter. The fish survive because:",
+              "opts": [
+                "Ice sinks and fills the lake",
+                "Ice floats and forms a lid, leaving liquid water below",
+                "Fish can live inside ice",
+                "Water never freezes"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Plan it",
+          [
+            {
+              "t": "write",
+              "p": "Plan a fair test to find out whether salt dissolves faster in hot or cold water. Write what you change, what you measure, what you keep the same, and one safety rule.",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "River water looks clear but a factory is upstream. Why might it still be unsafe to drink? How could scientists find out?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Mpemba said hot ice-cream mix froze faster than cool mix. Some careful experiments found it does; others found it does not. Why might different scientists get different results? What would you need to keep the same?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Boltzmann believed in particles before anyone could see them. Is it good science to believe in something invisible? What made it reasonable in his case?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -576,7 +1607,15 @@
       "title": "Make a gas (Think like a scientist 1, page 58)",
       "day": 2,
       "question": "What happens when vinegar and baking soda are mixed, and is the new substance a solid, liquid or gas?",
-      "need": ["white vinegar (about 1 cup)", "baking soda (meetha soda)", "a wide-mouthed jar", "a plastic bottle and a balloon", "a small funnel", "a teaspoon", "a tray to catch spills"],
+      "need": [
+        "white vinegar (about 1 cup)",
+        "baking soda (meetha soda)",
+        "a wide-mouthed jar",
+        "a plastic bottle and a balloon",
+        "a small funnel",
+        "a teaspoon",
+        "a tray to catch spills"
+      ],
       "steps": [
         "Stand the jar on a tray. Pour about half a cup of vinegar into it.",
         "Add one teaspoon of baking soda and watch closely.",
@@ -597,7 +1636,13 @@
       "title": "Measure air pollution (Think like a scientist 3, pages 62–63)",
       "day": 3,
       "question": "Which places around our home have the most dust and dirt in the air?",
-      "need": ["5 pieces of clear or white plastic (about 8 cm × 6 cm)", "petroleum jelly", "a marker, ruler, scissors and tape", "a box", "a hand lens or phone camera"],
+      "need": [
+        "5 pieces of clear or white plastic (about 8 cm × 6 cm)",
+        "petroleum jelly",
+        "a marker, ruler, scissors and tape",
+        "a box",
+        "a hand lens or phone camera"
+      ],
       "steps": [
         "On one side of each plastic piece, draw a rectangle 4 cm long and 2 cm wide. Label the pieces A to E.",
         "Spread a thin layer of petroleum jelly over the rectangle.",
@@ -618,7 +1663,15 @@
       "title": "Investigate ice melting (Think like a scientist 1, page 66)",
       "day": 4,
       "question": "What happens to the temperature of water while ice melts in it?",
-      "need": ["a thermometer that reads below 0 °C", "a cup of tap water", "4–5 ice cubes", "a spoon", "a timer", "squared paper, ruler", "for the extra test: 2 more ice cubes, 2 saucers, salt, thread"],
+      "need": [
+        "a thermometer that reads below 0 °C",
+        "a cup of tap water",
+        "4–5 ice cubes",
+        "a spoon",
+        "a timer",
+        "squared paper, ruler",
+        "for the extra test: 2 more ice cubes, 2 saucers, salt, thread"
+      ],
       "steps": [
         "Put the thermometer in the cup of water. Wait two minutes.",
         "Read the temperature at eye level and record it at 0 minutes in a table (Time in minutes / Water temperature in °C).",
@@ -638,7 +1691,15 @@
       "title": "Investigate the boiling point of water (Think like a scientist 3, page 68)",
       "day": 5,
       "question": "At what temperature does water boil, and what happens to the temperature after it starts boiling?",
-      "need": ["a thermometer that reads to at least 110 °C (a cooking or candy thermometer)", "a small steel saucepan", "water at room temperature", "a stove (adult only)", "tongs or a clip", "a timer", "squared paper"],
+      "need": [
+        "a thermometer that reads to at least 110 °C (a cooking or candy thermometer)",
+        "a small steel saucepan",
+        "water at room temperature",
+        "a stove (adult only)",
+        "tongs or a clip",
+        "a timer",
+        "squared paper"
+      ],
       "steps": [
         "Talk about the safety risks first and agree rules: the child stands back; handles turned in; only the adult touches the pan and thermometer.",
         "Put water in the saucepan and measure its temperature after two minutes. Record it.",
@@ -658,7 +1719,13 @@
       "title": "Evaporation and condensation tests (Think like a scientist 1 and 2, pages 72–74)",
       "day": 7,
       "question": "Does water evaporate faster in a warm place than a cool place? And what makes drops appear on a cold glass?",
-      "need": ["2 identical glasses", "a measuring cup", "a permanent marker", "a warm sunny spot and a cool shady spot", "for condensation: 2 identical tumblers, ice, water, a dry cloth"],
+      "need": [
+        "2 identical glasses",
+        "a measuring cup",
+        "a permanent marker",
+        "a warm sunny spot and a cool shady spot",
+        "for condensation: 2 identical tumblers, ice, water, a dry cloth"
+      ],
       "steps": [
         "Pour exactly 100 ml of water into each glass and mark the level.",
         "Put one glass in a warm place and the other in a cool place. Predict and write down what will happen.",
@@ -678,7 +1745,14 @@
       "title": "Make a solution (Think like a scientist 1, page 81)",
       "day": 10,
       "question": "What happens to solid crystals when they are put into water?",
-      "need": ["a clear glass jar", "a measuring cup and water", "2–3 crystals of potassium permanganate, or coloured mishri or jelly crystals", "tweezers or a folded paper to drop them", "a teaspoon", "a watch"],
+      "need": [
+        "a clear glass jar",
+        "a measuring cup and water",
+        "2–3 crystals of potassium permanganate, or coloured mishri or jelly crystals",
+        "tweezers or a folded paper to drop them",
+        "a teaspoon",
+        "a watch"
+      ],
       "steps": [
         "Measure 100 ml of water into the jar and let it become still.",
         "The adult drops 2–3 crystals in with tweezers. Do not stir.",
@@ -699,7 +1773,15 @@
       "title": "How can we get back the salt? (Think like a scientist 2, page 83)",
       "day": 11,
       "question": "Can we separate dissolved salt from water?",
-      "need": ["2 teaspoons of salt", "half a cup of warm water", "a spoon", "a shallow dark plate or steel thali", "a sunny place", "optional: a steel ladle and the stove (adult only)", "a hand lens"],
+      "need": [
+        "2 teaspoons of salt",
+        "half a cup of warm water",
+        "a spoon",
+        "a shallow dark plate or steel thali",
+        "a sunny place",
+        "optional: a steel ladle and the stove (adult only)",
+        "a hand lens"
+      ],
       "steps": [
         "Plan the investigation using the questions on page 83: materials, type of enquiry, steps, place, time.",
         "Stir the salt into the warm water until no crystals can be seen.",
@@ -721,7 +1803,10 @@
       "title": "Be the particles",
       "day": 2,
       "mins": 10,
-      "need": ["2–4 people, or a thali of chana or marbles", "an open space in the room"],
+      "need": [
+        "2–4 people, or a thali of chana or marbles",
+        "an open space in the room"
+      ],
       "steps": [
         "Solid: stand shoulder to shoulder in rows with arms linked and only jiggle on the spot.",
         "Try to push the 'solid' smaller: it cannot squash.",
@@ -737,7 +1822,13 @@
       "title": "Water cycle in a bowl (Think like a scientist 3, pages 76–77)",
       "day": 9,
       "mins": 15,
-      "need": ["a large glass or clear plastic bowl", "a small steel katori", "cling film and a rubber band", "a small stone", "water with a pinch of salt and food colour"],
+      "need": [
+        "a large glass or clear plastic bowl",
+        "a small steel katori",
+        "cling film and a rubber band",
+        "a small stone",
+        "water with a pinch of salt and food colour"
+      ],
       "steps": [
         "Put the katori in the middle of the bowl.",
         "Pour coloured, slightly salty water into the bowl around it, about 1 cm deep, without splashing into the katori.",
@@ -753,7 +1844,13 @@
       "title": "How do people use evaporation? (Project, page 85)",
       "day": 11,
       "mins": 13,
-      "need": ["paper for a data sheet", "a pencil", "ten people of different ages to ask", "squared paper for a bar chart", "a phone camera (optional)"],
+      "need": [
+        "paper for a data sheet",
+        "a pencil",
+        "ten people of different ages to ask",
+        "squared paper for a bar chart",
+        "a phone camera (optional)"
+      ],
       "steps": [
         "Brainstorm ways people use evaporation and list them.",
         "Make a data sheet with 5–8 uses and Yes/No columns, like page 85.",
@@ -769,7 +1866,13 @@
       "title": "Observe changes when water freezes (Activity, page 70)",
       "day": 6,
       "mins": 7,
-      "need": ["a plastic bottle with a lid", "a small plastic cup", "water", "a marker", "a freezer"],
+      "need": [
+        "a plastic bottle with a lid",
+        "a small plastic cup",
+        "water",
+        "a marker",
+        "a freezer"
+      ],
       "steps": [
         "Half fill the bottle with water, close the lid and mark the water level.",
         "Fill the plastic cup right to the brim.",
@@ -814,13 +1917,37 @@
     }
   ],
   "check": [
-    {"q": "How are the particles arranged in a solid, a liquid and a gas?", "a": "Solid: very close together in a regular pattern, only vibrating in place. Liquid: close together but not in a fixed pattern, able to slide past each other. Gas: far apart with big spaces, moving fast in all directions."},
-    {"q": "Why can you squash the air in a syringe but not a block of wood?", "a": "Gas particles have big spaces between them, so they can be pushed closer together; the particles in a solid are already touching."},
-    {"q": "What is air made of?", "a": "A mixture of gases: about four-fifths nitrogen, most of the rest oxygen, and small amounts of carbon dioxide, water vapour and other gases."},
-    {"q": "What are the melting point of ice and the boiling point of pure water? Why might water boil at a different temperature?", "a": "0 °C and 100 °C. Water with substances dissolved in it boils at a slightly different temperature, and water boils at a lower temperature high above sea level, such as in Leh."},
-    {"q": "Why does a puddle dry up faster on a hot day?", "a": "The heat gives water particles at the surface more energy, so more of them escape into the air as water vapour: evaporation is faster."},
-    {"q": "Why do drops form on a cold glass of water on a hot day?", "a": "Water vapour in the air touches the cold glass, loses energy, slows down and turns back into liquid: condensation, the reverse of evaporation."},
-    {"q": "Describe the water cycle in four steps.", "a": "The Sun heats the sea and land and water evaporates; the water vapour rises, cools and condenses into clouds; water falls as precipitation (rain, snow, hail); it flows back to the sea in rivers and the cycle repeats."},
-    {"q": "In salty water, which is the solute and which is the solvent? How can you get the salt back?", "a": "Salt is the solute and water is the solvent. Leave the salty water in the sun (or heat it) so the water evaporates and the salt is left behind; dissolving is reversible."}
+    {
+      "q": "How are the particles arranged in a solid, a liquid and a gas?",
+      "a": "Solid: very close together in a regular pattern, only vibrating in place. Liquid: close together but not in a fixed pattern, able to slide past each other. Gas: far apart with big spaces, moving fast in all directions."
+    },
+    {
+      "q": "Why can you squash the air in a syringe but not a block of wood?",
+      "a": "Gas particles have big spaces between them, so they can be pushed closer together; the particles in a solid are already touching."
+    },
+    {
+      "q": "What is air made of?",
+      "a": "A mixture of gases: about four-fifths nitrogen, most of the rest oxygen, and small amounts of carbon dioxide, water vapour and other gases."
+    },
+    {
+      "q": "What are the melting point of ice and the boiling point of pure water? Why might water boil at a different temperature?",
+      "a": "0 °C and 100 °C. Water with substances dissolved in it boils at a slightly different temperature, and water boils at a lower temperature high above sea level, such as in Leh."
+    },
+    {
+      "q": "Why does a puddle dry up faster on a hot day?",
+      "a": "The heat gives water particles at the surface more energy, so more of them escape into the air as water vapour: evaporation is faster."
+    },
+    {
+      "q": "Why do drops form on a cold glass of water on a hot day?",
+      "a": "Water vapour in the air touches the cold glass, loses energy, slows down and turns back into liquid: condensation, the reverse of evaporation."
+    },
+    {
+      "q": "Describe the water cycle in four steps.",
+      "a": "The Sun heats the sea and land and water evaporates; the water vapour rises, cools and condenses into clouds; water falls as precipitation (rain, snow, hail); it flows back to the sea in rivers and the cycle repeats."
+    },
+    {
+      "q": "In salty water, which is the solute and which is the solvent? How can you get the salt back?",
+      "a": "Salt is the solute and water is the solvent. Leave the salty water in the sun (or heat it) so the water evaporates and the salt is left behind; dissolving is reversible."
+    }
   ]
 }

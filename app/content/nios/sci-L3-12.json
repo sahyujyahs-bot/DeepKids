@@ -6,7 +6,7 @@
   "n": 12,
   "title": "Our Social and Economic Environment",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 12 (pages 152–165), 2016",
-  "summary": "The world is now closely connected by trade, travel and communication: this is globalization. India has also made laws that give ordinary people real rights: the Right to Education Act (free schooling for every child aged 6 to 14), the Right to Information Act (any citizen can ask the government how public money is spent), and MGNREGA (up to 100 days of paid work a year for rural households). Your child surveys where things at home were made, finds the tax on a shop bill, writes a practice RTI application, checks a pretend muster roll for cheating, and meets the people who fought for these rights.",
+  "summary": "The book teaches globalization (the world joined by trade, travel and communication) and three laws that give ordinary people rights: the Right to Education Act, the Right to Information Act and MGNREGA. It uses reading aloud, \"Let's see\" questions, a revision list and an exercise.",
   "goals": [
     "By the end your child can explain globalization with examples from their own home, and give one good effect and one worry about it.",
     "By the end your child can list the main promises of the Right to Education Act (free and compulsory schooling up to class 8 for ages 6–14, free books and mid-day meals in government schools, 25% seats in private schools, no admission tests or donations).",
@@ -16,18 +16,54 @@
     "By the end your child can discuss people who fought for these rights and an honest debate about how well such schemes work."
   ],
   "words": [
-    ["globalization", "the whole world becoming connected through trade, travel, jobs, the internet and ideas"],
-    ["import", "something brought into our country from another country to sell"],
-    ["export", "something made in our country and sold to another country"],
-    ["Act", "a law passed by Parliament"],
-    ["right", "something every person is allowed to have or do, which the law protects, like the right to go to school"],
-    ["compulsory", "something that must be done; under RTE, every child aged 6 to 14 must be helped to go to school"],
-    ["tax", "money people pay to the government, for example GST on things we buy, which pays for roads, schools and hospitals"],
-    ["transparency", "being open, so that anyone can see how decisions are made and money is spent"],
-    ["Public Information Officer", "the officer in each government office whose job is to answer RTI applications"],
-    ["Gram Panchayat", "the elected council of a village that looks after local work and registers people for MGNREGA"],
-    ["job card", "a card given to a rural household under MGNREGA, with photos of members who want work and a record of days worked and wages"],
-    ["muster roll", "the attendance list of workers at a work site, showing who worked on which days"]
+    [
+      "globalization",
+      "the whole world becoming connected through trade, travel, jobs, the internet and ideas"
+    ],
+    [
+      "import",
+      "something brought into our country from another country to sell"
+    ],
+    [
+      "export",
+      "something made in our country and sold to another country"
+    ],
+    [
+      "Act",
+      "a law passed by Parliament"
+    ],
+    [
+      "right",
+      "something every person is allowed to have or do, which the law protects, like the right to go to school"
+    ],
+    [
+      "compulsory",
+      "something that must be done; under RTE, every child aged 6 to 14 must be helped to go to school"
+    ],
+    [
+      "tax",
+      "money people pay to the government, for example GST on things we buy, which pays for roads, schools and hospitals"
+    ],
+    [
+      "transparency",
+      "being open, so that anyone can see how decisions are made and money is spent"
+    ],
+    [
+      "Public Information Officer",
+      "the officer in each government office whose job is to answer RTI applications"
+    ],
+    [
+      "Gram Panchayat",
+      "the elected council of a village that looks after local work and registers people for MGNREGA"
+    ],
+    [
+      "job card",
+      "a card given to a rural household under MGNREGA, with photos of members who want work and a record of days worked and wages"
+    ],
+    [
+      "muster roll",
+      "the attendance list of workers at a work site, showing who worked on which days"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -69,8 +105,71 @@
           "ref": "v1"
         }
       ],
-      "need": ["Textbook pages 152–154 and 163", "20 household things with labels", "a notebook for the survey", "a world map or globe (printed or on a phone)", "a khadi or handloom cloth if you have one"],
-      "prep": []
+      "need": [
+        "Textbook pages 152–154 and 163",
+        "20 household things with labels",
+        "a notebook for the survey",
+        "a world map or globe (printed or on a phone)",
+        "a khadi or handloom cloth if you have one"
+      ],
+      "prep": [],
+      "pages": "Pages 152–154",
+      "book": "Explains globalization and how it has changed food, lifestyle and knowledge.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name someone in our family or among our friends who lives in another city or country. How do we keep in touch? Name a food we eat that first came from another country.\"",
+          "why": "Your child sees how connected their own family is to the wider world.",
+          "good": "Video calls, WhatsApp, phone. Tomato, potato, chilli and maize all first came from the Americas, centuries ago.",
+          "next": "Ask: \"What Indian thing do people in other countries love?\" (Tea, basmati rice, yoga, cricket, films.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What connects the whole world now? What is globalization?\"",
+          "why": "Your child can explain globalization in their own words and name the things that connect people today.",
+          "good": "Aeroplanes, TV, phones, the internet and trade. Globalization is the world becoming connected into one.",
+          "next": "Remind them that transport and communication from Lesson 10 are the roads of globalization."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child counts where the things at home were made, and sees that most things travel a long way to reach us."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a shop in our town sells cheap toys from far away, what might happen to the toy-maker in our town? What is good about it?\"",
+          "why": "The book only shows the good side of globalization. Your child learns that trade brings cheaper things and also puts some local makers out of work.",
+          "good": "The toy-maker may sell less and lose work. Good: cheaper things, more choice, jobs in factories that sell abroad.",
+          "next": "Say that thoughtful people disagree about how much the world should trade, and that fuel is used to carry things far.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A label says Made in India, but the parts came from five countries. Where was the thing really made? Think of a dosa: the rice, urad dal and salt came from different places.\"",
+          "why": "Your child learns that many things are made in steps in many countries, so one label cannot tell the whole story.",
+          "good": "Any answer with a reason is good.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Gandhiji, swadeshi and the spinning wheel",
+          "mins": 8,
+          "need": "A khadi or handloom cloth and a factory-made shirt, if you have them",
+          "why": "Your child meets a very different view of trade: that British mill cloth ruined many Indian weavers and that villages should meet their own needs.",
+          "steps": [
+            "Tell the story: in Hind Swaraj (1909) and later writings, Gandhi argued that machine-made goods from British mills had destroyed India's village spinners and weavers. He asked everyone to spin on the charkha, wear khadi, buy swadeshi (things made close to home), and led campaigns to boycott foreign cloth.",
+            "Show the two cloths. Ask: \"Which one did more people's hands make? Which costs less?\"",
+            "Ask: \"Is it better to buy a cheaper thing from far away, or a costlier one made by someone in your own town? What would you want to know before deciding?\" Do not give an answer. Both views have good reasons."
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +208,86 @@
           "do": "On a walk or at the market, look around with your child at a time when schools are open. Do you see any children of school age working, for example at a tea stall, a dhaba, a mechanic's shop or selling things at a signal? Do not stare or question the children; just notice and count quietly. At home, explain: in India, children under 14 must not be employed in work, except helping in a family business after school hours, and under RTE every one of them has a right to a free school place. Ask: 'What could stop that child from going to school?' (The family needs money, no one told them about free schools, no documents.) Then do 'Let's see 12.2' on page 155 aloud (answers on page 164)."
         }
       ],
-      "need": ["Textbook pages 154–155 and 164", "a page in a script your child cannot read", "paper and crayons"],
-      "prep": []
+      "need": [
+        "Textbook pages 154–155 and 164",
+        "a page in a script your child cannot read",
+        "paper and crayons"
+      ],
+      "prep": [],
+      "pages": "Pages 154–155",
+      "book": "Explains the Right to Education Act and lists its main points.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What if you couldn't read?",
+          "mins": 5,
+          "need": "A page in a script your child cannot read, such as a newspaper in another Indian language or small print on a medicine leaflet",
+          "why": "Your child feels for a moment what it is like to be unable to read, which is why education is a right.",
+          "steps": [
+            "Ask your child to find the bus timing or a price on the page.",
+            "Ask: \"How did it feel not to understand?\"",
+            "Ask: \"What would be hard in daily life if you could never read?\" (Bus boards, medicine labels, bills, letters, forms, phone messages.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do some children not go to school? Up to which class is school free, and for which ages?\"",
+          "why": "Your child learns who the Right to Education Act is for and the reasons many children stay out of school.",
+          "good": "Poverty, working to earn for the family. Free up to class 8, ages 6 to 14.",
+          "next": "Add: the Act is called the Right of Children to Free and Compulsory Education Act, 2009, and applied from 1 April 2010. Education is a Fundamental Right in the Constitution (Article 21A, added in 2002), which is why the Act is so strong."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Is the school allowed to do this?",
+          "mins": 8,
+          "why": "Your child learns the rules of the Right to Education Act by judging real situations and giving the rule for each.",
+          "steps": [
+            "Say each situation. Your child says \"allowed\" or \"not allowed\" and why.",
+            "A school asks a 6-year-old to pass a test before admission: not allowed. A school asks parents for a donation for a seat: not allowed.",
+            "A government school gives free books, uniform and a mid-day meal: allowed, it is the rule. A school refuses a child who has no birth certificate: not allowed.",
+            "A private school keeps 25% of its first-year seats for children from poor families: allowed, and required.",
+            "Someone runs a school with no government recognition: not allowed, with a fine up to ₹1 lakh. A child with a disability studies free until 18: allowed."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Savitribai Phule, India's first woman teacher",
+          "mins": 10,
+          "why": "Your child learns who fought for girls' schooling, and thinks about when a tradition is unfair.",
+          "steps": [
+            "Tell the story: Savitribai Phule (1831–1897) learned to read and write from her husband, the reformer Jyotirao Phule, at a time when most girls, and almost all girls from \"lower\" castes, were kept out of school.",
+            "In 1848, in Pune, the couple opened one of the first schools for girls run by Indians, and Savitribai became its teacher. On her way, people threw mud and dung at her, so she carried a spare sari to change into at school. They later opened more schools, including for children of castes then treated as untouchable.",
+            "Ask: \"Why do you think people were so angry about girls learning to read?\"",
+            "Ask: \"The people who threw dung thought they were protecting their traditions. How can we tell when a tradition is unfair?\" Do not give an answer.",
+            "Your child draws Savitribai walking to school with her spare sari."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Neighbourhood school watch",
+          "mins": 9,
+          "why": "Your child notices that many children work when they could be in school, and learns what the law says they are owed.",
+          "steps": [
+            "On a walk or at the market when schools are open, look quietly for school-age children who are working, for example at a tea stall, a mechanic's shop or at a signal. Do not stare or question them.",
+            "At home, explain: in India, children under 14 must not be employed, except helping in a family business after school hours. Under the Right to Education every one of them has a right to a free school place.",
+            "Ask: \"What could stop that child from going to school?\" (The family needs money, no one told them about free schools, no documents.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should children have a say in how their school is run?\"",
+          "why": "Your child thinks about who gets a voice. Every government school must have a committee of parents and teachers, and children are missing from it.",
+          "good": "Any reason is good. Ask: \"Who is missing from the committee?\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -150,8 +327,86 @@
           "do": "Ask: 'If you knew that anyone could check your homework copy any time, would you be more careful?' Then: 'How is that like RTI for government officers?' (When people can check, it is harder to cheat or be careless.) Teach the word transparency: being open so others can see."
         }
       ],
-      "need": ["Textbook pages 155–156", "a printed shop or restaurant bill showing GST", "a notebook to copy a project board"],
-      "prep": [{"task": "Keep aside a printed bill from a shop or restaurant that shows GST", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 155–156",
+        "a printed shop or restaurant bill showing GST",
+        "a notebook to copy a project board"
+      ],
+      "prep": [
+        {
+          "task": "Keep aside a printed bill from a shop or restaurant that shows GST",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 155–156",
+      "book": "Explains that everyone pays tax and that the Right to Information Act lets citizens ask how it is spent.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds the tax on a real bill and sees that almost everyone pays tax, so public money belongs to all of us."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the government do with tax money? Why do people have a right to know how it is spent? What can a citizen do under RTI?\"",
+          "why": "Your child understands that public money is the people's money, and that the law lets citizens check how it is used.",
+          "good": "Roads, bridges, sewers, hospitals, schools, defence and schemes. Some dishonest officials take bribes or steal from schemes. Citizens can see files, take copies, take samples of materials, see the muster roll and the list of beneficiaries.",
+          "next": "Make one date exact: the Act came fully into force on 12 October 2005."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spot the public money",
+          "mins": 10,
+          "why": "Your child sees what in their own area was paid for with public money, and what they would want to know about it.",
+          "steps": [
+            "Walk around and list everything paid for with tax money: the road, streetlights, drains, a park, a government school or hospital, a bus stop, a water tank.",
+            "Look for a project board at any construction site. Many show the work's name, cost, start date and the contractor. Copy one.",
+            "Ask: \"If this road breaks again after one month, what would you want to know?\" (How much was spent, what materials, who built it.) \"Under RTI, could you find out?\" (Yes.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you knew anyone could check your homework copy at any time, would you be more careful? How is that like RTI for government officers?\"",
+          "why": "Your child understands transparency: when people can check, it is harder to cheat or be careless.",
+          "good": "\"I'd be more careful.\" When others can check, it is harder to cheat.",
+          "next": "Teach the word transparency: being open so others can see."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Aruna Roy and the public hearings",
+          "mins": 9,
+          "why": "Your child learns that villagers made themselves heard by reading official records aloud, and thinks about what makes evidence convincing.",
+          "steps": [
+            "Tell the story: Aruna Roy left the Indian Administrative Service in the 1970s to work with rural poor people. In 1990 she, Nikhil Dey and Shankar Singh helped found the MKSS in Rajasthan.",
+            "In the 1990s, village workers there were not being paid properly, and roads and schools were built only on paper. The MKSS got copies of the records and read them aloud at public hearings. Workers stood up and said, \"I never got this money\", or \"That building was never made.\"",
+            "Their slogan was \"Hamara paisa, hamara hisaab\" (our money, our accounts). The campaign grew into a national movement for the right to information.",
+            "Ask: \"Why was reading the records aloud in front of the whole village more powerful than one person complaining? What makes evidence convincing?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If almost everyone pays tax, who should decide how it is spent? Is voting once every five years enough?\"",
+          "why": "Your child thinks about whether people should only vote, or also ask questions in between.",
+          "good": "Any reason is good: voting, asking questions with the RTI letter, or both.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Only rich people pay tax. Is that true?\"",
+          "why": "Your child corrects a common mistake: GST is in the price of most things, so a poor family buying soap or oil pays tax too.",
+          "good": "No. Rich people pay income tax, but GST is in what almost everyone buys.",
+          "next": "Ask: \"What is the fairest way to collect tax?\" GST charges everyone the same rate, so it takes a bigger share of a poor family's money. People disagree on how to balance it with income tax.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -185,8 +440,68 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 157–158 and 164", "plain paper and a pen", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 157–158 and 164",
+        "plain paper and a pen",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 157–159",
+      "book": "Explains how to write an RTI application, the fees, time limits and what cannot be asked, then asks four review questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you have to give a reason for asking under RTI? To whom do you send it? In which language? What is the fee?\"",
+          "why": "Your child learns the steps for making a request under RTI.",
+          "good": "No reason needed. To the Public Information Officer of that department. Hindi, English or the local language, on plain paper. ₹10, free for families below the poverty line.",
+          "next": "Fees for copies differ a little between central and state rules."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How long does the officer have to reply? What if the officer delays? What can't be asked?\"",
+          "why": "Your child learns the time limits and the limits on what can be asked.",
+          "good": "30 days, or 48 hours if it concerns someone's life or liberty. Appeal, and the officer can be fined ₹250 a day up to ₹25,000. Not allowed: things that harm the country's security, that a court has forbidden, or that endanger someone's life.",
+          "next": "Check the answers to the four \"Let's see 12.3\" questions with the page 164 answers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child learns by writing a real application for a real local question, with clear numbered questions an officer cannot misunderstand."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is every question in our application clear enough that the officer cannot misunderstand it?\"",
+          "why": "Your child learns that a clear, precise question is what gets a clear answer.",
+          "good": "Each question asks for one thing, such as an amount, a date or a name.",
+          "next": "Decide together whether you, the parent, will send it. For central offices it can be filed online at rtionline.gov.in."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Too many RTI questions slow the government down. Do you agree?\"",
+          "why": "Your child hears both sides of a real debate: some officers say questions take time and some are asked to trouble them, and supporters say the questions catch waste worth far more than the time spent.",
+          "good": "Reasons on both sides are good.",
+          "next": "Say that many offices now put information online before anyone asks, which saves time. Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The government's records must be true, because they are official. Is that right?\"",
+          "why": "Your child learns that official does not always mean true, because public hearings in Rajasthan found payments to workers who were never paid.",
+          "good": "No, records can be wrong or false, so we check them.",
+          "next": "Ask: \"How would you check a record?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 5,
@@ -227,8 +542,100 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 159–161 and 164", "paper, ruler and pencil for the job card and muster roll", "a phone to look up your state's NREGA wage", "worksheet ws2"],
-      "prep": [{"task": "Prepare the pretend muster roll and 'villagers say' slips with two hidden mistakes", "when": "morning"}]
+      "need": [
+        "Textbook pages 159–161 and 164",
+        "paper, ruler and pencil for the job card and muster roll",
+        "a phone to look up your state's NREGA wage",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Prepare the pretend muster roll and 'villagers say' slips with two hidden mistakes",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 159–161",
+      "book": "Explains MGNREGA: the promise of 100 days of work, how to apply, wages and work-site facilities.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people leave villages for cities? What does MGNREGA promise? Where do you apply?\"",
+          "why": "Your child understands the promise of the law and where a family goes to get it.",
+          "good": "No work in the village. Up to 100 days of paid work a year for each rural household whose adults want unskilled manual work. The Gram Panchayat, no fee, with a dated receipt.",
+          "next": "Say that the Act was passed in 2005 as NREGA and renamed after Mahatma Gandhi in 2009. Work is a legal right under this Act, not a Fundamental Right like education. Rules can change, so check the current rules on the NREGA website."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What if no work is given in 15 days? How are wages paid? What must be at the work site?\"",
+          "why": "Your child learns the protections for workers.",
+          "good": "An unemployment allowance. Wages into a bank or post office account within 15 days, with equal pay for women and men. Drinking water, shade, a crèche for small children and first aid.",
+          "next": "Check the \"Let's see 12.4\" answers: full form, Gram Panchayat, ₹25,000 compensation."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "100-day maths",
+          "mins": 6,
+          "why": "Your child uses the law's numbers in real sums, and sees what a late payment does to a family.",
+          "steps": [
+            "Wages are set separately for each state and change every year. Look up your state's wage on the NREGA website, or use ₹250 as a practice number.",
+            "Ask: \"If a family gets all 100 days at ₹250, how much do they earn in a year?\" (₹25,000.)",
+            "Ask: \"If two members share the 100 days, does the family get more days?\" (No, 100 days is per household.)",
+            "Ask: \"If wages come 30 days late instead of 15, what problems would the family face?\" (No money for food or school fees, and they might borrow at high interest.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child becomes an auditor and catches cheating by comparing a record with what people say, just as the villagers did in real public hearings."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets the money for a fake worker? How did you catch it?\"",
+          "why": "Your child sees how comparing a record with what people on the ground say catches cheating that an office alone can miss.",
+          "good": "Someone dishonest. By comparing the roll with the job cards and the villagers' notes.",
+          "next": "Ask: \"Why did a list of names read aloud in a village catch cheating that officers in offices missed?\" (Who knows best how many days a worker worked?)"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Does MGNREGA work? A live debate",
+          "mins": 7,
+          "why": "Your child hears a real debate where serious people disagree, and learns that evidence helps settle such arguments.",
+          "steps": [
+            "Tell the story: Jean Drèze, a Belgian-born economist who became an Indian citizen, helped draft the law in 2005. He and others say a legal right to work protects poor rural families from hunger in bad seasons, gives women their own wages, and builds useful village works like ponds and roads.",
+            "Other economists say a lot of money is wasted or stolen, and the work created is not always useful. Researchers tested reforms such as paying wages by smart card, and found they reduced stealing.",
+            "Ask: \"If some money in a scheme is stolen, should we stop the scheme or fix how it is run? What evidence would help you choose?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A right needs someone to do the work, such as a teacher for the right to school. If nobody does that work, does the right still exist?\"",
+          "why": "Your child learns that a law alone is not enough: a right needs people and money to make it real.",
+          "good": "The law exists, but the child does not get the right in practice.",
+          "next": "Think of a village school with no teacher. What is missing?",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Will the new rural job law of 2026 give poor families more work, or less?\"",
+          "why": "Your child learns that some questions cannot be answered yet. The law promises 125 days instead of 100, but states must pay a bigger share and the budget is fixed.",
+          "good": "\"It is too new to know\" is a good answer.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 6,
@@ -274,8 +681,78 @@
           "do": "Play 'helpline'. Your child is the helpline worker and you are callers with problems: 'The school wants a ₹20,000 donation for admission.' 'I want to know why our street light has not been fixed for 6 months.' 'I worked 12 days on the village pond but got paid for only 8.' 'My son wants to know why his shoes say Made in Vietnam.' For each, your child explains which law or idea helps and exactly what to do. Ask one last question: 'Which of these rights do you think matters most, and why?'"
         }
       ],
-      "need": ["Textbook pages 161–164", "worksheets ws2 and ws3", "the practice RTI application from Day 4"],
-      "prep": []
+      "need": [
+        "Textbook pages 161–164",
+        "worksheets ws2 and ws3",
+        "the practice RTI application from Day 4"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "Revises the chapter with a list of key points, an exercise and two \"Let's do and learn\" tasks.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is globalization? Which law gives every child free schooling? Which gives every citizen the right to ask for information? How many days of work does MGNREGA promise?\"",
+          "why": "Your child recalls the main ideas of the chapter without the book.",
+          "good": "The whole world becoming connected. The Right to Education Act. The Right to Information Act. Up to 100 days a year per household.",
+          "next": "If a fact is missed, look at the page together and ask again in other words."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Right or wrong? RTE applies only to government schools. To get MGNREGA work you apply to the police station.\"",
+          "why": "Your child corrects two common mistakes about who the laws cover and where to apply, which shows they understand the rules.",
+          "good": "Wrong: RTE also applies to private schools, which must keep 25% of seats. Wrong: you apply to the Gram Panchayat.",
+          "next": "If stuck, look at part 2 and part 5 of this page."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: the rights helpline",
+          "mins": 7,
+          "why": "Your child explains which law helps in each situation and exactly what to do, which shows what they really understand.",
+          "steps": [
+            "Your child is the helpline worker and you are the callers.",
+            "\"The school wants a ₹20,000 donation for admission.\" \"I want to know why our street light has not been fixed for 6 months.\" \"I worked 12 days on the village pond but got paid for only 8.\" \"My son wants to know why his shoes say Made in Vietnam.\"",
+            "For each, your child explains which law or idea helps and what to do.",
+            "Ask: \"Which of these rights matters most, and why?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act on it: RTI and a child who is out of school",
+          "mins": 6,
+          "why": "Your child takes one real step, and sees that these rights are for real families.",
+          "steps": [
+            "Look again at the practice RTI. Decide together whether you, the parent, will send it. If you do, your child keeps a calendar of the 30 days.",
+            "Ask: \"Do you know any child near us who does not go to school?\" If so, you (not the child) can kindly tell the family about free admission under RTE, the 25% seats in private schools and the mid-day meal, and offer to help with the form."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is the difference between a right and a gift?\"",
+          "why": "Your child learns that a right is something you can ask for by law, and a gift is something given at someone's choice.",
+          "good": "A right can be asked for and a gift cannot.",
+          "next": "Ask: \"Who paid for the lunch you ate at school?\" Everyone, through tax."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gains most from trade with the whole world, and who loses? If the shared pot can pay for only one thing, what should it be?\"",
+          "why": "Your child practises weighing fairness when there are no perfect answers. Economists agree trade made many things cheaper, yet argue about its effects on small makers, jobs and the environment.",
+          "good": "Any answer with a reason is good.",
+          "next": "Do not give an answer. Praise reasons that use evidence from the week.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -285,20 +762,110 @@
       "title": "Our rights and our connected world",
       "day": 4,
       "sections": [
-        ["A. Globalization", [
-          {"t": "mcq", "p": "Globalization means:", "opts": ["Flatness of land", "The whole world becoming connected", "Shortage of land", "Greenness of land"], "a": 1},
-          {"t": "write", "p": "Write two things in your home that were made in another country, and two Indian things that are sold in other countries.", "lines": 3},
-          {"t": "fill", "p": "Sitting at home, we can watch news from all over the world on ____.", "a": ["television", "TV", "the television"]}
-        ]],
-        ["B. Right to Education", [
-          {"t": "fill", "p": "Under RTE, education is free and compulsory for children aged 6 to ____.", "a": ["14", "fourteen"]},
-          {"t": "fill", "p": "Private schools must keep ____% of seats for children from poor and disadvantaged families.", "a": ["25"]},
-          {"t": "sort", "p": "Under RTE, is the school allowed to do this?", "items": ["Give free books in a government school", "Ask for a donation for admission", "Test a 6-year-old before admission", "Give a mid-day meal", "Refuse a child with no birth certificate", "Give a free uniform in a government school"], "cats": ["Allowed", "Not allowed"]}
-        ]],
-        ["C. Right to Information", [
-          {"t": "mcq", "p": "Why do citizens have a right to know how the government spends money?", "opts": ["Because it is the people's tax money", "Because officers are bored", "Because it is a game", "Because only rich people pay tax"], "a": 0},
-          {"t": "match", "p": "Match the RTI rule.", "pairs": [["Application fee", "₹10 (free for BPL families)"], ["Time to reply", "30 days"], ["If about someone's life or liberty", "48 hours"], ["Penalty for delay", "₹250 per day, up to ₹25,000"]]}
-        ]]
+        [
+          "A. Globalization",
+          [
+            {
+              "t": "mcq",
+              "p": "Globalization means:",
+              "opts": [
+                "Flatness of land",
+                "The whole world becoming connected",
+                "Shortage of land",
+                "Greenness of land"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write two things in your home that were made in another country, and two Indian things that are sold in other countries.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "Sitting at home, we can watch news from all over the world on ____.",
+              "a": [
+                "television",
+                "TV",
+                "the television"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Right to Education",
+          [
+            {
+              "t": "fill",
+              "p": "Under RTE, education is free and compulsory for children aged 6 to ____.",
+              "a": [
+                "14",
+                "fourteen"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Private schools must keep ____% of seats for children from poor and disadvantaged families.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Under RTE, is the school allowed to do this?",
+              "items": [
+                "Give free books in a government school",
+                "Ask for a donation for admission",
+                "Test a 6-year-old before admission",
+                "Give a mid-day meal",
+                "Refuse a child with no birth certificate",
+                "Give a free uniform in a government school"
+              ],
+              "cats": [
+                "Allowed",
+                "Not allowed"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Right to Information",
+          [
+            {
+              "t": "mcq",
+              "p": "Why do citizens have a right to know how the government spends money?",
+              "opts": [
+                "Because it is the people's tax money",
+                "Because officers are bored",
+                "Because it is a game",
+                "Because only rich people pay tax"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the RTI rule.",
+              "pairs": [
+                [
+                  "Application fee",
+                  "₹10 (free for BPL families)"
+                ],
+                [
+                  "Time to reply",
+                  "30 days"
+                ],
+                [
+                  "If about someone's life or liberty",
+                  "48 hours"
+                ],
+                [
+                  "Penalty for delay",
+                  "₹250 per day, up to ₹25,000"
+                ]
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -307,18 +874,85 @@
       "title": "Which right helps?",
       "day": 5,
       "sections": [
-        ["A. Situations", [
-          {"t": "match", "p": "Match each problem to the law that helps.", "pairs": [["A 9-year-old girl is kept home to work", "Right to Education Act"], ["A village wants to know how the money for its road was spent", "Right to Information Act"], ["A farm worker has no work in the dry months", "MGNREGA"], ["A school refuses a child for having no transfer certificate", "Right to Education Act"]]},
-          {"t": "write", "p": "A law promises work within 15 days to anyone in a village who asks for it, or else a daily allowance. Ramu applied 20 days ago and has not got any work. What should happen, and why is it good that the law says so?", "lines": 2}
-        ]],
-        ["B. Money and records", [
-          {"t": "write", "p": "A bill for ₹500 of groceries shows ₹25 GST. How much was the price before tax? Who gets the ₹25, and what might it pay for?", "lines": 3},
-          {"t": "table", "p": "Fill in a job card for 3 weeks of work. Use your state's daily wage or ₹250.", "cols": ["Week", "Days worked", "Wage per day (₹)", "Total (₹)"], "rows": 3, "prefill": ["Week 1", "Week 2", "Week 3"]}
-        ]],
-        ["C. Globalization in my life", [
-          {"t": "write", "p": "Look at your survey from Day 1. Write one good thing and one problem that came from so many things being made in other countries.", "lines": 3},
-          {"t": "mcq", "p": "Under MGNREGA, if work is more than 5 km from the village:", "opts": ["The worker gets nothing", "Extra wages must be paid for travel", "The worker must walk anyway", "Only men can go"], "a": 1}
-        ]]
+        [
+          "A. Situations",
+          [
+            {
+              "t": "match",
+              "p": "Match each problem to the law that helps.",
+              "pairs": [
+                [
+                  "A 9-year-old girl is kept home to work",
+                  "Right to Education Act"
+                ],
+                [
+                  "A village wants to know how the money for its road was spent",
+                  "Right to Information Act"
+                ],
+                [
+                  "A farm worker has no work in the dry months",
+                  "MGNREGA"
+                ],
+                [
+                  "A school refuses a child for having no transfer certificate",
+                  "Right to Education Act"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A law promises work within 15 days to anyone in a village who asks for it, or else a daily allowance. Ramu applied 20 days ago and has not got any work. What should happen, and why is it good that the law says so?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Money and records",
+          [
+            {
+              "t": "write",
+              "p": "A bill for ₹500 of groceries shows ₹25 GST. How much was the price before tax? Who gets the ₹25, and what might it pay for?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Fill in a job card for 3 weeks of work. Use your state's daily wage or ₹250.",
+              "cols": [
+                "Week",
+                "Days worked",
+                "Wage per day (₹)",
+                "Total (₹)"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Week 1",
+                "Week 2",
+                "Week 3"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Globalization in my life",
+          [
+            {
+              "t": "write",
+              "p": "Look at your survey from Day 1. Write one good thing and one problem that came from so many things being made in other countries.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Under MGNREGA, if work is more than 5 km from the village:",
+              "opts": [
+                "The worker gets nothing",
+                "Extra wages must be paid for travel",
+                "The worker must walk anyway",
+                "Only men can go"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -327,19 +961,64 @@
       "title": "Thinking about fairness and evidence",
       "day": 6,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Why do you think RTI says you do not have to give a reason for asking for information? What might go wrong if officers could ask 'Why do you want to know?'", "lines": 3},
-          {"t": "mcq", "p": "In our social audit, a worker was marked present on a day the villagers said she was at a wedding. The best next step is to:", "opts": ["Ignore it", "Check other evidence, like the wedding guests and the bank account, before deciding", "Punish her at once", "Tear up the muster roll"], "a": 1},
-          {"t": "fill", "p": "Being open so that anyone can see how money is spent is called ____.", "a": ["transparency"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if there were no RTE Act and schools could charge any fee and test any child? Which children would lose out most?", "lines": 3},
-          {"t": "write", "p": "What if India stopped buying anything from other countries for one year? Think of your survey: what would be missing at home, and which Indian makers might gain?", "lines": 4}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Gandhiji wanted villages to make what they need. Today's world trades everything. Write one strong point for each side.", "lines": 4},
-          {"t": "write", "p": "Some economists say MGNREGA wastes money; others say it saves poor families from hunger. What evidence would help you decide?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Why do you think RTI says you do not have to give a reason for asking for information? What might go wrong if officers could ask 'Why do you want to know?'",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In our social audit, a worker was marked present on a day the villagers said she was at a wedding. The best next step is to:",
+              "opts": [
+                "Ignore it",
+                "Check other evidence, like the wedding guests and the bank account, before deciding",
+                "Punish her at once",
+                "Tear up the muster roll"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Being open so that anyone can see how money is spent is called ____.",
+              "a": [
+                "transparency"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if there were no RTE Act and schools could charge any fee and test any child? Which children would lose out most?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if India stopped buying anything from other countries for one year? Think of your survey: what would be missing at home, and which Indian makers might gain?",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Gandhiji wanted villages to make what they need. Today's world trades everything. Write one strong point for each side.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some economists say MGNREGA wastes money; others say it saves poor families from hunger. What evidence would help you decide?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -349,7 +1028,11 @@
       "title": "Made where? A home globalization survey",
       "day": 1,
       "question": "How many of the things in our home were made in other countries?",
-      "need": ["20 household things with labels (electronics, toys, clothes, shoes, packets)", "a notebook", "a world map or globe"],
+      "need": [
+        "20 household things with labels (electronics, toys, clothes, shoes, packets)",
+        "a notebook",
+        "a world map or globe"
+      ],
       "steps": [
         "Make a table: Thing, Made in (country).",
         "Before looking, guess how many of the 20 things will be made in India.",
@@ -371,7 +1054,10 @@
       "title": "Tax detective",
       "day": 3,
       "mins": 10,
-      "need": ["a printed bill showing GST", "a pencil and paper"],
+      "need": [
+        "a printed bill showing GST",
+        "a pencil and paper"
+      ],
       "steps": [
         "Find the words GST, CGST, SGST or IGST on the bill.",
         "Write down the tax amount (add CGST and SGST together if they are separate).",
@@ -386,7 +1072,11 @@
       "title": "Practice RTI application",
       "day": 4,
       "mins": 14,
-      "need": ["plain paper", "a pen", "the name and address of the right government office"],
+      "need": [
+        "plain paper",
+        "a pen",
+        "the name and address of the right government office"
+      ],
       "steps": [
         "Choose one clear local question about public money or a public service.",
         "Write 'To the Public Information Officer' with the department's name and address.",
@@ -402,7 +1092,11 @@
       "title": "Job card, muster roll and social audit",
       "day": 5,
       "mins": 13,
-      "need": ["paper, ruler and pencil", "a pretend muster roll with two hidden mistakes, prepared by the parent", "'villagers say' slips"],
+      "need": [
+        "paper, ruler and pencil",
+        "a pretend muster roll with two hidden mistakes, prepared by the parent",
+        "'villagers say' slips"
+      ],
       "steps": [
         "Make a pretend job card for one worker with columns for date, work, days and wages.",
         "Read the pretend muster roll for a pond-digging work: 6 names, 5 days.",
@@ -457,12 +1151,33 @@
     }
   ],
   "check": [
-    {"q": "What is globalization? Give an example from your home.", "a": "The whole world becoming connected through trade, travel, jobs and communication; for example a phone or toy made in another country, or Indian tea sold abroad."},
-    {"q": "Why might a country make a law that every child aged 6 to 14 can go to school for free?", "a": "So that no child misses school because the family is poor, or because a school turns them away. Schooling helps every child read, think and earn later, and that makes the whole country stronger. In India, the Right to Education Act does this."},
-    {"q": "Why do citizens have a right to know how the government spends money?", "a": "Because it is the people's money: everyone pays tax, even on small things. Knowing how it is spent helps stop cheating and makes the government open and accountable."},
-    {"q": "How do you apply under RTI, and how soon must the answer come?", "a": "Write on plain paper to the Public Information Officer of the department, with ₹10 fee (free for BPL families), no reason needed. The answer must come in 30 days, or 48 hours if it concerns someone's life or liberty; delay can bring a ₹250-a-day penalty, up to ₹25,000."},
-    {"q": "What does MGNREGA promise, and where do you apply?", "a": "Up to 100 days of paid manual work a year to each rural household that wants it, applied for at the Gram Panchayat. Job card free; work within 15 days or an allowance; wages into a bank or post office account within 15 days; equal pay for women and men."},
-    {"q": "What facilities must be at an MGNREGA work site?", "a": "Drinking water, shade, a crèche for small children, and free treatment if a worker is injured."},
-    {"q": "How can a village check that money meant for workers is not being stolen?", "a": "Compare the official list of workers and days with the workers' own job cards and what villagers say. Read the records aloud at a public meeting, so everyone can spot a fake name or a wrong attendance."}
+    {
+      "q": "What is globalization? Give an example from your home.",
+      "a": "The whole world becoming connected through trade, travel, jobs and communication; for example a phone or toy made in another country, or Indian tea sold abroad."
+    },
+    {
+      "q": "Why might a country make a law that every child aged 6 to 14 can go to school for free?",
+      "a": "So that no child misses school because the family is poor, or because a school turns them away. Schooling helps every child read, think and earn later, and that makes the whole country stronger. In India, the Right to Education Act does this."
+    },
+    {
+      "q": "Why do citizens have a right to know how the government spends money?",
+      "a": "Because it is the people's money: everyone pays tax, even on small things. Knowing how it is spent helps stop cheating and makes the government open and accountable."
+    },
+    {
+      "q": "How do you apply under RTI, and how soon must the answer come?",
+      "a": "Write on plain paper to the Public Information Officer of the department, with ₹10 fee (free for BPL families), no reason needed. The answer must come in 30 days, or 48 hours if it concerns someone's life or liberty; delay can bring a ₹250-a-day penalty, up to ₹25,000."
+    },
+    {
+      "q": "What does MGNREGA promise, and where do you apply?",
+      "a": "Up to 100 days of paid manual work a year to each rural household that wants it, applied for at the Gram Panchayat. Job card free; work within 15 days or an allowance; wages into a bank or post office account within 15 days; equal pay for women and men."
+    },
+    {
+      "q": "What facilities must be at an MGNREGA work site?",
+      "a": "Drinking water, shade, a crèche for small children, and free treatment if a worker is injured."
+    },
+    {
+      "q": "How can a village check that money meant for workers is not being stolen?",
+      "a": "Compare the official list of workers and days with the workers' own job cards and what villagers say. Read the records aloud at a public meeting, so everyone can spot a fake name or a wrong attendance."
+    }
   ]
 }

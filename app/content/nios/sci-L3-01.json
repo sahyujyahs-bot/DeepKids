@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Concept of Family and Interpersonal Relations",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 1 (pages 1–13), 2016",
-  "summary": "A family is the smallest unit of society and a child's first school. Your child meets Rekha's joint family and her later nuclear family, learns what keeps family relations strong and what parents owe their children, and looks honestly at how girls and women, elders and people with disabilities are treated, and what laws and schemes in India do about it.",
+  "summary": "The book explains what a family is, tells joint families from nuclear families through Rekha's story, and lists what keeps relations strong and what parents owe their children. It then looks at how girls and women, elders and people with disabilities are treated, and the laws and schemes that help. It uses a family tree, surveys, an interview, a growth check and exercises.",
   "goals": [
     "By the end your child can explain what a family is, tell a joint family from a nuclear family, and give one strength and one weakness of each.",
     "By the end your child can name at least four things that keep family relations strong (respect, responsibility, not hurting feelings, helping, talking out differences).",
@@ -16,18 +16,54 @@
     "By the end your child can explain that thinkers like Savitribai Phule and Louis Braille were opposed at first and proved right later."
   ],
   "words": [
-    ["family", "a group of people related by birth, marriage or adoption who care for one another; the smallest unit of society"],
-    ["society", "all the families and people living together in a place, sharing rules and helping each other"],
-    ["generation", "one step in a family line: grandparents are one generation, parents the next, children the next"],
-    ["joint family", "a family where several generations, such as grandparents, their sons, the sons' wives and their children, live together and share one kitchen"],
-    ["nuclear family", "a family of only husband, wife and their unmarried children living on their own"],
-    ["guardian", "a grown-up who takes the place of a parent and is responsible for a child"],
-    ["responsibility", "a job or duty that you are trusted to do for others"],
-    ["vaccination", "an injection or drops that teach the body to fight a disease before you catch it, such as polio drops"],
-    ["dowry", "money or goods demanded from a bride's family at marriage; it has been against the law in India since 1961"],
-    ["discrimination", "treating someone unfairly because of who they are, for example because she is a girl"],
-    ["Braille", "a way of reading and writing with raised dots that people who cannot see read with their fingertips"],
-    ["sign language", "a full language made of hand shapes, movements and face expressions, used by people who cannot hear"]
+    [
+      "family",
+      "a group of people related by birth, marriage or adoption who care for one another; the smallest unit of society"
+    ],
+    [
+      "society",
+      "all the families and people living together in a place, sharing rules and helping each other"
+    ],
+    [
+      "generation",
+      "one step in a family line: grandparents are one generation, parents the next, children the next"
+    ],
+    [
+      "joint family",
+      "a family where several generations, such as grandparents, their sons, the sons' wives and their children, live together and share one kitchen"
+    ],
+    [
+      "nuclear family",
+      "a family of only husband, wife and their unmarried children living on their own"
+    ],
+    [
+      "guardian",
+      "a grown-up who takes the place of a parent and is responsible for a child"
+    ],
+    [
+      "responsibility",
+      "a job or duty that you are trusted to do for others"
+    ],
+    [
+      "vaccination",
+      "an injection or drops that teach the body to fight a disease before you catch it, such as polio drops"
+    ],
+    [
+      "dowry",
+      "money or goods demanded from a bride's family at marriage; it has been against the law in India since 1961"
+    ],
+    [
+      "discrimination",
+      "treating someone unfairly because of who they are, for example because she is a girl"
+    ],
+    [
+      "Braille",
+      "a way of reading and writing with raised dots that people who cannot see read with their fingertips"
+    ],
+    [
+      "sign language",
+      "a full language made of hand shapes, movements and face expressions, used by people who cannot hear"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -68,8 +104,99 @@
           "do": "Point to five people on the tree and ask your child to say one thing each does for the family: 'Dadaji tells stories, Papa drops me to the bus, Didi helps with homework.' Then ask, 'And what do you do for the family?' (Fold clothes, water plants, keep toys away.) Write their answer under their own name on the tree."
         }
       ],
-      "need": ["NIOS EVS Level A book, pages 1–2 and 12", "a large sheet of paper or chart paper", "crayons or sketch pens", "notebook and pencil", "family phone numbers"],
-      "prep": [{"task": "Make a list of relatives' names on both sides so you can help your child with the tree", "when": "night before"}]
+      "need": [
+        "NIOS EVS Level A book, pages 1–2 and 12",
+        "a large sheet of paper or chart paper",
+        "crayons or sketch pens",
+        "notebook and pencil",
+        "family phone numbers"
+      ],
+      "prep": [
+        {
+          "task": "Make a list of relatives' names on both sides so you can help your child with the tree",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 1–2 and Exercise 1 on page 12",
+      "book": "The book says a family is a child's first school, and asks your child to write names and relations for Exercise 1.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who ate dinner in our home last night? Who cooked? Who is family but lives somewhere else?\"",
+          "why": "Your child starts from their own home and names the people in their family, near and far.",
+          "good": "\"Papa, Mumma, Dadi, me and my brother. Nana-Nani live in Jaipur.\"",
+          "next": "If they forget someone far away, ask: \"Is Bua part of our family even though she lives in another city?\" Yes: family is about relation, not one house."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What have you learnt at home that nobody taught you at school?\"",
+          "why": "Your child sees that a family teaches too: food habits, prayers, words, washing hands, greetings.",
+          "good": "How to eat with a spoon or hand, prayers, words of our language, saying namaste."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a family teach a bad habit too?\"",
+          "why": "Your child learns that habits, good or bad, are copied from home, such as shouting or wasting food.",
+          "good": "\"Yes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child draws their family tree and learns the name for each relation, in English and your home language."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Names and relations table",
+          "mins": 7,
+          "why": "Your child practises naming each person and how they are related to them.",
+          "steps": [
+            "Your child copies a Name and Relation table into the notebook and fills in at least eight people from the tree.",
+            "Ask: \"Is anyone in our family not related by birth, like a Bhabhi who joined by marriage or a child who was adopted?\" Explain that marriage and adoption make someone fully family.",
+            "Ask: \"Who would you call if you got hurt in the park?\" Help them write that person's phone number in the notebook."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One thing each person does",
+          "mins": 3,
+          "why": "Your child learns that every person in a family does something for the others, including themselves.",
+          "steps": [
+            "Point to five people on the tree. Ask your child to say one thing each does, such as \"Dadaji tells stories, Papa drops me to the bus.\"",
+            "Ask: \"And what do you do for the family?\" (Fold clothes, water plants, keep toys away.)",
+            "Write their answer under their own name on the tree."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who is in your family: the people who live with you, or the people you are related to, or both?\"",
+          "why": "Your child thinks about what makes someone family. A person who lives far away and a person who is not related but looks after you can both belong.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to think of someone far away, and someone not related who looks after them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you hug someone you love, what do they smell like?\"",
+          "why": "Your child notices smell as one way we know our people. Part of each person's smell is made by tiny living beings on their skin, and people who live together share them.",
+          "open": true,
+          "next": "If they want to test it, ask: \"Can you find your own family member by smell alone, with eyes covered, from a row of shirts?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A baby knows their family before they can see clearly or talk. How do you think a baby knows?\"",
+          "why": "Your child reasons about smell, touch, warmth and voices, and how a baby learns their family. Scientists are still studying how this learning happens.",
+          "open": true,
+          "next": "Do not give an answer. Ask what a baby can feel, hear and smell."
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +236,86 @@
           "do": "Ask the three questions on page 3 aloud. (i) How many types of families? (Two: joint and nuclear.) (ii) Who takes decisions in a joint family? (The head of the family, often the eldest.) (iii) One weak point of a nuclear family? (In an emergency no one else is there to help.) Your child writes the answers in the notebook."
         }
       ],
-      "need": ["NIOS EVS book pages 2–3", "notebook and pencil", "a phone to call one or two relatives"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 2–3",
+        "notebook and pencil",
+        "a phone to call one or two relatives"
+      ],
+      "prep": [],
+      "pages": "Pages 2–3",
+      "book": "The book tells Rekha's story of a joint family and a nuclear family, and asks three short questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who makes the rules and decisions in Rekha's first home? Why are their expenses lower?\"",
+          "why": "Your child learns how a joint family works: the head of the family decides, and one kitchen and shared festivals cost less.",
+          "good": "The grandfather, the head of the family. One kitchen cooks for everyone."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can go wrong in a joint family? And in a nuclear family, what is the problem?\"",
+          "why": "Your child learns that each type has a strength and a weakness.",
+          "good": "Joint: if one member behaves badly, others feel ill-will. Nuclear: when help is suddenly needed, no one else is there."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pluses and minuses chart",
+          "mins": 7,
+          "why": "Your child compares joint and nuclear families and adds their own ideas.",
+          "steps": [
+            "Draw two columns in the notebook: Joint family and Nuclear family.",
+            "Your child gives one plus and one minus for each from the story, then one of their own.",
+            "Examples: joint, \"always someone to play with\" but \"have to share the TV\"; nuclear, \"more space, quick decisions\" but \"no one to help when a child is ill\".",
+            "Ask: \"Which type is our family?\" Some families are in between, for example grandparents in the next lane. That is fine."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out how families they know really live, by asking and counting, and compares the result with their guess."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three questions on page 3",
+          "mins": 3,
+          "why": "Your child checks that they remember the two types of family and who decides.",
+          "steps": [
+            "Ask: How many types of families? (Two: joint and nuclear.)",
+            "Who takes decisions in a joint family? (The head of the family, often the eldest.)",
+            "One weak point of a nuclear family? (In an emergency no one else is there to help.)",
+            "Your child writes the answers in the notebook."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Were Indian families always joint? Many people say that in the old days everyone lived in big joint families, and now they are breaking up. Is that true?\"",
+          "why": "The sociologist A. M. Shah studied old household records and census counts, especially from Gujarat. He argued that this story is too simple: many homes were small even long ago, and one family changes shape as people marry, babies are born and elders pass away. This view is still debated. Your child learns to ask for evidence about a popular idea.",
+          "open": true,
+          "next": "Let your child answer first. Do not give a final answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If Chacha lives in Pune but sends money home and comes for every Diwali, is he still part of a joint family?\"",
+          "why": "Shah separated the household (people who live and eat together) from the wider family (relatives who share duties, money and ceremonies even when they live apart). Your child sees that relations can continue across cities.",
+          "good": "\"In many ways yes, because relations continue even when people live apart.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our survey covered eight families. What would you need to count, and in how many places, before you could say how most Indian families live?\"",
+          "why": "Your child learns that a small survey can mislead: if all your friends live in one city colony, the result will not match the whole of India. Bigger and more varied counts give truer answers.",
+          "open": true,
+          "next": "Do not give an answer. Ask where else they would look, such as a village."
+        }
+      ]
     },
     {
       "n": 3,
@@ -150,8 +355,91 @@
           "ref": "ws1"
         }
       ],
-      "need": ["NIOS EVS book pages 3–6", "measuring tape and a pencil", "a weighing scale", "your child's vaccination card", "worksheet ws1"],
-      "prep": [{"task": "Find your child's vaccination card or immunisation record", "when": "night before"}]
+      "need": [
+        "NIOS EVS book pages 3–6",
+        "measuring tape and a pencil",
+        "a weighing scale",
+        "your child's vaccination card",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Find your child's vaccination card or immunisation record",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 3–6",
+      "book": "The book lists five things that keep relations strong and what parents or guardians must do for children.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book lists respect, responsibility, not hurting feelings, helping, and settling differences by talking. Can you give me an example of each from our home?\"",
+          "why": "Your child links each of the five ideas to something real in their own home.",
+          "good": "Respect: we don't call Dadaji by his name. Responsibility: Didi fills the water bottles. Helping: everyone carries bags from the market. Talking: we take turns for the window seat.",
+          "next": "Ask: \"Which of the five is hardest for you?\" Accept an honest answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Talk it out, don't fight it out",
+          "mins": 6,
+          "why": "Your child practises settling a quarrel by talking, with three clear steps.",
+          "steps": [
+            "Give a problem: two cousins want the same last laddoo; little brother tore your drawing; Nani wants the TV for the news while you want cartoons.",
+            "Your child shows two ways, first quarrelling, then discussing.",
+            "Teach the three steps: say how you feel (\"I felt sad when...\"), listen to the other person, find a fair plan (share it, take turns, ask an elder).",
+            "Ask: \"Which way left both people happier?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Children copy their parents. What have you copied from me? Why should parents not quarrel in front of children?\"",
+          "why": "Your child learns that what parents do is what children learn, and that quarrels in front of them make them feel scared and unsafe.",
+          "good": "\"Children feel scared and unsafe.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book say a child should not be hit again and again?\"",
+          "why": "Your child learns that hitting makes a child feel insulted and become withdrawn or stubborn, and that praising good behaviour works better.",
+          "good": "\"The child feels insulted.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Should a child of 8 work for money?\"",
+          "why": "Your child learns that 8 is the age to study and play, and that in India it is against the law to employ children under 14.",
+          "good": "\"No.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child measures their own growth and reads their vaccination card, a health record their parent or guardian has kept."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should girls and boys get the same chance to study? Why?\"",
+          "why": "The book says girls and boys should have equal opportunity. Your child gives their own reason and links it to their own life.",
+          "good": "\"Yes, both can learn and do well.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A vaccine shows your body a harmless copy or piece of a germ so your body can learn to fight it. Why is it good to learn this before the real germ comes?\"",
+          "why": "Your child understands how a vaccine works in a body, and why parents keep the card safe.",
+          "next": "Look at two vaccines on the card with their dates."
+        }
+      ]
     },
     {
       "n": 4,
@@ -191,8 +479,90 @@
           "do": "Read section 1.4 on pages 7–8 aloud, including 'Women and men are the two wheels of a vehicle called family.' Ask: 'What happens to a cart if one wheel is much smaller than the other?' (It goes round in circles or tips over.) 'What does that mean for a family?' (Both must be equal for the family to move forward.) Then do the 1.3 tick-and-cross on page 8 aloud. Answers: (i) tick, (ii) cross, (iii) cross (at least one third of Panchayat seats are reserved for women), (iv) tick, (v) tick."
         }
       ],
-      "need": ["NIOS EVS book pages 6–8", "notebook, ruler and pencil for the survey table", "every family member's help for 5 minutes"],
-      "prep": [{"task": "Tell family members your child will ask them about household jobs, so they answer honestly and kindly", "when": "morning"}]
+      "need": [
+        "NIOS EVS book pages 6–8",
+        "notebook, ruler and pencil for the survey table",
+        "every family member's help for 5 minutes"
+      ],
+      "prep": [
+        {
+          "task": "Tell family members your child will ask them about household jobs, so they answer honestly and kindly",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 6–8",
+      "book": "The book reads honestly about how girls and women have been treated unequally, and about measures that work for equality.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In a toy shop, which toys are kept for boys and which for girls? Is there any rule that says a girl cannot like cars or a boy cannot like cooking? Who decided it then?\"",
+          "why": "Your child sees that ideas about what is for girls and boys are people's habits, which can change.",
+          "good": "\"No rule. People's habits and ideas.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you name women who do jobs people once thought were only for men?\"",
+          "why": "Your child learns that girls who get equal chances can do as well as boys, or better.",
+          "good": "Pilots, doctors, police officers, cricketers like Mithali Raj, scientists, the President of India."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child counts who does which jobs at home and compares the count with their guess."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to a cart if one wheel is much smaller than the other? What does that mean for a family?\"",
+          "why": "Your child understands the book's picture that women and men are the two wheels of a family, and both must be equal for it to move forward.",
+          "good": "\"It goes round in circles or tips over. Both must be equal.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tick or cross, page 8",
+          "mins": 4,
+          "why": "Your child checks what they learnt about equality and women's place in public life.",
+          "steps": [
+            "Read the five statements in 1.3 aloud.",
+            "Answers: (i) tick, (ii) cross, (iii) cross (at least one third of Panchayat seats are reserved for women), (iv) tick, (v) tick."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is one job a boy or man in our home could share from tomorrow?\"",
+          "why": "In 2019 the Government of India ran a Time Use Survey. It found that women spent about three times as much time as men on unpaid work at home. Your child links that to their own home and chooses one fair change.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people were so angry about girls reading? And how can you tell when one person is right and the crowd is wrong? What evidence would you look for?\"",
+          "why": "In 1848 in Pune, Savitribai Phule and her husband Jyotirao opened a school for girls. She learnt to read after her marriage, taught by her husband. People threw mud and dung at her on the way, so she carried a spare sari to change into. The Phules later opened more schools, including for children of castes kept out of schools. Your child sees that one person can be right when most people are wrong.",
+          "open": true,
+          "next": "Listen fully before you share your own view."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a house help cooks, she is paid. When a grandmother cooks the same meal for her own family, she is not. Is it the same work?\"",
+          "why": "Your child thinks about work that nobody pays for, and why it is missing from a country's figures of income. Without it, nobody could eat, stay clean or go out to a paid job.",
+          "open": true,
+          "next": "Do not give an answer. Ask what would happen if a job was not done for a week."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is the fairest way to share home work in a family?\"",
+          "why": "Families, economists and thinkers disagree. Some say half each, some by skill, and some by how much time each person has.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue for each way."
+        }
+      ]
     },
     {
       "n": 5,
@@ -233,8 +603,82 @@
           "ref": "v3"
         }
       ],
-      "need": ["NIOS EVS book pages 9–10, 13", "two toothpicks and a ruler", "a piece of card and a pencil", "a grandparent or elderly neighbour (in person or on the phone)", "any item with Braille dots (lift button, medicine pack)"],
-      "prep": [{"task": "Ask a grandparent or elderly neighbour if they can spend 10 minutes answering your child's questions", "when": "2 days before"}]
+      "need": [
+        "NIOS EVS book pages 9–10, 13",
+        "two toothpicks and a ruler",
+        "a piece of card and a pencil",
+        "a grandparent or elderly neighbour (in person or on the phone)",
+        "any item with Braille dots (lift button, medicine pack)"
+      ],
+      "prep": [
+        {
+          "task": "Ask a grandparent or elderly neighbour if they can spend 10 minutes answering your child's questions",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 9–10 and page 13",
+      "book": "The book explains why elders and people with disabilities deserve respect, and lists the support the law gives them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book call elders the backbone of the family?\"",
+          "why": "Your child learns what elders give to a family: advice, good practices and a feeling of safety.",
+          "good": "\"They advise, teach and make children feel safe.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can elders do themselves to stay strong?\"",
+          "why": "Your child learns that elders can walk, read, play games and meet friends to stay healthy and happy.",
+          "good": "Walk, read, play games, meet friends."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child talks to an elder and tells the story back in their own words."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would it feel to be called by what you can't do instead of by your name?\"",
+          "why": "Your child learns to use a person's name and to say \"person with a disability\" or \"differently abled\" instead of names for what they cannot do."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests which part of the body can feel two touches close together, and then reads a Braille letter with their fingertip."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The students who used Braille's code liked it long before their teachers did. Why might the people who actually use something know first that it works?\"",
+          "why": "Louis Braille lost his sight at about age three after an accident in his father's leather workshop. At a school for blind children in Paris he improved a raised-dot code, and by 1829 published a system of up to six dots in a cell that one fingertip can feel at once. His own school did not officially adopt it until two years after he died. Your child sees that users often know best.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Braille and sign language in the world around us",
+          "mins": 8,
+          "why": "Your child finds that many ways of reading and talking exist, and notices where they are used.",
+          "steps": [
+            "Show raised dots on a lift button, a medicine strip, or an Indian banknote with raised marks.",
+            "Show 'thank you' in Indian Sign Language: touch the fingers to the chin and move the hand forward. Look up a short video to check.",
+            "Ask: \"Why do we read Braille with fingertips and not elbows?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you know of the Paralympics? Indian athletes like Avani Lekhara have won gold medals there.\"",
+          "why": "Your child meets people with disabilities as champions, not only as people who need help.",
+          "open": true,
+          "next": "Ask what they would like to know about her training."
+        }
+      ]
     },
     {
       "n": 6,
@@ -274,8 +718,78 @@
           "do": "Your child is the teacher and you (or a grandparent) are the student. Using the family tree, the chore survey table and the Braille card, they teach you in 5 minutes: two types of family, how to keep relations strong, what parents must do, why girls and boys deserve equal chances, and how people who cannot see can read. Ask two 'student' questions: 'Is a family with Chacha living in another city still joint?' and 'Why do we read Braille with fingertips, not elbows?' End by sticking the family tree on the wall and agreeing on one new household job your child will do every day."
         }
       ],
-      "need": ["NIOS EVS book pages 11–13", "worksheets ws2 and ws3", "the family tree, chore survey table and Braille card from this week"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 11–13",
+        "worksheets ws2 and ws3",
+        "the family tree, chore survey table and Braille card from this week"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with eight points to revise and Exercises 2 to 7.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Revise with an example from this week",
+          "mins": 8,
+          "why": "Your child ties each main idea to something real from their week, so it stays with them.",
+          "steps": [
+            "Read the eight points on page 11 aloud. After each, your child gives one example from this week (\"Elders should be respected\": \"Nani told me about walking 3 km to school\").",
+            "Do Exercises 2, 3, 4 and 5 aloud quickly, and Exercise 6 fill-ins: laws, education, elections, women.",
+            "For Exercise 7 the answers are: cross, cross, tick, tick, tick."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Lesson check",
+          "mins": 7,
+          "why": "Your child shows what they remember without the book.",
+          "steps": [
+            "Ask the 7 check questions aloud, one at a time. Tick the ones answered well.",
+            "For a missed answer, look at the right page together for a minute, then ask again in different words."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "need": "the family tree, the chore table, the Braille card",
+          "why": "Your child understands an idea best when they can teach it.",
+          "steps": [
+            "Your child is the teacher. In 5 minutes they teach: two types of family, how to keep relations strong, what parents must do, why girls and boys deserve equal chances, and how people who cannot see can read.",
+            "Ask two student questions: \"Is a family with Chacha living in another city still joint?\" and \"Why do we read Braille with fingertips, not elbows?\"",
+            "Stick the family tree on the wall. Agree on one new household job your child will do every day."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a family made by birth, or by people caring for each other?\"",
+          "why": "Your child thinks about adopted children and grandparents who raise grandchildren. In India, an adopted child is the child of the adoptive parents in every way.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to use an example."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A koel chick is raised by crows. Who is the koel's family?\"",
+          "why": "Your child thinks about who fed the chick and who laid the egg. How much crows notice, and what they feel, is not known.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -285,20 +799,116 @@
       "title": "Families and relations",
       "day": 3,
       "sections": [
-        ["A. Types of families", [
-          {"t": "sort", "p": "Sort these sentences into the type of family they describe.", "items": ["Grandparents, uncles, aunts and cousins live together", "Only mother, father and their unmarried children", "One kitchen cooks for everyone", "The grandfather makes most decisions", "Husband and wife decide together", "No one is nearby to help in an emergency"], "cats": ["Joint family", "Nuclear family"]},
-          {"t": "fill", "p": "A family is the ____ unit of society.", "a": ["smallest"]},
-          {"t": "mcq", "p": "Why can a joint family spend less money than the same people living in separate homes?", "opts": ["They never buy anything", "One kitchen and shared festivals cost less than many separate ones", "The children earn money", "They live in a village"], "a": 1}
-        ]],
-        ["B. Strong relations", [
-          {"t": "mcq", "p": "Two brothers both want the window seat. What does the book say keeps relations strong?", "opts": ["The bigger one takes it", "They settle it by discussion, for example taking turns", "They stop talking to each other", "They cry until a parent shouts"], "a": 1},
-          {"t": "write", "p": "Write two things that keep family relations strong.", "lines": 2}
-        ]],
-        ["C. Parents and guardians", [
-          {"t": "match", "p": "Match each responsibility to what it means.", "pairs": [["Health", "Vaccinations and a doctor when the child is ill"], ["Food", "Proper meals for the child's age"], ["Education", "School for girls and boys equally"], ["Values", "Teaching honesty and respect"], ["A voice", "Asking children's opinion in family decisions"]]},
-          {"t": "mcq", "p": "What does the book say parents should do when a child does something good?", "opts": ["Nothing", "Appreciate and reward them, for example with a story or an outing", "Give them money to earn more", "Punish them so they do not become proud"], "a": 1},
-          {"t": "fill", "p": "Children of all ages tend to ____ their parents.", "a": ["copy", "imitate"]}
-        ]]
+        [
+          "A. Types of families",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these sentences into the type of family they describe.",
+              "items": [
+                "Grandparents, uncles, aunts and cousins live together",
+                "Only mother, father and their unmarried children",
+                "One kitchen cooks for everyone",
+                "The grandfather makes most decisions",
+                "Husband and wife decide together",
+                "No one is nearby to help in an emergency"
+              ],
+              "cats": [
+                "Joint family",
+                "Nuclear family"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A family is the ____ unit of society.",
+              "a": [
+                "smallest"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why can a joint family spend less money than the same people living in separate homes?",
+              "opts": [
+                "They never buy anything",
+                "One kitchen and shared festivals cost less than many separate ones",
+                "The children earn money",
+                "They live in a village"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Strong relations",
+          [
+            {
+              "t": "mcq",
+              "p": "Two brothers both want the window seat. What does the book say keeps relations strong?",
+              "opts": [
+                "The bigger one takes it",
+                "They settle it by discussion, for example taking turns",
+                "They stop talking to each other",
+                "They cry until a parent shouts"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write two things that keep family relations strong.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Parents and guardians",
+          [
+            {
+              "t": "match",
+              "p": "Match each responsibility to what it means.",
+              "pairs": [
+                [
+                  "Health",
+                  "Vaccinations and a doctor when the child is ill"
+                ],
+                [
+                  "Food",
+                  "Proper meals for the child's age"
+                ],
+                [
+                  "Education",
+                  "School for girls and boys equally"
+                ],
+                [
+                  "Values",
+                  "Teaching honesty and respect"
+                ],
+                [
+                  "A voice",
+                  "Asking children's opinion in family decisions"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What does the book say parents should do when a child does something good?",
+              "opts": [
+                "Nothing",
+                "Appreciate and reward them, for example with a story or an outing",
+                "Give them money to earn more",
+                "Punish them so they do not become proud"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Children of all ages tend to ____ their parents.",
+              "a": [
+                "copy",
+                "imitate"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -307,19 +917,95 @@
       "title": "New families, same rules",
       "day": 6,
       "sections": [
-        ["A. Which family is it?", [
-          {"t": "mcq", "p": "Arjun lives with his mother, father and little sister in a flat in Bengaluru. His grandparents live in Mysuru. Arjun's home is a:", "opts": ["Joint family", "Nuclear family", "Not a family", "Society"], "a": 1},
-          {"t": "write", "p": "Fatima's grandparents, parents, uncle, aunt and four cousins share a house and one kitchen in Lucknow. Write one good thing and one difficulty for Fatima.", "lines": 3},
-          {"t": "table", "p": "Use the results of your family survey (Experiment e1).", "cols": ["Family", "Who lives there", "Joint or nuclear"], "rows": 5}
-        ]],
-        ["B. Fair or unfair?", [
-          {"t": "sort", "p": "Sort these into fair and unfair.", "items": ["The son goes to a private school and the daughter to no school", "Brother and sister take turns washing plates", "Only the girl serves water to guests", "Grandmother gets the seat on the bus", "A child of 9 is sent to work in a shop", "A child who cannot hear goes to a school that teaches sign language"], "cats": ["Fair", "Unfair"]},
-          {"t": "write", "p": "In your chore survey, who did the most jobs? Write one change your family could make.", "lines": 3}
-        ]],
-        ["C. Respect", [
-          {"t": "match", "p": "Match the person to the help they can get.", "pairs": [["A person who cannot see", "Braille books and taped books"], ["A person who cannot hear", "Sign language"], ["A senior citizen", "Reserved seats and fare concessions"], ["A woman candidate", "Reserved seats in the Panchayat"]]},
-          {"t": "write", "p": "Write two things you learnt from the elder you interviewed.", "lines": 3}
-        ]]
+        [
+          "A. Which family is it?",
+          [
+            {
+              "t": "mcq",
+              "p": "Arjun lives with his mother, father and little sister in a flat in Bengaluru. His grandparents live in Mysuru. Arjun's home is a:",
+              "opts": [
+                "Joint family",
+                "Nuclear family",
+                "Not a family",
+                "Society"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Fatima's grandparents, parents, uncle, aunt and four cousins share a house and one kitchen in Lucknow. Write one good thing and one difficulty for Fatima.",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Use the results of your family survey (Experiment e1).",
+              "cols": [
+                "Family",
+                "Who lives there",
+                "Joint or nuclear"
+              ],
+              "rows": 5
+            }
+          ]
+        ],
+        [
+          "B. Fair or unfair?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these into fair and unfair.",
+              "items": [
+                "The son goes to a private school and the daughter to no school",
+                "Brother and sister take turns washing plates",
+                "Only the girl serves water to guests",
+                "Grandmother gets the seat on the bus",
+                "A child of 9 is sent to work in a shop",
+                "A child who cannot hear goes to a school that teaches sign language"
+              ],
+              "cats": [
+                "Fair",
+                "Unfair"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In your chore survey, who did the most jobs? Write one change your family could make.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Respect",
+          [
+            {
+              "t": "match",
+              "p": "Match the person to the help they can get.",
+              "pairs": [
+                [
+                  "A person who cannot see",
+                  "Braille books and taped books"
+                ],
+                [
+                  "A person who cannot hear",
+                  "Sign language"
+                ],
+                [
+                  "A senior citizen",
+                  "Reserved seats and fare concessions"
+                ],
+                [
+                  "A woman candidate",
+                  "Reserved seats in the Panchayat"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write two things you learnt from the elder you interviewed.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -328,19 +1014,65 @@
       "title": "Thinking it through",
       "day": 6,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "fill", "p": "Rekha's grandfather is her father's father. To Rekha's children, he is their great-____.", "a": ["grandfather", "grandpa"]},
-          {"t": "mcq", "p": "Braille dots in one letter are about 2.5 mm apart. Why is this a good distance?", "opts": ["It saves paper", "A fingertip can just feel two points that close as two, but the arm cannot", "Dots must be far apart to be seen", "It was chosen by chance"], "a": 1},
-          {"t": "write", "p": "A family has 4 people. Each eats 2 rotis at dinner. In a joint family of 12 people, one cook makes all the rotis. Is one kitchen for 12 people cheaper than three kitchens for 4 people each? Give a reason (think about gas, oil, utensils).", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a family made every decision without ever asking the children? What might go wrong?", "lines": 3},
-          {"t": "write", "p": "What if nobody had invented Braille? How would a child who cannot see go to school?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some people say 'joint families are disappearing in India'. A.M. Shah said many homes were small even long ago. What would you need to count to find out who is right?", "lines": 4},
-          {"t": "write", "p": "People threw mud at Savitribai Phule for teaching girls. Today we think she was right. How do people change their minds about what is fair?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "Rekha's grandfather is her father's father. To Rekha's children, he is their great-____.",
+              "a": [
+                "grandfather",
+                "grandpa"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Braille dots in one letter are about 2.5 mm apart. Why is this a good distance?",
+              "opts": [
+                "It saves paper",
+                "A fingertip can just feel two points that close as two, but the arm cannot",
+                "Dots must be far apart to be seen",
+                "It was chosen by chance"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A family has 4 people. Each eats 2 rotis at dinner. In a joint family of 12 people, one cook makes all the rotis. Is one kitchen for 12 people cheaper than three kitchens for 4 people each? Give a reason (think about gas, oil, utensils).",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a family made every decision without ever asking the children? What might go wrong?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if nobody had invented Braille? How would a child who cannot see go to school?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some people say 'joint families are disappearing in India'. A.M. Shah said many homes were small even long ago. What would you need to count to find out who is right?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "People threw mud at Savitribai Phule for teaching girls. Today we think she was right. How do people change their minds about what is fair?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -350,7 +1082,11 @@
       "title": "Family survey: joint or nuclear?",
       "day": 2,
       "question": "Among the families we know, how many are joint and how many are nuclear, and does it differ between city and village?",
-      "need": ["notebook and pencil", "a list of 8 families you know", "a phone to call one or two relatives"],
+      "need": [
+        "notebook and pencil",
+        "a list of 8 families you know",
+        "a phone to call one or two relatives"
+      ],
       "steps": [
         "Draw a table with columns: Family, Where they live (city or village), Who lives in the home, Joint or Nuclear.",
         "List eight families you know well: neighbours, relatives, friends.",
@@ -370,7 +1106,10 @@
       "title": "Chore survey: who does the work at home?",
       "day": 4,
       "question": "In our home, are household jobs shared equally between women and girls and men and boys?",
-      "need": ["notebook, ruler and pencil", "every family member's help for a few minutes"],
+      "need": [
+        "notebook, ruler and pencil",
+        "every family member's help for a few minutes"
+      ],
       "steps": [
         "Draw a table: ten jobs down the side (cooking, washing utensils, sweeping, washing clothes, buying vegetables, paying bills, fixing things, helping with homework, caring for a sick person, filling water) and one column per family member.",
         "Ask each person: 'Did you do this job in the last two days?' Tick each yes.",
@@ -390,7 +1129,13 @@
       "title": "The fingertip test: why Braille uses fingers",
       "day": 5,
       "question": "Which part of the body is best at feeling tiny dots close together?",
-      "need": ["two toothpicks", "a ruler", "a piece of card", "a pencil", "notebook"],
+      "need": [
+        "two toothpicks",
+        "a ruler",
+        "a piece of card",
+        "a pencil",
+        "notebook"
+      ],
       "steps": [
         "Hold two toothpicks side by side with their tips about 3 mm apart.",
         "Your child shuts their eyes. Gently touch their fingertip with either one tip or both tips at the same moment, and ask 'one or two?'",
@@ -412,7 +1157,11 @@
       "title": "Our family tree (Exercise 1, page 12)",
       "day": 1,
       "mins": 17,
-      "need": ["chart paper", "crayons or sketch pens", "a list of relatives' names"],
+      "need": [
+        "chart paper",
+        "crayons or sketch pens",
+        "a list of relatives' names"
+      ],
       "steps": [
         "Draw a big tree with roots, a trunk and branches.",
         "Write grandparents from both sides near the trunk, with relation names in English and your home language.",
@@ -428,7 +1177,13 @@
       "title": "My growth and health card",
       "day": 3,
       "mins": 9,
-      "need": ["measuring tape", "a pencil", "a weighing scale", "the child's vaccination card", "notebook"],
+      "need": [
+        "measuring tape",
+        "a pencil",
+        "a weighing scale",
+        "the child's vaccination card",
+        "notebook"
+      ],
       "steps": [
         "Stand your child against a wall, heels touching it, and mark the top of the head.",
         "Measure the height in cm and weigh them in kg.",
@@ -444,7 +1199,11 @@
       "title": "Interview an elder (Let's do and learn, page 13)",
       "day": 5,
       "mins": 12,
-      "need": ["a grandparent or elderly neighbour", "a question card", "notebook and pencil"],
+      "need": [
+        "a grandparent or elderly neighbour",
+        "a question card",
+        "notebook and pencil"
+      ],
       "steps": [
         "Write four questions on a card: games, school, prices then, and one wish for children today.",
         "Greet the elder respectfully and ask the questions one at a time.",
@@ -489,12 +1248,33 @@
     }
   ],
   "check": [
-    {"q": "What is a family, and what are the two types the book describes?", "a": "A family is the smallest unit of society: people related by birth, marriage or adoption who care for each other. The two types are the joint family (several generations together, one kitchen) and the nuclear family (husband, wife and their unmarried children)."},
-    {"q": "Give one strong point and one weak point of a joint family.", "a": "Strong: work and expenses are shared, so no one has an extra burden and costs are lower; elders and cousins are always there. Weak: one person's behaviour can cause ill-will and tension; less space and freedom."},
-    {"q": "Name three things that keep family relations strong.", "a": "Respecting each other, being responsible, not hurting feelings, helping each other, and settling differences by discussion instead of quarrelling."},
-    {"q": "Name three responsibilities of parents or guardians.", "a": "Keeping the child healthy (vaccines, doctor, proper food, checking growth), giving girls and boys equal education, not making children work for wages, letting them give their opinion, teaching good values, and behaving well because children copy them."},
-    {"q": "How are girls sometimes treated unfairly, and name one thing the government has done about it.", "a": "They may get less schooling, less food or play, more housework, and dowry is demanded at marriage. Laws for equal property and equal wages, against domestic violence and dowry; at least one-third of Panchayat seats reserved for women; schemes for girls' education such as Kasturba Gandhi Balika Vidyalaya."},
-    {"q": "Why does the book call elders the backbone of the family, and how does the government support them?", "a": "They advise the family, teach good practices and make children feel secure. Support includes reserved seats and fare concessions, a legal right to a living allowance from their children, pensions and higher interest on their savings."},
-    {"q": "How do people who cannot see read, and why do they use their fingertips?", "a": "They read Braille, raised dots felt with the fingers, or listen to recorded books. Fingertips have many touch sensors packed closely, so they can feel separate dots about 2.5 mm apart."}
+    {
+      "q": "What is a family, and what are the two types the book describes?",
+      "a": "A family is the smallest unit of society: people related by birth, marriage or adoption who care for each other. The two types are the joint family (several generations together, one kitchen) and the nuclear family (husband, wife and their unmarried children)."
+    },
+    {
+      "q": "Give one strong point and one weak point of a joint family.",
+      "a": "Strong: work and expenses are shared, so no one has an extra burden and costs are lower; elders and cousins are always there. Weak: one person's behaviour can cause ill-will and tension; less space and freedom."
+    },
+    {
+      "q": "Name three things that keep family relations strong.",
+      "a": "Respecting each other, being responsible, not hurting feelings, helping each other, and settling differences by discussion instead of quarrelling."
+    },
+    {
+      "q": "Name three responsibilities of parents or guardians.",
+      "a": "Keeping the child healthy (vaccines, doctor, proper food, checking growth), giving girls and boys equal education, not making children work for wages, letting them give their opinion, teaching good values, and behaving well because children copy them."
+    },
+    {
+      "q": "How are girls sometimes treated unfairly, and name one thing the government has done about it.",
+      "a": "They may get less schooling, less food or play, more housework, and dowry is demanded at marriage. Laws for equal property and equal wages, against domestic violence and dowry; at least one-third of Panchayat seats reserved for women; schemes for girls' education such as Kasturba Gandhi Balika Vidyalaya."
+    },
+    {
+      "q": "Why does the book call elders the backbone of the family, and how does the government support them?",
+      "a": "They advise the family, teach good practices and make children feel secure. Support includes reserved seats and fare concessions, a legal right to a living allowance from their children, pensions and higher interest on their savings."
+    },
+    {
+      "q": "How do people who cannot see read, and why do they use their fingertips?",
+      "a": "They read Braille, raised dots felt with the fingers, or listen to recorded books. Fingertips have many touch sensors packed closely, so they can feel separate dots about 2.5 mm apart."
+    }
   ]
 }

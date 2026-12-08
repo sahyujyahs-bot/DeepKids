@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Division",
   "source": "NIOS Open Basic Education Mathematics Level A (equivalent to Class 3), Lesson 4 (pages 65 to 76)",
-  "summary": "Your child shares things equally and discovers that division is repeated taking away and the opposite of multiplication. They divide two- and three-digit numbers by a single digit, name the parts of a division, work out what is left over, and see why dividing by zero cannot be done. They meet an Indian mathematician who wrote about zero and monkeys who seem to care about fairness.",
+  "summary": "The book teaches division as sharing equally and as repeated taking away, and as the opposite of multiplication. It divides two- and three-digit numbers by one digit, names the parts of a division, handles remainders, and explains why we cannot divide by zero, with worked examples and exercises.",
   "goals": [
     "By the end your child can share a number of things equally and write it as a division.",
     "By the end your child can say that division is repeated subtraction and the opposite of multiplication, and check a division by multiplying.",
@@ -82,6 +82,50 @@
         "Textbook pages 65 and 66",
         "12 biscuits or fruits, soft toys or family members",
         "20 beans, 5 small katoris"
+      ],
+      "pages": "Pages 65–66",
+      "book": "The book shows sharing 12 mangoes among 4 children and introduces division as equal sharing.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child shares things equally and explains how they know the sharing is fair."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Twelve mangoes among four children",
+          "mins": 10,
+          "need": "12 beans, 4 katoris",
+          "why": "Your child sees sharing as giving one to each in turn, and counts how many rounds it takes.",
+          "steps": [
+            "Give one bean to each katori, then another, then another.",
+            "Each time say how many are left: 12, 8, 4, 0.",
+            "Ask: \"How many times did we give one to each child?\" (3 rounds.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When have you shared something with someone? Was it equal? Did anyone feel it was not fair?\"",
+          "why": "People do not always share equally. Sometimes the one who is hungrier gets more. Your child sees that fair and equal are not always the same, and that equal sharing is where division starts.",
+          "open": true,
+          "next": "Do not say who is right. Listen to their story."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Share more things",
+          "mins": 10,
+          "need": "20 beans, katoris",
+          "why": "Your child sees that some things share out exactly and some do not, and meets the word remainder.",
+          "steps": [
+            "Share 20 beans among 5 katoris, then 4, then 2. Each time ask: \"How many in each? How many left over?\"",
+            "Share 20 among 3 katoris: 6 each and 2 left over.",
+            "Ask: \"Can we share the 2 left over equally?\""
+          ]
+        }
       ]
     },
     {
@@ -119,6 +163,58 @@
         "Textbook pages 66 and 67",
         "20 beans, 4 katoris",
         "paper and pencil"
+      ],
+      "pages": "Pages 66–67",
+      "book": "The book shows division as repeated taking away, the opposite of multiplication, and the division sign.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Repeated taking away",
+          "mins": 10,
+          "need": "12 beans",
+          "why": "Your child sees that division is taking away the same amount again and again, and that it is the opposite of multiplication.",
+          "steps": [
+            "Take 12 beans. Take away 4, then 4, then 4, saying 8, 4, 0.",
+            "Ask: \"How many times did I take 4 away?\" Write 12 ÷ 4 = 3.",
+            "Ask: \"How can multiplication check this?\" (3 × 4 = 12.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child finds that sharing among groups and making groups of a given size are two different questions with the same answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sharing 12 among 3 and making groups of 3 from 12 both give 4. Are they the same question?\"",
+          "why": "One asks how many in each, and the other asks how many groups. Both are division and both are written 12 ÷ 3, because they come from the same multiplication fact.",
+          "open": true,
+          "next": "Do not give an answer. Let them tell you the difference."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Divide using the tables",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child uses a times table to divide, and checks by multiplying.",
+          "steps": [
+            "Write 12 ÷ 4. Find the answer from the table of 4: 4 × 3 = 12.",
+            "Try 12 ÷ 2, 15 ÷ 5, 30 ÷ 6, 18 ÷ 3 and 25 ÷ 5.",
+            "Ask: \"Which table helps us divide by 4?\" Check each by multiplying."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"3 × 4 = 12. What other facts do you know from this?\"",
+          "why": "Your child sees that one multiplication fact gives a family of four facts, so knowing one means knowing all four.",
+          "good": "4 × 3 = 12, 12 ÷ 3 = 4 and 12 ÷ 4 = 3.",
+          "next": "Make a family for 5 × 6 = 30. Then give three of the numbers and ask for the fourth fact."
+        }
       ]
     },
     {
@@ -157,6 +253,56 @@
         "Textbook pages 68 and 69",
         "beans, bundles of ten sticks, katoris",
         "paper and pencil"
+      ],
+      "pages": "Pages 68–69",
+      "book": "The book teaches dividing by 1, by itself and by zero, and dividing a two-digit number by one digit.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 8 ÷ 8? 8 ÷ 1? 0 ÷ 6? Why is 0 ÷ 6 = 0?\"",
+          "why": "Your child sees what happens when we divide by itself, by 1 and when we share nothing.",
+          "good": "1, 8 and 0. Sharing nothing among 6 means each gets nothing."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If 6 ÷ 2 = 3 because 3 × 2 = 6, what would 6 ÷ 0 have to be? Why can there be no such number?\"",
+          "why": "Bhaskara II (1114 to about 1185 CE), who worked in Ujjain, wrote about dividing by zero. He called the result khahara, a quantity that stays the same however much is added to or taken from it, like the infinite. Some other people have thought differently, and the book says dividing by zero is not possible. Brahmagupta earlier had suggested 0 ÷ 0 is 0. Your child sees that mathematicians have had more than one view.",
+          "open": true,
+          "next": "Let them try sharing 6 beans among zero katoris. Do not give an answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Divide 42 by 2 and by 3",
+          "mins": 12,
+          "need": "Bundles of sticks",
+          "why": "Your child sees why we break a ten when it cannot be shared.",
+          "steps": [
+            "Show 42 as 4 bundles of ten and 2 ones. Share among 2: each gets 2 tens and 1 one, so 21.",
+            "Then 42 ÷ 3: share 4 tens among 3, each gets 1 ten and 1 ten is left. Break it into 10 ones: now 12 ones, 4 each. Answer 14.",
+            "Ask: \"Why did we break a ten?\" Then do 27 ÷ 3 = 9."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Names of the parts",
+          "mins": 6,
+          "need": "Paper",
+          "why": "Your child learns the words dividend, divisor, quotient and remainder.",
+          "steps": [
+            "Write 42 ÷ 3 = 14. Dividend 42 (what we divide), divisor 3 (what we divide by), quotient 14 (the answer), remainder 0.",
+            "Ask your child to point to each part.",
+            "Ask: \"What is the quotient of 18 ÷ 3?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -193,6 +339,45 @@
         "Textbook page 69",
         "beans, bowls, place-value sticks",
         "paper and pencil"
+      ],
+      "pages": "Page 69",
+      "book": "The book teaches dividing three-digit numbers by one digit, hundreds first.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I share 448 among 2 children, who gets how much?\"",
+          "why": "Your child finds that we share the biggest place first, then the tens, then the ones.",
+          "good": "\"Share the hundreds first, then the tens, then the ones.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "448 divided by 2, and 402 divided by 3",
+          "mins": 12,
+          "need": "Beans, bowls",
+          "why": "Your child divides hundreds, tens and ones in turn, breaking a place into the next one when it will not share.",
+          "steps": [
+            "Divide 448 by 2: hundreds 4 ÷ 2 = 2, tens 4 ÷ 2 = 2, ones 8 ÷ 2 = 4. Answer 224. Check: 224 × 2 = 448.",
+            "Try 402 ÷ 3: 1 hundred is left, break it into 10 tens; then 1 ten is left, break it into 10 ones; 12 ones, 4 each. Answer 134."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"About how big is the answer to 832 ÷ 8?\"",
+          "why": "Your child estimates first, which helps catch mistakes, then checks by multiplying.",
+          "good": "\"About 100.\"",
+          "next": "If wrong, ask: \"Show me with bowls.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A friend says 63 ÷ 9 = 8. Is that right? How do you know?\"",
+          "why": "Your child learns that multiplication is the checker for division, and to never trust a division until they have multiplied back.",
+          "good": "8 × 9 = 72, so no. 7 × 9 = 63, so the answer is 7.",
+          "next": "Ask: what if the answer is 7 and one is left over?"
+        }
       ]
     },
     {
@@ -238,6 +423,62 @@
         "Textbook pages 69 to 71",
         "30 beans, katoris",
         "paper and pencil"
+      ],
+      "pages": "Pages 69–71",
+      "book": "The book solves division stories, including ones with a remainder.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"267 books are put in groups of 7. Why can only 38 groups be made? What does the left-over mean?\"",
+          "why": "Your child sees that 38 × 7 = 266, so one book is left, and one book does not make a group.",
+          "good": "\"38 × 7 is 266, and one book is left.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A train goes 560 km in 7 hours. What does 560 ÷ 7 tell us?\"",
+          "why": "Your child links division to how far something goes in one hour.",
+          "good": "\"How far in one hour: 80 km.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes packets from beans and finds what is left over."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kurtas and benches",
+          "mins": 6,
+          "need": "Paper",
+          "why": "Your child writes the division, finds the answer and checks it by multiplying.",
+          "steps": [
+            "Ask: 804 kurtas at 6 a day. How many days? (134.)",
+            "Ask: 357 children at 7 to a bench. How many benches? (51.)",
+            "Ask: \"Is 134 a good answer?\" (About 800 ÷ 6 is a bit more than 130.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child hears how capuchin monkeys react to unequal rewards, and thinks about what the monkey might be feeling."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think the monkey was upset about being treated differently? What else could it be?\"",
+          "why": "Scientists disagree about what this shows, and nobody can ask the monkey. Your child practises asking what else could explain what we see.",
+          "open": true,
+          "next": "Do not give an answer. Say honestly that nobody can ask the monkey."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -276,6 +517,44 @@
         "beans and katoris",
         "a soft toy",
         "paper and pencil"
+      ],
+      "pages": "Pages 71–76",
+      "book": "The book revises the lesson and offers extra exercises.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name the parts of 42 ÷ 3 = 14.\"",
+          "why": "Your child checks they know dividend, divisor and quotient.",
+          "good": "Dividend 42, divisor 3, quotient 14."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can the remainder ever be as big as the divisor? Try 25 ÷ 6.\"",
+          "why": "Your child finds that if the remainder is as big as the divisor, we can make another group.",
+          "good": "No. 25 ÷ 6 is 4 with 1 left."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach a soft toy how to share 96 laddus among 3 plates, then check by multiplying.\"",
+          "why": "Explaining to someone else shows what your child truly understands.",
+          "good": "32 each, and 32 × 3 = 96."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say 6 ÷ 0 cannot be done, when we can do 6 ÷ 1?\"",
+          "why": "The answer to 6 ÷ 0 would have to be a number that gives 6 when multiplied by 0, and there is no such number. That is not a rule we chose; it follows from the other rules. Bhaskara II thought about this long ago, so your child joins an old question.",
+          "open": true,
+          "next": "Do not give an answer first. Listen, then share the reason."
+        }
       ]
     }
   ],
