@@ -25,3 +25,6 @@ Look closely at a real thing (a tomato cut across, an onion cut down the middle)
 
 ## Two websites she asked about (NASA Space Place, Exploratorium Science Snacks)
 Idea: do not copy them. Link out as "Also try" next to our own units, give our own versions of the activities, check each site's licence first (Exploratorium Snacks are likely non-commercial share-alike: reference only; NASA material is mostly free to use with credit: confirm per page). See the founder's chat reply for the plan.
+
+## Also try links and "From around the web" card: parked (founder, Dec 2026)
+Built and tested but switched off: `"on": false` in `app/content/web_picks.json` (set it to true and run `python3 app/build/combined/build.py` to show them). Only 5 NASA Space Place pages so far. Next: finders for about 150 good pages (Indian sources first), then turn on.

@@ -27,6 +27,17 @@ const { chromium } = require("playwright");
     levels: { sci: 3 },
     picked: { sci: 1 },
   };
+  const parked = await (async () => {
+    const p = await b.newPage();
+    await p.goto(URL);
+    const n = await p.evaluate("DATA.web.length");
+    await p.close();
+    return !n;
+  })();
+  if (parked) {
+    await b.close();
+    return console.log("web parked (off in content/web_picks.json)");
+  }
   const ints = [{ id: "i1", t: "Space", date: "2026-01-01", links: [], queued: [] }];
   for (const [name, extra] of [
     ["Unschooling", { unschool: true }],
