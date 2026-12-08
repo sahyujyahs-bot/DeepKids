@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Food",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 8 (pages 100–112), 2016",
-  "summary": "Food gives us energy, builds and repairs the body, and protects us from disease. Your child learns the five components of food (carbohydrates, fats, proteins, minerals, vitamins) and where each comes from in an Indian kitchen, tests foods for starch and fat, plans a balanced thali, finds out which diseases come from missing nutrients, and learns why water matters, how to make dirty water safe and how to keep food clean.",
+  "summary": "The book teaches why we need food, the five components (carbohydrates, fats, proteins, minerals, vitamins) and what happens when one is missing. It also covers water, ORS, four ways to clean water and rules for clean food. It uses a food diary, tests for starch and fat, a balanced thali, a water filter and handwashing.",
   "goals": [
     "By the end your child can give the three reasons we need food (energy, growth and repair, protection from disease) and explain that food is 'burnt' with oxygen in the body to give energy.",
     "By the end your child can name the five components of food, say what each does, and sort common Indian foods by their main component.",
@@ -16,18 +16,54 @@
     "By the end your child can list the clean-food rules and explain how scientists found out about vitamins through careful tests."
   ],
   "words": [
-    ["nutrient", "a useful substance in food that the body needs to work, grow and stay healthy"],
-    ["carbohydrate", "the energy food found in grains, potato, sugar, gur and honey; starch and sugar are carbohydrates"],
-    ["fat", "an energy-rich food in ghee, butter, oil, nuts and oilseeds; extra fat is stored under the skin and keeps us warm"],
-    ["protein", "the body-building food in dal, milk, paneer, soybean, eggs, fish and meat, needed for growth and repair"],
-    ["mineral", "a nutrient like iron, calcium or iodine, needed in small amounts to keep the body working"],
-    ["vitamin", "a nutrient needed in tiny amounts for the body to work properly, such as vitamin C in amla and vitamin A in carrots"],
-    ["balanced food", "a diet with all five components in the right amounts, such as a thali of roti or rice, dal, sabzi, curd and a seasonal fruit"],
-    ["glucose", "a simple sugar that carbohydrates are broken down into; the body uses it for energy"],
-    ["anaemia", "a condition where the blood is weak and a person feels tired and looks pale, usually from too little iron"],
-    ["goitre", "a swelling in the neck caused by too little iodine; iodised salt prevents it"],
-    ["ORS", "oral rehydration solution: clean water with the right amounts of salt and sugar, drunk during diarrhoea to replace lost water"],
-    ["alum", "phitkari, a crystal that makes fine mud in water clump together and sink"]
+    [
+      "nutrient",
+      "a useful substance in food that the body needs to work, grow and stay healthy"
+    ],
+    [
+      "carbohydrate",
+      "the energy food found in grains, potato, sugar, gur and honey; starch and sugar are carbohydrates"
+    ],
+    [
+      "fat",
+      "an energy-rich food in ghee, butter, oil, nuts and oilseeds; extra fat is stored under the skin and keeps us warm"
+    ],
+    [
+      "protein",
+      "the body-building food in dal, milk, paneer, soybean, eggs, fish and meat, needed for growth and repair"
+    ],
+    [
+      "mineral",
+      "a nutrient like iron, calcium or iodine, needed in small amounts to keep the body working"
+    ],
+    [
+      "vitamin",
+      "a nutrient needed in tiny amounts for the body to work properly, such as vitamin C in amla and vitamin A in carrots"
+    ],
+    [
+      "balanced food",
+      "a diet with all five components in the right amounts, such as a thali of roti or rice, dal, sabzi, curd and a seasonal fruit"
+    ],
+    [
+      "glucose",
+      "a simple sugar that carbohydrates are broken down into; the body uses it for energy"
+    ],
+    [
+      "anaemia",
+      "a condition where the blood is weak and a person feels tired and looks pale, usually from too little iron"
+    ],
+    [
+      "goitre",
+      "a swelling in the neck caused by too little iodine; iodised salt prevents it"
+    ],
+    [
+      "ORS",
+      "oral rehydration solution: clean water with the right amounts of salt and sugar, drunk during diarrhoea to replace lost water"
+    ],
+    [
+      "alum",
+      "phitkari, a crystal that makes fine mud in water clump together and sink"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -68,8 +104,76 @@
           "do": "Look at today's food diary entries. For each item ask: 'Did this come from a plant or an animal?' (Roti: wheat plant; dal: pulse plant; milk: cow or buffalo; egg: hen; sugar: sugarcane.) Read the book line on page 100: air, water and food are needs of all living beings. Ask: 'What does a cow eat? What does a plant use as its food?' (Grass; plants make their own food in their leaves using sunlight, air and water.)"
         }
       ],
-      "need": ["Textbook pages 100–102", "a ruler, a pencil and a door frame", "a notebook for the food diary"],
-      "prep": []
+      "need": [
+        "Textbook pages 100–102",
+        "a ruler, a pencil and a door frame",
+        "a notebook for the food diary"
+      ],
+      "prep": [],
+      "pages": "Pages 100–102",
+      "book": "Explains the three reasons we need food: energy, growth and repair, and protection from disease.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to a scooter when the petrol runs out? What is the petrol for your body? When you are fast asleep, does your body still need energy?\"",
+          "why": "Your child sees food as fuel, and learns that even in sleep the heart and lungs keep working and use energy.",
+          "good": "\"Food. Yes, the heart still beats.\"",
+          "next": "Ask them to put a hand on their chest and feel their heart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does food give us energy? Why do children need more nutritious food than grown-ups?\"",
+          "why": "Your child learns that food is burnt slowly in the body with the oxygen we breathe, like petrol in an engine, and that children need extra food to grow. Food also makes new skin when we scrape a knee.",
+          "good": "\"It burns with oxygen. Children are growing.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Growth mark and repair hunt",
+          "mins": 8,
+          "need": "A ruler, a pencil",
+          "why": "Your child sees that food built every centimetre of them and repairs them.",
+          "steps": [
+            "Stand your child against a door frame with heels, back and head touching it. Mark the height with today's date and measure it.",
+            "Compare with an older photo or a baby outfit.",
+            "Hunt for repair on the body: a healed scratch, a scab, new nails, a new tooth.",
+            "Ask: \"What did your body use to make the new skin, nail or tooth?\" (Food, mostly protein and minerals.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child records what they really eat for a week, so you can look at the whole week, not just one meal."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"For each food today, did it come from a plant or an animal? What does a plant use as its food?\"",
+          "why": "Your child traces food back to a plant or animal, and learns that plants make their own food from sunlight, air and water.",
+          "good": "\"Roti from wheat, milk from a cow. Plants make their own.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some foods are 'good' and some are 'bad'. Is that true?\"",
+          "why": "Nutrition scientists look at the whole diet, not one food. Your child learns that a laddoo at Diwali is not the same as sweets every day.",
+          "good": "\"It depends how much and how often.\"",
+          "next": "Do not give a final answer. Ask for examples.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If your body is rebuilt from your food, are you the same person you were a year ago?\"",
+          "why": "Your red blood cells last about four months and your gut lining only a few days, but you still remember last year. Your child thinks about what makes someone the same person.",
+          "good": "\"Yes, because I remember.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -103,8 +207,59 @@
           "ref": "e2"
         }
       ],
-      "need": ["Textbook pages 102–104", "small pieces of rice, raw potato, bread or roti, banana, cucumber, dal, paneer or egg white, and sugar", "a steel plate", "tincture of iodine or Betadine (adult use)", "a brown paper bag or plain paper", "ghee, groundnuts, a piece of coconut, a biscuit, an apple slice"],
-      "prep": [{"task": "Buy a small bottle of tincture of iodine or povidone-iodine (Betadine) from a chemist; boil one small potato", "when": "night before"}]
+      "need": [
+        "Textbook pages 102–104",
+        "small pieces of rice, raw potato, bread or roti, banana, cucumber, dal, paneer or egg white, and sugar",
+        "a steel plate",
+        "tincture of iodine or Betadine (adult use)",
+        "a brown paper bag or plain paper",
+        "ghee, groundnuts, a piece of coconut, a biscuit, an apple slice"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small bottle of tincture of iodine or povidone-iodine (Betadine) from a chemist; boil one small potato",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 102–104",
+      "book": "Names the five components of food and gives the foods that carry carbohydrates and fats.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the five components of food? What does each do?\"",
+          "why": "Your child learns the five with a finger each: carbohydrates and fats give energy; proteins help growth and repair; minerals and vitamins protect from disease and make the body strong.",
+          "good": "\"Carbohydrates, fats, proteins, minerals, vitamins.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods give carbohydrates? Which give fats? What else does fat do besides give energy?\"",
+          "why": "Your child sorts foods and learns that carbohydrates become glucose for energy, and extra fat is stored under the skin and helps keep us warm.",
+          "good": "\"Rice, wheat, potato, sugar; ghee, oil, groundnuts.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees which foods have starch, and that sugar is a carbohydrate but not starch."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds fat in foods they did not expect, like biscuits and groundnuts, with a simple paper test."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you breathe out, you breathe out part of your dinner. Where does that breath go next?\"",
+          "why": "Food is burnt with oxygen, and the carbon dioxide we breathe out is what plants take in to make their food. Your child sees one great circle.",
+          "good": "\"Plants take it in.\"",
+          "next": "Link back to the lime-water test.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -144,8 +299,80 @@
           "ref": "v1"
         }
       ],
-      "need": ["Textbook page 104", "5 sheets of paper for labels", "12–15 kitchen items", "white rice and brown or hand-pounded rice if you have it", "paper and crayons"],
-      "prep": []
+      "need": [
+        "Textbook page 104",
+        "5 sheets of paper for labels",
+        "12–15 kitchen items",
+        "white rice and brown or hand-pounded rice if you have it",
+        "paper and crayons"
+      ],
+      "prep": [],
+      "pages": "Page 104",
+      "book": "Gives the foods and jobs of proteins, minerals and vitamins, and what a balanced meal is.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods give proteins, and what do proteins do? Which give vitamins? Where else do we get a vitamin?\"",
+          "why": "Your child learns that proteins help growth and repair, vitamins come from milk, fruits and leafy vegetables, and sunlight on the skin makes vitamin D. Grains, fruit and vegetables also give fibre, which keeps the gut working.",
+          "good": "\"Dal, eggs, milk. Lemon, mango, palak. Sunlight.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen sort into five groups",
+          "mins": 10,
+          "why": "Your child sorts real foods by what they give most of, and sees that most foods give several.",
+          "steps": [
+            "Make five labelled sheets on the floor: Carbohydrates, Fats, Proteins, Minerals, Vitamins.",
+            "Your child collects 12 to 15 kitchen items (atta, rice, poha, gur, oil, ghee, groundnuts, moong dal, rajma, milk, eggs, iodised salt, lemon, carrot, palak, banana) and puts each in its group.",
+            "Ask for the reason each time. If they say milk could go in three places, praise it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a balanced food? The book says milk is close to one for children but lacks two things. What are they, and what can we add?\"",
+          "why": "Your child learns that a balanced meal has all five components in the right amounts, and that milk lacks iron and vitamin C. A guava or orange adds vitamin C, and green vegetables or gur add iron.",
+          "good": "\"Iron and vitamin C. Guava and palak.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plans a balanced meal from foods your family really eats, and can cook it together."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Eijkman's chickens and the polished rice",
+          "mins": 9,
+          "why": "Your child learns how a clue can point to the right answer while the first explanation is wrong. In the 1890s, in Java, the Dutch doctor Christiaan Eijkman saw chickens fed polished white rice fall ill, and recover on unpolished rice. At first he thought white rice had a poison. His colleague Gerrit Grijns argued the outer layer held something the body needs. The 1929 Nobel Prize went to Eijkman and Hopkins, but not to Grijns.",
+          "steps": [
+            "Show white rice and, if you have it, brown or hand-pounded rice or bhusi.",
+            "Tell the story. Say the book also says the chaff has plenty of vitamin A. That is not right; the bran has B vitamins, minerals and fibre.",
+            "Ask: \"What experiment could tell apart 'white rice has a poison' from 'white rice is missing something'?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Grandparents in many places ate ragi, jowar and bajra. Why did many families stop, and why are some now starting again?\"",
+          "why": "Your child learns from an elder how food habits change with price, taste and fashion. The United Nations called 2023 the International Year of Millets, after India asked for it.",
+          "good": "\"They were thought poor man's food; now we know they are healthy.\"",
+          "next": "Ask a grandparent.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides what a 'healthy' plate looks like, and could they be wrong?\"",
+          "why": "Food pyramids of the 1990s told people to eat 6 to 11 servings of grain a day, and the advice later changed. Your child learns that even expert advice is tested over time.",
+          "good": "\"Yes, they have been wrong before.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -179,8 +406,72 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 104–106 and 112", "a salt packet and a milk or biscuit packet", "12 toys or spoons and 6 slips of paper", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 104–106 and 112",
+        "a salt packet and a milk or biscuit packet",
+        "12 toys or spoons and 6 slips of paper",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 104–106",
+      "book": "Explains what happens when food or a nutrient is missing: marasmus, anaemia, weak bones, bleeding gums and goitre.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is marasmus? What causes anaemia, and what can we eat? What do we need for strong bones, healthy eyes and healthy gums? What causes goitre?\"",
+          "why": "Your child links each illness to the nutrient that is missing: too little food overall; iron (green vegetables, gur, black chana, eggs); calcium and vitamin D (milk, curd, eggs, sunlight); vitamin A (carrot, mango, papaya); vitamin C (amla, lemon, guava); iodine (iodised salt).",
+          "good": "\"Too little food. Iron. Calcium and sunlight. Vitamin A. Vitamin C. Iodine.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Salt packet and food labels",
+          "mins": 7,
+          "why": "Your child sees why every family's salt has iodine, and learns to read a nutrition label.",
+          "steps": [
+            "Find the word 'iodised' on your salt packet.",
+            "Ask: \"Why did the government want all cooking salt to have iodine?\" (So everyone gets a little iodine every day and does not get goitre.)",
+            "Read the 'Nutrition information' box on a milk or biscuit packet: find protein, carbohydrate, fat and any vitamin.",
+            "Tell them a national survey (NFHS-5, 2019–21) found more than half of Indian women and most young children had anaemia, which is why iron-rich food matters."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "James Lind's lemons",
+          "mins": 9,
+          "why": "Your child learns what a fair test is. In 1747 the Scottish ship's doctor James Lind took 12 sailors with scurvy and gave six pairs six different treatments: cider, dilute acid, vinegar, sea water, a spicy paste, or oranges and lemons. All ate the same food otherwise. The pair given citrus fruit recovered fastest.",
+          "steps": [
+            "Act it out: line up 6 pairs of toys or spoons and give each pair a treatment slip.",
+            "Ask: \"Why did Lind give all the sailors the same food otherwise?\" (So only the treatment was different.)",
+            "Ask: \"Lind had only two sailors in each group. Would you trust the result more with 2 sailors or with 200? Why?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do some children in India not get a balanced diet? Is that their family's fault?\"",
+          "why": "Your child thinks about prices, money, distance to a market and who eats first in a home. Since 2001 India's Supreme Court has said every child in a government primary school must get a cooked lunch.",
+          "good": "\"Not just the family's fault.\"",
+          "next": "Do not give an answer. Ask what could change.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your gut microbes eat the fibre you cannot digest and feed your gut cells in return. Are they part of you, or guests?\"",
+          "why": "These tiny living beings have their own lives and genes, yet you could not be healthy without them. Your child thinks about what counts as 'me'.",
+          "good": "\"Both, maybe.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -221,8 +512,65 @@
           "do": "Read methods 3, 4 and 5 on page 108 aloud. Ask: 'Which methods kill germs?' (Chlorine tablets, a pinch of potassium permanganate, boiling, and modern filters.) 'Which only remove mud?' (Alum and cloth or sand filters.) Look at your own water purifier or filter if you have one and find the ISI mark. Note: the book says boil for ten minutes; health agencies say even one minute at a full rolling boil kills the germs, so boiling well is what matters."
         }
       ],
-      "need": ["Textbook pages 107–108", "a jug, 1 litre boiled and cooled water, sugar, salt, a teaspoon", "2 glasses, a spoon of soil, a piece of phitkari (alum) and thread", "a clean cloth", "a plastic bottle, scissors (adult), cloth, crushed charcoal, sand, small gravel"],
-      "prep": [{"task": "Buy a small piece of phitkari; collect sand, small gravel and a few pieces of charcoal (from a barbecue bag or a tandoor shop); boil and cool 1 litre of water", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 107–108",
+        "a jug, 1 litre boiled and cooled water, sugar, salt, a teaspoon",
+        "2 glasses, a spoon of soil, a piece of phitkari (alum) and thread",
+        "a clean cloth",
+        "a plastic bottle, scissors (adult), cloth, crushed charcoal, sand, small gravel"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small piece of phitkari; collect sand, small gravel and a few pieces of charcoal (from a barbecue bag or a tandoor shop); boil and cool 1 litre of water",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 107–108",
+      "book": "Explains why water is part of our food, how to treat diarrhoea, and four ways to make dirty water safe.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the body need water to move food around? What happens in vomiting and diarrhoea? Which diseases come from dirty water?\"",
+          "why": "Your child learns that everything moves between organs dissolved in water, and that vomiting and diarrhoea lose a lot of water, which can be dangerous. Jaundice, typhoid, cholera and diarrhoea come from dirty water.",
+          "good": "\"Food dissolves in water. We lose water. Cholera, typhoid.\"",
+          "next": "Show it: stir sugar into water and ask where the sugar went."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes oral rehydration solution and learns why exact measuring matters."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees alum make muddy water settle, and learns that clear water is not necessarily safe."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child builds a filter in layers and sees which layer catches what."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which methods kill germs? Which only remove mud?\"",
+          "why": "Your child learns that chlorine tablets, potassium permanganate, boiling and modern filters kill germs, while alum and cloth or sand filters only remove mud.",
+          "good": "\"Boiling and chlorine kill germs. Alum and cloth remove mud.\"",
+          "next": "Look at your own purifier for the ISI mark. The book says boil for ten minutes; health agencies say a full rolling boil for even one minute kills the germs."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is clear water always safe? Does a filter kill germs?\"",
+          "why": "Your child learns that water can look clean and still carry germs, and that John Snow's idea (a germ-carrying water supply) was once new.",
+          "good": "\"No. It looks clear but germs are too small to see.\"",
+          "next": "Link to the alum glass."
+        }
+      ]
     },
     {
       "n": 6,
@@ -256,8 +604,81 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 105, 108–110 and 112", "a little oil, glitter or turmeric, soap", "a cola or packaged juice bottle with a label", "sugar, a teaspoon and a plate", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 105, 108–110 and 112",
+        "a little oil, glitter or turmeric, soap",
+        "a cola or packaged juice bottle with a label",
+        "sugar, a teaspoon and a plate",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 108–110",
+      "book": "Gives the rules for clean food and a clean kitchen, and good eating habits.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Say the seven clean-food rules back in your own words on your fingers.\"",
+          "why": "Your child learns: clean kitchen, wash and soak dal and rice, wash vegetables before cutting, cover food from dust and flies, avoid stale food, wash hands before cooking and serving, wash hands before eating.",
+          "good": "Any clear version of the seven."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it better to eat smaller meals through the day than one huge meal? Why should we not talk with food in our mouth?\"",
+          "why": "Your child learns that a huge meal is hard to digest, and food can go down the windpipe and make us choke.",
+          "good": "\"Hard to digest. We could choke.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Glitter germs handwash",
+          "mins": 9,
+          "why": "Your child sees why soap works better than water alone.",
+          "steps": [
+            "Rub a little oil on your child's hands and sprinkle glitter, turmeric or atta over them: pretend germs.",
+            "First rinse with plain water for 5 seconds. Ask: \"Are the germs gone?\" (Most stay.)",
+            "Wash with soap for 20 seconds: palms, backs, between the fingers, thumbs, fingertips and wrists. Check again.",
+            "Ask: \"Why does soap work better?\" (It grabs oil and dirt so water can wash them away.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Fat or sugar: Keys and Yudkin",
+          "mins": 9,
+          "why": "Your child learns that scientists still argue about food and health. In the 1960s and 70s the American Ancel Keys said fat raised the risk of heart disease, and the British scientist John Yudkin said sugar was a bigger danger, in his 1972 book 'Pure, White and Deadly'.",
+          "steps": [
+            "Find 'sugars' on a cola or packaged juice label. Count that many grams out as teaspoons of sugar on a plate (one teaspoon is about 4 grams).",
+            "Ask: \"How many teaspoons are in one bottle?\"",
+            "Ask: \"What kind of study would you need to find out who is right? Why might it matter who paid for a study?\"",
+            "Do not give an answer."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If no food is bad on its own, why do adverts and labels make some foods look so tempting? Who earns money when you buy a packet? Who earns when you buy a bunch of methi?\"",
+          "why": "Your child learns to ask who gains from an advert.",
+          "good": "\"The company that makes the packet.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should we choose our food only for our own health, or also for the animals, the farmers and the Earth?\"",
+          "why": "Every plate needed soil, water, animals and people's work. Your child thinks past themselves.",
+          "good": "\"Both.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -304,8 +725,89 @@
           "do": "Your child is the teacher. Using the thali drawing, the iodised salt packet, the alum glass and the bottle filter, they teach you the five components with one food each, one disease from a missing nutrient, and one way to make water safe. Ask two 'student' questions: 'Is clear water always safe?' and 'Why did Lind give his sailors lemons?' End by fixing a day to cook the balanced thali from Day 3 together."
         }
       ],
-      "need": ["Textbook pages 110–112", "the week's food diary and 4 coloured pencils", "the thali drawing, salt packet, alum glass and bottle filter", "worksheet ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 110–112",
+        "the week's food diary and 4 coloured pencils",
+        "the thali drawing, salt packet, alum glass and bottle filter",
+        "worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Pages 110–111",
+      "book": "Revises the lesson and sets a task to check a week of eating.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Was our week balanced?",
+          "mins": 8,
+          "why": "Your child checks a whole week at a glance and chooses one change.",
+          "steps": [
+            "Colour each food in the week's diary: yellow for carbohydrates, red for proteins, orange for fats, green for vitamins and minerals.",
+            "Ask: \"Which colour is the most? Which is missing on some days?\"",
+            "Write one change for next week, such as a fruit every day or dal or egg at dinner."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these would you eat, and why: chapati, bread pakora, rice, cola, pulse, noodles, vegetable, milk?\"",
+          "why": "Your child sorts foods for nutrients, and gives a reason for each cross.",
+          "good": "\"Chapati, rice, pulse, vegetable, milk. Not cola or noodles.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 6,
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Using the thali drawing, the iodised salt packet, the alum glass and the bottle filter, your child teaches the five components with one food each, one disease from a missing nutrient, and one way to make water safe.",
+            "Ask two student questions: \"Is clear water always safe?\" and \"Why did Lind give his sailors lemons?\"",
+            "End by fixing a day to cook the balanced thali together."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "What do hungry children need most?",
+          "mins": 7,
+          "why": "Your child learns how experts can disagree and be tested with real data. In the 1950s and 60s many international experts said poor children lacked mainly protein, and planned special protein foods. Dr C. Gopalan, who led the National Institute of Nutrition in Hyderabad, and other Indian nutrition scientists found most undernourished children simply did not get enough food in total, and that roti, rice and dal in enough quantity gave enough protein too.",
+          "steps": [
+            "Link it to marasmus.",
+            "Ask: \"Two groups of experts disagreed about what hungry children needed most. Why is it important to measure what real children eat in Indian villages, rather than guess?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Dal is a protein food, so it is mostly protein. True?\"",
+          "why": "Dry toor dal is about one-fifth protein and more than half carbohydrate. It is in the protein group because it gives more protein than rice or wheat. Your child learns that charts simplify.",
+          "good": "\"No, it is mostly carbohydrate but still our best protein.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you drink milk, its protein is taken apart and built into your muscles. When does the milk stop being milk and start being you?\"",
+          "why": "Your child thinks about a change that happens step by step, not at one moment.",
+          "good": "\"Slowly.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Vitamins were found by many people, not just a few famous men. Whose names do we usually hear?\"",
+          "why": "Gerrit Grijns, who worked with Eijkman, argued the key point that the outer layer of rice held something the body needs, but was left out of the 1929 Nobel Prize. Your child learns that credit is not always fair.",
+          "good": "\"Eijkman and Hopkins.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -315,20 +817,132 @@
       "title": "The five components of food",
       "day": 4,
       "sections": [
-        ["A. Why we eat", [
-          {"t": "write", "p": "Write the three reasons why we need food.", "lines": 3},
-          {"t": "fill", "p": "In our body, carbohydrates break down into ____, which gives us energy.", "a": ["glucose"]},
-          {"t": "mcq", "p": "Food is 'burnt' in the body with the help of which gas we breathe in?", "opts": ["Carbon dioxide", "Oxygen", "Steam", "Smoke"], "a": 1}
-        ]],
-        ["B. Which component?", [
-          {"t": "sort", "p": "Sort these foods by the component they give most.", "items": ["Rice", "Gur", "Ghee", "Groundnut oil", "Moong dal", "Egg", "Iodised salt", "Amla", "Carrot", "Potato", "Paneer", "Lemon"], "cats": ["Carbohydrates", "Fats", "Proteins", "Minerals", "Vitamins"]},
-          {"t": "match", "p": "Match the component to its job.", "pairs": [["Carbohydrates and fats", "Give energy"], ["Proteins", "Help the body grow and repair"], ["Minerals and vitamins", "Keep the body working and protect from diseases"]]}
-        ]],
-        ["C. Missing nutrients", [
-          {"t": "match", "p": "Match the problem to what is missing.", "pairs": [["Goitre", "Iodine"], ["Anaemia", "Iron"], ["Bleeding gums", "Vitamin C"], ["Weak bones", "Calcium and vitamin D"], ["Very thin, weak child (marasmus)", "Enough food overall"]]},
-          {"t": "fill", "p": "Food that has all five components in the right amounts is called ____ food.", "a": ["balanced", "a balanced"]},
-          {"t": "mcq", "p": "Milk is good for children but lacks:", "opts": ["Protein and fat", "Iron and vitamin C", "Calcium", "Water"], "a": 1}
-        ]]
+        [
+          "A. Why we eat",
+          [
+            {
+              "t": "write",
+              "p": "Write the three reasons why we need food.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "In our body, carbohydrates break down into ____, which gives us energy.",
+              "a": [
+                "glucose"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Food is 'burnt' in the body with the help of which gas we breathe in?",
+              "opts": [
+                "Carbon dioxide",
+                "Oxygen",
+                "Steam",
+                "Smoke"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Which component?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these foods by the component they give most.",
+              "items": [
+                "Rice",
+                "Gur",
+                "Ghee",
+                "Groundnut oil",
+                "Moong dal",
+                "Egg",
+                "Iodised salt",
+                "Amla",
+                "Carrot",
+                "Potato",
+                "Paneer",
+                "Lemon"
+              ],
+              "cats": [
+                "Carbohydrates",
+                "Fats",
+                "Proteins",
+                "Minerals",
+                "Vitamins"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the component to its job.",
+              "pairs": [
+                [
+                  "Carbohydrates and fats",
+                  "Give energy"
+                ],
+                [
+                  "Proteins",
+                  "Help the body grow and repair"
+                ],
+                [
+                  "Minerals and vitamins",
+                  "Keep the body working and protect from diseases"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Missing nutrients",
+          [
+            {
+              "t": "match",
+              "p": "Match the problem to what is missing.",
+              "pairs": [
+                [
+                  "Goitre",
+                  "Iodine"
+                ],
+                [
+                  "Anaemia",
+                  "Iron"
+                ],
+                [
+                  "Bleeding gums",
+                  "Vitamin C"
+                ],
+                [
+                  "Weak bones",
+                  "Calcium and vitamin D"
+                ],
+                [
+                  "Very thin, weak child (marasmus)",
+                  "Enough food overall"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Food that has all five components in the right amounts is called ____ food.",
+              "a": [
+                "balanced",
+                "a balanced"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Milk is good for children but lacks:",
+              "opts": [
+                "Protein and fat",
+                "Iron and vitamin C",
+                "Calcium",
+                "Water"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -337,20 +951,90 @@
       "title": "Food in real life",
       "day": 6,
       "sections": [
-        ["A. Fix the meal", [
-          {"t": "write", "p": "Raju's tiffin every day is plain white bread and jam. Which components are missing? Write a better tiffin using foods from your kitchen.", "lines": 3},
-          {"t": "write", "p": "A picnic lunch has puri, potato sabzi, chips and jalebi. Which component is there far too much of, and which are missing?", "lines": 3},
-          {"t": "mcq", "p": "Meena often feels tired and looks pale. A doctor says she has anaemia. Which snack would help most?", "opts": ["Chips", "Roasted black chana with gur", "A cola", "White bread"], "a": 1}
-        ]],
-        ["B. Tests and water", [
-          {"t": "mcq", "p": "A drop of iodine on a food turns blue-black. The food has:", "opts": ["Fat", "Starch", "Protein", "Vitamin C"], "a": 1},
-          {"t": "mcq", "p": "A food leaves a see-through spot on paper even after it dries. It has:", "opts": ["Water", "Starch", "Fat", "Salt"], "a": 2},
-          {"t": "write", "p": "Your little cousin has diarrhoea. What should the family give her to drink and why? How do you make it?", "lines": 3},
-          {"t": "sort", "p": "Sort the water-cleaning methods: do they remove mud only, or also kill germs?", "items": ["Alum", "Sand and charcoal filter", "Cloth filter", "Boiling", "Chlorine tablet", "Potassium permanganate"], "cats": ["Removes mud only", "Kills germs"]}
-        ]],
-        ["C. Clean kitchen", [
-          {"t": "write", "p": "Look at this kitchen: open dal pot with flies, vegetables chopped and then washed, last night's rice left out. Write three things that should change and why.", "lines": 4}
-        ]]
+        [
+          "A. Fix the meal",
+          [
+            {
+              "t": "write",
+              "p": "Raju's tiffin every day is plain white bread and jam. Which components are missing? Write a better tiffin using foods from your kitchen.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A picnic lunch has puri, potato sabzi, chips and jalebi. Which component is there far too much of, and which are missing?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Meena often feels tired and looks pale. A doctor says she has anaemia. Which snack would help most?",
+              "opts": [
+                "Chips",
+                "Roasted black chana with gur",
+                "A cola",
+                "White bread"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Tests and water",
+          [
+            {
+              "t": "mcq",
+              "p": "A drop of iodine on a food turns blue-black. The food has:",
+              "opts": [
+                "Fat",
+                "Starch",
+                "Protein",
+                "Vitamin C"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A food leaves a see-through spot on paper even after it dries. It has:",
+              "opts": [
+                "Water",
+                "Starch",
+                "Fat",
+                "Salt"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Your little cousin has diarrhoea. What should the family give her to drink and why? How do you make it?",
+              "lines": 3
+            },
+            {
+              "t": "sort",
+              "p": "Sort the water-cleaning methods: do they remove mud only, or also kill germs?",
+              "items": [
+                "Alum",
+                "Sand and charcoal filter",
+                "Cloth filter",
+                "Boiling",
+                "Chlorine tablet",
+                "Potassium permanganate"
+              ],
+              "cats": [
+                "Removes mud only",
+                "Kills germs"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Clean kitchen",
+          [
+            {
+              "t": "write",
+              "p": "Look at this kitchen: open dal pot with flies, vegetables chopped and then washed, last night's rice left out. Write three things that should change and why.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     },
     {
@@ -359,19 +1043,62 @@
       "title": "Food puzzles and scientists' arguments",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Sugar did not turn blue-black with iodine, yet sugar is a carbohydrate. How can both be true?", "lines": 2},
-          {"t": "write", "p": "People in very cold places like Ladakh often eat more butter and fat. Explain why fat helps them.", "lines": 2},
-          {"t": "mcq", "p": "Why did the government choose salt, and not, say, mangoes, to carry iodine to everyone?", "opts": ["Salt is sweet", "Almost every family uses a little salt every day all year", "Mangoes have too much iodine", "Salt is grown on trees"], "a": 1}
-        ]],
-        ["B. Fair tests", [
-          {"t": "write", "p": "James Lind gave 12 sick sailors 6 different treatments but the same food otherwise. Why was it important to keep everything else the same?", "lines": 3},
-          {"t": "write", "p": "Design a fair test to find out which keeps cut apple slices from going brown: lemon juice, salt water or plain water. What would you keep the same?", "lines": 4}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Ancel Keys blamed fat for heart disease; John Yudkin blamed sugar. Today many scientists say both matter. Why might a question like this take so long to settle?", "lines": 3},
-          {"t": "write", "p": "Experts once said hungry children mainly needed more protein. Indian scientists said they mainly needed more food. What evidence would you want to see to decide?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Sugar did not turn blue-black with iodine, yet sugar is a carbohydrate. How can both be true?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "People in very cold places like Ladakh often eat more butter and fat. Explain why fat helps them.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Why did the government choose salt, and not, say, mangoes, to carry iodine to everyone?",
+              "opts": [
+                "Salt is sweet",
+                "Almost every family uses a little salt every day all year",
+                "Mangoes have too much iodine",
+                "Salt is grown on trees"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Fair tests",
+          [
+            {
+              "t": "write",
+              "p": "James Lind gave 12 sick sailors 6 different treatments but the same food otherwise. Why was it important to keep everything else the same?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Design a fair test to find out which keeps cut apple slices from going brown: lemon juice, salt water or plain water. What would you keep the same?",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Ancel Keys blamed fat for heart disease; John Yudkin blamed sugar. Today many scientists say both matter. Why might a question like this take so long to settle?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Experts once said hungry children mainly needed more protein. Indian scientists said they mainly needed more food. What evidence would you want to see to decide?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -381,7 +1108,12 @@
       "title": "The starch test",
       "day": 2,
       "question": "Which of our everyday foods contain starch?",
-      "need": ["tincture of iodine or povidone-iodine (Betadine) with a dropper", "a steel plate or old saucer", "small pieces of cooked rice, raw potato, bread or roti, ripe banana, cucumber, cooked dal, paneer or boiled egg white", "a pinch of sugar"],
+      "need": [
+        "tincture of iodine or povidone-iodine (Betadine) with a dropper",
+        "a steel plate or old saucer",
+        "small pieces of cooked rice, raw potato, bread or roti, ripe banana, cucumber, cooked dal, paneer or boiled egg white",
+        "a pinch of sugar"
+      ],
       "steps": [
         "Put the food pieces well apart on the plate.",
         "Make a table: Food, My guess (starch yes/no), Colour after iodine.",
@@ -400,7 +1132,11 @@
       "title": "The grease-spot test for fat",
       "day": 2,
       "question": "Which foods contain fat?",
-      "need": ["a brown paper bag or plain paper cut into squares", "a pencil", "ghee, a few groundnuts, a small piece of coconut, a biscuit, an apple slice, a piece of boiled potato, a few drops of water"],
+      "need": [
+        "a brown paper bag or plain paper cut into squares",
+        "a pencil",
+        "ghee, a few groundnuts, a small piece of coconut, a biscuit, an apple slice, a piece of boiled potato, a few drops of water"
+      ],
       "steps": [
         "Label each paper square with one food's name.",
         "Rub each food firmly on its own square (crush the groundnut first).",
@@ -419,7 +1155,14 @@
       "title": "Does alum clear muddy water?",
       "day": 5,
       "question": "Does phitkari (alum) make fine mud in water settle faster? (book method, page 107)",
-      "need": ["2 identical clear glasses", "water", "a spoon of fine soil", "a small piece of phitkari (alum) tied to a thread", "a clean cloth", "a clock"],
+      "need": [
+        "2 identical clear glasses",
+        "water",
+        "a spoon of fine soil",
+        "a small piece of phitkari (alum) tied to a thread",
+        "a clean cloth",
+        "a clock"
+      ],
       "steps": [
         "Stir the same amount of fine soil into both glasses so they look equally muddy.",
         "Swirl the alum on its thread in glass 1 for about one minute. Do not put anything in glass 2.",
@@ -440,7 +1183,10 @@
       "title": "One-week food diary (book's 'Let's do and learn', page 111)",
       "day": 1,
       "mins": 20,
-      "need": ["a notebook page with a table: Day, Breakfast, Lunch, Snack, Dinner", "4 coloured pencils"],
+      "need": [
+        "a notebook page with a table: Day, Breakfast, Lunch, Snack, Dinner",
+        "4 coloured pencils"
+      ],
       "steps": [
         "Each day for a week, write everything you eat soon after you eat it.",
         "On the last day, colour each food by its main component: yellow carbohydrates, red proteins, orange fats, green vitamins and minerals.",
@@ -455,7 +1201,10 @@
       "title": "Design a balanced thali",
       "day": 3,
       "mins": 10,
-      "need": ["paper and crayons", "later: the ingredients for the planned meal"],
+      "need": [
+        "paper and crayons",
+        "later: the ingredients for the planned meal"
+      ],
       "steps": [
         "Draw a large thali with five katoris.",
         "Choose real foods your family eats to fill each katori.",
@@ -470,7 +1219,12 @@
       "title": "Make home ORS",
       "day": 5,
       "mins": 8,
-      "need": ["1 litre of clean, boiled and cooled water", "sugar and salt", "a level teaspoon and a knife to level it", "a clean jug and spoon"],
+      "need": [
+        "1 litre of clean, boiled and cooled water",
+        "sugar and salt",
+        "a level teaspoon and a knife to level it",
+        "a clean jug and spoon"
+      ],
       "steps": [
         "Wash hands with soap.",
         "Pour exactly 1 litre of boiled, cooled water into the jug.",
@@ -486,7 +1240,13 @@
       "title": "Bottle water filter",
       "day": 5,
       "mins": 10,
-      "need": ["a 1-litre plastic bottle", "scissors (adult)", "a piece of clean cloth", "crushed charcoal, clean sand, small gravel", "a glass of muddy water"],
+      "need": [
+        "a 1-litre plastic bottle",
+        "scissors (adult)",
+        "a piece of clean cloth",
+        "crushed charcoal, clean sand, small gravel",
+        "a glass of muddy water"
+      ],
       "steps": [
         "The adult cuts the bottle in half.",
         "Turn the top half upside down and stand it in the bottom half.",
@@ -541,13 +1301,37 @@
     }
   ],
   "check": [
-    {"q": "Give three reasons why we need food.", "a": "It gives energy, it helps the body grow and repair itself, and it protects us from diseases."},
-    {"q": "Name the five components of food with one food for each.", "a": "Carbohydrates (rice, roti, potato), fats (ghee, oil, groundnut), proteins (dal, milk, egg), minerals (iodised salt, green vegetables), vitamins (amla, carrot, orange)."},
-    {"q": "What is a balanced diet?", "a": "Food that has all five components in the right amounts, such as grains, pulses, vegetables, seasonal fruit and a little ghee or oil."},
-    {"q": "How can you test a food for starch? For fat?", "a": "A drop of iodine turns starchy food blue-black. Fatty food rubbed on paper leaves a see-through spot that stays after drying."},
-    {"q": "What illness comes from too little iodine, and how do we prevent it? What about too little vitamin C?", "a": "Goitre, a swelling in the neck; we use iodised salt. Too little vitamin C causes bleeding gums (scurvy); we eat amla, lemon, orange, guava."},
-    {"q": "What should a person drink during diarrhoea, and why?", "a": "ORS, or water with salt and sugar, lemonade, soups or dal water, because the body loses a lot of water and salts, which can be dangerous."},
-    {"q": "Name four ways to make dirty water safe. Which of them kill germs?", "a": "Alum, a sand-gravel-charcoal filter, chlorine tablets or potassium permanganate, boiling, and modern purifiers. Chlorine, potassium permanganate, boiling and good purifiers kill germs; alum and simple filters only remove dirt."},
-    {"q": "Why should we wash vegetables before cutting them, and wash hands before eating?", "a": "Washing after cutting washes away nutrients and spreads dirt onto the cut pieces. Washing hands removes germs that could get onto our food and cause diseases like diarrhoea."}
+    {
+      "q": "Give three reasons why we need food.",
+      "a": "It gives energy, it helps the body grow and repair itself, and it protects us from diseases."
+    },
+    {
+      "q": "Name the five components of food with one food for each.",
+      "a": "Carbohydrates (rice, roti, potato), fats (ghee, oil, groundnut), proteins (dal, milk, egg), minerals (iodised salt, green vegetables), vitamins (amla, carrot, orange)."
+    },
+    {
+      "q": "What is a balanced diet?",
+      "a": "Food that has all five components in the right amounts, such as grains, pulses, vegetables, seasonal fruit and a little ghee or oil."
+    },
+    {
+      "q": "How can you test a food for starch? For fat?",
+      "a": "A drop of iodine turns starchy food blue-black. Fatty food rubbed on paper leaves a see-through spot that stays after drying."
+    },
+    {
+      "q": "What illness comes from too little iodine, and how do we prevent it? What about too little vitamin C?",
+      "a": "Goitre, a swelling in the neck; we use iodised salt. Too little vitamin C causes bleeding gums (scurvy); we eat amla, lemon, orange, guava."
+    },
+    {
+      "q": "What should a person drink during diarrhoea, and why?",
+      "a": "ORS, or water with salt and sugar, lemonade, soups or dal water, because the body loses a lot of water and salts, which can be dangerous."
+    },
+    {
+      "q": "Name four ways to make dirty water safe. Which of them kill germs?",
+      "a": "Alum, a sand-gravel-charcoal filter, chlorine tablets or potassium permanganate, boiling, and modern purifiers. Chlorine, potassium permanganate, boiling and good purifiers kill germs; alum and simple filters only remove dirt."
+    },
+    {
+      "q": "Why should we wash vegetables before cutting them, and wash hands before eating?",
+      "a": "Washing after cutting washes away nutrients and spreads dirt onto the cut pieces. Washing hands removes germs that could get onto our food and cause diseases like diarrhoea."
+    }
   ]
 }
