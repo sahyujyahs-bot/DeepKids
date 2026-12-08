@@ -6,7 +6,7 @@
   "n": 10,
   "title": "Transport and Communication",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 10 (pages 124–141), 2016",
-  "summary": "Transport moves people and goods; communication moves messages and ideas. Your child follows how both grew: from footpaths, boats and the wheel to roads, railways, ships, aeroplanes and pipelines; and from drums, smoke, messengers and pigeons to printing, the post, telegraph, telephone, radio, television and the internet. They learn road signs and traffic lights, gestures, symbols, language and how animals communicate, testing ideas with rollers, a string telephone, foil boats and an ant trail, and correcting a few mistakes in the book along the way.",
+  "summary": "The book teaches how transport grew from footpaths, rivers and the wheel to roads, railways, ships, aeroplanes and pipelines. It also shows how messages grew from drums and messengers to the post, telegraph, telephone, radio, television and internet. It uses rollers, dust cards, a foil boat, a string telephone, an ant trail, a potato print and a posted card, and corrects a few slips in the book.",
   "goals": [
     "By the end your child can explain how the invention of the wheel changed transport, and show with rollers why rolling is easier than dragging.",
     "By the end your child can name the means of road, rail, water and air transport and pipelines, give one fact about each in India, and say what each is best for.",
@@ -112,7 +112,69 @@
         "6 round pencils or steel tumblers, a toy car or skateboard",
         "sheets of paper and tape for the time-line"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 124–126",
+      "book": "Shows how much we depend on transport, and how it began with footpaths and rivers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did our breakfast come from? How did it get to our house? What would we have at home if nothing could be carried from far away?\"",
+          "why": "Your child sees how much of what they use travelled, like tea from Assam or Darjeeling, salt from Gujarat and apples from Himachal or Kashmir.",
+          "good": "\"Trucks, trains, ships and the shopkeeper's tempo.\"",
+          "next": "Mark each on an India map or write the list."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child feels how much easier rolling is than dragging, and sees why the wheel changed the world."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What was a pagdandi? Why did people live near rivers? Which is older, carrying goods on water or on roads?\"",
+          "why": "Your child learns that a pagdandi is a narrow footpath made by people and animals walking the same way, that rivers gave water and a way to carry goods by boat, and that water transport is older.",
+          "good": "\"A footpath. For water and boats. Water.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the pagdandi",
+          "mins": 6,
+          "why": "Your child sees how paths form without anyone planning them, and how they grow into roads.",
+          "steps": [
+            "Ask: \"Have you seen a path across a park or empty plot where grass doesn't grow because everyone walks there?\" Go and see one if you can.",
+            "Draw two buildings with a short worn path between them.",
+            "Ask: \"Who decided to make this path?\" (No one. People kept taking the shortest way.)",
+            "Ask: \"How did these paths become roads?\" (As more people and carts used them, they were widened and paved.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds one long picture of how transport and messages grew, and adds to it every day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who first thought of the wheel? Do you think it was a person, a group, or many people in many places?\"",
+          "why": "Nobody knows exactly who invented the wheel, and it appears to have arisen in different places over time. Your child thinks about how big ideas often have no single named inventor.",
+          "good": "\"Maybe many people.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the road in front of our house a shared thing, like a pond? What runs out on a road?\"",
+          "why": "Your child thinks about space on the busiest hour of the day, and how a shared thing needs rules.",
+          "good": "\"Space. Everyone fills it.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -157,7 +219,80 @@
         "notebook and pencil for the sign hunt",
         "3 white cards, Vaseline or coconut oil, tape, a marker"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 126–127",
+      "book": "Explains road transport, road signs and traffic lights.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a village change when a road is built?\"",
+          "why": "Your child learns that farmers can sell crops in the mandi, children can reach school, doctors and ambulances can come, and shops get goods.",
+          "good": "\"Everything and everyone can reach it.\"",
+          "next": "Ask them to list every means of road transport they have ridden: cycle, rickshaw, auto, bus, car, scooter, tonga."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the two kinds of road signs? What do red, yellow and green mean?\"",
+          "why": "Your child learns that some signs tell about the road ahead (bridge, narrow road, school, hospital) and some control traffic, like traffic lights: red means stop at the line, yellow means get ready to stop, and green means go carefully.",
+          "good": "\"Road ahead and traffic control. Stop, get ready, go.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Road-sign hunt and traffic-light game",
+          "mins": 15,
+          "why": "Your child reads real signs and sees how lights keep people safe.",
+          "steps": [
+            "Walk to the nearest main road, holding hands. Your child draws each sign they see and guesses its meaning: school ahead, speed limit, no parking, no horn, hospital, zebra crossing, U-turn.",
+            "Most warning signs are red triangles, most 'must' or 'must not' signs are red circles, and information signs are blue rectangles.",
+            "At a signal, watch one full cycle and count the seconds of red and green.",
+            "Practise the safe way to cross."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child collects what traffic leaves in the air and compares places."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which road rule would you most want every driver to follow, and why?\"",
+          "why": "Your child thinks about helmets, seat belts, red lights, footpaths and phones while driving, and gives a reason.",
+          "good": "\"Helmets, so no one is hurt.\"",
+          "next": "Ask them to tell you three rules they saw followed or broken."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India keeps left and France keeps right, and both are safe. If a rule could just as well be the other way round, what makes it a good rule?\"",
+          "why": "Your child learns that a rule works because everyone follows it. Imagine half the drivers in a town choosing each side.",
+          "good": "\"Everyone has to follow the same one.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A red lamp cannot touch a lorry. So what really stops the lorry?\"",
+          "why": "Your child follows each step from the lamp to the driver's eyes, brain, foot and wheels, and sees that rules work through people.",
+          "good": "\"The driver sees it and stops.\"",
+          "next": "Ask where each step happens.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"At a crossing with no signal, who should wait: the person on foot or the person in the big vehicle? Why?\"",
+          "why": "Your child thinks about who can stop more easily, who would be hurt, and who is in more of a hurry.",
+          "good": "\"The one who can stop more easily.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -201,7 +336,62 @@
         "a measuring tape and masking tape or chalk",
         "a phone or computer with the Indian Railways enquiry site, or a printed timetable"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 127–128",
+      "book": "Explains Indian railways, the three gauges, and the first trains.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the three kinds of railway track in India called? What does gauge mean? When and where did India's first train run?\"",
+          "why": "Your child learns broad, metre and narrow gauge, that gauge is the distance between the two rails, and that India's first train ran on 16 April 1853 from Bombay (now Mumbai) to Thane, about 34 km. India's first underground metro ran in Kolkata in 1984.",
+          "good": "\"Broad, metre, narrow. The distance between rails. 1853, Mumbai to Thane.\"",
+          "next": "Tell them the first train was pulled by steam engines, not horses."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mark the gauges on the floor",
+          "mins": 9,
+          "need": "Measuring tape, masking tape",
+          "why": "Your child feels how wide a real railway track is.",
+          "steps": [
+            "With a tape and masking tape (or chalk outside), mark three pairs of rails: broad gauge 1676 mm apart (about 1.7 m), metre gauge 1000 mm (1 m), narrow gauge 762 mm (about 76 cm). Some hill lines like the Darjeeling toy train are even narrower, at 610 mm.",
+            "Your child lies between the broad-gauge rails to feel the width.",
+            "Ask: \"Why is a wider track better for fast, heavy trains?\" (The train is steadier and can carry more.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child reads a real timetable and works out how long a journey takes by train, bus, car or plane."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it hard to build a railway in the mountains?\"",
+          "why": "Your child learns that steep slopes, rivers and gorges, landslides and snow mean engineers must build tunnels and bridges, and India has built some very high and long railway bridges and tunnels in Jammu and Kashmir.",
+          "good": "\"Steep slopes, rivers and snow.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it important to check a fact even if it is printed in a book?\"",
+          "why": "The book says most goods travel by train, but across the seas most goods by weight travel by ship. Your child learns that even books can be wrong and good thinkers check.",
+          "good": "\"Because books can make mistakes.\"",
+          "next": "Say gently that you are checking together, not blaming the book."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who built the railways, and who paid for them?\"",
+          "why": "India's railways were built by British companies under British rule, partly to carry goods out of India, and by Indian workers whose names are rarely told. Your child learns whose work lay behind a famous invention.",
+          "good": "\"Indian workers did much of the work.\"",
+          "next": "Ask them to find out about one tunnel or bridge near you.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -249,7 +439,58 @@
         "the 3 dust catcher cards, white paper, a magnifying glass",
         "worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 129–130",
+      "book": "Explains water, air and pipeline transport, and tests how a boat carries cargo.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What were boats first used for? Which Indian rivers carry goods and people? What travels in pipelines?\"",
+          "why": "Your child learns that boats were first used to catch fish, the Hooghly, Brahmaputra and Ganga carry goods and people, and pipelines carry water, oil, petrol, natural gas, CNG and cooking gas.",
+          "good": "\"Fishing. Ganga and Brahmaputra. Gas and petrol.\"",
+          "next": "Correct one mistake: the Wright brothers flew an aeroplane with an engine on 17 December 1903 in the USA, not a balloon."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child discovers that shape decides what floats and carries cargo, which explains steel ships."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the black soot on the dust card come from? Who breathes this air?\"",
+          "why": "Your child connects the card to vehicle exhausts, tyres, brakes and road dust, and learns that everyone near a busy road, including children, breathes it.",
+          "good": "\"From vehicles. Everyone nearby.\"",
+          "next": "Look at the road card with a magnifying glass."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Clair Patterson and the lead in petrol",
+          "mins": 8,
+          "why": "Your child learns how one scientist found a poison spreading across the whole world. For about 50 years lead was added to petrol to make engines run smoothly. Clair Patterson, a geochemist who measured the age of the Earth (about 4.5 billion years) in 1956, found lead contamination everywhere and fought for years to stop it. India stopped selling leaded petrol in 2000.",
+          "steps": [
+            "Tell the story. Look at a petrol pump sign or a car's fuel lid that says 'unleaded'.",
+            "Ask: \"Patterson found lead in ancient ice and in modern ice. Why was comparing old and new samples such strong evidence?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the air of a city a shared resource? Who makes the rules for it?\"",
+          "why": "Your child thinks about who breathes it, who fills it with smoke, and whether they can talk to each other.",
+          "good": "\"Everybody breathes it, so everyone should.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -301,6 +542,68 @@
           "task": "Buy a postcard from the post office and find a grandparent's or cousin's full address with PIN code",
           "when": "2 days before"
         }
+      ],
+      "pages": "Pages 130–132",
+      "book": "Explains what communication is, how it began, and how printing and the post developed.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is communication? How did people send messages before writing? How did kings send messages?\"",
+          "why": "Your child learns that communication is sharing feelings, views and information. Before writing there were drums, trumpets, fire, torches and smoke, and kings used messengers on fast horses and camels. Pigeons carried army messages in both World Wars.",
+          "good": "\"Sharing news and feelings. Drums and smoke. Messengers.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Signal without words",
+          "mins": 7,
+          "why": "Your child feels what is hard about old ways of signalling.",
+          "steps": [
+            "Go to opposite ends of a corridor or two rooms. Agree a code: 1 drum beat on a steel plate = come, 2 = stop, 3 = food is ready.",
+            "Send messages and see if your child gets them right.",
+            "Try a mirror flash on a sunny day (never into eyes), as people in mountains still do.",
+            "Ask: \"What was hard about these signals?\" (You can only send a few messages, and weather or distance can block them.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child prints with a potato block and sees how printing copies one design many times."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child writes and posts a real card and follows how a message travels."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is our PIN code? What does it do?\"",
+          "why": "Your child learns that the PIN code, begun in 1972, helps the post find the right place. The post office service began in 1837, the first stamp in 1852, the postal department in 1854, and the first Doordarshan programme was on 15 September 1959.",
+          "good": "\"Our number. It helps the post.\"",
+          "next": "Write the dates on the time-line. Regular radio broadcasting in India began in 1923 in Bombay and Calcutta."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says China first printed books with carved blocks. Why would printing change the world?\"",
+          "why": "Your child sees that when many copies of one idea can be made cheaply, more people can learn to read and share knowledge.",
+          "good": "\"More people can read.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who carried messages and parcels for people before the post? Do we thank them?\"",
+          "why": "Your child thinks about the barber, messengers, runners and camel riders whose work is often forgotten.",
+          "good": "\"Messengers.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -347,7 +650,64 @@
         "paper and pencil for a Morse chart",
         "2 paper cups, 5 metres of thin string, 2 matchsticks, a pin to make holes"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 132–134",
+      "book": "Explains the telegraph, telephone, radio and television.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What made the telegraph faster than a letter?\"",
+          "why": "Your child learns that messages travelled as electric current along a wire. Samuel Morse's code of dots and dashes sent letters this way.",
+          "good": "\"They went along a wire as electricity.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child builds a string telephone and sees that sound is a shaking that travels along a tight string."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who invented the telephone, and when?\"",
+          "why": "Your child learns that the book says 'Alexander Graham', whose full name is Alexander Graham Bell, who was granted the US patent for the telephone in 1876. Early telephones turned the voice into an electric current in a wire; mobile phones turn it into radio waves.",
+          "good": "\"Alexander Graham Bell, 1876.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Who should get credit for the telephone?",
+          "mins": 8,
+          "why": "Your child weighs a question with no single answer. Bell was granted the US patent in 1876. On the same day his lawyer filed, Elisha Gray filed a notice about a similar invention. Years earlier Antonio Meucci, an Italian living in New York, had built voice-carrying devices and filed a notice in 1871, but he was poor and could not pay to renew it.",
+          "steps": [
+            "Tell the story.",
+            "Ask: \"Who should be called the inventor: the person who had the idea first, the first to build it, or the first to patent it? Does being rich or poor matter?\"",
+            "Do not give an answer. Praise reasons."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Jagadish Chandra Bose and radio waves",
+          "mins": 8,
+          "why": "Your child learns that an Indian scientist did early work on radio waves and chose to share it. In the 1890s, at Presidency College in Calcutta, J. C. Bose made and studied very short radio waves, called millimetre waves, sending them across rooms and through walls, and built new detectors. He chose not to patent most of his inventions, saying knowledge should be shared.",
+          "steps": [
+            "Tell the story.",
+            "Ask: \"Bose shared his ideas freely instead of patenting them. Is that better for the world? What did it mean for how famous he became?\"",
+            "Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say thank you to a shopkeeper we pay, but not to a sweeper who is paid by the city?\"",
+          "why": "Your child thinks about whose work we see being done for us, and about who connects our world: the postman, the telephone mechanic, the lineman on the pole.",
+          "good": "\"Because we don't see their work.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -394,7 +754,72 @@
         "packets with the green or brown food dot",
         "worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 134–137",
+      "book": "Explains the computer, internet, fairs, gestures, symbols, language and how animals talk.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can the internet help a farmer? What happens at a weekly haat or a mela besides shopping?\"",
+          "why": "Your child learns that the internet helps farmers learn about seeds, crop diseases and mandi prices, and that haats and melas are places where people meet relatives, share news and send invitations.",
+          "good": "\"Check prices. Meet people.\"",
+          "next": "Ask about a mela or weekly market your child has been to."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child watches ants pass a message by smell and see what happens when it is wiped away."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Gestures and symbols",
+          "mins": 8,
+          "why": "Your child sees that people communicate without words, with gestures and with symbols.",
+          "steps": [
+            "Play dumb charades: 'Come here', 'I'm hungry', 'Namaste, welcome', 'yes', 'no', 'be quiet'.",
+            "Ask: \"Which were easy? Which were hard?\"",
+            "Tell them people who are deaf use full sign languages with their own grammar, and India has Indian Sign Language.",
+            "Look at signs at home and outside: the danger sign on an electric meter, the green dot (vegetarian) and brown dot (non-vegetarian) on food packets."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Vikram Sarabhai and TV from the sky",
+          "mins": 7,
+          "why": "Your child learns how India used space to reach villages. In 1975–76 India borrowed an American satellite and beamed educational programmes on farming, health and schooling to TV sets in about 2,400 villages, an idea planned under Vikram Sarabhai, who founded India's space programme and argued a poor country needed space technology most.",
+          "steps": [
+            "Tell the story.",
+            "Ask: \"If you had only a little money, would you spend it on a satellite or on more schools? What would you need to know to decide?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a person who cannot see or hear any less a whole person? How do they communicate?\"",
+          "why": "Your child thinks about Braille, sign language and touch, and how many ways there are to share a message.",
+          "good": "\"No. They use other ways.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do ants talk? Do animals have a language?\"",
+          "why": "Ants use smell trails, bees dance, and dogs use smell. Your child thinks about whether 'language' is only a human word, and notices that animals have many ways to share news.",
+          "good": "\"Yes, in their own ways.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -433,7 +858,63 @@
         "the time-line, the rollers box, the foil boat and the string telephone",
         "worksheet ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 137–141",
+      "book": "Revises the lesson with signs and exercises.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do these signs mean: danger, hospital ahead, railway crossing?\"",
+          "why": "Your child reads signs from the book, and relates them to ones they saw on the walk.",
+          "good": "\"Danger. Hospital ahead. Railway crossing.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back with the time-line",
+          "mins": 12,
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the guide and you or a grandparent is the visitor. Walking along the time-line, they explain how transport grew from the pagdandi and boat to the metro and aeroplane, and how messages grew from drums and pigeons to the internet.",
+            "They use the rollers, foil boat and string telephone to show how things work.",
+            "Ask two visitor questions: \"Did the first Indian train have horses?\" and \"How do ants talk to each other?\"",
+            "Ask whether the postcard has arrived."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who gets to be called an inventor? Whose names are in the book, and whose are missing?\"",
+          "why": "Your child thinks about people like Meucci, Bose and the workers who built railways whose names are not famous, and about how credit is given.",
+          "good": "\"The ones who had money or were famous.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a doctor could change a deaf child so the child hears, should the parents always say yes?\"",
+          "why": "Some hearing parents and some Deaf grown-ups who love their language see this differently. Your child hears both sides and thinks about what communication means.",
+          "good": "\"It depends what the child wants.\"",
+          "next": "Do not give an answer. Say both sides have good reasons.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it better to help because you feel sorry for someone, or because it is fair? Does the reason matter if the help is the same?\"",
+          "why": "Your child thinks about how each would feel to the person being helped, and which help would still be there next year.",
+          "good": "\"Fair is better because it lasts.\"",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
