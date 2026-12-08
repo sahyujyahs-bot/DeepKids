@@ -689,7 +689,11 @@ function findBar() {
 }
 // a family that pressed Build my plan with the standard settings is shown where to change them, for its first two weeks
 const paceNudgeDue = () =>
-  S.setup && !S.paceSeen && !!S.wk1?.start && Math.round((parse(today) - parse(S.wk1.start)) / 864e5) <= 14;
+  S.setup &&
+  !S.unschool &&
+  !S.paceSeen &&
+  !!S.wk1?.start &&
+  Math.round((parse(today) - parse(S.wk1.start)) / 864e5) <= 14;
 function viewToday() {
   const items = dayPlan(today),
     real = items.filter(isTask),

@@ -82,15 +82,27 @@ const { chromium } = require("playwright");
     bad.push("saved set-up is wrong: " + JSON.stringify(s));
   // Unschooling's Today is a board of widgets, with no calendar, and the first visit leads with the best matches
   const uw = await p.evaluate(
-    "({ w: document.querySelectorAll('.uw').length, cal: !!document.querySelector('.calhead, .tt'), units: document.querySelectorAll('.uw-unit').length, joke: !!document.querySelector('.uw-joke') })",
+    "({ w: document.querySelectorAll('.uw').length, cal: !!document.querySelector('.calhead, .tt'), units: document.querySelectorAll('.uw-unit').length, joke: !!document.querySelector('.uw-joke'), prep: !!document.querySelector('.uw-prep') })",
   );
-  if (uw.cal || uw.w < 6 || uw.units < 3 || !uw.joke) bad.push("Unschooling Today is wrong: " + JSON.stringify(uw));
+  if (uw.cal || uw.w < 6 || uw.units < 3 || !uw.joke || !uw.prep)
+    bad.push("Unschooling Today is wrong: " + JSON.stringify(uw));
   // Plan settings shows the interests with a box to add more, and what the family tells the Planner feeds the topics too
   const feed = await p.evaluate(`(() => {
     S.moments = [{ id: "m1", kind: "went", title: "Visited the planetarium", date: today, links: [{ k: "unit|" + Object.keys(DATA.units).find((x) => x.startsWith("sci.sky.")) }], queued: [] }];
     return { box: /class="intbox"/.test(trackCard()), src: ixSources().some((x) => x.name === "Visited the planetarium" && x.ids.length) };
   })()`);
   if (!feed.box || !feed.src) bad.push("Plan settings interests or Planner feed missing: " + JSON.stringify(feed));
+  // Plan shows the widgets as a list, not a calendar, and the parent prep opens
+  const pl = await p.evaluate(
+    `(() => { ui.seg = { week: "cal" }; tab = "week"; render(); return { list: document.querySelectorAll(".uwlist .uw").length, cal: !!document.querySelector(".monthwide, .calhead, .weekgrid") }; })()`,
+  );
+  if (pl.list < 5 || pl.cal) bad.push("Plan for Unschooling is not a widget list: " + JSON.stringify(pl));
+  await p.evaluate("openSheet({ mode: 'uwprep' })");
+  if (
+    !(await p.evaluate("/For today/.test(document.getElementById('sheetBody')?.innerText || document.body.innerText)"))
+  )
+    bad.push("parent prep screen did not open");
+  await p.evaluate("goBack?.()");
   const saved = s.interests.map((x) => x.t).join();
   if (saved !== "Animals,Stitching,Comics,volcanoes") bad.push("interests not saved: " + saved);
   // a family already on Waldorf keeps its button; nobody else sees it

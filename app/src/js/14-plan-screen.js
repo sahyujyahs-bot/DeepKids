@@ -164,7 +164,7 @@ const trackName = () => {
 };
 function trackCard() {
   const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}${S.unschool ? intBox() : ""}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${S.unschool ? intBox() : bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -182,7 +182,7 @@ function subjCard() {
 function prepAhead(days) {
   const end = addDays(today, days),
     out = [];
-  upcoming().forEach((x) => {
+  planSessions().forEach((x) => {
     if (x.date < today || x.date > end) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       if (LEARNK.has(p.kind)) return;
@@ -724,6 +724,7 @@ function queuesView() {
       `</section>`
     );
   }
+  if (S.unschool) return h + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
   h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
   const L = qItems("les", s),
     first = {},
@@ -1075,6 +1076,7 @@ const qPos = (u) =>
     .filter((z) => rank[statusOf(z.k)] < 2 || z.k === u.k)
     .findIndex((z) => z.k === u.k) + 1;
 function queueCard() {
+  if (S.unschool) return uwQueue();
   const s = S.subjects.includes(ui.qs) ? ui.qs : S.subjects[0];
   if (!s) return "";
   const extra = (S.extra || {})[s] || [],
@@ -1402,21 +1404,19 @@ function shopItems(r) {
     from = r === "tomorrow" ? addDays(today, 1) : today,
     to = addDays(today, days),
     G = new Map();
-  S.subjects.forEach((s) =>
-    schedule(s, days + 1).forEach((x) => {
-      if (x.date < from || x.date > to) return;
-      prepFor(x.u, x.n, x.tot).forEach((p) => {
-        if (LEARNK.has(p.kind) || p.kind === "print") return;
-        const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
-          key = shopKey(name) || name.toLowerCase(),
-          g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
-        g.ids.push(p.id);
-        g.buy = g.buy || p.kind === "buy";
-        g.lessons.add(chT(x.u));
-        G.set(key, g);
-      });
-    }),
-  );
+  (S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))).forEach((x) => {
+    if (x.date < from || x.date > to) return;
+    prepFor(x.u, x.n, x.tot).forEach((p) => {
+      if (LEARNK.has(p.kind) || p.kind === "print") return;
+      const name = shopName(p.task.replace(/^(Get|Gather):? /, "")),
+        key = shopKey(name) || name.toLowerCase(),
+        g = G.get(key) || { name, url: p.url, buy: false, ids: [], first: x.date, lessons: new Set() };
+      g.ids.push(p.id);
+      g.buy = g.buy || p.kind === "buy";
+      g.lessons.add(chT(x.u));
+      G.set(key, g);
+    });
+  });
   return [...G.values()].map((g) => ({ ...g, got: g.ids.every((id) => S.prep[id]) }));
 }
 function shopView() {
@@ -1450,6 +1450,7 @@ function viewPlanner() {
       planPart("add") +
       `<details class="sec fxfold"><summary><b>To-dos and other plans</b></summary>${planPart("todo")}</details>`
     );
+  if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
     ui.pv = ui.pv || "week";
     return head + planPart("cal");

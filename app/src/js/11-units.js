@@ -1956,6 +1956,8 @@ function fxDaySteps(u, n) {
 }
 // On the board track, a family opens the DeepKids units linked to their own boards' chapters; the rest show, locked.
 // The DeepKids track opens every unit (TRACKS.md "Who can see what").
+// a family on a board (not DeepKids, Unschooling or Waldorf): only they see board chapters in searches and interest matches
+const onBoardTrack = () => ["ncert", "cambridge", "nios"].includes(S.board);
 const onDkTrack = () => ["combined", "none"].includes(S.board);
 function dkUnitOpen(id) {
   if (onDkTrack() || tab === "newunits") return true;

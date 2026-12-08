@@ -75,7 +75,7 @@ const lifeBy = (id) => lifeSt().find((m) => m.id === id);
 function lifePool() {
   return [
     ...Object.entries(DATA.units || {}).map(([id, x]) => ({ k: "unit|" + id, s: id.split(".")[0], t: x.title })),
-    ...(DATA.life?.tags || []).map((t) => ({ k: t.id, s: t.subj, t: t.name })),
+    ...(onBoardTrack() ? DATA.life?.tags || [] : []).map((t) => ({ k: t.id, s: t.subj, t: t.name })),
   ];
 }
 // what a link points to: a unit, or a tag and the chapter that teaches it on the family's board, nearest the child's level
@@ -155,7 +155,14 @@ function lifeGuess(text) {
       .slice(0, 2)
       .map((x) => x.a),
     links = [];
-  A.forEach((a) => a.links.forEach((l) => links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })));
+  // a board's chapters are matched only for a family on a board; everyone else gets DeepKids units
+  A.forEach((a) =>
+    a.links.forEach(
+      (l) =>
+        (onBoardTrack() || l.k.startsWith("unit|")) &&
+        (links.some((x) => x.k === l.k) || links.push({ k: l.k, why: l.why || "" })),
+    ),
+  );
   if (links.length < 3)
     lifeUnitsFor(shelfWords(text), links, 3 - links.length).forEach((k) => links.push({ k, why: "" }));
   return {

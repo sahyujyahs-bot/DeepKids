@@ -675,9 +675,20 @@ function topicHits(q) {
   q = q.trim().toLowerCase();
   if (!q) return [];
   const words = q.split(/\s+/).filter((w) => w.length > 2);
+  const chapterBoards = ["ncert", "cambridge", "nios", "combined"];
   return allUnits()
+    .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
     .map((u) => {
-      const hay = (u.title + " " + (u.c?.covers || "") + " " + (u.gen?.summary || "")).toLowerCase();
+      const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null,
+        hay = (
+          u.title +
+          " " +
+          (u.c?.covers || "") +
+          " " +
+          (u.gen?.summary || "") +
+          " " +
+          [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
+        ).toLowerCase();
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
         if (hay.includes(w)) sc++;

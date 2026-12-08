@@ -218,6 +218,7 @@ function yearStartChange(e) {
    covered the same share of topics as the share of the year gone. Compare that with what's done, list what would catch
    up, and the extras done beyond the syllabus. */
 function onTrackView() {
+  if (S.unschool) return ""; // no school year to compare with
   const Y = schoolYear(),
     MN = [...Array(12)].map((_, i) => new Date(2000, i, 1).toLocaleString("en-IN", { month: "long" }));
   const rows = S.subjects
