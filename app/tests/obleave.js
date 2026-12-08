@@ -30,7 +30,15 @@ const { chromium } = require("playwright");
   p = await open(null);
   await p.goBack();
   if (!(await atLogin(p))) bad.push("browser Back on a new family's set-up does not reach the welcome screen");
-  p = await open({ setup: true, board: "combined", child: "Liri", age: 8, subjects: ["sci"], levels: { sci: 3 }, guide: { on: false } }); // walkthrough off: it can cover the logo while the page loads
+  p = await open({
+    setup: true,
+    board: "combined",
+    child: "Liri",
+    age: 8,
+    subjects: ["sci"],
+    levels: { sci: 3 },
+    guide: { on: false },
+  }); // walkthrough off: it can cover the logo while the page loads
   await p.click("#fxlogo");
   if (await p.$("#obName")) bad.push("logo while changing set-up does not go back to the plan");
   if (!(await p.$("#nav:not([hidden])"))) bad.push("leaving changed set-up does not show the plan");

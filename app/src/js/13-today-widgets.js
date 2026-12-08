@@ -2,6 +2,7 @@
    match what the child is curious about, what was started, a paper, one new idea outside their interests, and what the
    plan would have held (refresher, projects, check-ins). interests.json says which topics and words each interest means. */
 const uxSt = () => (S.ux = S.ux || { skip: [] });
+const uxNo = () => (uxSt().no = uxSt().no || []); // units marked "Not for me": never offered again
 const ixHas = (text, words) =>
   words.some((w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(text.toLowerCase()));
 // the unit-id topic (the middle part of sci.<topic>.<subtopic>.L3) of a ladder topic by its name
@@ -14,10 +15,10 @@ function ixMap(name) {
   return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
 }
 const _ixUnits = {};
-// the units for an interest, the child's own level first, its own topics before looser matches
+// the units for an interest, whatever their level: its own topics before looser matches, the child's level first within each
 function ixUnits(name) {
   const lvl = S.levels?.sci || 3,
-    key = name + "|" + lvl;
+    key = name + "|" + lvl + "|" + (S.levels?.math || 3);
   if (_ixUnits[key]) return _ixUnits[key];
   const m = ixMap(name),
     L = (id) => +id.split(".L")[1],
@@ -31,85 +32,141 @@ function ixUnits(name) {
         const p = id.split("."),
           own = (p[0] === "sci" && m.t.includes(p[1])) || m.s?.includes(p[0]),
           tier = own ? 0 : life.has(id) || ixHas(u.title + " " + (u.subtopic || ""), m.w) ? 1 : 2;
-        return { id, tier, gap: Math.abs(L(id) - lvl), order: u.order };
+        return { id, tier, gap: Math.abs(L(id) - (S.levels?.[p[0]] || 3)), order: u.order };
       })
       .filter((r) => r.tier < 2)
-      .sort((a, b) => a.gap - b.gap || a.tier - b.tier || a.order - b.order);
+      .sort((a, b) => a.tier - b.tier || a.gap - b.gap || a.order - b.order);
   return (_ixUnits[key] = rows.map((r) => r.id));
 }
 // a paper is nearer to an interest when its topics are the interest's topics, or its words match
 const ixPaperScore = (p) =>
-  intSt().reduce((n, x) => {
-    const m = ixMap(x.t);
+  ixSources().reduce((n, x) => {
+    const m = ixMap(x.name);
     return (
       n +
       3 * p.topics.filter((t) => m.t.includes(t.split(".")[1])).length +
       (ixHas(p.title + " " + p.tags.join(" "), m.w) ? 2 : 0)
     );
   }, 0);
+/* What feeds a child's topics: the interests, and what the family tells the Planner: things they did, said, places they went,
+   classes they take. Each is a name (words are matched to units, and a moment's own topics come with it). */
+function ixSources() {
+  const own = intSt().map((x) => ({ name: x.t, why: x.t, ids: [] })),
+    moments = lifeSt()
+      .slice(-12)
+      .map((m) => ({
+        name: m.title || m.text || "",
+        why: (LIFEK[m.kind]?.[1] || "Something they did") + ": " + (m.title || m.text || ""),
+        ids: (m.links || []).map((l) => l.k.replace(/^unit\|/, "")).filter((id) => DATA.units?.[id]),
+      })),
+    classes = [...new Set((S.events || []).map((e) => e.title))]
+      .slice(0, 6)
+      .map((t) => ({ name: t, why: t + " class", ids: [] }));
+  return [...own, ...moments, ...classes].filter((x) => x.name);
+}
 const uwState = (id) => fxUnitSt("unit|" + id);
-// units to offer: one from each interest in turn, not yet begun; the first visit shows the closest, later days move along
-function uwPicks(n) {
-  const lists = intSt().map((x) => ({ name: x.t, ids: ixUnits(x.t).filter((id) => uwState(id) === "none") })),
+const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
+// the day's seed: the date, moved on each time Shuffle is pressed (only for today)
+const uwSeed = (day) => day + (day === dayNo ? (ui.shuf || 0) * 17 : 0);
+const uwTopicOf = (id) => id.split(".")[1];
+/* The two lists behind the board. Interest units: what matches what they are curious about (the interests, and what the
+   Planner knows), nearest level first but every level. Outside units: the rest, in the old order, with what a board
+   covers first and our own "beyond" topics now and then. Neither list offers a unit that is started, done or disliked. */
+let _uwSeq = { key: "", ids: [], out: [] };
+function uwLists() {
+  const src = ixSources(),
+    key = src.map((x) => x.name + x.ids.length).join("|") + "|" + uxNo().length + "|" + (S.levels?.sci || 3);
+  if (_uwSeq.key === key) return _uwSeq;
+  const no = new Set(uxNo()),
+    lists = src.map((x) => ({
+      why: x.why,
+      ids: [...new Set([...x.ids, ...ixUnits(x.name)])].filter((id) => !no.has(id)),
+    })),
+    mine = new Set(lists.flatMap((l) => l.ids)),
+    own = new Set(src.flatMap((x) => ixMap(x.name).t)),
+    lvl = S.levels?.sci || 3,
+    board = [],
+    beyond = [];
+  (DATA.ladder?.sci || []).forEach((t) =>
+    t.levels.forEach(([, us]) =>
+      us.forEach(([id, , onBoard]) => {
+        if (!DATA.units?.[id] || no.has(id) || mine.has(id) || own.has(uwTopicOf(id))) return;
+        (onBoard ? board : beyond).push(id);
+      }),
+    ),
+  );
+  const near = (L) => L.slice().sort((a, b) => Math.abs(+a.split(".L")[1] - lvl) - Math.abs(+b.split(".L")[1] - lvl)),
     out = [];
-  lists.forEach((l) => {
-    const k = ui.uxFirst ? 0 : (dayNo * 3) % Math.max(1, l.ids.length);
-    l.ids = [...l.ids.slice(k), ...l.ids.slice(0, k)];
-  });
-  for (let i = 0; out.length < n && lists.some((l) => l.ids[i]); i++)
-    lists.forEach((l) => {
-      const id = l.ids[i];
-      if (id && out.length < n && !out.some((o) => o.id === id)) out.push({ id, why: l.name });
-    });
+  // three that a board covers, then one of our own
+  for (let i = 0, B = near(board), Y = near(beyond); B[i] || Y[Math.floor(i / 3)]; i++) {
+    if (B[i]) out.push(B[i]);
+    if (i % 3 === 2 && Y[Math.floor(i / 3)]) out.push(Y[Math.floor(i / 3)]);
+  }
+  const ids = [];
+  for (let i = 0; lists.some((l) => l.ids[i]); i++)
+    lists.forEach((l) => l.ids[i] && !ids.includes(l.ids[i]) && ids.push(l.ids[i]));
+  return (_uwSeq = { key, lists, ids, out });
+}
+// the Planner's order of units for an Unschooling family: interests first, a new idea after every two
+function uwReorder(list) {
+  const { ids, out } = uwLists(),
+    seq = [];
+  for (let i = 0; ids[i * 2] || out[i]; i++) seq.push(ids[i * 2], ids[i * 2 + 1], out[i]);
+  const at = new Map(seq.filter(Boolean).map((id, i) => ["unit|" + id, i]));
+  return [
+    ...list.filter((u) => at.has(u.k)).sort((a, b) => at.get(a.k) - at.get(b.k)),
+    ...list.filter((u) => !at.has(u.k)),
+  ];
+}
+// two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
+function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
+  const seed = uwSeed(day),
+    L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
+    out = [];
+  for (let i = 0; i < Math.min(2, L.length); i++) {
+    const l = L[(first ? i : seed * 2 + i) % L.length],
+      free = l.ids.filter((id) => uwState(id) === "none" && !out.some((o) => o.id === id));
+    if (free.length) out.push({ id: free[first ? 0 : (seed * 3) % free.length], why: l.why });
+  }
   return out;
 }
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<button class="uw uw-unit ${["shape0", "shape1", "shape2"][i % 3]}" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${why ? "Because of " + esc(why) : esc(u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${why ? "Because of " + esc(why) : esc(u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></div>`;
 }
-// started and not finished
-function uwGoing() {
-  return Object.keys(DATA.units || {})
+// what was started and is not finished: one widget, to the list
+const uwGoingIds = () =>
+  Object.keys(DATA.units || {})
     .filter((id) => uwState(id) === "learning")
-    .sort((a, b) => uwTime(b) - uwTime(a))
-    .slice(0, 2)
-    .map((id) => {
-      const X = fxStates(id),
-        pct = Math.round((100 * X.filter((z) => z === "done").length) / Math.max(1, X.length));
-      return `<button class="uw uw-go" data-act="fxopen" data-u="${esc(id)}"><span class="eyebrow">Finish what you started</span><b>${esc(DATA.units[id].title)}</b><span class="fxbar"><i style="width:${pct}%"></i></span><span class="xs muted">${pct}% done · Continue</span></button>`;
-    });
-}
-const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
-// a game from one of the units that match: opens the unit
-function uwGame(picks) {
-  const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
-    g = u?.games[dayNo % u.games.length];
-  return g
-    ? `<button class="uw uw-game" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
+    .sort((a, b) => uwTime(b) - uwTime(a));
+function uwFinish() {
+  const g = uwGoingIds();
+  return g.length
+    ? `<button class="uw uw-finish k-finish" data-act="tofinish"><span class="eyebrow">Finish what you started</span><b>${g.length} topic${g.length > 1 ? "s" : ""} going</b><span class="xs muted">${g
+        .slice(0, 2)
+        .map((id) => esc(DATA.units[id].title))
+        .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
     : "";
 }
-// one idea outside what they chose; if they take to it, it becomes an interest
-function uwNew() {
-  const own = new Set(intSt().flatMap((x) => ixMap(x.t).t)),
-    skip = uxSt().skip,
-    lvl = S.levels?.sci || 3,
-    T = (DATA.ladder?.sci || []).filter((t) => {
-      const s = ixSlugOf(t);
-      return (
-        s && !own.has(s) && !skip.includes(s) && Object.keys(DATA.units).some((id) => id.startsWith("sci." + s + "."))
-      );
-    });
-  if (!T.length) return "";
-  const t = T[(dayNo * 7) % T.length],
-    slug = ixSlugOf(t),
-    id = Object.keys(DATA.units)
-      .filter((x) => x.startsWith("sci." + slug + ".") && uwState(x) === "none")
-      .sort((a, b) => Math.abs(+a.split(".L")[1] - lvl) - Math.abs(+b.split(".L")[1] - lvl))[0];
-  if (!id) return "";
-  const u = DATA.units[id];
-  return `<div class="uw uw-new"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(t.name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(t.name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(slug)}">Not now</button></span></div>`;
+// a game from one of today's units: opens the unit
+function uwGame(picks) {
+  const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
+    g = u?.games[uwSeed(dayNo) % u.games.length];
+  return g
+    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
+    : "";
+}
+// one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests
+function uwNew(day = dayNo) {
+  const pool = uwLists().out.filter((id) => !uxSt().skip.includes(uwTopicOf(id)) && uwState(id) === "none");
+  if (!pool.length) return "";
+  const id = pool[uwSeed(day) % Math.min(pool.length, 12)],
+    u = DATA.units[id],
+    t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
+    name = t?.name || u.topic;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Not now</button></span></div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -120,57 +177,127 @@ function uwBite() {
   save();
   toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
 }
-// what the plan would have held that is not a lesson: refresher, a paper, projects, check-ins, notes
+// one research paper, the closest to their interests; Shuffle moves on to the next
+function uwPaper() {
+  const L = rsForYou(),
+    p = L[(ui.shuf || 0) % Math.max(1, L.length)];
+  return p ? `<div class="uw uw-paper k-paper">${rsCard(p)}</div>` : "";
+}
+const DAYLABEL = { refresh: "Refresher", project: "Project", exps: "Check-ins", mynote: "Your notes" };
+// what the plan holds that is not a unit: the refresher, one project, the experiments they check on each day
 function uwPlan() {
+  const seen = new Set();
   return dayPlan(today)
-    .filter((i) => ["refresh", "paper", "finish", "project", "exps", "mynote"].includes(i.kind) && !i.done)
+    .filter((i) => DAYLABEL[i.kind] && !i.done && !seen.has(i.kind) && seen.add(i.kind))
     .map((it) => {
       const [act, label] = itemAction(it, `data-id="${it.id}" data-date="${today}"`);
-      return it.kind === "paper" && it.p
-        ? `<div class="uw uw-paper">${rsCard(it.p)}</div>`
-        : `<button class="uw uw-plan" ${act}><span class="eyebrow">${esc(DAYLABEL[it.kind] || "Today")}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
+      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
     });
 }
-const DAYLABEL = {
-  refresh: "Refresher",
-  finish: "Finish",
-  project: "Project",
-  exps: "Check-ins",
-  mynote: "Your notes",
-};
-function uwInterests() {
-  return `<div class="uw uw-int"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
-    .map(
-      (x) =>
-        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
-    )
-    .join(
-      "",
-    )}</span><span class="row nowrap"><input class="inp" id="uwAdd" maxlength="40" placeholder="Add one, like volcanoes"><button class="btn soft sm" data-act="uwadd">Add</button></span></div>`;
+/* Parent prep for Unschooling: what to gather for the two units on the board today and the two tomorrow */
+const uwDay = (day) => uwPicks(day);
+function uwPrep(day) {
+  const ids = [...(day === dayNo ? uwGoingIds().slice(0, 2) : []), ...uwDay(day).map((p) => p.id)],
+    seen = new Set();
+  return ids.flatMap((id) => {
+    const u = unitBy("unit|" + id);
+    return (u ? fxPrep(u, 1) : [])
+      .filter((p) => !seen.has(p.id) && seen.add(p.id))
+      .map((p) => ({ ...p, unit: DATA.units[id].title }));
+  });
+}
+// the plan's sessions for the shopping list: a family's lessons, or for Unschooling each day's two units
+const planSessions = () =>
+  S.unschool
+    ? [0, 1, 2, 3, 4, 5, 6].flatMap((d) =>
+        uwDay(dayNo + d).map((p) => ({
+          date: addDays(today, d),
+          subj: p.id.split(".")[0],
+          u: unitBy("unit|" + p.id),
+          n: 1,
+          tot: 1,
+        })),
+      )
+    : upcoming();
+// Up next for Unschooling: the units in the order the Planner will bring them, not a dated queue
+const uwQueue = () =>
+  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="uwlist">${uwReorder(
+    Object.keys(DATA.units)
+      .map((id) => unitBy("unit|" + id))
+      .filter((u) => u && uwState(u.c.unit) === "none"),
+  )
+    .slice(0, 12)
+    .map((u, i) => uwUnit({ id: u.c.unit }, i))
+    .join("")}</div></section>`;
+const uwPrepLeft = (L) => L.filter((p) => !S.prep[p.id]).length;
+function uwPrepCard() {
+  const a = uwPrep(dayNo),
+    b = uwPrep(dayNo + 1),
+    n = uwPrepLeft(a),
+    m = uwPrepLeft(b);
+  return `<button class="uw uw-prep k-prep" data-act="uwprep"><span class="eyebrow">Parent prep</span><b>${n ? n + " thing" + (n > 1 ? "s" : "") + " to get ready for today" : "Today is ready"}</b><span class="xs muted">${m ? m + " for tomorrow" : "Nothing for tomorrow yet"} · See the list</span></button>`;
+}
+function uwPrepView() {
+  setSheetTitle("Parent prep");
+  const part = (title, L) =>
+    `<section class="card r-you tint"><div class="sech"><h3>${title}</h3><span class="pill">${L.length - uwPrepLeft(L)} of ${L.length}</span></div>${
+      L.length
+        ? `<div class="col" style="gap:0">${L.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${esc(p.unit)} · ${esc(p.where)}</p></div></div>`).join("")}</div>`
+        : `<p class="note">Nothing to get ready.</p>`
+    }</section>`;
+  return part("For today's units", uwPrep(dayNo)) + part("For tomorrow's units", uwPrep(dayNo + 1));
+}
+const uwInterests = () => `<div class="uw uw-int">${intBox()}</div>`;
+// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a paper, the plan's extras, something new
+function uwWidgets(picks) {
+  return [
+    ...dayJokes(1).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
+    uwGame(picks),
+    uwPrepCard(),
+    uwFinish(),
+    ...picks.map((p, i) => uwUnit(p, i)),
+    uwPaper(),
+    ...uwPlan(),
+    uwNew(),
+    uwInterests(),
+    `<button class="uw uw-more" data-act="moresheet">${icon("grid")}<b>More for today</b><span class="xs muted">quiz, photos, your reading</span></button>`,
+  ].filter(Boolean);
+}
+// Plan, for Unschooling: the same widgets as one list, one under another, with tomorrow's units after them
+function uwPlanList() {
+  return `<section class="sec"><div class="sech"><h3>Planned for today</h3></div><div class="uwlist">${uwWidgets(uwDay(dayNo)).join("")}</div></section>
+   <section class="sec"><div class="sech"><h3>Coming tomorrow</h3></div><div class="uwlist">${uwDay(dayNo + 1)
+     .map(uwUnit)
+     .join("")}${uwNew(dayNo + 1)}${uwPrepCard()}</div></section>`;
 }
 function unschoolToday() {
   ui.uxFirst = ui.uxFirst ?? !uxSt().seen;
   uwBite();
-  const picks = uwPicks(ui.uxFirst ? 6 : 4),
-    W = [
-      ...dayJokes(2).map((j, i) => `<div class="uw uw-joke">${jokeCard(j, i)}</div>`),
-      uwGame(picks),
-      ...uwGoing(),
-      ...picks.map((p, i) => uwUnit(p, i)),
-      ...uwPlan(),
-      uwNew(),
-      uwInterests(),
-      `<button class="uw uw-more" data-act="moresheet">${icon("grid")}<b>More for today</b><span class="xs muted">quiz, photos, your reading</span></button>`,
-    ].filter(Boolean);
+  const W = uwWidgets(uwPicks());
   uxSt().seen = 1;
   save();
   return `${lessonLinkCard()}${findBar()}${
-    ui.uxFirst
+    ui.uxFirst && !ui.shuf
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>`;
+  }<div class="row uwtools"><button class="btn soft sm" data-act="uwshuffle">${icon("shuffle")}Shuffle</button><span class="xs muted">Something different, except what you have started</span></div><div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>`;
 }
 Object.assign(ACT, {
+  uwprep() {
+    sfx("flip");
+    openSheet({ mode: "uwprep" });
+  },
+  uwshuffle() {
+    ui.shuf = (ui.shuf || 0) + 1;
+    sfx("flip");
+    render();
+  },
+  uwno(b) {
+    uxNo().push(b.dataset.u);
+    sfx("flip");
+    toast("Okay, we won't suggest that one again");
+    commit();
+  },
   uwtry(b) {
     uxSt().trial = { id: b.dataset.u, name: b.dataset.t };
     save();
@@ -179,13 +306,6 @@ Object.assign(ACT, {
   uwskip(b) {
     uxSt().skip.push(b.dataset.t);
     sfx("flip");
-    commit();
-  },
-  uwadd() {
-    const v = (document.getElementById("uwAdd")?.value || "").trim().slice(0, 40);
-    if (!v) return;
-    addInterest(v);
-    sfx("ok");
     commit();
   },
 });

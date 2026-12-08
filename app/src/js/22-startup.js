@@ -853,8 +853,12 @@ document.addEventListener(
     if (cat) {
       e.preventDefault();
       e.stopPropagation();
+      // the set above closes as this one opens: keep the header where the finger was
+      const top = cat.getBoundingClientRect().top;
       ob.set = +cat.dataset.obcat;
       render();
+      const now = document.querySelector(`[data-obcat="${ob.set}"]`);
+      if (now) scrollBy({ top: now.getBoundingClientRect().top - top, behavior: "instant" });
       return;
     }
     if (t.closest("[data-obintadd]")) {

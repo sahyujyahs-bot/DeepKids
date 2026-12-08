@@ -180,7 +180,7 @@ const obSubjClass = (d) =>
        const on = d.subjects.includes(x),
          open = subjOpen(d.board, d.boards, x),
          st = d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
-       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="${obLvlWord(d)} ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
+       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="${obLvlWord(d)} ${l}">${obLvlPill(d, l)}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join("")}</div></section>`;
 // Unschooling asks what the child is curious about, in three sets: one open at a time, at least one pick from each
@@ -254,13 +254,16 @@ function obAddInterest() {
 const OB_AGES = { 1: 6, 2: 7, 3: 8, 4: 9, 5: 10 };
 // DeepKids and Unschooling say Level, a board says Class; each button shows the age it suits
 const obLvlWord = (d) => (d.board === "combined" ? "Level" : "Class");
-const obLvlPill = (d, l) => `<b>${obLvlWord(d)} ${l}</b><small>age ${OB_AGES[l]}</small>`;
+// a class or level button; Unschooling also shows the age each level suits, since a level means little by itself
+const obLvlPill = (d, l, age) => `<b>${obLvlWord(d)} ${l}</b>${age ? `<small>age ${OB_AGES[l]}</small>` : ""}`;
 const obInterests = (d) => {
   const mine = d.interests || [],
     open = ob.set ?? 0,
     chip = (n) =>
       `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" data-obint="${esc(n)}">${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
-  return `<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
+  const level = `<section class="obcard"><h2 class="obct">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
+   <div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l, true)}</button>`).join("")}</div></section>`;
+  return `${level}<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
    ${OB_SETS.map((set, i) => {
      const n = obSetNames(set).filter((x) => mine.includes(x)).length;
      return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" data-obcat="${i}"><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
@@ -280,9 +283,7 @@ const obInterests = (d) => {
        ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
        : "";
    })()}
-   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div>
-   <h2 class="obct mt8">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
-   <div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div></section>`;
+   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
 function viewOnboarding() {
   const d = ob.d;

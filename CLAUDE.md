@@ -63,3 +63,4 @@ sh app/tests/run.sh                   # every family type, every button, and a u
 - Before starting any helper job, of any size, ask the founder which model to use (suggest one), and say how many helpers and a rough cost. Wait for her answer.
 - Run big jobs in small batches (about 10 units at a time) so they can be stopped.
 - Prefer one combined preview over many screenshot rounds.
+- **When a new subject opens (Maths, History…): revisit the Unschooling Today board.** It is built for Science only: two interests a day, one unit each, one paper, one project, one new idea (see `app/src/js/13-today-widgets.js`). Ask the founder how it should work with several subjects, and remind her of this.

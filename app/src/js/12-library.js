@@ -679,9 +679,20 @@ function topicHits(q) {
   q = q.trim().toLowerCase();
   if (!q) return [];
   const words = q.split(/\s+/).filter((w) => w.length > 2);
+  const chapterBoards = ["ncert", "cambridge", "nios", "combined"];
   return allUnits()
+    .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
     .map((u) => {
-      const hay = (u.title + " " + (u.c?.covers || "") + " " + (u.gen?.summary || "")).toLowerCase();
+      const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null,
+        hay = (
+          u.title +
+          " " +
+          (u.c?.covers || "") +
+          " " +
+          (u.gen?.summary || "") +
+          " " +
+          [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
+        ).toLowerCase();
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
         if (hay.includes(w)) sc++;
@@ -746,6 +757,7 @@ function findTopic(q) {
   ui.fq = q;
   render();
   noteGap(q);
+  searchInterest(q);
 }
 // lessons the family asked for that are now ready (shown on Today until they are opened or put away)
 async function loadReady() {
@@ -1207,6 +1219,7 @@ Object.assign(ACT, {
     sfx("tap");
     render();
     noteGap(ui.libq);
+    searchInterest(ui.libq);
   },
   tsearch(b, e, a, k) {
     ui.libq = b.dataset.q;

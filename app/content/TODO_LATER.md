@@ -7,3 +7,9 @@
 - Fix per question: make it answerable from the Learn cards, or move the needed part into the spine, or reword it as "after the experiment".
 - Plan: batches of about 10 units. Ask the founder which model first (suggest Sonnet) and say the helper count and rough cost. Never Opus.
 - Also: 49 units have an empty `plan.spine`.
+
+## When the next subject opens (Maths, History…)
+The Unschooling Today board is per subject today (Science only): 2 interests a day with 1 unit each, 1 paper, 1 project, 1 refresher, 1 new idea, jokes and a game. Revisit the widget counts and the interest-to-unit map (`content/interests.json`, `build/interest_report.py`) when a second subject opens. Remind the founder.
+
+## Lists to keep for every track
+Interest units (everything searched, added as an interest, class, outing or activity), outside-interest units, ongoing, finished, and "Not for me" (`S.ux.no`). Today shows them only for Unschooling so far.
