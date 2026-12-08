@@ -702,6 +702,7 @@ function viewToday() {
     shownDone = shown.filter((i) => i.done).length;
   let h = todayHero([
     ...(S.child ? [esc(S.child) + "'s day"] : []),
+    ...(S.setup ? [esc(trackName())] : []),
     shortDate(other),
     shown.length
       ? other > today

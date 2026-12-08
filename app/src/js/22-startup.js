@@ -853,7 +853,7 @@ document.addEventListener(
     if (cat) {
       e.preventDefault();
       e.stopPropagation();
-      ob.cat = cat.dataset.obcat;
+      ob.set = +cat.dataset.obcat;
       render();
       return;
     }
@@ -868,8 +868,8 @@ document.addEventListener(
       e.preventDefault();
       e.stopPropagation();
       const k = bb.dataset.obb;
-      d.boards = d.boards.includes(k) ? d.boards.filter((x) => x !== k) : [...d.boards, k];
-      d.board = d.boards[0] || "ncert";
+      d.boards = [k]; // one board: the plan follows it
+      d.board = k;
       d.subjects = obBoardSubjects(d);
       render();
       return;

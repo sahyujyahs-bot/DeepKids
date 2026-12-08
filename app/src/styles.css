@@ -6438,8 +6438,7 @@ header.top #backTop {
 }
 .thero p {
   display: flex;
-  flex-wrap: nowrap;
-  overflow: hidden;
+  flex-wrap: wrap;
   font: 700 var(--fs-3) / 1.5 var(--body);
   color: var(--ink);
   margin-top: 4px;
@@ -7790,6 +7789,28 @@ select.inp {
 }
 .obct {
   font-size: var(--fs-6);
+}
+.obset {
+  display: grid;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.obsethead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 0;
+  text-align: left;
+  font: 600 var(--fs-4) var(--body);
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.obgrp {
+  margin-top: 4px;
 }
 .subjtick {
   display: grid;

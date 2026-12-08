@@ -32,18 +32,22 @@ const { chromium } = require("playwright");
   same(await rows(p), ["Maths", "English", "Hindi", "Science"], "Board subjects");
   await p.click('[data-way="unschool"]');
   if (await p.$(".lvrow")) bad.push("Unschooling still lists subjects");
-  const feat = await words(p, "[data-obint]");
-  if (!feat.some((x) => x.includes("Animals")) || feat.length > 8)
-    bad.push("Unschooling: one small group of topics first, got " + feat.length);
-  const cats = await words(p, "[data-obcat]");
-  if (cats.length < 8 || cats.length > 11) bad.push("Unschooling: about nine groups, got " + cats.length);
+  const heads = await words(p, "[data-obcat]");
+  if (heads.length !== 3) bad.push("Unschooling: three sets, got " + heads.length);
+  // a build with nothing picked is refused, and one missing a set is refused too
+  await p.fill("#obName", "Aarav");
+  await p.click('button[data-age="8"]');
+  await p.click('[data-ob="next"]');
+  if (!(await p.evaluate("!!ob"))) bad.push("Build my plan went ahead with no interests");
   await p.click('[data-obint="Animals"]');
-  await p.click('[data-obcat="Making and art"]');
-  for (const x of ["Sketching", "Lego building", "Stitching"])
-    if (!(await words(p, "[data-obint]")).some((w) => w.includes(x))) bad.push("Making and art lacks " + x);
-  await p.click('[data-obint="Lego building"]');
-  await p.click('[data-obcat="Sport and movement"]');
-  if (!(await words(p, "[data-obint]")).some((w) => w.includes("Cricket"))) bad.push("Sport lacks Cricket");
+  await p.click('[data-ob="next"]');
+  if (!(await p.evaluate("!!ob"))) bad.push("Build my plan went ahead with one set only");
+  await p.click('[data-obcat="1"]');
+  for (const x of ["Cooking", "Stitching", "Building Things", "Music", "Sports & Movement"])
+    if (!(await words(p, "[data-obint]")).some((w) => w.includes(x))) bad.push("Activities lack " + x);
+  await p.click('[data-obint="Stitching"]');
+  await p.click('[data-obcat="2"]');
+  await p.click('[data-obint="Comics"]');
   await p.fill("#obOwn", "volcanoes");
   await p.click("[data-obintadd]");
   if (!(await words(p, "[data-obint]")).some((x) => x.includes("volcanoes")))
@@ -51,8 +55,6 @@ const { chromium } = require("playwright");
   const lv = await words(p, '[data-oblvl^="sci:"]');
   if (lv.join() !== "Level 1age 6,Level 2age 7,Level 3age 8,Level 4age 9,Level 5age 10")
     bad.push("levels are " + lv.join());
-  await p.fill("#obName", "Aarav");
-  await p.click('button[data-age="8"]');
   await p.click('[data-ob="next"]');
   await p
     .waitForFunction("S.setup && !ob", null, { timeout: 8000 })
@@ -63,7 +65,7 @@ const { chromium } = require("playwright");
   if (s.board !== "combined" || !s.unschool || s.subjects.join() !== "sci")
     bad.push("saved set-up is wrong: " + JSON.stringify(s));
   const saved = s.interests.map((x) => x.t).join();
-  if (saved !== "Animals,Lego building,volcanoes") bad.push("interests not saved: " + saved);
+  if (saved !== "Animals,Stitching,Comics,volcanoes") bad.push("interests not saved: " + saved);
   // a family already on Waldorf keeps its button; nobody else sees it
   p = await open({
     setup: true,
