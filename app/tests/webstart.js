@@ -18,7 +18,7 @@ const { chromium } = require("playwright");
     await p.waitForSelector("#obName");
     return p;
   };
-  const check = async (name, start, board, boards, age) => {
+  const check = async (name, start, board, boards, age, unschool = false) => {
     const p = await open(start);
     const d = await p.evaluate(
       "({ board: ob.d.board, boards: ob.d.boards || [], age: ob.d.age, left: localStorage.getItem('dk-start') })",
@@ -35,7 +35,7 @@ const { chromium } = require("playwright");
   await check("ncert by the book, class 3", { board: "ncert", way: "book", cls: 3 }, "ncert", ["ncert"], 8);
   await check("nios by the book, class 1", { board: "nios", way: "book", cls: 1 }, "nios", ["nios"], 6);
   await check("deep, class 4", { board: "cambridge", way: "deep", cls: 4 }, "combined", [], 9);
-  await check("unschool, class 5", { board: "ncert", way: "unschool", cls: 5 }, "combined", [], 10);
+  await check("unschool, class 5", { board: "ncert", way: "unschool", cls: 5 }, "combined", [], 10, true);
   await check("by the book with no board, class 2", { board: "none", way: "book", cls: 2 }, "combined", [], 7);
   const p = await open(null);
   const d = await p.evaluate("({ board: ob.d.board })");
