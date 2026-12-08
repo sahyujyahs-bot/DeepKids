@@ -432,7 +432,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"The longest road in the world runs between Talon in Russia and Sagres in Portugal, 15,150 km. Why might a long road matter to the people who live along it?\"",
+          "q": "The book describes a very long road between Talon in Russia and Sagres in Portugal, 15,150 km. Why might a long road matter to the people who live along it?",
           "open": true,
           "why": "Your child thinks beyond the numbers to who uses long roads and what they bring: food, work, families meeting.",
           "good": "Any idea with a reason.",
@@ -758,7 +758,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Priyanka Mohite is the first Indian woman to climb five Himalayan peaks above 8,000 metres. What does it take to climb so high?\"",
+          "q": "Priyanka Mohite is an Indian mountaineer who has climbed several Himalayan peaks above 8,000 metres. What does it take to climb so high?",
           "open": true,
           "why": "Women who climbed, ran and built things were often left out of the story, and this book tells hers. Your child thinks about courage, training and what it means to be first.",
           "good": "Any answer with a reason.",

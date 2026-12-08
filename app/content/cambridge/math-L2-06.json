@@ -107,9 +107,9 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"What would make swapping easier?\"",
-          "why": "Something everyone wants and accepts, like coins, makes trade easier. Your child sees how money began as an agreement.",
+          "why": "Something everyone wants and accepts, like coins, makes trade easier. Your child sees how money can work as an agreement.",
           "good": "\"Something everyone likes, like coins.\"",
-          "next": "Say: that is how money began."
+          "next": "Say: many people think money began something like this, but nobody knows for sure."
         },
         {
           "k": "ask",
@@ -489,7 +489,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why do you think a coin was stamped with a mark? Who would need to trust it?\"",
-          "why": "Coins were made for people to use, but who made them, and who decided what they were worth, was always someone with power. Your child sees that trust and power are part of money.",
+          "why": "Coins were made for people to use, but who made them, and who decided what they were worth, was often someone with power. Your child sees that trust and power are part of money.",
           "good": "\"So people know it is real.\"",
           "next": "Do not give an answer.",
           "open": true

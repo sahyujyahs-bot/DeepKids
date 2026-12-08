@@ -239,7 +239,7 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Earthworm was on the list. What do you think it does for the grain?\"",
+          "q": "\"Earthworm was on the list. What do you think she does for the grain?\"",
           "why": "Your child learns that earthworms loosen the soil so roots and water can get in, and their droppings, called castings, make the soil rich.",
           "good": "\"The worm makes the soil soft.\"",
           "next": "Tell them Charles Darwin spent about forty years studying earthworms."

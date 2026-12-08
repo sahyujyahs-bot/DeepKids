@@ -148,7 +148,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"If every builder in your town used his own foot as the unit, what would go wrong with the bricks? Why would a common ruler matter?\"",
+          "q": "\"If every builder in your town used their own foot as the unit, what would go wrong with the bricks? Why would a common ruler matter?\"",
           "why": "Your child sees why people need to agree on a unit so that everyone's measures match. Bricks in many Harappan cities were made in the same proportions.",
           "open": true
         }
@@ -432,7 +432,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Do you think one seed grows at the same speed every day?\"",
-          "why": "Your child makes a guess about growth and keeps it to test with the sprout. Most seeds grow slowly at first and then faster, but the numbers depend on the seed and the temperature.",
+          "why": "Your child makes a guess about growth and keeps it to test with the sprout. How fast a seed grows can change from day to day, and the numbers depend on the seed and the temperature.",
           "open": true
         },
         {
@@ -853,7 +853,7 @@
           "q": "\"Is the bat using a ruler or a clock?\"",
           "why": "Your child sees that measuring a distance by the time an echo takes uses a clock, turned into a distance.",
           "good": "\"A clock, turned into a distance.\"",
-          "next": "Say honestly that the bat's brain does not count in numbers as we do."
+          "next": "Say honestly that we do not know whether the bat's brain counts in numbers as we do."
         },
         {
           "k": "ask",

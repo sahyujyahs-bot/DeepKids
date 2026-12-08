@@ -371,7 +371,7 @@
           "tag": "stick",
           "q": "\"For 4,017, why are the nearest hundred and the nearest thousand both 4,000?\"",
           "why": "Your child practises rounding the same number in different places and sees why answers can be the same.",
-          "good": "\"17 is close to 0 in hundreds, and 17 hundreds are close to 4,000.\"",
+          "good": "17 is less than 50, so the nearest hundred is 4,000. And 4,017 is much closer to 4,000 than to 5,000.",
           "next": "Let them fill the rounding table on page 8 and say the number of jumps for each."
         },
         {
@@ -544,7 +544,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Why do all the differences end at 9?\"",
+          "q": "Why are all the differences in the 9 times table?",
           "why": "A number with tens digit a and ones digit b equals 10a + b, and swapping gives 10b + a. The difference is 9 times (a − b), so it is always in the 9 times table. At this age your child can say it by testing examples.",
           "good": "\"They are all in the 9 times table.\"",
           "next": "Let them try a new pair of digits and see if it holds."
@@ -689,7 +689,7 @@
           "q": "\"What is the fewest horses for five along each side of a square?\"",
           "why": "Your child uses the corner-counting idea to count correctly.",
           "good": "\"16, with all four corners used.\"",
-          "next": "Ask: why can't we make it with 18? Let them try with counters."
+          "next": "Ask: what happens to the count if a corner horse is not used? Let them try with counters."
         },
         {
           "k": "ask",

@@ -601,7 +601,7 @@
           "q": "\"Why would thick mud walls keep a house cool?\"",
           "why": "Your child learns that mud takes a long time to heat up, so the day's heat reaches the inside only when it is night.",
           "good": "\"Mud heats slowly.\"",
-          "next": "Say honestly that the book says cow dung keeps out insects; scientists have not tested this much."
+          "next": "Say honestly that the book says cow dung keeps out insects; we do not know how well this works, and we could test it."
         },
         {
           "k": "ask",
@@ -701,7 +701,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Laurie Baker built houses in Kerala with a wall with air holes inside, called a rat-trap bond. People thought it must be weaker. How would you test it?\"",
+          "q": "\"Laurie Baker built houses in Kerala with a wall with air holes inside, called a rat-trap bond. Would it be weaker than a solid wall? How would you test it?\"",
           "why": "Laurie Baker was an architect from England who lived in Kerala and built cheap, cool homes from local brick, stone and tiles. Your child learns to test a surprising idea instead of just trusting it.",
           "good": "\"Push on it, or put weight on it.\"",
           "next": "Show with four matchbox bricks on their edges. Ask what is in the hollow: air."

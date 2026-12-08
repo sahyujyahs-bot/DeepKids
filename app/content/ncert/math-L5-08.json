@@ -134,7 +134,7 @@
           "steps": [
             "Read each of the six scales a to f on page 104.",
             "For each ask: \"What do the big numbers show? How many small marks are between two big numbers? What does each small mark stand for?\"",
-            "If there are 4 small marks between 0 and 1 kg then each is 250 g. Write each as kg and g.",
+            "If there are 3 small marks between 0 and 1 kg then each is 250 g (4 equal parts). Write each as kg and g.",
             "Check where the pointer begins: the zero matters."
           ]
         },
@@ -842,7 +842,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"For 130 years the kilogram was defined by one block of metal in a vault near Paris. Why is it better for a unit to be based on nature than on one object? What could go wrong with an object?\"",
-          "why": "All other kilograms in the world were copies of that one block, which was changed in 2019. Your child sees why a unit that can be worked out anywhere is safer than a single object that could be lost or change.",
+          "why": "All other kilograms in the world were copies of that one block, and in 2019 the kilogram was redefined from a constant of nature. Your child sees why a unit that can be worked out anywhere is safer than a single object that could be lost or change.",
           "next": "Do not give an answer.",
           "open": true
         },

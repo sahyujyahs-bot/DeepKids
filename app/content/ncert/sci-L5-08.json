@@ -157,7 +157,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"A young baya weaves a rough nest and an older one weaves a fine nest. Is weaving something a baya knows, or something a baya learns?\"",
-          "why": "Your child thinks about whether skill is born or learned, using their own first attempts at weaving. Scientists have not yet followed wild bayas closely enough to say.",
+          "why": "Your child thinks about whether skill is born or learned, using their own first attempts at weaving. Scientists are still studying how much of a baya's skill is inborn and how much is learned.",
           "good": "\"Both. They know a little and get better by practising.\"",
           "next": "Do not give an answer. Ask what they knew before they wove their first mat.",
           "open": true
@@ -303,7 +303,7 @@
         },
         {
           "kind": "think",
-          "title": "The 8,000-year-old cotton thread",
+          "title": "The 7,000-year-old cotton thread",
           "mins": 10,
           "do": "Read the fun fact on page 135: India was the first country to cultivate cotton to make clothes. Ask: 'How could anyone know that, if cloth rots away?' Let your child think. Then share Voice v1 in your own words: at Mehrgarh, an ancient village site in today's Pakistan, archaeologists found a copper bead from about 8,000 years ago, and inside it, turned to metal salts, were the remains of cotton fibres from the thread it was strung on. Later, at Mohenjo-daro in the Indus Valley, bits of cotton cloth were found stuck to a silver pot. Ask the voice question and let your child answer fully.",
           "ref": "v1"
@@ -356,11 +356,11 @@
         {
           "k": "do",
           "tag": "deep",
-          "title": "The 8,000-year-old cotton thread",
+          "title": "The 7,000-year-old cotton thread",
           "mins": 10,
           "why": "Your child learns that India's cotton story goes back thousands of years, and how a scientist could know it even though cloth rots away.",
           "steps": [
-            "Read the fun fact on page 135: India was the first country to grow cotton for clothes.",
+            "Read the fun fact on page 135, which says India was the first country to grow cotton for clothes (others also grew cotton very early, and this is still studied).",
             "Ask: \"How could anyone know that, if cloth rots?\"",
             "Tell the story: at Mehrgarh, an ancient farming village in Balochistan in the wider Indus region, a French team led by Christophe Moulherat in 2002 studied a very old bead. A cotton thread had been kept inside it, preserved by the metal of the bead.",
             "Ask: \"What would you want to check before you trusted this?\""
@@ -476,7 +476,7 @@
           "why": "Your child learns that in ordinary silk-making the moth inside the cocoon dies, and that some people make silk in other ways.",
           "steps": [
             "Tell the story: in ordinary silk-making, cocoons are put in hot water or steam before the moth comes out, so one long thread can be unwound. The insect inside dies.",
-            "Kusuma Rajaiah, a handloom officer in Andhra Pradesh, developed 'ahimsa' silk in the early 2000s: the moth comes out first and the broken cocoons are spun into yarn. In Assam, eri silk has long been made in a similar way.",
+            "Kusuma Rajaiah, a handloom officer in Andhra Pradesh, developed 'ahimsa' silk in the 1990s: the moth comes out first and the broken cocoons are spun into yarn. In Assam, eri silk has long been made in a similar way.",
             "Ahimsa silk lets the moth live but costs more and gives less silk. Ask: \"How would you decide whether it is the better choice? What would you want to know about the silk farmers and the moths?\" Do not give an answer."
           ]
         },

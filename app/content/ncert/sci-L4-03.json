@@ -228,7 +228,7 @@
           "steps": [
             "Look at the forest picture on pages 38–39. Your child names every animal they can find.",
             "Make two lists, land and sky, and add a third column, Other.",
-            "Ask: \"Which animals do not fit?\" (Fish and frogs live in water. A butterfly is an insect, not a bird.)"
+            "Ask: \"Which animals do not fit?\" (Fish live in water, and frogs live both in water and on land. A butterfly is an insect, not a bird.)"
           ]
         },
         {
@@ -250,7 +250,7 @@
           "why": "Your child compares a forest animal with one near home, by size, colour and where it lives.",
           "steps": [
             "Read about the Indian Giant Squirrel on page 40.",
-            "Make two columns and compare it with the palm squirrel near your home, which is small and grey-brown with pale stripes.",
+            "Make two columns and compare the two squirrels, the giant squirrel and the palm squirrel near your home, which is small and grey-brown with pale stripes.",
             "Compare size, colour and where each lives."
           ]
         },
@@ -434,7 +434,7 @@
           "q": "\"Why might an owl need better night eyes than a sparrow?\"",
           "why": "Your child links an animal's body to its way of life: an owl hunts mice and insects at night, when a sparrow is asleep.",
           "good": "\"Because the owl hunts when it is dark.\"",
-          "next": "Show them the hornbill on page 44 and its 'horn' on top of the beak, called a casque."
+          "next": "Show them the hornbill on page 44 and the 'horn' on top of the beak, called a casque."
         },
         {
           "k": "do",
@@ -467,8 +467,8 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Salim Ali never got a job he applied for because he had no zoology degree. What did he do that a nature scientist like Abha Didi also does?\"",
-          "why": "Your child hears how, as a boy in Mumbai, Salim Ali took a strange sparrow to the Bombay Natural History Society, and became India's greatest bird scientist by watching carefully, writing notes, counting and comparing.",
+          "q": "\"Salim Ali was turned down for a government zoology job because he had no zoology degree. What did he do that a nature scientist like Abha Didi also does?\"",
+          "why": "Your child hears how, as a boy in Mumbai, Salim Ali took a strange sparrow to the Bombay Natural History Society, and became one of India's greatest bird scientists by watching carefully, writing notes, counting and comparing.",
           "good": "\"Watched, wrote notes, asked questions.\"",
           "next": "Ask: \"What makes a bird diary good enough for a scientist to trust it?\""
         },
@@ -478,7 +478,7 @@
           "q": "\"Can you always tell what a bird eats by looking at its beak?\"",
           "why": "Many books say yes, but a crow's plain beak takes almost any food, and a toucan's huge beak does not match a simple rule. Your child learns that rules in books have exceptions.",
           "open": true,
-          "next": "Do not give an answer. Ask them to look at a crow near home and see what it eats."
+          "next": "Do not give an answer. Ask them to look at a crow near home and see what the crow eats."
         },
         {
           "k": "ask",
@@ -576,8 +576,8 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"If you touch a baby bird, will its mother leave it?\"",
-          "why": "Many people say yes, but most birds do not leave a chick because a person touched it. Your child learns that a belief can be wrong, and that it is still kinder to leave a chick alone.",
+          "q": "\"If you touch a baby bird, will the mother bird leave her chick?\"",
+          "why": "Many people say yes, but most birds do not leave a chick because a person touched the chick. Your child learns that a belief can be wrong, and that it is still kinder to leave a chick alone.",
           "open": true,
           "next": "Do not give an answer. Ask how we could find out."
         }
@@ -857,7 +857,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"What if a poison was sprayed on the grass to kill grasshoppers? Who else would be harmed?\"",
-          "why": "Your child follows the web: the frog eats many poisoned grasshoppers, and the snake eats many frogs, so the poison builds up higher in the chain. Rachel Carson, an American biologist, showed in 1962 that the pesticide DDT thinned the eggshells of birds of prey so they broke.",
+          "why": "Your child follows the web: the frog eats many poisoned grasshoppers, and the snake eats many frogs, so the poison builds up higher in the chain. Rachel Carson, an American biologist, warned in her 1962 book Silent Spring that pesticides such as DDT were harming birds.",
           "good": "\"The frog, then the snake, then the eagle.\"",
           "next": "Ask: \"How could you show that the poison really travelled up the chain, and that it was not some other cause?\""
         },

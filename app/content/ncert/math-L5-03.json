@@ -701,7 +701,7 @@
           "tag": "deep",
           "q": "\"People turned angles into numbers so they could predict the sky. What might you want to know about the sky that you could work out with turns?\"",
           "open": true,
-          "why": "Aryabhata was an Indian mathematician and astronomer, born in 476 CE, who wrote the Aryabhatiya when he was young. It includes a table of chord lengths of a circle for equal steps of turn, called jya in Sanskrit, which we now call the sine. Your child sees why astronomers needed to measure turns and angles: to follow the Sun, Moon and stars.",
+          "why": "Aryabhata was an Indian mathematician and astronomer, born in 476 CE, who wrote the Aryabhatiya when he was young. It includes a table of half-chord lengths of a circle for equal steps of turn, called jya in Sanskrit, which we now call the sine. Your child sees why astronomers needed to measure turns and angles: to follow the Sun, Moon and stars.",
           "good": "Any idea with a reason, such as when the Sun will rise.",
           "next": "Do not give an answer. Say students meet sine much later in school."
         },

@@ -288,8 +288,8 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"Which foods in our kitchen might have the savoury, umami taste?\"",
-          "why": "Your child links umami to everyday foods such as ripe tomatoes, mushrooms, paneer, cheese, dal and rasam.",
-          "good": "Tomatoes, dal, paneer or ketchup.",
+          "why": "Your child links umami to everyday foods such as ripe tomatoes, mushrooms, aged cheese, dal and rasam.",
+          "good": "Tomatoes, dal, mushrooms or ketchup.",
           "next": "Tell them the astringent taste is felt as a dry, puckering feeling on the tongue, so many scientists do not count it among the basic tastes."
         }
       ]
@@ -349,7 +349,7 @@
           "tag": "stick",
           "q": "\"Grandmother ate bajra roti in winter and jau roti in summer. Why do you think she changed the roti with the season?\"",
           "why": "Your child learns that different grains grow in different seasons and that families have long matched food to the weather.",
-          "good": "\"Different grains grow at different times\" or \"bajra keeps you warm\".",
+          "good": "\"Different grains grow at different times\".",
           "next": "Show any millet at home (jowar, bajra, ragi). Tell them millets grow with little water and in poor soil, and that ragi has a lot of calcium for bones."
         },
         {
@@ -805,7 +805,7 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Idli is steamed and vada is fried, but both are made from the same batter. Which is healthier every day, and why?\"",
+          "q": "\"Idli is steamed and vada is fried, but both are made from urad dal batter. Which is healthier every day, and why?\"",
           "why": "Your child learns that frying makes food soak up oil, which adds a lot of fat.",
           "good": "\"Idli, because the vada has oil.\"",
           "next": "Ask: \"Why do we cook food at all?\" (To make it soft, to kill germs, and to make it tasty.) Then ask which foods lose goodness if overcooked."

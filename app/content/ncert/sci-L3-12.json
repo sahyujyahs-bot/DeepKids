@@ -539,7 +539,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Almitra Patel was one person. How did one person's complaint change the rules for the whole country?\"",
-          "why": "In 1996, engineer Almitra Patel from Bengaluru asked the Supreme Court to make cities collect and sort waste and stop open dumping. People called her ideas impractical, but today they are the law.",
+          "why": "In 1996, engineer Almitra Patel from Bengaluru asked the Supreme Court to make cities collect and sort waste and stop open dumping. The court's order led to India's first Municipal Solid Waste Rules in 2000.",
           "good": "\"She went to court and showed the evidence.\"",
           "next": "Ask: \"Who is responsible for the red circles on our map: the city, the people, or both?\""
         },
@@ -755,7 +755,7 @@
           "tag": "deep",
           "q": "\"Is a cloth bag always better than a plastic bag?\"",
           "open": true,
-          "why": "A 2018 study for the Danish government found a cotton bag must be used many times, by one measure more than 50, before it is better for the climate than a thin plastic bag. Your child sees that the best bag is the one you already have, used again and again.",
+          "why": "A 2018 study for the Danish government found a cotton bag must be used many times, from dozens to thousands of times, depending on what was measured, before it is better for the climate than a thin plastic bag. Your child sees that the best bag is the one you already have, used again and again.",
           "next": "Do not give an answer."
         }
       ]

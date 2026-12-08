@@ -255,7 +255,7 @@
           "tag": "deep",
           "title": "Gond art",
           "mins": 6,
-          "why": "Your child sees how an Indian community turns trees, deer, peacocks and fish into art with patterns of dots and lines. Jangarh Singh Shyam made Gond painting famous around the world.",
+          "why": "Your child sees how an Indian community turns trees, deer, peacocks and fish into art with patterns of dots and lines. Jangarh Singh Shyam helped make Gond painting famous around the world.",
           "steps": [
             "Read the Do you know box on page 60.",
             "Show a few Gond paintings online or in a book.",
@@ -549,7 +549,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Tu Youyou read a 1,600-year-old book of herbal recipes and found a medicine that cures malaria. Why is it important to test many remedies carefully, instead of trusting the oldest or the most famous one?\"",
-          "why": "Your child hears how Tu Youyou, a Chinese scientist, noticed a clue in an old book about soaking sweet wormwood in cold water and found artemisinin. Her team tested hundreds of remedies and most did not work.",
+          "why": "Your child hears how Tu Youyou, a Chinese scientist, noticed a clue in an old book about soaking sweet wormwood in water and wringing out the juice, which led her to artemisinin. Her team tested hundreds of remedies and most did not work.",
           "good": "\"Because many do not work, so we have to check.\"",
           "next": "Ask: \"Malaria is spread by mosquitoes. Which is better, a repellent like neem oil or a medicine like artemisinin?\" (They do different jobs: one stops bites, the other cures the illness.)"
         },
@@ -651,7 +651,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"In our family we use haldi doodh when someone has a cold. Does that mean haldi is a medicine?\"",
-          "why": "Thousands of studies have been done on curcumin, the yellow substance in haldi. In 2017 a team of chemists led by Kathryn Nelson argued that the body absorbs very little of it and that it gives misleading results in laboratory tests. Other scientists still study it. Your child sees that scientists can disagree about an old remedy.",
+          "why": "Thousands of studies have been done on curcumin, the yellow substance in haldi. In 2017 a team of chemists including Kathryn Nelson argued that the body absorbs very little of it and that it gives misleading results in laboratory tests. Other scientists still study it. Your child sees that scientists can disagree about an old remedy.",
           "open": true,
           "next": "Do not give an answer. Ask: \"Is it the number of papers that matters, or how good the tests are? How would you design a fair test?\""
         }

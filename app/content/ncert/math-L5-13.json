@@ -235,7 +235,7 @@
           "tag": "deep",
           "q": "\"Eratosthenes, a librarian in Alexandria, is said to have found a way to list the primes. Write 1 to 30, cross out multiples of 2, then 3, then 5. What is left? How many primes are there?\"",
           "why": "Eratosthenes of Cyrene (about 276 to 194 BCE) was the chief librarian at Alexandria. The method is called the sieve of Eratosthenes. We know of it from a later writer, so we cannot be sure of every detail. Your child sees why primes survive: they are not multiples of smaller numbers.",
-          "good": "10 are left: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.",
+          "good": "10 primes are left: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29. The number 1 is also left, but it has only one factor, so it is not a prime.",
           "next": "Ask: \"Why do primes survive? In the sieve we cross out numbers that have more than two factors.\" Do not give an answer first.",
           "open": true
         }
@@ -313,7 +313,7 @@
           "why": "Your child finds common multiples of pairs and spots a pattern.",
           "steps": [
             "Do Let Us Do 1: find 5 common multiples for each pair: 2 and 3 (6, 12, 18, 24, 30); 5 and 8 (40, 80, 120, 160, 200); 2 and 4 (4, 8, 12, 16, 20); 3 and 9 (9, 18, 27, 36, 45). Do as many as time allows.",
-            "Ask: \"What do you notice?\" A good answer is that the common multiples go up in steps of the first one."
+            "Ask: \"What do you notice?\" A good answer is that the common multiples go up in equal steps, and each step is the size of the first common multiple."
           ]
         },
         {
@@ -599,7 +599,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Cicadas stay under the ground for many years and come out together. Why might it help them to come out after a prime number of years?\"",
+          "q": "\"Some kinds of cicadas in North America stay under the ground for 13 or 17 years and come out together. Why might it help them to come out after a prime number of years?\"",
           "why": "A prime number of years has few common multiples with the years of other animals, so they meet less often. Your child sees that primes may matter to living beings, though scientists are still studying why.",
           "good": "\"Because they meet others less often.\"",
           "next": "Say that scientists have ideas and have not all agreed. Do not give an answer.",

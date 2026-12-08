@@ -1081,7 +1081,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"We said fractions are numbers too. What other numbers are there between 3 and 4?\"",
-          "why": "Your child thinks about how many numbers sit between two whole numbers. There are infinitely many, and mathematicians are still finding new kinds of numbers.",
+          "why": "Your child thinks about how many numbers sit between two whole numbers. There are infinitely many.",
           "good": "\"3 and a half, 3.1, 3 and a quarter, and many more.\"",
           "next": "Listen first, then say there are infinitely many.",
           "open": true

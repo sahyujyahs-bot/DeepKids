@@ -337,7 +337,7 @@
           "tag": "deep",
           "q": "\"Some people think some jobs are high and some are low. What do you think?\"",
           "open": true,
-          "why": "Every job needs skill and the neighbourhood cannot do without any of them: a street floods if nobody clears the drain. India's Constitution gives everyone the right to choose their work.",
+          "why": "Every job needs skill and the neighbourhood cannot do without any of them: a street floods if nobody clears the drain. India's Constitution gives every citizen the right to practise any profession or work.",
           "next": "Do not give an answer. Ask what would happen if one job stopped for a week."
         }
       ]
@@ -404,7 +404,7 @@
           "q": "\"Why make groups for cleaning, planting, watering and cooking, instead of everyone doing everything?\"",
           "why": "Your child understands that each group can do one job well without getting in each other's way.",
           "good": "\"Each group can focus.\"",
-          "next": "Ask how the Kanker community built a bamboo and stone bridge in two days when one family could not in a year."
+          "next": "Ask how the Kanker community built a bamboo bridge together when one family could not."
         },
         {
           "k": "ask",

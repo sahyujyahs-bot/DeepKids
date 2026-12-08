@@ -324,7 +324,7 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Which will have the most zeros: 2 × 1,000, 3 × 5,000, 8 × 3,000, 60 × 300 or 80 × 900?\"",
+          "q": "\"How many zeros will each answer have: 2 × 1,000, 3 × 5,000, 8 × 3,000, 60 × 300 or 80 × 900?\"",
           "why": "Your child learns to count the zeros in the numbers and to look for an extra zero when the other digits multiply to a number like 10.",
           "next": "Answers: 2,000; 15,000; 24,000; 18,000; 72,000."
         },

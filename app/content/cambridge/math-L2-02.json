@@ -213,7 +213,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Who first made a wheel, do you think? What did they use before it?\"",
-          "why": "The wheel is very old and people in many places made it, so your child sees that ideas come from many hands. Nobody knows the name of the first maker.",
+          "why": "The wheel is very old, and nobody knows who made the first one or exactly where. Your child sees that a great idea can come from someone whose name is lost.",
           "good": "\"I do not know.\" Any guess is welcome.",
           "next": "Do not give an answer. Say: nobody knows, and that is a good thing to wonder about.",
           "open": true
@@ -347,7 +347,7 @@
           "tag": "stick",
           "q": "\"If I put paint on this face and press it on paper, what shape will I get?\"",
           "when": "Hold a cuboid box.",
-          "why": "Your child learns that every flat shape is the face of a solid.",
+          "why": "Your child learns that the flat faces of solids give flat shapes.",
           "good": "\"A rectangle.\"",
           "next": "Try the cube face (square), a tin end (circle) and the flat end of a cone (circle). Let them predict each one first."
         },
@@ -599,7 +599,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why do you think people draw the same pattern on both sides of the door?\"",
-          "why": "Kolam and rangoli are drawn at doors in Tamil Nadu and many other places. Your child sees that people everywhere choose symmetry to make something that feels balanced.",
+          "why": "Kolam and rangoli are drawn at doors in Tamil Nadu and many other places. Your child sees that people in many places choose symmetry to make something that feels balanced.",
           "good": "Any answer with a reason.",
           "next": "Ask a grandparent or neighbour how they learned their kolam.",
           "open": true

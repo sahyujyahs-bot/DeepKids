@@ -134,7 +134,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"A weaver must remember her pattern row after row. How do you think she does it? Who in your family or town makes something by hand, and what rules do they follow?\"",
+          "q": "\"A weaver must remember the pattern row after row. How do you think they do it? Who in your family or town makes something by hand, and what rules do they follow?\"",
           "why": "In Pattamadai near Tirunelveli in Tamil Nadu, families, many of them women, weave very fine mats called Pattamadai pai from korai grass by hand, and the crossing of the strips follows a repeating pattern like the mat your child wove. Your child sees craft as skilled maths.",
           "open": true,
           "next": "Show a real mat if you have one and ask how they would find its pattern."
@@ -475,7 +475,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"The book says regular pentagons cannot tessellate. How could a pentagon tile if it is not regular? Why do you think she found things that professionals had missed?\"",
+          "q": "\"The book says regular pentagons cannot tessellate. How could a pentagon tile if it is not regular? Why do you think Marjorie Rice, who was not a professional, found things that professionals had missed?\"",
           "why": "Marjorie Rice was a homemaker in San Diego with no university training in maths. In the 1970s she read about a puzzle: which five-sided shapes, not regular, can tile a flat surface? She made up her own way of drawing and checking, and found four new types of pentagon that tile the plane. Pentagons that are not regular can tile.",
           "next": "Do not give an answer.",
           "open": true
@@ -848,8 +848,8 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"A virus such as the adenovirus has a protein shell shaped like an icosahedron. Why would a living thing use a shape like that?\"",
-          "why": "Your child sees that the same shapes appear in craft, honeycombs and in viruses. The reason is something scientists are still studying, so there is no single answer.",
+          "q": "\"A virus such as the adenovirus has a protein shell shaped like an icosahedron. Why would a virus use a shape like that?\"",
+          "why": "Your child sees that the same shapes appear in craft, honeycombs and in viruses. Scientists have ideas, for example that a few kinds of protein can repeat to build a strong shell, and they are still studying it, so there is no single answer.",
           "open": true
         },
         {

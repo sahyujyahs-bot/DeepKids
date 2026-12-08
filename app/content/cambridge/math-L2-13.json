@@ -219,7 +219,7 @@
           "tag": "stick",
           "q": "\"What is half a kilogram? What is a quarter?\"",
           "why": "Your child learns that half a kilo is 500 grams and a quarter is 250 grams.",
-          "next": "Split a 1 kg bag in two and weigh two of the parts together to make 500 g."
+          "next": "Split a 1 kg bag into four equal parts and weigh two of the parts together to make 500 g."
         }
       ]
     },

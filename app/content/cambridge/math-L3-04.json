@@ -1086,7 +1086,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Why do you think the digits of multiples of 9 always add up to 9?\"",
+          "q": "\"Why do you think the digits of the multiples of 9 up to 90 always add up to 9?\"",
           "open": true,
           "why": "There is a real reason, which your child will meet later. For now they enjoy a pattern that begs for an explanation, as mathematicians do.",
           "next": "Do not give an answer. Say you do not need to know why yet and write down their ideas."

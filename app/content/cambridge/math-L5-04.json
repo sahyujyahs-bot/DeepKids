@@ -403,7 +403,7 @@
           "tag": "deep",
           "q": "\"It rained 7, 6, 14, 13, 5, 0, 4, 4, 0, 0, 3 mm in 11 months. The mode is 0 and the median is 4. Which describes a typical month better?\"",
           "why": "Your child sees that the mode can mislead: it says no rain, yet only 3 of the 11 months were dry.",
-          "good": "\"The median, because most months had some rain.\"",
+          "good": "\"The median, because most months had some rain. But the mode is true too: it was dry more often than any other amount.\"",
           "next": "Ask: could the other answer tell a true story too?",
           "open": true
         },
@@ -543,7 +543,7 @@
           "tag": "deep",
           "q": "\"Five children raised $9, $7, $6, $5 and $9. The mode is $9 and the median is $7. Which is better for the average amount raised?\"",
           "why": "Your child decides which average is fairer: the mode says $9, but only two children raised that much.",
-          "good": "\"The median, because most raised less than $9.\"",
+          "good": "\"The median is fairer, because most raised less than $9. The mode is true too: more children raised $9 than any other amount.\"",
           "next": "Ask them to say why in a sentence.",
           "open": true
         },

@@ -813,9 +813,9 @@
           "k": "ask",
           "tag": "deep",
           "open": true,
-          "q": "\"A virus cannot eat, grow or breathe on its own. But inside a living cell it makes many copies of itself. A seed grows only when it gets water. Is that the same kind of thing, or different? Is a virus alive?\"",
+          "q": "\"Viruses cannot eat, grow or breathe on their own. But inside a living cell, a virus makes many copies of itself. A seed grows only when it gets water. Is that the same kind of thing, or different? Is a virus alive?\"",
           "why": "Viruses are too small to see. Scientists still argue about whether they are alive, and both sides have good reasons. Your child learns that the clues of life are tools for thinking, and that real questions can be left open.",
-          "good": "Any answer with a reason, such as \"it cannot do anything on its own\" or \"it makes copies, so it is a bit alive\".",
+          "good": "Any answer with a reason, such as \"viruses cannot do anything on their own\" or \"they make copies, so they are a bit alive\".",
           "next": "Do not give an answer. Ask: \"Which clues would you need to see to call something alive?\""
         },
         {
@@ -882,10 +882,10 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Why can't a frog live in the desert?\"",
+          "q": "\"Why are frogs hard to find in a desert?\"",
           "why": "Your child uses what they know about homes to explain why an animal needs a certain place.",
-          "good": "\"Its skin must stay damp and it lays its eggs in water.\"",
-          "next": "Some snakes do live in ponds. Accept that if your child explains it."
+          "good": "\"Most frogs need damp skin and lay their eggs in water.\"",
+          "next": "A few frogs live in deserts: they dig down and wait underground for the rains. Accept any reason your child gives."
         },
         {
           "k": "ask",

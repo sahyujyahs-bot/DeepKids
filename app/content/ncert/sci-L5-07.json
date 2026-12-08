@@ -499,7 +499,7 @@
           "why": "Your child hears how a scientist measured smoke inside village kitchens and found it was harming the women who cooked and the young children near them.",
           "steps": [
             "Tell the story: for many years people thought air pollution meant factory and car smoke. Kirk R. Smith, an American scientist, measured the smoke inside Indian village kitchens, from the early 1980s.",
-            "He showed that women who cooked, and small children near them, breathed far more smoke than people standing in the dirtiest city streets, and that this caused pneumonia in children and lung disease.",
+            "He showed that women who cooked, and small children near them, breathed far more smoke than people standing on busy city streets, and that this caused pneumonia in children and lung disease.",
             "Ask: \"Smoke from a chulha was always there, but no one measured it for a long time. Why do scientists study some problems and not others? What problem near you has nobody measured?\""
           ]
         },
@@ -785,7 +785,7 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"What does 'clean energy' mean? Which ones did we use this week?\"",
-          "why": "Your child learns that clean energy does not make smoke or harmful waste, and finds the examples they have used.",
+          "why": "Your child learns that clean energy makes little smoke or harmful gas, and finds the examples they have used.",
           "good": "Solar panel, wind, falling water.",
           "next": "Ask which one works best where you live."
         },
@@ -923,7 +923,7 @@
           "why": "Your child hears how an Indian physicist worked out how hot a star is without going there.",
           "steps": [
             "Tell the story: Meghnad Saha grew up in a poor family in a village near Dhaka and became a physicist in Kolkata. In 1920 he worked out an equation that links the light of a star to its temperature.",
-            "Astronomers could then read a star's temperature and what it is made of from dark lines in its light. It confirmed that the Sun's glowing surface is about 5,500 °C.",
+            "Astronomers could then read a star's temperature and what it is made of from dark lines in its light. Using such methods, astronomers found that the Sun's glowing surface is about 5,500 °C.",
             "Ask: \"What else can we learn about something far away just by looking carefully at the light or sound it sends us?\""
           ]
         },

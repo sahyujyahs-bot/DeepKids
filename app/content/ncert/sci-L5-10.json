@@ -389,7 +389,7 @@
           "tag": "deep",
           "q": "\"Chillies came to India about 400 to 500 years ago and now we cannot imagine our food without them. What else seems 'always Indian' but came from somewhere else?\"",
           "why": "Your child learns that food and culture have always been mixed, and that things we call our own may have come from far away.",
-          "good": "Potato, tomato, cashew, peanut, tea.",
+          "good": "Potato, tomato, cashew, peanut.",
           "next": "Ask them to find one more at home."
         }
       ]
@@ -478,7 +478,7 @@
           "why": "Your child learns that people still debate which written zero is the oldest, and why it is wise to wait before calling something the oldest.",
           "steps": [
             "Read the fun fact on page 165: zero was first written down in India.",
-            "Tell the story: the Bakhshali manuscript is an old Indian mathematics text on birch bark, dug up in 1881 in a field at Bakhshali, near Peshawar in today's Pakistan, and now kept at the Bodleian Library in Oxford. It uses a dot as a placeholder zero, as in 101.",
+            "Tell the story: the Bakhshali manuscript is an old Indian mathematics text on birch bark, dug up in 1881 in a field at Bakhshali, in a village near Mardan in today's Pakistan, and now kept at the Bodleian Library in Oxford. It uses a dot as a placeholder zero, as in 101.",
             "In 2017 the library announced that radiocarbon dating showed some leaves came from the 3rd or 4th century CE, and said this made it the oldest known written zero. Others disagree.",
             "Ask: \"The bark may be very old but the writing might be younger. What else could tell you when something was written?\""
           ]
@@ -570,15 +570,15 @@
           "mins": 9,
           "why": "Your child sees how many things in a kitchen began outside India.",
           "steps": [
-            "Stand in the kitchen and name as many things as you can whose origin is outside India: tomato, potato, chilli, cashew (the Americas), tea (China), coffee (Ethiopia).",
+            "Stand in the kitchen and name as many things as you can whose origin is outside India: tomato, potato, chilli, cashew (the Americas), coffee (Ethiopia).",
             "Find the place on the globe and put a sticker on it.",
-            "Ask which things began in India: rice, mango, banana, pepper, sugarcane."
+            "Ask which things began in India: mango, black pepper, turmeric, cardamom, brinjal."
           ]
         },
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Portuguese traders took Indian cows to Brazil, where three breeds, Gir, Kankrej and Ongole, are now very important. Why do you think those cows did well there?\"",
+          "q": "\"Indian cows were shipped to Brazil, mostly in the last 150 years, and three breeds, Gir, Kankrej and Ongole, are now very important. Why do you think those cows did well there?\"",
           "why": "Your child learns that the cows were strong, gave good milk and handled the heat, and that Brazilian farmers crossed Gir cows with Holstein cows to make a breed called Girolando.",
           "good": "\"They were suited to hot weather.\"",
           "next": "Find Gujarat, Andhra Pradesh and Brazil on the globe."
@@ -662,7 +662,7 @@
           "k": "do",
           "tag": "stick",
           "ref": "e1",
-          "why": "Your child sees that the air under a glass jar traps heat, as the Earth's air does."
+          "why": "Your child sees that the air under a glass jar traps heat, which is a small model of how the Earth's air keeps heat in."
         },
         {
           "k": "ask",
@@ -670,7 +670,7 @@
           "q": "\"In the jar test, which bowl's ice melted first? Why?\"",
           "why": "Your child links the result to heat being trapped, which is the idea behind a greenhouse.",
           "good": "\"The one under the jar, because the heat could not leave.\"",
-          "next": "Say that carbon dioxide in the air traps heat in a similar way."
+          "next": "Say that carbon dioxide in the air also traps heat, though in a different way from the glass jar."
         },
         {
           "k": "do",

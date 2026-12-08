@@ -256,7 +256,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Brahmagupta, a mathematician in India, wrote in 628 about numbers for debts, calling them negative, and numbers for fortunes. He wrote that a debt taken from zero is a fortune. If you owe someone money, is it still a number? What would you want from a number to make it useful?\"",
+          "q": "\"Brahmagupta, a mathematician in India, wrote in 628 about numbers for debts and numbers for fortunes. He wrote that a debt taken from zero is a fortune. If you owe someone money, is it still a number? What would you want from a number to make it useful?\"",
           "why": "Your child meets a mathematician from India who gave rules for negative numbers and zero, and sees that numbers can be made to fit real life.",
           "open": true,
           "next": "Tell it in your own words. Do not give an answer."

@@ -761,7 +761,7 @@
           "tag": "stick",
           "q": "\"Which part do we eat in a potato, a carrot, spinach, cauliflower and an onion?\"",
           "why": "Your child learns that we eat different parts of plants: potato is a stem, carrot a root, spinach a leaf.",
-          "next": "Show a potato's eyes: they are buds, and buds grow only on stems, so a potato is a stem."
+          "next": "Show a potato's eyes: they are buds, and buds are found on stems, so a potato is a stem."
         },
         {
           "k": "ask",
