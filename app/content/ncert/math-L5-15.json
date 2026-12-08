@@ -6,7 +6,7 @@
   "n": 15,
   "title": "Data Through Pictures",
   "source": "NCERT Maths Mela, Class 5, Chapter 15 (pages 179–187)",
-  "summary": "Your child collects data, tallies it and records it in a table, and reads pictographs where one icon stands for 3, 5 or more items. They choose a scale of their own, read bar graphs, compare Raman's and Sheela's daily routines, make a bar graph of their own day, and judge true or false statements from a picture by counting. The big ideas: a scale is a choice, a good graph tells a fair story, and we should ask who was counted and who was not.",
+  "summary": "The book shows how to collect data with tally marks, put it in a table, and draw it as a pictograph where one icon stands for 3, 5 or more things. It then moves to bar graphs, compares two children's days, and ends with true-or-false statements checked by counting a picture. Children collect their own data, choose a scale, graph their own day and read a food-wastage graph.",
   "goals": [
     "By the end your child can collect data with tally marks and record it in a table.",
     "By the end your child can read a pictograph with a scale and find totals and differences.",
@@ -85,6 +85,67 @@
         "Textbook pages 179–180",
         "paper and pencil",
         "coloured pencils"
+      ],
+      "pages": "Pages 179–180",
+      "book": "Two child reporters survey 35 friends about TV hours and record the answers in a table.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count and tally",
+          "mins": 8,
+          "need": "Notebook and pencil",
+          "why": "Your child learns that tally marks, with every fifth line drawn across four, make counting quick and accurate.",
+          "steps": [
+            "Ask your child to ask four people at home: \"What is your favourite fruit?\"",
+            "Make one mark for each answer. Draw the fifth mark across the first four.",
+            "Ask: \"Which fruit won? How many more than the next one?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a reporter put the answers in a table?\"",
+          "why": "Your child sees that a table makes answers easy to find and count.",
+          "good": "\"It is easy to read\" or \"easy to count\"."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if the reporters asked only 5 friends?\"",
+          "why": "Your child begins to understand that a small group may not show what most people think.",
+          "good": "\"We might get the wrong idea\" or \"we would need more friends\"."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which rows did you add?",
+          "mins": 10,
+          "why": "Your child practises choosing the right rows of a table to answer a question, such as how many watch more than half an hour.",
+          "steps": [
+            "Use the table of TV hours in the book. Ask the questions: how many children watch more than half an hour, less than two hours, more than two hours.",
+            "Ask: \"Which rows did you add? Why those?\"",
+            "If your child is stuck, shade the rows they need in colour first.",
+            "Ask: is it true that more children watch for two hours than for half an hour?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can watching TV for a long time harm the eyes? How could we find out?\"",
+          "why": "Your child learns that data from many children helps answer health questions, but one small survey cannot settle it. Doctors suggest breaks and looking at far things.",
+          "good": "They suggest asking many children, or asking a doctor.",
+          "next": "Do not give a final answer. Say a small survey can only be a start.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many hours of screen are good for you? Who decides?\"",
+          "why": "Your child thinks about who sets rules for screen time and what reasons they use, and that their own view counts too.",
+          "next": "Let them give reasons. There is no single right number.",
+          "open": true
+        }
       ]
     },
     {
@@ -121,6 +182,52 @@
         "Textbook pages 180–181",
         "paper and pencil",
         "coloured pencils"
+      ],
+      "pages": "Pages 180–181",
+      "book": "Joseph Uncle shows his shop's stock in a pictograph where one icon stands for 5 items.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"There are too many toys to draw one picture for each. What can Joseph Uncle do?\"",
+          "why": "Your child discovers for themselves that one icon can stand for many things.",
+          "next": "Let them suggest ideas first. The book's idea is one icon for every 5 items."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the shop pictograph",
+          "mins": 15,
+          "why": "Your child practises reading a key, counting icons and skip counting by 5.",
+          "steps": [
+            "Read the key first: one icon is 5 items.",
+            "Count the icons in each row and multiply by 5. Skip count along the icons: 5, 10, 15.",
+            "Find how many toys, board games and sports items there are, and the total.",
+            "Ask: \"What if there is half an icon?\" Half would mean 2 and a half, which is awkward for things we count one by one, so we choose a scale that fits."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Choose your own scale",
+          "mins": 12,
+          "need": "Notebook",
+          "why": "Your child learns that the scale is their own choice, and sees which scale makes the picture easier to read.",
+          "steps": [
+            "Pick another scale, such as 1 icon = 10 or 1 icon = 2.",
+            "Redraw the same shop data in the notebook.",
+            "Ask: \"How many icons now? Which one is easier to read, and why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If there were 1000 toys, what scale would you choose? What if the scale were too big?\"",
+          "why": "Your child learns that a scale that is too big makes small numbers vanish, so every scale has a cost.",
+          "good": "A scale such as 100 or 50, and \"small numbers would disappear\".",
+          "next": "Say: \"A scale is a choice. No scale is the only right one, but some are easier to read.\"",
+          "open": true
+        }
       ]
     },
     {
@@ -160,6 +267,54 @@
         "a watch or phone timer",
         "paper and pencil",
         "Worksheet 1"
+      ],
+      "pages": "Pages 181–182",
+      "book": "Deepti counts two-wheelers on three days and draws a pictograph where one icon is 3.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read Deepti's pictograph",
+          "mins": 12,
+          "why": "Your child practises reading a pictograph with a scale of 3 and finding totals and differences.",
+          "steps": [
+            "Read the key. Skip count by 3 along each row.",
+            "Find the day with most two-wheelers, the total over three days, how many fewer on Wednesday than Monday, and how many more on Friday than Wednesday.",
+            "Ask: \"Why did she choose 3?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child collects real data from their own lane and turns it into a pictograph."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw it with another scale",
+          "mins": 5,
+          "why": "Your child sees why a scale that divides the counts evenly is a good choice.",
+          "steps": [
+            "Redraw Deepti's data with a different scale.",
+            "Ask: \"With 1 icon = 6, how many icons for 18? For 15?\" The answers are 3, and 2 and a half.",
+            "Ask: \"Why was 3 a good choice for Deepti?\" Because it gives whole icons."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who is not counted when we count only two-wheelers going past our house?\"",
+          "why": "Your child learns that every count leaves some people out, such as walkers, cyclists and bus riders, and that what we choose to count shapes the story.",
+          "good": "They name people or vehicles that were left out.",
+          "next": "Do not correct. Ask: \"Would the picture change if we counted them?\"",
+          "open": true
+        }
       ]
     },
     {
@@ -198,6 +353,49 @@
         "paper and pencil",
         "coloured pencils",
         "Worksheet 1"
+      ],
+      "pages": "Pages 182–183",
+      "book": "Raman's day is shown in a table and Sheela's in a bar graph, and the book asks the child to compare them.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add up Raman's day",
+          "mins": 10,
+          "why": "Your child practises adding a row of icons and checking the total against what they know, that a day has 24 hours.",
+          "steps": [
+            "Count the icons in each row of Raman's table. One icon is 1 hour.",
+            "Add all the rows.",
+            "Ask: \"Do they add up to 24 hours?\" If not, ask what went wrong."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Sheela's graph shows the same kind of data with bars. How is it different from Raman's?\"",
+          "why": "Your child understands that a bar graph shows the same data without drawing icons, and is easier for bigger numbers.",
+          "good": "\"It uses bars\" or \"it is easier to compare\".",
+          "next": "Say: \"This is a bar graph.\" Show how to read the height of each bar at the top."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compare their days",
+          "mins": 15,
+          "why": "Your child practises reading two graphs and finding differences.",
+          "steps": [
+            "Answer the book's questions: who sleeps more, who spends more hours in school, how many more hours Sheela studies, whether they spend the same time on any activity.",
+            "Ask your child to show how they found each answer on the graph."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whose routine looks more balanced? Is a day with more play and less study better?\"",
+          "why": "Your child learns that deciding what is a good day depends on what we value, and that data cannot decide this for us.",
+          "next": "Ask for reasons. Do not give your own answer first. Add: \"Better for whom?\"",
+          "open": true
+        }
       ]
     },
     {
@@ -236,6 +434,66 @@
         "ruler",
         "glue",
         "coloured pencils"
+      ],
+      "pages": "Pages 184–185",
+      "book": "The child records their own day in a table and bar graph, and measures index fingers with paper strips.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My day in hours",
+          "mins": 15,
+          "need": "The book's table, pencil",
+          "why": "Your child collects data about their own life and checks it adds up.",
+          "steps": [
+            "Ask your child to recall yesterday: sleeping, school or lessons, studying, eating, play.",
+            "Write the hours in the table. Round to the nearest half hour if needed.",
+            "Check that all hours add up to 24. If not, find which activity was forgotten."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the bar graph of my day",
+          "mins": 12,
+          "need": "Grid in the book, pencil",
+          "why": "Your child practises drawing a bar graph and labelling both lines.",
+          "steps": [
+            "Draw a bar for each activity.",
+            "Label the vertical line \"number of hours\" and the horizontal line \"activities\".",
+            "Ask: \"Which bar is the tallest? The shortest?\"",
+            "Ask: \"If we did this on a holiday, how would the graph change?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Whose index finger is longest?",
+          "mins": 13,
+          "need": "Paper strips of the same width, scissors, glue, ruler",
+          "why": "Your child makes a bar graph from real measurements and reads the longest and shortest.",
+          "steps": [
+            "Each person lays a strip along their index finger and tears off the extra.",
+            "Paste the strips as bars along the base line on the page.",
+            "Measure each strip with a ruler. Find whose finger is longest, and how many cm, and whose is shortest."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a longer finger a better finger?\"",
+          "why": "Your child learns that a difference in numbers is not a difference in worth. People are different, not better or worse.",
+          "good": "\"No, just different.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a stranger saw your bar graph, what would they learn about you? What would they not know?\"",
+          "why": "Your child learns that a graph shows some things and hides others, such as who you played with or how you felt.",
+          "next": "Let them name things the graph hides.",
+          "open": true
+        }
       ]
     },
     {
@@ -274,6 +532,60 @@
         "Textbook pages 185–186",
         "a ruler",
         "paper and pencil"
+      ],
+      "pages": "Pages 185–186",
+      "book": "A school dining hall graph shows food wasted each day, with questions on totals, comparing days and predicting.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the food-wastage graph",
+          "mins": 15,
+          "why": "Your child practises reading a bar graph with totals, comparisons and predictions.",
+          "steps": [
+            "Look at the bar graph of food wasted: sandwich, paratha, khichdi, puri-sabzi, idli-sambar, Monday to Friday.",
+            "Find the highest and least wastage, and the total.",
+            "If 1 kg feeds 3 children, work out how many children the wasted food could feed.",
+            "Compare two days, then guess what next week might look like."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can we do with leftover food? How could the school waste less?\"",
+          "why": "Your child uses what the graph shows to think of real ways to waste less food at home and at school.",
+          "good": "Ideas such as serving smaller portions, sharing leftovers, or composting."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v1",
+          "q": "\"Florence Nightingale used pictures to show that far more soldiers died of disease than of wounds. Why might a picture persuade a busy official better than a long table? What numbers do you think were never counted?\"",
+          "why": "Your child learns that the way data is drawn can change minds, and that one woman used it to save lives. She also wrote about health and sanitation in India.",
+          "next": "Tell them she was the first woman elected to the Royal Statistical Society, in 1858.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child learns that ants count their steps, and that counting is part of life far beyond people."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which children's food is in the graph? Whose food is not?\"",
+          "why": "Your child learns to ask who or what is missing from data.",
+          "good": "They name children who eat at home or other schools.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The graph says how much food was wasted. Does it say why?\"",
+          "why": "Your child learns that data tells us what happened, not always why, and that a good reporter asks both questions.",
+          "next": "Ask how we could find out why, such as asking the children."
+        }
       ]
     },
     {
@@ -312,6 +624,48 @@
         "Textbook page 187",
         "Worksheets 2 and 3",
         "paper and pencil"
+      ],
+      "pages": "Page 187 and whole chapter",
+      "book": "Children decide true or false by counting in a picture, then do the review questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "True or false from a picture",
+          "mins": 12,
+          "why": "Your child learns to prove a statement by counting, not guessing.",
+          "steps": [
+            "Look at the picture of the children on page 187. For each statement, decide true or false by counting: all girls wear glasses; 10 children wear caps; more boys hold books than girls; more than half wear glasses.",
+            "Then check: books are more than caps; boys with glasses are more than girls with glasses; some children wear glasses and caps; no child has a cap, a book and a backpack.",
+            "Ask: \"How can you be sure? What can we count to check?\" Make a small tally for each."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to make a pictograph from a table of counts.\"",
+          "why": "Teaching it back shows your child can choose a scale, divide each count by it, draw the icons and write the key.",
+          "good": "They say \"choose a scale\" and \"divide\".",
+          "next": "If a step is missing, ask: \"What do I do with the count of 15 if one icon is 5?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can a graph tell a story that is not fair? How?\"",
+          "why": "Your child learns that a graph can mislead, for example with a scale that hides small numbers or by leaving some people out.",
+          "next": "Ask them to find an example in a newspaper or an advertisement.",
+          "open": true
+        }
       ]
     }
   ],

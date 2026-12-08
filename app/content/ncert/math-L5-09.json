@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Coconut Farm",
   "source": "NCERT Maths Mela, Class 5, Chapter 9 (pages 119–135)",
-  "summary": "Your child sees division as the reverse of multiplication, with the words dividend, divisor and quotient. They divide with patterns of tens and hundreds, with mental tricks, with chunks (partial quotients) and with place value, and meet the remainder and N = D × Q + R. All of it happens on a Kerala coconut farm with oil, husk, tender coconuts and shop bills. The big ideas: division is sharing and grouping; the same sum can be done in many ways; and the story decides what to do with the leftover.",
+  "summary": "The book teaches division as the reverse of multiplication, with the words dividend, divisor and quotient. It divides using patterns of tens and hundreds, mental tricks, chunks (partial quotients) and place value, and shows the remainder and N = D × Q + R. Everything happens on a Kerala coconut farm, with oil, husk, tender coconuts and shop bills.",
   "goals": [
     "By the end your child can write two division facts from one multiplication fact and name the dividend, divisor and quotient.",
     "By the end your child can divide numbers like 1500 and 4000 by 3, 10, 100 and 20 by seeing the pattern.",
@@ -85,6 +85,70 @@
         "Textbook pages 119–120",
         "24 pebbles or beans",
         "paper and pencil"
+      ],
+      "pages": "Pages 119–120",
+      "book": "The book shows an array of coconuts and how one multiplication fact gives two division facts, with a puzzle of circles and squares.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Share 24 things",
+          "mins": 8,
+          "need": "24 pebbles, beans or seeds",
+          "why": "Your child sees that sharing equally and making equal groups are both division.",
+          "steps": [
+            "Say: \"Share these equally among 4 friends.\" Let your child deal them out one by one. Ask: \"How many does each friend get?\" (6.)",
+            "Ask: \"Now put them in groups of 4. How many groups?\" (6 again.)",
+            "Do it once more with 20 things and 5 friends."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The array of coconuts",
+          "mins": 15,
+          "why": "Your child sees both division facts in one picture and learns the words dividend, divisor and quotient.",
+          "steps": [
+            "Look at the array on page 119: 5 rows of 7 coconuts. Ask: \"How many in all?\" (35, from 5 × 7.)",
+            "35 ÷ 7 = 5 means 35 split into 7 groups, 5 in each. 35 ÷ 5 = 7 means 35 split into 5 groups, 7 in each. Point at the rows, then the columns.",
+            "The dividend is the number being split (35), the divisor is the number we divide by, and the quotient is the answer.",
+            "Do 35 ÷ 1 (35: one group holds everything), then the empty array and the three blanks at the bottom of the page."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Circles and squares puzzle",
+          "mins": 15,
+          "why": "Your child uses a multiplication fact to get two division facts.",
+          "steps": [
+            "Do Let Us Play on page 120. Start from a fact you know: 6 × 9 = 54, so 54 ÷ 9 = 6.",
+            "Do Let Us Do 1: 30 × 30, 15 × 60, 400 × 8 and 200 × 16, and write two division statements for each.",
+            "If stuck on 200 × 16, ask: \"What is 2 × 16?\" (32.) \"How many zeros after it?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When did we share something equally? Chapatis, laddoos, a pack of biscuits?\"",
+          "why": "Your child finds division in everyday life.",
+          "next": "Ask: \"If the whole is 12 and we make groups of 3, which fact do we use?\" (12 ÷ 3 = 4 and 3 × 4 = 12.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can division go the other way, a smaller number split into a bigger group? Try 3 ÷ 6.\"",
+          "why": "In whole numbers we cannot, and your child will meet fractions later. Your child sees that a rule in maths can stop working at the edge of the numbers we have.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If people had eight fingers, how would they write the number of grains in a coconut farm's basket?\"",
+          "why": "The base, the digits and the names for numbers were all chosen by people. Japan groups by ten-thousands and India by lakhs. Your child sees that numbers are the same everywhere but the names and groupings are chosen.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -122,6 +186,56 @@
         "Textbook page 121",
         "paper and pencil",
         "Worksheet 1"
+      ],
+      "pages": "Page 121",
+      "book": "The book shows the patterns when we divide tens and hundreds, with a place value chart.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many 10s in 100? In 200? How many 100s in 1,000?\"",
+          "why": "Your child warms up counting in tens, which the patterns on page 121 depend on.",
+          "good": "\"10, 20, 10.\"",
+          "next": "Count in tens from 0 to 200 and back."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Division patterns",
+          "mins": 18,
+          "why": "Your child sees that the same digits give the same quotient with a different number of zeros.",
+          "steps": [
+            "Ask: \"How many 3s in 15?\" (5.) \"How many 3s in 150?\" (50, because 150 is 15 tens.)",
+            "Do the page: 80 ÷ 4, 500 ÷ 5, 100 ÷ 10, 300 ÷ 100, 500 ÷ 50, 200 ÷ 20, 440 ÷ 44, 630 ÷ 63. After each row ask: \"What did you notice?\"",
+            "Say: \"If both numbers have a zero, take away the zero from both: 200 ÷ 20 is 20 ÷ 2.\" Check with 2,000 ÷ 20 = 100."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The place value chart",
+          "mins": 11,
+          "need": "Paper",
+          "why": "Your child sees the quotient get ten times bigger each time the dividend does.",
+          "steps": [
+            "Draw an H T O chart. Fill 40 ÷ 10 = 4, 400 ÷ 10 = 40, 4,000 ÷ 10 = 400 and watch the 4 slide one place.",
+            "Ask: \"What is happening to the quotients?\"",
+            "Do two or three from the second chart: 110 ÷ 11 = 10, 860 ÷ 86 = 10, 2,400 ÷ 24 = 100."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many of us learnt: to multiply by ten, just add a zero. Does it always work, and what really happens?\"",
+          "why": "Adding a zero gives the right answer for whole numbers. But for 2.5 it gives a wrong answer, because 2.50 is the same as 2.5. What really happens is that every digit moves one place, so 2.5 × 10 = 25. The same idea shows in dividing by 10.",
+          "next": "Do not give an answer. Let your child test it.",
+          "open": true
+        }
       ]
     },
     {
@@ -158,6 +272,61 @@
         "Textbook pages 122–123",
         "number cards 1 to 8 (paper squares)",
         "paper and pencil"
+      ],
+      "pages": "Pages 122–123",
+      "book": "The book gives word problems and mental tricks: split into easy parts and halve twice.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Word problems",
+          "mins": 14,
+          "why": "Your child decides which number is being shared and which tells how many groups.",
+          "steps": [
+            "Read problems 1 to 3 on page 122: Sabina cycling 160 km in 20 days, ₹4,200 paid in ₹100 notes, and a ₹5,500 gift shared among 5.",
+            "Ask: \"Which number is being shared? Which tells how many groups?\" (160 ÷ 20 = 8 km; 4,200 ÷ 100 = 42; 5,500 ÷ 5 = 1,100.)",
+            "The what-if: with 10 employees each gets ₹550. Ask: \"What if each should still get ₹1,100?\" (₹11,000.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Place 1 to 8 in the boxes",
+          "mins": 8,
+          "need": "Counters or number cards",
+          "why": "Your child finds numbers that make a division, a multiplication, an addition and a subtraction all true. There is more than one answer.",
+          "steps": [
+            "Use the numbers 1 to 8 once each in problem 4 on page 122.",
+            "Start with the division, since few division facts use only 1 to 8 (for example 8 ÷ 4 = 2 or 6 ÷ 3 = 2).",
+            "Ask: \"How did you think about it?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mental strategies",
+          "mins": 14,
+          "why": "Your child learns to split a number into easy parts or halve twice, and says each way in their own words.",
+          "steps": [
+            "Read the tricks on page 123: split 1,248 into 1,200 + 48; 1,992 as 2,000 − 8; halve twice for 128 ÷ 4.",
+            "Ask: \"Why does halving twice divide by 4?\" (Half of half is a quarter.)",
+            "Do the Try It items. Ask: \"Can you split 2,040 ÷ 6 into easy parts?\" (1,800 ÷ 6 = 300, 240 ÷ 6 = 40, so 340.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which trick would you use for 168 ÷ 8, 3,003 ÷ 3, 396 ÷ 4 and 2,400 ÷ 8, and why?\"",
+          "why": "Your child chooses a way for each sum and gives a reason. There is no one right trick.",
+          "next": "Say: \"Good mathematicians keep several ways in their pocket.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"There is no single right way to divide. Can you invent your own way?\"",
+          "why": "Your child sees that these tricks were found by people who looked for easier ways, and that they can find their own.",
+          "open": true
+        }
       ]
     },
     {
@@ -195,6 +364,58 @@
         "Textbook pages 124–125",
         "paper and pencil",
         "25 pebbles and a small bowl as a 'bag'"
+      ],
+      "pages": "Pages 124–125",
+      "book": "The book divides big numbers on Susie's farm by taking away chunks and shows the remainder and N = D × Q + R.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Susie's farm in Kerala",
+          "mins": 15,
+          "why": "Your child estimates first and sees that bigger chunks mean fewer steps.",
+          "steps": [
+            "Susie and Sunitha sold 582 coconuts equally to 6 customers. Ask first: \"Will each get more or less than 100?\" (Less, since 6 × 100 = 600.)",
+            "Susie's way: take away 120 (20 for each of 6) again and again until none is left. Sunitha's way: take away 540 (6 × 90), then 42 (6 × 7). The answer is 97.",
+            "Ask: \"Why did Sunitha need fewer steps?\" (She chose bigger chunks.) Ask which way your child prefers and why."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Bags of 25 and the remainder",
+          "mins": 14,
+          "why": "Your child finds the remainder and sees that the story decides what to do with it.",
+          "steps": [
+            "535 coconuts packed 25 to a bag. Guess first. 25 × 20 = 500 leaves 35, then one more 25, leaving 10.",
+            "We can fill 21 bags and 10 are left over. That 10 is the remainder.",
+            "Ask: \"How many bags do we need in all?\" (22, because the leftover 10 still need a bag.)",
+            "Do 726 ÷ 4 and 902 ÷ 16 and check with N = D × Q + R."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"726 = 4 × 181 + 2 and 902 = 16 × 56 + 6. What do these show? Can the remainder be as big as the divisor?\"",
+          "why": "Your child learns that the whole is the groups plus what is left, and that the remainder must be smaller than the divisor.",
+          "good": "\"No, then we could make one more group.\"",
+          "next": "Test with 17 ÷ 5: remainder 2, never 5."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might a maths teacher put a problem into a rhyme or story? Make up one division problem about coconuts in two lines and ask someone to solve it.\"",
+          "why": "Bhaskaracharya (Bhaskara II, born 1114 CE) wrote the Lilavati in Sanskrit verse in about 1150 CE, a book of arithmetic questions about shares, fractions, mixtures and prices, many in a friendly voice to a student. A tradition says the book is named for his daughter, but we cannot be sure of that story.",
+          "next": "Write down your child's rhyme or sentence.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whose maths is a remainder? Who decides what to do with it?\"",
+          "why": "Your child sees that maths gives us the remainder, and the story decides: more bags, a fraction, or a gift.",
+          "open": true
+        }
       ]
     },
     {
@@ -232,6 +453,54 @@
         "Textbook pages 126–127",
         "paper and pencil",
         "Worksheet 2"
+      ],
+      "pages": "Pages 126–127",
+      "book": "The book uses division on coconut oil, coir husk and tender coconuts, with money.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kalpavruksha coconut oil",
+          "mins": 15,
+          "why": "Your child estimates, divides by chunks, and uses the answer in a money problem.",
+          "steps": [
+            "4,376 coconuts give oil at 8 coconuts for 1 litre. Ask: \"About how many litres?\" (A bit over 500.)",
+            "Take away 4,000 (500 litres' worth), then 320, then 56: 500 + 40 + 7 = 547 litres.",
+            "The earning: 547 × 175 rupees, on paper (95,725).",
+            "Husk: ₹9,913 at ₹23 per kg; 9,913 ÷ 23 = 431. Ask: \"How can 23 × 400 help?\" (9,200 comes first.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tender coconuts at ₹35",
+          "mins": 12,
+          "why": "Your child divides in chunks and works out a cost and an extra amount.",
+          "steps": [
+            "Ibrahim's problem: ₹8,890 at ₹35 each. 35 × 200 = 7,000, 35 × 50 = 1,750 (leaves 140), 35 × 4 = 140. So 254 coconuts.",
+            "He bought each for ₹20. Ask: \"What did they cost?\" (254 × 20 = ₹5,080.) \"How much extra did he earn?\" (₹3,810.)",
+            "Ask: \"Is the extra money all profit?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you share 10 laddoos among 3 friends, what do you do with the extra one?\"",
+          "why": "Your child sees that maths gives the remainder, and people decide what to do with it.",
+          "good": "\"Cut it in 3, give it to someone else, or eat it later.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the extra money all profit? Who is paid for the carrying, the cutting and the standing in the sun?\"",
+          "why": "Your child sees that the money from a farm or a stall pays for work done by many people, and asks whose work gets counted.",
+          "open": true
+        }
       ]
     },
     {
@@ -269,6 +538,57 @@
         "Textbook pages 128–131",
         "bundles of 10 ice-cream sticks or pencils with rubber bands (6 bundles) and 2 loose",
         "pineapple or picture of a honeycomb or sunflower"
+      ],
+      "pages": "Pages 128–131",
+      "book": "The book divides with place value, using candies and bundles of sticks, and long division with a thousands place.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Candies and place value",
+          "mins": 16,
+          "need": "6 bundles of ten sticks and 2 loose sticks",
+          "why": "Your child sees why long division works, by sharing tens first and then ones.",
+          "steps": [
+            "62 candies are shared by 5 children. Share the tens: each gets 1 ten, 1 ten is left. Break it into 10 ones, now 12 ones: each gets 2, 2 left. So 62 ÷ 5 = 12 remainder 2.",
+            "Do 75 ÷ 8 (9, remainder 3), 324 ÷ 3 = 108 and 136 ÷ 6 = 22 remainder 4.",
+            "Ask: \"Why is there a zero in 108?\" (2 tens cannot be shared among 3, so each gets 0 tens.)",
+            "If long division feels hard, use Susie's chunk way instead."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let Us Divide and fill the gaps",
+          "mins": 12,
+          "why": "Your child understands why a zero is written in a long division and checks an answer both ways.",
+          "steps": [
+            "Do the long division on page 130 and discuss: \"Why write 0 here?\"",
+            "On page 131 do the missing-number questions and the riddle: a 3-digit number that gives 42 when divided by 5 and 420 when multiplied by 2. (210.)",
+            "Ask your child to check it both ways."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts rows and columns in a pineapple, a sunflower or a honeycomb and writes two division facts."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In an ant colony, who shares the food?\"",
+          "why": "Ants pass food mouth to mouth with their nestmates, called trophallaxis, and scientists study how the sharing works. The ants are not doing division on paper, but the sharing has a pattern that we describe with division.",
+          "next": "Do not say ants \"do maths\". Ask your child what they think.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the pineapple has rows and columns, who made the pattern, the pineapple or us?\"",
+          "why": "Your child thinks about whether patterns are found in living things or made by people, and sees that both can be true.",
+          "open": true
+        }
       ]
     },
     {
@@ -308,6 +628,50 @@
         "a real shop bill",
         "paper and pencil",
         "Worksheet 3"
+      ],
+      "pages": "Pages 132–134",
+      "book": "The book uses division in word problems and shop bills, and gives twelve divisions to try.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Word problems",
+          "mins": 14,
+          "why": "Your child says the question in plain words before doing any sum.",
+          "steps": [
+            "Do problems 1 to 3 on page 132: 475 theatre seats in shows of 45 (10 remainder 25, so 11 shows); ice cream for 23 friends (5,000 g − 400 g = 4,600 g; ÷ 23 = 200 g each); ragi biscuits (15 × 8 = 120; ÷ 6 = 20 each; ÷ 4 = 5 a day).",
+            "Ask for the question in plain words before any sum."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child uses a real bill to find a price per kilo or piece and work out how many."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let Us Solve: twelve divisions",
+          "mins": 8,
+          "why": "Your child estimates first, divides, and checks with N = D × Q + R.",
+          "steps": [
+            "Pick 4 of the 12 divisions on page 134, such as 506 ÷ 5, 918 ÷ 8, 934 ÷ 12 and 705 ÷ 18.",
+            "Estimate, divide, then check. Answers: 101 R1, 114 R6, 77 R10, 39 R3."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who makes the bill, and who checks that it is fair? What if the shop makes a mistake in its own favour?\"",
+          "why": "Your child sees that division and multiplication on a bill touch real money, and why checking matters.",
+          "open": true
+        }
       ]
     },
     {
@@ -343,6 +707,50 @@
       "need": [
         "Textbook page 135",
         "paper and pencil"
+      ],
+      "pages": "Page 135 and whole chapter",
+      "book": "The book gives true or false statements and an always, sometimes or never chart.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mathematical statements",
+          "mins": 14,
+          "why": "Your child decides whether statements are true or false, and gives an example each time.",
+          "steps": [
+            "Do statements 1 and 2 on page 135: 8 × 9 = 70 + 2 is true; 20 − 6 = 7 × 3 is false since 14 is not 21; 48 ÷ 3 = 4 × 4 is true.",
+            "Then do problem 3 and the Always, Sometimes, Never chart in 4. Ask for an example each time: \"sum of two odds is even: 3 + 5 = 8\"; \"halving gives odd sometimes: half of 6 is 3\".",
+            "One example can show \"sometimes\" or \"not always\", but a hundred examples do not prove \"always\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to divide 582 by 6 and how I can check it.\"",
+          "why": "Your child teaches the chunk way and checks by multiplying back.",
+          "good": "\"Split into chunks, take away, add the chunk numbers, multiply back to check.\"",
+          "next": "Praise the thinking, not the label."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did a wrong answer teach you? How did N = D × Q + R help to find it?\"",
+          "why": "Your child learns that a wrong answer is a clue, and uses the rule to fix it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does one example prove 'sometimes' but a hundred examples do not prove 'always'?\"",
+          "why": "Your child learns what a proof needs. A single example that breaks a rule is enough to show it is not always true, but many examples that agree cannot cover every case.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many ancient Indian books on arithmetic show several ways to divide and multiply. Why not give just one?\"",
+          "why": "Your child sees that people over time found many ways, and that the way we use today is one of many.",
+          "open": true
+        }
       ]
     }
   ],

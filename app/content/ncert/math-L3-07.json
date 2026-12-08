@@ -1,951 +1,1458 @@
 {
- "key": "ncert|math|3|7",
- "board": "ncert",
- "subj": "math",
- "level": 3,
- "n": 7,
- "title": "Raksha Bandhan",
- "source": "NCERT Maths Mela, Class 3, Chapter 7 (pages 82-106)",
- "summary": "Your child counts things for a festival in equal groups, writes repeated addition as multiplication (5 times 4), and shares things equally as division (18 ÷ 9). They skip jump on a number track to build tables, draw tables with sticks, find patterns in the tables, and solve story problems with rakhis, laddoos, wheels, shells and money. The big ideas: multiplication is equal groups put together, division undoes it, and 6 groups of 4 is the same as 4 groups of 6.",
- "goals": [
-  "By the end your child can write repeated addition as a multiplication, such as 5 × 4.",
-  "By the end your child can count equal groups to find a total.",
-  "By the end your child can share a number equally and write it as a division, such as 18 ÷ 9 = 2.",
-  "By the end your child can skip jump to build a times table and find the jump from two numbers.",
-  "By the end your child can say that 8 × 6 and 6 × 8 are the same.",
-  "By the end your child can solve story problems with equal groups or equal sharing."
- ],
- "words": [
-  [
-   "times (×)",
-   "how many equal groups, as in 5 times 4 means 5 groups of 4"
+  "key": "ncert|math|3|7",
+  "board": "ncert",
+  "subj": "math",
+  "level": 3,
+  "n": 7,
+  "title": "Raksha Bandhan",
+  "source": "NCERT Maths Mela, Class 3, Chapter 7 (pages 82-106)",
+  "summary": "The book counts the things needed for a festival in equal groups and writes repeated addition as multiplication (5 x 4) and equal sharing as division (18 ÷ 9). Children skip jump on a number track to build tables, draw tables with sticks, find patterns in tables, and solve story problems with rakhis, laddoos, wheels, shells and money.",
+  "goals": [
+    "By the end your child can write repeated addition as a multiplication, such as 5 × 4.",
+    "By the end your child can count equal groups to find a total.",
+    "By the end your child can share a number equally and write it as a division, such as 18 ÷ 9 = 2.",
+    "By the end your child can skip jump to build a times table and find the jump from two numbers.",
+    "By the end your child can say that 8 × 6 and 6 × 8 are the same.",
+    "By the end your child can solve story problems with equal groups or equal sharing."
   ],
-  [
-   "repeated addition",
-   "adding the same number again and again"
-  ],
-  [
-   "equal groups",
-   "groups that all have the same number"
-  ],
-  [
-   "divide (÷)",
-   "share equally or find how many equal groups"
-  ],
-  [
-   "share equally",
-   "give each person the same number"
-  ],
-  [
-   "skip jumping",
-   "jumping along the number line in equal steps"
-  ],
-  [
-   "times table",
-   "the list of answers when a number is taken 1 time, 2 times, 3 times and so on"
-  ],
-  [
-   "product",
-   "the answer of a multiplication"
-  ],
-  [
-   "left over",
-   "what remains when a number cannot be shared exactly"
-  ]
- ],
- "day_mins": 40,
- "days": [
-  {
-   "n": 1,
-   "title": "Getting ready for a festival (pages 82-83)",
-   "goal": "Count the things in a decorated house by grouping, and plan what a festival needs.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many tiles?",
-     "mins": 8,
-     "do": "Ask your child to find something in your home that comes in rows, like floor tiles in a row, windows in a grill, or idlis on a steamer plate. Ask 'How many in one row? How many rows? How can you find the total without counting one by one?' Let them try. Good answers: count one row and repeat it. Say 'Today we count by groups of the same size. That idea has a name: multiplication.'"
-    },
-    {
-     "kind": "read",
-     "title": "Gopal's decorated house (pages 82-83)",
-     "mins": 10,
-     "do": "Open page 82. Read how Gopal and Dhara have cleaned and decorated the house for their Atya (father's sister), who is visiting. Ask 'What do you find interesting in the picture?' Then count the leaves, glasses, pomegranates and flowers and write the numbers in the boxes. Ask 'How did you count the leaves in the picture? One by one, or in groups?' Show how to ring groups of five or ten to count faster."
-    },
-    {
-     "kind": "do",
-     "title": "Guess the festival (page 83)",
-     "mins": 10,
-     "do": "Read page 83: Dhara's mother has bought material for the festival. Ask 'Can you guess which festival?' (Raksha Bandhan.) Ask 'Do you know what happens? A sister ties a rakhi thread on her brother's wrist, and they promise to look after each other. Many families also tie rakhis between cousins and friends.' Then read 'Let's make Rakhis': each rakhi needs one flower, some threads and some beads. Ask 'If we make 5 rakhis, how many flowers do we need?' (5.) 'How many threads, if each rakhi needs 2?' Let your child guess before the next page."
-    },
-    {
-     "kind": "talk",
-     "title": "Groups of the same size",
-     "mins": 12,
-     "do": "Put 3 plates on the table and 4 beans on each. Ask 'How many beans in all?' Let them count. Then ask 'How else could we find out?' (4 + 4 + 4, or 3 groups of 4.) Do it again with 5 plates of 2 beans. Say 'When every group has the same number, we can add the same number again and again. That is called repeated addition.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 82-83",
-    "6 plates or bowls",
-    "20 beans or buttons",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Making rakhis: repeated addition (pages 84-85)",
-   "goal": "Write repeated addition as 'times' and make real rakhis.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "5 rakhis: flowers, threads, beads (page 84)",
-     "mins": 12,
-     "do": "Open page 84. Each rakhi uses 1 flower. For 5 rakhis: 1 + 1 + 1 + 1 + 1 = 5. This is 5 times 1, written 5 × 1 = 5. Each rakhi uses 2 threads: 2 + 2 + 2 + 2 + 2 = 10, which is 5 times 2, or 5 × 2. Each rakhi uses 4 beads: 4 + 4 + 4 + 4 + 4 = 20, which is 5 times 4, or 5 × 4. Let your child draw the picture for each and fill in the blanks. Say 'The × sign is read times.'"
-    },
-    {
-     "kind": "do",
-     "title": "Try it out (page 85)",
-     "mins": 10,
-     "do": "Do 'Try it out' on page 85. First: for 10 rakhis, how many flowers, threads and beads? (10, 20, 40.) Then: there are 30 flowers, 30 threads and 30 beads. How many rakhis can be made? Let your child use drawings or beads. Each rakhi needs 1 flower, 2 threads and 4 beads, so 30 flowers allow 30, 30 threads allow 15, but 30 beads allow only 7 (7 × 4 = 28, 2 beads left). Ask 'Which material runs out first?' (Beads.) Say 'The answer is the smallest of the three.'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: make a rakhi",
-     "mins": 14,
-     "do": "Do Activity a1. Make rakhis with a flower (real or paper), 2 threads and 4 beads each. Make 5 rakhis and count the materials as you go: 'We used 5 flowers, 10 threads, 20 beads.' Tie one on someone's wrist, a brother, sister, cousin or a friend. Note that the book asks children to show their rakhi in class; you can keep it at home.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Say it two ways",
-     "mins": 4,
-     "do": "Ask 'How do we say 5 × 4 in words? In another way?' (5 times 4; 5 groups of 4; 4 + 4 + 4 + 4 + 4.) Ask 'Is 4 × 5 the same?' (Yes, we will see why on page 93.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 84-85",
-    "flowers or paper flowers",
-    "thread",
-    "20 beads",
-    "pencil and paper"
-   ],
-   "prep": [
-    {
-     "task": "Collect beads, thread and flowers, or paper to cut flowers",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Laddoos in boxes, and sharing (pages 86-87)",
-   "goal": "Count in equal groups, find 2 × 9, and share 18 laddoos equally.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "3 + 3 + 3 (page 86)",
-     "mins": 12,
-     "do": "Open page 86 and read about the sweet shop where the shopkeeper arranges the laddoos in a box. Ask 'How would we count the laddoos in this box?' The box has 3 rows of 3. Write 3 + 3 + 3 = 9, or 3 × 3 = 9. Then Dhara asks for 2 boxes: 9 + 9 = 18, which is 2 × 9. Your child could also have counted the laddoos as 6 rows of 3: 3 + 3 + 3 + 3 + 3 + 3 = 18, or 6 × 3 = 18. Ask 'Why are both right?' (It is the same 18 laddoos, counted in different groups.)"
-    },
-    {
-     "kind": "do",
-     "title": "Sharing 18 laddoos (page 87)",
-     "mins": 12,
-     "do": "Read page 87. There will be 9 people at home. 18 laddoos are shared equally. Your child shares 18 beans among 9 plates, one at a time to each plate, and sees there are 2 on each. Write: 18 shared equally among 9 is 2 each; 18 ÷ 9 = 2. Say 'The ÷ sign is read divided by.' Ask 'How many laddoos are left on the table at the end?' (None.)"
-    },
-    {
-     "kind": "talk",
-     "title": "Multiplying and sharing are partners",
-     "mins": 6,
-     "do": "Ask 'Look: 2 × 9 = 18, and 18 ÷ 9 = 2. What do you notice?' Say 'Multiplication puts equal groups together. Division splits a number into equal groups. They undo each other, like putting on and taking off your chappals.'"
-    },
-    {
-     "kind": "game",
-     "title": "Fair shares at home",
-     "mins": 10,
-     "do": "Give your child 12 beans or buttons and ask them to share them equally among 2, then 3, then 4 plates. Ask 'Did you get the same on each plate? How many?' (6, 4, 3.) Ask 'Can 12 be shared equally among 5 plates? What happens?' (2 each, with 2 left over: it does not share exactly.) Say 'Sometimes things do not share exactly. That is also true in real life: the extra can be shared another way, cut up or kept.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 86-87",
-    "12 beans or buttons",
-    "4 plates",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Taking away equal groups (pages 88-91)",
-   "goal": "Divide by taking away equal groups again and again, and do an experiment on sharing and grouping.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "20 kaju katlis among 5 people (pages 88-89)",
-     "mins": 12,
-     "do": "Open page 88. Your child estimates the number of kaju katlis in the picture, then counts them (20). Now the sharing: give 1 to each of 5 plates, then another 1, until none are left. The book shows the same by taking away 5 at a time: 20 − 5 = 15, 15 − 5 = 10, 10 − 5 = 5, 5 − 5 = 0. Each plate gets 4: 20 ÷ 5 = 4. Compare with Dhara's work on pages 88 and 89. Ask 'How many times did we take away 5?' (4.)"
-    },
-    {
-     "kind": "exp",
-     "title": "Two ways to divide",
-     "mins": 16,
-     "do": "Do Experiment e1. Divide 24 beans in two ways: share them out one by one among 4 plates, and make groups of 4. See that you get 6 either way, but the 6 means different things. Then try 25 beans.",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Practice with sharing (pages 90-91)",
-     "mins": 12,
-     "do": "On page 90 your child shares 16 kaju katlis among 4 people (4 each: 16 ÷ 4 = 4) by drawing and striking out. On page 91 they share 15 pedas among 5 people (3 each: 15 ÷ 5 = 3). Then 'Let us Think': each cycle needs 2 wheels; how many cycles can be made with 12 wheels? (6: 12 ÷ 2.) Ask 'Which is it here: sharing out, or making groups?' (Making groups of 2.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 88-91",
-    "24 beans or buttons",
-    "4 plates",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Ways of grouping: jalebis and plants (pages 92-93)",
-   "goal": "See that 6 groups of 4 and 4 groups of 6 are the same, and find all the rectangles of 24.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Jalebis (page 92)",
-     "mins": 8,
-     "do": "Open page 92. Count the jalebis in groups: six groups of four each, 4 + 4 + 4 + 4 + 4 + 4 = 24, or 6 × 4 = 24. Dhara's family has 9 members and 24 jalebis have been bought. Ask 'Can everyone have four each?' Work out 9 groups of 4 = 36. Ask 'Are 24 enough?' (No: 36 are needed, 12 more.) Ask 'How many jalebis should be bought?' (36.) Ask 'How many would each person get from 24?' (2 each with 6 left over.)"
-    },
-    {
-     "kind": "do",
-     "title": "Plants in the garden (page 93)",
-     "mins": 8,
-     "do": "Read page 93. Dhara says the flower bed has 6 + 6 + 6 + 6 + 6 + 6 + 6 + 6 plants: 8 times 6. Gopal says 8 + 8 + 8 + 8 + 8 + 8: 6 times 8. Ask 'Who is right?' (Both: 48.) Draw 8 rows of 6 dots and then turn the page: 6 rows of 8 dots. It is the same set of dots seen from another side. Say 'The order does not change the answer: 8 × 6 = 6 × 8.'"
-    },
-    {
-     "kind": "act",
-     "title": "Arrays of 24",
-     "mins": 12,
-     "do": "Do Activity a2. With 24 beans or buttons, make rows of equal size: 1 row of 24, 2 rows of 12, 3 rows of 8, 4 rows of 6. Each time say the multiplication: 2 × 12, 3 × 8, 4 × 6. Then turn them (6 × 4, 8 × 3). Ask 'How many different rectangles can you make? Why not 5 rows?' (24 cannot be shared exactly in 5 rows.)",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 12,
-     "do": "Do Worksheet 1. Let your child use beans or drawings for each item.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 92-93",
-    "24 beans or buttons",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Skip jumping and the cicadas (pages 94-97)",
-   "goal": "Skip jump on the number track to find tables, and find numbers that only jump by 1.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Chickens at the farm (page 94)",
-     "mins": 6,
-     "do": "Open page 94. Your child counts the chickens (2 legs each) as 1 times 2 is 2, 2 times 2 is 4, 3 times 2 is 6, and fills in the rest up to 10 times 2 = 20. Ask 'What do you notice?' (Each answer is 2 more than the one before.)"
-    },
-    {
-     "kind": "do",
-     "title": "Skip jumping by 3 and 6 (pages 95-96)",
-     "mins": 14,
-     "do": "Read page 95: Atya draws a curvy number track on the ground with a stick and writes the numbers from 0. Dhara jumps to 3, then 6, then 9. Your child draws their own track with chalk or paper, jumps by 3 from 0 and fills in the table: 1 jump to 3, 2 jumps to 6, 3 jumps to 9, and so on. Then 'Let us Do': is there a pattern in 3, 6, 9? How many steps each time? Continue skip jumping by 6 (6, 12, 18, ...) and write the times-6 table in the notebook."
-    },
-    {
-     "kind": "game",
-     "title": "The flower on the track (page 97)",
-     "mins": 10,
-     "do": "Play 'Let us Play' on page 97. Atya places a flower on 12. Skip jump by equal steps to reach it, with no direct jump to the flower. The one with the fewest jumps wins. Ask 'What jump size did you choose? (2, 3, 4 or 6.)' Then put the flower on 13. Ask 'What jumps can reach 13?' (Only jumps of 1.) Ask 'Find three more numbers that can only be reached by jumping 1.' (7, 11, 17, 19, 5.) Say 'Numbers like these have a name, prime numbers, and you will meet them later.'"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the 13-year and 17-year cicadas",
-     "mins": 10,
-     "do": "Do Activity a3. Tell your child about the periodical cicadas of the eastern United States. They live underground for 13 or 17 years, and then all come out together. 13 and 17 are numbers that can only be reached by jumping 1 at a time. Some scientists think this helps them avoid hunters that come back every 2, 3, 4, 5 or 6 years. Other scientists doubt this. Nobody is sure.",
-     "ref": "a3"
-    }
-   ],
-   "need": [
-    "Textbook pages 94-97",
-    "chalk or paper",
-    "a pebble to jump with",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Tables with sticks, and patterns (pages 97-100)",
-   "goal": "Find tables with Gopal's jumps, draw sticks, and see the patterns in tables.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Gopal's jumps (page 97)",
-     "mins": 8,
-     "do": "Do questions 7 to 9 on page 97. Gopal jumps by equal steps and passes 27: your child works out the step size, and what comes after 27. Then 'Dhara jumps and Gopal notes 32, 40, 48, 56 but missed the first few numbers.' Ask 'What is the jump?' (8: 40 − 32.) Write the times-8 table in the notebook. Ask 'How can you check a jump size from two numbers in a row?' (Subtract.)"
-    },
-    {
-     "kind": "act",
-     "title": "Tables with sticks (page 98)",
-     "mins": 12,
-     "do": "Do Activity a4. Mithu's sticks method: for 2 × 5, draw 2 lines in one direction and 5 lines crossing them in another; the crossing points make 10 dots. Count the dots. Your child draws 1 × 5, 2 × 5, 3 × 5 (page 98 shows the way) and writes the times-5 table up to 9 × 5. Then try the times-6 table. Ask 'Where is the repeated addition?' (Each new line adds 5 more crossings.)",
-     "ref": "a4"
-    },
-    {
-     "kind": "do",
-     "title": "Patterns in the tables (pages 99-100)",
-     "mins": 10,
-     "do": "Open page 99. Read the multiplication tables from 1 to 10. Look at the times-5 table: ask 'What do you notice about the last digits?' (They are 5, 0, 5, 0 ...) Guess the last digits of 11 × 5 and 12 × 5 (5 and 0). Then page 100: look at the tables of 2, 3 and 5. Ask 'Does the 2-times answer plus the 3-times answer give the 5-times answer?' (Yes: 2 × 4 + 3 × 4 = 5 × 4.) Ask 'Can you find other tables that add up to a third one?' (4 + 3 = 7, or 6 + 4 = 10.)"
-    },
-    {
-     "kind": "do",
-     "title": "Problems a to c (page 100)",
-     "mins": 10,
-     "do": "Do problems 1a to 1c on page 100: 5 jars with 4 cookies each (20), an idli vessel with 6 plates of 4 idlis each (24), and 30 cookies shared among 5 children (6 each). Draw each before solving. Ask 'Is it a multiplying or a sharing problem? How do you know?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 97-100",
-    "paper and pencil",
-    "a ruler"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Problems with tables and wheels (pages 100-103)",
-   "goal": "Solve more problems, and use tens to find 20 × 5.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Problems d to g (page 100)",
-     "mins": 10,
-     "do": "Do problems 1d to 1g on page 100. Roro takes 6 equal jumps from 0 to reach 18: each jump is 3. Toto reaches 18 in 6 jumps that are not equal, for example 1, 5, 4, 2, 5, 1 (any jumps that add up to 18). Suma saves ₹8 a day: after 7 days she has ₹56. Mary has 63 shells and gives 7 to each of 5 friends, which uses 35, so she has 28 left. Ask 'Which problems need more than one step?' (The last one.)"
-    },
-    {
-     "kind": "do",
-     "title": "Spokes for the rath (page 101)",
-     "mins": 8,
-     "do": "Read page 101. Bhim makes a cardboard rath with 20 wheels. Each wheel has 5 spokes. 10 wheels need 10 × 5 = 50 spokes. Another 10 wheels need another 50. In all 100. Ask 'How can we find 30 × 5?' (50 + 50 + 50 = 150.) Complete 40 × 5 to 100 × 5 (200, 250, 300, 350, 400, 450, 500). Ask 'What pattern do you see?' (Each is 50 more.)"
-    },
-    {
-     "kind": "do",
-     "title": "Spiders, autos, ants and cows (pages 102-103)",
-     "mins": 12,
-     "do": "Do questions on pages 102 and 103: 5 spiders with 8 legs have 40 legs, 10 spiders have 80, 15 spiders have 120; 32 legs mean 4 spiders; an auto rickshaw has 3 wheels, so 18 autos have 54 wheels; 36 wheels mean 12 autos; ants have 6 legs each, so 55 ants have 330 legs; 48 cow legs mean 12 cows. Let your child pick any three and draw them. Ask 'How can you use 10 spiders to find 23?' (Do 20 spiders (160) and 3 more (24): 184.)"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 10,
-     "do": "Do Worksheet 2. Let your child use beans or drawings, and the times tables from page 99, for each item.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 100-103",
-    "paper and pencil",
-    "the tables on page 99"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "At the beach: shells and money (pages 104-106)",
-   "goal": "Use repeated subtraction for bigger sharing problems, and solve the envelope puzzle.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Puri Beach (page 104)",
-     "mins": 12,
-     "do": "Open page 104. One wall hanging costs ₹42: two cost 42 + 42 = ₹84. One rabdi cup costs ₹75: five cups cost ₹375 (75 × 5). Preeti has only ₹100 notes: she must give four ₹100 notes (₹400) and gets ₹25 back. Make the sums with play money. Ask 'Why four notes, not three?' (Three notes is only ₹300, which is less than ₹375.)"
-    },
-    {
-     "kind": "do",
-     "title": "Sea shells and necklaces (pages 104-105)",
-     "mins": 10,
-     "do": "Read about Dhruv: he collects 112 sea shells and uses 28 shells for each necklace. 112 − 28 = 84, then 84 − 28 = 56, then 56 − 28 = 28, then 28 − 28 = 0. That is 4 necklaces. Ask 'Are the shells enough for his three friends?' (Yes: 3 necklaces use 84, and 28 are left, enough for a fourth.) Then do 'Try these': 100 shells in necklaces of 17 (5 necklaces, 15 shells left); 127 pebbles among 3 friends (42 each, 1 left); ₹500 changed into ₹50 notes (10), ₹20 notes (25) or ₹10 notes (50)."
-    },
-    {
-     "kind": "think",
-     "title": "Envelope puzzle (page 106)",
-     "mins": 10,
-     "do": "Do 'Let us Explore' on page 106. There are ten cards numbered 1 to 10. Five sealed envelopes each hold two cards, and the product of the two cards is written on the envelope. The 5th envelope holds 5 and 9, written as 45. Your child finds the cards inside the other envelopes. Hint: start with a product that can be made in only one way (a product like 7 can only be 1 × 7). Make your own puzzle with 6 cards: 1 to 6."
-    },
-    {
-     "kind": "talk",
-     "title": "The old book of problems",
-     "mins": 8,
-     "do": "Read Voice v1 in your own words. Read the ask-question aloud and let your child answer. Then make up a short problem together about real things from your own home, as Bhaskara did.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook pages 104-106",
-    "play money",
-    "10 number cards 1 to 10",
-    "paper and pencil"
-   ],
-   "prep": [
-    {
-     "task": "Make 10 number cards 1 to 10",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Review and teach it back",
-   "goal": "Pull the chapter together, do the challenge sheet, and teach it back.",
-   "steps": [
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Do Worksheet 3. For the written items, ask your child to say their idea aloud before writing.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "game",
-     "title": "Times table race",
-     "mins": 6,
-     "do": "Say a times-table fact and your child answers, then swap. Use the 2, 3, 5 and 10 tables first, then 4 and 6. Ask 'Which fact helped you find another?' (4 × 5 helped find 4 × 6: add 4.)"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. If an answer is wrong, ask your child to show it with beans or a drawing."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach someone how to count 24 jalebis as 4 rows of 6, and how to share 18 laddoos equally among 9. Ask 'What do multiplying and sharing have in common?' Do not correct small slips; ask 'Can you say that another way?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 82-106",
-    "beans",
-    "paper and pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Equal groups and sharing",
-   "day": 5,
-   "sections": [
+  "words": [
     [
-     "A. Repeated addition",
-     [
-      {
-       "t": "fill",
-       "p": "2 + 2 + 2 + 2 + 2 = ____, which is 5 times 2.",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Each rakhi needs 4 beads. 5 rakhis need ____ beads.",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3 + 3 + 3 = 3 x 3 = ____.",
-       "a": [
-        "9"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "6 groups of 3 make",
-       "opts": [
-        "18",
-        "9",
-        "12",
-        "36"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which is the same as 4 x 5?",
-       "opts": [
-        "5 + 5 + 5 + 5",
-        "4 + 4 + 4 + 4 + 4 + 4",
-        "5 + 4",
-        "9"
-       ],
-       "a": 0
-      }
-     ]
+      "times (×)",
+      "how many equal groups, as in 5 times 4 means 5 groups of 4"
     ],
     [
-     "B. Sharing",
-     [
-      {
-       "t": "fill",
-       "p": "18 laddoos shared equally among 9 people. Each person gets ____.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "20 kaju katlis shared equally among 5 people. Each person gets ____.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "15 pedas shared equally among 5 people. Each person gets ____.",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "12 wheels, and each cycle needs 2 wheels. How many cycles?",
-       "opts": [
-        "6",
-        "10",
-        "24",
-        "14"
-       ],
-       "a": 0
-      },
-      {
-       "t": "match",
-       "p": "Match the multiplication to its answer.",
-       "pairs": [
+      "repeated addition",
+      "adding the same number again and again"
+    ],
+    [
+      "equal groups",
+      "groups that all have the same number"
+    ],
+    [
+      "divide (÷)",
+      "share equally or find how many equal groups"
+    ],
+    [
+      "share equally",
+      "give each person the same number"
+    ],
+    [
+      "skip jumping",
+      "jumping along the number line in equal steps"
+    ],
+    [
+      "times table",
+      "the list of answers when a number is taken 1 time, 2 times, 3 times and so on"
+    ],
+    [
+      "product",
+      "the answer of a multiplication"
+    ],
+    [
+      "left over",
+      "what remains when a number cannot be shared exactly"
+    ]
+  ],
+  "day_mins": 40,
+  "days": [
+    {
+      "n": 1,
+      "title": "Getting ready for a festival (pages 82-83)",
+      "goal": "Count the things in a decorated house by grouping, and plan what a festival needs.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many tiles?",
+          "mins": 8,
+          "do": "Ask your child to find something in your home that comes in rows, like floor tiles in a row, windows in a grill, or idlis on a steamer plate. Ask 'How many in one row? How many rows? How can you find the total without counting one by one?' Let them try. Good answers: count one row and repeat it. Say 'Today we count by groups of the same size. That idea has a name: multiplication.'"
+        },
+        {
+          "kind": "read",
+          "title": "Gopal's decorated house (pages 82-83)",
+          "mins": 10,
+          "do": "Open page 82. Read how Gopal and Dhara have cleaned and decorated the house for their Atya (father's sister), who is visiting. Ask 'What do you find interesting in the picture?' Then count the leaves, glasses, pomegranates and flowers and write the numbers in the boxes. Ask 'How did you count the leaves in the picture? One by one, or in groups?' Show how to ring groups of five or ten to count faster."
+        },
+        {
+          "kind": "do",
+          "title": "Guess the festival (page 83)",
+          "mins": 10,
+          "do": "Read page 83: Dhara's mother has bought material for the festival. Ask 'Can you guess which festival?' (Raksha Bandhan.) Ask 'Do you know what happens? A sister ties a rakhi thread on her brother's wrist, and they promise to look after each other. Many families also tie rakhis between cousins and friends.' Then read 'Let's make Rakhis': each rakhi needs one flower, some threads and some beads. Ask 'If we make 5 rakhis, how many flowers do we need?' (5.) 'How many threads, if each rakhi needs 2?' Let your child guess before the next page."
+        },
+        {
+          "kind": "talk",
+          "title": "Groups of the same size",
+          "mins": 12,
+          "do": "Put 3 plates on the table and 4 beans on each. Ask 'How many beans in all?' Let them count. Then ask 'How else could we find out?' (4 + 4 + 4, or 3 groups of 4.) Do it again with 5 plates of 2 beans. Say 'When every group has the same number, we can add the same number again and again. That is called repeated addition.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 82-83",
+        "6 plates or bowls",
+        "20 beans or buttons",
+        "paper and pencil"
+      ],
+      "pages": "Pages 82-83",
+      "book": "The book counts leaves, glasses, pomegranates and flowers in a decorated house and plans the things for a festival.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many tiles?",
+          "mins": 8,
+          "why": "Your child finds a total by counting one row and repeating it, which is the idea behind multiplication.",
+          "steps": [
+            "Find something at home that comes in rows: floor tiles, window bars, or idlis on a steamer plate.",
+            "Ask \"How many in one row? How many rows? How can you find the total without counting one by one?\"",
+            "Say \"Counting by groups of the same size has a name: multiplication.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How did you count the leaves in the picture, one by one or in groups?\"",
+          "why": "Your child sees that ringing groups of five or ten makes counting faster and less likely to go wrong.",
+          "good": "\"In groups.\"",
+          "next": "Show how to ring groups of five or ten."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Groups of the same size",
+          "mins": 12,
+          "need": "3 plates and beans",
+          "why": "Your child sees that when every group has the same number, they can add the same number again and again, which is repeated addition.",
+          "steps": [
+            "Put 3 plates on the table and 4 beans on each.",
+            "Ask \"How many beans in all?\" then \"How else could we find out?\" (4 + 4 + 4, or 3 groups of 4.)",
+            "Do it again with 5 plates of 2 beans."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If we make 5 rakhis, how many flowers do we need? How many threads, if each rakhi needs 2?\"",
+          "why": "Your child plans what a festival needs by counting equal groups.",
+          "good": "\"5 flowers and 10 threads.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What festival do you know where people tie something on each other's wrist, or give a gift?\"",
+          "why": "On Raksha Bandhan a sister ties a rakhi on her brother's wrist and they promise to look after each other, and many families also tie rakhis between cousins and friends. Your child links maths to the people they love and customs in many families.",
+          "open": true,
+          "next": "Listen and do not correct."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Making rakhis: repeated addition (pages 84-85)",
+      "goal": "Write repeated addition as 'times' and make real rakhis.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "5 rakhis: flowers, threads, beads (page 84)",
+          "mins": 12,
+          "do": "Open page 84. Each rakhi uses 1 flower. For 5 rakhis: 1 + 1 + 1 + 1 + 1 = 5. This is 5 times 1, written 5 × 1 = 5. Each rakhi uses 2 threads: 2 + 2 + 2 + 2 + 2 = 10, which is 5 times 2, or 5 × 2. Each rakhi uses 4 beads: 4 + 4 + 4 + 4 + 4 = 20, which is 5 times 4, or 5 × 4. Let your child draw the picture for each and fill in the blanks. Say 'The × sign is read times.'"
+        },
+        {
+          "kind": "do",
+          "title": "Try it out (page 85)",
+          "mins": 10,
+          "do": "Do 'Try it out' on page 85. First: for 10 rakhis, how many flowers, threads and beads? (10, 20, 40.) Then: there are 30 flowers, 30 threads and 30 beads. How many rakhis can be made? Let your child use drawings or beads. Each rakhi needs 1 flower, 2 threads and 4 beads, so 30 flowers allow 30, 30 threads allow 15, but 30 beads allow only 7 (7 × 4 = 28, 2 beads left). Ask 'Which material runs out first?' (Beads.) Say 'The answer is the smallest of the three.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: make a rakhi",
+          "mins": 14,
+          "do": "Do Activity a1. Make rakhis with a flower (real or paper), 2 threads and 4 beads each. Make 5 rakhis and count the materials as you go: 'We used 5 flowers, 10 threads, 20 beads.' Tie one on someone's wrist, a brother, sister, cousin or a friend. Note that the book asks children to show their rakhi in class; you can keep it at home.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Say it two ways",
+          "mins": 4,
+          "do": "Ask 'How do we say 5 × 4 in words? In another way?' (5 times 4; 5 groups of 4; 4 + 4 + 4 + 4 + 4.) Ask 'Is 4 × 5 the same?' (Yes, we will see why on page 93.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 84-85",
+        "flowers or paper flowers",
+        "thread",
+        "20 beads",
+        "pencil and paper"
+      ],
+      "prep": [
+        {
+          "task": "Collect beads, thread and flowers, or paper to cut flowers",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 84-85",
+      "book": "The book writes repeated addition as times for 5 rakhis and asks how many rakhis can be made from 30 of each material.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "5 rakhis: flowers, threads, beads",
+          "mins": 12,
+          "why": "Your child writes repeated addition as times: 5 x 1 flowers, 5 x 2 threads and 5 x 4 beads.",
+          "steps": [
+            "Each rakhi uses 1 flower: 1 + 1 + 1 + 1 + 1 = 5, which is 5 times 1, written 5 x 1.",
+            "Each rakhi uses 2 threads: 2 + 2 + 2 + 2 + 2 = 10, which is 5 x 2.",
+            "Each rakhi uses 4 beads: 4 + 4 + 4 + 4 + 4 = 20, which is 5 x 4.",
+            "Your child draws each and fills in the blanks. Say \"The x sign is read times.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Try it out",
+          "mins": 10,
+          "need": "Beads or drawings",
+          "why": "Your child learns that the answer is limited by the material that runs out first.",
+          "steps": [
+            "For 10 rakhis, how many flowers, threads and beads? (10, 20, 40)",
+            "There are 30 of each. How many rakhis? 30 flowers allow 30, 30 threads allow 15, but 30 beads allow only 7 (28 used, 2 left).",
+            "Ask \"Which material runs out first?\" Beads."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts real materials as they make rakhis and ties one on someone they love."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do we say 5 x 4 in words? In another way? Is 4 x 5 the same?\"",
+          "why": "Your child learns that 5 x 4 is 5 times 4, 5 groups of 4 and 4 + 4 + 4 + 4 + 4, and begins to see that order may not matter.",
+          "good": "\"5 times 4, or 5 groups of 4.\"",
+          "next": "Say we will see why 4 x 5 is the same later."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Laddoos in boxes, and sharing (pages 86-87)",
+      "goal": "Count in equal groups, find 2 × 9, and share 18 laddoos equally.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "3 + 3 + 3 (page 86)",
+          "mins": 12,
+          "do": "Open page 86 and read about the sweet shop where the shopkeeper arranges the laddoos in a box. Ask 'How would we count the laddoos in this box?' The box has 3 rows of 3. Write 3 + 3 + 3 = 9, or 3 × 3 = 9. Then Dhara asks for 2 boxes: 9 + 9 = 18, which is 2 × 9. Your child could also have counted the laddoos as 6 rows of 3: 3 + 3 + 3 + 3 + 3 + 3 = 18, or 6 × 3 = 18. Ask 'Why are both right?' (It is the same 18 laddoos, counted in different groups.)"
+        },
+        {
+          "kind": "do",
+          "title": "Sharing 18 laddoos (page 87)",
+          "mins": 12,
+          "do": "Read page 87. There will be 9 people at home. 18 laddoos are shared equally. Your child shares 18 beans among 9 plates, one at a time to each plate, and sees there are 2 on each. Write: 18 shared equally among 9 is 2 each; 18 ÷ 9 = 2. Say 'The ÷ sign is read divided by.' Ask 'How many laddoos are left on the table at the end?' (None.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Multiplying and sharing are partners",
+          "mins": 6,
+          "do": "Ask 'Look: 2 × 9 = 18, and 18 ÷ 9 = 2. What do you notice?' Say 'Multiplication puts equal groups together. Division splits a number into equal groups. They undo each other, like putting on and taking off your chappals.'"
+        },
+        {
+          "kind": "game",
+          "title": "Fair shares at home",
+          "mins": 10,
+          "do": "Give your child 12 beans or buttons and ask them to share them equally among 2, then 3, then 4 plates. Ask 'Did you get the same on each plate? How many?' (6, 4, 3.) Ask 'Can 12 be shared equally among 5 plates? What happens?' (2 each, with 2 left over: it does not share exactly.) Say 'Sometimes things do not share exactly. That is also true in real life: the extra can be shared another way, cut up or kept.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 86-87",
+        "12 beans or buttons",
+        "4 plates",
+        "paper and pencil"
+      ],
+      "pages": "Pages 86-87",
+      "book": "The book counts laddoos in boxes and shares 18 laddoos among 9 people.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "3 + 3 + 3 laddoos",
+          "mins": 12,
+          "why": "Your child counts the same laddoos in different groups and sees that all ways give the same total.",
+          "steps": [
+            "A box has 3 rows of 3: 3 + 3 + 3 = 9, or 3 x 3 = 9.",
+            "Two boxes: 9 + 9 = 18, which is 2 x 9.",
+            "Count as 6 rows of 3: 6 x 3 = 18.",
+            "Ask \"Why are both right?\" It is the same 18 laddoos in different groups."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sharing 18 laddoos",
+          "mins": 12,
+          "need": "18 beans, 9 plates",
+          "why": "Your child shares equally and writes it as division: 18 ÷ 9 = 2.",
+          "steps": [
+            "There are 9 people at home. Share 18 beans among 9 plates, one at a time to each plate.",
+            "There are 2 on each. Write 18 ÷ 9 = 2. Say \"The ÷ sign is read divided by.\"",
+            "Ask \"How many are left on the table?\" None."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look: 2 x 9 = 18, and 18 ÷ 9 = 2. What do you notice?\"",
+          "why": "Your child sees that multiplying puts equal groups together and dividing splits them, so each undoes the other.",
+          "good": "\"They go back and forth, like putting on and taking off chappals.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fair shares at home",
+          "mins": 10,
+          "need": "12 beans and some plates",
+          "why": "Your child sees that some numbers share exactly and some do not.",
+          "steps": [
+            "Share 12 beans equally among 2, then 3, then 4 plates. (6, 4, 3)",
+            "Ask \"Can 12 be shared equally among 5 plates? What happens?\" 2 each, with 2 left over.",
+            "Say the extra can be shared another way, cut up, or kept."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When things do not share exactly, what is fair to do with the rest?\"",
+          "why": "Your child thinks about what fairness means when sharing with family. There may be many fair answers: cut it up, keep it for later, or give it to someone who needs it.",
+          "open": true,
+          "next": "Do not give an answer. Ask how your family shares things."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Taking away equal groups (pages 88-91)",
+      "goal": "Divide by taking away equal groups again and again, and do an experiment on sharing and grouping.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "20 kaju katlis among 5 people (pages 88-89)",
+          "mins": 12,
+          "do": "Open page 88. Your child estimates the number of kaju katlis in the picture, then counts them (20). Now the sharing: give 1 to each of 5 plates, then another 1, until none are left. The book shows the same by taking away 5 at a time: 20 − 5 = 15, 15 − 5 = 10, 10 − 5 = 5, 5 − 5 = 0. Each plate gets 4: 20 ÷ 5 = 4. Compare with Dhara's work on pages 88 and 89. Ask 'How many times did we take away 5?' (4.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Two ways to divide",
+          "mins": 16,
+          "do": "Do Experiment e1. Divide 24 beans in two ways: share them out one by one among 4 plates, and make groups of 4. See that you get 6 either way, but the 6 means different things. Then try 25 beans.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Practice with sharing (pages 90-91)",
+          "mins": 12,
+          "do": "On page 90 your child shares 16 kaju katlis among 4 people (4 each: 16 ÷ 4 = 4) by drawing and striking out. On page 91 they share 15 pedas among 5 people (3 each: 15 ÷ 5 = 3). Then 'Let us Think': each cycle needs 2 wheels; how many cycles can be made with 12 wheels? (6: 12 ÷ 2.) Ask 'Which is it here: sharing out, or making groups?' (Making groups of 2.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 88-91",
+        "24 beans or buttons",
+        "4 plates",
+        "paper and pencil"
+      ],
+      "pages": "Pages 88-91",
+      "book": "The book divides by taking away equal groups again and again and shares kaju katlis and pedas.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "20 kaju katlis among 5 people",
+          "mins": 12,
+          "need": "20 beans, 5 plates",
+          "why": "Your child divides by taking away 5 at a time and sees both sharing and subtracting give 4.",
+          "steps": [
+            "Estimate the kaju katlis in the picture, then count them (20).",
+            "Give 1 to each of 5 plates, then another 1, until none are left.",
+            "Show it by taking away: 20 - 5 = 15, 15 - 5 = 10, 10 - 5 = 5, 5 - 5 = 0.",
+            "Ask \"How many times did we take away 5?\" 4. So 20 ÷ 5 = 4."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that division can mean sharing out or making groups, with the same answer but a different meaning."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Practice with sharing",
+          "mins": 12,
+          "why": "Your child shares by drawing and striking out, and decides if a problem is sharing out or making groups.",
+          "steps": [
+            "Share 16 kaju katlis among 4 people (4 each) and 15 pedas among 5 people (3 each).",
+            "Each cycle needs 2 wheels. How many cycles from 12 wheels? (6)",
+            "Ask \"Which is it here: sharing out, or making groups?\" Making groups of 2."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is sharing 24 among 4 people the same as making groups of 4 from 24? What is the same and what is different?\"",
+          "why": "Both give 6, but the 6 means a different thing: 6 for each person, or 6 groups. Your child sees that one sum can have two meanings.",
+          "good": "\"The answer is the same but means something different.\"",
+          "open": true,
+          "next": "Do not give an answer. Let them show it with beans."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Ways of grouping: jalebis and plants (pages 92-93)",
+      "goal": "See that 6 groups of 4 and 4 groups of 6 are the same, and find all the rectangles of 24.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Jalebis (page 92)",
+          "mins": 8,
+          "do": "Open page 92. Count the jalebis in groups: six groups of four each, 4 + 4 + 4 + 4 + 4 + 4 = 24, or 6 × 4 = 24. Dhara's family has 9 members and 24 jalebis have been bought. Ask 'Can everyone have four each?' Work out 9 groups of 4 = 36. Ask 'Are 24 enough?' (No: 36 are needed, 12 more.) Ask 'How many jalebis should be bought?' (36.) Ask 'How many would each person get from 24?' (2 each with 6 left over.)"
+        },
+        {
+          "kind": "do",
+          "title": "Plants in the garden (page 93)",
+          "mins": 8,
+          "do": "Read page 93. Dhara says the flower bed has 6 + 6 + 6 + 6 + 6 + 6 + 6 + 6 plants: 8 times 6. Gopal says 8 + 8 + 8 + 8 + 8 + 8: 6 times 8. Ask 'Who is right?' (Both: 48.) Draw 8 rows of 6 dots and then turn the page: 6 rows of 8 dots. It is the same set of dots seen from another side. Say 'The order does not change the answer: 8 × 6 = 6 × 8.'"
+        },
+        {
+          "kind": "act",
+          "title": "Arrays of 24",
+          "mins": 12,
+          "do": "Do Activity a2. With 24 beans or buttons, make rows of equal size: 1 row of 24, 2 rows of 12, 3 rows of 8, 4 rows of 6. Each time say the multiplication: 2 × 12, 3 × 8, 4 × 6. Then turn them (6 × 4, 8 × 3). Ask 'How many different rectangles can you make? Why not 5 rows?' (24 cannot be shared exactly in 5 rows.)",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 12,
+          "do": "Do Worksheet 1. Let your child use beans or drawings for each item.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 92-93",
+        "24 beans or buttons",
+        "paper and pencil"
+      ],
+      "pages": "Pages 92-93",
+      "book": "The book counts jalebis and plants in different groups and shows that the order of multiplying does not change the answer.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jalebis",
+          "mins": 8,
+          "why": "Your child multiplies to check whether there is enough for everyone.",
+          "steps": [
+            "Six groups of four: 4 + 4 + 4 + 4 + 4 + 4 = 24, or 6 x 4.",
+            "The family has 9 members and 24 jalebis. Ask \"Can everyone have four each?\" 9 groups of 4 = 36.",
+            "Ask \"Are 24 enough? How many should be bought?\" 36.",
+            "Ask \"How many would each person get from 24?\" 2 each, with 6 left over."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plants in the garden",
+          "mins": 8,
+          "why": "Your child sees that 8 x 6 and 6 x 8 are the same total.",
+          "steps": [
+            "Dhara says 8 times 6. Gopal says 6 times 8. Ask \"Who is right?\" Both: 48.",
+            "Draw 8 rows of 6 dots, then turn the page: 6 rows of 8 dots.",
+            "Say \"The order does not change the answer: 8 x 6 = 6 x 8.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds every way to make rows of 24 and sees which numbers share exactly."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can we not make 5 equal rows with 24 beans?\"",
+          "why": "Your child learns that some numbers do not divide exactly, and 24 only shares in some ways.",
+          "good": "\"There would be some left over.\""
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Skip jumping and the cicadas (pages 94-97)",
+      "goal": "Skip jump on the number track to find tables, and find numbers that only jump by 1.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Chickens at the farm (page 94)",
+          "mins": 6,
+          "do": "Open page 94. Your child counts the chickens (2 legs each) as 1 times 2 is 2, 2 times 2 is 4, 3 times 2 is 6, and fills in the rest up to 10 times 2 = 20. Ask 'What do you notice?' (Each answer is 2 more than the one before.)"
+        },
+        {
+          "kind": "do",
+          "title": "Skip jumping by 3 and 6 (pages 95-96)",
+          "mins": 14,
+          "do": "Read page 95: Atya draws a curvy number track on the ground with a stick and writes the numbers from 0. Dhara jumps to 3, then 6, then 9. Your child draws their own track with chalk or paper, jumps by 3 from 0 and fills in the table: 1 jump to 3, 2 jumps to 6, 3 jumps to 9, and so on. Then 'Let us Do': is there a pattern in 3, 6, 9? How many steps each time? Continue skip jumping by 6 (6, 12, 18, ...) and write the times-6 table in the notebook."
+        },
+        {
+          "kind": "game",
+          "title": "The flower on the track (page 97)",
+          "mins": 10,
+          "do": "Play 'Let us Play' on page 97. Atya places a flower on 12. Skip jump by equal steps to reach it, with no direct jump to the flower. The one with the fewest jumps wins. Ask 'What jump size did you choose? (2, 3, 4 or 6.)' Then put the flower on 13. Ask 'What jumps can reach 13?' (Only jumps of 1.) Ask 'Find three more numbers that can only be reached by jumping 1.' (7, 11, 17, 19, 5.) Say 'Numbers like these have a name, prime numbers, and you will meet them later.'"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the 13-year and 17-year cicadas",
+          "mins": 10,
+          "do": "Do Activity a3. Tell your child about the periodical cicadas of the eastern United States. They live underground for 13 or 17 years, and then all come out together. 13 and 17 are numbers that can only be reached by jumping 1 at a time. Some scientists think this helps them avoid hunters that come back every 2, 3, 4, 5 or 6 years. Other scientists doubt this. Nobody is sure.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "Textbook pages 94-97",
+        "chalk or paper",
+        "a pebble to jump with",
+        "paper and pencil"
+      ],
+      "pages": "Pages 94-97",
+      "book": "The book skip jumps on a number track to build tables and finds numbers reached only by jumping 1.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chickens at the farm",
+          "mins": 6,
+          "why": "Your child builds the times-2 table by counting legs.",
+          "steps": [
+            "Count the chickens' legs: 1 times 2 is 2, 2 times 2 is 4, 3 times 2 is 6, up to 10 times 2 = 20.",
+            "Ask \"What do you notice?\" Each answer is 2 more than the one before."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Skip jumping by 3 and 6",
+          "mins": 14,
+          "need": "Chalk or paper for a number track",
+          "why": "Your child builds a times table by jumping equal steps, which shows a table is repeated addition.",
+          "steps": [
+            "Draw a curvy number track from 0. Jump by 3: 3, 6, 9 and so on, and fill in the table: 1 jump to 3, 2 jumps to 6.",
+            "Ask \"Is there a pattern in 3, 6, 9? How many steps each time?\"",
+            "Skip jump by 6: 6, 12, 18 and write the times-6 table."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The flower on the track",
+          "mins": 10,
+          "why": "Your child finds which jump sizes reach a number, and meets numbers that only jump-1 can reach.",
+          "steps": [
+            "Place a flower on 12. Reach it by equal jumps. Ask \"What jump size did you choose?\" (2, 3, 4 or 6)",
+            "Put the flower on 13. Ask \"What jumps can reach 13?\" Only jumps of 1.",
+            "Ask \"Find three more numbers that can only be reached by jumping 1.\" (5, 7, 11, 17, 19)",
+            "Say such numbers are called prime numbers."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child learns that some insects live a 13 or 17 year life, numbers that can only be reached by jumping 1, and that scientists disagree about why."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might it help the cicadas to come out after 13 or 17 years?\"",
+          "why": "Some scientists think it helps them avoid hunters that come back every 2, 3, 4, 5 or 6 years. Other scientists doubt this, and nobody is sure.",
+          "open": true,
+          "next": "Do not give an answer. Say nobody knows for sure."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Tables with sticks, and patterns (pages 97-100)",
+      "goal": "Find tables with Gopal's jumps, draw sticks, and see the patterns in tables.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Gopal's jumps (page 97)",
+          "mins": 8,
+          "do": "Do questions 7 to 9 on page 97. Gopal jumps by equal steps and passes 27: your child works out the step size, and what comes after 27. Then 'Dhara jumps and Gopal notes 32, 40, 48, 56 but missed the first few numbers.' Ask 'What is the jump?' (8: 40 − 32.) Write the times-8 table in the notebook. Ask 'How can you check a jump size from two numbers in a row?' (Subtract.)"
+        },
+        {
+          "kind": "act",
+          "title": "Tables with sticks (page 98)",
+          "mins": 12,
+          "do": "Do Activity a4. Mithu's sticks method: for 2 × 5, draw 2 lines in one direction and 5 lines crossing them in another; the crossing points make 10 dots. Count the dots. Your child draws 1 × 5, 2 × 5, 3 × 5 (page 98 shows the way) and writes the times-5 table up to 9 × 5. Then try the times-6 table. Ask 'Where is the repeated addition?' (Each new line adds 5 more crossings.)",
+          "ref": "a4"
+        },
+        {
+          "kind": "do",
+          "title": "Patterns in the tables (pages 99-100)",
+          "mins": 10,
+          "do": "Open page 99. Read the multiplication tables from 1 to 10. Look at the times-5 table: ask 'What do you notice about the last digits?' (They are 5, 0, 5, 0 ...) Guess the last digits of 11 × 5 and 12 × 5 (5 and 0). Then page 100: look at the tables of 2, 3 and 5. Ask 'Does the 2-times answer plus the 3-times answer give the 5-times answer?' (Yes: 2 × 4 + 3 × 4 = 5 × 4.) Ask 'Can you find other tables that add up to a third one?' (4 + 3 = 7, or 6 + 4 = 10.)"
+        },
+        {
+          "kind": "do",
+          "title": "Problems a to c (page 100)",
+          "mins": 10,
+          "do": "Do problems 1a to 1c on page 100: 5 jars with 4 cookies each (20), an idli vessel with 6 plates of 4 idlis each (24), and 30 cookies shared among 5 children (6 each). Draw each before solving. Ask 'Is it a multiplying or a sharing problem? How do you know?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 97-100",
+        "paper and pencil",
+        "a ruler"
+      ],
+      "pages": "Pages 97-100",
+      "book": "The book finds tables with Gopal's jumps, draws tables with sticks and looks for patterns.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Gopal's jumps",
+          "mins": 8,
+          "why": "Your child finds the jump size from two numbers in a row by subtracting.",
+          "steps": [
+            "Gopal jumps by equal steps and passes 27. Work out the jump and what comes after.",
+            "Gopal notes 32, 40, 48, 56 but missed the first numbers. Ask \"What is the jump?\" 8.",
+            "Write the times-8 table. Ask \"How can you check a jump size from two numbers in a row?\" Subtract."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child draws crossing lines to see a times table as dots, and finds where the repeated addition is."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Patterns in the tables",
+          "mins": 10,
+          "why": "Your child spots patterns in the tables, such as last digits and tables that add up to another table.",
+          "steps": [
+            "Look at the times-5 table. Ask \"What do you notice about the last digits?\" 5, 0, 5, 0.",
+            "Guess the last digits of 11 x 5 and 12 x 5.",
+            "Ask \"Does the 2-times answer plus the 3-times answer give the 5-times answer?\" Yes: 2 x 4 + 3 x 4 = 5 x 4.",
+            "Ask \"Can you find other tables that add up to a third one?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cookie, idli and jar problems",
+          "mins": 10,
+          "why": "Your child decides whether a story is multiplying or sharing, and draws it first.",
+          "steps": [
+            "5 jars with 4 cookies each (20).",
+            "An idli vessel with 6 plates of 4 idlis each (24).",
+            "30 cookies shared among 5 children (6 each).",
+            "Ask \"Is it a multiplying or a sharing problem? How do you know?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a table have a pattern in its last digits?\"",
+          "why": "Your child begins to see that patterns in tables come from adding the same number again and again.",
+          "open": true,
+          "next": "Let them guess and test with the times-5 and times-2 tables."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Problems with tables and wheels (pages 100-103)",
+      "goal": "Solve more problems, and use tens to find 20 × 5.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Problems d to g (page 100)",
+          "mins": 10,
+          "do": "Do problems 1d to 1g on page 100. Roro takes 6 equal jumps from 0 to reach 18: each jump is 3. Toto reaches 18 in 6 jumps that are not equal, for example 1, 5, 4, 2, 5, 1 (any jumps that add up to 18). Suma saves ₹8 a day: after 7 days she has ₹56. Mary has 63 shells and gives 7 to each of 5 friends, which uses 35, so she has 28 left. Ask 'Which problems need more than one step?' (The last one.)"
+        },
+        {
+          "kind": "do",
+          "title": "Spokes for the rath (page 101)",
+          "mins": 8,
+          "do": "Read page 101. Bhim makes a cardboard rath with 20 wheels. Each wheel has 5 spokes. 10 wheels need 10 × 5 = 50 spokes. Another 10 wheels need another 50. In all 100. Ask 'How can we find 30 × 5?' (50 + 50 + 50 = 150.) Complete 40 × 5 to 100 × 5 (200, 250, 300, 350, 400, 450, 500). Ask 'What pattern do you see?' (Each is 50 more.)"
+        },
+        {
+          "kind": "do",
+          "title": "Spiders, autos, ants and cows (pages 102-103)",
+          "mins": 12,
+          "do": "Do questions on pages 102 and 103: 5 spiders with 8 legs have 40 legs, 10 spiders have 80, 15 spiders have 120; 32 legs mean 4 spiders; an auto rickshaw has 3 wheels, so 18 autos have 54 wheels; 36 wheels mean 12 autos; ants have 6 legs each, so 55 ants have 330 legs; 48 cow legs mean 12 cows. Let your child pick any three and draw them. Ask 'How can you use 10 spiders to find 23?' (Do 20 spiders (160) and 3 more (24): 184.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 10,
+          "do": "Do Worksheet 2. Let your child use beans or drawings, and the times tables from page 99, for each item.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 100-103",
+        "paper and pencil",
+        "the tables on page 99"
+      ],
+      "pages": "Pages 100-103",
+      "book": "The book solves more story problems, uses tens to find 20 x 5, and counts legs and wheels.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jumps, savings and shells",
+          "mins": 10,
+          "why": "Your child solves story problems, some with more than one step.",
+          "steps": [
+            "Roro takes 6 equal jumps from 0 to 18: each jump is 3.",
+            "Toto reaches 18 in 6 jumps that are not equal; any jumps that add up to 18 work.",
+            "Suma saves Rs 8 a day: after 7 days she has Rs 56.",
+            "Mary has 63 shells and gives 7 to each of 5 friends: 35 used, 28 left.",
+            "Ask \"Which problems need more than one step?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spokes for the rath",
+          "mins": 8,
+          "why": "Your child uses tens to find bigger products.",
+          "steps": [
+            "Bhim makes a cardboard rath with 20 wheels, each with 5 spokes. 10 wheels need 10 x 5 = 50 spokes. Another 10 wheels need 50. In all 100.",
+            "Ask \"How can we find 30 x 5?\" 50 + 50 + 50 = 150.",
+            "Complete 40 x 5 to 100 x 5. Ask \"What pattern do you see?\" Each is 50 more."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spiders, autos, ants and cows",
+          "mins": 12,
+          "why": "Your child multiplies and divides with legs and wheels, and builds up bigger numbers from tens.",
+          "steps": [
+            "5 spiders with 8 legs have 40 legs, 10 spiders have 80, 15 spiders have 120; 32 legs mean 4 spiders.",
+            "An auto rickshaw has 3 wheels, so 18 autos have 54 wheels; 36 wheels mean 12 autos.",
+            "Ants have 6 legs each: 55 ants have 330 legs. 48 cow legs mean 12 cows.",
+            "Let your child pick any three and draw them. Ask \"How can you use 10 spiders to find 23?\" 20 spiders (160) and 3 more (24): 184."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do spiders, ants and cows have different numbers of legs? Which animals have no legs?\"",
+          "why": "Your child notices that living things have many different bodies, and that counting legs depends on the being. Each being is counted as a being, not as a thing.",
+          "open": true,
+          "next": "Do not give an answer. Let them name animals they know."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "At the beach: shells and money (pages 104-106)",
+      "goal": "Use repeated subtraction for bigger sharing problems, and solve the envelope puzzle.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Puri Beach (page 104)",
+          "mins": 12,
+          "do": "Open page 104. One wall hanging costs ₹42: two cost 42 + 42 = ₹84. One rabdi cup costs ₹75: five cups cost ₹375 (75 × 5). Preeti has only ₹100 notes: she must give four ₹100 notes (₹400) and gets ₹25 back. Make the sums with play money. Ask 'Why four notes, not three?' (Three notes is only ₹300, which is less than ₹375.)"
+        },
+        {
+          "kind": "do",
+          "title": "Sea shells and necklaces (pages 104-105)",
+          "mins": 10,
+          "do": "Read about Dhruv: he collects 112 sea shells and uses 28 shells for each necklace. 112 − 28 = 84, then 84 − 28 = 56, then 56 − 28 = 28, then 28 − 28 = 0. That is 4 necklaces. Ask 'Are the shells enough for his three friends?' (Yes: 3 necklaces use 84, and 28 are left, enough for a fourth.) Then do 'Try these': 100 shells in necklaces of 17 (5 necklaces, 15 shells left); 127 pebbles among 3 friends (42 each, 1 left); ₹500 changed into ₹50 notes (10), ₹20 notes (25) or ₹10 notes (50)."
+        },
+        {
+          "kind": "think",
+          "title": "Envelope puzzle (page 106)",
+          "mins": 10,
+          "do": "Do 'Let us Explore' on page 106. There are ten cards numbered 1 to 10. Five sealed envelopes each hold two cards, and the product of the two cards is written on the envelope. The 5th envelope holds 5 and 9, written as 45. Your child finds the cards inside the other envelopes. Hint: start with a product that can be made in only one way (a product like 7 can only be 1 × 7). Make your own puzzle with 6 cards: 1 to 6."
+        },
+        {
+          "kind": "talk",
+          "title": "The old book of problems",
+          "mins": 8,
+          "do": "Read Voice v1 in your own words. Read the ask-question aloud and let your child answer. Then make up a short problem together about real things from your own home, as Bhaskara did.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 104-106",
+        "play money",
+        "10 number cards 1 to 10",
+        "paper and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Make 10 number cards 1 to 10",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 104-106",
+      "book": "The book uses repeated subtraction for shells and money problems and solves an envelope puzzle.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Puri Beach",
+          "mins": 12,
+          "need": "Play money",
+          "why": "Your child multiplies prices and works out the notes to give and change to get back.",
+          "steps": [
+            "One wall hanging costs Rs 42, two cost Rs 84.",
+            "One rabdi cup costs Rs 75, five cups cost Rs 375.",
+            "Preeti has only Rs 100 notes. She gives four notes (Rs 400) and gets Rs 25 back.",
+            "Ask \"Why four notes, not three?\" Three notes is Rs 300, which is less than Rs 375."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sea shells and necklaces",
+          "mins": 10,
+          "why": "Your child divides by taking away again and again and finds what is left.",
+          "steps": [
+            "Dhruv has 112 sea shells and uses 28 for each necklace.",
+            "112 - 28 = 84, 84 - 28 = 56, 56 - 28 = 28, 28 - 28 = 0. That is 4 necklaces.",
+            "Ask \"Are the shells enough for his three friends?\" Yes: 3 necklaces use 84, 28 are left.",
+            "Try: 100 shells in necklaces of 17 (5 necklaces, 15 left); 127 pebbles among 3 friends (42 each, 1 left)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Envelope puzzle",
+          "mins": 10,
+          "why": "Your child reasons from products to find which two cards are in each envelope.",
+          "steps": [
+            "There are ten cards numbered 1 to 10 in five envelopes, two cards in each. The product is written on the envelope.",
+            "The 5th envelope holds 5 and 9, written 45. Find the cards in the others.",
+            "Start with a product that can be made one way only (such as 7, which is only 1 x 7).",
+            "Make your own puzzle with 6 cards: 1 to 6."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bhaskara wrote questions as little poems. Can you turn a sum from today, like 5 x 4, into a short story or poem about your own family?\"",
+          "why": "Bhaskara, also called Bhaskaracharya, worked at Ujjain and wrote the Lilavati in verse about 1150, with questions about money, grain and shares. A story says he named it after his daughter, but there is no proof. Your child sees that maths can live in stories about everyday things.",
+          "open": true,
+          "next": "Make a short problem together about real things in your home."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Pull the chapter together, do the challenge sheet, and teach it back.",
+      "steps": [
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Do Worksheet 3. For the written items, ask your child to say their idea aloud before writing.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "game",
+          "title": "Times table race",
+          "mins": 6,
+          "do": "Say a times-table fact and your child answers, then swap. Use the 2, 3, 5 and 10 tables first, then 4 and 6. Ask 'Which fact helped you find another?' (4 × 5 helped find 4 × 6: add 4.)"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. If an answer is wrong, ask your child to show it with beans or a drawing."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach someone how to count 24 jalebis as 4 rows of 6, and how to share 18 laddoos equally among 9. Ask 'What do multiplying and sharing have in common?' Do not correct small slips; ask 'Can you say that another way?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 82-106",
+        "beans",
+        "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book reviews equal groups, sharing and tables with a challenge sheet and asks the child to teach it back.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Times table race",
+          "mins": 6,
+          "why": "Your child uses a known fact to find another, such as 4 x 5 to find 4 x 6 by adding 4.",
+          "steps": [
+            "Say a times-table fact and your child answers, then swap.",
+            "Use the 2, 3, 5 and 10 tables first, then 4 and 6.",
+            "Ask \"Which fact helped you find another?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child shows they understand by teaching how to count 24 jalebis as 4 rows of 6 and how to share 18 laddoos among 9.",
+          "steps": [
+            "Ask your child to teach someone how to count 24 jalebis as 4 rows of 6.",
+            "Ask them to show how to share 18 laddoos equally among 9.",
+            "Ask \"What do multiplying and sharing have in common?\"",
+            "Do not correct small slips. Ask \"Can you say that another way?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who made the first tables that we learn? Do we know their names?\"",
+          "why": "Your child learns that tables and the ways to count were worked out over many years by many people, often unnamed, in India and across the world.",
+          "open": true,
+          "next": "Do not give an answer. Say many of the makers were not recorded."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Equal groups and sharing",
+      "day": 5,
+      "sections": [
         [
-         "2 x 9",
-         "18"
+          "A. Repeated addition",
+          [
+            {
+              "t": "fill",
+              "p": "2 + 2 + 2 + 2 + 2 = ____, which is 5 times 2.",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Each rakhi needs 4 beads. 5 rakhis need ____ beads.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 + 3 + 3 = 3 x 3 = ____.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "6 groups of 3 make",
+              "opts": [
+                "18",
+                "9",
+                "12",
+                "36"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the same as 4 x 5?",
+              "opts": [
+                "5 + 5 + 5 + 5",
+                "4 + 4 + 4 + 4 + 4 + 4",
+                "5 + 4",
+                "9"
+              ],
+              "a": 0
+            }
+          ]
         ],
         [
-         "5 x 4",
-         "20"
+          "B. Sharing",
+          [
+            {
+              "t": "fill",
+              "p": "18 laddoos shared equally among 9 people. Each person gets ____.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "20 kaju katlis shared equally among 5 people. Each person gets ____.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "15 pedas shared equally among 5 people. Each person gets ____.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "12 wheels, and each cycle needs 2 wheels. How many cycles?",
+              "opts": [
+                "6",
+                "10",
+                "24",
+                "14"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match the multiplication to its answer.",
+              "pairs": [
+                [
+                  "2 x 9",
+                  "18"
+                ],
+                [
+                  "5 x 4",
+                  "20"
+                ],
+                [
+                  "3 x 5",
+                  "15"
+                ],
+                [
+                  "4 x 4",
+                  "16"
+                ]
+              ]
+            }
+          ]
         ],
         [
-         "3 x 5",
-         "15"
-        ],
-        [
-         "4 x 4",
-         "16"
+          "C. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "Dhara counts 8 rows of 6 plants. Gopal counts 6 rows of 8. Who is right?",
+              "opts": [
+                "Both are right: 48 plants",
+                "Only Dhara",
+                "Only Gopal",
+                "Neither"
+              ],
+              "a": 0
+            },
+            {
+              "t": "draw",
+              "p": "Draw 4 plates with 3 laddoos on each. Write it as an addition and as a multiplication."
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Think",
-     [
-      {
-       "t": "mcq",
-       "p": "Dhara counts 8 rows of 6 plants. Gopal counts 6 rows of 8. Who is right?",
-       "opts": [
-        "Both are right: 48 plants",
-        "Only Dhara",
-        "Only Gopal",
-        "Neither"
-       ],
-       "a": 0
-      },
-      {
-       "t": "draw",
-       "p": "Draw 4 plates with 3 laddoos on each. Write it as an addition and as a multiplication."
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Tables and word problems",
-   "day": 8,
-   "sections": [
-    [
-     "A. Tables and jumps",
-     [
-      {
-       "t": "fill",
-       "p": "Skip jumping by 3 from 0: 0, 3, 6, 9, ____.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Skip jumping by 6 from 0: 6, 12, 18, ____.",
-       "a": [
-        "24"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Gopal notes 32, 40, 48, 56. He is skip jumping by ____.",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "7 x 5 = ____.",
-       "a": [
-        "35"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "9 x 4 = ____.",
-       "a": [
-        "36"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Every number in the 5 times table ends in",
-       "opts": [
-        "0 or 5",
-        "1 or 6",
-        "2 or 7",
-        "any digit"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Problems",
-     [
-      {
-       "t": "fill",
-       "p": "An idli vessel has 6 plates with 4 idlis on each. In one go it cooks ____ idlis.",
-       "a": [
-        "24"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "30 cookies are shared equally among 5 children. Each child gets ____.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Suma saves ₹8 every day. She has ₹56 after ____ days.",
-       "a": [
-        "7"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A spider has 8 legs. 5 spiders have ____ legs.",
-       "a": [
-        "40"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "An auto rickshaw has 3 wheels. 18 autos have ____ wheels.",
-       "a": [
-        "54"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A cow has 4 legs. 48 cow legs belong to ____ cows.",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Explain how you can find 20 x 5 if you know 10 x 5.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles with equal groups",
-   "day": 10,
-   "sections": [
-    [
-     "A. Puzzles",
-     [
-      {
-       "t": "mcq",
-       "p": "There are 30 flowers, 30 threads and 30 beads. One rakhi needs 1 flower, 2 threads and 4 beads. How many rakhis can be made?",
-       "opts": [
-        "7",
-        "15",
-        "30",
-        "8"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "How many beads are left after making those rakhis?",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Dhruv has 112 shells and uses 28 for each necklace. How many necklaces?",
-       "opts": [
-        "3",
-        "4",
-        "5",
-        "6"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Kannu uses 17 shells for each necklace. With 100 shells, how many whole necklaces can he make?",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many shells are left over after those necklaces?",
-       "a": [
-        "15"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A ₹500 note is changed into ₹50 notes. How many notes?",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "Preeti buys 5 cups of rabdi at ₹75 each. The cost is ₹____.",
-       "a": [
-        "375"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "She pays with ₹100 notes only. How many notes must she give?",
-       "opts": [
-        "3",
-        "4",
-        "5",
-        "6"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "How much change does she get back? ₹____.",
-       "a": [
-        "25"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these cannot be reached by equal jumps of 2, 3, 4, 5 or 6 starting from 0?",
-       "opts": [
-        "12",
-        "15",
-        "13",
-        "16"
-       ],
-       "a": 2
-      }
-     ]
-    ],
-    [
-     "B. Think",
-     [
-      {
-       "t": "write",
-       "p": "Dhara says 8 x 6 and Gopal says 6 x 8. Explain why both get the same answer. Draw rows and columns if it helps.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "Scientists are not sure why some cicadas come out of the ground only every 13 or 17 years. What would you want to find out to decide?",
-       "lines": 3
-      },
-      {
-       "t": "draw",
-       "p": "Draw 3 boxes with 4 laddoos in each. Write the multiplication, and a sharing sentence for the same laddoos."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Two ways to divide",
-   "day": 4,
-   "question": "Is sharing among plates the same as making groups, and what happens when it does not come out exactly?",
-   "need": [
-    "24 beans or buttons",
-    "4 plates",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Share 24 beans among 4 plates, one bean at a time to each plate. How many on each plate?",
-    "Gather them back. Make groups of 4 beans. How many groups can you make?",
-    "Compare the two answers. Write: 24 ÷ 4 = ___ both ways.",
-    "Now try 25 beans. Share among 4 plates. What happens?",
-    "Make groups of 4 from 25. How many groups, and how many beans are left?"
-   ],
-   "predict": "Ask: 'Will the two ways give the same number?' Write the guess.",
-   "observe": "Both ways give 6. In the first the 6 is the number on each plate; in the second the 6 is the number of groups. With 25 beans there are 6 on each plate and 1 bean left over, or 6 groups of 4 and 1 left over.",
-   "why": "24 = 4 × 6 = 6 × 4, so we can see it as 4 plates of 6 or 6 groups of 4. Division can mean sharing out equally, or finding how many groups of a size we can make. Both are the same sum. When there are beans left over, we call that the remainder, a word you will meet later.",
-   "safety": "Keep beans away from small children who may put them in their mouths.",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: make a rakhi (page 85)",
-   "day": 2,
-   "mins": 14,
-   "need": [
-    "flowers (real or paper)",
-    "thread",
-    "20 beads",
-    "scissors (adult use)"
-   ],
-   "steps": [
-    "Decide how many rakhis you will make: 5.",
-    "For each rakhi take 1 flower, 2 threads and 4 beads.",
-    "Count the materials: 5 flowers, 10 threads, 20 beads before you start.",
-    "Make the rakhis and check you used what you counted.",
-    "Tie one on someone you care about."
-   ],
-   "outcome": "Five rakhis, and a real check that 5 × 1, 5 × 2 and 5 × 4 are 5, 10 and 20."
-  },
-  {
-   "id": "a2",
-   "title": "Arrays of 24 (page 93)",
-   "day": 5,
-   "mins": 12,
-   "need": [
-    "24 beans or buttons",
-    "paper"
-   ],
-   "steps": [
-    "Make 1 row of 24 beans. Write 1 × 24.",
-    "Make 2 equal rows. Write 2 × 12.",
-    "Make 3 equal rows, then 4, then 6, then 8, then 12.",
-    "Try 5 rows. Does it work?",
-    "Draw the rectangles and say which fit exactly."
-   ],
-   "outcome": "Every way of making 24 as equal rows, and the idea that 3 × 8 is the same as 8 × 3."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: the 13- and 17-year cicadas",
-   "day": 6,
-   "mins": 10,
-   "need": [
-    "paper",
-    "pencil",
-    "a number track to 40"
-   ],
-   "steps": [
-    "Tell your child about the periodical cicadas of the eastern United States. They live underground for 13 or 17 years, then all come out together.",
-    "On a number track, jump 13 by 1s and by other jumps. Can you land on 13 with a jump bigger than 1 but less than 13?",
-    "Do the same for 12. What jumps land on 12? (2, 3, 4, 6.)",
-    "Say: some scientists think that these long cycles help cicadas avoid hunters whose own cycles are 2, 3, 4, 5 or 6 years, because 13 and 17 do not fit evenly into those. Other scientists doubt that this is the reason.",
-    "Ask: 'How would you test it?'"
-   ],
-   "outcome": "A talk about numbers that cannot be split into equal groups, and an honest 'we do not know' about why cicadas use them."
-  },
-  {
-   "id": "a4",
-   "title": "Tables with sticks (page 98)",
-   "day": 7,
-   "mins": 12,
-   "need": [
-    "paper",
-    "a pencil and ruler"
-   ],
-   "steps": [
-    "Draw 2 sloping lines in one direction.",
-    "Draw 5 sloping lines the other way across them. Mark the crossing points.",
-    "Count the dots: 10. That is 2 × 5.",
-    "Draw 3 lines across 5 lines for 3 × 5, and so on up to 9 × 5.",
-    "Try the 6 times table with sticks."
-   ],
-   "outcome": "A times table drawn from crossing lines, with repeated addition visible."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Bhaskara II (1114-about 1185), India",
-   "idea": "Bhaskara, also called Bhaskaracharya, was an astronomer and mathematician who worked at Ujjain. In 1150 he wrote a large book, the Siddhanta Shiromani. Its first part, the Lilavati, is about arithmetic and is written in verse. Many of its questions are about everyday things such as money, grain and shares. A story told in India says that he named it after his daughter, but there is no proof that the story is true.",
-   "then": "The Lilavati was copied and taught in India for hundreds of years. Students learned its verses by heart.",
-   "now": "The Lilavati is still read by historians of mathematics. Its way of asking questions in verse, with real things from everyday life in them, shows how people long ago made arithmetic into a story.",
-   "status": "accepted",
-   "ask": "Bhaskara wrote questions as little poems. Can you turn a sum from today, like 5 × 4, into a short story or poem about your own family?",
-   "day": 9
-  }
- ],
- "check": [
-  {
-   "q": "What does 5 × 4 mean? Say it two ways.",
-   "a": "5 groups of 4, or 4 + 4 + 4 + 4 + 4 = 20."
-  },
-  {
-   "q": "A rakhi needs 2 threads. How many threads for 5 rakhis?",
-   "a": "10: 5 × 2."
-  },
-  {
-   "q": "What does 18 ÷ 9 mean and what is the answer?",
-   "a": "18 shared equally among 9, which is 2 each."
-  },
-  {
-   "q": "Are 8 × 6 and 6 × 8 the same? How do you know?",
-   "a": "Yes, both are 48: 8 rows of 6 turn into 6 rows of 8."
-  },
-  {
-   "q": "Skip jumping by 3 from 0: what are the first five numbers you land on?",
-   "a": "3, 6, 9, 12, 15."
-  },
-  {
-   "q": "How can you work out 20 × 5 from 10 × 5?",
-   "a": "10 × 5 is 50. 20 × 5 is two of those: 100."
-  },
-  {
-   "q": "Name a number that can only be reached by jumping 1, and say why.",
-   "a": "13 (or 7, 11, 17, 19): no other equal jump lands exactly on it."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Tables and word problems",
+      "day": 8,
+      "sections": [
+        [
+          "A. Tables and jumps",
+          [
+            {
+              "t": "fill",
+              "p": "Skip jumping by 3 from 0: 0, 3, 6, 9, ____.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Skip jumping by 6 from 0: 6, 12, 18, ____.",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Gopal notes 32, 40, 48, 56. He is skip jumping by ____.",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "7 x 5 = ____.",
+              "a": [
+                "35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "9 x 4 = ____.",
+              "a": [
+                "36"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Every number in the 5 times table ends in",
+              "opts": [
+                "0 or 5",
+                "1 or 6",
+                "2 or 7",
+                "any digit"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Problems",
+          [
+            {
+              "t": "fill",
+              "p": "An idli vessel has 6 plates with 4 idlis on each. In one go it cooks ____ idlis.",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "30 cookies are shared equally among 5 children. Each child gets ____.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Suma saves ₹8 every day. She has ₹56 after ____ days.",
+              "a": [
+                "7"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A spider has 8 legs. 5 spiders have ____ legs.",
+              "a": [
+                "40"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "An auto rickshaw has 3 wheels. 18 autos have ____ wheels.",
+              "a": [
+                "54"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A cow has 4 legs. 48 cow legs belong to ____ cows.",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain how you can find 20 x 5 if you know 10 x 5.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles with equal groups",
+      "day": 10,
+      "sections": [
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "There are 30 flowers, 30 threads and 30 beads. One rakhi needs 1 flower, 2 threads and 4 beads. How many rakhis can be made?",
+              "opts": [
+                "7",
+                "15",
+                "30",
+                "8"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "How many beads are left after making those rakhis?",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Dhruv has 112 shells and uses 28 for each necklace. How many necklaces?",
+              "opts": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Kannu uses 17 shells for each necklace. With 100 shells, how many whole necklaces can he make?",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many shells are left over after those necklaces?",
+              "a": [
+                "15"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A ₹500 note is changed into ₹50 notes. How many notes?",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Preeti buys 5 cups of rabdi at ₹75 each. The cost is ₹____.",
+              "a": [
+                "375"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "She pays with ₹100 notes only. How many notes must she give?",
+              "opts": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "How much change does she get back? ₹____.",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these cannot be reached by equal jumps of 2, 3, 4, 5 or 6 starting from 0?",
+              "opts": [
+                "12",
+                "15",
+                "13",
+                "16"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "write",
+              "p": "Dhara says 8 x 6 and Gopal says 6 x 8. Explain why both get the same answer. Draw rows and columns if it helps.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Scientists are not sure why some cicadas come out of the ground only every 13 or 17 years. What would you want to find out to decide?",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw 3 boxes with 4 laddoos in each. Write the multiplication, and a sharing sentence for the same laddoos."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Two ways to divide",
+      "day": 4,
+      "question": "Is sharing among plates the same as making groups, and what happens when it does not come out exactly?",
+      "need": [
+        "24 beans or buttons",
+        "4 plates",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Share 24 beans among 4 plates, one bean at a time to each plate. How many on each plate?",
+        "Gather them back. Make groups of 4 beans. How many groups can you make?",
+        "Compare the two answers. Write: 24 ÷ 4 = ___ both ways.",
+        "Now try 25 beans. Share among 4 plates. What happens?",
+        "Make groups of 4 from 25. How many groups, and how many beans are left?"
+      ],
+      "predict": "Ask: 'Will the two ways give the same number?' Write the guess.",
+      "observe": "Both ways give 6. In the first the 6 is the number on each plate; in the second the 6 is the number of groups. With 25 beans there are 6 on each plate and 1 bean left over, or 6 groups of 4 and 1 left over.",
+      "why": "24 = 4 × 6 = 6 × 4, so we can see it as 4 plates of 6 or 6 groups of 4. Division can mean sharing out equally, or finding how many groups of a size we can make. Both are the same sum. When there are beans left over, we call that the remainder, a word you will meet later.",
+      "safety": "Keep beans away from small children who may put them in their mouths.",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: make a rakhi (page 85)",
+      "day": 2,
+      "mins": 14,
+      "need": [
+        "flowers (real or paper)",
+        "thread",
+        "20 beads",
+        "scissors (adult use)"
+      ],
+      "steps": [
+        "Decide how many rakhis you will make: 5.",
+        "For each rakhi take 1 flower, 2 threads and 4 beads.",
+        "Count the materials: 5 flowers, 10 threads, 20 beads before you start.",
+        "Make the rakhis and check you used what you counted.",
+        "Tie one on someone you care about."
+      ],
+      "outcome": "Five rakhis, and a real check that 5 × 1, 5 × 2 and 5 × 4 are 5, 10 and 20."
+    },
+    {
+      "id": "a2",
+      "title": "Arrays of 24 (page 93)",
+      "day": 5,
+      "mins": 12,
+      "need": [
+        "24 beans or buttons",
+        "paper"
+      ],
+      "steps": [
+        "Make 1 row of 24 beans. Write 1 × 24.",
+        "Make 2 equal rows. Write 2 × 12.",
+        "Make 3 equal rows, then 4, then 6, then 8, then 12.",
+        "Try 5 rows. Does it work?",
+        "Draw the rectangles and say which fit exactly."
+      ],
+      "outcome": "Every way of making 24 as equal rows, and the idea that 3 × 8 is the same as 8 × 3."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: the 13- and 17-year cicadas",
+      "day": 6,
+      "mins": 10,
+      "need": [
+        "paper",
+        "pencil",
+        "a number track to 40"
+      ],
+      "steps": [
+        "Tell your child about the periodical cicadas of the eastern United States. They live underground for 13 or 17 years, then all come out together.",
+        "On a number track, jump 13 by 1s and by other jumps. Can you land on 13 with a jump bigger than 1 but less than 13?",
+        "Do the same for 12. What jumps land on 12? (2, 3, 4, 6.)",
+        "Say: some scientists think that these long cycles help cicadas avoid hunters whose own cycles are 2, 3, 4, 5 or 6 years, because 13 and 17 do not fit evenly into those. Other scientists doubt that this is the reason.",
+        "Ask: 'How would you test it?'"
+      ],
+      "outcome": "A talk about numbers that cannot be split into equal groups, and an honest 'we do not know' about why cicadas use them."
+    },
+    {
+      "id": "a4",
+      "title": "Tables with sticks (page 98)",
+      "day": 7,
+      "mins": 12,
+      "need": [
+        "paper",
+        "a pencil and ruler"
+      ],
+      "steps": [
+        "Draw 2 sloping lines in one direction.",
+        "Draw 5 sloping lines the other way across them. Mark the crossing points.",
+        "Count the dots: 10. That is 2 × 5.",
+        "Draw 3 lines across 5 lines for 3 × 5, and so on up to 9 × 5.",
+        "Try the 6 times table with sticks."
+      ],
+      "outcome": "A times table drawn from crossing lines, with repeated addition visible."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Bhaskara II (1114-about 1185), India",
+      "idea": "Bhaskara, also called Bhaskaracharya, was an astronomer and mathematician who worked at Ujjain. In 1150 he wrote a large book, the Siddhanta Shiromani. Its first part, the Lilavati, is about arithmetic and is written in verse. Many of its questions are about everyday things such as money, grain and shares. A story told in India says that he named it after his daughter, but there is no proof that the story is true.",
+      "then": "The Lilavati was copied and taught in India for hundreds of years. Students learned its verses by heart.",
+      "now": "The Lilavati is still read by historians of mathematics. Its way of asking questions in verse, with real things from everyday life in them, shows how people long ago made arithmetic into a story.",
+      "status": "accepted",
+      "ask": "Bhaskara wrote questions as little poems. Can you turn a sum from today, like 5 × 4, into a short story or poem about your own family?",
+      "day": 9
+    }
+  ],
+  "check": [
+    {
+      "q": "What does 5 × 4 mean? Say it two ways.",
+      "a": "5 groups of 4, or 4 + 4 + 4 + 4 + 4 = 20."
+    },
+    {
+      "q": "A rakhi needs 2 threads. How many threads for 5 rakhis?",
+      "a": "10: 5 × 2."
+    },
+    {
+      "q": "What does 18 ÷ 9 mean and what is the answer?",
+      "a": "18 shared equally among 9, which is 2 each."
+    },
+    {
+      "q": "Are 8 × 6 and 6 × 8 the same? How do you know?",
+      "a": "Yes, both are 48: 8 rows of 6 turn into 6 rows of 8."
+    },
+    {
+      "q": "Skip jumping by 3 from 0: what are the first five numbers you land on?",
+      "a": "3, 6, 9, 12, 15."
+    },
+    {
+      "q": "How can you work out 20 × 5 from 10 × 5?",
+      "a": "10 × 5 is 50. 20 × 5 is two of those: 100."
+    },
+    {
+      "q": "Name a number that can only be reached by jumping 1, and say why.",
+      "a": "13 (or 7, 11, 17, 19): no other equal jump lands exactly on it."
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Food for Health",
   "source": "NCERT Our Wondrous World, Class 4, Chapter 5 (pages 71–84), Reprint 2026-27",
-  "summary": "At a school food festival, children taste dishes from all over India, guess the six tastes in Ugadi Pachadi, discover millets as 'super food', and learn that food gives us energy, builds our bodies and protects us from disease. Your child keeps a food diary, sorts foods into the three groups, tests foods for starch, learns why junk food should be eaten rarely, designs a balanced plate and a regional thali, finds out why water matters, sorts dishes by cooking method and reads a food label.",
+  "summary": "The book takes children round a school food festival, where they taste dishes from all over India, meet the six tastes of Ugadi Pachadi, and learn that food gives energy, builds the body and protects it. They also look at junk food, read a label, plan a balanced plate and thali, learn why water matters, sort cooking methods and build a solar cooker. The activities are a food diary, tasting, a starch test, a food collage and a word puzzle.",
   "goals": [
     "By the end your child can name the six tastes (shad rasa: sweet, sour, salty, pungent, bitter, astringent) with an example of each, and explain that much of what we call 'taste' is really smell.",
     "By the end your child can sort common Indian foods into energy-giving, body-building and protective foods and explain what each group does.",
@@ -16,18 +16,54 @@
     "By the end your child can test a food for starch, explain how salt, sugar and cold stop food from spoiling, and describe how scientists corrected wrong ideas about taste."
   ],
   "words": [
-    ["shad rasa", "the six tastes in Ayurveda: sweet (meetha), sour (khatta), salty (namkeen), pungent (teekha), bitter (karva) and astringent (kasaila)"],
-    ["astringent", "the dry, puckery feeling in the mouth from raw mango, raw banana, amla or strong tea"],
-    ["millet", "small, hardy grains such as jowar (sorghum), bajra (pearl millet) and ragi (finger millet), rich in fibre and minerals"],
-    ["nutrient", "a substance in food that the body needs to grow, get energy and stay healthy, such as carbohydrates, fats, proteins, vitamins and minerals"],
-    ["energy-giving food", "food rich in carbohydrates (starch and sugar) or fat, like rice, wheat, potato, banana, honey, ghee and oil, which gives the body fuel"],
-    ["body-building food", "food rich in protein, like dal, chana, rajma, soybean, peanuts, milk, paneer, eggs, fish and meat, which builds muscles and helps us grow"],
-    ["protective food", "fruits and vegetables, rich in vitamins and minerals, like amla, guava, papaya, spinach, carrot and tomato, which help the body fight disease"],
-    ["starch", "the main stored energy food in grains and potatoes; it turns blue-black with iodine"],
-    ["junk food", "food with a lot of oil, salt or sugar and little goodness, like chips, soft drinks, burgers and over-processed packaged snacks"],
-    ["balanced plate", "a meal with foods from all three groups in the right amounts: protective foods the most, then body-building foods, and some energy-giving foods"],
-    ["expiry date", "the date on a food packet after which the food should not be eaten; 'best before' says until when it stays at its best"],
-    ["solar cooker", "a box or dish that traps sunlight to cook food without fire, smoke or ash"]
+    [
+      "shad rasa",
+      "the six tastes in Ayurveda: sweet (meetha), sour (khatta), salty (namkeen), pungent (teekha), bitter (karva) and astringent (kasaila)"
+    ],
+    [
+      "astringent",
+      "the dry, puckery feeling in the mouth from raw mango, raw banana, amla or strong tea"
+    ],
+    [
+      "millet",
+      "small, hardy grains such as jowar (sorghum), bajra (pearl millet) and ragi (finger millet), rich in fibre and minerals"
+    ],
+    [
+      "nutrient",
+      "a substance in food that the body needs to grow, get energy and stay healthy, such as carbohydrates, fats, proteins, vitamins and minerals"
+    ],
+    [
+      "energy-giving food",
+      "food rich in carbohydrates (starch and sugar) or fat, like rice, wheat, potato, banana, honey, ghee and oil, which gives the body fuel"
+    ],
+    [
+      "body-building food",
+      "food rich in protein, like dal, chana, rajma, soybean, peanuts, milk, paneer, eggs, fish and meat, which builds muscles and helps us grow"
+    ],
+    [
+      "protective food",
+      "fruits and vegetables, rich in vitamins and minerals, like amla, guava, papaya, spinach, carrot and tomato, which help the body fight disease"
+    ],
+    [
+      "starch",
+      "the main stored energy food in grains and potatoes; it turns blue-black with iodine"
+    ],
+    [
+      "junk food",
+      "food with a lot of oil, salt or sugar and little goodness, like chips, soft drinks, burgers and over-processed packaged snacks"
+    ],
+    [
+      "balanced plate",
+      "a meal with foods from all three groups in the right amounts: protective foods the most, then body-building foods, and some energy-giving foods"
+    ],
+    [
+      "expiry date",
+      "the date on a food packet after which the food should not be eaten; 'best before' says until when it stays at its best"
+    ],
+    [
+      "solar cooker",
+      "a box or dish that traps sunlight to cook food without fire, smoke or ash"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +105,74 @@
           "ref": "e2"
         }
       ],
-      "need": ["Textbook pages 71–73 and 79", "a map of India (phone or atlas)", "notebook", "1 lemon (or a cucumber), a knife (adult)", "4 small bowls or katoris and plates to cover them", "salt and sugar, about a cup each", "labels and a pencil"],
-      "prep": [{"task": "Buy a lemon and keep a cup each of salt and sugar for the experiment", "when": "night before"}]
+      "need": [
+        "Textbook pages 71–73 and 79",
+        "a map of India (phone or atlas)",
+        "notebook",
+        "1 lemon (or a cucumber), a knife (adult)",
+        "4 small bowls or katoris and plates to cover them",
+        "salt and sugar, about a cup each",
+        "labels and a pencil"
+      ],
+      "prep": [
+        {
+          "task": "Buy a lemon and keep a cup each of salt and sugar for the experiment",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 71–73",
+      "book": "Children visit the food festival stalls and name dishes from many states.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me everything you ate and drank yesterday, from morning to night.\"",
+          "why": "Your child looks closely at their own food before the chapter starts, and this list becomes the first page of a food diary.",
+          "next": "Write it as they speak. Then ask which meal they liked best, which food came from a plant, which from an animal, and which came in a packet."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our own food festival list",
+          "mins": 6,
+          "why": "Your child connects the book's festival to the food of their own family and other states.",
+          "steps": [
+            "Ask: \"If you organised a food festival, which dishes would you include?\"",
+            "Write at least eight dishes: some from your family, some from other states.",
+            "Include one sweet, one millet dish and one dish with no cooking, such as a fruit chaat.",
+            "Find on a map where each dish comes from, for example dhokla (Gujarat), litti-chowkha (Bihar), chhena-poda (Odisha) and siddu (Himachal Pradesh).",
+            "Keep the list for the home food festival at the end."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Writing down every meal for a week lets your child see for themselves which kinds of food are missing."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child learns that food goes bad because tiny living things grow on it, and that salt, sugar and cold slow them down."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Grandmothers keep nimbu achar for a whole year without a fridge. How do you think they do it?\"",
+          "why": "Your child meets the idea that old kitchen methods, such as pickling, work for a reason that can be tested.",
+          "good": "Any guess is fine, for example \"salt\" or \"the sun\".",
+          "next": "Do not explain yet. Keep the question until the lemon slices have been watched for a week."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it that every region of India has its own meals, yet people stay healthy on all of them?\"",
+          "why": "Your child starts to see that there is not one right way to eat, and that families in many places built good meals from what grew around them.",
+          "open": true,
+          "next": "Do not give an answer. Come back to this question when you look at a thali later in the week."
+        }
+      ]
     },
     {
       "n": 2,
@@ -111,8 +213,86 @@
           "ref": "v1"
         }
       ],
-      "need": ["Textbook pages 73–74", "a crumb of jaggery, tamarind or lemon, salt, a green chilli or peppercorn, a slice of karela, a neem leaf or methi seed, raw mango or amla", "a raw apple, raw potato and a pear or cucumber, a knife (adult)", "3 spoons, a dupatta for a blindfold, water"],
-      "prep": [{"task": "Buy a karela, amla or raw mango, an apple and a pear for the taste tests", "when": "night before"}]
+      "need": [
+        "Textbook pages 73–74",
+        "a crumb of jaggery, tamarind or lemon, salt, a green chilli or peppercorn, a slice of karela, a neem leaf or methi seed, raw mango or amla",
+        "a raw apple, raw potato and a pear or cucumber, a knife (adult)",
+        "3 spoons, a dupatta for a blindfold, water"
+      ],
+      "prep": [
+        {
+          "task": "Buy a karela, amla or raw mango, an apple and a pear for the taste tests",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 73–74",
+      "book": "Mukesh and friends taste Ugadi Pachadi and learn the six tastes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Six-taste plate",
+          "mins": 12,
+          "need": "Jaggery, tamarind or lemon, salt, a sliver of green chilli, bitter gourd or a neem leaf, raw mango or strong tea, water",
+          "why": "Your child learns the six tastes of Ugadi Pachadi (sweet, sour, salty, pungent, bitter and astringent) by tasting each one.",
+          "steps": [
+            "Put a tiny taste of each on a steel plate. Keep the chilli very small.",
+            "Your child closes their eyes, tastes each one, sips water in between, and says which taste it is.",
+            "Make a table of five foods for each taste.",
+            "Ask: \"Which foods at home have three or more tastes?\" Sambhar, chaat and Ugadi Pachadi are good ones to start with."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ugadi Pachadi is eaten on the new year's day. Why do you think a dish with sweet and bitter together is made for that day?\"",
+          "why": "Your child thinks about how a festival food can carry a meaning: the year will bring sweet and bitter things, and we take both.",
+          "good": "\"Because life has good and bad days.\"",
+          "next": "Tell them this is what many families say. Ask if their family has a special food for a special day."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds out that most of what we call taste is really smell, because the nose is part of tasting."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Test the tongue map",
+          "mins": 5,
+          "why": "For most of the 1900s school books showed a tongue map with sweet only at the tip and bitter only at the back. Your child proves in one minute that this map is wrong and learns to check what they read.",
+          "steps": [
+            "Tell them the story: for most of the 1900s, school books printed a map of the tongue showing one taste in each place. It came from a small difference found in 1901 that was drawn much bigger in 1942.",
+            "Put a little sugar on the back of their tongue. Can they taste it? (Yes.)",
+            "Put a little bitter karela juice on the tip. Can they taste it? (Yes.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You just tested the tongue map yourself and it was wrong. Why do you think people kept printing it for so many years?\"",
+          "why": "Your child learns that a wrong idea can last a long time when everyone copies it, and that it is worth checking for yourself.",
+          "open": true,
+          "next": "Do not give an answer. Let them think about what they could check themselves."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ikeda found a fifth taste, umami, in 1908, but many scientists did not believe him for nearly a hundred years. What kind of evidence could change their minds?\"",
+          "why": "Your child hears how Kikunae Ikeda, a Japanese chemist, noticed that seaweed soup had a taste that was not sweet, sour, salty or bitter, and learns that people want evidence, not just opinion.",
+          "open": true,
+          "next": "Do not give an answer. If they are stuck, ask how they could show that a soup tastes savoury even to someone who has never heard the word."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods in our kitchen might have the savoury, umami taste?\"",
+          "why": "Your child links umami to everyday foods such as ripe tomatoes, mushrooms, paneer, cheese, dal and rasam.",
+          "good": "Tomatoes, dal, paneer or ketchup.",
+          "next": "Tell them the astringent taste is felt as a dry, puckering feeling on the tongue, so many scientists do not count it among the basic tastes."
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +332,81 @@
           "ref": "ws1"
         }
       ],
-      "need": ["the lemon slices from Day 1", "Textbook pages 74–77", "any millets or millet flour you have", "3 steel plates and paper labels", "foods from the kitchen", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "the lemon slices from Day 1",
+        "Textbook pages 74–77",
+        "any millets or millet flour you have",
+        "3 steel plates and paper labels",
+        "foods from the kitchen",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 74–77",
+      "book": "Surbhi's grandmother eats millets, and the children learn the three food groups.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Grandmother ate bajra roti in winter and jau roti in summer. Why do you think she changed the roti with the season?\"",
+          "why": "Your child learns that different grains grow in different seasons and that families have long matched food to the weather.",
+          "good": "\"Different grains grow at different times\" or \"bajra keeps you warm\".",
+          "next": "Show any millet at home (jowar, bajra, ragi). Tell them millets grow with little water and in poor soil, and that ragi has a lot of calcium for bones."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A millet food at home",
+          "mins": 8,
+          "why": "Your child learns that millets are not new and that someone in the family already knows how to cook them.",
+          "steps": [
+            "Ask a family member about one millet food made at home, such as bajra roti, ragi dosa or jowar bhakri.",
+            "Your child writes how it is made."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need to eat many kinds of food? Why not only our favourite one?\"",
+          "why": "Your child understands that no single food gives the body everything it needs.",
+          "good": "\"Each food gives something different.\"",
+          "next": "Name the three groups: energy-giving, body-building and protective. Ask them to say in their own words what each does."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen sort",
+          "mins": 13,
+          "need": "Three steel plates, real foods or name slips",
+          "why": "Your child sorts real foods into energy-giving, body-building and protective, and sees that many foods fit in more than one group.",
+          "steps": [
+            "Label three plates: Energy, Body-building, Protective.",
+            "Your child puts one real food or a name slip on each plate, for example rice and jaggery, dal and paneer, spinach and guava.",
+            "Talk about tricky ones. Peanuts build the body but also give energy. Milk builds the body and gives calcium. Millets mostly give energy.",
+            "Say that we sort a food by what it gives most."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say there are 'good foods' and 'bad foods'. Do you agree? Is one laddoo at Deepavali a problem?\"",
+          "why": "Your child learns that no single food is good or bad on its own, and that what matters is the whole day's and week's food.",
+          "open": true,
+          "next": "Do not give an answer. Ask what would happen if someone ate only spinach all day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Grandparents ate ragi, jowar and bajra. Why do you think many families stopped, and why are people eating them again?\"",
+          "why": "Your child thinks about how what we eat changes with prices, fashion and what is easy to buy.",
+          "open": true,
+          "next": "Do not give an answer. Tell them India asked the United Nations to name 2023 the International Year of Millets."
+        }
+      ]
     },
     {
       "n": 4,
@@ -187,8 +440,67 @@
           "do": "Play the DeepKids game 'Nutrient Ninjas'. Make 16 food cards, each with a food, its group symbol (E for energy, B for body-building, P for protective) and a price: roti ₹5 (E), rice ₹10 (E), banana ₹6 (E), dal ₹15 (B), egg ₹7 (B), paneer ₹20 (B), chana ₹10 (B), curd ₹10 (B), guava ₹10 (P), carrot ₹5 (P), spinach ₹8 (P), orange ₹10 (P), chips ₹20 (junk), cold drink ₹25 (junk), poha ₹8 (E), sprouts ₹10 (B and P). Deal 6 cards each. Read a challenge card: 'A tiffin with all three groups under ₹40', 'Breakfast for a cricketer before a match', 'A dinner that protects you from a cold'. Each player builds an answer from their hand; the other scores it: 1 point per group covered, minus 2 for any junk card, minus 1 if over budget. Play 4 challenges."
         }
       ],
-      "need": ["a small piece each of raw potato, cooked rice, bread, banana, paneer or boiled egg white, cucumber and apple", "a pinch of sugar and atta", "tincture of iodine or povidone-iodine antiseptic, a cup, a dropper or straw", "a white or steel plate", "16 food cards and 4 challenge cards made from paper"],
-      "prep": [{"task": "Buy or find a small bottle of povidone-iodine antiseptic (or tincture of iodine), and make the Nutrient Ninjas cards", "when": "2 days before"}]
+      "need": [
+        "a small piece each of raw potato, cooked rice, bread, banana, paneer or boiled egg white, cucumber and apple",
+        "a pinch of sugar and atta",
+        "tincture of iodine or povidone-iodine antiseptic, a cup, a dropper or straw",
+        "a white or steel plate",
+        "16 food cards and 4 challenge cards made from paper"
+      ],
+      "prep": [
+        {
+          "task": "Buy or find a small bottle of povidone-iodine antiseptic (or tincture of iodine), and make the Nutrient Ninjas cards",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 76–77",
+      "book": "The book explains how food helps us and why one group is not enough.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that plants store food as starch, and that starch is the fuel our body gets from foods like rice, potato and roti."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if we ate food from only one group every day?\"",
+          "why": "Your child understands why the body needs all three groups, by working out what each missing group would cost.",
+          "good": "Weak muscles, tiredness or falling sick.",
+          "next": "Work through each case. Only energy foods: weak muscles and slow growth. Only body-building foods: the body burns them as fuel and misses vitamins. Only protective foods: not enough fuel. Tell them sailors long ago who had no fresh fruit for months got scurvy, with bleeding gums."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Nutrient Ninjas",
+          "mins": 11,
+          "need": "16 food cards with price and group",
+          "why": "Your child practises the three food groups and budgeting by building meals with a price limit.",
+          "steps": [
+            "Make 16 cards with a food, a group letter (E, B or P) and a price: roti 5, rice 10, dal 15, egg 7, paneer 20, guava 10, carrot 5, chips 20, cold drink 25 and so on.",
+            "Deal 6 cards each. Read a challenge, such as \"A tiffin with all three groups under 40 rupees\".",
+            "Each player builds an answer. The other scores 1 point per group covered, minus 2 for any junk card, minus 1 if over budget.",
+            "Play four challenges."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Kamala Sohonie studied foods that poor families could afford. Why is it important for scientists to study cheap foods, not only expensive ones?\"",
+          "why": "Your child hears how Kamala Sohonie was at first refused a place at the Indian Institute of Science because she was a woman, proved herself, became the first Indian woman to earn a PhD in science, and studied cheap foods like neera for poor children.",
+          "good": "\"Because poor children need food they can buy.\"",
+          "next": "Ask: \"If you were a food scientist, which cheap Indian food would you test, and how would you find out if it really helps children?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do some children in India not get a balanced diet? Is that their family's fault?\"",
+          "why": "Your child begins to see that food depends on prices, markets, money and who eats first in a home, not only on what a family chooses.",
+          "open": true,
+          "next": "Do not give an answer. Tell them that since 2001 the Supreme Court has said every child in a government primary school must get a cooked lunch, and ask if they think it is enough."
+        }
+      ]
     },
     {
       "n": 5,
@@ -228,8 +540,92 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 78–79 and 83", "2 packaged foods from the kitchen, including a cold drink or packaged juice", "sugar, a teaspoon, 2 glasses", "the lemon slices", "the food diary"],
-      "prep": []
+      "need": [
+        "Textbook pages 78–79 and 83",
+        "2 packaged foods from the kitchen, including a cold drink or packaged juice",
+        "sugar, a teaspoon, 2 glasses",
+        "the lemon slices",
+        "the food diary"
+      ],
+      "prep": [],
+      "pages": "Pages 78–79 and 83",
+      "book": "The book warns against too much junk food and shows a honey label.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should we eat chips, soft drinks and packaged snacks only sometimes?\"",
+          "why": "Your child learns why junk food eaten often fills them up without giving the body-building and protective foods they need.",
+          "good": "\"Too much sugar, salt and oil\", or \"they fill me up but do not help me grow\".",
+          "next": "Be fair: ask whether one samosa at a festival is a problem. (No; the problem is eating them often.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read two labels",
+          "mins": 12,
+          "need": "One everyday packet and one snack packet",
+          "why": "Your child learns to read an expiry date and the ingredient list, and to see which ingredient there is most of.",
+          "steps": [
+            "Look at the honey label in the book: packed 08.03.2025, best before 07.03.2026. Ask: \"For how long is this honey good?\" (One year.)",
+            "Pick one everyday food (atta, biscuits or jam) and one snack (chips, noodles or a cold drink).",
+            "For each, write the best-before date and the first two ingredients. The first is the one there is most of.",
+            "On the snack, find the sugar and salt numbers in the nutrition table.",
+            "Ask: \"Why is it important to check labels?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much sugar is in a cold drink?",
+          "mins": 8,
+          "need": "A cold-drink or juice label, sugar, two glasses",
+          "why": "Your child sees how much sugar is hidden in a drink and learns why it is easy to drink so much.",
+          "steps": [
+            "Read the sugar figure from the label. One level teaspoon is about 4 grams.",
+            "Divide to find the number of teaspoons (30 grams is about 7 or 8).",
+            "Spoon that much sugar into a glass and put the same amount of water in another glass.",
+            "Ask: \"Would you eat this many spoons of sugar straight? Then why is it easy to drink?\"",
+            "Compare with nimbu pani made with one spoon of sugar."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Review the food diary",
+          "mins": 15,
+          "why": "Your child learns to spot a missing food group in their own week and to plan a small change.",
+          "steps": [
+            "Circle the healthy items and put an X on the unhealthy ones.",
+            "Write E, B or P next to each food.",
+            "Look for a group that is missing or small, often protective foods at breakfast.",
+            "Write two changes at the bottom, for example a fruit with breakfast or curd with dinner, and try them for the rest of the week."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at the lemon slices. Which is changing fastest? Is it what you guessed?\"",
+          "why": "Your child compares what they guessed with what they see, which is how a test works.",
+          "next": "Do not taste or sniff closely. The plain slice may show mould, the salt and sugar slices may look shrunken but clean."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do adverts make some foods look so tempting, if no food is bad on its own?\"",
+          "why": "Your child learns to ask who is trying to sell them something, and that bright packets and words like 'natural' are chosen to sell.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to find a word on a packet that makes it sound healthy and check the ingredients."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say eating fat is the main cause of heart disease. Others say sugar is a bigger problem. How would we find out who is right?\"",
+          "why": "Your child learns that scientists have disagreed about fat and sugar. One side said fat was the main cause, and a scientist named John Yudkin argued for sugar and was mocked at the time.",
+          "open": true,
+          "next": "Do not give an answer. Say that scientists are still studying it."
+        }
+      ]
     },
     {
       "n": 6,
@@ -269,8 +665,82 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 79–80", "a steel thali or a paper plate", "the foods for a balanced lunch", "a paper for the water chart", "worksheet ws2"],
-      "prep": [{"task": "Plan lunch so that it can include a sabzi, a salad, a fruit, a dal or curd and roti or rice", "when": "morning"}]
+      "need": [
+        "Textbook pages 79–80",
+        "a steel thali or a paper plate",
+        "the foods for a balanced lunch",
+        "a paper for the water chart",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Plan lunch so that it can include a sabzi, a salad, a fruit, a dal or curd and roti or rice",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 79–80",
+      "book": "The book shows a balanced plate, a regional thali, and why water matters.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at our usual lunch. Which group takes up most of the plate? What would we change?\"",
+          "why": "Your child compares a real family meal with the book's balanced plate, where vegetables and fruit take the most room.",
+          "good": "\"The rice or roti is the most.\"",
+          "next": "The book's plate has the most fruit and vegetables, then body-building foods, then some energy foods."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plans and builds a real balanced lunch, then eats it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The thali of our region",
+          "mins": 7,
+          "why": "Your child sees that every region has built a balanced meal with many tastes.",
+          "steps": [
+            "With an elder, list the items in a thali from your region.",
+            "Mark each item E, B or P and name its main taste.",
+            "Ask: \"Is this thali balanced? How many of the six tastes does it have?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Water chart",
+          "mins": 8,
+          "why": "Your child learns why the body needs water and tracks how much they drink.",
+          "steps": [
+            "Ask: \"When do you need more water?\" (Hot days, after play, with fever or loose motions.)",
+            "Tell them pale yellow urine means enough water; dark yellow means drink more.",
+            "Draw a chart with 8 boxes for tomorrow and tick one each time they finish a glass."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Every region of India made a balanced meal from different foods. What does that tell us about what a balanced diet really is?\"",
+          "why": "Your child compares meals from several regions, such as a Kerala sadya, a Gujarati thali and a Naga meal, and looks for what they share.",
+          "open": true,
+          "next": "Do not give an answer. Ask what the meals have in common."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides what a healthy plate looks like? Could they be wrong?\"",
+          "why": "Your child learns that food guides have changed over time, and that even experts have been wrong, so it is fine to ask for the evidence.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 7,
@@ -303,8 +773,70 @@
           "ref": "a3"
         }
       ],
-      "need": ["Textbook pages 81–82", "ingredients for one simple dish", "a shoebox with a lid, black paper, aluminium foil, cling film, glue and tape, a stick to prop the lid", "a small steel katori, a spoon of butter or a piece of chocolate or jaggery", "a sunny spot"],
-      "prep": [{"task": "Collect a shoebox, black paper, foil and cling film for the solar cooker", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 81–82",
+        "ingredients for one simple dish",
+        "a shoebox with a lid, black paper, aluminium foil, cling film, glue and tape, a stick to prop the lid",
+        "a small steel katori, a spoon of butter or a piece of chocolate or jaggery",
+        "a sunny spot"
+      ],
+      "prep": [
+        {
+          "task": "Collect a shoebox, black paper, foil and cling film for the solar cooker",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 81–82",
+      "book": "Surbhi and friends sort how festival foods are cooked and read about solar cookers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cooking methods table",
+          "mins": 10,
+          "why": "Your child learns the six cooking methods by placing dishes they know.",
+          "steps": [
+            "Copy the table: steaming, boiling, frying, roasting, grilling, baking.",
+            "Place the book's dishes: idli (steaming), rice and sambhar (boiling), samosa (frying), papad (roasting or frying), gulab jamun (frying).",
+            "Add two more of your own to each row, such as dhokla, dal, puri, phulka, paneer tikka and naan in a tandoor.",
+            "Add foods eaten without cooking, like fruit chaat and salad."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Idli is steamed and vada is fried, but both are made from the same batter. Which is healthier every day, and why?\"",
+          "why": "Your child learns that frying makes food soak up oil, which adds a lot of fat.",
+          "good": "\"Idli, because the vada has oil.\"",
+          "next": "Ask: \"Why do we cook food at all?\" (To make it soft, to kill germs, and to make it tasty.) Then ask which foods lose goodness if overcooked."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Help cook one dish",
+          "mins": 12,
+          "why": "Your child learns that cooking is a life skill for everyone, and practises one method from the table.",
+          "steps": [
+            "Your child helps an adult make one simple dish: steam idlis, temper dal, or make a fruit chaat.",
+            "They measure, wash, stir and serve. The adult handles flame and knife.",
+            "Ask: \"Do you think everyone in the family should know how to cook? Why?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child learns that sunlight alone can cook, and why black, foil and cling film each have a job."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should we choose our food only for our own health, or also for the animals, the farmers and the Earth?\"",
+          "why": "Your child begins to think about how cooking and eating connect to other living beings and to the planet, for example a solar cooker makes no smoke.",
+          "open": true,
+          "next": "Do not give an answer. Ask who grew the food on their plate."
+        }
+      ]
     },
     {
       "n": 8,
@@ -345,8 +877,88 @@
           "ref": "a1"
         }
       ],
-      "need": ["the four lemon slices", "Textbook pages 83–84", "old magazines and newspapers, scissors, glue, a sheet of paper", "worksheet ws3", "ingredients for two festival dishes", "small cards for the 'stall'"],
-      "prep": [{"task": "Plan and buy ingredients for the two dishes your child chose for the home food festival", "when": "night before"}]
+      "need": [
+        "the four lemon slices",
+        "Textbook pages 83–84",
+        "old magazines and newspapers, scissors, glue, a sheet of paper",
+        "worksheet ws3",
+        "ingredients for two festival dishes",
+        "small cards for the 'stall'"
+      ],
+      "prep": [
+        {
+          "task": "Plan and buy ingredients for the two dishes your child chose for the home food festival",
+          "when": "night before"
+        }
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a collage, a food-word puzzle and a home food festival.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which lemon slice lasted best? Why did the salt and sugar ones not grow mould, even on the shelf?\"",
+          "why": "Your child explains the spoil test: thick salt or sugar pulls water out of germs so they cannot grow, which is how nimbu achar and murabba keep for months.",
+          "good": "\"Salt and sugar take the water out.\"",
+          "next": "Now ask if they can explain how nimbu achar keeps for months. Then throw all four slices away and wash the bowls."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food collage and word puzzle",
+          "mins": 10,
+          "need": "Old magazines, glue",
+          "why": "Your child practises the three food groups with pictures and finds food words in a puzzle.",
+          "steps": [
+            "Divide a sheet into three sections: energy-giving, body-building and protective foods.",
+            "Paste food pictures cut from magazines. Put one junk food outside all three, with a reason.",
+            "Find the food words hidden in the grid and say which group each belongs to."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Home food festival and teach it back",
+          "mins": 12,
+          "why": "Your child shows they understand the chapter by teaching it to the family.",
+          "steps": [
+            "For dinner, choose two dishes from the festival list that the family can make.",
+            "Make a small card for each saying where it comes from, its tastes, its food groups and how it was cooked.",
+            "In five minutes, explain the six tastes, the three food groups, why junk food is a sometimes food, a balanced plate, why we drink water, and how salt and sugar keep food from spoiling.",
+            "Ask them two student questions: \"Why did the potato turn blue-black with iodine?\" and \"Why couldn't you tell apple from potato with your nose closed?\"",
+            "Keep the food diary for one more week."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If your body is rebuilt from your food, are you the same person you were a year ago?\"",
+          "why": "Your child thinks about how food becomes part of them, since red blood cells last about four months and the lining of the gut only a few days, yet they still remember last year.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to think of a river whose water is always new but is still the same river."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your gut microbes eat the fibre you cannot digest and feed your gut cells in return. Are they part of you, or guests?\"",
+          "why": "Your child learns that tiny living beings in our gut have their own lives and genes, and that we could not be healthy without them.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there one best diet for everyone?\"",
+          "why": "Your child learns that very different traditional diets have kept people healthy, and that scientists still do not agree on one best diet.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -356,20 +968,133 @@
       "title": "Tastes, millets and food groups",
       "day": 3,
       "sections": [
-        ["A. The six tastes", [
-          {"t": "match", "p": "Match each taste to a food.", "pairs": [["Sweet", "Jaggery"], ["Sour", "Tamarind"], ["Salty", "Salt"], ["Pungent", "Green chilli"], ["Bitter", "Neem"], ["Astringent", "Raw mango"]]},
-          {"t": "fill", "p": "Sweet, sour, salty, bitter, pungent and astringent are the six ____ that many Indian meals try to balance.", "a": ["tastes", "rasas", "rasa"]},
-          {"t": "mcq", "p": "A festival dish mixes jaggery, tamarind, neem flowers, salt, chilli and raw mango. What makes it special?", "opts": ["It is very spicy", "It has all six tastes blended together", "It is made of millets only", "It is eaten cold"], "a": 1}
-        ]],
-        ["B. Millets", [
-          {"t": "sort", "p": "Which of these are millets?", "items": ["Jowar", "Bajra", "Ragi", "Rice", "Wheat", "Maize"], "cats": ["Millet", "Not a millet"]},
-          {"t": "write", "p": "Surbhi's grandmother ate bajra roti in winter and jau roti in summer. Write one millet food made in your home and how it is made.", "lines": 2}
-        ]],
-        ["C. Food groups", [
-          {"t": "sort", "p": "Sort these foods into their main food group.", "items": ["Rice", "Ghee", "Honey", "Dal", "Paneer", "Egg", "Spinach", "Amla", "Papaya", "Potato", "Peanuts", "Carrot"], "cats": ["Energy-giving", "Body-building", "Protective"]},
-          {"t": "mcq", "p": "Why do we need to eat many kinds of food?", "opts": ["Because one kind is boring", "Because no single food has all the nutrients our body needs", "Because the shop has many kinds", "We do not need to"], "a": 1},
-          {"t": "fill", "p": "Fruits and vegetables help us fight diseases, so they are called ____ foods.", "a": ["protective"]}
-        ]]
+        [
+          "A. The six tastes",
+          [
+            {
+              "t": "match",
+              "p": "Match each taste to a food.",
+              "pairs": [
+                [
+                  "Sweet",
+                  "Jaggery"
+                ],
+                [
+                  "Sour",
+                  "Tamarind"
+                ],
+                [
+                  "Salty",
+                  "Salt"
+                ],
+                [
+                  "Pungent",
+                  "Green chilli"
+                ],
+                [
+                  "Bitter",
+                  "Neem"
+                ],
+                [
+                  "Astringent",
+                  "Raw mango"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Sweet, sour, salty, bitter, pungent and astringent are the six ____ that many Indian meals try to balance.",
+              "a": [
+                "tastes",
+                "rasas",
+                "rasa"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A festival dish mixes jaggery, tamarind, neem flowers, salt, chilli and raw mango. What makes it special?",
+              "opts": [
+                "It is very spicy",
+                "It has all six tastes blended together",
+                "It is made of millets only",
+                "It is eaten cold"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Millets",
+          [
+            {
+              "t": "sort",
+              "p": "Which of these are millets?",
+              "items": [
+                "Jowar",
+                "Bajra",
+                "Ragi",
+                "Rice",
+                "Wheat",
+                "Maize"
+              ],
+              "cats": [
+                "Millet",
+                "Not a millet"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Surbhi's grandmother ate bajra roti in winter and jau roti in summer. Write one millet food made in your home and how it is made.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Food groups",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these foods into their main food group.",
+              "items": [
+                "Rice",
+                "Ghee",
+                "Honey",
+                "Dal",
+                "Paneer",
+                "Egg",
+                "Spinach",
+                "Amla",
+                "Papaya",
+                "Potato",
+                "Peanuts",
+                "Carrot"
+              ],
+              "cats": [
+                "Energy-giving",
+                "Body-building",
+                "Protective"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do we need to eat many kinds of food?",
+              "opts": [
+                "Because one kind is boring",
+                "Because no single food has all the nutrients our body needs",
+                "Because the shop has many kinds",
+                "We do not need to"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Fruits and vegetables help us fight diseases, so they are called ____ foods.",
+              "a": [
+                "protective"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -378,20 +1103,95 @@
       "title": "Plates, labels and new cases",
       "day": 6,
       "sections": [
-        ["A. Fix the tiffin", [
-          {"t": "write", "p": "Rohan's tiffin every day is aloo paratha with butter and a packet of chips. Which food groups are missing? Change two things to balance it.", "lines": 3},
-          {"t": "draw", "p": "Draw a balanced plate for dinner. Label E, B or P on each food and make protective foods the biggest part."},
-          {"t": "mcq", "p": "A cricketer has a long match tomorrow. Which breakfast gives energy, body-building food and protection?", "opts": ["Two packets of biscuits", "Poha with peanuts and vegetables, a glass of milk and a banana", "A cold drink and chips", "Only an apple"], "a": 1}
-        ]],
-        ["B. Reading labels", [
-          {"t": "mcq", "p": "A jar of jam says 'Best before: 6 months from packing. Packed on: 10.01.2026'. Until when is it best to eat it?", "opts": ["10.01.2026", "10.07.2026", "10.01.2027", "Forever"], "a": 1},
-          {"t": "fill", "p": "On a food label, the ingredient written ____ is the one there is most of.", "a": ["first"]},
-          {"t": "write", "p": "A 300 ml bottle of cold drink has 32 grams of sugar. One teaspoon of sugar is about 4 grams. How many teaspoons is that? Show your working.", "lines": 2}
-        ]],
-        ["C. Cooking and water", [
-          {"t": "match", "p": "Match each dish to its cooking method.", "pairs": [["Idli", "Steaming"], ["Samosa", "Frying"], ["Rice", "Boiling"], ["Bread", "Baking"], ["Roasted corn (bhutta)", "Roasting"]]},
-          {"t": "write", "p": "On a hot day, Meera played football for an hour and her urine became dark yellow. What does her body need, and which foods could also help?", "lines": 2}
-        ]]
+        [
+          "A. Fix the tiffin",
+          [
+            {
+              "t": "write",
+              "p": "Rohan's tiffin every day is aloo paratha with butter and a packet of chips. Which food groups are missing? Change two things to balance it.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a balanced plate for dinner. Label E, B or P on each food and make protective foods the biggest part."
+            },
+            {
+              "t": "mcq",
+              "p": "A cricketer has a long match tomorrow. Which breakfast gives energy, body-building food and protection?",
+              "opts": [
+                "Two packets of biscuits",
+                "Poha with peanuts and vegetables, a glass of milk and a banana",
+                "A cold drink and chips",
+                "Only an apple"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Reading labels",
+          [
+            {
+              "t": "mcq",
+              "p": "A jar of jam says 'Best before: 6 months from packing. Packed on: 10.01.2026'. Until when is it best to eat it?",
+              "opts": [
+                "10.01.2026",
+                "10.07.2026",
+                "10.01.2027",
+                "Forever"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "On a food label, the ingredient written ____ is the one there is most of.",
+              "a": [
+                "first"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A 300 ml bottle of cold drink has 32 grams of sugar. One teaspoon of sugar is about 4 grams. How many teaspoons is that? Show your working.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Cooking and water",
+          [
+            {
+              "t": "match",
+              "p": "Match each dish to its cooking method.",
+              "pairs": [
+                [
+                  "Idli",
+                  "Steaming"
+                ],
+                [
+                  "Samosa",
+                  "Frying"
+                ],
+                [
+                  "Rice",
+                  "Boiling"
+                ],
+                [
+                  "Bread",
+                  "Baking"
+                ],
+                [
+                  "Roasted corn (bhutta)",
+                  "Roasting"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "On a hot day, Meera played football for an hour and her urine became dark yellow. What does her body need, and which foods could also help?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -400,20 +1200,73 @@
       "title": "Food puzzles and how science changed its mind",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "In the iodine test, raw potato turned blue-black but cucumber did not. Bread turned blue-black too. What does that tell you about where bread's energy comes from?", "lines": 2},
-          {"t": "write", "p": "With a cold, food seems to 'have no taste'. Using your nose test, explain why.", "lines": 3},
-          {"t": "mcq", "p": "Why did the lemon slice covered in salt not grow mould, even on the kitchen shelf?", "opts": ["Salt is cold", "Salt pulls water out, and germs and moulds cannot grow without water", "Salt is a kind of mould", "Lemons do not grow mould"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a family ate only rice and potatoes for a month? What might happen to them, and why?", "lines": 3},
-          {"t": "write", "p": "What if there were no fridges anywhere? Write three ways your family could still keep food from spoiling.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "For about 80 years, many school books showed a 'tongue map' with sweet only at the tip. Your own test showed you can taste sweet at the back too. Why do you think the wrong map lasted so long?", "lines": 3},
-          {"t": "mcq", "p": "Kikunae Ikeda said umami is a real basic taste in 1908. What evidence finally convinced most scientists, around the year 2000?", "opts": ["A famous chef said so", "Scientists found special receptors on the tongue that detect glutamate", "People voted", "A new soup became popular"], "a": 1},
-          {"t": "write", "p": "Ayurveda counts astringent (kasaila) as a taste, but many modern scientists say it is a feeling of touch, not a taste. What test could help decide?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "In the iodine test, raw potato turned blue-black but cucumber did not. Bread turned blue-black too. What does that tell you about where bread's energy comes from?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "With a cold, food seems to 'have no taste'. Using your nose test, explain why.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Why did the lemon slice covered in salt not grow mould, even on the kitchen shelf?",
+              "opts": [
+                "Salt is cold",
+                "Salt pulls water out, and germs and moulds cannot grow without water",
+                "Salt is a kind of mould",
+                "Lemons do not grow mould"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a family ate only rice and potatoes for a month? What might happen to them, and why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if there were no fridges anywhere? Write three ways your family could still keep food from spoiling.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "For about 80 years, many school books showed a 'tongue map' with sweet only at the tip. Your own test showed you can taste sweet at the back too. Why do you think the wrong map lasted so long?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Kikunae Ikeda said umami is a real basic taste in 1908. What evidence finally convinced most scientists, around the year 2000?",
+              "opts": [
+                "A famous chef said so",
+                "Scientists found special receptors on the tongue that detect glutamate",
+                "People voted",
+                "A new soup became popular"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Ayurveda counts astringent (kasaila) as a taste, but many modern scientists say it is a feeling of touch, not a taste. What test could help decide?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -423,7 +1276,14 @@
       "title": "Which foods have starch? The iodine test",
       "day": 4,
       "question": "Energy-giving foods like rice, wheat and potato are rich in starch (page 77). Which foods turn blue-black with iodine, showing they contain starch?",
-      "need": ["tincture of iodine or povidone-iodine antiseptic (for example Betadine)", "a cup and 2 spoons of water", "a dropper or a straw", "a white or steel plate", "small pieces of raw potato, cooked rice, bread, banana, paneer or boiled egg white, cucumber and apple", "a pinch of sugar and a pinch of atta"],
+      "need": [
+        "tincture of iodine or povidone-iodine antiseptic (for example Betadine)",
+        "a cup and 2 spoons of water",
+        "a dropper or a straw",
+        "a white or steel plate",
+        "small pieces of raw potato, cooked rice, bread, banana, paneer or boiled egg white, cucumber and apple",
+        "a pinch of sugar and a pinch of atta"
+      ],
       "steps": [
         "An adult mixes 5 drops of iodine with 2 spoons of water in a cup.",
         "Put a small piece of each food in a row on the plate, with a label beside it.",
@@ -443,7 +1303,14 @@
       "title": "Spoil or keep? The lemon slice test",
       "day": 1,
       "question": "Why does food spoil, and how do salt, sugar and cold keep it fresh for longer? (Links to junk food, labels and traditional pickles.)",
-      "need": ["1 lemon (or a cucumber) cut into 4 thick slices by an adult", "4 small glass bowls or steel katoris", "about a cup of salt and a cup of sugar", "plates to cover the bowls loosely", "space in the fridge", "labels and a pencil"],
+      "need": [
+        "1 lemon (or a cucumber) cut into 4 thick slices by an adult",
+        "4 small glass bowls or steel katoris",
+        "about a cup of salt and a cup of sugar",
+        "plates to cover the bowls loosely",
+        "space in the fridge",
+        "labels and a pencil"
+      ],
       "steps": [
         "Put one slice in each bowl and label them: Plain, Salt, Sugar, Fridge.",
         "Cover the 'Salt' slice completely with salt and the 'Sugar' slice completely with sugar.",
@@ -463,7 +1330,13 @@
       "title": "Hold your nose: taste or smell?",
       "day": 2,
       "question": "Mukesh's friends each tasted Ugadi Pachadi differently (page 73). How much of a food's flavour comes from the tongue, and how much from the nose?",
-      "need": ["small same-size cubes of raw apple, raw potato and pear or cucumber", "3 spoons", "a dupatta for a blindfold", "a pinch of sugar and of salt", "a glass of water"],
+      "need": [
+        "small same-size cubes of raw apple, raw potato and pear or cucumber",
+        "3 spoons",
+        "a dupatta for a blindfold",
+        "a pinch of sugar and of salt",
+        "a glass of water"
+      ],
       "steps": [
         "While your child looks away, an adult cuts the cubes and puts one on each spoon.",
         "Blindfold your child. They pinch their nose firmly shut.",
@@ -485,7 +1358,10 @@
       "title": "One-week food diary (Book Activity 1, page 79)",
       "day": 1,
       "mins": 8,
-      "need": ["notebook ruled for 7 days", "a pencil and two colour pencils"],
+      "need": [
+        "notebook ruled for 7 days",
+        "a pencil and two colour pencils"
+      ],
       "steps": [
         "Make a table for 7 days with rows for breakfast, lunch, snacks and drinks, and dinner.",
         "Every evening, write everything you ate and drank that day.",
@@ -501,7 +1377,11 @@
       "title": "Build a balanced plate (page 79)",
       "day": 6,
       "mins": 12,
-      "need": ["a round steel thali or a paper plate", "the foods for lunch", "notebook and colour pencils"],
+      "need": [
+        "a round steel thali or a paper plate",
+        "the foods for lunch",
+        "notebook and colour pencils"
+      ],
       "steps": [
         "Draw a circle and divide it: half for vegetables and fruit, a quarter for body-building food, a quarter for energy food.",
         "Choose real foods for each part from what is cooked today.",
@@ -517,7 +1397,15 @@
       "title": "Box solar cooker (page 82)",
       "day": 7,
       "mins": 17,
-      "need": ["a shoebox with a lid that opens on one side", "black paper", "aluminium foil", "cling film", "glue and tape", "a stick to prop the lid", "a small steel katori with a spoon of butter, a piece of chocolate or jaggery"],
+      "need": [
+        "a shoebox with a lid that opens on one side",
+        "black paper",
+        "aluminium foil",
+        "cling film",
+        "glue and tape",
+        "a stick to prop the lid",
+        "a small steel katori with a spoon of butter, a piece of chocolate or jaggery"
+      ],
       "steps": [
         "Line the inside of the box with black paper.",
         "Glue aluminium foil, shiny side out, on the inside of the lid so it works as a mirror.",
@@ -562,13 +1450,37 @@
     }
   ],
   "check": [
-    {"q": "Name the six tastes of shad rasa and give a food for each.", "a": "Sweet (jaggery), sour (tamarind), salty (salt), pungent (green chilli), bitter (neem or karela), astringent (raw mango or amla)."},
-    {"q": "What are the three food groups and what does each do? Give two examples of each.", "a": "Energy-giving foods give fuel (rice, wheat, potato, banana, honey, ghee). Body-building foods help us grow and build muscles (dal, chana, milk, paneer, eggs, fish). Protective foods help fight disease (fruits and vegetables like amla, guava, spinach, carrot)."},
-    {"q": "Why are millets called 'super food'? Name three millets.", "a": "They are rich in nutrients such as fibre and minerals (ragi is rich in calcium, bajra in iron), and grow with little water. Jowar, bajra and ragi."},
-    {"q": "What makes junk food unhealthy, and why is home-cooked food better?", "a": "Junk food has a lot of oil, salt and sugar and little goodness, so eating it often can harm teeth, heart and weight. Fresh home-cooked food has more of the nutrients we need."},
-    {"q": "What does a balanced plate look like?", "a": "It has foods from all three groups in the right amounts: protective foods (fruits and vegetables) the most, then body-building foods, then some energy-giving foods."},
-    {"q": "Why do we need water? Give two reasons.", "a": "It helps digest food, keeps skin and body healthy, and removes waste through urine, sweat and faeces. Water-rich fruits like watermelon and cucumber also help."},
-    {"q": "Name a food cooked by each method: steaming, boiling, frying, roasting, baking.", "a": "For example: idli (steaming), rice or dal (boiling), samosa or puri (frying), papad or bhutta (roasting), bread or cake (baking)."},
-    {"q": "Why did the lemon slices in salt and sugar not grow mould, and what does a food label tell us?", "a": "Salt and sugar pull out the water that moulds and bacteria need to grow. A label tells us the expiry or best-before date, the ingredients (the first one is the most) and nutrition information, so we can avoid old food and know what we are eating."}
+    {
+      "q": "Name the six tastes of shad rasa and give a food for each.",
+      "a": "Sweet (jaggery), sour (tamarind), salty (salt), pungent (green chilli), bitter (neem or karela), astringent (raw mango or amla)."
+    },
+    {
+      "q": "What are the three food groups and what does each do? Give two examples of each.",
+      "a": "Energy-giving foods give fuel (rice, wheat, potato, banana, honey, ghee). Body-building foods help us grow and build muscles (dal, chana, milk, paneer, eggs, fish). Protective foods help fight disease (fruits and vegetables like amla, guava, spinach, carrot)."
+    },
+    {
+      "q": "Why are millets called 'super food'? Name three millets.",
+      "a": "They are rich in nutrients such as fibre and minerals (ragi is rich in calcium, bajra in iron), and grow with little water. Jowar, bajra and ragi."
+    },
+    {
+      "q": "What makes junk food unhealthy, and why is home-cooked food better?",
+      "a": "Junk food has a lot of oil, salt and sugar and little goodness, so eating it often can harm teeth, heart and weight. Fresh home-cooked food has more of the nutrients we need."
+    },
+    {
+      "q": "What does a balanced plate look like?",
+      "a": "It has foods from all three groups in the right amounts: protective foods (fruits and vegetables) the most, then body-building foods, then some energy-giving foods."
+    },
+    {
+      "q": "Why do we need water? Give two reasons.",
+      "a": "It helps digest food, keeps skin and body healthy, and removes waste through urine, sweat and faeces. Water-rich fruits like watermelon and cucumber also help."
+    },
+    {
+      "q": "Name a food cooked by each method: steaming, boiling, frying, roasting, baking.",
+      "a": "For example: idli (steaming), rice or dal (boiling), samosa or puri (frying), papad or bhutta (roasting), bread or cake (baking)."
+    },
+    {
+      "q": "Why did the lemon slices in salt and sugar not grow mould, and what does a food label tell us?",
+      "a": "Salt and sugar pull out the water that moulds and bacteria need to grow. A label tells us the expiry or best-before date, the ingredients (the first one is the most) and nutrition information, so we can avoid old food and know what we are eating."
+    }
   ]
 }

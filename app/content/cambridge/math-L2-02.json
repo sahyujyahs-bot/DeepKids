@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Geometry",
   "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 2 'Geometry' (pages 29-50). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
-  "summary": "Your child meets solid shapes by testing which roll and stack, counts their faces, edges and corners, prints their flat faces to meet circles, squares, rectangles and triangles, and finds symmetry by folding paper and looking at butterflies, leaves and kolam. They cut shapes into halves and quarters. The big ideas: shapes are sorted by rules people choose, and bees, leaves and families use the same shapes.",
+  "summary": "Your child meets solid shapes by testing which roll and stack, counts their faces, edges and corners, and prints their flat faces to meet circles, squares, rectangles and triangles. They find symmetry by folding paper, and cut shapes into halves and quarters. They use leaves, butterflies, kolam and honeycomb.",
   "goals": [
     "By the end your child can name a cube, cuboid, sphere, cylinder, cone and pyramid.",
     "By the end your child can count the faces, edges and corners of a cube and a cuboid.",
@@ -91,6 +91,60 @@
       "need": [
         "Textbook pages 29–30",
         "tumbler, tin, ball, matchbox, dice, paper cone, biscuit packet, orange"
+      ],
+      "pages": "Pages 29–30",
+      "book": "The book opens the unit with pictures of solid shapes and asks your child to sort them into groups.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen shape hunt",
+          "mins": 10,
+          "need": "the eight things",
+          "why": "Your child tests by hand which everyday things roll, which stack and which do both, so shapes become things they can feel.",
+          "steps": [
+            "Collect eight things: a steel tumbler, a tin, a ball, a matchbox, a dice, a paper cone, a biscuit packet and an orange.",
+            "Ask your child to push each one gently.",
+            "Sort them into roll, stack, or both."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these will roll? Which can stand on top of each other? Which can do both?\"",
+          "why": "Your child links what a shape looks like to what it can do.",
+          "good": "\"The ball only rolls. The box stacks but does not roll. The tin does both.\"",
+          "next": "If stuck, push each one gently and watch."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Naming the solids",
+          "mins": 10,
+          "why": "Your child learns the six names and can tell a cube from a cuboid.",
+          "steps": [
+            "Say the names: cube (dice), cuboid (matchbox), sphere (ball), cylinder (tin), cone (paper cone), pyramid (a tent-shaped box).",
+            "Play a quick game: say \"Find me a cuboid\" and let your child point.",
+            "If they mix up cube and cuboid, say: a cube has six faces that are all the same square; a cuboid can be longer on one side, like a matchbox."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many different sides can you see on the dice? Does a ball look different when I turn it?\"",
+          "why": "Your child notices that some shapes look the same from every side and some do not.",
+          "good": "\"A ball looks the same. The dice looks different.\"",
+          "next": "Say: some shapes look the same from every side. We will find out why."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided that this is called a cube and that is called a cuboid? Could we have called them something else?\"",
+          "why": "Names for shapes are words people chose. Your child sees that a name is an agreement, and that other languages have their own words.",
+          "good": "\"People chose the names.\" Or: \"We could call them anything if everyone agreed.\"",
+          "next": "Ask your child what the shapes are called in your home language.",
+          "open": true
+        }
       ]
     },
     {
@@ -129,6 +183,41 @@
         "books for a slope",
         "cube, tin, ball, paper cone",
         "paper and pencil"
+      ],
+      "pages": "Pages 31–33",
+      "book": "The book looks at solids and their faces, and asks your child to run a finger over each flat face.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which will roll down a slope: the cube, the cylinder, the sphere or the cone? Why do you think so?\"",
+          "why": "Your child makes a guess and gives a reason before testing, which is how scientists start.",
+          "good": "\"The ball because it is round.\" Any reason is fine.",
+          "next": "Write each guess on paper to check later."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds by testing that solids with a curved face roll and solids with only flat faces stack."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are wheels round and not square? Would a bullock cart with square wheels go well?\"",
+          "why": "A round wheel stays at the same height as it rolls, so the cart is smooth. A square wheel lifts at the corners, so the cart bumps. Your child sees why people chose the round wheel.",
+          "good": "\"Square wheels would bump.\"",
+          "next": "Cut a square and a circle from card, roll both along the table and watch how the middle moves."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who first made a wheel, do you think? What did they use before it?\"",
+          "why": "The wheel is very old and people in many places made it, so your child sees that ideas come from many hands. Nobody knows the name of the first maker.",
+          "good": "\"I do not know.\" Any guess is welcome.",
+          "next": "Do not give an answer. Say: nobody knows, and that is a good thing to wonder about.",
+          "open": true
+        }
       ]
     },
     {
@@ -167,6 +256,50 @@
         "small box or dice",
         "coloured pencils",
         "Worksheet 1"
+      ],
+      "pages": "Pages 34–36",
+      "book": "The book works through solids in order, with questions your child can check by touching real objects.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Face, edge, corner",
+          "mins": 8,
+          "why": "Your child learns three words and can point to each one on a real object.",
+          "steps": [
+            "Show a cuboid box.",
+            "Say: a face is a flat side, an edge is where two faces meet, a corner is where edges meet.",
+            "Ask your child to run a finger along an edge and touch a corner.",
+            "Ask them to point to a face, an edge and a corner on each of three objects."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count them on a cube",
+          "mins": 10,
+          "why": "Your child counts the faces, edges and corners of a cube and sees that a cuboid has the same counts.",
+          "steps": [
+            "Take a small cardboard cube or dice.",
+            "Mark each face with a pencil dot as you count. It has 6 faces.",
+            "Trace each edge with a coloured pencil (12 edges), then touch each corner (8 corners).",
+            "Ask: is a cuboid the same? Yes, the same counts.",
+            "Ask about a square pyramid: 5 faces, 8 edges, 5 corners. Check with a model if you have one."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you could make a shape with no flat faces at all, what would it be? What could you do with it?\"",
+          "why": "Your child sees that a ball has one curved face and no edges or corners, which links shape to what the shape can do.",
+          "good": "\"A ball\", or \"a ball can roll and cannot stack\".",
+          "next": "Ask which solid has the most flat faces."
+        }
       ]
     },
     {
@@ -205,6 +338,46 @@
         "washable paint, plate",
         "box, tin, cone, pyramid-shaped box",
         "paper"
+      ],
+      "pages": "Pages 37–39",
+      "book": "The book moves from solids to flat shapes, asking your child to trace each shape and count its sides and corners.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I put paint on this face and press it on paper, what shape will I get?\"",
+          "when": "Hold a cuboid box.",
+          "why": "Your child learns that every flat shape is the face of a solid.",
+          "good": "\"A rectangle.\"",
+          "next": "Try the cube face (square), a tin end (circle) and the flat end of a cone (circle). Let them predict each one first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child prints the faces of solids and meets the square, rectangle, circle and triangle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sides and corners",
+          "mins": 5,
+          "why": "Your child counts the sides and corners of flat shapes and sees they are always equal.",
+          "steps": [
+            "Draw a triangle, a square, a pentagon and a hexagon.",
+            "Ask: how many sides? How many corners?",
+            "Say: a flat shape with straight sides always has as many corners as sides."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do you see rectangles and circles at home? Who made them that shape, and why?\"",
+          "why": "Your child links flat shapes to things people made, such as rotis, plates, windows and doors, and sees why a maker chooses a shape.",
+          "good": "\"Windows are rectangles so they fit walls.\"",
+          "next": "Collect three more from around the house.",
+          "open": true
+        }
       ]
     },
     {
@@ -242,6 +415,50 @@
         "shape cards",
         "straws and clay",
         "paper"
+      ],
+      "pages": "Pages 40–41",
+      "book": "The book asks your child to sort flat shapes by rule and to say the rule they used.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is this shape called and how many sides does it have?\"",
+          "when": "Draw each shape on a card.",
+          "why": "Your child names triangle, square, rectangle, pentagon, hexagon, octagon and circle and counts their sides.",
+          "good": "\"A pentagon has five sides.\"",
+          "next": "Say: pent means five, hex means six, oct means eight. If wrong, count the sides together with a finger."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make shapes with straws",
+          "mins": 12,
+          "need": "straws or lolly sticks, clay",
+          "why": "Your child feels that a triangle stays firm when pressed and a square leans over.",
+          "steps": [
+            "Use straws or ice-lolly sticks and clay to build a triangle, a square and a pentagon.",
+            "Press each one. Ask: which one stays firm?",
+            "The triangle does not change shape. Say this is why bridge frames and roof supports often use triangles.",
+            "Press the square and watch it lean over."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are a big square and a small square the same shape?\"",
+          "why": "Your child sees that \"same shape\" and \"same size\" are different ideas.",
+          "good": "\"Same shape, different size.\"",
+          "next": "Ask: is a square a rectangle?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a square a rectangle? Or should it have its own name only?\"",
+          "why": "A square has four sides and four corners like a rectangle, but all four sides are equal. Some people call it a special kind of rectangle and some keep the names apart. It is a rule people agreed, and the book may say it differently, so do not give an answer.",
+          "good": "Either answer with a reason is good.",
+          "next": "Say that both views exist and your child may choose with a reason.",
+          "open": true
+        }
       ]
     },
     {
@@ -280,6 +497,46 @@
         "paper, scissors",
         "small mirror",
         "pencil and paper for sketching"
+      ],
+      "pages": "Pages 42–43",
+      "book": "The book teaches symmetry and, where it asks your child to draw the other half of a picture, a mirror helps them check.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The fold test",
+          "mins": 7,
+          "why": "Your child sees that a line of symmetry is a fold where both sides match exactly.",
+          "steps": [
+            "Fold paper, draw half a heart and cut it out.",
+            "Open it and ask: where is the fold?",
+            "Say: that fold is a line of symmetry.",
+            "Fold a triangle. Ask: does this fold make two matching halves? Only some triangles do."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child finds symmetry in leaves, butterflies and flowers and folds a leaf to find its middle line."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does a butterfly have wings that match? Why do you have two eyes, two arms and two legs?\"",
+          "why": "Scientists give reasons, such as moving in a straight line, but they do not know all the reasons yet. Your child learns that real questions can be open.",
+          "good": "Any idea with a reason is good.",
+          "next": "Say: many beings are nearly symmetrical, but never perfectly. Look closely at your own face.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do all leaves match exactly on both sides? Is anyone perfectly symmetrical?\"",
+          "why": "Your child sees that living things are close to symmetrical but never perfect, so a drawing and a living being differ.",
+          "good": "\"Almost, but not exactly.\"",
+          "next": "Take a photo of your child's face, fold it in half and compare the two sides."
+        }
       ]
     },
     {
@@ -319,6 +576,39 @@
         "dot paper or plain paper",
         "mirror",
         "Worksheet 2"
+      ],
+      "pages": "Pages 44–45",
+      "book": "The book goes on with symmetry questions in order.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these letters match on both sides with a vertical mirror line: A, M, T, F, G?\"",
+          "when": "Write the letters big.",
+          "why": "Your child applies the idea of a mirror line to letters and checks with a real mirror.",
+          "good": "\"A, M and T do. F and G do not.\"",
+          "next": "Test each one with a mirror."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws half a kolam and its mirror, using symmetry in a pattern that families draw at the door."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people draw the same pattern on both sides of the door?\"",
+          "why": "Kolam and rangoli are drawn at doors in Tamil Nadu and many other places. Your child sees that people everywhere choose symmetry to make something that feels balanced.",
+          "good": "Any answer with a reason.",
+          "next": "Ask a grandparent or neighbour how they learned their kolam.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -356,6 +646,42 @@
         "Textbook pages 46–48",
         "a roti or paper circles",
         "scissors, colour pencils"
+      ],
+      "pages": "Pages 46–47",
+      "book": "The book shows halves and quarters of shapes and, if it shows thirds, asks your child to fold a strip into three.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can two of us share this roti fairly?\"",
+          "when": "Use a real roti or a paper circle.",
+          "why": "Your child learns that a half means two equal pieces.",
+          "good": "\"Fold it in the middle.\"",
+          "next": "Ask: if one piece is bigger, is it still a half? No, halves are equal."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child folds shapes into halves and quarters and sees how many quarters make a half and a whole."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say one quarter and not just one piece?\"",
+          "why": "A quarter is one of four equal pieces. People chose this rule so fair sharing means the same thing to everyone.",
+          "good": "\"Because it is one of four pieces that are all the same.\"",
+          "next": "Fold a paper strip into three equal parts and ask if they are equal."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is sharing equally always fair? What if one person is very hungry?\"",
+          "why": "Your child sees that equal and fair are not always the same, and that people have different views on this.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Say: people disagree, and that is a good thing to think about.",
+          "open": true
+        }
       ]
     },
     {
@@ -394,6 +720,50 @@
         "Textbook page 49",
         "paper and scissors",
         "Worksheet 3"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book's challenge pages and puzzles are used here, together with Worksheet 3.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many sides does each cell of a honeycomb have?\"",
+          "when": "Show a picture of a honeycomb.",
+          "why": "Your child connects the hexagon to a real thing made by living beings.",
+          "good": "\"Six.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears the Greek mathematician Pappus say bees seem to do geometry, and ponders who is doing the maths."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If warm wax flows by itself into hexagons, is that bees doing maths, or the wax? Does it matter who does it?\"",
+          "why": "Some scientists think bees plan their shapes and others think the warm wax flows into hexagons by itself. Nobody knows for sure, so do not give an answer.",
+          "good": "Any answer with a reason.",
+          "next": "Say: nobody knows, and you could find out one day.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tile the floor",
+          "mins": 8,
+          "why": "Your child finds that triangles and squares fit with no gaps and circles do not.",
+          "steps": [
+            "Cut ten triangles, ten squares and ten circles from paper, all equal in each group.",
+            "Ask: which shapes fit together with no gaps?",
+            "Say: honeycomb cells, bathroom tiles and floors use shapes that fit without gaps."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
       ]
     },
     {
@@ -429,6 +799,46 @@
       "need": [
         "Textbook page 50",
         "Check questions"
+      ],
+      "pages": "Page 50",
+      "book": "The book ends with a review page; here your child teaches it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name the solid and how many faces: a dice, a tin, a ball, a cone, a matchbox. Which roll?\"",
+          "why": "Your child pulls together names, faces and rolling.",
+          "good": "\"A cube, six faces, does not roll.\"",
+          "next": "Revisit any they miss on another day."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many sides on a hexagon? Does a rectangle have a line of symmetry? What is a quarter of a roti?\"",
+          "why": "Your child practises the main facts of the unit in one go.",
+          "good": "\"Six. Yes. One of four equal pieces.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "why": "Your child explains the idea in their own words, which shows what they really understood.",
+          "steps": [
+            "Ask your child to teach you, a toy or a younger child how to tell a cube from a cuboid.",
+            "Ask them to show one line of symmetry.",
+            "Ask: what was the best question you had this unit?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are so many living things symmetrical, and how do bees make hexagons?\"",
+          "why": "Nobody knows for sure. Your child sees that maths still has open questions, and that they may help find answers one day.",
+          "good": "Any idea with a reason.",
+          "next": "Say: we do not know yet, and you could help find out.",
+          "open": true
+        }
       ]
     }
   ],

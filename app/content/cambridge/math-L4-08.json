@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Unit 3B: Measuring capacity, Measuring time, Calculating time",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 3B core activities 21.1 to 23.1 (pages 92-101). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child measures capacity in litres and millilitres, finds that tall and thin does not mean more, times things with seconds, minutes and hours, works out how long journeys take, and then uses area and perimeter for rooms and gardens.",
+  "summary": "The book teaches capacity in litres and millilitres, then time in seconds, minutes and hours, and how long things take across noon and midnight. It ends with area and perimeter of rectangles and L-shapes, and missing sides. It uses pouring, a stopwatch, a time line and squared-paper plans.",
   "goals": [
     "By the end your child can measure and convert capacity in litres and millilitres.",
     "By the end your child can estimate and compare capacity and say why shape can fool us.",
@@ -76,6 +76,51 @@
         "a 1 L bottle or measuring jug, tumbler, katori, cup, bucket",
         "water and a tray (to catch spills)",
         "paper and pencil"
+      ],
+      "pages": "Pages 92–94",
+      "book": "The book introduces capacity and measures containers in litres and millilitres.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which holds the most: a tumbler, a katori, a tea cup, a bucket or a milk packet? How can we find out?\"",
+          "when": "Line the five containers up on the table.",
+          "why": "Your child learns that the amount a container holds is its capacity, and that we find it by filling and pouring.",
+          "good": "\"Fill one and pour it into another.\"",
+          "next": "Say that we measure capacity in litres (L) and millilitres (mL)."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child estimates, then pours and counts, so they feel that 1 L is 1000 mL and a 250 mL tumbler is a quarter of a litre."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is each small mark on this jug worth?\"",
+          "when": "Show a measuring jug. If 500 and 1000 have 5 marks between them, each mark is 100 mL.",
+          "why": "Your child learns to work out the value of a mark by counting the gaps between two labelled numbers.",
+          "good": "\"500 to 1000 is 500, and 5 marks, so each is 100.\"",
+          "next": "If stuck, count the gaps between the numbers out loud."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Pour out 350 mL. How do you know where to stop?\"",
+          "why": "Your child reads a level that sits between marks and explains it.",
+          "good": "\"Halfway between 300 and 400.\"",
+          "next": "Let them pour it and check against the jug."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided that a litre is a litre? Would the amount of water change if we chose a different unit?\"",
+          "why": "People chose the litre, the way they chose the metre, but the water in the jug is the same whatever name we give it. Your child separates what people choose from what is true.",
+          "good": "\"People chose the unit, but the water stays the same.\"",
+          "next": "There is no single right answer here, so do not rush to give one.",
+          "open": true
+        }
       ]
     },
     {
@@ -108,6 +153,55 @@
         "a tall thin glass, a short wide glass, a jug",
         "water, a tray",
         "paper and pencil"
+      ],
+      "pages": "Pages 95–96",
+      "book": "The book asks which of two containers holds more and practises converting litres and millilitres.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Many children think the taller glass holds more. Your child sees that capacity depends on height, width and depth together, and that measuring can beat what our eyes say."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Convert and add",
+          "mins": 13,
+          "need": "Paper and pencil",
+          "why": "Your child practises changing between litres and millilitres, and adding and taking away amounts, using 1000 mL = 1 L.",
+          "steps": [
+            "Write: 2 L 300 mL = ___ mL. Answer: 2300.",
+            "Write: 1750 mL = ___ L ___ mL. Answer: 1 L 750 mL.",
+            "Write: 1 L 200 mL + 850 mL. Answer: 2 L 50 mL.",
+            "Write: 2 L − 650 mL. Answer: 1 L 350 mL.",
+            "After each one ask: \"How do you know?\" Draw a litre jug if they are stuck."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How much milk does our family use in a day? How much water does a bucket bath need?\"",
+          "why": "Your child links capacity to real things at home and practises estimating.",
+          "good": "Any sensible estimate, with a reason.",
+          "next": "Accept estimates and check one with a real jug."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The milkman's ladle and a water tanker both measure capacity. Which units would each use?\"",
+          "why": "Your child learns to pick a unit to fit the size: mL or L for a ladle, thousands of litres for a tanker.",
+          "good": "\"mL or L for the ladle, thousands of litres for the tanker.\"",
+          "next": "Ask what else at home is measured in mL."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do our eyes get fooled by a tall thin glass? What else have your eyes fooled you about?\"",
+          "why": "We notice height first and ignore width. Your child learns to doubt a first look and to check by measuring.",
+          "next": "Let them share their own example, and do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -141,6 +235,65 @@
         "a phone stopwatch",
         "a pencil, clay, paper, a sunny spot",
         "a tamarind or any plant that folds its leaves"
+      ],
+      "pages": "Pages 97–99",
+      "book": "The book measures short and long times with seconds, minutes and hours.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How long is a minute?",
+          "mins": 12,
+          "need": "Phone stopwatch",
+          "why": "Your child gets a feel for a second and a minute, and chooses the right unit for each job.",
+          "steps": [
+            "Your child closes their eyes and says \"stop\" when they think a minute has passed. Compare with the stopwatch.",
+            "Time 10 jumping jacks, saying a poem, and brushing teeth.",
+            "Ask: \"Which unit is best for each: second, minute, hour or day?\"",
+            "Say that 60 seconds make a minute and 60 minutes make an hour."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child watches a living plant over a day and sees that time passes for the plant too."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A plant's leaves open and close on schedule, even in the dark. How can a plant know the time with no eyes or brain?\"",
+          "why": "In 1729 Jean-Jacques d'Ortous de Mairan saw that mimosa leaves kept opening and closing in the dark, so the plant keeps its own time. Scientists now know many living things have clocks inside their cells. Your child learns that plants are not passive.",
+          "next": "Let them guess first. Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child meets Sawai Jai Singh II, who built huge stone instruments at the Jantar Mantar in Jaipur in the early 1700s. The Samrat Yantra is a giant sundial, and it is often said it can read local time to within about two seconds."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a shadow clock",
+          "mins": 20,
+          "need": "Pencil, clay, sheet of paper, a sunny spot",
+          "why": "Your child sees that the Sun's shadow moves and changes length through the day, which is how sundials tell time.",
+          "steps": [
+            "Stick a pencil upright in clay on a sheet of paper in the sun.",
+            "Mark the tip of the shadow every hour.",
+            "Ask: \"Where is the shadow shortest? What time is it then?\" (Around noon; the shadow also changes direction.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why build a clock out of stone? What can a very large clock do that a small one cannot?\"",
+          "why": "A bigger sundial has bigger marks, so it can show smaller slices of time. Your child thinks about why people built so big.",
+          "next": "Accept any reasoned answer, and do not give one.",
+          "open": true
+        }
       ]
     },
     {
@@ -172,6 +325,56 @@
         "Learner's Book pages 92 to 101 (Core activity 22.2)",
         "paper, pencil, ruler",
         "Worksheet 1"
+      ],
+      "pages": "Pages 100–101",
+      "book": "The book works out how long things take and when they end, using time lines and the 24-hour clock.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A film starts at 7:45 pm and lasts 1 hour 50 minutes. When does it end?\"",
+          "when": "Draw a time line of hours and minutes.",
+          "why": "Your child counts on in steps: 7:45 plus 1 hour is 8:45, plus 50 minutes is 9:35 pm.",
+          "good": "\"9:35 pm.\"",
+          "next": "Ask: \"Why is it easier to jump to the next hour first?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A bus leaves at 22:40 and arrives at 02:15 the next day. How long is the journey?\"",
+          "why": "Your child works across midnight: 1 hour 20 minutes to midnight, then 2 hours 15 minutes, which is 3 hours 35 minutes.",
+          "good": "\"3 hours 35 minutes.\"",
+          "next": "If stuck, draw the time line and mark midnight."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is longer: 3 hours 15 minutes or 190 minutes?\"",
+          "why": "Your child changes hours into minutes to compare. 3 hours 15 minutes is 195 minutes, so it is longer.",
+          "good": "\"3 h 15 min, because it is 195 minutes.\"",
+          "next": "Then ask: \"What is 2 h 40 min in minutes?\" (160)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many seconds are in 5 minutes? How many days are in 3 weeks 2 days?\"",
+          "why": "Your child practises changing between units of time. The answers are 300 seconds and 23 days.",
+          "good": "\"300\" and \"23\".",
+          "next": "Ask how they worked it out."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided there are 60 minutes in an hour and 24 hours in a day? Could we have chosen differently?\"",
+          "why": "People chose to split time this way, though the day itself comes from the Earth turning. Your child sees what is a human choice and what is nature.",
+          "next": "There is no single right answer, so let them wonder.",
+          "open": true
+        }
       ]
     },
     {
@@ -203,6 +406,53 @@
         "Learner's Book pages 92 to 101 (Core activity 23.1)",
         "squared paper, ruler",
         "pencil, colours"
+      ],
+      "pages": "Pages 102–104",
+      "book": "The book finds area by counting squares and perimeter by going round the edge, then uses an L-shape.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many square tiles would cover our kitchen floor? How can we find out without counting every one?\"",
+          "why": "Your child learns that a 1 m by 1 m tile has an area of 1 square metre, and that length times width finds the area.",
+          "good": "\"Multiply the length by the width.\"",
+          "next": "Check with a small rectangle of squares first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child draws a room on squared paper, counts squares for area and walks the edge for perimeter."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If tiles cost ₹300 for each square metre, what does a 5 m by 4 m floor cost?\"",
+          "why": "Your child uses area in a real money problem: 20 square metres times ₹300 is ₹6000.",
+          "good": "\"₹6000.\"",
+          "next": "Ask them to change the room size and work it out again."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "L-shapes",
+          "mins": 15,
+          "need": "Squared paper",
+          "why": "Your child finds the area and perimeter of an L-shape by cutting a corner from a rectangle.",
+          "steps": [
+            "Draw an 8 by 5 rectangle and cut out a 3 by 2 corner.",
+            "Ask: \"What is the area?\" (40 − 6 = 34)",
+            "Ask: \"What is the perimeter?\" (26, the same as the full rectangle, because the cut-out corner replaces the removed edges with edges of the same total length.)",
+            "Check by adding every side. If stuck, label each side."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does cutting a corner out take away area but not perimeter?\"",
+          "why": "Taking a corner away shrinks the space inside, but the new edges are as long as the old ones. Your child sees area and perimeter as two different measures.",
+          "next": "Let them test it with another cut-out corner."
+        }
       ]
     },
     {
@@ -234,6 +484,52 @@
         "Learner's Book pages 92 to 101",
         "squared paper, pencil",
         "Worksheet 2"
+      ],
+      "pages": "Pages 105–107",
+      "book": "The book uses area and perimeter together to find a missing side and compare shapes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A rectangle has area 24 square cm and one side 6 cm. What is the other side?\"",
+          "why": "Your child works backwards from the area using division, giving 4 cm.",
+          "good": "\"4, because 24 divided by 6.\"",
+          "next": "Ask: \"How do you check?\" (Multiply 4 by 6.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A rectangle has perimeter 30 cm and one side 9 cm. What is the other side?\"",
+          "why": "Your child sees that half the perimeter is 15, and taking away 9 leaves 6.",
+          "good": "\"6.\"",
+          "next": "Check by adding all four sides."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Same area, different fence",
+          "mins": 15,
+          "need": "Squared paper",
+          "why": "Your child sees that the same area can have different perimeters.",
+          "steps": [
+            "Draw rectangles of area 24 square cm: 1 by 24, 2 by 12, 3 by 8, 4 by 6.",
+            "Find each perimeter: 50, 28, 22, 20.",
+            "Ask: \"Which uses the least fence?\" (4 by 6, the closest to a square.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you must fence a goat pen, which shape would you choose?\"",
+          "why": "The closest to a square uses the least fence, but a long thin pen may suit a river bank. Your child learns that a maths rule is a tool for a farmer, not a law for everything.",
+          "next": "Ask what the goats would want. Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -265,6 +561,39 @@
         "Worksheet 3",
         "paper, pencil",
         "real cans or bottles (optional)"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review and puzzles across capacity, time, area and perimeter.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How long does a train journey take if it leaves at 21:30 and arrives at 03:10? How would you find it?\"",
+          "why": "Your child practises working across midnight, which is the most likely idea to need another look.",
+          "good": "\"5 hours 40 minutes\", with a time line.",
+          "next": "If it is shaky, draw the time line again."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to find a missing side of a rectangle.\"",
+          "why": "Teaching it back shows what your child really understands, and which idea needs another look.",
+          "next": "Note perimeter of L-shapes and time across midnight as the likely weak spots."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did people choose in this chapter, and what is true whatever we choose?\"",
+          "why": "We chose the litre, the hour and the metre, but the amount of water in a glass is the same however we pour it. Your child separates human choices from facts.",
+          "good": "\"We chose the units, but the amount of water stays the same.\"",
+          "next": "There is no single right answer, so let them wonder.",
+          "open": true
+        }
       ]
     }
   ],

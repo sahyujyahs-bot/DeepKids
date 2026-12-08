@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Numbers to 100 (2)",
   "source": "Cambridge Primary Mathematics Learner's Book 2 (second edition, 2021), Unit 8 'Numbers to 100 (2)' (pages 116-127). The book's pages are a scan with no readable text, so this plan follows the unit and topic titles and the Stage 2 Cambridge framework; follow the book's pages by number alongside it.",
-  "summary": "Your child writes numbers up to 100 in words, regroups tens and ones, rounds numbers to the nearest ten and finds a half and a quarter of numbers. They look at number names in Hindi, Tamil and English, halve a chutney recipe and meet lions that judge group size by ear. The big ideas: names and rounding rules are agreements, and a half depends on the whole.",
+  "summary": "The book teaches your child to write numbers up to 100 in words, to regroup tens and ones, to round to the nearest ten and to find a half and a quarter of a number. It uses number lines, bundles of sticks, beans and short investigations.",
   "goals": [
     "By the end your child can write numbers up to 100 in words.",
     "By the end your child can show a number as tens and ones in more than one way.",
@@ -84,6 +84,52 @@
         "Textbook pages 116–117",
         "index cards",
         "pencil"
+      ],
+      "pages": "Pages 116–117",
+      "book": "The book opens Unit 8 with pictures and talking boxes, and shows number words for your child to read aloud.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match numbers to words",
+          "mins": 6,
+          "need": "Paper cards",
+          "why": "Your child learns to read number words and match them to digits.",
+          "steps": [
+            "Write 7, 12, 19, 25 and 40 on cards, and seven, twelve, nineteen, twenty-five and forty on other cards.",
+            "Ask your child to match each pair and say them aloud.",
+            "Ask: \"Which words are hard to spell?\" Often twelve, fifteen and forty."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Word wall",
+          "mins": 7,
+          "need": "Cards, tape",
+          "why": "Seeing a number word many times helps your child remember how to spell it.",
+          "steps": [
+            "Choose five numbers from today. Write each in digits on one card and in words on another.",
+            "Stick them on a wall in pairs.",
+            "Ask your child to check the spellings against the book."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do we say 10 and 20 in the languages we know? Do the words look alike?\"",
+          "why": "Ten and twenty in English are das and bees in Hindi, and paththu and irupadhu in Tamil. Your child learns that every language names numbers differently, but the numbers are the same.",
+          "good": "\"The words are different but the numbers are the same.\"",
+          "next": "Ask other family members for the words they know."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In English we say twenty-one, twenty-two. How would you say 21 in Hindi?\"",
+          "why": "In English the numbers above twenty follow a pattern. In Hindi every number up to 100 has its own word, like ikkis for 21. Your child learns that people chose their words.",
+          "open": true,
+          "next": "Do not say one way is better. Let them notice what is easy and hard about each."
+        }
       ]
     },
     {
@@ -121,6 +167,30 @@
         "Textbook pages 118–119",
         "a real shop bill",
         "paper and pencil"
+      ],
+      "pages": "Pages 118–119",
+      "book": "The book teaches number words from page 118, and your child reads each word before writing the digit.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Say the tens words with me: ten, twenty, thirty, forty... up to a hundred. Which one looks trickiest to write?\"",
+          "why": "Your child learns the spelling of the tens words.",
+          "next": "Point out that forty has no u."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child uses number words on a real bill and adds prices in rupees."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a shopkeeper write the amount in words as well as digits?\"",
+          "why": "Words are harder to change than digits. A 100 could become 700 with one extra stroke. Your child learns why people trust words for important amounts.",
+          "good": "\"So nobody can change it.\""
+        }
       ]
     },
     {
@@ -158,6 +228,50 @@
         "Textbook pages 120–121",
         "30–40 ice-lolly sticks and rubber bands",
         "Worksheet 1"
+      ],
+      "pages": "Pages 120–121",
+      "book": "The book teaches regrouping tens and ones from page 120.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Untie the bundle",
+          "mins": 8,
+          "need": "Sticks and rubber bands",
+          "why": "Your child sees that regrouping changes how a number is shown, not its size.",
+          "steps": [
+            "Show 43 as 4 bundles of ten sticks and 3 singles. Ask: \"How many sticks?\"",
+            "Untie one bundle: 3 bundles and 13 singles. Ask again: \"How many sticks now?\" It is still 43.",
+            "Say: \"We only grouped it differently. This is called regrouping.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Regroup in many ways",
+          "mins": 12,
+          "need": "Sticks and rubber bands",
+          "why": "Your child shows one number as tens and ones in more than one way.",
+          "steps": [
+            "Show 52 as 5 tens 2 ones, then as 4 tens 12 ones.",
+            "Do 35, 61 and 74 the same way.",
+            "Ask: \"How many ways can you make 35?\" The ways are 3 tens 5 ones, 2 tens 15 ones, 1 ten 25 ones and 0 tens 35 ones.",
+            "If stuck, take one bundle at a time and untie it."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it useful to be able to show 52 in more than one way?\"",
+          "why": "Your child sees that regrouping is the idea behind taking away across a ten, which they will use again and again.",
+          "open": true,
+          "next": "Try 52 minus 8 with the bundles and see what you have to untie."
+        }
       ]
     },
     {
@@ -196,6 +310,52 @@
         "number line sheet",
         "beans on a plate",
         "paper"
+      ],
+      "pages": "Pages 122–123",
+      "book": "The book teaches rounding to the nearest ten from page 122.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 23 nearer to 20 or 30? Is 78 nearer to 70 or 80?\"",
+          "why": "Your child decides which ten a number is closest to.",
+          "good": "23 is nearer to 20 and 78 is nearer to 80."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Round on a number line",
+          "mins": 12,
+          "need": "Paper and pencil",
+          "why": "Your child uses a number line to round numbers to the nearest ten and explains why.",
+          "steps": [
+            "Draw a number line from 20 to 30 with every number marked.",
+            "Ask your child to mark 23, 27 and 25 and say which end each is nearer.",
+            "Round 34, 58, 61, 85 and 45.",
+            "If stuck, look at the ones digit: 1 to 4 go down and 5 to 9 go up."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"45 is exactly in the middle. Which way should it go?\"",
+          "why": "People agreed that a number halfway between two tens goes up to the next ten. They could have chosen to go down. Your child learns that this is a rule people chose, not a fact of nature.",
+          "open": true,
+          "next": "Do not say one way is wrong. Ask what would happen if everyone rounded differently."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child estimates a number to the nearest ten, and hears that scientists found lions in the Serengeti seem to judge group size by ear."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a lion need to know if the strangers outnumber her group?\"",
+          "why": "Scientists played recorded roars of strangers to lions in the Serengeti. Lionesses moved towards the sound more readily when they outnumbered the strangers, so lions seem to judge numbers by ear. Your child learns that numbers matter to other animals too.",
+          "open": true
+        }
       ]
     },
     {
@@ -234,6 +394,42 @@
         "a jar or plate of dal",
         "number line sheet",
         "Worksheet 2"
+      ],
+      "pages": "Pages 124–125",
+      "book": "The book uses rounding to make quick estimates from page 124.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"About how many steps is it from our door to the gate? About how many people are in the street?\"",
+          "why": "Your child uses the word \"about\" for a number that does not need to be exact.",
+          "next": "Round some: 38 sweets is about 40, and 62 children is about 60."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate then count",
+          "mins": 13,
+          "need": "A plate of dal grains",
+          "why": "Your child makes an estimate to the nearest ten and then checks it by counting in tens.",
+          "steps": [
+            "Put about 50 dal grains on a plate. Ask your child to guess to the nearest ten and write it down.",
+            "Count in tens and compare with the guess.",
+            "Do this with three different amounts."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When do we need the exact number, and when is about enough?\"",
+          "why": "Your child learns to choose between exact and estimated numbers. Paying money needs the exact number, and deciding how much food to cook can use an estimate.",
+          "good": "\"Exact for money, about for how much food.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -271,6 +467,38 @@
         "Textbook page 126",
         "beans",
         "chutney ingredients or paper and pencil"
+      ],
+      "pages": "Pages 126–127",
+      "book": "The book teaches a half and a quarter of numbers from page 126.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is half of 10? Half of 20? Half of 8?\"",
+          "why": "Your child learns that half means sharing into 2 equal groups.",
+          "next": "Share 10 beans between two bowls to show it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds a half and a quarter of real amounts by cooking."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a quarter of 8? Of 12? Of 20?\"",
+          "why": "Your child learns that a quarter is one of 4 equal groups.",
+          "good": "2, 3 and 5.",
+          "next": "Show it with beans in 4 groups."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is half of a big roti the same as half of a small roti?\"",
+          "why": "Your child learns that a fraction depends on the whole. Half of 10 is 5 and half of 100 is 50.",
+          "good": "\"No, the roti are different sizes.\""
+        }
       ]
     },
     {
@@ -309,6 +537,35 @@
         "Textbook page 127",
         "12 beans, two bowls",
         "Worksheet 3"
+      ],
+      "pages": "Page 127 and whole chapter",
+      "book": "The last page of the unit has an investigation your child answers by talking.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out for themselves which numbers can be halved exactly."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What can we do with the one bean left over?\"",
+          "why": "Even numbers can be halved into whole numbers. An odd number leaves one over, and half of 7 is 3 and a half. Your child sees that cutting the bean makes a half, which they will meet again as fractions.",
+          "good": "\"Cut it in half.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where have you seen halves or quarters at home?\"",
+          "why": "Your child links halves and quarters to things in their own life, like sharing food.",
+          "open": true
+        }
       ]
     },
     {
@@ -344,6 +601,39 @@
       "need": [
         "Check questions",
         "beans"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions on the whole unit.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write forty-six as a digit. How many ones in 52 if it is 4 tens?\"",
+          "why": "Your child recalls number words and regrouping.",
+          "good": "46 and 12 ones."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Round 38 to the nearest ten. Round 45. What is half of 18? A quarter of 20? Is half of 7 a whole number?\"",
+          "why": "Your child uses rounding, halves and quarters, and sees that half of 7 is not a whole number.",
+          "good": "40, 50, 9, 5, and \"no\"."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to round 67 to the nearest ten with a number line, and how to halve 14 with beans.\"",
+          "why": "Teaching someone else shows what your child understands and helps them remember it.",
+          "next": "Ask: \"What do you say about the middle number, 65?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We chose to round halfway numbers up. Could a different rule be fair too?\"",
+          "why": "Computers sometimes round differently. A rule can be different and still be fair, as long as everyone agrees. Your child learns that many rules in maths are agreements.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their reasons."
+        }
       ]
     }
   ],

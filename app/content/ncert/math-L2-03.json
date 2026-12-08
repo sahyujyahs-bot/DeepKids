@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Fun with Numbers",
   "source": "NCERT Joyful Mathematics, Class 2, Chapter 3 (pages 23–31)",
-  "summary": "Your child counts beads on a ginladi, moves forward and backward on a number strip, and plays a yes/no guessing game that cuts the choices in half. They skip count in twos, threes, fives and tens, count backward, find patterns and use a number window on the hundred chart, extend block patterns and play Bingo with two dice. The big ideas: where you start and how big your jump is decide where you land, the chart's rows of ten are our choice, and even ants seem to keep a count of steps.",
+  "summary": "The book has children count beads on a ginladi, move forward and back on a number strip, and play a yes or no guessing game. They skip count in twos, threes, fives and tens, count backward, find patterns on the hundred chart with a number window, extend block patterns and play Bingo with two dice.",
   "goals": [
     "By the end your child can count forward and backward on a number line and say where they land.",
     "By the end your child can skip count in 2s, 3s, 5s and 10s and complete a pattern.",
@@ -94,6 +94,65 @@
           "task": "Collect 100 beans or beads and a stiff cardboard sheet",
           "when": "morning"
         }
+      ],
+      "pages": "Page 23",
+      "book": "Your child counts beads on a ginladi, a frame of beads, and makes number cards for 38, 44, 58, 65 and 98.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count steps to the gate",
+          "mins": 6,
+          "why": "Your child sees that the same walk gives different numbers when the step is bigger.",
+          "steps": [
+            "Ask your child to walk from the room to the front door counting steps aloud.",
+            "Walk it again with bigger steps. Ask: \"Is the number bigger or smaller this time? Why?\"",
+            "Smaller, because each step covers more."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can we count the beads faster than one by one?\"",
+          "why": "Your child finds that counting one row of ten and then the rows is quicker, just like the ten strips in Chapter 1.",
+          "good": "\"Count one row of ten and see how many rows. Ten rows of ten.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child shows numbers on a bead frame and sees how many full rows and loose beads each number has."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would someone use a bead frame instead of a pencil?\"",
+          "why": "Your child sees that a bead frame helps keep count and shows tens at once.",
+          "good": "\"It helps you not lose your count\" or \"you can see ten at once\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The same walk gave two different numbers, because our steps were different. So does a number belong to the walk, or to what we count with?\"",
+          "why": "Your child learns that every count depends on what we choose to count with, so the number we get depends on our choice of step.",
+          "next": "Do not give an answer. Let them say what they think.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People in many parts of the world, India among them, have used bead counting frames for a very long time. Who do you think used them?\"",
+          "why": "Your child learns that counting tools came from many peoples, including ones in India, and from everyday workers such as traders.",
+          "next": "Let them guess: shopkeepers, farmers, traders."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you count the same beads twice and get two different numbers, what must have happened?\"",
+          "why": "Your child thinks about how counts go wrong, and how to fix it.",
+          "good": "\"A bead got two numbers, or none.\"",
+          "next": "Count again, touching each bead once."
+        }
       ]
     },
     {
@@ -138,6 +197,59 @@
           "task": "Write numbers 0 to 20 on paper slips",
           "when": "morning"
         }
+      ],
+      "pages": "Page 23",
+      "book": "Your child moves forward and back on a number strip with a butterfly, bee, squirrel and frog.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we not count the box where we start?\"",
+          "why": "Your child learns to count the jumps and not the boxes, so they find how far something moves.",
+          "good": "\"Because we count the jumps.\"",
+          "next": "If it gets confusing, say: \"Count the jumps, not the boxes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The squirrel and the frog",
+          "mins": 8,
+          "need": "A counter or finger",
+          "why": "Your child sees that forward and backward jumps cancel each other out.",
+          "steps": [
+            "The squirrel jumps 2 back, 5 forward, 3 back. Use a finger or counter on the strip.",
+            "Ask: \"How far from its start is it now?\" The squirrel is back at its start: 5 forward and 5 back in all.",
+            "The frog jumps 2 forward, 7 back, 3 back. It ends 8 behind its start."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child follows forward and backward instructions on a number line made on the floor."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I walk 4 steps forward and 4 back, where am I? And forward 7 and back 3?\"",
+          "why": "Your child sees that going forward and then back is the idea behind taking away.",
+          "good": "At the start; then 4 ahead.",
+          "next": "You can say: \"We could write this as 7 − 3 = 4. You will do this in Chapter 6.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where you start and how far you jump decide where you land. Can you start somewhere and jump so that you land back where you began?\"",
+          "why": "Your child sees that moving forward then back by the same amount returns them to the start, so the two jumps cancel.",
+          "good": "\"Yes, jump forward 5 and back 5.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many steps is it from the door to your bed? Guess first, then count. Would a friend get the same number?\"",
+          "why": "Your child learns that counts depend on the step size, so different people can get different numbers for the same distance.",
+          "next": "Try it with a friend or parent."
+        }
       ]
     },
     {
@@ -169,6 +281,58 @@
         "Textbook page 24",
         "paper and pencil",
         "a number line from 20 to 80 (draw on paper if needed)"
+      ],
+      "pages": "Page 24",
+      "book": "Your child plays Guess my number and places three ants on a number line.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child learns to ask yes or no questions that cut the choices in half."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which question helped the most?\"",
+          "why": "Your child thinks about which question rules out the most numbers.",
+          "good": "\"Is it more than 50?\"",
+          "next": "Say: \"With seven good questions you can find any number from 1 to 100.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three ants on the number line",
+          "mins": 12,
+          "why": "Your child reads a number line by using the marked numbers and counting the little marks.",
+          "steps": [
+            "Look at the number line from 20 to 80 and find where the black, red and brown ants sit.",
+            "Ask: \"How did you decide?\" Look for the nearest marked numbers and count the little marks.",
+            "Draw an ant on 65 and a sugar cube on 79. Ask: \"Is 65 closer to 60 or to 70?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I think of 73 and ask 'Is it more than 50?' and you say yes, how many numbers are left? Why is it silly to ask 'Is it 37?' first?\"",
+          "why": "Your child sees that each yes or no cuts the choices about in half, while a single guess rules out only one number.",
+          "good": "\"50 numbers are left. Asking about 37 only cuts out one.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is a number bigger than your age? What is one smaller?\"",
+          "why": "Your child learns that every number sits between others, so it is bigger than some and smaller than others.",
+          "next": "Ask them to say a number between two others."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a number that is bigger than every other number?\"",
+          "why": "Your child discovers that we can always add one more, so numbers never end.",
+          "good": "\"No, because I can always add one.\"",
+          "next": "Name a number and add one."
+        }
       ]
     },
     {
@@ -206,6 +370,65 @@
         "Textbook page 25",
         "chalk or floor number slips (0 to 40)",
         "paper and pencil"
+      ],
+      "pages": "Page 25",
+      "book": "Jumpy the frog lands on some numbers and skips others; your child completes skip counting patterns.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which numbers does the first frog land on? The second? Do you see a pattern?\"",
+          "why": "Your child spots a pattern in skip counting by looking at the size of the jump.",
+          "good": "\"Every second number\" or \"1, 4, 7 with jumps of 3\".",
+          "next": "If stuck, ask: \"How far does Jumpy jump each time?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Complete the patterns",
+          "mins": 9,
+          "why": "Your child finds the size of the jump and adds the same jump again to continue a pattern.",
+          "steps": [
+            "Complete 1, 4, 7, ...; 40, 45, 50, ...; 50, 60, ...",
+            "Before filling the blanks, ask what the jump is each time: 3, 5 and 10.",
+            "Say each full pattern aloud. Ask: \"How do you know what comes next?\" Add the same jump again."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Jump on a number line",
+          "mins": 10,
+          "why": "Your child discovers that where we start changes the numbers we land on.",
+          "steps": [
+            "Chalk numbers 0 to 40 on the floor or lay paper slips.",
+            "Ask your child to jump in twos from 0, then fives, then tens.",
+            "Ask: \"If you start from 3 and jump in twos, what numbers do you land on?\" 3, 5, 7, 9, all the odd numbers.",
+            "Ask: \"And from 4?\" 4, 6, 8, all even. Where you start changes the numbers you land on."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child learns that desert ants seem to keep count of their steps, a way of counting very different from ours."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How might an ant count without talking?\"",
+          "why": "Scientists think desert ants keep count of their steps, but nobody has yet found what happens inside their body that keeps the tally. Your child thinks about counting without words.",
+          "next": "Do not give an answer. Ask if they have counted something without saying numbers.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A honeybee keeps count of the tents she flies past. Is she doing maths?\"",
+          "why": "She has no number words. Trained honeybees and crows have matched exact numbers up to four, and whether that is counting is argued about.",
+          "next": "Do not give an answer. Ask: \"Does counting need words?\"",
+          "open": true
+        }
       ]
     },
     {
@@ -246,6 +469,65 @@
         "3 colour pencils",
         "coins of ₹1, ₹2, ₹5, ₹10 (use real or make paper coins)",
         "paper and pencil"
+      ],
+      "pages": "Page 26",
+      "book": "Your child colours the hundred chart in twos and fives, finds numbers they share, and decides if a frog will land.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour the chart",
+          "mins": 8,
+          "need": "Two colours",
+          "why": "Your child sees skip counting as patterns on a chart.",
+          "steps": [
+            "Open the 1 to 100 chart. In one colour, mark the numbers you land on skipping in twos.",
+            "In another colour, mark the numbers you land on skipping in fives.",
+            "Ask: \"Which numbers did you mark twice?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Numbers in common",
+          "mins": 10,
+          "need": "Three colours",
+          "why": "Your child finds numbers you reach by different jumps and learns why they are shared.",
+          "steps": [
+            "B: numbers common to twos and fives. They are 10, 20, 30 and so on, all numbers ending in 0.",
+            "C: twos, threes and fives share 30, 60 and 90.",
+            "D: fives and sevens share 35 and 70.",
+            "Ask: \"Why do these numbers appear in both?\" They are numbers you reach by both jumps."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child learns that whether a frog lands on a number depends on both where it starts and how big its jump is."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child counts a real purse of coins by skip counting and finds why it is faster than counting one by one."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is the chart ten numbers in a row? Who chose that?\"",
+          "why": "Your child learns that rows of ten are a choice that matches how we count in tens. Other peoples chose other groups, such as twenty.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did almost all peoples choose ten for their bundle?\"",
+          "why": "Ten fingers is the best guess, but this happened long before anyone wrote things down, so nobody can check. Some peoples chose twenty or other sizes.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -283,6 +565,64 @@
         "Textbook pages 27–28",
         "number chart or number line",
         "pencil"
+      ],
+      "pages": "Pages 27–28",
+      "book": "Your child counts backward on a number line, completes backward patterns and answers Let us Talk.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What comes just before 10? Just before 9? When we go backward, are the numbers getting bigger or smaller?\"",
+          "why": "Your child counts backward and sees that numbers get smaller.",
+          "good": "\"9, 8. Smaller.\"",
+          "next": "Count back from 10 to 0 with them, touching the line."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Backward patterns",
+          "mins": 9,
+          "why": "Your child finds the jump in a backward pattern and continues it.",
+          "steps": [
+            "Complete 40, 37, 34, ...; 70, 65, 60, ...; 100, 90, ...; 100, 80, ...",
+            "Each time say the jump first: 3, 5, 10 and 20. Then read the whole pattern.",
+            "Ask: \"What if I change 70 to 71, is it still a pattern?\" No."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rizwan counts from 20 onwards. Will he say 19? Chavi counts in twos from 10. Will she say 43?\"",
+          "why": "Your child decides which numbers will be said and learns that counting in twos from 10 gives only even numbers.",
+          "good": "No, 19 comes before 20. No, she says 10, 12, 14 and 43 is odd."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Mala counts backward from 20. How many steps to 0? Viraaj counts backward in twos from 20. How many steps? Why only 10?\"",
+          "why": "Your child sees that bigger jumps need fewer steps.",
+          "good": "20 steps; 10 steps, because each jump is two."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you take one away from zero beans? What happens when you try?\"",
+          "why": "Your child thinks about the limits of counting back and what happens at zero. Counting backward below zero is a question for later.",
+          "next": "Try it with a real plate. Then think of the floors under the ground in a lift.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Look at the lift buttons. Which one is for the ground floor here? What are the numbers below it?\"",
+          "why": "Your child sees that numbers can go below zero in real life, which links counting back to something they know.",
+          "next": "Ride a lift or look at a picture of one."
+        }
       ]
     },
     {
@@ -329,6 +669,69 @@
           "task": "Cut a plus-shaped number window from thin card",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 28–30",
+      "book": "Your child finds patterns in the number chart and uses a number window.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What comes just before?",
+          "mins": 8,
+          "need": "A number chart",
+          "why": "Your child finds patterns in the chart, columns and slanting lines.",
+          "steps": [
+            "Write the number just before 10, 20, 30 and 40: 9, 19, 29, 39. Shade them on the chart.",
+            "Ask: \"What do you see?\" A straight column down the chart.",
+            "Write the green numbers 1, 12, 23, ... Ask: \"What do I add each time?\" 11. They sit on a slanting line."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child uses a plus-shaped window to see what to add to go up, down, left and right on the chart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you add to go down one row? What do you add to go one step right?\"",
+          "why": "Your child understands the chart as rows of ten, so going down adds ten.",
+          "good": "\"10 and 1.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A chart with seven in a row",
+          "mins": 8,
+          "why": "Your child sees that the row length changes the patterns.",
+          "steps": [
+            "Ask: \"What if the chart had 7 numbers in a row instead of 10?\" Let them guess.",
+            "Draw one with 1 to 7 in the first row, 8 to 14 next, up to 28.",
+            "Say: \"This is a calendar!\" Ask: \"What would going down one row add on a calendar?\" 7."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The ten-in-a-row chart is a choice that fits our counting in tens. What other row lengths might people choose?\"",
+          "why": "Your child learns that a calendar has seven in a row, and that the chart's shape is a human choice.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If people had only eight fingers, how big do you think a bundle would be?\"",
+          "why": "Nobody knows for sure. Your child learns that counting in tens probably began with ten fingers, so other bodies might count another way.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -361,6 +764,52 @@
         "blocks, beans or counters",
         "2 dice",
         "paper, pencil"
+      ],
+      "pages": "Page 31",
+      "book": "Your child extends three block patterns and plays Bingo with two dice.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Block patterns",
+          "mins": 12,
+          "need": "Blocks, beans or counters",
+          "why": "Your child builds patterns from blocks and finds how many new blocks are added each time.",
+          "steps": [
+            "Build A: 1, 3, 6, next? It is 10. Add 2, then 3, then 4, then 5.",
+            "Build B: 1, 4, 9, next? It is 16. Add 3, 5, 7, 9. Each is a square of blocks.",
+            "Build C: 5, 8, next? Count how many blocks are added in the picture. If it is 3, the next is 11.",
+            "For each, ask: \"How many new blocks did you add each time?\" Write the adding pattern."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a7",
+          "why": "Your child plays with chance and picks numbers on a Bingo grid."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which numbers did you pick? Did 2 and 12 come often?\"",
+          "why": "Your child thinks about which numbers come up most often with two dice.",
+          "good": "\"No, 2 and 12 came rarely.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which total came most? Which least? Why?\"",
+          "why": "Your child sees that 2 can come only as 1 + 1 and 12 only as 6 + 6, but 7 can come six ways: 1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2 and 6 + 1. This is the start of the idea of chance.",
+          "good": "\"7 came most, because it has the most ways.\"",
+          "next": "Make a tally of the totals thrown to check."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you play again, would you choose the same numbers? Why?\"",
+          "why": "Your child learns to plan using what they have found about which numbers come up often.",
+          "next": "Do not give an answer. Accept any reason."
+        }
       ]
     },
     {
@@ -398,6 +847,52 @@
         "Textbook pages 23–31",
         "number chart",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "Your child reviews skip counting, counting back and patterns and teaches it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count in twos from 20 to 40. In fives from 5 to 50. In tens back from 100.\"",
+          "why": "Your child counts forward and backward by different jumps.",
+          "next": "Let them use the number line or chart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Start at 6 and jump in twos. Will you land on 11? What comes just before 30? The window is on 45. What is above it?\"",
+          "why": "Your child uses where they start and the size of the jump to decide where they land.",
+          "good": "No, because 6 starts even. 29. 35."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is skip counting? How do we count backward? Why does the number window work?\"",
+          "why": "Your child explains the chapter's ideas in their own words.",
+          "next": "Let them teach a soft toy."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the chart had rows of seven, would the number window still work?\"",
+          "why": "Your child sees that the jumps change but the idea stays, since going down a row adds seven instead of ten.",
+          "good": "\"Yes, but going down adds 7.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does a desert ant keep track of her steps?\"",
+          "why": "Tests with tiny stilts glued to ants' legs showed that they do. Nobody has yet found what happens inside their body that keeps the tally.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
       ]
     }
   ],
