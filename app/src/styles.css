@@ -8290,3 +8290,88 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     background-position: -30% 0;
   }
 }
+
+/* Today for Unschooling: a board of widgets in two columns, each a different height */
+.uwhi {
+  font-size: var(--fs-6);
+}
+.uwall {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: start;
+  margin-top: 12px;
+}
+.uwcol {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.uw {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  text-align: left;
+  overflow: hidden;
+  border: 0;
+}
+.uw b {
+  font: 700 var(--fs-5) / 1.2 var(--body);
+}
+.uw-unit {
+  padding: 0;
+  gap: 0;
+}
+.uw-unit img {
+  width: 100%;
+  object-fit: cover;
+}
+.uw-unit.shape0 img {
+  aspect-ratio: 4 / 3;
+}
+.uw-unit.shape1 img {
+  aspect-ratio: 1;
+}
+.uw-unit.shape2 img {
+  aspect-ratio: 4 / 5;
+}
+.uwb {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px 14px;
+}
+.uw-go {
+  background: color-mix(in srgb, var(--sun) 18%, var(--surface));
+}
+.uw-game {
+  background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
+}
+.uw-joke {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+.uw-joke .joke {
+  width: 100%;
+}
+.uw-new {
+  background: color-mix(in srgb, var(--sky) 14%, var(--surface));
+}
+.uw-plan,
+.uw-more,
+.uw-int {
+  background: var(--sunk);
+  box-shadow: none;
+}
+.uw-paper {
+  padding: 0;
+}
+.uwchip {
+  gap: 4px;
+}

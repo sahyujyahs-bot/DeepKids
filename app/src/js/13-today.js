@@ -704,16 +704,21 @@ function viewToday() {
     ...(S.child ? [esc(S.child) + "'s day"] : []),
     ...(S.setup ? [esc(trackName())] : []),
     shortDate(other),
-    shown.length
-      ? other > today
-        ? `${shown.length} planned`
-        : `${shownDone} of ${shown.length} done`
-      : "nothing planned",
+    ...(S.unschool
+      ? []
+      : [
+          shown.length
+            ? other > today
+              ? `${shown.length} planned`
+              : `${shownDone} of ${shown.length} done`
+            : "nothing planned",
+        ]),
   ]);
   if (S.setup && !S.parent?.saved && !S.parent?.name)
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
   if (paceNudgeDue())
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
+  if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += lessonLinkCard() + findBar() + readyCard();
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
