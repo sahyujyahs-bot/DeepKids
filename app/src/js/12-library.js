@@ -597,6 +597,12 @@ function ideasOf(u) {
   if (x) return { sum: x.oneness, ideas: x.deep.map((d) => d.q) };
   return { sum: "", ideas: [] };
 }
+const bigIdeas = (u) => {
+  const I = ideasOf(u);
+  return I.sum || I.ideas.length
+    ? `<section class="oneness"><span class="eyebrow">Big ideas</span>${I.sum ? `<p>${esc(I.sum)}</p>` : ""}<ul>${I.ideas.map((i) => `<li>${esc(i)}</li>`).join("")}</ul></section>`
+    : "";
+};
 function relatedOf(u) {
   const pool = allUnits(),
     ids = u.dk || [],
@@ -624,13 +630,11 @@ const uchip = (v) =>
 function topicOverview(u, packed) {
   const m = modeOf(),
     T = tagsOf(u),
-    I = ideasOf(u),
     R = relatedOf(u),
     sub = subjectsOf(u);
   let h = `<section class="card"><span class="eyebrow">Where this topic sits</span><div class="row">${T.length ? T.map((t) => `<span class="chip">${esc(t.txt)}</span>`).join("") : `<span class="chip">Not in a board syllabus · DeepKids topic</span>`}${sub.length > 1 ? sub.map((s) => `<span class="chip ${subjClass(s)}"><span class="dotc"></span>${SUBJ[s]}</span>`).join("") : ""}</div>
     ${packed || !summaryOf(u) ? "" : `<span class="eyebrow" style="margin-top:4px">Summary</span><p>${esc(summaryOf(u))}</p>`}</section>`;
-  if (I.sum || I.ideas.length)
-    h += `<section class="oneness"><span class="eyebrow">Big ideas</span>${I.sum ? `<p>${esc(I.sum)}</p>` : ""}<ul>${I.ideas.map((i) => `<li>${esc(i)}</li>`).join("")}</ul></section>`;
+  h += bigIdeas(u);
   if (m === "books")
     h += `<section class="card r-you tint"><b class="h4">Lesson plans come with DeepKids Plus</b><p class="sm">Ready-made plans for each lesson, big questions, worksheets and games. Switch in App settings.</p></section>`;
   if (u.board !== "gen" && m === "plus")

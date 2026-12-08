@@ -37,12 +37,20 @@ const { chromium } = require("playwright");
   if (!(await on('.cpi [data-act="ws"]'))) bad.push("the worksheet has no open button");
   await p.click(".cpi details.cpread summary");
   if (!(await on(".cpi details[open] ol"))) bad.push("Steps does not open the steps");
-  await p.click('.cpcard[data-t="ws"]');
-  if (!(await on(".cpback"))) bad.push("an extra has no way back");
-  await p.click(".cpback");
-  if (!(await on(".cpart"))) bad.push("back from an extra does not return to the chapter page");
+  if (await on('[data-act="logk"], [data-act="qnext"]'))
+    bad.push("the chapter still has the old log and queue buttons");
+  await p.click('[data-act="cpdone"]');
+  if (!(await p.textContent('[data-act="cpdone"]')).includes("Marked as done"))
+    bad.push("the done button does not mark the chapter");
+  await p.click('[data-act="cpdone"]');
+  if ((await p.textContent('[data-act="cpdone"]')).includes("Marked as done"))
+    bad.push("the done button does not unmark the chapter");
+  await p.click('.cpfilter [data-f="res"]');
+  if (!(await on(".cplink"))) bad.push("the Links tab shows no links");
+  await p.click('.cpfilter [data-f=""]');
+  if (!(await on(".cpart"))) bad.push("back to All does not show the parts");
   await p.evaluate(() => openSheet({ mode: "chapter", k: "ncert|sci|3|8" }));
-  await p.click('.cpcard[data-t="vid"]');
+  await p.click('.cpfilter [data-f="vid"]');
   if (!(await on(".fxvid .fxb"))) bad.push("a chapter video has no Play here button");
   await p.click(".fxvid .fxb");
   if (!(await on(".fxvid iframe"))) bad.push("Play here does not show the player");

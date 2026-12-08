@@ -8013,24 +8013,6 @@ select.inp {
 .cpread[open] summary {
   margin-bottom: 8px;
 }
-.cpback {
-  justify-self: start;
-  font-weight: 700;
-  color: var(--muted);
-}
-.cpmore summary {
-  list-style: none;
-  cursor: pointer;
-}
-.cpmorebox {
-  display: grid;
-  gap: 8px;
-  margin-top: 10px;
-  padding: 12px;
-  border-radius: 14px;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-}
 .cptagkey {
   padding: 10px 14px;
   border: 2px dashed var(--sun);
@@ -8050,38 +8032,17 @@ select.inp {
   flex-wrap: wrap;
   gap: 8px;
 }
+.cpfilter .chip {
+  white-space: nowrap;
+}
 .cpfilter .chip[aria-pressed="true"] {
   color: #fff;
   background: var(--ink);
 }
-.cpextras {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 10px;
-}
-.cpcard {
-  display: grid;
-  gap: 2px;
-  padding: 14px;
-  border: 0;
-  border-radius: 18px;
-  text-align: left;
-  font: inherit;
-  color: #fff;
-  background: var(--t, var(--aqua));
-}
-.cpcard span {
-  font-size: var(--fs-6);
-}
-.cpcard b {
-  font-size: var(--fs-4);
-}
-.cpcard small {
-  font-size: var(--fs-2);
-  opacity: 0.9;
-}
 .cptag {
   display: inline-block;
+  flex: none;
+  white-space: nowrap;
   padding: 1px 9px;
   border-radius: 999px;
   font-size: var(--fs-2);
@@ -8097,19 +8058,25 @@ select.inp {
   display: grid;
   gap: 10px;
 }
+.cp .cpart h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
 .cpn {
   display: inline-grid;
   place-items: center;
   width: 28px;
   height: 28px;
-  margin-right: 8px;
+  flex: none;
   border-radius: 50%;
   font-size: var(--fs-3);
   color: #fff;
   background: var(--c, var(--sky));
 }
 .cppg {
-  margin-left: 8px;
+  flex: none;
+  margin-left: auto;
   padding: 2px 9px;
   border-radius: 6px;
   font-size: var(--fs-2);
@@ -8179,6 +8146,21 @@ select.inp {
   padding: 16px;
   border-radius: 18px;
   background: color-mix(in srgb, var(--sun) 22%, var(--surface));
+}
+.cpcheckbox summary {
+  cursor: pointer;
+  font: 700 var(--fs-5) var(--display);
+}
+.cplink {
+  display: grid;
+  text-decoration: none;
+  gap: 2px;
+  margin-bottom: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  color: var(--ink);
+  background: var(--surface);
+  box-shadow: var(--shadow);
 }
 .cpcheckbox p {
   margin: 0 0 8px;

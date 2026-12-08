@@ -752,8 +752,9 @@ function playerView() {
   return h;
 }
 // whether a chapter is in the family's plan, and the buttons that say so (or add it)
+const chapterInPlan = (u) => everyUnit().some((z) => z.k === u.k) && plannedUnits(u.subj).some((z) => z.k === u.k);
 function chapterPlanRow(u) {
-  const inPlan = everyUnit().some((z) => z.k === u.k) && plannedUnits(u.subj).some((z) => z.k === u.k),
+  const inPlan = chapterInPlan(u),
     // a DeepKids-track topic is in the plan through its units, which are what Today schedules
     viaUnits =
       !inPlan &&
@@ -892,27 +893,12 @@ function chapterPage() {
   return h;
 }
 /* A board-track chapter (NCERT, NIOS, Cambridge) is one page, not a row of tabs: a short summary, then every part of the
-   chapter with all its questions, activities and deeper questions, then the extras. ui.ctab is "" for the page, or one
-   of the extras (CHAPTER_MORE) */
+   chapter with all its questions, activities and deeper questions. The chips at the top (ui.cpf) pick the kind of item, or an
+   extra shown in place: other views, videos, links (CPEXTRA) */
 const boardPath = (u) => !!u?.c?.p && ["ncert", "cambridge", "nios"].includes(u.board);
-const CHAPTER_MORE = {
-  ws: "Worksheets",
-  lab: "Experiments and activities",
-  voices: "Other views",
-  vid: "Videos to watch together",
-  res: "More from other sites",
-};
-const chapterBack = (u, label) =>
-  `<button class="link cpback" data-act="ctab" data-k="${u.k}" data-t="">‹ ${esc(label)}</button>`;
-function chapterPathView(u) {
-  setSheetTitle(u.title);
-  const t = ui.ctab[u.k] || "";
-  if (CHAPTER_MORE[t]) return pathMore(u, t);
-  return pathHome(u);
-}
 const CPTAG = { stick: "Make it stick", deep: "Go deeper" };
 const CPKIND = { ask: "💬 Ask", do: "🛠️ Do", ws: "📝 Worksheet" };
-// the filter chips at the top of a chapter: what each shows
+// the tabs at the top of a chapter: the kinds of item, then the extras (other views, videos, links) shown in place
 const CPFILTER = {
   "": ["All", () => true],
   ask: ["Questions", (it) => it.k === "ask"],
@@ -920,6 +906,7 @@ const CPFILTER = {
   ws: ["Worksheets", (it) => it.k === "ws"],
   deep: ["Go deeper", (it) => it.tag === "deep"],
 };
+const CPEXTRA = { voices: "Other views", vid: "Videos", res: "Links" };
 const CPEMOJI = { math: "🔢", sci: "🔬", eng: "📖", hin: "📖" };
 const cpRow = (label, text) => (text ? `<p class="cprow"><b>${label}:</b> ${esc(text)}</p>` : "");
 const cpItems = (P) => P.days.flatMap((d) => d.items || []);
@@ -935,21 +922,51 @@ function pathItem(u, it) {
     title = x?.title || it.title,
     steps = x?.steps || it.steps,
     need = x ? x.need : it.need && [it.need],
-    mins = x?.mins || it.mins || (e ? x.time : "");
-  return `<div class="cpi ${it.tag}">${head(e ? "🧪 Experiment" : CPKIND.do, mins ? " · " + esc(typeof mins === "number" ? mins + " min" : mins) : "")}<h3>${esc(title)}</h3><details class="cpread"><summary>Steps</summary>${cpRow("Why", it.why)}${need?.length ? `<p class="sm"><b>You need:</b> ${need.map(esc).join(", ")}</p>` : ""}${e ? cpRow("First ask", x.predict) : ""}${pkList(steps, "ol")}${e ? cpRow("Look for", x.observe) : ""}${x ? `<div class="tasks-inline">${taskLine(u, x.id, e ? "Experiment done" : "Activity done")}</div>` : ""}</details></div>`;
+    time = x?.mins || it.mins || (e ? x.time : ""),
+    mins = typeof time === "number" ? time + " min" : time || "",
+    short = mins.length <= 14;
+  return `<div class="cpi ${it.tag}">${head(e ? "🧪 Experiment" : CPKIND.do, mins && short ? " · " + esc(mins) : "")}<h3>${esc(title)}</h3><details class="cpread"><summary>Steps</summary>${mins && !short ? cpRow("Time", mins) : ""}${cpRow("Why", it.why)}${need?.length ? `<p class="sm"><b>You need:</b> ${need.map(esc).join(", ")}</p>` : ""}${e ? cpRow("First ask", x.predict) : ""}${pkList(steps, "ol")}${e ? cpRow("Look for", x.observe) : ""}${x ? `<div class="tasks-inline">${taskLine(u, x.id, e ? "Experiment done" : "Activity done")}</div>` : ""}</details></div>`;
 }
 function pathPart(u, d, i, show) {
   const L = (d.items || []).filter(show);
   return L.length
-    ? `<section class="cpart"><h2><span class="cpn">${i + 1}</span>${esc(d.title)}<span class="cppg">${esc(d.pages)}</span></h2><p class="cpbook">${esc(d.book)}</p>${L.map((it) => pathItem(u, it)).join("")}</section>`
+    ? `<section class="cpart"><h2><span class="cpn">${i + 1}</span><span>${esc(d.title)}</span><span class="cppg">${esc(d.pages)}</span></h2><p class="cpbook">${esc(d.book)}</p>${L.map((it) => pathItem(u, it)).join("")}</section>`
     : "";
 }
-// the one big button says where the family is with this chapter; everything else is under ⋯ More
-function pathMain(u) {
-  const r = rank[statusOf(u.k)];
-  return r >= 2
-    ? `<span class="pill completed">✓ Chapter finished</span>`
-    : `<button class="btn big" data-act="status" data-k="${u.k}" data-s="${r ? "completed" : "learning"}">${r ? "Chapter finished ✓" : "We're on this chapter"}</button>`;
+const cpLink = (href, kind, title, source, text) =>
+  `<a class="cplink" href="${esc(href)}" target="_blank" rel="noopener"><span class="cpk">${kind}</span><b>${esc(title)} ↗</b><span class="xs muted">${esc(source)}</span>${text ? `<span class="sm">${esc(text)}</span>` : ""}</a>`;
+// links to other sites: the first few, the rest folded away
+function cpLinks(u) {
+  const L = [
+    ...(u.c.more || []).map((w) => cpLink(w.url, esc(w.kind || "Link"), w.title, w.publisher, "")),
+    ...resSort(resourcesFor(u)).map((r) =>
+      cpLink(
+        r.url,
+        `${RTYPE[r.type] || esc(r.type)} · ages ${r.ages[0]}–${r.ages[1]} · ${RACC[r.access] || ""}`,
+        r.title,
+        r.source,
+        r.how || r.desc,
+      ),
+    ),
+  ];
+  return `<p class="sm muted">Made by others for this topic, not always for this exact book. They open on their own site.</p>${L.slice(0, 6).join("")}${L.length > 6 ? `<details class="cpread"><summary>${L.length - 6} more links</summary>${L.slice(6).join("")}</details>` : ""}`;
+}
+// what a tab shows below the chips
+function pathBody(u, f) {
+  const P = u.c.p,
+    V = u.c.vids || [],
+    T = u.c.tvids || [];
+  if (f === "voices") return packTab(u, "voices");
+  if (f === "vid") return (V.length ? chapterVideos(V) : "") + (T.length ? topicVideos(T, !!V.length) : "");
+  if (f === "res") return cpLinks(u);
+  const parts = P.days.map((d, i) => pathPart(u, d, i, CPFILTER[f][1])).join("");
+  if (f === "ws") return parts + `<h2>More worksheets for this topic</h2>${printSheets(u)}`;
+  return (
+    parts +
+    (!f && P.check?.length
+      ? `<details class="cpcheckbox"><summary>🧠 Check what stuck</summary><p>Ask these any time. Tap to see the answer.</p><ol class="cpcheck">${P.check.map((c) => `<li>${esc(c.q)}<details class="cpread"><summary>Show the answer</summary><p class="sm">${esc(c.a)}</p></details></li>`).join("")}</ol></details>`
+      : "")
+  );
 }
 function pathHome(u) {
   const P = u.c.p,
@@ -958,9 +975,6 @@ function pathHome(u) {
     ),
     all = cpItems(P),
     f = ui.cpf[u.k] || "",
-    V = u.c.vids || [],
-    T = u.c.tvids || [],
-    M = u.c.more || [],
     U = u.c.units || [],
     shelf = shelfFor(u),
     unit = DATA.units?.[U[0]?.id],
@@ -968,71 +982,43 @@ function pathHome(u) {
       (unit?.summary && fxImg(unit, "summary", unit.summary.art, "fxhero")) ||
       `<div class="fximg fxhero broken" data-e="${CPEMOJI[u.subj] || "📘"}"></div>`,
     n = (k) => all.filter(CPFILTER[k][1]).length,
-    extras = [
-      ["📝", "Worksheets", `${(P.worksheets || []).length} to print or do`, "ws", (P.worksheets || []).length],
-      [
-        "🧪",
-        "Activities",
-        `${(P.experiments || []).length + (P.activities || []).length} to try`,
-        "lab",
-        (P.experiments || []).length + (P.activities || []).length,
-      ],
-      ["▶️", "Videos", `${V.length + T.length} to watch together`, "vid", V.length + T.length],
-      ["🗣️", "Other views", `${(P.voices || []).length} to read`, "voices", (P.voices || []).length],
-      [
-        "🔗",
-        "More from other sites",
-        `${resourcesFor(u).length + M.length} links`,
-        "res",
-        resourcesFor(u).length + M.length,
-      ],
-    ].filter((x) => x[4]),
-    tint = ["--tang", "--forest", "--sky", "--peri", "--margin"],
-    topic = topicOverview(u, true);
+    extra = {
+      voices: (P.voices || []).length,
+      vid: (u.c.vids || []).length + (u.c.tvids || []).length,
+      res: resourcesFor(u).length + (u.c.more || []).length,
+    },
+    done = rank[statusOf(u.k)] >= 2;
   return `<div class="cp ${subjClass(u.subj)}"><header class="fxhd"><div class="fxcover">${pic}</div>
-   <div class="fxtitle"><span class="fxeb2">${SUBJ[u.subj]} · ${esc(u.book)} · ${esc(P.source.replace(/^.*?(Chapter \d+(?: \(pages [^)]*\))?).*$/i, "$1"))}</span><h1>${esc(u.title)}</h1><span class="fxlab">About this chapter</span><p class="fxsum">${esc(P.summary)}</p><button class="link sm" data-act="cpsum">Read all</button>
-   <div class="fxtiles"><span><b>${P.days.length}</b>parts</span><span><b>${n("ask")}</b>questions</span><span><b>${n("do")}</b>activities</span>${fxStar()}</div></div></header>
+   <div class="fxtitle"><span class="fxeb2">${esc(BNAME[u.board] || u.board.toUpperCase())} · ${SUBJ[u.subj]} · ${esc(u.book)} · ${esc(P.source.replace(/^.*?(Chapter \d+(?: \(pages [^)]*\))?).*$/i, "$1"))}</span><h1>${esc(u.title)}</h1><span class="fxlab">About this chapter</span><p class="fxsum">${esc(P.summary)}</p><button class="link sm" data-act="cpsum">Read all</button>
+   <div class="fxtiles"><span><b>${P.days.length}</b>parts</span><span><b>${n("ask")}</b>questions</span><span><b>${n("do")}</b>activities</span></div></div></header>
    ${fxLearnList(goals)}
-   <div class="row">${pathMain(u)}<details class="cpmore"><summary class="btn line">⋯ More</summary><div class="cpmorebox">${chapterPlanRow(u)}${chapterLogRow(u)}</div></details></div>
+   ${bigIdeas(u)}
+   <div class="row"><button class="btn ${done ? "green" : "line"}" data-act="cpdone" data-k="${u.k}">${done ? "✓ Marked as done" : "Mark the chapter as done"}</button>${chapterInPlan(u) ? "" : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>
    <details class="cptagkey"><summary>🏷️ What do the tags mean?</summary><p>Everything below is extra. It is made by DeepKids and is not in the book. It is based on what the book teaches. Do it before, during or after the chapter, in any order.</p><p><span class="cptag stick">Make it stick</span> helps your child remember and use what the chapter teaches.</p><p><span class="cptag deep">Go deeper</span> takes your child further than the book goes.</p></details>
-   <div class="cpfilter">${Object.entries(CPFILTER)
-     .filter(([k]) => !k || n(k))
+   <div class="cpfilter">${[
+     ...Object.entries(CPFILTER)
+       .filter(([k]) => !k || n(k))
+       .map(([k, [label]]) => [k, label, n(k)]),
+     ...Object.entries(CPEXTRA)
+       .filter(([k]) => extra[k])
+       .map(([k, label]) => [k, label, extra[k]]),
+   ]
      .map(
-       ([k, [label]]) =>
-         `<button class="chip" aria-pressed="${f === k}" data-act="cpfilter" data-k="${u.k}" data-f="${k}">${label} <b>${n(k)}</b></button>`,
+       ([k, label, c]) =>
+         `<button class="chip" aria-pressed="${f === k}" data-act="cpfilter" data-k="${u.k}" data-f="${k}">${label} <b>${c}</b></button>`,
      )
      .join("")}</div>
-   ${P.days.map((d, i) => pathPart(u, d, i, CPFILTER[f][1])).join("")}
-   ${
-     P.check?.length
-       ? `<section class="cpcheckbox"><h2>🧠 Check what stuck</h2><p>Ask these any time. Tap to see the answer.</p><ol class="cpcheck">${P.check.map((c) => `<li>${esc(c.q)}<details class="cpread"><summary>Show the answer</summary><p class="sm">${esc(c.a)}</p></details></li>`).join("")}</ol></section>`
-       : ""
-   }
-   ${extras.length ? `<section><h2>🚀 Go further</h2><div class="cpextras">${extras.map(([e, t, sub, tab], i) => `<button class="cpcard" style="--t:var(${tint[i % tint.length]})" data-act="ctab" data-k="${u.k}" data-t="${tab}"><span>${e}</span><b>${t}</b><small>${sub}</small></button>`).join("")}</div></section>` : ""}
+   ${pathBody(u, f)}
+   ${P.words?.length ? `<details class="cpbox"><summary>Key words (${P.words.length})</summary><div class="kv">${P.words.map(([w, m]) => `<span>${esc(w)}</span><b>${esc(m)}</b>`).join("")}</div></details>` : ""}
    ${U.length ? `<section class="cpunits"><h2>DeepKids units: go deeper</h2>${fxUnitBtns(U)}</section>` : ""}
-   ${shelf.length ? `<section class="card"><span class="eyebrow">From your shelf</span>${shelf.map((i) => `<div class="sm"><b>${esc(i.name)}</b>${i.note ? ` · <span class="muted">${esc(i.note)}</span>` : ""}</div>`).join("")}</section>` : ""}
-   ${topic ? `<details class="cpbox"><summary>About this topic</summary>${topic}</details>` : ""}
-   ${P.words?.length ? `<details class="cpbox"><summary>Key words (${P.words.length})</summary><div class="kv">${P.words.map(([w, m]) => `<span>${esc(w)}</span><b>${esc(m)}</b>`).join("")}</div></details>` : ""}</div>`;
-}
-// an extra: worksheets, activities, other views, videos or links from other sites
-function pathMore(u, t) {
-  const V = u.c.vids || [],
-    T = u.c.tvids || [],
-    M = u.c.more || [],
-    body =
-      t === "vid"
-        ? (V.length ? chapterVideos(V) : "") + (T.length ? topicVideos(T, !!V.length) : "")
-        : t === "res"
-          ? resTab(u) + (M.length ? moreFromOtherSites(M) : "")
-          : packTab(u, t);
-  return `<div class="cp ${subjClass(u.subj)}">${chapterBack(u, u.title)}<header><h1>${CHAPTER_MORE[t]}</h1></header>${body}</div>`;
+   ${shelf.length ? `<section class="card"><span class="eyebrow">From your shelf</span>${shelf.map((i) => `<div class="sm"><b>${esc(i.name)}</b>${i.note ? ` · <span class="muted">${esc(i.note)}</span>` : ""}</div>`).join("")}</section>` : ""}</div>`;
 }
 // A topic page has two parts, said plainly: the topic's own lesson (short parts that cover the whole topic) first, then
 // the units that go deeper into single ideas
 function chapterView() {
   const u = unitBy(ui.sheet.k);
   if (u?.live) return liveView(u.live);
-  if (boardPath(u)) return chapterPathView(u);
+  if (boardPath(u)) return pathHome(u);
   const U = u?.c?.units || [],
     M = u?.c?.more || [],
     V = u?.c?.vids || [],
@@ -1170,6 +1156,16 @@ Object.assign(ACT, {
     commit();
     toast(nextMsg(s, k), 5000);
     if (sheet.open) renderSheet();
+  },
+  cpdone(b, e, a, k) {
+    const p = S.progress[k] || { sessions: 0 },
+      was = rank[p.status || "none"] >= 2;
+    p.status = was ? "none" : "completed";
+    p.updated = today;
+    S.progress[k] = p;
+    sfx(was ? "flip" : "win");
+    toast(was ? "Unmarked as done" : "Marked as done");
+    commit();
   },
   cpsum(b) {
     b.textContent = b.previousElementSibling.classList.toggle("open") ? "Show less" : "Read all";
