@@ -99,9 +99,9 @@
           "k": "ask",
           "tag": "stick",
           "q": "\"What is each small mark on this jug worth?\"",
-          "when": "Show a measuring jug. If 500 and 1000 have 5 marks between them, each mark is 100 mL.",
+          "when": "Show a measuring jug. If 500 and 1000 have 4 marks between them, there are 5 gaps, so each gap is 100 mL.",
           "why": "Your child learns to work out the value of a mark by counting the gaps between two labelled numbers.",
-          "good": "\"500 to 1000 is 500, and 5 marks, so each is 100.\"",
+          "good": "\"500 to 1000 is 500, and 5 gaps, so each is 100.\"",
           "next": "If stuck, count the gaps between the numbers out loud."
         },
         {

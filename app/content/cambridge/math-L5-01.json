@@ -486,7 +486,7 @@
           "k": "do",
           "tag": "deep",
           "ref": "a2",
-          "why": "Desert ants count their steps to find their way home, and they are happy with rounded answers. Your child sees that counting and estimating are done by other living beings, too."
+          "why": "Desert ants keep track of their steps to find their way home. Your child sees that counting and estimating are done by other living beings, too."
         },
         {
           "k": "ask",
@@ -738,7 +738,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why did people choose ten as the size of the step from one place to the next? Would a number system with a step of twelve work?\"",
-          "why": "Yes, it would. Some people have counted in twelves and in sixties (60 minutes in an hour). Ten is a choice that fits our ten fingers. Your child learns that our number system is a human choice that works because each place is a fixed multiple of its neighbour.",
+          "why": "Yes, it would. Some people have counted in twelves and in sixties (60 minutes in an hour). Ten is a choice, probably because we have ten fingers. Your child learns that our number system is a human choice that works because each place is a fixed multiple of its neighbour.",
           "good": "\"Yes, it would work, but we chose ten.\"",
           "next": "Do not give the answer first. Let them think.",
           "open": true

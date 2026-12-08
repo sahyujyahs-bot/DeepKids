@@ -136,7 +136,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why would a computer need to be told the rules of calculating?\"",
-          "why": "The abacus is the earliest recorded calculating device, and calculators and computers must be programmed with rules. Your child sees that rules in maths are discoveries and also choices.",
+          "why": "The abacus is one of the oldest calculating tools, and calculators and computers must be programmed with rules. Your child sees that rules in maths are discoveries and also choices.",
           "good": "\"It cannot guess what we mean.\"",
           "next": "Say they will find out which rules are found and which are agreed."
         }
@@ -276,7 +276,7 @@
           "title": "2, 5, 6 and 7 in four ways",
           "mins": 12,
           "need": "Paper",
-          "why": "Your child sees that multiplying in any order gives the same answer, which is the associative law.",
+          "why": "Your child sees that multiplying in any grouping gives the same answer, which is the associative law.",
           "steps": [
             "Use the digits 2, 5, 6 and 7, each once, to make a multiplication in four different ways.",
             "For example (2 x 5) x (6 x 7) = 10 x 42 = 420 and (2 x 6) x (5 x 7) = 12 x 35 = 420.",

@@ -483,7 +483,7 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"A banyan tree can shade a whole village meeting. It grows from a seed smaller than a mustard seed. Where does all that wood come from?\"",
+          "q": "\"A banyan tree can shade a whole village meeting. It grows from a tiny seed. Where does all that wood come from?\"",
           "why": "Your child thinks about how something so big comes from something so small.",
           "next": "Keep the question open for now. The next question gives a clue."
         },
@@ -492,7 +492,7 @@
           "tag": "deep",
           "open": true,
           "q": "\"A man weighed a tree and its soil for five years and gave it only rainwater. The tree got heavy but the soil hardly changed. He said the tree was made from water. Do you think he was right?\"",
-          "why": "Jan Baptist van Helmont did this with a willow in about 1600. He was almost right, but he did not weigh the air. Most of a tree's wood is made from an invisible gas in the air (carbon dioxide), joined together in the leaves using sunlight and water. Your child learns that a careful experiment can still give a wrong answer if something is left out.",
+          "why": "Jan Baptist van Helmont did this with a willow tree in the 1600s. He was almost right, but he did not weigh the air. Most of a tree's wood is made from an invisible gas in the air (carbon dioxide), joined together in the leaves using sunlight and water. Your child learns that a careful experiment can still give a wrong answer if something is left out.",
           "good": "Any answer with a reason. Some children will guess air.",
           "next": "Explain the gas in the air only after they have given their ideas. Then ask: \"How could a scientist show that air gives something to a plant?\""
         },

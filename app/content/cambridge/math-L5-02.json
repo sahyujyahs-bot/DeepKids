@@ -217,7 +217,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Most people find an equilateral triangle the hardest to draw. Why?\"",
+          "q": "\"Why can an equilateral triangle be hard to draw exactly?\"",
           "why": "All three sides must be exactly the same, and the angles all match. Your child sees how exact a shape must be.",
           "good": "\"All three sides must be exactly the same.\"",
           "next": "Say: \"Tomorrow you will draw some yourself.\""

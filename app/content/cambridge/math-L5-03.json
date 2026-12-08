@@ -682,7 +682,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Prime numbers help protect online payments. Why would a number that has only two factors be useful for keeping secrets?\"",
-          "why": "Big prime numbers are very hard to find from their product, which helps protect information. Your child links an old idea to something in daily life.",
+          "why": "Multiplying two big primes is easy, but finding them again from the answer is very hard, which helps protect information. Your child links an old idea to something in daily life.",
           "next": "There is no single answer. Do not explain how it works.",
           "open": true
         }
@@ -840,7 +840,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"Ramanujan had no grand teacher and no university degree, but many of his ideas were right. What does that tell you about who gets to do maths? Who else might have been missed?\"",
+          "q": "\"Ramanujan had no grand teacher and no university degree when he began, but many of his ideas were right. What does that tell you about who gets to do maths? Who else might have been missed?\"",
           "why": "Your child thinks about who is allowed to be a mathematician, and who was left out.",
           "next": "There is no single answer. Let them name people who may have been missed.",
           "open": true
