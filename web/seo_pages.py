@@ -7,10 +7,12 @@ two pages share their body. Called by web/build_web.py after curriculum_pages.bu
 import json, os
 from unit_pages import ROOT, SITE, esc, slug, cut, page
 from curriculum_pages import load, covers, hub_path, CLASSES
+from books import SHELVES, AMAZON_TAG
 
 GUIDE = '/homeschooling-in-india/'          # the start page: a welcome, then the app's set-up
 GUIDE_PAGE = '/homeschooling-guide/'        # the long read: law, boards, a day
 DEEP = '/deep-learning-for-kids/'
+BOOKS = '/best-books-for-kids-in-india/'
 ages = {c: c + 5 for c in CLASSES}            # the age a child usually is when they start the class
 class_path = lambda c: f'/homeschooling-class-{c}-india/'
 age_path = lambda a: f'/homeschooling-age-{a}-india/'
@@ -73,7 +75,7 @@ def class_age_links(current_class=None, current_age=None):
     return ('<section class="levels"><h2>Homeschooling by class and by age</h2>'
             + ''.join(f'<a href="{class_path(c)}">Homeschooling Class {c} in India</a>' for c in CLASSES if c != current_class)
             + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old in India</a>' for a in AGES if a != current_age)
-            + f'<a href="{GUIDE}">Homeschooling in India: start here</a><a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a><a href="{DEEP}">Deep learning for kids: tips for parents</a></section>')
+            + f'<a href="{GUIDE}">Homeschooling in India: start here</a><a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a><a href="{DEEP}">Deep learning for kids: tips for parents</a><a href="{BOOKS}">Best books for kids in India</a></section>')
 
 def class_page(c, by_class, plan):
     a = ages[c]
@@ -127,28 +129,55 @@ def age_page(a, by_class, plan):
     keys = f'homeschooling {a} year old india, homeschool {a} year old, homeschooling age {a}, what to teach {an(a)} {a} year old, class {c} homeschool'
     return path, page(title, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='wide')
 
+START_FAQ = [
+    ('How do I start homeschooling my child in India?', 'Decide how you want to learn (a board, DeepKids\' structured units, or unschooling), choose your child\'s class or age, and plan a first week of short days. In DeepKids Gurukul you answer a few questions and the first week is planned for you, free for the first week.'),
+    ('Can I homeschool and still follow NCERT, CBSE, Cambridge or NIOS?', 'Yes. Many families follow NCERT textbooks at home, take NIOS open schooling for a recognised certificate, or prepare for Cambridge exams through a registered centre. DeepKids Gurukul can sit alongside any of them, with deeper questions and activities for each chapter.'),
+    ('What is the difference between structured homeschooling and unschooling?', 'Structured homeschooling follows a plan: a lesson, an activity and some practice each day, in a set order. Unschooling follows the child\'s own interests and questions, with the parent offering things to try. Many families mix the two, and DeepKids Gurukul supports both.'),
+    ('What if I do not know which board to choose yet?', 'You can start with no board and add one later. The first few weeks are for finding a rhythm that suits your child, and nothing you do at the start locks you in.'),
+    ('How much time should I plan for in the first week?', 'Aim for about two hours of learning a day for ages 6 to 10, spread across the day, and leave room for play, reading and the outdoors. A short, happy first week matters more than a full one.'),
+    ('Do I need to be a teacher to homeschool?', 'No. You need curiosity, patience and a plan for each day. DeepKids Gurukul gives a guide for the parent with what to say, what to ask and what to try, so you can learn alongside your child.'),
+]
+
 def start_page():
     title = 'Homeschooling in India: Start Here (Any Board, Any Method)'
-    desc = cut("Congratulations on choosing to homeschool. DeepKids Gurukul has the tools and content for any board and any method, structured or unschooling. Free for the first week.", 158)
-    b = ['<div class="start"><header class="chero"><p class="eyebrow">Homeschooling in India</p>'
+    desc = cut("Congratulations on choosing to homeschool. Start homeschooling in India with any board (NCERT, CBSE, Cambridge, NIOS) and any method, structured or unschooling. Free for the first week.", 158)
+    boards = ''.join(f'<li><b>{esc(n)}</b>: {esc(t)}</li>' for n, t in [
+        ('NCERT / CBSE', 'the national textbooks, used in most Indian schools. Families follow them at home chapter by chapter.'),
+        ('NIOS', 'the National Institute of Open Schooling, with its own books, exams and certificates. A common route for recognised certification.'),
+        ('Cambridge', 'Cambridge Primary and later stages, with exams taken through a registered centre.'),
+        ('No board yet', 'start with what your child is curious about, and add a board when you are ready.')])
+    b = ['<p class="crumbs"><a href="/">Home</a> › Homeschooling in India</p>',
+         '<div class="start"><header class="chero"><p class="eyebrow">Homeschooling in India</p>'
          '<h1>Congratulations on deciding to homeschool your child</h1>'
          '<p class="lead">It will be a fulfilling journey for your family. DeepKids Gurukul has the tools and content you need for any board of your choice and for any method of learning, structured or unschooling. Let us hold your hand through the process.</p>'
          '<p><a class="btn" href="/">Start your free week</a></p></header>',
          '<section><h2>How we help you start</h2><ol class="pts">'
          '<li><b>Tell us about your child.</b> Name, age and class, and what they love.</li>'
-         '<li><b>Choose your way.</b> Follow a board (NCERT / CBSE, Cambridge or NIOS) chapter by chapter, learn with DeepKids\' deep, structured units, or unschool and follow your child\'s curiosity with gentle suggestions.</li>'
+         '<li><b>Choose your way.</b> Follow a board chapter by chapter, learn with DeepKids\' deep, structured units, or unschool and follow your child\'s curiosity with gentle suggestions.</li>'
          '<li><b>Get your first week planned.</b> A lesson, an activity and a worksheet ready for each day, and you are in the app.</li></ol>'
          '<p><a class="btn" href="/">Build my plan</a></p></section>',
-         '<section><h2>Any board, any method</h2>'
-         '<p>You do not need to decide everything today. Start with a board, or with none, and change it later. Structured days and unschooling can sit side by side, and every family\'s week looks different.</p>'
-         '<p>Each idea is told in full, with the different ways people have understood it side by side, so your child learns to think, not only to remember.</p></section>',
-         f'<p class="note startmore">Want to read first? <a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a> (the law, the boards, common questions) · '
-         + ' · '.join(f'<a href="{class_path(c)}">Class {c}</a>' for c in CLASSES) + '</p></div>']
-    ld = json.dumps({'@context': 'https://schema.org', '@graph': [
-        {'@type': 'WebPage', 'name': title, 'description': desc, 'url': SITE + GUIDE, 'inLanguage': 'en-IN', 'isPartOf': {'@type': 'WebSite', 'name': 'DeepKids Gurukul', 'url': SITE + '/'}},
-        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Homeschooling in India', 'item': SITE + GUIDE}]}]},
-        ensure_ascii=False).replace('</', '<\\/')
-    keys = 'homeschooling in india, homeschooling india, how to start homeschooling in india, homeschool india NCERT, homeschool india NIOS, homeschool india cambridge, unschooling india'
+         '<section><h2>Homeschooling in India: what to know before you begin</h2>'
+         '<p>More and more Indian families are choosing to teach at home. Some want a slower pace, some want deeper understanding than rote learning gives, some move cities often, and some simply want more time with their children. All of these are good reasons. There is no single right way, and you can change your mind as you learn what works for your child.</p>'
+         '<p>Indian law does not name homeschooling, and states and courts have taken different positions, so read what applies where you live and talk to other families nearby. Our <a href="' + GUIDE_PAGE + '">guide to homeschooling in India</a> explains the law, the boards and a typical day in more detail.</p></section>',
+         '<section><h2>Any board of your choice</h2><p>You do not have to choose forever, and you do not have to choose today.</p><ul class="pts">' + boards + '</ul>'
+         '<p>Whichever you pick, each topic in DeepKids Gurukul shows how it connects to the chapter you are reading, and adds deeper questions, hands-on activities and worksheets.</p></section>',
+         '<section><h2>Any method of learning</h2>'
+         '<h3>Structured homeschooling</h3><p>A plan for each day: a lesson, an activity and some practice, in an order that builds. Good for families who like a rhythm, want to follow a board, or want to see progress week by week.</p>'
+         '<h3>Unschooling, guided</h3><p>Learning that follows your child\'s own questions. You pick a few interests, and we suggest what to try next: a unit, an experiment, a paper to read. There are no fixed lessons, and the parent is never left guessing what to offer.</p>'
+         '<h3>A mix of both</h3><p>Plenty of families do structured mornings and curiosity-led afternoons, or follow a plan on weekdays and explore on weekends. DeepKids Gurukul lets you change your way any time.</p></section>',
+         '<section><h2>Your first week at home</h2><ul class="pts">'
+         '<li><b>Keep days short.</b> About two hours of focused learning is plenty for ages 6 to 10.</li>'
+         '<li><b>Start with questions.</b> Ask what your child wonders about, and begin there.</li>'
+         '<li><b>Do something with your hands every day.</b> An experiment, a drawing, a recipe, a walk.</li>'
+         '<li><b>Read together.</b> A little each day, aloud, builds language and a love of books.</li>'
+         '<li><b>Be patient with the first weeks.</b> Children and parents both need time to settle in.</li></ul>'
+         f'<p>Looking for something to read together? See our <a href="{BOOKS}">best books for kids in India</a>, by age.</p></section>',
+         faq_block(START_FAQ),
+         '<section class="levels"><h2>Find your child\'s class or age</h2>' + ''.join(f'<a href="{class_path(c)}">Homeschooling Class {c} in India</a>' for c in CLASSES) + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old in India</a>' for a in AGES) + '</section>',
+         cta(),
+         f'<p class="note startmore">Want to read first? <a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a> · <a href="{DEEP}">Deep learning for kids: tips for parents</a> · <a href="{BOOKS}">Best books for kids in India</a></p></div>']
+    ld = ld_for(title, desc, GUIDE, START_FAQ, [('Home', '/'), ('Homeschooling in India', GUIDE)])
+    keys = 'homeschooling in india, homeschooling india, how to start homeschooling in india, start homeschooling india, homeschooling india for beginners, homeschool india NCERT, homeschool india CBSE, homeschool india NIOS, homeschool india cambridge, unschooling india, structured homeschooling india, homeschooling ages 6 to 10, DeepKids Gurukul'
     return page(title, desc, GUIDE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
 
 def guide_page(by_class, plan):
@@ -212,10 +241,48 @@ def deep_page():
     keys = 'deep learning for kids, deep learning tips for parents, deep learning tips for kids, deep learning tips for toddlers, deep learning tips for preschoolers, deep learning tips for elementary students, how to help a child learn deeply'
     return page(title, desc, DEEP, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
 
+BOOKS_FAQ = [
+    ('Which books are best for Indian children?', 'Books that mirror their own world are a good place to start: Ruskin Bond, R. K. Narayan, Sudha Murty, Tulika and Pratham Books, and Amar Chitra Katha. Mix them with well-loved books from elsewhere, so your child sees both their own country and the wider world.'),
+    ('How many books should a child read in a week?', 'There is no right number. Read aloud together every day, even for a child who reads alone, and let your child choose some of the books. Enthusiasm matters more than counting.'),
+    ('Are these Amazon links safe?', 'Each link searches Amazon.in for the book, so you can compare editions and prices before you buy. Many of these books are also in public libraries, and Pratham Books\' StoryWeaver has thousands of free children\'s stories in many Indian languages.'),
+    ('At what age should a child start reading chapter books?', 'Many children are ready around 6 to 8, but it varies. Keep reading aloud to them well past that age, because they can understand stories far above what they can read themselves.'),
+]
+
+FROM_INDIA = ' <span class="note">· from India</span>'
+
+def amazon(title, author):
+    q = (title + ' ' + author.split(',')[0].split(' and ')[0]).replace(' ', '+').replace("'", '%27')
+    return f'https://www.amazon.in/s?k={q}' + (f'&tag={AMAZON_TAG}' if AMAZON_TAG else '')
+
+def books_page():
+    title = 'Best Books for Kids in India: By Age, With Indian and International Picks'
+    desc = cut('Best books for Indian kids, by age (3 to 10): picture books, chapter books, science, maths, history and stories from India and around the world. With Amazon.in links.', 158)
+    shelves = ''
+    for sid, h, groups in SHELVES:
+        shelves += f'<section id="{sid}"><h2>{esc(h)}</h2>'
+        for gh, books in groups:
+            shelves += f'<h3>{esc(gh)}</h3><ul class="books">' + ''.join(
+                f'<li><a href="{esc(amazon(t, a))}" rel="sponsored nofollow noopener" target="_blank"><b>{esc(t)}</b></a> by {esc(a)}{FROM_INDIA if ind else ""}<br><span class="note">{esc(w)}</span></li>'
+                for t, a, w, ind in books) + '</ul>'
+        shelves += '</section>'
+    b = ['<p class="crumbs"><a href="/">Home</a> › Best books for kids in India</p>',
+         '<header class="chero"><p class="eyebrow">Reading list for parents</p><h1>Best books for kids in India</h1>'
+         '<p class="lead">Picture books, chapter books, science, maths, history and stories, by age, for children 3 to 10. We lean on writers and publishers from India, and add good books from around the world.</p>'
+         '<p class="levels">' + ''.join(f'<a href="#{sid}">{esc(h.split(":")[0])}</a>' for sid, h, _ in SHELVES) + '</p></header>',
+         shelves,
+         '<section><h2>Free reading for Indian children</h2><p>Pratham Books\' StoryWeaver has thousands of free illustrated stories in many Indian languages, and many public libraries lend children\'s books. Reading in your own language is as valuable as reading in English.</p></section>',
+         '<section><h2>How to choose a book for your child</h2><ul class="pts"><li>Let your child choose some of the books, even ones you would not.</li><li>Read aloud every day, past the age they can read alone.</li><li>Try a book above their reading level to read together, and one below it for easy pleasure.</li><li>Keep a mix: stories, facts, poems and puzzles.</li></ul></section>',
+         faq_block(BOOKS_FAQ),
+         '<p class="note">' + ('Links are Amazon.in searches, and DeepKids may earn a small commission on purchases, at no extra cost to you. ' if AMAZON_TAG else 'Links are Amazon.in searches for each title. ') + 'Availability and prices change, so please check before you buy.</p>',
+         cta(), class_age_links()]
+    ld = ld_for(title, desc, BOOKS, BOOKS_FAQ, [('Home', '/'), ('Best books for kids in India', BOOKS)])
+    keys = 'best books for kids in india, books for indian kids, children\'s books india, books for kids by age, best books for 8 year old india, best books for 6 year old, chapter books for kids india, science books for kids india, maths books for kids, history books for kids india, Ruskin Bond, Sudha Murty, books for homeschooling'
+    return BOOKS, page(title, desc, BOOKS, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
+
 def build(pub):
     """Write the guide and the class and age pages. Returns the page paths, for the sitemap."""
     by_class, plan, _ = load()
-    docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (DEEP, deep_page())]
+    docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (DEEP, deep_page()), books_page()]
     docs += [class_page(c, by_class, plan) for c in CLASSES]
     docs += [age_page(a, by_class, plan) for a in AGES]
     for path, doc in docs:
