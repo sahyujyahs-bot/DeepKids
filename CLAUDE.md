@@ -20,6 +20,7 @@ cd app && npm run lint                # ESLint (0 problems) + Prettier check
 sh app/tests/run.sh                   # every family type, every button, and a unit worked through, in a real browser
 ```
 - A change to how anything looks or behaves: run `sh app/tests/run.sh snapshot /tmp/before` before the change and the same with `/tmp/after` afterwards, then compare the folders. Screens are reproducible to the pixel, so any difference is real.
+- `app/index.html` and `app/build/data.json` are built files kept out of git (over Cloudflare Pages' 25 MiB file limit, which fails the www.deepkids.in deploy). Rebuild them with the commands above; never commit them.
 - Never commit live user data, keys or phone numbers.
 
 ## How to write the code

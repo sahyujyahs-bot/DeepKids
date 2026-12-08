@@ -8,3 +8,7 @@ app/content/units/sci/*.art.json.lock
 *.zip
 *.rar
 *.7z
+
+# Built, over Cloudflare Pages 25 MiB file limit; rebuild with the commands in CLAUDE.md
+app/index.html
+app/build/data.json
