@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Nature Trail",
   "source": "NCERT Our Wondrous World, Class 4, Chapter 3 (pages 35–56), Reprint 2026-27",
-  "summary": "A class goes on a nature trail in the forests of Pachmarhi, Madhya Pradesh, with Abha Didi, a nature scientist. They learn the forest safety rules and meet gaur, the Indian Giant Squirrel, hornbills, pond animals, footprints in the mud, insects and many kinds of leaves. Your child finds out how an animal's body (beak, claws, fins, shell, snout, legs) suits the way it lives, keeps a bird diary, studies leaves and their veins, and plays the 'Web of Life' game to see how every plant, animal and the Sun are connected.",
+  "summary": "A class goes on a nature trail in the forests of Pachmarhi, Madhya Pradesh, with Abha Didi, a nature scientist. They learn safety rules, meet gaur, the Indian Giant Squirrel, hornbills and pond animals, read footprints, and look at insects and leaves. The activities are a beak test, a bird diary, a leaf autograph, a paper turtle and the Web of Life game.",
   "goals": [
     "By the end your child can give the forest and zoo safety rules and explain why each one protects both visitors and wildlife.",
     "By the end your child can sort animals by where they live (land, air, water), name one feature of each and explain how it helps the animal (elephant's trunk, sparrow's beak, gharial's snout, turtle's shell).",
@@ -16,18 +16,54 @@
     "By the end your child can explain, with the Web of Life game, how removing one living thing affects others, and weigh what scientists say about real cases (DDT and birds, wolves in Yellowstone)."
   ],
   "words": [
-    ["nature trail", "a path through a forest or park where you walk slowly to observe plants and animals"],
-    ["nature scientist", "a person who studies plants and animals and how they live, like Abha Didi; bird scientists are called ornithologists"],
-    ["feature", "a special part or quality of a living thing, like a long trunk, a curved beak or a hard shell"],
-    ["habitat", "the natural home of a plant or animal, where it finds food, water and shelter (a forest, a pond, a grassland)"],
-    ["footprint", "the mark a foot or paw leaves in soft mud, sand or dust; the shape tells you which animal passed"],
-    ["beak", "the hard mouth of a bird; its shape shows what the bird eats"],
-    ["claws", "sharp, curved nails on the feet of birds and animals, used to grip, dig or catch prey"],
-    ["insect", "a small animal with three pairs of legs, a body in three parts (head, chest, belly) and one pair of antennae; many have wings"],
-    ["antennae", "the pair of feelers on an insect's head, used to smell, touch and sense its surroundings"],
-    ["vein", "the lines on a leaf that carry water in and food out; they make a net (mango, peepal) or run side by side (grass, banana)"],
-    ["camouflage", "colours or patterns that help an animal blend into its surroundings so it is hard to see"],
-    ["interdependence", "living things needing each other: the tree feeds the bird, and the bird spreads the tree's seeds"]
+    [
+      "nature trail",
+      "a path through a forest or park where you walk slowly to observe plants and animals"
+    ],
+    [
+      "nature scientist",
+      "a person who studies plants and animals and how they live, like Abha Didi; bird scientists are called ornithologists"
+    ],
+    [
+      "feature",
+      "a special part or quality of a living thing, like a long trunk, a curved beak or a hard shell"
+    ],
+    [
+      "habitat",
+      "the natural home of a plant or animal, where it finds food, water and shelter (a forest, a pond, a grassland)"
+    ],
+    [
+      "footprint",
+      "the mark a foot or paw leaves in soft mud, sand or dust; the shape tells you which animal passed"
+    ],
+    [
+      "beak",
+      "the hard mouth of a bird; its shape shows what the bird eats"
+    ],
+    [
+      "claws",
+      "sharp, curved nails on the feet of birds and animals, used to grip, dig or catch prey"
+    ],
+    [
+      "insect",
+      "a small animal with three pairs of legs, a body in three parts (head, chest, belly) and one pair of antennae; many have wings"
+    ],
+    [
+      "antennae",
+      "the pair of feelers on an insect's head, used to smell, touch and sense its surroundings"
+    ],
+    [
+      "vein",
+      "the lines on a leaf that carry water in and food out; they make a net (mango, peepal) or run side by side (grass, banana)"
+    ],
+    [
+      "camouflage",
+      "colours or patterns that help an animal blend into its surroundings so it is hard to see"
+    ],
+    [
+      "interdependence",
+      "living things needing each other: the tree feeds the bird, and the bird spreads the tree's seeds"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,64 @@
           "do": "Start Activity a4, the 4-week Biodiversity Count. In a park, garden, building compound or even a strip of grass by the road, mark a square 1 metre by 1 metre with four sticks and a string. Your child looks closely for 10 minutes, on hands and knees, and records every different plant and animal they find: kinds of grass and weeds, a flower, ants, a beetle, a snail, an earthworm, a spider's web, bird droppings as a clue. Draw a quick map of the square and number each find. Ask: 'Did you expect so much in such a small square?' You will come back each week."
         }
       ],
-      "need": ["Textbook pages 35–37", "a map of India (atlas or phone)", "a flat tray or box lid, damp sand or fine soil, a ruler", "a few grains of rice, a piece of chapati, a slice of banana", "4 sticks and about 4.5 metres of string", "notebook and pencil"],
-      "prep": [{"task": "Find a tray or box lid and some damp sand or fine soil; choose a spot in a park or compound for the nature square", "when": "night before"}]
+      "need": [
+        "Textbook pages 35–37",
+        "a map of India (atlas or phone)",
+        "a flat tray or box lid, damp sand or fine soil, a ruler",
+        "a few grains of rice, a piece of chapati, a slice of banana",
+        "4 sticks and about 4.5 metres of string",
+        "notebook and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Find a tray or box lid and some damp sand or fine soil; choose a spot in a park or compound for the nature square",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 35–37",
+      "book": "The class arrives at Pachmarhi, meets Abha Didi and learns eight safety rules for forests and zoos.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the most amazing animal or plant you have seen with your own eyes, not on a screen?\"",
+          "why": "Your child starts from real things they have noticed, which is how a nature scientist begins.",
+          "good": "A full description: where it was, what it was doing, what it looked like.",
+          "next": "If stuck, remind them of a pigeon's nest on the AC, a lizard catching a moth, or ants carrying a crumb."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our own safety rules",
+          "mins": 9,
+          "why": "Your child learns why each forest rule protects both the visitor and the wild animals, because they think of the reasons themselves.",
+          "steps": [
+            "Your child writes three rules of their own for a forest or zoo.",
+            "Read the eight rules on page 37 and tick the ones they had thought of.",
+            "For each rule ask: \"Why is this rule important?\" Good answers: teasing makes animals angry; fed monkeys start snatching bags; deer eat polythene and fall ill."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child learns that many animals come out at night, and that their footprints tell us who visited."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child looks closely at one small square of ground and finds how many different living things share it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it always kind to feed birds and monkeys?\"",
+          "why": "Some people feed birds in hot summers and think it is kind. Bird scientists warn that salty or sugary food can make wild animals ill, and that fed monkeys lose their fear of people and become dangerous. Your child sees that a kind act can still cause harm.",
+          "open": true,
+          "next": "Do not give an answer. Ask what the animal would want, and what else we could do, such as leaving a bowl of water."
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +201,82 @@
           "ref": "a4"
         }
       ],
-      "need": ["the footprint tray", "Textbook pages 38–41", "notebook and pencil", "the string square in the park or compound"],
-      "prep": []
+      "need": [
+        "the footprint tray",
+        "Textbook pages 38–41",
+        "notebook and pencil",
+        "the string square in the park or compound"
+      ],
+      "prep": [],
+      "pages": "Pages 38–41",
+      "book": "The children look at forest animals in a big picture and meet the Indian Giant Squirrel.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Has anything visited our footprint tray? Which marks can you see, and who do you think made them?\"",
+          "why": "Your child reads clues instead of guessing, and compares what they find with what they predicted.",
+          "good": "A reason for each guess, such as \"three toes with one at the back, like a crow\".",
+          "next": "Draw each mark life size. If nothing came, set the tray out again in a different place."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Animals in the forest: land, sky and other",
+          "mins": 10,
+          "why": "Your child sorts animals by where they live and finds that some do not fit a neat list.",
+          "steps": [
+            "Look at the forest picture on pages 38–39. Your child names every animal they can find.",
+            "Make two lists, land and sky, and add a third column, Other.",
+            "Ask: \"Which animals do not fit?\" (Fish and frogs live in water. A butterfly is an insect, not a bird.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One feature of each animal",
+          "mins": 10,
+          "why": "Your child connects an animal's body to the job it does, for example a trunk takes food and water.",
+          "steps": [
+            "Copy the table: animal and feature.",
+            "Add six animals they have really seen, each with a feature and what it does, such as a cow's flat teeth to grind grass, a cat's claws she can pull in, or a camel's wide padded feet for sand."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Giant squirrel and our squirrel",
+          "mins": 8,
+          "why": "Your child compares a forest animal with one near home, by size, colour and where it lives.",
+          "steps": [
+            "Read about the Indian Giant Squirrel on page 40.",
+            "Make two columns and compare it with the palm squirrel near your home, which is small and grey-brown with pale stripes.",
+            "Compare size, colour and where each lives."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child learns that animals can be found by their signs, such as holes in leaves, feathers and droppings, even when you cannot see them."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bat flies and an ostrich cannot. So why do we call an ostrich a bird, and not the bat?\"",
+          "why": "Your child learns that animals are grouped by what their bodies are like, not only by what they do. A bat flies but has fur and feeds her young milk, while an ostrich has feathers.",
+          "open": true,
+          "next": "Do not give an answer. Ask what an ostrich has that a bat does not."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say a camel's hump is a tank of water. How could we find out what is really inside?\"",
+          "why": "Your child learns that a camel's hump holds fat, not water, and that an idea can be repeated for a long time before someone checks it.",
+          "good": "\"Open it and look\" or \"ask a scientist\".",
+          "next": "Tell them the hump holds fat that the camel's body can use when food is short."
+        }
+      ]
     },
     {
       "n": 3,
@@ -149,8 +315,63 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 41–43", "the footprint tray", "newspaper, a plate, watercolour or haldi paste, sheets of paper", "a wet cloth to clean feet", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 41–43",
+        "the footprint tray",
+        "newspaper, a plate, watercolour or haldi paste, sheets of paper",
+        "a wet cloth to clean feet",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 41–46",
+      "book": "At a pond the class sees gaur and tries to work out which animals left the footprints in the mud.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do so many different animals come to the same pond?\"",
+          "why": "Your child sees that a pond gives many animals something they all need, and that a habitat is shared.",
+          "good": "\"They all need water.\"",
+          "next": "Tell them the gaur, also called the Indian bison, is the largest wild cattle in the world and has white socks on its legs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Whose footprints?",
+          "mins": 10,
+          "why": "Your child learns to read footprints for clues, such as split hooves for deer and gaur, and round pads without claws for big cats.",
+          "steps": [
+            "Look at the footprints on page 43 and guess which animals came to drink.",
+            "Read clues: split hooves, round pads with no claw marks, pads with claw marks (dog, jackal, bear), bird prints with thin toes.",
+            "Draw the print of an animal you have really seen, from the tray or from mud near a puddle."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our family footprints",
+          "mins": 10,
+          "need": "Watercolour or haldi paste, a plate, paper",
+          "why": "Your child sees how a print changes when someone stands, walks or runs, which is how a forest scientist tells how an animal moved.",
+          "steps": [
+            "Each person presses a bare foot in the paste, then on paper: standing, two steps walking, two steps running.",
+            "Label each print and ask: \"Whose is biggest? How does it change when you run?\" (The toes press deeper and the steps are farther apart.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which birds and animals look alike but are not the same: pigeon and dove, crocodile and alligator?\"",
+          "why": "Your child learns to look at small differences, such as size, colour, call and the shape of the snout, before naming an animal.",
+          "good": "They name one difference for each pair.",
+          "next": "A common pigeon is bigger and grey with a green-purple shine on the neck. Doves are smaller and softer in colour and call."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 4,
@@ -190,8 +411,83 @@
           "do": "Copy the Bird Diary page from page 47 into the notebook three times (one page per bird): Name, Date, Appearance (head colour, back colour, wing colours, beak shape, throat colour, colour of legs), Interesting facts. Ask your child to choose the best time to watch tomorrow (early morning, between 6.30 and 8 a.m., when birds are busiest) and the best place (a tree near home with fruit or flowers, or a spot near water)."
         }
       ],
-      "need": ["Textbook pages 43–47", "a plate with rice grains, grapes or berries, peanuts in shells and fruit pieces", "a glass of water", "a spoon, a toothpick, chopsticks or 2 pencils, tongs or a cloth peg", "a phone timer", "notebook"],
-      "prep": [{"task": "Keep rice, a few grapes or berries, unshelled peanuts and a piece of fruit ready for the beak test", "when": "night before"}]
+      "need": [
+        "Textbook pages 43–47",
+        "a plate with rice grains, grapes or berries, peanuts in shells and fruit pieces",
+        "a glass of water",
+        "a spoon, a toothpick, chopsticks or 2 pencils, tongs or a cloth peg",
+        "a phone timer",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Keep rice, a few grapes or berries, unshelled peanuts and a piece of fruit ready for the beak test",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 43–47",
+      "book": "The class meets a hornbill and learns how beaks and claws match what a bird eats.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why might an owl need better night eyes than a sparrow?\"",
+          "why": "Your child links an animal's body to its way of life: an owl hunts mice and insects at night, when a sparrow is asleep.",
+          "good": "\"Because the owl hunts when it is dark.\"",
+          "next": "Show them the hornbill on page 44 and its 'horn' on top of the beak, called a casque."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out for themselves that different beak shapes work best for different foods."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Beaks and kitchen tools",
+          "mins": 8,
+          "why": "Your child connects a bird's beak and claws to its food by comparing them to tools they know.",
+          "steps": [
+            "Look at the beaks and claws on page 46.",
+            "Say what each bird eats and which tool it is like: sparrow (nutcracker, seeds), eagle (hook, tearing meat), sunbird (straw, nectar), woodpecker (chisel, insects in bark), duck (strainer)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan tomorrow's bird watch",
+          "mins": 6,
+          "why": "Your child prepares like a real bird scientist, with a page for each bird.",
+          "steps": [
+            "Copy the Bird Diary page from page 47 three times: name, date, appearance, interesting facts.",
+            "Choose the time (early morning, 6.30 to 8 a.m.) and a place (a tree near home with fruit or flowers, or near water)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Salim Ali never got a job he applied for because he had no zoology degree. What did he do that a nature scientist like Abha Didi also does?\"",
+          "why": "Your child hears how, as a boy in Mumbai, Salim Ali took a strange sparrow to the Bombay Natural History Society, and became India's greatest bird scientist by watching carefully, writing notes, counting and comparing.",
+          "good": "\"Watched, wrote notes, asked questions.\"",
+          "next": "Ask: \"What makes a bird diary good enough for a scientist to trust it?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you always tell what a bird eats by looking at its beak?\"",
+          "why": "Many books say yes, but a crow's plain beak takes almost any food, and a toucan's huge beak does not match a simple rule. Your child learns that rules in books have exceptions.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to look at a crow near home and see what it eats."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did you know that birds are living dinosaurs?\"",
+          "why": "Scientists say birds belong to a group of dinosaurs, so the big ones did not all disappear. Your child learns that what we call extinct can have living relatives.",
+          "next": "Look at a crow's feet together and ask what other animals' feet look like that."
+        }
+      ]
     },
     {
       "n": 5,
@@ -225,8 +521,67 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook pages 47–48", "the Bird Diary pages from Day 4", "binoculars if you have them (not needed)", "a bucket or tub of water, a steel plate and a ruler", "the string square"],
-      "prep": [{"task": "Choose a tree for the early-morning bird watch and set an alarm", "when": "night before"}]
+      "need": [
+        "Textbook pages 47–48",
+        "the Bird Diary pages from Day 4",
+        "binoculars if you have them (not needed)",
+        "a bucket or tub of water, a steel plate and a ruler",
+        "the string square"
+      ],
+      "prep": [
+        {
+          "task": "Choose a tree for the early-morning bird watch and set an alarm",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 47–48",
+      "book": "The children watch birds and learn how animals move in and around water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child practises patient watching: counting calls with eyes closed, then looking at how one bird moves, eats and sits."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Animals in and around water",
+          "mins": 10,
+          "why": "Your child connects how animals move to where they live.",
+          "steps": [
+            "Copy the table: animal and how it moves (fish swims, crab walks, frog jumps).",
+            "Add turtle, crocodile and snakes, then three more such as duck, water strider and dragonfly."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Why is the gharial's snout so thin?",
+          "mins": 8,
+          "need": "A tub of water, a flat plate, a ruler",
+          "why": "Your child learns that a thin shape moves through water faster, which helps a gharial snap sideways at a fish.",
+          "steps": [
+            "Sweep a flat plate through the water, then a ruler held edge-on.",
+            "Ask: \"Which is easier and faster to swish sideways?\" (The thin one, because it pushes less water.)",
+            "Explain that a gharial lies still and snaps her long thin snout at a passing fish."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child notices change over time by checking the same square again: new flowers, new weeds, a bigger ant hill."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you touch a baby bird, will its mother leave it?\"",
+          "why": "Many people say yes, but most birds do not leave a chick because a person touched it. Your child learns that a belief can be wrong, and that it is still kinder to leave a chick alone.",
+          "open": true,
+          "next": "Do not give an answer. Ask how we could find out."
+        }
+      ]
     },
     {
       "n": 6,
@@ -260,8 +615,70 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook page 49", "a magnifying glass if you have one", "green and red paper, scissors", "a patch of grass and a patch of bare soil (or green and brown cloths)", "a phone timer", "worksheet ws2"],
-      "prep": [{"task": "Cut 20 green and 20 red paper squares of about 1 cm", "when": "night before"}]
+      "need": [
+        "Textbook page 49",
+        "a magnifying glass if you have one",
+        "green and red paper, scissors",
+        "a patch of grass and a patch of bare soil (or green and brown cloths)",
+        "a phone timer",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Cut 20 green and 20 red paper squares of about 1 cm",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 49",
+      "book": "A grasshopper hops out and the class learns what makes an animal an insect.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a spider an insect? How can we tell by counting legs?\"",
+          "why": "Your child learns the rules for an insect: three pairs of legs, one pair of antennae and a body in three parts (head, thorax and abdomen).",
+          "good": "\"No, a spider has eight legs.\"",
+          "next": "Name the insects in the pictures on page 49 with your child."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Insect hunt",
+          "mins": 12,
+          "why": "Your child practises sorting real small animals: six legs is an insect; a spider has 8, a woodlouse 14, and a centipede many.",
+          "steps": [
+            "Search the home and garden for 10 minutes: kitchen corners, lights in the evening, flowers, grass, under a flowerpot.",
+            "From a safe distance, count the legs of each animal and decide: insect or not."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that insects whose colour matches their background are harder for birds to find, so more of them live."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People say termites are 'white ants'. Is that true?\"",
+          "why": "Termites are not ants, and the common name is wrong. Your child learns that everyday names can mislead and that we should check by looking at the animal's body.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they would look for."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people think flies are dirty pests with no use. Do you agree?\"",
+          "why": "Houseflies can carry germs, but fly maggots clear away dead animals. Your child sees that one animal can be a problem in one place and useful in another.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 7,
@@ -294,8 +711,74 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook pages 50–52", "8–10 different fallen leaves", "old newspaper", "plain paper and wax crayons with the paper peeled off", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 50–52",
+        "8–10 different fallen leaves",
+        "old newspaper",
+        "plain paper and wax crayons with the paper peeled off",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 50–52",
+      "book": "The class identifies plants from their leaves and makes a leaf autograph.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Leaf collecting walk",
+          "mins": 10,
+          "why": "Your child learns to see how different leaves can be, and not to pluck living ones.",
+          "steps": [
+            "Collect 8 to 10 fallen leaves: a big one (teak or banana), a tiny one (tamarind or neem), a long one (mango), a heart-shaped one (peepal), a grass blade.",
+            "Keep each in a fold of newspaper and note where it was found."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Leaf table",
+          "mins": 13,
+          "why": "Your child describes leaves by colour, shape, texture and smell, using words like oval, heart-shaped, smooth and rough.",
+          "steps": [
+            "Copy the table: leaf, colour, shape, texture, other observations. The book's example is lemon: green, oval, smooth, strong smell.",
+            "Fill at least six rows, rubbing each leaf between the fingers to feel and smell it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two kinds of veins",
+          "mins": 7,
+          "why": "Your child sees that veins in a leaf are laid out in two patterns, a net or side by side, and that they carry water in and food out.",
+          "steps": [
+            "Hold a mango or peepal leaf up to the light: the veins branch like a net.",
+            "Hold a grass blade or banana leaf: the veins run side by side.",
+            "Sort all the leaves into two piles, Net and Parallel."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child records each leaf's veins by rubbing and writes N or P for each."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say fallen leaves are rubbish and a swept yard is healthier. What do you think?\"",
+          "why": "A swept yard looks tidy, but a layer of dead leaves holds rain and feeds the soil as it rots. Your child sees that something that looks useless may be doing work.",
+          "open": true,
+          "next": "Do not give an answer. Look at the leaf layer under a tree and see what lives in it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are plants here to feed animals and people?\"",
+          "why": "Many people speak as if plants exist for us, but each plant lives her own life and her fruit has a job for her own seeds. Your child learns not to put humans at the centre.",
+          "open": true,
+          "next": "Do not give an answer. Ask what the mango tree gets when a bird eats her fruit."
+        }
+      ]
     },
     {
       "n": 8,
@@ -329,8 +812,72 @@
           "ref": "v3"
         }
       ],
-      "need": ["Textbook pages 52–54", "a ball of wool or string and scissors", "10–12 paper cards and pebbles", "12 paper dominoes"],
-      "prep": [{"task": "Make 12 Web of Life cards and 12 food-chain dominoes with your child or beforehand", "when": "night before"}]
+      "need": [
+        "Textbook pages 52–54",
+        "a ball of wool or string and scissors",
+        "10–12 paper cards and pebbles",
+        "12 paper dominoes"
+      ],
+      "prep": [
+        {
+          "task": "Make 12 Web of Life cards and 12 food-chain dominoes with your child or beforehand",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 52–54",
+      "book": "The class plays the Web of Life game, passing a thread between plants, animals and the Sun.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Web of Life game",
+          "mins": 15,
+          "need": "A ball of wool, 10 to 12 cards",
+          "why": "Your child sees how every plant, animal and the Sun are joined, and what happens when one is removed.",
+          "steps": [
+            "Make cards: Sun, Water, Soil, Grass, Neem tree, Grasshopper, Frog, Snake, Deer, Tiger, plus Myna and Earthworm.",
+            "Lay them in a circle. Hold the wool on the Sun card and say a link: \"The Sun gives light to the grass.\"",
+            "Wrap the wool round a pebble on the card and pass on, until everyone is joined in a web.",
+            "Remove one card and see which threads go slack."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food Chain Dominoes",
+          "mins": 8,
+          "why": "Your child practises who eats whom in Indian habitats by building chains.",
+          "steps": [
+            "Make 12 dominoes with an eater on one half and its food on the other: grass and deer, deer and tiger, leaf and caterpillar, caterpillar and myna, myna and snake, plankton and fish, fish and kingfisher.",
+            "Add a Decomposer tile (earthworms, fungi) that can join any dead end.",
+            "Take turns to build the longest chain."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if a poison was sprayed on the grass to kill grasshoppers? Who else would be harmed?\"",
+          "why": "Your child follows the web: the frog eats many poisoned grasshoppers, and the snake eats many frogs, so the poison builds up higher in the chain. Rachel Carson, an American biologist, showed in 1962 that the pesticide DDT thinned the eggshells of birds of prey so they broke.",
+          "good": "\"The frog, then the snake, then the eagle.\"",
+          "next": "Ask: \"How could you show that the poison really travelled up the chain, and that it was not some other cause?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some scientists say wolves brought back to Yellowstone made the trees and rivers recover. Others say the evidence is weaker than the famous story. How could we find out?\"",
+          "why": "Your child learns that real nature is more tangled than the game. In real parks many things change at once, such as bears, hunters and weather, so scientists still argue about the cause.",
+          "open": true,
+          "next": "Do not give an answer. Play the wool web again with the Tiger removed and ask what happens to the deer, then the grass."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the tiger the king of the forest, because nothing hunts her?\"",
+          "why": "Your child questions the idea of a 'top' in a food chain: the tiger depends on deer, grass, soil and the tiny living beings that return the dead to the soil.",
+          "open": true,
+          "next": "Do not give an answer. Ask what would happen to the tiger if the grass disappeared."
+        }
+      ]
     },
     {
       "n": 9,
@@ -371,8 +918,65 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook pages 55–56", "an old newspaper or used A4 paper", "the bird diary, leaf autographs, footprint drawings and wool web", "worksheet ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 55–56",
+        "an old newspaper or used A4 paper",
+        "the bird diary, leaf autographs, footprint drawings and wool web",
+        "worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Pages 55–56 and whole chapter",
+      "book": "The chapter ends with reflection questions, a word puzzle, a paper turtle and state symbols.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which animal would you love to be? What special ability would it give you?\"",
+          "why": "Your child names a real feature and what it is used for, such as an owl's eyes for the dark.",
+          "good": "A real feature and its use.",
+          "next": "Then ask: \"How do plants and animals depend on each other? What is the work of a nature scientist?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child links a turtle's shell and feet to how she lives, and finds their own state's animal, bird and plant."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chapter check and teach it back",
+          "mins": 18,
+          "why": "Your child shows they understand by teaching the family, with real things from the week.",
+          "steps": [
+            "Ask the 8 check questions aloud, without the book. Tick the ones answered well.",
+            "For a missed one, look at the page for one minute and ask again in different words.",
+            "Your child teaches in 5 minutes using the bird diary, beak tools, leaf autographs, footprints and the wool web.",
+            "Plan a family nature walk."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A forest is cut down and a different kind of forest grows back. Is it the same forest?\"",
+          "why": "Your child thinks about what has to stay the same for two things to be called the same: the place, the trees or the living beings in it.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Cheetahs were brought from Africa to Kuno in Madhya Pradesh. Do you think this will help India's grasslands?\"",
+          "why": "Scientists who planned it say India lost its fast grassland hunters and they can help restore the grasslands. Others disagree, so your child sees that big decisions about nature have more than one side.",
+          "open": true,
+          "next": "Do not give an answer. Ask what we would need to know first."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -382,20 +986,129 @@
       "title": "Forest animals, birds and insects",
       "day": 3,
       "sections": [
-        ["A. Safety on the trail", [
-          {"t": "sort", "p": "Sort these actions.", "items": ["Feeding monkeys biscuits", "Walking quietly", "Throwing a wrapper in the bushes", "Carrying a cloth bag", "Teasing a deer", "Watching birds from far away", "Plucking flowers", "Taking your rubbish home"], "cats": ["Do", "Don't"]},
-          {"t": "write", "p": "Why should you never bring polythene bags into a forest?", "lines": 2}
-        ]],
-        ["B. Features and their jobs", [
-          {"t": "match", "p": "Match each animal to its feature and what it does.", "pairs": [["Elephant", "Long trunk to take food and water"], ["Sparrow", "Short, strong beak to crack seeds"], ["Eagle", "Sharp curved beak and claws to catch prey"], ["Sunbird", "Long beak to drink nectar"], ["Gharial", "Long, narrow snout to catch fish"], ["Turtle", "Hard shell for safety and webbed feet to swim"]]},
-          {"t": "mcq", "p": "Owls hunt at night. Which feature helps them most?", "opts": ["Bright colours", "Sharp eyesight", "A long tail", "Webbed feet"], "a": 1},
-          {"t": "fill", "p": "The bird with a 'horn' growing on top of its beak is called a ____.", "a": ["hornbill"]}
-        ]],
-        ["C. Insects", [
-          {"t": "fill", "p": "An insect has ____ pairs of legs and one pair of antennae.", "a": ["three", "3"]},
-          {"t": "sort", "p": "Which of these are insects?", "items": ["Ant", "Spider", "Butterfly", "Earthworm", "Grasshopper", "Bee", "Snail", "Housefly"], "cats": ["Insect", "Not an insect"]},
-          {"t": "mcq", "p": "Some animals, like the frog, live both on land and in water. Which animal in this list also spends its life both on land and in water?", "opts": ["Fish", "Crocodile", "Sparrow", "Butterfly"], "a": 1}
-        ]]
+        [
+          "A. Safety on the trail",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these actions.",
+              "items": [
+                "Feeding monkeys biscuits",
+                "Walking quietly",
+                "Throwing a wrapper in the bushes",
+                "Carrying a cloth bag",
+                "Teasing a deer",
+                "Watching birds from far away",
+                "Plucking flowers",
+                "Taking your rubbish home"
+              ],
+              "cats": [
+                "Do",
+                "Don't"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why should you never bring polythene bags into a forest?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Features and their jobs",
+          [
+            {
+              "t": "match",
+              "p": "Match each animal to its feature and what it does.",
+              "pairs": [
+                [
+                  "Elephant",
+                  "Long trunk to take food and water"
+                ],
+                [
+                  "Sparrow",
+                  "Short, strong beak to crack seeds"
+                ],
+                [
+                  "Eagle",
+                  "Sharp curved beak and claws to catch prey"
+                ],
+                [
+                  "Sunbird",
+                  "Long beak to drink nectar"
+                ],
+                [
+                  "Gharial",
+                  "Long, narrow snout to catch fish"
+                ],
+                [
+                  "Turtle",
+                  "Hard shell for safety and webbed feet to swim"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Owls hunt at night. Which feature helps them most?",
+              "opts": [
+                "Bright colours",
+                "Sharp eyesight",
+                "A long tail",
+                "Webbed feet"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The bird with a 'horn' growing on top of its beak is called a ____.",
+              "a": [
+                "hornbill"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Insects",
+          [
+            {
+              "t": "fill",
+              "p": "An insect has ____ pairs of legs and one pair of antennae.",
+              "a": [
+                "three",
+                "3"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which of these are insects?",
+              "items": [
+                "Ant",
+                "Spider",
+                "Butterfly",
+                "Earthworm",
+                "Grasshopper",
+                "Bee",
+                "Snail",
+                "Housefly"
+              ],
+              "cats": [
+                "Insect",
+                "Not an insect"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Some animals, like the frog, live both on land and in water. Which animal in this list also spends its life both on land and in water?",
+              "opts": [
+                "Fish",
+                "Crocodile",
+                "Sparrow",
+                "Butterfly"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -404,20 +1117,100 @@
       "title": "Features at work: new animals",
       "day": 6,
       "sections": [
-        ["A. Read the beak", [
-          {"t": "mcq", "p": "A flamingo has a bent beak with fine comb-like edges and wades in shallow salty lakes. What does it most likely eat?", "opts": ["Nuts", "Tiny animals and plants sieved from water", "Rats", "Nectar"], "a": 1},
-          {"t": "mcq", "p": "A woodpecker has a strong, straight, chisel-like beak. What does it use it for?", "opts": ["Drinking nectar", "Drilling into bark to find insects", "Sieving water", "Tearing meat"], "a": 1},
-          {"t": "draw", "p": "Invent a bird that eats only fruit hanging at the tips of thin branches. Draw its beak and feet, and label how each helps."}
-        ]],
-        ["B. Feet and movement", [
-          {"t": "match", "p": "Match each animal to its feet.", "pairs": [["Duck", "Webbed feet for paddling"], ["Camel", "Wide padded feet for sand"], ["Lizard", "Sticky toe pads for walls"], ["Eagle", "Curved talons for gripping prey"]]},
-          {"t": "write", "p": "You find a footprint with two pointed halves (split hoof) in the mud by a pond. Name two animals it could belong to and say how you would tell them apart.", "lines": 2}
-        ]],
-        ["C. Insects and hiding", [
-          {"t": "write", "p": "In our camouflage test, which colour of paper 'insect' survived best on grass? Explain why.", "lines": 2},
-          {"t": "mcq", "p": "A small animal has 8 legs, 2 body parts and no antennae. It is:", "opts": ["An insect", "A spider", "A bird", "A fish"], "a": 1},
-          {"t": "table", "p": "Write three small animals you found on your insect hunt.", "cols": ["Animal", "Number of legs", "Insect? (yes/no)"], "rows": 3}
-        ]]
+        [
+          "A. Read the beak",
+          [
+            {
+              "t": "mcq",
+              "p": "A flamingo has a bent beak with fine comb-like edges and wades in shallow salty lakes. What does it most likely eat?",
+              "opts": [
+                "Nuts",
+                "Tiny animals and plants sieved from water",
+                "Rats",
+                "Nectar"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A woodpecker has a strong, straight, chisel-like beak. What does it use it for?",
+              "opts": [
+                "Drinking nectar",
+                "Drilling into bark to find insects",
+                "Sieving water",
+                "Tearing meat"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "Invent a bird that eats only fruit hanging at the tips of thin branches. Draw its beak and feet, and label how each helps."
+            }
+          ]
+        ],
+        [
+          "B. Feet and movement",
+          [
+            {
+              "t": "match",
+              "p": "Match each animal to its feet.",
+              "pairs": [
+                [
+                  "Duck",
+                  "Webbed feet for paddling"
+                ],
+                [
+                  "Camel",
+                  "Wide padded feet for sand"
+                ],
+                [
+                  "Lizard",
+                  "Sticky toe pads for walls"
+                ],
+                [
+                  "Eagle",
+                  "Curved talons for gripping prey"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "You find a footprint with two pointed halves (split hoof) in the mud by a pond. Name two animals it could belong to and say how you would tell them apart.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Insects and hiding",
+          [
+            {
+              "t": "write",
+              "p": "In our camouflage test, which colour of paper 'insect' survived best on grass? Explain why.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A small animal has 8 legs, 2 body parts and no antennae. It is:",
+              "opts": [
+                "An insect",
+                "A spider",
+                "A bird",
+                "A fish"
+              ],
+              "a": 1
+            },
+            {
+              "t": "table",
+              "p": "Write three small animals you found on your insect hunt.",
+              "cols": [
+                "Animal",
+                "Number of legs",
+                "Insect? (yes/no)"
+              ],
+              "rows": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -426,20 +1219,71 @@
       "title": "Webs, puzzles and scientists who disagree",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "A tiger's footprint usually shows no claw marks, but a dog's does. Why?", "lines": 2},
-          {"t": "write", "p": "Hornbills swallow forest fruits whole and fly far before dropping the seeds. What would happen to some forest trees if hornbills disappeared?", "lines": 3},
-          {"t": "fill", "p": "Every food chain starts with a plant, which gets its energy from the ____.", "a": ["Sun", "sun", "sunlight"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if all the insects in a forest disappeared? Think of at least three living things that would be affected and how.", "lines": 4},
-          {"t": "write", "p": "What if everyone fed the monkeys at a forest gate every day? What would happen to the monkeys and the visitors after a year?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Rachel Carson said spraying DDT harmed birds far away from where it was sprayed. Chemical companies said she was wrong. What evidence finally showed who was right?", "lines": 3},
-          {"t": "mcq", "p": "Some scientists say wolves in Yellowstone made the trees grow back. Others say other changes also played a part. Which would be the best test?", "opts": ["Ask tourists what they think", "Compare fenced areas that elk cannot enter with open areas, in places with and without wolves", "Count only the wolves", "Look at one photo before and after"], "a": 1},
-          {"t": "write", "p": "Salim Ali had no zoology degree, but became India's greatest bird scientist. What made his work good science?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "A tiger's footprint usually shows no claw marks, but a dog's does. Why?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Hornbills swallow forest fruits whole and fly far before dropping the seeds. What would happen to some forest trees if hornbills disappeared?",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "Every food chain starts with a plant, which gets its energy from the ____.",
+              "a": [
+                "Sun",
+                "sun",
+                "sunlight"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if all the insects in a forest disappeared? Think of at least three living things that would be affected and how.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if everyone fed the monkeys at a forest gate every day? What would happen to the monkeys and the visitors after a year?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Rachel Carson said spraying DDT harmed birds far away from where it was sprayed. Chemical companies said she was wrong. What evidence finally showed who was right?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Some scientists say wolves in Yellowstone made the trees grow back. Others say other changes also played a part. Which would be the best test?",
+              "opts": [
+                "Ask tourists what they think",
+                "Compare fenced areas that elk cannot enter with open areas, in places with and without wolves",
+                "Count only the wolves",
+                "Look at one photo before and after"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Salim Ali had no zoology degree, but became India's greatest bird scientist. What made his work good science?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -449,7 +1293,13 @@
       "title": "Which beak for which food? (Book Activity 3, page 45)",
       "day": 4,
       "question": "Does the shape of a 'beak' decide which food a bird can pick up easily?",
-      "need": ["a plate with a spoonful of rice grains, a few grapes or berries, unshelled peanuts and small fruit pieces", "a glass of water with a few grains of puffed rice floating in it", "a spoon, a toothpick, chopsticks (or 2 pencils), tongs or a cloth peg", "a phone timer", "a table drawn in the notebook"],
+      "need": [
+        "a plate with a spoonful of rice grains, a few grapes or berries, unshelled peanuts and small fruit pieces",
+        "a glass of water with a few grains of puffed rice floating in it",
+        "a spoon, a toothpick, chopsticks (or 2 pencils), tongs or a cloth peg",
+        "a phone timer",
+        "a table drawn in the notebook"
+      ],
       "steps": [
         "Put the foods on the plate and the floating puffed rice in the glass.",
         "Give each tool a bird name: spoon = duck, toothpick = sunbird or woodpecker, chopsticks = kingfisher, tongs or peg = sparrow or parrot.",
@@ -469,7 +1319,12 @@
       "title": "Camouflage hunt",
       "day": 6,
       "question": "Does an insect's colour help it hide from birds?",
-      "need": ["20 green and 20 red or bright pink paper squares, about 1 cm each", "a patch of grass or a green cloth", "a patch of bare red-brown soil or a brown or red cloth", "a phone timer"],
+      "need": [
+        "20 green and 20 red or bright pink paper squares, about 1 cm each",
+        "a patch of grass or a green cloth",
+        "a patch of bare red-brown soil or a brown or red cloth",
+        "a phone timer"
+      ],
       "steps": [
         "While the 'bird' looks away, scatter all 40 squares over the grass in an area about 1 metre across.",
         "The bird has 30 seconds to pick up as many squares as possible, one at a time.",
@@ -489,7 +1344,13 @@
       "title": "Footprint trap: who visits at night?",
       "day": 1,
       "question": "Arya found footprints in the mud by the pond (page 42). Which animals visit our home area when we are not watching, and what prints do they leave?",
-      "need": ["a flat tray or cardboard box lid", "2–3 cm of damp sand or fine soil", "a ruler to smooth it", "a few grains of rice, a piece of chapati, a slice of banana", "notebook and pencil"],
+      "need": [
+        "a flat tray or cardboard box lid",
+        "2–3 cm of damp sand or fine soil",
+        "a ruler to smooth it",
+        "a few grains of rice, a piece of chapati, a slice of banana",
+        "notebook and pencil"
+      ],
       "steps": [
         "Fill the tray with damp sand or fine soil and smooth it flat with the ruler.",
         "Put the three baits in the middle, a little apart.",
@@ -511,7 +1372,11 @@
       "title": "My Bird Diary (Book Activity 4, page 47)",
       "day": 5,
       "mins": 20,
-      "need": ["notebook pages ruled like the Bird Diary on page 47", "pencil and colour pencils", "a tree near home, early in the morning"],
+      "need": [
+        "notebook pages ruled like the Bird Diary on page 47",
+        "pencil and colour pencils",
+        "a tree near home, early in the morning"
+      ],
       "steps": [
         "Stand near a tree. Close your eyes for one minute and count the different bird calls.",
         "Open your eyes and choose one bird. Watch only that bird.",
@@ -527,7 +1392,11 @@
       "title": "Leaf Autograph sheet (Book Activity 6, page 52)",
       "day": 7,
       "mins": 15,
-      "need": ["5–10 different leaves", "plain paper", "wax crayons with the paper peeled off"],
+      "need": [
+        "5–10 different leaves",
+        "plain paper",
+        "wax crayons with the paper peeled off"
+      ],
       "steps": [
         "Lay a leaf on the notebook with the vein side up.",
         "Cover it with a plain sheet of paper and hold it still.",
@@ -543,7 +1412,10 @@
       "title": "Paper turtle with state symbols (page 56)",
       "day": 9,
       "mins": 10,
-      "need": ["a square sheet of old newspaper or used paper", "colour pencils"],
+      "need": [
+        "a square sheet of old newspaper or used paper",
+        "colour pencils"
+      ],
       "steps": [
         "Make a square from the paper by folding one corner to the opposite edge and cutting off the extra strip.",
         "Follow the nine folding pictures on page 56 step by step.",
@@ -558,7 +1430,11 @@
       "title": "Biodiversity Count: my 1-metre square",
       "day": 1,
       "mins": 13,
-      "need": ["4 sticks and about 4.5 metres of string", "a notebook and pencil", "a magnifying glass if you have one"],
+      "need": [
+        "4 sticks and about 4.5 metres of string",
+        "a notebook and pencil",
+        "a magnifying glass if you have one"
+      ],
       "steps": [
         "Mark a 1 m × 1 m square in a park, garden or compound with sticks and string.",
         "Look closely, on hands and knees, for 10 minutes. Record every kind of plant and animal, and signs of animals.",
@@ -602,13 +1478,37 @@
     }
   ],
   "check": [
-    {"q": "Give three forest safety rules and say why one of them matters.", "a": "For example: do not tease animals, do not feed animals, do not damage plants, do not bring polythene, do not throw garbage. Feeding wild animals makes them lose their fear of people and eat food that harms them; polythene can block an animal's stomach."},
-    {"q": "Name one feature each of an elephant, a sparrow and a gharial, and what it helps them do.", "a": "Elephant: long trunk to take food and water. Sparrow: short, strong beak to crack seeds. Gharial: long, narrow, pointed snout to catch fish."},
-    {"q": "How can you guess what a bird eats?", "a": "By looking at its beak and claws: an eagle has a sharp, curved beak and sharp claws to catch prey; a sunbird has a long beak to drink nectar; a sparrow has a short, thick beak for seeds."},
-    {"q": "What makes an animal an insect? Is a spider an insect?", "a": "Three pairs of legs (six), one pair of antennae and a body in three parts; many have one or two pairs of wings. A spider is not an insect: it has eight legs, two body parts and no antennae."},
-    {"q": "How do water animals' bodies help them? Give two examples.", "a": "Fish have fins to swim; turtles have hard shells for safety and webbed feet to swim; the gharial's thin snout catches fish; frogs can live on land and in water."},
-    {"q": "What are the two kinds of vein patterns in leaves? Give an example of each.", "a": "Net veins that branch like a net, as in mango, peepal and hibiscus; and parallel veins that run side by side, as in grass, banana and maize."},
-    {"q": "In the Web of Life game, what happened when one part was removed? Give a real example.", "a": "The web weakened because everything that depended on it was affected, and then the things that depended on those. For example, if grass disappears, deer go hungry and then tigers do; when DDT poisoned food chains, eagles and falcons could not hatch their eggs."},
-    {"q": "What makes careful bird-watching good science, even for someone with no degree?", "a": "Watching carefully again and again, writing down exactly what you see, and sharing it so others can check. That is how people learn which birds live where, and how to protect their homes."}
+    {
+      "q": "Give three forest safety rules and say why one of them matters.",
+      "a": "For example: do not tease animals, do not feed animals, do not damage plants, do not bring polythene, do not throw garbage. Feeding wild animals makes them lose their fear of people and eat food that harms them; polythene can block an animal's stomach."
+    },
+    {
+      "q": "Name one feature each of an elephant, a sparrow and a gharial, and what it helps them do.",
+      "a": "Elephant: long trunk to take food and water. Sparrow: short, strong beak to crack seeds. Gharial: long, narrow, pointed snout to catch fish."
+    },
+    {
+      "q": "How can you guess what a bird eats?",
+      "a": "By looking at its beak and claws: an eagle has a sharp, curved beak and sharp claws to catch prey; a sunbird has a long beak to drink nectar; a sparrow has a short, thick beak for seeds."
+    },
+    {
+      "q": "What makes an animal an insect? Is a spider an insect?",
+      "a": "Three pairs of legs (six), one pair of antennae and a body in three parts; many have one or two pairs of wings. A spider is not an insect: it has eight legs, two body parts and no antennae."
+    },
+    {
+      "q": "How do water animals' bodies help them? Give two examples.",
+      "a": "Fish have fins to swim; turtles have hard shells for safety and webbed feet to swim; the gharial's thin snout catches fish; frogs can live on land and in water."
+    },
+    {
+      "q": "What are the two kinds of vein patterns in leaves? Give an example of each.",
+      "a": "Net veins that branch like a net, as in mango, peepal and hibiscus; and parallel veins that run side by side, as in grass, banana and maize."
+    },
+    {
+      "q": "In the Web of Life game, what happened when one part was removed? Give a real example.",
+      "a": "The web weakened because everything that depended on it was affected, and then the things that depended on those. For example, if grass disappears, deer go hungry and then tigers do; when DDT poisoned food chains, eagles and falcons could not hatch their eggs."
+    },
+    {
+      "q": "What makes careful bird-watching good science, even for someone with no degree?",
+      "a": "Watching carefully again and again, writing down exactly what you see, and sharing it so others can check. That is how people learn which birds live where, and how to protect their homes."
+    }
   ]
 }

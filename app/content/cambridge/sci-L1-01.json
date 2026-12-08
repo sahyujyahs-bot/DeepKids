@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Being alive",
   "source": "Cambridge Primary Science Learner's Book 1 (Cambridge University Press, 2014), Unit 1 'Being alive' (pages 6–15)",
-  "summary": "Your child learns to tell living things from things that are non-living and things that have never been alive, looks at where plants and animals live (their local environment) and why, finds out that all animals make babies that grow into adults, and learns which foods and drinks help a body grow healthy and strong. Along the way they hunt for living things outside, set up a bird table, build a model nursery for a baby animal and plan a healthy plate of Indian food.",
+  "summary": "The book teaches your child to sort things into living, non-living and never alive, and to say why. It then looks at where animals and plants live, how baby animals grow into adults, and which foods and drinks keep a body healthy. It uses a big picture, a living-things hunt outside, a bird table, a model nursery and a healthy plate.",
   "goals": [
     "By the end your child can sort things into living, non-living and never alive, and give reasons (living things grow, feed, breathe, move, sense and make young).",
     "By the end your child can say that every living thing lives in a local environment that gives it a home, food and water, and name animals that live in a desert, a pond, a forest and our home.",
@@ -110,6 +110,52 @@
           "task": "Find 20 whole (not split) moong seeds and 10 small pebbles",
           "when": "morning"
         }
+      ],
+      "pages": "Page 6",
+      "book": "The big picture on page 6 asks what is alive and what is not, and teaches the words alive, living and non-living.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is it alive? How do you know?\" (Point at a plant, a spoon, an ant, the fan, a family member and a stone, one at a time.)",
+          "when": "Walk around your home and ask about each thing.",
+          "why": "Your child says what they already think makes something alive, so you can see their ideas before you teach any clues.",
+          "good": "Any reason is fine at first, such as \"it moves\" or \"it grows\".",
+          "next": "Do not correct yet. Say \"Good thinking. Let's find out if moving is the only clue.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clues of life on your fingers",
+          "mins": 6,
+          "why": "Your child learns six clues that living things share, so they can test any new thing for themselves.",
+          "steps": [
+            "Count the clues on your fingers: it grows, it needs food, it breathes, it moves by itself, it senses things, it makes young (babies or seeds).",
+            "Ask about the fan: \"Does it grow? Eat? Have baby fans?\" It only moves when electricity pushes it, so it is non-living.",
+            "Ask about the tulsi: \"Does it grow? Does it make seeds?\" Yes, so it is living, even though it stays in its pot."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Sun gives light and heat and seems to move across the sky. Why is it not alive?\"",
+          "why": "Your child uses the clues of life on something that looks lively but does not grow, eat, breathe or have young.",
+          "good": "\"It doesn't eat, grow, breathe or have babies.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that a dry seed is alive but resting, while a pebble never changes, and learns to make a guess and check it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A plant stays in one place. Is it alive or not? Is moving the only clue?\"",
+          "why": "Many children think only things that move are alive. Plants move very slowly, for example turning their leaves to the light, so your child learns to look at all the clues and not just one.",
+          "good": "\"It grows and makes seeds, so it is alive even if it stays still.\"",
+          "next": "Let them decide. Ask what other clues the tulsi shows."
+        }
       ]
     },
     {
@@ -150,7 +196,60 @@
         "wooden spoon, cotton cloth, steel tumbler",
         "a potato, a chapati, a pinch of salt"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 7",
+      "book": "Activity 1.1 on page 7 asks your child to find living things outdoors, and photos of a fish, a chair and a car are sorted into living and non-living.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Living-things hunt",
+          "mins": 17,
+          "need": "Notebook or clipboard, phone camera",
+          "why": "Your child practises spotting living things in their own surroundings and finds the biggest and smallest ones.",
+          "steps": [
+            "Go to your compound, park or lane. Your child photographs or draws six living things.",
+            "Find the largest living thing they can see, such as a neem, peepal or gulmohar tree.",
+            "Find the smallest, such as an ant, a tiny weed in a crack or moss on a wall. Help them look low: under pots, in cracks, on the underside of leaves."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know the ant is alive? How do you know the grass is alive?\"",
+          "when": "Ask about each living thing they find.",
+          "why": "Your child learns to give a reason from the clues of life, not just a guess.",
+          "good": "\"The ant moves by itself and carries food.\" \"The grass grows, and grows back when it is cut.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"This dry leaf: was it alive once? Is it alive now?\"",
+          "why": "Your child learns that something can have been alive once and not be alive now.",
+          "good": "\"It was part of a living tree, but it is not growing any more.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The fish swims and eats and grows. The car moves too. What is the difference?\"",
+          "when": "Looking at the fish and the car photos on page 7.",
+          "why": "Your child separates moving by itself from being pushed by petrol or electricity, and uses the clues to explain.",
+          "good": "\"The car only moves when a person drives it, and it never grows or has baby cars.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Living, once alive, never alive",
+          "mins": 4,
+          "need": "A wooden spoon or pencil, a cotton cloth, a steel tumbler",
+          "why": "Your child learns that scientists use three groups, not two: living, once alive, and never alive. This goes beyond a simple alive or not alive sort.",
+          "steps": [
+            "Show the three things and ask: \"Are these alive now?\" None are.",
+            "Ask: \"Was any of them ever part of something alive?\" Wood came from a tree and cotton from a cotton plant. Steel was made from rock that was never alive.",
+            "Your child sorts five more kitchen things: a potato (living, it can sprout), a dry chapati (once alive, made from wheat seeds), salt (never alive)."
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -188,7 +287,48 @@
         "Learner's Book page 8",
         "pictures of a desert, pond or forest if you have a book or phone (optional)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 8",
+      "book": "Page 8 shows many animals and asks where each one lives and why, and says that each living thing lives in a local environment.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"So was the dry seed alive? Was the stone alive?\"",
+          "when": "When you check the seeds from the experiment.",
+          "why": "Your child decides whether their first guess was right, using what they have seen grow.",
+          "good": "\"The seed was alive but resting. When it got water it started to grow. The stone never grows.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does this animal live? Why does it live there?\" (Point to the owl, rabbits, bat, fish, frog and mushrooms in the picture.)",
+          "when": "Using the big picture on page 8.",
+          "why": "Your child learns that every living thing lives in a place that gives it a home, food and water.",
+          "good": "\"The rabbits dig burrows to hide.\" \"The tadpoles live in the river because they need water to breathe.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Animal homes in India",
+          "mins": 8,
+          "why": "Your child links each place to the animals that live there and what it gives them.",
+          "steps": [
+            "Name four places: the Thar desert in Rajasthan, a village pond, a forest such as Kaziranga or the Western Ghats, and your own home.",
+            "For each, your child names an animal and says what the place gives it. For example the camel in the desert can go days without drinking and has wide feet that do not sink in sand.",
+            "Ask: \"Why does the lizard come near the tube light at night?\" Insects gather at the light, so its food is there.",
+            "Ask: \"A cow on a farm, a tiger in a zoo, a dog as a pet: who gives them food and water?\" People do."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do you think the maggots in rotting food come from? Do they come out of the food by themselves?\"",
+          "why": "Long ago many people believed maggots grew out of rotting meat. In 1668 the Italian scientist Francesco Redi put meat in jars, left some open and covered others with thin cloth so flies could not reach it. Maggots appeared only where flies had landed. Your child learns how a careful test can show what really happens.",
+          "good": "\"They come from eggs that flies lay.\"",
+          "next": "Tell the story first, then ask: \"Why did Redi need both open and covered jars?\" Link it to the moong seeds: sprouts come from living seeds, not from wet cotton."
+        }
+      ]
     },
     {
       "n": 4,
@@ -228,7 +368,46 @@
         "notebook and pencil for tallies",
         "Worksheet ws1 printed or on screen"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 9",
+      "book": "Activity 1.2a on page 9 asks where plants grow outside and why they grow where they do.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three places where you will find plants growing, and one place where you will find none.\"",
+          "when": "Before you go outside. Write the guesses down.",
+          "why": "Your child makes a guess before looking, then checks it against what they see.",
+          "next": "Look at the little picture on page 9 of a plant growing out of a wall crack."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child counts plants in two different places and learns that plants need soil, water and light."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which place had more plants? Why?\"",
+          "when": "Looking at the two tallies together.",
+          "why": "Your child explains a result in a full sentence, using the numbers they counted.",
+          "good": "\"The sunny soil had 23 plants and the parking corner had 4, because plants need soil, water and light.\"",
+          "next": "Compare with the guesses they made earlier."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How did a plant get into a crack in a wall?\"",
+          "why": "Your child thinks about how seeds travel and how a tiny bit of dust and rainwater can be enough for a plant to start. It shows that plants find a home in surprising places.",
+          "good": "\"A seed blew in, and dust and rain collected in the crack.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 5,
@@ -262,7 +441,39 @@
         "a few grains of bajra or broken rice, a slice of banana or papaya",
         "paper and crayons"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 9",
+      "book": "Activity 1.2b on page 9 asks where birds live near us and how to make the place better for them with a feeding table.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which birds have you seen near our home? Where do you see them? Why do they come here?\"",
+          "why": "Your child notices which birds live near them and links each bird to food, water or a place to nest.",
+          "good": "Crows on the wall, pigeons on the window ledge, sparrows in the bushes. They come for food scraps, water and places to nest."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes their home a better place for birds by giving them food and water, and then watches who comes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which bird do you think will come first?\"",
+          "why": "Your child makes a prediction and later checks it by counting visits.",
+          "next": "Keep a tally chart: crow, pigeon, sparrow, mynah, other."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What can you learn by watching a bird at the bird table that you cannot learn from a picture?\"",
+          "why": "Salim Ali, from Bombay, spent his life watching Indian birds: where they live, what they eat, how they nest and when they move on. His 'The Book of Indian Birds' (1941) helped ordinary Indians name the birds around them. Your child learns that careful watching is how people find things out.",
+          "good": "How it moves, what it eats, how it behaves with other birds.",
+          "next": "Sit quietly together for 3 minutes near the bird table. Your child writes or draws one thing a bird does."
+        }
+      ]
     },
     {
       "n": 6,
@@ -299,7 +510,46 @@
         "Learner's Book page 10",
         "paper and pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 10",
+      "book": "Page 10 shows baby animals at a zoo and asks your child to count and name them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are all the babies like their parents?\"",
+          "when": "Looking at the zoo picture on page 10.",
+          "why": "Your child compares young animals with their parents and notices what is the same and what is different.",
+          "good": "\"The cub looks like a small bear. The ducklings look like small ducks, but with fluffy feathers.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Baby names game",
+          "mins": 8,
+          "why": "Your child learns the names for baby animals and uses them in sentences.",
+          "steps": [
+            "Say an adult animal and your child says the baby: cow (calf), dog (puppy), cat (kitten), hen (chick), goat (kid), horse (foal), lion and tiger (cub), elephant (calf), frog (tadpole), butterfly (caterpillar), duck (duckling), human (baby).",
+            "Swap: your child says the adult and you answer.",
+            "If they do not know, give the answer and use it in a sentence: \"The buffalo's calf drinks its mother's milk.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you found a tadpole in a monsoon puddle, how would you know it would become a frog?\"",
+          "why": "A tadpole has a tail and no legs and breathes in water, and a caterpillar looks nothing like a butterfly. Your child learns that some young animals change shape completely, and that the way to find out is to watch them grow.",
+          "good": "\"Keep watching it as it grows, or see frogs laying eggs there.\"",
+          "next": "Draw the frog's life in four boxes: eggs, tadpole, tadpole with legs, frog. If you find frogspawn in the rains, watch it without taking it away."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did any birds come to our bird table? Which ones? What did they eat or drink?\"",
+          "why": "Your child checks their prediction and keeps a tally.",
+          "next": "Refill the water."
+        }
+      ]
     },
     {
       "n": 7,
@@ -339,6 +589,37 @@
         {
           "task": "Collect a shoebox, cardboard scraps and bottle caps",
           "when": "2 days before"
+        }
+      ],
+      "pages": "Page 11",
+      "book": "Page 11 shows animal families and says that all animals make babies that grow into adults. Activity 1.3 asks your child to make a nursery.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A human mother usually has one baby at a time. A rabbit can have eight or nine. Why might that be?\"",
+          "why": "A human baby needs care for many years, so one at a time is what the parents can look after. Many baby rabbits are eaten by foxes, snakes and birds, so having lots means some live to grow up. Your child learns that each kind of animal has its own way of raising young.",
+          "good": "\"Baby rabbits get eaten, so having many means some survive.\"",
+          "next": "An elephant usually has one calf, which grows inside its mother for nearly two years."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plans food, water and a home for a baby animal and explains what each part is for."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does a calf eat at first? Where does a chick sleep? Where will your baby drink water?\"",
+          "when": "While they build the nursery.",
+          "why": "Your child links what young animals need to what the model nursery gives them.",
+          "good": "\"A calf drinks its mother's milk, then eats grass.\" \"A chick sleeps under its mother's wings.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
         }
       ]
     },
@@ -380,6 +661,39 @@
           "task": "Keep one sweet drink bottle or can with its label (an empty one is fine)",
           "when": "2 days before"
         }
+      ],
+      "pages": "Page 12",
+      "book": "Page 12 compares two lunch boxes and says healthy food like fruit and vegetables, and lots of water, help you grow up healthy and strong.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which lunch bag is healthier? Why?\"",
+          "when": "Looking at the two lunch boxes on page 12.",
+          "why": "Your child makes a choice and gives a reason using what the foods contain.",
+          "good": "\"The blue one, because it has fruit, vegetables and water. The yellow one has lots of sugar and fat.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees how much sugar is hidden in a sweet drink and learns why too much sugar is not healthy."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Fruit has sugar too. Why is a guava better for you than a cola?\"",
+          "why": "Fruit has sugar, but it also has fibre and water that fill you up, so you do not eat as much. Your child learns that where a food comes from and what comes with it matters, not just one word like sugar.",
+          "good": "\"A guava also has fibre and vitamins and fills me up.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sailors on long voyages got scurvy, with bleeding gums and wounds that would not heal. How could a doctor find out what would cure it?\"",
+          "why": "In 1747 James Lind, a Scottish ship's doctor, gave different foods to different pairs of sick sailors and kept everything else the same. The pair given oranges and lemons got better fastest. Your child learns that a fair test changes only one thing, and that fruit has something the body needs, which we now call vitamin C.",
+          "good": "\"Give different sailors different foods and see who gets better.\"",
+          "next": "Ask: \"Why did everything else have to stay the same?\" Amla, guava and oranges are full of vitamin C."
+        }
       ]
     },
     {
@@ -414,7 +728,45 @@
         "old magazines or food packets, scissors and glue (optional)",
         "Worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 13",
+      "book": "Activity 1.4 on page 13 asks your child to draw what they ate today and compare it with a healthy plate, and says fruit and vegetables come from plants.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child looks honestly at what they ate and learns how to make a plate that is healthier."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the same on the two plates? What would you add or swap?\"",
+          "when": "Comparing the plate they ate with the healthy plate.",
+          "why": "Your child makes a small, real change to their own food.",
+          "good": "\"I ate lots of rice but no fruit. I could add a guava and swap the biscuits for chana.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which plant does a mango come from? A potato? Spinach?\"",
+          "why": "Your child learns that fruit and vegetables come from plants, and that we eat different parts: fruit, an underground part, leaves.",
+          "good": "\"A mango tree. A potato plant, whose potato grows underground. The palak plant, whose leaves we eat.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three foods that have too much salt, too much sugar and too much fat.\"",
+          "why": "Your child learns which familiar foods are best as an occasional treat.",
+          "good": "Salt: chips, namkeen, pickle, papad. Sugar: jalebi, cola, toffees. Fat: pakoras, samosas, fried bhature.",
+          "next": "Say that we can enjoy these sometimes as a treat, but not every day."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 10,
@@ -453,7 +805,41 @@
         "Worksheet ws3",
         "a steel water bottle and stickers"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book gives no part for this. It is a chance to use the clues of life on a hard case.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"A virus cannot eat, grow or breathe on its own. But inside a living cell it makes many copies of itself. A seed grows only when it gets water. Is that the same kind of thing, or different? Is a virus alive?\"",
+          "why": "Viruses are too small to see. Scientists still argue about whether they are alive, and both sides have good reasons. Your child learns that the clues of life are tools for thinking, and that real questions can be left open.",
+          "good": "Any answer with a reason, such as \"it cannot do anything on its own\" or \"it makes copies, so it is a bit alive\".",
+          "next": "Do not give an answer. Ask: \"Which clues would you need to see to call something alive?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which bird came most often to our bird table? Why do you think so?\"",
+          "why": "Your child uses their tally to explain what they found.",
+          "good": "\"Pigeons and crows are common near homes and eat almost anything.\"",
+          "next": "Say that the bird table changed their local environment by adding food and water."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says drinking lots of water is healthy. Why?\"",
+          "why": "Your child learns that the body loses water when we sweat, breathe and go to the toilet, and has to put it back, especially in Indian summers.",
+          "good": "\"We lose water, so we need to drink more.\"",
+          "next": "Mark a steel bottle with a sticker for each glass and let your child tick off the glasses they drink today."
+        }
+      ]
     },
     {
       "n": 11,
@@ -489,7 +875,46 @@
         "Learner's Book pages 14–15",
         "the sprouted seeds, nursery model and healthy plate drawing"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 14-15",
+      "book": "The Check your progress pages ask your child to sort things as alive or never alive, match animals to homes and young, and pick healthy foods.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't a frog live in the desert?\"",
+          "why": "Your child uses what they know about homes to explain why an animal needs a certain place.",
+          "good": "\"Its skin must stay damp and it lays its eggs in water.\"",
+          "next": "Some snakes do live in ponds. Accept that if your child explains it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which baby looks least like its parent? What could the children drink instead of cola?\"",
+          "why": "Your child pulls together baby animals and healthy choices from the chapter.",
+          "good": "\"The tadpole.\" \"Water, nimbu pani without much sugar, or buttermilk.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 9,
+          "need": "The sprouted seeds, the nursery model, the healthy plate drawing",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent is the student. In 5 minutes they teach how you know something is alive, where animals live and why, how babies grow into adults, and what makes a healthy plate.",
+            "Ask two student questions: \"Is the fan alive? It moves!\" and \"Why should I drink water and not cola?\"",
+            "Praise the reasons they give, not just the answers."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "Ask these one at a time, without the book: \"How do you know something is alive? Where does a frog live and why? What is a baby hen called? Which lunch box is healthier and why?\"",
+          "why": "Your child recalls the main ideas from memory.",
+          "next": "For any miss, look at the page together for a minute, then ask again in different words."
+        }
+      ]
     }
   ],
   "worksheets": [

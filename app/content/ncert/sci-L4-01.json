@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Living Together",
   "source": "NCERT Our Wondrous World, Class 4, Chapter 1 (pages 3–16), Reprint 2026-27",
-  "summary": "Chandan shows us round his village, and his friends and their families clean up the park, repair it and plant trees for Van Mahotsav, then share a community meal on banana leaves. Your child explores the people and places of their own locality and how they depend on one another, learns how communities in Kanker, Assam and Sikkim solve problems together, compares human teamwork with ant and bee colonies, and plans a real improvement for their own neighbourhood.",
+  "summary": "Chandan shows us round his village, and his friends clean up and repair the park, plant trees for Van Mahotsav and share a feast on banana leaves. The book asks your child to see how people and places in a locality depend on each other, how communities in Kanker, Assam and Sikkim work together, and what roles people play in a school.",
   "goals": [
     "By the end your child can name at least six people and places in their locality (shopkeeper, road, health centre, police, school, park, bus stop, post office) and say how each one connects to the others.",
     "By the end your child can explain what Van Mahotsav is, when it is held (1–7 July, in the rainy season) and why planting and caring for trees helps a whole community.",
@@ -16,18 +16,54 @@
     "By the end your child can weigh the views of scientists who studied how groups share things (Garrett Hardin and Elinor Ostrom) and why animals help each other."
   ],
   "words": [
-    ["community", "a group of people who live in the same place and share its spaces, resources and celebrations, and depend on one another"],
-    ["locality", "the area around your home: your lane, colony, mohalla or village"],
-    ["public place", "a place that belongs to everyone and that everyone can use, like a park, road, bus stop, school or post office"],
-    ["occupation", "the work a person does to earn a living, like mason, electrician, nurse or shopkeeper"],
-    ["interdependence", "needing one another: the farmer needs the shopkeeper to sell vegetables, and the shopkeeper needs the farmer to grow them"],
-    ["Van Mahotsav", "'forest festival' (van = forest, mahotsav = big festival); India's tree-planting week, 1–7 July"],
-    ["sapling", "a young tree, small enough to plant by hand"],
-    ["volunteer", "a person who offers to do a job for the community without being paid"],
-    ["manure", "rotted plant and animal waste that is mixed into soil to feed plants"],
-    ["decompose", "to rot and break down into tiny pieces, with the help of tiny living things such as bacteria, fungi and earthworms"],
-    ["colony", "a large group of animals of one kind living together and dividing the work, like ants in an anthill or bees in a hive"],
-    ["commons", "something a whole community shares and must look after together, like a village pond, a park or grazing land"]
+    [
+      "community",
+      "a group of people who live in the same place and share its spaces, resources and celebrations, and depend on one another"
+    ],
+    [
+      "locality",
+      "the area around your home: your lane, colony, mohalla or village"
+    ],
+    [
+      "public place",
+      "a place that belongs to everyone and that everyone can use, like a park, road, bus stop, school or post office"
+    ],
+    [
+      "occupation",
+      "the work a person does to earn a living, like mason, electrician, nurse or shopkeeper"
+    ],
+    [
+      "interdependence",
+      "needing one another: the farmer needs the shopkeeper to sell vegetables, and the shopkeeper needs the farmer to grow them"
+    ],
+    [
+      "Van Mahotsav",
+      "'forest festival' (van = forest, mahotsav = big festival); India's tree-planting week, 1–7 July"
+    ],
+    [
+      "sapling",
+      "a young tree, small enough to plant by hand"
+    ],
+    [
+      "volunteer",
+      "a person who offers to do a job for the community without being paid"
+    ],
+    [
+      "manure",
+      "rotted plant and animal waste that is mixed into soil to feed plants"
+    ],
+    [
+      "decompose",
+      "to rot and break down into tiny pieces, with the help of tiny living things such as bacteria, fungi and earthworms"
+    ],
+    [
+      "colony",
+      "a large group of animals of one kind living together and dividing the work, like ants in an anthill or bees in a hive"
+    ],
+    [
+      "commons",
+      "something a whole community shares and must look after together, like a village pond, a park or grazing land"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +105,62 @@
           "do": "Ask the three questions at the top of page 5. 'Why is it important to have parks, schools, hospitals and bus stops in your locality?' (People need them every day and cannot each build their own.) 'How would life be different if one did not exist?' (Without a bus stop, people who have no scooter could not reach work; without a clinic, a sick baby would have to travel far.) 'What can you do to keep these places clean and safe?' Write their best answer to the last one in the notebook."
         }
       ],
-      "need": ["Textbook pages 3–5", "notebook and pencil", "a bucket or big pot of damp soil", "a piece of banana leaf or any large leaf", "a handful of vegetable peels", "a small square of newspaper", "a piece of plastic bag", "4 ice-cream sticks and a marker"],
-      "prep": [{"task": "Fill a bucket or large pot with garden soil and keep aside vegetable peels and a banana leaf (or any large leaf)", "when": "night before"}]
+      "need": [
+        "Textbook pages 3–5",
+        "notebook and pencil",
+        "a bucket or big pot of damp soil",
+        "a piece of banana leaf or any large leaf",
+        "a handful of vegetable peels",
+        "a small square of newspaper",
+        "a piece of plastic bag",
+        "4 ice-cream sticks and a marker"
+      ],
+      "prep": [
+        {
+          "task": "Fill a bucket or large pot with garden soil and keep aside vegetable peels and a banana leaf (or any large leaf)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 3–5",
+      "book": "Chandan's village shows the people and places in a locality and why we need them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think about this morning. Who did something that helped you, even if you never saw them?\"",
+          "why": "Your child begins to see the many people behind an ordinary morning, such as the farmer, the truck driver and the sweeper.",
+          "good": "At least eight people.",
+          "next": "Hold up the breakfast plate: \"Who touched each thing before you?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds the people and places near home and sees how each connects to the others."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child buries a leaf, peels, paper and plastic and watches what turns into manure. It needs time, so start it early."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we need parks, schools, clinics and bus stops? What would change if one did not exist?\"",
+          "why": "Your child understands that people share places because no one family can build them all.",
+          "good": "\"Without a bus stop, people with no scooter could not reach work.\"",
+          "next": "Ask what they can do to keep these places clean and safe."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say thank you to a shopkeeper we pay, but not to a sweeper paid by the city?\"",
+          "open": true,
+          "why": "Your child thinks about whose work we see and whose work we forget to notice.",
+          "next": "Do not give an answer. Find the name of the person who cleans your lane."
+        }
+      ]
     },
     {
       "n": 2,
@@ -111,8 +201,47 @@
           "ref": "e1"
         }
       ],
-      "need": ["Textbook pages 5–6", "chart paper or an A4 sheet, crayons or sketch pens", "a dusty leaf from a roadside plant", "the manure-test pot"],
-      "prep": []
+      "need": [
+        "Textbook pages 5–6",
+        "chart paper or an A4 sheet, crayons or sketch pens",
+        "a dusty leaf from a roadside plant",
+        "the manure-test pot"
+      ],
+      "prep": [],
+      "pages": "Pages 5–6",
+      "book": "The children plan Van Mahotsav, the tree planting week, and invite the neighbourhood.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is Van Mahotsav held in the first week of July and not in May?\"",
+          "why": "Your child learns that saplings need the wet soil and rain of the monsoon to grow roots.",
+          "good": "\"The rains have started.\"",
+          "next": "Say it was started in 1950 by K.M. Munshi."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can trees give better air? Will ten small saplings clean the air of the whole village tomorrow?\"",
+          "why": "Your child learns that leaves take in carbon dioxide, give out oxygen, catch dust and cool the air, and that saplings take years to grow big.",
+          "good": "\"No. They need time.\"",
+          "next": "Wipe a dusty roadside leaf with a wet finger."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plans what, when, where, why and what to bring for a real tree-planting day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would village women stand in front of trees that were not even in their own courtyards?\"",
+          "why": "In 1974 in Reni village, in the Himalaya, Gaura Devi led women to guard their forest from being cut. The forest gave firewood, fodder and water, and its roots held the slopes. Your child sees why a shared forest mattered to everyone.",
+          "good": "\"The forest was everyone's.\"",
+          "next": "Ask: \"Why is a group harder to ignore than one person?\" Let them answer fully."
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +281,66 @@
           "ref": "e1"
         }
       ],
-      "need": ["Textbook pages 6–8", "notebook", "any household tool such as a hammer, screwdriver or khurpi", "a family member or neighbour willing to be interviewed", "the manure-test pot"],
-      "prep": [{"task": "Ask a family member or neighbour to give your child 10 minutes for an interview about their work", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 6–8",
+        "notebook",
+        "any household tool such as a hammer, screwdriver or khurpi",
+        "a family member or neighbour willing to be interviewed",
+        "the manure-test pot"
+      ],
+      "prep": [
+        {
+          "task": "Ask a family member or neighbour to give your child 10 minutes for an interview about their work",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 6–8",
+      "book": "Different people with different skills repair the park.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who looks after our locality? What are their jobs?\"",
+          "why": "Your child names the sweeper, electrician, plumber, gardener and others who keep their area running.",
+          "good": "At least five people.",
+          "next": "Prompt with places you saw: lane, street light, water pipe, park."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Work, tools and skills",
+          "mins": 12,
+          "need": "Notebook, a hammer or screwdriver if you have one",
+          "why": "Your child learns what skill and tools each job needs.",
+          "steps": [
+            "Copy the table: Person, Occupation, What they do, Tool.",
+            "Add at least four rows for the park: carpenter, electrician, gardener, painter, sweeper.",
+            "Let your child hold a real tool and say what job it makes easier."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child asks an adult about their work and learns whose work they depend on."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would happen if only Sameer, who fixes benches, came to the park, and nobody else?\"",
+          "why": "The benches would be fixed, but the park would still be dark with no new trees. Your child sees that no one has every skill.",
+          "good": "\"We need everyone.\"",
+          "next": "Read Babita's line: \"If we all work together, the park will be ready in no time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people think some jobs are high and some are low. What do you think?\"",
+          "open": true,
+          "why": "Every job needs skill and the neighbourhood cannot do without any of them: a street floods if nobody clears the drain. India's Constitution gives everyone the right to choose their work.",
+          "next": "Do not give an answer. Ask what would happen if one job stopped for a week."
+        }
+      ]
     },
     {
       "n": 4,
@@ -187,8 +374,59 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 9–10", "10 paper straws or 10 sheets of thin paper rolled into tubes", "rubber bands", "a small plastic bag and a paper clip", "about 40 one-rupee or two-rupee coins", "2 stacks of books", "worksheet ws1"],
-      "prep": [{"task": "Collect 10 paper straws (or roll 10 thin paper tubes and tape them) and a jar of coins", "when": "night before"}]
+      "need": [
+        "Textbook pages 9–10",
+        "10 paper straws or 10 sheets of thin paper rolled into tubes",
+        "rubber bands",
+        "a small plastic bag and a paper clip",
+        "about 40 one-rupee or two-rupee coins",
+        "2 stacks of books",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Collect 10 paper straws (or roll 10 thin paper tubes and tape them) and a jar of coins",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 9–10",
+      "book": "Groups share the work on the big day, and a community builds a bamboo bridge in Kanker.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that many weak straws together carry much more than one, as bamboo does in a bridge."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why make groups for cleaning, planting, watering and cooking, instead of everyone doing everything?\"",
+          "why": "Your child understands that each group can do one job well without getting in each other's way.",
+          "good": "\"Each group can focus.\"",
+          "next": "Ask how the Kanker community built a bamboo and stone bridge in two days when one family could not in a year."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you remember a time when people near us came together to help? What happened?\"",
+          "why": "Your child recalls a real moment, such as a power cut, a wedding, a flood or a neighbour's illness, and writes 3 or 4 lines about it.",
+          "next": "Help them if stuck."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it important for communities to come together in times of need? Do you agree?\"",
+          "open": true,
+          "why": "Your child thinks about why neighbours are the closest help, and what stops people from helping.",
+          "next": "Ask for a reason, not just yes or no."
+        }
+      ]
     },
     {
       "n": 5,
@@ -229,8 +467,68 @@
           "ref": "e1"
         }
       ],
-      "need": ["Textbook page 10", "a little sugar, a biscuit crumb and a small piece of cucumber", "a phone stopwatch", "8 paper scraps for Danger cards", "about 40 rajma or chana as tokens", "the manure-test pot"],
-      "prep": [{"task": "Find where ants walk near your home (kitchen door, wall, tree trunk or balcony)", "when": "morning"}]
+      "need": [
+        "Textbook page 10",
+        "a little sugar, a biscuit crumb and a small piece of cucumber",
+        "a phone stopwatch",
+        "8 paper scraps for Danger cards",
+        "about 40 rajma or chana as tokens",
+        "the manure-test pot"
+      ],
+      "prep": [
+        {
+          "task": "Find where ants walk near your home (kitchen door, wall, tree trunk or balcony)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 10",
+      "book": "The 'Do you know?' box shows that ants and bees also divide work in their colonies.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child watches real ants find food and learns how many ants following simple rules can act like a team."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is an ant colony like our Van Mahotsav groups? How is it different?\"",
+          "why": "Both divide the work, but ants do not choose their jobs or vote, and a person can change occupation.",
+          "good": "\"Both share work. We can choose.\"",
+          "next": "Say honeybees change jobs as they grow older: cleaning, feeding young, making wax, guarding, and last of all collecting nectar."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Herd or Alone?",
+          "mins": 8,
+          "need": "8 danger cards, rajma or chana as tokens",
+          "why": "Your child sees why deer, elephants, ants and people live in groups even though they must share.",
+          "steps": [
+            "You are deer on a grassland. Make cards: leopard, leopard, wild dogs, drought, flood, no danger, no danger, hunter.",
+            "Each round, both choose Herd or Alone, then flip a card.",
+            "Alone gives 3 food but loses a life to a leopard, wild dogs or a hunter. Herd gives 1 food and loses a life only to drought or flood.",
+            "Start with 3 lives and play 8 rounds. Ask: \"Which choice kept you alive?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most worker ants never have babies of their own. Why would they spend their lives helping the colony?\"",
+          "open": true,
+          "why": "In 1964 W.D. Hamilton suggested that workers help because they raise their sisters, who share many family features. In 2010 Martin Nowak, Corina Tarnita and E.O. Wilson argued this was not the full explanation. Scientists still disagree.",
+          "next": "Do not give an answer. Ask: \"What would a worker ant do with a baby from another colony? How could we test it?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"An ant that has never been to the sugar can still find it. How?\"",
+          "why": "Ants follow the scent that other ants leave on the ground, so the way to food is not in any one ant's head but on the floor.",
+          "good": "\"They follow a smell trail.\"",
+          "next": "Rub away a short piece of trail and watch what the ants do."
+        }
+      ]
     },
     {
       "n": 6,
@@ -270,8 +568,72 @@
           "do": "Go to a balcony, terrace or park where pigeons, mynas, crows or sparrows gather to feed. Watch for 10 minutes in silence. Your child notes: 'How many birds? Do they all eat with their heads down at the same time? Does any bird keep looking around? What happens when a dog or person comes close?' (Usually one or two birds look up, and when one flies off in alarm the whole group follows.) Ask: 'How does living in a group help the birds eat more safely?' (More eyes see danger sooner, so each bird can spend more time eating.)"
         }
       ],
-      "need": ["Textbook pages 10–13", "the manure-test pot and an old spoon", "20 small sweets, peanuts or raisins", "a bowl", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 10–13",
+        "the manure-test pot and an old spoon",
+        "20 small sweets, peanuts or raisins",
+        "a bowl",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 10–13",
+      "book": "A community feast on banana leaves, then Bhela Ghar in Assam and Khetala in Sikkim, show how people share work and results.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are banana leaves better than plastic plates for a feast of 200 people?\"",
+          "why": "Your child understands that leaves are free, rot into manure in a pit and feed the soil, while plastic lies in the ground for hundreds of years.",
+          "good": "\"Leaves rot. Plastic stays.\"",
+          "next": "Dig up the manure test and look at it together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Festivals together",
+          "mins": 8,
+          "why": "Your child notices how their own family shares work for a festival.",
+          "steps": [
+            "Write 3 lines about a real festival at home: Diwali cleaning, modak for Ganesh Chaturthi, biryani for Eid, Pongal kolam.",
+            "Read about Uruka in Assam, when people build a Bhela Ghar hut of bamboo and hay and feast together, and Khetala in Sikkim, where skilled farmers help each other harvest.",
+            "Ask: \"What is the same in Van Mahotsav, Bhela Ghar and Khetala?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who watches out? Birds in a group",
+          "mins": 10,
+          "why": "Your child sees that living in a group helps animals eat more safely.",
+          "steps": [
+            "Watch pigeons, mynas, crows or sparrows for 10 minutes in silence.",
+            "Note how many birds and whether one keeps looking around.",
+            "Ask: \"How does a group help the birds eat more safely?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The village pond game",
+          "mins": 14,
+          "need": "20 sweets or peanuts in a bowl, at least 3 players",
+          "why": "Your child feels how a shared pond can run out, and how making a rule together can save it.",
+          "steps": [
+            "The sweets are fish. Each round each player secretly takes 0, 1, 2 or 3. Then add one fish for every two left, up to 20.",
+            "Play 6 rounds in silence.",
+            "Play again, but talk first and make a rule.",
+            "Ask: \"Which game gave everyone more? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would you need to see in real villages before you believed that people can share a pond well without anyone forcing them?\"",
+          "open": true,
+          "why": "In 1968 Garrett Hardin argued that shared things get ruined unless a government or an owner controls them. Elinor Ostrom studied real villages and found many that kept forests, water and meadows for centuries with their own rules. Your child weighs both views.",
+          "next": "Do not give an answer. Ask for evidence."
+        }
+      ]
     },
     {
       "n": 7,
@@ -311,8 +673,66 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 12–16", "6–8 large fallen leaves (sal, banana, teak, banyan or palash)", "toothpicks or short pieces of broom stick (seenk)", "notebook", "worksheet ws2"],
-      "prep": [{"task": "Collect 8 large, clean fallen leaves for the leaf plate and keep them flat under a book", "when": "night before"}]
+      "need": [
+        "Textbook pages 12–16",
+        "6–8 large fallen leaves (sal, banana, teak, banyan or palash)",
+        "toothpicks or short pieces of broom stick (seenk)",
+        "notebook",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Collect 8 large, clean fallen leaves for the leaf plate and keep them flat under a book",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 12–16",
+      "book": "The park is cared for, then the book looks at the school team, a leaf plate, and riddles about public places.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a plate from leaves, which will go to the manure pit after a meal, like Chandan's banana leaves."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our school, our team",
+          "mins": 7,
+          "why": "Your child names the roles that make a school work and their own part in it.",
+          "steps": [
+            "Fill in a table: person and how they help (teacher, driver, cook, sweeper, guard).",
+            "Make a second table for home school: who teaches, who cooks, who cleans, and your child's own job.",
+            "Ask: \"Why must everyone work as a team? What is your role?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Riddles about public places",
+          "mins": 8,
+          "why": "Your child describes what happens in a place using clues, which builds clear thinking.",
+          "steps": [
+            "Read the four riddles and find the answers in the pictures.",
+            "Your child writes their own 4-line riddle about a hospital, station, library or bank.",
+            "A good riddle gives three clues, not the name."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should a child have a say in the rules of the building?\"",
+          "open": true,
+          "why": "Children use the lift, the park and the water too. Your child thinks about who gets to decide the rules of a shared place.",
+          "next": "Do not give an answer. Ask what rule they would add."
+        }
+      ]
     },
     {
       "n": 8,
@@ -360,8 +780,75 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook page 16", "the manure-test pot and old newspaper", "the helpers map, poster, straw bundle and leaf plate from the week", "worksheet ws3", "a phone to call an elder"],
-      "prep": []
+      "need": [
+        "Textbook page 16",
+        "the manure-test pot and old newspaper",
+        "the helpers map, poster, straw bundle and leaf plate from the week",
+        "worksheet ws3",
+        "a phone to call an elder"
+      ],
+      "prep": [],
+      "pages": "Page 16 and whole chapter",
+      "book": "Your child plans something that could really improve their locality, then checks and teaches back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A situation to improve",
+          "mins": 10,
+          "why": "Your child plans a real change near home with a part for each person.",
+          "steps": [
+            "Pick a real problem: an overflowing garbage point, a bare patch with no trees, no water bowl for strays, plastic in the drain.",
+            "Write: group, situation, activity, your role.",
+            "Ask: \"How will your involvement help the community?\"",
+            "Pick a date to do it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A craft from our region",
+          "mins": 4,
+          "why": "Your child learns about skilled makers in their own region and the work of many hands.",
+          "steps": [
+            "Ask a grandparent about a craft famous in your region: Madhubani, Warli, blue pottery, Channapatna toys, Kalamkari.",
+            "Ask: \"Who makes it? What comes from nature? Does the whole family or village help?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the pond game, whose fault was it that the pond ran out?\"",
+          "open": true,
+          "why": "Each player took only what they thought was fair for themselves, but could not see what the others took. Your child sees the problem lies in how people share, not just in one person.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the air of a city a shared thing? Who makes the rules for it?\"",
+          "open": true,
+          "why": "Your child thinks about shared things that are hard to see, like air and water, and who speaks for them.",
+          "next": "Do not give an answer. Think about who breathes it and who fills it with smoke."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "need": "Helpers map, poster, straws, manure test, leaf plate",
+          "why": "Teaching shows what your child understands and what needs another look.",
+          "steps": [
+            "Your child teaches for 5 minutes: how people and places depend on each other, what Van Mahotsav is, why working together achieves more, and why leaves can go in a pit but plastic cannot.",
+            "Ask: \"Why did the pond run out of fish the first time?\" and \"Why did ten straws hold so much more than one?\""
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -371,20 +858,123 @@
       "title": "People, places and helping hands",
       "day": 4,
       "sections": [
-        ["A. Places in our locality", [
-          {"t": "match", "p": "Match each place to how it helps the community.", "pairs": [["Road", "Connects people and lets goods move from place to place"], ["Health centre", "Treats illness and gives vaccines"], ["Police station", "Keeps people safe"], ["Shop", "Sells food and things for daily needs"], ["School", "Helps children learn"]]},
-          {"t": "fill", "p": "Places that belong to everyone, like parks and bus stops, are called ____ places.", "a": ["public"]},
-          {"t": "write", "p": "Name one public place near your home. Write two ways you can help keep it clean and safe.", "lines": 3}
-        ]],
-        ["B. Van Mahotsav", [
-          {"t": "fill", "p": "Young trees are best planted in the ____ season, when the soil stays wet.", "a": ["rainy", "monsoon", "rain"]},
-          {"t": "mcq", "p": "Why is Van Mahotsav held during the rainy season?", "opts": ["Schools are closed", "The wet soil and rain help young saplings grow roots", "Trees are cheaper in July", "It is too cold to plant in winter"], "a": 1},
-          {"t": "mcq", "p": "Mallika wants to plant trees in the park mainly so that:", "opts": ["The park looks dark", "Her grandmother and friends enjoy their walks and have better air to breathe", "The children can climb them", "Noor can sell more saplings"], "a": 1}
-        ]],
-        ["C. Workers and tools", [
-          {"t": "match", "p": "Match each worker to a tool or material they use.", "pairs": [["Mason", "Trowel, bricks and cement"], ["Carpenter", "Wood, nails and hammer"], ["Electrician", "Wires and screwdriver"], ["Gardener", "Khurpi and watering can"]]},
-          {"t": "mcq", "p": "A river floods, and a village has no way across. What could the community do?", "opts": ["Do nothing and wait", "Work together to build a simple bridge from bamboo and stones", "Swim across every day", "Leave the village for ever"], "a": 1}
-        ]]
+        [
+          "A. Places in our locality",
+          [
+            {
+              "t": "match",
+              "p": "Match each place to how it helps the community.",
+              "pairs": [
+                [
+                  "Road",
+                  "Connects people and lets goods move from place to place"
+                ],
+                [
+                  "Health centre",
+                  "Treats illness and gives vaccines"
+                ],
+                [
+                  "Police station",
+                  "Keeps people safe"
+                ],
+                [
+                  "Shop",
+                  "Sells food and things for daily needs"
+                ],
+                [
+                  "School",
+                  "Helps children learn"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Places that belong to everyone, like parks and bus stops, are called ____ places.",
+              "a": [
+                "public"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name one public place near your home. Write two ways you can help keep it clean and safe.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Van Mahotsav",
+          [
+            {
+              "t": "fill",
+              "p": "Young trees are best planted in the ____ season, when the soil stays wet.",
+              "a": [
+                "rainy",
+                "monsoon",
+                "rain"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why is Van Mahotsav held during the rainy season?",
+              "opts": [
+                "Schools are closed",
+                "The wet soil and rain help young saplings grow roots",
+                "Trees are cheaper in July",
+                "It is too cold to plant in winter"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Mallika wants to plant trees in the park mainly so that:",
+              "opts": [
+                "The park looks dark",
+                "Her grandmother and friends enjoy their walks and have better air to breathe",
+                "The children can climb them",
+                "Noor can sell more saplings"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Workers and tools",
+          [
+            {
+              "t": "match",
+              "p": "Match each worker to a tool or material they use.",
+              "pairs": [
+                [
+                  "Mason",
+                  "Trowel, bricks and cement"
+                ],
+                [
+                  "Carpenter",
+                  "Wood, nails and hammer"
+                ],
+                [
+                  "Electrician",
+                  "Wires and screwdriver"
+                ],
+                [
+                  "Gardener",
+                  "Khurpi and watering can"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A river floods, and a village has no way across. What could the community do?",
+              "opts": [
+                "Do nothing and wait",
+                "Work together to build a simple bridge from bamboo and stones",
+                "Swim across every day",
+                "Leave the village for ever"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -393,20 +983,117 @@
       "title": "Living together: new cases",
       "day": 7,
       "sections": [
-        ["A. Who depends on whom?", [
-          {"t": "write", "p": "The bus driver in your area falls ill and no bus runs for a week. Name three people whose lives change, and how.", "lines": 3},
-          {"t": "sort", "p": "Sort these by what they are.", "items": ["Park", "Mason", "Bus stop", "Electrician", "Post office", "Gardener", "Market", "Nurse"], "cats": ["Public place", "Occupation"]},
-          {"t": "mcq", "p": "A farmer grows tomatoes. Who does the farmer depend on to get the tomatoes to your kitchen?", "opts": ["Only the farmer's family", "The truck driver, the mandi trader and the vegetable seller", "Only the police", "Nobody"], "a": 1}
-        ]],
-        ["B. Working together", [
-          {"t": "write", "p": "In our straw test, why did a bundle of straws hold far more coins than one straw? How is this like people working together?", "lines": 3},
-          {"t": "table", "p": "Plan a cleanliness drive for your building. Write who does what.", "cols": ["Person", "Job", "Tool or material"], "rows": 4},
-          {"t": "fill", "p": "A person who offers to do a job for the community without being paid is a ____.", "a": ["volunteer"]}
-        ]],
-        ["C. Colonies and compost", [
-          {"t": "match", "p": "Match each colony member to its job.", "pairs": [["Queen ant", "Lays the eggs"], ["Worker ant", "Collects food and cares for the young"], ["Soldier or guard ant", "Protects the nest"], ["Older worker bee", "Flies out to collect nectar"]]},
-          {"t": "sort", "p": "Which of these will rot into manure in a pit, and which will not?", "items": ["Banana leaf", "Vegetable peels", "Plastic plate", "Sal-leaf pattal", "Steel spoon", "Dry flowers", "Polythene bag", "Tea leaves"], "cats": ["Becomes manure", "Does not rot"]}
-        ]]
+        [
+          "A. Who depends on whom?",
+          [
+            {
+              "t": "write",
+              "p": "The bus driver in your area falls ill and no bus runs for a week. Name three people whose lives change, and how.",
+              "lines": 3
+            },
+            {
+              "t": "sort",
+              "p": "Sort these by what they are.",
+              "items": [
+                "Park",
+                "Mason",
+                "Bus stop",
+                "Electrician",
+                "Post office",
+                "Gardener",
+                "Market",
+                "Nurse"
+              ],
+              "cats": [
+                "Public place",
+                "Occupation"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A farmer grows tomatoes. Who does the farmer depend on to get the tomatoes to your kitchen?",
+              "opts": [
+                "Only the farmer's family",
+                "The truck driver, the mandi trader and the vegetable seller",
+                "Only the police",
+                "Nobody"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Working together",
+          [
+            {
+              "t": "write",
+              "p": "In our straw test, why did a bundle of straws hold far more coins than one straw? How is this like people working together?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Plan a cleanliness drive for your building. Write who does what.",
+              "cols": [
+                "Person",
+                "Job",
+                "Tool or material"
+              ],
+              "rows": 4
+            },
+            {
+              "t": "fill",
+              "p": "A person who offers to do a job for the community without being paid is a ____.",
+              "a": [
+                "volunteer"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Colonies and compost",
+          [
+            {
+              "t": "match",
+              "p": "Match each colony member to its job.",
+              "pairs": [
+                [
+                  "Queen ant",
+                  "Lays the eggs"
+                ],
+                [
+                  "Worker ant",
+                  "Collects food and cares for the young"
+                ],
+                [
+                  "Soldier or guard ant",
+                  "Protects the nest"
+                ],
+                [
+                  "Older worker bee",
+                  "Flies out to collect nectar"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which of these will rot into manure in a pit, and which will not?",
+              "items": [
+                "Banana leaf",
+                "Vegetable peels",
+                "Plastic plate",
+                "Sal-leaf pattal",
+                "Steel spoon",
+                "Dry flowers",
+                "Polythene bag",
+                "Tea leaves"
+              ],
+              "cats": [
+                "Becomes manure",
+                "Does not rot"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -415,20 +1102,77 @@
       "title": "Puzzles, what ifs and scientists who disagree",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "mcq", "p": "In our ant test, the first ant found the sugar after 4 minutes but after 15 minutes there were 30 ants. What best explains this?", "opts": ["30 ants found it by luck at the same time", "The first ant went back and laid a scent trail that others followed", "Ants can see sugar from far away", "The sugar grew bigger"], "a": 1},
-          {"t": "write", "p": "Pigeons feeding in a group can spend more time pecking and less time looking around than a pigeon feeding alone. Explain why.", "lines": 3},
-          {"t": "fill", "p": "In the pond game, the fish ran out fastest when the players were not allowed to ____ and make a rule.", "a": ["talk", "speak", "discuss"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if every family in a village used plastic plates at a feast instead of banana leaves, and buried them in a pit? What would happen to the pit after one year?", "lines": 3},
-          {"t": "write", "p": "What if everyone in your locality decided to do only their own work and never help with shared places? Describe the park after one year.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Garrett Hardin said people sharing a pasture will always ruin it. Elinor Ostrom found many villages that shared forests and water well for hundreds of years. Using our pond game, write what made the difference.", "lines": 4},
-          {"t": "mcq", "p": "Which of these would be the best evidence for Elinor Ostrom's view?", "opts": ["One village pond that dried up", "Many villages around the world that kept their shared forests healthy for a long time, using their own rules", "A story about a greedy farmer", "A picture of a cow"], "a": 1},
-          {"t": "write", "p": "W.D. Hamilton said worker ants help because the young ones they raise are their close family. What could you look for in nature to test this idea?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "In our ant test, the first ant found the sugar after 4 minutes but after 15 minutes there were 30 ants. What best explains this?",
+              "opts": [
+                "30 ants found it by luck at the same time",
+                "The first ant went back and laid a scent trail that others followed",
+                "Ants can see sugar from far away",
+                "The sugar grew bigger"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Pigeons feeding in a group can spend more time pecking and less time looking around than a pigeon feeding alone. Explain why.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "In the pond game, the fish ran out fastest when the players were not allowed to ____ and make a rule.",
+              "a": [
+                "talk",
+                "speak",
+                "discuss"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if every family in a village used plastic plates at a feast instead of banana leaves, and buried them in a pit? What would happen to the pit after one year?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if everyone in your locality decided to do only their own work and never help with shared places? Describe the park after one year.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Garrett Hardin said people sharing a pasture will always ruin it. Elinor Ostrom found many villages that shared forests and water well for hundreds of years. Using our pond game, write what made the difference.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these would be the best evidence for Elinor Ostrom's view?",
+              "opts": [
+                "One village pond that dried up",
+                "Many villages around the world that kept their shared forests healthy for a long time, using their own rules",
+                "A story about a greedy farmer",
+                "A picture of a cow"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "W.D. Hamilton said worker ants help because the young ones they raise are their close family. What could you look for in nature to test this idea?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -438,7 +1182,16 @@
       "title": "What turns into manure?",
       "day": 1,
       "question": "Chandan's village buries the leaf plates from the feast in a pit (page 11). Which things rot into manure in soil, and which do not?",
-      "need": ["a bucket or large pot of garden soil", "a piece of banana leaf or other large leaf", "a handful of vegetable peels", "a small square of newspaper", "a piece of plastic bag", "4 ice-cream sticks and a marker", "an old spoon", "water"],
+      "need": [
+        "a bucket or large pot of garden soil",
+        "a piece of banana leaf or other large leaf",
+        "a handful of vegetable peels",
+        "a small square of newspaper",
+        "a piece of plastic bag",
+        "4 ice-cream sticks and a marker",
+        "an old spoon",
+        "water"
+      ],
       "steps": [
         "Bury the four items side by side, about a hand's depth down, in damp soil. Mark each spot with a labelled ice-cream stick.",
         "Keep the pot in the shade. Sprinkle water every two days so the soil stays damp but not muddy.",
@@ -457,7 +1210,14 @@
       "title": "One straw or a bundle? The bamboo-bridge test",
       "day": 4,
       "question": "The Kanker community built a strong bridge from bamboo poles (page 9). Do many weak sticks tied together hold more than the same number used one at a time?",
-      "need": ["10 paper straws (or 10 thin paper tubes rolled and taped)", "4 rubber bands", "a small plastic bag and a paper clip", "about 40 one-rupee or two-rupee coins", "2 equal stacks of books", "a ruler"],
+      "need": [
+        "10 paper straws (or 10 thin paper tubes rolled and taped)",
+        "4 rubber bands",
+        "a small plastic bag and a paper clip",
+        "about 40 one-rupee or two-rupee coins",
+        "2 equal stacks of books",
+        "a ruler"
+      ],
       "steps": [
         "Make two equal stacks of books with a 15 cm gap between them.",
         "Lay one straw across the gap. Hang the plastic bag from its middle with the paper clip.",
@@ -477,7 +1237,14 @@
       "title": "Ant teamwork test",
       "day": 5,
       "question": "How do ants find food, and do they work as a team to bring it home? (Builds on the ant colony box, page 10.)",
-      "need": ["a few grains of sugar", "a biscuit crumb the size of a pea", "a tiny piece of cucumber or fruit", "3 small squares of paper to put the baits on", "a phone stopwatch", "notebook"],
+      "need": [
+        "a few grains of sugar",
+        "a biscuit crumb the size of a pea",
+        "a tiny piece of cucumber or fruit",
+        "3 small squares of paper to put the baits on",
+        "a phone stopwatch",
+        "notebook"
+      ],
       "steps": [
         "Find an ant trail outdoors or near a door. Put the three baits on paper squares about a hand's length apart, a little way off the trail.",
         "Start the stopwatch. Write down the time when the first ant reaches each bait.",
@@ -499,7 +1266,11 @@
       "title": "Our helpers-and-places map",
       "day": 1,
       "mins": 15,
-      "need": ["a large sheet of paper or chart paper", "pencil and colours", "notebook notes from the locality walk"],
+      "need": [
+        "a large sheet of paper or chart paper",
+        "pencil and colours",
+        "notebook notes from the locality walk"
+      ],
       "steps": [
         "Draw your home in the middle of the sheet.",
         "Draw the places you saw on the walk around it: shop, road, clinic, school, park, bus stop, temple or mosque or church, post office.",
@@ -514,7 +1285,11 @@
       "title": "Van Mahotsav invitation poster (Book Activity 2, page 6)",
       "day": 2,
       "mins": 15,
-      "need": ["chart paper or an A4 sheet", "crayons or sketch pens", "pictures of local trees (optional)"],
+      "need": [
+        "chart paper or an A4 sheet",
+        "crayons or sketch pens",
+        "pictures of local trees (optional)"
+      ],
       "steps": [
         "Write a big title, such as 'Come, Plant a Tree!'.",
         "Write what, when (a date between 1 and 7 July), where and why.",
@@ -529,7 +1304,11 @@
       "title": "Leaf plate (pattal) from nature (page 14)",
       "day": 7,
       "mins": 15,
-      "need": ["6–8 large clean fallen leaves (sal, banana, teak, banyan or palash)", "toothpicks or short pieces of broom stick (seenk)", "a heavy book"],
+      "need": [
+        "6–8 large clean fallen leaves (sal, banana, teak, banyan or palash)",
+        "toothpicks or short pieces of broom stick (seenk)",
+        "a heavy book"
+      ],
       "steps": [
         "Wipe the leaves clean and flatten them overnight under a heavy book.",
         "Place one leaf shiny side up in the middle.",
@@ -545,7 +1324,11 @@
       "title": "Community helpers photo-story",
       "day": 3,
       "mins": 15,
-      "need": ["notebook", "a phone camera (an adult takes the photos)", "paper and stapler for a booklet"],
+      "need": [
+        "notebook",
+        "a phone camera (an adult takes the photos)",
+        "paper and stapler for a booklet"
+      ],
       "steps": [
         "Interview one family member about their work using the three questions on page 8 and two of your own.",
         "Over the next two weeks, interview two more helpers you meet, such as the vegetable seller, the building guard, the postman or the mali, with an adult present.",
@@ -590,13 +1373,37 @@
     }
   ],
   "check": [
-    {"q": "Name four public places in your locality and say how each one helps people.", "a": "For example: road (connects people and lets goods move), school (helps children learn), health centre (treats illness), park (a place to play, walk and meet), bus stop (lets people travel), post office (sends letters and parcels)."},
-    {"q": "Why is the rainy season a good time to plant young trees?", "a": "The soil is wet and rain keeps falling, so the saplings get water while they grow new roots."},
-    {"q": "Name three people who helped get the park ready and what each did.", "a": "Sameer fixed the benches with wood and nails, Babita repaired the street light, and Noor brought saplings from her nursery to plant along the boundary (also cleaners, painters, cooks)."},
-    {"q": "A river floods and cuts a village off. How can a whole community working together solve a problem one family could not?", "a": "Many hands share the work and bring different skills and materials, so a big job, like building a simple bridge of bamboo and stones, can be done in a few days."},
-    {"q": "Why were the banana leaves from the feast put in a pit, and why should plastic plates not go there?", "a": "Leaves are eaten by tiny living things in the soil and rot into manure that improves the soil. Plastic cannot be eaten by them, so it does not rot and stays as rubbish for hundreds of years."},
-    {"q": "How is an ant colony like a human community?", "a": "Each member has a job: some collect food, some care for the young, some protect the home, and together they make life better for all. In honeybees the jobs change as the bee gets older."},
-    {"q": "Why do people in many villages build things or bring in the harvest together, instead of each family alone?", "a": "Big jobs go faster with many hands, and each family gets help in turn. Working together also brings people closer."},
-    {"q": "Some people say a shared pasture will always be ruined. What helps communities share forests, water and pastures well for a long time?", "a": "Talking together, making their own fair rules, and checking that everyone follows them. It does not always work, but it often does."}
+    {
+      "q": "Name four public places in your locality and say how each one helps people.",
+      "a": "For example: road (connects people and lets goods move), school (helps children learn), health centre (treats illness), park (a place to play, walk and meet), bus stop (lets people travel), post office (sends letters and parcels)."
+    },
+    {
+      "q": "Why is the rainy season a good time to plant young trees?",
+      "a": "The soil is wet and rain keeps falling, so the saplings get water while they grow new roots."
+    },
+    {
+      "q": "Name three people who helped get the park ready and what each did.",
+      "a": "Sameer fixed the benches with wood and nails, Babita repaired the street light, and Noor brought saplings from her nursery to plant along the boundary (also cleaners, painters, cooks)."
+    },
+    {
+      "q": "A river floods and cuts a village off. How can a whole community working together solve a problem one family could not?",
+      "a": "Many hands share the work and bring different skills and materials, so a big job, like building a simple bridge of bamboo and stones, can be done in a few days."
+    },
+    {
+      "q": "Why were the banana leaves from the feast put in a pit, and why should plastic plates not go there?",
+      "a": "Leaves are eaten by tiny living things in the soil and rot into manure that improves the soil. Plastic cannot be eaten by them, so it does not rot and stays as rubbish for hundreds of years."
+    },
+    {
+      "q": "How is an ant colony like a human community?",
+      "a": "Each member has a job: some collect food, some care for the young, some protect the home, and together they make life better for all. In honeybees the jobs change as the bee gets older."
+    },
+    {
+      "q": "Why do people in many villages build things or bring in the harvest together, instead of each family alone?",
+      "a": "Big jobs go faster with many hands, and each family gets help in turn. Working together also brings people closer."
+    },
+    {
+      "q": "Some people say a shared pasture will always be ruined. What helps communities share forests, water and pastures well for a long time?",
+      "a": "Talking together, making their own fair rules, and checking that everyone follows them. It does not always work, but it often does."
+    }
   ]
 }

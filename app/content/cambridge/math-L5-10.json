@@ -1,728 +1,1034 @@
 {
- "key": "cambridge|math|5|10",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 10,
- "title": "Angles",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 10 'Angles' (pages 108-115)",
- "summary": "Your child writes angles with the degrees symbol, meets reflex angles, estimates angle sizes by comparing with a right angle and a straight line, and finds missing angles on a straight line by using 180 degrees. They also look at crossing lines and the way honeybees use an angle in their dance. The big ideas: an angle is a turn, 360 is a choice people made, and the same angle can be found in a door, a clock and a bee.",
- "goals": [
-  "By the end your child can use the degrees symbol and say that a full turn is 360 degrees.",
-  "By the end your child can name acute, right, obtuse and reflex angles.",
-  "By the end your child can estimate the size of an angle by comparing it with 90 and 180 degrees.",
-  "By the end your child can say that angles on a straight line add up to 180 degrees.",
-  "By the end your child can find a missing angle on a straight line by subtracting.",
-  "By the end your child can say that opposite angles are equal where two straight lines cross."
- ],
- "words": [
-  [
-   "angle",
-   "the amount of turn between two lines that meet at a point"
+  "key": "cambridge|math|5|10",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 10,
+  "title": "Angles",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 10 'Angles' (pages 108-115)",
+  "summary": "The book teaches angles as amounts of turn: acute, right, obtuse and reflex angles, the degrees symbol, estimating sizes against 90 and 180 degrees, and finding missing angles on a straight line. It uses turning games, a paper circle, a bee dance and review questions.",
+  "goals": [
+    "By the end your child can use the degrees symbol and say that a full turn is 360 degrees.",
+    "By the end your child can name acute, right, obtuse and reflex angles.",
+    "By the end your child can estimate the size of an angle by comparing it with 90 and 180 degrees.",
+    "By the end your child can say that angles on a straight line add up to 180 degrees.",
+    "By the end your child can find a missing angle on a straight line by subtracting.",
+    "By the end your child can say that opposite angles are equal where two straight lines cross."
   ],
-  [
-   "degree",
-   "a unit for angles, written °; a full turn is 360°"
-  ],
-  [
-   "acute angle",
-   "an angle smaller than 90°"
-  ],
-  [
-   "right angle",
-   "an angle of exactly 90°, a quarter turn"
-  ],
-  [
-   "obtuse angle",
-   "an angle bigger than 90° and smaller than 180°"
-  ],
-  [
-   "straight angle",
-   "an angle of 180°, a half turn"
-  ],
-  [
-   "reflex angle",
-   "an angle bigger than 180° and smaller than 360°"
-  ],
-  [
-   "estimate",
-   "a careful guess"
-  ],
-  [
-   "opposite angles",
-   "angles across from each other where two lines cross"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Turns, corners and cake",
-   "goal": "Start Unit 10 with turns and corners at home, and find what your child remembers with the Getting started questions on page 108.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Turn like a clock hand",
-     "mins": 8,
-     "do": "Ask your child to stand and face the door. Say 'Turn a quarter turn to your right.' Then 'a half turn', 'a three-quarter turn', 'a whole turn'. Ask 'Where are you facing after each?' Say 'An angle is an amount of turn. A quarter turn is the corner of a book, called a right angle.'"
-    },
-    {
-     "kind": "do",
-     "title": "Getting started (page 108)",
-     "mins": 17,
-     "do": "Open page 108. Question 1 asks your child to find angles in the wrong place in a table of acute, right and obtuse angles; for each angle ask 'Is it smaller than a corner of the book, the same, or bigger?' Question 2: complete sentences, obtuse angles are between 90 and 180 degrees, acute are between 0 and 90. Question 3: four right angles make 360 degrees. Question 4: estimate an angle from four choices; use the book corner to compare. If stuck, fold paper twice to make a right angle and hold it up."
-    },
-    {
-     "kind": "read",
-     "title": "The cake and the angle (page 109)",
-     "mins": 12,
-     "do": "Read page 109. It shows a cake with some pieces gone and asks 'What is the angle of the remaining cake?' Ask 'Is the angle of the missing piece acute, obtuse or right?' and 'How much of a whole turn is left?' Draw a circle on paper, cut it like a cake and let your child see that a full turn is 360 degrees and the pieces add to it."
-    },
-    {
-     "kind": "think",
-     "title": "Who chose 360?",
-     "mins": 8,
-     "do": "Ask 'Why do you think a full turn is called 360 and not 100?' Listen to ideas. Say 'People chose 360 long ago, and we will meet the story later this week. 360 is useful because it divides evenly by many numbers: 2, 3, 4, 5, 6, 8, 9, 10 and 12.'"
-    }
-   ],
-   "need": [
-    "a sheet of paper",
-    "scissors",
-    "the book, pages 108 and 109"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Degrees and reflex angles",
-   "goal": "Use the degrees symbol and meet reflex angles (pages 109 and 110).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "New words: angle, degrees, reflex (pages 109 and 110)",
-     "mins": 12,
-     "do": "Read the word list on page 109: angle, degrees (°) and reflex angle. Then read worked example 1 on page 110, which shows three angles A, B and C and asks which is reflex. A is acute (less than 90°), B obtuse (between 90° and 180°), C reflex (between 180° and 360°). Ask 'What does reflex mean here?' (more than a half turn). Write the four types of angle on paper with their sizes: acute, right (exactly 90°), obtuse, reflex."
-    },
-    {
-     "kind": "act",
-     "title": "Angle hunt in the house (Activity a1)",
-     "mins": 18,
-     "do": "Do Activity a1: look for angles around the home, such as a door, a pair of scissors, a fan blade, a folding chair, a roof or a kolam. See the activity for the steps.",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Name the angle",
-     "mins": 10,
-     "do": "Draw six angles on paper with a ruler. Cover a few with a corner of paper to compare with a right angle. Ask your child to call each acute, right, obtuse or reflex and to tell you how they know. If an angle is nearly 90 degrees, ask them to check it carefully."
-    },
-    {
-     "kind": "review",
-     "title": "What changed?",
-     "mins": 5,
-     "do": "Ask 'Which new word did we learn today? Tell me what makes an angle reflex.' Listen for 'bigger than 180 degrees'."
-    }
-   ],
-   "need": [
-    "paper",
-    "a ruler",
-    "pencil",
-    "the book, pages 109 and 110"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Sorting and ordering angles",
-   "goal": "Do Exercise 10.1 questions 1 to 3 and practise naming and comparing angles (page 111).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Angle opens and closes",
-     "mins": 8,
-     "do": "Open and close a pair of scissors or a book. Ask your child to stop at an acute angle, at a right angle, at an obtuse angle and at a straight angle (180°). Ask 'When it is open all the way, what is the angle?' (180°, a straight line)."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 10.1 questions 1 to 3 (page 111)",
-     "mins": 17,
-     "do": "Question 1: pick the reflex angles from A to F; a reflex angle opens on the 'outside', more than a half turn. Question 2: write acute, obtuse, reflex or right angle for each of five angles; use the corner of paper for 90 degrees. Question 3: find the smallest and the largest angle in question 2 and put them in order. Ask 'How do you know this angle is bigger than that one? Is the size of the arms important?' Good answer: no, the angle is the amount of turn, not how long the lines are."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws1: core",
-     "mins": 15,
-     "do": "Give worksheet ws1 and let your child work alone. Then check together, asking them to say why a reflex angle is more than 180 degrees.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "talk",
-     "title": "Long arms, same angle",
-     "mins": 5,
-     "do": "Draw two angles of the same size, one with short arms and one with long arms. Ask 'Which angle is bigger?' (the same). Say this is a common mistake: the opening between the arms matters, not their length."
-    }
-   ],
-   "need": [
-    "scissors",
-    "paper",
-    "the book, page 111",
-    "worksheet ws1"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Estimating angles with a paper circle",
-   "goal": "Estimate the size of angles using a folded paper circle and the diagram on page 112.",
-   "steps": [
-    {
-     "kind": "exp",
-     "title": "Fold a circle into angles (experiment e1)",
-     "mins": 18,
-     "do": "Do experiment e1. Fold a paper circle in half and half again to make 180° and 90°, fold again to make 45°. Use it as a tester for angles. See the experiment for steps.",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 10.1 question 4 (page 112)",
-     "mins": 15,
-     "do": "Question 4 shows a diagram from 0 to 360 degrees with right angle 90°, two right angles 180°, three right angles 270°. Use your paper circle or tracing paper on the page to compare each of the six angles with it. Estimate each angle to the nearest 10. Then compare estimates with your own (the book asks you to compare with a partner and try to convince them). Ask 'Are your estimates usually too high, too low or about right?'"
-    },
-    {
-     "kind": "watch",
-     "title": "Why 360? (Voice v1)",
-     "mins": 7,
-     "do": "Read Voice v1 about the Babylonians and the 360-degree circle. Discuss the question.",
-     "ref": "v1"
-    },
-    {
-     "kind": "talk",
-     "title": "Improve your estimating",
-     "mins": 5,
-     "do": "Read the box on page 112: what can you do to improve how well you estimate? Good answers: use reference angles like 45, 90 and 180, practise, measure after guessing."
-    }
-   ],
-   "need": [
-    "a paper plate or paper circle",
-    "scissors",
-    "tracing paper if possible",
-    "the book, page 112"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Angles on a straight line",
-   "goal": "Find missing angles on a straight line, which add up to 180 degrees (page 113).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Straight lines",
-     "mins": 8,
-     "do": "Lay a ruler on paper and draw a line. Mark a point in the middle and draw a second line from it so there are two angles on one side of the straight line. Measure or estimate: 'Together do the two angles make a half turn?' Say 'A half turn is 180 degrees, so angles on a straight line add up to 180 degrees.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 10.1 questions 5 and 6 (page 113)",
-     "mins": 17,
-     "do": "Question 5: Jaret plans spotlights on a lighting rig, with some angles given and some to find. Rule: all the angles along the straight line add to 180°, so subtract the known angles from 180. Question 6: semi-circular pies cut into pieces; find the missing angle of each pie by subtracting from 180. Write the answers with the ° symbol. Read the angles from the pictures on the page. Ask 'How can you check your answer?' (add all the angles; you should get 180)."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws2: stretch",
-     "mins": 12,
-     "do": "Give worksheet ws2. It asks for missing angles and for clock angles. Let your child work alone and then check together.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "watch",
-     "title": "Aryabhata and the sine (Voice v2)",
-     "mins": 8,
-     "do": "Read Voice v2 about Aryabhata and the first sine table in India. Discuss the question at the end.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "a ruler",
-    "pencil",
-    "worksheet ws2",
-    "the book, page 113"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Crossing lines and the dance of the bees",
-   "goal": "Find angles where two straight lines cross (page 114) and meet the angle in the bee's dance.",
-   "steps": [
-    {
-     "kind": "think",
-     "title": "Two straight lines (page 114)",
-     "mins": 15,
-     "do": "Do the 'Think like a mathematician' problem on page 114. Two straight lines cross; one angle is 75° and the others are a and b. Angle a is on a straight line with the 75° angle, so a = 180° − 75° = 105°. Angle b is on a straight line with a, so b = 180° − 105° = 75°. For the second pair of lines with a 140° angle, c and d follow in the same way (c = 40°, d = 140°) if c sits next to the 140° angle; check against the picture. Ask 'What do you notice?' Good answer: opposite angles are equal. Say this is a conjecture, a guess we then test with more examples; your child draws two more pairs of crossing lines and checks."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: the bee's dance (Activity a2)",
-     "mins": 15,
-     "do": "Do Activity a2. A honeybee who finds food dances on the comb, and the angle of her dance shows other bees where to go. Your child acts it out. See the activity for the steps.",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws3: challenge",
-     "mins": 15,
-     "do": "Give worksheet ws3. Let your child try alone and talk through the writing items afterwards.",
-     "ref": "ws3"
-    }
-   ],
-   "need": [
-    "a ruler",
-    "paper",
-    "a torch or lamp (for the sun)",
-    "worksheet ws3"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Review and teach it back",
-   "goal": "Do Check your progress on page 115 and teach the unit back.",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Check your progress (page 115)",
-     "mins": 22,
-     "do": "Question 1: name six angles as acute, right, obtuse or reflex. Question 2: estimate three angles; use your paper circle. Question 3: complete the sentence, 'the angles on a straight line add up to 180°'. Question 4: find missing angles on four straight lines; subtract the known angles from 180° each time. If any go wrong, go back to the day that taught it."
-    },
-    {
-     "kind": "act",
-     "title": "Angle quiz game",
-     "mins": 8,
-     "do": "Take turns: you say an angle size (for example 45°, 120° or 300°) and your child opens the scissors or draws it as close as they can. Check with the paper circle. Swap roles."
-    },
-    {
-     "kind": "check",
-     "title": "Teach it back",
-     "mins": 15,
-     "do": "Your child teaches you what acute, right, obtuse and reflex angles are and why the angles on a straight line add to 180 degrees, using paper and their own words. Then ask the check questions in the pack aloud, and note any to revisit."
-    }
-   ],
-   "need": [
-    "scissors",
-    "a paper circle",
-    "the book, page 115"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Naming and measuring turns",
-   "day": 3,
-   "sections": [
+  "words": [
     [
-     "A. Types of angle",
-     [
-      {
-       "t": "mcq",
-       "p": "An angle of 120° is:",
-       "opts": [
-        "acute",
-        "right",
-        "obtuse",
-        "reflex"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "An angle of 200° is:",
-       "opts": [
-        "acute",
-        "obtuse",
-        "straight",
-        "reflex"
-       ],
-       "a": 3
-      },
-      {
-       "t": "match",
-       "p": "Match the angle to its name.",
-       "pairs": [
+      "angle",
+      "the amount of turn between two lines that meet at a point"
+    ],
+    [
+      "degree",
+      "a unit for angles, written °; a full turn is 360°"
+    ],
+    [
+      "acute angle",
+      "an angle smaller than 90°"
+    ],
+    [
+      "right angle",
+      "an angle of exactly 90°, a quarter turn"
+    ],
+    [
+      "obtuse angle",
+      "an angle bigger than 90° and smaller than 180°"
+    ],
+    [
+      "straight angle",
+      "an angle of 180°, a half turn"
+    ],
+    [
+      "reflex angle",
+      "an angle bigger than 180° and smaller than 360°"
+    ],
+    [
+      "estimate",
+      "a careful guess"
+    ],
+    [
+      "opposite angles",
+      "angles across from each other where two lines cross"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Turns, corners and cake",
+      "goal": "Start Unit 10 with turns and corners at home, and find what your child remembers with the Getting started questions on page 108.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Turn like a clock hand",
+          "mins": 8,
+          "do": "Ask your child to stand and face the door. Say 'Turn a quarter turn to your right.' Then 'a half turn', 'a three-quarter turn', 'a whole turn'. Ask 'Where are you facing after each?' Say 'An angle is an amount of turn. A quarter turn is the corner of a book, called a right angle.'"
+        },
+        {
+          "kind": "do",
+          "title": "Getting started (page 108)",
+          "mins": 17,
+          "do": "Open page 108. Question 1 asks your child to find angles in the wrong place in a table of acute, right and obtuse angles; for each angle ask 'Is it smaller than a corner of the book, the same, or bigger?' Question 2: complete sentences, obtuse angles are between 90 and 180 degrees, acute are between 0 and 90. Question 3: four right angles make 360 degrees. Question 4: estimate an angle from four choices; use the book corner to compare. If stuck, fold paper twice to make a right angle and hold it up."
+        },
+        {
+          "kind": "read",
+          "title": "The cake and the angle (page 109)",
+          "mins": 12,
+          "do": "Read page 109. It shows a cake with some pieces gone and asks 'What is the angle of the remaining cake?' Ask 'Is the angle of the missing piece acute, obtuse or right?' and 'How much of a whole turn is left?' Draw a circle on paper, cut it like a cake and let your child see that a full turn is 360 degrees and the pieces add to it."
+        },
+        {
+          "kind": "think",
+          "title": "Who chose 360?",
+          "mins": 8,
+          "do": "Ask 'Why do you think a full turn is called 360 and not 100?' Listen to ideas. Say 'People chose 360 long ago, and we will meet the story later this week. 360 is useful because it divides evenly by many numbers: 2, 3, 4, 5, 6, 8, 9, 10 and 12.'"
+        }
+      ],
+      "need": [
+        "a sheet of paper",
+        "scissors",
+        "the book, pages 108 and 109"
+      ],
+      "pages": "Pages 108-109",
+      "book": "Starts with four Getting started questions on acute, right and obtuse angles, then a cake with a piece missing.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Turn like a clock hand",
+          "mins": 8,
+          "why": "Your child feels that an angle is an amount of turn, and that a quarter turn is a right angle, like the corner of a book.",
+          "steps": [
+            "Ask your child to stand and face the door.",
+            "Say: \"Turn a quarter turn to your right.\" Then a half turn, a three-quarter turn, a whole turn.",
+            "After each, ask: \"Where are you facing?\"",
+            "Say: \"An angle is an amount of turn. A quarter turn is the corner of a book, a right angle.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is this angle smaller than the corner of a book, the same, or bigger?\"",
+          "when": "For each angle in the Getting started questions",
+          "why": "Your child learns to judge an angle by comparing it with a right angle, which is the first step to naming it.",
+          "good": "\"Smaller, so it is acute.\"",
+          "next": "If stuck, fold a paper twice to make a right angle and hold it up against the angle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cut a cake into angles",
+          "mins": 12,
+          "need": "Paper, scissors",
+          "why": "Your child sees that a full turn is 360 degrees and that the pieces of a circle add up to it.",
+          "steps": [
+            "Draw a circle on paper and cut it like a cake.",
+            "Take one piece away. Ask: \"Is the angle of the missing piece acute, obtuse or right?\"",
+            "Ask: \"How much of a whole turn is left?\"",
+            "Show that all the pieces together make a full turn, 360 degrees."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Why do you think a full turn is called 360 and not 100?\"",
+          "why": "Nobody was forced to choose 360. People chose it long ago, and 360 can be shared evenly into 2, 3, 4, 5, 6, 8, 9, 10 and 12 parts. Your child learns that numbers in maths are sometimes human choices.",
+          "next": "Listen to their ideas and do not give an answer yet."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Degrees and reflex angles",
+      "goal": "Use the degrees symbol and meet reflex angles (pages 109 and 110).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "New words: angle, degrees, reflex (pages 109 and 110)",
+          "mins": 12,
+          "do": "Read the word list on page 109: angle, degrees (°) and reflex angle. Then read worked example 1 on page 110, which shows three angles A, B and C and asks which is reflex. A is acute (less than 90°), B obtuse (between 90° and 180°), C reflex (between 180° and 360°). Ask 'What does reflex mean here?' (more than a half turn). Write the four types of angle on paper with their sizes: acute, right (exactly 90°), obtuse, reflex."
+        },
+        {
+          "kind": "act",
+          "title": "Angle hunt in the house (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1: look for angles around the home, such as a door, a pair of scissors, a fan blade, a folding chair, a roof or a kolam. See the activity for the steps.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Name the angle",
+          "mins": 10,
+          "do": "Draw six angles on paper with a ruler. Cover a few with a corner of paper to compare with a right angle. Ask your child to call each acute, right, obtuse or reflex and to tell you how they know. If an angle is nearly 90 degrees, ask them to check it carefully."
+        },
+        {
+          "kind": "review",
+          "title": "What changed?",
+          "mins": 5,
+          "do": "Ask 'Which new word did we learn today? Tell me what makes an angle reflex.' Listen for 'bigger than 180 degrees'."
+        }
+      ],
+      "need": [
+        "paper",
+        "a ruler",
+        "pencil",
+        "the book, pages 109 and 110"
+      ],
+      "pages": "Pages 109-110",
+      "book": "Lists the words angle, degrees and reflex, and shows a worked example sorting three angles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What makes an angle reflex?\"",
+          "why": "Your child learns that a reflex angle is bigger than a half turn, and can say it in their own words.",
+          "good": "\"It is bigger than 180 degrees.\"",
+          "next": "Write the four types with their sizes: acute (less than 90), right (exactly 90), obtuse (between 90 and 180), reflex (between 180 and 360)."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds angles in real things at home, such as a door, scissors, a fan blade or a kolam, so angles stop being only shapes in a book."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name the angle",
+          "mins": 10,
+          "need": "Ruler, paper",
+          "why": "Your child practises naming angles and explaining how they know.",
+          "steps": [
+            "Draw six angles with a ruler.",
+            "Cover some with a corner of paper to compare with a right angle.",
+            "Ask your child to call each acute, right, obtuse or reflex, and to say how they know.",
+            "If an angle is nearly 90 degrees, ask them to check carefully."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Where do you see a very big angle, bigger than a half turn, in real life?\"",
+          "why": "Your child links reflex angles to everyday things, like how far a door or a fan can turn, so the idea is not only a picture.",
+          "next": "Accept any example and ask how they know it is more than 180 degrees."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Sorting and ordering angles",
+      "goal": "Do Exercise 10.1 questions 1 to 3 and practise naming and comparing angles (page 111).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Angle opens and closes",
+          "mins": 8,
+          "do": "Open and close a pair of scissors or a book. Ask your child to stop at an acute angle, at a right angle, at an obtuse angle and at a straight angle (180°). Ask 'When it is open all the way, what is the angle?' (180°, a straight line)."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 10.1 questions 1 to 3 (page 111)",
+          "mins": 17,
+          "do": "Question 1: pick the reflex angles from A to F; a reflex angle opens on the 'outside', more than a half turn. Question 2: write acute, obtuse, reflex or right angle for each of five angles; use the corner of paper for 90 degrees. Question 3: find the smallest and the largest angle in question 2 and put them in order. Ask 'How do you know this angle is bigger than that one? Is the size of the arms important?' Good answer: no, the angle is the amount of turn, not how long the lines are."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws1: core",
+          "mins": 15,
+          "do": "Give worksheet ws1 and let your child work alone. Then check together, asking them to say why a reflex angle is more than 180 degrees.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "Long arms, same angle",
+          "mins": 5,
+          "do": "Draw two angles of the same size, one with short arms and one with long arms. Ask 'Which angle is bigger?' (the same). Say this is a common mistake: the opening between the arms matters, not their length."
+        }
+      ],
+      "need": [
+        "scissors",
+        "paper",
+        "the book, page 111",
+        "worksheet ws1"
+      ],
+      "pages": "Page 111",
+      "book": "Exercise 10.1 questions 1 to 3: picking reflex angles, naming angles and putting them in order of size.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Angle opens and closes",
+          "mins": 8,
+          "need": "Scissors or a book",
+          "why": "Your child sees an angle grow as it opens, and learns that a fully open pair of scissors makes a straight line of 180 degrees.",
+          "steps": [
+            "Open and close a pair of scissors or a book.",
+            "Ask your child to stop at an acute angle, a right angle, an obtuse angle and a straight angle.",
+            "Ask: \"When it is open all the way, what is the angle?\" (180 degrees)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know this angle is bigger than that one? Does the length of the arms matter?\"",
+          "why": "Your child learns that an angle is the amount of turn, not how long the lines are.",
+          "good": "\"No, it is how far it opens.\"",
+          "next": "Draw two angles of the same size, one with short arms and one with long arms, and ask which is bigger."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a reflex angle more than 180 degrees?\"",
+          "when": "After the worksheet",
+          "why": "Your child explains that a reflex angle is more than a half turn.",
+          "good": "\"Because 180 is half a turn, and it has gone past that.\""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Estimating angles with a paper circle",
+      "goal": "Estimate the size of angles using a folded paper circle and the diagram on page 112.",
+      "steps": [
+        {
+          "kind": "exp",
+          "title": "Fold a circle into angles (experiment e1)",
+          "mins": 18,
+          "do": "Do experiment e1. Fold a paper circle in half and half again to make 180° and 90°, fold again to make 45°. Use it as a tester for angles. See the experiment for steps.",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 10.1 question 4 (page 112)",
+          "mins": 15,
+          "do": "Question 4 shows a diagram from 0 to 360 degrees with right angle 90°, two right angles 180°, three right angles 270°. Use your paper circle or tracing paper on the page to compare each of the six angles with it. Estimate each angle to the nearest 10. Then compare estimates with your own (the book asks you to compare with a partner and try to convince them). Ask 'Are your estimates usually too high, too low or about right?'"
+        },
+        {
+          "kind": "watch",
+          "title": "Why 360? (Voice v1)",
+          "mins": 7,
+          "do": "Read Voice v1 about the Babylonians and the 360-degree circle. Discuss the question.",
+          "ref": "v1"
+        },
+        {
+          "kind": "talk",
+          "title": "Improve your estimating",
+          "mins": 5,
+          "do": "Read the box on page 112: what can you do to improve how well you estimate? Good answers: use reference angles like 45, 90 and 180, practise, measure after guessing."
+        }
+      ],
+      "need": [
+        "a paper plate or paper circle",
+        "scissors",
+        "tracing paper if possible",
+        "the book, page 112"
+      ],
+      "pages": "Page 112",
+      "book": "Shows a diagram from 0 to 360 degrees and asks the child to estimate six angles.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes an angle tester by folding a paper circle, and sees that halving the turn halves the angle: 360, 180, 90, 45."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate to the nearest 10",
+          "mins": 15,
+          "need": "Paper circle or tracing paper",
+          "why": "Your child practises estimating angles by comparing with 90, 180 and 270 degrees.",
+          "steps": [
+            "Use the paper circle or tracing paper on the page to compare each of the six angles with it.",
+            "Estimate each angle to the nearest 10.",
+            "Compare with your own estimate and try to convince each other.",
+            "Ask: \"Are your estimates usually too high, too low or about right?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can you do to get better at estimating angles?\"",
+          "why": "Your child thinks about how to improve, instead of just guessing.",
+          "good": "\"Use 45, 90 and 180 as reference angles, practise, and check after guessing.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"If people had chosen 100 parts for a full turn, what would a right angle be? What would be easier and what harder?\"",
+          "why": "The Babylonians counted in base 60, and later Greek astronomers such as Hipparchus used a circle of 360 parts. Historians still debate how this came about. Your child sees that 360 is a choice, and a right angle would be 25 in a circle of 100, which is easy, but a third of a circle would be awkward.",
+          "next": "Do not give an answer. Let them test it."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Angles on a straight line",
+      "goal": "Find missing angles on a straight line, which add up to 180 degrees (page 113).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Straight lines",
+          "mins": 8,
+          "do": "Lay a ruler on paper and draw a line. Mark a point in the middle and draw a second line from it so there are two angles on one side of the straight line. Measure or estimate: 'Together do the two angles make a half turn?' Say 'A half turn is 180 degrees, so angles on a straight line add up to 180 degrees.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 10.1 questions 5 and 6 (page 113)",
+          "mins": 17,
+          "do": "Question 5: Jaret plans spotlights on a lighting rig, with some angles given and some to find. Rule: all the angles along the straight line add to 180°, so subtract the known angles from 180. Question 6: semi-circular pies cut into pieces; find the missing angle of each pie by subtracting from 180. Write the answers with the ° symbol. Read the angles from the pictures on the page. Ask 'How can you check your answer?' (add all the angles; you should get 180)."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws2: stretch",
+          "mins": 12,
+          "do": "Give worksheet ws2. It asks for missing angles and for clock angles. Let your child work alone and then check together.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "watch",
+          "title": "Aryabhata and the sine (Voice v2)",
+          "mins": 8,
+          "do": "Read Voice v2 about Aryabhata and the first sine table in India. Discuss the question at the end.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "a ruler",
+        "pencil",
+        "worksheet ws2",
+        "the book, page 113"
+      ],
+      "pages": "Page 113",
+      "book": "Exercise 10.1 questions 5 and 6: spotlights and semi-circular pies with missing angles on a straight line.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Angles on a straight line",
+          "mins": 8,
+          "need": "Ruler, paper",
+          "why": "Your child sees that two angles on a straight line together make a half turn, 180 degrees.",
+          "steps": [
+            "Draw a straight line with a ruler. Mark a point in the middle and draw a second line from it, so two angles sit on one side.",
+            "Measure or estimate. Ask: \"Together, do the two angles make a half turn?\"",
+            "Say: \"A half turn is 180 degrees, so angles on a straight line add up to 180 degrees.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the missing angle",
+          "mins": 17,
+          "why": "Your child finds a missing angle by taking the known angles away from 180 degrees.",
+          "steps": [
+            "Spotlight puzzle: some angles are given and some are to find. All the angles along the straight line add to 180 degrees, so subtract the known ones from 180.",
+            "Pie puzzle: each semi-circular pie is cut into pieces. Find the missing angle by subtracting from 180.",
+            "Write the answers with the degrees symbol."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you check your answer?\"",
+          "why": "Your child learns to check by adding all the angles, which should come to 180.",
+          "good": "\"I add them all up and get 180.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Aryabhata, an Indian mathematician, made a table of angles in 499 CE without a calculator. How could someone build a table of angles with only a ruler, a compass and patience?\"",
+          "why": "Aryabhata's Aryabhatiya has a table of sine differences (called jya) at steps of 3 degrees 45 minutes. It is one of the earliest such tables to survive in India. It lets us find the length of a chord, and so any angle in a circle, by looking up a number. Your child thinks about how careful measuring and patience built maths before machines.",
+          "next": "Do not give an answer. Let them guess how they would do it."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Crossing lines and the dance of the bees",
+      "goal": "Find angles where two straight lines cross (page 114) and meet the angle in the bee's dance.",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Two straight lines (page 114)",
+          "mins": 15,
+          "do": "Do the 'Think like a mathematician' problem on page 114. Two straight lines cross; one angle is 75° and the others are a and b. Angle a is on a straight line with the 75° angle, so a = 180° − 75° = 105°. Angle b is on a straight line with a, so b = 180° − 105° = 75°. For the second pair of lines with a 140° angle, c and d follow in the same way (c = 40°, d = 140°) if c sits next to the 140° angle; check against the picture. Ask 'What do you notice?' Good answer: opposite angles are equal. Say this is a conjecture, a guess we then test with more examples; your child draws two more pairs of crossing lines and checks."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: the bee's dance (Activity a2)",
+          "mins": 15,
+          "do": "Do Activity a2. A honeybee who finds food dances on the comb, and the angle of her dance shows other bees where to go. Your child acts it out. See the activity for the steps.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws3: challenge",
+          "mins": 15,
+          "do": "Give worksheet ws3. Let your child try alone and talk through the writing items afterwards.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "a ruler",
+        "paper",
+        "a torch or lamp (for the sun)",
+        "worksheet ws3"
+      ],
+      "pages": "Page 114",
+      "book": "A Think like a mathematician task on two crossing straight lines, and a bee's dance.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two straight lines cross",
+          "mins": 15,
+          "need": "Ruler, paper",
+          "why": "Your child finds the angles where two lines cross and notices that opposite angles are equal.",
+          "steps": [
+            "Two straight lines cross. One angle is 75 degrees, and the others are a and b.",
+            "Angle a is on a straight line with the 75 degree angle, so a = 180 − 75 = 105 degrees.",
+            "Angle b is on a straight line with a, so b = 180 − 105 = 75 degrees.",
+            "Do the second pair of lines with a 140 degree angle the same way, and check against the picture."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you notice about the angles that sit opposite each other?\"",
+          "why": "Your child spots that opposite angles are equal, and learns to test a guess by drawing more examples.",
+          "good": "\"They are the same.\"",
+          "next": "Say that a guess like this is called a conjecture. Your child draws two more pairs of crossing lines and checks."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "A honeybee that finds food dances on the comb, and the angle of the dance shows the other bees which way to fly. Your child sees that angles are used by bees, not only by people."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Bees have no rulers. How do you think they know the angle?\"",
+          "why": "Your child wonders about how other living beings sense direction and share what they know, so that maths is not only a human thing.",
+          "next": "Do not give an answer. Let them guess, and say that nobody is sure how every part works."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Do Check your progress on page 115 and teach the unit back.",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Check your progress (page 115)",
+          "mins": 22,
+          "do": "Question 1: name six angles as acute, right, obtuse or reflex. Question 2: estimate three angles; use your paper circle. Question 3: complete the sentence, 'the angles on a straight line add up to 180°'. Question 4: find missing angles on four straight lines; subtract the known angles from 180° each time. If any go wrong, go back to the day that taught it."
+        },
+        {
+          "kind": "act",
+          "title": "Angle quiz game",
+          "mins": 8,
+          "do": "Take turns: you say an angle size (for example 45°, 120° or 300°) and your child opens the scissors or draws it as close as they can. Check with the paper circle. Swap roles."
+        },
+        {
+          "kind": "check",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Your child teaches you what acute, right, obtuse and reflex angles are and why the angles on a straight line add to 180 degrees, using paper and their own words. Then ask the check questions in the pack aloud, and note any to revisit."
+        }
+      ],
+      "need": [
+        "scissors",
+        "a paper circle",
+        "the book, page 115"
+      ],
+      "pages": "Page 115 / Whole chapter",
+      "book": "Review questions on page 115: naming, estimating and finding missing angles.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check your progress",
+          "mins": 22,
+          "why": "Your child shows they can name, estimate and calculate angles.",
+          "steps": [
+            "Name six angles as acute, right, obtuse or reflex.",
+            "Estimate three angles with the paper circle.",
+            "Complete: \"the angles on a straight line add up to 180 degrees\".",
+            "Find missing angles on four straight lines by subtracting the known angles from 180.",
+            "If any go wrong, go back to the part that taught it."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Angle quiz game",
+          "mins": 8,
+          "need": "Scissors, paper circle",
+          "why": "Your child practises making angles of a given size, which is the opposite of naming them.",
+          "steps": [
+            "Say an angle size, such as 45, 120 or 300 degrees.",
+            "Your child opens the scissors or draws it as close as they can.",
+            "Check with the paper circle.",
+            "Swap roles."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me what acute, right, obtuse and reflex angles are, and why angles on a straight line add to 180.\"",
+          "why": "Explaining to someone else fixes the idea in your child's mind and shows what still needs another look.",
+          "next": "Write down anything they find hard and go back to it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"The same angle is in a door, a clock and a bee's dance. What else has the same angle?\"",
+          "why": "Your child learns that one idea can be found in many places, which is why maths is useful.",
+          "next": "Accept any example and ask them to show the angle."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Naming and measuring turns",
+      "day": 3,
+      "sections": [
         [
-         "30°",
-         "acute"
+          "A. Types of angle",
+          [
+            {
+              "t": "mcq",
+              "p": "An angle of 120° is:",
+              "opts": [
+                "acute",
+                "right",
+                "obtuse",
+                "reflex"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "An angle of 200° is:",
+              "opts": [
+                "acute",
+                "obtuse",
+                "straight",
+                "reflex"
+              ],
+              "a": 3
+            },
+            {
+              "t": "match",
+              "p": "Match the angle to its name.",
+              "pairs": [
+                [
+                  "30°",
+                  "acute"
+                ],
+                [
+                  "90°",
+                  "right angle"
+                ],
+                [
+                  "135°",
+                  "obtuse"
+                ],
+                [
+                  "270°",
+                  "reflex"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A reflex angle is bigger than:",
+              "opts": [
+                "90°",
+                "180°",
+                "270°",
+                "360°"
+              ],
+              "a": 1
+            }
+          ]
         ],
         [
-         "90°",
-         "right angle"
-        ],
-        [
-         "135°",
-         "obtuse"
-        ],
-        [
-         "270°",
-         "reflex"
+          "B. Whole turns",
+          [
+            {
+              "t": "fill",
+              "p": "Four right angles make ____ degrees.",
+              "a": [
+                "360"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A straight line makes an angle of ____ degrees.",
+              "a": [
+                "180"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A half turn is ____ degrees and a quarter turn is ____ degrees.",
+              "a": [
+                "180",
+                "90"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Two angles are drawn, one with short arms and one with long arms but opened the same amount. Which is bigger? Explain.",
+              "lines": 3
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A reflex angle is bigger than:",
-       "opts": [
-        "90°",
-        "180°",
-        "270°",
-        "360°"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Whole turns",
-     [
-      {
-       "t": "fill",
-       "p": "Four right angles make ____ degrees.",
-       "a": [
-        "360"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A straight line makes an angle of ____ degrees.",
-       "a": [
-        "180"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A half turn is ____ degrees and a quarter turn is ____ degrees.",
-       "a": [
-        "180",
-        "90"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Two angles are drawn, one with short arms and one with long arms but opened the same amount. Which is bigger? Explain.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Straight lines and clocks",
-   "day": 5,
-   "sections": [
-    [
-     "A. Missing angles on a straight line",
-     [
-      {
-       "t": "fill",
-       "p": "105° and a on a straight line: a = ____°",
-       "a": [
-        "75"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "40°, 90° and a on a straight line: a = ____°",
-       "a": [
-        "50"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A straight line is split into three equal angles. Each is ____°",
-       "a": [
-        "60"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "110° and b on a straight line. Is b acute, obtuse or reflex?",
-       "opts": [
-        "acute (70°)",
-        "obtuse (70°)",
-        "reflex (250°)",
-        "right (90°)"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Name each angle",
-     [
-      {
-       "t": "sort",
-       "p": "Sort these angles.",
-       "items": [
-        "15°",
-        "95°",
-        "185°",
-        "260°",
-        "45°",
-        "170°"
-       ],
-       "cats": [
-        "Acute",
-        "Obtuse",
-        "Reflex"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. The clock (30° per hour)",
-     [
-      {
-       "t": "mcq",
-       "p": "The smaller angle between the hands at 3 o'clock is:",
-       "opts": [
-        "30°",
-        "60°",
-        "90°",
-        "180°"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "The angle between the hands at 4 o'clock is:",
-       "opts": [
-        "90°",
-        "120°",
-        "150°",
-        "180°"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "The hands at 6 o'clock make an angle of ____°.",
-       "a": [
-        "180"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Crossing lines and turns",
-   "day": 6,
-   "sections": [
-    [
-     "A. Crossing lines",
-     [
-      {
-       "t": "fill",
-       "p": "Two straight lines cross. One angle is 75°. The angle next to it is ____°.",
-       "a": [
-        "105"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The angle opposite the 75° angle is ____°.",
-       "a": [
-        "75"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "When two straight lines cross, which angles are equal?",
-       "opts": [
-        "Angles next to each other",
-        "Opposite angles",
-        "All four angles",
-        "None"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Pies and turns",
-     [
-      {
-       "t": "fill",
-       "p": "A semicircular pie is cut into 4 equal slices. Each slice has an angle of ____°.",
-       "a": [
-        "45"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A full circle cut into 8 equal slices: each slice is ____°.",
-       "a": [
-        "45"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A turn of three quarters is ____°.",
-       "a": [
-        "270"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Is a half turn the same as a straight angle?",
-       "opts": [
-        "yes",
-        "no, it is 90°",
-        "no, it is 360°",
-        "no, it is 270°"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "C. Think",
-     [
-      {
-       "t": "write",
-       "p": "Why do you think people chose 360 for a full turn? Give one idea, and one reason it is a handy number.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "A bee finds food 60° to the right of the direction of the sun. On the comb she dances 60° to the right of straight up. Explain how another bee could use this.",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Fold a circle into angles",
-   "day": 4,
-   "question": "Can we make a tester for angles from a paper circle?",
-   "need": [
-    "a paper circle (a plate or a bowl traced on paper)",
-    "scissors",
-    "a pencil"
-   ],
-   "steps": [
-    "Cut out the circle and mark the centre by folding it in half twice.",
-    "Fold in half: the fold makes a straight line, 180°.",
-    "Fold in half again: the corner at the centre is a right angle, 90°.",
-    "Fold once more: the corner is 45°.",
-    "Open the circle and write 0, 45, 90, 135, 180, 225, 270, 315 and 360 around the edge.",
-    "Use it to compare with angles in the book on page 112, or with the corner of a door."
-   ],
-   "predict": "Ask your child: 'If we fold a circle in half twice, what angle do we get at the centre? What if we fold three times?' and write the guess.",
-   "observe": "One fold gives 180°, two folds give 90° at the centre and three folds give 45°. A full turn is 360°.",
-   "why": "Folding halves the angle each time, so 360° becomes 180°, then 90°, then 45°. The angle is the amount of turn at the centre, not the size of the circle, so a bigger or smaller circle gives the same angles.",
-   "safety": "Supervise scissors.",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: angle hunt at home",
-   "day": 2,
-   "mins": 18,
-   "need": [
-    "paper",
-    "pencil",
-    "a right-angle corner of paper"
-   ],
-   "steps": [
-    "Walk through your home with a piece of paper folded to make a right angle.",
-    "Find five angles: a door opened a little, the blades of a fan, a folded chair, scissors, a roof.",
-    "For each, hold your right angle next to it and say acute, right, obtuse or reflex.",
-    "Draw each angle and write its name.",
-    "Find one angle in a kolam or a sari border and say what kind it is."
-   ],
-   "outcome": "A page with five angles drawn and named, and a first feel for how angles are everywhere, from doors to kolams."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: the bee's dance",
-   "day": 6,
-   "mins": 15,
-   "need": [
-    "a torch or lamp",
-    "paper",
-    "a pencil",
-    "a ruler"
-   ],
-   "steps": [
-    "Say: a honeybee that finds food flies back and dances on the comb inside the dark hive.",
-    "Put the torch at the top of a sheet of paper to stand for the sun. Mark 'up' on the paper as straight up the comb.",
-    "If the food is 60° to the right of the sun, the bee runs straight for a moment, waggling her body, in a line 60° to the right of straight up.",
-    "Draw the waggle line on your paper at 60°, then at 120°.",
-    "Take turns: one of you dances an angle, the other draws where the food is."
-   ],
-   "outcome": "A drawing of the bee's angle code and a true story: honeybees use an angle from the sun in a dance, decoded by Karl von Frisch, who shared a Nobel Prize in 1973. We do the maths to decode it; the bee does not need our words."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Babylonian astronomers (about 2000 to 500 BCE) and Hipparchus (about 190 to 120 BCE), Mesopotamia and Greece",
-   "idea": "The Babylonians counted in base 60, which is why we have 60 minutes in an hour. Babylonian astronomers split the sky's path into 12 parts of 30 parts each. Later Greek astronomers, especially Hipparchus, used a circle of 360 parts for calculating.",
-   "then": "We do not know for certain why 360 was chosen. One idea is that it is near the number of days in a year; another is that 360 is easy to divide; another is that it came from base 60. Historians still discuss it.",
-   "now": "We still use 360 degrees, 60 minutes and 60 seconds today. It is a choice, and it could have been 100 or 400, as 'gradians' in some surveying.",
-   "status": "debated",
-   "ask": "If people had chosen 100 parts for a full turn, what would a right angle be? What would be easier and what harder?",
-   "day": 4
-  },
-  {
-   "id": "v2",
-   "who": "Aryabhata (born 476 CE), India",
-   "idea": "Aryabhata wrote the Aryabhatiya, finished in 499 CE, which includes a table of sine differences (called jya) at steps of 3 degrees 45 minutes, one of the earliest such tables to survive in India. It lets us find the length of a chord, and so any angle in a circle, by looking up a number.",
-   "then": "His ideas on arithmetic, astronomy and trigonometry were studied and written about by Indian scholars for centuries, and the Sanskrit jya (chord) travelled through Arabic into the word 'sine'.",
-   "now": "Sines are used in sound, light and engineering. Historians agree that Indian mathematicians made trigonometry into what we use; earlier Greek work used chords, and sines came from India.",
-   "status": "accepted",
-   "ask": "The table was made without a calculator. How could someone build a table of angles using only a ruler, a compass and patience?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "What is an angle?",
-   "a": "The amount of turn between two lines that meet at a point."
-  },
-  {
-   "q": "Name four kinds of angle and their sizes.",
-   "a": "Acute is less than 90°, right is exactly 90°, obtuse is between 90° and 180°, reflex is between 180° and 360°."
-  },
-  {
-   "q": "How many degrees in a full turn, half turn and quarter turn?",
-   "a": "360°, 180° and 90°."
-  },
-  {
-   "q": "Two angles on a straight line; one is 130°. What is the other?",
-   "a": "50°, because angles on a straight line add up to 180°."
-  },
-  {
-   "q": "Two long arms and two short arms opened the same amount. Are the angles the same?",
-   "a": "Yes. An angle is the amount of turn, not the length of the arms."
-  },
-  {
-   "q": "How can you estimate an angle without a protractor?",
-   "a": "Compare with angles you know: a right angle (90°), half of it (45°) and a straight line (180°), for example with a folded paper circle."
-  },
-  {
-   "q": "When two straight lines cross, which angles are equal?",
-   "a": "The opposite angles are equal, and the angles next to each other add up to 180°."
-  },
-  {
-   "q": "What do honeybees use an angle for?",
-   "a": "The angle of the waggle dance from straight up shows other bees the angle from the sun to the food."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Straight lines and clocks",
+      "day": 5,
+      "sections": [
+        [
+          "A. Missing angles on a straight line",
+          [
+            {
+              "t": "fill",
+              "p": "105° and a on a straight line: a = ____°",
+              "a": [
+                "75"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "40°, 90° and a on a straight line: a = ____°",
+              "a": [
+                "50"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A straight line is split into three equal angles. Each is ____°",
+              "a": [
+                "60"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "110° and b on a straight line. Is b acute, obtuse or reflex?",
+              "opts": [
+                "acute (70°)",
+                "obtuse (70°)",
+                "reflex (250°)",
+                "right (90°)"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Name each angle",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these angles.",
+              "items": [
+                "15°",
+                "95°",
+                "185°",
+                "260°",
+                "45°",
+                "170°"
+              ],
+              "cats": [
+                "Acute",
+                "Obtuse",
+                "Reflex"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. The clock (30° per hour)",
+          [
+            {
+              "t": "mcq",
+              "p": "The smaller angle between the hands at 3 o'clock is:",
+              "opts": [
+                "30°",
+                "60°",
+                "90°",
+                "180°"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "The angle between the hands at 4 o'clock is:",
+              "opts": [
+                "90°",
+                "120°",
+                "150°",
+                "180°"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "The hands at 6 o'clock make an angle of ____°.",
+              "a": [
+                "180"
+              ]
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Crossing lines and turns",
+      "day": 6,
+      "sections": [
+        [
+          "A. Crossing lines",
+          [
+            {
+              "t": "fill",
+              "p": "Two straight lines cross. One angle is 75°. The angle next to it is ____°.",
+              "a": [
+                "105"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The angle opposite the 75° angle is ____°.",
+              "a": [
+                "75"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When two straight lines cross, which angles are equal?",
+              "opts": [
+                "Angles next to each other",
+                "Opposite angles",
+                "All four angles",
+                "None"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Pies and turns",
+          [
+            {
+              "t": "fill",
+              "p": "A semicircular pie is cut into 4 equal slices. Each slice has an angle of ____°.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A full circle cut into 8 equal slices: each slice is ____°.",
+              "a": [
+                "45"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A turn of three quarters is ____°.",
+              "a": [
+                "270"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Is a half turn the same as a straight angle?",
+              "opts": [
+                "yes",
+                "no, it is 90°",
+                "no, it is 360°",
+                "no, it is 270°"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Think",
+          [
+            {
+              "t": "write",
+              "p": "Why do you think people chose 360 for a full turn? Give one idea, and one reason it is a handy number.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A bee finds food 60° to the right of the direction of the sun. On the comb she dances 60° to the right of straight up. Explain how another bee could use this.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Fold a circle into angles",
+      "day": 4,
+      "question": "Can we make a tester for angles from a paper circle?",
+      "need": [
+        "a paper circle (a plate or a bowl traced on paper)",
+        "scissors",
+        "a pencil"
+      ],
+      "steps": [
+        "Cut out the circle and mark the centre by folding it in half twice.",
+        "Fold in half: the fold makes a straight line, 180°.",
+        "Fold in half again: the corner at the centre is a right angle, 90°.",
+        "Fold once more: the corner is 45°.",
+        "Open the circle and write 0, 45, 90, 135, 180, 225, 270, 315 and 360 around the edge.",
+        "Use it to compare with angles in the book on page 112, or with the corner of a door."
+      ],
+      "predict": "Ask your child: 'If we fold a circle in half twice, what angle do we get at the centre? What if we fold three times?' and write the guess.",
+      "observe": "One fold gives 180°, two folds give 90° at the centre and three folds give 45°. A full turn is 360°.",
+      "why": "Folding halves the angle each time, so 360° becomes 180°, then 90°, then 45°. The angle is the amount of turn at the centre, not the size of the circle, so a bigger or smaller circle gives the same angles.",
+      "safety": "Supervise scissors.",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: angle hunt at home",
+      "day": 2,
+      "mins": 18,
+      "need": [
+        "paper",
+        "pencil",
+        "a right-angle corner of paper"
+      ],
+      "steps": [
+        "Walk through your home with a piece of paper folded to make a right angle.",
+        "Find five angles: a door opened a little, the blades of a fan, a folded chair, scissors, a roof.",
+        "For each, hold your right angle next to it and say acute, right, obtuse or reflex.",
+        "Draw each angle and write its name.",
+        "Find one angle in a kolam or a sari border and say what kind it is."
+      ],
+      "outcome": "A page with five angles drawn and named, and a first feel for how angles are everywhere, from doors to kolams."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: the bee's dance",
+      "day": 6,
+      "mins": 15,
+      "need": [
+        "a torch or lamp",
+        "paper",
+        "a pencil",
+        "a ruler"
+      ],
+      "steps": [
+        "Say: a honeybee that finds food flies back and dances on the comb inside the dark hive.",
+        "Put the torch at the top of a sheet of paper to stand for the sun. Mark 'up' on the paper as straight up the comb.",
+        "If the food is 60° to the right of the sun, the bee runs straight for a moment, waggling her body, in a line 60° to the right of straight up.",
+        "Draw the waggle line on your paper at 60°, then at 120°.",
+        "Take turns: one of you dances an angle, the other draws where the food is."
+      ],
+      "outcome": "A drawing of the bee's angle code and a true story: honeybees use an angle from the sun in a dance, decoded by Karl von Frisch, who shared a Nobel Prize in 1973. We do the maths to decode it; the bee does not need our words."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Babylonian astronomers (about 2000 to 500 BCE) and Hipparchus (about 190 to 120 BCE), Mesopotamia and Greece",
+      "idea": "The Babylonians counted in base 60, which is why we have 60 minutes in an hour. Babylonian astronomers split the sky's path into 12 parts of 30 parts each. Later Greek astronomers, especially Hipparchus, used a circle of 360 parts for calculating.",
+      "then": "We do not know for certain why 360 was chosen. One idea is that it is near the number of days in a year; another is that 360 is easy to divide; another is that it came from base 60. Historians still discuss it.",
+      "now": "We still use 360 degrees, 60 minutes and 60 seconds today. It is a choice, and it could have been 100 or 400, as 'gradians' in some surveying.",
+      "status": "debated",
+      "ask": "If people had chosen 100 parts for a full turn, what would a right angle be? What would be easier and what harder?",
+      "day": 4
+    },
+    {
+      "id": "v2",
+      "who": "Aryabhata (born 476 CE), India",
+      "idea": "Aryabhata wrote the Aryabhatiya, finished in 499 CE, which includes a table of sine differences (called jya) at steps of 3 degrees 45 minutes, one of the earliest such tables to survive in India. It lets us find the length of a chord, and so any angle in a circle, by looking up a number.",
+      "then": "His ideas on arithmetic, astronomy and trigonometry were studied and written about by Indian scholars for centuries, and the Sanskrit jya (chord) travelled through Arabic into the word 'sine'.",
+      "now": "Sines are used in sound, light and engineering. Historians agree that Indian mathematicians made trigonometry into what we use; earlier Greek work used chords, and sines came from India.",
+      "status": "accepted",
+      "ask": "The table was made without a calculator. How could someone build a table of angles using only a ruler, a compass and patience?",
+      "day": 5
+    }
+  ],
+  "check": [
+    {
+      "q": "What is an angle?",
+      "a": "The amount of turn between two lines that meet at a point."
+    },
+    {
+      "q": "Name four kinds of angle and their sizes.",
+      "a": "Acute is less than 90°, right is exactly 90°, obtuse is between 90° and 180°, reflex is between 180° and 360°."
+    },
+    {
+      "q": "How many degrees in a full turn, half turn and quarter turn?",
+      "a": "360°, 180° and 90°."
+    },
+    {
+      "q": "Two angles on a straight line; one is 130°. What is the other?",
+      "a": "50°, because angles on a straight line add up to 180°."
+    },
+    {
+      "q": "Two long arms and two short arms opened the same amount. Are the angles the same?",
+      "a": "Yes. An angle is the amount of turn, not the length of the arms."
+    },
+    {
+      "q": "How can you estimate an angle without a protractor?",
+      "a": "Compare with angles you know: a right angle (90°), half of it (45°) and a straight line (180°), for example with a folded paper circle."
+    },
+    {
+      "q": "When two straight lines cross, which angles are equal?",
+      "a": "The opposite angles are equal, and the angles next to each other add up to 180°."
+    },
+    {
+      "q": "What do honeybees use an angle for?",
+      "a": "The angle of the waggle dance from straight up shows other bees the angle from the sun to the food."
+    }
+  ]
 }

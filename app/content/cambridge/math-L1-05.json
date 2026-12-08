@@ -1,736 +1,971 @@
 {
- "key": "cambridge|math|1|5",
- "board": "cambridge",
- "subj": "math",
- "level": 1,
- "n": 5,
- "title": "Unit 2B: Sorting into groups, Pictograms and block graphs, Venn Diagrams",
- "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 2B core activities 19.1 to 19.3 (pages 56-61). The book is a scan: the plan follows its core activity titles.",
- "summary": "Your child sorts things by a rule, counts the groups, shows how many in a pictogram and a block graph, answers questions from them, and sorts into two overlapping loops in a Venn diagram. The big ideas: we choose the rule that makes the groups, a graph is a picture of a count, and the same thing can belong to more than one group.",
- "goals": [
-  "By the end your child can sort things by a rule and say the rule",
-  "can make and read a simple pictogram and block graph",
-  "can answer which is most, least and how many more",
-  "can place things in a two-loop Venn diagram"
- ],
- "words": [
-  [
-   "sort",
-   "put things in groups by a rule"
+  "key": "cambridge|math|1|5",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 1,
+  "n": 5,
+  "title": "Unit 2B: Sorting into groups, Pictograms and block graphs, Venn Diagrams",
+  "source": "Cambridge Primary Mathematics Learner's Book 1 (first edition, 2014), Unit 2B core activities 19.1 to 19.3 (pages 56-61). The book is a scan: the plan follows its core activity titles.",
+  "summary": "The book teaches your child to sort things by a rule and count the groups, to show how many in a pictogram and a block graph, to answer questions from a graph, and to sort into two overlapping loops in a Venn diagram. It uses sorting, counting, colouring squares and drawing.",
+  "goals": [
+    "By the end your child can sort things by a rule and say the rule",
+    "can make and read a simple pictogram and block graph",
+    "can answer which is most, least and how many more",
+    "can place things in a two-loop Venn diagram"
   ],
-  [
-   "rule",
-   "the reason things go in a group"
-  ],
-  [
-   "pictogram",
-   "a graph with a picture for each thing counted"
-  ],
-  [
-   "block graph",
-   "a graph with one block for each thing"
-  ],
-  [
-   "survey",
-   "asking people the same question"
-  ],
-  [
-   "Venn diagram",
-   "two loops that overlap to sort things"
-  ],
-  [
-   "most",
-   "the largest number in a graph"
-  ],
-  [
-   "fewest",
-   "the smallest number in a graph"
-  ]
- ],
- "day_mins": 30,
- "days": [
-  {
-   "n": 1,
-   "title": "Sorting into groups",
-   "goal": "Sort things by a rule and say what the rule is.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Buttons and beans",
-     "mins": 5,
-     "do": "Pour a handful of mixed buttons or beans onto a plate. Ask 'How could we put them into groups?' Let your child choose a way (by colour, size, holes). Say 'The way we choose is a rule.' Ask 'Is there only one right rule?' (No)."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 19.1",
-     "mins": 10,
-     "do": "Open the book at Core activity 19.1 Sorting into groups. Find the pages whose footer says '19.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'What is the rule?' for each group the book shows. Let your child explain it in their own words."
-    },
-    {
-     "kind": "act",
-     "title": "Sort the buttons",
-     "mins": 10,
-     "do": "Do Activity a1. Sort the buttons three different ways and count each group. Ask 'Which group has the most? The fewest?'",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Same things, different groups",
-     "mins": 5,
-     "do": "Ask 'Can the same button be in a group for round things and also in a group for red things?' Show a round red button. Say 'Yes, a thing can belong to more than one group; it depends on the rule we choose.' Ask 'Who chooses the rule?' (we do)."
-    }
-   ],
-   "need": [
-    "the book (Core activity 19.1)",
-    "a handful of mixed buttons or beans",
-    "plates or bowls",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Guess my rule",
-   "goal": "Find a hidden rule and sort household things.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Guess my rule",
-     "mins": 8,
-     "do": "Put 3 things that fit a rule in a circle of string (for example three red things) and 3 that do not outside it. Ask 'What is my rule?' Let your child guess and add one more thing that fits. Swap: your child makes a rule and you guess. Say 'Good rules are clear: you can say yes or no for each thing.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 19.1: more",
-     "mins": 8,
-     "do": "Open the book at Core activity 19.1 Sorting into groups. Find the pages whose footer says '19.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Continue with the next tasks. Ask your child to say how they know where each thing goes."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: sorting the kitchen",
-     "mins": 10,
-     "do": "Do Activity a2. Help sort clean steel spoons, plates and bowls, or laundry. Make groups by kind and by size. Count each group.",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "Everyone sorts: bowerbirds",
-     "mins": 4,
-     "do": "Ask 'Do animals sort too?' Say 'A male satin bowerbird in Australia collects blue things, such as blue bottle tops and feathers, and keeps them in his display. People who study birds say he seems to choose by colour.' Ask 'What would you put in a blue group?' (Do Activity a3 on day 5 if you wish to go on.)"
-    }
-   ],
-   "need": [
-    "the book (Core activity 19.1)",
-    "string for a loop",
-    "clean kitchen things or laundry"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Pictograms",
-   "goal": "Show how many with pictures.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Count and tally",
-     "mins": 6,
-     "do": "Ask 5 people (or toys) a question, 'Do you like mango, banana or apple best?' Make a tally mark for each answer. Count each. Ask 'Which is most liked?'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 19.2: pictograms",
-     "mins": 10,
-     "do": "Open the book at Core activity 19.2 Pictograms and block graphs. Find the pages whose footer says '19.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). A pictogram uses one picture for each thing counted. Ask your child to count the pictures in each row, and say which row has the most."
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: our fruit survey",
-     "mins": 10,
-     "do": "Do Experiment e1. Ask family or neighbours which fruit they like best, and draw a pictogram with one small picture for each person.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "What does the picture tell us?",
-     "mins": 4,
-     "do": "Ask 'Which fruit is the most liked? How many more people like mango than banana?' Say 'A picture of data lets us see the answer at once.'"
-    }
-   ],
-   "need": [
-    "the book (Core activity 19.2)",
-    "paper, a ruler and coloured pencils",
-    "a list of 3 fruits"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Block graphs",
-   "goal": "Show how many with blocks.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Stack the bricks",
-     "mins": 5,
-     "do": "Put toy cars, dolls and balls in separate piles. Count each. Ask 'How can we show how many there are of each?' Say 'We can make a block graph: one block for each thing.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 19.2: block graphs",
-     "mins": 10,
-     "do": "Open the book at Core activity 19.2 Pictograms and block graphs. Find the pages whose footer says '19.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Colour one square for each thing counted. Say 'The tallest column is the most.'"
-    },
-    {
-     "kind": "act",
-     "title": "Block graph with cubes",
-     "mins": 5,
-     "do": "Do Activity a4. Use real cubes or bricks to build a block graph of your child's toys.",
-     "ref": "a4"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: core",
-     "mins": 10,
-     "do": "Do Worksheet 1 (core), reading each question aloud. Ask 'How do you know?' for each answer, and let your child use buttons or beans to check the counting.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "the book (Core activity 19.2)",
-    "toys and cubes",
-    "squared paper",
-    "pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Reading a graph",
-   "goal": "Answer questions from a pictogram or block graph.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Most, fewest, how many more",
-     "mins": 5,
-     "do": "Look at the block graph you made on day 4. Ask 'Which has the most? Which has the fewest? How many more cars than balls?' Let your child point and count the extra blocks."
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 19.2: reading graphs",
-     "mins": 10,
-     "do": "Open the book at Core activity 19.2 Pictograms and block graphs. Find the pages whose footer says '19.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask three questions of each graph: which is most, which is least and how many altogether."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: stretch",
-     "mins": 10,
-     "do": "Do Worksheet 2 (stretch). Let your child count the pictures aloud.",
-     "ref": "ws2"
-    },
-    {
-     "kind": "act",
-     "title": "Everyone sorts: the blue things",
-     "mins": 5,
-     "do": "Do Activity a3. Collect things in one colour and sort them in a home display, as the bowerbird does.",
-     "ref": "a3"
-    }
-   ],
-   "need": [
-    "the book (Core activity 19.2)",
-    "the block graph",
-    "coloured things from around the house"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Venn diagrams",
-   "goal": "Sort into overlapping loops.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Two loops",
-     "mins": 6,
-     "do": "Lay two string loops on the floor, one for 'red' and one for 'round'. Ask 'Where does a red round button go?' Let your child move it to the middle where the loops overlap. Say 'This is a Venn diagram, named after John Venn who drew it in 1880.'"
-    },
-    {
-     "kind": "read",
-     "title": "Core activity 19.3",
-     "mins": 10,
-     "do": "Open the book at Core activity 19.3 Venn Diagrams. Find the pages whose footer says '19.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'Which things are in both loops? Which are in neither?'"
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment: shoes in a Venn",
-     "mins": 10,
-     "do": "Do Experiment e2. Sort real things into two overlapping loops of string.",
-     "ref": "e2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: challenge",
-     "mins": 4,
-     "do": "Start Worksheet 3 (challenge) with the first section; finish it tomorrow.",
-     "ref": "ws3"
-    }
-   ],
-   "need": [
-    "the book (Core activity 19.3)",
-    "two long pieces of string",
-    "buttons or small objects"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Review and teach it back",
-   "goal": "Review sorting, graphs and Venn diagrams and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Hold up three objects and ask 'What rule could put two together?' Ask 'How many more are in this column than in that one? Which has the fewest?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: finish",
-     "mins": 8,
-     "do": "Finish Worksheet 3 (challenge), reading each question aloud.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "talk",
-     "title": "Florence Nightingale",
-     "mins": 5,
-     "do": "Read Voice v1 in your own words and ask the question at the end.",
-     "ref": "v1"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 5,
-     "do": "Ask the check questions aloud and note any to look at again."
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 6,
-     "do": "Ask your child to teach a soft toy how to sort a handful of buttons, make a block graph, and use two loops. Then ask 'Why do people draw graphs?' Listen."
-    }
-   ],
-   "need": [
-    "a soft toy",
-    "buttons",
-    "string loops",
-    "pencil"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Sort and count",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Sorting",
-     [
-      {
-       "t": "mcq",
-       "p": "A group has a mango, a banana and an apple. What rule fits?",
-       "opts": [
-        "fruit",
-        "vehicles",
-        "animals",
-        "colours"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Sort into 'can fly' and 'cannot fly'.",
-       "items": [
-        "crow",
-        "dog",
-        "kite",
-        "bicycle",
-        "parrot"
-       ],
-       "cats": [
-        "can fly",
-        "cannot fly"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Buttons: 3 red, 5 blue, 2 green. Which colour has the most?",
-       "opts": [
-        "red",
-        "blue",
-        "green"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "How many buttons are there altogether? 3 + 5 + 2 = ____",
-       "a": [
-        "10"
-       ]
-      }
-     ]
+      "sort",
+      "put things in groups by a rule"
     ],
     [
-     "B. Block graph",
-     [
-      {
-       "t": "mcq",
-       "p": "In a block graph the tallest column shows:",
-       "opts": [
-        "the least",
-        "the most",
-        "nothing"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A graph shows 4 blocks for cars and 2 blocks for balls. How many more cars?",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "If there are 6 blocks for dolls and 3 for cars, there are ____ toys altogether.",
-       "a": [
-        "9"
-       ]
-      },
-      {
-       "t": "draw",
-       "p": "Draw a block graph of 3 red, 4 blue and 1 green buttons."
-      }
-     ]
+      "rule",
+      "the reason things go in a group"
+    ],
+    [
+      "pictogram",
+      "a graph with a picture for each thing counted"
+    ],
+    [
+      "block graph",
+      "a graph with one block for each thing"
+    ],
+    [
+      "survey",
+      "asking people the same question"
+    ],
+    [
+      "Venn diagram",
+      "two loops that overlap to sort things"
+    ],
+    [
+      "most",
+      "the largest number in a graph"
+    ],
+    [
+      "fewest",
+      "the smallest number in a graph"
     ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Reading pictograms",
-   "day": 5,
-   "sections": [
-    [
-     "A. Fruit pictogram (each picture is one child: mango 5, banana 3, apple 2)",
-     [
-      {
-       "t": "mcq",
-       "p": "Which fruit is liked by the most children?",
-       "opts": [
-        "mango",
-        "banana",
-        "apple"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "How many children like banana?",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many more like mango than apple?",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many children are there altogether?",
-       "a": [
-        "10"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Think",
-     [
-      {
-       "t": "mcq",
-       "p": "To show 7 children with a pictogram you need:",
-       "opts": [
-        "7 pictures",
-        "3 pictures",
-        "10 pictures"
-       ],
-       "a": 0
-      },
-      {
-       "t": "table",
-       "p": "Write the number of children for each fruit.",
-       "cols": [
-        "Fruit",
-        "Children"
-       ],
-       "rows": 3,
-       "prefill": [
-        "mango",
-        "banana",
-        "apple"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Why is a picture graph easier to read than a long list?",
-       "lines": 2
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Venn diagrams",
-   "day": 6,
-   "sections": [
-    [
-     "A. Two loops",
-     [
-      {
-       "t": "mcq",
-       "p": "In a Venn diagram of 'red things' and 'round things', a red ball goes:",
-       "opts": [
-        "only in red",
-        "only in round",
-        "in the middle where they overlap",
-        "outside both"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "A blue square goes:",
-       "opts": [
-        "in red",
-        "in round",
-        "in the middle",
-        "outside both"
-       ],
-       "a": 3
-      },
-      {
-       "t": "fill",
-       "p": "There are 3 things only in 'red', 2 in the middle and 4 only in 'round'. How many things are in 'red' altogether?",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "How many things are in 'round' altogether?",
-       "a": [
-        "6"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Think",
-     [
-      {
-       "t": "match",
-       "p": "Match the thing to where it goes in loops 'animals' and 'can fly'.",
-       "pairs": [
+  ],
+  "day_mins": 30,
+  "days": [
+    {
+      "n": 1,
+      "title": "Sorting into groups",
+      "goal": "Sort things by a rule and say what the rule is.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Buttons and beans",
+          "mins": 5,
+          "do": "Pour a handful of mixed buttons or beans onto a plate. Ask 'How could we put them into groups?' Let your child choose a way (by colour, size, holes). Say 'The way we choose is a rule.' Ask 'Is there only one right rule?' (No)."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 19.1",
+          "mins": 10,
+          "do": "Open the book at Core activity 19.1 Sorting into groups. Find the pages whose footer says '19.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'What is the rule?' for each group the book shows. Let your child explain it in their own words."
+        },
+        {
+          "kind": "act",
+          "title": "Sort the buttons",
+          "mins": 10,
+          "do": "Do Activity a1. Sort the buttons three different ways and count each group. Ask 'Which group has the most? The fewest?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Same things, different groups",
+          "mins": 5,
+          "do": "Ask 'Can the same button be in a group for round things and also in a group for red things?' Show a round red button. Say 'Yes, a thing can belong to more than one group; it depends on the rule we choose.' Ask 'Who chooses the rule?' (we do)."
+        }
+      ],
+      "need": [
+        "the book (Core activity 19.1)",
+        "a handful of mixed buttons or beans",
+        "plates or bowls",
+        "paper and pencil"
+      ],
+      "pages": "Pages 56-57",
+      "book": "Your child sorts things into groups and says the rule.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we put these buttons into groups?\"",
+          "when": "Pour a handful of mixed buttons or beans onto a plate.",
+          "why": "Your child chooses a way to sort, such as by colour, size or holes, and learns that the way we choose is a rule.",
+          "good": "\"By colour.\"",
+          "next": "Say: \"The way we choose is a rule.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts buttons three different ways, counts each group and finds which has the most and the fewest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there only one right rule?\"",
+          "why": "Your child learns that the same things can be sorted in different ways and each way can be right.",
+          "good": "\"No, we can choose another rule.\"",
+          "next": "Do not give an answer. Let them find a second rule for the same things.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can the same button be in a group for round things and also in a group for red things? Who chooses the rule?\"",
+          "when": "Show a round red button.",
+          "why": "Your child learns that a thing can belong to more than one group, depending on the rule we choose.",
+          "good": "\"Yes. We choose the rule.\"",
+          "next": "Say: \"A thing can belong to more than one group.\""
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Guess my rule",
+      "goal": "Find a hidden rule and sort household things.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Guess my rule",
+          "mins": 8,
+          "do": "Put 3 things that fit a rule in a circle of string (for example three red things) and 3 that do not outside it. Ask 'What is my rule?' Let your child guess and add one more thing that fits. Swap: your child makes a rule and you guess. Say 'Good rules are clear: you can say yes or no for each thing.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 19.1: more",
+          "mins": 8,
+          "do": "Open the book at Core activity 19.1 Sorting into groups. Find the pages whose footer says '19.1'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Continue with the next tasks. Ask your child to say how they know where each thing goes."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: sorting the kitchen",
+          "mins": 10,
+          "do": "Do Activity a2. Help sort clean steel spoons, plates and bowls, or laundry. Make groups by kind and by size. Count each group.",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Everyone sorts: bowerbirds",
+          "mins": 4,
+          "do": "Ask 'Do animals sort too?' Say 'A male satin bowerbird in Australia collects blue things, such as blue bottle tops and feathers, and keeps them in his display. People who study birds say he seems to choose by colour.' Ask 'What would you put in a blue group?' (Do Activity a3 on day 5 if you wish to go on.)"
+        }
+      ],
+      "need": [
+        "the book (Core activity 19.1)",
+        "string for a loop",
+        "clean kitchen things or laundry"
+      ],
+      "pages": "Pages 57-58",
+      "book": "Your child finds hidden rules and sorts household things.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Guess my rule",
+          "mins": 8,
+          "need": "A string loop, small things",
+          "why": "Your child works out a hidden rule from examples, then makes one for you to guess.",
+          "steps": [
+            "Put 3 things that fit a rule in a circle of string, for example three red things, and 3 that do not outside it.",
+            "Ask: \"What is my rule?\" Let your child guess and add one more thing that fits.",
+            "Swap: your child makes a rule and you guess.",
+            "Say: \"Good rules are clear: you can say yes or no for each thing.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sorts the kitchen things or laundry by kind and by size, and counts each group."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do animals sort too? What would you put in a blue group?\"",
+          "why": "A male satin bowerbird in Australia collects blue things, such as blue bottle tops and feathers, and keeps them in his display. People who study birds say he seems to choose by colour. Your child learns that other living beings choose and sort too.",
+          "next": "Do not say what the bird is thinking. Ask your child what they think.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Pictograms",
+      "goal": "Show how many with pictures.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Count and tally",
+          "mins": 6,
+          "do": "Ask 5 people (or toys) a question, 'Do you like mango, banana or apple best?' Make a tally mark for each answer. Count each. Ask 'Which is most liked?'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 19.2: pictograms",
+          "mins": 10,
+          "do": "Open the book at Core activity 19.2 Pictograms and block graphs. Find the pages whose footer says '19.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). A pictogram uses one picture for each thing counted. Ask your child to count the pictures in each row, and say which row has the most."
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: our fruit survey",
+          "mins": 10,
+          "do": "Do Experiment e1. Ask family or neighbours which fruit they like best, and draw a pictogram with one small picture for each person.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "What does the picture tell us?",
+          "mins": 4,
+          "do": "Ask 'Which fruit is the most liked? How many more people like mango than banana?' Say 'A picture of data lets us see the answer at once.'"
+        }
+      ],
+      "need": [
+        "the book (Core activity 19.2)",
+        "paper, a ruler and coloured pencils",
+        "a list of 3 fruits"
+      ],
+      "pages": "Page 59",
+      "book": "Your child shows how many with pictures in a pictogram.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count and tally",
+          "mins": 6,
+          "need": "Paper, pencil",
+          "why": "Your child collects an answer from people and counts them, which is the first step to a graph.",
+          "steps": [
+            "Ask 5 people or toys: \"Do you like mango, banana or apple best?\"",
+            "Make a tally mark for each answer.",
+            "Count each.",
+            "Ask: \"Which is most liked?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child asks family or neighbours which fruit they like best and draws a pictogram with one picture for each person."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which fruit is the most liked? How many more people like mango than banana?\"",
+          "why": "Your child answers questions by reading the picture at once.",
+          "next": "Say: \"A picture of data lets us see the answer at once.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we asked different people, would we get the same answer?\"",
+          "why": "Your child learns that a survey tells us about the group we asked, not about everyone, and that who we ask can change the answer.",
+          "good": "\"Maybe not. Different people like different fruits.\"",
+          "next": "Ask: \"Who should we ask next?\"",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Block graphs",
+      "goal": "Show how many with blocks.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Stack the bricks",
+          "mins": 5,
+          "do": "Put toy cars, dolls and balls in separate piles. Count each. Ask 'How can we show how many there are of each?' Say 'We can make a block graph: one block for each thing.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 19.2: block graphs",
+          "mins": 10,
+          "do": "Open the book at Core activity 19.2 Pictograms and block graphs. Find the pages whose footer says '19.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Colour one square for each thing counted. Say 'The tallest column is the most.'"
+        },
+        {
+          "kind": "act",
+          "title": "Block graph with cubes",
+          "mins": 5,
+          "do": "Do Activity a4. Use real cubes or bricks to build a block graph of your child's toys.",
+          "ref": "a4"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: core",
+          "mins": 10,
+          "do": "Do Worksheet 1 (core), reading each question aloud. Ask 'How do you know?' for each answer, and let your child use buttons or beans to check the counting.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "the book (Core activity 19.2)",
+        "toys and cubes",
+        "squared paper",
+        "pencil"
+      ],
+      "pages": "Pages 59-60",
+      "book": "Your child shows how many with blocks in a block graph.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Stack the bricks",
+          "mins": 5,
+          "need": "Toy cars, dolls, balls",
+          "why": "Your child counts and compares groups of things and learns how to show them as a graph.",
+          "steps": [
+            "Put toy cars, dolls and balls in separate piles. Count each.",
+            "Ask: \"How can we show how many there are of each?\"",
+            "Say: \"We can make a block graph: one block for each thing.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child builds a block graph of their toys using real cubes or bricks, and sees that the tallest column is the most."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is a graph easier than a list?\"",
+          "why": "Your child thinks about why people draw graphs, which is to see at once what a list of numbers hides.",
+          "next": "Do not give an answer. Look at your own graph together.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Reading a graph",
+      "goal": "Answer questions from a pictogram or block graph.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Most, fewest, how many more",
+          "mins": 5,
+          "do": "Look at the block graph you made on day 4. Ask 'Which has the most? Which has the fewest? How many more cars than balls?' Let your child point and count the extra blocks."
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 19.2: reading graphs",
+          "mins": 10,
+          "do": "Open the book at Core activity 19.2 Pictograms and block graphs. Find the pages whose footer says '19.2'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask three questions of each graph: which is most, which is least and how many altogether."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: stretch",
+          "mins": 10,
+          "do": "Do Worksheet 2 (stretch). Let your child count the pictures aloud.",
+          "ref": "ws2"
+        },
+        {
+          "kind": "act",
+          "title": "Everyone sorts: the blue things",
+          "mins": 5,
+          "do": "Do Activity a3. Collect things in one colour and sort them in a home display, as the bowerbird does.",
+          "ref": "a3"
+        }
+      ],
+      "need": [
+        "the book (Core activity 19.2)",
+        "the block graph",
+        "coloured things from around the house"
+      ],
+      "pages": "Pages 60-61",
+      "book": "Your child answers questions from a pictogram or block graph.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which has the most? Which has the fewest? How many more cars than balls?\"",
+          "when": "Look at the block graph you made.",
+          "why": "Your child reads a graph to answer most, fewest and how many more, by counting the extra blocks.",
+          "next": "Let your child point and count the extra blocks. Also ask: \"How many altogether?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child collects things of one colour and displays them, as the bowerbird does, and sees that other living beings sort by colour too."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Venn diagrams",
+      "goal": "Sort into overlapping loops.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Two loops",
+          "mins": 6,
+          "do": "Lay two string loops on the floor, one for 'red' and one for 'round'. Ask 'Where does a red round button go?' Let your child move it to the middle where the loops overlap. Say 'This is a Venn diagram, named after John Venn who drew it in 1880.'"
+        },
+        {
+          "kind": "read",
+          "title": "Core activity 19.3",
+          "mins": 10,
+          "do": "Open the book at Core activity 19.3 Venn Diagrams. Find the pages whose footer says '19.3'. Read each instruction aloud, let your child do the tasks one at a time with a pencil or counters, and stop when the minutes are up (what is left can wait for another day). Ask 'Which things are in both loops? Which are in neither?'"
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment: shoes in a Venn",
+          "mins": 10,
+          "do": "Do Experiment e2. Sort real things into two overlapping loops of string.",
+          "ref": "e2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: challenge",
+          "mins": 4,
+          "do": "Start Worksheet 3 (challenge) with the first section; finish it tomorrow.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "the book (Core activity 19.3)",
+        "two long pieces of string",
+        "buttons or small objects"
+      ],
+      "pages": "Page 61",
+      "book": "Your child sorts into two overlapping loops in a Venn diagram.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two loops",
+          "mins": 6,
+          "need": "Two string loops, buttons",
+          "why": "Your child sorts into two rules at once.",
+          "steps": [
+            "Lay two string loops on the floor, one for \"red\" and one for \"round\".",
+            "Ask: \"Where does a red round button go?\" Let your child move it to the middle where the loops overlap.",
+            "Say: \"This is a Venn diagram, named after John Venn who drew it in 1880.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sorts real things into two overlapping loops and sees that where something sits depends on the rules we chose."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things are in both loops? Which are in neither?\"",
+          "why": "Your child reads a Venn diagram and says what is in both, one or neither.",
+          "next": "Use the book's picture or your own loops."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Review and teach it back",
+      "goal": "Review sorting, graphs and Venn diagrams and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Hold up three objects and ask 'What rule could put two together?' Ask 'How many more are in this column than in that one? Which has the fewest?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: finish",
+          "mins": 8,
+          "do": "Finish Worksheet 3 (challenge), reading each question aloud.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "talk",
+          "title": "Florence Nightingale",
+          "mins": 5,
+          "do": "Read Voice v1 in your own words and ask the question at the end.",
+          "ref": "v1"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 5,
+          "do": "Ask the check questions aloud and note any to look at again."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 6,
+          "do": "Ask your child to teach a soft toy how to sort a handful of buttons, make a block graph, and use two loops. Then ask 'Why do people draw graphs?' Listen."
+        }
+      ],
+      "need": [
+        "a soft toy",
+        "buttons",
+        "string loops",
+        "pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "Your child reviews sorting, graphs and Venn diagrams.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What rule could put these two together? How many more are in this column than in that one? Which has the fewest?\"",
+          "when": "Hold up three objects first.",
+          "why": "Your child uses sorting and graph reading in quick questions.",
+          "next": "Note any to look at again."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a picture can persuade people more than a list of numbers? When might a graph not show the whole story?\"",
+          "why": "Florence Nightingale (1820 to 1910) was a nurse who also used numbers. After the Crimean War she drew coloured diagrams showing that many more soldiers died from disease in hospitals than from wounds in battle, and she used them to persuade officials to clean the hospitals. She was the first woman made a member of the Royal Statistical Society, in 1858. Your child learns that a woman used graphs to save lives, and that graphs can leave things out.",
+          "next": "Do not give an answer. Tell the story in your own words.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 6,
+          "need": "A soft toy",
+          "why": "Your child understands an idea better when they teach it.",
+          "steps": [
+            "Ask your child to teach a soft toy how to sort a handful of buttons, make a block graph, and use two loops.",
+            "Ask: \"Why do people draw graphs?\" Listen."
+          ]
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Sort and count",
+      "day": 4,
+      "sections": [
         [
-         "a crow",
-         "in the middle"
+          "A. Sorting",
+          [
+            {
+              "t": "mcq",
+              "p": "A group has a mango, a banana and an apple. What rule fits?",
+              "opts": [
+                "fruit",
+                "vehicles",
+                "animals",
+                "colours"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort into 'can fly' and 'cannot fly'.",
+              "items": [
+                "crow",
+                "dog",
+                "kite",
+                "bicycle",
+                "parrot"
+              ],
+              "cats": [
+                "can fly",
+                "cannot fly"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Buttons: 3 red, 5 blue, 2 green. Which colour has the most?",
+              "opts": [
+                "red",
+                "blue",
+                "green"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "How many buttons are there altogether? 3 + 5 + 2 = ____",
+              "a": [
+                "10"
+              ]
+            }
+          ]
         ],
         [
-         "a dog",
-         "animals only"
-        ],
-        [
-         "a kite",
-         "can fly only"
-        ],
-        [
-         "a stone",
-         "outside both"
+          "B. Block graph",
+          [
+            {
+              "t": "mcq",
+              "p": "In a block graph the tallest column shows:",
+              "opts": [
+                "the least",
+                "the most",
+                "nothing"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A graph shows 4 blocks for cars and 2 blocks for balls. How many more cars?",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If there are 6 blocks for dolls and 3 for cars, there are ____ toys altogether.",
+              "a": [
+                "9"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a block graph of 3 red, 4 blue and 1 green buttons."
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Think of two rules. Can anything be in both loops?",
-       "lines": 2
-      },
-      {
-       "t": "draw",
-       "p": "Draw two loops and put three of your toys in the right places."
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Our fruit survey",
-   "day": 3,
-   "question": "Which fruit do the people we know like best?",
-   "need": [
-    "paper and pencil",
-    "a ruler",
-    "coloured pencils",
-    "10 or more people to ask"
-   ],
-   "steps": [
-    "Choose three fruits.",
-    "Ask each person which fruit they like best and make a tally mark.",
-    "Count the marks.",
-    "Draw a pictogram with one small picture for each person.",
-    "Say which fruit won and by how many."
-   ],
-   "predict": "Ask: 'Which fruit do you think will win?' Write the guess.",
-   "observe": "The counts and the pictogram. Often the winner is not the child's own favourite.",
-   "why": "Counting a group's choices gives a fact about the group, not about one person. Who we ask can change the answer, so we should ask different people.",
-   "safety": "",
-   "time": "20 minutes"
-  },
-  {
-   "id": "e2",
-   "title": "Shoes in a Venn",
-   "day": 6,
-   "question": "Where does each thing go when it can fit two rules?",
-   "need": [
-    "two long strings",
-    "shoes or small objects"
-   ],
-   "steps": [
-    "Make two overlapping loops with the string.",
-    "Choose two rules, such as 'has laces' and 'is black'.",
-    "Put each shoe where it belongs.",
-    "Count the things in each part."
-   ],
-   "predict": "Ask: 'Where will a black shoe with laces go?' Write the guess.",
-   "observe": "A shoe with both goes in the middle; a shoe with neither goes outside both loops.",
-   "why": "A Venn diagram shows things that fit one rule, both rules or neither. Where something sits depends on the rules we chose.",
-   "safety": "",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Sort the buttons",
-   "day": 1,
-   "mins": 10,
-   "need": [
-    "a handful of mixed buttons",
-    "bowls"
-   ],
-   "steps": [
-    "Sort by colour. Count each group.",
-    "Mix and sort by size. Count again.",
-    "Mix and sort by holes. Count again.",
-    "Which way gives the most groups?"
-   ],
-   "outcome": "Three ways of sorting the same things."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: sorting the kitchen",
-   "day": 2,
-   "mins": 10,
-   "need": [
-    "clean spoons, plates and bowls (or laundry)"
-   ],
-   "steps": [
-    "Make groups by kind.",
-    "Make groups by size.",
-    "Count each group and say which is the biggest.",
-    "Put things away in their groups."
-   ],
-   "outcome": "A tidy kitchen and a child who has sorted real things."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone sorts: the blue things",
-   "day": 5,
-   "mins": 5,
-   "need": [
-    "things of one colour from around the house"
-   ],
-   "steps": [
-    "Collect ten small things of one colour.",
-    "Sort them by size or by kind.",
-    "Make a small display, like a bowerbird's.",
-    "Say which group has the most."
-   ],
-   "outcome": "A colour display."
-  },
-  {
-   "id": "a4",
-   "title": "Block graph with cubes",
-   "day": 4,
-   "mins": 5,
-   "need": [
-    "cubes or small bricks",
-    "toys"
-   ],
-   "steps": [
-    "Count each kind of toy.",
-    "Build a tower of cubes for each kind, one cube for one toy.",
-    "Put the towers side by side.",
-    "Say which is tallest."
-   ],
-   "outcome": "A block graph made with real cubes."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Florence Nightingale (1820 to 1910), England",
-   "idea": "Florence Nightingale was a nurse who also used numbers. After the Crimean War she drew coloured diagrams showing that many more soldiers died from disease in hospitals than from wounds in battle, and she used them to persuade officials to clean the hospitals. She was the first woman made a member of the Royal Statistical Society, in 1858.",
-   "then": "Officials found long tables of numbers hard to read, but the pictures were clear.",
-   "now": "Her work helped bring in cleaner hospitals. Historians still discuss how much of the change was due to her and how much to others.",
-   "status": "accepted",
-   "ask": "Why do you think a picture can persuade people more than a list of numbers? When might a graph not show the whole story?",
-   "day": 7
-  }
- ],
- "check": [
-  {
-   "q": "What is a rule for sorting?",
-   "a": "The way we choose to put things in groups, such as colour or size."
-  },
-  {
-   "q": "What does the tallest column in a block graph show?",
-   "a": "The most."
-  },
-  {
-   "q": "A graph shows 5 mangoes and 2 apples. How many more mangoes?",
-   "a": "3."
-  },
-  {
-   "q": "What does a Venn diagram show?",
-   "a": "What fits one rule, both rules or neither."
-  },
-  {
-   "q": "Where does something that fits both rules go?",
-   "a": "In the middle where the loops overlap."
-  },
-  {
-   "q": "Can the same thing go in different groups?",
-   "a": "Yes, it depends on the rule we choose."
-  },
-  {
-   "q": "Why do we ask different people in a survey?",
-   "a": "So that the answer is fair and not only one person's choice."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Reading pictograms",
+      "day": 5,
+      "sections": [
+        [
+          "A. Fruit pictogram (each picture is one child: mango 5, banana 3, apple 2)",
+          [
+            {
+              "t": "mcq",
+              "p": "Which fruit is liked by the most children?",
+              "opts": [
+                "mango",
+                "banana",
+                "apple"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "How many children like banana?",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many more like mango than apple?",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many children are there altogether?",
+              "a": [
+                "10"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "mcq",
+              "p": "To show 7 children with a pictogram you need:",
+              "opts": [
+                "7 pictures",
+                "3 pictures",
+                "10 pictures"
+              ],
+              "a": 0
+            },
+            {
+              "t": "table",
+              "p": "Write the number of children for each fruit.",
+              "cols": [
+                "Fruit",
+                "Children"
+              ],
+              "rows": 3,
+              "prefill": [
+                "mango",
+                "banana",
+                "apple"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is a picture graph easier to read than a long list?",
+              "lines": 2
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Venn diagrams",
+      "day": 6,
+      "sections": [
+        [
+          "A. Two loops",
+          [
+            {
+              "t": "mcq",
+              "p": "In a Venn diagram of 'red things' and 'round things', a red ball goes:",
+              "opts": [
+                "only in red",
+                "only in round",
+                "in the middle where they overlap",
+                "outside both"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A blue square goes:",
+              "opts": [
+                "in red",
+                "in round",
+                "in the middle",
+                "outside both"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "There are 3 things only in 'red', 2 in the middle and 4 only in 'round'. How many things are in 'red' altogether?",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "How many things are in 'round' altogether?",
+              "a": [
+                "6"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Think",
+          [
+            {
+              "t": "match",
+              "p": "Match the thing to where it goes in loops 'animals' and 'can fly'.",
+              "pairs": [
+                [
+                  "a crow",
+                  "in the middle"
+                ],
+                [
+                  "a dog",
+                  "animals only"
+                ],
+                [
+                  "a kite",
+                  "can fly only"
+                ],
+                [
+                  "a stone",
+                  "outside both"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Think of two rules. Can anything be in both loops?",
+              "lines": 2
+            },
+            {
+              "t": "draw",
+              "p": "Draw two loops and put three of your toys in the right places."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Our fruit survey",
+      "day": 3,
+      "question": "Which fruit do the people we know like best?",
+      "need": [
+        "paper and pencil",
+        "a ruler",
+        "coloured pencils",
+        "10 or more people to ask"
+      ],
+      "steps": [
+        "Choose three fruits.",
+        "Ask each person which fruit they like best and make a tally mark.",
+        "Count the marks.",
+        "Draw a pictogram with one small picture for each person.",
+        "Say which fruit won and by how many."
+      ],
+      "predict": "Ask: 'Which fruit do you think will win?' Write the guess.",
+      "observe": "The counts and the pictogram. Often the winner is not the child's own favourite.",
+      "why": "Counting a group's choices gives a fact about the group, not about one person. Who we ask can change the answer, so we should ask different people.",
+      "safety": "",
+      "time": "20 minutes"
+    },
+    {
+      "id": "e2",
+      "title": "Shoes in a Venn",
+      "day": 6,
+      "question": "Where does each thing go when it can fit two rules?",
+      "need": [
+        "two long strings",
+        "shoes or small objects"
+      ],
+      "steps": [
+        "Make two overlapping loops with the string.",
+        "Choose two rules, such as 'has laces' and 'is black'.",
+        "Put each shoe where it belongs.",
+        "Count the things in each part."
+      ],
+      "predict": "Ask: 'Where will a black shoe with laces go?' Write the guess.",
+      "observe": "A shoe with both goes in the middle; a shoe with neither goes outside both loops.",
+      "why": "A Venn diagram shows things that fit one rule, both rules or neither. Where something sits depends on the rules we chose.",
+      "safety": "",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Sort the buttons",
+      "day": 1,
+      "mins": 10,
+      "need": [
+        "a handful of mixed buttons",
+        "bowls"
+      ],
+      "steps": [
+        "Sort by colour. Count each group.",
+        "Mix and sort by size. Count again.",
+        "Mix and sort by holes. Count again.",
+        "Which way gives the most groups?"
+      ],
+      "outcome": "Three ways of sorting the same things."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: sorting the kitchen",
+      "day": 2,
+      "mins": 10,
+      "need": [
+        "clean spoons, plates and bowls (or laundry)"
+      ],
+      "steps": [
+        "Make groups by kind.",
+        "Make groups by size.",
+        "Count each group and say which is the biggest.",
+        "Put things away in their groups."
+      ],
+      "outcome": "A tidy kitchen and a child who has sorted real things."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone sorts: the blue things",
+      "day": 5,
+      "mins": 5,
+      "need": [
+        "things of one colour from around the house"
+      ],
+      "steps": [
+        "Collect ten small things of one colour.",
+        "Sort them by size or by kind.",
+        "Make a small display, like a bowerbird's.",
+        "Say which group has the most."
+      ],
+      "outcome": "A colour display."
+    },
+    {
+      "id": "a4",
+      "title": "Block graph with cubes",
+      "day": 4,
+      "mins": 5,
+      "need": [
+        "cubes or small bricks",
+        "toys"
+      ],
+      "steps": [
+        "Count each kind of toy.",
+        "Build a tower of cubes for each kind, one cube for one toy.",
+        "Put the towers side by side.",
+        "Say which is tallest."
+      ],
+      "outcome": "A block graph made with real cubes."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Florence Nightingale (1820 to 1910), England",
+      "idea": "Florence Nightingale was a nurse who also used numbers. After the Crimean War she drew coloured diagrams showing that many more soldiers died from disease in hospitals than from wounds in battle, and she used them to persuade officials to clean the hospitals. She was the first woman made a member of the Royal Statistical Society, in 1858.",
+      "then": "Officials found long tables of numbers hard to read, but the pictures were clear.",
+      "now": "Her work helped bring in cleaner hospitals. Historians still discuss how much of the change was due to her and how much to others.",
+      "status": "accepted",
+      "ask": "Why do you think a picture can persuade people more than a list of numbers? When might a graph not show the whole story?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a rule for sorting?",
+      "a": "The way we choose to put things in groups, such as colour or size."
+    },
+    {
+      "q": "What does the tallest column in a block graph show?",
+      "a": "The most."
+    },
+    {
+      "q": "A graph shows 5 mangoes and 2 apples. How many more mangoes?",
+      "a": "3."
+    },
+    {
+      "q": "What does a Venn diagram show?",
+      "a": "What fits one rule, both rules or neither."
+    },
+    {
+      "q": "Where does something that fits both rules go?",
+      "a": "In the middle where the loops overlap."
+    },
+    {
+      "q": "Can the same thing go in different groups?",
+      "a": "Yes, it depends on the rule we choose."
+    },
+    {
+      "q": "Why do we ask different people in a survey?",
+      "a": "So that the answer is fair and not only one person's choice."
+    }
+  ]
 }

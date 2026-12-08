@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Unit 3C: Tables and bar charts, Frequency tables and tree diagrams, Carroll diagrams (2)",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 3C core activities 24.1 to 25.2 (pages 102-109). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child asks a question, collects data with tallies, and shows it in tables and bar charts. They throw dice to see how often totals appear, use tree diagrams to list choices, and sort with Carroll and Venn diagrams. Throughout they ask who was asked, who was left out and what the chart does not show.",
+  "summary": "The book teaches how to ask a question, collect answers with a tally, and show them in a table and a bar chart with a scale. It then uses dice to build frequency tables, tree diagrams to list choices, and Carroll and Venn diagrams to sort. It uses surveys, games with dice, and sorting real objects.",
   "goals": [
     "By the end your child can collect data with a tally and show it in a table and a bar chart with a scale.",
     "By the end your child can read a bar chart and answer questions about it.",
@@ -75,6 +75,53 @@
         "Learner's Book pages 102 to 109 (follow Core activity 24.1)",
         "paper, ruler, pencil",
         "a phone to ask friends"
+      ],
+      "pages": "Pages 102–103",
+      "book": "The book starts with a question, a tally chart and a table of the answers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you think is the favourite fruit in our street? How can we find out, and not just guess?\"",
+          "why": "Your child learns that asking many people and writing the answers down gives data, and a guess does not.",
+          "good": "\"Ask people and write it down.\"",
+          "next": "Write down their guess first so they can check it later."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child asks a real question, collects at least 20 answers and makes a tally chart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we group the tally marks in fives?\"",
+          "why": "Your child sees that groups of five are quicker to count than single marks.",
+          "good": "\"It is easier to count.\"",
+          "next": "Count a long tally in ones, then in fives, and compare."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "From tally to table",
+          "mins": 15,
+          "need": "The tally chart, paper",
+          "why": "Your child turns a tally into a table and uses subtraction to compare.",
+          "steps": [
+            "Make a table with a column for the fruit, a column for the tally and a column for the total.",
+            "Count the groups of five to fill in the totals.",
+            "Ask: \"Which was the most popular? How many more people liked it than the least popular?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we asked someone else, might we get a different result?\"",
+          "why": "Data depends on who we ask. Your child learns that a result is true for the people asked and may not be true for everyone.",
+          "good": "\"Yes, other people may like other fruit.\"",
+          "next": "Ask: \"Which people in our street did we not ask?\""
+        }
       ]
     },
     {
@@ -106,6 +153,46 @@
         "Learner's Book pages 102 to 109",
         "squared paper, ruler, pencil",
         "beans or buttons"
+      ],
+      "pages": "Pages 104–105",
+      "book": "The book draws bar charts with a scale and answers questions about them.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the bar chart",
+          "mins": 18,
+          "need": "Squared paper, the fruit survey",
+          "why": "Your child learns to choose a scale that fits, label the bars and read a chart.",
+          "steps": [
+            "Draw one line across and one line up.",
+            "Choose a scale. If the biggest total is 12, let each square mean 2 people.",
+            "Label the fruit under the bars and the scale at the side.",
+            "Ask: \"What would go wrong if each square meant 1?\" (The chart would be too tall.)",
+            "Ask your child to write three questions to ask about their chart."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if the scale did not start at zero? What would the bars look like?\"",
+          "why": "If the scale does not start at zero, the bars look more different than they really are. Your child learns that a chart can mislead without any wrong numbers.",
+          "good": "\"The bars would look more different than they are.\"",
+          "next": "Draw the same data both ways and compare."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Honeybee scouts explore and come back to dance for the best home, and the better the site, the longer a bee dances. Thomas Seeley studied this for years. Your child sees that a group can decide by counting votes, with no leader."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If only grown-ups answered our survey, would we get the same chart? Who might we have forgotten?\"",
+          "why": "People who collect data choose who to ask, so a chart is only as good as the question and the people asked.",
+          "next": "There is no single answer. Let them name people who were left out."
+        }
       ]
     },
     {
@@ -132,6 +219,39 @@
         "Learner's Book pages 102 to 109 (Core activity 24.2)",
         "two dice",
         "paper and pencil, ruler"
+      ],
+      "pages": "Pages 106–107",
+      "book": "The book builds frequency tables and uses them to find the most common result.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that real results wobble around what we expect, and that 7 comes up most often because it can be made in 6 of the 36 ways."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which total do you think will come up most with two dice? Why?\"",
+          "when": "Ask before the first throw.",
+          "why": "Your child predicts and gives a reason, then checks the prediction against the data.",
+          "good": "\"7, because many pairs make it.\"",
+          "next": "After the table, ask what they would expect with 100 throws."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Florence Nightingale, England (1820–1910), drew a rose-shaped chart in the 1850s showing that most soldiers died of disease and not wounds. She was the first woman elected to the Royal Statistical Society, in 1858."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A chart can help people see something, and it can also help persuade them. What would you check before believing a chart?\"",
+          "why": "Nightingale used a chart to push for cleaner hospitals. Your child learns to ask who collected the numbers and who chose what to show.",
+          "next": "Ask: \"Who collected the numbers? Who decided what to show?\" Do not give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -165,6 +285,50 @@
         "2 tops and 3 trousers, or paper cards",
         "paper, pencil",
         "Worksheet 1"
+      ],
+      "pages": "Pages 108–109",
+      "book": "The book uses tree diagrams to list all the choices and to sort with questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child lists every choice with a tree and sees that two tops and three trousers make 6 outfits."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you get the number of outfits without drawing the tree?\"",
+          "why": "Your child sees that multiplying the number of choices gives the same answer: 2 times 3 is 6.",
+          "good": "\"Multiply 2 by 3.\"",
+          "next": "Try 3 breakfasts and 2 drinks and check against the tree."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sorting with questions",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child uses yes/no questions to sort living things into a tree.",
+          "steps": [
+            "Draw a tree with the question \"Has a backbone?\" then \"Can it fly?\".",
+            "Sort: dog, crab, sparrow, earthworm, fish, butterfly.",
+            "Ask: \"Where does a bat go?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where does a bat go on our tree? Is a bat a bird?\"",
+          "why": "A bat has a backbone and can fly, so it sits next to the sparrow, but a bat is a mammal and not a bird. Your child learns that different questions make different groups.",
+          "good": "\"With the sparrow on the tree, but not a bird.\"",
+          "next": "Make a new tree with a different question and see how the groups change."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -196,6 +360,48 @@
         "number cards 6, 7, 8, 9, 10, 12, 15, 18, 21, 25",
         "clothes or toys for the warm-up",
         "paper and pencil"
+      ],
+      "pages": "Pages 110–111",
+      "book": "The book sorts things by two yes/no questions at once in a Carroll diagram.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Sort this pile of clothes into two piles. Now what if we also sort by colour?\"",
+          "when": "Use a pile of clothes or cards.",
+          "why": "Your child sees that a grid can sort by two rules at the same time.",
+          "next": "Draw a grid with their two rules."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a Carroll diagram",
+          "mins": 22,
+          "need": "Paper and pencil",
+          "why": "Your child sorts numbers by two rules at once and learns that every number fits in exactly one square.",
+          "steps": [
+            "Draw a 2 by 2 grid with \"even\" and \"not even\" across the top, and \"multiple of 3\" and \"not a multiple of 3\" down the side.",
+            "Sort 6, 8, 9, 10, 15, 12, 7, 18, 21, 25.",
+            "Check: 6, 12, 18 are even and multiples of 3; 8, 10 are even only; 9, 15, 21 are odd and multiples of 3; 7, 25 are neither.",
+            "Ask: \"Where does 14 go?\" (even, not a multiple of 3)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can something be in no square?\"",
+          "why": "Your child learns that in a Carroll diagram every item fits one square.",
+          "good": "\"No, every item fits somewhere.\"",
+          "next": "Make a diagram for your family with \"wears glasses\" and \"likes tea\"."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why did Charles Dodgson, who wrote Alice in Wonderland as Lewis Carroll, also teach logic?\"",
+          "why": "Charles Dodgson (1832–1898) used this grid and also wrote storybooks. Your child sees that a storyteller and a maths teacher can be one person.",
+          "next": "There is no single answer. Let them wonder.",
+          "open": true
+        }
       ]
     },
     {
@@ -230,6 +436,46 @@
         "number cards 1 to 20",
         "paper and pencil",
         "Worksheet 2"
+      ],
+      "pages": "Pages 112–113",
+      "book": "The book shows overlapping sets in Venn diagrams.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child puts numbers in two overlapping loops and learns where numbers in both, or in neither, belong."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do the numbers that are in neither group go?\"",
+          "why": "Your child learns that things in neither set sit outside the loops.",
+          "good": "\"Outside the loops.\"",
+          "next": "Name them: 1, 5, 7, 11, 13, 17, 19."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In a class of 30, 18 like cricket, 15 like kabaddi and 6 like both. How many like neither?\"",
+          "when": "Draw it as two overlapping rings.",
+          "why": "Your child counts the overlap once. 18 + 15 − 6 = 27 like at least one, so 3 like neither.",
+          "good": "\"3.\"",
+          "next": "If stuck, draw the rings and write 6 in the middle first."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which things in your own life belong in two groups at once?\"",
+          "why": "John Venn (1834–1923) made these rings popular. Your child sees that real things often belong to more than one group.",
+          "next": "Let them draw rings for their own groups, like games they play and food they like.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -260,6 +506,31 @@
       "need": [
         "Worksheet 3",
         "paper, pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review and puzzles on all the ways to show information.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me one way to show information: a bar chart, a tree, a Carroll or a Venn.\"",
+          "why": "Teaching it back shows what your child understands. Counting overlaps in Venn diagrams is the most likely idea to need another look.",
+          "next": "Note which idea was shaky and revisit it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did people choose in this chapter, and what is true whatever we choose?\"",
+          "why": "We chose the scale and the groups, but if 7 children like tea and 5 like milk, 7 is more than 5 on any chart. Your child separates human choices from facts.",
+          "good": "\"We chose the scale, but 7 is still more than 5.\"",
+          "next": "There is no single right answer, so let them wonder.",
+          "open": true
+        }
       ]
     }
   ],

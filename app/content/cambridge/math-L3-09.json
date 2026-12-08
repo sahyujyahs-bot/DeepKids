@@ -6,7 +6,7 @@
   "n": 9,
   "title": "Unit 3C: Journey times, Time puzzles, Adding and subtracting money",
   "source": "Cambridge Primary Mathematics Learner's Book 3 (first edition, 2014), Unit 3C core activities 29.1 to 32.2 (pages 120-138). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child works out journey times and time puzzles, adds and subtracts money and finds change, and meets doubling and the question of whether money can really double. They then measure capacity in litres and millilitres, length in metres and centimetres, and weight in kilograms and grams. The big ideas: units are choices people agreed on, doubling grows far faster than adding, and weight is not the same as size.",
+  "summary": "The book teaches journey times and time puzzles, adding and subtracting money, and what doubling means. It then covers measuring capacity in litres and millilitres, length in metres and centimetres, and weight in kilograms and grams. It uses number lines, timetables, play shops and real measuring.",
   "goals": [
     "By the end your child can work out how long a journey takes from the start and end times.",
     "By the end your child can solve time puzzles by counting on a number line.",
@@ -81,7 +81,36 @@
         "paper and pencil",
         "book (core activity 29.1)"
       ],
-      "n": 1
+      "n": 1,
+      "pages": "Pages 120-123",
+      "book": "The book finds how long a journey takes from its start and end times.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We leave home at 5 o'clock and get to Ammamma's house at 6. How long was the journey? And from 5:15 to 6:45? Did you count the hours first or the minutes first?\"",
+          "when": "Use a clock face with movable hands.",
+          "why": "Your child learns to find how much time has passed between two times.",
+          "good": "\"1 hour. 1 hour 30 minutes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count on a number line",
+          "mins": 10,
+          "why": "Your child finds a journey time by counting on in easy steps.",
+          "steps": [
+            "Ask: \"When does the journey start? When does it end?\"",
+            "Show: from 8:40 to 9:00 is 20 minutes, from 9:00 to 9:25 is 25 minutes, so 45 minutes in all."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child uses a real timetable to find journey times and compare journeys."
+        }
+      ]
     },
     {
       "title": "Journey times: across the hour",
@@ -119,7 +148,71 @@
         "a stick and some pebbles (for the shadow clock)",
         "a sunny spot"
       ],
-      "n": 2
+      "n": 2,
+      "pages": "Pages 124-125",
+      "book": "The book handles journeys that cross the hour.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Number line journeys",
+          "mins": 14,
+          "why": "Your child learns to count on across the hour and add the minutes.",
+          "steps": [
+            "Draw number lines for 7:50 to 9:10 (10 + 60 + 10 = 80 minutes, 1 hour 20 minutes).",
+            "Then 10:15 start, 50 minutes long (ends 11:05).",
+            "Then 3:35 to 5:05 (25 + 60 + 5 = 90 minutes).",
+            "Your child says the steps aloud. Check on the clock."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick drill: how long?",
+          "mins": 8,
+          "why": "Your child practises journey times until they feel easy.",
+          "steps": [
+            "Give 2:15 to 3:00 (45 min), 9:30 to 10:50 (1 h 20 min), 11:45 to 12:20 (35 min), 6:10 to 7:40 (1 h 30 min), 1:05 to 2:00 (55 min).",
+            "Your child draws a number line for each."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"There are 60 minutes in an hour and 24 hours in a day. Who decided that?\"",
+          "why": "People decided. The Babylonians long ago liked counting in sixties, and other people divided the day in other ways. Your child learns that time units are choices.",
+          "good": "\"People chose it.\"",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Old Tamil and Sanskrit books divided a day and night into 60 parts called nazhigai or ghati, each 24 minutes of our time, measured with a floating copper bowl."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a day is 24 hours of 60 minutes, or 60 nazhigai of 60 parts, which is easier to count? Does the answer depend on what you want to do?\"",
+          "why": "Both ways divide the day, and each is easier for different jobs. Your child learns there is no one right way, only agreed ones. Do not give an answer.",
+          "good": "Any answer with a reason.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Your child learns about the giant stone sundial built in Jaipur by Maharaja Sawai Jai Singh II with astronomers and craftspeople, and watches a shadow move."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a bigger sundial be more exact than a small one? Who built the stones, and who is not named?\"",
+          "why": "A bigger sundial spreads the shadow's movement over a longer scale, so smaller times can be read. Your child also thinks about the workers whose names we do not know.",
+          "good": "\"A bigger scale shows smaller times.\"",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Time puzzles",
@@ -150,7 +243,45 @@
         "a plant, if you can find one (touch-me-not is common in India)",
         "book (core activity 29.2)"
       ],
-      "n": 3
+      "n": 3,
+      "pages": "Pages 126-127",
+      "book": "The book solves puzzles about time.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we know in this puzzle? What do we need to find?\"",
+          "when": "Use each puzzle in the book.",
+          "why": "Your child learns to start a puzzle by saying what is known and unknown, and draws a number line or clock.",
+          "next": "Praise good questions more than quick answers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our own time puzzles",
+          "mins": 12,
+          "why": "Your child makes up time puzzles and checks them by counting on.",
+          "steps": [
+            "Each writes three puzzles. Example: Anu walks to school in 25 minutes and must be there at 8:30. When must she leave? (8:05.) A film starts at 4:20 and lasts 1 hour 45. When does it end? (6:05.)",
+            "Swap and solve, then check by counting on."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child sees that a plant keeps time even in the dark. In 1729 Jean-Jacques d'Ortous de Mairan saw a Mimosa's leaves still open and close each day in a dark cupboard."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How might a plant keep time without a brain?\"",
+          "why": "Scientists later showed that plants have an inner daily clock, and they are still studying how. Your child learns that living beings other than humans keep time too.",
+          "good": "Any idea with a reason.",
+          "next": "Do not give an answer. Say that scientists are still studying it.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Adding and subtracting money",
@@ -188,7 +319,48 @@
         "paper and pencil",
         "book (core activity 30.1)"
       ],
-      "n": 4
+      "n": 4,
+      "pages": "Pages 128-129",
+      "book": "The book adds and subtracts money and finds change.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the coins",
+          "mins": 8,
+          "need": "Real or play coins and notes",
+          "why": "Your child learns to count money by starting with the biggest.",
+          "steps": [
+            "Give a mix of ₹1, ₹2, ₹5, ₹10, ₹20, ₹50, ₹100.",
+            "Ask for the total. Ask: \"Which way of counting is quickest?\" (Biggest first, then smaller.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add and count up for change",
+          "mins": 12,
+          "why": "Your child adds prices by splitting them and finds change by counting up.",
+          "steps": [
+            "Add ₹45 + ₹38 = ₹40 + ₹30 + ₹5 + ₹8 = ₹70 + ₹13 = ₹83.",
+            "Change from ₹100 on ₹63: ₹63 to ₹70 (₹7), to ₹100 (₹30): ₹37."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plays a shop, adds a bill and gives change."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I bought a ₹56 book and a ₹27 pen and paid ₹100. I got ₹27 change. Is this right? How did you find it?\"",
+          "why": "Your child checks money using the bill and the change together. The bill is ₹83 and the change is ₹17.",
+          "good": "\"No. The bill is ₹83, so the change is ₹17.\"",
+          "next": "Show that change plus bill must make the amount paid."
+        }
+      ]
     },
     {
       "title": "Double your money",
@@ -226,7 +398,50 @@
         "coins to model the doubling",
         "book (core activity 30.2)"
       ],
-      "n": 5
+      "n": 5,
+      "pages": "Pages 130-131",
+      "book": "The book compares doubling with adding the same amount, and asks about doubling money.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say each doubling",
+          "mins": 8,
+          "why": "Your child learns how a number grows by doubling.",
+          "steps": [
+            "Work through the doubling problems in the book.",
+            "Say each step aloud: ₹5, ₹10, ₹20, ₹40."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sees that doubling grows far faster than adding the same amount each time."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Someone says: give me ₹1000 and I will give you ₹2000 next month. What would you ask?\"",
+          "why": "Your child learns to ask where the extra money comes from and who loses. Real savings in a bank grow slowly, and promises of quick doubling are usually not true.",
+          "good": "\"Where does the extra money come from? Who loses?\"",
+          "next": "Say honestly that quick doubling promises are usually not true.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is more always better?\"",
+          "why": "Your child thinks about when more is not better, such as more money from a risky promise. There is no single answer.",
+          "good": "Any answer with a reason.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "title": "Capacity",
@@ -265,7 +480,49 @@
         "lemons, salt and sugar",
         "book (core activity 31.1)"
       ],
-      "n": 6
+      "n": 6,
+      "pages": "Pages 132-133",
+      "book": "The book measures capacity in litres and millilitres.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much does it hold?",
+          "mins": 6,
+          "need": "A glass, a steel tumbler, a bucket, a spoon, water",
+          "why": "Your child learns that capacity is how much a container holds.",
+          "steps": [
+            "Order the containers by how much they hold, without measuring.",
+            "Check by pouring water from one into another."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child learns that 1 litre is 1000 ml by pouring and counting."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we measure in litres? What in millilitres? Can you find the capacity label on a milk packet or a bottle?\"",
+          "why": "Your child learns that 1 litre = 1000 ml and half a litre = 500 ml, and finds these in real life.",
+          "good": "\"Milk and water in litres, medicine in ml.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make nimbu pani",
+          "mins": 8,
+          "need": "Jug marked in ml, lemons, salt, sugar",
+          "why": "Your child measures a real drink in millilitres and sees how litres and glasses relate.",
+          "steps": [
+            "Use 1 litre of water, 4 lemons, a pinch of salt and sugar.",
+            "Measure the water in the jug.",
+            "Ask: \"How many 250 ml glasses will it fill?\" (4.)"
+          ]
+        }
+      ]
     },
     {
       "title": "Measuring length",
@@ -302,7 +559,51 @@
         "pencil, book and small things to measure",
         "book (core activity 31.2)"
       ],
-      "n": 7
+      "n": 7,
+      "pages": "Pages 134-135",
+      "book": "The book measures length in centimetres and metres.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We measured the table with your hand-span and then with mine. Why did we get different numbers?\"",
+          "when": "Measure the table with each hand-span first.",
+          "why": "Hands are different sizes, so people agreed on the metre and the centimetre. Your child learns that units are agreed so everyone gets the same answer.",
+          "good": "\"Our hands are different.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which unit?",
+          "mins": 10,
+          "need": "Ruler or tape",
+          "why": "Your child learns to choose the right unit and read a ruler.",
+          "steps": [
+            "Learn: 1 metre = 100 cm and 1 cm = 10 mm.",
+            "Ask: \"What would you use to measure the width of a book? The length of a classroom? A field?\" (cm, m, m.)",
+            "Place the zero of the ruler at the start and read to the nearest cm."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Estimate then measure",
+          "mins": 12,
+          "need": "Ruler or tape",
+          "why": "Your child learns that estimates improve with practice.",
+          "steps": [
+            "Estimate, then measure a pencil, a book, a door and the room.",
+            "Record the estimate, the measure and the difference.",
+            "Ask: \"Are your estimates getting better?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a5",
+          "why": "Your child learns that desert ants in Tunisia seem to count their steps to measure how far they walk. Scientists tested this with tiny stilts and trimmed legs."
+        }
+      ]
     },
     {
       "title": "More length measuring",
@@ -340,7 +641,52 @@
         "paper and pencil",
         "book (core activity 31.3)"
       ],
-      "n": 8
+      "n": 8,
+      "pages": "Pages 136-137",
+      "book": "The book converts between metres and centimetres, and adds and compares lengths.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Metres and centimetres",
+          "mins": 10,
+          "why": "Your child converts between metres and centimetres.",
+          "steps": [
+            "Practise: 3 m 20 cm = 320 cm; 250 cm = 2 m 50 cm; 1 m 5 cm = 105 cm.",
+            "Ask: \"How many cm in half a metre?\" (50.) \"In 2 metres?\" (200.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure with a metre of string",
+          "mins": 14,
+          "need": "String, scissors",
+          "why": "Your child measures a real space and writes the length two ways.",
+          "steps": [
+            "Cut string to 1 metre. Measure the courtyard or room in whole metres, then centimetres left over.",
+            "Write the length as metres and centimetres, then as centimetres.",
+            "Ask: \"Which is easier to compare: 3 m 20 cm or 320 cm?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add and take away lengths",
+          "mins": 8,
+          "why": "Your child adds and subtracts lengths with bar drawings.",
+          "steps": [
+            "A ribbon 1 m 30 cm and another 85 cm: total? (215 cm, or 2 m 15 cm.)",
+            "A rope 3 m minus 75 cm: (225 cm.)",
+            "Draw bars to show these."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "title": "Units of weight",
@@ -377,7 +723,45 @@
         "rice, puffed rice, onions and other kitchen things",
         "book (core activity 32.1)"
       ],
-      "n": 9
+      "n": 9,
+      "pages": "Pages 137-138",
+      "book": "The book introduces kilograms and grams and compares weights.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bag of rice and a bag of puffed rice are the same size. Which is heavier? How can we tell for sure?\"",
+          "when": "Hold both bags and use a balance or kitchen scale.",
+          "why": "Size and weight are different things. Your child learns that bigger does not mean heavier, so we weigh.",
+          "good": "\"The rice. We need a scale.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child learns that weight tells how heavy something is, not how big."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we weigh in grams? What in kilograms? Where is the pointer between 1 kg and 2 kg?\"",
+          "why": "Your child learns that 1 kg = 1000 g and half a kilo = 500 g, and reads a scale.",
+          "good": "\"A pinch of salt in grams, a person in kilograms.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weigh the kitchen",
+          "mins": 8,
+          "need": "Kitchen scale",
+          "why": "Your child weighs real things and writes them as kg and g.",
+          "steps": [
+            "Weigh five things: an onion, a packet of tea, a bottle of oil.",
+            "Write weights as kg and g, and order them.",
+            "Ask: \"Which is easier to compare: 0.5 kg or 500 g?\""
+          ]
+        }
+      ]
     },
     {
       "title": "Using weight",
@@ -408,7 +792,46 @@
         "paper and pencil",
         "book (core activity 32.2)"
       ],
-      "n": 10
+      "n": 10,
+      "pages": "Pages 138-139",
+      "book": "The book solves weight problems by adding and subtracting grams and kilograms.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add and subtract weights",
+          "mins": 12,
+          "why": "Your child adds and subtracts grams and kilograms with bar models.",
+          "steps": [
+            "2 kg 500 g + 1 kg 250 g = 3 kg 750 g (3750 g).",
+            "A 2 kg bag minus 450 g = 1 kg 550 g.",
+            "Draw a bar model for each."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Market weights",
+          "mins": 14,
+          "why": "Your child uses weight and money together, as a shopper does.",
+          "steps": [
+            "Play a vegetable shop. Weigh 750 g of tomatoes, 1 kg 250 g of onions and 500 g of beans.",
+            "Add the weights and the cost (for example ₹40 per kg).",
+            "Ask: \"How much for half a kilo?\" (₹20.) \"For 250 g?\" (₹10.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mixed weight problems",
+          "mins": 14,
+          "why": "Your child solves word problems by drawing them.",
+          "steps": [
+            "3 packets of 250 g tea (750 g). 4 bags of 500 g sugar (2 kg). How many 250 g packets from 2 kg? (8.)",
+            "Draw each. Check by doing the opposite sum."
+          ]
+        }
+      ]
     },
     {
       "title": "Putting it all together",
@@ -439,7 +862,37 @@
         "worksheets",
         "paper and pencil"
       ],
-      "n": 11
+      "n": 11,
+      "pages": "Pages 120-139",
+      "book": "The book mixes time, money, capacity, length and weight in real problems.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan a picnic",
+          "mins": 14,
+          "why": "Your child uses time, money, capacity, length and weight in one real plan.",
+          "steps": [
+            "Choose a start time and a journey time to the park. What time must you leave?",
+            "Spend a budget of ₹300 on food.",
+            "Choose the drinks in litres, a rope length for a game, and the weight of fruit to carry.",
+            "Write each answer and check it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the five kinds of measure took the most thinking?\"",
+          "why": "Your child notices what was hard and says why, which shows what to practise.",
+          "next": "Revisit that measure in the next few days.",
+          "open": true
+        }
+      ]
     },
     {
       "title": "Review and check",
@@ -474,7 +927,41 @@
         "check questions",
         "worksheets"
       ],
-      "n": 12
+      "n": 12,
+      "pages": "Whole chapter",
+      "book": "The book reviews time, money, capacity, length and weight.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Long ago people used a hand-span, a cubit or a handful of grain. Why did people agree on the same units? What would go wrong in a market without them?\"",
+          "why": "Units are choices people made so that everyone gets the same answer. Your child learns why buyers and sellers need to agree.",
+          "good": "\"Everyone would measure differently, and it would be unfair.\"",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick fire",
+          "mins": 12,
+          "why": "Your child shows what has stuck and you see what needs more practice.",
+          "steps": [
+            "Ask: how many minutes in 2 hours (120)? 1 litre = how many ml (1000)? 3 m 20 cm in cm (320)? Half a kg in g (500)? Double ₹35 (₹70)? 7:50 to 9:10 (1 h 20 min).",
+            "Mark which need more practice."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach one measure",
+          "mins": 8,
+          "why": "Teaching shows whether your child understands how units relate.",
+          "steps": [
+            "Your child teaches one measure (time, money, capacity, length or weight) using real things.",
+            "Listen for the units and how they relate (1000, 100, 60)."
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [

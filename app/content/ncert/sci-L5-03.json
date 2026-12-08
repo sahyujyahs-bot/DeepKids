@@ -865,12 +865,6 @@
           "next": "Ask why local food in season may be fresher."
         },
         {
-          "k": "do",
-          "tag": "stick",
-          "ref": "e1",
-          "why": "Your child reads the bread test results and says which of the three needs each bag took away."
-        },
-        {
           "k": "ask",
           "tag": "deep",
           "q": "\"If food travels a long way, who gains and who loses?\"",
@@ -972,12 +966,6 @@
           "k": "ws",
           "tag": "stick",
           "ref": "ws3"
-        },
-        {
-          "k": "do",
-          "tag": "stick",
-          "ref": "a3",
-          "why": "Your child finishes the kanji by checking colour, smell and bubbles, and writes up what good microbes did."
         },
         {
           "k": "ask",
