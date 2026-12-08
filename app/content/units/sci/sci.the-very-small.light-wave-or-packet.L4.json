@@ -24,7 +24,7 @@
    "concept": "Light travels in straight lines, which is what a stream of tiny balls would do",
    "status": "defined",
    "definition": "In open air, light goes in straight lines. This is why a thing in its way casts a shadow of its own shape.",
-   "description": "Hold your hand in front of a torch. A hand-shaped shadow falls on the wall. The light that missed your hand carried straight on, and the light that hit your hand did not curl round your fingers. Anything thrown fast, such as a stream of tiny balls, would do the same. So the first and simplest idea was that a lamp shoots out very small balls in all directions. In 1704 Isaac Newton set out this idea in his book 'Opticks'. He called the tiny balls 'corpuscles'. For about a hundred years most scientists in Europe agreed with him.",
+   "description": "Hold your hand in front of a torch. A hand-shaped shadow falls on the wall. The light that missed your hand carried straight on, and the light that hit your hand did not curl round your fingers. Anything thrown fast, such as a stream of tiny balls, would do the same. So the first and simplest idea was that a lamp shoots out very small balls in all directions. In 1704 Isaac Newton set out this idea in his book 'Opticks'. He called the tiny balls 'corpuscles'. For about a hundred years many scientists in Europe agreed with him.",
    "examples": [
     "Sunbeams through a gap in a tiled roof are straight shafts in the dusty air.",
     "A pinhole in a card throws an upside-down picture of a bright window onto paper, which works only because each bit of light keeps to a straight line.",
@@ -33,11 +33,11 @@
    "perspectives": [
     {
      "who": "Ibn al-Haytham, in his Book of Optics, written in Cairo about 1021 CE",
-     "explanation": "He showed by tests in a dark room that light goes in straight lines from each point of a lit thing into the eye. Before him, many Greek writers held that sight goes out from the eye. He did not decide what light is made of."
+     "explanation": "He showed by tests in a dark room that light goes in straight lines from each point of a lit thing into the eye. Before him, many Greek writers held that sight goes out from the eye. He mostly studied how light travels, not what it is made of."
     },
     {
-     "who": "The Vaisheshika school of old India, which follows Kanada's Vaisheshika Sutra",
-     "explanation": "This school counted light and heat as one substance, called tejas, built from extremely small parts. This is a picture of light as made of small pieces. It is not the same as the modern photon, and it was reached by reasoning, not by measurement."
+     "who": "Teachers of the Vaisheshika school of old India",
+     "explanation": "This school is described as counting light and heat together as one element, called tejas, which it thought was built from extremely small parts. The exact wording in the old texts should be checked in a translation. This is a picture of light as made of small pieces. It is not the same as the modern photon, and it was reached by reasoning, not by measurement."
     },
     {
      "who": "Isaac Newton, in 'Opticks', 1704",
@@ -90,7 +90,7 @@
    "description": "Francesco Grimaldi, a teacher in Bologna in Italy, let a thin beam of sunlight into a dark room through a tiny hole. He put a thin rod in the beam. The shadow was a little wider than straight lines allowed, and it had faint coloured bands along its edges. His book came out in 1665, after his death. He named the effect 'diffraction'. So light does bend round edges, only very slightly. A wave bends strongly round things about as big as the distance between its crests, called its wavelength. For sound that is about a metre. For light it is about half a thousandth of a millimetre.",
    "examples": [
     "Hold two fingers almost touching, close to one eye, and look through the gap at a bright window. You should see thin dark lines in the gap, made by light spreading as it squeezes through.",
-    "Most of the soft edge of an everyday shadow has a different cause: the lamp is wide, so the edge of the shadow gets light from part of the lamp. Diffraction is the much finer fringe seen with a very small lamp.",
+    "Most of the soft edge of an everyday shadow has a different cause. The lamp is wide, so the edge gets light from part of the lamp. Diffraction is the much finer fringe seen with a very small lamp.",
     "Radio waves, which are a kind of light with wavelengths of metres, bend round buildings and hills easily."
    ],
    "perspectives": [],
@@ -168,11 +168,11 @@
    "concept": "Maxwell's answer to 'a wave of what?': electricity and magnetism",
    "status": "defined",
    "definition": "Light is an electromagnetic wave: a wave of electric and magnetic effects that travels through empty space.",
-   "description": "A water wave is a wave of water. What is light a wave of? In 1865 the Scottish physicist James Clerk Maxwell found an answer in the sums for electricity and magnets. The sums allowed a wave of electric and magnetic effects that travels by itself through empty space. He worked out its speed, and it came out very close to the measured speed of light. So light is this wave. In 1887 and 1888 Heinrich Hertz in Germany made such waves with sparks and caught them across his room. In 1895 Jagadish Chandra Bose in Calcutta, now Kolkata, sent very short ones through walls. By then nearly every physicist thought the question was closed.",
+   "description": "A water wave is a wave of water. What is light a wave of? In 1865 the Scottish physicist James Clerk Maxwell found an answer in the sums for electricity and magnets. The sums allowed a wave of electric and magnetic effects that travels by itself through empty space. He worked out its speed, and it came out very close to the measured speed of light. So light is this wave. In 1887 and 1888 Heinrich Hertz in Germany made such waves with sparks and caught them across his room. In 1895 Jagadish Chandra Bose in Calcutta, now Kolkata, made very short ones and showed that they bounce and bend as light does. By then nearly every physicist thought the question was closed.",
    "examples": [
-    "Bose's waves were about 5 millimetres long. He showed that they bounce and bend as light does.",
-    "The lesson 'Invisible light: infrared, ultraviolet, X-rays and radio, and why they are all one thing' follows this family of waves.",
-    "Phone signals, the warmth of the Sun on your skin and the colours of a kolam all reach you as waves of this one kind."
+    "Bose's waves were about 5 millimetres long, about ten thousand times longer than the waves of light.",
+    "Radio waves, infrared, visible light, ultraviolet and X-rays differ only in wavelength.",
+    "Phone signals, the heat of the Sun on your skin and the colours of a kolam all reach you as waves of this one kind."
    ],
    "perspectives": [
     {
@@ -194,7 +194,7 @@
    "description": "Hertz himself noticed something odd in 1887. Ultraviolet light, which is light just beyond violet, helped his sparks to jump. Others found the cause. Light can knock electrons out of a metal. An electron is a very small piece of an atom that carries electric charge. In 1902 Philipp Lenard measured this carefully. Dim violet light knocked electrons out at once. Bright red light knocked out none, however long it shone. A wave should not behave so. A bigger wave carries more energy, as a big sea wave throws more pebbles up the beach. A bright red wave should have done better than a dim violet one.",
    "examples": [
     "Making the violet light brighter gave more electrons, but each electron came out no faster.",
-    "The lesson 'Light comes in packets' follows this experiment in full."
+    "An ultraviolet lamp can free electrons from a clean zinc plate. A red lamp, however bright, cannot."
    ],
    "perspectives": [],
    "one_view": "Lenard's measurements have been repeated many times and are not disputed.",
@@ -207,7 +207,7 @@
    "definition": "Light hands over its energy in separate packets, now called photons. The energy of one packet depends only on the colour: more for violet, less for red.",
    "description": "In 1905 Albert Einstein offered an explanation. The energy of light is not spread smoothly along the wave. It comes in separate packets. The energy in one packet depends only on the colour. A violet packet carries nearly twice as much as a red one. One electron takes one whole packet. A violet packet has enough energy to free an electron. A red packet does not, and a thousand red packets do not join up to help. The American physicist Robert Millikan thought this was wrong. He spent about ten years testing it with great care, and in 1916 he reported that Einstein's rule fitted his results exactly.",
    "examples": [
-    "A coconut seller will not sell you half a coconut's worth of coconut water from each of two closed coconuts. You get what is in one, whole.",
+    "Ten gentle taps with a spoon will not open a heavy gate that one hard shove opens. Small packets do not add up to a big one.",
     "Brighter light of one colour means more packets each second, not bigger packets."
    ],
    "perspectives": [
@@ -227,7 +227,7 @@
    "concept": "Why a wave's energy would pile up, and why the glow star shows that light's energy does not",
    "status": "defined",
    "definition": "If light delivered its energy smoothly, weak light would add up over time. Glow-in-the-dark material shows that it does not: each packet must be big enough by itself.",
-   "description": "Here is the heart of the packet argument. Fill a bucket with a thin trickle of water, and given time it fills. If light delivered its energy smoothly like a trickle, then weak light of any colour would do any job in the end. The lesson 'What is light, and how fast does it travel?' tests this with a glow star. Blue light charges the star in seconds. Red light does not charge it in minutes. Red light is not weak light. It warms your hand. But each red packet is too small for this job, and the star cannot save up small packets. A wave picture has no way to explain a job that never gets done.",
+   "description": "Here is the heart of the packet argument. Fill a bucket with a thin trickle of water, and given time it fills. If light delivered its energy smoothly like a trickle, then weak light of any colour would do any job in the end. Tests with glow-in-the-dark material show the opposite. Blue light charges a glow star in seconds. Red light does not charge it in minutes. Red light is not weak light. It warms your hand. But each red packet is too small for this job, and the star cannot save up small packets. A wave picture has no way to explain a job that never gets done.",
    "examples": [
     "A hundred people each offering one rupee cannot buy a ticket from a machine that takes only hundred-rupee notes.",
     "Sunburn works the same way. Ultraviolet packets are big enough to damage skin. Red and infrared packets warm the skin but do not burn it in that way."
@@ -256,7 +256,7 @@
    "concept": "Raman's evidence from Calcutta: light trades energy with a molecule in exact steps",
    "status": "defined",
    "definition": "When light bounces off a molecule, a small part of it comes away with slightly more or less energy, and so a slightly different colour. This is the Raman effect.",
-   "description": "On 28 February 1928, in Calcutta, C. V. Raman and K. S. Krishnan saw something new. They passed light of one pure colour through a clear liquid. Most of the light that bounced off the molecules kept its colour. A very faint part came out with a slightly different colour. A molecule is a group of atoms joined together, and it can shake only in certain fixed ways. A packet of light had given one fixed step of energy to a molecule, or taken one, and left with a new colour. Light was trading energy in whole steps, as packets should. Raman received the Nobel Prize in 1930. Krishnan, who did much of the work, did not share it.",
+   "description": "On 28 February 1928, in Calcutta, C. V. Raman and K. S. Krishnan saw something new. They passed light of one pure colour through a clear liquid. Most of the light that bounced off the molecules kept its colour. A very faint part came out with a slightly different colour. A molecule is a group of atoms joined together, and it can shake only in certain fixed ways. A packet of light had given one fixed step of energy to a molecule, or taken one, and left with a new colour. Light was trading energy in whole steps, as packets should. Raman received the Nobel Prize in 1930. Krishnan, who worked with him on the experiments, did not share it.",
    "examples": [
     "Each kind of molecule gives its own set of colour changes, like a fingerprint. Chemists use this to tell what a substance is without touching it.",
     "28 February is kept as National Science Day in India.",
@@ -341,7 +341,7 @@
    "examples": [
     "After about half an hour in the dark, people can see a flash made of only a few packets of light.",
     "The shine on the wing cases of a jewel beetle comes from thin layers, like the colours of a soap bubble.",
-    "A plant kept under green light alone grows poorly, because chlorophyll takes in red and blue packets well and green ones badly."
+    "A plant kept under green light alone grows more slowly, because chlorophyll takes in red and blue packets well and green ones badly."
    ],
    "perspectives": [],
    "one_view": "These are measured facts of biology, and there is no second view about them.",
@@ -352,10 +352,10 @@
    "concept": "Engineers use both sets of rules in a single device",
    "status": "defined",
    "definition": "A device such as a phone camera is designed with wave rules for the path of the light and with packet rules for catching it.",
-   "description": "The argument was never settled in favour of one side, and engineers do not wait for it to be. A phone camera uses both. Its lens has a coating thinner than a wavelength, so that reflected waves cancel and more light gets in. That is wave design. Its chip counts packets. That is packet design. The glass fibres that carry the internet under the sea guide light as a wave and read it at the far end as packets. Knowing which rules to use where is enough to build with. Knowing what light is would be something more, and that is still open.",
+   "description": "The argument was never settled in favour of one side, and engineers do not wait for it to be. A phone camera uses both. Its lens has a coating thinner than a wavelength, so that reflected waves cancel and a larger share of the light gets in. That is wave design. Its chip counts packets. That is packet design. The glass fibres that carry the internet under the sea guide light as a wave and read it at the far end as packets. Knowing which rules to use where is enough to build with. Knowing what light is would be something more, and that is still open.",
    "examples": [
     "The faint coloured sheen on spectacle lenses is a wave-cancelling coating.",
-    "A light-emitting diode, or LED, gives out one packet for each electron that drops a fixed step of energy inside it, which is why each LED has its own colour."
+    "A light-emitting diode, or LED, gives out one packet for each electron that drops a fixed step of energy inside it, which is why most LEDs give one colour."
    ],
    "perspectives": [],
    "one_view": "These are working designs that follow the agreed rules for waves and for packets.",
@@ -435,7 +435,7 @@
    "hint": "Think about who you believe quickly, and what makes you believe them."
   },
   {
-   "q": "Krishnan did much of the work and Raman received the prize. Landsberg and Mandelstam found the same thing in the same weeks. Who discovered the effect?",
+   "q": "Krishnan worked with Raman on the experiments, and Raman received the prize. Landsberg and Mandelstam found the same thing in the same weeks. Who discovered the effect?",
    "kind": "big",
    "hint": "Ask what 'discover' means: to see first, to understand first, or to tell the world first."
   },
@@ -516,7 +516,7 @@
    "what_is_life": "A leaf asks light for packets of energy. A peacock's feather asks light to add up into blue. A bee asks for ultraviolet. Life is full of different questions put to the same light, and each living being lives by the answers to their own.",
    "what_is_this_world": "The world is not handed to us already sorted into waves and particles. Those are our words, learned from ponds and pebbles. Light keeps showing that the world is larger than our two boxes, and that it answers in the form we ask."
   },
-  "thread": "Scientists argued for 300 years because each side had tested light in a different way and trusted its own test. Both were right about what they saw and wrong that it was the whole of light. The same light met them as wave and as packet. Consciousness is the ground that light, the cloth, the camera and the watcher all arise from, and each meeting between them is that one ground seen from one side. The physics does not prove this. It shows only that the asker and the answer cannot be pulled fully apart, and many physicists would stop there.",
+  "thread": "In physics the 'asker' is the apparatus, such as a cloth, a camera or a solar cell. No thought or wish changes what it shows, and nobody's mind is needed. Scientists argued for 300 years because each side had tested light in a different way and trusted its own test. Both were right about what they saw and wrong that it was the whole of light. The same light met them as wave and as packet. Consciousness is the ground that light, the cloth, the camera and the watcher all arise from, and each meeting between them is that one ground seen from one side. The physics does not prove this. It shows only that the asker and the answer cannot be pulled fully apart, and many physicists would stop there.",
   "teachings": [
    {
     "source": "Udana 6.4, in the Buddhist Pali Canon",
@@ -627,7 +627,8 @@
    "Pavagada and Bhadla solar parks.",
    "Bohr's Como lecture of 1927 and his coat of arms with the yin-yang sign.",
    "Einstein's remark about the Moon, as reported by Abraham Pais.",
-   "Udana 6.4 and Rig Veda 1.164.46: check each paraphrase against a translation."
+   "Udana 6.4 and Rig Veda 1.164.46: check each paraphrase against a translation.",
+   "Vaisheshika tejas wording, Bose's 5 millimetre waves and the glow star not charging under red light were softened. Check them before any claim is made stronger."
   ],
   "flashcard_words": [
    "corpuscle",
@@ -834,7 +835,7 @@
   {
    "term": "LED",
    "meaning": "A small lamp that gives out one packet of light for each electron that drops a step of energy inside it. LED stands for light-emitting diode.",
-   "example": "A torch bulb of the newer kind is an LED, and each LED has its own colour.",
+   "example": "A torch bulb of the newer kind is an LED. A red or green LED gives one pure colour.",
    "art": "A small LED with its two legs."
   },
   {
@@ -944,7 +945,7 @@
     {
      "id": "s1",
      "mins": 7,
-     "do": "A grown-up cuts a square of foil about 5 centimetres wide and pricks one small hole in the middle with a pin. Tape the foil over the phone torch so that only the pinhole lets light out. Put the phone on a shelf or stack of books at one end of a room or corridor, with the torch facing you. Turn off other lights.",
+     "do": "A grown-up cuts a square of foil about 5 centimetres wide and pricks one small hole in the middle with a pin. Tape the foil over the phone torch so that only the pinhole lets light out. Put the phone on a shelf or stack of books at one end of a room or corridor. Turn the torch to face you. Turn off other lights.",
      "say": "A big lamp would be a big blob. Why do you think we want the lamp as small as a pin's head?",
      "kid": "A grown-up makes the pinhole. Tape the foil over the torch. Turn off other lights.",
      "adult": true,
@@ -953,7 +954,7 @@
     {
      "id": "s2",
      "mins": 5,
-     "do": "Stand at the far end, at least 3 metres from the lamp. Look at the lamp without any cloth. Draw it as a dot. Then hold the first cloth stretched flat with both hands, about a hand-span in front of one eye, and look at the lamp through it. Keep still and wait for your eyes to get used to the dark.",
+     "do": "Stand at the far end, at least 3 metres from the lamp. Look at the lamp without any cloth. Draw it as a dot. Then hold the first cloth stretched flat with both hands, about a hand-span in front of one eye. Look at the lamp through it. Keep still and wait for your eyes to get used to the dark.",
      "say": "Before you look through the cloth, what do you think you will see?",
      "kid": "Look at the lamp with no cloth. Draw it. Then hold up the first cloth and look.",
      "adult": false,
@@ -1309,7 +1310,7 @@
     {
      "id": "a3s2",
      "mins": 6,
-     "do": "Hold a small pinch of 10 grains about 30 centimetres above the middle of the grid. Let them fall together, so that they scatter. Count how many grains are in each square, and write the counts on a copy of the grid. This is a dim picture.",
+     "do": "Move your hand slowly over the whole grid. Let 10 grains fall one at a time from about 30 centimetres up. Do not aim, so that they land anywhere on the paper. Count how many grains are in each square, and write the counts on a copy of the grid. This is a dim picture.",
      "say": "With only ten packets, will every square get about the same number?",
      "kid": "Drop 10 grains from above. Count each square. Write the numbers.",
      "adult": false,
@@ -1327,7 +1328,7 @@
     {
      "id": "a3s3",
      "mins": 6,
-     "do": "Now drop 100 grains, in a few pinches, over the whole grid. Count each square again. This is a bright picture.",
+     "do": "Now sprinkle 100 grains the same way, in a few pinches, moving your hand all over the grid. Count each square again. This is a bright picture.",
      "say": "With a hundred packets, how different will the squares be?",
      "kid": "Drop 100 grains from above. Count each square. Write the numbers.",
      "adult": false,
@@ -1454,7 +1455,7 @@
        "b": "Packet. A packet lands whole in one spot."
       },
       {
-       "f": "An LED gives out one packet for each electron that drops a step, so each LED has one colour.",
+       "f": "An LED gives out one packet for each electron that drops a step, so a red LED gives one pure colour.",
        "b": "Packet. Light is given out in whole steps."
       },
       {
@@ -1509,7 +1510,7 @@
     "Each card is a piece of evidence about light. It pulls towards 'wave', towards 'packet', or it shows that both are needed.",
     "Put the marker on the middle dot of the rope. Shuffle the 24 cards into one pile with the clue side up.",
     "On your turn, take the top card, read the clue aloud, and say 'wave', 'packet' or 'both'. Then say a reason that starts with 'because'.",
-    "Turn the card over. If your answer matches the back, keep the card. A right answer of 'wave' moves the marker one dot to the left. A right answer of 'packet' moves it one dot to the right. A right answer of 'both' leaves it where it is.",
+    "Turn the card over. If your answer matches the back, keep the card. A right answer of 'wave' moves the marker one dot to the left. A right answer of 'packet' moves it one dot to the right. A right answer of 'both' leaves it where it is. The marker never goes past an end dot.",
     "If your answer does not match, put the card in the tricky pile. The marker does not move.",
     "Play goes round the table until the draw pile is empty. With 2 players each gets 12 turns, with 3 players 8 turns and with 4 players 6 turns.",
     "Then shuffle the tricky pile and play it once more, in turn. A right answer keeps the card and moves the marker. A wrong answer puts the card out of the game for good.",
@@ -1643,7 +1644,7 @@
      "what": "Write a verdict: list your wave clues and packet clues, and say which side you would choose and why. Share it with a grown-up."
     }
    ],
-   "record": "Keep one notebook page for each day. Write what you tested, what you saw and what it shows. On day 5, write your verdict.",
+   "record": "Keep one notebook page for each day. Write what you tested, what you saw and what it shows. On day 5, write your verdict. If you miss a day, do that day next time. The days do not depend on each other.",
    "setup": [
     {
      "art": "A child looking at a street lamp through a window with a cloth held up.",
@@ -1710,7 +1711,7 @@
     {
      "id": "p1s4",
      "mins": 15,
-     "do": "Collect packet clues. If you have a glow sticker, rest it in a dark drawer for 10 minutes, then light it with a phone screen for a few seconds and see how long it glows. If you have a solar calculator, cover half the strip and see if the numbers fade. Write what you see, and why you think it shows packets.",
+     "do": "Collect packet clues. If you have a glow sticker, rest it in a dark drawer for 10 minutes. Then light it with a phone screen for a few seconds and see how long it glows. If you have a solar calculator, cover half the strip and see if the numbers fade. Write what you see, and why you think it shows packets.",
      "say": "Light a glow sticker with a little blue light. Does it glow?",
      "kid": "Try the glow sticker or the calculator. Write what you see.",
      "adult": false,
@@ -1994,11 +1995,10 @@
     },
     {
      "t": "write",
-     "p": "A friend says light is only a wave. Use a lens maker and a solar cell designer to say why that is hard to believe.",
-     "lines": 3,
-     "a": "A strong answer says the lens maker uses wave rules and the lenses work, and the solar designer must count packets and the cells work. So both sets of rules are needed.",
-     "why": "Both jobs succeed, each with different rules, so neither picture alone is the whole of light.",
-     "outcome": 4
+     "p": "A friend says light is only a wave. Which one fact from the lesson would you show them, and why?",
+     "a": "A strong answer picks one packet fact, such as the glow star that wakes only for violet or the camera that shows single dots. It says a smooth wave cannot do that, so light is not only a wave.",
+     "why": "The wave evidence is strong, but the packet evidence cannot be explained by a smooth wave alone. Both sets of rules are needed.",
+     "outcome": 1
     },
     {
      "t": "draw",
@@ -2071,8 +2071,8 @@
       "Cloth B",
       "Both the same"
      ],
-     "a": 1,
-     "why": "Finer cloth, with threads closer together, spreads the light more, so its spots sit farther out. Cloth A is the finer one.",
+     "a": 0,
+     "why": "Finer cloth, with threads closer together, spreads the light more, so its spots sit farther out. Cloth A has the closer threads, so it is the finer one.",
      "outcome": 0
     },
     {
@@ -2287,13 +2287,12 @@
     },
     {
      "t": "fill",
-     "p": "A lens maker's lenses work using ____ rules.",
+     "p": "Brighter light of one colour gives more packets each second, but each packet stays the ____ size.",
      "a": [
-      "wave",
-      "waves"
+      "same"
      ],
-     "why": "A lens is designed by working out how the wave of light bends and spreads.",
-     "outcome": 4
+     "why": "Colour sets the size of one packet. Brightness only changes how many arrive.",
+     "outcome": 1
     },
     {
      "t": "match",
@@ -2379,7 +2378,7 @@
     },
     {
      "t": "count",
-     "p": "Light B sends 10 packets each second, with 3 units each. Light A packets have 5 units. How many A packets match its energy?",
+     "p": "Lamp B sends 10 packets each second, with 3 units each. Lamp A packets have 5 units each. How many A packets give the same energy each second?",
      "a": "6",
      "why": "B gives 3 × 10 = 30 units. A needs 30 ÷ 5 = 6 packets.",
      "outcome": 1
@@ -2387,7 +2386,7 @@
     {
      "t": "draw",
      "p": "Draw a phone camera as a box with a lens and a chip. Label where wave rules are used and where packet rules are used.",
-     "a": "A box with a lens at the front labelled wave rules, because the lens bends and focuses light as a wave, and a chip at the back labelled packet rules, because it counts packets.",
+     "a": "A box with a lens at the front and a chip at the back. Label the lens 'wave rules', because it bends and focuses light as a wave. Label the chip 'packet rules', because it counts packets.",
      "why": "A camera is designed with wave rules for the path of light and with packet rules for catching it.",
      "outcome": 4
     },
@@ -2588,7 +2587,7 @@
    "art": "A phone screen with a zoomed-in dark corner showing grain."
   },
   {
-   "text": "Look at Diwali fairy lights or an LED torch. Notice that each LED has just one colour. Each LED gives out one packet of light for each electron that drops a step of energy.",
+   "text": "Look at Diwali fairy lights or an LED torch. Notice that a red or green LED gives just one colour. Each one gives out one packet of light for each electron that drops a step of energy.",
    "art": "A string of fairy lights in red, green, blue and yellow."
   },
   {
@@ -2605,7 +2604,7 @@
   "A phone camera counts light in whole packets on each tiny square of its chip. A dim picture is grainy because each square caught only a few packets.",
   "Solar cells turn light into electricity. Each packet they take in frees one electron. There are large solar parks in India, such as Pavagada in Karnataka and Bhadla in Rajasthan.",
   "Chemists use the Raman effect, found by C. V. Raman and K. S. Krishnan in Calcutta, to tell what a substance is. A tiny part of the light that bounces off a molecule comes back a different colour, and each kind of molecule has its own set of changes.",
-  "An LED gives out one packet of light for each electron that drops a step of energy. This is why each LED has one colour, and why one kind of LED can make a coloured light without any coloured glass.",
+  "An LED gives out one packet of light for each electron that drops a step of energy. This is why a red or green LED gives one pure colour without any coloured glass.",
   "Sunscreen cream blocks ultraviolet light. Each ultraviolet packet carries enough energy to damage skin, and the cream takes in the packets before they reach you."
  ],
  "ask_kids": [
@@ -2618,8 +2617,8 @@
  ],
  "jokes": [
   {
-   "j": "What did the light wave say to the cloth?",
-   "a": "'You have such lovely gaps. I can see myself spreading out.'"
+   "j": "Why did the two slits get along so well?",
+   "a": "They had so many waves in common."
   },
   {
    "j": "Why did the packet of light refuse to be split in half?",
@@ -2630,8 +2629,8 @@
    "a": "'Let's cancel the plans and have a quiet evening.'"
   },
   {
-   "j": "Why did the solar cell get a job at the bakery?",
-   "a": "It was good at turning light into rolls... of electrons."
+   "j": "Why did the photon get free train tickets?",
+   "a": "It always travelled light."
   },
   {
    "j": "Why was the glow star so fussy?",
@@ -2765,6 +2764,40 @@
     "g1"
    ],
    "plan": "Copy the cards by hand onto small pieces of paper, with the clue on the front and the answer on the back."
+  },
+  {
+   "id": "b-extra0",
+   "item": "A roll of kitchen foil and a pin",
+   "kind": "material",
+   "why": "To make the pinhole lamp. About ₹40 to ₹100 for a roll.",
+   "url": "",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Any thin foil, such as a clean sweet wrapper, works."
+  },
+  {
+   "id": "b-extra1",
+   "item": "Glow-in-the-dark stickers (optional)",
+   "kind": "material",
+   "why": "For a packet clue in the project. About ₹30 to ₹80 for a sheet.",
+   "url": "",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Skip them. The project works with the solar calculator, or with neither."
+  },
+  {
+   "id": "b-extra2",
+   "item": "A small solar calculator (optional)",
+   "kind": "tool",
+   "why": "For a packet clue in the project. About ₹100 to ₹250.",
+   "url": "",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "An old one from a school or a relative will do. Skip it if you do not have one."
   }
  ],
  "warmup": [

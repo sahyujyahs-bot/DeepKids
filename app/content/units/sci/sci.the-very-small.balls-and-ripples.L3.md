@@ -1,7 +1,7 @@
 # Balls and ripples: two ways things travel
 `sci.the-very-small.balls-and-ripples.L3`
 
-**Summary.** Roll two marbles at each other and they bump. Send two bumps along a rope towards each other and they pass straight through. Why are these so different? In this lesson you test the two ways anything can travel: as a ball, which goes along one path and can be counted, or as a ripple, which spreads out and can add up or cancel. Then you meet a real puzzle: light and electrons do some things only a ball can do, and other things only a ripple can do.
+**Summary.** Roll two marbles at each other and they bump, but two bumps sent along a rope towards each other pass straight through. Why are these so different? A ball goes along one path and can be counted. A ripple spreads out, and two ripples can add up or cancel. Then you meet a real puzzle: light and electrons do some things only a ball can do and other things only a ripple can do.
 
 **Intro.** *Clap once. Your friend across the room hears it, and so does everyone else in the room. Now throw a ball across the room. Only one person can catch it. Why can a clap reach everyone and a ball reach only one?* A ball and a clap both carry something from you to your friend. The ball goes as one thing along one path. The clap spreads out in every direction as a ripple in the air. Almost everything that travels does it in one of these two ways. Today you will find out how to tell them apart, with marbles, a rope and a tray of water. Then you will hear about tiny things that seem to travel both ways.
 
@@ -38,7 +38,7 @@
 - **Beats**: The slow 'wah, wah, wah' you hear when two sounds are almost the same pitch. The sounds add up and cancel again and again. *e.g.* A veena player tunes two strings until the beating stops.
 - **Echo**: A sound ripple that bounces off a wall and comes back to you. *e.g.* Shout into a big empty hall and you hear your own voice a moment later.
 - **Electron microscope**: A tool that uses the ripple side of electrons to show things far too small for an ordinary microscope. *e.g.* Pictures of a virus in the newspaper are taken with an electron microscope.
-- **Virus**: A tiny living being much smaller than a bacterium. Viruses are so small that only an electron microscope can show them. *e.g.* Many colds are caused by viruses. They are far too small to see in a drop of water.
+- **Virus**: A tiny package of genes, far smaller than a bacterium. Scientists still argue about whether viruses count as alive. Most viruses are so small that only an electron microscope can show them. *e.g.* Many colds are caused by viruses. They are far too small to see in a drop of water.
 - **Quantum physics**: The science of the very small: atoms, light and electrons. It has exact sums that work well. Scientists still argue about what the sums mean. *e.g.* The sums of quantum physics are used to design the chips in every phone.
 - **Reflection**: Light or sound bouncing back off a surface. *e.g.* You see your face in a steel plate because light reflects off it. An echo is a reflection of sound.
 - **Pressure**: How hard something pushes on a surface. *e.g.* A pressure cooker traps steam, so the steam pushes hard on the lid until it escapes with a whistle.
@@ -62,23 +62,23 @@ Drop ten grains of rice on a steel plate. You hear ten small taps. You can count
 ### A ripple spreads out in every direction at once · *defined*
 **Definition:** A ripple is a disturbance that moves outward through something, such as water, a rope or air, while that something stays where it is.
 
-Drop a pebble into a still temple tank. A ring grows outward from the splash. The ring reaches the north step, the south step and the lotus in the middle. It has no single path, because it goes every way at once. The water does not travel to the steps. Each bit of water only bobs up and down and passes the bobbing on. The lesson 'Waves: how energy travels while the water stays in place' shows this with a tray. A ripple that keeps coming, one after another, is called a wave.
+Drop a pebble into a still temple tank. A ring grows outward from the splash. The ring reaches the north step, the south step and the lotus in the middle. It has no single path, because it goes every way at once. The water does not travel to the steps. Each bit of water only bobs up and down and passes the bobbing on. A ripple that keeps coming, one after another, is called a wave.
 - e.g. A clap is a ripple in the air, so everyone in the room hears the same clap.
 - e.g. Flick one end of a skipping rope on the floor. A bump runs along the rope, and the rope stays in your hand.
 - e.g. When a ferry passes on the Kerala backwaters, every boat tied along the bank rocks a little later.
-- **Thinkers of the Nyaya and Vaisheshika schools of old India:** These thinkers asked how a sound reaches the ear. They compared it to waves on water, where each wave makes the next one beside it. They also said sound spreads in all directions, like the threads of a kadamba flower bud. They had no way to measure this, but the picture is close to what was measured later.
+- **Thinkers of the Nyaya and Vaisheshika schools of old India:** Some writers of these schools are reported to have compared sound to waves on water, where each wave makes the next one. They are also reported to have said that sound spreads in all directions, like a kadamba flower bud opening. The exact words in the old texts should be checked in a translation. The water picture is close to the modern idea that sound is a ripple in the air.
 - **A pond skater, an insect who stands on the water:** A pond skater feels ripples through their legs. Researchers find that they turn towards the ripples of an insect struggling on the water. For a pond skater, ripples are a main way of knowing what is near.
 ### A ripple thins out as it spreads, but a ball arrives whole however far it goes · *defined*
 **Definition:** A ripple shares its strength over a ring that keeps growing, so it gets weaker with distance. A ball keeps all of itself together.
 
-Watch the ring from the pebble again. Near the splash it is tall. By the far step it is so low you can hardly see it. The same push is being shared round a bigger and bigger ring. A ripple can be any size, large or small or nearly nothing. A marble is different. Roll it one metre or ten metres, and a whole marble arrives. So here is a third clue. If something reaches you faint when you are far away, it spread like a ripple. If it reaches you whole or not at all, it came like a ball.
+Watch the ring from the pebble again. Near the splash it is tall. By the far step it is so low you can hardly see it. The same push is being shared round a bigger and bigger ring. A ripple can be any size, large or small or nearly nothing. A marble is different. Roll it one metre or ten metres, and a whole marble arrives. So here is a third clue. If something reaches you faint when you are far away, it spread like a ripple. If it reaches you whole or not at all, it came like a ball. This is true for a ring on a flat surface. A bump along a rope, or sound inside a narrow pipe, cannot spread sideways, so it thins out much less.
 - e.g. A temple bell is loud beside the tower and soft three streets away.
 - e.g. A ball thrown from far away either reaches your hands as a whole ball or misses you.
 - e.g. A torch looks dimmer from across a field than from across a room.
 ### Two balls that meet bump, but two ripples that meet pass through each other · *defined*
 **Definition:** Two balls cannot be in the same place, so they hit and change direction. Two ripples can cross the same place and then carry on unchanged.
 
-Roll two marbles straight at each other. They click and bounce away. Neither can go through the other. Now lay a long rope on a smooth floor. You flick one end and a friend flicks the other at the same moment. Two bumps run towards each other. They meet in the middle. Then each bump carries on to the far end, as if the other had never been there. Ripples do not bump. They cross. This is why you can hear a friend talk while a pressure cooker whistles. The two sounds cross the same air without knocking each other away.
+Roll two marbles straight at each other. They click and bounce away. Neither can go through the other. Now lay a long rope on a smooth floor. You flick one end and a friend flicks the other at the same moment. Two bumps run towards each other. They meet in the middle. Then each bump carries on to the far end, as if the other had never been there. Ripples do not bump. They cross. This is why you can hear a friend talk while a pressure cooker whistles. The two sounds cross the same air without knocking each other away. This holds for small ripples like these. Very big waves in water can push on each other.
 - e.g. Two rings from two pebbles in a pond cross and keep going as full rings.
 - e.g. Two autos cannot cross the same spot at a junction at the same moment. Their horns can.
 - e.g. The beams of two torches cross in a dark room, and each still lands where it was pointed.
@@ -94,7 +94,7 @@ What happens at the very moment two bumps on the rope overlap? Their heights add
 
 Tap the water in a tray with two fingers, about a hand apart, at a steady beat. Two sets of rings spread and cross. Look carefully and you should see a pattern that stays put. Along some lines the water jumps high. Those are places where crest always meets crest. Between them are lines where the water is nearly still. There, a crest from one finger always meets a trough from the other. Scientists call this an interference pattern. Only ripples can make such a pattern, because only ripples can cancel.
 - e.g. Two ducks paddling side by side leave a criss-cross pattern behind them.
-- e.g. Rain falling steadily from two points of a roof edge into a puddle makes rings that cross in a pattern.
+- e.g. Two loudspeakers playing the same steady note make quiet spots and loud spots. Walk slowly between them and your ears find the spots where a crest from one meets a trough from the other.
 - e.g. A small leaf floating on one of the calm lines should bob much less than a leaf on a busy line.
 ### Sound shows the same adding and cancelling · *defined*
 **Definition:** Sound is a ripple in the air. Two sounds add where they cross, so together they can be louder or quieter than one alone.
@@ -120,23 +120,23 @@ Now put everything together into one test. Make a wall with two narrow gaps. Fir
 ### Light makes stripes in the two-gap test, so light spreads like a ripple · *defined*
 **Definition:** Light sent through two very narrow slits close together makes a row of bright and dark stripes. Dark stripes are places where light from the two slits cancels.
 
-About 1801, a doctor in London named Thomas Young tried the test on light. He sent light through two very narrow slits, close together. On the wall behind he did not see two bright lines. He saw a row of bright and dark stripes. In the dark stripes, light from one slit had cancelled light from the other. Light added to light had made darkness. Balls could never do that. So light spreads like a ripple. Its crests are far too close together to see, about two thousand of them in one millimetre.
+Around 1801 to 1803, a doctor in London named Thomas Young tried the test on light. He sent light through two very narrow slits, close together. On the wall behind he did not see two bright lines. He saw a row of bright and dark stripes. In the dark stripes, light from one slit had cancelled light from the other. Light added to light had made darkness. Balls could never do that. So light spreads like a ripple. Its crests are far too close together to see, about two thousand of them in one millimetre.
 - e.g. The moving colours on a soap bubble come from light adding and cancelling between the front and the back of the thin soapy skin.
 - e.g. The blues and greens of a peacock's tail feather come from tiny, even structures in the feather that make some colours of light add up.
 - e.g. The rainbow colours on the shiny side of an old CD come from light spreading off thousands of tiny grooves.
-- **Isaac Newton, in his book 'Opticks' of 1704:** Newton thought light was a stream of very small balls. His reason was a good one. Shadows have clear edges, and ripples would bend into the shadow. Most scientists followed him for about a hundred years.
+- **Isaac Newton, in his book 'Opticks' of 1704:** Newton favoured the idea that light is a stream of very small balls. His reason was a good one. Shadows have clear edges, and ripples would bend into the shadow. Many scientists followed him for about a hundred years.
 - **Thomas Young, in London, about 1801:** Young answered that light does bend into shadows, only by a very small amount, because its ripples are so tiny. His stripes were the evidence. Many scientists in Britain did not accept this for years, partly because it went against Newton.
 ### Yet light arrives in whole packets that can be counted, like balls · *defined*
 **Definition:** When light is caught, its energy arrives in separate whole packets. A packet of light is called a photon.
 
-If light is a ripple, a very faint light should arrive as a very faint glow, spread evenly. It does not. A camera made for very faint light shows single dots. Tick. Tick. Tick. Each dot is one whole packet of light landing in one spot. A packet of light is called a photon. Nobody has ever caught half a photon. The lesson 'What is light, and how fast does it travel?' shows these packets with a glow star. So light passes the ripple test and the ball test. It makes stripes like a ripple. It lands as whole countable dots like rice.
+If light is a ripple, a very faint light should arrive as a very faint glow, spread evenly. It does not. A camera made for very faint light shows single dots. Tick. Tick. Tick. Each dot is one whole packet of light landing in one spot. A packet of light is called a photon. Nobody has ever caught half a photon. So light passes the ripple test and the ball test. It makes stripes like a ripple. It lands as whole countable dots like rice.
 - e.g. The chip inside a phone camera works by counting the light that lands on each tiny square.
 - e.g. Instruments at observatories count the photons from a faint star one at a time.
 - e.g. A leaf catches sunlight one photon at a time to make food.
 ### Electrons, which were thought to be tiny balls, also make stripes · *defined*
 **Definition:** An electron is a very small piece of an atom that carries electric charge. Electrons sent through two gaps make stripes, as ripples do.
 
-An electron is a very small piece of an atom. Electrons can be counted, and each has the same tiny weight. So everybody thought of an electron as a tiny ball. In 1927, three scientists sent beams of electrons at thin crystals. Clinton Davisson and Lester Germer did it in the USA, and George Thomson did it in Scotland. The electrons came out in a ripple pattern. In 1989, Akira Tonomura's team in Japan sent electrons at two gaps one at a time. Each electron landed as one dot. After thousands of dots, the dots had gathered into stripes.
+An electron is a very small piece of an atom. Electrons can be counted, and each has the same tiny weight. So everybody thought of an electron as a tiny ball. In 1927, three scientists sent beams of electrons at a crystal and at thin metal foil. Clinton Davisson and Lester Germer did it in the USA, and George Thomson did it in Scotland. The electrons came out in a ripple pattern. In 1989, Akira Tonomura's team in Japan sent electrons one at a time past a thin wire. The wire splits the beam into two paths, which works like two gaps. Each electron landed as one dot. After thousands of dots, the dots had gathered into stripes.
 - e.g. The first few hundred electron dots look scattered, like the first drops of rain on a dry road.
 - e.g. After many thousands of dots, clear bands appear where many electrons landed, with nearly empty bands between.
 - e.g. Whole atoms and even large molecules have since been sent through the same kind of test, and they make stripes too.
@@ -156,13 +156,13 @@ Scientists tried to catch the electron in the act. They put a detector at the ga
 - e.g. The test gives the same result if the detector runs with nobody in the room.
 - e.g. This is why the test is done in a space pumped empty of air. A single air molecule bumping into the electron would act as a detector.
 - **Most physicists today:** In physics the word 'observer' means anything that records a trace: a detector, a photon, an air molecule. The effect is the same with or without a person.
-- **Eugene Wigner, a physicist, in 1961:** Wigner suggested that a conscious mind might be what turns many possibilities into one result. Few physicists followed him, and he later gave up the idea himself. No experiment supports it.
+- **Eugene Wigner, a physicist, in 1961:** Wigner suggested that a conscious mind might be what turns many possibilities into one result. Few physicists followed him, and he later moved away from the idea himself. No experiment supports it.
 ### Why a cricket ball never shows stripes · *defined*
 **Definition:** The heavier and faster a thing is, the closer together the crests of its ripple are. For everyday things they are far too close to detect.
 
-If electrons make stripes, why does a cricket ball not? The sums give an answer. The heavier and faster a thing is, the closer together the crests of its ripple are. For an electron, the crests are about as far apart as the atoms in a crystal, so a crystal can show them. For a cricket ball they are closer together than anything anyone can measure. There is a second reason. A cricket ball is always being touched by air and light, and each touch is like a detector. Scientists have seen stripes from molecules of about 2,000 atoms. Nobody yet knows if there is a size where the stripes must stop.
+If electrons make stripes, why does a cricket ball not? The sums give two answers. The first is how far apart the crests are. For an electron, the crests are about as far apart as the atoms in a crystal, so a crystal can show them. For a cricket ball they are far smaller than a single atom, and no instrument could show them. The second answer is touching. A cricket ball is always being touched by air and light, and each touch is like a detector. Scientists have seen stripes from molecules of about 2,000 atoms. Nobody yet knows if there is a size where the stripes must stop.
 - e.g. A molecule of 2,000 atoms is still far smaller than the smallest living cell.
-- e.g. To show stripes, a thing must be kept away from air, light and warmth, and that gets harder as the thing gets bigger.
+- e.g. To show stripes, scientists send molecules through a space pumped almost empty of air. One stray air molecule bumping into them would act as a detector and spoil the stripes. A cricket ball in a room is bumped by air all the time.
 - **Most physicists:** There is no known upper limit. Bigger things only make the test harder, because they are harder to keep untouched.
 - **Roger Penrose of Britain, and the Italian physicists Ghirardi, Rimini and Weber:** They suggest that nature itself stops the ripple behaviour above a certain size or weight. Experiments are looking for that limit and have not found one so far.
 ### 'Ball' and 'ripple' are pictures borrowed from big things, and neither fits tiny things fully · *idea*
@@ -172,30 +172,30 @@ We learned the word 'ball' from marbles and the word 'ripple' from ponds. Electr
 - e.g. A person who had only ever seen ice and steam might argue about which one water 'really' is.
 - e.g. The sums for electrons are used to design every phone and computer, even though people disagree about what the sums describe.
 - **Physicists who work with fields, such as Steven Weinberg:** They say the basic things are fields, which fill all of space the way water fills a pond. An electron is a ripple in the electron field that can only come in whole steps. This is the most used picture today, though it leaves the puzzle of the single dot.
-- **Richard Feynman, in his lectures of 1964:** Feynman told his students that electrons behave in a way unlike anything they had ever seen. He said nobody understands it in terms of everyday pictures, and that the honest thing is to describe exactly what happens.
+- **Richard Feynman, in lectures in the 1960s:** Feynman told his students that electrons behave like nothing they have seen in daily life. He said nobody understands this in the way we understand a rolling ball, and that the honest thing is to say exactly what happens.
 ### Living beings use both ways: they catch packets and they read ripples · *defined*
 **Definition:** Living bodies detect light as separate packets and also sense waves in water, air and silk. Both ways of travelling are part of daily life for many beings.
 
-Living beings were working with packets and ripples long before people named them. A leaf catches light one photon at a time and uses each one to make food. A cell at the back of your eye can respond to a single photon. A spider sits at the centre of her web and reads the ripples in the silk. She can tell a trapped fly from the wind. A bat sends out ripples of sound and listens for them to bounce back. Each being has sensors for the kinds of travellers that matter to their life.
+Living beings were working with packets and ripples long before people named them. A leaf catches light one photon at a time and uses each one to make food. A cell at the back of your eye can respond to a single photon. A spider sits at the centre of her web and reads the ripples in the silk. Researchers have found that she can often tell a trapped fly from the wind. A bat sends out ripples of sound and listens for them to bounce back. Each being has sensors for the kinds of travellers that matter to their life.
 - e.g. A dolphin finds fish in muddy water by sending out clicks and listening for the echoes.
 - e.g. A touch on one thread of a web sets the whole web trembling, and the spider turns towards the place the ripples come from.
 - e.g. Your ear sorts the ripples from a friend's voice out of the ripples from traffic, though all of them cross the same air.
 ### People build things that use the ripple side of light and of electrons · *defined*
 **Definition:** Engineers use the adding and cancelling of waves to cut glare, to quieten noise and to see things too small for ordinary microscopes.
 
-Once people understood adding and cancelling, they began to use it. The faint purple or green sheen on spectacles is a very thin coating. Light bounced from the top of the coating cancels light bounced from the bottom, so less glare reaches the eye. An electron microscope uses the ripples of electrons in place of light. Electron ripples are far closer together than light ripples, so they can show much smaller things, such as a single virus. The puzzle is not solved. But the rules of the puzzle are known well enough to build with.
+Once people understood adding and cancelling, they began to use it. Many spectacle lenses have a faint purple or green sheen. It is a very thin coating. Light bounced from the top of the coating cancels light bounced from the bottom, so less glare reaches the eye. An electron microscope uses the ripples of electrons in place of light. Electron ripples are far closer together than light ripples, so they can show much smaller things, such as a single virus. The puzzle is not solved. But the rules of the puzzle are known well enough to build with.
 - e.g. Camera lenses on phones have thin coatings that cancel reflections.
-- e.g. Harbour walls are shaped so that incoming waves partly cancel and boats sit in calmer water.
+- e.g. A harbour has a narrow mouth. Sea waves squeeze through it, spread out and weaken, so boats inside sit in calmer water.
 - e.g. Pictures of viruses in newspapers are usually taken with electron microscopes.
 
 ## Mostly agreed
 - A single packet of light is never found in two places. *How we know:* In 1986 Philippe Grangier, Gérard Roger and Alain Aspect in France sent single photons at a glass plate that lets half the light through and bounces half back. A detector waited on each side. One detector or the other clicked. They found almost no cases of both clicking for one photon.
-- A molecule shaped like a football, made of 60 carbon atoms, makes stripes in a ripple test. *How we know:* In 1999 Markus Arndt, Anton Zeilinger and their team in Vienna sent these molecules, one at a time, through a grid of very fine slits. The molecules landed in a stripe pattern that fits the wave sums.
+- A molecule shaped like a football, made of 60 carbon atoms, makes stripes in a ripple test. *How we know:* In 1999 Markus Arndt, Anton Zeilinger and their team in Vienna sent a thin beam of these molecules through a grating of very fine slits. The molecules landed in a stripe pattern that fits the wave sums.
 - Thousands of radio and phone signals cross the same air at the same time without knocking each other away. *How we know:* Every phone in a crowded bus station receives its own call. This works because waves pass through one another, and each phone picks out its own.
 
 ## How we found out
-**Isaac Newton, Thomas Young, Henry Brougham, Augustin Fresnel, Siméon Poisson, François Arago, Albert Einstein, Clinton Davisson, Lester Germer, George Thomson, 1704 to 1927.** For about a hundred years after Isaac Newton's book 'Opticks' of 1704, most scientists in Europe held that light was a stream of tiny balls. It fitted what everyone saw. Shadows have clear edges, and light does not seem to bend round a wall the way sound does. About 1801 Thomas Young, a London doctor who had studied how sound waves add up, passed light through two narrow slits and found bright and dark stripes. He said the dark stripes were places where light cancelled light. A reviewer named Henry Brougham attacked his work in print, and for years few people in Britain took it up. In France, Augustin Fresnel worked out the wave sums in 1818. A judge of his work, Siméon Poisson, pointed out that the sums predicted a bright spot in the middle of a round shadow, which seemed absurd. François Arago did the test and found the spot. After that, most scientists accepted that light is a wave. Then in 1905 Albert Einstein showed that light also arrives in packets, and in 1927 electrons were found to make wave patterns. The question people had thought closed was open again.  
-*What people believed before:* People held that light could only be a stream of tiny balls, because shadows look sharp. It was believable because the bending of light is too small to notice without a careful test. Young's stripes and Arago's bright spot showed the bending is real.
+**Isaac Newton, Thomas Young, Henry Brougham, Augustin Fresnel, Siméon Poisson, François Arago, Albert Einstein, Clinton Davisson, Lester Germer, George Thomson, 1704 to 1927.** For about a hundred years after Isaac Newton's book 'Opticks' of 1704, many scientists in Europe held that light was a stream of tiny balls. It fitted what everyone saw. Shadows have clear edges, and light does not seem to bend round a wall the way sound does. About 1801 Thomas Young, a London doctor who had studied how sound waves add up, passed light through two narrow slits and found bright and dark stripes. He said the dark stripes were places where light cancelled light. A reviewer named Henry Brougham attacked his work in print, and for years few people in Britain took it up. In France, Augustin Fresnel worked out the wave sums in 1818. A judge of his work, Siméon Poisson, pointed out that the sums predicted a bright spot in the middle of a round shadow, which seemed absurd. François Arago did the test and found the spot. After that, most scientists accepted that light is a wave. Then in 1905 Albert Einstein suggested that light also arrives in packets, and later tests agreed, and in 1927 electrons were found to make wave patterns. The question people had thought closed was open again.  
+*What people believed before:* Many people held that light could only be a stream of tiny balls, because shadows look sharp. It was believable because the bending of light is too small to notice without a careful test. Young's stripes and Arago's bright spot showed the bending is real.
 
 ## Challenging perspectives
 - **An electron is a real tiny ball that is steered by a real, unseen wave.** (Louis de Broglie in 1927, and David Bohm in 1952; *minority*)  
@@ -215,17 +215,17 @@ You have watched marbles bump and ripples cross. Now we ask what the crossing of
 *Habit it breaks:* We read 'flat', 'still' and 'quiet' as 'nothing is there'. The rope shows that zero can be what two full things look like when they are added.  
 *Evidence:* In the rope test, the two opposite bumps should cancel where they meet and then both carry on. In the tray, a leaf on a calm line starts to bob as soon as one of the two tappers stops.
 
-- *who am i:* Sounds, light and warmth are crossing you this very moment without bumping into each other. You are a place where many ripples meet. When you feel calm, it may not be that nothing is happening in you. It may be that many things are in balance.
+- *who am i:* Sounds, light and heat are crossing you this very moment without bumping into each other. You are a place where many ripples meet. When you feel calm, it may not be that nothing is happening in you. It may be that many things are in balance.
 - *what is life:* A stone keeps its place by keeping others out. A living being is more like a ripple: food, water and air pass through, and the pattern stays. Knowing how ripples share a place helps you see how many lives can share one pond.
 - *what is this world:* The world is not only a heap of separate things, each in its own spot. A great deal of it is doings that pass through each other and add up. Even the tiniest pieces of matter show this ripple side when tested.
 
-The rope test shows that two movements can be fully present and add to nothing you can see. Physicists find the same thing on a large scale: space that looks empty still has activity in it that can be measured. Before anything, there is infinite potential in perfect balance, adding up to zero, and this is consciousness, the ground from which the many arise. The rope does not prove this. It only shows that 'zero' and 'empty' are different, which is a place to begin thinking. Many scientists take the rope as a fact about waves and nothing more, and their view is given below.
+The rope test shows that two movements can be fully present and add to nothing you can see. Before anything, there is infinite potential in perfect balance, adding up to zero, and this is consciousness, the ground from which the many arise. The rope does not prove this. It only shows that 'zero' and 'empty' are different, which is a place to begin thinking. Many scientists take the rope as a fact about waves and nothing more, and their view is given below.
 
 - **Chandogya Upanishad 6.12:** A teacher asks his son to break open a banyan seed and say what he sees inside. The son sees nothing. The teacher says that from this fine essence, which he cannot see, the great banyan tree stands. (The teacher is speaking of the ground of all things, not of ropes. The lesson gives a small, checkable case with the same shape: the straight rope looked like nothing, and two whole bumps came out of it.)
 - **Tao Te Ching, chapter 11:** Thirty spokes meet at the hub of a wheel, and the empty hole in the middle is what makes the wheel useful. Clay is shaped into a pot, and the empty space inside is what makes the pot useful. (The pond is useful to the pond skater because it is never 'full' of ripples. Its stillness is the room in which every message can travel.)
 - **Rig Veda 10.129, the Nasadiya Sukta:** The hymn says that at first there was neither what is nor what is not. It ends by saying that perhaps even the highest seer does not know how it all began. (The hymn is willing to say 'nobody knows'. Physics today is in the same position about what an electron is between the start and the landing.)
 - Science (settled): Waves of every kind add where they overlap, and opposite waves cancel. This is called the superposition of waves.
-- Science (settled): Space with all matter removed still has activity that can be measured, for example as a tiny pull between two metal plates placed very close together, known as the Casimir effect.
+- Science (debated): Two metal plates placed very close together in a vacuum are pushed together by a tiny force. This is called the Casimir effect, and it has been measured. Physicists still argue about whether it shows that empty space has activity of its own.
 - Other view, The Charvaka thinkers of old India, and many scientists today: They would say that a straight rope with two bumps crossing is simply a rope in motion. Adding to zero is arithmetic about waves. It tells us nothing about a ground behind the world, and only what can be seen and measured should be counted as real.
 - Practice, Two sounds, one place (3 min): Sit comfortably and close your eyes. Listen for one sound that is far away, such as traffic or a bird. Now, without losing it, listen for one sound that is near, such as the fan or your own breath. Hold both for five slow breaths. Notice that the two sounds are in the same air and in the same you, and neither pushes the other out. Then open your eyes and tell me what you noticed.
 - Ask: When a room is quiet, is nothing happening in it?
@@ -272,7 +272,7 @@ Then an ant fell from the reeds. The ant kicked. Small quick rings ran out. They
 
 'They felt it,' said Zainab. 'Through all that mess.'
 
-'It is not a mess to a skater,' said Shanthi akka. 'Their legs sit on the water and feel every ring that passes. The ant's ripple arrived whole, though it had crossed five of Arun's on the way. If ripples bumped the way stones bump, the skater would go hungry.'
+'It is not a mess to a skater,' said Shanthi akka. 'Their legs sit on the water and feel every ring that passes. The ripple from the ant arrived whole, even after crossing five of Arun's on the way. If ripples bumped the way stones bump, the skater would go hungry.'
 
 Arun was quiet. Then he said, 'But I saw a place where they did fight. Just there. The water went flat for a second.'
 
@@ -294,7 +294,7 @@ Zainab watched the leaf for a long time. 'A stone is a thing,' she said slowly. 
 
 Arun thought about that. 'So what am I? I am a thing. I need my own place on this step.'
 
-'Do you?' said Shanthi akka. 'The water you drank last week has left you. The rice you ate has become your arm, and bits of your arm leave you every day. In a few years hardly any of what you are made of now will still be in you. And you will still be Arun.'
+'Do you?' said Shanthi akka. 'Most of the water you drank last week has left you. The rice you ate has become your arm, and bits of your arm leave you every day. In a few years most of what you are made of now will no longer be in you. And you will still be Arun.'
 
 The pond had gone flat again, flat as a steel plate. Zainab looked at it differently now. It did not look empty. It looked ready.
 
@@ -397,7 +397,7 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
   *Parent says:* Tap together, tap, tap, tap. Do you see lines that jump and lines that stay still? Where are they?  
   *Child mode:* Tap with two fingers at the same beat. Look for jumping lines and still lines.
   - Ask: Where did you see the water stay almost still? (good: On lines that run away from the two fingers, between the busy lines.; In places where a crest from one finger meets a trough from the other.)
-  - Note: You should see a fan of lines. If you see only a mess, tap more slowly and a little more gently, and keep the fingers about a hand apart. If the pattern will not show, try a bigger tray or less water.
+  - Note: You should see a fan of lines. If you see only a mess, tap more slowly and a little more gently, and keep the fingers about a hand apart. If the pattern will not show, try a bigger tray or less water. If your fingers drift out of step, tape two pencils to a ruler, points down, about 4 centimetres apart. Tap the ruler on the water so both points touch together.
 - **a1s3 (5 min)**  
   *Parent does:* Float one scrap of paper on a busy line and another on a still line. Keep tapping with both fingers. Watch both scraps for about half a minute.  
   *Parent says:* Which scrap do you think will bob most? Why?  
@@ -435,13 +435,13 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
   - Ask: What changed when one slit was covered? (good: Now there was one heap, under the open slit.; The heap under the covered slit was gone.)
 - **a2s4 (3 min)**  
   *Parent does:* Draw the card, the two slits and the heaps. Write the word 'balls' beside the drawing.  
-  *Parent says:* In the tray test, ripples through two gaps made stripes. Rice made two heaps. What does that tell us about rice?  
+  *Parent says:* In the two-finger tray test, two sets of ripples made busy lines and calm lines. Rice made two heaps. What does that tell us about rice?  
   *Child mode:* Draw the card and the two heaps.
   - Think: If something made stripes behind two slits, what would that tell you about it?
 ### a3 · Round the door: does a marble turn the corner? (15 min)
 - **record:** Draw the doorway from above with the wall. Draw an arrow for the sound and an arrow for the marble.
 - **a3s1 (5 min)**  
-  *Parent does:* Ask a friend or grown-up to go into the next room and tap a steel bowl with a spoon at a steady beat. Or play a phone song quietly in the next room. Stand in the doorway line, then step to one side. Now you are out of sight beside the door.  
+  *Parent does:* Ask a friend or grown-up to go into the next room. They tap a steel bowl with a spoon at a steady beat. Or play a phone song quietly in the next room. Stand in the doorway line, then step to one side. Now you are out of sight beside the door.  
   *Parent says:* You cannot see the bowl from here. Can you still hear it? What does that tell you about the sound?  
   *Child mode:* Stand beside the door where you cannot see the bowl. Listen.
   - Ask: Could you hear the bowl from beside the door? (good: Yes, it was a little quieter.; The sound spread round the doorway into the space beside it.)
@@ -487,10 +487,10 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 
 ## Projects
 ### p1 · Five days of balls and ripples at home (75 min, 5 days)
-- **record:** Keep one notebook page for each day. Write what you tested, what you saw and what you think it means. On day 5, draw the poster.
+- **record:** Keep one notebook page for each day. Write what you tested, what you saw and what you think it means. On day 5, draw the poster. If you miss a day, do that day next time. The days do not depend on each other.
 - **schedule:** day 1: Find three ball-like travellers and three ripple-like travellers in your home and write each in the notebook. (15 min); day 2: Clap in a big room and in a small room. Notice the loudness near and far, and listen for an echo. (15 min); day 3: Shine a torch at a wall and look at the edge of the shadow of your hand. Roll a marble past a wall. Compare. (15 min); day 4: Drop two things into a bowl of water at once and watch the two rings meet. Repeat with drops from different heights. (15 min); day 5: Make a poster with a ball world and a ripple world, and add one puzzle: something that seems to be both. (15 min)
 - **p1s1 (15 min)**  
-  *Parent does:* Walk round your home and find three things that travel like balls and three that travel like ripples. For each, write one clue: one path and counting, or spreading and getting fainter. Examples to look for are a thrown cushion, a rolling marble, a clap, a doorbell and a fan's breeze.  
+  *Parent does:* Walk round your home and find three things that travel like balls and three that travel like ripples. For each, write one clue: one path and counting, or spreading and getting fainter. Examples to look for are a thrown cushion, a rolling marble, a clap, a doorbell and a temple bell.  
   *Parent says:* Which of these has one path? Which spreads out? What clue tells you?  
   *Child mode:* Find three balls and three ripples at home. Write one clue for each.
   - Ask: How can you tell a ball-like thing from a ripple-like thing? (good: A ball goes along one path and can be counted.; A ripple spreads and gets fainter.)
@@ -501,7 +501,7 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
   - Ask: Where was the clap loudest? (good: Near the clap.; Far away it was fainter, as a ripple should be.)
   - Note: Hard, bare walls usually give an echo. A room full of cushions and curtains usually gives little or none. What you hear depends on the room, so write exactly what you heard.
 - **p1s3 (15 min)**  
-  *Parent does:* Hold your hand a hand-width from a wall and shine the torch from 1 metre away so that your hand makes a shadow. Look closely at the shadow's edge. Then roll a marble past the end of the wall. Write how the shadow edge looks, and where the marble goes.  
+  *Parent does:* Hold your hand a hand-width from a wall. Shine the torch from 1 metre away so that your hand makes a shadow on the wall. Look closely at the shadow's edge. Then roll a marble past the end of the wall. Write how the shadow edge looks, and where the marble goes.  
   *Parent says:* Light and a marble both go past an edge. Do you think either of them bends round it?  
   *Child mode:* Shine a torch on your hand. Look at the shadow's edge. Roll a marble past a wall.
   - Ask: Did the light or the marble bend round the edge? (good: The shadow edge looks sharp. The marble goes straight on.; Light does bend round edges, but only a tiny amount, too small to see here.)
@@ -527,7 +527,7 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 - **general:** Build a wall across the tray with a small gap, and put the boat behind the wall to one side of the gap. The wall stops most ripples. The ones that pass through the gap spread out and get weaker.; Build a longer wall with the gap near one end, and put the boat at the other end behind the wall.; Make the harbour bigger so ripples have a longer way to go and get weaker.
 - **creative:** Put a folded cloth or sponge along the rim of the tray. It soaks up ripples so they do not bounce back to the boat.; Tap with two fingers at a steady beat, and put the boat on a still line where the two ripples cancel.; Make a zig-zag wall of katoris so that ripples have to go round several corners before they reach the boat.
 - **ch1s1 (5 min)**  
-  *Parent does:* Put the boat at one end of the tray and tap with a fingertip at the other end, once every second, for 10 taps. Count how many bobs the boat makes. Do this three times and write the numbers.  
+  *Parent does:* Put the boat at one end of the tray. Tap with a fingertip at the other end, once every second, for 10 taps. Count how many bobs the boat makes. Do this three times and write the numbers.  
   *Parent says:* How many times do you think the boat will bob? Why?  
   *Child mode:* Tap 10 times. Count how many times the boat bobs. Do it 3 times.
   - Ask: Why does the boat bob if the water does not travel to it? (good: The ripple travels and lifts and lowers the water under the boat.; The boat only moves up and down as the ripple passes.)
@@ -560,8 +560,8 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 3. (mcq) A girl shouts in a hall. Why do people at the back hear her more faintly?  
    Options: The shout is shared over a bigger and bigger ring / Fewer balls of sound reach the back / The shout gets tired  
    **Answer:** The shout is shared over a bigger and bigger ring. *Why:* A ripple shares its strength over a ring that keeps growing, so it gets weaker with distance. Sound is not made of balls that run out.
-4. (fill) Two ripples that meet carry on and ____ through each other.  
-   **Answer:** ['pass', 'go', 'cross']. *Why:* Ripples pass through each other. Balls cannot, because two balls cannot be in the same place.
+4. (fill) A clap and a pebble's ring are alike, because both ____ out in every direction at once.  
+   **Answer:** ['spread', 'spreads', 'go', 'fan']. *Why:* A ripple spreads in every direction. A ball has one path.
 5. (match) Match each traveller to a clue.  
    **Answer:** a marble rolled across the floor → one path; a clap in a room → spreads every way; ten grains of rice → can be counted; two sounds in one room → pass through each other. *Why:* Each clue fits the kind of traveller. Balls have one path and can be counted. Ripples spread and pass through each other.
 6. (sort) Sort each one into ball-like or ripple-like.  
@@ -574,12 +574,12 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 9. (order) Put these in order for two opposite bumps meeting on a rope.  
    **Answer:** ['Two bumps run towards each other', 'The rope lies almost straight for an instant', 'Both bumps come out the far side as big as before']. *Why:* First they travel, then they add to almost nothing, then they carry on. They were never destroyed.
 10. (write) Two boats make waves that reach a third boat together. When might the third boat hardly rock? Use the word 'cancel'.  
-   **Answer:** A strong answer says that a crest from one boat's waves could arrive at the same moment as a trough from the other, so they cancel and the water stays nearly flat.. *Why:* Cancelling needs a crest and a trough to meet at the same place and time. It does not mean the waves have gone.
+   **Answer:** A strong answer says: when a crest from one boat meets a trough from the other, they cancel. Then the water stays nearly flat.. *Why:* Cancelling needs a crest and a trough to meet at the same place and time. It does not mean the waves have gone.
 11. (draw) Draw a wall with two gaps. Show where rice lands behind it and where ripples would make stripes.  
    **Answer:** A wall with two gaps, two heaps of rice behind the gaps, and several bright and dark stripes where ripples would arrive.. *Why:* Balls make one heap behind each gap. Ripples from two gaps cross and make many stripes.
-12. (mcq) Rice is poured at a wall with two gaps. Which result shows it is made of balls?  
-   Options: Two heaps behind the gaps / Many stripes / One smooth layer  
-   **Answer:** Two heaps behind the gaps. *Why:* Balls go straight through one gap or the other and pile up behind each gap. Stripes come only from ripples.
+12. (mcq) Two carrom coins cannot cross the same spot at once. What can two ripples do that coins cannot?  
+   Options: Be in the same place at the same moment / Land whole in one spot / Follow one path  
+   **Answer:** Be in the same place at the same moment. *Why:* Ripples are something the water or air is doing, so two can share a place. Coins are things, and two things cannot.
 13. (perspective) Is light a ball or a ripple?  
    **Answer:** Answers vary. A strong answer says each test is real, and each view explains only part of what happens.. *Why:* Both tests have been done many times. Light passes both tests, which is why scientists call it a puzzle.
 14. (mcq) A camera for very faint light shows separate dots. What does that fit?  
@@ -593,8 +593,8 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
    **Answer:** Sound spreads into the space behind the gap. *Why:* A ripple that goes through a gap fans out behind it. A ball would carry straight on and miss you.
 2. (truefalse) A marble rolled 10 metres arrives weaker than one rolled 1 metre.  
    **Answer:** False. *Why:* False. A marble arrives whole however far it goes. A ripple thins out as it spreads.
-3. (fill) When a crest meets a trough of the same size, they ____ and the water is nearly flat.  
-   **Answer:** ['cancel']. *Why:* A crest on a trough adds up to nearly zero. The word is cancel.
+3. (fill) Light added to light can make a dark stripe. Scientists call this adding of ripples ____.  
+   **Answer:** ['interference']. *Why:* Interference is the adding of ripples where they cross. Crest on trough cancels.
 4. (mcq) A leaf sits still on a calm line between two tapping fingers. One finger stops. What should the leaf do?  
    Options: Start to bob / Stay still / Sink  
    **Answer:** Start to bob. *Why:* The leaf was still because two ripples cancelled. When one stops, the other is no longer cancelled and the leaf bobs.
@@ -618,19 +618,19 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 13. (count) Rice is poured through 2 gaps. Each gap lets through 30 grains. How many grains land behind the wall?  
    **Answer:** 60. *Why:* 30 + 30 = 60. Balls are counted in whole numbers, and each grain lands whole in one place.
 14. (mcq) A bat sends out squeaks and listens. What kind of traveller is she using?  
-   Options: A ball, because it has one path / Neither, because bats feel nothing / A ripple, because it spreads and bounces back  
+   Options: A ball, because it has one path / Neither, because squeaks are too quiet to matter / A ripple, because it spreads and bounces back  
    **Answer:** A ripple, because it spreads and bounces back. *Why:* A squeak spreads out as a sound ripple and bounces back as an echo. The bat reads the echoes to find where things are.
-15. (write) Name one thing scientists agree on about electrons in the two-gap test, and one thing they still argue about.  
-   **Answer:** Agree: each electron lands as a dot, and many dots build stripes. Argue: what the electron does between the start and the landing.. *Why:* Science has exact sums for what the test shows. It has no agreed picture of what happens in between.
+15. (write) A friend says, 'Young's stripes prove light is a ripple, and that is the whole story.' What would you add?  
+   **Answer:** A strong answer says the stripes show the ripple side, but a faint-light camera shows whole dots, which is the ball side. So neither picture alone is the whole story.. *Why:* Light passes both tests. That is why scientists call it a puzzle and keep both words.
 ### Hidden bumps, harbours and puzzles (challenge) (challenge, 15 questions)
-1. (mcq) Two equal bumps from opposite sides meet. A photo shows a flat rope. Which claim is best?  
-   Options: Both bumps have been destroyed / Both bumps are still there, adding to zero / The rope has been pulled tight  
-   **Answer:** Both bumps are still there, adding to zero. *Why:* The bumps come out again, so they cannot have been destroyed. Flat can be what two whole movements look like added together.
+1. (mcq) Two fingers tap a tray at a steady beat. You make both tap faster. What should happen to the busy lines?  
+   Options: They move closer together / They spread further apart / They stay exactly where they were  
+   **Answer:** They move closer together. *Why:* Faster taps make ripples with crests closer together, so the places where crest meets crest are packed closer too.
 2. (truefalse) Radio signals to many phones in one bus station cross the same air without knocking each other away.  
    **Answer:** True. *Why:* True. Waves pass through each other, and each phone picks out its own signal.
-3. (mcq) Rice is poured through two gaps. Why do the two heaps show the rice is made of balls?  
-   Options: Each grain went through one gap and landed whole / Each grain went through both gaps / The grains spread out like water  
-   **Answer:** Each grain went through one gap and landed whole. *Why:* Heaps come from things that travel along one path and land whole. A ripple would make stripes.
+3. (mcq) A thin soap film shows a colour at one spot only. What could make a colour vanish elsewhere?  
+   Options: The film soaks the colour up / A crest of that colour meets a trough of it / The colour turns into balls  
+   **Answer:** A crest of that colour meets a trough of it. *Why:* Light bounced from the front and the back of the film can meet crest on trough and cancel. Soaking up and turning into balls are not what happens.
 4. (fill) Two sounds that are exact opposites add up to nearly ____.  
    **Answer:** ['nothing', 'silence', 'zero']. *Why:* Noise-cancelling headphones add an opposite sound to the noise, so the two cancel.
 5. (match) Match each view to its main claim.  
@@ -652,7 +652,7 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
    Options: They usually spread out behind the gap / They go straight on in a thin line / They stop at the gap  
    **Answer:** They usually spread out behind the gap. *Why:* A ripple fans out after a small gap. A ball would go straight on.
 13. (draw) Draw ripples from two fingers. Mark one busy line with a wavy mark and one calm line with a straight mark.  
-   **Answer:** Two dots for fingers, fans of lines crossing, a wavy mark on a line where crests meet crests and a straight mark on a line where crests meet troughs.. *Why:* Busy lines are where crest meets crest. Calm lines are where crest meets trough.
+   **Answer:** Two dots for fingers and fans of lines crossing. A wavy mark sits on a line where crests meet crests. A straight mark sits on a line where crests meet troughs.. *Why:* Busy lines are where crest meets crest. Calm lines are where crest meets trough.
 14. (count) A crest 4 centimetres high meets another crest 3 centimetres high. How high is the water where they meet?  
    **Answer:** 7. *Why:* The heights add: 4 + 3 = 7 centimetres, for an instant.
 15. (truefalse) Nobody has ever caught half a packet of light.  
@@ -693,12 +693,12 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 10. (mcq) A video says an electron changes because someone is watching. What do experiments show?  
    Options: A person's thoughts change the pattern / Any trace of the route removes the stripes, with nobody looking / Only scientists can remove the stripes  
    **Answer:** Any trace of the route removes the stripes, with nobody looking. *Why:* A detector, or one stray air molecule, does it. No experiment has shown thoughts changing the pattern.
-11. (mcq) A pond skater feels an ant kicking even though many rings cross the pond. Why?  
-   Options: The skater scares the other ripples away / The ant's ripple is a ball / The ant's ripple passes through the others and arrives whole  
-   **Answer:** The ant's ripple passes through the others and arrives whole. *Why:* Ripples cross without bumping, so each carries its own message.
-12. (mcq) Why do thin coatings on spectacles cut glare?  
-   Options: Light bounced from the top and the bottom of the coating cancels / The coating turns light into balls / The coating soaks up all the light  
-   **Answer:** Light bounced from the top and the bottom of the coating cancels. *Why:* The two bounced ripples of light arrive crest on trough and cancel, so less glare reaches the eye.
+11. (mcq) A pebble splashes in a pond. What reaches a leaf on the far side?  
+   Options: A bit of the splash water, carried across / The pebble, rolling along the bottom / The ripple, while the water stays where it was  
+   **Answer:** The ripple, while the water stays where it was. *Why:* The ripple travels and the water only bobs. Water carried across or a rolling pebble would be ball-like travelling.
+12. (mcq) A veena player hears a slow 'wah, wah, wah' from two strings. What does it tell her?  
+   Options: The strings are close in pitch but not equal / The strings are exactly in tune / One string is broken  
+   **Answer:** The strings are close in pitch but not equal. *Why:* Two sounds almost the same pitch add and cancel again and again. When the beats stop, the strings match.
 
 ## Applications
 - Noise-cancelling headphones listen to the noise outside and play the exact opposite sound. The two add up to nearly nothing, so a bus engine fades. Look for the word 'noise cancelling' on a pair at a shop.
@@ -710,8 +710,8 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 
 ## Spotted around us
 - Next time it rains on a roof of tin or plastic, listen for one minute. Notice that each drop makes one separate tap in one spot, so you could count them like marbles.
-- When a temple bell, a school bell or a pressure cooker whistle sounds, walk away from it down the street. Notice that it gets fainter with every step but is still the same whole sound, which is how a ripple behaves.
-- Watch a ceiling fan's breeze, a clap and a thrown cushion in one room. Notice which reach many places at once and which reach only one place.
+- When a temple bell, a school bell or a pressure cooker whistle sounds, walk away from it down the street. Notice that it gets fainter with every step but never switches off all at once. A ripple thins out as it spreads, and a ball would arrive whole or not at all.
+- Listen to a clap, a doorbell and a thrown cushion landing in one room. Notice that the clap and the doorbell reach every corner at once, and the cushion reaches only one place.
 - On a bus or in a market, notice how many sounds cross the same air at once: horns, voices, radio. Notice that you can still pick out one voice, because ripples pass through each other without knocking each other away.
 - Watch the rings when two raindrops or two drops from a tap land in a puddle or a bucket. Notice how the rings cross and carry on as full rings.
 - Look at the colours on a soap bubble or on the shiny side of an old CD, if you have one. Notice that they change as you move your head. They come from light adding and cancelling.
@@ -732,10 +732,10 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
 
 ## Jokes
 - What did one ripple say to the other when they crossed in the pond? *'Nice to meet you! See you on the other side!'*
-- Why was the rope bump so polite? *It always let the other bump go through first.*
+- What did the rope bump say to the other bump in the middle of the rope? *'Do not mind me, I am just passing through!'*
 - Why did the marble get cross at the other marble? *Because they kept bumping into each other, and neither would move out of the way.*
 - What does a pond skater say when a ripple arrives? *'Ooh, a message for me! I hope it is dinner.'*
-- Why is a clap such a good friend? *It makes sure everyone in the room hears the news at once.*
+- Why is a clap bad at keeping secrets? *It tells everyone in the room at once.*
 - Why did the cricket ball refuse to spread out like a ripple? *It said, 'I have got one job, and it is to reach the wicketkeeper.'*
 - Why did the electron take so long at the two gaps? *Everybody kept asking which gap it used. It just said, 'I landed in one spot, and that is all I am telling you!'*
 - What did the crest say to the trough? *'Let us meet in the middle and have a quiet moment.'*

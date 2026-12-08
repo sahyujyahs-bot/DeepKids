@@ -3,7 +3,7 @@
 
 **Summary.** Send electrons one at a time at a wall with two slits, and each lands as a single dot. Yet after thousands of dots, a pattern of stripes appears that only a wave passing through both slits could make. What went through the slits? In this lesson you follow matter waves from de Broglie's guess to Schrödinger's equation and his cat, the uncertainty principle and tunnelling through walls. You also meet the rival explanations of what it all means, and see why physicists who use this theory every day still do not agree on that.
 
-**Intro.** *Hold two pencils side by side, almost touching, close to one eye, and look through the gap at a small lamp far away. Now squeeze the gap narrower. Does the streak of light you see get narrower too, or wider?* Most people guess narrower. A narrower gate should let through a narrower beam. With waves it goes the other way: the tighter you squeeze a wave, the more it spreads. This one fact about waves turns out to rule the smallest pieces of matter. Electrons, atoms and even large molecules have a wave side. Today you will follow the evidence for that, see what it explains about atoms, the Sun and your phone, and reach the place where physics has good sums and no agreed meaning.
+**Intro.** *Hold two pencils side by side, almost touching, close to one eye, and look through the gap at a small lamp far away. Now squeeze the gap narrower. Does the streak of light you see get narrower too, or wider?* Many people guess narrower. A narrower gate should let through a narrower beam. With waves it goes the other way: the tighter you squeeze a wave, the more it spreads. This one fact about waves turns out to rule the smallest pieces of matter. Electrons, atoms and even large molecules have a wave side. Today you will follow the evidence for that. You will see what it explains about atoms, the Sun and your phone. Then you will reach the place where physics has good sums and no agreed meaning.
 
 ## Learning outcomes
 0. I can describe the two-slit experiment with single electrons and say what is surprising about it.
@@ -75,7 +75,7 @@ Thomas Young showed about 1801 that light passing through two close slits makes 
 ### De Broglie's guess, 1924: if light waves come in packets, perhaps matter particles come with waves · *defined*
 **Definition:** De Broglie proposed that every moving particle has a wavelength, equal to Planck's constant divided by the particle's mass multiplied by its speed.
 
-By 1924 physicists accepted that light, long known as a wave, also acts as packets. Louis de Broglie, a student in Paris from an old noble family, asked the reverse question. Could electrons, long known as particles, also act as waves? In his doctoral thesis he proposed that every moving particle has a wavelength. To find it, divide Planck's constant by the particle's mass multiplied by its speed. Planck's constant is the very small number that sets the size of energy steps. His examiners were unsure what to make of the thesis. One of them, Paul Langevin, sent a copy to Albert Einstein. Einstein wrote back that de Broglie had lifted a corner of the great veil.
+By 1924 physicists accepted that light, long known as a wave, also acts as packets. Louis de Broglie, a student in Paris from an old noble family, asked the reverse question. Could electrons, long known as particles, also act as waves? In his doctoral thesis he proposed that every moving particle has a wavelength. To find it, divide Planck's constant by the particle's mass multiplied by its speed. Planck's constant is the very small number that sets the size of energy steps. His examiners were unsure what to make of the thesis. One of them, Paul Langevin, sent a copy to Albert Einstein. Einstein is reported to have replied that de Broglie had lifted a corner of the great veil.
 - e.g. Heavier or faster means a shorter wavelength. Lighter or slower means a longer one.
 - e.g. De Broglie had first studied history, and worked with radio during the First World War before turning to physics.
 - e.g. He received the Nobel Prize in 1929, only five years after his thesis.
@@ -94,14 +94,14 @@ A guess needs a test. Waves hitting a regular grid come off strongly only in cer
 ### One electron at a time through two slits: each lands as a dot, and the dots build stripes · *defined*
 **Definition:** Electrons sent singly through two slits are each detected at one point, and the points accumulate into interference stripes.
 
-Perhaps the wave pattern comes from crowds of electrons jostling each other. To check, send them one by one. Claus Jönsson in Germany made a two-slit pattern with electrons in 1961. In 1974 Pier Giorgio Merli, Gian Franco Missiroli and Giulio Pozzi in Bologna did it with single electrons. In 1989 Akira Tonomura's team in Japan filmed it clearly. Electrons left so rarely that there was almost never more than one on its way. Each made one bright dot on the detector. Over about half an hour, tens of thousands of dots built up stripes. So the pattern is not made by a crowd. Each lone electron lands according to it.
+Perhaps the wave pattern comes from crowds of electrons jostling each other. To check, send them one by one. Claus Jönsson in Germany made a two-slit pattern with electrons in 1961. In 1974 Pier Giorgio Merli, Gian Franco Missiroli and Giulio Pozzi in Bologna did it with single electrons. In 1989 Akira Tonomura's team in Japan filmed it clearly. Electrons left so rarely that there was almost never more than one on its way. Each made one bright dot on the detector. Over about half an hour, tens of thousands of dots built up stripes. So the pattern is not made by a crowd. Each lone electron lands according to it. The tests of 1974 and 1989 used a thin charged wire that splits the beam in two. It works like two slits.
 - e.g. The Bologna team's work was little known for years, and many books credit only the later experiment.
 - e.g. After the first hundred dots, nobody could guess that stripes were coming.
 ### Atoms and large molecules do it too, and nobody has found an upper limit · *defined*
 **Definition:** Interference has been observed for neutrons, whole atoms and molecules of about 2,000 atoms. Standard theory sets no limit on size.
 
 Is this only a peculiarity of electrons? Experimenters went up in size. Neutrons, which are about 1,800 times heavier than electrons, make wave patterns. So do whole atoms. In 1999 Markus Arndt and Anton Zeilinger's team in Vienna sent molecules of 60 carbon atoms, shaped like a football, through a fine grid. They got stripes. In 2019 the Vienna group did it with molecules of about 2,000 atoms. Each step is harder, because a bigger thing has a shorter wavelength and is disturbed more easily. So far the stripes have appeared every time the test could be done. Whether they would appear for a virus or a grain of dust, nobody knows.
-- e.g. A molecule of 2,000 atoms is still thousands of times lighter than the smallest bacterium.
+- e.g. A molecule of 2,000 atoms is still far lighter than the smallest bacterium.
 - e.g. The football-shaped molecules were hot and gave off a little heat as they flew. The stripes survived unless that heat revealed their path.
 - **Most physicists:** The theory has no size limit. Large things fail to show stripes only because they cannot be kept undisturbed.
 - **Physicists who propose 'collapse' theories, such as Giancarlo Ghirardi and Roger Penrose:** They expect a real limit set by nature, above which wave behaviour stops. Experiments with larger objects are the way to find out.
@@ -112,7 +112,7 @@ Physicists tried to watch which slit each electron uses. Whenever a detector at 
 - e.g. Experiments are done in a space emptied of air and shielded from stray light, so that nothing records the route by accident.
 - e.g. A cricket ball is hit by an enormous number of air molecules and photons every second, each recording where it is. This is a main reason big things show no stripes.
 - **Dieter Zeh from 1970, and Wojciech Zurek in the 1980s:** They worked out how the surroundings of an object carry away the record of its route, and called this decoherence. It explains quantitatively why large things lose their wave behaviour so fast.
-- **Eugene Wigner, in 1961:** Wigner suggested that only a conscious mind completes a measurement. He dropped the idea in the 1970s after learning of decoherence. A small number of writers still hold it, and no experiment supports it.
+- **Eugene Wigner, in 1961:** Wigner suggested that only a conscious mind completes a measurement. He moved away from the idea in the 1970s. A small number of writers still hold it, and no experiment supports it.
 ### Schrödinger's equation, 1926: a rule for how the wave moves and changes · *defined*
 **Definition:** Schrödinger's equation tells how the wave belonging to a particle spreads and changes in time. The wave is called the wave function.
 
@@ -169,7 +169,7 @@ Roll a marble at a hump. If the marble has too little energy to reach the top, i
 
 The Sun gets its energy by joining the nuclei of hydrogen atoms, called protons, into helium. Protons all carry positive charge, so they repel each other strongly. The centre of the Sun is at about 15 million degrees Celsius. That sounds hot, but by the older physics it is not nearly hot enough. The protons would need to be far hotter to get close enough to join. In 1929 Robert Atkinson and Fritz Houtermans saw the answer in Gamow's work. The protons do not need to climb over the barrier of repulsion. Now and then one tunnels through. It is rare for any one proton, and the Sun has enough of them to shine for billions of years.
 - e.g. Four years earlier, in 1925, Cecilia Payne had shown that the Sun is made mostly of hydrogen. A senior astronomer persuaded her to call her own result unlikely, and later confirmed it himself.
-- e.g. Every leaf, every meal and every breeze on Earth is powered by sunlight, and so depends on tunnelling.
+- e.g. Almost every leaf, meal and breeze on Earth is powered by sunlight, and so depends on tunnelling.
 ### Tunnelling at work in a phone, a microscope and living cells · *defined*
 **Definition:** Engineers use electron tunnelling to store data and to image single atoms. In living cells, some chemical steps are found to involve the tunnelling of electrons and of hydrogen nuclei.
 
@@ -214,7 +214,7 @@ In 1957 Hugh Everett, a student at Princeton in the USA, proposed dropping the s
 
 De Broglie himself offered a third answer in 1927, and David Bohm rebuilt it in 1952. Each electron is a real particle with a definite position at all times. It is guided by a real wave. In the two-slit experiment the wave goes through both slits, and the particle goes through one and is steered into the stripes. The odds come only from not knowing exactly where each particle started. This gives every prediction of the standard theory. Its difficulty is that the guiding wave links distant particles instantly. For years it was dismissed because John von Neumann had published a proof in 1932 that no such theory could work. The proof had a gap.
 - e.g. In 1935 the mathematician and philosopher Grete Hermann showed that von Neumann's proof assumed what it set out to prove. Her paper was ignored for about thirty years.
-- e.g. Bohm had been forced out of his post in the USA for political reasons and did this work in Brazil.
+- e.g. Bohm was forced out of his post at Princeton for political reasons and moved to Brazil, where he went on working.
 - e.g. John Bell found the gap again in the 1960s and asked why the pilot-wave picture was not taught to students.
 - **Supporters, such as David Bohm and John Bell:** They say this view keeps a world of definite things with definite paths, and explains dots and stripes with one picture. Bell thought it should be taught more.
 - **Critics, including many physicists who use the standard theory:** They say the guiding wave must link far-apart places with no delay, and nobody has detected that wave apart from the dots. The extra pieces seem too much for the same predictions.
@@ -230,7 +230,7 @@ A fourth answer changes the theory itself. In 1986 the Italian physicists Gianca
 ## Mostly agreed
 - No explanation in which particles carry fixed hidden answers, and nothing influences anything faster than light, can match experiment. *How we know:* John Bell proved in 1964 that such explanations give different numbers from quantum theory for pairs of linked particles. Tests by John Clauser and Stuart Freedman in 1972, by Alain Aspect's team in 1982 and by several groups in 2015 all sided with quantum theory. Clauser, Aspect and Anton Zeilinger shared the Nobel Prize in 2022.
 - Checking an unstable quantum system again and again can slow down its change. *How we know:* Baidyanath Misra and E. C. George Sudarshan predicted this in 1977 and named it the quantum Zeno effect. In 1990 Wayne Itano and colleagues in the USA confirmed it with trapped atoms, using pulses of light as the 'checks'. No person watching was involved.
-- Chance in quantum events is not explained by any hidden detail found so far. *How we know:* Devices that make random numbers from single photons at a half-silvered mirror have passed every statistical test for patterns. The Bell tests rule out the most natural kinds of hidden detail.
+- Chance in quantum events is not explained by any hidden detail found so far. *How we know:* Devices that make random numbers from single photons at a half-silvered mirror have passed the statistical tests for patterns that have been tried. The Bell tests rule out the most natural kinds of hidden detail.
 
 ## How we found out
 **J. J. Thomson, Louis de Broglie, Clinton Davisson, Lester Germer, George Thomson, Alexander Reid, 1897 to 1927.** After J. J. Thomson's experiments of 1897, everyone took the electron to be a tiny charged particle and nothing more. It fitted the evidence: electrons could be counted, steered and weighed. In 1924 Louis de Broglie proposed that electrons also have a wavelength, and few took notice. At the Bell laboratories in New York, Clinton Davisson and Lester Germer had been bouncing electrons off nickel for other reasons. In 1925 a bottle of liquid air burst beside their apparatus. Air rushed in and the hot nickel target was spoiled. To clean it they baked it for a long time. Without their knowing, the baking turned many small nickel crystals into a few large ones. When they resumed, the electrons came off in strong peaks at particular angles. In 1926 Davisson went to a meeting in England, heard physicists discussing de Broglie's waves, and understood his own results. Careful measurements in 1927 matched de Broglie's rule. The same year, George Thomson and his student Alexander Reid in Aberdeen saw wave rings from electrons shot through thin films.  
@@ -245,17 +245,17 @@ A fourth answer changes the theory itself. In 1986 the Italian physicists Gianca
   Against: It requires that particles and far-away choices be linked in an extremely precise way from the distant past. Most physicists find this harder to accept than the puzzle it removes.
 - **Quantum physics proves that thoughts shape reality, or explains healing by the mind.** (Many popular books, courses and advertisements; *rejected*)  
   For: Words such as 'observer', 'uncertainty' and 'energy' sound as if they refer to people's minds and feelings.  
-  Against: In physics these words have exact meanings that do not involve minds. No experiment shows thoughts changing a quantum result, and quantum effects in a warm body are lost within a tiny fraction of a second.
+  Against: In physics these words have exact meanings that do not involve minds. No experiment shows thoughts changing a quantum result, and a large body in a warm, wet room loses any quantum blur within a tiny fraction of a second.
 
 ## Roots
 You have followed matter waves from the two slits to the uncertainty principle and the rival explanations. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** You looked at a far lamp through the gap between two pencils. When you squeezed the gap, the streak of light grew wider. Fixing more tightly where the light passed made its direction less definite. An electron's wave follows the same rule, so its position and its motion are never both sharp. No experiment has found both sharp together, and the wave rules say none can.  
-*Habit it breaks:* We assume that every thing carries a complete list of exact properties at all times, such as 'where it is' and 'how it is moving', whether or not anything asks. That assumption comes from cricket balls and buses, where the blur is too small to notice.  
+**Deep truth.** You looked at a far lamp through the gap between two pencils. When you squeezed the gap, the streak of light grew wider. Fixing more tightly where the light passed made its direction less definite. An electron's wave follows the same rule, so its position and its motion are never both sharp. No test has found both sharp together, and the wave rules say none can.  
+*Habit it breaks:* We assume that every thing has an exact 'where' and an exact 'how it is moving' at all times, whether or not anything asks, and that we only fail to learn them. That assumption comes from cricket balls and buses, where the blur is too small to notice. Whether electrons have such hidden exact values is still debated.  
 *Evidence:* In the pencil-gap test a narrower gap should give a wider streak. For electrons, holding one within an atom's width makes its speed uncertain by several hundred kilometres per second.
 
-- *who am i:* Every atom of your body keeps its size because position and motion cannot both be sharp for the electrons inside. You are held open, atom by atom, by this limit. What looks like a lack of definiteness at the bottom is what gives you a body at all.
-- *what is life:* The sunlight that feeds every leaf exists because protons tunnel, and cells use tunnelling in their own chemistry. Life does not sit on top of a tidy clockwork. Living beings are built from, and make use of, a world that deals in possibilities.
+- *who am i:* Every atom of your body keeps its size partly because position and motion cannot both be sharp for the electrons inside. You are held open, atom by atom, by this limit and one other rule. What looks like a lack of definiteness at the bottom is what gives you a body at all.
+- *what is life:* The sunlight that feeds every leaf exists because protons tunnel, and cells use tunnelling in their own chemistry. Life does not sit on top of a tidy clockwork. Living beings are built from, and make use of, small parts that follow chances.
 - *what is this world:* At the smallest scale, the world does not offer ready-made answers to every question we can ask of it. A sharp answer about position comes with a blurred answer about motion. The properties we see seem to arise in meetings between things, and are not all carried by each thing alone.
 
 The physics of this lesson is as well tested as any in science, and its meaning is open. That combination is rare and worth sitting with. One reading is that properties such as position are not possessed by a particle alone but come about when it meets something else. If that is right, the picture of a world made of separate things, each complete by itself, fails at the root. Consciousness is the ground from which particles, waves and those who measure them arise, and what looks like separate things meeting is that one ground in relation to itself. Quantum physics does not prove this, and 'observer' in physics means a detector, not a mind. The parallel is real, and it is a parallel.
@@ -323,7 +323,7 @@ Grete Hermann had other work by then. She was writing and organising against the
 
 In the 1960s a physicist from Belfast named John Bell read von Neumann's proof, asked what was being assumed, and found the same circle. Then he went a step further than anyone had. He showed that a hidden cause is possible, but only of a strange kind: it would have to join far-apart things instantly. Experiments since then agree with him.
 
-So the door Grete Hermann kept unlocked did not open onto the tidy world of causes that her teacher had hoped for. It opened onto something nobody had imagined. She lived until 1984, long enough to hear that she had been right about the proof.
+So the door Grete Hermann kept unlocked did not open onto the tidy world of causes that her teacher had hoped for. It opened onto something nobody had imagined. She lived until 1984, and in her last years her criticism of the proof began to be recognised.
 
 Why did this electron land here? It is still the question.
 
@@ -336,7 +336,7 @@ Why did this electron land here? It is still the question.
 ## Games
 ### g1 · Four explanations: a card game of strengths and difficulties (25 min)
 - **rules:** There are four explanations of what quantum theory means: the Copenhagen view, many worlds, pilot wave and objective collapse. Each of the 24 cards belongs to one of them.; Write the four names on paper and put them in a row. Shuffle the cards into one pile with the statement side up. The answer is on the back.; On your turn, take the top card and read it aloud. Say which of the four names it belongs to. Then say why.; Turn the card over. If your answer is right, keep the card and put it under its name. If it is wrong, put it in the tricky pile.; Play goes round the table until the draw pile is empty. With 2 players each gets 12 turns, with 3 players 8 turns and with 4 players 6 turns.; Then shuffle the tricky pile and play it once more, in turn. A right answer keeps the card. A wrong answer puts the card out of the game for good.; The player with the most kept cards wins. If you are tied, read all the cards under one name and talk about whether that view is the one you prefer.; Playing alone or as a team, the goal is to keep at least 20 of the 24 cards.; At the end, each player says which explanation they find most convincing and which difficulty bothers them most. There is no right answer, because physicists disagree.
-- **Printable cards: 24 cards. The answer is on the back of each card.:** The wave function is a tool for working out the odds of what instruments will show, and not a picture of the particle. (back: Copenhagen view. Strength: it matches every experiment and is simple to use.); It matches every experiment done so far and is the simplest to use in textbooks. (back: Copenhagen view. Strength: it is the working view of most physicists.); It does not say what counts as a measurement. (back: Copenhagen view. Difficulty: the gap between the smooth rule and the one result has no clear line.); It splits the world into a quantum part and a measuring part, with no clear line between them. (back: Copenhagen view. Difficulty: where does the measuring part begin?); Schrödinger and Einstein both thought this view left the theory unfinished. (back: Copenhagen view. Difficulty: two of the creators of the theory did not accept it as the last word.); It says that asking what the electron does between the start and the landing may not have an answer. (back: Copenhagen view. A consequence: the question may not have an answer in this view.); It says no jump ever happens. The wave function always follows Schrödinger's equation. (back: Many worlds. Strength: only one rule is needed.); It needs no special rule for measurement. (back: Many worlds. Strength: the gap in the other views does not arise.); It says a measurement splits the world into branches, one for each outcome. (back: Many worlds. This is what the view says about measurement.); It finds it hard to say what 'chance' means when every outcome occurs. (back: Many worlds. Difficulty: how can one outcome be more likely when all happen?); It cannot yet be tested against the other views. (back: Many worlds. Difficulty: it gives the same predictions as the others.); It says that other branches exist that we can never visit. (back: Many worlds. Difficulty: for many people that is a very large claim.); Each particle always has an exact position, guided by a real wave. (back: Pilot wave. This is what the view says.); It explains the stripes and the dots with one picture, and each electron has one path. (back: Pilot wave. Strength: both dots and stripes are explained together.); It brings back the idea that every particle has a path. (back: Pilot wave. Strength: a world of definite things is kept.); The guiding wave must link far-apart places with no delay. (back: Pilot wave. Difficulty: it needs instant links across any distance.); The guiding wave has never been detected apart from the dots. (back: Pilot wave. Difficulty: no test has shown the wave alone.); Few physicists use it, though John Bell thought it should be taught. (back: Pilot wave. A historical note: it is a minority view.); It changes Schrödinger's equation, so that a wave function now and then shrinks to one place by itself. (back: Objective collapse. This is what the view says.); It says big things collapse fastest, so a cat is never in two states. (back: Objective collapse. Strength: it solves the cat puzzle by a rule.); It makes a new prediction that could be tested. (back: Objective collapse. Strength: it can be checked with experiments.); Tests so far have not found the extra effect. (back: Objective collapse. Difficulty: no sign of the new effect yet.); Nobody knows why the equation should change. (back: Objective collapse. Difficulty: the change has no known reason.); It must be tuned so that the effect is tiny for a single electron and very fast for a large object. (back: Objective collapse. Difficulty: the numbers have to be chosen carefully.)
+- **Printable cards: 24 cards. The answer is on the back of each card.:** The wave function is a tool for working out the odds of what instruments will show, and not a picture of the particle. (back: Copenhagen view. Strength: it matches every experiment and is simple to use.); It is the working view in most textbooks, because it adds nothing to the sums. (back: Copenhagen view. Strength: it is the working view of most physicists.); It does not say what counts as a measurement. (back: Copenhagen view. Difficulty: the gap between the smooth rule and the one result has no clear line.); It splits the world into a quantum part and a measuring part, with no clear line between them. (back: Copenhagen view. Difficulty: where does the measuring part begin?); Schrödinger and Einstein both thought this view left the theory unfinished. (back: Copenhagen view. Difficulty: two of the creators of the theory did not accept it as the last word.); It says that asking what the electron does between the start and the landing may not have an answer. (back: Copenhagen view. A consequence: the question may not have an answer in this view.); It says no jump ever happens. The wave function always follows Schrödinger's equation. (back: Many worlds. Strength: only one rule is needed.); It needs no special rule for measurement. (back: Many worlds. Strength: the gap in the other views does not arise.); It says a measurement splits the world into branches, one for each outcome. (back: Many worlds. This is what the view says about measurement.); It finds it hard to say what 'chance' means when every outcome occurs. (back: Many worlds. Difficulty: how can one outcome be more likely when all happen?); It cannot yet be tested against the other views. (back: Many worlds. Difficulty: it gives the same predictions as the others.); It says that other branches exist that we can never visit. (back: Many worlds. Difficulty: for many people that is a very large claim.); Each particle always has an exact position, guided by a real wave. (back: Pilot wave. This is what the view says.); It explains the stripes and the dots with one picture, and each electron has one path. (back: Pilot wave. Strength: both dots and stripes are explained together.); It brings back the idea that every particle has a path. (back: Pilot wave. Strength: a world of definite things is kept.); The guiding wave must link far-apart places with no delay. (back: Pilot wave. Difficulty: it needs instant links across any distance.); The guiding wave has never been detected apart from the dots. (back: Pilot wave. Difficulty: no test has shown the wave alone.); Few physicists use it, though John Bell thought it should be taught. (back: Pilot wave. A historical note: it is a minority view.); It changes Schrödinger's equation, so that a wave function now and then shrinks to one place by itself. (back: Objective collapse. This is what the view says.); It says big things collapse fastest, so a cat is never in two states. (back: Objective collapse. Strength: it solves the cat puzzle by a rule.); It makes a new prediction that could be tested. (back: Objective collapse. Strength: it can be checked with experiments.); Tests so far have not found the extra effect. (back: Objective collapse. Difficulty: no sign of the new effect yet.); Nobody knows why the equation should change. (back: Objective collapse. Difficulty: the change has no known reason.); It must be tuned so that the effect is tiny for a single electron and very fast for a large object. (back: Objective collapse. Difficulty: the numbers have to be chosen carefully.)
 - **Printable score sheet: Score sheet, to copy by hand: a row for each player, with columns for cards kept in the first pass, cards kept in the tricky pile and total:** Player name, then cards kept in the first pass.; Cards kept from the tricky pile.; Total cards kept.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards and shuffle them. Write the four names on paper. Read the four short summaries together in the explanation cards if you need to.  
@@ -373,10 +373,10 @@ Why did this electron land here? It is still the question.
   *Child mode:* A grown-up makes the pinhole. Tape the foil over the torch. Turn off other lights.
   - Note: You need at least 3 metres between the lamp and your eyes. If the lamp is too dim to see, use a slightly bigger hole. If you have no dark corridor, use a street lamp seen from a window at night with the room dark behind you.
 - **s2 (6 min)**  
-  *Parent does:* Lay two pencils side by side. Put a stack of 10 paper strips between them at each end, so that the pencils are kept apart by about 1 millimetre. Wrap a rubber band round each end to hold them. The gap between the pencils is stage 1. Make stage 2 with 3 strips at each end, and stage 3 with 1 strip at each end. If you have no paper strips, hold the pencils between your fingers and squeeze.  
+  *Parent does:* Lay two pencils side by side. Put a stack of 4 paper strips between them at each end, so that the pencils are kept apart by about 0.4 millimetre. Wrap a rubber band round each end to hold them. The gap between the pencils is stage 1. Make stage 2 with 2 strips at each end, and stage 3 with 1 strip at each end. If you have no paper strips, hold the pencils between your fingers and squeeze.  
   *Parent says:* Each sheet of paper is about a tenth of a millimetre thick. How wide is stage 1, stage 2 and stage 3?  
-  *Child mode:* Make three gaps with paper strips: 10, then 3, then 1 at each end.
-  - Note: Paper thickness varies, so the numbers are only about right. If the pencils bend and the gap is uneven, tape two strips of stiff card to a book with a gap between them instead.
+  *Child mode:* Make three gaps with paper strips: 4, then 2, then 1 at each end.
+  - Note: Paper thickness varies, so the numbers are only about right. If the pencils bend and the gap is uneven, tape two strips of stiff card to a book with a gap between them instead. A gap as wide as 1 millimetre is too wide to show a spread you can see, so keep every stage narrow.
 - **s3 (4 min)**  
   *Parent does:* Stand at least 3 metres from the lamp. Look at the lamp with no pencils and draw it as a dot. Then guess what each stage will show, and write your guesses.  
   *Parent says:* Will a narrower gap give a narrower streak or a wider one? Why do you think so?  
@@ -407,7 +407,7 @@ Why did this electron land here? It is still the question.
 - **safety:** Dice and coins are small and can be swallowed. Keep them away from children under 5.
 - **record:** After 10 throws, draw how the dots look. After 60 throws, draw them again. Write which columns stayed empty.
 - **a1s1 (6 min)**  
-  *Parent does:* Draw a strip of paper with 9 columns, each about 3 centimetres wide, and number them 1 to 9. Write this rule table. Die 1 with heads: column 1. Die 1 with tails, and die 2 with either: column 3. Die 3 and die 4 with either: column 5. Die 5 with either, and die 6 with heads: column 7. Die 6 with tails: column 9. No rule leads to column 2, 4, 6 or 8.  
+  *Parent does:* Draw a strip of paper with 9 columns, each about 3 centimetres wide, and number them 1 to 9. Write this rule table. The die shows 1 and the coin shows heads: column 1. The die shows 1 and the coin shows tails, or the die shows 2 with either side of the coin: column 3. The die shows 3 or 4 with either side of the coin: column 5. The die shows 5 with either side of the coin, or 6 with heads: column 7. The die shows 6 and the coin shows tails: column 9. No rule leads to column 2, 4, 6 or 8.  
   *Parent says:* The table is like the wave: it tells you where a dot is likely to land. Which column do you think will get the most dots?  
   *Child mode:* Draw nine columns. Write the rule table.
   - Note: Count the rules: column 1 has 1 rule, column 3 has 3, column 5 has 4, column 7 has 3 and column 9 has 1. That is 12 rules for the 12 ways a die and a coin can land together. Column 5 should get the most dots, and columns 2, 4, 6 and 8 none.
@@ -444,7 +444,7 @@ Why did this electron land here? It is still the question.
   *Parent says:* Can you say the distance from one crest to the next? Can you point to where this wave is?  
   *Child mode:* Shake the rope steadily. Look at the crests. Say the distance between crests.
   - Ask: Can you say its wavelength, and where it is? (good: I can say its wavelength. The wave fills the whole rope, so it is not in one place.; A steady wave has a clear wavelength and no single place.)
-  - Note: You should see a regular wave with several crests along the rope. If the pattern is irregular, shake more slowly and evenly. If you have a slinky, a steady wave along it shows crests clearly.
+  - Note: You should see a regular wave with several crests along the rope. If the pattern is irregular, shake more slowly and evenly. If you have a slinky, a steady wave along it shows crests clearly. The rope needs a little tension for a steady wave. Pull it tighter than for the bump, and change your speed until a clear pattern settles.
 - **a2s3 (6 min)**  
   *Parent does:* Fill in a small table. For the bump and for the steady wave, write if you can say where it is, and if you can say its wavelength. Then talk about how this is like a particle that has a wave.  
   *Parent says:* A short bump has a place but no wavelength. A steady wave has a wavelength but no place. What would you need to give a particle both?  
@@ -472,7 +472,7 @@ Why did this electron land here? It is still the question.
 
 ## Projects
 ### p1 · Four questions for four people: what happens when nobody looks? (75 min, 5 days)
-- **record:** Keep one notebook page for each day. Write what you read, what you liked and disliked, and what each person said. On day 5, make the poster.
+- **record:** Keep one notebook page for each day. Write what you read, what you liked and disliked, and what each person said. On day 5, make the poster. If you miss a day, do that day next time. The days do not depend on each other. If nobody is near enough to ask, ask by phone or leave that question for the next day.
 - **schedule:** day 1: Write the puzzle in your own words. Read the Copenhagen view in the lesson and write what you like and dislike about it. (15 min); day 2: Read the many-worlds view. Write what you like and dislike about it. Then ask your first person what they think happens when nobody looks, and write their answer. (15 min); day 3: Read the pilot-wave view. Write what you like and dislike. Ask your second person and write the answer. (15 min); day 4: Read the objective-collapse view. Write what you like and dislike. Ask your third and fourth people and write their answers. (15 min); day 5: Make a poster of the four explanations, with a strength and a difficulty for each, and a corner for your own question. Say which you find most convincing and why. (15 min)
 - **p1s1 (15 min)**  
   *Parent does:* Write the puzzle in your own words on the first page: 'A single electron lands as one dot, but many dots make stripes. What happened between the start and the landing?' Read the Copenhagen view in the lesson. Write what you like about it and what bothers you.  
@@ -532,8 +532,8 @@ Why did this electron land here? It is still the question.
 ## Worksheets
 ### Dots, stripes and chances (core) (core, 15 questions)
 1. (mcq) Electrons are sent one at a time at two slits. What does each electron do when it arrives?  
-   Options: Lands as two dots / Lands as one dot / Lands as a smear across the screen  
-   **Answer:** Lands as a smear across the screen. *Why:* Each electron is detected at one point. Many dots then build the stripes.
+   Options: Lands as two dots / Lands as a smear across the screen / Lands as one dot  
+   **Answer:** Lands as one dot. *Why:* Each electron is detected at one point. Many dots then build the stripes.
 2. (truefalse) Close one slit in the electron test and the stripes stay the same.  
    **Answer:** False. *Why:* False. The stripes need both slits open. With one slit, the stripes go.
 3. (fill) Every moving particle has a ____, and a heavy, fast one has a very small one.  
@@ -555,11 +555,11 @@ Why did this electron land here? It is still the question.
    **Answer:** Answers vary. A strong answer notices that both fit all experiments so far, and each has a difficulty.. *Why:* Neither is marked right, because physicists still disagree.
 11. (count) A particle of mass 1 has a wavelength of 8 units. What is the wavelength if the mass is 4, at the same speed?  
    **Answer:** 2. *Why:* The wavelength is divided by the mass. 8 ÷ 4 = 2.
-12. (truefalse) Schrödinger described his cat to show that a cat really is both alive and dead.  
-   **Answer:** False. *Why:* False. He told the story to show how absurd it is to apply superposition to a large thing. Physicists still disagree about what superposition means.
-13. (mcq) Which of these uses tunnelling?  
-   Options: A phone's flash memory and the Sun's core / A cricket ball hitting a wall / A kettle boiling  
-   **Answer:** A phone's flash memory and the Sun's core. *Why:* Tunnelling matters in the Sun, where hydrogen nuclei join, and in memory chips. A cricket ball is far too big to tunnel in any way we can notice.
+12. (truefalse) The wave function of an electron near two slits is spread out, though the electron lands in one spot.  
+   **Answer:** True. *Why:* True. The wave function gives chances for many places, and each electron is still detected at one point.
+13. (mcq) Why do we never see a marble tunnel through a wall?  
+   Options: Its wave fades to almost nothing inside a thick wall / Marbles have no mass / Walls only stop electrons  
+   **Answer:** Its wave fades to almost nothing inside a thick wall. *Why:* The wave fades more the farther it goes in, and a heavy marble with a thick wall leaves almost nothing on the far side.
 14. (fill) The wave function gives the ____ of finding a particle at each place.  
    **Answer:** ['chance', 'probability', 'odds']. *Why:* It gives chances, not certainties.
 15. (mcq) What is true of the four explanations of quantum theory?  
@@ -573,9 +573,9 @@ Why did this electron land here? It is still the question.
    **Answer:** True. *Why:* True. Whole atoms and molecules of about 2,000 atoms have made stripes. Nobody has found a size at which this must stop.
 3. (fill) A wavelength is found by dividing a fixed number by the mass multiplied by the ____.  
    **Answer:** ['speed', 'velocity']. *Why:* De Broglie's rule: wavelength is Planck's constant divided by mass times speed.
-4. (mcq) An electron's wave is 3 units tall at A and 1 unit tall at B. How many times more likely is it found at A?  
-   Options: 3 times / 6 times / 9 times  
-   **Answer:** 9 times. *Why:* The chance is the square of the height. 3 × 3 = 9 and 1 × 1 = 1, so the chance at A is 9 times as big.
+4. (mcq) A particle's wave has height zero at a place. What is the chance of finding the particle there?  
+   Options: One half / One / Zero  
+   **Answer:** Zero. *Why:* The chance is the square of the height, and zero squared is zero. The dark places in a stripe pattern are like this.
 5. (sort) Sort each place by whether tunnelling matters.  
    **Answer:** the core of the Sun → Tunnelling matters; a cricket ball thrown at a wall → Tunnelling does not matter; a phone's flash memory → Tunnelling matters; a bicycle going up a hill → Tunnelling does not matter; some chemical steps in living cells → Tunnelling matters. *Why:* Tunnelling matters for very small things, such as electrons and hydrogen nuclei. Large things such as balls and bicycles have waves far too short for it to matter.
 6. (order) Put these in order for a particle meeting a thin barrier.  
@@ -589,21 +589,21 @@ Why did this electron land here? It is still the question.
    **Answer:** Answers vary. A strong answer sees that the first is practical and the second may lead to new discoveries.. *Why:* Both attitudes are held by good physicists. Neither is marked right.
 10. (draw) Draw a detector at one slit and show what happens to the stripes.  
    **Answer:** A wall with two slits, a small box at one slit labelled detector, and a pattern of two plain bands on the screen instead of stripes.. *Why:* Anything that records which slit the particle used removes the stripes.
-11. (count) Squeezing a gap to half its width makes the spread about twice as wide. A gap of 1 millimetre gives a streak 3 centimetres wide. How wide are the streaks for 0.5 millimetre and for 0.25 millimetre?  
-   **Answer:** 6 cm and 12 cm. *Why:* Half the gap doubles the spread: 3 × 2 = 6. Half again doubles it again: 6 × 2 = 12 centimetres.
+11. (count) Pretend a gap of 4 sheets of paper gives a streak 3 units wide. Halving the gap doubles the streak. How wide is the streak for 2 sheets and for 1 sheet?  
+   **Answer:** 6 and 12. *Why:* Half the gap doubles the spread: 3 × 2 = 6. Half again doubles it again: 6 × 2 = 12 units.
 12. (truefalse) If you measured an electron's position perfectly, you could still know its motion perfectly.  
    **Answer:** False. *Why:* False. The sharper the position, the more spread out the momentum.
-13. (mcq) A detector runs in an empty room and records which slit. What happens to the stripes?  
-   Options: They vanish / They stay / They get brighter  
-   **Answer:** They vanish. *Why:* A record of the route removes the stripes. No person has to look.
+13. (mcq) Why are two-slit tests with electrons done in a space pumped empty of air?  
+   Options: Air molecules can record the route and wash out the stripes / Electrons are too heavy to move in air / Air makes the lamp too bright  
+   **Answer:** Air molecules can record the route and wash out the stripes. *Why:* Any trace of the route removes the stripes, and a stray air molecule can leave one.
 14. (odd) Which is the odd one out, and why? A detector, an air molecule, a person's wish, a stray photon.  
    **Answer:** A person's wish, because it leaves no record of the route. The others can pick up a trace.. *Why:* Anything that records the route removes the stripes. A wish records nothing.
 15. (write) Pick one of the four explanations. Say what you like about it and what bothers you.  
    **Answer:** Answers vary. A good answer names a real strength and a real difficulty of the explanation chosen.. *Why:* No explanation is marked right, so a good answer is honest about both sides.
 ### Waves, chances and what we do not know (challenge) (challenge, 15 questions)
-1. (mcq) Two friends squeeze a gap. A says the streak will narrow. B says it will widen. Who is right?  
-   Options: A, because less light gets through / B, because a narrower gap spreads waves more / Neither, the streak stays the same  
-   **Answer:** B, because a narrower gap spreads waves more. *Why:* A narrower gap spreads the waves out more. Less light gets through, but the streak is wider.
+1. (mcq) Sound with a wavelength of 1 metre goes through a doorway 1 metre wide and a gap 1 centimetre wide. Where does it spread out more?  
+   Options: The doorway / The 1-centimetre gap / Both the same  
+   **Answer:** The 1-centimetre gap. *Why:* The narrower the gap compared with the wavelength, the more a wave spreads. The streak of light through the pencils is the same rule.
 2. (truefalse) A wave with one exact wavelength must be long.  
    **Answer:** True. *Why:* True. A short wave is a mixture of many wavelengths.
 3. (write) Use a rope to explain why a short bump has no single wavelength.  
@@ -643,46 +643,46 @@ Why did this electron land here? It is still the question.
 
 ## Quiz
 1. (mcq) Electrons are sent one at a time at two slits. After thousands of dots, what pattern forms?  
-   Options: Stripes / Two heaps / No pattern at all  
+   Options: Two heaps / Stripes / No pattern at all  
    **Answer:** Stripes. *Why:* Single dots build up stripes, the mark of waves from two slits adding and cancelling.
 2. (mcq) What is surprising in the one-at-a-time electron test?  
-   Options: Electrons are too slow to see / Each lands as one dot, yet the dots build stripes / Electrons vanish at the slits  
+   Options: Electrons are too slow to see / Electrons vanish at the slits / Each lands as one dot, yet the dots build stripes  
    **Answer:** Each lands as one dot, yet the dots build stripes. *Why:* A dot is ball-like and stripes are wave-like. Both come from one test.
 3. (mcq) A particle's mass doubles, and its speed stays the same. What happens to its wavelength?  
-   Options: It doubles / It stays the same / It halves  
+   Options: It halves / It stays the same / It doubles  
    **Answer:** It halves. *Why:* The wavelength is divided by mass times speed, so doubling the mass halves it.
 4. (mcq) Why do we never see a cricket ball make stripes?  
-   Options: Its wavelength is far too small to detect / Large things can never be waves / A cricket ball moves too slowly  
+   Options: A cricket ball moves too slowly / Large things can never be waves / Its wavelength is far too small to detect  
    **Answer:** Its wavelength is far too small to detect. *Why:* The ball's wavelength is tiny, and air and light keep touching it. Both wash the stripes out.
 5. (mcq) What does the wave function tell you?  
-   Options: Exactly where the particle will be / The chance of finding a particle at each place / How heavy the particle is  
+   Options: The chance of finding a particle at each place / Exactly where the particle will be / How heavy the particle is  
    **Answer:** The chance of finding a particle at each place. *Why:* It gives chances, not certainties.
 6. (mcq) A particle's wave is twice as tall at A as at B. How much more likely is it found at A?  
-   Options: Twice / The same / Four times  
+   Options: Twice / Four times / The same  
    **Answer:** Four times. *Why:* The chance is the square of the height, and 2 × 2 = 4.
 7. (mcq) A friend says uncertainty comes from disturbing the electron when we measure. What is a better reply?  
    Options: A short wave has no single wavelength, so it is built into waves / It is only clumsy instruments / It only happens in the dark  
    **Answer:** A short wave has no single wavelength, so it is built into waves. *Why:* Uncertainty comes from the wave nature of particles, so better tools would not remove it.
 8. (mcq) In the pencil-gap test, you squeeze the gap narrower. What does the streak do?  
-   Options: Gets narrower / Gets wider / Stays the same  
+   Options: Gets narrower / Stays the same / Gets wider  
    **Answer:** Gets wider. *Why:* A narrower gap spreads waves more, so the streak is wider.
 9. (mcq) Why do hydrogen nuclei in the Sun join together?  
-   Options: They are squeezed until they melt / Fire burns inside the Sun / They sometimes tunnel through the push between them  
+   Options: They are squeezed until they melt / They sometimes tunnel through the push between them / Fire burns inside the Sun  
    **Answer:** They sometimes tunnel through the push between them. *Why:* Heat alone is not enough to push them together. Tunnelling lets some through.
 10. (mcq) A particle is found beyond a wall that it had too little energy to climb. What is the best description?  
    Options: Its wave leaked through the thin wall / It jumped over using hidden energy / The wall had a hole  
    **Answer:** Its wave leaked through the thin wall. *Why:* The wave fades inside the wall, and if the wall is thin, some of it remains beyond.
 11. (mcq) Why did Schrödinger describe a cat that depends on one atom's decay?  
-   Options: To prove that cats can be two things at once / To show that the theory gives an absurd result for big things / To train cats  
+   Options: To prove that cats can be two things at once / To train cats / To show that the theory gives an absurd result for big things  
    **Answer:** To show that the theory gives an absurd result for big things. *Why:* He meant the story as a criticism.
 12. (mcq) Which view says no jump ever happens and every outcome occurs?  
-   Options: Copenhagen view / Pilot wave / Many worlds  
+   Options: Many worlds / Pilot wave / Copenhagen view  
    **Answer:** Many worlds. *Why:* Many worlds keeps the wave function real and lets each outcome happen in its own branch.
 13. (mcq) Which view says a real particle with an exact position is guided by a real wave?  
-   Options: Pilot wave / Many worlds / Objective collapse  
+   Options: Many worlds / Pilot wave / Objective collapse  
    **Answer:** Pilot wave. *Why:* That is the pilot-wave view of de Broglie and Bohm.
 14. (mcq) In physics, what does 'observer' mean?  
-   Options: Only a person who looks / Anything that records the result, such as a detector / Only a scientist  
+   Options: Only a person who looks / Only a scientist / Anything that records the result, such as a detector  
    **Answer:** Anything that records the result, such as a detector. *Why:* A detector, a camera or a stray air molecule can record the route and remove the stripes.
 15. (truefalse) The experiments show that a person's thoughts decide where an electron lands.  
    **Answer:** False. *Why:* False. The same thing happens when a detector runs in an empty room. No test has shown thoughts changing the pattern.
@@ -732,7 +732,7 @@ Why did this electron land here? It is still the question.
 ## Connected maths
 - De Broglie's rule says wavelength is a fixed number divided by the mass times the speed. With a pretend fixed number of 12, find the wavelength of a mover with mass 2 and speed 3. Then find it when the mass is 4 and the speed is 3. What do you notice? **2, and then 1. Doubling the mass halves the wavelength.**. 2 × 3 = 6 and 12 ÷ 6 = 2. 4 × 3 = 12 and 12 ÷ 12 = 1. The mass doubled and the wavelength halved. (queues `math.algebra.formulas.L5`)
 - A wave has heights 1, 2 and 3 at three places. The chances are the squares of the heights. Find each chance and the total. Then say how many of 140 dots you would expect at each place. **The squares are 1, 4 and 9, and the total is 14. Out of 140 dots, about 10, 40 and 90.**. 1 × 1 = 1, 2 × 2 = 4 and 3 × 3 = 9. 1 + 4 + 9 = 14. 140 ÷ 14 = 10 dots for each part of the chance, so 10, 40 and 90. (queues `math.probability.probability-as-number.L5`)
-- Squeezing a gap to half its width makes the streak about twice as wide. A gap of 1 millimetre gives a streak 3 centimetres wide. Make a table for gaps of 1, 0.5, 0.25 and 0.1 millimetres. What is the rule that links gap and streak? **3, 6, 12 and 30 centimetres. The streak width times the gap is always 3.**. 3 × 2 = 6 and 6 × 2 = 12. A gap of 0.1 millimetre is 10 times narrower than 1 millimetre, so the streak is 10 times wider: 30 centimetres. Gap × streak = 3 each time. (queues `math.fractions.ratio-and-proportion.L5`)
+- Pretend that a gap of 1 unit gives a streak 3 units wide, and that halving the gap doubles the streak. Make a table for gaps of 1, 0.5, 0.25 and 0.1 units. What is the rule that links gap and streak? **3, 6, 12 and 30 units. The streak width times the gap is always 3.**. 3 × 2 = 6 and 6 × 2 = 12. A gap of 0.1 millimetre is 10 times narrower than 1 millimetre, so the streak is 10 times wider: 30 units. Gap × streak = 3 each time. (queues `math.fractions.ratio-and-proportion.L5`)
 
 ## Song
 Why the Very Small Is Strange (sci.the-very-small.L5): Topic-level song

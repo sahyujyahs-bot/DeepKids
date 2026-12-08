@@ -1,0 +1,443 @@
+{
+ "unit": "sci.the-very-small.waves-of-matter.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Many people guess narrower. A narrower gate should let through a narrower beam. With waves it goes the other way: the tighter you squeeze a wave, the more it spreads. This one fact about waves turns out to rule the smallest pieces of matter. Electrons, atoms and even large molecules have a wave side. Today you will follow the evidence for that, see what it explains about atoms, the Sun and your phone, and reach the place where physics has good sums and no agreed meaning."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Many people guess narrower. A narrower gate should let through a narrower beam. With waves it goes the other way: the tighter you squeeze a wave, the more it spreads. This one fact about waves turns out to rule the smallest pieces of matter. Electrons, atoms and even large molecules have a wave side. Today you will follow the evidence for that. You will see what it explains about atoms, the Sun and your phone. Then you will reach the place where physics has good sums and no agreed meaning."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "By 1924 physicists accepted that light, long known as a wave, also acts as packets. Louis de Broglie, a student in Paris from an old noble family, asked the reverse question. Could electrons, long known as particles, also act as waves? In his doctoral thesis he proposed that every moving particle has a wavelength. To find it, divide Planck's constant by the particle's mass multiplied by its speed. Planck's constant is the very small number that sets the size of energy steps. His examiners were unsure what to make of the thesis. One of them, Paul Langevin, sent a copy to Albert Einstein. Einstein is reported to have replied that de Broglie had lifted a corner of the great veil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Perhaps the wave pattern comes from crowds of electrons jostling each other. To check, send them one by one. Claus Jönsson in Germany made a two-slit pattern with electrons in 1961. In 1974 Pier Giorgio Merli, Gian Franco Missiroli and Giulio Pozzi in Bologna did it with single electrons. In 1989 Akira Tonomura's team in Japan filmed it clearly. Electrons left so rarely that there was almost never more than one on its way. Each made one bright dot on the detector. Over about half an hour, tens of thousands of dots built up stripes. So the pattern is not made by a crowd. Each lone electron lands according to it. The tests of 1974 and 1989 used a thin charged wire that splits the beam in two. It works like two slits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A molecule of 2,000 atoms is still far lighter than the smallest bacterium."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "Wigner suggested that only a conscious mind completes a measurement. He moved away from the idea in the 1970s. A small number of writers still hold it, and no experiment supports it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Almost every leaf, meal and breeze on Earth is powered by sunlight, and so depends on tunnelling."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "Bohm was forced out of his post at Princeton for political reasons and moved to Brazil, where he went on working."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Devices that make random numbers from single photons at a half-silvered mirror have passed the statistical tests for patterns that have been tried. The Bell tests rule out the most natural kinds of hidden detail."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In physics these words have exact meanings that do not involve minds. No experiment shows thoughts changing a quantum result, and a large body in a warm, wet room loses any quantum blur within a tiny fraction of a second."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "You looked at a far lamp through the gap between two pencils. When you squeezed the gap, the streak of light grew wider. Fixing more tightly where the light passed made its direction less definite. An electron's wave follows the same rule, so its position and its motion are never both sharp. No test has found both sharp together, and the wave rules say none can."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We assume that every thing has an exact 'where' and an exact 'how it is moving' at all times, whether or not anything asks, and that we only fail to learn them. That assumption comes from cricket balls and buses, where the blur is too small to notice. Whether electrons have such hidden exact values is still debated."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "The sunlight that feeds every leaf exists because protons tunnel, and cells use tunnelling in their own chemistry. Life does not sit on top of a tidy clockwork. Living beings are built from, and make use of, small parts that follow chances."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Every atom of your body keeps its size partly because position and motion cannot both be sharp for the electrons inside. You are held open, atom by atom, by this limit and one other rule. What looks like a lack of definiteness at the bottom is what gives you a body at all."
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "So the door Grete Hermann kept unlocked did not open onto the tidy world of causes that her teacher had hoped for. It opened onto something nobody had imagined. She lived until 1984, and in her last years her criticism of the proof began to be recognised."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.f",
+   "value": "It is the working view in most textbooks, because it adds nothing to the sums."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Lay two pencils side by side. Put a stack of 4 paper strips between them at each end, so that the pencils are kept apart by about 0.4 millimetre. Wrap a rubber band round each end to hold them. The gap between the pencils is stage 1. Make stage 2 with 3 strips at each end, and stage 3 with 1 strip at each end. If you have no paper strips, hold the pencils between your fingers and squeeze."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Lay two pencils side by side. Put a stack of 4 paper strips between them at each end, so that the pencils are kept apart by about 0.4 millimetre. Wrap a rubber band round each end to hold them. The gap between the pencils is stage 1. Make stage 2 with 2 strips at each end, and stage 3 with 1 strip at each end. If you have no paper strips, hold the pencils between your fingers and squeeze."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.kid",
+   "value": "Make three gaps with paper strips: 4, then 2, then 1 at each end."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Paper thickness varies, so the numbers are only about right. If the pencils bend and the gap is uneven, tape two strips of stiff card to a book with a gap between them instead. A gap as wide as 1 millimetre is too wide to show a spread you can see, so keep every stage narrow."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Draw a strip of paper with 9 columns, each about 3 centimetres wide, and number them 1 to 9. Write this rule table. The die shows 1 and the coin shows heads: column 1. The die shows 1 and the coin shows tails, or the die shows 2 with either side of the coin: column 3. The die shows 3 or 4 with either side of the coin: column 5. The die shows 5 with either side of the coin, or 6 with heads: column 7. The die shows 6 and the coin shows tails: column 9. No rule leads to column 2, 4, 6 or 8."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "You should see a regular wave with several crests along the rope. If the pattern is irregular, shake more slowly and evenly. If you have a slinky, a steady wave along it shows crests clearly. The rope needs a little tension for a steady wave. Pull it tighter than for the bump, and change your speed until a clear pattern settles."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "Keep one notebook page for each day. Write what you read, what you liked and disliked, and what each person said. On day 5, make the poster. If you miss a day, do that day next time. The days do not depend on each other. If nobody is near enough to ask, ask by phone or leave that question for the next day."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "Pretend that a gap of 1 unit gives a streak 3 units wide, and that halving the gap doubles the streak. Make a table for gaps of 1, 0.5, 0.25 and 0.1 units. What is the rule that links gap and streak?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.answer",
+   "value": "3, 6, 12 and 30 units. The streak width times the gap is always 3."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "3 × 2 = 6 and 6 × 2 = 12. A gap of 0.1 millimetre is 10 times narrower than 1 millimetre, so the streak is 10 times wider: 30 units. Gap × streak = 3 each time."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts",
+   "value": [
+    "Lands as two dots",
+    "Lands as a smear across the screen",
+    "Lands as one dot"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11",
+   "value": {
+    "t": "truefalse",
+    "p": "The wave function of an electron near two slits is spread out, though the electron lands in one spot.",
+    "a": true,
+    "why": "True. The wave function gives chances for many places, and each electron is still detected at one point.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "Why do we never see a marble tunnel through a wall?",
+    "opts": [
+     "Its wave fades to almost nothing inside a thick wall",
+     "Marbles have no mass",
+     "Walls only stop electrons"
+    ],
+    "a": 0,
+    "why": "The wave fades more the farther it goes in, and a heavy marble with a thick wall leaves almost nothing on the far side.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "A particle's wave has height zero at a place. What is the chance of finding the particle there?",
+    "opts": [
+     "One half",
+     "One",
+     "Zero"
+    ],
+    "a": 2,
+    "why": "The chance is the square of the height, and zero squared is zero. The dark places in a stripe pattern are like this.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "count",
+    "p": "Pretend a gap of 4 sheets of paper gives a streak 3 units wide. Halving the gap doubles the streak. How wide is the streak for 2 sheets and for 1 sheet?",
+    "a": "6 and 12",
+    "why": "Half the gap doubles the spread: 3 × 2 = 6. Half again doubles it again: 6 × 2 = 12 units.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "Why are two-slit tests with electrons done in a space pumped empty of air?",
+    "opts": [
+     "Air molecules can record the route and wash out the stripes",
+     "Electrons are too heavy to move in air",
+     "Air makes the lamp too bright"
+    ],
+    "a": 0,
+    "why": "Any trace of the route removes the stripes, and a stray air molecule can leave one.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Sound with a wavelength of 1 metre goes through a doorway 1 metre wide and a gap 1 centimetre wide. Where does it spread out more?",
+    "opts": [
+     "The doorway",
+     "The 1-centimetre gap",
+     "Both the same"
+    ],
+    "a": 1,
+    "why": "The narrower the gap compared with the wavelength, the more a wave spreads. The streak of light through the pencils is the same rule.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Two heaps",
+    "Stripes",
+    "No pattern at all"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "Electrons are too slow to see",
+    "Electrons vanish at the slits",
+    "Each lands as one dot, yet the dots build stripes"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "It halves",
+    "It stays the same",
+    "It doubles"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "A cricket ball moves too slowly",
+    "Large things can never be waves",
+    "Its wavelength is far too small to detect"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "The chance of finding a particle at each place",
+    "Exactly where the particle will be",
+    "How heavy the particle is"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Twice",
+    "Four times",
+    "The same"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "A short wave has no single wavelength, so it is built into waves",
+    "It is only clumsy instruments",
+    "It only happens in the dark"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Gets narrower",
+    "Stays the same",
+    "Gets wider"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "They are squeezed until they melt",
+    "They sometimes tunnel through the push between them",
+    "Fire burns inside the Sun"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Its wave leaked through the thin wall",
+    "It jumped over using hidden energy",
+    "The wall had a hole"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "To prove that cats can be two things at once",
+    "To train cats",
+    "To show that the theory gives an absurd result for big things"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Many worlds",
+    "Pilot wave",
+    "Copenhagen view"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Many worlds",
+    "Pilot wave",
+    "Objective collapse"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Only a person who looks",
+    "Only a scientist",
+    "Anything that records the result, such as a detector"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 2
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Softened in review: Einstein's remark to Langevin about de Broglie, Wigner's change of mind, Bohm's move to Brazil, Hermann's last years, and the claim that every leaf and meal depends on sunlight. Check before making them stronger."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Pencil-gap test: gaps of 0.4, 0.2 and 0.1 millimetre are meant to show a visible spread. Try it at a table, since nothing here has been tried."
+  }
+ ]
+}

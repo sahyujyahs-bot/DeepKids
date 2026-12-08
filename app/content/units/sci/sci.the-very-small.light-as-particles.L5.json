@@ -3,7 +3,7 @@
  "title": "Light comes in packets",
  "level": 5,
  "summary": {
-  "text": "A bright red lamp can shine on a glow sticker for ten minutes and leave it dark, while a dim blue light sets it glowing in seconds. How can a little light do what a lot of light cannot? The answer began with a puzzle about the glow of hot iron in 1900, and it started quantum physics. In this lesson you follow the evidence that light gives and takes its energy in whole packets: Planck's steps, Einstein's light packets, Compton's bouncing X-rays, Bose's counting and Raman's changed colours. You also meet the scientists who doubted it, and find out what a 'photon' is and is not.",
+  "text": "A bright red lamp can shine on a glow sticker for ten minutes and leave it dark, while a dim blue light sets it glowing in seconds. How can a little light do what a lot of light cannot? The answer began with a puzzle about the glow of hot iron in 1900, and it started quantum physics. In this lesson you follow the evidence that light gives and takes its energy in whole packets. The clues are Planck's steps, Einstein's light packets, Compton's bouncing X-rays, Bose's counting and Raman's changed colours. You also meet the scientists who doubted it, and find out what a 'photon' is and is not.",
   "art": "A glow sticker under a large bright red lamp staying dark, beside the same kind of sticker under a small dim blue light glowing green."
  },
  "intro": {
@@ -25,9 +25,9 @@
    "concept": "A hot object glows, and the colour of the glow tells its temperature",
    "status": "defined",
    "definition": "Any object that is hot enough gives out light of its own. As it gets hotter, the glow gets brighter and its colour shifts from red towards yellow-white.",
-   "description": "Heat a piece of iron and it starts to glow at about 500 degrees Celsius, a dull red. Near 1,000 degrees it is orange. Above about 1,200 degrees it is yellow-white. The colour does not depend much on what the object is made of. Iron, clay and charcoal at the same temperature glow with nearly the same colour. So colour works as a thermometer for things too hot to touch. Metal workers have used this for thousands of years. Astronomers use it to tell that the surface of the Sun is at about 5,500 degrees.",
+   "description": "Heat a piece of iron and it starts to glow at about 500 degrees Celsius, a dull red. Near 1,000 degrees it is orange. Above about 1,200 degrees it is yellow-white. The colour does not depend much on what the object is made of. Iron, clay and charcoal at the same temperature glow with nearly the same colour. So colour works as a thermometer for things too hot to touch. Metalworkers have long used this. Astronomers use it to tell that the surface of the Sun is at about 5,500 degrees.",
    "examples": [
-    "Bronze casters at Swamimalai in Tamil Nadu judge when the metal is ready to pour by the colour of its glow.",
+    "Metalworkers, such as bronze casters at Swamimalai in Tamil Nadu, often judge how hot the metal is by the colour of its glow.",
     "The coals of a chulha are dull red at the edge and orange where air is blown in.",
     "A reddish star such as Betelgeuse has a cooler surface than the Sun. A blue-white star such as Rigel has a hotter one."
    ],
@@ -176,7 +176,7 @@
   {
    "concept": "Millikan spent ten years trying to prove Einstein wrong and proved him right",
    "status": "defined",
-   "definition": "Millikan's measurements showed that the energy of freed electrons rises in a straight line with the light's frequency, exactly as Einstein's rule says, and gave a value of h that matched Planck's.",
+   "definition": "Millikan measured the energy of freed electrons for many colours of light. It rose in a straight line with the light's frequency, as Einstein's rule says. His value of h matched Planck's.",
    "description": "Robert Millikan, in Chicago, was sure that light was a wave and that Einstein's packets were a mistake. He built an apparatus in which he could scrape the metal clean inside an empty glass vessel, because a dirty surface spoils the result. For about ten years he measured the energy of the electrons for many colours of light. In 1916 he published the result. The electron energy rose in a straight line with frequency, exactly as Einstein had said. The steepness of the line gave Planck's constant, within about half a percent of Planck's own value. Millikan had confirmed the rule he set out to break.",
    "examples": [
     "In the same paper Millikan still called the idea of light packets a bold, not to say reckless, hypothesis.",
@@ -194,7 +194,7 @@
    "description": "If light comes in packets, a packet should be able to hit a single electron and bounce off, like a carrom striker hitting a coin. In 1923 Arthur Compton, in the USA, tested this with X-rays, whose packets are large. He aimed them at graphite, a form of carbon with loosely held electrons. The X-rays that bounced off had a longer wavelength than before. The bigger the angle of the bounce, the bigger the change. Each packet had given part of its energy and its push to one electron. The sums for two colliding balls gave the change exactly. A wave shaking an electron would send out waves of the same wavelength as before.",
    "examples": [
     "A photon has no mass, but it carries a push, which physicists call momentum. Sunlight pushes the dust in a comet's tail away from the Sun.",
-    "Compton's student Y. H. Woo, who later led physics teaching in China, repeated the test on many materials and found the same change in each.",
+    "Compton's student Y. H. Woo, who later became a leading physicist in China, repeated the test on many materials and found the same change in each.",
     "The electrons that were knocked away were seen as short tracks in a cloud chamber."
    ],
    "perspectives": [],
@@ -205,7 +205,7 @@
   {
    "concept": "The hold-outs: Bohr tried to keep light a pure wave",
    "status": "defined",
-   "definition": "In 1924 Bohr, Kramers and Slater proposed a theory without light packets, in which energy is conserved only on average. Experiments in 1925 showed that energy is conserved in every single collision.",
+   "definition": "In 1924 Bohr, Kramers and Slater proposed a theory without light packets. In it, energy is kept the same only on average. Experiments in 1925 showed that energy is kept the same in every single collision.",
    "description": "Not everyone was persuaded. Niels Bohr, the leading physicist of atoms, did not want light packets, because he could not see how packets could make wave patterns. In 1924 he, Hendrik Kramers and John Slater offered another way out. Light stays a wave. Energy is kept the same only on average over many events, not in each single collision. This was a serious proposal from serious people, and it could be tested. In 1925 Walther Bothe and Hans Geiger in Germany, and Compton with Alfred Simon in the USA, watched single collisions. Each time an X-ray was deflected, an electron recoiled at the same moment, in the matching direction. Bohr gave up the proposal.",
    "examples": [
     "Conserving energy 'on average' would be like a bank where the total is right at the end of the year but single accounts gain and lose money at random.",
@@ -228,7 +228,7 @@
    "concept": "Bose, 1924: count photons as things with no name tags, and Planck's formula follows",
    "status": "defined",
    "definition": "Bose showed that Planck's formula follows if photons of the same kind are counted as truly indistinguishable, so that swapping two of them is not a new arrangement.",
-   "description": "One gap remained. Nobody had derived Planck's formula from light packets alone, without borrowing from wave theory. In 1924 Satyendra Nath Bose, a teacher at Dacca University, did it. His key step was a new way of counting. Toss two coins and there are four results: head-head, head-tail, tail-head, tail-tail. Bose counted two photons as having only three: both here, both there, one in each. 'This photon here and that one there' and the reverse are one arrangement, because photons carry no marks to tell them apart. A British journal rejected his paper. He posted it to Einstein, who translated it into German himself and had it published.",
+   "description": "One gap remained. Nobody had derived Planck's formula from light packets alone, without borrowing from wave theory. In 1924 Satyendra Nath Bose, a teacher at Dacca University, did it. His key step was a new way of counting. Toss two coins and there are four results: head-head, head-tail, tail-head, tail-tail. Bose counted two photons as having only three: both here, both there, one in each. 'This photon here and that one there' and the reverse are one arrangement, because photons carry no marks to tell them apart. A British journal rejected his paper. He posted it to Einstein, who translated it into German himself and had it published. This is a small model of his count. His real count shared a great many photons among a great many small cells, and it gave the same kind of answer.",
    "examples": [
     "With two real coins, both land alike about half the time. Counted Bose's way, two photons are 'alike' two times out of three.",
     "Particles that follow Bose's counting are called bosons, a name given by the physicist Paul Dirac.",
@@ -241,7 +241,7 @@
     },
     {
      "who": "The Vaisheshika school of old India, following Kanada",
-     "explanation": "This school held that every smallest part of matter has a particularity of its own, called vishesha, that marks it off from every other. Bose's counting says the opposite for photons. The old school reasoned without experiments, and its smallest parts are not the modern ones."
+     "explanation": "This school is described as holding that every smallest part of matter has a particularity of its own, called vishesha, that marks it off from every other. Bose's counting says the opposite for photons. The old school reasoned without experiments, and its smallest parts are not the modern ones."
     }
    ],
    "art": "A table with two boxes drawn four ways for two marked coins and three ways for two unmarked dots, with the middle two coin arrangements joined by a bracket into one.",
@@ -270,16 +270,17 @@
    "examples": [
     "Each kind of molecule gives its own set of colour changes. A Raman instrument can tell a real medicine from a fake one through the pack.",
     "The Perseverance rover on Mars carries Raman instruments to identify minerals in rocks.",
-    "Krishnan did much of the laboratory work. The Nobel Prize of 1930 went to Raman alone."
+    "Krishnan worked with Raman on the experiments. The Nobel Prize of 1930 went to Raman alone."
    ],
    "perspectives": [
     {
      "who": "Grigory Landsberg and Leonid Mandelstam, in Moscow, 1928",
-     "explanation": "They saw the same effect in quartz in the same weeks and published slightly later. They were proposed for the prize and passed over."
+     "explanation": "They saw the same effect in quartz in the same weeks and published slightly later. They did not share the prize."
     }
    ],
    "art": "A beam of one colour entering a liquid, three outgoing rays labelled 'same colour (nearly all)', 'a little redder (rare)' and 'a little bluer (rarer still)', and a molecule drawn shaking.",
-   "context": "This card adds evidence from India that light trades energy with matter in whole steps, in a way waves cannot match."
+   "context": "This card adds evidence from India that light trades energy with matter in whole steps, in a way waves cannot match.",
+   "one_view": "Only one honest view exists about what was measured: the changed colours and the weaker bluer light are not disputed. The second view above is about credit, not about the science."
   },
   {
    "concept": "'Each photon works alone' has an exception, predicted by Maria Goeppert Mayer",
@@ -300,7 +301,7 @@
    "concept": "Can the famous experiments be explained without photons? Partly, yes",
    "status": "defined",
    "definition": "The photoelectric effect can be worked out with a smooth light wave and stepped atoms. Later experiments with single photons cannot be explained that way.",
-   "description": "Here is something many books leave out. In 1969 Willis Lamb and Marlan Scully showed that the photoelectric effect can be worked out with light as a smooth wave, as long as the atoms take energy in steps. So Lenard's three results do not, by themselves, prove that light is made of packets. Planck's old doubt was reasonable. Stronger evidence came later. In 1977 Jeff Kimble, Mario Dagenais and Leonard Mandel showed that light from single atoms arrives with gaps between the packets, never two together. In 1986 Philippe Grangier, Gérard Roger and Alain Aspect sent single photons at a half-silvered mirror. A wave would split and reach both detectors. Only one detector clicked each time.",
+   "description": "Here is something many books leave out. In 1969 Willis Lamb and Marlan Scully showed that the photoelectric effect can be worked out with light as a smooth wave, as long as the atoms take energy in steps. So Lenard's three results do not, by themselves, prove that light is made of packets. Planck's old doubt was reasonable. Stronger evidence came later. In 1977 Jeff Kimble, Mario Dagenais and Leonard Mandel showed that light from single atoms rarely arrives with two packets together. In 1986 Philippe Grangier, Gérard Roger and Alain Aspect sent single photons at a half-silvered mirror. A wave would split and reach both detectors. Only one detector clicked each time.",
    "examples": [
     "A half-silvered mirror passes half of a light beam and reflects half. A sound wave meeting a half-open door goes both ways at once.",
     "A single rupee coin dropped at a fork in a pipe comes out of one branch only."
@@ -325,7 +326,7 @@
    "description": "It is easy to picture a photon as a tiny glowing ball. The evidence does not support that picture. A photon has no known size. Nobody has followed one along a path. It cannot be marked or told from another of its kind. It can be made and destroyed, as when a lamp gives one out and a leaf takes one in. What the experiments show is this: whenever light and matter trade energy, the trade is in whole steps, and each step also carries a fixed push. 'Photon' is the name for one such step. The word was coined in 1926 by the chemist Gilbert Lewis. What a photon is between the lamp and the leaf, science cannot yet say.",
    "examples": [
     "In 1951 Einstein wrote to his friend Michele Besso that fifty years of thinking had brought him no nearer to the answer to the question 'What are light quanta?'.",
-    "The lesson 'Particles that behave like waves' takes up what happens between the source and the detector."
+    "A photon has no known size, and nobody has followed one along a path from lamp to screen."
    ],
    "perspectives": [
     {
@@ -380,12 +381,12 @@
  ],
  "agreed": [
   {
-   "text": "The reverse of the photoelectric effect also follows the packet rule: an electron that is stopped suddenly can give out a photon carrying at most the electron's whole energy, and never more.",
+   "text": "X-rays are made when a fast electron is stopped suddenly. The X-ray photon can carry at most all of the electron's energy, and never more.",
    "evidence": "In 1915 William Duane and Franklin Hunt at Harvard measured the X-rays from an X-ray tube. The X-rays stopped sharply at a shortest wavelength. That wavelength was the one given by Planck's constant and the energy of a single electron in the tube."
   },
   {
    "text": "Light presses on whatever it falls on.",
-   "evidence": "Pyotr Lebedev in Moscow in 1900, and Ernest Nichols and Gordon Hull in the USA in 1901, measured the very small push of a light beam on thin metal vanes hung in an emptied vessel. The size of the push matches the push carried by the photons."
+   "evidence": "In 1900, Pyotr Lebedev in Moscow measured the very small push of a light beam on thin metal vanes hung in an emptied vessel. Ernest Nichols and Gordon Hull in the USA did the same in 1901. The size of the push matches the push carried by the photons."
   },
   {
    "text": "Planck's constant comes out the same from experiments that have nothing else in common.",
@@ -469,10 +470,10 @@
   "title": "No Two Alike",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set in Swamimalai, near Kumbakonam in Tamil Nadu, a town known for bronze casting by the lost-wax method. The people and the workshop are imagined. What is real: in lost-wax casting the clay mould is broken to free the bronze, so each piece is cast once. Casters judge the hot metal by the colour of its glow. Satyendra Nath Bose showed in 1924 that the glow of a hot object follows a count in which photons have no identities. Two tossed coins land alike about half the time.",
+  "note": "A made-up story set in Swamimalai, near Kumbakonam in Tamil Nadu, a town known for bronze casting by the lost-wax method. The people and the workshop are imagined. What is real: in lost-wax casting the clay mould is broken to free the bronze, so each piece is cast once. Metalworkers often judge hot metal by the colour of its glow. Satyendra Nath Bose showed in 1924 that the glow of a hot object follows a count in which photons have no identities. Two tossed coins land alike about half the time.",
   "text": [
    "The furnace in Kamakshi's workshop had been burning since before sunrise. Iniya, who was ten, came every Saturday to carry clay and to watch. Her friend Rahim, who was also ten, had come along for the first time, and he stood well back from the heat.",
-   "On the bench lay two small bronze lamps, cast the week before. Each had a parrot on its stem. Rahim turned them over in his hands. 'These are the same lamp twice,' he said.",
+   "On the bench lay two small bronze lamps, cast the week before. Each had a parrot at the top of the stem. Rahim turned them over in his hands. 'These are the same lamp twice,' he said.",
    "'Look again,' said Kamakshi, without turning from the fire.",
    "Rahim looked. One parrot's beak was a little more open. One lamp had a line near its foot, thin as a hair, where the clay had cracked.",
    "'I shaped each wax parrot with my fingers,' said Kamakshi. 'I packed river clay round the wax. I melted the wax out and poured bronze in. Then I broke the clay to get the lamp. The mould is gone. I could not make the same lamp twice if a king ordered it.'",
@@ -515,20 +516,20 @@
  "roots": {
   "context": "You have followed the evidence that light trades energy in whole packets. Now we ask what Bose's way of counting those packets tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "Toss two coins many times, and they land alike about half the time. That count treats the coins as 'this one' and 'that one', so heads-tails and tails-heads are two results. In 1924 Satyendra Nath Bose counted photons with no 'this one' and 'that one', so those two results became one. Only his count gives the glow of a hot object as it is measured. So for two photons of one colour, there is no fact about which is which.",
+   "truth": "Toss two coins many times, and they land alike about half the time. That count treats the coins as 'this one' and 'that one', so heads-tails and tails-heads are two results. In 1924 Satyendra Nath Bose counted photons with no 'this one' and 'that one', so those two results became one. Only his count gives the glow of a hot object as it is measured. So for two photons of one colour, nothing marks which is which, and counting them as two named individuals gives the wrong answer.",
    "habit": "We take it for granted that any two things, however alike, are still two separate individuals, each with an identity of its own. That label comes from coins, lamps and people, which carry marks and histories. Light does not carry it.",
    "evidence": "Your two coins should land alike in about half of 40 tosses, which fits four arrangements. On paper, Bose's count has three arrangements. The measured glow curve of hot bodies matches the three-way count and not the four-way count."
   },
   "three": {
-   "who_am_i": "You are 'this one' because of your marks and your story: your face, your memories, the path you have walked. The light entering your eye has none of these. Part of you is built each day from sameness so complete that it has no individuals in it.",
-   "what_is_life": "Every leaf, every eye and every skin cell deals in photons, one whole step at a time. Sunlight does not arrive as 'this plant's light' and 'that plant's light'. Living beings become different from one another while drawing on something that has no differences inside it.",
-   "what_is_this_world": "At the scale of coins, the world is a collection of separate things. At the scale of photons, counting separate things gives the wrong answer. The world we see as many rests on something that cannot be divided into named pieces."
+   "who_am_i": "You are 'this one' because of your marks and your story: your face, your memories, the path you have walked. The light entering your eye has none of these. Two photons of one colour could be swapped and nothing would change. In that way you are unlike the light you see by.",
+   "what_is_life": "Every leaf, every eye and every skin cell deals in photons, one whole step at a time. Living beings become different from one another, while drawing on light whose photons of one colour cannot be told apart.",
+   "what_is_this_world": "At the scale of coins, the world is a collection of separate things. At the scale of photons, counting separate named things gives the wrong answer. The world of many separate things may rest on something that is not made of named pieces."
   },
-  "thread": "The lesson began with hot iron and ended with a way of counting. To explain the glow, Planck needed steps and Bose needed sameness without identities. Physicists now describe each photon as one step in a single field that fills all space, which is why no photon can differ from another. Consciousness is the ground from which the field and everything else arise, and the many separate things we see are that one ground appearing as many. Bose's counting does not prove this. It shows that separateness is not found all the way down, which is where the question starts. Many physicists take the single field as a fact of physics and nothing more.",
+  "thread": "The lesson began with hot iron and ended with a way of counting. To explain the glow, Planck needed steps and Bose needed sameness without identities. Physicists now describe each photon as one step in a single field that fills all space, which explains why photons of one kind are identical. Consciousness is the ground from which the field and everything else arise, and the many separate things we see are that one ground appearing as many. Bose's counting does not prove this. It shows that separateness is not found all the way down, which is where the question starts. Many physicists take the single field as a fact of physics and nothing more.",
   "teachings": [
    {
     "source": "Chandogya Upanishad 6.9 and 6.10",
-    "teaching": "A teacher tells his son that bees gather nectar from many trees and make one honey, and the nectars can no longer say 'I am from this tree' or 'I am from that tree'. He adds that rivers flowing into the sea no longer know 'I am this river' or 'I am that one'.",
+    "teaching": "A teacher tells his son that bees gather nectar from many trees and make one honey. The nectars can no longer say 'I am from this tree' or 'I am from that tree'. He adds that rivers flowing into the sea no longer know 'I am this river' or 'I am that one'.",
     "link": "The teacher is speaking of all beings merging in what is real. Bose's counting gives a small case that can be checked with the same shape: two photons of one colour keep no 'I am this one'."
    },
    {
@@ -552,10 +553,10 @@
    "view": "Every real thing, down to the smallest, has a particularity of its own that makes it this thing and no other. If our counting cannot find the difference between two photons, that may be a limit of our counting. A world without individuals at the bottom would have nothing to build individuals from."
   },
   "practice": {
-   "title": "Warmth with no name",
+   "title": "Sunlight with no name tags",
    "mins": 3,
-   "say": "Sit where sunlight or the light of a window falls on the back of your hand, and close your eyes. Feel the warmth. That warmth is photons arriving, far too many to count. Try to feel one bit of warmth as separate from the next. You will not manage, and that is the point. For five slow breaths, let the warmth be one thing with no parts. Then open your eyes and look at your hand, which is very much this hand and no other.",
-   "kid": "Let light warm the back of your hand. Close your eyes. Try to feel one bit of warmth apart from the next. Then take five slow breaths and let the warmth be one."
+   "say": "Sit where sunlight or the light of a window falls on the back of your hand, and close your eyes. Never look at the Sun. Feel the warmth on your skin. It comes from photons arriving and giving their energy to your skin, far too many to count. Try to feel one bit of warmth as separate from the next. You will not manage, and that is the point. For five slow breaths, let the warmth be one thing with no parts. Then open your eyes and look at your hand, which is very much this hand and no other.",
+   "kid": "Let light fall on the back of your hand. Close your eyes and never look at the Sun. Try to feel one bit of warmth apart from the next. Then take five slow breaths and let the warmth be one."
   },
   "ask": [
    "What would be lost, and what would be gained, if you had no marks that made you 'this one'?",
@@ -640,7 +641,8 @@
    "Swamimalai lost-wax bronze casting: river clay, mould broken after casting.",
    "Wheeler's one-electron idea (1940) as told in Feynman's Nobel lecture.",
    "Vaisheshika doctrine of vishesha (particularity of each ultimate part): no verse is cited, check the wording.",
-   "Chandogya Upanishad 6.9 and 6.10, and Leibniz's Discourse on Metaphysics section 9: check each paraphrase."
+   "Chandogya Upanishad 6.9 and 6.10, and Leibniz's Discourse on Metaphysics section 9: check each paraphrase.",
+   "Softened in review: the Swamimalai glow-colour remark, the Vaisheshika wording, Krishnan's share of the work, and Landsberg and Mandelstam's prize remark. Check each before making it stronger."
   ],
   "flashcard_words": [
    "glow",
@@ -1077,7 +1079,7 @@
        ]
       }
      ],
-     "parent": "You should see a glow that fades over minutes. If the blue does not wake them either, your stickers may be an old kind. Try 10 seconds under a white torch as a check. If you have only one sticker, you cannot repeat the blue test today, because the glow lasts a long time. Repeat it another day."
+     "parent": "You should see a glow that fades over minutes. If the blue does not wake them either, your stickers may be an old kind. Try 10 seconds under a white torch as a check. If you have only one sticker, you cannot repeat the blue test today, because the glow lasts a long time. Repeat it another day. Before this step, look at the stickers once more. If the red step left any faint glow, put them back in the drawer until it has gone, so that the blue step starts fair."
     },
     {
      "id": "s5",
@@ -1219,7 +1221,7 @@
        ]
       }
      ],
-     "parent": "Coins do have name tags, as your tally showed: about half alike. Bose found that photons follow the three-way count. He gave the three-way count to the photons of a hot object's glow, and only that count matched what is measured. Your coin test shows what each way of counting would predict. It is not a test of photons."
+     "parent": "Coins do have name tags, as your tally showed: about half alike. Bose found that photons follow the three-way count. Applied to the many photons of a hot object's glow, his way of counting matches what is measured, and counting with name tags does not. Your coin test shows what each way of counting would predict. It is not a test of photons."
     }
    ]
   },
@@ -1480,7 +1482,7 @@
       "Ultraviolet lamp, bright. Each packet has size 6. 10 packets arrive.",
       "Ultraviolet lamp, medium. Each packet has size 6. 6 packets arrive.",
       "Ultraviolet lamp, dim. Each packet has size 6. 3 packets arrive.",
-      "Ultraviolet lamp, very dim. Each packet has size 6. 1 packets arrive."
+      "Ultraviolet lamp, very dim. Each packet has size 6. 1 packet arrives."
      ]
     },
     {
@@ -1622,7 +1624,7 @@
      "what": "List the ways the dice can land with name tags and without. Work out what each count predicts and compare with your 180 tosses."
     }
    ],
-   "record": "Keep one table with a row for each day: tosses, doubles and not doubles. Add a total row. On day 4, write the two predictions and which one your result matches.",
+   "record": "Keep one table with a row for each day: tosses, doubles and not doubles. Add a total row. On day 4, write the two predictions and which one your result matches. If you miss a day, do that day next time. The days do not depend on each other.",
    "setup": [
     {
      "art": "Two dice of different colours on a tray, with a tally sheet beside them.",
@@ -1990,10 +1992,10 @@
     },
     {
      "t": "truefalse",
-     "p": "Nobody has caught half a photon.",
+     "p": "The colour of a hot iron rod's glow depends mostly on its temperature, not on what the iron is like.",
      "a": true,
-     "why": "True. Light is taken in or given out only in whole photons.",
-     "outcome": 6
+     "why": "True. Iron, clay and charcoal at the same temperature glow with nearly the same colour.",
+     "outcome": 0
     },
     {
      "t": "fill",
@@ -2026,16 +2028,11 @@
    "context": "This sheet asks you to use the idea of steps in new cases, to think about counting with name tags and to weigh a claim about the evidence.",
    "items": [
     {
-     "t": "mcq",
-     "p": "A red lamp and a violet lamp each give out 100 units of energy each second. Which sends more packets?",
-     "opts": [
-      "The violet lamp",
-      "The red lamp",
-      "Both send the same number"
-     ],
-     "a": 1,
-     "why": "Red packets are smaller, so it takes more of them to carry the same energy.",
-     "outcome": 1
+     "t": "count",
+     "p": "Violet packets have size 5. A lamp gives out 40 violet packets each second. How many units of energy is that each second?",
+     "a": "200",
+     "why": "5 × 40 = 200. Energy each second is the size of one packet times the number of packets.",
+     "outcome": 2
     },
     {
      "t": "truefalse",
@@ -2123,8 +2120,8 @@
      "p": "In a Compton collision the X-ray packet loses some energy. Where does it go?",
      "opts": [
       "It disappears",
-      "To the recoiling electron",
-      "Into a bigger X-ray"
+      "Into a bigger X-ray",
+      "To the recoiling electron"
      ],
      "a": 2,
      "why": "Energy is not lost. The electron takes it up and recoils.",
@@ -2164,17 +2161,17 @@
     },
     {
      "t": "truefalse",
-     "p": "Brighter light of the same colour frees electrons that move faster.",
+     "p": "Planck was sure from the start that light itself is made of packets.",
      "a": false,
-     "why": "False. The speed depends on the colour, which sets the packet size. Brightness only adds more electrons.",
-     "outcome": 2
+     "why": "False. Planck thought the steps belonged to the hot walls and perhaps only to the sums. Einstein took the steps seriously for light.",
+     "outcome": 5
     },
     {
      "t": "truefalse",
-     "p": "In the Raman effect, a photon can give a step of energy to a molecule.",
+     "p": "Planck's constant comes out as the same number from glowing bodies and from electrons knocked out of metals.",
      "a": true,
-     "why": "True. The scattered light then has a slightly different colour.",
-     "outcome": 4
+     "why": "True. Experiments with nothing else in common give the same value, which is why scientists trust the number.",
+     "outcome": 1
     },
     {
      "t": "odd",
@@ -2201,15 +2198,10 @@
    "context": "This sheet gives you trickier ideas about steps, bouncing packets and counting, and some questions with more than one good answer.",
    "items": [
     {
-     "t": "mcq",
-     "p": "The old sums said warm things give out endless ultraviolet. Which result would show they were wrong?",
-     "opts": [
-      "A glow that rises for ever at short wavelengths",
-      "A warm object that gives no light",
-      "A glow with a peak that fades at short wavelengths"
-     ],
-     "a": 2,
-     "why": "A real glow rises to a peak and then falls. A glow that rises for ever is what the old sums predicted.",
+     "t": "write",
+     "p": "The wave sums matched the glow at long wavelengths and failed at short ones. Why did that failure matter so much?",
+     "a": "A strong answer says the sums used ideas that had worked for a hundred years, so a failure showed that one of those ideas was wrong or incomplete.",
+     "why": "A well-tested idea that fails in one place points to something new, which is how steps of energy were found.",
      "outcome": 0
     },
     {
@@ -2316,22 +2308,19 @@
      "t": "mcq",
      "p": "Two photons of one colour are in a lamp's beam. A friend asks which is which. What is the best reply?",
      "opts": [
-      "The left one is photon one",
       "Only an expert can tell",
-      "There is no fact about which is which"
+      "The left one is photon one",
+      "No test can tell them apart, even in principle"
      ],
      "a": 2,
-     "why": "Photons of one kind have no marks. Bose's counting works only if they are not told apart.",
+     "why": "Photons of one kind have no marks. Bose's counting works only if they are not counted as named individuals.",
      "outcome": 4
     },
     {
-     "t": "fill",
-     "p": "In Bose's count, one head and one tail make only ____ arrangement.",
-     "a": [
-      "one",
-      "1"
-     ],
-     "why": "With no name tags, head-tail and tail-head are the same, so the count is three, not four.",
+     "t": "write",
+     "p": "Why can we not count a red die and a blue die with Bose's way of counting?",
+     "a": "A strong answer says the dice can be told apart, so each way of landing counts separately, and real dice agree with that count.",
+     "why": "Bose's count is only for things that cannot be told apart. Dice have colours and marks.",
      "outcome": 4
     },
     {
@@ -2344,7 +2333,7 @@
     {
      "t": "draw",
      "p": "Draw a photon as you would explain it to a friend. Show what it is and what it is not.",
-     "a": "A small burst or step of energy handed from a lamp to a sensor, with a note that it is not a tiny ball with a path, and that it lands whole in one place.",
+     "a": "A small burst of energy handed from a lamp to a sensor. Add a note that it is not a tiny ball with a path, and that it lands whole in one place.",
      "why": "A photon is a whole step of energy handed over between light and matter.",
      "outcome": 6
     },
@@ -2386,7 +2375,7 @@
   },
   {
    "t": "mcq",
-   "p": "Planck said light energy comes in whole steps. Why do we not notice steps in daily life?",
+   "p": "Planck said light and matter trade energy in whole steps. Why do we not notice the steps in daily life?",
    "opts": [
     "Steps are hidden by the air",
     "Each step is far too small to notice",
@@ -2482,14 +2471,14 @@
   },
   {
    "t": "mcq",
-   "p": "Why does the photoelectric effect alone not prove that light comes in packets?",
+   "p": "Measurements of hot objects disagree with the best wave sums. What should a scientist do?",
    "opts": [
-    "The effect only happens in the dark",
-    "It uses too little light to measure",
-    "A smooth wave with stepped atoms can also explain it"
+    "Trust the sums and ignore the glow",
+    "Stop measuring glows",
+    "Keep the measurements and look for a new idea"
    ],
    "a": 2,
-   "why": "The effect can be worked out with a smooth wave if atoms take energy in steps. Later tests with single photons could not be explained that way.",
+   "why": "Planck kept the measurements and found a new idea, the steps of energy. Good sums must still answer to measurements.",
    "outcome": 5
   },
   {
@@ -2555,7 +2544,7 @@
   "Phone camera chips count photons on millions of tiny squares. A dim photo looks grainy because each square caught only a few photons.",
   "LED lamps give out one photon for each electron that drops a step of energy inside them. This is why an LED of one kind gives one colour, and why LEDs waste little energy as heat.",
   "Chemists use the Raman effect to tell what a substance is. It was found in Calcutta by C. V. Raman and K. S. Krishnan. A tiny part of the light that bounces off a molecule comes back a different colour. Each kind of molecule has its own set of changes.",
-  "Sunscreen cream takes in ultraviolet photons, which each carry enough energy to change bonds in skin. Skin also uses some ultraviolet light to make vitamin D, so a little sunlight is useful and too much is harmful.",
+  "Sunscreen cream takes in ultraviolet photons, which each carry enough energy to change bonds in skin. Skin also uses some ultraviolet light to make vitamin D. So a little sunlight is useful and too much is harmful.",
   "Lasers depend on Bose's counting. Photons of the same kind crowd into the same state, so a laser beam stays narrow and pure in colour. Shop barcode scanners use this."
  ],
  "ask_kids": [

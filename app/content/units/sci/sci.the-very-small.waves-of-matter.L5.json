@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Hold two pencils side by side, almost touching, close to one eye, and look through the gap at a small lamp far away. Now squeeze the gap narrower. Does the streak of light you see get narrower too, or wider?",
-  "text": "Most people guess narrower. A narrower gate should let through a narrower beam. With waves it goes the other way: the tighter you squeeze a wave, the more it spreads. This one fact about waves turns out to rule the smallest pieces of matter. Electrons, atoms and even large molecules have a wave side. Today you will follow the evidence for that, see what it explains about atoms, the Sun and your phone, and reach the place where physics has good sums and no agreed meaning.",
+  "text": "Many people guess narrower. A narrower gate should let through a narrower beam. With waves it goes the other way: the tighter you squeeze a wave, the more it spreads. This one fact about waves turns out to rule the smallest pieces of matter. Electrons, atoms and even large molecules have a wave side. Today you will follow the evidence for that. You will see what it explains about atoms, the Sun and your phone. Then you will reach the place where physics has good sums and no agreed meaning.",
   "art": "A child holding two pencils close to one eye with a narrow gap between them, looking at a small distant lamp that appears as a sideways streak with dark lines in it."
  },
  "outcomes": [
@@ -40,7 +40,7 @@
    "concept": "De Broglie's guess, 1924: if light waves come in packets, perhaps matter particles come with waves",
    "status": "defined",
    "definition": "De Broglie proposed that every moving particle has a wavelength, equal to Planck's constant divided by the particle's mass multiplied by its speed.",
-   "description": "By 1924 physicists accepted that light, long known as a wave, also acts as packets. Louis de Broglie, a student in Paris from an old noble family, asked the reverse question. Could electrons, long known as particles, also act as waves? In his doctoral thesis he proposed that every moving particle has a wavelength. To find it, divide Planck's constant by the particle's mass multiplied by its speed. Planck's constant is the very small number that sets the size of energy steps. His examiners were unsure what to make of the thesis. One of them, Paul Langevin, sent a copy to Albert Einstein. Einstein wrote back that de Broglie had lifted a corner of the great veil.",
+   "description": "By 1924 physicists accepted that light, long known as a wave, also acts as packets. Louis de Broglie, a student in Paris from an old noble family, asked the reverse question. Could electrons, long known as particles, also act as waves? In his doctoral thesis he proposed that every moving particle has a wavelength. To find it, divide Planck's constant by the particle's mass multiplied by its speed. Planck's constant is the very small number that sets the size of energy steps. His examiners were unsure what to make of the thesis. One of them, Paul Langevin, sent a copy to Albert Einstein. Einstein is reported to have replied that de Broglie had lifted a corner of the great veil.",
    "examples": [
     "Heavier or faster means a shorter wavelength. Lighter or slower means a longer one.",
     "De Broglie had first studied history, and worked with radio during the First World War before turning to physics.",
@@ -83,7 +83,7 @@
    "concept": "One electron at a time through two slits: each lands as a dot, and the dots build stripes",
    "status": "defined",
    "definition": "Electrons sent singly through two slits are each detected at one point, and the points accumulate into interference stripes.",
-   "description": "Perhaps the wave pattern comes from crowds of electrons jostling each other. To check, send them one by one. Claus Jönsson in Germany made a two-slit pattern with electrons in 1961. In 1974 Pier Giorgio Merli, Gian Franco Missiroli and Giulio Pozzi in Bologna did it with single electrons. In 1989 Akira Tonomura's team in Japan filmed it clearly. Electrons left so rarely that there was almost never more than one on its way. Each made one bright dot on the detector. Over about half an hour, tens of thousands of dots built up stripes. So the pattern is not made by a crowd. Each lone electron lands according to it.",
+   "description": "Perhaps the wave pattern comes from crowds of electrons jostling each other. To check, send them one by one. Claus Jönsson in Germany made a two-slit pattern with electrons in 1961. In 1974 Pier Giorgio Merli, Gian Franco Missiroli and Giulio Pozzi in Bologna did it with single electrons. In 1989 Akira Tonomura's team in Japan filmed it clearly. Electrons left so rarely that there was almost never more than one on its way. Each made one bright dot on the detector. Over about half an hour, tens of thousands of dots built up stripes. So the pattern is not made by a crowd. Each lone electron lands according to it. The tests of 1974 and 1989 used a thin charged wire that splits the beam in two. It works like two slits.",
    "examples": [
     "The Bologna team's work was little known for years, and many books credit only the later experiment.",
     "After the first hundred dots, nobody could guess that stripes were coming."
@@ -99,7 +99,7 @@
    "definition": "Interference has been observed for neutrons, whole atoms and molecules of about 2,000 atoms. Standard theory sets no limit on size.",
    "description": "Is this only a peculiarity of electrons? Experimenters went up in size. Neutrons, which are about 1,800 times heavier than electrons, make wave patterns. So do whole atoms. In 1999 Markus Arndt and Anton Zeilinger's team in Vienna sent molecules of 60 carbon atoms, shaped like a football, through a fine grid. They got stripes. In 2019 the Vienna group did it with molecules of about 2,000 atoms. Each step is harder, because a bigger thing has a shorter wavelength and is disturbed more easily. So far the stripes have appeared every time the test could be done. Whether they would appear for a virus or a grain of dust, nobody knows.",
    "examples": [
-    "A molecule of 2,000 atoms is still thousands of times lighter than the smallest bacterium.",
+    "A molecule of 2,000 atoms is still far lighter than the smallest bacterium.",
     "The football-shaped molecules were hot and gave off a little heat as they flew. The stripes survived unless that heat revealed their path."
    ],
    "perspectives": [
@@ -131,7 +131,7 @@
     },
     {
      "who": "Eugene Wigner, in 1961",
-     "explanation": "Wigner suggested that only a conscious mind completes a measurement. He dropped the idea in the 1970s after learning of decoherence. A small number of writers still hold it, and no experiment supports it."
+     "explanation": "Wigner suggested that only a conscious mind completes a measurement. He moved away from the idea in the 1970s. A small number of writers still hold it, and no experiment supports it."
     }
    ],
    "art": "A two-slit wall with a tiny photon bouncing off an electron at one slit, two plain bands on the screen, and a laboratory with nobody in it.",
@@ -278,7 +278,7 @@
    "description": "The Sun gets its energy by joining the nuclei of hydrogen atoms, called protons, into helium. Protons all carry positive charge, so they repel each other strongly. The centre of the Sun is at about 15 million degrees Celsius. That sounds hot, but by the older physics it is not nearly hot enough. The protons would need to be far hotter to get close enough to join. In 1929 Robert Atkinson and Fritz Houtermans saw the answer in Gamow's work. The protons do not need to climb over the barrier of repulsion. Now and then one tunnels through. It is rare for any one proton, and the Sun has enough of them to shine for billions of years.",
    "examples": [
     "Four years earlier, in 1925, Cecilia Payne had shown that the Sun is made mostly of hydrogen. A senior astronomer persuaded her to call her own result unlikely, and later confirmed it himself.",
-    "Every leaf, every meal and every breeze on Earth is powered by sunlight, and so depends on tunnelling."
+    "Almost every leaf, meal and breeze on Earth is powered by sunlight, and so depends on tunnelling."
    ],
    "perspectives": [],
    "one_view": "That the Sun is powered by joining nuclei helped by tunnelling is confirmed, among other ways, by particles called neutrinos that arrive from its core.",
@@ -395,7 +395,7 @@
    "description": "De Broglie himself offered a third answer in 1927, and David Bohm rebuilt it in 1952. Each electron is a real particle with a definite position at all times. It is guided by a real wave. In the two-slit experiment the wave goes through both slits, and the particle goes through one and is steered into the stripes. The odds come only from not knowing exactly where each particle started. This gives every prediction of the standard theory. Its difficulty is that the guiding wave links distant particles instantly. For years it was dismissed because John von Neumann had published a proof in 1932 that no such theory could work. The proof had a gap.",
    "examples": [
     "In 1935 the mathematician and philosopher Grete Hermann showed that von Neumann's proof assumed what it set out to prove. Her paper was ignored for about thirty years.",
-    "Bohm had been forced out of his post in the USA for political reasons and did this work in Brazil.",
+    "Bohm was forced out of his post at Princeton for political reasons and moved to Brazil, where he went on working.",
     "John Bell found the gap again in the 1960s and asked why the pilot-wave picture was not taught to students."
    ],
    "perspectives": [
@@ -445,7 +445,7 @@
   },
   {
    "text": "Chance in quantum events is not explained by any hidden detail found so far.",
-   "evidence": "Devices that make random numbers from single photons at a half-silvered mirror have passed every statistical test for patterns. The Bell tests rule out the most natural kinds of hidden detail."
+   "evidence": "Devices that make random numbers from single photons at a half-silvered mirror have passed the statistical tests for patterns that have been tried. The Bell tests rule out the most natural kinds of hidden detail."
   }
  ],
  "challenging": [
@@ -469,7 +469,7 @@
    "claim": "Quantum physics proves that thoughts shape reality, or explains healing by the mind.",
    "who": "Many popular books, courses and advertisements",
    "for": "Words such as 'observer', 'uncertainty' and 'energy' sound as if they refer to people's minds and feelings.",
-   "against": "In physics these words have exact meanings that do not involve minds. No experiment shows thoughts changing a quantum result, and quantum effects in a warm body are lost within a tiny fraction of a second.",
+   "against": "In physics these words have exact meanings that do not involve minds. No experiment shows thoughts changing a quantum result, and a large body in a warm, wet room loses any quantum blur within a tiny fraction of a second.",
    "status": "rejected",
    "context": "This claim is widespread and is used to sell things. It is here so that a family can recognise it."
   }
@@ -546,7 +546,7 @@
    "She wrote it all down, and in 1935 it was printed, in a small philosophy journal that physicists did not read. Nobody answered. Von Neumann's proof went on being quoted in lecture halls for thirty years.",
    "Grete Hermann had other work by then. She was writing and organising against the Nazi government, in secret, and in 1936 she had to leave Germany. She did not go back to physics.",
    "In the 1960s a physicist from Belfast named John Bell read von Neumann's proof, asked what was being assumed, and found the same circle. Then he went a step further than anyone had. He showed that a hidden cause is possible, but only of a strange kind: it would have to join far-apart things instantly. Experiments since then agree with him.",
-   "So the door Grete Hermann kept unlocked did not open onto the tidy world of causes that her teacher had hoped for. It opened onto something nobody had imagined. She lived until 1984, long enough to hear that she had been right about the proof.",
+   "So the door Grete Hermann kept unlocked did not open onto the tidy world of causes that her teacher had hoped for. It opened onto something nobody had imagined. She lived until 1984, and in her last years her criticism of the proof began to be recognised.",
    "Why did this electron land here? It is still the question."
   ],
   "epiphany": "A theory that cannot predict a single event has not thereby shown that the event has no cause. 'We cannot find one' and 'there is none' are different claims, and for thirty years physics treated them as the same on the strength of a proof with a circle in it.",
@@ -570,13 +570,13 @@
  "roots": {
   "context": "You have followed matter waves from the two slits to the uncertainty principle and the rival explanations. Now we ask what this tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "You looked at a far lamp through the gap between two pencils. When you squeezed the gap, the streak of light grew wider. Fixing more tightly where the light passed made its direction less definite. An electron's wave follows the same rule, so its position and its motion are never both sharp. No experiment has found both sharp together, and the wave rules say none can.",
-   "habit": "We assume that every thing carries a complete list of exact properties at all times, such as 'where it is' and 'how it is moving', whether or not anything asks. That assumption comes from cricket balls and buses, where the blur is too small to notice.",
+   "truth": "You looked at a far lamp through the gap between two pencils. When you squeezed the gap, the streak of light grew wider. Fixing more tightly where the light passed made its direction less definite. An electron's wave follows the same rule, so its position and its motion are never both sharp. No test has found both sharp together, and the wave rules say none can.",
+   "habit": "We assume that every thing has an exact 'where' and an exact 'how it is moving' at all times, whether or not anything asks, and that we only fail to learn them. That assumption comes from cricket balls and buses, where the blur is too small to notice. Whether electrons have such hidden exact values is still debated.",
    "evidence": "In the pencil-gap test a narrower gap should give a wider streak. For electrons, holding one within an atom's width makes its speed uncertain by several hundred kilometres per second."
   },
   "three": {
-   "who_am_i": "Every atom of your body keeps its size because position and motion cannot both be sharp for the electrons inside. You are held open, atom by atom, by this limit. What looks like a lack of definiteness at the bottom is what gives you a body at all.",
-   "what_is_life": "The sunlight that feeds every leaf exists because protons tunnel, and cells use tunnelling in their own chemistry. Life does not sit on top of a tidy clockwork. Living beings are built from, and make use of, a world that deals in possibilities.",
+   "who_am_i": "Every atom of your body keeps its size partly because position and motion cannot both be sharp for the electrons inside. You are held open, atom by atom, by this limit and one other rule. What looks like a lack of definiteness at the bottom is what gives you a body at all.",
+   "what_is_life": "The sunlight that feeds every leaf exists because protons tunnel, and cells use tunnelling in their own chemistry. Life does not sit on top of a tidy clockwork. Living beings are built from, and make use of, small parts that follow chances.",
    "what_is_this_world": "At the smallest scale, the world does not offer ready-made answers to every question we can ask of it. A sharp answer about position comes with a blurred answer about motion. The properties we see seem to arise in meetings between things, and are not all carried by each thing alone."
   },
   "thread": "The physics of this lesson is as well tested as any in science, and its meaning is open. That combination is rare and worth sitting with. One reading is that properties such as position are not possessed by a particle alone but come about when it meets something else. If that is right, the picture of a world made of separate things, each complete by itself, fails at the root. Consciousness is the ground from which particles, waves and those who measure them arise, and what looks like separate things meeting is that one ground in relation to itself. Quantum physics does not prove this, and 'observer' in physics means a detector, not a mind. The parallel is real, and it is a parallel.",
@@ -704,7 +704,9 @@
    "Bell 1964. Freedman and Clauser 1972. Aspect 1982. Loophole-free tests 2015. Nobel Prize 2022.",
    "Misra and Sudarshan 1977. Itano and colleagues 1990.",
    "Superdeterminism: 't Hooft and Hossenfelder.",
-   "Kena Upanishad 2.3 and Heisenberg's sentence in 'Physics and Philosophy' (1958): check each against the source."
+   "Kena Upanishad 2.3 and Heisenberg's sentence in 'Physics and Philosophy' (1958): check each against the source.",
+   "Softened in review: Einstein's remark to Langevin about de Broglie, Wigner's change of mind, Bohm's move to Brazil, Hermann's last years, and the claim that every leaf and meal depends on sunlight. Check before making them stronger.",
+   "Pencil-gap test: gaps of 0.4, 0.2 and 0.1 millimetre are meant to show a visible spread. Try it at a table, since nothing here has been tried."
   ],
   "flashcard_words": [
    "photon",
@@ -1121,11 +1123,11 @@
     {
      "id": "s2",
      "mins": 6,
-     "do": "Lay two pencils side by side. Put a stack of 10 paper strips between them at each end, so that the pencils are kept apart by about 1 millimetre. Wrap a rubber band round each end to hold them. The gap between the pencils is stage 1. Make stage 2 with 3 strips at each end, and stage 3 with 1 strip at each end. If you have no paper strips, hold the pencils between your fingers and squeeze.",
+     "do": "Lay two pencils side by side. Put a stack of 4 paper strips between them at each end, so that the pencils are kept apart by about 0.4 millimetre. Wrap a rubber band round each end to hold them. The gap between the pencils is stage 1. Make stage 2 with 2 strips at each end, and stage 3 with 1 strip at each end. If you have no paper strips, hold the pencils between your fingers and squeeze.",
      "say": "Each sheet of paper is about a tenth of a millimetre thick. How wide is stage 1, stage 2 and stage 3?",
-     "kid": "Make three gaps with paper strips: 10, then 3, then 1 at each end.",
+     "kid": "Make three gaps with paper strips: 4, then 2, then 1 at each end.",
      "adult": false,
-     "parent": "Paper thickness varies, so the numbers are only about right. If the pencils bend and the gap is uneven, tape two strips of stiff card to a book with a gap between them instead."
+     "parent": "Paper thickness varies, so the numbers are only about right. If the pencils bend and the gap is uneven, tape two strips of stiff card to a book with a gap between them instead. A gap as wide as 1 millimetre is too wide to show a spread you can see, so keep every stage narrow."
     },
     {
      "id": "s3",
@@ -1252,7 +1254,7 @@
     {
      "id": "a1s1",
      "mins": 6,
-     "do": "Draw a strip of paper with 9 columns, each about 3 centimetres wide, and number them 1 to 9. Write this rule table. Die 1 with heads: column 1. Die 1 with tails, and die 2 with either: column 3. Die 3 and die 4 with either: column 5. Die 5 with either, and die 6 with heads: column 7. Die 6 with tails: column 9. No rule leads to column 2, 4, 6 or 8.",
+     "do": "Draw a strip of paper with 9 columns, each about 3 centimetres wide, and number them 1 to 9. Write this rule table. The die shows 1 and the coin shows heads: column 1. The die shows 1 and the coin shows tails, or the die shows 2 with either side of the coin: column 3. The die shows 3 or 4 with either side of the coin: column 5. The die shows 5 with either side of the coin, or 6 with heads: column 7. The die shows 6 and the coin shows tails: column 9. No rule leads to column 2, 4, 6 or 8.",
      "say": "The table is like the wave: it tells you where a dot is likely to land. Which column do you think will get the most dots?",
      "kid": "Draw nine columns. Write the rule table.",
      "adult": false,
@@ -1399,7 +1401,7 @@
        ]
       }
      ],
-     "parent": "You should see a regular wave with several crests along the rope. If the pattern is irregular, shake more slowly and evenly. If you have a slinky, a steady wave along it shows crests clearly."
+     "parent": "You should see a regular wave with several crests along the rope. If the pattern is irregular, shake more slowly and evenly. If you have a slinky, a steady wave along it shows crests clearly. The rope needs a little tension for a steady wave. Pull it tighter than for the bump, and change your speed until a clear pattern settles."
     },
     {
      "id": "a2s3",
@@ -1534,7 +1536,7 @@
        "b": "Copenhagen view. Strength: it matches every experiment and is simple to use."
       },
       {
-       "f": "It matches every experiment done so far and is the simplest to use in textbooks.",
+       "f": "It is the working view in most textbooks, because it adds nothing to the sums.",
        "b": "Copenhagen view. Strength: it is the working view of most physicists."
       },
       {
@@ -1752,7 +1754,7 @@
      "what": "Make a poster of the four explanations, with a strength and a difficulty for each, and a corner for your own question. Say which you find most convincing and why."
     }
    ],
-   "record": "Keep one notebook page for each day. Write what you read, what you liked and disliked, and what each person said. On day 5, make the poster.",
+   "record": "Keep one notebook page for each day. Write what you read, what you liked and disliked, and what each person said. On day 5, make the poster. If you miss a day, do that day next time. The days do not depend on each other. If nobody is near enough to ask, ask by phone or leave that question for the next day.",
    "setup": [
     {
      "art": "A notebook page with the puzzle written at the top and a first view below it.",
@@ -1956,8 +1958,8 @@
      "p": "Electrons are sent one at a time at two slits. What does each electron do when it arrives?",
      "opts": [
       "Lands as two dots",
-      "Lands as one dot",
-      "Lands as a smear across the screen"
+      "Lands as a smear across the screen",
+      "Lands as one dot"
      ],
      "a": 2,
      "why": "Each electron is detected at one point. Many dots then build the stripes.",
@@ -2103,21 +2105,21 @@
     },
     {
      "t": "truefalse",
-     "p": "Schrödinger described his cat to show that a cat really is both alive and dead.",
-     "a": false,
-     "why": "False. He told the story to show how absurd it is to apply superposition to a large thing. Physicists still disagree about what superposition means.",
-     "outcome": 5
+     "p": "The wave function of an electron near two slits is spread out, though the electron lands in one spot.",
+     "a": true,
+     "why": "True. The wave function gives chances for many places, and each electron is still detected at one point.",
+     "outcome": 2
     },
     {
      "t": "mcq",
-     "p": "Which of these uses tunnelling?",
+     "p": "Why do we never see a marble tunnel through a wall?",
      "opts": [
-      "A phone's flash memory and the Sun's core",
-      "A cricket ball hitting a wall",
-      "A kettle boiling"
+      "Its wave fades to almost nothing inside a thick wall",
+      "Marbles have no mass",
+      "Walls only stop electrons"
      ],
      "a": 0,
-     "why": "Tunnelling matters in the Sun, where hydrogen nuclei join, and in memory chips. A cricket ball is far too big to tunnel in any way we can notice.",
+     "why": "The wave fades more the farther it goes in, and a heavy marble with a thick wall leaves almost nothing on the far side.",
      "outcome": 4
     },
     {
@@ -2183,14 +2185,14 @@
     },
     {
      "t": "mcq",
-     "p": "An electron's wave is 3 units tall at A and 1 unit tall at B. How many times more likely is it found at A?",
+     "p": "A particle's wave has height zero at a place. What is the chance of finding the particle there?",
      "opts": [
-      "3 times",
-      "6 times",
-      "9 times"
+      "One half",
+      "One",
+      "Zero"
      ],
      "a": 2,
-     "why": "The chance is the square of the height. 3 × 3 = 9 and 1 × 1 = 1, so the chance at A is 9 times as big.",
+     "why": "The chance is the square of the height, and zero squared is zero. The dark places in a stripe pattern are like this.",
      "outcome": 2
     },
     {
@@ -2285,9 +2287,9 @@
     },
     {
      "t": "count",
-     "p": "Squeezing a gap to half its width makes the spread about twice as wide. A gap of 1 millimetre gives a streak 3 centimetres wide. How wide are the streaks for 0.5 millimetre and for 0.25 millimetre?",
-     "a": "6 cm and 12 cm",
-     "why": "Half the gap doubles the spread: 3 × 2 = 6. Half again doubles it again: 6 × 2 = 12 centimetres.",
+     "p": "Pretend a gap of 4 sheets of paper gives a streak 3 units wide. Halving the gap doubles the streak. How wide is the streak for 2 sheets and for 1 sheet?",
+     "a": "6 and 12",
+     "why": "Half the gap doubles the spread: 3 × 2 = 6. Half again doubles it again: 6 × 2 = 12 units.",
      "outcome": 3
     },
     {
@@ -2299,14 +2301,14 @@
     },
     {
      "t": "mcq",
-     "p": "A detector runs in an empty room and records which slit. What happens to the stripes?",
+     "p": "Why are two-slit tests with electrons done in a space pumped empty of air?",
      "opts": [
-      "They vanish",
-      "They stay",
-      "They get brighter"
+      "Air molecules can record the route and wash out the stripes",
+      "Electrons are too heavy to move in air",
+      "Air makes the lamp too bright"
      ],
      "a": 0,
-     "why": "A record of the route removes the stripes. No person has to look.",
+     "why": "Any trace of the route removes the stripes, and a stray air molecule can leave one.",
      "outcome": 7
     },
     {
@@ -2335,14 +2337,14 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Two friends squeeze a gap. A says the streak will narrow. B says it will widen. Who is right?",
+     "p": "Sound with a wavelength of 1 metre goes through a doorway 1 metre wide and a gap 1 centimetre wide. Where does it spread out more?",
      "opts": [
-      "A, because less light gets through",
-      "B, because a narrower gap spreads waves more",
-      "Neither, the streak stays the same"
+      "The doorway",
+      "The 1-centimetre gap",
+      "Both the same"
      ],
      "a": 1,
-     "why": "A narrower gap spreads the waves out more. Less light gets through, but the streak is wider.",
+     "why": "The narrower the gap compared with the wavelength, the more a wave spreads. The streak of light through the pencils is the same rule.",
      "outcome": 3
     },
     {
@@ -2501,11 +2503,11 @@
    "t": "mcq",
    "p": "Electrons are sent one at a time at two slits. After thousands of dots, what pattern forms?",
    "opts": [
-    "Stripes",
     "Two heaps",
+    "Stripes",
     "No pattern at all"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Single dots build up stripes, the mark of waves from two slits adding and cancelling.",
    "outcome": 0
   },
@@ -2514,10 +2516,10 @@
    "p": "What is surprising in the one-at-a-time electron test?",
    "opts": [
     "Electrons are too slow to see",
-    "Each lands as one dot, yet the dots build stripes",
-    "Electrons vanish at the slits"
+    "Electrons vanish at the slits",
+    "Each lands as one dot, yet the dots build stripes"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A dot is ball-like and stripes are wave-like. Both come from one test.",
    "outcome": 0
   },
@@ -2525,11 +2527,11 @@
    "t": "mcq",
    "p": "A particle's mass doubles, and its speed stays the same. What happens to its wavelength?",
    "opts": [
-    "It doubles",
+    "It halves",
     "It stays the same",
-    "It halves"
+    "It doubles"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The wavelength is divided by mass times speed, so doubling the mass halves it.",
    "outcome": 1
   },
@@ -2537,11 +2539,11 @@
    "t": "mcq",
    "p": "Why do we never see a cricket ball make stripes?",
    "opts": [
-    "Its wavelength is far too small to detect",
+    "A cricket ball moves too slowly",
     "Large things can never be waves",
-    "A cricket ball moves too slowly"
+    "Its wavelength is far too small to detect"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The ball's wavelength is tiny, and air and light keep touching it. Both wash the stripes out.",
    "outcome": 1
   },
@@ -2549,11 +2551,11 @@
    "t": "mcq",
    "p": "What does the wave function tell you?",
    "opts": [
-    "Exactly where the particle will be",
     "The chance of finding a particle at each place",
+    "Exactly where the particle will be",
     "How heavy the particle is"
    ],
-   "a": 1,
+   "a": 0,
    "why": "It gives chances, not certainties.",
    "outcome": 2
   },
@@ -2562,10 +2564,10 @@
    "p": "A particle's wave is twice as tall at A as at B. How much more likely is it found at A?",
    "opts": [
     "Twice",
-    "The same",
-    "Four times"
+    "Four times",
+    "The same"
    ],
-   "a": 2,
+   "a": 1,
    "why": "The chance is the square of the height, and 2 × 2 = 4.",
    "outcome": 2
   },
@@ -2586,10 +2588,10 @@
    "p": "In the pencil-gap test, you squeeze the gap narrower. What does the streak do?",
    "opts": [
     "Gets narrower",
-    "Gets wider",
-    "Stays the same"
+    "Stays the same",
+    "Gets wider"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A narrower gap spreads waves more, so the streak is wider.",
    "outcome": 3
   },
@@ -2598,10 +2600,10 @@
    "p": "Why do hydrogen nuclei in the Sun join together?",
    "opts": [
     "They are squeezed until they melt",
-    "Fire burns inside the Sun",
-    "They sometimes tunnel through the push between them"
+    "They sometimes tunnel through the push between them",
+    "Fire burns inside the Sun"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Heat alone is not enough to push them together. Tunnelling lets some through.",
    "outcome": 4
   },
@@ -2622,10 +2624,10 @@
    "p": "Why did Schrödinger describe a cat that depends on one atom's decay?",
    "opts": [
     "To prove that cats can be two things at once",
-    "To show that the theory gives an absurd result for big things",
-    "To train cats"
+    "To train cats",
+    "To show that the theory gives an absurd result for big things"
    ],
-   "a": 1,
+   "a": 2,
    "why": "He meant the story as a criticism.",
    "outcome": 5
   },
@@ -2633,11 +2635,11 @@
    "t": "mcq",
    "p": "Which view says no jump ever happens and every outcome occurs?",
    "opts": [
-    "Copenhagen view",
+    "Many worlds",
     "Pilot wave",
-    "Many worlds"
+    "Copenhagen view"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Many worlds keeps the wave function real and lets each outcome happen in its own branch.",
    "outcome": 6
   },
@@ -2645,11 +2647,11 @@
    "t": "mcq",
    "p": "Which view says a real particle with an exact position is guided by a real wave?",
    "opts": [
-    "Pilot wave",
     "Many worlds",
+    "Pilot wave",
     "Objective collapse"
    ],
-   "a": 0,
+   "a": 1,
    "why": "That is the pilot-wave view of de Broglie and Bohm.",
    "outcome": 6
   },
@@ -2658,10 +2660,10 @@
    "p": "In physics, what does 'observer' mean?",
    "opts": [
     "Only a person who looks",
-    "Anything that records the result, such as a detector",
-    "Only a scientist"
+    "Only a scientist",
+    "Anything that records the result, such as a detector"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A detector, a camera or a stray air molecule can record the route and remove the stripes.",
    "outcome": 7
   },
@@ -2772,9 +2774,9 @@
    "why_maths": "Born's rule turns the height of a wave into a chance. The sum of all the chances makes the whole."
   },
   {
-   "problem": "Squeezing a gap to half its width makes the streak about twice as wide. A gap of 1 millimetre gives a streak 3 centimetres wide. Make a table for gaps of 1, 0.5, 0.25 and 0.1 millimetres. What is the rule that links gap and streak?",
-   "answer": "3, 6, 12 and 30 centimetres. The streak width times the gap is always 3.",
-   "explain": "3 × 2 = 6 and 6 × 2 = 12. A gap of 0.1 millimetre is 10 times narrower than 1 millimetre, so the streak is 10 times wider: 30 centimetres. Gap × streak = 3 each time.",
+   "problem": "Pretend that a gap of 1 unit gives a streak 3 units wide, and that halving the gap doubles the streak. Make a table for gaps of 1, 0.5, 0.25 and 0.1 units. What is the rule that links gap and streak?",
+   "answer": "3, 6, 12 and 30 units. The streak width times the gap is always 3.",
+   "explain": "3 × 2 = 6 and 6 × 2 = 12. A gap of 0.1 millimetre is 10 times narrower than 1 millimetre, so the streak is 10 times wider: 30 units. Gap × streak = 3 each time.",
    "math_unit": "math.fractions.ratio-and-proportion.L5",
    "how": "e1",
    "context": "This problem works out how the width of the streak changes as the gap narrows.",
