@@ -204,7 +204,7 @@
           "tag": "deep",
           "q": "\"Why do we count in tens? What is ten about our body?\"",
           "why": "Many people count in tens because they have ten fingers. This is a choice people made, and other people counted in other groups.",
-          "good": "\"Because we have ten fingers.\"",
+          "good": "\"Because we have ten fingers\", or any other reason.",
           "next": "Say that some people counted in other groups, and you will meet one later."
         }
       ]
@@ -758,8 +758,8 @@
           "tag": "deep",
           "q": "\"Why do you think people chose ten for counting and not twelve?\"",
           "why": "Your child thinks about why ten is common: ten fingers, but twelve has more ways to share. They learn that grouping is a choice with trade-offs.",
-          "good": "\"Because of our fingers.\"",
-          "next": "Do not give an answer. Let them think about it.",
+          "good": "A common idea is our ten fingers, but any reason with thought is welcome.",
+          "next": "Do not give an answer. Let them think about it; people have also counted in other groups, such as twelve.",
           "open": true
         }
       ]

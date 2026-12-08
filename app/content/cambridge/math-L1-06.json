@@ -367,7 +367,7 @@
           "q": "\"Which is heavier, a balloon or a stone of the same size? What is big but light? What is small but heavy?\"",
           "when": "Show a balloon and a stone of the same size.",
           "why": "Your child learns that how big a thing looks does not tell us how heavy it is, so we have to check.",
-          "good": "A cloud, a feather, a pillow (big and light) and a coin or key (small and heavy).",
+          "good": "A feather or a pillow (big and light) and a coin or key (small and heavy).",
           "next": "Ask them to find one more of each around the house."
         }
       ]
