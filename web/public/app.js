@@ -15315,6 +15315,8 @@ const shopKey = (name) =>
     .replace(/\b(a|an|the|some|sheets? of)\b/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+// Unschooling plans two units a day a week ahead, so it has no month or year
+const shopRanges = () => Object.entries(SHOPR).filter(([k]) => !S.unschool || k === "tomorrow" || k === "week");
 function shopItems(r) {
   const [, days] = SHOPR[r],
     from = r === "tomorrow" ? addDays(today, 1) : today,
@@ -15336,16 +15338,14 @@ function shopItems(r) {
   return [...G.values()].map((g) => ({ ...g, got: g.ids.every((id) => S.prep[id]) }));
 }
 function shopView() {
-  const r = SHOPR[ui.shopr] ? ui.shopr : "week",
+  const r = shopRanges().some(([k]) => k === ui.shopr) ? ui.shopr : "week",
     L = shopItems(r),
     row = (g) =>
       `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
     buy = L.filter((g) => g.buy),
     home = L.filter((g) => !g.buy),
     left = L.filter((g) => !g.got);
-  return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too.</p><div class="seg">${Object.entries(
-    SHOPR,
-  )
+  return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too.</p><div class="seg">${shopRanges()
     .map(([k, [n]]) => `<button aria-pressed="${r === k}" data-act="shopr" data-r="${k}">${n}</button>`)
     .join("")}</div></section>
    <section class="sec">${
