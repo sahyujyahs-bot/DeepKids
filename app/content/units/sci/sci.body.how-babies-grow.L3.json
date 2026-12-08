@@ -1283,7 +1283,8 @@
     },
     {
      "item": "a little turmeric or food colour, if you like",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     }
    ],
    "safety": "Do not eat the raw dough.",
@@ -1762,7 +1763,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a picture of a face, or a real face",
@@ -1852,7 +1854,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "crayons and pencils",

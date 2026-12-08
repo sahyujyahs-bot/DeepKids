@@ -1869,7 +1869,8 @@
     },
     {
      "item": "white vinegar, about 2 cups",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "two clear glasses",
@@ -1991,7 +1992,8 @@
     },
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "schedule": [
@@ -2406,7 +2408,8 @@
     },
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a cup of water and a spoon",
@@ -2567,7 +2570,8 @@
     },
     {
      "item": "a 15 cm ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a dab of nail paint, or a non-toxic marker",
@@ -2765,7 +2769,10 @@
    "materials": [
     "a cardboard box or a plastic bottle for the robot's head",
     "two bottle caps for camera eyes",
-    "paper, card, cotton wool, string, tape, an old toothbrush",
+    {
+     "item": "paper, card, cotton wool, string, tape, an old toothbrush",
+     "buy": "b-cotton-wool"
+    },
     "a spoon and a cup of water for testing"
    ],
    "general": [

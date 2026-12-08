@@ -289,7 +289,8 @@
     },
     {
      "item": "cellotape or masking tape, to stick the strip on a wall or door frame",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a hardback book, or a steel plate with a flat rim",
@@ -653,7 +654,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -717,7 +719,8 @@
    "materials": [
     {
      "item": "three 1-kilogram packets of atta, rice, salt or sugar, or a kitchen scale and a bag of potatoes",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "a small towel or a cloth bag",
@@ -1097,7 +1100,8 @@
    "materials": [
     {
      "item": "a long strip of chart paper or newspaper, about 1 metre long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "cellotape, a hardback book and a pencil",

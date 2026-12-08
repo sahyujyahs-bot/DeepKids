@@ -1133,7 +1133,8 @@
     },
     {
      "item": "a glass of water, with a few drops of food colour or a pinch of haldi if you like",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     }
    ],
    "schedule": [
@@ -1202,7 +1203,8 @@
    "materials": [
     {
      "item": "a piece of string or wool about 1 metre long, or a tailor's measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a ruler and a pen",
@@ -1278,7 +1280,8 @@
     },
     {
      "item": "a kitchen weighing scale that shows grams. If you don't have one, a neighbour or a shop may lend one.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "a pen and paper",
@@ -1507,7 +1510,8 @@
    "materials": [
     {
      "item": "a measuring tape, or a string and a 1-metre stick",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "paper, pencil and a calculator if you like",

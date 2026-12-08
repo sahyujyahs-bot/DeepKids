@@ -1847,7 +1847,8 @@
     },
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a glass of water",
@@ -2042,7 +2043,8 @@
    "materials": [
     {
      "item": "sticky notes, or small paper slips and a little tape",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a pencil",
@@ -2473,7 +2475,10 @@
    "materials": [
     "paper and coloured pencils",
     "a doll or action figure",
-    "scraps of cloth, foil, cotton wool, plastic straws, tape"
+    {
+     "item": "scraps of cloth, foil, cotton wool, plastic straws, tape",
+     "buy": "b-cotton-wool"
+    }
    ],
    "general": [
     "For cold: thick layers that trap still air, like fur or a shawl.",

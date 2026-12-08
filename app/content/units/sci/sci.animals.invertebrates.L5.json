@@ -1359,11 +1359,13 @@
    "materials": [
     {
      "item": "a funnel, or the top third of a plastic bottle cut off and turned upside down",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "cotton wool, or a wad of clean cotton cloth",
-     "qty": "a piece the size of a lemon"
+     "qty": "a piece the size of a lemon",
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a steel tumbler of water, the same amount each time",

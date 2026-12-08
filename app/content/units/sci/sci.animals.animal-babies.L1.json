@@ -846,7 +846,8 @@
     },
     {
      "item": "a ruler or a tailor's measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "scissors",
@@ -938,7 +939,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [

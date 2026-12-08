@@ -792,7 +792,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a ball pen to mark the ends of each line",
@@ -955,7 +956,8 @@
     },
     {
      "item": "a ruler marked in millimetres, if anyone has a bite today",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "record": "Make a table with one row for each person. Write their age, how big their bump usually gets, how long it itches, and whether it was different when they were small. Under the table, write one thing you noticed and one thing you wonder.",
@@ -1018,7 +1020,8 @@
    "materials": [
     {
      "item": "clothes pegs with springs",
-     "qty": 16
+     "qty": 16,
+     "buy": "b-pegs"
     },
     {
      "item": "rubber bands or short pieces of thread",
@@ -1279,7 +1282,8 @@
     },
     {
      "item": "a magnifying glass, if the print is very small",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "record": "Make a table with one row for each packet. Write the food, what the label says after 'Contains', and what it says after 'May contain'. Count how many packets name each allergen and draw a bar chart. Circle one result that surprised you.",
@@ -1742,7 +1746,8 @@
     },
     {
      "item": "a large sheet of chart paper, or the back of an old calendar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "sketch pens or crayons",

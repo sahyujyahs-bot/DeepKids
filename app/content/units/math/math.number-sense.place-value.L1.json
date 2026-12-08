@@ -633,7 +633,8 @@
    "materials": [
     {
      "item": "thin sticks all about the same size: toothpicks, ice-cream sticks, cotton buds, straws, or pieces of broomstick as long as a finger",
-     "qty": "about 60"
+     "qty": "about 60",
+     "buy": "b-sticks"
     },
     {
      "item": "rubber bands, or short pieces of thread",
@@ -1826,7 +1827,8 @@
     },
     {
      "item": "sticks, such as ice-cream sticks or straws",
-     "qty": 15
+     "qty": 15,
+     "buy": "b-sticks"
     },
     {
      "item": "a rubber band",

@@ -1119,7 +1119,8 @@
     },
     {
      "item": "3 ice-cream sticks, pencils or straws, and tape",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     }
    ],
    "schedule": [

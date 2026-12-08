@@ -804,7 +804,8 @@
     },
     {
      "item": "a measuring cup or a small jug",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "a clean cloth and a rolling pin or a heavy spoon for crushing, and a clean mortar or a mixer jar for the powder",
@@ -1788,7 +1789,10 @@
     "a drinking straw",
     "a lump of clay or dough",
     "3 books",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a pencil",
     "tape"
    ],

@@ -794,7 +794,8 @@
     },
     {
      "item": "the liquids to test: plain water, lemon juice, tamarind water, curd mixed with a little water, salt water, sugar water, baking soda water and soapy water",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-soda"
     },
     {
      "item": "baking soda (cooking soda), half a teaspoon",
@@ -1819,7 +1820,10 @@
     "4 sheets of newspaper",
     "cello tape",
     "string or thread",
-    "ice-cream sticks or straws",
+    {
+     "item": "ice-cream sticks or straws",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "a handkerchief or a sheet of paper for the roof",
     "a table fan on low speed (no fan? wave a folded newspaper steadily near the stall for one minute)"
    ],
@@ -1892,7 +1896,10 @@
     "The writing must turn red, not just yellow."
    ],
    "materials": [
-    "baking soda, 1 teaspoon in 3 tablespoons of water",
+    {
+     "item": "baking soda, 1 teaspoon in 3 tablespoons of water",
+     "buy": "b-soda"
+    },
     "a cotton bud or a thin paintbrush",
     "white paper",
     "turmeric water: half a teaspoon of turmeric in half a cup of water",

@@ -715,7 +715,8 @@
     },
     {
      "item": "a measuring jug or a tumbler marked at 200 millilitres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "6 clear glasses or jars, labelled A, B and C twice",
@@ -1451,7 +1452,8 @@
     },
     {
      "item": "a tea strainer, a measuring jug marked at 200 millilitres, 2 clear glasses, a stack of books 5 centimetres high, and a folded paper chute",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "your results table from the Forest Floor Test (for comparison only)",
@@ -1601,7 +1603,10 @@
     "a plate with a fingertip layer of soil, one for each idea",
     "dry leaves, straw, coconut coir or a piece of old cloth",
     "twigs, ice-cream sticks or rolled-up strips of cloth",
-    "a tea strainer and a measuring jug",
+    {
+     "item": "a tea strainer and a measuring jug",
+     "buy": "b-a-measuring-jug-or-syringe--"
+    },
     "clear glasses, books, paper chutes and white paper"
    ],
    "general": [

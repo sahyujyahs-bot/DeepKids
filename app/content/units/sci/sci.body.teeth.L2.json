@@ -1124,7 +1124,8 @@
     },
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a grown-up who is happy to open wide",
@@ -1232,7 +1233,8 @@
     },
     {
      "item": "a spoon of beetroot juice, or a drop of red food colour, to colour one ball red",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a little extra dry atta or maida, to keep the white ball pale",

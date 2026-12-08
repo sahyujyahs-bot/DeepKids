@@ -814,7 +814,8 @@
     },
     {
      "item": "a dice",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dice"
     },
     {
      "item": "a floor about 4 big steps long, such as a corridor or balcony",

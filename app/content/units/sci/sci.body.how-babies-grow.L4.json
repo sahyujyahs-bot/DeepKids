@@ -898,7 +898,8 @@
     },
     {
      "item": "graph paper or squared paper, and the results table",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph-paper"
     }
    ],
    "record": "Write the time for each try in the results table. Work out the seconds saved since the last try. Then draw a line graph of time against try number.",
@@ -1111,7 +1112,8 @@
    "materials": [
     {
      "item": "squared paper or graph paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph-paper"
     },
     {
      "item": "a pencil and a ruler",
@@ -1386,12 +1388,18 @@
    ],
    "materials": [
     "paper towel or coffee filter strips, cut about 8 centimetres long so that they finish in 5 to 10 minutes",
-    "food colour",
+    {
+     "item": "food colour",
+     "buy": "b-colour"
+    },
     "three or more small steel katoris or cups",
     "a tablespoon",
     "scissors",
     "tape",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Dip one end of a strip in dye for a short time, then cut it into three pieces. The three pieces will be dark, medium and pale. Tape them together.",

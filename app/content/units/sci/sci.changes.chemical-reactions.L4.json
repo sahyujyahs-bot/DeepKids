@@ -633,7 +633,8 @@
    "materials": [
     {
      "item": "baking soda, also called cooking soda (not baking powder): 1 level teaspoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "white vinegar: about 4 tablespoons (or strained lime juice if you have no vinegar)",
@@ -1067,7 +1068,8 @@
     },
     {
      "item": "baking soda (cooking soda): 2 level teaspoons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "limes or lemons, squeezed and strained, to give 6 teaspoons of juice",
@@ -1204,7 +1206,8 @@
     },
     {
      "item": "baking soda: 2 level teaspoons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "a tray or a large steel plate, to catch froth",
@@ -1505,8 +1508,14 @@
    ],
    "materials": [
     "3 small zip pouches, about 15 centimetres by 20 centimetres, or thin clear polythene bags with rubber bands",
-    "white vinegar, about 10 tablespoons",
-    "baking soda, about 2 teaspoons",
+    {
+     "item": "white vinegar, about 10 tablespoons",
+     "buy": "b-vinegar"
+    },
+    {
+     "item": "baking soda, about 2 teaspoons",
+     "buy": "b-baking-soda"
+    },
     "tissue paper, cut into squares the size of your palm",
     "a tablespoon, a teaspoon and a quarter-teaspoon measure if you have one",
     "a tray or the kitchen sink, and a cloth for spills",

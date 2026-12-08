@@ -792,7 +792,8 @@
     },
     {
      "item": "a kitchen thermometer, if the home has one",
-     "qty": "optional"
+     "qty": "optional",
+     "buy": "b-thermo"
     }
    ],
    "safety": "Use warm water that feels comfortable to the finger, never hot water. If the tap water is only cool, a grown-up adds a little hot water from a flask or kettle. The grown-up tests it with a finger before the child touches it.",
@@ -921,11 +922,13 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a marker pen or a strip of tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "water from the tap",
@@ -1597,7 +1600,8 @@
    "materials": [
     {
      "item": "a shallow clay dish, an old plate or a flower-pot saucer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dish"
     },
     {
      "item": "a flat stone or a clean brick piece",
@@ -1769,11 +1773,13 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a marker pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     }
    ],
    "record": "A table with the day, the time, the birds you saw, how many, and the water depth in millimetres. At the end, one drawing of your most common visitor.",
@@ -2121,7 +2127,10 @@
     "an old cloth",
     "a strip of tape",
     "a plastic sheet or a cloth (not for the cat to lie on)",
-    "a spray bottle with water",
+    {
+     "item": "a spray bottle with water",
+     "buy": "b-spray"
+    },
     "a fan",
     "a strip of paper",
     "a paper towel"

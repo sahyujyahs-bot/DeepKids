@@ -308,7 +308,8 @@
     },
     {
      "item": "cooking soda, also called baking soda or meetha soda",
-     "qty": "4 teaspoons"
+     "qty": "4 teaspoons",
+     "buy": "b-baking-soda"
     },
     {
      "item": "salt",
@@ -792,7 +793,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [

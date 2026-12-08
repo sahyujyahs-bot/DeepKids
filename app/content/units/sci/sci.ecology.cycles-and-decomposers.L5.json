@@ -1497,7 +1497,8 @@
    "materials": [
     {
      "item": "a sheet of graph paper, or a page of a squared maths notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph"
     },
     {
      "item": "a pencil and a ruler",
@@ -1870,7 +1871,10 @@
    "materials": [
     "2 steel plates with a rim, or 2 shallow trays",
     "4 steel tumblers of soil",
-    "food colour or ink, and a dropper or a spoon",
+    {
+     "item": "food colour or ink, and a dropper or a spoon",
+     "buy": "b-a-dropper"
+    },
     "a paper cup with 5 small holes in the base, to make rain",
     "2 clear glasses, 2 big bowls or basins, a book 3 cm thick and white paper",
     "dry leaves, straw, small sticks, cloth and clay or wet atta"

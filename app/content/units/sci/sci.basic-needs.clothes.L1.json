@@ -1801,7 +1801,8 @@
     },
     {
      "item": "a woollen sock or a woollen cap, or a thick dry towel if you have no wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wool"
     },
     {
      "item": "a clock or a phone timer",
@@ -1927,11 +1928,13 @@
     },
     {
      "item": "a piece of raincoat cloth, umbrella cloth or a clear plastic carry bag",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bag"
     },
     {
      "item": "a piece of a woollen sock or sweater",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wool"
     },
     {
      "item": "a teaspoon",
@@ -2117,7 +2120,8 @@
     },
     {
      "item": "a scrap of silk cloth, a silk scarf or a silk border, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-silk"
     },
     {
      "item": "paper and a pencil",
@@ -2205,7 +2209,8 @@
    "materials": [
     {
      "item": "2 sheets of coloured paper of different colours",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-paper"
     },
     {
      "item": "scissors",
@@ -2507,7 +2512,10 @@
    ],
    "materials": [
     "a paper child about 8 centimetres tall, cut from thin paper",
-    "a clear plastic carry bag",
+    {
+     "item": "a clear plastic carry bag",
+     "buy": "b-bag"
+    },
     "newspaper",
     "a big leaf, such as a banana leaf, or pieces of cloth",
     "sticky tape and string",

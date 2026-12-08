@@ -1625,7 +1625,8 @@
    "materials": [
     {
      "item": "a big sheet of chart paper or four sheets of paper taped together",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "coloured pencils or crayons",

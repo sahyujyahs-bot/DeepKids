@@ -940,7 +940,8 @@
     },
     {
      "item": "paper and a pencil, or a slate and chalk",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-slate"
     }
    ],
    "schedule": [

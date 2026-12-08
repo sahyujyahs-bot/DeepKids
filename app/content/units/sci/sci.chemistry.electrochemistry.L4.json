@@ -1188,7 +1188,8 @@
     },
     {
      "item": "baking soda (cooking soda), one level teaspoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "a strip of thick card longer than the glass is wide, with two holes 3 centimetres apart",
@@ -1364,7 +1365,8 @@
    "materials": [
     {
      "item": "things at home that run on cells: a TV remote, a wall clock, a torch, a toy, a weighing scale",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "a notebook page and a pencil",
@@ -1465,7 +1467,8 @@
     },
     {
      "item": "half a cup of tamarind water or vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "half a cup of plain tap water",
@@ -1913,10 +1916,16 @@
     "four to six pieces of bare copper wire, each 10 centimetres long, each wound into a flat spiral",
     "a few steel one-rupee or two-rupee coins, to try in place of copper",
     "newspaper or tissue paper cut into squares 3 centimetres wide",
-    "a small bowl of water with a teaspoon of salt and a teaspoon of vinegar or tamarind water",
+    {
+     "item": "a small bowl of water with a teaspoon of salt and a teaspoon of vinegar or tamarind water",
+     "buy": "b-vinegar"
+    },
     "a steel plate",
     "wired earphones with a round plug",
-    "a red LED, if you have one"
+    {
+     "item": "a red LED, if you have one",
+     "buy": "b-led"
+    }
    ],
    "general": [
     "Make one cell as a sandwich. Lay down a square of foil, then a square of wet paper, then a copper spiral.",

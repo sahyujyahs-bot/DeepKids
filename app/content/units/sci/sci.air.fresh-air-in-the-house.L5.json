@@ -1432,7 +1432,8 @@
     },
     {
      "item": "3 strips of thin tissue or toilet paper, each 2 centimetres wide and 15 centimetres long",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-tissue"
     },
     {
      "item": "a book or a wedge to hold the door open a hand-width",
@@ -1440,7 +1441,8 @@
     },
     {
      "item": "a room thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "paper and a pencil",
@@ -1563,11 +1565,13 @@
    "materials": [
     {
      "item": "a table fan or a ceiling fan that works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-fan"
     },
     {
      "item": "a room thermometer in degrees Celsius, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "a small cloth or a piece of tissue",
@@ -1575,7 +1579,8 @@
     },
     {
      "item": "a steel bowl of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bowl"
     },
     {
      "item": "a notebook and a pencil",
@@ -1768,7 +1773,8 @@
     },
     {
      "item": "a notebook and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     }
    ],
    "schedule": [
@@ -1837,7 +1843,8 @@
    "materials": [
     {
      "item": "a torch or the torch of a phone",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a dim room with a window and a door",
@@ -1922,7 +1929,8 @@
    "materials": [
     {
      "item": "a notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "a steel tumbler for the cold-water test",
@@ -1934,7 +1942,8 @@
     },
     {
      "item": "a thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     }
    ],
    "schedule": [
@@ -2053,7 +2062,10 @@
     "a shoebox with a lid",
     "stiff card, scissors or a craft knife for a grown-up, and tape",
     "tissue strips, 2 centimetres wide",
-    "a table fan on low speed",
+    {
+     "item": "a table fan on low speed",
+     "buy": "b-fan"
+    },
     "a pencil and paper to write scores"
    ],
    "setup": [
@@ -2147,7 +2159,10 @@
     "a shoebox with a window cut in one end",
     "stiff card and plastic straws",
     "scissors or a craft knife for a grown-up, and tape",
-    "a small torch and a table fan",
+    {
+     "item": "a small torch and a table fan",
+     "buy": "b-torch"
+    },
     "tissue strips and a sheet of white card"
    ],
    "setup": [

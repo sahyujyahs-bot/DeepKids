@@ -1171,7 +1171,8 @@
     },
     {
      "item": "a pencil, ruler or ice-cream stick for a handle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "cellotape and crayons",
@@ -1259,7 +1260,8 @@
     },
     {
      "item": "small strips of paper or masking tape, and a pen",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a clock or phone",
@@ -1351,7 +1353,10 @@
    "materials": [
     "a small toy",
     "card from an old box, paper and cellotape",
-    "ice-cream sticks or pencils",
+    {
+     "item": "ice-cream sticks or pencils",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "a torch, in a dim room"
    ],
    "general": [

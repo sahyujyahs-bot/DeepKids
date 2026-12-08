@@ -1961,7 +1961,8 @@
     },
     {
      "item": "nest materials from home: cotton wool, old cloth, wool scraps, newspaper, a few dry leaves from a potted plant",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a thermometer that can go in water",
@@ -2069,7 +2070,10 @@
    "materials": [
     "ice cubes the same size",
     "small steel bowls or plastic cups",
-    "things from home, like a woollen sock, cotton wool, newspaper, aluminium foil, a cloth, a thermos flask lid"
+    {
+     "item": "things from home, like a woollen sock, cotton wool, newspaper, aluminium foil, a cloth, a thermos flask lid",
+     "buy": "b-cotton-wool"
+    }
    ],
    "general": [
     "Wrap the cube in a woollen sock or cotton wool, so still air slows the room's heat getting in.",

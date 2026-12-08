@@ -1758,7 +1758,8 @@
    "materials": [
     {
      "item": "a large sheet of chart paper or four A4 sheets taped together",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "markers, coloured pencils and a ruler",
@@ -1872,7 +1873,10 @@
     "newspaper",
     "a thermocol box, a steel tiffin box or a lunch box with a lid",
     "a frozen water bottle or an ice pack",
-    "a kitchen thermometer, if you have one (a fever thermometer cannot read cold temperatures)"
+    {
+     "item": "a kitchen thermometer, if you have one (a fever thermometer cannot read cold temperatures)",
+     "buy": "b-thermometer"
+    }
    ],
    "general": [
     "Wrap the bottle in a towel and put it in a box with the lid closed.",
@@ -1967,7 +1971,10 @@
    "materials": [
     "a sheet of paper",
     "coloured pencils",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "two people to test it on"
    ],
    "general": [

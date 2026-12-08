@@ -877,7 +877,8 @@
     },
     {
      "item": "3 identical steel katoris, or small bowls, labelled A, B and C",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-katori"
     },
     {
      "item": "2 pieces of dry old cotton cloth or thin hand towel, each exactly the same size and kind, about 30 centimetres square",
@@ -889,7 +890,8 @@
     },
     {
      "item": "a ruler marked in centimetres and millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a timer or a clock, a pencil and the results table",
@@ -1085,7 +1087,8 @@
     },
     {
      "item": "1 steel tumbler with 300 millilitres of water in it, as the weight",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tumbler"
     },
     {
      "item": "a bottle cap or jar lid about 3 centimetres wide, for the small foot (open side down, so its ring presses the dough)",
@@ -1360,7 +1363,8 @@
     },
     {
      "item": "a thin stick or ice-cream stick with fresh clear tape wrapped round the end, sticky side out",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a timer and a pencil",

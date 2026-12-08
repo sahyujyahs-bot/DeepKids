@@ -1027,7 +1027,8 @@
     },
     {
      "item": "a teaspoon, a dry cloth, a torch or a phone light, and a magnifying glass if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnifier"
     },
     {
      "item": "slips of paper marked L for lemon and W for water, and a clock",
@@ -1202,11 +1203,13 @@
     },
     {
      "item": "for the granite bed: 6 glass marbles, or a heaped teaspoon of washed dark pebbles",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marbles--a-few"
     },
     {
      "item": "vinegar, 1 tablespoon, and a teaspoon to drip it from",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "two spoons for stirring, a clock, a sheet of white paper and two labels",
@@ -1884,7 +1887,10 @@
    ],
    "materials": [
     "a plastic bottle of 1 or 2 litres",
-    "a second plastic bottle, whose top a grown-up cuts off to make a funnel",
+    {
+     "item": "a second plastic bottle, whose top a grown-up cuts off to make a funnel",
+     "buy": "b-a-small-funnel"
+    },
     "a steel bowl or mug, a small plate and a colander or sieve",
     "string, sticky tape, rubber bands and a few clean stones",
     "an upturned bucket or a stool to stand the catcher on",

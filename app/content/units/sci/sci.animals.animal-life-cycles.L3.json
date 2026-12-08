@@ -1709,7 +1709,8 @@
     },
     {
      "item": "white vinegar, enough to cover the egg",
-     "qty": "about 1 cup"
+     "qty": "about 1 cup",
+     "buy": "b-vinegar"
     },
     {
      "item": "a glass jar with a lid",
@@ -1717,7 +1718,8 @@
     },
     {
      "item": "a piece of string and a ruler, or a soft measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a torch",
@@ -1884,7 +1886,8 @@
     },
     {
      "item": "a ruler in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a magnifying glass",
@@ -2233,7 +2236,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "Split pins and thumb pins are sharp. A grown-up pushes them through the plates.",
@@ -2492,7 +2496,8 @@
    "materials": [
     {
      "item": "a curry leaf, lemon or orange plant, in a pot, a garden or a park",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-curryleaf"
     },
     {
      "item": "a magnifying glass",
@@ -2679,7 +2684,8 @@
    "materials": [
     {
      "item": "a lime butterfly egg or small caterpillar, found on a curry leaf or lemon plant",
-     "qty": "1 to 3"
+     "qty": "1 to 3",
+     "buy": "b-curryleaf"
     },
     {
      "item": "a mesh butterfly cage, or a big clear jar with cloth tied over the top",
@@ -2688,7 +2694,8 @@
     },
     {
      "item": "fresh curry leaf or lemon leaves, from the same kind of plant they were found on",
-     "qty": "a small sprig every day"
+     "qty": "a small sprig every day",
+     "buy": "b-curryleaf"
     },
     {
      "item": "a small jar of water to keep the sprig fresh, with cotton plugging the top",
@@ -2883,8 +2890,14 @@
    ],
    "materials": [
     "a boiled egg (a grown-up boils it beforehand) and a raw egg",
-    "paper, newspaper, cloth, cotton wool, straws, rubber bands, tape",
-    "a measuring tape",
+    {
+     "item": "paper, newspaper, cloth, cotton wool, straws, rubber bands, tape",
+     "buy": "b-cotton-wool"
+    },
+    {
+     "item": "a measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a tray or old newspaper on the floor"
    ],
    "general": [
@@ -2974,7 +2987,10 @@
    ],
    "materials": [
     "paper, colour pencils, and paper cups or paper squares to stand for pots",
-    "optional: a curry leaf plant, and an ixora, pentas or marigold plant",
+    {
+     "item": "optional: a curry leaf plant, and an ixora, pentas or marigold plant",
+     "buy": "b-curryleaf"
+    },
     "optional: real pots, soil and seeds or small plants"
    ],
    "general": [

@@ -1571,7 +1571,8 @@
     },
     {
      "item": "newspaper, cloth scraps, cotton wool, a small cardboard box and any dry leaves or coconut fibre",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a dinner plate and a timer",

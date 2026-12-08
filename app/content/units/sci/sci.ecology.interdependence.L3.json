@@ -929,7 +929,8 @@
     },
     {
      "item": "a stiff card, such as a postcard or the back of an old notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a sheet of paper, a pencil and scissors, for a paper beetle",
@@ -1380,7 +1381,10 @@
    "materials": [
     "dried chana or peas",
     "woollen socks",
-    "cotton wool and thread",
+    {
+     "item": "cotton wool and thread",
+     "buy": "b-cotton-wool"
+    },
     "toothpicks",
     "a little atta dough",
     "paper and tape",

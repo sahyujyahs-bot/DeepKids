@@ -1276,7 +1276,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "record": "Draw or list five plants nobody planted. Beside each, write where the plant is growing, what the roots are holding on to, and how you think the seed or spore arrived.",

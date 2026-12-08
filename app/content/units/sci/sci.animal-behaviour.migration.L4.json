@@ -1462,7 +1462,10 @@
    ],
    "materials": [
     "paper and pencils or coloured pens",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a few small objects such as buttons, a spoon and a pencil, if you want to build the lake instead of drawing it"
    ],
    "general": [

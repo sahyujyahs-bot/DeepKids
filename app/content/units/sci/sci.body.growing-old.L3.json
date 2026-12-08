@@ -2221,7 +2221,8 @@
     },
     {
      "item": "an old pair of sunglasses with a little petroleum jelly smeared on them, or a piece of butter paper to look through",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "a clock or phone with a seconds timer",
@@ -2305,7 +2306,8 @@
     },
     {
      "item": "about 40 sticky notes or paper squares, in two colours (yellow for old, pink for new)",
-     "qty": 40
+     "qty": 40,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a pencil",

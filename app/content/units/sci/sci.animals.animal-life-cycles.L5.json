@@ -1746,7 +1746,8 @@
     },
     {
      "item": "clean whole seeds of the same kind, with no holes",
-     "qty": 60
+     "qty": 60,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a glass or clear plastic jar",
@@ -1923,7 +1924,10 @@
     "steel katoris, jar lids or small plates, for pools",
     "kitchen foil or pieces of cardboard, for spouts and channels",
     "a jug of water and a tumbler",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a large tray, or do it on the bathroom floor"
    ],
    "general": [

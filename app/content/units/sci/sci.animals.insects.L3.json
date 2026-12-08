@@ -1470,7 +1470,8 @@
     },
     {
      "item": "paper tape or sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a phone or clock with a timer",
@@ -1711,7 +1712,8 @@
     },
     {
      "item": "2 cloves, a pinch of tea leaves and a small piece of orange or lemon peel, each in two lots",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clove"
     },
     {
      "item": "a scarf or a cloth to cover the eyes, or just closed eyes",
@@ -2189,7 +2191,8 @@
     },
     {
      "item": "a magnifying glass, optional",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "schedule": [
@@ -2422,7 +2425,10 @@
    ],
    "materials": [
     "a wide pot, bucket or large bowl",
-    "a net curtain scrap, a muslin cloth or an old dupatta",
+    {
+     "item": "a net curtain scrap, a muslin cloth or an old dupatta",
+     "buy": "b-net"
+    },
     "rubber bands or string",
     "a plate that fits the top of the pot",
     "20 mustard seeds",
