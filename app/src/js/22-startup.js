@@ -830,7 +830,7 @@ document.addEventListener(
     if (!ob) return;
     const d = ob.d,
       t = e.target;
-    if (t.closest("[data-obtrack],[data-obb],[data-obint],[data-obintmore],[data-obintadd]")) obKeepName();
+    if (t.closest("[data-obtrack],[data-obb],[data-obint],[data-obcat],[data-obintadd]")) obKeepName();
     const tr = t.closest("[data-obtrack]");
     if (tr) {
       e.preventDefault();
@@ -849,10 +849,11 @@ document.addEventListener(
       obToggleInterest(it.dataset.obint);
       return;
     }
-    if (t.closest("[data-obintmore]")) {
+    const cat = t.closest("[data-obcat]");
+    if (cat) {
       e.preventDefault();
       e.stopPropagation();
-      ob.allInterests = !ob.allInterests;
+      ob.cat = cat.dataset.obcat;
       render();
       return;
     }

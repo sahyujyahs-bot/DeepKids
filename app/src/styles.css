@@ -7746,21 +7746,36 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 104px minmax(0, 1fr);
+  grid-template-columns: 28px minmax(0, 1fr) auto;
   align-items: center;
   gap: 8px;
   padding: 8px 0;
   border-bottom: 1px solid var(--line);
 }
 .lvrow .row {
+  grid-column: 1 / -1;
+  grid-row: 2;
   flex-wrap: nowrap;
   gap: 4px;
 }
 .lvrow .chip {
   flex: 1 1 0;
   min-width: 0;
-  padding-inline: 0;
+  flex-direction: column;
+  gap: 0;
+  height: auto;
+  padding: 4px 0;
   justify-content: center;
+  line-height: 1.2;
+}
+.lvrow .chip small,
+.obcard .chip small {
+  font-weight: 500;
+  font-size: var(--fs-2);
+}
+.lvrow > .xs {
+  grid-column: 3;
+  grid-row: 1;
 }
 /* sign-up: subjects and classes stand out as the one thing to check */
 .obcard {

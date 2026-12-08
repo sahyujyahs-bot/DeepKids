@@ -7752,21 +7752,36 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 104px minmax(0, 1fr);
+  grid-template-columns: 28px minmax(0, 1fr) auto;
   align-items: center;
   gap: 8px;
   padding: 8px 0;
   border-bottom: 1px solid var(--line);
 }
 .lvrow .row {
+  grid-column: 1 / -1;
+  grid-row: 2;
   flex-wrap: nowrap;
   gap: 4px;
 }
 .lvrow .chip {
   flex: 1 1 0;
   min-width: 0;
-  padding-inline: 0;
+  flex-direction: column;
+  gap: 0;
+  height: auto;
+  padding: 4px 0;
   justify-content: center;
+  line-height: 1.2;
+}
+.lvrow .chip small,
+.obcard .chip small {
+  font-weight: 500;
+  font-size: var(--fs-2);
+}
+.lvrow > .xs {
+  grid-column: 3;
+  grid-row: 1;
 }
 /* sign-up: subjects and classes stand out as the one thing to check */
 .obcard {
@@ -26342,7 +26357,7 @@ function startOnboarding() {
         age: S.age,
         board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
         unschool: !!S.unschool,
-        interests: S.interests || [],
+        interests: (S.interests || []).map((x) => x.t),
         plus: S.plus,
         subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
         levels: S.levels,
@@ -26433,35 +26448,96 @@ const obSubjects = (b) => (b === "combined" ? ["sci", "math", "hist"] : visSubj(
 const obSubjName = (x) => (x === "hist" ? "History" : SUBJ[x]);
 // subjects and classes in one list: tick a subject in or out, and tap the class beside it
 const obSubjClass = (d) =>
-  `<section class="obcard"><h2 class="obct">Subjects and classes</h2><p class="sm">We chose these for age ${d.age || 8}. Change anything that does not fit ${esc(d.child || "your child")}: tap a class, or untick a subject. Not sure of a class? Take the quiz.</p>
+  `<section class="obcard"><h2 class="obct">Subjects and ${d.board === "combined" ? "levels" : "classes"}</h2><p class="sm">We chose these for age ${d.age || 8}. Change anything that does not fit ${esc(d.child || "your child")}: tap a ${d.board === "combined" ? "level" : "class"}, or untick a subject. Not sure of a class? Take the quiz.</p>
    <div class="lvlist">${obSubjects(d.board)
      .map((x) => {
        const on = d.subjects.includes(x),
          open = subjOpen(d.board, d.boards, x),
          st = d.board !== "waldorf" ? subjState(d.board, d.boards, x) : null;
-       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="Class ${l}">${l}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
+       return `<div class="lvrow ${subjClass(x)}${on ? "" : " off"}"><button type="button" class="subjtick" aria-pressed="${on}" aria-label="${obSubjName(x)}"${open ? ` data-s="${x}"` : " disabled"}>${on ? "✓" : ""}</button><span class="lvname"><b>${obSubjName(x)}</b>${on && fxHasPQ(x) ? `<button type="button" class="link xs" data-obquiz="${x}">Quiz</button>` : ""}</span>${on ? `<div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked[x] ? d.levels[x] : obCls(d)) === l}" data-oblvl="${x}:${l}" aria-label="${obLvlWord(d)} ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div>` : `<span class="xs muted">${open ? "Left out" : "Not open yet"}</span>`}${st ? `<span class="substate ${st[1]}">${st[0]}</span>` : ""}</div>`;
      })
      .join("")}</div></section>`;
-// Unschooling asks what the child is curious about, instead of subjects: a few topics first, the rest one tap away, and room to add one of your own
-const OB_FEATURED = [
-  "Animals",
-  "Plants",
-  "Water",
-  "Weather and climate",
-  "Sun, Moon, stars and planets",
-  "Light, seeing and shadows",
-  "Forces and movement",
-  "Magnets",
-  "Our bodies",
-  "Food and nutrition",
-  "Electricity",
-  "Sound",
+// Unschooling asks what the child is curious about, instead of subjects: a few groups, one open at a time, and room to add one of your own
+const OB_GROUPS = [
+  [
+    "Animals and plants",
+    [
+      "Animals",
+      "Animal behaviour",
+      "Plants",
+      "Habitats and adaptation",
+      "Microorganisms",
+      "Evolution: the story of life",
+    ],
+  ],
+  [
+    "Body and mind",
+    ["Our bodies", "Food and nutrition", "Senses and perception", "Mind, brain and memory", "Health and well-being"],
+  ],
+  [
+    "Earth and sky",
+    [
+      "Water",
+      "Weather and climate",
+      "Planet Earth",
+      "Sun, Moon, stars and planets",
+      "Air",
+      "The story of the universe",
+    ],
+  ],
+  [
+    "How things work",
+    [
+      "Electricity",
+      "Forces and movement",
+      "Magnets",
+      "Sound",
+      "Light, seeing and shadows",
+      "Gravity",
+      "Energy",
+      "Making things",
+    ],
+  ],
+  [
+    "Big questions",
+    [
+      "What is real?",
+      "The very small",
+      "Nothing and forever",
+      "Patterns and symmetry",
+      "Order, chaos and chance",
+      "Genes and DNA",
+    ],
+  ],
+  ["Cooking and gardens", ["Cooking", "Baking", "Gardening", "Making sweets"]],
+  [
+    "Making and art",
+    [
+      "Sketching",
+      "Painting",
+      "Stitching",
+      "Knitting",
+      "Lego building",
+      "Crafts",
+      "Clay modelling",
+      "Origami",
+      "Photography",
+    ],
+  ],
+  ["Music, dance and stories", ["Music", "Singing", "Dance", "Storytelling", "Drama"]],
+  ["Sport and movement", ["Cricket", "Football", "Swimming", "Badminton", "Yoga", "Cycling", "Kabaddi"]],
 ];
-// the topics that have at least one written unit
+// the science topics that have at least one written unit
 const obTopics = () =>
   (DATA.ladder?.sci || [])
     .filter((t) => t.levels.some(([, us]) => us.some(([id]) => DATA.units?.[id])))
     .map((t) => t.name);
+// the groups as drawn: science topics not in any group go in a last "More science" group
+const obGroups = () => {
+  const have = obTopics(),
+    used = OB_GROUPS.flatMap(([, ns]) => ns);
+  return [...OB_GROUPS, ["More science", have.filter((x) => !used.includes(x))]].filter(([, ns]) => ns.length);
+};
 function obToggleInterest(name) {
   const d = ob.d;
   d.interests = d.interests?.includes(name) ? d.interests.filter((x) => x !== name) : [...(d.interests || []), name];
@@ -26473,24 +26549,28 @@ function obAddInterest() {
   if (!v) return;
   const d = ob.d;
   if (!d.interests?.includes(v)) d.interests = [...(d.interests || []), v];
-  ob.own = [...new Set([...(ob.own || []), v])];
   render();
 }
 const OB_AGES = { 1: 6, 2: 7, 3: 8, 4: 9, 5: 10 };
+// DeepKids and Unschooling say Level, a board says Class; each button shows the age it suits
+const obLvlWord = (d) => (d.board === "combined" ? "Level" : "Class");
+const obLvlPill = (d, l) => `<b>${obLvlWord(d)} ${l}</b><small>age ${OB_AGES[l]}</small>`;
 const obInterests = (d) => {
-  const all = obTopics(),
-    featured = OB_FEATURED.filter((n) => all.includes(n)),
-    shown = ob.allInterests ? all : featured,
+  const groups = obGroups(),
     mine = d.interests || [],
-    extra = [...new Set([...(ob.own || []), ...mine.filter((x) => !all.includes(x))])],
+    open = ob.cat ?? groups[0][0],
     chip = (n) =>
       `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" data-obint="${esc(n)}">${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
-  return `<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick as many as you like. You can change them any day.</p>
-   <div class="row chips">${[...shown, ...extra.filter((x) => !shown.includes(x))].map(chip).join("")}</div>
-   <button type="button" class="link xs mt8" data-obintmore>${ob.allInterests ? "Show fewer topics" : `Show all ${all.length} topics`}</button>
-   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes"><button type="button" class="btn soft sm" data-obintadd>Add</button></div>
-   <h2 class="obct mt8">Level</h2><p class="sm">Pick the level that feels right. You can change it any time.</p>
-   <div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}">Level ${l} · about ${OB_AGES[l]}</button>`).join("")}</div></section>`;
+  return `<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Open a group and pick at least 3. You can change them any day.${(d.interests || []).length < 3 ? ` <b>${(d.interests || []).length} of 3 picked.</b>` : ""}</p>
+   ${mine.length ? `<div class="row chips">${mine.map(chip).join("")}</div>` : ""}
+   <div class="row chips mt8">${groups.map(([n, ns]) => `<button type="button" class="chip" aria-pressed="${open === n}" data-obcat="${esc(n)}">${esc(n)}${ns.some((x) => mine.includes(x)) ? " ●" : ""}</button>`).join("")}</div>
+   <div class="row chips mt8">${(groups.find(([n]) => n === open) || groups[0])[1]
+     .filter((x) => !mine.includes(x))
+     .map(chip)
+     .join("")}</div>
+   <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div>
+   <h2 class="obct mt8">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
+   <div class="row chips">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l)}</button>`).join("")}</div></section>`;
 };
 function viewOnboarding() {
   const d = ob.d;
@@ -26512,6 +26592,8 @@ function obNext() {
   if (!d.board || d.board === "none") return no("Pick how you want to learn");
   if (["ncert", "cambridge", "nios"].includes(d.board) && !d.boards.length) return no("Pick at least one board");
   if (d.board === "combined" || d.board === "waldorf") d.boards = [];
+  if (d.unschool && (d.interests || []).length < 3)
+    return no("Pick at least 3 things " + d.child + " is curious about");
   if (d.unschool) d.subjects = [...DK_OPEN]; // every unschooling family starts on Science, the subject that is open
   d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
@@ -26535,7 +26617,10 @@ function obNext() {
   if (d.board === "none") d.mode = "plus";
   d.mode = d.mode || "booksplus";
   d.plus = d.mode !== "books";
+  const picks = d.interests || [];
+  delete d.interests; // S.interests holds interest records (addInterest), not the names picked here
   Object.assign(S, d, { setup: true, wk1: { ...(S.wk1 || {}), start: S.wk1?.start || today } });
+  picks.forEach(addInterest);
   ob = null;
   tab = "today";
   commit();
@@ -29697,7 +29782,7 @@ document.addEventListener(
     if (!ob) return;
     const d = ob.d,
       t = e.target;
-    if (t.closest("[data-obtrack],[data-obb],[data-obint],[data-obintmore],[data-obintadd]")) obKeepName();
+    if (t.closest("[data-obtrack],[data-obb],[data-obint],[data-obcat],[data-obintadd]")) obKeepName();
     const tr = t.closest("[data-obtrack]");
     if (tr) {
       e.preventDefault();
@@ -29716,10 +29801,11 @@ document.addEventListener(
       obToggleInterest(it.dataset.obint);
       return;
     }
-    if (t.closest("[data-obintmore]")) {
+    const cat = t.closest("[data-obcat]");
+    if (cat) {
       e.preventDefault();
       e.stopPropagation();
-      ob.allInterests = !ob.allInterests;
+      ob.cat = cat.dataset.obcat;
       render();
       return;
     }
