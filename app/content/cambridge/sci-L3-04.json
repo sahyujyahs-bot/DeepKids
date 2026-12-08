@@ -538,7 +538,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"For almost a hundred years many scientists did not accept umami until they found the sensor for it on the tongue. Was it fair to wait for that evidence, or should people's own tasting have been enough?\"",
-          "why": "Kikunae Ikeda of Japan noticed this taste first and was right, but others waited for proof. Your child thinks about when to trust your own experience and when to ask for more evidence.",
+          "why": "Kikunae Ikeda of Japan named this taste in 1908 and was right, but others waited for proof. Your child thinks about when to trust your own experience and when to ask for more evidence.",
           "open": true,
           "next": "Do not give an answer. Ask what each side would say."
         },
@@ -617,7 +617,7 @@
           "q": "\"What is the furthest thing you have ever seen?\"",
           "why": "Your child thinks about how far our eyes can see, from nearby things to the Moon, Sun and stars.",
           "good": "\"The Moon, the Sun or the stars.\"",
-          "next": "Explain that the light of a far galaxy left it millions of years before there were any people."
+          "next": "Explain that the light of a far galaxy left it millions of years ago, long before humans like us existed."
         },
         {
           "k": "do",
