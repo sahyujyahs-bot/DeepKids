@@ -65,7 +65,7 @@ _fw = os.path.join(APP, 'content', 'curriculum', 'free_worksheets.json')
 for it in data['items']:
     (it.get('c') or {}).pop('more', None)
     for w in (json.load(open(_fw)) if os.path.exists(_fw) else {}).get(it.get('k'), []):
-        cdict(it).setdefault('more', []).append({k: w.get(k, '') for k in ('title', 'url', 'publisher', 'age', 'what')})
+        cdict(it).setdefault('more', []).append({k: w.get(k, '') for k in ('title', 'url', 'publisher', 'age', 'what', 'nature')})
 # worksheets, games and activities from other sites for a chapter's topic (content/curriculum/resources_*.json), after the free sheets
 import glob as _glob
 _RES = {}
@@ -308,7 +308,7 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     data['life'] = {'tags': tags, 'acts': [a for a in acts if a['links']]}
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
-data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems')}
+data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature')}
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
 # good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
