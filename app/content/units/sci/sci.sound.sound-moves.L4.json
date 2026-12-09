@@ -1,0 +1,703 @@
+{
+ "id": "sci.sound.sound-moves.L4",
+ "title": "Sound travels: why it crosses steel faster than air, what a string telephone needs, and why a knock on wood differs from a knock on metal",
+ "level": 4,
+ "summary": {
+  "text": "A whisper dies a few steps away in air, yet the same whisper crosses a whole room along a tight cotton string. Let the string go slack and the whisper is gone. In this lesson you build string telephones and test what a material needs in order to carry sound. You find that sound travels through gases, liquids and solids at very different speeds, and that empty space carries none. You also learn what a knock on wood or metal can tell you about the inside of a thing.",
+  "art": "Two children across a room with paper cups joined by a taut string, one whispering and one listening, and beside them the same cups with a slack, drooping string."
+ },
+ "intro": {
+  "hook": "Scratch the top of a wooden table very lightly with one fingernail, so lightly that you can hardly hear it. Now press one ear flat on the table, at the far end, and scratch again just as lightly. Why is the scratch suddenly loud, when your ear has moved further from your finger?",
+  "text": "The scratch reached your ear by two routes. The first time it came through the air. The second time it came through the wood. The wood carried it better, though wood is hard and solid and air seems open and easy. Today you will find out what makes a material good at carrying sound, how fast sound goes through different materials, and where sound cannot go at all.",
+  "art": "A child with one ear pressed to the end of a wooden table, and a hand at the far end scratching the surface with one fingernail."
+ },
+ "outcomes": [
+  "I can explain that sound is a vibration passed along through a material, and that it cannot cross empty space.",
+  "I can compare how fast sound travels in air, water and steel, with numbers.",
+  "I can explain what decides the speed of sound in a material: how stiffly its particles are held and how heavy they are.",
+  "I can explain how a string telephone works, and why the string must be tight and free.",
+  "I can explain why a knock on wood sounds different from a knock on metal.",
+  "I can say what happens to sound when it meets a new material: some passes, some bounces back, some turns to heat.",
+  "I can give examples of people and other animals using sound through solids, water and the ground to find out what cannot be seen.",
+  "I can say what is still unsettled about what a sound is."
+ ],
+ "explanations": [
+  {
+   "concept": "Sound is a vibration handed on from particle to particle, and what it travels through is called the medium",
+   "status": "defined",
+   "definition": "A sound is a vibration, a fast back-and-forth movement, that is passed along through a material. The material that carries a sound is called its medium.",
+   "description": "Pluck a rubber band and it shivers back and forth, too fast to follow. That fast back-and-forth movement is a vibration. The band pushes the air beside it. Air is made of particles far too small to see, and each pushed particle pushes its neighbour. The push travels outward, while each particle only moves a tiny distance and returns. When the travelling push reaches your ear, you hear a sound. Whatever carries the push is called the medium. So far the medium has been air. But anything made of particles that can push on their neighbours might do the job. The lesson on sources of sound shows the hand-on with a line of coins.",
+   "examples": [
+    "A struck temple bell, a mridangam skin, a buzzing mosquito's wings and your own throat all make sound by vibrating.",
+    "Rest a finger lightly on your throat and hum. The buzz you feel is the vibration before it reaches the air."
+   ],
+   "perspectives": [],
+   "one_view": "That sound is a vibration carried by a material is measured and agreed. Older ways of picturing it come near the end of the lesson.",
+   "art": "A plucked rubber band on the left, a row of dots bunching and spreading in bands across the middle, and an ear on the right.",
+   "context": "This card gives the idea every later card uses: a sound needs a vibrating source and a medium to carry it."
+  },
+  {
+   "concept": "Sound cannot cross empty space, because there is nothing there to hand it on",
+   "status": "defined",
+   "definition": "A space with no matter in it is called a vacuum. Sound cannot travel through a vacuum.",
+   "description": "If a sound is handed from particle to particle, then where there are no particles there can be no sound. A space with no matter in it is called a vacuum. In 1660, Robert Boyle and Robert Hooke in England hung a ticking watch by a thread inside a glass jar and pumped the air out. The watch could still be seen ticking. The tick grew fainter and fainter and could no longer be heard. When they let the air back in, the tick returned. Space beyond the Earth's air is very nearly a vacuum. The Sun is a violently churning ball, and we hear nothing of it.",
+   "examples": [
+    "Astronauts working outside a space station speak to each other by radio. If two of them touch helmets, they can hear each other through the solid helmets.",
+    "Films show spaceships exploding with a roar. In space the flash would be seen, and no sound would arrive."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers using the Chandra X-ray telescope, led by Andrew Fabian, in 2003",
+     "explanation": "Space is not perfectly empty. The thin hot gas between the galaxies of the Perseus cluster carries enormous, slow pressure waves from a black hole at its centre. They are sound waves in the strict sense, with a pitch about 57 octaves below the middle of a piano. No ear could hear them, and they never leave the gas."
+    }
+   ],
+   "art": "A glass jar with a watch hanging by a thread inside, a hand pump beside it, and sound ripples drawn round the watch that fade to nothing before the glass.",
+   "context": "This card shows that the medium is necessary, by taking it away."
+  },
+  {
+   "concept": "Through a gas: sound crosses air at about 343 metres each second",
+   "status": "defined",
+   "definition": "In air at 20 degrees Celsius, sound travels about 343 metres in one second.",
+   "description": "Sound takes time to cross air. You can see this at a cricket ground. From a far stand, you see the bat hit the ball, and the 'tock' arrives a moment later. Light brings you the sight almost at once. The sound follows at about 343 metres each second, when the air is at 20 degrees Celsius. That is about 1,235 kilometres per hour, faster than a passenger jet. It means sound covers one kilometre of air in about three seconds. For a friend talking beside you, the delay is a few thousandths of a second, far too short to notice.",
+   "examples": [
+    "At Deepavali, a rocket bursts into light high above. Count the seconds until the bang. Three seconds means the burst was about one kilometre away.",
+    "A carpenter hammering on a roof across the street seems to strike in silence, with the sound of each blow arriving as the hammer lifts."
+   ],
+   "perspectives": [
+    {
+     "who": "Marin Mersenne in France in the 1630s, and members of the Paris Academy of Sciences in 1738",
+     "explanation": "Mersenne timed echoes from a wall to get the first rough speed. A century later, teams fired cannon at night between hills near Paris and timed the gap between flash and bang over many kilometres, which gave a value close to today's."
+    }
+   ],
+   "art": "A cricket ground seen from a far stand: a batter mid-swing with a small 'seen now' label, and a ripple halfway across the field labelled 'heard half a second later'.",
+   "context": "This card gives the speed of sound in the medium we use most, with a way to notice it."
+  },
+  {
+   "concept": "Through a liquid: water carries sound more than four times faster than air",
+   "status": "defined",
+   "definition": "Sound travels through water at about 1,480 metres each second.",
+   "description": "Water particles can push on their neighbours too, so water is a medium. Put your ear against the side of a full plastic bucket and ask someone to click two spoons together under the water. The click comes through clearly. In 1826, Daniel Colladon and Charles Sturm measured the speed on Lake Geneva in Switzerland. One boat lowered a bell into the water and struck it, and at the same instant set off a flash of gunpowder. A second boat, about 13 kilometres away, listened under water through a long trumpet and timed the gap after the flash. Sound in water came out at about 1,435 metres each second in that cold lake. In water at room temperature it is about 1,480.",
+   "examples": [
+    "A swimmer with ears under water in a pool hears the thud of feet on the pool wall and the hum of the pump, though voices from above are faint.",
+    "Fishers in many parts of the world have long listened through the hull or an oar for the sounds of fish shoals."
+   ],
+   "perspectives": [],
+   "one_view": "The speed of sound in water is measured to great accuracy and used every day by ships. It changes a little with temperature, salt and depth.",
+   "art": "Two small boats far apart on a lake: one with a bell under water and a flash above, the other with a person holding a long ear trumpet down into the water and a watch.",
+   "context": "This card moves from a gas to a liquid and gives the first big jump in speed."
+  },
+  {
+   "concept": "Through a solid: steel carries sound about fifteen times faster than air",
+   "status": "defined",
+   "definition": "Sound travels through steel at more than 5,000 metres each second, and through wood along its grain at about 3,000 to 4,000.",
+   "description": "The scratch on the table showed that solids carry sound well. They also carry it fast. In 1808 the French scientist Jean-Baptiste Biot used an empty iron water pipe in Paris, nearly a kilometre long. A helper struck one end with a hammer. Biot, listening at the other end, heard each blow twice. The first sound came through the iron. The second came through the air inside the pipe, more than two seconds later. In steel, sound travels at more than 5,000 metres each second. That is about fifteen times its speed in air. Never test this on a railway line. Rails are dangerous places, and the idea can be tried on a long railing or a table.",
+   "examples": [
+    "Knock on one end of a long metal stair railing while a friend listens with an ear on the other end. The knock through the metal is sharp and immediate.",
+    "People in many countries once put an ear to the ground to listen for horses or herds far away.",
+    "In wood, sound runs faster along the grain, the direction the tree grew, than across it."
+   ],
+   "perspectives": [],
+   "one_view": "Speeds of sound in solids are measured in laboratories and listed for every engineering material.",
+   "art": "A long iron pipe with a hammer striking one end and a listener at the other, and two arrows of different lengths labelled 'through iron: first' and 'through air: second'.",
+   "context": "This card completes the three states and gives the fastest of the three speeds."
+  },
+  {
+   "concept": "Heavier does not mean faster: helium beats air, and steel beats lead",
+   "status": "defined",
+   "definition": "The speed of sound does not simply rise with how heavy or dense a material is. Among materials equally easy to squash, the one with lighter particles carries sound faster.",
+   "description": "Air, water, steel: each is heavier and denser than the one before, and each is faster. So it is tempting to say that more closely packed matter carries sound faster. Test that idea. Helium, the gas in party balloons, is much lighter than air. Sound crosses helium at about 1,000 metres each second, three times its speed in air. Carbon dioxide, the gas in fizzy drinks, is heavier than air. Sound crosses it at only about 270. Among solids, lead is heavier than steel, and sound crosses lead at less than half the speed it has in steel. So heaviness by itself slows sound down. Something else must be speeding it up in water and steel.",
+   "examples": [
+    "A person who breathes in helium from a balloon speaks in a squeaky voice, because sound moves faster in the helium inside the mouth and throat. Breathing in helium is dangerous, as it pushes out the air the body needs, so this is not to be tried.",
+    "Diamond is lighter than steel and carries sound at about 12,000 metres each second or more, among the fastest of any material."
+   ],
+   "perspectives": [],
+   "one_view": "These speeds are measured values. They contradict the simple rule, which is why the next card looks for a better one.",
+   "art": "Two bar charts side by side: gases (carbon dioxide 270, air 343, helium 1,000) and solids (lead, steel, diamond), each bar labelled with how heavy the material is.",
+   "context": "This card tests the tempting idea that denser means faster, and finds it false."
+  },
+  {
+   "concept": "What sets the speed: how stiffly the particles are held, against how heavy they are",
+   "status": "defined",
+   "definition": "Sound travels faster in a material that is stiffer, meaning harder to squash or stretch, and slower in a material whose particles are heavier.",
+   "description": "Picture each particle joined to its neighbours by springs. Push the first one. If the springs are stiff, the neighbour is shoved almost at once, and the push races along. If the springs are soft, each neighbour responds late. So stiffness speeds sound up. Now make the particles heavier. A heavy particle is slower to get moving, so the push is handed on late. Heaviness slows sound down. The speed comes from the contest between the two. Steel is about 6,000 times heavier than air for the same volume. But steel is more than a million times harder to squash. Stiffness wins by far, and sound in steel is fast.",
+   "examples": [
+    "Lead is heavy and soft, so both things count against it. Diamond is light and extremely stiff, so both count in its favour.",
+    "Rubber is so soft that sound moves slowly through it and dies away quickly, which is why rubber pads are put under noisy machines."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in 1687",
+     "explanation": "Newton was the first to calculate the speed of sound in air from the air's springiness and its heaviness. His answer came out about 15 percent too low, and he could not find the reason."
+    },
+    {
+     "who": "Pierre-Simon Laplace, in 1816",
+     "explanation": "Laplace found the missing piece. When air is squashed by a passing sound it heats up for an instant, and hot air pushes back harder. With that added springiness, the calculated speed matched the measured one."
+    }
+   ],
+   "art": "Two rows of balls joined by springs: light balls on thick stiff springs with a fast arrow, and heavy balls on thin soft springs with a slow arrow.",
+   "context": "This card gives the rule that explains all the speeds so far: stiffness speeds sound, heaviness slows it."
+  },
+  {
+   "concept": "Hotter air carries sound faster, and that bends sound over a cool lake at night",
+   "status": "defined",
+   "definition": "The speed of sound in air rises by about 0.6 metres per second for each degree Celsius of temperature.",
+   "description": "The speed of 343 metres each second was for air at 20 degrees Celsius. In hotter air, the particles are already moving faster and hand a push on more quickly. For each degree the air is hotter, sound gains about 0.6 metres per second. At 0 degrees the speed is about 331. On a May afternoon of 40 degrees in Chennai or Nagpur it is about 355. This has a curious effect. When sound passes through layers of air at different temperatures, it bends towards the cooler, slower layer. On a still night the air near the ground or over a lake is cooler than the air above. Sound that started upward is bent back down, and carries much further.",
+   "examples": [
+    "A train's horn, a temple bell or a distant loudspeaker that you never notice by day can be heard clearly late at night.",
+    "On a hot afternoon the air near the ground is the hottest. Sound bends upward, away from listeners, and a shout does not carry as far."
+   ],
+   "perspectives": [],
+   "one_view": "The change of speed with temperature is measured and follows from the particle picture. Wind and dampness also change how far sound carries.",
+   "art": "A lake at night with a boat on one side and a listener on the far shore, and curved sound lines that rise a little and bend back down to the listener.",
+   "context": "This card shows that even one medium has more than one speed, and what that does to sound outdoors."
+  },
+  {
+   "concept": "A string telephone passes a voice through a chain of four mediums",
+   "status": "defined",
+   "definition": "In a string telephone the voice travels as a vibration through air, then the bottom of a cup, then a string, then the bottom of a second cup, then air again.",
+   "description": "Now build the lesson's main tool. Make a small hole in the bottom of two paper cups. Thread a long cotton string through both and knot each end inside its cup. Two people walk apart until the string is tight. One speaks into a cup, and the other holds a cup to the ear. Follow the voice. It leaves the mouth as vibrating air. The air makes the thin bottom of the cup vibrate. The cup bottom tugs the string back and forth. The vibration runs along the string. At the far end the string tugs the second cup bottom, which pushes the air inside that cup, which reaches the ear.",
+   "examples": [
+    "Robert Hooke described sending sound along a stretched wire in the 1660s, more than two hundred years before the electric telephone.",
+    "Paper cups, disposable tumblers, small tins or matchbox trays all work as the two ends. Thin, stiff bottoms work best."
+   ],
+   "perspectives": [],
+   "one_view": "The path of the vibration through a string telephone can be checked by touching each part lightly while someone speaks.",
+   "art": "A string telephone drawn in one long strip with five numbered parts: mouth and air, cup bottom, string, second cup bottom, air and ear.",
+   "context": "This card sets out how the string telephone works, so the next two cards can ask what it needs."
+  },
+  {
+   "concept": "The string must be tight and free, because a slack string cannot hand a tug along",
+   "status": "defined",
+   "definition": "A string carries a vibration only when it is under tension, which means stretched tight. Anything that touches or pinches the string takes the vibration out of it.",
+   "description": "Take one step towards your friend, so the string sags. The voice vanishes. Nothing was removed. The same cups, the same string and the same voice are there. Only the tightness has gone. A tight string is like the stiff springs in the earlier picture. Each bit of string is held firmly by the next, so a small tug at one end is felt at once further along. In a slack string, a tug only takes up a little of the droop. It never reaches the next bit. Now pull the string tight again and ask a third person to pinch it in the middle. The voice stops at the fingers. The pinch soaks up the vibration.",
+   "examples": [
+    "A string telephone works round a corner only if the string does not rub on the wall. Loop it through a smooth ring held on a thread, and the voice gets round.",
+    "A veena or sitar string gives a clear note only when tightened. A slack string gives a dull flap.",
+    "Three or four cups can share one conversation if their strings are knotted together at one point and all are pulled tight."
+   ],
+   "perspectives": [],
+   "one_view": "This can be tested directly in a minute, and always gives the same result.",
+   "art": "Three string telephones one above another: a tight string with ripples along it and a tick, a drooping string with ripples dying near the cup and a cross, and a tight string pinched by fingers with ripples stopping at the pinch.",
+   "context": "This card finds what the string telephone depends on, and ties it to stiffness from the speed cards."
+  },
+  {
+   "concept": "The string beats the air because it keeps the sound in one line",
+   "status": "defined",
+   "definition": "Sound in open air spreads out in all directions and so grows fainter with distance. Sound guided along a string or inside a tube cannot spread, so it stays stronger.",
+   "description": "Why can a whisper cross ten metres of string when it cannot cross ten metres of air? In open air, a sound spreads outward in every direction, like an ever-growing ball. The same small amount of sound is shared over a larger and larger surface, so each ear gets less. An earlier lesson on how sound travels shows this spreading. A string gives the vibration only one way to go. Almost all of what entered the string arrives at the far cup. A hollow tube does the same for sound in air. The walls stop the sound from spreading sideways.",
+   "examples": [
+    "In 1816 the French doctor René Laennec rolled paper into a tube to listen to a patient's chest, and found the heart far clearer than with the ear alone. He then made a wooden tube and called it a stethoscope.",
+    "Old ships and large houses had speaking tubes, long pipes from one room to another, with a whistle at each end.",
+    "Cupping your hands round your mouth sends more of your voice forward and less to the sides."
+   ],
+   "perspectives": [],
+   "one_view": "The fading of sound as it spreads, and the guiding of sound by tubes and wires, are measured and used in the design of halls and instruments.",
+   "art": "On the left a mouth with widening circles growing fainter, and on the right a mouth, a cup and a string with the same small ripples staying the same size all the way along.",
+   "context": "This card explains the result in the lesson's opening lines: why a string carries a whisper further than air does."
+  },
+  {
+   "concept": "Knock on wood, knock on metal: the same knock makes each material vibrate in its own way",
+   "status": "defined",
+   "definition": "A knock sets the knocked object vibrating. Metal goes on vibrating for a long time and rings. Wood stops vibrating quickly and gives a short, dull sound. The dying away of a vibration is called damping.",
+   "description": "So far the solid has only carried a sound made elsewhere. Now make the solid the source. Knock with one knuckle on a steel tumbler held by its rim. It rings, and the ring lasts a second or more. Knock the same way on a wooden door or rolling pin. You hear a short 'tock', and then nothing. The knock was the same. The difference is in what each material does with the vibration. In steel, very little of the vibration is lost inside the metal, so it goes on and on. Wood is made of fibres and tiny air-filled cells. They rub and flex and turn the vibration into a little heat within a few swings. That loss is called damping.",
+   "examples": [
+    "A brass temple bell is made to ring for many seconds. A wooden clapper block is made to give a short, sharp beat.",
+    "Hold the steel tumbler in your whole hand and knock again. The ring is gone, because your hand now damps the vibration.",
+    "The stone pillars of the Vitthala temple at Hampi in Karnataka give clear musical notes when tapped, because fine-grained granite damps very little."
+   ],
+   "perspectives": [
+    {
+     "who": "Makers of the veena, the mridangam and the violin",
+     "explanation": "Instrument makers choose wood because it damps, and choose which wood by how much. Jackwood for a veena or a mridangam, and spruce for a violin, carry sound fast along the grain and lose just enough to give a full tone that still fades and does not ring like a bell."
+    }
+   ],
+   "art": "A knuckle knocking a steel tumbler with many long ripples around it, and the same knuckle knocking a wooden rolling pin with two short ripples.",
+   "context": "This card covers the knock on wood and metal, and brings in damping as the reason they differ."
+  },
+  {
+   "concept": "When a sound dies away, its energy has become a tiny amount of heat",
+   "status": "defined",
+   "definition": "As sound passes through any material, some of the vibration is turned into heat. This is called absorption. Soft, loose, air-filled materials absorb sound strongly.",
+   "description": "Damping in wood is one case of something that happens to every sound. Where does a shout go once it has faded? The orderly back-and-forth of the particles becomes a slightly faster jumble of the same particles. That jumbled motion is heat. The amount is extremely small. An ordinary speaking voice puts out about a hundred-thousandth of a watt, many thousands of times less than a small LED bulb. Some materials turn sound to heat quickly. Curtains, mattresses, carpets and clothes are full of fibres and trapped air, where the moving air rubs and loses its orderly motion. This is why an empty room echoes and rings, and the same room with furniture sounds soft.",
+   "examples": [
+    "Recording studios and cinema halls line their walls with soft, pitted panels to absorb sound.",
+    "Fresh snow in the Himalayas makes the land very quiet, because loose snow is full of air gaps that absorb sound.",
+    "High notes are absorbed by air faster than low ones. Music from a far-off wedding reaches you as thump without tune."
+   ],
+   "perspectives": [],
+   "one_view": "The turning of sound into heat is measured and follows from the conservation of energy. Why energy is conserved is a deeper question, raised in the lessons on energy.",
+   "art": "A sound wave of neat bands entering a thick curtain and coming out much fainter, with the curtain's fibres drawn slightly jiggling.",
+   "context": "This card answers where sound goes when it fades, which the knock on wood raised."
+  },
+  {
+   "concept": "At the border between two materials, most of a sound bounces back",
+   "status": "defined",
+   "definition": "When sound reaches a boundary between two very different mediums, most of it is reflected and only a small part passes through.",
+   "description": "The string telephone handed a voice from air to cup to string. Each hand-over loses something. When sound travelling in one medium meets a very different one, most of it bounces back. This is called reflection. Air is light and easily squashed. Water is heavy and stiff. When sound in air strikes a water surface, only about one part in a thousand of its energy gets in. The rest is reflected. That is why a swimmer under water cannot hear people talking on the bank. It is also why the scratch on the table was faint through the air. Most of the vibration stayed in the wood, until your ear touched the wood directly.",
+   "examples": [
+    "A closed glass window cuts street noise sharply. The sound must pass from air to glass and from glass to air, and loses most of itself at each border.",
+    "Before an ultrasound scan, the doctor spreads gel on the skin. The gel removes the thin layer of air between the probe and the body, so the sound can pass in.",
+    "The thin cup bottom in a string telephone is a go-between. It is light enough for air to move and firm enough to tug a string."
+   ],
+   "perspectives": [],
+   "one_view": "How much sound crosses a boundary is calculated from the stiffness and heaviness of the two materials and matches measurement.",
+   "art": "A sound wave in air arriving at a water surface: a thick arrow bouncing back up and a very thin arrow continuing down into the water.",
+   "context": "This card explains what happens each time a sound must change medium, as it does several times in a string telephone."
+  },
+  {
+   "concept": "An echo is reflected sound, and timing an echo measures a distance",
+   "status": "defined",
+   "definition": "An echo is a sound heard again after it has bounced off a surface. The distance to the surface is the speed of sound multiplied by the time taken, divided by two.",
+   "description": "Reflected sound can be put to work. Clap once, facing a large wall about 20 metres or more away, and the clap returns a moment later as an echo. The sound went to the wall and came back, so it travelled twice the distance. If you know the speed of sound and time the echo, you know how far away the wall is. Ships do this with the sea bed. A ship sends a short ping of sound straight down and times its return. Suppose the echo takes 2 seconds. Sound in sea water covers about 1,500 metres each second. It went 3,000 metres in all, so the sea is 1,500 metres deep.",
+   "examples": [
+    "Inside the great dome of the Gol Gumbaz at Vijayapura in Karnataka, completed in 1656, a single clap is echoed many times, and a whisper against the wall is heard on the far side of the gallery, about 38 metres away.",
+    "The Ganges river dolphin lives in muddy water and has eyes that can hardly see. They find fish and avoid nets by sending out clicks and listening to the echoes.",
+    "Bats flying at night do the same in air, with calls mostly too high-pitched for human ears."
+   ],
+   "perspectives": [],
+   "one_view": "Echo timing is simple arithmetic with a measured speed, and it is how sea depths have been charted for about a century.",
+   "art": "A ship on the sea with a line going down to the sea bed and back, the sum '1,500 metres each second × 2 seconds ÷ 2 = 1,500 metres', and a river dolphin sending clicks towards a fish.",
+   "context": "This card turns reflection into a tool for measuring what cannot be seen."
+  },
+  {
+   "concept": "Knocking on a solid tells you what is inside it",
+   "status": "defined",
+   "definition": "The sound a solid object gives when knocked depends on its size, its material and whether it is whole, hollow, full or cracked inside.",
+   "description": "A knock sends vibration through the whole of an object, and the sound that comes out carries news of everything the vibration met. A crack is a break in the material. Vibration cannot cross it well, so the pieces rattle against each other. A cracked clay pot gives a flat, buzzing 'thak', where a sound pot rings. A fruit seller knocks on a watermelon and listens for a deep, hollow note. A buyer shakes and taps a coconut. A mason taps wall tiles to find the ones with air behind them. In 1761 the Austrian doctor Leopold Auenbrugger began tapping patients' chests to hear if the lungs held air or fluid. As a boy he had watched his father, an innkeeper, tap wine barrels to find how full they were.",
+   "examples": [
+    "Railway workers walked along standing trains tapping each wheel with a long hammer. A cracked wheel gave a dull sound.",
+    "Engineers now send very high-pitched sound through rails, pipes and aircraft wings and listen for echoes from hidden cracks.",
+    "A ghatam maker in Manamadurai, Tamil Nadu, taps each finished pot. Its note decides if it is sold as a musical instrument."
+   ],
+   "perspectives": [],
+   "one_view": "Testing by tapping is used across crafts, medicine and engineering, and its physics is the vibration and reflection already described.",
+   "art": "Four small scenes in a row: a hand tapping a clay pot, a fruit seller knocking a watermelon, a doctor tapping a chest with two fingers, and a worker tapping a train wheel with a hammer.",
+   "context": "This card shows the everyday uses of sound through solids, from the market to the hospital."
+  },
+  {
+   "concept": "Earthquake waves are sound through the whole Earth, and they showed what the centre is made of",
+   "status": "defined",
+   "definition": "An earthquake sends vibrations through the Earth. One kind is a push-and-pull vibration that passes through solids and liquids. Another is a side-to-side shake that passes through solids only.",
+   "description": "The largest object anyone has listened through is the Earth. When rock breaks in an earthquake, vibrations spread through the whole planet and are picked up by instruments on the far side. Some are push-and-pull vibrations, the same kind as sound in air. Others shake the rock from side to side. A liquid cannot pass a sideways shake along, because its particles simply slide. In 1906 Richard Oldham noticed that the sideways waves fail to arrive on the far side of the Earth. Something liquid in the middle was blocking them. In 1936 the Danish scientist Inge Lehmann found faint push-and-pull waves arriving where none should. She showed that they had bounced off a solid ball inside the liquid.",
+   "examples": [
+    "From these waves we know the Earth has a liquid outer core and a solid inner core, though nobody has drilled even one five-hundredth of the way down.",
+    "Instruments left on the Moon by astronauts, and on Mars by the InSight lander, have recorded moonquakes and marsquakes in the same way."
+   ],
+   "perspectives": [],
+   "one_view": "The picture of the Earth's layers from earthquake waves has been confirmed by thousands of earthquakes recorded around the world.",
+   "art": "A cut-away Earth with a solid inner core, a liquid outer core and a rocky mantle, with curved wave paths from an earthquake at the top, some stopped at the liquid layer and some bouncing off the inner core.",
+   "context": "This card takes 'knock and listen' to the largest scale, and credits the woman who found the Earth's inner core."
+  },
+  {
+   "concept": "The ocean has a layer that traps sound and carries it for thousands of kilometres",
+   "status": "defined",
+   "definition": "About one kilometre down in most oceans lies a layer where sound travels slowest. Sound bends back towards this layer from above and below, so it stays inside and travels very far.",
+   "description": "Sound bends towards the layer where it travels more slowly, as it did over the cool lake. The ocean has such a layer. Near the surface the water is warm, and sound is fast. Deeper down the water is cold, and sound slows. Deeper still, the enormous weight of water above makes the water stiffer, and sound speeds up again. So at about one kilometre down there is a layer where sound is slowest. Sound that starts in this layer and drifts up or down is bent back in. It cannot spread upward or downward, only sideways, so it loses little. Low sounds made there have been picked up thousands of kilometres away.",
+   "examples": [
+    "Fin whales and blue whales make very low, loud calls. Their calls have been recorded by underwater microphones hundreds to thousands of kilometres from the whale.",
+    "The engines and propellers of large ships fill the same waters with low sound, which is far louder now than a century ago."
+   ],
+   "perspectives": [
+    {
+     "who": "Maurice Ewing and J. Lamar Worzel, in the 1940s",
+     "explanation": "They discovered the layer by setting off small explosions at sea and hearing them clearly more than a thousand kilometres away."
+    },
+    {
+     "who": "Roger Payne and Douglas Webb, in 1971",
+     "explanation": "They calculated that before engine-driven ships, a fin whale's call could in good conditions have been heard by another whale across much of an ocean. Whether whales use the calls to keep in touch over such distances is not known."
+    }
+   ],
+   "art": "A side view of the ocean with a band marked 'slowest sound' about one kilometre down, sound lines weaving up and down within it, and a whale at one side.",
+   "context": "This card shows the greatest distances sound travels on Earth, and the idea of bending from the temperature card at work in water."
+  },
+  {
+   "concept": "Many living beings listen through the ground, through stems and through their own bones",
+   "status": "defined",
+   "definition": "Vibrations in solids can be sensed directly by a body touching the solid. Many animals, and some plants, respond to such vibrations.",
+   "description": "Ears that catch sound from air are only one way to listen. Elephants make rumbles too low for human ears. Part of each rumble travels through the ground, and other elephants sense it through their feet and trunks from kilometres away. A snake resting their jaw on the ground senses footsteps through the jawbone. A spider reads every tremor of the web through their legs. Tiny insects called treehoppers signal to each other by shaking the stem they stand on. You do it as well. When you speak, part of your voice reaches your ears through the bones of your skull. That is why your recorded voice, heard only through air, sounds strange to you.",
+   "examples": [
+    "Katy Payne discovered the very low calls of elephants in 1984, after feeling a throbbing in the air beside Asian elephants at a zoo. Caitlin O'Connell-Rodwell later showed that elephants respond to rumbles played into the ground alone.",
+    "The percussionist Evelyn Glennie, who has been profoundly deaf since childhood, performs barefoot and senses the music through the floor and her whole body.",
+    "Block your ears with your fingers and hum. The hum gets louder, because it is reaching your ears through bone."
+   ],
+   "perspectives": [
+    {
+     "who": "Heidi Appel and Rex Cocroft, at the University of Missouri, in 2014",
+     "explanation": "They played the vibrations of a chewing caterpillar into the leaves of a small cress plant. The plants then made more of their defensive chemicals when really attacked. Vibrations of wind or insect song did not have this effect. So the plants told the vibrations apart."
+    },
+    {
+     "who": "Biologists who are cautious about the word 'hearing' for plants",
+     "explanation": "They accept the result and point out that the plant has no known organ for sound, and that sensing a shaking leaf is not the same as hearing through air. What a plant experiences, if anything, is not known."
+    }
+   ],
+   "art": "An elephant with ripples spreading through the ground to a second, distant elephant, a spider on a trembling web, and a child humming with fingers in both ears.",
+   "context": "This card shows that sound through solids is the main channel for many living beings, including part of your own hearing."
+  },
+  {
+   "concept": "Sound spreads like ripples: an idea found in India, Greece and Rome long before anyone measured it",
+   "status": "defined",
+   "definition": "The picture of sound as a wave spreading through a medium, as ripples spread on water, was proposed by ancient thinkers in several cultures.",
+   "description": "People reasoned about how sound travels long before air pumps and stopwatches. In India, thinkers of the Vaisheshika school asked how a sound made over there reaches an ear over here. Prashastapada, writing in about the 6th century CE, answered that each sound gives rise to the next, and that to the next, in a chain that spreads like waves on water. In Rome, the architect Vitruvius wrote in the 1st century BCE that the voice moves outward in widening circles, like the rings from a stone dropped in a pond, and designed theatres by that idea. They reached the wave picture by reasoning and by careful listening.",
+   "examples": [
+    "Greek and Roman theatres were built as steep bowls so that the spreading voice would reach the highest rows before it grew too faint.",
+    "Many Indian temple halls have stepped or domed ceilings that scatter sound, so that chanting carries without harsh echoes."
+   ],
+   "perspectives": [
+    {
+     "who": "Prashastapada, in the Padarthadharmasangraha, about the 6th century CE",
+     "explanation": "He treats sound as a quality that belongs to akasha, the all-pervading space, and that travels as a series, each sound producing the next like wave after wave, until one reaches the ear."
+    },
+    {
+     "who": "Aristotle, in 'On the Soul', book 2, chapter 8, in the 4th century BCE",
+     "explanation": "Aristotle held that sound is a movement of air, struck and unable to scatter, which travels to the ear. He said that there is no sound without something being struck and a medium between."
+    },
+    {
+     "who": "Vitruvius, in 'On Architecture', book 5, chapter 3, in the 1st century BCE",
+     "explanation": "He compares the voice to ripples from a stone in still water, and adds that the voice spreads upward as well as outward, which water ripples do not."
+    },
+    {
+     "who": "Experimental physics since Boyle in 1660",
+     "explanation": "The wave picture was right. The carrier is matter, such as air, water or rock. Space without matter carries no sound, so on this point the experiments do not support akasha as the carrier."
+    }
+   ],
+   "art": "A pond with spreading rings from a dropped pebble, and beside it a half-circle stone theatre with matching rings spreading from a speaker on the stage.",
+   "context": "This card gives the old views of how sound travels, with their sources, and says where measurement agreed and where it did not."
+  },
+  {
+   "concept": "What is a sound: the vibration in the medium, or the hearing of it?",
+   "status": "idea",
+   "definition": "The word 'sound' is used in two ways: for a vibration travelling in a medium, and for the experience of hearing. Scientists use both meanings and have not chosen one.",
+   "description": "An old question asks: if a tree falls in a forest and nobody is near, is there a sound? The answer depends on what the word means. A physicist can measure the vibration in the air with no listener present. In that sense there is a sound. But the loudness, the pitch and the crack of breaking wood, as you would hear them, exist only as an experience in a listener. In that sense there is none. Science uses the word both ways. It can follow the vibration all the way into the ear and the brain. It cannot yet say how a vibration becomes the experience of hearing. Which meaning would you choose, and why?",
+   "examples": [
+    "A dog whistle makes a vibration in the air that a dog hears and a person does not. Is it a sound?",
+    "In a forest with no people, the falling tree is felt through the ground by ants, sensed by nearby plants and heard by birds. 'Nobody' is rarely true."
+   ],
+   "perspectives": [
+    {
+     "who": "The Acoustical Society of America, in its standard list of terms",
+     "explanation": "The society gives two definitions side by side. Sound is a vibration travelling through a medium, and sound is also the sensation of hearing that such a vibration produces."
+    },
+    {
+     "who": "The Nyaya school of Indian philosophy",
+     "explanation": "Nyaya thinkers hold that sound is a real quality out in the world, which the ear grasps. On this view a sound exists whether or not anyone is there to hear it."
+    },
+    {
+     "who": "George Berkeley, an Irish philosopher, in 1710",
+     "explanation": "Berkeley argued that qualities such as sound and colour exist only in being perceived. On this view a vibration with no perceiver is not yet a sound."
+    }
+   ],
+   "art": "A tree falling in a forest with ripples spreading through air and ground, a bird turning their head, a line of ants, and an empty outline of a person with a question mark.",
+   "context": "This card ends the ladder at the point where the science of sound stops and an open question begins."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "On Mars, sound travels more slowly than on Earth, and high-pitched sounds travel a little faster than low ones.",
+   "evidence": "Microphones on the Perseverance rover recorded the rover's own laser striking rocks and timed the arrival of the sound. The speed came out at about 240 metres each second, and about 250 for higher pitches. The thin, cold carbon dioxide air of Mars explains both results. The findings were published by Sylvestre Maurice and colleagues in 2022."
+  },
+  {
+   "text": "A loud enough event can send a pressure wave through the air right round the Earth.",
+   "evidence": "When the volcano Krakatoa in Indonesia exploded in 1883, the sound was reported on the island of Rodrigues, about 4,800 kilometres away. Weather stations around the world recorded the jump in air pressure passing several times as the wave went round the planet."
+  },
+  {
+   "text": "Solids carry two kinds of vibration and fluids only one.",
+   "evidence": "Laboratory tests and earthquake records both show that solids pass on a push-and-pull vibration and also a slower side-to-side one. Liquids and gases pass on only the push-and-pull kind. This difference is how the liquid layer inside the Earth was found."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Sound does not need air to travel.",
+   "who": "Athanasius Kircher, a scholar in Rome, in 1650",
+   "for": "Kircher placed a bell in a glass tube emptied of air by means of a column of mercury, struck the bell with a magnet from outside, and still heard it. He concluded that air is not needed for sound.",
+   "against": "His vacuum was poor, and the bell was fixed to the glass. The sound reached him through the solid supports. In 1660 Boyle and Hooke used a better pump and hung their watch by a thread, and the sound faded away.",
+   "status": "rejected",
+   "context": "Kircher's conclusion was wrong for an interesting reason: sound travelling through a solid misled him. It is here to show how a careful person can be fooled by a path nobody thought of."
+  },
+  {
+   "claim": "Plants respond to sound in ways that help them.",
+   "who": "Heidi Appel and Rex Cocroft in 2014, and Monica Gagliano and colleagues in 2017",
+   "for": "Cress plants raised their chemical defences after feeling the vibrations of chewing. Gagliano's team reported that the roots of pea seedlings grew towards the sound of water flowing in a sealed pipe, with no dampness to guide them.",
+   "against": "The pea result comes from a small number of experiments and has not been widely repeated. No sound-sensing organ has been found in plants. Many older claims that music helps plants grow were poorly controlled.",
+   "status": "debated",
+   "context": "This is active research. The careful experiments point to plants sensing vibration, and how far that goes is still argued."
+  },
+  {
+   "claim": "Great whales speak to each other across whole oceans through the deep sound layer.",
+   "who": "Roger Payne and Douglas Webb, in 1971",
+   "for": "The calls are loud and at the low pitches that travel furthest. Underwater microphones do pick them up at vast distances. Whales travel thousands of kilometres and still meet.",
+   "against": "That a call can be detected far away does not show that a whale uses it at that range. Many calls are made near the surface, outside the deep layer. Nobody has yet shown one whale responding to another across an ocean.",
+   "status": "debated",
+   "context": "The physics allows it, and the behaviour is unproven. It shows the gap between what could happen and what has been observed."
+  },
+  {
+   "claim": "Old Italian violins by Stradivari sound better than new ones because of something special in their wood.",
+   "who": "Many violinists and instrument dealers, for more than two hundred years",
+   "for": "The old instruments are prized by the best players. Their spruce grew slowly in a cold period and is unusually even, and some studies found traces of mineral treatments in the wood.",
+   "against": "In tests led by Claudia Fritz in 2010 and 2012, expert violinists wearing dark goggles played old and new violins without knowing which was which. Most preferred a new one, and they could not reliably pick out the old ones.",
+   "status": "debated",
+   "context": "This is a question about how wood carries sound, and also about how expectation shapes what people hear."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Between you and a friend who is speaking there is air, touching you both, with no gap anywhere. If there were a gap of nothing, you would hear nothing. So is the sound travelling 'through' the air, or is it something the air is doing?",
+   "kind": "deep",
+   "hint": "Think about what moves from your friend to you. Is it any particular bit of air?"
+  },
+  {
+   "q": "A slack string and a tight string are the same string. What exactly was added when you pulled it tight, that let it carry a voice?",
+   "kind": "deep",
+   "hint": "It was not more string. Think about what each bit of the string was doing to the next bit."
+  },
+  {
+   "q": "A knock on a pot tells the potter about a crack she cannot see. Do you trust your eyes more than your ears? Should you?",
+   "kind": "deep",
+   "hint": "List things you know only by sight, and things you know only by sound. Ask which sense reaches the inside of things."
+  },
+  {
+   "q": "If a tree falls where no human is near, but ants, birds and other trees sense the vibration, has there been a sound? Who counts as a listener?",
+   "kind": "deep",
+   "hint": "Decide first what you mean by 'sound'. Then see if your answer changes with who is present."
+  },
+  {
+   "q": "Ship engines fill the sea with low sound that travels for thousands of kilometres through water where whales call. The sea belongs to no country. Who should decide how loud the ocean may be?",
+   "kind": "big",
+   "hint": "Think about who gains from the ships and who lives in the sound. Ask who can speak for those who cannot attend a meeting."
+  },
+  {
+   "q": "Inge Lehmann found the Earth's inner core from faint marks on paper records that others had seen and passed over. What makes one person notice what many have looked at?",
+   "kind": "big",
+   "hint": "Think about a time you saw something odd and either looked closer or shrugged. What made the difference?"
+  },
+  {
+   "q": "Your own voice sounds one way to you and another way to everyone else. Which is your real voice?",
+   "kind": "deep",
+   "hint": "Trace the two routes by which your voice reaches a listener and reaches you."
+  },
+  {
+   "q": "Sound travels faster through a stiffer, more tightly held material. A group of people passes news along too. Does news travel faster through a group whose members hold each other more closely? Where does the comparison work, and where does it fail?",
+   "kind": "big",
+   "hint": "Think of what a particle hands on and what a person hands on, and what can change along the way."
+  }
+ ],
+ "story": {
+  "title": "The Pot That Answered",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Manamadurai, in Sivaganga district, Tamil Nadu, a town known for its clay and for the ghatam, the clay-pot drum of Carnatic music. Valliammai, Iniyan and Fathima are imagined. The science is real: a crack too fine to see changes the sound of a pot, and the floor carries the sound of a potter's wheel.",
+  "text": [
+   "Forty pots stood in rows on the floor of Valliammai's shed, each one the red of a ripe chilli. They had come out of the kiln that morning. To Iniyan, who was nine and had come to stay for the Pongal holidays, they looked exactly alike.",
+   "Valliammai did not look at them at all. She walked along the first row, and at each pot she bent and knocked once with the knuckle of her middle finger.",
+   "Tunnng. Tunnng. Tunnng. Thak.",
+   "She lifted the fourth pot out of the row and set it by the door.",
+   "'What is wrong with that one?' asked Iniyan.",
+   "'It is cracked.'",
+   "He picked it up and turned it round in the light from the doorway. The skin of the clay was smooth all over. He ran his thumb round the neck and the belly. 'There is no crack. I have looked everywhere.'",
+   "'You have looked at the outside,' said Valliammai. 'I asked the whole pot.'",
+   "She said it as if it were plain. Iniyan did not think it was plain. He put the cracked pot beside a good one and knocked on each, as she had. The good one rang, and the ring hung in the air. The other gave a short flat sound, with a tiny buzz in it, like a fly in a tin.",
+   "'When my finger hits,' Valliammai said, 'the whole pot shivers. Every part pulls on the part next to it, all the way round and back again. If the clay holds hands with itself everywhere, the shiver goes round and round, and you hear it sing. If somewhere inside two bits have let go of each other, the shiver cannot cross. It breaks there. The two sides rattle. You hear that.'",
+   "'But I cannot see it.'",
+   "'Your eyes stop at the skin. A sound has been through the middle.'",
+   "A scooter stopped outside. Fathima, who played the ghatam at concerts in Madurai, had come to choose a new one. She did not knock with a knuckle. She set each pot against her stomach and played it, fingers and palm and the heel of her hand, a quick rolling pattern. She tried nine pots. To Iniyan they all rang.",
+   "'This one,' she said at last.",
+   "'They are all good pots,' said Iniyan.",
+   "'They are all sound pots,' said Fathima. 'Valliammai akka hears whether a pot is whole. I am listening for its note. This one sits just under my singer's sa. That one is a good pot too, and it would fight with her all evening.' She smiled. 'Some of the old players say a pot is born with its voice and nobody can give it another.'",
+   "'Is that true?' Iniyan asked Valliammai.",
+   "'The note comes from how big I made the pot, how thick the wall is, and how hard the fire baked it,' she said. 'So it is born with it, yes. I am the one who decides how it is born, and even I do not know the note until I knock.'",
+   "After Fathima had gone, Iniyan lay down on his stomach on the cool floor to look at the cracked pot from underneath. With his ear against the ground he heard a low, steady rumble. He lifted his head. Silence. He put his ear down. Rumble.",
+   "'Athai! The floor is making a noise.'",
+   "'That is Ponnuthayi's wheel, two sheds down. She starts after lunch.'",
+   "'I cannot hear it with my ear in the air.'",
+   "'The air lets most of it go. The ground holds on to it.'",
+   "Iniyan kept his ear to the floor. The wheel, the ground under two sheds, the floor, the bone of his head: there was no gap anywhere between that wheel and him. If there had been one, he thought, he would have heard the gap, the way Valliammai had heard the crack.",
+   "He sat up and knocked on the floor with his knuckle.",
+   "'What are you asking it?' said Valliammai.",
+   "'I do not know yet,' said Iniyan. 'I am waiting to hear what it answers.'"
+  ],
+  "epiphany": "Iniyan had trusted his eyes, and his eyes had found nothing wrong. The knock reached where his eyes could not, because the vibration had to pass through every part of the pot, and each part had to hold the next for it to pass. A crack was a place where the holding had failed, and the sound reported it. With his ear on the floor he found the same holding running unbroken from a wheel two sheds away to the bone of his own head.",
+  "ask": [
+   "Valliammai says, 'I asked the whole pot.' In what way is a knock a question, and in what way is the sound an answer?",
+   "Fathima and Valliammai listened to the same pots and listened for different things. Did they hear the same sound?",
+   "Iniyan thinks he would have 'heard the gap' if the ground had been broken somewhere between the wheel and him. What would a gap sound like?"
+  ],
+  "art": [
+   "Rows of red clay pots on the floor of a potter's shed, a woman bending to knock on one with a knuckle, and a single pot set apart by the door.",
+   "A woman seated with a clay pot held against her stomach, playing it with her fingers and the heel of her hand.",
+   "A boy lying on a shed floor with one ear pressed to the ground, and a faint line of ripples running under the floor from a potter's wheel in the distance."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Ancient thinkers in India, Greece and Rome had reasoned that sound spreads through a medium like ripples. But was a medium truly needed? In 1650 the scholar Athanasius Kircher tested it in Rome. He fixed a bell inside a glass tube, removed the air with a column of mercury, and struck the bell with a magnet from outside. He heard it ring. He concluded that sound does not need air, and for a time this was believed, since the test seemed fair. In 1660 Robert Boyle and Robert Hooke, with a much better air pump, hung a ticking watch inside a jar by a thread. As the air went out, the tick faded away. Kircher had been misled by his own apparatus. His bell was fixed to the glass, and the sound had reached him through the solid. In 1808 Jean-Baptiste Biot heard one hammer blow twice through a long iron pipe, and in 1826 Daniel Colladon and Charles Sturm timed sound across Lake Geneva. Sound needed matter, and travelled fastest through the stiffest.",
+  "who": "Athanasius Kircher, Robert Boyle, Robert Hooke, Jean-Baptiste Biot, Daniel Colladon, Charles Sturm",
+  "when": "1650 to 1826",
+  "wrong_idea": "That sound can cross a space with no air in it. It was believable because Kircher really did hear his bell. The sound had travelled through the solid supports of the bell, a path he had not thought to block. Hanging the source by a thread removed that path, and the sound vanished with the air."
+ },
+ "roots": {
+  "context": "You have learned how sound travels through air, water and solids, and why it stops at a gap. Now we ask what the unbroken path between a sound and a listener tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the String Telephone Trials, a whisper crossed the room when the string was tight. When the string hung slack, the whisper was gone. The cups, the string and the voice had not changed. Only the hold of each bit of string on the next had changed. So a sound is carried by the holding between the parts of a material, and it stops wherever that holding is broken.",
+   "habit": "We picture sound as a thing that leaves the speaker and flies across a space to the listener, the way a ball does. That picture treats what lies between as empty room to be crossed. The test shows that nothing crosses. Each part moves the part it is joined to, and where nothing is joined, there is no sound.",
+   "evidence": "The same whisper into the same cup was heard along the tight string and not along the slack one. A pinch in the middle of the tight string stopped it at the fingers."
+  },
+  "three": {
+   "who_am_i": "When you hear someone, an unbroken chain of touching matter runs from their throat to the inside of your ear: air, eardrum, three tiny bones, fluid. Part of your own voice reaches you through your skull. So hearing is not a message arriving from outside. It is your body being moved by what it is joined to.",
+   "what_is_life": "Elephants sense each other through the ground, spiders through a web, whales through a thousand kilometres of sea. Each living being is tuned to the vibrations of what they touch. A life is lived in contact, and much of what a being knows arrives as tremors through the medium they share with others.",
+   "what_is_this_world": "A knock on a pot reports on the whole pot, and an earthquake reports on the whole Earth. This works only because each part of the world holds on to the next. The silence of space marks the places where matter is not joined. Sound shows you where the joining is."
+  },
+  "thread": "This lesson began with a scratch that grew louder when your ear moved further away, because your ear had joined the wood. Every result since has had the same shape. Sound goes where matter holds on to matter, goes faster where the holding is stiffer, and stops at a vacuum, a slack string or a crack. To hear anything at all is to be part of one unbroken piece of matter that includes the thing you hear. That is a plain result about vibrations. It also unsettles the picture of a listener standing apart from a world of separate objects. Consciousness is the ground from which the vibration, the medium and the hearing all arise. Many scientists accept the physics and not this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad 2.4.7 to 2.4.9",
+    "teaching": "The sage Yajnavalkya tells Maitreyi that when a drum is beaten, one cannot catch hold of the separate sounds. By taking hold of the drum, or of the drummer, the sound is grasped. He says the same of a conch being blown and a veena being played.",
+    "link": "Yajnavalkya is teaching that the many things of the world are understood by knowing the one Self they come from. The lesson gives a small, exact picture of his example. A sound is not a separate object that can be picked up. It is the drum, the air and the ear moving together."
+   },
+   {
+    "source": "The Buddha, in the Samyutta Nikaya, the discourse with the simile of the lute (35.246 in Bhikkhu Bodhi's translation)",
+    "teaching": "A king hears a lute for the first time and asks for its sound to be brought to him. He has the lute broken into pieces to find the sound, and finds none. He is told that the sound arises only when the body, the neck, the strings and the player's effort come together.",
+    "link": "The Buddha uses the story to show that no fixed self can be found among the parts of a person. In the lesson, a sound was likewise found in no single part. The string alone, the cup alone or the voice alone carried nothing. The sound existed only while all were joined and tight."
+   },
+   {
+    "source": "Tao Te Ching, chapter 41",
+    "teaching": "The greatest note is hard to hear. The greatest form has no shape.",
+    "link": "Laozi is speaking of the Way, which lies beyond the senses. The science offers a modest parallel. The room is full of vibrations in the floor, the walls and the air that are too low, too high or too faint for human ears, and that an elephant, a bat or a microphone would catch."
+   }
+  ],
+  "science": [
+   {
+    "text": "Sound has never been found to cross a true vacuum. Every sound ever detected reached the detector through an unbroken path of matter.",
+    "status": "settled"
+   },
+   {
+    "text": "How the vibration that reaches the ear and brain becomes the experience of hearing is not explained by any accepted theory.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and the Charvaka school of ancient India",
+   "view": "A sound is particles moving and nothing else. That matter must touch matter for a vibration to pass is a fact of mechanics. It shows that things are in contact. It does not show that they are one, or that any consciousness underlies them. Hearing is what brains do with signals from ears."
+  },
+  "practice": {
+   "title": "Listen through what you touch",
+   "mins": 3,
+   "say": "Sit on the floor and close your eyes. For five breaths, listen only through the air, and count how many different sounds you can find. Now lie down and press one ear gently to the floor. Cover the other ear with your hand. For five breaths, listen through the floor. Notice which sounds are new. Sit up slowly. Then hum one long note with your fingers in your ears, and feel the sound that never left your body.",
+   "kid": "Close your eyes and listen through the air for five breaths. Then put one ear on the floor and listen for five more. Last, plug your ears and hum."
+  },
+  "ask": [
+   "In the String Telephone Trials, what was different between the string that carried your voice and the string that did not?",
+   "Right now, what are you joined to, through air or floor or chair, that could bring you a sound?",
+   "If a sound is found in no single part of a string telephone, where is it?"
+  ],
+  "art": "A child lying on a floor with one ear to the ground and eyes closed, with faint ripples in the floor reaching from footsteps, a washing machine and a street outside."
+ },
+ "open_questions": [
+  {
+   "q": "How does a vibration in the ear become the experience of hearing a sound?",
+   "why_open": "Scientists can follow the vibration through the ear, along the nerve and into the brain. Why that activity is accompanied by an experience of pitch and loudness, or by any experience at all, has no accepted explanation."
+  },
+  {
+   "q": "Do whales use the deep sound layer to keep in touch across oceans?",
+   "why_open": "Their calls can be detected at great distances. Following two whales thousands of kilometres apart and showing that one responds to the other has not yet been done."
+  },
+  {
+   "q": "What do plants sense of the vibrations around them, and how?",
+   "why_open": "A few careful experiments show plants responding to particular vibrations. No sensing organ has been identified, and the results for roots growing towards the sound of water have not been widely repeated."
+  },
+  {
+   "q": "Is sound made of smallest possible packets?",
+   "why_open": "In very cold crystals, physicists describe vibrations as coming in tiny fixed amounts, which they call phonons, and experiments support this. Whether a phonon is a real particle of sound or only a useful way of counting is still argued."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Robert Boyle, New Experiments Physico-Mechanicall, Touching the Spring of the Air, 1660",
+   "J.-D. Colladon and C. Sturm, memoir on the compression of liquids and the speed of sound in water, 1827",
+   "Inge Lehmann, 'P prime', Publications du Bureau Central Séismologique International, 1936",
+   "W. M. Ewing and J. L. Worzel, 'Long-range sound transmission', Geological Society of America Memoir 27, 1948",
+   "R. Payne and D. Webb, 'Orientation by means of long range acoustic signaling in baleen whales', Annals of the New York Academy of Sciences, 1971",
+   "K. Payne, W. Langbauer and E. Thomas, 'Infrasonic calls of the Asian elephant', Behavioral Ecology and Sociobiology, 1986",
+   "C. E. O'Connell-Rodwell, 'Keeping an ear to the ground: seismic communication in elephants', Physiology, 2007",
+   "H. M. Appel and R. B. Cocroft, 'Plants respond to leaf vibrations caused by insect herbivore chewing', Oecologia, 2014",
+   "M. Gagliano and others, 'Tuned in: plant roots use sound to locate water', Oecologia, 2017",
+   "S. Maurice and others, 'In situ recording of Mars soundscape', Nature, 2022",
+   "C. Fritz and others, 'Player preferences among new and old violins', Proceedings of the National Academy of Sciences, 2012",
+   "A. C. Fabian and others, 'A deep Chandra observation of the Perseus cluster', Monthly Notices of the Royal Astronomical Society, 2003",
+   "Frederick Vinton Hunt, Origins in Acoustics, 1978"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation needs two paper cups or disposable tumblers, cotton string (kite string or thick sewing thread doubled), a pin or pencil point to make the holes (a grown-up makes the holes), and for the comparison wool, nylon fishing line or dental floss, and a strip of cloth. Use about 4 to 8 metres of string. A hallway or two rooms in a line is enough. The speaker whispers a list of ten everyday words, and the listener writes down what is heard. The score is the number of words out of ten. Do each condition three times with different word lists, because one try can be a fluke. Conditions: tight string, slack string, tight string pinched in the middle, tight string touching a door frame, then different string materials all pulled equally tight. Expected: tight cotton string scores high, slack and pinched score near zero, touching a wall scores low, wool scores lower than cotton, and nylon line or floss scores high with a slightly ringing tone. The listener's other ear should be covered, and the speaker should whisper and not speak aloud, or the voice will arrive through the air and spoil the test. As a check, the speaker whispers the same way with no telephone at all. Cups with thin, stiff bottoms work best, and thick foam cups work poorly. No part of this lesson uses a railway line, and the card on steel says so. Nobody should breathe in helium. The roots deep truth depends on the tight, slack and pinched results.",
+  "main_investigation": "The String Telephone Trials: two cups joined by a string are tested with a whispered list of ten words while the string is tight, slack, pinched and touching a wall, and then with strings of cotton, wool and nylon. The score each time is the number of words heard correctly.",
+  "verify": [
+   "Speed of sound in air about 343 m/s at 20 °C and 331 m/s at 0 °C, rising about 0.6 m/s per degree. 343 m/s is about 1,235 km per hour.",
+   "Speed in water about 1,480 m/s, in sea water about 1,500 m/s. Colladon and Sturm, Lake Geneva, 1826, about 13 km apart, about 1,435 m/s.",
+   "Speed in steel more than 5,000 m/s. In wood along the grain about 3,000 to 4,000 m/s.",
+   "Biot, 1808, Paris, an iron pipe nearly a kilometre long, two sounds more than two seconds apart.",
+   "Helium about 1,000 m/s. Carbon dioxide about 270 m/s. Lead less than half the speed in steel. Diamond about 12,000 m/s or more.",
+   "Steel is about 6,000 times denser than air and more than a million times harder to squash.",
+   "Newton's 1687 calculation about 15 percent low. Laplace's correction, 1816.",
+   "Boyle and Hooke, 1660, a watch hung by a thread. Kircher, 1650, a bell in a mercury-made vacuum struck by a magnet, and his conclusion.",
+   "Mersenne's echo timing in the 1630s. Paris Academy cannon measurements, 1738.",
+   "Perseus cluster sound waves, Fabian and others, 2003, about 57 octaves below the middle of a piano.",
+   "Robert Hooke's stretched-wire sound experiments in the 1660s.",
+   "Laennec, 1816, rolled paper and then a wooden stethoscope.",
+   "A speaking voice puts out about a hundred-thousandth of a watt.",
+   "About one part in a thousand of sound energy passes from air into water.",
+   "A distinct echo needs a wall about 17 metres or more away, and the card says about 20.",
+   "Gol Gumbaz, Vijayapura, completed 1656, whispering gallery about 38 metres across, multiple echoes.",
+   "The Ganges river dolphin is nearly blind and echolocates.",
+   "The musical pillars of the Vitthala temple, Hampi, are granite.",
+   "Jackwood for veena and mridangam, spruce for violin tops.",
+   "Leopold Auenbrugger, 1761, chest tapping, and his innkeeper father's wine barrels.",
+   "Manamadurai as a centre of ghatam making.",
+   "Richard Oldham 1906 (core) and Inge Lehmann 1936 (inner core). Deepest drilling is less than one five-hundredth of the way to the centre (about 12 km of 6,371 km).",
+   "Moonquake instruments from Apollo, and the InSight lander on Mars.",
+   "The deep sound layer at about one kilometre. Ewing and Worzel in the 1940s. Payne and Webb 1971.",
+   "Katy Payne 1984, Asian elephants at a zoo. Caitlin O'Connell-Rodwell's ground-vibration playback work. Snakes sensing ground vibration through the jaw. Treehopper stem signals.",
+   "Evelyn Glennie has been profoundly deaf since childhood and performs barefoot.",
+   "Appel and Cocroft 2014 (cress plants, Missouri). Gagliano and others 2017 (pea roots).",
+   "Prashastapada, about the 6th century CE, Padarthadharmasangraha: sound as a quality of akasha spreading like a series of waves.",
+   "Aristotle, On the Soul, book 2, chapter 8. Vitruvius, On Architecture, book 5, chapter 3.",
+   "The Acoustical Society of America's two definitions of sound. George Berkeley, 1710. The Nyaya view of sound as a quality grasped by the ear.",
+   "Perseverance microphone results: about 240 m/s, and about 250 m/s for higher pitches (Maurice and others 2022).",
+   "Krakatoa 1883 heard at Rodrigues about 4,800 km away, and the pressure wave recorded several times round the globe.",
+   "Claudia Fritz's blind violin tests in 2010 and 2012.",
+   "Brihadaranyaka Upanishad 2.4.7 to 2.4.9 (drum, conch, veena).",
+   "Samyutta Nikaya 35.246, the simile of the lute.",
+   "Tao Te Ching chapter 41.",
+   "Ship noise in the ocean is far louder than a century ago."
+  ],
+  "flashcard_words": [
+   "sound",
+   "vibration",
+   "particle",
+   "medium",
+   "vacuum",
+   "speed of sound",
+   "solid",
+   "liquid",
+   "gas",
+   "stiff",
+   "dense",
+   "temperature",
+   "string telephone",
+   "tension",
+   "slack",
+   "damping",
+   "ring",
+   "absorption",
+   "reflection",
+   "echo",
+   "boundary",
+   "sonar",
+   "stethoscope",
+   "ultrasound",
+   "earthquake",
+   "core",
+   "grain (of wood)",
+   "pitch",
+   "eardrum",
+   "bone conduction"
+  ]
+ }
+}
