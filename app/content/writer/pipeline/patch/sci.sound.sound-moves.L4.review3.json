@@ -1,0 +1,35 @@
+{
+ "unit": "sci.sound.sound-moves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Draw a ship, the sea bed, a ping and its echo. How long is the echo in a sea 1,500 metres deep?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A diver hears a knock 2 seconds later. Sound in water goes 1,480 metres each second. How far away is the knock?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A blow on a steel pipe is heard through the steel at once and through the air 2 seconds later. How long is the pipe?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.predict",
+   "value": "Guess which will ring longest when knocked with a pencil: a steel katori by the rim, the katori in a whole hand, a wooden board, a plastic bowl or a clay diya. Say why you think so."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.one_view",
+   "value": "How quickly each wood damps a vibration can be measured. Makers choose by listening and long habit, and their choices agree with the measurements."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Historians think his vacuum was poor. Boyle and Hooke later used a better pump and hung their watch by a thread, and its tick faded."
+  }
+ ]
+}

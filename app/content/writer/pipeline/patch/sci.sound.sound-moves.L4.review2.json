@@ -1,0 +1,45 @@
+{
+ "unit": "sci.sound.sound-moves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.p",
+   "value": "A bat's tock reaches you 1 second after you see the hit. At 340 metres each second, how far away is it?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Draw a ship, the sea bed, and a ping and its echo. How long is the echo in a sea 1,500 metres deep?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A diver hears a knock under water 2 seconds later. Sound in water goes 1,480 metres each second. How far away is the knock?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A blow on a steel pipe is heard through the steel at once, and 2 seconds later through the air. How long is the pipe?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.who",
+   "value": "Physicists who study the vacuum at the smallest scales"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Historians think his vacuum was poor, and the sound may also have reached him through the solid supports. Boyle and Hooke later used a better pump and hung their watch by a thread. Its tick faded."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "People reasoned about how sound travels long before air pumps and stopwatches. In India, thinkers of the Vaisheshika school asked how a sound made over there reaches an ear over here. Prashastapada, writing about the 6th century CE, answered that each sound gives rise to the next. The chain spreads like waves on water. In Rome, the architect Vitruvius wrote in the 1st century BCE that the voice moves outward in widening circles. He compared them to the rings from a stone dropped in a pond. He designed theatres by that idea. They reached the wave picture by reasoning and by careful listening."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "When the volcano Krakatoa in Indonesia exploded in 1883, the sound was reported on the island of Rodrigues, about 4,800 kilometres away. Weather stations around the world recorded the jump in air pressure. It passed them several times as the wave went round the planet."
+  }
+ ]
+}

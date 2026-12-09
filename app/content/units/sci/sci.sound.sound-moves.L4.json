@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Scratch the top of a wooden table very lightly with one fingernail, so lightly that you can hardly hear it. Now press one ear flat on the table, at the far end, and scratch again just as lightly. Why is the scratch suddenly loud, when your ear has moved further from your finger?",
-  "text": "The scratch reached your ear by two routes. The first time it came through the air. The second time it came through the wood. The wood carried it better, though wood is hard and solid and air seems open and easy. Today you will find out what makes a material good at carrying sound, how fast sound goes through different materials, and where sound cannot go at all.",
+  "text": "The scratch reached your ear by two routes. The first time it came through the air. The second time it came through the wood. The wood carried it better, though wood is hard and solid and air seems open and easy. Today you will find out what makes a material good at carrying sound. You will learn how fast sound goes through different materials, and where it cannot go at all.",
   "art": "A child with one ear pressed to the end of a wooden table, and a hand at the far end scratching the surface with one fingernail."
  },
  "outcomes": [
@@ -38,9 +38,9 @@
   },
   {
    "concept": "Sound cannot cross empty space, because there is nothing there to hand it on",
-   "status": "defined",
+   "status": "idea",
    "definition": "A space with no matter in it is called a vacuum. Sound cannot travel through a vacuum.",
-   "description": "If a sound is handed from particle to particle, then where there are no particles there can be no sound. A space with no matter in it is called a vacuum. In 1660, Robert Boyle and Robert Hooke in England hung a ticking watch by a thread inside a glass jar and pumped the air out. The watch could still be seen ticking. The tick grew fainter and fainter and could no longer be heard. When they let the air back in, the tick returned. Space beyond the Earth's air is very nearly a vacuum. The Sun is a violently churning ball, and we hear nothing of it.",
+   "description": "If a sound is handed from particle to particle, then where there are no particles there can be no sound. A space with no matter in it is called a vacuum. In 1660, Robert Boyle and Robert Hooke in England hung a ticking watch by a thread inside a glass jar and pumped the air out. The watch could still be seen ticking. The tick grew fainter and fainter, almost to nothing. When they let the air back in, the tick returned. Space beyond the Earth's air is very nearly a vacuum. The Sun is a violently churning ball, and we hear nothing of it. Here the word space means a region with no matter in it. Science cannot yet say what space itself is, though it measures it very well.",
    "examples": [
     "Astronauts working outside a space station speak to each other by radio. If two of them touch helmets, they can hear each other through the solid helmets.",
     "Films show spaceships exploding with a roar. In space the flash would be seen, and no sound would arrive."
@@ -49,6 +49,10 @@
     {
      "who": "Astronomers using the Chandra X-ray telescope, led by Andrew Fabian, in 2003",
      "explanation": "Space is not perfectly empty. The thin hot gas between the galaxies of the Perseus cluster carries enormous, slow pressure waves from a black hole at its centre. They are sound waves in the strict sense, with a pitch about 57 octaves below the middle of a piano. No ear could hear them, and they never leave the gas."
+    },
+    {
+     "who": "Physicists who study the vacuum at the smallest scales",
+     "explanation": "They say that even empty space holds fields with tiny energies, so empty is not the same as nothing. They agree that no sound can cross it, because sound needs matter to hand the vibration on."
     }
    ],
    "art": "A glass jar with a watch hanging by a thread inside, a hand pump beside it, and sound ripples drawn round the watch that fade to nothing before the glass.",
@@ -66,11 +70,12 @@
    "perspectives": [
     {
      "who": "Marin Mersenne in France in the 1630s, and members of the Paris Academy of Sciences in 1738",
-     "explanation": "Mersenne timed echoes from a wall to get the first rough speed. A century later, teams fired cannon at night between hills near Paris and timed the gap between flash and bang over many kilometres, which gave a value close to today's."
+     "explanation": "Mersenne timed echoes from a wall to get the first rough speed. A century later, teams fired cannon at night between hills near Paris. They timed the gap between flash and bang over many kilometres, and got a value close to today's."
     }
    ],
    "art": "A cricket ground seen from a far stand: a batter mid-swing with a small 'seen now' label, and a ripple halfway across the field labelled 'heard half a second later'.",
-   "context": "This card gives the speed of sound in the medium we use most, with a way to notice it."
+   "context": "This card gives the speed of sound in the medium we use most, with a way to notice it.",
+   "one_view": "The speed of sound in air is measured with great care and agrees with the sums from the springiness and weight of air. No rival value is argued today."
   },
   {
    "concept": "Through a liquid: water carries sound more than four times faster than air",
@@ -78,7 +83,7 @@
    "definition": "Sound travels through water at about 1,480 metres each second.",
    "description": "Water particles can push on their neighbours too, so water is a medium. Put your ear against the side of a full plastic bucket and ask someone to click two spoons together under the water. The click comes through clearly. In 1826, Daniel Colladon and Charles Sturm measured the speed on Lake Geneva in Switzerland. One boat lowered a bell into the water and struck it, and at the same instant set off a flash of gunpowder. A second boat, about 13 kilometres away, listened under water through a long trumpet and timed the gap after the flash. Sound in water came out at about 1,435 metres each second in that cold lake. In water at room temperature it is about 1,480.",
    "examples": [
-    "A swimmer with ears under water in a pool hears the thud of feet on the pool wall and the hum of the pump, though voices from above are faint.",
+    "A swimmer under water hears the thud of feet on the pool wall and the hum of the pump. Voices from above are faint.",
     "Fishers in many parts of the world have long listened through the hull or an oar for the sounds of fish shoals."
    ],
    "perspectives": [],
@@ -94,7 +99,7 @@
    "examples": [
     "Knock on one end of a long metal stair railing while a friend listens with an ear on the other end. The knock through the metal is sharp and immediate.",
     "People in many countries once put an ear to the ground to listen for horses or herds far away.",
-    "In wood, sound runs faster along the grain, the direction the tree grew, than across it."
+    "In wood, sound runs faster along the grain, the direction the tree grew, than across the grain."
    ],
    "perspectives": [],
    "one_view": "Speeds of sound in solids are measured in laboratories and listed for every engineering material.",
@@ -105,7 +110,7 @@
    "concept": "Heavier does not mean faster: helium beats air, and steel beats lead",
    "status": "defined",
    "definition": "The speed of sound does not simply rise with how heavy or dense a material is. Among materials equally easy to squash, the one with lighter particles carries sound faster.",
-   "description": "Air, water, steel: each is heavier and denser than the one before, and each is faster. So it is tempting to say that more closely packed matter carries sound faster. Test that idea. Helium, the gas in party balloons, is much lighter than air. Sound crosses helium at about 1,000 metres each second, three times its speed in air. Carbon dioxide, the gas in fizzy drinks, is heavier than air. Sound crosses it at only about 270. Among solids, lead is heavier than steel, and sound crosses lead at less than half the speed it has in steel. So heaviness by itself slows sound down. Something else must be speeding it up in water and steel.",
+   "description": "Air, water, steel: each is heavier and denser than the one before, and each is faster. So it is tempting to say that more closely packed matter carries sound faster. Test that idea. Helium, the gas in party balloons, is much lighter than air. Sound crosses helium at about 1,000 metres each second, three times its speed in air. Carbon dioxide, the gas in fizzy drinks, is heavier than air. Sound crosses it at only roughly 270. Among solids, lead is heavier than steel, and sound crosses lead at less than half the speed it has in steel. So heaviness by itself slows sound down. Something else must be speeding it up in water and steel.",
    "examples": [
     "A person who breathes in helium from a balloon speaks in a squeaky voice, because sound moves faster in the helium inside the mouth and throat. Breathing in helium is dangerous, as it pushes out the air the body needs, so this is not to be tried.",
     "Diamond is lighter than steel and carries sound at about 12,000 metres each second or more, among the fastest of any material."
@@ -141,7 +146,7 @@
    "concept": "Hotter air carries sound faster, and that bends sound over a cool lake at night",
    "status": "defined",
    "definition": "The speed of sound in air rises by about 0.6 metres per second for each degree Celsius of temperature.",
-   "description": "The speed of 343 metres each second was for air at 20 degrees Celsius. In hotter air, the particles are already moving faster and hand a push on more quickly. For each degree the air is hotter, sound gains about 0.6 metres per second. At 0 degrees the speed is about 331. On a May afternoon of 40 degrees in Chennai or Nagpur it is about 355. This has a curious effect. When sound passes through layers of air at different temperatures, it bends towards the cooler, slower layer. On a still night the air near the ground or over a lake is cooler than the air above. Sound that started upward is bent back down, and carries much further.",
+   "description": "The speed of 343 metres each second was for air at 20 degrees Celsius. In hotter air, the particles are already moving faster and hand a push on more quickly. For each degree the air is hotter, sound gains about 0.6 metres per second. At 0 degrees the speed is roughly 331. On a May afternoon of 40 degrees in Chennai or Nagpur it is roughly 355. This has a curious effect. When sound passes through layers of air at different temperatures, it bends towards the cooler, slower layer. On a still night the air near the ground or over a lake is cooler than the air above. Sound that started upward is bent back down, and carries much further.",
    "examples": [
     "A train's horn, a temple bell or a distant loudspeaker that you never notice by day can be heard clearly late at night.",
     "On a hot afternoon the air near the ground is the hottest. Sound bends upward, away from listeners, and a shout does not carry as far."
@@ -154,7 +159,7 @@
   {
    "concept": "A string telephone passes a voice through a chain of four mediums",
    "status": "defined",
-   "definition": "In a string telephone the voice travels as a vibration through air, then the bottom of a cup, then a string, then the bottom of a second cup, then air again.",
+   "definition": "A voice in a string telephone passes through air, a cup bottom, the string, a second cup bottom and then air again.",
    "description": "Now build the lesson's main tool. Make a small hole in the bottom of two paper cups. Thread a long cotton string through both and knot each end inside its cup. Two people walk apart until the string is tight. One speaks into a cup, and the other holds a cup to the ear. Follow the voice. It leaves the mouth as vibrating air. The air makes the thin bottom of the cup vibrate. The cup bottom tugs the string back and forth. The vibration runs along the string. At the far end the string tugs the second cup bottom, which pushes the air inside that cup, which reaches the ear.",
    "examples": [
     "Robert Hooke described sending sound along a stretched wire in the 1660s, more than two hundred years before the electric telephone.",
@@ -186,12 +191,12 @@
    "definition": "Sound in open air spreads out in all directions and so grows fainter with distance. Sound guided along a string or inside a tube cannot spread, so it stays stronger.",
    "description": "Why can a whisper cross ten metres of string when it cannot cross ten metres of air? In open air, a sound spreads outward in every direction, like an ever-growing ball. The same small amount of sound is shared over a larger and larger surface, so each ear gets less. An earlier lesson on how sound travels shows this spreading. A string gives the vibration only one way to go. Almost all of what entered the string arrives at the far cup. A hollow tube does the same for sound in air. The walls stop the sound from spreading sideways.",
    "examples": [
-    "In 1816 the French doctor René Laennec rolled paper into a tube to listen to a patient's chest, and found the heart far clearer than with the ear alone. He then made a wooden tube and called it a stethoscope.",
+    "In 1816 the French doctor René Laennec rolled paper into a tube to listen to a patient's chest. He found the heart far clearer than with the ear alone. He then made a wooden tube and called it a stethoscope.",
     "Old ships and large houses had speaking tubes, long pipes from one room to another, with a whistle at each end.",
     "Cupping your hands round your mouth sends more of your voice forward and less to the sides."
    ],
    "perspectives": [],
-   "one_view": "The fading of sound as it spreads, and the guiding of sound by tubes and wires, are measured and used in the design of halls and instruments.",
+   "one_view": "The fading of sound as it spreads is measured, and so is the guiding of sound by tubes and wires. Designers of halls and instruments use both.",
    "art": "On the left a mouth with widening circles growing fainter, and on the right a mouth, a cup and a string with the same small ripples staying the same size all the way along.",
    "context": "This card explains the result in the lesson's opening lines: why a string carries a whisper further than air does."
   },
@@ -203,16 +208,17 @@
    "examples": [
     "A brass temple bell is made to ring for many seconds. A wooden clapper block is made to give a short, sharp beat.",
     "Hold the steel tumbler in your whole hand and knock again. The ring is gone, because your hand now damps the vibration.",
-    "The stone pillars of the Vitthala temple at Hampi in Karnataka give clear musical notes when tapped, because fine-grained granite damps very little."
+    "Some of the granite pillars of the Vitthala temple at Hampi in Karnataka give musical notes when tapped. Fine-grained stone damps a vibration very little."
    ],
    "perspectives": [
     {
      "who": "Makers of the veena, the mridangam and the violin",
-     "explanation": "Instrument makers choose wood because it damps, and choose which wood by how much. Jackwood for a veena or a mridangam, and spruce for a violin, carry sound fast along the grain and lose just enough to give a full tone that still fades and does not ring like a bell."
+     "explanation": "Instrument makers choose wood because it damps, and choose which wood by how much. Jackwood is used for a veena or a mridangam, and spruce for a violin. These woods carry sound fast along the grain. They lose just enough to give a full tone that fades and does not ring like a bell."
     }
    ],
    "art": "A knuckle knocking a steel tumbler with many long ripples around it, and the same knuckle knocking a wooden rolling pin with two short ripples.",
-   "context": "This card covers the knock on wood and metal, and brings in damping as the reason they differ."
+   "context": "This card covers the knock on wood and metal, and brings in damping as the reason they differ.",
+   "one_view": "How quickly each wood damps a vibration can be measured. Makers choose by listening and long habit, and their choices agree with the measurements."
   },
   {
    "concept": "When a sound dies away, its energy has become a tiny amount of heat",
@@ -220,7 +226,7 @@
    "definition": "As sound passes through any material, some of the vibration is turned into heat. This is called absorption. Soft, loose, air-filled materials absorb sound strongly.",
    "description": "Damping in wood is one case of something that happens to every sound. Where does a shout go once it has faded? The orderly back-and-forth of the particles becomes a slightly faster jumble of the same particles. That jumbled motion is heat. The amount is extremely small. An ordinary speaking voice puts out about a hundred-thousandth of a watt, many thousands of times less than a small LED bulb. Some materials turn sound to heat quickly. Curtains, mattresses, carpets and clothes are full of fibres and trapped air, where the moving air rubs and loses its orderly motion. This is why an empty room echoes and rings, and the same room with furniture sounds soft.",
    "examples": [
-    "Recording studios and cinema halls line their walls with soft, pitted panels to absorb sound.",
+    "Radio studios and theatres hang soft, pitted panels on their walls to absorb sound.",
     "Fresh snow in the Himalayas makes the land very quiet, because loose snow is full of air gaps that absorb sound.",
     "High notes are absorbed by air faster than low ones. Music from a far-off wedding reaches you as thump without tune."
    ],
@@ -250,7 +256,7 @@
    "definition": "An echo is a sound heard again after it has bounced off a surface. The distance to the surface is the speed of sound multiplied by the time taken, divided by two.",
    "description": "Reflected sound can be put to work. Clap once, facing a large wall about 20 metres or more away, and the clap returns a moment later as an echo. The sound went to the wall and came back, so it travelled twice the distance. If you know the speed of sound and time the echo, you know how far away the wall is. Ships do this with the sea bed. A ship sends a short ping of sound straight down and times its return. Suppose the echo takes 2 seconds. Sound in sea water covers about 1,500 metres each second. It went 3,000 metres in all, so the sea is 1,500 metres deep.",
    "examples": [
-    "Inside the great dome of the Gol Gumbaz at Vijayapura in Karnataka, completed in 1656, a single clap is echoed many times, and a whisper against the wall is heard on the far side of the gallery, about 38 metres away.",
+    "Inside the great dome of the Gol Gumbaz at Vijayapura in Karnataka, a clap is echoed several times. A whisper against the wall is heard on the far side of the gallery, about 38 metres away.",
     "The Ganges river dolphin lives in muddy water and has eyes that can hardly see. They find fish and avoid nets by sending out clicks and listening to the echoes.",
     "Bats flying at night do the same in air, with calls mostly too high-pitched for human ears."
    ],
@@ -263,7 +269,7 @@
    "concept": "Knocking on a solid tells you what is inside it",
    "status": "defined",
    "definition": "The sound a solid object gives when knocked depends on its size, its material and whether it is whole, hollow, full or cracked inside.",
-   "description": "A knock sends vibration through the whole of an object, and the sound that comes out carries news of everything the vibration met. A crack is a break in the material. Vibration cannot cross it well, so the pieces rattle against each other. A cracked clay pot gives a flat, buzzing 'thak', where a sound pot rings. A fruit seller knocks on a watermelon and listens for a deep, hollow note. A buyer shakes and taps a coconut. A mason taps wall tiles to find the ones with air behind them. In 1761 the Austrian doctor Leopold Auenbrugger began tapping patients' chests to hear if the lungs held air or fluid. As a boy he had watched his father, an innkeeper, tap wine barrels to find how full they were.",
+   "description": "A knock sends vibration through the whole of an object, and the sound that comes out carries news of everything the vibration met. A crack is a break in the material. Vibration cannot cross it well, so the pieces rattle against each other. A cracked clay pot gives a flat, buzzing 'thak', where a sound pot rings. A fruit seller knocks on a watermelon and listens for a deep, hollow note. A buyer shakes and taps a coconut. A mason taps wall tiles to find the ones with air behind them. In 1761 the Austrian doctor Leopold Auenbrugger began tapping patients' chests to hear if the lungs held air or fluid. By tradition, as a boy he had watched his father, an innkeeper, tap wine barrels to find how full they were.",
    "examples": [
     "Railway workers walked along standing trains tapping each wheel with a long hammer. A cracked wheel gave a dull sound.",
     "Engineers now send very high-pitched sound through rails, pipes and aircraft wings and listen for echoes from hidden cracks.",
@@ -280,7 +286,7 @@
    "definition": "An earthquake sends vibrations through the Earth. One kind is a push-and-pull vibration that passes through solids and liquids. Another is a side-to-side shake that passes through solids only.",
    "description": "The largest object anyone has listened through is the Earth. When rock breaks in an earthquake, vibrations spread through the whole planet and are picked up by instruments on the far side. Some are push-and-pull vibrations, the same kind as sound in air. Others shake the rock from side to side. A liquid cannot pass a sideways shake along, because its particles simply slide. In 1906 Richard Oldham noticed that the sideways waves fail to arrive on the far side of the Earth. Something liquid in the middle was blocking them. In 1936 the Danish scientist Inge Lehmann found faint push-and-pull waves arriving where none should. She showed that they had bounced off a solid ball inside the liquid.",
    "examples": [
-    "From these waves we know the Earth has a liquid outer core and a solid inner core, though nobody has drilled even one five-hundredth of the way down.",
+    "These waves show that the Earth has a liquid outer core and a solid inner core. Nobody has drilled even one five-hundredth of the way down.",
     "Instruments left on the Moon by astronauts, and on Mars by the InSight lander, have recorded moonquakes and marsquakes in the same way."
    ],
    "perspectives": [],
@@ -327,7 +333,7 @@
     },
     {
      "who": "Biologists who are cautious about the word 'hearing' for plants",
-     "explanation": "They accept the result and point out that the plant has no known organ for sound, and that sensing a shaking leaf is not the same as hearing through air. What a plant experiences, if anything, is not known."
+     "explanation": "They accept the result. They point out that the plant has no known organ for sound, and that sensing a shaking leaf is not the same as hearing through air. What a plant experiences, if anything, is not known."
     }
    ],
    "art": "An elephant with ripples spreading through the ground to a second, distant elephant, a spider on a trembling web, and a child humming with fingers in both ears.",
@@ -337,7 +343,7 @@
    "concept": "Sound spreads like ripples: an idea found in India, Greece and Rome long before anyone measured it",
    "status": "defined",
    "definition": "The picture of sound as a wave spreading through a medium, as ripples spread on water, was proposed by ancient thinkers in several cultures.",
-   "description": "People reasoned about how sound travels long before air pumps and stopwatches. In India, thinkers of the Vaisheshika school asked how a sound made over there reaches an ear over here. Prashastapada, writing in about the 6th century CE, answered that each sound gives rise to the next, and that to the next, in a chain that spreads like waves on water. In Rome, the architect Vitruvius wrote in the 1st century BCE that the voice moves outward in widening circles, like the rings from a stone dropped in a pond, and designed theatres by that idea. They reached the wave picture by reasoning and by careful listening.",
+   "description": "People reasoned about how sound travels long before air pumps and stopwatches. In India, thinkers of the Vaisheshika school asked how a sound made over there reaches an ear over here. Prashastapada, writing about the 6th century CE, answered that each sound gives rise to the next. The chain spreads like waves on water. In Rome, the architect Vitruvius wrote in the 1st century BCE that the voice moves outward in widening circles. He compared them to the rings from a stone dropped in a pond. He designed theatres by that idea. They reached the wave picture by reasoning and by careful listening.",
    "examples": [
     "Greek and Roman theatres were built as steep bowls so that the spreading voice would reach the highest rows before it grew too faint.",
     "Many Indian temple halls have stepped or domed ceilings that scatter sound, so that chanting carries without harsh echoes."
@@ -345,7 +351,7 @@
    "perspectives": [
     {
      "who": "Prashastapada, in the Padarthadharmasangraha, about the 6th century CE",
-     "explanation": "He treats sound as a quality that belongs to akasha, the all-pervading space, and that travels as a series, each sound producing the next like wave after wave, until one reaches the ear."
+     "explanation": "He treats sound as a quality of akasha, the all-pervading space. Each sound produces the next, like wave after wave, until one reaches the ear."
     },
     {
      "who": "Aristotle, in 'On the Soul', book 2, chapter 8, in the 4th century BCE",
@@ -353,7 +359,7 @@
     },
     {
      "who": "Vitruvius, in 'On Architecture', book 5, chapter 3, in the 1st century BCE",
-     "explanation": "He compares the voice to ripples from a stone in still water, and adds that the voice spreads upward as well as outward, which water ripples do not."
+     "explanation": "He compares the voice to ripples from a stone in still water. He adds that the voice also spreads upward, which water ripples do not."
     },
     {
      "who": "Experimental physics since Boyle in 1660",
@@ -393,11 +399,11 @@
  "agreed": [
   {
    "text": "On Mars, sound travels more slowly than on Earth, and high-pitched sounds travel a little faster than low ones.",
-   "evidence": "Microphones on the Perseverance rover recorded the rover's own laser striking rocks and timed the arrival of the sound. The speed came out at about 240 metres each second, and about 250 for higher pitches. The thin, cold carbon dioxide air of Mars explains both results. The findings were published by Sylvestre Maurice and colleagues in 2022."
+   "evidence": "Microphones on the Perseverance rover recorded the rover's own laser striking rocks and timed the arrival of the sound. The speed came out at about 240 metres each second, and roughly 250 for higher pitches. The thin, cold carbon dioxide air of Mars explains both results. The findings were published by Sylvestre Maurice and colleagues in 2022."
   },
   {
    "text": "A loud enough event can send a pressure wave through the air right round the Earth.",
-   "evidence": "When the volcano Krakatoa in Indonesia exploded in 1883, the sound was reported on the island of Rodrigues, about 4,800 kilometres away. Weather stations around the world recorded the jump in air pressure passing several times as the wave went round the planet."
+   "evidence": "When the volcano Krakatoa in Indonesia exploded in 1883, the sound was reported on the island of Rodrigues, about 4,800 kilometres away. Weather stations around the world recorded the jump in air pressure. It passed them several times as the wave went round the planet."
   },
   {
    "text": "Solids carry two kinds of vibration and fluids only one.",
@@ -408,8 +414,8 @@
   {
    "claim": "Sound does not need air to travel.",
    "who": "Athanasius Kircher, a scholar in Rome, in 1650",
-   "for": "Kircher placed a bell in a glass tube emptied of air by means of a column of mercury, struck the bell with a magnet from outside, and still heard it. He concluded that air is not needed for sound.",
-   "against": "His vacuum was poor, and the bell was fixed to the glass. The sound reached him through the solid supports. In 1660 Boyle and Hooke used a better pump and hung their watch by a thread, and the sound faded away.",
+   "for": "Kircher placed a bell in a glass tube emptied of air by a column of mercury. He struck the bell with a magnet from outside and still heard it. He concluded that air is not needed for sound.",
+   "against": "Historians think his vacuum was poor. Boyle and Hooke later used a better pump and hung their watch by a thread, and its tick faded.",
    "status": "rejected",
    "context": "Kircher's conclusion was wrong for an interesting reason: sound travelling through a solid misled him. It is here to show how a careful person can be fooled by a path nobody thought of."
   },
@@ -425,7 +431,7 @@
    "claim": "Great whales speak to each other across whole oceans through the deep sound layer.",
    "who": "Roger Payne and Douglas Webb, in 1971",
    "for": "The calls are loud and at the low pitches that travel furthest. Underwater microphones do pick them up at vast distances. Whales travel thousands of kilometres and still meet.",
-   "against": "That a call can be detected far away does not show that a whale uses it at that range. Many calls are made near the surface, outside the deep layer. Nobody has yet shown one whale responding to another across an ocean.",
+   "against": "That a call can be detected far away does not show that a whale uses the call at that range. Many calls are made near the surface, outside the deep layer. Nobody has yet shown one whale responding to another across an ocean.",
    "status": "debated",
    "context": "The physics allows it, and the behaviour is unproven. It shows the gap between what could happen and what has been observed."
   },
@@ -455,7 +461,7 @@
    "hint": "List things you know only by sight, and things you know only by sound. Ask which sense reaches the inside of things."
   },
   {
-   "q": "If a tree falls where no human is near, but ants, birds and other trees sense the vibration, has there been a sound? Who counts as a listener?",
+   "q": "If a tree falls where no person is near, but ants, birds and other trees sense the vibration, has there been a sound? Who counts as a listener?",
    "kind": "deep",
    "hint": "Decide first what you mean by 'sound'. Then see if your answer changes with who is present."
   },
@@ -527,10 +533,10 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Ancient thinkers in India, Greece and Rome had reasoned that sound spreads through a medium like ripples. But was a medium truly needed? In 1650 the scholar Athanasius Kircher tested it in Rome. He fixed a bell inside a glass tube, removed the air with a column of mercury, and struck the bell with a magnet from outside. He heard it ring. He concluded that sound does not need air, and for a time this was believed, since the test seemed fair. In 1660 Robert Boyle and Robert Hooke, with a much better air pump, hung a ticking watch inside a jar by a thread. As the air went out, the tick faded away. Kircher had been misled by his own apparatus. His bell was fixed to the glass, and the sound had reached him through the solid. In 1808 Jean-Baptiste Biot heard one hammer blow twice through a long iron pipe, and in 1826 Daniel Colladon and Charles Sturm timed sound across Lake Geneva. Sound needed matter, and travelled fastest through the stiffest.",
+  "story": "Ancient thinkers in India, Greece and Rome had reasoned that sound spreads through a medium like ripples. But was a medium truly needed? In 1650 the scholar Athanasius Kircher tested it in Rome. He fixed a bell inside a glass tube, removed the air with a column of mercury, and struck the bell with a magnet from outside. He heard it ring. He concluded that sound does not need air, and for a time this was believed, since the test seemed fair. In 1660 Robert Boyle and Robert Hooke, with a much better air pump, hung a ticking watch inside a jar by a thread. As the air went out, the tick faded almost to nothing. Kircher had probably been misled by his own apparatus. His vacuum was poor, and the sound may have reached him through the solid. In 1808 Jean-Baptiste Biot heard one hammer blow twice through a long iron pipe. In 1826 Daniel Colladon and Charles Sturm timed sound across Lake Geneva. Sound needed matter, and travelled fastest through the stiffest.",
   "who": "Athanasius Kircher, Robert Boyle, Robert Hooke, Jean-Baptiste Biot, Daniel Colladon, Charles Sturm",
   "when": "1650 to 1826",
-  "wrong_idea": "That sound can cross a space with no air in it. It was believable because Kircher really did hear his bell. The sound had travelled through the solid supports of the bell, a path he had not thought to block. Hanging the source by a thread removed that path, and the sound vanished with the air."
+  "wrong_idea": "That sound can cross a space with no air in it. It was believable because Kircher really did hear his bell. The sound had probably reached him through the solid parts of the apparatus, a path he had not thought to block. Hanging the source by a thread removed that path, and the sound faded with the air."
  },
  "roots": {
   "context": "You have learned how sound travels through air, water and solids, and why it stops at a gap. Now we ask what the unbroken path between a sound and a listener tells us about ourselves and the world.",
@@ -559,7 +565,7 @@
    {
     "source": "Tao Te Ching, chapter 41",
     "teaching": "The greatest note is hard to hear. The greatest form has no shape.",
-    "link": "Laozi is speaking of the Way, which lies beyond the senses. The science offers a modest parallel. The room is full of vibrations in the floor, the walls and the air that are too low, too high or too faint for human ears, and that an elephant, a bat or a microphone would catch."
+    "link": "Laozi is speaking of the Way, which lies beyond the senses. The science offers a modest parallel. The room is full of vibrations in the floor, the walls and the air. Some are too low, too high or too faint for human ears. An elephant, a bat or a microphone would catch them."
    }
   ],
   "science": [
@@ -626,17 +632,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation needs two paper cups or disposable tumblers, cotton string (kite string or thick sewing thread doubled), a pin or pencil point to make the holes (a grown-up makes the holes), and for the comparison wool, nylon fishing line or dental floss, and a strip of cloth. Use about 4 to 8 metres of string. A hallway or two rooms in a line is enough. The speaker whispers a list of ten everyday words, and the listener writes down what is heard. The score is the number of words out of ten. Do each condition three times with different word lists, because one try can be a fluke. Conditions: tight string, slack string, tight string pinched in the middle, tight string touching a door frame, then different string materials all pulled equally tight. Expected: tight cotton string scores high, slack and pinched score near zero, touching a wall scores low, wool scores lower than cotton, and nylon line or floss scores high with a slightly ringing tone. The listener's other ear should be covered, and the speaker should whisper and not speak aloud, or the voice will arrive through the air and spoil the test. As a check, the speaker whispers the same way with no telephone at all. Cups with thin, stiff bottoms work best, and thick foam cups work poorly. No part of this lesson uses a railway line, and the card on steel says so. Nobody should breathe in helium. The roots deep truth depends on the tight, slack and pinched results.",
+  "note": "Deep fields only. The main investigation needs two paper cups or disposable tumblers, cotton string (kite string or thick sewing thread doubled), a pin or pencil point to make the holes (a grown-up makes the holes), and for the comparison wool, nylon fishing line or dental floss, and a strip of cloth. Use about 4 to 8 metres of string. A hallway or two rooms in a line is enough. The speaker whispers a list of ten everyday words, and the listener writes down what is heard. The score is the number of words out of ten. Do each condition three times with different word lists, because one try can be a fluke. Conditions: tight string, slack string, tight string pinched in the middle, tight string touching a door frame, then different string materials all pulled equally tight. Expected: tight cotton string scores high, slack and pinched score near zero, touching a wall scores low, wool scores lower than cotton, and nylon line or floss scores high with a slightly ringing tone. The listener's other ear should be covered, and the speaker should whisper and not speak aloud, or the voice will arrive through the air and spoil the test. As a check, the speaker whispers the same way with no telephone at all. Cups with thin, stiff bottoms work best, and thick foam cups work poorly. No part of this lesson uses a railway line, and the card on steel says so. Nobody should breathe in helium. The roots deep truth depends on the tight, slack and pinched results.\n\nFact check 9 Dec 2026: 36 items checked: 5 confirmed by search (Biot 1808 with a pipe of 951 metres, Prashastapada's wave comparison, Samyutta Nikaya 35.246, Ewing and Worzel 1944, Vitthala granite pillars), 0 corrected, 4 softened (Kircher and Boyle wording, the Gol Gumbaz date and echo count, the Auenbrugger barrel story, the Vitthala pillars), 0 removed, 27 well-known figures not searched this pass and left on the list.",
   "main_investigation": "The String Telephone Trials: two cups joined by a string are tested with a whispered list of ten words while the string is tight, slack, pinched and touching a wall, and then with strings of cotton, wool and nylon. The score each time is the number of words heard correctly.",
   "verify": [
    "Speed of sound in air about 343 m/s at 20 °C and 331 m/s at 0 °C, rising about 0.6 m/s per degree. 343 m/s is about 1,235 km per hour.",
    "Speed in water about 1,480 m/s, in sea water about 1,500 m/s. Colladon and Sturm, Lake Geneva, 1826, about 13 km apart, about 1,435 m/s.",
    "Speed in steel more than 5,000 m/s. In wood along the grain about 3,000 to 4,000 m/s.",
-   "Biot, 1808, Paris, an iron pipe nearly a kilometre long, two sounds more than two seconds apart.",
    "Helium about 1,000 m/s. Carbon dioxide about 270 m/s. Lead less than half the speed in steel. Diamond about 12,000 m/s or more.",
    "Steel is about 6,000 times denser than air and more than a million times harder to squash.",
    "Newton's 1687 calculation about 15 percent low. Laplace's correction, 1816.",
-   "Boyle and Hooke, 1660, a watch hung by a thread. Kircher, 1650, a bell in a mercury-made vacuum struck by a magnet, and his conclusion.",
    "Mersenne's echo timing in the 1630s. Paris Academy cannon measurements, 1738.",
    "Perseus cluster sound waves, Fabian and others, 2003, about 57 octaves below the middle of a piano.",
    "Robert Hooke's stretched-wire sound experiments in the 1660s.",
@@ -644,11 +648,8 @@
    "A speaking voice puts out about a hundred-thousandth of a watt.",
    "About one part in a thousand of sound energy passes from air into water.",
    "A distinct echo needs a wall about 17 metres or more away, and the card says about 20.",
-   "Gol Gumbaz, Vijayapura, completed 1656, whispering gallery about 38 metres across, multiple echoes.",
    "The Ganges river dolphin is nearly blind and echolocates.",
-   "The musical pillars of the Vitthala temple, Hampi, are granite.",
    "Jackwood for veena and mridangam, spruce for violin tops.",
-   "Leopold Auenbrugger, 1761, chest tapping, and his innkeeper father's wine barrels.",
    "Manamadurai as a centre of ghatam making.",
    "Richard Oldham 1906 (core) and Inge Lehmann 1936 (inner core). Deepest drilling is less than one five-hundredth of the way to the centre (about 12 km of 6,371 km).",
    "Moonquake instruments from Apollo, and the InSight lander on Mars.",
@@ -656,16 +657,19 @@
    "Katy Payne 1984, Asian elephants at a zoo. Caitlin O'Connell-Rodwell's ground-vibration playback work. Snakes sensing ground vibration through the jaw. Treehopper stem signals.",
    "Evelyn Glennie has been profoundly deaf since childhood and performs barefoot.",
    "Appel and Cocroft 2014 (cress plants, Missouri). Gagliano and others 2017 (pea roots).",
-   "Prashastapada, about the 6th century CE, Padarthadharmasangraha: sound as a quality of akasha spreading like a series of waves.",
    "Aristotle, On the Soul, book 2, chapter 8. Vitruvius, On Architecture, book 5, chapter 3.",
    "The Acoustical Society of America's two definitions of sound. George Berkeley, 1710. The Nyaya view of sound as a quality grasped by the ear.",
    "Perseverance microphone results: about 240 m/s, and about 250 m/s for higher pitches (Maurice and others 2022).",
    "Krakatoa 1883 heard at Rodrigues about 4,800 km away, and the pressure wave recorded several times round the globe.",
    "Claudia Fritz's blind violin tests in 2010 and 2012.",
-   "Brihadaranyaka Upanishad 2.4.7 to 2.4.9 (drum, conch, veena).",
-   "Samyutta Nikaya 35.246, the simile of the lute.",
    "Tao Te Ching chapter 41.",
-   "Ship noise in the ocean is far louder than a century ago."
+   "Ship noise in the ocean is far louder than a century ago.",
+   "Boyle and Hooke, 1660: the tick faded almost to nothing (Boyle reported a faint tick remaining); Kircher, 1650, a bell in a mercury-made vacuum struck by a magnet.",
+   "Gol Gumbaz, Vijayapura: the whispering gallery is about 38 metres across; accounts differ on how many echoes are heard, and the completion year was not confirmed so it was removed.",
+   "Leopold Auenbrugger, 1761, chest tapping; the wine-barrel story about his father is tradition and is marked 'by tradition'.",
+   "The Vitthala temple, Hampi: some of the 56 granite pillars give notes; not all do.",
+   "Brihadaranyaka Upanishad 2.4.7 to 2.4.9 (drum, conch, veena): the passage text was not found in this pass.",
+   "Payne and Webb 1971 on fin whale calls across oceans."
   ],
   "flashcard_words": [
    "sound",
@@ -1120,7 +1124,7 @@
    "mins": 25,
    "days": 1,
    "question": "A steel tumbler rings after a knock, and a wooden spoon gives a short thud. How long does the sound last in different things, and what happens when you hold the tumbler in your hand?",
-   "predict": "Guess which will ring longest when knocked with a pencil. The choices are a steel katori held by the rim, the same katori held in a whole hand, a wooden board, a plastic bowl and a clay diya. Say why you think so.",
+   "predict": "Guess which will ring longest when knocked with a pencil. The five things are a steel katori by the rim, the katori in a whole hand, a wooden board, a plastic bowl and a clay diya. Say why.",
    "fair_test": "The same pencil taps each thing, from the same height of about 5 centimetres. Each thing is held or set down in the same way. Each is tapped three times. The listener starts a stopwatch at the tap and stops it when the sound can no longer be heard, in a quiet room.",
    "results_table": [
     "Thing knocked",
@@ -1340,7 +1344,7 @@
     "When your line is complete at the start of your turn, say the path aloud. For example: 'The whisper goes from the air to the cup bottom, along the tight string.' Then you win the round.",
     "The winner scores 1 point for each different kind of material in the line, and 1 more if the line uses a string, water or steel. Other players score 0.",
     "If nobody wins for 10 turns each, the player with the most cards in their line scores 1 point.",
-    "Play 3 rounds. The player with the most points wins. Players tied at the top share the win."
+    "Play 3 rounds. At the start of each round, gather all the cards, shuffle and deal 6 to each player again. If the draw pile runs out, shuffle the discard pile and use it. The player with the most points wins. Players tied at the top share the win."
    ],
    "flow": [
     {
@@ -1420,7 +1424,7 @@
     {
      "id": "a1s1",
      "mins": 6,
-     "do": "One person scratches the near end of the table lightly with a fingernail, so lightly that it can hardly be heard in the air. The listener stands at the far end, about a metre away, and listens with an ear a hand's width above the table. Then the listener presses one ear flat on the table, with the other ear covered, and listens again. Repeat three times.",
+     "do": "One person scratches the near end of the table very lightly with a fingernail. In the air it can hardly be heard. The listener stands at the far end, about a metre away, and listens with an ear a hand's width above the table. Then the listener presses one ear flat on the table, with the other ear covered, and listens again. Repeat three times.",
      "say": "The scratch is the same each time. Does it sound the same in both places?",
      "kid": "One person scratches. The other listens in two ways. Do this three times.",
      "adult": false,
@@ -1927,7 +1931,7 @@
        ]
       }
      ],
-     "parent": "The string must run freely through the ring. If it rubs on the wall, the voice drains away. Expect the ring to give high scores and the rubbing wall to give low ones."
+     "parent": "The string must run freely through the ring. If it rubs on the wall, the voice drains away. Expect the ring to give high scores and the rubbing wall to give low ones. If you miss a day, do that day's part next time, and write the real date on the graph."
     },
     {
      "id": "p1s3",
@@ -1962,7 +1966,7 @@
    "constraints": [
     "Use only things from home, such as cups, string, paper, tubes and tins. No batteries and no phone.",
     "The speaker whispers and the listener must be out of sight.",
-    "The listener covers the other ear with a hand.",
+    "The listener keeps the other ear covered.",
     "Test your method three times with ten new words each time, and write the scores."
    ],
    "materials": [
@@ -2026,9 +2030,9 @@
     {
      "id": "ch1s3",
      "mins": 15,
-     "do": "Try a surprising fix. Join two string telephones end to end, with a third cup between them as a relay. Make a long chain of tins on a tight string. Tap a code on a wall or a pipe, such as one tap for yes and two for no, and let the listener put an ear on the wall. Draw your own idea, build it and test it.",
+     "do": "Try a surprising fix. Join two string telephones end to end, with a third cup between them as a relay. Make a long chain of tins on a tight string. Tap a code on a wall or a pipe, such as one tap for yes and two for no. The listener puts an ear on the wall. Draw your own idea, build it and test it.",
      "say": "How could a sound be handed on, step by step, round a corner? Which medium is best for each part?",
-     "kid": "Try a relay cup, a chain of tins, or a tap code on the wall. Test your own idea.",
+     "kid": "Try a relay cup, a tin chain or a tap code. Test your own idea.",
      "adult": false,
      "ask": [
       {
@@ -2085,11 +2089,11 @@
     },
     {
      "t": "fill",
-     "p": "Sound covers about 1 kilometre of air in 3 seconds. The bang follows a flash by 6 seconds. How far is the firework?",
+     "p": "A bat's tock reaches you 1 second after you see the hit. At 340 metres each second, how far away is it?",
      "a": [
-      "2"
+      "340"
      ],
-     "why": "6 seconds is two lots of 3 seconds, so the sound travelled 2 kilometres.",
+     "why": "The sound travels 340 metres each second, so in 1 second it covers 340 metres. The light reached you almost at once.",
      "outcome": 1
     },
     {
@@ -2177,10 +2181,10 @@
     },
     {
      "t": "write",
-     "p": "A friend says that heavier materials always carry sound faster. Give an example that shows this is not so.",
+     "p": "A friend says sound needs air to travel. Give two examples that show this is not so.",
      "lines": 3,
-     "a": "Lead is heavier than steel, and sound is slower in lead. Helium is lighter than air, and sound is faster in helium. Stiffness matters too, and steel is much stiffer than lead.",
-     "why": "A strong answer names a heavy material with slower sound or a light material with faster sound, and mentions stiffness.",
+     "a": "Sound travels through water, for example a click under water heard through a bucket wall. It also travels through solids, such as a scratch on a table heard with an ear on the wood. Air is only one medium.",
+     "why": "A strong answer names two materials other than air that carry sound, and says that sound needs some matter, not specifically air.",
      "outcome": 2
     },
     {
@@ -2261,11 +2265,11 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Sound goes about 5,000 metres each second in steel and about 340 in air. About how many times faster is steel?",
+     "p": "Sound goes roughly 5,000 metres each second in steel and roughly 340 in air. About how many times faster is steel?",
      "opts": [
       "About 15 times",
       "About 2 times",
-      "About 150 times"
+      "Near 150 times"
      ],
      "a": 0,
      "why": "5,000 ÷ 340 is about 15. Steel is stiff and hands the vibration on fast.",
@@ -2371,7 +2375,7 @@
     },
     {
      "t": "write",
-     "p": "Helium is light and carries sound faster than air. Lead is heavy and carries it slower than steel. Explain one, using stiffness and weight.",
+     "p": "Helium carries sound faster than air, and lead carries it slower than steel. Explain one, using stiffness and weight.",
      "lines": 4,
      "a": "Sound is handed on faster when particles are held stiffly and slower when particles are heavy. Lead is heavy and soft, so both count against it. Helium has very light particles, so its sound is quick.",
      "why": "A strong answer says that stiffness speeds sound up and heavy particles slow it down.",
@@ -2387,7 +2391,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a ship, the sea bed and the path of a ping and its echo. How long is the echo in a sea 1,500 metres deep?",
+     "p": "Draw a ship, the sea bed, a ping and its echo. How long is the echo in a sea 1,500 metres deep?",
      "a": "A ship at the top, an arrow going straight down to the sea bed and an arrow coming back up. The time is 2 seconds, since the sound travels 3,000 metres in all at 1,500 metres each second.",
      "why": "The ping goes down and back, so the distance is twice the depth.",
      "outcome": 5
@@ -2475,11 +2479,11 @@
     },
     {
      "t": "fill",
-     "p": "A ship's ping returns after 6 seconds. Sound in sea water goes 1,500 metres each second. The sea is ____ metres deep.",
+     "p": "A diver hears a knock 2 seconds later. Sound in water goes 1,480 metres each second. How far away is the knock?",
      "a": [
-      "4500"
+      "2960"
      ],
-     "why": "The sound travelled 6 × 1,500 = 9,000 metres down and back. The sea is half of that, 4,500 metres.",
+     "why": "The sound travelled for 2 seconds at 1,480 metres each second, so 2 × 1,480 = 2,960 metres.",
      "outcome": 1
     },
     {
@@ -2548,7 +2552,7 @@
     },
     {
      "t": "write",
-     "p": "A dog whistle makes a vibration in the air that a dog hears and a person does not. Is it a sound? Use both meanings.",
+     "p": "A dog whistle makes a vibration that a dog hears and a person does not. Is it a sound? Use both meanings.",
      "lines": 4,
      "a": "As a vibration in the air, yes, since instruments can measure it. As an experience of hearing, it is a sound for the dog and not for the person. Science uses the word in both ways, so the answer depends on which meaning we choose.",
      "why": "A strong answer uses both meanings and does not claim that one is the only right one.",
@@ -2601,7 +2605,7 @@
     },
     {
      "t": "count",
-     "p": "A hammer blow on a steel pipe is heard through the steel at once, and 2 seconds later through the air in it. How long is the pipe?",
+     "p": "A blow on a steel pipe is heard via the steel at once, and via the air 2 seconds later. How long is the pipe?",
      "a": "680",
      "why": "The air route took about 2 seconds at 340 metres each second, so the pipe is about 2 × 340 = 680 metres long.",
      "outcome": 1
@@ -2766,11 +2770,11 @@
  "applications": [
   "A doctor's stethoscope carries the sounds of the heart and lungs along a tube to the ears. A doctor listens for a steady heartbeat, and for air moving freely in the lungs.",
   "A ship's sonar sends a ping straight down and times the echo from the sea bed. Half of the time, multiplied by the speed of sound in water, gives the depth.",
-  "An ultrasound scan uses sound too high for human ears. The doctor spreads gel on the skin so the sound can pass into the body. The echoes build up a picture, for example of a baby before birth.",
+  "An ultrasound scan uses sound too high for people to hear. The doctor spreads gel on the skin so the sound can pass into the body. The echoes build up a picture, for example of a baby before birth.",
   "A potter can sort sound pots from cracked ones by tapping each pot and listening. A clear ring means a sound pot, and a flat buzzing note means a hidden crack.",
   "The Ganges river dolphin lives in muddy water and sees little. She finds fish and avoids nets by sending out clicks and listening to the echoes. Bats do the same in air.",
   "Instruments called seismographs record the vibrations of earthquakes. The waves that pass through the whole Earth showed that the outer core is liquid and the inner core is solid.",
-  "Cinema halls and recording studios line their walls with soft panels that absorb sound. This keeps a sound from bouncing round and blurring the next one."
+  "Soft panels on the walls of a theatre or a studio absorb sound. This keeps a sound from bouncing round and blurring the next one."
  ],
  "spotted": [
   {
@@ -2786,7 +2790,7 @@
    "art": "A steel tumbler held by its rim with ring lines around it, and the same tumbler gripped in a hand with no lines."
   },
   {
-   "text": "Next time you hear a distant train horn, a temple bell or a loudspeaker late at night that you do not notice by day, think about why. Cooler air near the ground bends sound back down at night.",
+   "text": "A distant train horn, a temple bell or a loudspeaker may be clear late at night and unnoticed by day. Think about why. Cooler air near the ground bends sound back down at night.",
    "art": "A town at night with a temple tower, a distant horn and sound lines bending back to the ground."
   },
   {
@@ -2794,7 +2798,7 @@
    "art": "A child clapping in a tiled bathroom with sound lines bouncing, and in a bedroom with soft furnishings with no lines."
   },
   {
-   "text": "Block your ears with your fingers and hum, then hum with your ears open. Notice that the hum is louder with your ears blocked, because it reaches your ears through bone.",
+   "text": "Hum a long note with your ears open, then again with your ears blocked by your fingers. Which hum is louder? Your skull carries the second hum to your ears.",
    "art": "A child with fingers in both ears humming, with a line from the throat to the ear through the skull."
   }
  ],
