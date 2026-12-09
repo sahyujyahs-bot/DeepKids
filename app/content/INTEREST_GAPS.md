@@ -21,12 +21,12 @@ Made by `python3 app/build/interest_report.py`. perfect = 8+ units about the int
 | Brain | partial | 5 | 4 | 2,3,4 | 3 | 0 |
 | Mind | perfect | 8 | 2 | 1,2,3,4 | 6 | 0 |
 | Consciousness | partial | 0 | 3 | 2,4,5 | 0 | 0 |
-| Atoms & Particles | perfect | 21 | 7 | 2,3,4,5 | 4 | 0 |
-| Quantum Physics | none | 0 | 0 | - | 0 | 0 |
+| Atoms & Particles | perfect | 29 | 7 | 2,3,4,5 | 4 | 0 |
+| Quantum Physics | partial | 0 | 11 | 3,4,5 | 0 | 0 |
 | Chemistry | perfect | 26 | 1 | 2,3,4,5 | 0 | 0 |
 | Material Science | perfect | 24 | 4 | 1,2,3,4,5 | 6 | 0 |
 | Forces, Motion & Speed | perfect | 43 | 5 | 1,2,3,4,5 | 8 | 0 |
-| Light & Shadows | perfect | 21 | 28 | 1,2,3,4,5 | 12 | 0 |
+| Light & Shadows | perfect | 21 | 31 | 1,2,3,4,5 | 12 | 0 |
 | How Things Work | perfect | 39 | 8 | 1,2,3,4,5 | 9 | 0 |
 | Inventions & Inventors | partial | 0 | 1 | 3 | 3 | 0 |
 | Space | perfect | 32 | 8 | 1,2,3,4,5 | 16 | 0 |
@@ -65,7 +65,7 @@ Made by `python3 app/build/interest_report.py`. perfect = 8+ units about the int
 | Puzzles | science behind it | 9 | 5 | 1,2,3,4 | 0 | 4 |
 | Trivia | partial | 0 | 0 | - | 0 | 1 |
 | Debates | science behind it | 16 | 0 | 1,2,3,4,5 | 0 | 0 |
-| Sports & Movement | science + activities | 70 | 7 | 1,2,3,4,5 | 11 | 38 |
+| Sports & Movement | science + activities | 70 | 8 | 1,2,3,4,5 | 11 | 38 |
 | Yoga & Martial Arts | science behind it | 60 | 6 | 1,2,3,4,5 | 10 | 3 |
 | Cooking | science + activities | 42 | 2 | 1,2,3,4,5 | 5 | 22 |
 | Farming | science behind it | 53 | 10 | 1,2,3,4,5 | 5 | 4 |
@@ -76,8 +76,8 @@ Made by `python3 app/build/interest_report.py`. perfect = 8+ units about the int
 
 | Interest | Match | Units (own topics) | Units (by title) | Levels | Papers | Activities |
 |---|---|---|---|---|---|---|
-| Why Questions | perfect | 26 | 119 | 1,2,3,4,5 | 2 | 0 |
-| Mysteries in Science | perfect | 24 | 0 | 2,3,4,5 | 1 | 0 |
+| Why Questions | perfect | 26 | 120 | 1,2,3,4,5 | 2 | 0 |
+| Mysteries in Science | perfect | 32 | 0 | 2,3,4,5 | 1 | 0 |
 | Comics | none | 0 | 0 | - | 0 | 0 |
 | Fiction | partial | 0 | 5 | 1,2,3,4,5 | 0 | 0 |
 | Sci Fi | science behind it | 10 | 0 | 2,3,4,5 | 1 | 0 |

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.the-very-small.balls-and-ripples.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Ripple Tank and Waves",
+    "channel": "Stuart Marsh (Mr Marsh Science Tutor)",
+    "mins": 3,
+    "youtube": "DiSJspAVFh0",
+    "why": "A short ripple-tank demonstration of waves crossing and spreading out, to watch before the tray test."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Do Noise-Canceling Headphones Work?",
+    "channel": "SciShow",
+    "mins": 2,
+    "youtube": "HOdEvhEjO2I",
+    "why": "A short, gentle look at how a sound and its exact opposite cancel out, which is adding ripples used on purpose."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Single Photon Interference",
+    "channel": "Veritasium",
+    "mins": 6,
+    "youtube": "GzbKb59my3U",
+    "why": "Shows single dots of light building up into a stripe pattern through two gaps, which is the puzzle this lesson is about."
+   }
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "unit": "sci.the-very-small.quantum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "Entangled pairs have been made from photons, electrons, atoms and tiny vibrating drums made of many atoms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.concept",
+   "value": "Quantum rules at work: lasers, phone chips, hospital scanners and secret keys"
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "We usually picture the world as separate objects, each complete, that sometimes push on each other. The Bell tests show that at least some pairs do not fit this picture. Their most exact property belongs to the pair. Some traditions say that everything arises from one ground. A reader may feel that a link needing no signal looks like such a ground. That is a thought about meaning. Physics does not say it and cannot test it. The physics says only that the simple picture of separate things failed a fair test."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "At the Raman Research Institute in Bengaluru, Urbasi Sinha's laboratory works with entangled photons."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.why",
+   "value": "The push adds so many tiny steps at once that no single step can be felt, like single grains in a sack of sand. If you chose the first one, the rules still apply to a swing, and they simply cannot be seen. If you chose the last one, steps appear in light and in the energy of atoms."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.why",
+   "value": "A secret key needs numbers nobody can guess. A formula can be run again and give the same list, and single quantum events have shown no pattern. If you chose the last one, the numbers must differ each time."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.17.b",
+   "value": "Pile C. Experiments give the same results whether or not anyone is thinking about them."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.11.f",
+   "value": "Quantum computers will soon beat every ordinary computer at useful jobs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Jain thinkers also taught anekantavada, many-sidedness: a thing can be seen from more than one side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Quantum words are often borrowed to sell things: quantum healing, quantum water, thoughts that shape reality. None of these rests on an experiment. A second claim is that the Upanishads, Buddhist texts or Jain texts predicted quantum physics. They did not. Their authors asked different questions and used no measurements of atoms. What is true is that some physicists found these texts helpful company. Erwin Schrödinger read the Upanishads closely and wrote about them. The Indian physicist D. S. Kothari compared Bohr's complementarity with the Jain teaching of syadvada. Syadvada says a thing can be described as 'in a way it is', 'in a way it is not' and 'in a way it cannot be said'. A parallel can help a person think. It proves nothing about nature."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Every living cell runs on chemistry, and chemistry is quantum rules at work. A harder question is whether living beings use the stranger effects. One case has good support. Inside cells, proteins called enzymes speed up reactions. In some of them, a hydrogen nucleus crosses a barrier by tunnelling. That means passing through where the older physics says there is too little energy. A second case is still a hypothesis. Many migrating birds sense the Earth's magnetic field. Tests on European robins suggest that light entering their eyes makes pairs of electrons in a protein called cryptochrome, and that the Earth's field shifts how these pairs behave. This would give the birds a compass. Researchers have not yet shown the full chain inside a living bird."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Quantum theory describes three of the four known forces very well. It has not been joined with the fourth, gravity. One attempt is string theory. It proposes that an electron or a photon is a tiny loop or thread. Different ways of vibrating would show up as different particles, as one veena string gives different notes. The strings would be about 10⁻³⁵ metres long. That is a metre divided by ten 35 times, far smaller than any machine can probe. The maths works only if space has more directions than the three we move in. After more than 50 years of work, the theory has made no prediction that an experiment has checked. So string theory is an idea, and not established science. The lesson on unfinished theories gives the case for and against."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "ISRO's Space Applications Centre in Ahmedabad reported in 2021 that it sent a quantum-secured message across 300 metres of open air. Anyone listening in would disturb the photons and be found out."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "India's official time comes from atomic clocks at the National Physical Laboratory in New Delhi. These clocks count the energy steps of caesium atoms. Phone networks and satellite navigation need time that exact."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "Each particle carries its own fixed properties. If two far-apart particles match, the answers must have been fixed at the start. It was believable because every everyday object behaves this way."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.say",
+   "value": "Some claims about the quantum world have an experiment behind them. Some are still argued by physicists. Some are not supported at all. Your job is to tell which is which."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Now check by writing, with no luck at all. Draw a 4 by 4 grid. Write the four plans of the first player down the side and the four plans of the second player across the top. Each box is one pair of plans. For each box, work through the four coin pairs in a row: heads and heads, heads and tails, tails and heads, tails and tails. Count how many of the four the pair of plans wins. Do the first box together. Plans 1 and 1, which are 'red always' and 'red always', say red and red every time. Heads and heads needs different words, so that is a loss. The other three coin pairs need the same words, so they are wins. So the box says 3. Then fill in the other 15 boxes, taking turns by row. Swap to check each other's rows."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Cover a book with a cloth. Prop one end on a pile of books to make a ramp about 15 centimetres high at the top. Next to it, make a staircase from 4 books. Push each book a little further back than the one below, so that each step is as thick as a book."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "Two people who each open one envelope of a matched pair learn what is in the other envelope, and neither has sent the other anything."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In 1964 John Bell, a physicist from Belfast working at CERN in Geneva, found a way to test Einstein's idea. His idea can be played as a game. Two players sit in separate rooms. A referee tosses a coin for each and shows each player only their own coin. Each player says 'red' or 'blue'. If both coins showed heads, the team wins when the answers differ. In the other three cases, the team wins when the answers are the same. The players may plan anything beforehand. Try every plan on paper. No plan wins more than 3 of the 4 coin pairs. Yet if each player decides by testing one photon of an entangled pair, the theory says the team wins about 85 times out of 100. Hidden answers cannot do that."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "The 85 out of 100 comes from the players setting their lenses at chosen angles, 22.5 degrees apart."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Nobody can say when one uranium nucleus will break up. Yet half of any large sample of uranium-238 has broken up after about 450 crore years have passed."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "At a billing counter, watch the red line scan a barcode, and never look into the beam. The red light is a laser, a beam of photons of one kind."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.1",
+   "value": "Each step is far too small to feel"
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts.1",
+   "value": "No pattern has been found, so nobody can predict it"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts.1",
+   "value": "The colours were fixed when packed"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts.2",
+   "value": "6 of 8 is exactly 3 in 4, so it does not beat the limit"
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Spin",
+    "meaning": "A quantum property of a particle, a little like a tiny magnet that can point one of two ways. It is not a ball spinning.",
+    "example": "An MRI scanner reads the spin of the hydrogen nuclei in the water of the body.",
+    "art": "A tiny arrow in a small circle, with a second arrow pointing the other way."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Superdeterminism",
+    "meaning": "A small-minority idea that the experimenters' choices and the particles' hidden answers were linked from the start of the universe.",
+    "example": "If it were true, a photon and the far star used to pick a lens setting would have been linked long ago.",
+    "art": "A far star and a lab lens joined by a thin line."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Quantum teleportation",
+    "meaning": "Moving the exact state of one photon onto another far away. No matter travels, and an ordinary message must be sent as well.",
+    "example": "First done in 1997. It cannot send anything faster than light.",
+    "art": "Two photons far apart, with a phone line between them."
+   }
+  }
+ ]
+}

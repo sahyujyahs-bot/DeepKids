@@ -1,0 +1,38 @@
+{
+ "unit": "sci.the-very-small.light-wave-or-packet.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Double-Slit Experiment",
+    "channel": "Professor Dave Explains",
+    "mins": 4,
+    "youtube": "uva6gBEpfDY",
+    "why": "Shows light making bright and dark stripes behind two slits, the main evidence that light spreads like a wave."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Photoelectric Effect Explained in Simple Words for Beginners",
+    "channel": "Science ABC",
+    "mins": 4,
+    "youtube": "H-FyOpURPXI",
+    "why": "Explains in simple words how light of the right colour knocks electrons out of metal, which is the packet evidence."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Inspiring Story of Sir CV Raman | Raman Effect Explained | Stories for Kids | Heroes of India",
+    "channel": "OKA BOKA - Indian Stories for Kids",
+    "mins": 3,
+    "youtube": "83WJN_hwnAY",
+    "why": "A children's story about the Indian scientist C. V. Raman and his discovery about light and molecules."
+   }
+  }
+ ]
+}

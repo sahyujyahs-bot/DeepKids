@@ -1,0 +1,30 @@
+{
+ "unit": "sci.the-very-small.particle-zoo.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "The up quark, the down quark, the electron and one neutrino make the first family. They are enough to build every atom. Yet nature has two more families. The second holds the charm quark, the strange quark, the muon and a second neutrino. The third holds the top quark, the bottom quark, the tau and a third neutrino. Each is a copy of its first-family partner, with the same charge and a bigger mass. The muon is an electron about 207 times heavier. The top quark is nearly as heavy as a whole atom of gold. The heavy copies do not last. A muon breaks up in about two millionths of a second. That makes 12 matter particles in all. When the muon was identified in the 1930s, the physicist Isidor Rabi asked, 'Who ordered that?' Nobody has answered him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Hold a magnet near a pin. The space around the magnet has something in it that pulls the pin. Physicists call that something a field. A field is a thing that has a value at every point in space, as the air has a temperature at every point in a room. In the modern theory, the whole universe is filled with fields: one for electrons, one for each kind of quark, one for photons, and one for each of the other particles. Where a field is calm, we say there is nothing there. Where it carries one small ripple of energy, we say there is a particle. This is why every electron in the universe is exactly alike. They are all ripples of the same field. What a field is made of, science cannot say."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "Higher energy and a greater number of collisions are the surest way to find what lies beyond the present table of particles."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.concept",
+   "value": "What the Standard Model leaves out: gravity, dark matter, neutrino masses and the missing antimatter"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A living cell and a pebble are built from the same up quarks, down quarks and electrons. The difference between them is in how the particles are arranged and what the arrangement does. Knowing this, life looks less like a special substance and closer to a special pattern of one shared activity."
+  }
+ ]
+}

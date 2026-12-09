@@ -1,0 +1,21 @@
+{
+ "unit": "sci.the-very-small.antimatter.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The measurements are settled. The picture behind them is not. Dirac first imagined that empty space is a full sea of hidden electrons, and that a positron is a missing electron, a hole. A bubble in water is such a hole, and a bubble moves as if it were a thing. Later Ernst Stueckelberg and Richard Feynman showed that the sums treat a positron exactly like an electron travelling backward in time. Today most physicists use a third picture. Space is filled with fields, and a particle is a small ripple in a field. The electron and the positron are the two kinds of ripple that the same field can carry. Each picture gives the same numbers. Science cannot yet say what a particle is, or which picture, if any, is how things are."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.18.examples",
+   "after": "end",
+   "item": "The word 'space' has no final definition. We use it for where things are and how far apart they lie, and nobody knows what space itself is made of."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Every kind of atom takes in and gives out light of its own exact colours. These colours are like a fingerprint. Hydrogen's fingerprint has been measured more exactly than almost anything in science. So here is a sharp test. Does antihydrogen have the same fingerprint? The theory says it must. In 2016, and with finer accuracy in 2018, the ALPHA team at CERN shone laser light on trapped antihydrogen and found the colour at which it responds. It matched hydrogen's to about two parts in a trillion. So in this respect an anti-atom is a perfect twin. A star made of antimatter would shine with the same light as our Sun, and no telescope could tell them apart by colour alone."
+  }
+ ]
+}

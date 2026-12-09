@@ -1,0 +1,180 @@
+{
+ "unit": "sci.the-very-small.unfinished-theories.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In 1930 a 19-year-old student from Chennai, Subrahmanyan Chandrasekhar, was on a ship to England. He asked what holds up a star that has burnt all its fuel. Gravity squeezes it. A quantum rule, that electrons refuse to be crowded into the same state, pushes back. He worked out that a dead star with more than about 1.4 times the mass of the Sun cannot hold up. Gravity wins and the star must go on collapsing. The famous astronomer Arthur Eddington criticised the idea sharply in public in 1935. Chandrasekhar was right, and received the Nobel Prize in 1983. In 1974 Stephen Hawking combined the two theories in another partial way. He showed that a black hole should glow very faintly and slowly shrink. These successes use each theory in its own part of the problem. They do not join the two."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.pairs.1.1",
+   "value": "Criticised that result sharply in public in 1935"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "We can move in three independent directions: left and right, forward and back, up and down. These are the three dimensions of space. String theory's mathematics works only if there are nine. Where are the other six? Look at a clothes line from across the road. It looks like a line, with one direction along it. To an ant walking along the rope, there is a second direction, round the rope. That direction is real. It is curled up too small for you to see from afar. String theory proposes six such directions at every point of space, curled up about a Planck length across. The idea of a hidden curled dimension is older than strings. Theodor Kaluza proposed one in 1921 and Oskar Klein in 1926, hoping to join gravity with electromagnetism."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "The Jain teaching of anekantavada holds that reality has many sides and that any one description catches only some. The story of people in the dark, each touching one part of an elephant, is often used to explain this teaching."
+  },
+  {
+   "op": "set",
+   "path": "story.text.23",
+   "value": "Kayal stood with one foot in the water and one on the sand. The next wave slid up and moved the line again. If the turtle could tell them how she saw the shore, she wondered, would they even understand the answer?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "India has several active groups in the subject. They treat it as the best available framework and work on what it says about black holes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Ashoke Sen, born in Kolkata, showed in the 1990s that different versions of string theory are linked to each other. He was among the first winners of the Fundamental Physics Prize in 2012."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Is there a last answer waiting to be found? In 1980 Stephen Hawking said there was a good chance of a complete theory by the end of the century. By 2002 he had changed his mind. He argued that we are part of the universe we describe, and that a theory made from inside might never be complete. Others hold that the search may go on for ever, each layer uncovering another. The doubt is old. The Nasadiya hymn of the Rig Veda, more than 2,500 years old, asks how the world came to be. It ends with a question: perhaps the highest watcher knows, or perhaps even that watcher does not. The hymn is not physics. It is a very early statement that an honest inquiry may end in a question."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.2.who",
+   "value": "The Nasadiya hymn of the Rig Veda"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.why",
+   "value": "False. It would need to be far larger than any machine that could be built on Earth, perhaps as large as our galaxy. So no machine like this can reach it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Physicists can work out the size at which the clash becomes severe. They combine three measured numbers: the strength of gravity, the speed of light and Planck's constant, which sets the size of quantum steps. The result is a length of about 1.6 × 10⁻³⁵ metres. Written out, that is a decimal point, then 34 zeros, then 16. It is called the Planck length, after Max Planck, who first calculated it in 1899. To see small things, a collider needs high energy. The Large Hadron Collider at CERN can see down to about 10⁻¹⁹ metres. The Planck length is smaller by 16 further steps of ten. A collider able to reach it, built the same way, would need to be far larger than any machine that could be built on Earth, perhaps as large as our galaxy. So this question cannot be answered by building a bigger machine."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Two theories, each right in its own range, cannot both be the last word. Yet the universe does not stop working at the places where our theories disagree. Stars collapse and the cosmos began without waiting for us to join our sums. So the split lies in our descriptions and not in the world. Some traditions say that space, time and matter arise from one ground, and a ground like that would not itself be found as a thing inside space and time. Physics does not say this. Some physicists do suspect that space and time come from something deeper, and nobody knows what."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "The world holds together at every size, from the turtle's beach to the centre of a black hole. It is our descriptions that come in two pieces. The clash between the theories is a fact about our maps, and it may point to a world more unified than either map shows."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "The sums follow from two tested theories, so the result must be faced. He felt that Eddington's attack held the subject back."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.why",
+   "value": "Looking for Vulcan was fair, and it failed. The new theory of 1915 solved the puzzle. Today's dark matter is a guess that could still go either way."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "A phone's map is right because the clocks on navigation satellites, including India's NavIC, are corrected for the effect of gravity on time. Left uncorrected, the clocks would send the map's positions off by many kilometres within a day."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Watch a cup of hot tea cool, poured and carried by a grown-up. Notice that its temperature is a fact about the whole cup, though a single molecule of tea has no temperature."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "In the 1840s the planet Uranus was drifting off its predicted path. The French astronomer Urbain Le Verrier guessed that an unseen planet was pulling on it. In 1846 astronomers in Berlin looked where he said and found Neptune within an hour. Then Mercury's path was also found to be slightly off. Le Verrier made the same kind of guess: an unseen planet near the Sun, which was named Vulcan. People searched for fifty years. There was no Vulcan. The real answer came in 1915, and it was a new theory of gravity, Einstein's. So the same kind of guess was right once and wrong once, and only looking could tell. Dark matter today is a Neptune kind of guess. Changing the law of gravity is a Vulcan kind of answer. Nobody knows yet which it will be."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "The map on a phone works because of two theories. Einstein's theory of gravity corrects the satellite clocks, and quantum theory runs the chip. Each has passed every test, and yet the two contradict each other about what space and time are. In this lesson you learn where the two theories clash. You meet three proposals: string theory, loop quantum gravity and supersymmetry. None has been tested yet. You also see how science is done when nobody knows the answer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "String theory proposes that the basic things in nature are strings about a Planck length long. Each kind of particle would be a different way for a string to vibrate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "In 1996 Andrew Strominger and Cumrun Vafa used strings to count the hidden states of certain black holes. The count matched a formula that Jacob Bekenstein and Stephen Hawking had found in a quite different way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "At the Raman Research Institute in Bengaluru, Sumati Surya works on a third approach, called causal sets. In it, space and time are built from separate points related only by 'before' and 'after'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "Thanu Padmanabhan, who was born in Thiruvananthapuram and worked in Pune, argued that gravity may be like heat. It may be a large-scale effect of many small parts, and not a basic force."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Gerard 't Hooft and Leonard Susskind proposed that everything inside a region of space may be fully described by information on its surface. A hologram on a flat card does this for a solid scene."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "Information is always kept. In 1997 Maldacena found an exact case in string theory. A universe with gravity is fully described by a quantum theory without gravity on its boundary. In that case nothing can be lost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "When experiments are out of reach, a theory can still gain some support. It gains it if no rival has been found after long search, and if it explains things it was not built to explain."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.claim",
+   "value": "Our universe is one of a vast number of universes with different particles and forces. Ours has its features because only such universes can hold observers."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Lord Kelvin, Albert Einstein, Max Planck, Subrahmanyan Chandrasekhar, Matvei Bronstein, Amal Kumar Raychaudhuri, Stephen Hawking and Jacob Bekenstein. Vera Rubin, John Schwarz, Michael Green, Ashoke Sen, Abhay Ashtekar, Carlo Rovelli and Lee Smolin"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "On day 2, add the big things. Use the sizes on the cards of the size game. Draw the universe at 26, the Milky Way at 21 and the nearest star at 16. Then draw the Sun at 9, Jupiter at 8 and the Earth at 7."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.do",
+   "value": "On day 3, add the things we can touch or see. Add the road from Chennai to Puducherry at 5, Mount Everest at 4 and a football field at 2. Add a cricket pitch at 1 and an adult at 0. Then add a mango at minus 1, a grain of rice at minus 2 and a mustard seed at minus 3. Last, add a hair at minus 4, a red blood cell at minus 5 and a bacterium at minus 6."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Find the thickness of one sheet of paper, using a school ruler marked in millimetres. Two people who measure should get answers within one hundredth of a millimetre of each other. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "One dead star has 1.2 times the mass of the Sun and another has 1.6 times. The Chandrasekhar limit is about 1.4 Suns. Which one can be held up as a white dwarf, and which must go on collapsing?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Marbles are small and can choke a child under 5. Keep them away from young children, and keep the heavy pot or orange from falling on feet."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Marbles are small and can choke a child under 5. Keep them away from young children."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.0.parent",
+   "text": " If a day is missed, do that day's step on the next day. The strip does not spoil."
+  }
+ ]
+}

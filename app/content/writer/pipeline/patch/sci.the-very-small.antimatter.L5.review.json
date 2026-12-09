@@ -1,0 +1,135 @@
+{
+ "unit": "sci.the-very-small.antimatter.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "Dirac later remarked that his equation had been smarter than he was."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "In 1930 the Chinese physicist Chung-Yao Chao, working at the same university as Anderson, had measured extra radiation. We now think it came from positrons meeting electrons. His finding was not understood at the time, and he received little credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "They argue that Chao's measurement was the first sign of the positron and that he deserved a share of the honour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "The monsoon clouds over Kerala and the pre-monsoon storms of Bengal are tall thunderclouds, the kind in which such flashes have been found elsewhere."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Light from an anti-star looks the same as light from a star. Searches for antihelium nuclei from space are still under way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A paper clip weighs about 1 gram. The energy stored in that mass, if it could all be released, would match what a large power station makes in a day. No known process on Earth releases it, because there is no paper clip of antimatter to meet it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Two parts in a trillion is like measuring the distance from the Earth to the Sun and being right to within the length of a school ruler."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The Tao Te Ching, a Chinese text of about the 4th century BCE, says in chapter 2 that being and non-being give rise to each other, as long and short measure each other. In chapter 42 it says that the ten thousand things carry yin on their backs and hold yang in their arms. Does this mean ancient China knew about antimatter? No. The authors were writing about how to see the world and how to act in it. They knew nothing of electric charge, and they predicted no positron. What we can say honestly is narrower. People in many places and times found that a thing and its opposite are best understood together. Pair creation is one measured case where a thing and its opposite must also be made together."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "The lane in Thanjavur, Meenakshi, Shabnam and Arokiasamy are made up. The account of Chien-Shiung Wu is real: her birth near Shanghai in 1912, her father's school for girls, her plan for a sea voyage in 1956, the cobalt experiment in Washington and the prize of 1957. Most snail shells do coil to the right. Nobody knows what snails make of the way they coil."
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "'Born in 1912 near Shanghai, in China. Her father started a school for girls so that she and others could study. She crossed the ocean to learn physics and became so careful that people said, if Wu did the experiment, it is right. That winter she had plans for a sea voyage, her first trip home in many years. She changed her plans and stayed in the laboratory.'"
+  },
+  {
+   "op": "set",
+   "path": "spotted.4.text",
+   "value": "In the monsoon, watch a tall thunderstorm from indoors or under a roof. Notice that such clouds can throw out beams of positrons into space, which a NASA satellite found in 2011."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Engineers use positrons to find tiny gaps and flaws inside metals and plastics. A gap holds fewer electrons, so a positron in it lasts a little longer. Researchers use this to study the metals and plastics used in machines."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "A positron inside a solid lives slightly longer if it settles in a gap where there are fewer electrons. Engineers time the gamma rays to map flaws only a few atoms wide, for example in metals."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "Each took a different step. Chao's early measurement was not understood at the time, and Wu's experiment was left out of the prize."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "Small magnets and small foil or cotton balls can hurt if swallowed. Keep them away from children under 5, and keep magnets away from phones, cards and watches."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "On day 2, look in the kitchen and bathroom for five things. Check a spiral lid, a bottle top, a spoon, a hand and handwriting."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Method 1: the magnet. Tape a magnet to the underside of a shelf or the edge of a table, with the flat face down. Tie a thread to the paper clip and tape the other end of the thread to the table below. Bring the clip close to the magnet and slowly raise it until the magnet holds it. Then lower your hand and let it hang below the magnet with the thread slack. Move the thread's taped end to make the gap between the clip and the magnet a few millimetres. Count 10 seconds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Sakharov's three needs were these. First, a process that can change the count of matter particles. Second, a difference between matter and antimatter. Third, a universe cooling too fast to even things out again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "Experiments in Japan and the United States fire beams of neutrinos and antineutrinos through the Earth. They test whether these very light particles behave differently from their twins."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "The Charvakas held that only matter exists and that nothing lies behind it. A physicist of the same mind would say that the leftover matter is a fact about early particle reactions. A better theory should explain it. It carries no message about balance or wholeness. Charge adds to zero because of a rule in the equations, and reading more into it is poetry and not physics."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1920s, physicists held that matter comes in one kind only, and that particles are never made or unmade. It fitted everything in chemistry: atoms are rearranged and never appear from nothing. In 1928 Paul Dirac's equation for the electron gave an unwanted second solution, and in 1931 he said it meant a new particle. In 1930 Chung-Yao Chao had already measured an odd extra radiation that nobody could explain. In 1932 Carl Anderson photographed a positive particle as light as an electron. In 1933 Patrick Blackett and Giuseppe Occhialini, and Irène Joliot-Curie and Frédéric Joliot, photographed light turning into pairs. The old idea was finished: particles can be made and unmade, always with a twin. The antiproton followed in 1955. In 1957 Chien-Shiung Wu found that nature tells left from right. In 1964 James Cronin and Val Fitch found that it tells matter from antimatter, very slightly. Antihydrogen was made in 1995 and seen to fall downward in 2023."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Paul Dirac, Chung-Yao Chao, Carl Anderson, Patrick Blackett and Giuseppe Occhialini. Irène Joliot-Curie, Frédéric Joliot, Owen Chamberlain, Emilio Segrè and Chien-Shiung Wu. Tsung-Dao Lee, Chen-Ning Yang, James Cronin, Val Fitch, Andrei Sakharov and the ALPHA team at CERN"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "The two leftover cards have no twin and can never be laid down. A player who still holds a leftover card at the end scores 3 points for each one. Leftovers are what everything in the real universe is made of."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Take a particle and its twin together, and their charges sum to nothing. They arise together from light and go back to light together. So the solid things of the world are one half of pairs whose other half is missing. This is like a picture held in some old traditions, in which the many things come out of a balance and never leave it. In that old picture, before anything there is a potential that adds up to zero, and from that balance come the one and then the many. That is a picture from philosophy, and not a result of physics. Physics confirms the pairs and the exact count of charge, and no more. It has not shown that everything in the universe sums to zero, and many physicists would not go further than the charge."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Five forward and five back cancel, and you are where you began. Six and five leave you one step ahead. Matter and antimatter cancel in a similar way. A particle and its opposite twin can meet and leave nothing behind but light. Physicists think that the early universe was a place of almost perfectly matched forward and back steps. Everything you can see is the one step left over. Today you find out what the twin particles are, how they were found, and why nobody can yet explain the leftover."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.0.parent",
+   "text": " If a day is missed, do that day's step on the next day. Nothing is lost."
+  }
+ ]
+}
