@@ -1,0 +1,690 @@
+{
+ "id": "sci.weather.wind-and-air.L5",
+ "title": "Wind and moving air: why hot air rises, how sea breezes turn round, and what drives the monsoon winds",
+ "level": 5,
+ "summary": {
+  "text": "On the coast the wind blows from the sea in the afternoon and from the land before dawn. Over India the wind blows from the south-west in June and from the north-east in November. What turns the wind round? In this lesson you set up a slow wind in a box of water with nothing but ice, and find that it moves in a loop. Then you follow that loop from a room to a coast, to the monsoon, and to the winds that circle the whole Earth.",
+  "art": "A coast seen from the side with a loop of arrows: air moving from sea to land near the ground, rising over the land, returning high up and sinking over the sea."
+ },
+ "intro": {
+  "hook": "Stand near an open window and wet one finger. Hold it up. One side feels cooler. That side faces the wind. Now ask: where was this air an hour ago, and what pushed it here?",
+  "text": "Nobody is fanning the sky. Air moves all the same, sometimes gently and sometimes hard enough to bend trees. Something must make it start, and something must decide its direction. Today you will make water move without touching it, using only a little ice. What you see in the box is what the air does over a coast and over a continent.",
+  "art": "A child at a window holding up one wet finger, with small arrows of air passing the finger."
+ },
+ "outcomes": [
+  "I can explain that air has weight, and that heated air expands and becomes lighter for its size.",
+  "I can explain what 'hot air rises' really means, using heavier air that pushes under lighter air.",
+  "I can draw the loop of a sea breeze by day and a land breeze by night, with the return flow above.",
+  "I can explain why winds over long distances curve, using the Earth's spin.",
+  "I can describe the south-west and north-east monsoon winds, and say which parts of India each one waters.",
+  "I can give two scientific views on what drives the monsoon.",
+  "I can set up a loop of moving water with ice and say which way each part will flow.",
+  "I can name ways that people and other living beings use the wind."
+ ],
+ "explanations": [
+  {
+   "concept": "Wind is air moving from one place to another, and it is named for where it comes from",
+   "status": "defined",
+   "definition": "Wind is the movement of air across the Earth's surface. A wind is named by the direction it blows from.",
+   "description": "The air around you is a gas, made of tiny particles too small to see. When a great many of them move the same way together, you feel wind. A wind has a speed and a direction. By custom, the direction is the one the wind comes from. A west wind comes from the west and blows towards the east. The south-west monsoon comes from the south-west. This custom matters, because where a wind comes from tells you what it carries. Wind from the sea is damp. Wind from a desert is dry and dusty.",
+   "examples": [
+    "A wind vane on a roof points into the wind, towards the place the wind is coming from.",
+    "Smoke from an incense stick leans away from the wind. If it leans east, the wind is from the west.",
+    "Wind speed is given in kilometres per hour. A light breeze is about 10. A storm that breaks branches is about 70."
+   ],
+   "perspectives": [
+    {
+     "who": "Tamil speakers, in a naming that goes back to the old Sangam poems",
+     "explanation": "Tamil has a separate name for the wind from each direction. Thendral is the gentle wind from the south. Vaadai is the cold wind from the north. Kondal is the wind from the east, and kodai the wind from the west. Each name carries a season and a feeling as well as a direction."
+    },
+    {
+     "who": "Aristotle, in the Meteorologica, book 2, in the 4th century BCE",
+     "explanation": "Aristotle denied that wind is simply air in motion. He taught that wind is a dry, smoky breath that rises out of the heated earth. The idea was accepted in Europe and West Asia for many centuries. It was dropped when air was shown to have weight and to flow like water."
+    }
+   ],
+   "art": "A compass rose with an arrow coming in from the west labelled 'west wind', a wind vane pointing into it, and incense smoke leaning east.",
+   "context": "This card says what wind is and how winds are named, so the later cards can ask what makes air move."
+  },
+  {
+   "concept": "Air has weight, and the weight of the air above presses on everything below",
+   "status": "defined",
+   "definition": "A cubic metre of air near the ground has a mass of about 1.2 kilograms. Air pressure is the push caused by the weight of all the air above a place.",
+   "description": "Air feels like nothing, yet it has weight. A box one metre long, wide and high holds about 1.2 kilograms of air. The air in a small bedroom weighs about as much as a ten-year-old child. Above every square metre of ground stands a column of air reaching to the edge of space. That column weighs about 10 tonnes. We do not feel crushed, because the air pushes on us equally from all sides, and our bodies push back. This push is called air pressure. Where the column above is heavier, the pressure at the ground is higher.",
+   "examples": [
+    "A room 3 metres by 4 metres and 3 metres high holds 36 cubic metres of air. 36 times 1.2 is about 43 kilograms.",
+    "A football pumped hard weighs a few grams more than the same football flat.",
+    "Halfway up Mount Everest there is only about half as much air above you, so the pressure is about half."
+   ],
+   "perspectives": [
+    {
+     "who": "Evangelista Torricelli, in Italy, in a letter of 1644",
+     "explanation": "Torricelli wrote that we live sunk at the bottom of a sea of air, and that this air has weight. He built the first instrument to measure its pressure. Before him, most scholars held that air has no weight at all."
+    }
+   ],
+   "art": "A child standing beside a bedroom with '43 kilograms of air' written inside it, and a tall column of air above one square metre of ground labelled '10 tonnes'.",
+   "context": "This card shows that air is heavy, because wind is caused by differences in that weight."
+  },
+  {
+   "concept": "Heated air expands, so a box of hot air weighs less than a box of cold air",
+   "status": "defined",
+   "definition": "When air is heated, its particles move faster and spread further apart. The same amount of air then takes up more space, so each cubic metre holds less.",
+   "description": "Heat makes the particles of air move faster. Faster particles hit each other harder and push each other further apart. So heated air spreads out and takes up more room. If air at 20 degrees Celsius is heated to 50 degrees, it grows by about one-tenth. A cubic metre of the hot air now holds about 1.1 kilograms, and no longer 1.2. Nothing has been taken out of the air. Its particles are simply spread more thinly. For the same size, hot air is lighter than cold air. That small difference is the start of every wind.",
+   "examples": [
+    "A balloon stretched over the mouth of an empty bottle stands up when the bottle is left in strong sunshine, and sags again in the shade.",
+    "A cycle tyre pumped hard on a cool morning feels tighter by the hot afternoon.",
+    "One-tenth lighter sounds small. For the 43 kilograms of air in a bedroom it is more than 4 kilograms."
+   ],
+   "one_view": "The expansion of heated air was measured in the 1700s and 1800s and is described by a simple law that scientists agree on.",
+   "art": "Two equal boxes: one at 20 degrees with many dots close together marked 1.2 kilograms, one at 50 degrees with fewer dots spread out marked 1.1 kilograms.",
+   "context": "This card gives the link between heat and weight: heating air makes it lighter for its size."
+  },
+  {
+   "concept": "'Hot air rises' means that colder, heavier air pushes in under it and lifts it",
+   "status": "defined",
+   "definition": "Lighter air is pushed upward by the heavier air around it, as a cork is pushed up by water. This upward push is called buoyancy.",
+   "description": "Hot air does not rise by its own effort. Think of oil and water in a bottle. The water is heavier for its size, so gravity pulls the water down harder. The water slides under the oil, and the oil is pushed to the top. Air does the same. The colder air around a hot patch is heavier for its size. Gravity pulls the colder air down and in underneath. The hot air is lifted. So rising always comes with sinking somewhere else. And without gravity, nothing rises at all.",
+   "examples": [
+    "On the International Space Station, things have no weight. A candle flame there is a small round ball, because the hot gas has no 'up' to go to.",
+    "Hold a thin strip of paper above a tube light or a sunny windowsill, and it flutters in the rising air.",
+    "A hot-air balloon floats because the heated air inside the bag weighs less than the same amount of cooler air outside."
+   ],
+   "perspectives": [
+    {
+     "who": "Everyday speech and most school books",
+     "explanation": "They say 'hot air rises' and stop there. The short form is handy, and it predicts the right direction."
+    },
+    {
+     "who": "Archimedes of Syracuse, in the 3rd century BCE, and physicists since",
+     "explanation": "Archimedes showed that a body in a fluid is pushed up by a force equal to the weight of the fluid it pushes aside. On this view the heavier fluid does the work. The light fluid is carried."
+    }
+   ],
+   "art": "A patch of hot ground with a bubble of red air above it, blue arrows of colder air sliding in underneath from both sides, and the red bubble being pushed up.",
+   "context": "This card corrects a common short saying, and shows that every rise needs a sinking beside it."
+  },
+  {
+   "concept": "Rising air and sinking air join into a loop, and wind is the bottom of the loop",
+   "status": "defined",
+   "definition": "A convection loop is a closed path of moving air or liquid: up over a hot place, across at the top, down over a cooler place and back along the bottom.",
+   "description": "Follow the air from the last card. Cold air slides in at the bottom and lifts the hot air. The lifted air cannot pile up for ever, so at the top it spreads sideways. Away from the hot patch it cools, grows heavier and sinks. At the bottom it is drawn back towards the hot patch. The path closes into a loop. The air moving along the ground, from the cool place to the hot place, is what we call wind. We stand at the bottom of the loop, so we feel only that part. The rest passes high above.",
+   "examples": [
+    "Black kites and eagles over Indian cities circle without flapping. They ride columns of rising hot air over roads and roofs.",
+    "A room cooler on a wall is fixed high up. Its cold air sinks, and the room's hotter air is lifted towards it.",
+    "The same loop can be seen in water. Coloured cold water from melting ice sinks, creeps along the bottom, and the water above drifts back towards the ice."
+   ],
+   "one_view": "Convection loops are seen in laboratories, kitchens and the sky, and scientists agree on how they form.",
+   "art": "A side view of a loop of arrows over a hot town and a cool lake: up over the town, across the top, down over the lake, and back along the ground, with 'wind' written on the bottom arrow.",
+   "context": "This card joins rising and sinking into a loop, which is the pattern behind every wind in this lesson."
+  },
+  {
+   "concept": "Air moves from high pressure to low pressure",
+   "status": "defined",
+   "definition": "Where air is rising, the pressure at the ground is lower. Where air is sinking, the pressure is higher. Wind blows from the high pressure towards the low.",
+   "description": "The loop can also be described with pressure. Over the hot place, air is being lifted away, so less air presses on the ground. That is a low. Over the cool place, air is sinking and piling up, so more presses down. That is a high. Air is pushed from where the squeeze is greater to where it is less. The bigger the difference, and the shorter the distance, the faster the wind. Weather maps show pressure with lines. Where the lines crowd together, the wind is strong.",
+   "examples": [
+    "Open the valve of a pumped tyre. Air rushes from the high pressure inside to the lower pressure outside.",
+    "A cyclone is a very deep low. Air rushes towards its centre from every side.",
+    "You breathe in by widening your chest. That lowers the pressure inside, and outside air flows in. Each breath is a small wind."
+   ],
+   "one_view": "Pressure is measured hourly at thousands of weather stations, and its link with wind is agreed.",
+   "art": "A simple weather map with an H and an L, lines of equal pressure round each, and arrows of wind flowing from H towards L.",
+   "context": "This card gives the weather forecaster's way of saying the same thing: wind flows from high pressure to low."
+  },
+  {
+   "concept": "By day the land heats faster than the sea, and a sea breeze blows in",
+   "status": "defined",
+   "definition": "A sea breeze is a wind that blows from the sea to the land during the day, because the land has become hotter than the sea.",
+   "description": "Now put the loop on a coast. Sunshine falls equally on sand and sea. The sand heats quickly. The sea heats slowly, because water needs much more heat to get hotter and because the heat mixes downward. By early afternoon the ground may be 10 degrees or more hotter than the sea surface. Air over the land is heated, and expands. Cooler, heavier air from the sea slides in underneath. That is the sea breeze. It blows at about 10 to 25 kilometres per hour and can reach 20 to 50 kilometres inland. High above, at about one kilometre, the air flows back out to sea.",
+   "examples": [
+    "In Chennai in May, the sea breeze usually arrives around midday or early afternoon. The temperature can drop by several degrees within an hour.",
+    "On a hot day in Kozhikode or Visakhapatnam, flags near the shore hang limp in the morning and point inland by afternoon.",
+    "A line of small heaped clouds often forms a few kilometres inland, where the sea air pushes the land air up."
+   ],
+   "one_view": "Sea breezes are measured with balloons and radar on coasts all over the world, and the explanation is agreed.",
+   "art": "A beach at midday seen from the side: hot sand with air rising, an arrow of cool air coming in from the sea near the ground, and a fainter arrow going back out to sea higher up.",
+   "context": "This card is the first real wind in the lesson: the loop set up each day between hot land and cooler sea."
+  },
+  {
+   "concept": "By night the land cools faster than the sea, and the breeze turns round",
+   "status": "defined",
+   "definition": "A land breeze is a wind that blows from the land to the sea at night, because the land has become cooler than the sea.",
+   "description": "What heats quickly also cools quickly. After sunset the land loses its heat to the sky within hours. The sea has stored the day's heat deep down and stays almost as it was. Before dawn the land is the cooler of the two. Now the heavier air is over the land. It slides out under the lighter air over the sea, and the loop runs the other way. This land breeze is weaker than the sea breeze, because the night-time difference in temperature is smaller. Twice each day, near sunrise and sunset, the two sides are equal and the air falls still.",
+   "examples": [
+    "Fishers with sail boats on the coasts of Tamil Nadu and Kerala have long gone out before dawn with the land breeze behind them, and come home in the afternoon with the sea breeze.",
+    "At a large lake, such as Chilika in Odisha, the same pair of breezes blows on a smaller scale."
+   ],
+   "one_view": "The night-time reversal is measured in the same way as the sea breeze and is not disputed.",
+   "art": "The same beach at night: cool land, a slightly hotter sea, an arrow of air moving from land to sea near the ground and a fainter arrow returning above, with a sail boat heading out.",
+   "context": "This card shows the same loop running backwards, so the child sees that the direction depends only on which side is hotter."
+  },
+  {
+   "concept": "Hills make the same pair of breezes: up the slope by day and down by night",
+   "status": "defined",
+   "definition": "A valley breeze blows up a sunlit slope by day. A mountain breeze flows down the slope at night.",
+   "description": "The loop does not need a sea. A slope that faces the Sun heats faster than the air out over the valley at the same height. Air touching the slope is heated, grows lighter and creeps uphill. That is the valley breeze, and it often builds clouds on the hilltops by afternoon. At night the slope cools quickly. The air touching it becomes heavy and drains downhill, like water, into the valley floor. So the coldest place on a still night is the bottom of a valley, and not the top of the hill.",
+   "examples": [
+    "In Munnar and the Nilgiris, tea growers watch the valley floors for frost on clear winter nights. The cold air pools there.",
+    "Morning mist lies in the valleys below Kodaikanal and is lifted up the slopes after sunrise."
+   ],
+   "one_view": "Slope winds are measured in mountain regions worldwide and are agreed.",
+   "art": "A hill and valley in two panels: by day, arrows climbing the sunny slope to a small cloud on top, and by night, blue arrows draining down into a misty valley floor.",
+   "context": "This card shows the loop a third time, away from any coast, so the idea is seen to be general."
+  },
+  {
+   "concept": "The Earth spins, so winds that travel far are turned",
+   "status": "defined",
+   "definition": "The Coriolis effect is the turning of the path of moving air, as seen from the ground, caused by the Earth's spin. North of the Equator the path bends to the right. South of the Equator it bends to the left.",
+   "description": "A sea breeze travels a few tens of kilometres and goes nearly straight. A wind that crosses thousands of kilometres does not. The Earth spins once a day. A place on the Equator is carried east at about 1,670 kilometres per hour. Delhi, on a smaller circle, is carried east at about 1,470. Air that sets off north from the Equator keeps its faster eastward speed. It gets ahead of the ground under it. Seen from the ground, the wind has curved to its right, towards the east. The effect is nothing at the Equator and grows towards the poles.",
+   "examples": [
+    "Draw a straight line with a pen across a paper plate while someone turns the plate slowly. The line on the plate comes out curved.",
+    "The winds round a cyclone in the Bay of Bengal turn anticlockwise. Round a cyclone south of the Equator they turn clockwise.",
+    "Water draining from a sink is far too small and quick to be turned this way. The direction of its swirl depends on the shape of the basin and how the water was moving."
+   ],
+   "perspectives": [
+    {
+     "who": "George Hadley, an English lawyer, in 1735",
+     "explanation": "Hadley was the first to explain the steady winds near the Equator by joining two things: heating at the Equator and the spin of the Earth."
+    },
+    {
+     "who": "Gaspard-Gustave Coriolis in 1835, and William Ferrel in 1856",
+     "explanation": "Coriolis worked out the mathematics for spinning machines such as water wheels, and never applied it to weather. Ferrel, a self-taught American schoolteacher, applied it to the winds and corrected Hadley's sums."
+    }
+   ],
+   "art": "A globe with a faster arrow at the Equator and a slower arrow at Delhi's latitude, and a wind arrow leaving the Equator northward and curving to the right.",
+   "context": "This card adds the one new cause that large winds need and small breezes do not: the turning Earth."
+  },
+  {
+   "concept": "The largest loops circle the Earth: air rises near the Equator and sinks near the deserts",
+   "status": "defined",
+   "definition": "A Hadley cell is a loop of air that rises near the Equator, flows away high up, sinks at about 30 degrees of latitude and returns along the surface as the trade winds.",
+   "description": "The Sun heats the belt near the Equator most strongly. Air rises there all year in tall rain clouds. High up, it flows away north and south. By about 30 degrees of latitude it has cooled and sinks. Sinking air is squeezed and heated, and it holds its water, so the sky stays clear. Many of the world's great deserts lie in this belt, among them the Sahara and, partly for this reason, the Thar. From there the air returns to the Equator along the surface. The Earth's spin turns it, so north of the Equator it comes from the north-east. Sailors named these steady winds the trade winds.",
+   "examples": [
+    "The band of cloud and rain where the trade winds of the two halves of the Earth meet can be seen from space as a broken white belt.",
+    "This rain belt follows the Sun. It shifts north in the northern summer and south in the northern winter."
+   ],
+   "perspectives": [
+    {
+     "who": "Joanne Simpson and Herbert Riehl, in 1958",
+     "explanation": "They showed that the rising part of the loop is not a gentle, wide lift. Most of the air goes up in a few thousand very tall storm clouds, which they called hot towers."
+    }
+   ],
+   "art": "A cut through the Earth's air from the Equator to 30 degrees north: tall clouds and rising arrows at the Equator, a high arrow northward, sinking arrows over a desert, and a surface arrow bent back from the north-east.",
+   "context": "This card scales the loop up to the whole Earth, and prepares the ground for the monsoon."
+  },
+  {
+   "concept": "The south-west monsoon: from June to September the wind comes from the sea",
+   "status": "defined",
+   "definition": "A monsoon is a wind system that reverses its direction between seasons. The south-west monsoon blows over India from about June to September and brings most of the year's rain.",
+   "description": "The word monsoon comes from the Arabic 'mausim', which means season. In April and May the land of India and the high ground to its north heat strongly. Pressure falls over the land. The rain belt of the last card moves north over India. Winds from the cooler ocean south of the Equator are drawn across the Equator. As they cross, the Earth's spin turns them to the right, so they arrive from the south-west. They have crossed thousands of kilometres of hot sea and are full of water vapour. The rains reach Kerala around 1 June and cover the whole country by about 8 July.",
+   "examples": [
+    "In Kerala the arrival is called Edavappathi, 'the middle of the month of Edavam'.",
+    "Off the coast of Somalia, about one and a half kilometres up, the monsoon wind runs in a fast stream at 50 to 100 kilometres per hour. The weather scientist J. Findlater mapped it in 1969.",
+    "About three-quarters of India's yearly rain falls in these four months."
+   ],
+   "one_view": "The dates, directions and rainfall are measured by the India Meteorological Department every year. What exactly drives the monsoon is debated, and a later card gives the debate.",
+   "art": "A map of the Indian Ocean in June with long arrows starting south of the Equator, crossing it, bending right and sweeping onto India from the south-west.",
+   "context": "This card describes the summer monsoon wind using the loop and the Earth's spin together."
+  },
+  {
+   "concept": "The north-east monsoon: from October to December the wind turns and waters Tamil Nadu",
+   "status": "defined",
+   "definition": "The north-east monsoon is the winter wind that blows over India from the north-east, from land towards the sea.",
+   "description": "After September the Sun's strongest heating moves south. The land of Asia cools quickly, and pressure rises over it. The air now flows out from the land towards the ocean, from the north-east. For most of India this wind is dry, because it has come over land. But part of it crosses the Bay of Bengal first. It picks up water vapour there and meets the coast of Tamil Nadu and southern Andhra Pradesh. So these places get their main rain in October, November and December, when the rest of India is dry. Tamil Nadu gets about half of its yearly rain from this wind.",
+   "examples": [
+    "Chennai's wettest month is usually November.",
+    "In Kerala this second rainy season is called Thulavarsham, 'the rain of the month of Thulam'.",
+    "Mumbai gets almost all its rain from June to September and almost none in November."
+   ],
+   "one_view": "The reversal and its rainfall are measured yearly and are not in dispute.",
+   "art": "The same map in November with arrows now blowing from the north-east, dry over North India, crossing the Bay of Bengal and bringing rain clouds to the Tamil Nadu coast.",
+   "context": "This card completes the monsoon with its return flow, which matters most to South India's east coast."
+  },
+  {
+   "concept": "Is the monsoon a giant sea breeze? Scientists disagree",
+   "status": "debated",
+   "definition": "One view explains the monsoon as a sea breeze on the scale of a continent. Other views say that the shift of the Earth's rain belt, or the wall of the Himalaya, matters more.",
+   "description": "The monsoon looks like a sea breeze that takes a year for one cycle. Land hot, wind from the sea. Land cool, wind to the sea. This picture is in most school books. But it has problems. The land is hottest in May, before the rains, and cools once they begin, yet the monsoon grows stronger in July. And the heat released when vapour condenses into rain adds far more energy than the hot ground does. So scientists have looked for better accounts. They agree on the measurements. They differ on which cause to put first.",
+   "examples": [
+    "In May, Nagpur may reach 46 degrees with no monsoon wind. In July it is near 32 degrees and the monsoon is at full strength.",
+    "Computer models with the Himalaya removed, but the high plateau behind them kept, give a weaker Indian monsoon."
+   ],
+   "perspectives": [
+    {
+     "who": "Edmond Halley, in a paper of 1686",
+     "explanation": "Halley mapped the winds of the tropical seas and proposed that the monsoon is caused by the Sun heating the land of Asia more than the ocean. It was the first scientific account, and it is the sea-breeze picture."
+    },
+    {
+     "who": "Sulochana Gadgil of the Indian Institute of Science, Bengaluru, in a review of 2003 and earlier papers",
+     "explanation": "Gadgil argued that the monsoon is the Earth's rain belt moving north over India with the seasons. On her view the land and sea difference helps to pull the belt north, but the monsoon is part of a pattern that circles the globe."
+    },
+    {
+     "who": "William Boos and Zhiming Kuang, in 2010",
+     "explanation": "For decades many scientists held that the heated Tibetan Plateau acts as the engine. Boos and Kuang's model showed that the Himalaya matter mainly as a wall. They keep cold, dry air from the north out of India, so that hot, damp air can build up."
+    }
+   ],
+   "art": "Three small maps of India side by side: one with a large sea-breeze loop, one with a band of rain cloud shifted north over India, and one with the Himalaya drawn as a wall holding back blue arrows from the north.",
+   "context": "This card questions the simple picture from the earlier cards and gives the three main scientific views."
+  },
+  {
+   "concept": "Fast rivers of air, called jet streams, blow high above us",
+   "status": "defined",
+   "definition": "A jet stream is a narrow band of very fast wind, about 9 to 14 kilometres above the ground.",
+   "description": "The loops of this lesson have a top as well as a bottom. High up, where air flowing away from the Equator is turned by the Earth's spin, it gathers into narrow bands of very fast wind. These jet streams blow at 150 to 400 kilometres per hour, mostly from west to east. They steer storms beneath them. Over India the jets also mark the seasons. In winter a westerly jet lies south of the Himalaya. When it jumps to the north of the mountains, around early June, the monsoon can advance. During the monsoon, a jet from the east blows high above South India.",
+   "examples": [
+    "An aeroplane from Delhi to Tokyo, flying with the jet stream, takes about an hour less than the flight back.",
+    "The easterly jet over South India in the monsoon months was discovered in 1958 by the Indian weather scientist P. Koteswaram.",
+    "In the monsoon months in Tamil Nadu, high thin clouds can be seen drifting from the east while the wind at the ground blows from the west."
+   ],
+   "perspectives": [
+    {
+     "who": "Wasaburo Ooishi, at a weather station near Tokyo, in the 1920s",
+     "explanation": "Ooishi tracked more than a thousand balloons and found very fast westerly winds high over Japan. He published his report in 1926 in Esperanto, a made-up language he hoped the whole world would read. Almost nobody read it. Pilots in the 1940s met the same winds and the discovery was credited to others."
+    }
+   ],
+   "art": "A side view of the air over India with a narrow ribbon of fast arrows high up, an aeroplane inside it, and the Himalaya below with the ribbon shown to their north.",
+   "context": "This card shows the top of the great loops, where the fastest winds blow unseen from the ground."
+  },
+  {
+   "concept": "Wind speeds up through gaps, and wind farms are built there",
+   "status": "defined",
+   "definition": "When moving air is squeezed through a narrow gap in a range of hills, it speeds up. A wind turbine turns the motion of the air into electricity.",
+   "description": "Put your thumb over half the mouth of a running hose, and the water shoots out faster. The same amount must pass through a smaller opening. Wind does this at gaps in mountains. The Western Ghats block the south-west monsoon wind for 1,600 kilometres. The wind pours through the few breaks. At the Aralvaimozhi pass near Kanyakumari it blows hard for months, and Muppandal there is one of India's largest wind farms. The power a turbine can take from the wind rises steeply with speed. Double the wind speed, and the power is two times two times two, which is eight times as great.",
+   "examples": [
+    "A Tamil saying holds that in the month of Aadi, from mid-July, the wind can make even a grinding stone fly.",
+    "The head of a wind turbine carries a small vane. A motor turns the whole head to face the wind, whichever way it blows.",
+    "The Palghat Gap in Kerala, about 30 kilometres wide, lets the monsoon wind through to Coimbatore and has wind farms on its eastern side.",
+    "If the wind rises from 5 to 10 metres each second, a turbine can make about eight times the electricity."
+   ],
+   "one_view": "The speeding up of flow through a gap and the cube rule for wind power are standard, tested engineering.",
+   "art": "A line of hills with one gap, wind arrows crowding and lengthening through the gap, and rows of wind turbines on the far side all facing the gap.",
+   "context": "This card turns monsoon winds into an engineering use, and brings in the real maths of wind power."
+  },
+  {
+   "concept": "Builders, and termites, use rising hot air to cool their homes",
+   "status": "defined",
+   "definition": "The stack effect is the flow of air through a building when hot air leaves through high openings and cooler air is drawn in through low ones.",
+   "description": "The first loop in this lesson can be built into a house. Give hot air a way out at the top, and cooler air must come in below. Old houses across India have small openings high in the walls for this reason. Courtyard houses, such as those of Chettinad in Tamil Nadu, let hot air rise out of the open court and draw air through the shaded rooms. The Hawa Mahal in Jaipur, built in 1799, has 953 small windows that let breezes pass through. In Iran, tall wind-catcher towers bring the breeze down into rooms. Mound-building termites build tall mounds with many tunnels, and air moves through them as the day heats and cools.",
+   "examples": [
+    "An exhaust fan in a kitchen is fixed high on the wall, where the hot air gathers.",
+    "The Eastgate Centre, an office block in Harare, Zimbabwe, opened in 1996. Its architect, Mick Pearce, modelled its air passages on termite mounds, and it uses far less electricity for cooling than its neighbours."
+   ],
+   "perspectives": [
+    {
+     "who": "Mick Pearce and many writers on design",
+     "explanation": "A termite mound works as a chimney. Hot air from the nest rises out of the top, and fresh air is drawn in at the base."
+    },
+    {
+     "who": "Scott Turner and Rupert Soar, who measured air inside living mounds in Namibia in the 2000s",
+     "explanation": "They found no steady chimney flow. The air in the tunnels sloshes in and out as the wind gusts and as the day heats and cools, more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood."
+    }
+   ],
+   "art": "A cut-away courtyard house with cool air entering low and hot air leaving from the open court, beside a cut-away termite mound with tunnels and small two-way arrows.",
+   "context": "This card shows people and termites both using the rise of hot air, and a correction to a popular story about mounds."
+  },
+  {
+   "concept": "Sailors crossed the Indian Ocean on the monsoon winds for over two thousand years",
+   "status": "defined",
+   "definition": "Because the monsoon winds reverse on a known calendar, a sailing ship could cross the ocean with one wind and return with the other.",
+   "description": "A wind that reverses on time is a free engine that runs both ways. Sailors of India, Arabia and East Africa learned its timetable long ago. A ship left Kerala or Gujarat for Arabia and Africa with the north-east wind of winter behind it. It came back in summer on the south-west wind. Pepper from the port of Muziris in Kerala reached Rome this way about 2,000 years ago, and Roman gold coins are still found in South India. Later the same winds carried ships of the Chola kings to South-east Asia. Whole coasts lived by this calendar.",
+   "examples": [
+    "A Greek sailing guide of the 1st century CE, the Periplus of the Erythraean Sea, describes the ports of India's west coast and the season for sailing to each.",
+    "Wooden sailing ships called dhows still carry goods between Gujarat, the Gulf and East Africa."
+   ],
+   "perspectives": [
+    {
+     "who": "The Periplus of the Erythraean Sea, 1st century CE",
+     "explanation": "The guide says that a Greek pilot named Hippalus first discovered the direct route across the open sea on the south-west wind."
+    },
+    {
+     "who": "Historians of the Indian Ocean today",
+     "explanation": "They point out that Indian, Arab and East African sailors had used these winds long before any Greek ship came. Hippalus learned what local sailors already knew, and the Greek writer credited the Greek."
+    },
+    {
+     "who": "Ahmad ibn Majid, an Arab navigator, in a book of about 1490 CE",
+     "explanation": "Ibn Majid wrote down the dates on which to leave each port for each destination, port by port. His book shows how exact the sailors' knowledge of the monsoon had become."
+    }
+   ],
+   "art": "A map of the Arabian Sea with a sailing ship going west under arrows marked 'winter' and another returning east under arrows marked 'summer', between Kerala and Arabia.",
+   "context": "This card shows the oldest large use of the monsoon winds, and asks who gets credit for knowledge."
+  },
+  {
+   "concept": "Other living beings travel on the winds too",
+   "status": "defined",
+   "definition": "Many birds, insects, spiders and seeds use rising air and steady winds to travel distances they could not cover by their own effort alone.",
+   "description": "People are not the only animals who read the wind. Each October, Amur falcons, small birds of prey from eastern Asia, gather in huge numbers in Nagaland. Then they cross the Arabian Sea to Africa without landing, when the winds behind them are from the north-east. Dragonflies called globe skimmers appear in the Maldives at the same season. The biologist Charles Anderson proposed in 2009 that they cross from India to Africa on these winds, and that their descendants return on the south-west monsoon. Young spiders of many kinds let out silk threads and are lifted away by the air.",
+   "examples": [
+    "The pied cuckoo arrives in North India at about the time of the monsoon, and has long been taken as a sign of coming rain.",
+    "The seeds of the silk cotton tree and of many grasses are carried on fine hairs by the wind.",
+    "Dust from the Sahara desert is blown across the Atlantic Ocean and settles on the Amazon forest, adding minerals to the soil."
+   ],
+   "perspectives": [
+    {
+     "who": "Erica Morley and Daniel Robert, in 2018",
+     "explanation": "They showed in the laboratory that spiders sense the electric field of the air and can be lifted by it even with no wind at all. So what looked like riding the wind may be partly something else. How much each cause matters outdoors is not yet known."
+    }
+   ],
+   "art": "A flock of small falcons and a line of dragonflies crossing a sea under arrows of north-east wind, with a small spider drifting on a silk thread in the corner.",
+   "context": "This card looks at wind from the side of other animals and plants, for whom it is a road."
+  },
+  {
+   "concept": "Nobody can predict a single gust: turbulence is not fully understood",
+   "status": "idea",
+   "definition": "Turbulence is the breaking up of a smooth flow into swirls of many sizes. The laws of the flow are known, but nobody can solve them in general.",
+   "description": "This lesson has explained why winds blow and which way. It cannot tell you when the next gust will hit your kite. Real wind is full of swirls, large ones that break into smaller ones and smaller still. This is called turbulence. The equations that govern flowing air were written down in the 1840s. For smooth flow they can be solved. For swirling flow nobody can solve them, and nobody has even proved that solutions always exist. A prize of one million dollars has waited for that proof since 2000. Forecasters use huge computers to get close. They cannot get it exactly.",
+   "examples": [
+    "Watch incense smoke in still air. It rises in a smooth thread for a hand's width, then breaks suddenly into curls.",
+    "In 1963 the weather scientist Edward Lorenz found that a tiny change in the starting numbers of his computer model gave a completely different forecast after about two weeks.",
+    "The bumps felt in an aeroplane are swirls of this kind in the air."
+   ],
+   "perspectives": [
+    {
+     "who": "Lewis Fry Richardson, in 1922",
+     "explanation": "Richardson described turbulence as big whirls feeding little whirls, down to the smallest, where the motion ends as heat. His picture still guides the subject."
+    },
+    {
+     "who": "Roddam Narasimha, of Bengaluru, from the 1970s",
+     "explanation": "Narasimha studied how a turbulent flow can become smooth again, and how bursts of turbulence carry heat up from the ground and build monsoon clouds. He argued that much of the Indian weather happens at these small, hard scales."
+    },
+    {
+     "who": "Mathematicians working on the flow equations",
+     "explanation": "They ask a deeper question: do the equations always have a smooth answer, or can they break down? Until that is settled, nobody can say if exact prediction is merely hard or truly impossible."
+    }
+   ],
+   "art": "A thread of incense smoke rising smoothly and then breaking into larger and smaller curls, with a question mark beside the smallest curl.",
+   "context": "This card marks where the science of wind runs out, in a problem that anyone can see in a wisp of smoke."
+  },
+  {
+   "concept": "Other planets have winds, driven by the same two things: uneven heat and spin",
+   "status": "defined",
+   "definition": "Any planet with a gas round it and uneven heating has winds. The planet's spin shapes them into bands and whirls.",
+   "description": "Test the ideas of this lesson somewhere else. Mars has thin air and a day about as long as ours. It has dust storms and small whirlwinds called dust devils, which spacecraft have photographed. Venus spins very slowly, yet its high air races round the planet in about four Earth days. Jupiter spins in under ten hours, and its air is drawn out into coloured bands with a storm larger than the Earth. Neptune gets very little sunlight and still has the fastest winds measured anywhere, about 2,000 kilometres per hour. Why such a cold planet has such winds is not yet explained.",
+   "examples": [
+    "Jupiter's Great Red Spot is a whirl of wind that has been watched for at least 150 years.",
+    "Dust devils on Mars have cleaned the solar panels of rovers and given them more power."
+   ],
+   "one_view": "These winds are measured by spacecraft and telescopes. The observations are agreed, though the causes on Venus and Neptune are still studied.",
+   "art": "Four planets in a row with wind arrows: Mars with a small dust whirl, Venus with a fast high band, Jupiter with stripes and a red oval, Neptune with long streaks.",
+   "context": "This card checks the lesson's ideas on other worlds, and ends on a wind that science cannot yet explain."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Almost all wind and weather happen in the lowest layer of the air, which is about 16 to 18 kilometres deep over India.",
+   "evidence": "Weather balloons released twice daily from stations across India, and satellite measurements, show that temperature falls with height up to this level and that clouds and storms stop there. Above it the air is calm and layered."
+  },
+  {
+   "text": "Air pressure halves about every five and a half kilometres you go up.",
+   "evidence": "Measured by balloons, aircraft and mountaineers since the 1700s. At the top of Mount Everest the pressure is about one-third of that at the sea."
+  },
+  {
+   "text": "Winds drive the surface currents of the sea, and off Somalia the current reverses with the monsoon.",
+   "evidence": "Ship records going back centuries, drifting buoys and satellites show the Somali Current flowing north in summer and south in winter, in step with the monsoon wind above it."
+  },
+  {
+   "text": "Air mixes round the whole Earth within a year or two.",
+   "evidence": "Gases released in one half of the Earth, and dust from large volcanic eruptions such as Krakatoa in 1883 and Pinatubo in 1991, have been tracked spreading round the globe within weeks, and between the two halves within about a year."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The monsoon is a giant sea breeze, caused mainly by land heating more than sea.",
+   "who": "Edmond Halley in 1686, and most school books since",
+   "for": "The winds do reverse with the seasons, in the direction the land and sea temperatures predict.",
+   "against": "The land is hottest before the rains and cools when they start, yet the monsoon strengthens. The heat released by rain adds more energy than the hot ground.",
+   "status": "debated",
+   "context": "This is the simple picture most people learn. It is here because it is partly right and leaves important things out."
+  },
+  {
+   "claim": "The heated Tibetan Plateau is the engine that drives the Indian monsoon.",
+   "who": "Hermann Flohn in the 1950s, and many scientists after him",
+   "for": "The plateau is a huge, high surface that heats the air far above sea level in summer, and a low pressure centre forms over it.",
+   "against": "A 2010 model study found that the monsoon stays strong if the plateau is removed and the Himalaya are kept. The mountains may matter as a wall more than the plateau matters as a heater.",
+   "status": "debated",
+   "context": "This was the leading view for half a century and is now contested. It shows how a model experiment can reopen a settled question."
+  },
+  {
+   "claim": "Dust and smoke in the air over South Asia have weakened the monsoon winds since the 1950s.",
+   "who": "Massimo Bollasina and colleagues in 2011, and V. Ramanathan and colleagues in 2005",
+   "for": "Summer rain over central and northern India fell from the 1950s to about 2000. Models in which haze shades the land reproduce the fall.",
+   "against": "Rain has partly recovered since about 2002 though the haze remains. Natural swings in ocean temperature may explain part of the change.",
+   "status": "debated",
+   "context": "This asks if people have already changed the monsoon. It is here because the answer matters for a billion people and is not yet clear."
+  },
+  {
+   "claim": "Water swirls down a drain one way in the northern half of the Earth and the other way in the southern half.",
+   "who": "A widely repeated popular belief",
+   "for": "The Earth's spin really does turn large, slow flows such as cyclones in opposite ways in the two halves.",
+   "against": "A sink drains in seconds, and the spin effect over that size and time is thousands of times weaker than the leftover motion of the water. In 1962 Ascher Shapiro detected the effect only in a wide tank left still for a full day and drained very slowly.",
+   "status": "rejected",
+   "context": "This belief stretches a true idea to a size where it does not work. It is here because many children have heard it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Every wind is part of a loop that closes on itself. So where does a wind begin?",
+   "kind": "deep",
+   "hint": "Try to point to the first step, and see if another step comes before it."
+  },
+  {
+   "q": "Tamil names four winds. A physicist says there is one air moving from high pressure to low. Do they disagree?",
+   "kind": "deep",
+   "hint": "Ask what each way of speaking lets a person do, and what it leaves out."
+  },
+  {
+   "q": "We feel only the bottom of the loop. What else in life do we know only by the part that touches us?",
+   "kind": "big",
+   "hint": "Think of a river, a road, a family. Ask which part of each you have never seen."
+  },
+  {
+   "q": "A Greek book credits a Greek pilot with discovering a wind that Indian and Arab sailors already used. How should we decide who discovered something?",
+   "kind": "big",
+   "hint": "Think about the difference between knowing a thing and writing it down where others will read it."
+  },
+  {
+   "q": "The laws of moving air are known, yet nobody can predict one gust. Does knowing the laws of a thing mean we understand it?",
+   "kind": "deep",
+   "hint": "Think about a game whose rules you know and whose next match you cannot predict."
+  },
+  {
+   "q": "The air you breathe out today will be spread round the Earth within a year or two. Whose air is it?",
+   "kind": "big",
+   "hint": "Think about smoke, about breath, and about where one country's air ends."
+  },
+  {
+   "q": "Hot air does not rise without gravity. So is rising something the hot air does, or something done to it?",
+   "kind": "deep",
+   "hint": "Look for who does the pushing. Then ask the same about a cork in water."
+  },
+  {
+   "q": "The monsoon's date decides sowing, festivals, school terms and prices. If people could control the wind, who should decide when it comes?",
+   "kind": "big",
+   "hint": "Think about a farmer in Kerala and a farmer in Rajasthan, and the fish, frogs and trees who also wait for rain."
+  },
+  {
+   "q": "A wind farm takes motion out of the wind. Is the wind downwind of it the same wind?",
+   "kind": "deep",
+   "hint": "Think about what a wind is made of, and what is changed and what is kept."
+  }
+ ],
+ "story": {
+  "title": "Who Turned the Giants?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story. The people are imagined. What is real: the wind farms at Muppandal near the Aralvaimozhi pass in Kanyakumari district, Tamil Nadu, the Tamil names of the four winds, the saying about the wind in the month of Aadi, and the way a wind turbine turns its head to face the wind.",
+  "text": [
+   "From the roof of her house near Muppandal, Jeyanthi could count forty-one wind turbines before the hills got in the way. She was ten, and she had counted them many times. In June they had all faced west, towards the gap in the hills, with their blades going round so fast they hummed.",
+   "'The kodai wind has come through the pass,' her grandmother Chellammal had said then. 'Wait for Aadi. In Aadi the wind can lift a grinding stone.'",
+   "Now it was November. Jeyanthi came home from school, climbed to the roof, and stopped. Every one of the forty-one giants had turned round. They faced the north-east, and their blades turned slowly, as if they were thinking.",
+   "'Paatti! Who turned the giants?'",
+   "Chellammal came up the stairs one at a time. She sniffed the air. 'Nobody. The vaadai has come. Feel how cool it is.' She counted on her fingers. 'Thendral from the south, soft. Vaadai from the north, cold. Kondal from the east, with rain. Kodai from the west, strong. Four winds, child. Four visitors, each in their season.'",
+   "A motorbike stopped in the lane. It was Roslin, who climbed the towers and mended the machines inside. Jeyanthi shouted her question down.",
+   "Roslin took off her helmet and came up. 'Your grandmother is right. Nobody turned them. Each head has a little vane on top and a motor inside. When the wind shifts, the head turns to face it. You are looking at forty-one wind vanes.' She smiled at Chellammal. 'But I count one wind, not four. Air goes from where it presses hard to where it presses less. In June the land far to our north was hot, and the air came in from the sea side. Now that land is cooling fast, and the air is going back out.'",
+   "'One visitor who comes and goes,' said Chellammal, not sounding convinced.",
+   "Jeyanthi's cousin Anthony had come up too, smelling of salt. He fished from the shore near Kanyakumari. 'You two talk about the year,' he said. 'I see it every day. Before dawn the wind blows off the land and takes my boat out. After noon it blows off the sea and brings me home. It turns round twice a day. I have never needed anyone to explain it. The sand is hot by noon and cold by night, and the sea does not care.'",
+   "Jeyanthi looked from one to the other. 'So Anthony's wind turns round in a day. And the giants' wind turns round in a year. Is the big one just the small one, grown up?'",
+   "'Partly,' said Roslin. 'People who study the monsoon still argue about that. The year wind comes from so far that the turning Earth bends it. Anthony's breeze is too short to bend much. But yes. Hot side, cool side, and the air goes round.'",
+   "'Goes round?' said Jeyanthi. 'Paatti says the wind comes from the north. Where does it go after it passes us?'",
+   "'On towards the sea,' said Roslin. 'Then up, somewhere. Then back, high over our heads, where we cannot feel it. It must. If air only ever left the north and none returned, the north would run out of air.'",
+   "Jeyanthi remembered something from Aadi. The wind on the roof had torn at the washing from the west. And far above, the thin white clouds had been sliding the other way, slowly, from the east. She had thought the sky was confused.",
+   "'I saw it,' she said. 'The top going the other way.'",
+   "Chellammal was quiet for a while. 'Then my four visitors are one traveller,' she said, 'who keeps coming back by another door.'",
+   "'Your names are still true, Paatti,' said Jeyanthi. 'They say which door.'",
+   "The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up. One side went cold. That was the part of the wind that touched her. She stood there trying to feel the rest."
+  ],
+  "epiphany": "The grandmother's four winds, the fisher's two breezes and the technician's one moving air are the same loop seen at different sizes and over different times. A wind's name tells where the loop is passing the person who names it.",
+  "ask": [
+   "Chellammal, Roslin and Anthony each described the wind differently. What could each of them do with their way of seeing it?",
+   "Jeyanthi felt only the part of the wind that touched her finger. How could she find out about the rest?",
+   "Is anything else in your life one traveller who keeps coming back by another door?"
+  ],
+  "art": [
+   "A girl on a flat roof at dusk looking at rows of wind turbines that all face the same way, with hills and a gap behind them.",
+   "Four people on the roof: an old woman counting on her fingers, a woman holding a helmet, a young man with a fishing net over his shoulder, and the girl between them.",
+   "The girl holding up one wet finger, with a faint large loop of arrows drawn across the whole sky above her."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, scholars who followed Aristotle taught that wind is a dry breath given off by the heated earth. Air itself was thought to have no weight, so it was hard to see how air could push. The idea fitted what people saw: wind seems to come from nowhere, and you cannot weigh a handful of air. Sailors on the Indian Ocean, meanwhile, used the monsoon winds by a calendar and did not need a theory. In 1644 Evangelista Torricelli in Italy showed that air has weight and presses on everything. In 1686 Edmond Halley drew the first map of the winds of the tropical seas, and proposed that the Sun's uneven heating of land and sea drives the monsoon. In 1735 George Hadley added the spin of the Earth to explain the trade winds, and in 1856 the schoolteacher William Ferrel put the sums right. In 1958 Joanne Simpson and Herbert Riehl showed that the rising part of the great loop happens in tall storm clouds. From the 1970s Sulochana Gadgil in Bengaluru showed that the monsoon belongs to a rain belt that circles the Earth.",
+  "who": "Evangelista Torricelli, Edmond Halley, George Hadley, William Ferrel, Joanne Simpson, Herbert Riehl, Sulochana Gadgil",
+  "when": "1644 to the 2000s",
+  "wrong_idea": "Wind is a dry breath that rises out of the earth, and air has no weight."
+ },
+ "roots": {
+  "context": "You have made a loop of moving water with ice, and followed the same loop through breezes, the monsoon and the winds of the Earth. Now we ask what wind tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Ice Corner Test, the blue water crept along the bottom, away from the ice. The red water at the top drifted the other way, towards the ice. The box was full, so water could leave one place only as other water came in. The sky is full of air in the same way. So every wind has a return wind somewhere, and 'a wind' is the one stretch of a closed loop that touches our skin.",
+   "habit": "We speak of a wind as a thing that starts in one place and ends in another, like a thrown ball: 'the wind comes from the sea'. That makes the wind a separate traveller with a beginning. The test shows two flows in opposite directions that cannot exist without each other.",
+   "evidence": "Both colours moved at the same time, in opposite directions, at different depths, with nobody stirring. When the ice was gone and the water was all at one temperature, both stopped."
+  },
+  "three": {
+   "who_am_i": "You breathe about twenty thousand times a day. Each breath is a small wind, made as all winds are made, by a difference in pressure. The air you breathe out joins the loops of the sky. Understanding wind shows that your breath and the monsoon are one kind of movement.",
+   "what_is_life": "Falcons, dragonflies, spiders, seeds and sailors all travel on the wind, and every breathing being shares one air. Knowing how that air circulates shows how closely living beings are joined, across seas, by something none of them can see.",
+   "what_is_this_world": "A sea breeze, a monsoon and a trade wind look like different things with different names. Each is the same loop at a different size, driven by the same Sun. The world repeats one pattern at many scales, and names can hide that."
+  },
+  "thread": "This lesson took one small idea, heavier air sliding under lighter air, and found it in a room, on a beach, over a continent and round the planet. At every size the motion closed into a loop, and people named only the part they could feel. The breath in the child's own chest is one more such loop. Consciousness is the ground from which the air, the Sun's heat and the one who feels the wind all arise, and the wind is a plain example of parts that look separate and cannot exist alone. The science shows the loops. It does not prove the ground, and the other view below says so.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad 3.7.2",
+    "teaching": "The sage Yajnavalkya tells Uddalaka that air is the thread. By air, as by a thread, this world, the other world and all beings are strung together.",
+    "link": "Yajnavalkya is leading towards a teaching about the inner self, which science does not test. His image fits a measured fact from this lesson: one air, mixing round the whole Earth within a year or two, passes through every breathing being."
+   },
+   {
+    "source": "Chandogya Upanishad 4.3.1 to 4.3.3",
+    "teaching": "The cart-driver Raikva teaches King Janashruti that air is the one that takes all things into itself. When fire goes out, it goes into air. When water dries up, it goes into air. In the body, he says, breath does the same.",
+    "link": "'When water dries up, it goes into air' is a correct statement of evaporation. Raikva then sets the wind outside beside the breath inside, as this lesson did when it called each breath a small wind."
+   },
+   {
+    "source": "Ecclesiastes 1:6, in the Hebrew Bible",
+    "teaching": "The wind goes towards the south and turns about to the north. It whirls about continually, and returns again on its circuits.",
+    "link": "The writer says that the wind turns and comes back round. That is the loop of this lesson, stated from watching alone, many centuries before anyone measured the return flow above."
+   }
+  ],
+  "science": [
+   {
+    "text": "Air released at one place is mixed round the whole Earth within a year or two, so every breathing being draws on one shared store of air.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the swirling motion of air can ever be predicted exactly, or is beyond calculation in principle, is unknown.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, and the old Indian Charvaka school",
+   "view": "Air is a mixture of gases moved by heat and gravity. That many beings breathe the same gas is a fact of chemistry, and it joins them no more deeply than sharing a road does. The feeling of being one with the wind is something a brain produces, and tells us about brains."
+  },
+  "practice": {
+   "title": "The smallest wind",
+   "mins": 3,
+   "say": "Sit still and hold the back of your hand a little way under your nose. Breathe in slowly. Feel nothing on your hand, because the air is going in. Breathe out slowly. Feel the small wind on your skin. Do this five times. Now notice that the breath never stops at the top or the bottom for long. In turns to out, and out turns to in. It is a loop. For the last few breaths, think of the air you breathe out drifting to the window and joining the wind outside.",
+   "kid": "Hold the back of your hand under your nose. Breathe in and out slowly, five times. Feel the small wind when you breathe out. Notice how in turns into out, like a loop."
+  },
+  "ask": [
+   "You felt only the wind on your finger. What would you need to do to know the whole loop?",
+   "If your breath is a small wind, where does your breath end and the sky's wind begin?",
+   "The same loop appears in a box of water, on a beach and over a continent. What else in the world repeats at many sizes?"
+  ],
+  "art": "A child sitting with the back of one hand under their nose, with a small loop of arrows at the nose and a much larger, fainter loop of arrows across the sky seen through the window."
+ },
+ "open_questions": [
+  {
+   "q": "What is the main driver of the monsoon: the land and sea difference, the moving rain belt, or the mountain wall?",
+   "why_open": "All three are real and act together. Nobody can remove a mountain range to test it, so scientists rely on computer models, and models built in different ways give the causes different weights."
+  },
+  {
+   "q": "Can the date of the monsoon's arrival, and its dry spells, be forecast weeks ahead?",
+   "why_open": "Forecasts a few days ahead are good. Beyond about two weeks, small errors in the starting measurements grow too large. Slow patterns over the oceans give some extra warning, and how far that can be stretched is being tested."
+  },
+  {
+   "q": "Will the monsoon winds weaken or strengthen as the Earth heats up?",
+   "why_open": "Most models show weaker winds carrying more water, so more rain in fewer bursts. Records since 1950 show a fall in rain and then a partial recovery, and haze, forests and ocean swings all play a part that has not been untangled."
+  },
+  {
+   "q": "Can turbulence be predicted exactly?",
+   "why_open": "The equations are known, but mathematicians have not proved that they always have smooth solutions. Without that proof nobody knows if perfect prediction of a gust is very hard or impossible."
+  },
+  {
+   "q": "How do dragonflies and falcons choose the day and the height to cross the sea?",
+   "why_open": "Tracking tags show when the falcons leave and the winds they meet. Dragonflies are too small to carry most tags. What these animals sense about the wind before they set out is not known."
+  },
+  {
+   "q": "Why does Neptune, which gets so little sunlight, have the fastest winds in the Sun's family of planets?",
+   "why_open": "Only one spacecraft has flown past Neptune, in 1989. Heat from inside the planet and very low friction have been proposed, and there is too little data to choose."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids founder's rules on depth, many views, living beings and oneness (restated 9 December 2026)."
+  ],
+  "science": [
+   "India Meteorological Department: monsoon onset and withdrawal dates (revised 2020), seasonal rainfall normals.",
+   "Sulochana Gadgil, 'The Indian monsoon and its variability' (Annual Review of Earth and Planetary Sciences, 2003).",
+   "W. R. Boos and Z. Kuang, 'Dominant control of the South Asian monsoon by orographic insulation versus plateau heating' (Nature, 2010).",
+   "Edmond Halley, 'An historical account of the trade winds, and monsoons' (Philosophical Transactions, 1686). George Hadley, 'Concerning the cause of the general trade-winds' (1735).",
+   "J. Findlater, 'A major low-level air current near the Indian Ocean during the northern summer' (1969). P. Koteswaram, 'The easterly jet stream in the tropics' (Tellus, 1958).",
+   "J. M. Lewis, 'Ooishi's observation: viewed in the context of jet stream discovery' (Bulletin of the American Meteorological Society, 2003).",
+   "John M. Wallace and Peter V. Hobbs, Atmospheric Science: An Introductory Survey: sea breezes, Hadley cells, pressure and wind.",
+   "M. A. Bollasina and others (Science, 2011). V. Ramanathan and others (Proceedings of the National Academy of Sciences, 2005).",
+   "R. C. Anderson, 'Do dragonflies migrate across the western Indian Ocean?' (Journal of Tropical Ecology, 2009). E. L. Morley and D. Robert (Current Biology, 2018).",
+   "J. S. Turner and R. C. Soar, 'Beyond biomimicry: what termites can tell us about realizing the living building' (2008).",
+   "Lionel Casson, The Periplus Maris Erythraei (1989). G. R. Tibbetts, Arab Navigation in the Indian Ocean before the Coming of the Portuguese (1971).",
+   "Clay Mathematics Institute, Millennium Prize Problems: Navier-Stokes existence and smoothness.",
+   "A. H. Shapiro, 'Bath-tub vortex' (Nature, 1962)."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses a clear plastic box or large clear plastic container of room-temperature tap water, ice cubes, and two colours (food colour, ink from a sketch-pen refill, or cold strong tea as one colour). No flame, no mains electricity and no hot water. Ice is placed at one end. A drop of the first colour goes on the ice and a drop of the second colour is placed gently at the surface at the far end. The child predicts which way each colour will move, then watches for 10 to 15 minutes from the side. The fair-test part repeats with ice in the middle and with no ice. The water must be still before the colours go in, so wait two minutes after filling and keep the box away from a fan. The deep truth uses blue for the bottom flow and red for the top flow, and the stopping of both when the ice has melted. The colours used in the written investigation must match, or the deep truth wording must be adjusted. Card examples that mention sunshine or a tube light are observations and not core steps. No family shape is assumed in any card. The story's grandmother and cousin are made-up characters.",
+  "main_investigation": "The Ice Corner Test: ice at one end of a clear box of still water, with two colours, to find which way the bottom water and the top water move, compared with ice in the middle and no ice.",
+  "verify": [
+   "Wind speeds of about 10 km per hour for a light breeze and about 70 for a storm that breaks branches.",
+   "Tamil wind names thendral (south), vaadai (north), kondal (east), kodai (west), and their use in Sangam poetry.",
+   "Aristotle's account of wind as a dry exhalation, Meteorologica book 2.",
+   "Air about 1.2 kg per cubic metre. About 10 tonnes of air above each square metre. Pressure about half at 5.5 km. Torricelli's 1644 letter and the 'sea of air' wording.",
+   "Air expanding by about one-tenth from 20 to 50 degrees Celsius.",
+   "Round candle flame in orbit.",
+   "Sea breeze: ground 10 degrees or more hotter than the sea surface, 10 to 25 km per hour, 20 to 50 km inland, return flow at about 1 km. Chennai sea breeze timing and temperature drop.",
+   "Fishers of Tamil Nadu and Kerala using land and sea breezes. Chilika lake breezes.",
+   "Frost pooling in valley floors in Munnar and the Nilgiris.",
+   "Spin speeds of about 1,670 km per hour at the Equator and about 1,470 at Delhi. Hadley 1735, Coriolis 1835 (water wheels), Ferrel 1856 as a self-taught schoolteacher.",
+   "Hadley cell sinking at about 30 degrees, and the Thar lying partly in that belt. Simpson and Riehl 1958.",
+   "'Mausim' as the Arabic source of 'monsoon'. Onset over Kerala about 1 June and all-India cover by about 8 July. Edavappathi. Findlater 1969 and jet speeds of 50 to 100 km per hour at about 1.5 km. Three-quarters of India's rain in June to September.",
+   "Tamil Nadu getting about half its yearly rain from the north-east monsoon. Chennai's wettest month November. Thulavarsham.",
+   "Nagpur at about 46 degrees in May and about 32 in July. Halley 1686. Gadgil 2003. Boos and Kuang 2010. Hermann Flohn in the 1950s on the Tibetan Plateau.",
+   "Jet streams at 9 to 14 km and 150 to 400 km per hour. The westerly jet moving north of the Himalaya around early June. Koteswaram 1958. Ooishi's balloons, the 1926 Esperanto report. Delhi to Tokyo flight time difference.",
+   "High clouds over Tamil Nadu moving from the east in the monsoon months while surface wind is westerly.",
+   "Western Ghats about 1,600 km long. Aralvaimozhi pass and Muppandal wind farm. Palghat Gap about 30 km wide. The Aadi wind saying. Turbine heads turning by vane and motor. Wind power rising with the cube of speed.",
+   "Hawa Mahal built 1799 with 953 windows. Chettinad courtyard houses. Iranian wind catchers. Eastgate Centre, Harare, 1996, Mick Pearce. Turner and Soar's measurements in Namibia.",
+   "Muziris pepper trade about 2,000 years ago and Roman coins in South India. Chola voyages to South-east Asia. The Periplus and Hippalus. Ahmad ibn Majid's book of about 1490 CE. Dhows still trading.",
+   "Amur falcons gathering in Nagaland in October and crossing the Arabian Sea non-stop. Charles Anderson 2009 on globe skimmer dragonflies and the Maldives. Pied cuckoo arriving with the monsoon. Sahara dust reaching the Amazon. Morley and Robert 2018.",
+   "Flow equations from the 1840s. The million-dollar prize since 2000. Lorenz 1963 and about two weeks. Richardson 1922. Roddam Narasimha's work on turbulence becoming smooth and on monsoon clouds.",
+   "Venus's high air circling in about four Earth days. Jupiter's spin under ten hours and the Great Red Spot watched for at least 150 years. Neptune winds of about 2,000 km per hour, one flyby in 1989. Mars dust devils cleaning rover panels.",
+   "Agreed: lowest layer 16 to 18 km deep over India. Everest pressure about one-third. Somali Current reversal. Krakatoa 1883 and Pinatubo 1991 dust spreading, mixing between the two halves of the Earth in about a year.",
+   "Challenging: Bollasina 2011 and Ramanathan 2005, partial recovery of rain since about 2002. Shapiro 1962 sink experiment.",
+   "About twenty thousand breaths a day.",
+   "Brihadaranyaka Upanishad 3.7.2 wording. Chandogya Upanishad 4.3.1 to 4.3.3 wording, and Raikva as a cart-driver teaching Janashruti. Ecclesiastes 1:6 wording.",
+   "Story: Muppandal near Kanyakumari, turbines facing west in June and north-east in November."
+  ],
+  "flashcard_words": [
+   "wind", "direction", "wind vane", "particle", "air pressure", "tonne", "expand", "buoyancy", "gravity", "convection loop", "thermal", "high pressure", "low pressure", "sea breeze", "land breeze", "valley breeze", "mountain breeze", "Equator", "latitude", "Coriolis effect", "Hadley cell", "trade winds", "rain belt", "monsoon", "south-west monsoon", "north-east monsoon", "water vapour", "plateau", "jet stream", "wind turbine", "wind farm", "pass", "stack effect", "termite mound", "dhow", "navigator", "migration", "turbulence", "equation", "cyclone", "dust devil", "energy"
+  ]
+ }
+}
