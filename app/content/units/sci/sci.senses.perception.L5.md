@@ -686,8 +686,8 @@ Mrs Lakshmi laughed and paid. Vennila went on folding. She was wondering what Im
 
 ## Videos
 - **A video on the size-weight illusion or a lifting trick with two boxes** (A science teaching channel, 5 min) id `to find`: To see the two-box test done by someone else, with the weights shown on a scale. *Check:* Pick a short video that shows two boxes of different size and the same weight on a scale. Check that the answer given is the lesson's.
-- **A video about optical illusions and how the brain guesses** (A science channel, 6 min) id `to find`: To see more illusions and hear scientists explain that the brain predicts. *Check:* Pick a short video that explains illusions as the brain's guesses and shows at least one shading illusion. Check it for age-appropriate content.
-- **A video on how animals sense the world differently, such as bees seeing ultraviolet** (A natural history channel, 6 min) id `to find`: To meet the idea that each kind of animal builds a world of their own. *Check:* Pick a short video that shows ultraviolet flower patterns. Check that it names a real study or a clear picture.
+- **How optical illusions trick your brain** (TED-Ed, 5 min) id `rfdJyDfIHIc`: To see more illusions, and why the brain guesses what the eyes see. *Check:* 
+- **Watch: How Animals and People See the World Differently** (National Geographic, 3 min) id `6HWVgQdSTDQ`: To see that each kind of animal, and each person, sees a different world. *Check:* 
 
 ## Quiz
 1. (mcq) Pulses from the eye and the ear are the same kind. Where do 'bright' and 'loud' come from?  

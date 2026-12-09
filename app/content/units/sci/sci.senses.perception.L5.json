@@ -2941,22 +2941,18 @@
    "check": "Pick a short video that shows two boxes of different size and the same weight on a scale. Check that the answer given is the lesson's."
   },
   {
-   "title": "A video about optical illusions and how the brain guesses",
-   "channel": "A science channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see more illusions and hear scientists explain that the brain predicts.",
-   "check": "Pick a short video that explains illusions as the brain's guesses and shows at least one shading illusion. Check it for age-appropriate content."
+   "title": "How optical illusions trick your brain",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "rfdJyDfIHIc",
+   "why": "To see more illusions, and why the brain guesses what the eyes see."
   },
   {
-   "title": "A video on how animals sense the world differently, such as bees seeing ultraviolet",
-   "channel": "A natural history channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet the idea that each kind of animal builds a world of their own.",
-   "check": "Pick a short video that shows ultraviolet flower patterns. Check that it names a real study or a clear picture."
+   "title": "Watch: How Animals and People See the World Differently",
+   "channel": "National Geographic",
+   "mins": 3,
+   "youtube": "6HWVgQdSTDQ",
+   "why": "To see that each kind of animal, and each person, sees a different world."
   }
  ],
  "warmup": [

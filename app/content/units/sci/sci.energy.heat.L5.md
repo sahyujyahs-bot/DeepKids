@@ -629,9 +629,9 @@ Thangam akka poured him a glass of rose milk and did not answer.
    **Answer:** Copper. The other three are insulators. Copper is a conductor.. *Why:* Wood, plastic and wool slow heat. Copper carries heat very quickly.
 
 ## Videos
-- **How a vacuum flask works** (, 4 min) id `to find`: To see the double wall, the vacuum and the shiny coat that block conduction, convection and radiation. *Check:* Search for a short video explaining a vacuum flask. Not yet chosen or watched. A parent should preview it.
-- **Why does metal feel colder than wood?** (, 4 min) id `to find`: To see that touch senses how fast heat leaves the skin, not temperature. *Check:* Search for a short video on why metal feels cold. Not yet chosen or watched. A parent should preview it.
-- **Insulation and trapped air** (, 5 min) id `to find`: To see how air held still in wool, feathers and foam slows heat. *Check:* Search for a short video on insulation and trapped air. Not yet chosen or watched. A parent should preview it.
+- **How Does A Thermos Flask Work?** (ExperiHub, 4 min) id `iv5EbIrWgh4`: To see the double wall, the vacuum and the shiny coat that together keep a drink hot or cold. *Check:* 
+- **Why Does Metal Feel Colder Than Wood? | Thermal Conductivity for Kids** (ShruSays, 2 min) id `fHeU_KlsTpE`: To see that touch senses how fast heat leaves the skin, not the real temperature. *Check:* 
+- **How Insulation Works for Kids | Heat Transfer Explained with Fun Real-Life Examples!** (Homestead Ec, 4 min) id `FJ6tFIAJpWE`: To see how air trapped in wool, feathers and foam slows the flow of heat. *Check:* 
 
 ## Quiz
 1. (mcq) A pan has a steel body and a plastic handle. Why is the handle plastic?  

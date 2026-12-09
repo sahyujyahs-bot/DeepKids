@@ -2720,31 +2720,25 @@
  "links": [],
  "videos": [
   {
-   "title": "A video of series circuits with two lamps in one loop",
-   "channel": "A science teaching channel",
+   "title": "Parallel and Series Circuits | Brightness of Bulbs in Series and Parallel Circuits",
+   "channel": "Headstart Learning",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see two lamps in one loop and how adding a lamp dims the others.",
-   "check": "Pick a short video that builds a series loop with lamps and cells. Check that it does not use mains."
+   "youtube": "150F5n1_VvE",
+   "why": "To see two lamps in one loop, and how adding a lamp dims the others."
   },
   {
-   "title": "A video on circuit diagrams and symbols",
-   "channel": "A science teaching channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how to read circuit symbols and trace a loop with a finger.",
-   "check": "Pick a short video that draws a cell, lamp and switch as symbols and compares the diagram to the real circuit."
-  },
-  {
-   "title": "How electric eels make electricity",
-   "channel": "A science channel",
+   "title": "How to DRAW a Simple Circuit | Series and Parallel Circuits | Circuit Symbols & How to Use Them",
+   "channel": "Science Explained",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the stacked electrocytes of an electric eel working like cells in series.",
-   "check": "Pick a short video about electric eels. Check that it says thousands of electrocytes are joined in series."
+   "youtube": "p_T7aDxtA90",
+   "why": "To see how to read circuit symbols and trace a loop with a finger."
+  },
+  {
+   "title": "How do fish make electricity?",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "z0M7_HPSi14",
+   "why": "To see how an electric eel stacks many small cells in series to make a strong current."
   }
  ],
  "warmup": [

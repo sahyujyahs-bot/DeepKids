@@ -622,9 +622,9 @@ Selvi akka rinsed the float and stood it back in its case. 'Come tomorrow,' she 
    **Answer:** Adding cargo. The other three make a ship sit higher. Adding cargo makes her sit lower.. *Why:* Unloading, sea water and pumping out a leak all lower the ship's average density or raise the upthrust. Cargo does the opposite.
 
 ## Videos
-- **Why do ships float?** (, 5 min) id `to find`: To see why a steel ship floats, with average density and displaced water. *Check:* Search for a short video explaining why steel ships float. Not yet chosen or watched. A parent should preview it.
-- **Archimedes' principle** (, 5 min) id `to find`: To see the rule that a floating thing pushes aside its own weight of liquid. *Check:* Search for a short video on Archimedes' principle. Not yet chosen or watched. A parent should preview it.
-- **Cartesian diver in a bottle** (, 3 min) id `to find`: To see the diver sink and rise as the bottle is squeezed. *Check:* Search for a short video on a Cartesian diver. Not yet chosen or watched. A parent should preview it.
+- **How Do Ships Float on Water? What is Archimedes' Principle?** (The Dr. Binocs Show | Peekaboo Kidz, 6 min) id `0eIXMs_NQVU`: To see why a steel ship floats, since it pushes aside water that weighs as much as the ship. *Check:* 
+- **How taking a bath led to Archimedes' principle** (TED-Ed, 3 min) id `ijj58xD5fDI`: To see the story of the rule that a floating thing pushes aside its own weight of liquid. *Check:* 
+- **The Cartesian Diver | Experiment & Explain | Bottle Diver Experiment** (Hungry SciANNtist, 4 min) id `aYNpTomZeGM`: To see the diver sink and rise as the bottle is squeezed, and why the air inside shrinks. *Check:* 
 
 ## Quiz
 1. (mcq) Two blocks have the same mass. Block A is twice the size of block B. Which is denser?  

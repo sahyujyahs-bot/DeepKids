@@ -642,9 +642,9 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
    **Answer:** Muddy water. The others are solutions. Muddy water is a suspension, because the mud settles.. *Why:* Salt water, sugar water and brass are solutions. Muddy water has pieces that settle.
 
 ## Videos
-- **Solutions, suspensions and colloids** (, 6 min) id `to find`: To see the three kinds of mixture and the torch beam test. *Check:* Search for a short video on solutions, suspensions and colloids. Not yet chosen or watched. A parent should preview it.
-- **Making salt from sea water in India** (, 5 min) id `to find`: To see sea water drying in shallow salt pans. *Check:* Search for a short video on salt pans in Gujarat or Tamil Nadu. Not yet chosen or watched. A parent should preview it.
-- **Paper chromatography with a pen** (, 4 min) id `to find`: To see ink split into colours as water climbs the paper. *Check:* Search for a short video on paper chromatography. Not yet chosen or watched. A parent should preview it.
+- **Solution Suspension Colloid** (MooMooMath and Science, 2 min) id `mq_2WN0s6L0`: To see the three kinds of mixture, and how each one looks and behaves. *Check:* 
+- **The Making of Salt** (Macmillan Education India, 2 min) id `a6QhNseuQ-c`: To see sea water dry in shallow pans until the salt is left behind, as salt is made in India. *Check:* 
+- **Is A Black Marker Actually A Mixture Of Colors? An Ink Chromatography Experiment** (Ed Reeves, 4 min) id `h5BfkxZ8PbQ`: To see the colours in a black marker split apart as water climbs a strip of paper. *Check:* 
 
 ## Quiz
 1. (mcq) Sugar is stirred into tea until it vanishes. Which part is the solvent?  

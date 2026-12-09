@@ -701,9 +701,9 @@ That night Ammu lay on the shop floor between two sacks of rice. She counted thr
    **Answer:** 2400. *Why:* 12 × 50 = 600 each week. 600 × 4 = 2400.
 
 ## Videos
-- **A short video on how a bank works for children** (An education channel, 6 min) id `to find`: To see how a bank keeps savings and lends money to others. *Check:* Pick a short video that matches this lesson, with no brand named and no promise of high interest.
-- **A short video on how a phone payment moves between two banks** (An education channel, 5 min) id `to find`: To see that no note moves and that two records change. *Check:* Pick a video for children or families that shows the idea simply. Check that no brand is advertised.
-- **A short video on the history of money and barter** (A history channel, 8 min) id `to find`: To meet the idea of cowries, coins and notes, and the debate about where money came from. *Check:* Pick a video that treats the barter story as debated, or use it to discuss the claim.
+- **What is a Bank? Lessons in Money for Kids** (Chad Schiel, 3 min) id `CqD3hnjZBTM`: To see how a bank keeps savings safe and lends them to others, paying interest for the time. *Check:* 
+- **How UPI Works: Real-Time Payments in India** (ByteMonk, 10 min) id `iI2NaN_QVTI`: To see how a phone payment in India moves between two banks, with two records changed and no coin or note moving. *Check:* 
+- **Who Invented Money? | The History of Money | Barter System of Exchange** (The Dr. Binocs Show | Peekaboo Kidz, 6 min) id `GZ7y-yFdX9M`: To meet the idea of barter, and how people came to use shells, coins and notes as money. *Check:* 
 
 ## Quiz
 1. (mcq) If all the lorry drivers stopped for a week, what would happen to a town's shops?  

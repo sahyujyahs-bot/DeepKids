@@ -685,9 +685,9 @@ Kavin looked at the step, and then at his own hand, and moved it slowly through 
    **Answer:** 11. *Why:* Half of half is a quarter, so two steps of 5.5 kilometres is 11 kilometres.
 
 ## Videos
-- **A video on what air is made of, for children** (A science teaching channel, 6 min) id `to find`: To see the recipe of air and the idea that air is a mixture of gases. *Check:* Pick a short video that shows the shares of nitrogen and oxygen and does not give a wrong share.
-- **A video of the steel wool and tumbler test for oxygen in air** (A science teaching channel, 5 min) id `to find`: To see the One-Fifth Test done by someone else, with the water rising in the tumbler. *Check:* Pick a video that uses steel wool and a tumbler of water. Check that it does not use a flame.
-- **A video on the layers of the atmosphere** (A science or space agency channel, 6 min) id `to find`: To see the layers in order, and how far up each lies. *Check:* Pick a video that names the layers by temperature and is careful about where the atmosphere ends.
+- **What is Air Made Of? | COLOSSAL QUESTIONS** (Colossal Cranium, 3 min) id `bLRl3Iwws1Q`: To see the mixture of gases that makes up air, and the share of each gas. *Check:* 
+- **Rusting Steel Wool** (Cardiff University School of Chemistry, 2 min) id `DT69oPtMRfs`: To see steel wool take in oxygen from the air as it rusts, which shows that air holds oxygen. *Check:* 
+- **Layers Of Atmosphere** (The Dr. Binocs Show | Peekaboo Kidz, 3 min) id `5sg9sCOXFIk`: To see the layers of air around the Earth, in order, and how far up each one lies. *Check:* 
 
 ## Quiz
 1. (mcq) Wet steel wool in a sealed tumbler makes the water rise a fifth of the way, then stop. What does this show?  

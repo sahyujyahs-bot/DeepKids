@@ -638,9 +638,9 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
    **Answer:** 1000. *Why:* 150 ÷ 0.15 = 1000. In series the voltages add.
 
 ## Videos
-- **A video of series circuits with two lamps in one loop** (A science teaching channel, 6 min) id `to find`: To see two lamps in one loop and how adding a lamp dims the others. *Check:* Pick a short video that builds a series loop with lamps and cells. Check that it does not use mains.
-- **A video on circuit diagrams and symbols** (A science teaching channel, 6 min) id `to find`: To see how to read circuit symbols and trace a loop with a finger. *Check:* Pick a short video that draws a cell, lamp and switch as symbols and compares the diagram to the real circuit.
-- **How electric eels make electricity** (A science channel, 5 min) id `to find`: To see the stacked electrocytes of an electric eel working like cells in series. *Check:* Pick a short video about electric eels. Check that it says thousands of electrocytes are joined in series.
+- **Parallel and Series Circuits | Brightness of Bulbs in Series and Parallel Circuits** (Headstart Learning, 6 min) id `150F5n1_VvE`: To see two lamps in one loop, and how adding a lamp dims the others. *Check:* 
+- **How to DRAW a Simple Circuit | Series and Parallel Circuits | Circuit Symbols & How to Use Them** (Science Explained, 5 min) id `p_T7aDxtA90`: To see how to read circuit symbols and trace a loop with a finger. *Check:* 
+- **How do fish make electricity?** (TED-Ed, 5 min) id `z0M7_HPSi14`: To see how an electric eel stacks many small cells in series to make a strong current. *Check:* 
 
 ## Quiz
 1. (mcq) A friend's diagram shows a long thin line beside a short thick line. What is it?  
