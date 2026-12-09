@@ -3,7 +3,7 @@
  "title": "The particle zoo: quarks, electrons, neutrinos, the Higgs boson, and the fields they are ripples in",
  "level": 5,
  "summary": {
-  "text": "A proton is made of three quarks. Add up the masses of the three quarks, and you get about one hundredth of the mass of the proton. Where is the rest? In this lesson you meet the 17 kinds of particle that physicists have found, the giant machines that find them, and the Higgs boson that took 48 years to catch. You also learn why physicists now say that a particle is a ripple in a field, and what their table of particles still leaves out.",
+  "text": "A proton is made of three quarks. Add up the masses of the three quarks, and you get about one hundredth of the mass of the proton. Where is the rest? In this lesson you meet the 17 kinds of particle that physicists have found. You see the giant machines that find them, and the Higgs boson that took 48 years to catch. You also learn why physicists now say that a particle is a ripple in a field, and what their table of particles still leaves out.",
   "art": "A proton drawn as a circle holding three small quarks, on one pan of a balance that tips far down, with three loose quarks on the other pan hardly weighing anything."
  },
  "intro": {
@@ -52,7 +52,7 @@
     },
     {
      "who": "George Zweig, in 1964",
-     "explanation": "Zweig held from the start that they were real particles inside the proton. Senior physicists told him this was nonsense. Experiments four years later supported him."
+     "explanation": "Zweig held from the start that they were real particles inside the proton. Some senior physicists told him this was nonsense. Experiments four years later supported him."
     }
    ],
    "art": "Three quark cards laid in a row, two marked '+2/3' and one marked '-1/3', with a sum underneath equal to +1 and the word 'proton'.",
@@ -75,11 +75,11 @@
   {
    "concept": "The three quarks give only about one hundredth of a proton's mass",
    "status": "defined",
-   "definition": "About 99 parts in 100 of the mass of a proton come from the energy of the moving quarks and the gluons that bind them, and about 1 part in 100 from the quarks' own masses.",
+   "definition": "About 99 parts in 100 of the mass of a proton come from the energy of the moving quarks and the gluons that bind them. Only about 1 part in 100 comes from the quarks' own masses.",
    "description": "Physicists weigh particles in a tiny unit called the MeV. A proton weighs about 938 MeV. An up quark weighs about 2 MeV and a down quark about 5 MeV. Two ups and a down come to about 9 MeV. That is roughly 1 part in 100 of the proton. So where is the rest? Inside the proton, the quarks rush about at nearly the speed of light, and the gluon force between them holds a great deal of energy. In 1905 Einstein showed that energy held in a place adds to the mass of that place. The proton's mass is mostly that trapped energy. The same holds for the neutron. So when you stand on a weighing scale, nearly all of the number you read comes from energy moving inside protons and neutrons.",
    "examples": [
     "A child who weighs 30 kilograms has about 300 grams of quark and electron mass. The other 29.7 kilograms come from energy held inside protons and neutrons.",
-    "In 2008 a team led by Stephan Dürr and Zoltán Fodor calculated the proton's mass on supercomputers from the theory of the strong force alone, and came within a few parts in 100 of the measured value."
+    "In 2008 a team led by Stephan Dürr and Zoltán Fodor calculated the proton's mass on supercomputers from the theory of the strong force alone. They came within a few parts in 100 of the measured value."
    ],
    "perspectives": [
     {
@@ -104,7 +104,7 @@
    "definition": "A neutrino is a particle with no electric charge and a very small mass that hardly ever interacts with other matter.",
    "description": "There is a fourth particle in the first family, and it builds nothing. The neutrino has no electric charge and almost no mass. It ignores the strong force. So neutrinos pass through nearly everything. The Sun makes them in huge numbers. About 100 trillion pass through your body every second, by day from above and by night from below, after crossing the whole Earth. In 1930 the Austrian physicist Wolfgang Pauli proposed the neutrino to explain energy that seemed to go missing when some atoms change. He feared he had invented a particle nobody could ever detect. In 1956 Clyde Cowan and Frederick Reines caught a few, beside a nuclear reactor. In 1965 a team working 2.3 kilometres down in the Kolar Gold Fields of Karnataka was among the first to detect neutrinos made by cosmic rays in the air.",
    "examples": [
-    "A neutrino could pass through a wall of lead as thick as the distance light travels in a year and still have about an even chance of coming out the other side.",
+    "A neutrino could pass through lead as thick as the distance light travels in a year. It would still have about an even chance of coming out the other side.",
     "The Kolar team came from the Tata Institute of Fundamental Research in Mumbai, with partners from Osaka in Japan and Durham in England. It included M. G. K. Menon and B. V. Sreekantan."
    ],
    "perspectives": [],
@@ -116,7 +116,7 @@
    "concept": "Nature made two heavier copies of each matter particle, and nobody knows why",
    "status": "defined",
    "definition": "The matter particles come in three families. The second and third families are heavier copies of the first, and they break up quickly into first-family particles.",
-   "description": "The up quark, the down quark, the electron and one neutrino make the first family. They are enough to build every atom. Yet nature has two more families. The second holds the charm quark, the strange quark, the muon and a second neutrino. The third holds the top quark, the bottom quark, the tau and a third neutrino. Each is a copy of its first-family partner, with the same charge and more mass. The muon is an electron about 207 times heavier. The top quark is nearly as heavy as a whole atom of gold. The heavy copies do not last. A muon breaks up in about two millionths of a second. That makes 12 matter particles in all. When the muon was identified in the 1930s, the physicist Isidor Rabi asked, 'Who ordered that?' Nobody has answered him.",
+   "description": "The up quark, the down quark, the electron and one neutrino make the first family. They are enough to build every atom. Yet nature has two more families. The second holds the charm quark, the strange quark, the muon and a second neutrino. The third holds the top quark, the bottom quark, the tau and a third neutrino. Each is a copy of its first-family partner, with the same charge and a bigger mass. The muon is an electron about 207 times heavier. The top quark is nearly as heavy as a whole atom of gold. The heavy copies do not last. A muon breaks up in about two millionths of a second. That makes 12 matter particles in all. When the muon was identified in the 1930s, the physicist Isidor Rabi asked, 'Who ordered that?' Nobody has answered him.",
    "examples": [
     "The top quark was the last quark found, in 1995 at Fermilab near Chicago.",
     "In 1973 Makoto Kobayashi and Toshihide Maskawa showed that a third family would allow matter and antimatter to behave slightly differently. The third family was found afterwards."
@@ -138,11 +138,11 @@
    "concept": "Before big machines, particles were found in rays from space, and Bibha Chowdhuri caught some on photographic plates",
    "status": "defined",
    "definition": "Cosmic rays are fast particles from space. When they strike the air they make showers of other particles, including muons, which reach the ground.",
-   "description": "Space is full of fast protons and nuclei called cosmic rays. When one hits the air high above us, the crash makes a shower of new particles. Many are muons, and these reach the ground. About one passes through each square centimetre every minute. In the 1930s and 1940s, cosmic rays were the only way to find new particles. A particle passing through a photographic plate leaves a thin dark track that can be studied under a microscope. From about 1938, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata left such plates for months on mountains around Darjeeling. They found tracks of particles heavier than electrons and lighter than protons, and published the results in the journal Nature. Wartime shortages kept them from getting the finer plates they needed. In 1947 Cecil Powell's team in England used those finer plates and found a new particle, the pion.",
+   "description": "Space is full of fast protons and nuclei called cosmic rays. When one hits the air high above us, the crash makes a shower of new particles. Many are muons, and these reach the ground. In the 1930s and 1940s, cosmic rays were the only way to find new particles. A particle passing through a photographic plate leaves a thin dark track that can be studied under a microscope. From about 1938, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata left such plates for months on mountains around Darjeeling. They found tracks of particles heavier than electrons and lighter than protons, and published the results in the journal Nature. Wartime shortages kept them from getting the finer plates they needed. In 1947 Cecil Powell's team in England used those finer plates and found a new particle, the pion.",
    "examples": [
-    "Powell received the Nobel Prize in 1950. He wrote that Chowdhuri and Bose's method was the first of its kind. They received no share.",
+    "Powell received the Nobel Prize in 1950. His team used the method that Chowdhuri and Bose had begun, and they received no share.",
     "A muon should break up after travelling less than a kilometre. Muons reach the ground from about 15 kilometres up because, for anything moving near the speed of light, time runs slowly.",
-    "In 2019 a star in the constellation Sextans was named Bibha in her honour."
+    "A star has since been named Bibha in her honour."
    ],
    "perspectives": [],
    "one_view": "The cosmic-ray record is well documented. How much credit Chowdhuri and Bose were owed is a matter of historical judgement, and most historians now say their work was undervalued.",
@@ -152,7 +152,7 @@
   {
    "concept": "Forces are carried by particles too: the photon, the gluon, and the W and Z",
    "status": "defined",
-   "definition": "In the Standard Model, three of nature's four known forces each act by the exchange of carrier particles: photons for the electromagnetic force, gluons for the strong force, and W and Z particles for the weak force.",
+   "definition": "In the Standard Model, three of nature's four known forces each act by the exchange of carrier particles. Photons carry the electromagnetic force, gluons the strong force, and W and Z particles the weak force.",
    "description": "Physicists know four basic forces. Gravity holds you to the floor. The electromagnetic force holds atoms together and stops your hand passing through the table. The strong force holds quarks together. The weak force changes one kind of particle into another. How does a force reach across empty space? In the modern account, two particles affect each other by passing a third particle between them. For the electromagnetic force, that carrier is the photon, the packet of light. For the strong force, the carrier is the gluon. For the weak force, there are three carriers, called W-plus, W-minus and Z. Gravity is the odd one out. No carrier of gravity has been found, and gravity is not part of the table of particles.",
    "examples": [
     "When two magnets push apart, the push is carried by photons passing between them. These photons cannot be seen as light.",
@@ -189,7 +189,7 @@
    "concept": "The weak force changes one particle into another, and it is why the Sun shines",
    "status": "defined",
    "definition": "The weak force can turn a down quark into an up quark, or the reverse. It is carried by the heavy W and Z particles and acts only over very short distances.",
-   "description": "The other forces push and pull. The weak force also transforms. It can turn a down quark into an up quark, which turns a neutron into a proton. Without this, the Sun could not shine, because the first step in the Sun's fuel-burning needs a proton to become a neutron. The weak force is weak because its carriers are very heavy. A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance. In 1957 E. C. George Sudarshan, born in Kerala, and his teacher Robert Marshak found the correct form of the weak force. Others published soon after and became better known for it. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg showed that the weak force and the electromagnetic force are two sides of one force. The W and Z were found at CERN in 1983.",
+   "description": "The other forces push and pull. The weak force also transforms. It can turn a down quark into an up quark, which turns a neutron into a proton. Without this, the Sun could not shine, because the first step in the Sun's fuel-burning needs a proton to become a neutron. The weak force is weak because its carriers are very heavy. A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance. In 1957 E. C. George Sudarshan, born in Kerala, and his teacher Robert Marshak found the correct form of the weak force. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg showed that the weak force and the electromagnetic force are two sides of one force. The W and Z were found at CERN in 1983.",
    "examples": [
     "Abdus Salam was born in 1926 in Jhang, in the Punjab of undivided India. He shared the Nobel Prize in 1979.",
     "Carbon dating of old wood and bone works because the weak force slowly turns carbon-14 into nitrogen."
@@ -197,7 +197,7 @@
    "perspectives": [
     {
      "who": "E. C. George Sudarshan",
-     "explanation": "Sudarshan said for the rest of his life that his discovery with Marshak had been passed over. Richard Feynman later stated in public that Sudarshan and Marshak had found the rule first."
+     "explanation": "Sudarshan felt for the rest of his life that his discovery with Marshak had been passed over. Richard Feynman later acknowledged in public that they had found the rule first."
     },
     {
      "who": "The Nobel committees",
@@ -211,11 +211,12 @@
    "concept": "Fields are the real stuff of the universe, and a particle is a ripple in a field",
    "status": "defined",
    "definition": "In the Standard Model, each kind of particle is a small, countable ripple of energy in a field of its own that fills all of space.",
-   "description": "Hold a magnet near a pin. The space around the magnet has something in it that pulls the pin. Physicists call that something a field. A field is a thing that has a value at every point in space, as the air has a temperature at every point in a room. In the modern theory, the whole universe is filled with fields: one for electrons, one for each kind of quark, one for photons and so on. Where a field is calm, we say there is nothing there. Where it carries one small ripple of energy, we say there is a particle. So 'particle' is a convenient word for a ripple in a field. This is why every electron in the universe is exactly alike. They are all ripples of the same field. What a field is made of, science cannot say.",
+   "description": "Hold a magnet near a pin. The space around the magnet has something in it that pulls the pin. Physicists call that something a field. A field is a thing that has a value at every point in space, as the air has a temperature at every point in a room. In the modern theory, the whole universe is filled with fields: one for electrons, one for each kind of quark, one for photons, and one for each of the other particles. Where a field is calm, we say there is nothing there. Where it carries one small ripple of energy, we say there is a particle. This is why every electron in the universe is exactly alike. They are all ripples of the same field. What a field is made of, science cannot say.",
    "examples": [
     "Pluck a veena string and it carries a wave. The wave is not a separate object riding on the string. It is the string moving.",
     "When a particle and its opposite twin meet and vanish, no thing has left the universe. Two ripples have flattened and passed their energy to another field.",
-    "The simplification here is that these fields ripple only in whole steps, one particle, two particles, and never one and a half."
+    "The simplification here is that these fields ripple only in whole steps, one particle, two particles, and never one and a half.",
+    "The word 'space' has no final definition. We use it for where things are and how far apart they lie, and nobody knows what space itself is."
    ],
    "perspectives": [
     {
@@ -223,8 +224,8 @@
      "explanation": "The fields are the basic things, and particles are what we see of them. The equations are written for fields from start to finish."
     },
     {
-     "who": "Richard Feynman, for much of his life",
-     "explanation": "Feynman preferred to think of particles as the basic things and fields as bookkeeping. His diagrams of particles meeting and parting are still how most calculations are done."
+     "who": "Physicists who calculate with Feynman's diagrams",
+     "explanation": "Feynman's diagrams of particles meeting and parting are still how most calculations are done. Many physicists use particles as the working picture, and they do not claim that this settles what is basic."
     },
     {
      "who": "Philosophers of physics such as Doreen Fraser and David Wallace",
@@ -252,7 +253,7 @@
    "concept": "The Higgs field gives quarks, electrons and the W and Z their own mass",
    "status": "defined",
    "definition": "The Higgs field fills all of space. Particles that interact with it strongly have a large mass of their own, and particles that do not interact with it, such as the photon, have none.",
-   "description": "The equations of the Standard Model have a strange feature. They work only if the basic particles have no mass at all. Yet electrons and quarks do have mass, and the W and Z are very heavy. In 1964, three groups found a way out. Suppose all of space is filled with one more field, and suppose this field is never zero, even in empty space. Particles that feel this field are slowed in a way that acts exactly like having mass. Particles that do not feel it, like the photon, stay massless and move at the speed of light. The field is named after the British physicist Peter Higgs, one of the six people who worked this out. The Higgs field gives quarks their own small masses. It does not supply the 99 parts in 100 of your weight that come from the energy inside protons.",
+   "description": "The equations of the Standard Model have a strange feature. They work only if the basic particles have no mass at all. Yet electrons and quarks do have mass, and the W and Z are very heavy. In 1964, three groups found a way out. Suppose all of space is filled with one more field, and suppose this field is never zero, even in empty space. Particles that feel this field are slowed in a way that acts exactly like having mass. The field is named after the British physicist Peter Higgs, one of the six people who worked this out. The Higgs field gives quarks their own small masses. It does not supply the 99 parts in 100 of your weight that come from the energy inside protons.",
    "examples": [
     "A common picture is a famous cricketer walking through a crowded room and being slowed by fans, while an unknown person walks straight through. This is a simplification. The Higgs field does not drag on moving things the way a crowd or honey would.",
     "The six were Robert Brout and François Englert in Brussels, Peter Higgs in Edinburgh, and Gerald Guralnik, Carl Hagen and Tom Kibble in London."
@@ -274,10 +275,10 @@
    "concept": "The Higgs boson was found at CERN in 2012, with Indian teams in the experiments",
    "status": "defined",
    "definition": "The Higgs boson is a ripple in the Higgs field. Two experiments at CERN announced its discovery on 4 July 2012, with a mass of about 125 GeV, or about 133 times the mass of a proton.",
-   "description": "If the Higgs field is real, a hard enough knock should make it ripple, and the ripple would be a new particle. Finding it took 48 years. On 4 July 2012, two separate teams at CERN, called ATLAS and CMS, each announced that they had found a new particle with about 133 times the mass of a proton. It matched what the theory expected of the Higgs boson. Each team had about 3,000 members from dozens of countries. Indian groups had helped to build parts of the CMS detector and to study its data. They came from the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University, Delhi University and other places. Peter Higgs and François Englert shared the Nobel Prize in 2013.",
+   "description": "If the Higgs field is real, a hard enough knock should make it ripple, and the ripple would be a new particle. Finding it took 48 years. On 4 July 2012, two separate teams at CERN, called ATLAS and CMS, each announced a new particle. It had about 133 times the mass of a proton. It matched what the theory expected of the Higgs boson. Each team had about 3,000 members from dozens of countries. Indian groups had helped to build parts of the CMS detector and to study its data. They came from the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University, Delhi University and other places. Peter Higgs and François Englert shared the Nobel Prize in 2013.",
    "examples": [
     "ATLAS was led at the time by the Italian physicist Fabiola Gianotti. In 2016 she became the first woman to head CERN.",
-    "The Raja Ramanna Centre for Advanced Technology in Indore supplied magnets and thousands of precise supports for the collider.",
+    "The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports.",
     "India became an associate member of CERN in 2017. A statue of Nataraja given by India stands on the CERN grounds."
    ],
    "perspectives": [],
@@ -297,7 +298,7 @@
    "perspectives": [
     {
      "who": "Physicists planning a larger collider at CERN, about 90 kilometres round",
-     "explanation": "Higher energy and more collisions are the surest way to find what lies beyond the present table of particles."
+     "explanation": "Higher energy and a greater number of collisions are the surest way to find what lies beyond the present table of particles."
     },
     {
      "who": "Critics such as the physicist Sabine Hossenfelder",
@@ -344,12 +345,12 @@
    "context": "This card explains how a particle that lasts almost no time can be said to be found."
   },
   {
-   "concept": "What the Standard Model leaves out: gravity, dark matter, neutrino masses and more",
+   "concept": "What the Standard Model leaves out: gravity, dark matter, neutrino masses and the missing antimatter",
    "status": "idea",
-   "definition": "The Standard Model does not include gravity, does not contain any particle that could be dark matter, and does not explain the masses of neutrinos or the excess of matter over antimatter.",
-   "description": "The Standard Model has passed every test in the laboratory. It is also certainly incomplete. First, it leaves out gravity altogether. Second, astronomers measure that galaxies hold about five times more unseen matter than visible matter. This is called dark matter, and none of the 17 particles can be it. Third, the model first said neutrinos have no mass. In 1998 an experiment in Japan showed that neutrinos change from one kind to another as they travel, which can happen only if they have mass. Fourth, the model cannot explain why the universe kept matter and lost antimatter. Fifth, it has about 19 numbers, such as the mass of each particle, that must be measured and put in by hand. It gives no reason for any of them. The lesson on unfinished theories follows these loose ends.",
+   "definition": "The Standard Model does not include gravity. It has no particle that could be dark matter. It does not explain the masses of neutrinos or the excess of matter over antimatter.",
+   "description": "The Standard Model has passed every laboratory test, and it is incomplete. First, it leaves out gravity altogether. 'Gravity' is our word for the pull between masses. Science has no final definition of it, and cannot yet say what it is. Second, astronomers measure about five times more unseen matter than visible matter in galaxies. This is called dark matter, and none of the 17 particles can be it. Third, the model first said neutrinos have no mass. In 1998 an experiment in Japan showed that neutrinos change kind as they travel, which can happen only if they have mass. Fourth, the model cannot explain why the universe kept matter and lost antimatter. Fifth, it has about 19 numbers, such as particle masses, that are put in by hand with no reason given.",
    "examples": [
-    "The neutrino finding of 1998 came from the Super-Kamiokande detector, a tank of 50,000 tonnes of very pure water under a mountain in Japan. Takaaki Kajita and Arthur McDonald shared the Nobel Prize for it in 2015.",
+    "The neutrino finding of 1998 came from the Super-Kamiokande detector, a tank of 50,000 tonnes of very pure water under a mountain in Japan. Takaaki Kajita shared the 2015 Nobel Prize for it, with Arthur McDonald, who led a similar study in Canada.",
     "The top quark is more than 3 lakh times heavier than the electron. Nobody knows why."
    ],
    "perspectives": [
@@ -369,22 +370,22 @@
    "concept": "Is a quark the end of the road? Old and new answers to 'what is the smallest thing?'",
    "status": "idea",
    "definition": "Quarks and electrons have shown no inner parts down to the smallest sizes tested. It is not known if they are truly the smallest things, or if 'smallest thing' is the right idea at all.",
-   "description": "People once said the atom could not be cut. Then the nucleus. Then the proton. Each time, a smaller layer was found. Are quarks and electrons the last layer? So far, experiments show them as points with no size, down to about 10⁻¹⁸ metres, a thousand times smaller than a proton. People have asked this question for a very long time. In India, the sage Kanada taught in the Vaisheshika Sutra that matter is built of tiny, uncuttable, everlasting units called paramanu. In Greece, Democritus taught much the same. These were arguments from reasoning, made without experiments, and their atoms were of earth, water, fire and air. They were not the atoms of chemistry. Buddhist thinkers answered that nothing lasts, and that what we call a thing is a stream of brief events. The field picture, with its ripples, has something of both.",
+   "description": "Each time people said a thing could not be cut, a smaller layer was found. Are quarks and electrons the last layer? So far, experiments show them as points with no size, down to about 10⁻¹⁸ metres, a thousand times smaller than a proton. In India, the sage Kanada, traditional author of the Vaisheshika Sutra, is linked with the teaching that matter is built of tiny, uncuttable, everlasting units called paramanu. In Greece, Democritus taught much the same. These were arguments from reasoning, made without experiments. The paramanu were of earth, water, fire and air. Neither they nor Democritus's atoms were the atoms of chemistry. Buddhist thinkers answered that nothing lasts, and that what we call a thing is a stream of brief events. The field picture, with its ripples, has something of both.",
    "examples": [
-    "Kanada's reasoning was that if cutting could go on for ever, a mustard seed and a mountain would each have endless parts and should be the same size. So cutting must stop somewhere.",
+    "A later argument in the Nyaya-Vaisheshika tradition ran like this. If cutting could go on for ever, a mustard seed and a mountain would each have endless parts and should be the same size. So cutting must stop somewhere.",
     "In 1974 Jogesh Pati, a physicist born in Odisha, and Abdus Salam proposed that quarks and electrons are made of smaller parts, which they named preons. No experiment has found any."
    ],
    "perspectives": [
     {
-     "who": "Kanada, in the Vaisheshika Sutra, composed some centuries before the Common Era",
-     "explanation": "The world is built from uncuttable paramanu that join in twos and threes to make everything we see. The units last for ever, and only their groupings change."
+     "who": "Kanada, traditional author of the Vaisheshika Sutra, an early text of the Vaisheshika school",
+     "explanation": "The world is built from uncuttable paramanu. Later teachers of the school said they join in twos and threes to make everything we see. The units last for ever, and only their groupings change."
     },
     {
      "who": "Buddhist thinkers of the school of momentariness, such as Dharmakirti in about the 7th century CE",
      "explanation": "No lasting unit exists. Each thing is a rapid series of moments, each causing the next, and the sense of a solid object is put together by the mind."
     },
     {
-     "who": "Present-day physics",
+     "who": "Particle physicists such as Steven Weinberg and Frank Wilczek today",
      "explanation": "Quarks and electrons are treated as having no parts. Many theorists suspect a deeper layer, such as strings. There is no evidence for one yet. It is fair to say that the old thinkers asked the same question. It is not fair to say they predicted quarks."
     }
    ],
@@ -499,7 +500,7 @@
   "title": "The Leopard Nobody Saw",
   "mins": 9,
   "read_aloud": true,
-  "note": "Tsering, Pema and the tea garden near Darjeeling are made up. Bibha Chowdhuri and Debendra Mohan Bose are real, as are their photographic plates left on the mountains around Darjeeling from about 1938, their papers in Nature, the wartime lack of finer plates, Cecil Powell's Nobel Prize of 1950, and the star named Bibha in 2019. What Bibha Chowdhuri thought or said on the mountain is not recorded, and the story does not invent it.",
+  "note": "Tsering, Pema and the tea garden near Darjeeling are made up. Bibha Chowdhuri and Debendra Mohan Bose are real, as are their photographic plates left on the mountains around Darjeeling from about 1938, their papers in Nature, the wartime lack of finer plates, Cecil Powell's Nobel Prize of 1950, and a star later named Bibha in her honour. What Bibha Chowdhuri thought or said on the mountain is not recorded, and the story does not invent it.",
   "text": [
    "The path above the tea garden was soft after rain, and Pema, the forest guard, walked it slowly with her eyes on the ground. Tsering, who was ten, walked behind her and looked at the same ground and saw mud.",
    "Pema crouched. 'She came through before dawn,' she said. 'A leopard. A grown female. She was not hurrying, and she was carrying something in her mouth.'",
@@ -515,9 +516,9 @@
    "'What was on them?'",
    "'Tracks. Thin lines of dark specks. Tiny particles fall from the sky all the time. They go through the roof and through you. When one passes through a plate, it leaves a line. Nobody sees the particle. Bibha read the line the way I read the mud. How thick the line was, how it wandered, how the specks were spaced. From that she worked out how heavy the particle was. It was heavier than an electron and lighter than a proton. A kind nobody had properly caught.'",
    "'So she discovered it.'",
-   "Pema was quiet for a few steps. 'She and her teacher printed what they found. But their plates were coarse, like trying to read prints in gravel. Finer plates were made in England, and there was a war on, and none could be had here. A few years later a man in England, Cecil Powell, used the fine plates and read the tracks clearly. He was given the greatest prize in science. He wrote, fairly, that she had done it first. The prize was his all the same.'",
+   "Pema was quiet for a few steps. 'She and her teacher printed what they found. But their plates were coarse, like trying to read prints in gravel. Finer plates were made in England, and there was a war on, and none could be had here. A few years later a man in England, Cecil Powell, used the fine plates and read the tracks clearly. He was given the greatest prize in science. Many have said since that her work deserved more notice. The prize was his all the same.'",
    "Tsering kicked a stone. 'That is not right.'",
-   "'No. She went on working anyway, for forty more years. Deep in a gold mine in the south, she tracked particles there too. Not long ago, people who name stars gave one her name.'",
+   "'No. She went on working anyway, for many more years. Her later work included a deep mine in the south. Not long ago, a star was given her name.'",
    "They had reached the ridge. The prints left the path here and went down into the trees.",
    "Tsering looked after them. 'Pema didi, when you write in your book that a leopard passed, you mean a real leopard. Warm, with eyes. But the thing on the plate. Bibha never saw it. Nobody ever has. All anybody has is lines.' She frowned. 'How do they know there is a something, and not only the lines?'",
    "Pema smiled a little. 'What do you have of the leopard?'",
@@ -552,10 +553,10 @@
   },
   "three": {
    "who_am_i": "Your body feels like a solid object that you own. Its weight is almost all energy in motion inside protons, and its particles are ripples in fields that fill the whole universe. When you look for the 'stuff' that is you, you find activity that has no edge at your skin.",
-   "what_is_life": "A living cell and a pebble are built from the same up quarks, down quarks and electrons. The difference between them is in how the particles are arranged and what the arrangement does. Knowing this, life looks less like a special substance and more like a special pattern of one shared activity.",
+   "what_is_life": "A living cell and a pebble are built from the same up quarks, down quarks and electrons. The difference between them is in how the particles are arranged and what the arrangement does. Knowing this, life looks less like a special substance and closer to a special pattern of one shared activity.",
    "what_is_this_world": "The table says the world is 17 kinds of ripple in fields that are everywhere at once. The moon, a mango and a monsoon cloud are the same fields in different motion. What the fields are, nobody can say."
   },
-  "thread": "We began by looking for the smallest hard pieces of the world. At the bottom we found no hard pieces. We found fields that fill all space, and particles that are their ripples, and weight that is mostly motion. Every electron in a leaf in Wayanad and in a star at the far side of the galaxy is a ripple of one and the same field. Consciousness is the ground from which the fields and their ripples arise, and the many things are one ground in motion. Physics does not say that. Physics says only that the fields are what its best equations are about, and that it does not know what a field is.",
+  "thread": "We began by looking for the smallest hard pieces of the world. At the bottom we found no hard pieces. We found fields that fill all space, and particles that are their ripples, and weight that is mostly motion. Every electron in a leaf in Wayanad and in a star at the far side of the galaxy is a ripple of one and the same field. Some traditions say that the fields and their ripples arise from one ground, and that the many things are that ground in motion. Physics does not say that. Physics says only that the fields are what its best equations are about, and that it does not know what a field is.",
   "teachings": [
    {
     "source": "Chandogya Upanishad 6.12",
@@ -1560,7 +1561,7 @@
      "say": "There are six quarks, in three families. Each family has one quark with plus two-thirds and one with minus one-third. Which family holds the two that build you?",
      "kid": "Draw the frame. Write the 6 quarks and their charges. Circle the two that build a proton.",
      "adult": false,
-     "parent": "The heavier quarks break up quickly into up and down quarks. Only up and down are in everyday matter."
+     "parent": "The heavier quarks break up quickly into up and down quarks. Only up and down are in everyday matter. If a day is missed, do that day's step on the next day. The poster does not spoil."
     },
     {
      "id": "p1s2",
@@ -1692,7 +1693,8 @@
     "Press a sheet of thin paper gently over the print and rub with a pencil to copy its shape.",
     "Take a photograph of each print from above, and look at it on a phone screen so that you can enlarge it."
    ],
-   "your_turn": "Design your own way of telling two prints apart. What would make your reading more certain? What traces do you think a Higgs boson leaves, if it breaks up before we can see it?"
+   "your_turn": "Design your own way of telling two prints apart. What would make your reading more certain? What traces do you think a Higgs boson leaves, if it breaks up before we can see it?",
+   "safety": "Flour is safe to touch. Do not breathe in a cloud of it, and wipe up spills with a damp cloth so that nobody slips. Keep the hidden objects too big to swallow, away from children under 5, and wash hands afterwards."
   }
  ],
  "quiz": [
@@ -2182,7 +2184,7 @@
        "says": "The fields are basic, and particles are what we see of them. The equations are written for fields from start to finish."
       },
       {
-       "who": "Richard Feynman, for much of his life",
+       "who": "Physicists who calculate with Feynman's diagrams",
        "says": "Particles are basic, and fields are bookkeeping. Diagrams of particles meeting and parting are how most calculations are done."
       }
      ],
@@ -2377,7 +2379,7 @@
       ],
       [
        "RRCAT Indore",
-       "Supplied magnets and precise supports"
+       "Supplied magnet parts and precise supports"
       ]
      ],
      "a": "as given",
@@ -2434,13 +2436,13 @@
   }
  ],
  "applications": [
-  "An electron microscope uses fast electrons, whose waves are far shorter than light, to show things such as a virus. A college or a science museum in a large city may have one on show, and a photograph of a virus taken this way shows a size no light microscope can reach.",
+  "An electron microscope uses fast electrons, whose waves are far shorter than light, to show things such as a virus. A college or science museum in a large city may have one on show. A photograph of a virus taken this way shows a size no light microscope can reach.",
   "Hospital scanners, such as the PET scanner, use ways of catching single particles that were first worked out in physics laboratories. A scan in a city hospital rests on the same kind of detector idea as the layers at CERN.",
-  "Beams of protons from accelerators are used to treat some cancers. A proton beam gives up most of its energy at a set depth, so it can be aimed at a tumour with less harm to the tissue in front and behind. Several countries, including India, run such centres.",
+  "Cancer centres in several countries, including India, use proton beams to treat certain tumours. The beams come from machines that grew out of physics laboratories. Ask a doctor, or look at a hospital's website, to find the nearest such centre.",
   "Carbon dating of old wood and bone works because the weak force slowly turns carbon-14 into nitrogen. A museum label that says an object is 2,000 years old may rest on this, so ask how the age was found.",
   "The Sun shines because the weak force turns protons into neutrons in the first step of its fuel-burning. Every sunny day on a terrace in Chennai or Delhi is a use of the weak force.",
-  "Indian groups helped to build and study the CMS detector at CERN, including the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University and Delhi University. The Raja Ramanna Centre for Advanced Technology in Indore supplied magnets and precise supports for the collider.",
-  "Neutrinos were detected 2.3 kilometres down in the Kolar Gold Fields of Karnataka in 1965, by a team from the Tata Institute of Fundamental Research with partners from Osaka and Durham. The deep mine shielded the detector from other particles.",
+  "Indian groups helped to build and study the CMS detector at CERN. They include the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University and Delhi University. The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports.",
+  "Neutrinos made by cosmic rays in the air were detected 2.3 kilometres down in the Kolar Gold Fields of Karnataka in 1965. The rock above the detector shielded it from other particles.",
   "Supercomputers can calculate the mass of a proton from the theory of the strong force alone. In 2008 a team came within a few parts in 100 of the measured value, which shows the theory works."
  ],
  "spotted": [
@@ -2453,7 +2455,7 @@
    "art": "A person standing on a kitchen scale with the dial showing a number and a zoom-in on a proton."
   },
   {
-   "text": "On a sunny day, hold up your palm to the sky. Notice that muons pass through it every second without a sound, and neutrinos from the Sun pass through in far greater numbers.",
+   "text": "On a sunny day, hold up your palm to the sky, and never look at the Sun. Notice that muons pass through it every second without a sound, and neutrinos from the Sun pass through in far greater numbers.",
    "art": "A child's palm held up to the sunny sky with faint straight lines passing through it."
   },
   {

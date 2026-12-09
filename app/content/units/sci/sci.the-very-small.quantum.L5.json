@@ -63,7 +63,7 @@
   {
    "concept": "Light spreads out like a wave and arrives as single packets",
    "status": "defined",
-   "definition": "When light is sent through two narrow slits, it lands on a screen one photon at a time, and the landings build up a striped pattern of the kind waves make.",
+   "definition": "When light is sent through two narrow slits, it lands on a screen one photon at a time. The landings build up a striped pattern of the kind waves make.",
    "description": "Here is what is measured. Send very dim light through two narrow slits towards a screen that records each arrival. The light arrives as single dots, one photon at a time. Nobody can say where the next dot will land. After many thousands of dots, a pattern of bright and dark stripes appears. Stripes like these are what waves make when two sets of ripples cross. So the arrivals are counted, like particles, and the pattern is spread out, like a wave. 'Wave' and 'particle' are words from the everyday world. Light does what it does, and each word fits only part of it. What a photon is between the lamp and the screen, science cannot yet say. The lessons 'Light comes in packets' and 'Particles that behave like waves' go through these tests step by step.",
    "examples": [
     "In 1928 in Kolkata, C. V. Raman and K. S. Krishnan found that a little of the light passing through a liquid comes out with a changed colour. Each photon had given a fixed amount of energy to one molecule, which fits light arriving as packets.",
@@ -106,7 +106,7 @@
    "definition": "Quantum theory predicts how often each result will happen in many repeats. It does not predict the result of one single event.",
    "description": "Hold two pairs of polarising sunglasses, one behind the other, and turn one. The view goes dark and bright. A polarising lens lets through light that vibrates in one direction. Now think of one photon whose vibration is tilted halfway, at 45 degrees to the lens. The theory says that this photon has a 1 in 2 chance of passing. It does not say what this photon will do. Send a million such photons and close to 5 lakh pass, every time. In 1926 the German physicist Max Born showed that the waves of quantum theory give chances of this kind. The chances are exact. The single event is open.",
    "examples": [
-    "Nobody can say when one uranium nucleus will break up. Yet half of any large sample of uranium-238 breaks up in about 450 crore years.",
+    "Nobody can say when one uranium nucleus will break up. Yet half of any large sample of uranium-238 has broken up once roughly 450 crore years have passed.",
     "Banks and phones can use chips that make random numbers from single quantum events, because no pattern has ever been found in them."
    ],
    "perspectives": [
@@ -184,7 +184,7 @@
    "definition": "Two particles are entangled when quantum theory gives one joint description for the pair, and no complete description of either particle alone.",
    "description": "Shine a laser into a certain kind of crystal. Now and then, one photon splits into two photons of lower energy. The two fly apart. Test either photon with a polarising lens, and the result is random: pass or stop, 1 in 2. Now test both, with the two lenses turned the same way. The two results are the same every time. Turn both lenses to any other shared angle, and they still match. The theory describes the pair with one joint statement: 'these two will give the same answer'. It holds no statement about what either photon will do alone. Erwin Schrödinger named this link entanglement in 1935. He called it the feature of quantum theory that most sets it apart from older physics.",
    "examples": [
-    "Entangled pairs have been made from photons, electrons, atoms and tiny vibrating drums that can just be seen by eye.",
+    "Entangled pairs have been made from photons, electrons, atoms and tiny vibrating drums made of many atoms.",
     "In 1950, Chien-Shiung Wu and Irving Shaknov at Columbia University measured pairs of high-energy photons flying apart and found their vibrations linked as the theory said. It was one of the first measurements of such a link."
    ],
    "perspectives": [],
@@ -218,10 +218,10 @@
    "concept": "Bell's test: fixed answers can win a certain game only 3 times in 4",
    "status": "defined",
    "definition": "Bell's theorem shows that if each particle carries fixed answers and nothing passes between them, the match between results cannot go above a set limit. Quantum theory predicts results above that limit.",
-   "description": "In 1964 John Bell, a physicist from Belfast working at CERN in Geneva, found a way to test Einstein's idea. His idea can be played as a game. Two players sit in separate rooms. A referee tosses a coin for each and shows each player only their own coin. Each player says 'red' or 'blue'. If both coins showed heads, the team wins when the answers differ. In the other three cases, the team wins when the answers are the same. The players may plan anything beforehand. Try every plan on paper. No plan wins more than 3 of the 4 coin pairs. Yet if each player decides by testing one photon of an entangled pair, the theory says the team wins about 85 times in 100. Hidden answers cannot do that.",
+   "description": "In 1964 John Bell, a physicist from Belfast working at CERN in Geneva, found a way to test Einstein's idea. His idea can be played as a game. Two players sit in separate rooms. A referee tosses a coin for each and shows each player only their own coin. Each player says 'red' or 'blue'. If both coins showed heads, the team wins when the answers differ. In the other three cases, the team wins when the answers are the same. The players may plan anything beforehand. Try every plan on paper. No plan wins more than 3 of the 4 coin pairs. Yet if each player decides by testing one photon of an entangled pair, the theory says the team wins about 85 times out of 100. Hidden answers cannot do that.",
    "examples": [
     "The plan 'both always say red' wins three cases and loses when both coins show heads.",
-    "The 85 in 100 comes from the players setting their lenses at chosen angles, 22.5 degrees apart."
+    "The 85 out of 100 comes from the players setting their lenses at chosen angles, 22.5 degrees apart."
    ],
    "perspectives": [],
    "one_view": "Bell's result is a piece of mathematics that can be checked by listing the plans, so there is one view of it. What it means for the world is in the cards that follow.",
@@ -236,7 +236,7 @@
    "examples": [
     "In 2017 the Chinese satellite Micius sent entangled photons to two ground stations about 1,200 kilometres apart, and the link held.",
     "In some later tests, the settings were chosen using the light of far-off stars, so that nothing on Earth could have fixed them in advance.",
-    "At the Raman Research Institute in Bengaluru, Urbasi Sinha's laboratory makes and tests entangled photons."
+    "At the Raman Research Institute in Bengaluru, Urbasi Sinha's laboratory works with entangled photons."
    ],
    "perspectives": [
     {
@@ -257,7 +257,7 @@
    "definition": "Each side of an entangled pair sees only random results. The link shows up only when the two lists are compared, and comparing needs an ordinary signal that travels no faster than light.",
    "description": "Suppose Fathima in Kozhikode and Tenzin in Gangtok share many entangled pairs. Fathima tests hers. She gets pass, stop, stop, pass, with no pattern. She cannot choose which results come out, so she cannot spell a word with them. Tenzin's list looks just as random. Nothing in Tenzin's list alone shows what Fathima did, or even whether she has tested her photons yet. The match appears only when the two lists are put side by side. For that, one of them must send their list by phone, post or radio. Those travel at the speed of light or slower. So entanglement does not break the rule that no message outruns light. This is a proved result of the theory, and tests agree with it.",
    "examples": [
-    "Two people who each open one envelope of a matched pair learn something about the other envelope, and neither has sent the other anything.",
+    "Two people who each open one envelope of a matched pair learn what is in the other envelope, and neither has sent the other anything.",
     "Quantum teleportation, first done in 1997, moves the exact state of one photon onto another far away. It needs an ordinary message as well, so it also keeps to the speed of light."
    ],
    "perspectives": [],
@@ -310,13 +310,13 @@
    "context": "This card explains why big things do not seem to follow quantum rules."
   },
   {
-   "concept": "Quantum rules at work: lasers, phone chips, hospital scanners and unbreakable keys",
+   "concept": "Quantum rules at work: lasers, phone chips, hospital scanners and secret keys",
    "status": "defined",
    "definition": "Many everyday machines work only because of quantum rules, and newer machines use superposition and entanglement directly.",
    "description": "Quantum theory is not only a puzzle. It is the most used theory in engineering. The chip in a phone works because engineers know the energy steps of electrons in silicon. A laser works because photons like to join others of exactly the same kind. A hospital MRI scanner reads a quantum property, called spin, of the hydrogen nuclei in the body's water. Atomic clocks count the steps of caesium atoms, and India's official time is kept this way at the National Physical Laboratory in New Delhi. Newer tools use entanglement itself. Two people who share entangled photons can make a secret key, and anyone listening in disturbs the link and is found out. In 2023 India began a National Quantum Mission, with about ₹6,000 crore, to build such tools.",
    "examples": [
     "An LED bulb gives light when electrons drop down an energy step and each gives out one photon.",
-    "In 2021, ISRO's Space Applications Centre in Ahmedabad reported sending a quantum-secured message across 300 metres of open air.",
+    "Test links that share secret keys with single photons have been built in several countries.",
     "A quantum computer is a machine that calculates with qubits held in superposition and entangled with each other. Present machines are small and make many errors."
    ],
    "perspectives": [],
@@ -328,7 +328,7 @@
    "concept": "Living beings and quantum rules: some findings, and some claims still argued",
    "status": "idea",
    "definition": "Quantum biology asks whether living beings make use of quantum effects such as tunnelling and linked electron pairs. A few cases are well supported and others are still hypotheses.",
-   "description": "Every living cell runs on chemistry, and chemistry is quantum rules at work. A harder question is whether living beings use the stranger effects. One case has good support. Inside cells, proteins called enzymes speed up reactions, and in some of them a hydrogen nucleus crosses a barrier by tunnelling, which means passing through where the older physics says there is too little energy. A second case is still a hypothesis. Many migrating birds sense the Earth's magnetic field. Tests on European robins suggest that light entering their eyes makes pairs of electrons in a protein called cryptochrome, and that the Earth's field shifts how these pairs behave. This would give the birds a compass. Researchers have not yet shown the full chain inside a living bird.",
+   "description": "Every living cell runs on chemistry, and chemistry is quantum rules at work. A harder question is whether living beings use the stranger effects. One case has good support. Inside cells, proteins called enzymes speed up reactions. In some of them, a hydrogen nucleus crosses a barrier by tunnelling. That means passing through where the older physics says there is too little energy. A second case is still a hypothesis. Many migrating birds sense the Earth's magnetic field. Tests on European robins suggest that light entering their eyes makes pairs of electrons in a protein called cryptochrome. The Earth's field would then shift how these pairs behave. This would give the birds a compass. Researchers have not yet shown the full chain inside a living bird.",
    "examples": [
     "Robins kept under weak radio noise lose their sense of direction in tests, which fits the electron-pair idea.",
     "In 2007, a team reported wave-like sharing of energy in the light-catching proteins of bacteria. Later teams found the effect too brief to matter much, and the question is open."
@@ -350,7 +350,7 @@
    "concept": "Antimatter came out of joining quantum theory with Einstein's rules for fast motion",
    "status": "defined",
    "definition": "Antimatter is matter made of particles that have the same mass as ordinary particles and the opposite electric charge. Quantum theory predicted it before it was seen.",
-   "description": "In 1928 the English physicist Paul Dirac wrote an equation for the electron that obeyed quantum theory and also Einstein's rules for things moving close to the speed of light. The equation had an extra solution nobody had asked for. It described a particle with the electron's mass and the opposite charge. In 1932, Carl Anderson in California photographed the track of exactly such a particle. It was named the positron. Every kind of particle is now known to have such a twin, and when a particle meets its twin, both turn into light. Your body gives off a few thousand positrons each day from the potassium in your food. The lesson on antimatter tells how hospitals use positrons, and why the universe holds so little antimatter.",
+   "description": "In 1928 the English physicist Paul Dirac wrote an equation for the electron. It obeyed quantum theory and also Einstein's rules for things moving close to the speed of light. The equation had an extra solution nobody had asked for. It described a particle with the electron's mass and the opposite charge. In 1932, Carl Anderson in California photographed the track of exactly such a particle. It was named the positron. Every kind of particle has such a twin, though a few, such as the photon, are their own twin. When a particle meets its twin, both turn into light or other particles. Your body gives off a few thousand positrons each day from the potassium in your food. The lesson on antimatter tells how hospitals use positrons, and why the universe holds so little antimatter.",
    "examples": [
     "A PET scanner in a hospital maps where positrons meet electrons inside the body.",
     "At CERN, physicists make whole atoms of antihydrogen and hold them in magnetic traps."
@@ -364,7 +364,7 @@
    "concept": "String theory: an untested idea that every particle is a tiny vibrating string",
    "status": "idea",
    "definition": "String theory is a mathematical proposal that the basic things of nature are tiny strings whose different vibrations appear as different particles. It has no experimental test so far.",
-   "description": "Quantum theory describes three of the four known forces very well. It has not been joined with the fourth, gravity. One attempt is string theory. It proposes that an electron or a photon is a tiny loop or thread, and that different ways of vibrating show up as different particles, as one veena string gives different notes. The strings would be about 10⁻³⁵ metres long. That is a metre divided by ten 35 times, far smaller than any machine can probe. The maths works only if space has more directions than the three we move in. After more than 50 years of work, the theory has made no prediction that an experiment has checked. So string theory is an idea, and not established science. The lesson on unfinished theories gives the case for and against.",
+   "description": "Quantum theory describes three of the four known forces very well. It has not been joined with the fourth, gravity. One attempt is string theory. It proposes that an electron or a photon is a tiny loop or thread. Different ways of vibrating would show up as different particles, as one veena string gives different notes. The strings would be about 10⁻³⁵ metres long. That is a metre divided by ten 35 times, far smaller than any machine can probe. The maths works only if space has more directions than the three we move in. After more than 50 years of work, the theory has made no prediction that an experiment has checked. So string theory is an idea, and not established science. The lesson on unfinished theories gives the case for and against.",
    "examples": [
     "Ashoke Sen, who was born in Kolkata, is one of the leading thinkers in string theory.",
     "Other attempts to join gravity with quantum theory exist, such as loop quantum gravity, and none has a test yet."
@@ -386,10 +386,10 @@
    "concept": "What quantum physics does not show: that minds make the world, or that old texts predicted it",
    "status": "debated",
    "definition": "Standard quantum physics makes no claim about consciousness. Parallels between quantum ideas and older philosophies are comparisons made by readers, and they are not evidence for either.",
-   "description": "Quantum words are often borrowed to sell things: quantum healing, quantum water, thoughts that shape reality. None of these rests on an experiment. A second claim is that the Upanishads, Buddhist texts or Jain texts predicted quantum physics. They did not. Their authors asked different questions and used no measurements of atoms. What is true is that some physicists found these texts helpful company. Erwin Schrödinger read the Upanishads closely and wrote about them. The Indian physicist D. S. Kothari compared Bohr's complementarity with the Jain teaching of syadvada, which says a thing can be described as 'in a way it is', 'in a way it is not' and 'in a way it cannot be said'. A parallel can help a person think. It proves nothing about nature.",
+   "description": "Quantum words are often borrowed to sell things: quantum healing, quantum water, thoughts that shape reality. None of these rests on an experiment. A second claim is that the Upanishads, Buddhist texts or Jain texts predicted quantum physics. They did not. Their authors asked different questions and used no measurements of atoms. What is true is that some physicists found these texts helpful company. Erwin Schrödinger read the Upanishads closely and wrote about them. The Indian physicist D. S. Kothari compared Bohr's complementarity with the Jain teaching of syadvada. Syadvada says a thing can be described as 'in a way it is', 'in a way it is not' and 'in a way it cannot be said'. A parallel can help a person think. It proves nothing about nature.",
    "examples": [
     "A bottle sold as 'quantum energy water' holds ordinary water. No measurement separates it from tap water.",
-    "The Jain teaching of syadvada is set out in works such as Mallisena's Syadvadamanjari, written in about the 13th century CE."
+    "Jain thinkers also taught anekantavada, many-sidedness: a thing can be seen from more than one side."
    ],
    "perspectives": [
     {
@@ -589,12 +589,12 @@
   "story": "For centuries, physicists held that every object has its own definite properties, and that nothing far away can affect it at once. It fitted everything they saw: a stone has a weight and a place if anyone looks or not. In 1935 Albert Einstein, Boris Podolsky and Nathan Rosen used this belief to argue that quantum theory must be incomplete, because the theory seemed to link far-apart particles. In the same year Erwin Schrödinger named the link entanglement. In 1950 Chien-Shiung Wu and Irving Shaknov measured linked photon pairs. Still nobody could test Einstein's belief itself. In 1964 John Bell showed that it sets a limit on how well the results can match, and that quantum theory breaks the limit. John Clauser and Stuart Freedman ran the first test in 1972. Alain Aspect in 1982 and Anton Zeilinger in 1998 closed gaps in it, and three teams closed the main gaps together in 2015. Every test broke the limit. The old belief, at least in its simple form, was wrong.",
   "who": "Albert Einstein, Boris Podolsky, Nathan Rosen, Niels Bohr, Erwin Schrödinger, Chien-Shiung Wu, Irving Shaknov, John Bell, John Clauser, Stuart Freedman, Alain Aspect, Anton Zeilinger",
   "when": "1935 to 2022",
-  "wrong_idea": "Each particle carries its own fixed properties, and a far-away particle cannot be linked to it except by answers fixed at the start. It was believable because every everyday object behaves this way."
+  "wrong_idea": "Each particle carries its own fixed properties. If two far-apart particles match, the answers must have been fixed at the start. It was believable because every everyday object behaves this way."
  },
  "roots": {
   "context": "You have played the three-in-four game and met pairs of photons whose results are linked. Now we ask what such a link tells us about parts and wholes, and about ourselves.",
   "deep_truth": {
-   "truth": "In the three-in-four game, every plan you wrote down lost at least one coin pair in four. Pairs of entangled photons win about 85 times in 100. Each photon's own results are as random as coin tosses. The match is seen only when the two lists are laid side by side. So the pair has something that is in neither photon alone.",
+   "truth": "In the three-in-four game, every plan you wrote down lost at least one coin pair in four. Pairs of entangled photons win about 85 times out of 100. Each photon's own results are as random as coin tosses. The match is seen only when the two lists are laid side by side. So the pair has something that is in neither photon alone.",
    "habit": "We think that if we know everything about each part, we know everything about the whole. That is why we take things apart to understand them. For an entangled pair, listing each part fully still leaves out the most exact fact about them.",
    "evidence": "On paper, all 16 pairs of plans in the three-in-four game win at most 3 cases out of 4. Experiments since 1972 score higher with entangled pairs, though each side's list alone shows no pattern."
   },
@@ -603,7 +603,7 @@
    "what_is_life": "A living being is a whole whose doings cannot all be read from a list of their parts. A robin may even use linked electrons to find north. Entanglement shows that 'more than the parts' is found already in two photons.",
    "what_is_this_world": "The tests rule out a world made only of separate things with their own fixed answers. What kind of world is left is still argued. Each picture that survives says the world hangs together more closely than it looks."
   },
-  "thread": "We usually picture the world as separate objects, each complete, that sometimes push on each other. The Bell tests show that at least some pairs do not fit this picture. Their most exact property belongs to the pair. Consciousness is the ground from which every particle arises, and a link that needs no signal is what one ground looks like when it is measured in two places. Physics does not say this last part, and it cannot test it. The physics says only that the simple picture of separate things failed a fair test.",
+  "thread": "We usually picture the world as separate objects, each complete, that sometimes push on each other. The Bell tests show that at least some pairs do not fit this picture. Their most exact property belongs to the pair. Some traditions say that everything arises from one ground. A reader may feel that a link needing no signal looks like such a ground. That is a thought about meaning. Physics does not say it and cannot test it. The physics says only that the simple picture of separate things failed a fair test.",
   "teachings": [
    {
     "source": "Avatamsaka Sutra (the Flower Garland Sutra), the image of Indra's net",
@@ -981,6 +981,24 @@
    "meaning": "Light bouncing back from a surface, or the picture you see when it does.",
    "example": "You see your face in a still bowl of water because of reflection.",
    "art": "A face looking into a steel bowl of water."
+  },
+  {
+   "term": "Spin",
+   "meaning": "A quantum property of a particle, a little like a tiny magnet that can point one of two ways. It is not a ball spinning.",
+   "example": "An MRI scanner reads the spin of the hydrogen nuclei in the water of the body.",
+   "art": "A tiny arrow in a small circle, with a second arrow pointing the other way."
+  },
+  {
+   "term": "Superdeterminism",
+   "meaning": "A small-minority idea that the experimenters' choices and the particles' hidden answers were linked from the start of the universe.",
+   "example": "If it were true, a photon and the far star used to pick a lens setting would have been linked long ago.",
+   "art": "A far star and a lab lens joined by a thin line."
+  },
+  {
+   "term": "Quantum teleportation",
+   "meaning": "Moving the exact state of one photon onto another far away. No matter travels, and an ordinary message must be sent as well.",
+   "example": "First done in 1997. It cannot send anything faster than light.",
+   "art": "Two photons far apart, with a phone line between them."
   }
  ],
  "games": [
@@ -1063,7 +1081,7 @@
        "b": "Pile B. This is the pilot-wave view of de Broglie and Bohm. It gives the same predictions as the usual theory."
       },
       {
-       "f": "Quantum computers will soon solve useful problems that no ordinary computer can.",
+       "f": "Quantum computers will soon beat every ordinary computer at useful jobs.",
        "b": "Pile B. Teams at Google and IBM disagree about their first tests, and present machines make many errors."
       },
       {
@@ -1088,7 +1106,7 @@
       },
       {
        "f": "Quantum physics proves that thinking creates reality.",
-       "b": "Pile C. No experiment has shown a person's thoughts changing a quantum result."
+       "b": "Pile C. Experiments give the same results whether or not anyone is thinking about them."
       },
       {
        "f": "The Upanishads predicted quantum physics.",
@@ -1104,7 +1122,7 @@
       },
       {
        "f": "String theory has already been confirmed by an experiment.",
-       "b": "Pile C. After more than 50 years it has made no prediction that an experiment has checked."
+       "b": "Pile C. So far it has made no prediction that an experiment has checked."
       },
       {
        "f": "A 'quantum' bracelet changes the energy of the body that wears it.",
@@ -1141,7 +1159,7 @@
      "id": "g1s1",
      "mins": 5,
      "do": "Cut out the 3 pile cards and the 24 claim cards. Put the pile cards in a row and the claim cards face down in a stack.",
-     "say": "Some claims about the quantum world have an experiment behind them, some are still argued by physicists, and some are not supported at all. Your job is to tell which is which.",
+     "say": "Some claims about the quantum world have an experiment behind them. Some are still argued by physicists. Some are not supported at all. Your job is to tell which is which.",
      "kid": "Cut out the cards. Lay the 3 pile cards in a row. Put the claim cards face down in a stack.",
      "adult": false,
      "parent": "Cutting is for a grown-up if the child is under 8. Keep the cards in an envelope for next time."
@@ -1284,14 +1302,14 @@
     {
      "id": "e1s5",
      "mins": 12,
-     "do": "Now check by writing, with no luck at all. Draw a 4 by 4 grid. Write the four plans of the first player down the side and the four plans of the second player across the top. Each box is one pair of plans. For each box, work through the four coin pairs in a row: heads and heads, heads and tails, tails and heads, tails and tails. Count how many of the four the pair of plans wins. Do the first box together. Plans 1 and 1, which are 'red always' and 'red always', say red and red every time. Heads and heads needs different words, so that is a loss. The other three coin pairs need the same words, so they are wins. So the box says 3. Then fill in the other 15 boxes, one row each for the child and the grown-up, and swap to check each other's rows.",
+     "do": "Now check by writing, with no luck at all. Draw a 4 by 4 grid. Write the four plans of the first player down the side and the four plans of the second player across the top. Each box is one pair of plans. For each box, work through the four coin pairs in a row: heads and heads, heads and tails, tails and heads, tails and tails. Count how many of the four the pair of plans wins. Do the first box together. Plans 1 and 1, which are 'red always' and 'red always', say red and red every time. Heads and heads needs different words, so that is a loss. The other three coin pairs need the same words, so they are wins. So the box says 3. Then fill in the other 15 boxes, taking turns by row. Swap to check each other's rows.",
      "say": "Here is a way to find the answer without luck. For each pair of plans, we list all four coin pairs and see which ones win. Can you fill in your row?",
      "kid": "Draw a 4 by 4 grid. For each pair of plans, go through the four coin pairs and count wins. Write the number in the box.",
      "adult": false,
      "parent": "The finished grid has these numbers. The first player's plans 1, 2, 3 and 4 are rows. The second player's plans 1, 2, 3 and 4 are columns. Row 1 reads 3, 1, 3, 1. Row 2 reads 1, 1, 3, 3. Row 3 reads 3, 3, 1, 1. Row 4 reads 1, 3, 1, 3. So 8 boxes say 3 and 8 boxes say 1. No box says 4, and none says 2. Do not show the grid until the child has filled in most boxes.",
      "check": {
       "t": "mcq",
-      "q": "A pair of plans wins 3 of the 4 coin pairs. About how many wins would you expect in 100 rounds?",
+      "q": "A pair of plans wins 3 of the 4 coin pairs. About how many wins would you expect after 100 rounds?",
       "options": [
        "About 75",
        "About 25",
@@ -1374,7 +1392,7 @@
     {
      "id": "a1s1",
      "mins": 5,
-     "do": "Prop one end of the cloth-covered book on a pile of books to make a ramp about 15 centimetres high at the top. Next to it, make a staircase from 4 books. Push each book a little further back than the one below, so that each step is as thick as a book.",
+     "do": "Cover a book with a cloth. Prop one end on a pile of books to make a ramp about 15 centimetres high at the top. Next to it, make a staircase from 4 books. Push each book a little further back than the one below, so that each step is as thick as a book.",
      "say": "We will make a ramp and a staircase of the same height. Where do you think a small eraser can sit still on each of them?",
      "kid": "Make a ramp from a book with a cloth on it. Make a staircase from 4 books. Guess where the eraser can sit still on each.",
      "adult": false,
@@ -1383,7 +1401,7 @@
     {
      "id": "a1s2",
      "mins": 7,
-     "do": "Place the eraser at 5 different heights along the ramp. See where it stays. Then try to place it between two steps of the staircase, with half of it hanging in the air above the lower step. Let go and see where it ends up.",
+     "do": "Place the eraser at 5 different heights along the ramp. See where it stays. Then try to place it between two steps of the staircase. Let half of it hang in the air above the lower step. Let go and see where it ends up.",
      "say": "Where does the eraser stay on the ramp? Where does it stay on the stairs? What happens if you put it between two steps?",
      "kid": "Place the eraser at different heights. On which one does it stay? Try putting it between two steps.",
      "adult": false,
@@ -1859,11 +1877,11 @@
    "p": "Why do we not notice quantum steps when we push a swing?",
    "opts": [
     "Swings are too heavy to follow quantum rules",
-    "Each step is far too small, and a push adds trillions of trillions of them",
+    "Each step is far too small to feel",
     "Steps happen only in light and never in motion"
    ],
    "a": 1,
-   "why": "The push adds so many tiny steps at once that no single step can be felt, like single grains in a sack of sand. If you chose the first one, the rules still apply to a swing, and they simply cannot be seen. If you chose the second, steps appear in light and in the energy of atoms.",
+   "why": "The push adds so many tiny steps at once that no single step can be felt, like single grains in a sack of sand. If you chose the first one, the rules still apply to a swing, and they simply cannot be seen. If you chose the last one, steps appear in light and in the energy of atoms.",
    "outcome": 0
   },
   {
@@ -1919,11 +1937,11 @@
    "p": "Why can a chip that uses single quantum events help make a secret key?",
    "opts": [
     "A quantum event is slower than a formula",
-    "No pattern has ever been found, so nobody can predict the next number",
+    "No pattern has been found, so nobody can predict it",
     "The chip always gives the same number, so it is easy to check"
    ],
    "a": 1,
-   "why": "A secret key needs numbers nobody can guess. A formula can be run again and give the same list, and single quantum events have shown no pattern. If you chose the second one, the numbers must differ each time.",
+   "why": "A secret key needs numbers nobody can guess. A formula can be run again and give the same list, and single quantum events have shown no pattern. If you chose the last one, the numbers must differ each time.",
    "outcome": 2
   },
   {
@@ -2217,7 +2235,7 @@
      "p": "You pack a red card and a blue card into two envelopes, and open one to find red. Why is this not entanglement?",
      "opts": [
       "The envelopes were far apart",
-      "The colours were fixed when packed, so each envelope holds its own result",
+      "The colours were fixed when packed",
       "The red card travelled to the blue envelope"
      ],
      "a": 1,
@@ -2420,7 +2438,7 @@
      "opts": [
       "The limit is 6 in 8, so the friend is right",
       "Plans cannot win more than 2 in 4",
-      "6 of 8 is exactly 3 in 4, and 8 rounds are too few to show more"
+      "6 of 8 is exactly 3 in 4, so it does not beat the limit"
      ],
      "a": 2,
      "why": "6 ÷ 8 is three quarters, which is the limit and not above it. Eight rounds are also too few to say much, so a list of every plan is the real test.",
@@ -2605,11 +2623,11 @@
  ],
  "applications": [
   "An LED torch or a phone light gives one pure colour. Each electron drops down one energy step and gives out one photon of that step's size. Look at a red LED and a blue LED on a charger. The blue one needs a bigger step, so each blue photon carries more energy.",
-  "A hospital MRI scanner reads a quantum property, called spin, of the hydrogen nuclei in the water in the body. If a family member has a scan, ask the technician how the scanner knows where the water is.",
-  "India's official time is kept with caesium atomic clocks at the National Physical Laboratory in New Delhi. Phone networks and satellite navigation need time this exact, and the clocks count the energy steps of atoms.",
+  "An MRI scanner in a hospital uses spin, a quantum property of the hydrogen nuclei in the body's water. If a family member has a scan, ask the technician how the scanner knows where the water is.",
+  "India's official time comes from atomic clocks at the National Physical Laboratory in New Delhi. These clocks count the energy steps of caesium atoms. Phone networks and satellite navigation need time that exact.",
   "The red line at a supermarket billing counter that reads a barcode is a laser. A laser works because photons like to join other photons of exactly the same kind, a rule Einstein worked out in 1917.",
   "Some banks and phone makers can use chips that make random numbers from single quantum events, because nobody has found a pattern in them. A secret key made this way cannot be guessed.",
-  "In 2021, ISRO's Space Applications Centre in Ahmedabad reported sending a quantum-secured message across 300 metres of open air. The message used entangled or single photons so that anyone listening would disturb the link and be found out.",
+  "ISRO's Space Applications Centre in Ahmedabad reported in 2021 that it sent a quantum-secured message across 300 metres of open air. Anyone listening in would disturb the photons and be found out.",
   "In 2023 India began a National Quantum Mission, with about ₹6,000 crore, to build quantum computers, clocks and secure links. A reader can check the plan in the news or on a government site.",
   "Many phone screens give out polarised light. Put on polarising sunglasses, look at a phone screen, and turn your head sideways. The screen often goes dark, because the lens lets only one direction of vibration through."
  ],
@@ -2623,7 +2641,7 @@
    "art": "A grainy phone photo of a dim room, with a zoom-in showing separate speckles."
   },
   {
-   "text": "At a billing counter, watch the red line scan a barcode. The red light is a laser, a beam of photons of one kind.",
+   "text": "At a billing counter, watch the red line scan a barcode, and never look into the beam. The red light is a laser, a beam of photons of one kind.",
    "art": "A hand holding a packet under a barcode scanner with a thin red line across the barcode."
   },
   {

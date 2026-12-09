@@ -1,7 +1,7 @@
 # Unfinished theories: gravity and quantum physics do not fit together, and what physicists are trying
 `sci.the-very-small.unfinished-theories.L5`
 
-**Summary.** The map on a phone works because of two theories. Einstein's theory of gravity corrects the satellite clocks, and quantum theory runs the chip. Each has passed every test, and yet the two contradict each other about what space and time are. In this lesson you learn where the two theories clash, what string theory, loop quantum gravity and supersymmetry each propose, and why none has been tested yet. You also see how science is done when nobody knows the answer.
+**Summary.** The map on a phone works because of two theories. Einstein's theory of gravity corrects the satellite clocks, and quantum theory runs the chip. Each has passed every test, and yet the two contradict each other about what space and time are. In this lesson you learn where the two theories clash. You meet three proposals: string theory, loop quantum gravity and supersymmetry. None has been tested yet. You also see how science is done when nobody knows the answer.
 
 **Intro.** *Look at a colour photo in a newspaper from arm's length. Now bring it right up to your eye. Is it the same picture?* From far away the photo is smooth. Up close it is made of separate dots. Neither view is wrong. Each is correct for its own distance, and the two descriptions do not match. Physics has the same trouble on the grandest scale. It has one theory for the very large and heavy, and another for the very small. Each is right wherever it has been tested. Where they meet, they disagree. Nobody has yet found the theory that covers both, and some of the cleverest people alive have spent their lives trying. Today you learn what they have tried, and what is still unknown.
 
@@ -83,11 +83,11 @@ The second great theory is for small things. It has two features that matter her
 ### Where the two theories already work side by side: a dying star, and a black hole's faint glow · *defined*
 **Definition:** In a few cases, physicists can use quantum theory and gravity together by treating them separately. Subrahmanyan Chandrasekhar's limit for dying stars and Stephen Hawking's black hole radiation are two such cases.
 
-In 1930 a 19-year-old student from Chennai, Subrahmanyan Chandrasekhar, was on a ship to England. He asked what holds up a star that has burnt all its fuel. Gravity squeezes it. A quantum rule, that electrons refuse to be crowded into the same state, pushes back. He worked out that if the dead star has more than about 1.4 times the mass of the Sun, gravity wins and the star must go on collapsing. The famous astronomer Arthur Eddington mocked the idea in public in 1935. Chandrasekhar was right, and received the Nobel Prize in 1983. In 1974 Stephen Hawking combined the two theories in another partial way. He showed that a black hole should glow very faintly and slowly shrink. These successes use each theory in its own part of the problem. They do not join the two.
+In 1930 a 19-year-old student from Chennai, Subrahmanyan Chandrasekhar, was on a ship to England. He asked what holds up a star that has burnt all its fuel. Gravity squeezes it. A quantum rule, that electrons refuse to be crowded into the same state, pushes back. He worked out that a dead star with more than about 1.4 times the mass of the Sun cannot hold up. Gravity wins and the star must go on collapsing. Arthur Eddington criticised the idea sharply in public in 1935. Chandrasekhar was right, and received the Nobel Prize in 1983. In 1974 Stephen Hawking combined the two theories in another partial way. He showed that a black hole should glow very faintly and slowly shrink. They do not join the two.
 - e.g. A dead star below Chandrasekhar's limit becomes a white dwarf, about the size of the Earth. Above the limit it becomes a neutron star or a black hole.
 - e.g. The glow of a black hole as heavy as the Sun would be far colder than space around it, so nobody has detected it.
 - **Arthur Eddington, at the Royal Astronomical Society in 1935:** Eddington said there should be a law of nature to stop a star behaving in such an absurd way. He did not find a fault in the sums. He disliked where they led.
-- **Subrahmanyan Chandrasekhar:** The sums follow from two tested theories, so the result must be faced. He later said that Eddington's attack kept the subject back for years.
+- **Subrahmanyan Chandrasekhar:** The sums follow from two tested theories, so the result must be faced. He felt that Eddington's attack held the subject back.
 ### The hope of one theory: forces that looked separate have been joined before · *idea*
 **Definition:** Unification is the joining of forces or laws that seemed separate into one theory. It has succeeded several times, and it has not yet succeeded for gravity.
 
@@ -115,7 +115,7 @@ For almost everything, the clash can be ignored, because gravity is negligible f
 ### The Planck length: the size at which both theories must fail, and why no machine can reach it · *defined*
 **Definition:** The Planck length is about 1.6 × 10⁻³⁵ metres. It is the size at which quantum effects and gravity become equally strong, so that neither present theory can be trusted.
 
-Physicists can work out the size at which the clash becomes severe. They combine three measured numbers: the strength of gravity, the speed of light and Planck's constant, which sets the size of quantum steps. The result is a length of about 1.6 × 10⁻³⁵ metres. Written out, that is a decimal point, then 34 zeros, then 16. It is called the Planck length, after Max Planck, who first calculated it in 1899. To see small things, a collider needs high energy. The Large Hadron Collider at CERN can see down to about 10⁻¹⁹ metres. The Planck length is smaller by 16 further steps of ten. A collider able to reach it, built the same way, would need to be about as large as our galaxy. So this question cannot be answered by building a bigger machine.
+They combine three measured numbers: the strength of gravity, the speed of light and Planck's constant, which sets the size of quantum steps. The result is a length of about 1.6 × 10⁻³⁵ metres. It is called the Planck length, after Max Planck, who first calculated it in 1899. To see small things, a collider needs high energy. The Large Hadron Collider at CERN can see down to about 10⁻¹⁹ metres. The Planck length is smaller by 16 further steps of ten. A collider able to reach it, built the same way, would need to be far larger than any machine that could be built on Earth, perhaps as large as our galaxy. So this question cannot be answered by building a bigger machine.
 - e.g. A proton is to the Planck length roughly as the road from Chennai to Puducherry, about 150 kilometres, is to a proton.
 - e.g. The energy needed is about a thousand million million times what the Large Hadron Collider can give one particle.
 ### The graviton: a guessed particle of gravity that may never be caught · *idea*
@@ -127,13 +127,13 @@ Light is a wave, and it also comes in packets called photons. In 2015, waves of 
 - **Most physicists:** The graviton almost certainly exists, because it would be very strange if one force alone escaped the quantum rules.
 - **Freeman Dyson, in a lecture of 2012:** If no possible experiment could ever detect a single graviton, it may be meaningless to ask if it exists. Gravity might be a purely smooth thing.
 ### String theory: the claim that every particle is a tiny vibrating string · *idea*
-**Definition:** String theory proposes that the basic things in nature are strings about a Planck length long, and that each kind of particle is a different way for a string to vibrate.
+**Definition:** String theory proposes that the basic things in nature are strings about a Planck length long. Each kind of particle would be a different way for a string to vibrate.
 
 One veena string can sound many notes. It depends on how the string vibrates. String theory proposes that the electron, the quarks and the photon are not points. Each is a tiny loop or thread, and the different particles are different vibrations of the same kind of string. The strings would be about a Planck length long, far too small to see as anything but points. The idea began in 1968 as an attempt to describe the strong force, and it failed at that. Then in 1974 Joël Scherk and John Schwarz, and separately Tamiaki Yoneya, noticed something. One vibration of the string had exactly the properties a graviton should have. Nobody had put gravity in. So string theory is a quantum theory that includes gravity without being forced to, and that is its great appeal.
-- e.g. Ashoke Sen, born in Kolkata, showed in the 1990s that different versions of string theory are linked to each other. He received the first Fundamental Physics Prize in 2012.
-- e.g. In 1996 Andrew Strominger and Cumrun Vafa used strings to count the hidden states of certain black holes, and the count matched a formula found by Jacob Bekenstein and Stephen Hawking in a quite different way.
+- e.g. Ashoke Sen, born in Kolkata, showed in the 1990s that different versions of string theory are linked to each other. He was among the first winners of the Fundamental Physics Prize in 2012.
+- e.g. In 1996 Andrew Strominger and Cumrun Vafa used strings to count the hidden states of certain black holes. The count matched a formula that Jacob Bekenstein and Stephen Hawking had found in a quite different way.
 - **Edward Witten, who in 1995 showed that five versions of the theory are parts of one:** The theory keeps giving more out than was put in, and its parts fit together in ways nobody planned. To Witten that is a sign of something true.
-- **Indian string theorists at the Tata Institute in Mumbai and at institutes in Prayagraj and Bengaluru:** India has one of the world's strongest groups in the subject. They treat it as the best available framework and work on what it says about black holes.
+- **Indian string theorists at the Tata Institute in Mumbai and at institutes in Prayagraj and Bengaluru:** India has several active groups in the subject. They treat it as the best available framework and work on what it says about black holes.
 ### String theory has no test so far, and physicists disagree about what that means · *debated*
 **Definition:** String theory has not made a prediction that any experiment has checked. Its supporters and critics disagree about whether it should still be counted as promising physics.
 
@@ -146,7 +146,7 @@ A theory in science earns trust by risking a prediction that could turn out wron
 ### Extra dimensions: directions we could not see if they were curled up very small · *idea*
 **Definition:** String theory needs space to have more than three dimensions. The proposal is that the extra ones are curled up too small to notice.
 
-We can move in three independent directions: left and right, forward and back, up and down. These are the three dimensions of space. String theory's mathematics works only if there are nine. Where are the other six? Look at a clothes line from across the road. It looks like a line, with one direction along it. To an ant walking on it, there is a second direction, round the rope. That direction is real. It is curled up too small for you to see from afar. String theory proposes six such directions at every point of space, curled up about a Planck length across. The idea of a hidden curled dimension is older than strings. Theodor Kaluza proposed one in 1921 and Oskar Klein in 1926, hoping to join gravity with electromagnetism.
+We can move in three independent directions: left and right, forward and back, up and down. These are the three dimensions of space. String theory's mathematics works only if there are nine. Where are the other six? Look at a clothes line from across the road. It looks like a line, with one direction along it. To an ant walking along the rope, there is a second direction, round the rope. That direction is real. It is curled up too small for you to see from afar. String theory proposes six such directions at every point of space, curled up about a Planck length across. The idea of a hidden curled dimension is older than strings. Theodor Kaluza proposed one in 1921 and Oskar Klein in 1926, hoping to join gravity with electromagnetism.
 - e.g. If extra dimensions were as large as a hair's width, gravity would change its strength at short range. Experiments at the University of Washington have tested gravity down to less than the width of a hair and found no change.
 - e.g. The Large Hadron Collider has looked for particles vanishing into extra dimensions and has found none.
 - **String theorists:** The shape of the six curled dimensions would decide which particles and forces exist. Finding the right shape would explain the table of particles.
@@ -156,8 +156,8 @@ We can move in three independent directions: left and right, forward and back, u
 
 String theory is not the only attempt. A second approach leaves particles as they are and asks what quantum theory does to space itself. In 1986 Abhay Ashtekar, a physicist born in Maharashtra, rewrote Einstein's equations in a new form that quantum methods could work on. Carlo Rovelli and Lee Smolin built on this. In their theory, called loop quantum gravity, space is not smooth. It is woven from tiny loops, and area and volume come in smallest steps, as energy does. A smooth room would then be like a woven cloth that looks smooth from afar. The theory needs no extra dimensions. It has its own troubles. Nobody has shown that the grains add up to the smooth space of Einstein's theory, and it too has no confirmed prediction.
 - e.g. If space is grainy, light of different colours might travel at very slightly different speeds. In 2009 a space telescope timed light that had travelled for 700 crore years and found no difference.
-- e.g. At the Raman Research Institute in Bengaluru, Sumati Surya works on a third approach, causal sets, in which space and time are built from separate points related only by 'before' and 'after'.
-- e.g. Thanu Padmanabhan, who was born in Thiruvananthapuram and worked in Pune, argued that gravity may be like heat: a large-scale effect of many small parts, and not a basic force.
+- e.g. At the Raman Research Institute in Bengaluru, Sumati Surya works on a third approach, called causal sets. In it, space and time are built from separate points related only by 'before' and 'after'.
+- e.g. Thanu Padmanabhan, who was born in Thiruvananthapuram and worked in Pune, argued that gravity may be like heat. It may be a large-scale effect of many small parts, and not a basic force.
 - **Abhay Ashtekar and Carlo Rovelli:** Einstein's deepest lesson was that space and time are not a fixed stage. A quantum theory of gravity must keep that lesson, and string theory in its usual form does not.
 - **String theorists, in reply:** Loop quantum gravity has not shown that it gives back ordinary gravity at large sizes, and it says nothing about the other forces.
 ### A test on a table top may show if gravity follows quantum rules at all · *debated*
@@ -189,9 +189,9 @@ The sky gives more signs that something is missing. In the 1970s the American as
 
 Burn a book and the words are gone for any practical purpose. But in principle, quantum theory says, the smoke, ash and light carry every detail. With enough care the book could be worked out again. Quantum theory insists that information is never truly destroyed. Now drop the book into a black hole. In 1974 Stephen Hawking showed that a black hole slowly gives off a faint glow and shrinks away. His sums said the glow is the same whatever fell in. If so, the book's information is gone from the universe, and quantum theory is broken. Hawking bet that it is lost. In 2004 he changed his mind and paid up. Calculations in 2019 give strong hints that the information does come out. Nobody yet knows how it gets out.
 - e.g. The bet was made in 1997 with the physicist John Preskill. Hawking paid with an encyclopedia of baseball, from which information can easily be got out.
-- e.g. Gerard 't Hooft and Leonard Susskind proposed that everything inside a region of space may be fully described by information on its surface, as a hologram on a flat card shows a solid scene.
+- e.g. Gerard 't Hooft and Leonard Susskind proposed that everything inside a region of space may be fully described by information on its surface. A hologram on a flat card does this for a solid scene.
 - **Stephen Hawking until 2004, and Kip Thorne, who never conceded the bet:** Gravity is different from the other forces. A black hole may truly erase what falls in, and quantum theory may need changing.
-- **Leonard Susskind, Gerard 't Hooft and Juan Maldacena:** Information is always kept. In 1997 Maldacena found an exact case in string theory where a universe with gravity is fully described by a quantum theory without gravity on its boundary, and in that case nothing can be lost.
+- **Leonard Susskind, Gerard 't Hooft and Juan Maldacena:** Information is always kept. In 1997 Maldacena found an exact case in string theory. A universe with gravity is fully described by a quantum theory without gravity on its boundary. In that case nothing can be lost.
 ### Perhaps space and time are not basic: they may be made of something else · *idea*
 **Definition:** Several approaches to quantum gravity suggest that space and time are not basic ingredients of the world, and that they arise from something deeper. This is not established.
 
@@ -204,11 +204,11 @@ What is space? Isaac Newton treated it as an empty stage that would be there eve
 ### How science works without an answer: a guess must risk being wrong · *defined*
 **Definition:** A scientific guess earns trust by predicting something that could be checked and found false. Two guesses about unseen planets, one right and one wrong, show how this works.
 
-In the 1840s the planet Uranus was drifting off its predicted path. The French astronomer Urbain Le Verrier guessed that an unseen planet was pulling on it. He calculated where it must be. In 1846 astronomers in Berlin pointed a telescope there and found Neptune within an hour. Then Mercury's path was found to be slightly off too. Le Verrier made the same kind of guess: an unseen planet near the Sun, which was named Vulcan. People searched for fifty years. There was no Vulcan. The real answer came in 1915, and it was a new theory of gravity, Einstein's. So the same kind of guess was right once and wrong once, and only looking could tell. Dark matter today is a Neptune kind of guess. Changing the law of gravity is a Vulcan kind of answer. Nobody knows yet which it will be.
+In the 1840s the planet Uranus was drifting off its predicted path. The French astronomer Urbain Le Verrier guessed that an unseen planet was pulling on it. In 1846 astronomers in Berlin looked where he said and found Neptune within an hour. Then Mercury's path was also found to be slightly off. Le Verrier made the same kind of guess: an unseen planet near the Sun, which was named Vulcan. People searched for fifty years. There was no Vulcan. The real answer came in 1915, and it was a new theory of gravity, Einstein's. So the same kind of guess was right once and wrong once, and only looking could tell. Dark matter today is a Neptune kind of guess. Changing the law of gravity is a Vulcan kind of answer. Nobody knows yet which it will be.
 - e.g. A guess that fits every possible result, whatever happens, tells us nothing about the world.
 - e.g. The Higgs boson was a guess for 48 years. It became knowledge only when two detectors recorded it.
 - **The philosopher Karl Popper, in 'The Logic of Scientific Discovery', 1934:** A claim is scientific only if some possible observation could show it to be false.
-- **The philosopher Richard Dawid, in 'String Theory and the Scientific Method', 2013:** When experiments are out of reach, a theory can still gain some support: if no rival has been found after long search, and if it explains things it was not built to explain.
+- **The philosopher Richard Dawid, in 'String Theory and the Scientific Method', 2013:** When experiments are out of reach, a theory can still gain some support. It gains it if no rival has been found after long search, and if it explains things it was not built to explain.
 - **The cosmologists George Ellis and Joe Silk, in the journal Nature in 2014:** Loosening the demand for testing would damage science and public trust in it. Elegance is not evidence.
 ### A theory known to be incomplete can still be trusted inside its range · *defined*
 **Definition:** A scientific theory is reliable within the range where it has been tested. Finding a deeper theory does not make the older one useless there.
@@ -219,12 +219,12 @@ Does 'unfinished' mean that physics might all be wrong? No. On 23 August 2023, C
 ### Will there ever be a final theory? Physicists and old thinkers disagree · *debated*
 **Definition:** It is not known if a single final theory of nature exists, or if human beings could find it or confirm it.
 
-Is there a last answer waiting to be found? In 1980 Stephen Hawking said there was an even chance of a complete theory by the end of the century. By 2002 he had changed his mind. He argued that we are part of the universe we describe, and that a theory made from inside might never be complete. Others hold that the search may go on for ever, each layer uncovering another. The doubt is old. The Nasadiya hymn of the Rig Veda, more than 2,500 years old, asks how the world came to be. It ends by saying that perhaps the one who looks down from the highest heaven knows, or perhaps even that one does not know. The hymn is not physics. It is a very early statement that an honest inquiry may end in a question.
+Is there a last answer waiting to be found? In 1980 Stephen Hawking said there was a good chance of a complete theory by the end of the century. By 2002 he had changed his mind. He argued that we are part of the universe we describe, and that a theory made from inside might never be complete. Others hold that the search may go on for ever, each layer uncovering another. The doubt is old. The Nasadiya hymn of the Rig Veda, more than 2,500 years old, asks how the world came to be. It ends with a question: perhaps the highest watcher knows, or perhaps even that watcher does not. The hymn is not physics. It is a very early statement that an honest inquiry may end in a question.
 - e.g. In 1894 the physicist Albert Michelson said that the main laws of physics were all discovered and that future work would be in the sixth decimal place. Relativity and quantum theory arrived within thirty years.
-- e.g. The Jain teaching of anekantavada holds that reality has many sides and that any one description catches only some. The story of people in the dark each touching one part of an elephant is often used to explain it.
+- e.g. The Jain teaching of anekantavada holds that reality has many sides and that any one description catches only some. The story of people in the dark, each touching one part of an elephant, is often used to explain this teaching.
 - **Steven Weinberg, in 'Dreams of a Final Theory', 1992:** A final theory exists, and physics is moving towards it. Its laws will be the end of every chain of 'why?'.
 - **Stephen Hawking, in his lecture 'Gödel and the End of Physics', 2002:** The mathematician Kurt Gödel proved that any rich enough system of mathematics contains true statements it cannot prove. Physics may be similar, with no finite set of laws that settles everything.
-- **Rig Veda 10.129, the Nasadiya Sukta, verses 6 and 7:** Who really knows, and who can say, where this creation came from? The gods came afterwards. The hymn leaves the question open on purpose.
+- **The Nasadiya hymn of the Rig Veda:** Who really knows, and who can say, where this creation came from? The gods came afterwards. The hymn leaves the question open on purpose.
 
 ## Mostly agreed
 - Gravity makes time run at different rates at different heights, and this has been measured over a single millimetre. *How we know:* In 2022 a team in Colorado led by Jun Ye compared the top and the bottom of a cloud of atoms about one millimetre tall in an atomic clock. The top ticked very slightly faster, as general relativity predicts.
@@ -233,7 +233,7 @@ Is there a last answer waiting to be found? In 1980 Stephen Hawking said there w
 - Black holes exist and look as general relativity says they should. *How we know:* In 2019 the Event Horizon Telescope, a network of radio dishes around the world, published a picture of the shadow of a black hole in the galaxy M87. Its size matched the prediction.
 
 ## How we found out
-**Lord Kelvin, Albert Einstein, Max Planck, Subrahmanyan Chandrasekhar, Matvei Bronstein, Amal Kumar Raychaudhuri, Stephen Hawking, Jacob Bekenstein, Vera Rubin, John Schwarz, Michael Green, Ashoke Sen, Abhay Ashtekar, Carlo Rovelli, Lee Smolin, 1900 to the present.** In the 1890s many physicists held that their subject was nearly complete. It fitted what they saw: Newton's laws and Maxwell's theory explained almost every measurement. In 1900 Lord Kelvin gave a lecture about two small 'clouds' that remained. One concerned the speed of light, and the other the glow of hot objects. The first cloud grew into Einstein's relativity, finished in 1915. The second grew into quantum theory, built in the 1920s. Physics now had two foundations where it had expected one. In 1930 Subrahmanyan Chandrasekhar used both on dying stars. In 1936 Matvei Bronstein showed that joining them fully would be far harder than expected. Einstein tried until his death in 1955 and failed. In 1974 Stephen Hawking's work on black holes sharpened the clash. String theory took its modern form in 1984 and loop quantum gravity began in 1986. In 1998 dark energy was found, and after 2010 the Large Hadron Collider found the Higgs boson and no supersymmetry. The question remains open.  
+**Lord Kelvin, Albert Einstein, Max Planck, Subrahmanyan Chandrasekhar, Matvei Bronstein, Amal Kumar Raychaudhuri, Stephen Hawking and Jacob Bekenstein. Vera Rubin, John Schwarz, Michael Green, Ashoke Sen, Abhay Ashtekar, Carlo Rovelli and Lee Smolin, 1900 to the present.** In the 1890s many physicists held that their subject was nearly complete. It fitted what they saw: Newton's laws and Maxwell's theory explained almost every measurement. In 1900 Lord Kelvin gave a lecture about two small 'clouds' that remained. One concerned the speed of light, and the other the glow of hot objects. The first cloud grew into Einstein's relativity, finished in 1915. The second grew into quantum theory, built in the 1920s. Physics now had two foundations where it had expected one. In 1930 Subrahmanyan Chandrasekhar used both on dying stars. In 1936 Matvei Bronstein showed that joining them fully would be far harder than expected. Einstein tried until his death in 1955 and failed. In 1974 Stephen Hawking's work on black holes sharpened the clash. String theory took its modern form in 1984 and loop quantum gravity began in 1986. In 1998 dark energy was found, and after 2010 the Large Hadron Collider found the Higgs boson and no supersymmetry. The question remains open.  
 *What people believed before:* Physics was nearly finished, with only small details left to settle. It was believable because the laws known in the 1890s explained almost everything that had been measured.
 
 ## Challenging perspectives
@@ -246,7 +246,7 @@ Is there a last answer waiting to be found? In 1980 Stephen Hawking said there w
 - **Gravity is not a quantum force at all.** (Roger Penrose, and in a different way Jonathan Oppenheim; *minority*)  
   For: No experiment has ever shown gravity behaving in a quantum way. Decades of failure to quantise it may be a sign that it should not be quantised.  
   Against: Arguments going back to the 1950s suggest that mixing a quantum world with a non-quantum gravity leads to contradictions. Most physicists think gravity must be quantum.
-- **Our universe is one of a vast number of universes, each with different particles and forces, and ours has the features it has because only such universes can hold observers.** (Leonard Susskind, Andrei Linde and others; *debated*)  
+- **Our universe is one of a vast number of universes with different particles and forces. Ours has its features because only such universes can hold observers.** (Leonard Susskind, Andrei Linde and others; *debated*)  
   For: String theory allows a huge number of possible universes, and theories of the early universe suggest many could really form. It would explain why some numbers in physics look finely set.  
   Against: Other universes cannot be observed, so the idea may never be testable. Critics such as George Ellis and Paul Steinhardt say it gives up on explanation.
 - **There is no dark matter, and the law of gravity changes when gravity is very weak.** (Mordehai Milgrom, from 1983; *minority*)  
@@ -262,9 +262,9 @@ You have learnt that the two best theories in physics do not fit together and th
 
 - *who am i:* You are a being who can find the exact edge of your own understanding and stand there without pretending. A good question is something you make, as real as an answer. When you say 'I do not know, and here is where my knowing stops', you are doing what the best physicists do.
 - *what is life:* Every living being acts on an incomplete picture of the world. A turtle crosses an ocean, and a seedling grows towards light, without a full theory of either. Life does not wait for the final answer, and it finds its way all the same.
-- *what is this world:* The world holds together at every size, from the turtle's beach to the centre of a black hole. It is our descriptions that come in two pieces. The clash between the theories is a fact about our maps, and it points to a world more unified than either map shows.
+- *what is this world:* The world holds together at every size, from the turtle's beach to the centre of a black hole. It is our descriptions that come in two pieces. The clash between the theories is a fact about our maps, and it may point to a world more unified than either map shows.
 
-Two theories, each right in its own range, cannot both be the last word. Yet the universe does not stop working at the places where our theories disagree. Stars collapse and the cosmos began without waiting for us to join our sums. So the split lies in our descriptions and not in the world. Consciousness is the ground from which space, time and matter arise, and a ground like that would not itself be found as a thing inside space and time. Physics does not say this. Some physicists do suspect that space and time come from something deeper, and nobody knows what.
+Two theories, each right in its own range, cannot both be the last word. Yet the universe does not stop working at the places where our theories disagree. Stars collapse and the cosmos began without waiting for us to join our sums. So the split lies in our descriptions and not in the world. Some traditions say that space, time and matter arise from one ground, and a ground like that would not itself be found as a thing inside space and time. Physics does not say this. Some physicists do suspect that space and time come from something deeper, and nobody knows what.
 
 - **Rig Veda 10.129, the Nasadiya Sukta, verses 6 and 7:** Who really knows, and who here can declare it, where this creation was born from? The gods came later than this world's making. The one who looks down on it from the highest heaven, only that one knows, or perhaps does not know. (The hymn is about the origin of everything and ends in an honest question. Physics today has a detailed account of the universe from a fraction of a second onward, and at the first instant it also ends in a question. The poets did not predict this. They showed long ago that a deep inquiry can end without a forced answer.)
 - **Kena Upanishad 2.3:** The one who thinks they have not grasped it has grasped it. The one who thinks they have grasped it does not know. It is not understood by those who claim to understand. (The verse speaks of the ground of all things, which it says cannot be made into an object of knowledge. The lesson's science gives a humbler case with a like shape. The physicists who know most about the two theories are the ones who can say most exactly what is not known.)
@@ -337,7 +337,7 @@ Kayal was not listening. She was looking at a track in the sand. It was as wide 
 
 Imtiaz looked at the track for a long time. Then he took his fine new map and, at the neat blue line where it stopped, he wrote in small letters: 'Here my measurements end. The world does not.'
 
-Kayal stood with one foot in the water and one on the sand. The next wave slid up and moved the line again. If the turtle could tell them how she saw it, she wondered, would they even understand the answer?
+Kayal stood with one foot in the water and one on the sand. The next wave slid up and moved the line again. If the turtle could tell them how she saw the shore, she wondered, would they even understand the answer?
 
 **For the parent:** Two maps can each be right in their own territory and still fail to join. The place where they fail is not a mistake in the world. It is the edge of what each map-maker's method can reach, and it shows exactly where a new kind of map is needed.
 
@@ -406,6 +406,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
 
 ## Activities
 ### a1 · A dip in a sheet: how a heavy thing bends the space round it (20 min)
+- **safety:** Marbles are small and can choke a child under 5. Keep them away from young children, and keep the heavy pot or orange from falling on feet.
 - **record:** Draw the sheet from the side with the dip, and the marble's curved path from above. Write one way the picture is not like real gravity.
 - **a1s1 (6 min)**  
   *Parent does:* Two people stand and hold the sheet by its corners, two corners each, at about knee height. They stretch it fairly tight. Roll a marble across the flat sheet and watch that it goes straight. Then set the orange or steel pot in the middle.  
@@ -425,6 +426,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
   - Note: The comparison is a simplification: the sheet dips because of gravity, which is odd, and real space and time bend together, with nothing beneath them.
   - Think: Why does the sheet need the Earth's gravity to make a dip, when the dip is meant to explain gravity?
 ### a2 · The hidden bump: find a hidden thing from the paths of a marble (20 min)
+- **safety:** Marbles are small and can choke a child under 5. Keep them away from young children.
 - **record:** Draw the sheet from above with the paths you rolled and a cross where you think the hidden ball is. Write whether you were right and how sure you were.
 - **a2s1 (5 min)**  
   *Parent does:* While the child looks away, a grown-up lays the sheet flat on a smooth floor. The grown-up hides an orange under it, a little off the centre, so that the bump is gentle. Mark a start line on one edge of the sheet.  
@@ -452,14 +454,14 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
   *Parent does:* On day 1, tape the sheets together end to end into one strip. Mark 62 steps, with 5 centimetres between each, from 26 at the left to minus 35 at the right. Write the number of each step beneath it. Step 0 is 1 metre.  
   *Parent says:* Each step to the right is ten times smaller. Which step is a metre? How many steps are there from the universe to a metre?  
   *Child mode:* Make the strip. Mark 62 steps 5 centimetres apart. Write the numbers 26 down to minus 35.
-  - Note: 62 steps at 5 centimetres is 3.1 metres of strip. If space is short, use 3 centimetres a step, or fold the strip.
+  - Note: 62 steps at 5 centimetres is 3.1 metres of strip. If space is short, use 3 centimetres a step, or fold the strip. If a day is missed, do that day's step on the next day. The strip does not spoil.
 - **p1s2 (15 min)**  
-  *Parent does:* On day 2, add the big things. Use the sizes on the cards of the size game. Draw the universe at 26, the Milky Way at 21, the nearest star at 16, the Sun at 9, Jupiter at 8 and the Earth at 7.  
+  *Parent does:* On day 2, add the big things. Use the sizes on the cards of the size game. Draw the universe at 26, the Milky Way at 21 and the nearest star at 16. Then draw the Sun at 9, Jupiter at 8 and the Earth at 7.  
   *Parent says:* Which step is the Earth? Which is the Sun? How many steps apart are they?  
   *Child mode:* Draw the universe, the Milky Way, the nearest star, the Sun, Jupiter and the Earth at their steps.
   - Note: The size cards of the game list each one.
 - **p1s3 (15 min)**  
-  *Parent does:* On day 3, add the things we can touch or see. Add the road from Chennai to Puducherry at 5, Mount Everest at 4, a football field at 2, a cricket pitch at 1 and an adult at 0. Then add a mango at minus 1, a grain of rice at minus 2, a mustard seed at minus 3, a hair at minus 4, a red blood cell at minus 5 and a bacterium at minus 6.  
+  *Parent does:* On day 3, add the things we can touch or see. Add the road from Chennai to Puducherry at 5, Mount Everest at 4 and a football field at 2. Add a cricket pitch at 1 and an adult at 0. Then add a mango at minus 1, a grain of rice at minus 2 and a mustard seed at minus 3. Last, add a hair at minus 4, a red blood cell at minus 5 and a bacterium at minus 6.  
   *Parent says:* Which of these can you see without help? Where on the strip do things stop being easy to see?  
   *Child mode:* Add the things from the road to the bacterium at their steps.
   - Ask: Where on the strip do things stop being visible to the eye? (good: Around the width of a hair, at minus 4.; A little smaller than a hair, where a microscope is needed.)
@@ -477,7 +479,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
 
 ## Challenges
 ### ch1 · Smaller than your ruler: measure the thickness of one sheet of paper (30 min)
-- **problem:** Find the thickness of one sheet of paper, using a school ruler marked in millimetres, so that two people who measure get answers within one hundredth of a millimetre of each other. There is more than one good answer.
+- **problem:** Find the thickness of one sheet of paper, using a school ruler marked in millimetres. Two people who measure should get answers within one hundredth of a millimetre of each other. There is more than one good answer.
 - **your turn:** Find your own way to measure something thinner than your ruler can show. What does your method need to be careful about? Why does using many things together make a small thing measurable?
 - **constraints:** Use only things you can find at home. A school ruler with 1 millimetre marks is the only measuring tool.; You may not guess. Every number must come from a measurement.; Try at least two different methods and compare them.; Write down what you measured and how you worked out the answer.
 - **general:** Measure a pile of 100 sheets and divide by 100.; Wrap a thin thread round a pencil 20 times, measure the coil and divide by 20.; Measure the thickness of a closed notebook and divide by the number of leaves.
@@ -525,7 +527,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
 10. (draw) Draw a galaxy and show where stars at the edge move too fast. Mark where unseen matter might be.  
    **Answer:** A spiral galaxy with arrows on stars at the edge pointing along the circle, and a faint round cloud drawn around the whole galaxy and labelled unseen matter.. *Why:* Stars at the edge move too fast for the gravity of the visible matter, so extra unseen matter or a new law of gravity is proposed.
 11. (perspective) Mercury's path was slightly off. What was the right kind of guess?  
-   **Answer:** Answers vary. A strong answer says that looking for the planet was a fair test, and that it found nothing.. *Why:* Looking for Vulcan was fair, and it failed. The new theory of 1915 solved the puzzle. Today's dark matter is a guess of the first kind.
+   **Answer:** Answers vary. A strong answer says that looking for the planet was a fair test, and that it found nothing.. *Why:* Looking for Vulcan was fair, and it failed. The new theory of 1915 solved the puzzle. Today's dark matter is a guess that could still go either way.
 12. (mcq) A new theory that joins gravity and quantum physics must do what?  
    Options: Throw away general relativity / Ignore quantum theory / Give back the old results where they have been tested  
    **Answer:** Give back the old results where they have been tested. *Why:* Every accepted new theory has agreed with the old one inside the old range.
@@ -592,7 +594,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
 9. (draw) Draw how space might bend if a small particle were in two places at once.  
    **Answer:** Two shallow dips in a sheet, one at each place, faint and overlapping, with a question mark.. *Why:* General relativity cannot describe a mix of shapes of space, which is the clash.
 10. (match) Match each person to a contribution.  
-   **Answer:** Subrahmanyan Chandrasekhar → Showed that a dead star above about 1.4 Suns must go on collapsing; Arthur Eddington → Mocked that result in public in 1935; Stephen Hawking → Showed in 1974 that a black hole should glow faintly; Matvei Bronstein → Showed in 1936 that quantising gravity is harder than expected. *Why:* Each used the two theories in a partial way. Chandrasekhar was right, though a famous astronomer said otherwise.
+   **Answer:** Subrahmanyan Chandrasekhar → Showed that a dead star above about 1.4 Suns must go on collapsing; Arthur Eddington → Criticised that result sharply in public in 1935; Stephen Hawking → Showed in 1974 that a black hole should glow faintly; Matvei Bronstein → Showed in 1936 that quantising gravity is harder than expected. *Why:* Each used the two theories in a partial way. Chandrasekhar was right, though a famous astronomer said otherwise.
 11. (fill) Vera Rubin measured that stars at the edge of galaxies move ____ than the gravity of visible matter can hold.  
    **Answer:** ['faster']. *Why:* The stars move too fast for the visible matter, so about five times more unseen matter, or a change to gravity, is proposed.
 12. (mcq) Why would even a detector as heavy as a planet catch almost no gravitons?  
@@ -601,7 +603,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
 13. (write) A town map is not made wrong because the Earth is round. Explain this in a sentence and give an example of your own.  
    **Answer:** The map works within the range of a town and fails only if stretched across a continent. In the same way, Newton's laws work for ordinary speeds. My example: a floor plan of a house.. *Why:* A strong answer says that a theory is right inside its range, and gives a fresh example.
 14. (truefalse) A bigger collider of the same kind could reach the Planck length if built large enough on Earth.  
-   **Answer:** False. *Why:* False. It would need to be about as large as our galaxy, and so no machine like this can reach it.
+   **Answer:** False. *Why:* False. It would need to be far larger than any machine that could be built on Earth, perhaps as large as our galaxy. So no machine like this can reach it.
 15. (sort) Sort each guess by what has happened so far.  
    **Answer:** Neptune → Found; The Higgs boson → Found; A supersymmetric partner → Not found so far; A particle of dark matter → Not found so far; The planet Vulcan → Not found so far; Gravity waves → Found. *Why:* The found items were found by looking in the right place. The others are still guesses, and Vulcan was shown not to exist.
 
@@ -658,7 +660,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
    **Answer:** One that predicts something that could turn out false. *Why:* A guess earns trust by risking being wrong. A guess that fits any result forbids nothing and tells us nothing about the world.
 
 ## Applications
-- A phone's map is right because the clocks on navigation satellites, including India's NavIC, are corrected for the effect of gravity on time. Without the correction, a position on the map would drift by about 10 kilometres every day.
+- A phone's map is right because the clocks on navigation satellites, including India's NavIC, are corrected for the effect of gravity on time. Left uncorrected, the clocks would send the map's positions off by many kilometres within a day.
 - The chip in a phone, the LED bulb in a room and the laser at a billing counter are all designed with quantum theory. Open a phone's specifications page or look at an LED bulb's box and see how many parts rest on this one theory.
 - Chandrayaan-3 landed near the Moon's south pole on 23 August 2023, and its path was worked out with Newton's laws. Look for the news of the landing and ask why a theory known to be incomplete still got it there.
 - A detector to catch ripples in space, LIGO-India, is planned at Hingoli in Maharashtra. It will join detectors in the United States so that the place of a ripple's source can be found more exactly.
@@ -670,7 +672,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
 ## Spotted around us
 - Hold a colour newspaper photo at arm's length and then right up to your eye. Notice the distance at which the smooth picture turns into dots.
 - Look at a phone screen through a small drop of water, held by a grown-up. Notice the tiny coloured spots that make up every picture.
-- Watch a cup of hot tea cool. Notice that its temperature is a fact about the whole cup, though a single molecule of tea has no temperature.
+- Watch a cup of hot tea cool, poured and carried by a grown-up. Notice that its temperature is a fact about the whole cup, though a single molecule of tea has no temperature.
 - If you live near a coast, look at the shoreline as the waves move in and out. Notice that the line where the sea stops is never in the same place twice.
 - Look at the Moon on a clear night. Notice that its path was worked out with laws that are known to be incomplete and still get spacecraft there.
 - Cross a bridge or walk under a flyover. Notice that it stands because of a theory that is right in its own range, and that nobody expects it to fail.
@@ -708,7 +710,7 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
 ## Connected maths
 - The Large Hadron Collider shows details down to 10⁻¹⁹ metres, and the Planck length is about 10⁻³⁵ metres. By what factor is the Planck length smaller? Write the answer as a power of ten, and say how many zeros follow the 1. **10¹⁶, which is a 1 followed by 16 zeros.**. 10⁻¹⁹ ÷ 10⁻³⁵ = 10¹⁶. A power of ten with 16 has 16 zeros. (queues `math.number-sense.powers-and-roots.L5`)
 - Satellite clocks run fast by about 38 millionths of a second each day. How many millionths of a second is that in 10 days? If the map would drift by about 10 kilometres each day without a correction, how far in 5 days? **About 380 millionths of a second in 10 days, and about 50 kilometres in 5 days.**. 38 × 10 = 380 millionths. 10 × 5 = 50 kilometres. (queues `math.fractions.ratio-and-proportion.L5`)
-- A dead star with 1.2 times the mass of the Sun and another with 1.6 times the mass of the Sun are compared with the Chandrasekhar limit of about 1.4 Suns. Which one can be held up as a white dwarf, and which must go on collapsing? **The 1.2 one is held up as a white dwarf. The 1.6 one must go on collapsing.**. 1.2 is less than 1.4, so it is below the limit. 1.6 is more than 1.4, so gravity wins. (queues `math.fractions.decimals-and-percentages.L5`)
+- One dead star has 1.2 times the mass of the Sun and another has 1.6 times. The Chandrasekhar limit is about 1.4 Suns. Which one can be held up as a white dwarf, and which must go on collapsing? **The 1.2 one is held up as a white dwarf. The 1.6 one must go on collapsing.**. 1.2 is less than 1.4, so it is below the limit. 1.6 is more than 1.4, so gravity wins. (queues `math.fractions.decimals-and-percentages.L5`)
 - Dark matter and dark energy together make about 19 parts in 20 of the universe. Write this as a percentage, and say what percentage is the ordinary matter that is in every theory. **95 per cent, and ordinary matter is 5 per cent.**. 19 ÷ 20 = 0.95, which is 95 per cent. 100 − 95 = 5 per cent. (queues `math.fractions.percentages.L5`)
 - Two careful ways of measuring how fast the universe grows today give about 67 and about 73. By how many per cent of 67 is 73 larger? **About 9 per cent.**. 73 − 67 = 6. 6 ÷ 67 is about 0.09, which is 9 per cent. (queues `math.fractions.percentages.L5`)
 

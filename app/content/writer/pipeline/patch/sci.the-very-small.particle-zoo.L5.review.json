@@ -1,0 +1,190 @@
+{
+ "unit": "sci.the-very-small.particle-zoo.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "We began by looking for the smallest hard pieces of the world. At the bottom we found no hard pieces. We found fields that fill all space, and particles that are their ripples, and weight that is mostly motion. Every electron in a leaf in Wayanad and in a star at the far side of the galaxy is a ripple of one and the same field. Some traditions say that the fields and their ripples arise from one ground, and that the many things are that ground in motion. Physics does not say that. Physics says only that the fields are what its best equations are about, and that it does not know what a field is."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "Tsering, Pema and the tea garden near Darjeeling are made up. Bibha Chowdhuri and Debendra Mohan Bose are real, as are their photographic plates left on the mountains around Darjeeling from about 1938, their papers in Nature, the wartime lack of finer plates, Cecil Powell's Nobel Prize of 1950, and a star later named Bibha in her honour. What Bibha Chowdhuri thought or said on the mountain is not recorded, and the story does not invent it."
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "Pema was quiet for a few steps. 'She and her teacher printed what they found. But their plates were coarse, like trying to read prints in gravel. Finer plates were made in England, and there was a war on, and none could be had here. A few years later a man in England, Cecil Powell, used the fine plates and read the tracks clearly. He was given the greatest prize in science. Many have said since that her work deserved more notice. The prize was his all the same.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.16",
+   "value": "'No. She went on working anyway, for many more years. Her later work included a deep mine in the south. Not long ago, a star was given her name.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Space is full of fast protons and nuclei called cosmic rays. When one hits the air high above us, the crash makes a shower of new particles. Many are muons, and these reach the ground. In the 1930s and 1940s, cosmic rays were the only way to find new particles. A particle passing through a photographic plate leaves a thin dark track that can be studied under a microscope. From about 1938, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata left such plates for months on mountains around Darjeeling. They found tracks of particles heavier than electrons and lighter than protons, and published the results in the journal Nature. Wartime shortages kept them from getting the finer plates they needed. In 1947 Cecil Powell's team in England used those finer plates and found a new particle, the pion."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Powell received the Nobel Prize in 1950. His team used the method that Chowdhuri and Bose had begun, and they received no share."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "A star has since been named Bibha in her honour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The other forces push and pull. The weak force also transforms. It can turn a down quark into an up quark, which turns a neutron into a proton. Without this, the Sun could not shine, because the first step in the Sun's fuel-burning needs a proton to become a neutron. The weak force is weak because its carriers are very heavy. A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance. In 1957 E. C. George Sudarshan, born in Kerala, and his teacher Robert Marshak found the correct form of the weak force. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg showed that the weak force and the electromagnetic force are two sides of one force. The W and Z were found at CERN in 1983."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Hold a magnet near a pin. The space around the magnet has something in it that pulls the pin. Physicists call that something a field. A field is a thing that has a value at every point in space, as the air has a temperature at every point in a room. In the modern theory, the whole universe is filled with fields: one for electrons, one for each kind of quark, one for photons and so on. Where a field is calm, we say there is nothing there. Where it carries one small ripple of energy, we say there is a particle. This is why every electron in the universe is exactly alike. They are all ripples of the same field. What a field is made of, science cannot say."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The equations of the Standard Model have a strange feature. They work only if the basic particles have no mass at all. Yet electrons and quarks do have mass, and the W and Z are very heavy. In 1964, three groups found a way out. Suppose all of space is filled with one more field, and suppose this field is never zero, even in empty space. Particles that feel this field are slowed in a way that acts exactly like having mass. The field is named after the British physicist Peter Higgs, one of the six people who worked this out. The Higgs field gives quarks their own small masses. It does not supply the 99 parts in 100 of your weight that come from the energy inside protons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "Feynman's diagrams of particles meeting and parting are still how most calculations are done. Many physicists use particles as the working picture, and they do not claim that this settles what is basic."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "Physicists who calculate with Feynman's diagrams"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.views.1.who",
+   "value": "Physicists who calculate with Feynman's diagrams"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Indian groups helped to build and study the CMS detector at CERN. They include the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University and Delhi University. The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.pairs.3.1",
+   "value": "Supplied magnet parts and precise supports"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.who",
+   "value": "Kanada, traditional author of the Vaisheshika Sutra, an early text of the Vaisheshika school"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "The world is built from uncuttable paramanu. Later teachers of the school said they join in twos and threes to make everything we see. The units last for ever, and only their groupings change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "People once said the atom could not be cut. Then the nucleus. Then the proton. Each time, a smaller layer was found. Are quarks and electrons the last layer? So far, experiments show them as points with no size, down to about 10⁻¹⁸ metres, a thousand times smaller than a proton. People have asked this question for a very long time. In India, the sage Kanada, traditional author of the Vaisheshika Sutra, is linked with the teaching that matter is built of tiny, uncuttable, everlasting units called paramanu. In Greece, Democritus taught much the same. These were arguments from reasoning, made without experiments. The paramanu were of earth, water, fire and air, and Democritus's atoms differed in shape and size. Neither kind was the atom of chemistry. Buddhist thinkers answered that nothing lasts, and that what we call a thing is a stream of brief events. The field picture, with its ripples, has something of both."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "A later argument in the Nyaya-Vaisheshika tradition ran like this. If cutting could go on for ever, a mustard seed and a mountain would each have endless parts and should be the same size. So cutting must stop somewhere."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "The neutrino finding of 1998 came from the Super-Kamiokande detector, a tank of 50,000 tonnes of very pure water under a mountain in Japan. Takaaki Kajita shared the 2015 Nobel Prize for it, with Arthur McDonald, who led a similar study in Canada."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Sudarshan felt for the rest of his life that his discovery with Marshak had been passed over. Richard Feynman later acknowledged in public that they had found the rule first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "Zweig held from the start that they were real particles inside the proton. Some senior physicists told him this was nonsense. Experiments four years later supported him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.who",
+   "value": "Particle physicists such as Steven Weinberg and Frank Wilczek today"
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Cancer centres in several countries, including India, use proton beams to treat certain tumours. The beams come from machines that grew out of physics laboratories. Ask a doctor, or look at a hospital's website, to find the nearest such centre."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Neutrinos made by cosmic rays in the air were detected 2.3 kilometres down in the Kolar Gold Fields of Karnataka in 1965. The rock above the detector shielded it from other particles."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "On a sunny day, hold up your palm to the sky, and never look at the Sun. Notice that muons pass through it every second without a sound, and neutrinos from the Sun pass through in far greater numbers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "About 99 parts in 100 of the mass of a proton come from the energy of the moving quarks and the gluons that bind them. Only about 1 part in 100 comes from the quarks' own masses."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "In 2008 a team led by Stephan Dürr and Zoltán Fodor calculated the proton's mass on supercomputers from the theory of the strong force alone. They came within a few parts in 100 of the measured value."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A neutrino could pass through lead as thick as the distance light travels in a year. It would still have about an even chance of coming out the other side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "In the Standard Model, three of nature's four known forces each act by the exchange of carrier particles. Photons carry the electromagnetic force, gluons the strong force, and W and Z particles the weak force."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "The Standard Model does not include gravity. It has no particle that could be dark matter. It does not explain the masses of neutrinos or the excess of matter over antimatter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "If the Higgs field is real, a hard enough knock should make it ripple, and the ripple would be a new particle. Finding it took 48 years. On 4 July 2012, two separate teams at CERN, called ATLAS and CMS, each announced a new particle. It had about 133 times the mass of a proton. It matched what the theory expected of the Higgs boson. Each team had about 3,000 members from dozens of countries. Indian groups had helped to build parts of the CMS detector and to study its data. They came from the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University, Delhi University and other places. Peter Higgs and François Englert shared the Nobel Prize in 2013."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A proton is made of three quarks. Add up the masses of the three quarks, and you get about one hundredth of the mass of the proton. Where is the rest? In this lesson you meet the 17 kinds of particle that physicists have found. You see the giant machines that find them, and the Higgs boson that took 48 years to catch. You also learn why physicists now say that a particle is a ripple in a field, and what their table of particles still leaves out."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "An electron microscope uses fast electrons, whose waves are far shorter than light, to show things such as a virus. A college or science museum in a large city may have one on show. A photograph of a virus taken this way shows a size no light microscope can reach."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "Flour is safe to touch. Do not breathe in a cloud of it, and wipe up spills with a damp cloth so that nobody slips. Keep the hidden objects too big to swallow, away from children under 5, and wash hands afterwards."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.0.parent",
+   "text": " If a day is missed, do that day's step on the next day. The poster does not spoil."
+  }
+ ]
+}

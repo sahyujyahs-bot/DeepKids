@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Take 5 steps forward and 5 steps back. Where are you? Now take 6 steps forward and 5 steps back. What is left over?",
-  "text": "Five forward and five back cancel, and you are where you began. Six and five leave you one step ahead. Matter and antimatter cancel in a similar way. A particle and its opposite twin can meet and leave nothing behind but light. Physicists have strong evidence that the early universe was a place of almost perfectly matched forward and back steps. Everything you can see is the one step left over. Today you find out what the twin particles are, how they were found, and why nobody can yet explain the leftover.",
+  "text": "Five forward and five back cancel, and you are where you began. Six and five leave you one step ahead. Matter and antimatter cancel in a similar way. A particle and its opposite twin can meet and leave nothing behind but light. Physicists think that the early universe was a place of almost perfectly matched forward and back steps. Everything you can see is the one step left over. Today you find out what the twin particles are, how they were found, and why nobody can yet explain the leftover.",
   "art": "A child on a line of floor tiles with footprints going forward and back, and one footprint left over ahead of the start."
  },
  "outcomes": [
@@ -63,7 +63,7 @@
    "perspectives": [
     {
      "who": "Paul Dirac",
-     "explanation": "Dirac later said that his equation had been smarter than he was. It had told him the truth, and he had been too timid at first to believe it."
+     "explanation": "Dirac later remarked that his equation had been smarter than he was."
     },
     {
      "who": "Wolfgang Pauli and other physicists in 1930",
@@ -76,11 +76,11 @@
   {
    "concept": "Carl Anderson's photograph of 1932: a track that curved the wrong way",
    "status": "defined",
-   "definition": "The positron was discovered in 1932, when Carl Anderson photographed the trail of a particle as light as an electron that bent in a magnet the way a positive charge bends.",
+   "definition": "The positron was discovered in 1932. Carl Anderson photographed the trail of a particle as light as an electron, and it bent in a magnet the way a positive charge bends.",
    "description": "Carl Anderson, a young physicist in California, was studying cosmic rays. These are fast particles that rain down on Earth from space. He used a cloud chamber, a box of damp gas in which a passing charged particle leaves a thin line of mist. He put the box in a strong magnet. A magnet bends the path of a moving charge, and it bends positive and negative charges in opposite directions. In August 1932 one photograph showed a thin track bending the positive way. A lead plate across the box showed which way the particle was travelling. It was far too light to be a proton. It was Dirac's anti-electron. Anderson named it the positron, and he received a Nobel Prize in 1936.",
    "examples": [
     "In 1933 Patrick Blackett and Giuseppe Occhialini in England photographed electrons and positrons appearing together in pairs.",
-    "In 1930 the Chinese physicist Chung-Yao Chao, working in the same building as Anderson, had measured extra radiation that we now know came from positrons meeting electrons. His finding was not understood at the time, and he received little credit."
+    "In 1930 the Chinese physicist Chung-Yao Chao, working at the same university as Anderson, had measured extra radiation. We now think it came from positrons meeting electrons. His finding was not understood at the time, and he received little credit."
    ],
    "perspectives": [
     {
@@ -89,7 +89,7 @@
     },
     {
      "who": "Historians of physics who have studied Chung-Yao Chao's 1930 papers",
-     "explanation": "They argue that Chao's measurement was the first sign of the positron and that he deserved a share of the honour. The Nobel committee's own later accounts admit the oversight."
+     "explanation": "They argue that Chao's measurement was the first sign of the positron and that he deserved a share of the honour."
     }
    ],
    "art": "A round photograph of a cloud chamber with a grey bar across the middle and one thin curved line crossing it, curving more tightly above the bar than below.",
@@ -116,7 +116,7 @@
    "description": "In 1905 Albert Einstein showed that mass is a very dense store of energy. The amount is the mass multiplied by the speed of light, and then by the speed of light again. Light travels at about 30 crore metres per second, so the answer is huge. Burning coal releases less than a billionth of the energy stored in its mass. Annihilation releases all of it. If 1 gram of antimatter met 1 gram of matter, the energy would be about what 40,000 homes use in a year, if each used 100 units of electricity a month. Science has no final account of what energy is. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know only that a number we calculate stays the same through every change.",
    "examples": [
     "The Sun turns about 40 lakh tonnes of its mass into light every second by joining small nuclei, and it has done so for about 460 crore years.",
-    "A paper clip weighs about 1 gram. The energy stored in that mass, if it could all be released, would match a large bomb. No known process on Earth releases it, because there is no paper clip of antimatter to meet it."
+    "A paper clip weighs about 1 gram. The energy stored in that mass, if it could all be released, would match what a large power station makes in a day. No known process on Earth releases it, because there is no paper clip of antimatter to meet it."
    ],
    "perspectives": [
     {
@@ -143,11 +143,12 @@
    "perspectives": [
     {
      "who": "Irène Joliot-Curie and Frédéric Joliot, in Paris in 1933",
-     "explanation": "They photographed pairs appearing from gamma rays and measured the energy needed. Earlier they had seen positron tracks and taken them for electrons going backwards, and so missed the discovery."
+     "explanation": "They photographed pairs appearing from gamma rays and measured the energy needed. Some accounts say that earlier they had seen positron tracks and taken them for electrons going backwards, and so missed the discovery."
     }
    ],
    "art": "A wavy arrow arriving near a small nucleus and splitting into two spiral tracks curling in opposite directions, one marked minus and one marked plus.",
-   "context": "This card shows that light and matter can turn into each other in both directions, always keeping the charge count."
+   "context": "This card shows that light and matter can turn into each other in both directions, always keeping the charge count.",
+   "one_view": "That light with enough energy makes a particle and its twin together has been measured in cloud chambers and in laboratories, and physicists agree on it. What a particle is, in the pictures on a later card, is argued."
   },
   {
    "concept": "Antimatter is around you: in bananas, in thunderstorms and in rays from space",
@@ -155,7 +156,7 @@
    "definition": "Small amounts of antimatter are made naturally all the time, by certain unstable atoms, by lightning storms and by cosmic rays.",
    "description": "Antimatter is rare, and it is not only in laboratories. Bananas, coconut water and potatoes are rich in potassium. A tiny share of all potassium atoms are of an unstable kind called potassium-40. Once in a long while, one of these atoms changes and throws out a positron. A banana gives off about one positron every hour or two. Your own body holds much more potassium than a banana does, and gives off a few thousand positrons a day. Each meets an electron almost at once. The flashes are far too weak to do harm. High above, cosmic rays hitting the air make showers of particles that include positrons. In 2011 a NASA satellite found that thunderstorms also throw beams of positrons out into space.",
    "examples": [
-    "The monsoon clouds over Kerala and the pre-monsoon storms of Bengal are the kind of tall thunderclouds in which such flashes have been detected.",
+    "The monsoon clouds over Kerala and the pre-monsoon storms of Bengal are tall thunderclouds, the kind in which such flashes have been found elsewhere.",
     "A detector called AMS, fixed to the International Space Station since 2011, has counted crores of positrons arriving from space."
    ],
    "perspectives": [],
@@ -195,9 +196,9 @@
    "concept": "Antihydrogen gives off the same colours of light as hydrogen",
    "status": "defined",
    "definition": "Measurements of the light absorbed by antihydrogen match those of hydrogen to about two parts in a trillion.",
-   "description": "Every kind of atom takes in and gives out light of its own exact colours. These colours are like a fingerprint. Hydrogen's fingerprint has been measured more exactly than almost anything in science. So here is a sharp test. Does antihydrogen have the same fingerprint? The theory says it must. In 2016, and more exactly in 2018, the ALPHA team at CERN shone laser light on trapped antihydrogen and found the colour at which it responds. It matched hydrogen's to about two parts in a trillion. So in this respect an anti-atom is a perfect twin. A star made of antimatter would shine with the same light as our Sun, and no telescope could tell them apart by colour alone.",
+   "description": "Every kind of atom takes in and gives out light of its own exact colours. These colours are like a fingerprint. Hydrogen's fingerprint has been measured more exactly than almost anything in science. So here is a sharp test. Does antihydrogen have the same fingerprint? The theory says it must. In 2016, and with finer accuracy in 2018, the ALPHA team at CERN shone laser light on trapped antihydrogen and found the colour at which it responds. It matched hydrogen's to about two parts in a trillion. So in this respect an anti-atom is a perfect twin. A star made of antimatter would shine with the same light as our Sun, and no telescope could tell them apart by colour alone.",
    "examples": [
-    "Two parts in a trillion is like measuring the distance from the Earth to the Sun and being right to within the width of a hand.",
+    "Two parts in a trillion is like measuring the distance from the Earth to the Sun and being right to within the length of a school ruler.",
     "Physicists keep testing more finely. Any difference at all, however small, would be a clue to why the universe kept matter."
    ],
    "perspectives": [],
@@ -299,8 +300,8 @@
    "definition": "CP violation is a small measured difference between the behaviour of some particles and that of their antiparticles. The known amount is much too small to explain the leftover matter.",
    "description": "After Wu's result, physicists hoped a deeper balance still held. Swap left for right and also swap matter for antimatter, and nature's laws should look the same. In 1964 James Cronin and Val Fitch tested this with particles called kaons. About two times in a thousand, the kaons did something the balance forbids. So nature does treat matter and antimatter a little differently. Physicists call this CP violation. In 1973 Makoto Kobayashi and Toshihide Maskawa showed how it could arise if there were three families of quarks, and all three were later found. But when the sums are done, this known difference could leave over far less matter than we see. It falls short by a factor of many crores. Some other difference must exist, and it has not been found.",
    "examples": [
-    "Sakharov's three needs were: a process that can change the count of matter particles, a difference between matter and antimatter, and a universe that is cooling too fast to even things out again.",
-    "Experiments in Japan and the United States are now firing beams of neutrinos and antineutrinos through the Earth to see if these very light particles behave differently from their twins."
+    "Sakharov's three needs were these. First, a process that can change the count of matter particles. Second, a difference between matter and antimatter. Third, a universe cooling too fast to even things out again.",
+    "Experiments in Japan and the United States fire beams of neutrinos and antineutrinos through the Earth. They test whether these very light particles behave differently from their twins."
    ],
    "perspectives": [
     {
@@ -340,7 +341,7 @@
   {
    "concept": "Antimatter bombs and antimatter engines belong to films, and the numbers show why",
    "status": "defined",
-   "definition": "Antimatter cannot serve as a fuel or a weapon, because making it takes far more energy than it gives back and only extremely small amounts can be made or stored.",
+   "definition": "Antimatter cannot serve as a fuel or a weapon. Making it takes far more energy than it gives back, and only tiny amounts can be made or stored.",
    "description": "In films, a small jar of antimatter can destroy a city or drive a starship. The sums for the energy are right. Everything else is wrong. Antimatter is not dug up. It must be made, and making it costs far more energy than it returns. For each antiproton CERN catches, about a million protons are fired. All the antimatter CERN has ever made, if it met matter at once, would light one electric bulb for a few minutes. To collect a single gram at today's rate would take longer than the age of the Earth. And there is nowhere to keep it. The traps hold a few atoms, in a magnet the size of a room. So antimatter is a tool for asking questions about nature, and for scanning patients.",
    "examples": [
     "Engineers have studied antimatter rockets on paper, because no fuel packs more energy into a gram. The studies all end at the same wall: there is no way to make the fuel.",
@@ -358,7 +359,8 @@
    "description": "The measurements are settled. The picture behind them is not. Dirac first imagined that empty space is a full sea of hidden electrons, and that a positron is a missing electron, a hole. A bubble in water is such a hole, and a bubble moves as if it were a thing. Later Ernst Stueckelberg and Richard Feynman showed that the sums treat a positron exactly like an electron travelling backward in time. Today most physicists use a third picture. Space is filled with fields, and a particle is a small ripple in a field. The electron and the positron are the two kinds of ripple that the same field can carry. Each picture gives the same numbers. Science cannot yet say what a particle is, or which picture, if any, is how things are.",
    "examples": [
     "When a seat in a full cinema row is empty and people shift along one by one, the empty seat seems to travel the other way.",
-    "The lesson on the particle zoo explains the picture of fields and ripples."
+    "The lesson on the particle zoo explains the picture of fields and ripples.",
+    "The word 'space' has no final definition. We use it for where things are and how far apart they lie, and nobody knows what space itself is made of."
    ],
    "perspectives": [
     {
@@ -381,7 +383,7 @@
    "concept": "Opposites that arise together: an old idea, and how it differs from antimatter",
    "status": "idea",
    "definition": "Several old traditions taught that opposites come into being together and depend on each other. These teachings are about how we think and live, and they did not describe particles.",
-   "description": "Long before physics, thinkers noticed that opposites come as pairs. The Tao Te Ching, a Chinese text of about the 4th century BCE, says in chapter 2 that being and non-being give rise to each other, as long and short measure each other. In chapter 42 it says that the ten thousand things carry yin on their backs and hold yang in their arms. Does this mean ancient China knew about antimatter? No. The authors were writing about how to see the world and how to act in it. They knew nothing of electric charge, and they predicted no positron. What we can say honestly is narrower. People in many places and times found that a thing and its opposite are best understood together. Pair creation is one measured case where a thing and its opposite must also be made together.",
+   "description": "The Tao Te Ching, a Chinese text of about the 4th century BCE, says in chapter 2 that being and non-being give rise to each other, as long and short measure each other. In chapter 42 it says that the ten thousand things carry yin on their backs and hold yang in their arms. Does this mean ancient China knew about antimatter? No. The authors were writing about how to see the world and how to act in it. They knew nothing of electric charge, and they predicted no positron. What we can say honestly is narrower. People in many places and times found that a thing and its opposite are best understood together. Pair creation is one measured case where a thing and its opposite must also be made together.",
    "examples": [
     "Yin and yang are not enemies in the Chinese texts. Each holds the seed of the other, and a healthy whole needs both.",
     "A matter particle and its twin are not enemies either. They are two forms that one packet of energy can take."
@@ -407,7 +409,7 @@
   },
   {
    "text": "Positrons can be used to find tiny gaps and flaws inside metals and plastics.",
-   "evidence": "A positron inside a solid lives slightly longer if it settles in a gap where there are fewer electrons. Engineers time the gamma rays to map flaws only a few atoms wide, for example in materials for reactors."
+   "evidence": "A positron inside a solid lives slightly longer if it settles in a gap where there are fewer electrons. Engineers time the gamma rays to map flaws only a few atoms wide, for example in metals."
   },
   {
    "text": "The charge count never changes: in every reaction ever measured, the total electric charge before equals the total after.",
@@ -430,7 +432,7 @@
   {
    "claim": "There are stars and perhaps whole regions made of antimatter that we have not yet recognised.",
    "who": "A few astrophysicists, including the team of Simon Dupourqué in 2021",
-   "for": "Light from an anti-star looks the same as light from a star. A handful of possible signals of antihelium have been mentioned by the AMS team, though not published as discoveries.",
+   "for": "Light from an anti-star looks the same as light from a star. Searches for antihelium nuclei from space are still under way.",
    "against": "No glow has been found where matter and antimatter regions would meet. The possible signals are few and could be faults in the detector.",
    "status": "minority",
    "context": "This view keeps alive the simplest idea, that the antimatter is elsewhere. Most astronomers think the evidence is against it."
@@ -498,7 +500,7 @@
   "title": "The Kolam That Passed the Mirror and the Snail That Did Not",
   "mins": 9,
   "read_aloud": true,
-  "note": "The lane in Thanjavur, Meenakshi, Shabnam and Arokiasamy are made up. The account of Chien-Shiung Wu is real: her birth near Shanghai in 1912, her father's school for girls, the cancelled sea voyage of 1956, the cobalt experiment in Washington and the prize of 1957. Most snail shells do coil to the right. Nobody knows what the snail makes of it.",
+  "note": "The lane in Thanjavur, Meenakshi, Shabnam and Arokiasamy are made up. The account of Chien-Shiung Wu is real: her birth near Shanghai in 1912, her father's school for girls, her plan for a sea voyage in 1956, the cobalt experiment in Washington and the prize of 1957. Most snail shells do coil to the right. Nobody knows what snails make of the way they coil.",
   "text": [
    "It was the month of Margazhi, and still dark, and the front steps of every house on the lane were wet. Meenakshi, who was nine, pinched rice flour between her finger and thumb and let it run out in a thin white line. Dot, loop, dot, loop. When the kolam was done she sat back on her heels.",
    "Shabnam, who lived next door and studied physics at the college, came out with a steel plate in her hand. 'Want to see a trick?' She stood the shiny plate on its edge beside the kolam. 'Look in the plate. Is the mirror kolam different from yours?'",
@@ -510,7 +512,7 @@
    "Arokiasamy, who sold tea from a cycle at the corner, had stopped to listen. 'Why check what is plain?' he said. 'My left hand and my right hand pour the same tea.'",
    "'That is what they all said,' said Shabnam. 'Then in 1956 two men, Lee and Yang, went through the old experiments. For three of nature's forces, the mirror rule had been tested. For the fourth, a weak one that makes some atoms change into others, nobody had ever looked. So they went to the best experimenter they knew. Her name was Chien-Shiung Wu.'",
    "'A woman?' said Meenakshi.",
-   "'Born in 1912 near Shanghai, in China. Her father started a school for girls so that she and others could study. She crossed the ocean to learn physics and became so careful that people said, if Wu did the experiment, it is right. That winter she had tickets for a sea voyage, her first trip home in twenty years. She gave up her ticket and stayed in the laboratory.'",
+   "'Born in 1912 near Shanghai, in China. Her father started a school for girls so that she and others could study. She crossed the ocean to learn physics and became so careful that people said, if Wu did the experiment, it is right. That winter she had plans for a sea voyage, her first trip home in many years. She changed her plans and stayed in the laboratory.'",
    "'What did she do there?'",
    "'She took atoms of cobalt that throw out electrons. She cooled them until they were almost perfectly still, colder than anything on this Earth outside a laboratory. With a magnet she made them all point the same way, like tops spinning in one direction. If nature has no favourite hand, the electrons must come out equally up and down.'",
    "'And?'",
@@ -537,8 +539,8 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Until the 1920s, physicists held that matter comes in one kind only, and that particles are never made or unmade. It fitted everything in chemistry: atoms are rearranged and never appear from nothing. In 1928 Paul Dirac's equation for the electron gave an unwanted second solution, and in 1931 he said it meant a new particle. In 1930 Chung-Yao Chao had already measured an odd extra radiation that nobody could explain. In 1932 Carl Anderson photographed a positive particle as light as an electron. In 1933 Patrick Blackett and Giuseppe Occhialini, and Irène Joliot-Curie and Frédéric Joliot, photographed light turning into pairs. The old idea was finished: particles can be made and unmade, always with a twin. The antiproton followed in 1955. In 1957 Chien-Shiung Wu found that nature tells left from right, and in 1964 James Cronin and Val Fitch found that it tells matter from antimatter, very slightly. Antihydrogen was made in 1995 and seen to fall downward in 2023.",
-  "who": "Paul Dirac, Chung-Yao Chao, Carl Anderson, Patrick Blackett, Giuseppe Occhialini, Irène Joliot-Curie, Frédéric Joliot, Owen Chamberlain, Emilio Segrè, Chien-Shiung Wu, Tsung-Dao Lee, Chen-Ning Yang, James Cronin, Val Fitch, Andrei Sakharov, the ALPHA team at CERN",
+  "story": "Until the 1920s, physicists held that matter comes in one kind only, and that particles are never made or unmade. It fitted everything in chemistry: atoms are rearranged and never appear from nothing. In 1928 Paul Dirac's equation for the electron gave an unwanted second solution, and in 1931 he said it meant a new particle. In 1930 Chung-Yao Chao had already measured an odd extra radiation that nobody could explain. In 1932 Carl Anderson photographed a positive particle as light as an electron. In 1933 Patrick Blackett and Giuseppe Occhialini, and Irène Joliot-Curie and Frédéric Joliot, photographed light turning into pairs. The old idea was finished: particles can be made and unmade, always with a twin. The antiproton followed in 1955. In 1957 Chien-Shiung Wu found that nature tells left from right. In 1964 James Cronin and Val Fitch found that it tells matter from antimatter, very slightly. Antihydrogen was made in 1995 and seen to fall downward in 2023.",
+  "who": "Paul Dirac, Chung-Yao Chao, Carl Anderson, Patrick Blackett and Giuseppe Occhialini. Irène Joliot-Curie, Frédéric Joliot, Owen Chamberlain, Emilio Segrè and Chien-Shiung Wu. Tsung-Dao Lee, Chen-Ning Yang, James Cronin, Val Fitch, Andrei Sakharov and the ALPHA team at CERN",
   "when": "1928 to 2023",
   "wrong_idea": "Matter comes in one kind, and its particles can be neither made nor destroyed. It was believable because in every chemical change the same atoms are found before and after."
  },
@@ -554,7 +556,7 @@
    "what_is_life": "Life needs atoms, and atoms exist only because the early count was uneven by one part in a billion. Every living being, from a snail to a banyan, stands on that same small difference. All of us share one beginning in the leftover.",
    "what_is_this_world": "A particle and its twin have charges that add up to zero, and they come from light, which has zero charge. The world keeps its accounts exactly. What it shows us is a small difference standing on a balance."
   },
-  "thread": "Take a particle and its twin together, and their charges sum to nothing. They arise together from light and go back to light together. So the solid things of the world are one half of pairs whose other half is missing. This fits an old picture in which the many things come out of a balance and never leave it. Before anything there is infinite potential that adds up to zero, and from that balance come the one and then the many. Physics confirms the pairs and the exact count of charge. It has not shown that everything in the universe sums to zero, and many physicists would not go further than the charge.",
+  "thread": "Take a particle and its twin together, and their charges sum to nothing. They arise together from light and go back to light together. So the solid things of the world are one half of pairs whose other half is missing. This is like a picture held in some old traditions, in which the many things come out of a balance and never leave it. In that old picture, before anything there is a potential that adds up to zero, and from that balance come the one and then the many. That is a picture from philosophy, and not a result of physics. Physics confirms the pairs and the exact count of charge, and no more. It has not shown that everything in the universe sums to zero, and many physicists would not go further than the charge.",
   "teachings": [
    {
     "source": "Isha Upanishad, the opening invocation ('Purnam adah, purnam idam')",
@@ -584,7 +586,7 @@
   ],
   "other_view": {
    "who": "The Charvaka thinkers of ancient India, and many physicists today",
-   "view": "The Charvakas held that only matter exists and that nothing lies behind it. A physicist of the same mind would say that the leftover matter is a fact about early particle reactions, to be explained by a better theory, and that it carries no message about balance or wholeness. Charge adds to zero because of a rule in the equations, and reading more into it is poetry and not physics."
+   "view": "The Charvakas held that only matter exists and that nothing lies behind it. A physicist of the same mind would say that the leftover matter is a fact about early particle reactions. A better theory should explain it. It carries no message about balance or wholeness. Charge adds to zero because of a rule in the equations, and reading more into it is poetry and not physics."
   },
   "practice": {
    "title": "Breathing out, breathing in, and the pause",
@@ -1007,7 +1009,7 @@
     "Look at your hand. Lay down every twin pair you hold. When you lay a pair down, say both charges aloud and say that they add up to zero. A pair whose charges are said and added right scores 1 point.",
     "Take turns in a circle. On your turn, draw one card without looking from the hand of the player on your left. If it makes a pair with a card in your hand, lay both down, say the charges, and score. If not, keep it.",
     "If the player on your left has no cards, draw from the next player who has some. A player with no cards is out and just watches.",
-    "The two leftover cards have no twin and can never be laid down. A player who still holds a leftover card at the end scores 3 points for each one, because leftovers are what everything in the real universe is made of.",
+    "The two leftover cards have no twin and can never be laid down. A player who still holds a leftover card at the end scores 3 points for each one. Leftovers are what everything in the real universe is made of.",
     "The game ends as soon as all 11 pairs have been laid down. The only cards left in hands are the leftover cards.",
     "The player with the most points wins. If two players tie, they both win. A player who is alone plays the memory version below.",
     "Playing alone: lay all 24 cards face down in 4 rows of 6. Turn over two cards. If they are twins, say the charges and keep the pair. If not, turn them back. The game ends when 11 pairs are found and 2 leftover cards remain. Count the turns it took, and next time try to beat that number."
@@ -1523,12 +1525,12 @@
      "say": "Is the reflection the same as the thing, or does it turn the other way? How can you tell?",
      "kid": "Hold the mirror beside two things. Say if the reflection is the same or different. Write each in a column.",
      "adult": false,
-     "parent": "A screw thread, a spiral staircase and a handwritten letter often turn one way. A plain plate or a round tumbler looks the same."
+     "parent": "A screw thread, a spiral staircase and a handwritten letter often turn one way. A plain plate or a round tumbler looks the same. If a day is missed, do that day's step on the next day. Nothing is lost."
     },
     {
      "id": "p1s2",
      "mins": 15,
-     "do": "On day 2, look in the kitchen and bathroom for ten things. Check a spiral lid, a bottle top, a spoon, a hand and handwriting.",
+     "do": "On day 2, look in the kitchen and bathroom for five things. Check a spiral lid, a bottle top, a spoon, a hand and handwriting.",
      "say": "Which of the things in your kitchen turn one way? Which look the same?",
      "kid": "Check five things in the kitchen. Write them in the columns.",
      "adult": false,
@@ -1587,7 +1589,7 @@
     "It must stay in one place for 10 seconds, counted on a clock.",
     "Try each method three times, and write down how many times it worked."
    ],
-   "safety": "Small magnets can hurt if swallowed. Keep them away from children under 5, and keep magnets away from phones, cards and watches.",
+   "safety": "Small magnets and small foil or cotton balls can hurt if swallowed. Keep them away from children under 5, and keep magnets away from phones, cards and watches.",
    "materials": [
     "a steel paper clip",
     "a magnet, such as a fridge magnet or a bar magnet",
@@ -1615,7 +1617,7 @@
     {
      "id": "ch1s1",
      "mins": 8,
-     "do": "Method 1: the magnet. Tape a magnet to the underside of a shelf or the edge of a table, with the flat face down. Tie a thread to the paper clip and tape the other end of the thread to the table below. Bring the clip close to the magnet and slowly raise it until the magnet holds it, then lower your hand and let it hang below the magnet with the thread slack. Move the thread's taped end to make the gap between the clip and the magnet a few millimetres. Count 10 seconds.",
+     "do": "Method 1: the magnet. Tape a magnet to the underside of a shelf or the edge of a table, with the flat face down. Tie a thread to the paper clip and tape the other end of the thread to the table below. Bring the clip close to the magnet and slowly raise it until the magnet holds it. Then lower your hand and let it hang below the magnet with the thread slack. Move the thread's taped end to make the gap between the clip and the magnet a few millimetres. Count 10 seconds.",
      "say": "Can the clip hang in the air, with nothing but the thread and the magnet? What changes if the thread is longer or shorter?",
      "kid": "Tape a magnet under a table edge. Hang a clip below it on a thread so that it floats. Count 10 seconds.",
      "adult": false,
@@ -2180,7 +2182,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Each took a different step. Chao's early measurement was overlooked, and Wu's experiment was left out of the prize.",
+     "why": "Each took a different step. Chao's early measurement was not understood at the time, and Wu's experiment was left out of the prize.",
      "outcome": 3
     },
     {
@@ -2391,7 +2393,7 @@
   "A PET scan in a large hospital in a city such as Chennai, Mumbai or Delhi uses positrons every working day. A sugar with an unstable atom is injected, and busy cells take up the most sugar. If someone in the family has a scan, ask the technician how the map is made.",
   "The unstable atoms for a PET scan are made the same morning in a machine called a cyclotron, in or near the hospital. Half of them are gone in under two hours. Ask a doctor or look at a hospital's website to see whether the nearest one has a cyclotron.",
   "Potassium-rich foods such as bananas, coconut water and potatoes give off positrons in tiny amounts. Each one meets an electron almost at once, and the flash is far too weak to do harm.",
-  "Engineers use positrons to find tiny gaps and flaws inside metals and plastics. A positron lives slightly longer in a gap, where there are fewer electrons. Materials for reactors and aircraft are checked this way.",
+  "Engineers use positrons to find tiny gaps and flaws inside metals and plastics. A gap holds fewer electrons, so a positron in it lasts a little longer. Researchers use this to study the metals and plastics used in machines.",
   "Cosmic rays make positrons in the air above us all the time. They also make muons, which are heavier twins of the electron. Simple detectors in some school laboratories can count the muons.",
   "CERN makes antiprotons and antihydrogen to measure whether an anti-atom differs from an atom in any way. A finer test might show a difference that could help explain why matter is left over.",
   "A detector on the International Space Station, called AMS, counts positrons arriving from space. It has found more high-energy positrons than simple collisions should make, and whether they come from spinning dead stars or from dark matter is still open.",
@@ -2415,7 +2417,7 @@
    "art": "A hospital wall sign with the letters PET and a ring-shaped scanner behind a door."
   },
   {
-   "text": "In the monsoon, watch a tall thunderstorm. Notice that such clouds can throw out beams of positrons into space, which a NASA satellite found in 2011.",
+   "text": "In the monsoon, watch a tall thunderstorm from indoors or under a roof. Notice that such clouds can throw out beams of positrons into space, which a NASA satellite found in 2011.",
    "art": "A tall dark thundercloud over rooftops with a thin beam going up into the sky."
   },
   {

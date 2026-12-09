@@ -1,0 +1,55 @@
+{
+ "unit": "sci.the-very-small.quantum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Place the eraser at 5 different heights along the ramp. See where it stays. Then try to place it between two steps of the staircase. Let half of it hang in the air above the lower step. Let go and see where it ends up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "In 1928 the English physicist Paul Dirac wrote an equation for the electron. It obeyed quantum theory and also Einstein's rules for things moving close to the speed of light. The equation had an extra solution nobody had asked for. It described a particle with the electron's mass and the opposite charge. In 1932, Carl Anderson in California photographed the track of exactly such a particle. It was named the positron. Every kind of particle has such a twin, though a few, such as the photon, are their own twin. When a particle meets its twin, both turn into light or other particles. Your body gives off a few thousand positrons each day from the potassium in your food. The lesson on antimatter tells how hospitals use positrons, and why the universe holds so little antimatter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Every living cell runs on chemistry, and chemistry is quantum rules at work. A harder question is whether living beings use the stranger effects. One case has good support. Inside cells, proteins called enzymes speed up reactions. In some of them, a hydrogen nucleus crosses a barrier by tunnelling. That means passing through where the older physics says there is too little energy. A second case is still a hypothesis. Many migrating birds sense the Earth's magnetic field. Tests on European robins suggest that light entering their eyes makes pairs of electrons in a protein called cryptochrome. The Earth's field would then shift how these pairs behave. This would give the birds a compass. Researchers have not yet shown the full chain inside a living bird."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "When light is sent through two narrow slits, it lands on a screen one photon at a time. The landings build up a striped pattern of the kind waves make."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.21.b",
+   "value": "Pile C. So far it has made no prediction that an experiment has checked."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "An MRI scanner in a hospital uses spin, a quantum property of the hydrogen nuclei in the body's water. If a family member has a scan, ask the technician how the scanner knows where the water is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Test links that share secret keys with single photons have been built in several countries."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Nobody can say when one uranium nucleus will break up. Yet half of any large sample of uranium-238 has broken up once roughly 450 crore years have passed."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the three-in-four game, every plan you wrote down lost at least one coin pair in four. Pairs of entangled photons win about 85 times out of 100. Each photon's own results are as random as coin tosses. The match is seen only when the two lists are laid side by side. So the pair has something that is in neither photon alone."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.check.q",
+   "value": "A pair of plans wins 3 of the 4 coin pairs. About how many wins would you expect after 100 rounds?"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.the-very-small.particle-zoo.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The Standard Model has passed every test in the laboratory. It is also certainly incomplete. First, it leaves out gravity altogether. We use 'gravity' for the pull between things that have mass, and science has no final account of what it is. Second, astronomers measure that galaxies hold about five times more unseen matter than visible matter. This is called dark matter, and none of the 17 particles can be it. Third, the model first said neutrinos have no mass. In 1998 an experiment in Japan showed that neutrinos change from one kind to another as they travel, which can happen only if they have mass. Fourth, the model cannot explain why the universe kept matter and lost antimatter. Fifth, it has about 19 numbers, such as the mass of each particle, that must be measured and put in by hand. It gives no reason for any of them. The lesson on unfinished theories follows these loose ends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Hold a magnet near a pin. The space around the magnet has something in it that pulls the pin. Physicists call that something a field. A field is a thing that has a value at every point in space, as the air has a temperature at every point in a room. In the modern theory, the whole universe is filled with fields: one for electrons, one for each kind of quark, one for photons and so on. Where a field is calm, we say there is nothing there. Where it carries one small ripple of energy, we say there is a particle. This is why every electron in the universe is exactly alike. They are all ripples of the same field. What a field is made of, science cannot say. The same goes for 'space'. We use the word for where things are and how far apart they lie, and nobody knows what space itself is."
+  }
+ ]
+}
