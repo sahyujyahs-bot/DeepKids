@@ -12973,6 +12973,12 @@ const STREAMS = [
     about:
       "Looking closely at the living world around your home, and keeping a record. A notebook and a pencil are enough.",
   },
+  {
+    k: "kitchen",
+    name: "Kitchen science",
+    about:
+      "Experiments with what is already in the kitchen: water, milk, turmeric, sugar, yeast. Each one ends with a question to test next.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
