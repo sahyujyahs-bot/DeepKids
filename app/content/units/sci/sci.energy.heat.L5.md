@@ -584,7 +584,7 @@ Thangam akka poured him a glass of rose milk and did not answer.
 11. (mcq) A flask's inner wall is shiny. Which way of heat travelling does the shine slow?  
    Options: Conduction / Convection / Radiation  
    **Answer:** Radiation. *Why:* A shiny surface bounces heat rays back. Conduction and convection are slowed by the gap.
-12. (count) A wall of 5 square metres passes 40 units of heat. The same kind of wall of 15 square metres passes how many?  
+12. (count) A wall of 5 square metres passes 40 units of heat. The same wall at 15 square metres passes how many?  
    **Answer:** 120. *Why:* 15 is 3 times 5, so three times as much heat gets through. 40 × 3 = 120 units.
 13. (truefalse) A material that carries electricity well always carries heat well too.  
    **Answer:** False. *Why:* False. In most metals the two go together, but in a few unusual materials they do not, and scientists are still studying why.
@@ -594,8 +594,8 @@ Thangam akka poured him a glass of rose milk and did not answer.
    **Answer:** Answers vary. For example: a steel flask, then wool, then a box with a lid. A strong answer names trapped air or a gap, a shiny layer or thick layer, and says what each does.. *Why:* Good answers match each layer to a reason: trapped air, thickness, reflecting heat rays or a gap.
 ### Faulty ideas and open questions about heat (challenge) (challenge, 15 questions)
 1. (mcq) A friend says: if steel is not colder than wood, it must feel the same. What is faulty?  
-   Options: Feel depends on how fast heat leaves your skin, not only on temperature / Steel is always colder / Wood is a conductor  
-   **Answer:** Feel depends on how fast heat leaves your skin, not only on temperature. *Why:* Touch reports what is happening to your skin. Two things at one temperature can feel very different if one moves heat faster.
+   Options: Feel depends on how fast heat leaves skin / Steel is always colder / Wood is a conductor  
+   **Answer:** Feel depends on how fast heat leaves skin. *Why:* Touch reports what is happening to your skin. Two things at one temperature can feel very different if one moves heat faster.
 2. (truefalse) A woollen blanket makes heat for the sleeper.  
    **Answer:** False. *Why:* False. The sleeper's body makes the heat. The blanket slows heat on its way out.
 3. (mcq) Two houses have the same walls, but A has twice the wall area of B. Which loses heat faster at night?  
@@ -618,7 +618,7 @@ Thangam akka poured him a glass of rose milk and did not answer.
    **Answer:** Answers vary. A strong answer notices that each changes a different thing, such as the heat reaching the roof or the speed through a wall. It suggests a test.. *Why:* All three change how heat reaches or leaves a room. The best choice depends on cost, time and what can be tested.
 11. (draw) Draw a cold box for vaccines with three layers. Label what each layer does.  
    **Answer:** A box with an outer layer, a middle layer of trapped air or foam, and a shiny inner layer. Labels say that the middle layer slows conduction and the shiny layer reflects rays.. *Why:* Each layer is chosen to slow one way heat travels.
-12. (count) A roof passes 100 units of heat an hour. A cover cuts half the roof's heat to a quarter. How many units now?  
+12. (count) A roof passes 100 units of heat an hour. A cover cuts half of it to a quarter. How many units now?  
    **Answer:** 62.5. *Why:* Each half carried 50 units. One half still carries 50, and the covered half carries 50 ÷ 4 = 12.5. 50 + 12.5 = 62.5 units.
 13. (write) Write one question about heat or energy that science cannot yet answer fully. How might someone start to test it?  
    **Answer:** Answers vary. For example: what is energy, or why some materials break the rule linking electricity and heat. A good answer says what to measure or compare.. *Why:* A good question can be started with a test, even if it will not be finished.

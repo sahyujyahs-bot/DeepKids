@@ -3,7 +3,7 @@
  "title": "Floating, sinking and density: how a float can weigh a liquid, and why a ship rides higher in the sea",
  "level": 5,
  "summary": {
-  "text": "A straw with a lump of clay on one end stands upright in a glass of water. Stir salt into the water, and the same straw stands higher. Nothing about the straw has changed, so what is the straw telling you? In this lesson you learn to put a number on 'heavy for its size', which is called density, and you build a float that measures the density of a liquid. You find the rule that every floating thing obeys, from a cargo ship to an iceberg to the Himalaya. Then you ask what mass is, and find that science has not finished answering.",
+  "text": "A straw with a lump of clay on one end stands upright in a glass of water. When salt is stirred into the water the same straw stands higher, so what is it telling you? In this lesson you learn to put a number on 'heavy for its size', which is called density, and you build a float that measures the density of a liquid. You find the rule that every floating thing obeys, from a cargo ship to an iceberg to the Himalaya. Then you ask what mass is, and find that science has not finished answering.",
   "art": "Two tall glasses side by side, each with a straw float standing upright, the float in the glass marked 'salt water' standing clearly higher than the one in the glass marked 'plain water'."
  },
  "intro": {
@@ -68,7 +68,8 @@
     }
    ],
    "art": "A vertical column of labelled materials ordered by density, with a blue line at 1 for water, cork, teak and ice drawn floating above the line, and glass, steel and gold drawn sunk below it.",
-   "context": "This card gives the density numbers of common materials and the rule that predicts floating or sinking."
+   "context": "This card gives the density numbers of common materials and the rule that predicts floating or sinking.",
+   "one_view": "Only one view exists about the rule. Comparing a density with water's is well tested and not disputed. The perspective above is about who first measured the numbers."
   },
   {
    "concept": "Liquids float on liquids, in order of density",
@@ -626,7 +627,2250 @@
    "Tao Te Ching 11. Tirukkural 595 wording. Zhuangzi chapter 6 line."
   ],
   "flashcard_words": [
-   "mass", "volume", "density", "cubic centimetre", "millilitre", "displace", "displacement", "float", "sink", "upthrust", "buoyant force", "Archimedes' principle", "weight", "average density", "hull", "tonne", "load line", "Plimsoll line", "hydrometer", "lactometer", "ballast", "submarine", "swim bladder", "ice", "helium", "hot-air balloon", "stable", "kattumaram", "outrigger", "surface tension", "crust", "iceberg", "core", "neutron star", "energy", "gravity"
+   "mass",
+   "volume",
+   "density",
+   "cubic centimetre",
+   "millilitre",
+   "displace",
+   "displacement",
+   "float",
+   "sink",
+   "upthrust",
+   "buoyant force",
+   "Archimedes' principle",
+   "weight",
+   "average density",
+   "hull",
+   "tonne",
+   "load line",
+   "Plimsoll line",
+   "hydrometer",
+   "lactometer",
+   "ballast",
+   "submarine",
+   "swim bladder",
+   "ice",
+   "helium",
+   "hot-air balloon",
+   "stable",
+   "kattumaram",
+   "outrigger",
+   "surface tension",
+   "crust",
+   "iceberg",
+   "core",
+   "neutron star",
+   "energy",
+   "gravity"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Mass",
+   "meaning": "How much stuff there is in something. We measure it in grams and kilograms. The word weight is often used for it in daily life.",
+   "example": "A bag of rice with a mass of one kilogram has the same mass in a flat or a lorry.",
+   "art": "A kitchen scale with a bag of rice on it."
+  },
+  {
+   "term": "Volume",
+   "meaning": "How much space something takes up. We measure it in cubic centimetres, millilitres or litres.",
+   "example": "A glass that holds 200 millilitres of water has a volume of 200 millilitres.",
+   "art": "A measuring jug filled to the 200 mark."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass is packed into each bit of space. It is mass divided by volume.",
+   "example": "A steel spoon is denser than a wooden spoon of the same size, because it has more mass in the same space.",
+   "art": "A steel block and a wooden block of the same size on a balance."
+  },
+  {
+   "term": "Cubic centimetre",
+   "meaning": "The space taken by a cube that is one centimetre long on each side. A millilitre is the same amount of space.",
+   "example": "A sugar cube is about one cubic centimetre.",
+   "art": "A small cube beside a centimetre ruler."
+  },
+  {
+   "term": "Millilitre",
+   "meaning": "A small measure of volume, one thousandth of a litre. It is the same space as one cubic centimetre.",
+   "example": "A spoon of medicine is about 5 millilitres.",
+   "art": "A spoon with a number 5 beside it."
+  },
+  {
+   "term": "Displace",
+   "meaning": "To push something out of the way.",
+   "example": "When you get into a full bath, your body displaces some water, and it spills over.",
+   "art": "A person stepping into a full tub with water spilling."
+  },
+  {
+   "term": "Displacement",
+   "meaning": "The water or other fluid that an object pushes aside. Its volume equals the volume of the part of the object that is under the liquid.",
+   "example": "A stone lowered into a full bowl displaces an amount of water equal to its own volume.",
+   "art": "A stone in a bowl with water spilling onto a plate."
+  },
+  {
+   "term": "Float",
+   "meaning": "To stay at the top of a liquid, with part of the thing above the surface.",
+   "example": "A wooden spoon floats in water.",
+   "art": "A spoon resting on the surface of water."
+  },
+  {
+   "term": "Sink",
+   "meaning": "To go down through a liquid and rest on the bottom.",
+   "example": "A steel nail sinks in water.",
+   "art": "A nail at the bottom of a glass of water."
+  },
+  {
+   "term": "Upthrust",
+   "meaning": "The push upwards that a liquid or a gas gives to anything in it. It is also called the buoyant force.",
+   "example": "Your hand feels the upthrust when you push a ball down into a bucket of water.",
+   "art": "A hand pushing a ball into water with an arrow pushing up."
+  },
+  {
+   "term": "Buoyant force",
+   "meaning": "Another name for upthrust, the push up from a liquid or a gas.",
+   "example": "A swimmer feels lighter in a pool because of the buoyant force.",
+   "art": "A person in a pool with arrows pointing up under her feet."
+  },
+  {
+   "term": "Archimedes' principle",
+   "meaning": "A rule that says the upthrust on an object equals the weight of the liquid or gas that the object pushes aside.",
+   "example": "A boat that pushes aside 500 kilograms of water gets an upthrust equal to the weight of 500 kilograms.",
+   "art": "A boat with arrows and a bar of displaced water."
+  },
+  {
+   "term": "Weight",
+   "meaning": "The pull of gravity on something. A thing of one kilogram of mass weighs less on the Moon than on Earth, and its mass is the same.",
+   "example": "A bag of rice weighs more on Earth than on the Moon.",
+   "art": "A bag of rice on Earth and on the Moon."
+  },
+  {
+   "term": "Average density",
+   "meaning": "The total mass of an object divided by its total volume, counting any air inside it.",
+   "example": "A steel bowl full of air has a lower average density than a solid block of steel.",
+   "art": "A steel bowl cut open to show the air inside."
+  },
+  {
+   "term": "Hull",
+   "meaning": "The body of a ship or a boat, the part that sits in the water.",
+   "example": "The hull of a ship holds air and cargo, not only steel.",
+   "art": "A ship's hull drawn in side view."
+  },
+  {
+   "term": "Tonne",
+   "meaning": "A measure of mass equal to 1,000 kilograms.",
+   "example": "A small car has a mass of about one tonne.",
+   "art": "A car beside a label: 1 tonne."
+  },
+  {
+   "term": "Load line",
+   "meaning": "A set of marks on the side of a ship showing how deep she may sit in the water.",
+   "example": "A cargo ship is loaded only until the water reaches the load line.",
+   "art": "A ship's side with a painted circle and marks."
+  },
+  {
+   "term": "Plimsoll line",
+   "meaning": "The load line, named after Samuel Plimsoll, the British politician who campaigned for it.",
+   "example": "The Plimsoll line is a circle with a line through it, painted on the hull.",
+   "art": "A ship's side with a circle and a line through it."
+  },
+  {
+   "term": "Hydrometer",
+   "meaning": "A weighted float with a marked stem that stands higher in denser liquids and lower in less dense ones. It reads a liquid's density.",
+   "example": "A straw with clay on one end is a simple hydrometer.",
+   "art": "A straw with clay at the bottom standing in a glass."
+  },
+  {
+   "term": "Lactometer",
+   "meaning": "A hydrometer used to test milk.",
+   "example": "Milk sellers have used a lactometer to check if milk has been watered.",
+   "art": "A float standing in a tall cylinder of milk."
+  },
+  {
+   "term": "Ballast",
+   "meaning": "Weight carried to keep a ship steady or to change how deep it sits.",
+   "example": "A submarine fills and empties its ballast tanks to sink and rise.",
+   "art": "A submarine with tanks drawn in its body."
+  },
+  {
+   "term": "Submarine",
+   "meaning": "A ship that can sail under water.",
+   "example": "A submarine changes her own density by letting water in and out of her tanks.",
+   "art": "A submarine cut open to show tanks."
+  },
+  {
+   "term": "Swim bladder",
+   "meaning": "A bag of gas inside many bony fishes, which she can fill or empty to rise or sink.",
+   "example": "A fish rises by putting more gas into her swim bladder.",
+   "art": "A fish cut open to show a long silver bag."
+  },
+  {
+   "term": "Ice",
+   "meaning": "Water that has frozen into a solid.",
+   "example": "Ice floats in a glass of water.",
+   "art": "Ice cubes floating in a glass."
+  },
+  {
+   "term": "Helium",
+   "meaning": "A very light gas that is less dense than air. Balloons filled with it rise.",
+   "example": "A helium balloon at a birthday party floats up to the ceiling.",
+   "art": "A bunch of balloons pulling up on strings."
+  },
+  {
+   "term": "Hot-air balloon",
+   "meaning": "A balloon that rises because the hot air inside is less dense than the cooler air outside.",
+   "example": "A hot-air balloon rises when its burner heats the air inside.",
+   "art": "A balloon over fields with a basket underneath."
+  },
+  {
+   "term": "Stable",
+   "meaning": "Steady and not likely to tip over. A boat is stable if, when tipped, it turns back upright.",
+   "example": "A boat with a wide base and low weight is stable.",
+   "art": "A boat tipping and righting itself."
+  },
+  {
+   "term": "Kattumaram",
+   "meaning": "A boat made from logs tied together, used by fishing families on the coast of Tamil Nadu.",
+   "example": "Fishermen paddle out in a kattumaram to the open sea in the morning.",
+   "art": "A raft of tied logs on a beach with a sail."
+  },
+  {
+   "term": "Outrigger",
+   "meaning": "A float fixed to the side of a boat that keeps it steady.",
+   "example": "Many boats of the Kerala and Lakshadweep seas carry an outrigger.",
+   "art": "A boat with a thin float beside it on poles."
+  },
+  {
+   "term": "Surface tension",
+   "meaning": "The pull between the particles at the top of a liquid, which makes the surface act like a thin stretched skin.",
+   "example": "A small insect can walk on a pond because of surface tension.",
+   "art": "A water strider on a pond with small dents."
+  },
+  {
+   "term": "Crust",
+   "meaning": "The thin outer layer of rock on the Earth.",
+   "example": "The Himalaya are part of the crust.",
+   "art": "A cut of the Earth with a thin outer layer."
+  },
+  {
+   "term": "Iceberg",
+   "meaning": "A very large block of ice floating in the sea. Most of it is under the water.",
+   "example": "Only the tip of an iceberg shows above the water.",
+   "art": "An iceberg with a large part below the line."
+  },
+  {
+   "term": "Core",
+   "meaning": "The very hot centre of the Earth.",
+   "example": "The Earth's core is far below the crust.",
+   "art": "A cut Earth showing layers with a core."
+  },
+  {
+   "term": "Neutron star",
+   "meaning": "A tiny star that is packed so tightly that a spoonful would have a huge mass.",
+   "example": "A neutron star is much denser than anything we can make.",
+   "art": "A small bright ball beside a city for scale."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A number that scientists keep count of when things change. Science has no final answer to what it is.",
+   "example": "A hot-air balloon's burner gives energy to the air inside.",
+   "art": "A burner with an arrow marked energy."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass, which makes things fall and gives them weight. Science has no complete account of why it exists.",
+   "example": "Gravity pulls a dropped stone to the ground.",
+   "art": "A stone falling with an arrow down."
+  },
+  {
+   "term": "Gas",
+   "meaning": "A kind of matter that spreads out to fill any space, such as air.",
+   "example": "The air in a balloon is a gas.",
+   "art": "A balloon with dots spread inside."
+  },
+  {
+   "term": "Matter",
+   "meaning": "Anything that has mass and takes up space, such as water, air and steel.",
+   "example": "A stone, a glass of water and the air in a room are all matter.",
+   "art": "A stone, a glass and a balloon in a row."
+  },
+  {
+   "term": "Fluid",
+   "meaning": "A liquid or a gas, a substance that can flow.",
+   "example": "Water and air are both fluids, and each pushes up on things in them.",
+   "art": "A glass of water and a balloon of air."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny particle that all materials are made of. Atoms are far too small to see.",
+   "example": "A steel nail is made of billions of billions of atoms.",
+   "art": "A nail with a magnified circle showing tiny balls."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "A water molecule is two hydrogen atoms joined to one oxygen atom.",
+   "art": "Three joined balls shaped like a water molecule."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard a gas or a liquid pushes on each bit of the surface it touches. It rises as you go deeper in water.",
+   "example": "Your ears feel the pressure of water when you dive to the bottom of a pool.",
+   "art": "A diver at the bottom of a pool with arrows pushing in."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Straw Hydrometer: build a float that reads how salty water is",
+   "mins": 45,
+   "question": "A straw with a lump of clay stands in a glass of water. Does it stand higher, lower or at the same level when salt is stirred in, and can it measure how salty the water is?",
+   "predict": "Guess if the straw will stand higher, lower or at the same level in salty water. Say why you think so.",
+   "fair_test": "The same straw with the same clay is used in every glass. The glasses are the same kind, and have the same amount of water at the same warmth. Only the salt changes: 0, 1, 2 and 3 spoons. The salt is stirred until it is gone each time, and the straw is dried before each glass. Mark each glass twice, because one reading can be a fluke.",
+   "results_table": [
+    "Glass",
+    "Spoons of salt",
+    "Mark on the tape",
+    "Gap from the tap-water mark (millimetres)"
+   ],
+   "materials": [
+    {
+     "item": "a drinking straw, 10 to 12 centimetres long (or a small clean tablet bottle with rice grains)",
+     "qty": 1
+    },
+    {
+     "item": "a pea-sized ball of modelling clay",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "masking tape and a pencil",
+     "qty": 2
+    },
+    {
+     "item": "5 clear tumblers of the same kind, with tap water",
+     "qty": 5
+    },
+    {
+     "item": "salt and a heaped tablespoon",
+     "qty": 2
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Write the spoons of salt in order beside the marks on the straw. Write what you think, what you saw and why.",
+   "context": "A weighted straw stands in water, and it stands higher in salty water. In this test you build a float. You mark where it stands in water with 0, 1, 2 and 3 spoons of salt, and use it to read a mystery glass. The Class 4 lesson floats a potato in salty water, and here you measure how salty the water is.",
+   "setup": [
+    {
+     "art": "A drinking straw with a ball of clay sealing one end and a strip of masking tape down its side.",
+     "caption": "1. A grown-up cuts a straw. Seal one end with clay and stick tape down the side."
+    },
+    {
+     "art": "A straw standing upright in a tall glass of water with about 2 centimetres showing.",
+     "caption": "2. The straw should stand upright with about 2 centimetres showing."
+    },
+    {
+     "art": "Two glasses side by side, the straw higher in the salty one, with pencil marks on the tape.",
+     "caption": "3. Mark the wet line in tap water and in salty water."
+    },
+    {
+     "art": "Four glasses in a row with 0, 1, 2 and 3 spoons of salt and the marks climbing up the straw.",
+     "caption": "4. Make a scale with 1, 2 and 3 spoons, then read a mystery glass."
+    }
+   ],
+   "days": 1,
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "A grown-up cuts a drinking straw into a piece 10 to 12 centimetres long. Press a pea-sized ball of modelling clay on to one end. Shape the clay so the end is sealed and no water can get in. Stick a strip of masking tape along the whole length of the straw, from the clay end to the top. If you have no clay, use a small clean empty tablet bottle with a few grains of rice inside and the cap on.",
+     "say": "This straw will be a float. The clay at the bottom keeps it upright. What do you think a float can tell us about the water it stands in?",
+     "kid": "A grown-up cuts a straw. Stick clay on one end. Stick a strip of tape along the straw.",
+     "adult": true,
+     "parent": "The grown-up uses the scissors. Keep clay and small parts away from children under five. The straw must be sealed at the clay end. If the straw leaks, add more clay."
+    },
+    {
+     "id": "e1s2",
+     "mins": 7,
+     "do": "Fill a tall tumbler with tap water to about 3 centimetres from the top. The tumbler must be wide enough for the straw to float without touching the side. Lower the straw gently into the water with the clay end down. Let go. It should float upright with about 2 centimetres showing above the water. If it tips over or lies down, add a little more clay. If it sinks, remove some clay.",
+     "say": "The straw should stand up by itself. A float that stands up must have a heavy bottom and a light top. Why might that matter?",
+     "kid": "Put the straw in the glass of tap water. Add or take away clay until it stands up with about 2 centimetres showing.",
+     "adult": false,
+     "parent": "This step may take a few tries. The straw is correct when it floats upright and stays steady. Once it is right, do not change the clay again for the rest of the test."
+    },
+    {
+     "id": "e1s3",
+     "mins": 4,
+     "do": "Ask for the prediction before salt is added. Write it on the results page. Then, with the straw standing in the tap water, lift it out, and mark the wet line on the tape with a pencil. Write T beside the mark, for tap water.",
+     "say": "We have marked where the water reaches on the straw. If the water had salt dissolved in it, would the straw stand higher, lower or at the same level? Why do you think so?",
+     "kid": "Say if the straw will stand higher, lower or the same in salty water. Mark the wet line T.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the straw stand higher, lower or the same in salty water? Why?",
+       "good": [
+        "Higher, because salt water is heavier and holds it up more.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Many children say lower, because salt makes things heavier. The test will show."
+    },
+    {
+     "id": "e1s4",
+     "mins": 8,
+     "do": "Fill a second tumbler of the same kind to the same level with tap water. Stir in 3 heaped tablespoons of salt until you cannot see any left. This takes about two minutes. Lower the dried straw gently into the salty water. Wait until it is still. Lift it out and mark the wet line on the tape with a pencil. Write S beside it, for salt. Measure the gap between the T mark and the S mark in millimetres.",
+     "say": "Is the S mark higher or lower on the straw than the T mark? What does that mean about the straw in the salty water?",
+     "kid": "Stir 3 spoons of salt into the second glass. Put the straw in. Mark the new wet line S.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the straw stand higher or lower in the salty water?",
+       "good": [
+        "Higher. The wet line on the straw is lower down.",
+        "The straw stood higher, because less of it was under water."
+       ]
+      }
+     ],
+     "parent": "The straw will stand higher by about 5 to 10 millimetres, so less of it is under water. On the tape the S mark will be nearer to the clay than the T mark. Dry the straw each time before putting it in a new glass."
+    },
+    {
+     "id": "e1s5",
+     "mins": 10,
+     "do": "Make three more glasses of the same size with the same amount of water. Stir 1 heaped tablespoon of salt into the first, 2 into the second and 3 into the third. Put the straw into each glass in turn and mark the wet line on a fresh strip of tape or on the same strip. Write 1, 2 and 3 beside the marks. You now have a scale from tap water to 3 spoons.",
+     "say": "Look at the marks. Are they evenly spaced? What do they tell you about each spoon of salt?",
+     "kid": "Make glasses with 1, 2 and 3 spoons of salt. Mark the straw for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the marks show as more salt is added?",
+       "good": [
+        "The straw stands higher each time, so each spoon makes the water denser.",
+        "The marks climb up the straw in order."
+       ]
+      }
+     ],
+     "parent": "The marks should climb in order, tap water lowest. They need not be exactly evenly spaced. Keep the same straw and the same clay throughout. This is the reading scale."
+    },
+    {
+     "id": "e1s6",
+     "mins": 8,
+     "do": "A grown-up stirs a secret number of spoons of salt, between 0 and 3, into a fourth glass, and hides the number. Put the straw into the glass, mark the wet line, and compare with your scale. Say how many spoons you think were put in. Then the grown-up tells you the number. Wash the glasses and throw the salt water down the sink.",
+     "say": "Read your straw. Which mark is nearest? How many spoons of salt do you think are in the mystery glass?",
+     "kid": "Put the straw in the mystery glass. Read your scale and say the number of spoons.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many spoons of salt are in the mystery glass?",
+       "good": [
+        "The number that matches the nearest mark on the scale.",
+        "A guess that matches the scale."
+       ]
+      }
+     ],
+     "think": "Which part of the straw's job tells you about the water, and which part is the same for every glass?",
+     "parent": "The grown-up should make sure the child reads the straw before being told. If the reading is one spoon out, that is a good result: the scale has limits. Say what the test cannot tell us. The straw gives a rough reading only. It cannot say if the thing dissolved is salt or sugar."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Clay Boat: the same clay, which shape carries the most?",
+   "mins": 40,
+   "question": "A ball of clay sinks. The same clay shaped into a bowl floats. How does the shape change, and which shape carries the most?",
+   "predict": "Guess which shape, a wide bowl, a tall cup or a flat sheet, will carry the most coins. Say why you think so.",
+   "fair_test": "The same lump of clay is used for every shape, so the mass is the same. The coins are the same kind and are placed gently in the middle, one at a time. The bowl of water is the same each time. Only the shape changes. Each shape is tested three times, because one try can be a fluke, and the middle count is used.",
+   "results_table": [
+    "Shape",
+    "Try 1 (coins)",
+    "Try 2 (coins)",
+    "Try 3 (coins)",
+    "Middle count"
+   ],
+   "materials": [
+    {
+     "item": "modelling clay, about the size of a lemon",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a wide bowl of water at least 8 centimetres deep",
+     "qty": 1
+    },
+    {
+     "item": "20 or more 1-rupee coins",
+     "qty": 20
+    },
+    {
+     "item": "a towel and paper to record",
+     "qty": 2
+    },
+    {
+     "item": "a kitchen scale (optional)",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table with the three counts and the middle count for each shape. Draw the best boat from the side and mark the water line.",
+   "context": "The same lump of clay sinks as a ball and floats as a bowl. In this test you shape it three ways and count the coins each shape carries, which shows why a steel ship floats.",
+   "safety": "Keep the coins and the clay away from children under five, as they can be swallowed. Wipe up spilled water.",
+   "setup": [
+    {
+     "art": "A ball of clay at the bottom of a bowl of water, and a clay bowl floating beside it.",
+     "caption": "1. A ball of clay sinks. The same clay shaped as a bowl floats."
+    },
+    {
+     "art": "A clay bowl floating with a few coins in it, and the water line near the rim.",
+     "caption": "2. Add coins one at a time until the boat sinks."
+    },
+    {
+     "art": "Three shapes in a row, a wide bowl, a tall cup and a flat sheet, with coin counts beside them.",
+     "caption": "3. Test three shapes of the same clay and compare the counts."
+    }
+   ],
+   "days": 1,
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "Roll a lump of modelling clay, about the size of a lemon, into a ball. Drop it into a wide bowl of water that is at least 8 centimetres deep. Watch what it does. Take it out and dry it. Weigh it on a kitchen scale if you have one, and write the mass. Do not add or remove any clay for the rest of the test.",
+     "say": "Does it float or sink? Why do you think so? Now you must make the same clay float.",
+     "kid": "Roll the clay into a ball. Drop it in the bowl. Does it float or sink?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the ball of clay do, and why?",
+       "good": [
+        "It sank, because clay is denser than water.",
+        "It sank. The clay is heavy for its size."
+       ]
+      }
+     ],
+     "parent": "A ball of modelling clay sinks in most brands. If your clay floats as a ball, add a small steel nut inside it, or use another clay. Keep the clay clean, and keep it away from children under five."
+    },
+    {
+     "id": "e2s2",
+     "mins": 4,
+     "do": "Ask for the prediction and the reason. Write both on the results page.",
+     "say": "Predict. The same amount of clay will be shaped three ways: a wide shallow bowl, a tall narrow cup and a flat sheet. Which will carry the most coins before it sinks? Why do you think so?",
+     "kid": "Say which shape will carry the most coins. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which shape will carry the most coins, and why?",
+       "good": [
+        "The wide bowl, because it pushes aside more water.",
+        "Any guess with a reason."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Shape the clay into a wide bowl, with thin walls that curve up to a rim, and lower it onto the water. Add 1-rupee coins to the middle, one at a time, and count until the boat sinks or water spills in over the rim. Write the count. Take the clay out and dry it. Do this three times, and use the middle count. Keep the coins and the clay away from children under five.",
+     "say": "How many coins can the wide bowl carry? How does the water line change as you add coins?",
+     "kid": "Make a wide bowl. Add coins one at a time. Count the coins when it sinks.",
+     "adult": false,
+     "parent": "Place each coin gently in the middle, so the boat stays level. If water floods over the rim, that is the end. If the boat floats without any coin, start with it, and add the coins one at a time. If it tips, make the base flatter and wider."
+    },
+    {
+     "id": "e2s4",
+     "mins": 10,
+     "do": "Reshape the same clay into a tall narrow cup and then a flat sheet. Test each with coins in the same way, three times each, and write the middle count. Put the three counts in the table.",
+     "say": "Which shape carried most? Which carried least? Is that what you guessed?",
+     "kid": "Make a tall cup and a flat sheet from the same clay. Count the coins each carries.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which shape carried the most coins and which the least?",
+       "good": [
+        "The wide bowl carried the most. The ball and the flat sheet carried the least.",
+        "Whichever the counts show."
+       ]
+      }
+     ],
+     "parent": "The wide bowl usually carries the most. The tall narrow cup carries fewer, because it can sit lower before water spills over its rim. The flat sheet usually sinks quickly. The numbers depend on your clay and your coins, but the order tends to stay."
+    },
+    {
+     "id": "e2s5",
+     "mins": 8,
+     "do": "Dry everything. Fill in the 'what I think, what I saw, why' lines. Then talk about the surprise: the clay did not change, but its shape did. Ask what the air in the bowl has to do with it, and what the test cannot tell us. We did not measure the volume of the bowl or the mass of the clay exactly, so we cannot work out its density.",
+     "say": "The same clay sank as a ball and floated as a bowl. What changed? Where is the air in the bowl, and what does it do to the average density?",
+     "kid": "Write what you think, what you saw and why. Say what changed when you made a bowl.",
+     "adult": false,
+     "think": "If you could shape the clay any way you liked, what shape would carry the most?",
+     "parent": "A hollow bowl holds a large amount of air in the space it takes up, and the air has almost no mass. The total mass is the same as the ball, but the space is much bigger, so the average density is lower. The bowl floats when its average density is less than water's. Wash hands after clay."
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Density Ladder: a card game about which is heavier for its size",
+   "mins": 35,
+   "context": "This is a card game in which players put materials in order from the least dense to the most dense. It shows which things float in water and why a steel ship floats.",
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "18 material cards, with the density on the back",
+     "items": [
+      {
+       "f": "Cork",
+       "b": "Density: about 0.2 grams per cubic centimetre. Floats in water, very high."
+      },
+      {
+       "f": "Dry pinewood",
+       "b": "Density: about 0.5 grams per cubic centimetre. Floats in water."
+      },
+      {
+       "f": "Cooking oil",
+       "b": "Density: about 0.91 grams per cubic centimetre. Floats on water."
+      },
+      {
+       "f": "Ice",
+       "b": "Density: about 0.92 grams per cubic centimetre. Floats in water, with most of it under."
+      },
+      {
+       "f": "Polythene bag material",
+       "b": "Density: about 0.95 grams per cubic centimetre. Floats in water, just."
+      },
+      {
+       "f": "Milk",
+       "b": "Density: about 1.03 grams per cubic centimetre. A little denser than water."
+      },
+      {
+       "f": "Sea water",
+       "b": "Density: about 1.03 grams per cubic centimetre. A little denser than fresh water, so ships float higher in it."
+      },
+      {
+       "f": "Rubber eraser",
+       "b": "Density: about 1.1 grams per cubic centimetre. Sinks in water, slowly."
+      },
+      {
+       "f": "Honey",
+       "b": "Density: about 1.4 grams per cubic centimetre. Much denser than water."
+      },
+      {
+       "f": "Brick",
+       "b": "Density: about 1.9 grams per cubic centimetre. Sinks in water."
+      },
+      {
+       "f": "Glass",
+       "b": "Density: about 2.5 grams per cubic centimetre. Sinks in water."
+      },
+      {
+       "f": "Aluminium",
+       "b": "Density: about 2.7 grams per cubic centimetre. Sinks in water."
+      },
+      {
+       "f": "Steel",
+       "b": "Density: about 7.8 grams per cubic centimetre. Sinks in water as a solid block. A steel ship floats because of the air inside her."
+      },
+      {
+       "f": "Iron",
+       "b": "Density: about 7.9 grams per cubic centimetre. Sinks in water as a solid block."
+      },
+      {
+       "f": "Copper",
+       "b": "Density: about 8.9 grams per cubic centimetre. Sinks in water."
+      },
+      {
+       "f": "Silver",
+       "b": "Density: about 10.5 grams per cubic centimetre. Sinks in water."
+      },
+      {
+       "f": "Lead",
+       "b": "Density: about 11.3 grams per cubic centimetre. Sinks in water."
+      },
+      {
+       "f": "Gold",
+       "b": "Density: about 19.3 grams per cubic centimetre. Sinks in water. It is one of the densest everyday metals."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "1 anchor card",
+     "items": [
+      {
+       "f": "Water, the anchor card",
+       "b": "Density: 1.0 gram per cubic centimetre. Cards above it float in water. Cards below it sink."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a column for each player with rows for each doubt and the final check",
+     "items": [
+      "Doubts won and cards locked. Write 2 points for each.",
+      "Cards correct at the end. Write 1 point for each.",
+      "Total for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "There are 18 material cards and 1 water anchor card. The ladder runs from the least dense at the top to the most dense at the bottom.",
+    "Deal 3 cards to each player. With 4 players, set aside 2 cards before the game.",
+    "On your turn, put one card into the ladder where you think it belongs, and say why.",
+    "Another player may say 'Doubt!' before the next turn. Turn over the card and the cards beside it.",
+    "A card in the right order, or within 0.1 of a neighbour's number, scores 2 points for the player and is locked. A wrong card scores 2 points for the doubter and goes to the tricky pile.",
+    "If nobody doubts, a card that is right at the end scores 1 point.",
+    "Draw back to 3 cards after each turn until the pile is empty. The game ends when every card is placed or out.",
+    "The player with the most points wins. A tie is a shared win."
+   ],
+   "setup": [
+    {
+     "art": "A table with a water card in the middle and a pile of material cards face down.",
+     "caption": "1. Put the water card in the middle. Deal 3 cards each."
+    },
+    {
+     "art": "A column of cards with names above and below the water card.",
+     "caption": "2. Put each card in the ladder above or below the others."
+    },
+    {
+     "art": "A hand turning over a card with a number on its back and a score sheet beside it.",
+     "caption": "3. Doubt a card, turn it over and check the order."
+    }
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Cut out the 18 material cards and the water anchor card. Each has the name on the front and the density on the back. Put the water anchor card in the middle of the table. Shuffle the 18 cards and deal 3 to each player, face down on the back side, so players see only the names. Put the rest in a pile. With 4 players, set aside 2 cards before the game without looking at their backs.",
+     "say": "The ladder goes from the least dense at the top to the most dense at the bottom. Water is in the middle. What do you think goes above water and what goes below?",
+     "kid": "Put the water card in the middle. Deal 3 cards to each player.",
+     "adult": false,
+     "parent": "Density is how much mass is packed into each bit of space, in grams per cubic centimetre. Water is 1. A solid with a smaller number floats in water and a solid with a larger number sinks. The numbers are rounded and come from standard tables."
+    },
+    {
+     "id": "g1s2",
+     "mins": 24,
+     "do": "Take turns. On your turn, place one card from your hand into the ladder, name side up. Put it where you think it belongs, from lightest at the top to densest at the bottom. Say aloud why. Then any other player may say 'Doubt!' before the next turn. If someone doubts, turn over the card and the cards on each side of it. If the card is in the right order, or within 0.1 of a neighbour's number, you score 2 points. The card is then locked. If it is in the wrong order, the doubter scores 2 points and the card goes to the tricky pile, out of the game. If nobody doubts, the card stays and scores 1 point for you at the end if it is still in the right order. Draw a card to have 3 in your hand until the pile is empty. When all cards are placed, turn over the whole ladder and check it.",
+     "say": "Is this lighter or denser than the card above it? And than the card below it? Does it float in water or sink?",
+     "kid": "Put one card in the ladder and say why. Doubt a card if you think it is in the wrong place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a card above the water card float in water?",
+       "good": [
+        "Its density is less than water's, so it is lighter for its size.",
+        "It has less mass in the same space."
+       ]
+      },
+      {
+       "q": "Steel is denser than water. Why does a steel ship float?",
+       "good": [
+        "The ship holds a great deal of air, so the whole ship is less dense than water.",
+        "Its average density, steel and air together, is less than water's."
+       ]
+      }
+     ],
+     "parent": "If two cards are within 0.1 of each other in density, either order counts. After the end, ask which cards are above the water and which below. The game ends when no cards are left in the pile or in hands. The player with the most points wins. A tie is a shared win."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Then turn over the water card's neighbours and read them aloud. Ask which card surprised everyone most, and why a ship made of steel floats.",
+     "say": "Which card surprised you? Which would you move now? Why does a steel ship float if steel is denser than water?",
+     "kid": "Add up your points. Say which card surprised you.",
+     "adult": false,
+     "think": "Where would the whole steel ship, with all its air, go on the ladder?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Eureka! Find the volume of a stone by the water it pushes aside",
+   "mins": 18,
+   "context": "This activity measures the volume of a stone and a spoon by the water they push aside. It shows how to find the volume of a lumpy thing.",
+   "materials": [
+    {
+     "item": "a katori and a wide plate",
+     "qty": 2
+    },
+    {
+     "item": "a smooth stone and a steel spoon or nut",
+     "qty": 2
+    },
+    {
+     "item": "thread, a tablespoon or measuring cup",
+     "qty": 2
+    },
+    {
+     "item": "a kitchen scale (optional)",
+     "qty": 1
+    }
+   ],
+   "record": "Write the number of spoonfuls for each thing and the volume in millilitres. If you weighed them, write the density.",
+   "setup": [
+    {
+     "art": "A katori full to the brim on a wide plate beside a stone tied to a thread.",
+     "caption": "1. Fill the katori to the brim on a plate."
+    },
+    {
+     "art": "A stone being lowered on a thread into the katori with water spilling onto the plate.",
+     "caption": "2. Lower the stone. The water that spills is the stone's volume."
+    }
+   ],
+   "days": 1,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 18,
+     "what": "Fill the katori, lower the stone, scoop up and measure the water that spilled."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Choose two small things that sink: a smooth stone and a steel spoon or a steel nut. Tie a thread around the stone, about 20 centimetres long. Put a katori on a wide plate. Fill the katori right to the brim with water, a spoon at a time. Stop when the water bulges a little above the rim without spilling. Wipe the plate dry.",
+     "say": "The katori is full to the brim. If you put a stone in, where will the water go? How much do you think will spill?",
+     "kid": "Fill a katori to the brim on a plate. Tie a thread to the stone.",
+     "adult": false,
+     "parent": "Fill very slowly. If the water spills before you start, wipe the plate and fill again. Use a katori with straight sides so the water does not run down the outside."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Hold the thread and lower the stone slowly into the katori until it is under the water and the thread is loose. Do not splash. Let the water spill on to the plate. Lift out the stone. Use a tablespoon to scoop the water from the plate into a measuring cup, or count the spoonfuls. A level tablespoon is about 15 millilitres. Write the volume. Repeat with the steel spoon, tied to a thread in the same way.",
+     "say": "How many spoonfuls spilled? That water has the same volume as the stone. How do you know?",
+     "kid": "Lower the stone slowly. Scoop up the water that spilled. Count the spoonfuls.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the volume of the spilled water equal the volume of the stone?",
+       "good": [
+        "The stone pushed aside as much water as the space it takes up.",
+        "The stone and the water cannot be in the same place."
+       ]
+      }
+     ],
+     "parent": "If you have a kitchen scale, weigh the stone in grams and divide by its volume in millilitres. That is its density in grams per cubic centimetre. Most stones are about two or three times as dense as water."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Compare the two things. Which pushed aside more water? Which would be heavier if you held one in each hand? Say why the biggest-looking one might not push aside the most water.",
+     "say": "Does a bigger thing always push aside more water? What does the spilled water measure?",
+     "kid": "Compare the two. Which pushed aside more water? Which is heavier?",
+     "adult": false,
+     "think": "How would you find the volume of a mango, which floats?",
+     "parent": "A floating thing must be pushed fully under to measure its volume this way, for example with a fork."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A tower of liquids: honey, water and oil in one glass",
+   "mins": 14,
+   "context": "This activity builds a tower of three liquids in a glass. It shows that liquids float on liquids in order of density.",
+   "materials": [
+    {
+     "item": "3 tablespoons of honey or thick sugar syrup",
+     "qty": 1
+    },
+    {
+     "item": "5 tablespoons of water with turmeric or food colour",
+     "qty": 1
+    },
+    {
+     "item": "3 tablespoons of cooking oil",
+     "qty": 1
+    },
+    {
+     "item": "a tall clear glass and a spoon",
+     "qty": 2
+    }
+   ],
+   "record": "Draw the glass with the three layers in order and write the name of each. Write which is the densest and which the lightest.",
+   "setup": [
+    {
+     "art": "A tall glass with a layer of honey at the bottom and a spoon held above it.",
+     "caption": "1. Pour honey down the middle of a tall glass."
+    },
+    {
+     "art": "A glass with three layers, honey at the bottom, coloured water in the middle and oil on top.",
+     "caption": "2. Pour the coloured water and then the oil over the back of a spoon."
+    }
+   ],
+   "days": 1,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 14,
+     "what": "Pour three liquids one after another and draw the layers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Put 3 tablespoons of honey into a tall, clear glass, pouring down the middle so that none touches the sides. If you have no honey, use thick sugar syrup. A grown-up stirs 4 tablespoons of sugar into 2 tablespoons of warm tap water until it is clear. Colour 5 tablespoons of water with a pinch of turmeric or a few drops of food colour. Hold a spoon upside down just above the honey. Pour the coloured water slowly over the back of the spoon, so it settles on the honey in a layer.",
+     "say": "Honey, then water. Will the water sink into the honey or rest on it? Why do you think so?",
+     "kid": "Pour honey into the glass. Pour coloured water slowly over the back of a spoon.",
+     "adult": false,
+     "parent": "The back of the spoon spreads the water gently. If the layers mix, wait for them to settle or start again. Use clean honey, since the tower is for looking, not for eating. Do not use hot water."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Pour 3 tablespoons of cooking oil slowly over the back of the spoon in the same way, on top of the coloured water. Look at the three layers from the side. Draw them in order. Gently tilt the glass and see which layers move.",
+     "say": "Which layer is at the bottom, which in the middle and which at the top? Which is the densest and which is the lightest?",
+     "kid": "Pour the oil on top. Draw the three layers in order.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which liquid is the densest and which the lightest?",
+       "good": [
+        "Honey is the densest, at the bottom. Oil is the lightest, on top.",
+        "Honey at the bottom, then water, then oil."
+       ]
+      }
+     ],
+     "think": "If you dropped a small cork into the glass, where would it settle?",
+     "parent": "Liquids float on liquids in order of density, as in the density ladder game. Oil is less dense than water, and honey is denser. The tower does not mix because the liquids do not dissolve into each other."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Boats for different waters: model three Indian boat shapes and test them",
+   "mins": 80,
+   "days": 4,
+   "context": "This project runs for four days. You model three boat shapes from India, test how much each carries and how steady each is, and say which shape suits which water.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose three boats and write the water each works in."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Make three foil models of the same size."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Load each model with coins and count."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Test steadiness, draw the boats and choose a boat for each water."
+    }
+   ],
+   "materials": [
+    {
+     "item": "3 pieces of aluminium foil, 25 centimetres square",
+     "qty": 3
+    },
+    {
+     "item": "a wide bowl of water and a spoon",
+     "qty": 2
+    },
+    {
+     "item": "20 or more 1-rupee coins",
+     "qty": 20
+    },
+    {
+     "item": "a strip of card, paper and a pencil",
+     "qty": 3
+    }
+   ],
+   "record": "Make a table with the three boats down the side and columns for coins carried and steadiness. Draw each boat from the side with its water line.",
+   "setup": [
+    {
+     "art": "Three pictures of Indian boats on paper with a line about the water each one works in.",
+     "caption": "1. Day 1: choose three boats and write the water each works in."
+    },
+    {
+     "art": "Three foil boats in a row: a wide flat one, a round bowl and a pair of narrow hulls joined together.",
+     "caption": "2. Day 2: make three foil models of the same size."
+    },
+    {
+     "art": "A foil boat in a bowl with coins inside and the water close to the rim.",
+     "caption": "3. Day 3: add coins one at a time and count how many each carries."
+    },
+    {
+     "art": "A spoon pressing the edge of a floating boat with an arrow showing it righting itself.",
+     "caption": "4. Day 4: press each boat gently to test if it comes back upright."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose three kinds of boat from India to model. Find a picture of each, in a book or from an elder. Some choices are a kattumaram of tied logs on the Tamil coast and a round basket boat called a parisal at Hogenakkal. Others are a wide flat kettuvallam of Kerala and a shikara of Dal Lake in Kashmir. Write one line on the water each boat works in, such as the open sea, a rocky river or a calm lake.",
+     "say": "Boats are shaped by the water they work in. Which shape do you think is steadiest? Which carries the most?",
+     "kid": "Choose three Indian boats. Write the water each one works in.",
+     "adult": false,
+     "parent": "Say that builders and engineers do not always agree about the best shape. Each shape is good for its own water. If you cannot find three pictures, use the three shapes in the next step and name them wide flat, round and twin hulls."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Make three models from three pieces of aluminium foil of the same size, about 25 centimetres square. Fold the first into a wide, flat-bottomed boat with low sides. Shape the second into a round bowl. Shape the third into two narrow boats joined side by side with a strip of cardboard or card. Float each in a wide bowl of water to check that it floats. Label each with its boat's name.",
+     "say": "Same amount of foil, three shapes. Which do you think will carry the most coins? Which will tip the easiest?",
+     "kid": "Make three foil boats of the same size of foil: flat, round and twin. Float each one.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Load each boat with 1-rupee coins, one at a time, in the middle, until it sinks or water spills in. Count the coins. Do it three times for each boat and use the middle count. Keep the coins away from children under five.",
+     "say": "Which boat carried the most? Which carried the least? Why?",
+     "kid": "Add coins one at a time to each boat. Count how many each carries.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Test the steadiness of each boat. Float the boat empty, and gently press the edge down with the back of a spoon, then let go. Does it come back upright, rock a few times or tip over? Then put 5 coins on one side and see if the boat tips. Write what you see. Draw the three boats with the water lines. Write which boat you would choose for each kind of water and why.",
+     "say": "Which boat tipped easily? Which came back upright? Which shape would you choose for a rough sea?",
+     "kid": "Press the edge of each boat and let go. Write which stays steady.",
+     "adult": false,
+     "think": "Why might a boat that carries the most not be the best boat?",
+     "parent": "A wide base and a low load make a boat stable. A round boat spins but rarely tips. Twin hulls resist tipping because the two hulls are far apart. The test cannot tell us how the real boats behave in waves."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Make a diver that rises and sinks without a motor",
+   "mins": 35,
+   "context": "This is a design challenge. You make a small diver that rises and sinks in a bottle when you squeeze it. Then you try to make it hang still in the middle.",
+   "problem": "Make a diver that sinks when you squeeze a bottle and rises when you let go. Then make it hang still in the middle of the bottle for 5 seconds.",
+   "constraints": [
+    "Use a clean plastic bottle and things from the kitchen or desk.",
+    "The diver must be small enough to go through the neck of the bottle.",
+    "Try at least two different divers and write what you changed.",
+    "Say what is happening to the bubble and the density of the diver."
+   ],
+   "materials": [
+    "a clean clear plastic bottle of 500 millilitres with a cap",
+    "a small sauce sachet with an air bubble, or a pen cap with no hole in the top",
+    "a ball of clay or a small bit of foil to adjust the weight",
+    "a glass of water and paper to record"
+   ],
+   "setup": [
+    {
+     "art": "A small sauce sachet with a bubble floating at the top of a glass of water.",
+     "caption": "1. Make a diver that just floats in a glass of water."
+    },
+    {
+     "art": "A bottle full of water with a diver inside and two hands squeezing the sides.",
+     "caption": "2. Put the diver in a full bottle and squeeze the sides."
+    },
+    {
+     "art": "A diver hanging in the middle of the bottle and a note: stays still for 5 seconds.",
+     "caption": "3. Try to make the diver hang still in the middle."
+    }
+   ],
+   "general": [
+    "Use a pen cap with a small ball of clay on the clip, so the cap floats upside down.",
+    "Use a sauce sachet with a small bubble inside.",
+    "Use a plastic dropper partly filled with water so it just floats.",
+    "Squeeze lightly and hold to try to make the diver hover."
+   ],
+   "creative": [
+    "Make a diver that spins as it sinks by sticking a small flap on one side.",
+    "Make two divers of different sizes, so that one sinks first when you squeeze, and the second sinks when you squeeze harder.",
+    "Colour the water and make a diver that looks like a fish or a boat.",
+    "Hang a small paper sail on the diver and watch what it does."
+   ],
+   "your_turn": "Design your own diver and write how it works. How is it like a submarine? How is it like a fish with a swim bladder? What would you change to make it hang still every time?",
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Take a clean clear plastic bottle of about 500 millilitres, with its cap. Fill a glass with water. Make the diver from a small sauce sachet with a little air bubble in it. Or use a clean pen cap with no hole in the top and a small ball of clay on its clip. Drop the diver in the glass. It should float with its top just at the surface. If it floats too high, add a little more clay. If it sinks, take some clay off.",
+     "say": "A diver must float, but only just. Why must it be so close to sinking? What is inside it that is lighter than water?",
+     "kid": "Make a diver. Put it in a glass of water. It must float with its top just at the surface.",
+     "adult": false,
+     "parent": "A tiny bubble of air in the diver is what makes it float. The air can be squeezed smaller, and the diver then sinks. If you have no sachet or cap, use a small plastic dropper that is part full of water. Keep clay and caps away from children under five."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Put the diver in the bottle. Fill the bottle to the very top with water, so that no air is left at the top, and screw the cap on tight. Squeeze the sides of the bottle with your hands, gently at first. Watch the diver. Let go and watch. Try to make the diver sink to the bottom and then rise.",
+     "say": "What happens to the diver when you squeeze? What happens when you let go? What is happening to the air bubble inside it?",
+     "kid": "Fill the bottle to the top. Cap it. Squeeze the sides. Watch the diver.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the diver when you squeeze, and why?",
+       "good": [
+        "It sinks, because squeezing makes the bubble smaller and the diver denser.",
+        "The bubble shrinks, so the diver's average density rises."
+       ]
+      }
+     ],
+     "parent": "Squeezing pushes the water, and the water squashes the air bubble smaller. A smaller bubble makes the diver's average density higher than the water's, so it sinks. Letting go lets the bubble grow again. If it does not work, check that there is no air at the top of the bottle, and that the cap is tight."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Now the challenge. Try to make the diver hang still in the middle of the bottle, neither rising nor sinking, for 5 seconds. Squeeze a little and hold. Try a second diver with a larger or smaller bubble, or with more or less clay. Write what you changed and what happened.",
+     "say": "To hang still, the diver's average density must match the water's. How can you hold it just there?",
+     "kid": "Squeeze to make the diver hang in the middle for 5 seconds. Try another diver.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What must be true about the diver's density when it hangs still?",
+       "good": [
+        "It is equal to the density of the water around it.",
+        "Neither lower nor higher than the water's."
+       ]
+      }
+     ],
+     "parent": "This is difficult, and that is part of the challenge. Hanging still needs the density to be exactly the same as the water's, and a hand's squeeze is hard to hold steady."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Write which diver was easiest to control and why. Draw the diver with the bubble before and after squeezing. Pour the water down the sink.",
+     "say": "Which diver was the best? How is the diver like a submarine and like a fish?",
+     "kid": "Write which diver worked best. Draw the diver before and after squeezing.",
+     "adult": false,
+     "think": "A submarine and a fish also change their own density. How are they like the diver?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Density, volume and the rule for floating (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can work out density, find a volume by displacement, and use the rule for floating.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "A block of mass 200 grams has a volume of 50 cubic centimetres. Its density is ____.",
+     "a": [
+      "4"
+     ],
+     "why": "Density is mass divided by volume. 200 ÷ 50 = 4 grams per cubic centimetre.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A wooden spoon floats in water and a steel spoon sinks. What does this tell you?",
+     "opts": [
+      "Steel is denser than water and the wood is less dense",
+      "The steel spoon is bigger",
+      "Wood has no mass"
+     ],
+     "a": 0,
+     "why": "A thing floats if it is less dense than the liquid, and sinks if it is denser. Size alone does not decide.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A stone's volume equals the volume of water it pushes aside when it is fully under water.",
+     "a": true,
+     "why": "True. The stone and the water cannot be in the same place, so it pushes aside exactly as much water as the space it fills.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by what it does in fresh water.",
+     "cats": [
+      "Floats",
+      "Sinks"
+     ],
+     "items": [
+      [
+       "a dry wooden plank",
+       "Floats"
+      ],
+      [
+       "an iron nail",
+       "Sinks"
+      ],
+      [
+       "a lump of ice",
+       "Floats"
+      ],
+      [
+       "a stone",
+       "Sinks"
+      ],
+      [
+       "a piece of cork",
+       "Floats"
+      ],
+      [
+       "a steel spoon",
+       "Sinks"
+      ]
+     ],
+     "a": "as given",
+     "why": "Wood, ice and cork are less dense than water. Iron, stone and steel are denser.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the least dense to the most dense.",
+     "a": [
+      "A piece of cork",
+      "A piece of dry wood",
+      "Water",
+      "A steel spoon"
+     ],
+     "why": "Cork is the lightest for its size, then wood. Water comes next, and steel is far denser than any of them.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a loaded steel ship still float?",
+     "opts": [
+      "Steel is lighter than water",
+      "The steel and its air together are less dense than water",
+      "The ship has no weight"
+     ],
+     "a": 1,
+     "why": "A steel block sinks. A ship holds so much air that her average density is below water's. The first choice is false, because steel is far denser than water.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A ship sits higher in sea water than in a river.",
+     "a": true,
+     "why": "True. Salty water is denser, so the ship needs to push aside less of it to match her weight.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to how it changes or reads density.",
+     "pairs": [
+      [
+       "a submarine",
+       "takes water into tanks to sink"
+      ],
+      [
+       "a fish with a swim bladder",
+       "fills or empties a bag of gas"
+      ],
+      [
+       "a hot-air balloon",
+       "hot air inside is less dense than outside"
+      ],
+      [
+       "a hydrometer",
+       "reads density from how high it stands"
+      ]
+     ],
+     "a": "as given",
+     "why": "All four use density. Each changes it or reads it in a different way.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says a floating boat sits on the water like a cup on a table. What does Archimedes' rule say?",
+     "lines": 3,
+     "a": "A floating boat pushes aside water that weighs the same as the boat. The water pushes back up with that much force, so the boat is held up by the displaced water, not by a floor.",
+     "why": "A strong answer says the displaced water weighs as much as the boat, and that the upthrust balances the weight.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a steel bowl floating in water. Show the bowl, the air inside it and the water pushed aside.",
+     "a": "A bowl with air shown inside, sitting partly under the water line, and a mark showing the dent of displaced water.",
+     "why": "The picture shows that the bowl and its air together take up space in the water.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is mass a settled idea?",
+     "views": [
+      {
+       "who": "A physicist who stresses the measuring (an imagined view)",
+       "says": "Mass can be measured very exactly, so we know it well enough for every purpose."
+      },
+      {
+       "who": "A physicist who stresses what is not known (an imagined view)",
+       "says": "We can measure mass, but we have no complete account of what it is or where it comes from."
+      }
+     ],
+     "ask": "Which would you agree with, and what would you ask?",
+     "a": "Answers vary. A strong answer sees that both are true: we measure it well and we do not have a full explanation.",
+     "why": "Both are honest. The measuring is solid and the explanation is not complete.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "To find the volume of a spoon, you lower it into a full bowl of water. What do you measure?",
+     "opts": [
+      "The water that spills over",
+      "The spoon's weight",
+      "The width of the bowl"
+     ],
+     "a": 0,
+     "why": "The water that spills has the same volume as the part of the spoon under the water.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A cube has a mass of 40 grams and a volume of 5 cubic centimetres. What is its density?",
+     "a": "8",
+     "why": "40 ÷ 5 = 8 grams per cubic centimetre.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A floating boat has a mass of 500 kilograms. The water it pushes aside has a mass of ____ kilograms.",
+     "a": [
+      "500"
+     ],
+     "why": "A floating thing pushes aside water that weighs exactly as much as itself.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question that you would like answered about why things have mass.",
+     "lines": 2,
+     "a": "Answers vary. For example: where does mass come from, or why is gravity weaker than other pulls. A good answer is a real question.",
+     "why": "A good question is one that science has not fully answered and could be started with a test or a model.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Shapes, salt and changing density (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet asks how shape, salt and changing density decide what floats.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two bowls are made of the same clay, one wide and shallow, one tall and narrow. Which carries more?",
+     "opts": [
+      "The wide, shallow bowl",
+      "The tall, narrow cup",
+      "They carry the same"
+     ],
+     "a": 0,
+     "why": "A wide bowl pushes aside more water for the same depth, so it gets more upthrust before the water reaches its rim.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A float sinks less far in salty water because salty water is ____.",
+     "a": [
+      "denser"
+     ],
+     "why": "Denser water gives the same upthrust from a smaller amount, so less of the float needs to be under.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Every solid sinks in its own liquid.",
+     "a": false,
+     "why": "False. Ice floats on water. Water is unusual, because it is denser as a liquid than as ice.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "upthrust",
+       "the push of a liquid up on an object"
+      ],
+      [
+       "displaced water",
+       "the water pushed out of the way"
+      ],
+      [
+       "floating",
+       "upthrust equals the weight"
+      ],
+      [
+       "sinking",
+       "upthrust is less than the weight"
+      ]
+     ],
+     "a": "as given",
+     "why": "These four words are the language of floating and sinking.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by what happens to its average density.",
+     "cats": [
+      "Goes up",
+      "Goes down"
+     ],
+     "items": [
+      [
+       "a submarine taking in water",
+       "Goes up"
+      ],
+      [
+       "a fish filling her swim bladder with gas",
+       "Goes down"
+      ],
+      [
+       "a balloon whose air is heated",
+       "Goes down"
+      ],
+      [
+       "a boat taking in water through a leak",
+       "Goes up"
+      ],
+      [
+       "a diver breathing out the air in her lungs",
+       "Goes up"
+      ]
+     ],
+     "a": "as given",
+     "why": "More mass in the same space raises the average density, and more gas lowers it.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A solid has the same density as the water it is put in. What does it do?",
+     "opts": [
+      "It sinks quickly",
+      "It hangs where it is put",
+      "It floats half out"
+     ],
+     "a": 1,
+     "why": "With equal densities, the upthrust equals the weight at any depth, so it stays where it is.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Cork, ice, dry wood, brick.",
+     "a": "Brick. The other three float in water and brick sinks.",
+     "why": "Cork, ice and dry wood are less dense than water. Brick is denser.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A steel needle can rest on water, but a nail sinks. Does the needle float for the same reason as a ship?",
+     "lines": 3,
+     "a": "No. A ship floats because her average density is less than water's. A needle is held up by the skin of the water, which is surface tension.",
+     "why": "A strong answer separates the two reasons: average density for the ship, and surface tension for the needle.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a ship in a river and in the sea. Mark the water line on the side of each.",
+     "a": "Two ships of the same shape, with the water line lower on the side in the river and higher in the sea.",
+     "why": "The ship sits deeper in fresh water, so the line shows the difference.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Why does a thing float?",
+     "views": [
+      {
+       "who": "A follower of Aristotle (an imagined view)",
+       "says": "Flat shapes float because they cannot cut through the water."
+      },
+      {
+       "who": "A follower of Archimedes (an imagined view)",
+       "says": "A thing floats if it pushes aside water that weighs as much as itself."
+      }
+     ],
+     "ask": "How could you test which view fits the facts?",
+     "a": "Answers vary. A strong answer notices that the same clay sinks as a ball and floats as a bowl. Shape alone is not the whole story, though it does change the average density.",
+     "why": "In the clay boat test, shape matters because it changes how much water is pushed aside. The rule about the weight of the displaced water explains why.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A potato is lowered into a full glass standing in a plate. Which measures its volume?",
+     "opts": [
+      "Weigh the glass",
+      "Count its eyes",
+      "Measure the water that spills into the plate"
+     ],
+     "a": 2,
+     "why": "The spilled water has the same volume as the potato.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A hull has a volume of 40 cubic metres and a mass of 10,000 kilograms. What is its average density?",
+     "a": "250",
+     "why": "10,000 ÷ 40 = 250. That is far less than the density of water, so it floats.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A submarine at a steady depth has an average density equal to the water around it.",
+     "a": true,
+     "why": "True. If her density were lower she would rise, and if it were higher she would sink.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "A 90 gram cube has a density of 3 grams per cubic centimetre. Its volume is ____ cubic centimetres.",
+     "a": [
+      "30"
+     ],
+     "why": "Volume is mass divided by density. 90 ÷ 3 = 30.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Mass is measured by how hard a thing is to speed up, and by gravity's pull. Why might physicists want one explanation?",
+     "lines": 3,
+     "a": "Both seem to give the same number for the same thing, which looks like more than chance. A single explanation would join two ideas into one, but nobody has yet given it.",
+     "why": "A strong answer notices that two different measures agree, and says that physicists have not yet explained why.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty ideas and open questions about floating (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to spot faulty reasoning, to weigh choices and to think about what science does not yet know about mass.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says a heavier thing always sinks deeper in water than a lighter thing. What is wrong?",
+     "opts": [
+      "A heavy hollow thing floats, since average density counts",
+      "Heavy things always float higher",
+      "Weight never matters"
+     ],
+     "a": 0,
+     "why": "A large steel ship is very heavy and floats. The average density of ship and air together decides.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Something that floats in water must also float in cooking oil.",
+     "a": false,
+     "why": "False. Oil is less dense than water, so a thing that only just floats in water can sink in oil.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A ship loaded to its fresh-water mark sails into the sea. Where is the water line compared with the mark?",
+     "opts": [
+      "Above the mark",
+      "At the mark",
+      "Below the mark"
+     ],
+     "a": 2,
+     "why": "The ship rides higher in sea water, so the water line is below the fresh-water mark.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A 120 gram toy boat floats. With coins added it pushes aside 170 grams of water. How many grams are the coins?",
+     "a": "50",
+     "why": "Floating means the displaced water weighs as much as the boat and its load. 170 − 120 = 50 grams.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why a steel ship floats but a steel ball sinks. Use the words average density.",
+     "lines": 3,
+     "a": "The ball is solid steel, which is far denser than water, so it sinks. The ship is steel with a great deal of air in her hull. Her average density, steel and air together, is less than water's.",
+     "why": "A strong answer names both the steel and the air, and says the whole object is compared with water.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for a submarine that rises.",
+     "a": [
+      "Pumps push water out of the ballast tanks",
+      "The average density falls below the sea water's",
+      "The upthrust becomes greater than the weight",
+      "The submarine rises"
+     ],
+     "why": "Less water in the tanks lowers her average density. Then the upthrust wins.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each layer of a tower of honey, water and oil to its place.",
+     "pairs": [
+      [
+       "honey",
+       "the bottom"
+      ],
+      [
+       "coloured water",
+       "the middle"
+      ],
+      [
+       "cooking oil",
+       "the top"
+      ]
+     ],
+     "a": "as given",
+     "why": "Liquids that do not mix settle in order of density, the densest at the bottom.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Physicists have a complete account of where mass comes from.",
+     "a": false,
+     "why": "False. Physicists can measure mass very exactly, but they do not yet have a complete account of what it is.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A bracelet is lowered into a full glass and 10 millilitres spill. It weighs 105 grams. About what is its density?",
+     "opts": [
+      "5 grams per cubic centimetre",
+      "10 grams per cubic centimetre",
+      "21 grams per cubic centimetre"
+     ],
+     "a": 1,
+     "why": "Its volume is 10 cubic centimetres. 105 ÷ 10 is about 10 grams per cubic centimetre.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "A ship's owner wants more cargo, and the crew's families want the ship safe.",
+     "views": [
+      {
+       "who": "A ship's owner (an imagined view)",
+       "says": "Load her to the top of the load line to earn more from each voyage."
+      },
+      {
+       "who": "A sailor's family (an imagined view)",
+       "says": "Keep the water well below the line, because a loaded ship sits low and waves can come aboard."
+      }
+     ],
+     "ask": "Who should decide, and what would you want to know?",
+     "a": "Answers vary. A strong answer sees that the load line is a safe limit for different waters, and asks who checks it.",
+     "why": "A load line puts a number on a safe depth. Owners and crews can disagree on how close to the limit is fair.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw an iceberg floating in the sea. Show how much is above the water and how much below.",
+     "a": "A large block with a small tip above the water line and most of it below.",
+     "why": "Ice is only a little less dense than sea water, so most of it is below the surface.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Metal of mass 63 grams has a volume of 8 cubic centimetres. What is its density to one decimal place?",
+     "a": "7.9",
+     "why": "63 ÷ 8 = 7.875, which is about 7.9 grams per cubic centimetre.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Write one question about mass or density that nobody can fully answer yet. How might someone test it?",
+     "lines": 3,
+     "a": "Answers vary. For example: what is mass, or are neutron stars the densest things possible. A good answer says what to measure.",
+     "why": "A good question can be started with a test or a model, even if it cannot be finished.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A hot-air balloon rises when the air in it is heated. Why?",
+     "opts": [
+      "The air inside becomes less dense than the air outside",
+      "The balloon becomes heavier",
+      "Hot air has more mass"
+     ],
+     "a": 0,
+     "why": "Heating spreads the air out, so there is less mass in the same space. The balloon floats up in the denser air around it.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Unloading cargo, moving into sea water, adding cargo, pumping out a leak.",
+     "a": "Adding cargo. The other three make a ship sit higher. Adding cargo makes her sit lower.",
+     "why": "Unloading, sea water and pumping out a leak all lower the ship's average density or raise the upthrust. Cargo does the opposite.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Two blocks have the same mass. Block A is twice the size of block B. Which is denser?",
+   "opts": [
+    "Block A",
+    "Block B",
+    "They are the same"
+   ],
+   "a": 1,
+   "why": "Block B has the same mass in half the space. If you chose A, remember that density is mass for each bit of space.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A stone is lowered into a full katori and 30 millilitres of water spill. What is the stone's volume?",
+   "opts": [
+    "15 millilitres",
+    "60 millilitres",
+    "30 millilitres"
+   ],
+   "a": 2,
+   "why": "The stone pushes aside exactly as much water as its own volume.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A solid has a density of 0.8 grams per cubic centimetre. What will it do in water?",
+   "opts": [
+    "Float",
+    "Sink",
+    "Hang in the middle"
+   ],
+   "a": 0,
+   "why": "Water has a density of 1. A solid less dense than water floats.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A wooden block floats with half of it under the water. What is true?",
+   "opts": [
+    "It weighs half as much as the water around it",
+    "It pushes aside twice its own weight of water",
+    "The water it pushes aside weighs as much as the whole block"
+   ],
+   "a": 2,
+   "why": "A floating thing pushes aside water that weighs the same as itself, however much is under.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A steel bowl floats but a steel ball of the same steel sinks. Why?",
+   "opts": [
+    "The bowl, with its air, has a lower average density",
+    "The bowl is made of lighter steel",
+    "The bowl is warmer"
+   ],
+   "a": 0,
+   "why": "The bowl and its air take up much more space for nearly the same mass. So the whole is less dense than water.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A boat sails from a river into the sea. What happens to how deep she sits?",
+   "opts": [
+    "She sits deeper",
+    "She sits higher",
+    "She sits the same"
+   ],
+   "a": 1,
+   "why": "Sea water is denser, so she needs to push aside less water to match her weight.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A submarine takes water into her tanks. What happens to her average density?",
+   "opts": [
+    "It goes up, so she sinks",
+    "It goes down, so she rises",
+    "It does not change"
+   ],
+   "a": 0,
+   "why": "More water means more mass in the same space, so her density rises above the sea's.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about mass has no agreed answer yet?",
+   "opts": [
+    "Whether heavier things have more mass",
+    "Whether mass can be measured",
+    "Where mass comes from"
+   ],
+   "a": 2,
+   "why": "Physicists measure mass very well, but they have no complete account of where it comes from.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a kilogram of cotton wool bulkier than a kilogram of iron?",
+   "opts": [
+    "Cotton has more mass",
+    "Cotton is far less dense",
+    "Iron takes up more space"
+   ],
+   "a": 1,
+   "why": "Both have the same mass, but cotton is mostly air, so it takes up far more space.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A thing sinks in water but floats in honey. What can you say about its density?",
+   "opts": [
+    "It is less than water's",
+    "It is more than honey's",
+    "It is between water's and honey's"
+   ],
+   "a": 2,
+   "why": "It is denser than water, since it sinks. It is less dense than honey, since it floats in honey.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A floating toy is pushed gently further down. What happens to the upward push on it?",
+   "opts": [
+    "It gets smaller",
+    "It gets bigger",
+    "It stays the same"
+   ],
+   "a": 1,
+   "why": "Pushing it down makes it push aside more water, so the upthrust grows. This is what you feel pushing a ball into a bucket.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A fish with a swim bladder wants to rise. What could she do?",
+   "opts": [
+    "Put more gas into her swim bladder",
+    "Take gas out of it",
+    "Swallow a stone"
+   ],
+   "a": 0,
+   "why": "More gas makes her average density lower, so she rises.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Cargo ships carry a load line painted on the hull, a circle with a line through it. Port workers in Kochi, Chennai and Mumbai check that the water reaches the right mark. River water and sea water have different densities, so the marks differ.",
+  "Milk sellers have used a lactometer, which is a hydrometer for milk, to check if milk has been watered. A float that sits at the wrong height tells the buyer something is not right.",
+  "In a kitchen sink, an empty steel pot floats. The air inside makes its average density lower than water's.",
+  "Fishing families on the coast of Tamil Nadu go to sea on kattumarams, which are logs tied together. Wood is less dense than water, so the logs float and carry fishermen and a net.",
+  "Swimmers float more easily in sea water than in a river or pool. Salty water is denser, so it pushes up with more force on the same body.",
+  "Weather balloons and hot-air balloons rise because the gas inside is less dense than the air outside. The India Meteorological Department sends such balloons up to measure the wind and the temperature high above the ground.",
+  "Submarines of the Indian Navy dive and rise by letting water into and out of tanks. The changing mass changes the submarine's average density."
+ ],
+ "spotted": [
+  {
+   "text": "Next time you wash a steel bowl, float it in a bucket of water with the open side up. Then let it fill. Notice that it floats when empty and sinks when it fills with water.",
+   "art": "A steel bowl floating in a bucket and the same bowl sunk."
+  },
+  {
+   "text": "At a pond or a river, look at a leaf, a stone and a piece of wood in the water. Notice which float and which sink, and think about which is denser.",
+   "art": "A pond with a floating leaf, a piece of wood and a stone at the bottom."
+  },
+  {
+   "text": "Look at the layer of oil on top of rasam or sambar after it has stood. Notice that the oil gathers on top, because it is less dense than the liquid.",
+   "art": "A bowl of sambar with oil droplets floating on the top."
+  },
+  {
+   "text": "Watch ice cubes in a glass of water. Notice that most of each cube sits under the water, and only a little shows above.",
+   "art": "A glass of water with ice cubes with a small part above the surface."
+  },
+  {
+   "text": "At a beach or a pool, notice how it feels to float on your back. Compare how easily you float in sea water and in a pool, if you can.",
+   "art": "A child floating on her back in the sea."
+  },
+  {
+   "text": "Look at a boat or a catamaran in a harbour or a river. Notice how deep it sits, and look for a painted line on the side.",
+   "art": "A boat at a jetty with a line painted on its side."
+  }
+ ],
+ "ask_kids": [
+  "Why do you think a big ship floats and a small stone sinks?",
+  "If you take a boat from a river to the sea, will she sit higher or lower? How do you know?",
+  "What do you think is inside a floating thing that makes it float?",
+  "Can you think of something heavy that floats and something light that sinks?",
+  "If you squeezed a sealed bottle with a floating diver inside, what would you expect? Why?",
+  "How could you find how much space a lumpy mango takes up?",
+  "Why do you think people float more easily on the sea than in a swimming pool?",
+  "What do you think mass is? How would you explain it to a friend?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the stone not like the pond?",
+   "a": "Because everyone there had a sinking feeling about it."
+  },
+  {
+   "j": "What did the steel ship say to the steel nail?",
+   "a": "'You sink, I float. I guess I just have a lot of room in my life.'"
+  },
+  {
+   "j": "What did the cork say to the stone at the bottom of the pond?",
+   "a": "'Come up for air sometime, and bring your friends.'"
+  },
+  {
+   "j": "Why was the boat so calm in the sea?",
+   "a": "She knew she had plenty of air in her head."
+  },
+  {
+   "j": "Why was the ice cube so good at hide and seek in the glass?",
+   "a": "Most of it was hidden under the water, and only the tip gave it away."
+  },
+  {
+   "j": "What did the honey say to the oil in the glass?",
+   "a": "'You can go on top. I am happy at the bottom with the sweet people.'"
+  },
+  {
+   "j": "Why was the bottle diver always calm under pressure?",
+   "a": "Because every squeeze only made her go deeper into thought."
+  },
+  {
+   "j": "What did the boat say when she saw a sinking stone?",
+   "a": "'I would stay and chat, but I have things to carry.'"
+  },
+  {
+   "j": "How did the submarine feel after a deep dive?",
+   "a": "Relieved. She had a lot of tanks to empty."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the Straw Hydrometer test the straw sinks 80 millimetres in tap water and 74 millimetres in salty water. How many millimetres higher does it stand? By what fraction of its first depth did it rise? A floating straw has the same weight in both glasses, so how many times denser is the salty water?",
+   "answer": "6 millimetres higher, which is 6/80, or 3/40, about 7.5 per cent. The salty water is about 1.08 times as dense.",
+   "explain": "80 − 74 = 6 millimetres. 6 ÷ 80 = 0.075. The straw weighs the same in both glasses. So the depth under water times the density is the same: 80 × 1 = 74 × the salty density. That gives 80 ÷ 74, which is about 1.08.",
+   "math_unit": "math.fractions.L5",
+   "how": "e1",
+   "context": "This problem uses the depths of a straw float in two glasses to find how much denser the salt water is.",
+   "why_maths": "A floating thing sinks until the depth times the density balances its weight, so a ratio of depths gives a ratio of densities."
+  },
+  {
+   "problem": "A boat has a mass of 600 kilograms and a volume of 2 cubic metres. What is its average density in kilograms per cubic metre? Water is 1,000 kilograms per cubic metre. What share of the boat is under water when she floats?",
+   "answer": "300 kilograms per cubic metre. 3 out of 10, or 30 per cent.",
+   "explain": "600 ÷ 2 = 300. The share under water equals the boat's density divided by water's: 300 ÷ 1,000 = 0.3, so about 30 per cent.",
+   "math_unit": "math.division.L5",
+   "context": "This problem works out the average density of a boat and how deep she sits.",
+   "why_maths": "The share of a floating thing under water equals its density over the liquid's, so one division tells how deep she floats."
+  },
+  {
+   "problem": "A bag holds 3 identical stones. One stone pushes aside 40 millilitres of water. The three stones together weigh 330 grams. What is the volume of the three stones, and the density of the stone?",
+   "answer": "120 millilitres, and 2.75 grams per cubic centimetre.",
+   "explain": "3 × 40 = 120 millilitres, which is 120 cubic centimetres. 330 ÷ 120 = 2.75 grams per cubic centimetre.",
+   "math_unit": "math.multiplication.L5",
+   "how": "a1",
+   "context": "This problem uses the spill method on three stones and then finds the density.",
+   "why_maths": "Multiplying one stone's volume by three gives the total. Dividing the mass by it gives the density, as in the activity."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.states.L5",
+  "title": "Particles on the Move",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Why do ships float?",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why a steel ship floats, with average density and displaced water.",
+   "check": "Search for a short video explaining why steel ships float. Not yet chosen or watched. A parent should preview it."
+  },
+  {
+   "title": "Archimedes' principle",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the rule that a floating thing pushes aside its own weight of liquid.",
+   "check": "Search for a short video on Archimedes' principle. Not yet chosen or watched. A parent should preview it."
+  },
+  {
+   "title": "Cartesian diver in a bottle",
+   "channel": "",
+   "mins": 3,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the diver sink and rise as the bottle is squeezed.",
+   "check": "Search for a short video on a Cartesian diver. Not yet chosen or watched. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-clay",
+   "item": "Modelling clay or plasticine, a small pack",
+   "kind": "material",
+   "why": "For the straw float and the clay boat. About Rs 30 to Rs 100.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+small+pack",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Use a ball of wet atta dough for the straw float. It dries in a day, so use it the same day."
+  },
+  {
+   "id": "b-straws",
+   "item": "Plastic drinking straws, a small pack",
+   "kind": "material",
+   "why": "For the straw hydrometer. About Rs 20 to Rs 50.",
+   "url": "https://www.amazon.in/s?k=drinking+straws+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a thin pen refill without the ink, with one end sealed."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Masking tape, one roll",
+   "kind": "material",
+   "why": "To put a marking strip on the straw. About Rs 30 to Rs 60.",
+   "url": "https://www.amazon.in/s?k=masking+tape+1+inch",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a strip of paper stuck on with clear tape."
+  },
+  {
+   "id": "b-coins",
+   "item": "A handful of 1-rupee coins",
+   "kind": "material",
+   "why": "As loads for the clay and foil boats. About Rs 20. Keep away from children under five.",
+   "url": "https://www.amazon.in/s?k=steel+washers+assorted",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "Use dried beans or steel washers, counting them in groups of five."
+  },
+  {
+   "id": "b-foil",
+   "item": "Aluminium foil, a small roll",
+   "kind": "material",
+   "why": "For the foil boat models. About Rs 50 to Rs 100.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use the shiny inside of a chips packet, cut flat."
+  },
+  {
+   "id": "b-kitchen-scale",
+   "item": "A kitchen scale (optional)",
+   "kind": "tool",
+   "why": "To weigh the clay and stones and work out densities. About Rs 300 to Rs 700.",
+   "url": "https://www.amazon.in/s?k=digital+kitchen+scale",
+   "used_in": [
+    "e2",
+    "a1"
+   ],
+   "plan": "Skip it. The tests give the order of results without it."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing the 18 material cards, the anchor card and the score sheet",
+   "kind": "printing",
+   "why": "The game needs 19 cards cut out. About Rs 10 to Rs 20 at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand on to 19 paper slips."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "A block has a mass of 60 grams and a volume of 20 cubic centimetres. What is its density?",
+   "a": "3 grams per cubic centimetre. 60 ÷ 20 = 3."
+  },
+  {
+   "q": "Does a thing with a density less than water float or sink in water?",
+   "a": "It floats."
+  },
+  {
+   "q": "What do we call the water that a floating boat pushes aside?",
+   "a": "Displaced water."
+  },
+  {
+   "q": "Why can a steel ship float?",
+   "a": "The air inside makes her average density less than water's."
+  },
+  {
+   "q": "Does a ship sit higher in sea water or in river water?",
+   "a": "Higher in sea water."
+  },
+  {
+   "q": "Which has more mass for its size, cork or iron?",
+   "a": "Iron. It is denser."
+  },
+  {
+   "q": "What is a swim bladder?",
+   "a": "A bag of gas in a fish that she fills or empties to rise or sink."
+  }
+ ],
+ "warm": {
+  "words": [
+   "FLOAT",
+   "WATER",
+   "STEEL",
+   "WOODS",
+   "BOATS"
+  ],
+  "quiz": [
+   [
+    "A solid that is less dense than water floats in water.",
+    true,
+    "Less mass in the same space means the water pushes it up enough to hold it."
+   ],
+   [
+    "A heavy thing always sinks.",
+    false,
+    "A heavy ship floats because the air in her makes her average density low."
+   ],
+   [
+    "A ship sits higher in sea water than in river water.",
+    true,
+    "Sea water is denser, so she needs to push aside less of it."
+   ],
+   [
+    "Density is volume divided by mass.",
+    false,
+    "Density is mass divided by volume."
+   ],
+   [
+    "A floating boat pushes aside water that weighs the same as the boat.",
+    true,
+    "This is Archimedes' rule for floating things."
+   ],
+   [
+    "Oil floats on water because oil is denser than water.",
+    false,
+    "Oil floats because it is less dense than water."
+   ],
+   [
+    "A submarine sinks by letting water into her tanks.",
+    true,
+    "More water in her tanks raises her average density."
+   ],
+   [
+    "A hot-air balloon rises because hot air weighs more.",
+    false,
+    "Hot air is less dense than the cooler air around it."
+   ],
+   [
+    "The volume of a stone can be found by the water it pushes aside.",
+    true,
+    "The water pushed aside has the same volume as the stone."
+   ],
+   [
+    "Scientists have a complete explanation of what mass is.",
+    false,
+    "They can measure mass very well, but they do not yet have a complete account of what it is."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Cork",
+     "Ice",
+     "Dry wood",
+     "Iron"
+    ],
+    "Iron",
+    "Cork, ice and wood float in water. Iron sinks."
+   ],
+   [
+    [
+     "Honey",
+     "Water",
+     "Oil",
+     "Stone"
+    ],
+    "Stone",
+    "Honey, water and oil are liquids that layer. A stone is a solid."
+   ],
+   [
+    [
+     "Submarine",
+     "Fish",
+     "Balloon",
+     "Brick"
+    ],
+    "Brick",
+    "A submarine, a fish and a balloon can change their density. A brick cannot."
+   ],
+   [
+    [
+     "Mass",
+     "Volume",
+     "Density",
+     "Colour"
+    ],
+    "Colour",
+    "Mass, volume and density are linked. Colour is not part of density."
+   ],
+   [
+    [
+     "Float",
+     "Sink",
+     "Hang",
+     "Burn"
+    ],
+    "Burn",
+    "Float, sink and hang are what a thing can do in water. Burn is about fire."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

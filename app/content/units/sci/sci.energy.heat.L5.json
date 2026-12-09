@@ -2061,7 +2061,7 @@
     },
     {
      "t": "count",
-     "p": "A wall of 5 square metres passes 40 units of heat. The same kind of wall of 15 square metres passes how many?",
+     "p": "A wall of 5 square metres passes 40 units of heat. The same wall at 15 square metres passes how many?",
      "a": "120",
      "why": "15 is 3 times 5, so three times as much heat gets through. 40 × 3 = 120 units.",
      "outcome": 4
@@ -2103,7 +2103,7 @@
      "t": "mcq",
      "p": "A friend says: if steel is not colder than wood, it must feel the same. What is faulty?",
      "opts": [
-      "Feel depends on how fast heat leaves your skin, not only on temperature",
+      "Feel depends on how fast heat leaves skin",
       "Steel is always colder",
       "Wood is a conductor"
      ],
@@ -2234,7 +2234,7 @@
     },
     {
      "t": "count",
-     "p": "A roof passes 100 units of heat an hour. A cover cuts half the roof's heat to a quarter. How many units now?",
+     "p": "A roof passes 100 units of heat an hour. A cover cuts half of it to a quarter. How many units now?",
      "a": "62.5",
      "why": "Each half carried 50 units. One half still carries 50, and the covered half carries 50 ÷ 4 = 12.5. 50 + 12.5 = 62.5 units.",
      "outcome": 4
