@@ -834,6 +834,12 @@ const STREAMS = [
     about:
       "Things to build for a greener future: catch the rain, cook with the sun, turn peels into soil, and make room for other beings.",
   },
+  {
+    k: "hardware",
+    name: "Hardware projects",
+    about:
+      "Circuits you build with your hands: lights, switches, magnets, motors and sunlight. Small batteries only, never a wall socket.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
