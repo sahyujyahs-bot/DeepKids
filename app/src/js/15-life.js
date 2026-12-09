@@ -361,6 +361,34 @@ function lifeQueue(id) {
   commit();
   renderSheet();
 }
+// one topic of an interest: its name opens it, and a started one has a Finish button
+function intUnit(u, going) {
+  const open = u.k.startsWith("unit|")
+    ? `data-act="fxopen" data-u="${esc(u.k.slice(5))}"`
+    : `data-act="chapter" data-k="${esc(u.k)}"`;
+  return `<div class="intu ${subjClass(u.subj)} ${going ? "going" : "done"}"><button class="plain" ${open}><i>${going ? "" : "✓"}</i><span>${esc(chT(u))}</span></button>${going ? `<button class="btn sm" ${open}>Finish</button>` : ""}</div>`;
+}
+// an interest in Progress: what was started (to finish) and what is done; topics not started yet are only counted
+function intRow(x) {
+  const U = [
+      ...new Map(
+        x.links
+          .map((l) => lifeTarget(l.k).u)
+          .filter(Boolean)
+          .map((u) => [u.k, u]),
+      ).values(),
+    ],
+    going = U.filter((u) => statusOf(u.k) === "learning"),
+    fin = U.filter((u) => rank[statusOf(u.k)] >= 2),
+    rest = U.length - going.length - fin.length,
+    left = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
+    count = [
+      fin.length && `${fin.length} done`,
+      going.length && `${going.length} started`,
+      rest && `${rest} not started yet`,
+    ].filter(Boolean);
+  return `<div class="introw"><div class="sech"><b>${esc(x.t)}</b><button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div><p class="xs muted">${U.length ? count.join(" · ") : "No topic found yet. Research papers and projects on it are picked first."}</p>${going.map((u) => intUnit(u, true)).join("")}${fin.map((u) => intUnit(u)).join("")}${left.length ? `<button class="btn soft sm self-start" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : ""}</div>`;
+}
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
   const I = intSt(),
@@ -372,11 +400,7 @@ function lifeTab() {
   return `<section class="sec"><button class="btn" data-act="lifeadd">＋ Something they did or said</button></section>
    <section class="sec"><div class="sech"><h3>Interests</h3><span class="xs muted">${I.length}</span></div>${
      I.length
-       ? `<div class="card" style="gap:0">${I.map((x) => {
-           const T = x.links.map((l) => lifeTarget(l.k)).filter((t) => t.name),
-             left = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u);
-           return `<div class="introw"><div><b>${esc(x.t)}</b>${T.length ? `<p class="xs muted">Topics: ${T.map((t) => esc(t.name)).join(" · ")}</p>` : `<p class="xs muted">No topic found yet. Research papers and projects on it are picked first.</p>`}</div><div class="row">${left.length ? `<button class="btn soft sm" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : x.queued.length ? `<span class="xs muted">✓ In the queue</span>` : ""}<button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div></div>`;
-         }).join("")}</div>`
+       ? `<div class="card" style="gap:0">${I.map(intRow).join("")}</div>`
        : `<p class="sm muted">Tell the Planner what your child loves (“She is interested in stitching and space”), and DeepKids links it to topics.</p>`
    }</section>
    <section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
