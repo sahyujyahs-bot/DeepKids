@@ -1,0 +1,15 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "open_questions.2.q",
+   "value": "Can a material carry current with no resistance at room temperature, with no special cooling or squeezing?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Rajeshwari Chatterjee, from Karnataka, taught at the Indian Institute of Science in Bengaluru from the 1950s. She worked on microwaves. These are very short radio waves, used in radar and phone networks."
+  }
+ ]
+}

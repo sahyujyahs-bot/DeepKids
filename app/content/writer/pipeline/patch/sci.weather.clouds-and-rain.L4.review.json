@@ -1,0 +1,378 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11",
+   "value": {
+    "concept": "In clouds above zero degrees, rain starts when larger drops sweep up smaller ones",
+    "status": "defined",
+    "definition": "A raindrop is about a hundred times wider than a cloud drop, and holds about a million times as much water.",
+    "description": "A cloud drop is about 0.02 millimetres across and a raindrop about 2 millimetres. It takes about a million cloud drops to make one raindrop. Condensation alone is far too slow to build that. In clouds that are above zero degrees all through, a few drops start out larger, often on large specks of sea salt. They fall a little faster than their neighbours, bump into them and join them. The bigger they get, the faster they fall, and the more they sweep up. A falling raindrop is round when small. A large one is flat underneath, like a bun. No raindrop has the pointed tear shape of drawings.",
+    "examples": [
+     "A large raindrop falls at about 9 metres each second, which is about 32 kilometres per hour.",
+     "A drop bigger than about 5 millimetres across is pulled apart by the air and breaks into smaller drops.",
+     "A good share of the rain from low clouds over the seas around India is thought to start this way, in clouds with no ice at all."
+    ],
+    "one_view": "Drops joining by collision has been filmed in laboratories and measured in clouds. What scientists still argue about is how the first large drops appear so quickly, and that is given under open questions.",
+    "art": "One larger drop falling through many small cloud drops and growing, with three raindrop shapes below: a small ball, a bun shape, and a crossed-out teardrop.",
+    "context": "This card gives the first way rain starts, and corrects the common picture of a tear-shaped drop.",
+    "perspectives": []
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.12",
+   "value": {
+    "concept": "In cold clouds, rain starts as ice",
+    "status": "defined",
+    "definition": "Supercooled water is liquid water that is colder than zero degrees Celsius. In a cloud that holds both supercooled drops and ice crystals, the crystals grow and the drops shrink.",
+    "description": "The tops of tall clouds are far below zero. Yet most of their drops are still liquid. A tiny, clean drop can stay liquid down to about minus 40 degrees. This is called supercooled water. A few drops do freeze, on special specks. Now ice crystals and liquid drops sit side by side. Water vapour settles on ice more easily than on liquid. So the crystals grow, and the drops beside them dry up and feed them. The crystals become snowflakes and fall. On the way down they reach air above zero and melt. Some of the heavy rain from tall monsoon clouds begins as ice, high above.",
+    "examples": [
+     "Hail is ice that was carried up and down inside a cumulonimbus, gaining layers of ice as it travelled. Cut a large hailstone and you can see layers like the rings of an onion.",
+     "On the high Himalaya the flakes never meet air above zero, so they land as snow.",
+     "An aeroplane flying through supercooled cloud can gather ice on its wings, because the drops freeze the moment they touch metal."
+    ],
+    "perspectives": [
+     {
+      "who": "Alfred Wegener in 1911, Tor Bergeron in 1933 and Walter Findeisen in 1938",
+      "explanation": "Wegener worked out that ice and supercooled water cannot rest together. Bergeron, a Swedish meteorologist working in Norway, noticed that fog among trees thinned when the trees were frosted, and proposed that all real rain begins as ice. Findeisen then worked out the sums for it."
+     },
+     {
+      "who": "Cloud physicists in the tropics, from the 1940s on",
+      "explanation": "They watched heavy rain fall from clouds that never reached freezing height. So Bergeron's 'all' was too strong. Rain has two beginnings, and both are at work over India."
+     }
+    ],
+    "art": "A tall cloud cut open: ice crystals growing among shrinking drops near the top, snowflakes falling through a dotted zero-degree line, and raindrops below it.",
+    "context": "This card gives the second way rain starts, and shows that rain can begin as snow even in hot places."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.13",
+   "value": {
+    "concept": "Clouds look white, grey or orange because of what their drops do to sunlight",
+    "status": "defined",
+    "definition": "Cloud drops scatter all colours of sunlight about equally, so a cloud in sunlight looks white. A thick cloud lets little light through, so its underside looks grey.",
+    "description": "Both ways of making rain need a deep cloud, and a deep cloud looks dark from below. Here is why. Sunlight is all colours mixed, which looks white. A cloud drop is big enough to bounce every colour about equally. So the light that comes out of a cloud is still mixed, and the cloud looks white. A deep cloud has so many drops that most of the light is bounced back up and out of the top. Little reaches the bottom, so from below it looks grey or nearly black. The water is the same in both. At sunset, the light has crossed a long path of air that has removed much of the blue. The clouds are then lit with orange and red.",
+    "examples": [
+     "From an aeroplane, the top of a dark rain cloud is bright white.",
+     "Milk is white for a like reason. It is full of tiny drops of fat and bits of protein that bounce all colours.",
+     "The darker the base of a cloud, the deeper the cloud is, and the more likely it is to rain."
+    ],
+    "one_view": "The way drops scatter light has been measured and worked out in full, and scientists agree on it.",
+    "art": "A side view of a thick cloud with sunlight arrows bouncing off the bright top and only a few thin arrows reaching the dark base.",
+    "context": "This card explains cloud colours, and why a dark base is a sign of a deep cloud.",
+    "perspectives": []
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Air is 26 degrees, dew point 22. At 125 metres for each degree of gap, how high is the cloud base?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.p",
+   "value": "Air is 31 degrees, dew point 19. At 125 metres for each degree of gap, how high is the cloud base?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Damp air rises over a dusty hill town and over the clean sea. Where are the cloud drops smaller and more numerous?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "Two towns have the same air temperature. Town A's dew point is 5 below it, Town B's 15 below. Compare cloud bases."
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.p",
+   "value": "Town X: air 30 degrees, dew point 28. Town Y: air 30 degrees, dew point 10. Where do clouds start lower?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.p",
+   "value": "Only the coldest tumbler grew fog. A friend says water leaked through the steel. How could you check?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A grey sky stretches from edge to edge, and gentle rain falls for hours. What does that tell you about the cloud?",
+    "opts": [
+     "It is a thin wisp high up",
+     "It is a deep, thick layer",
+     "It is a small heap that will fade soon"
+    ],
+    "a": 1,
+    "why": "Rain needs a deep cloud, where drops have time to grow. A steady rain for hours comes from a thick layer, nimbostratus. A thin wisp or a small heap is too shallow to rain.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A pupil says, 'A cloud is a white thing that floats along carrying its water.' Which tumbler result goes against this?",
+    "opts": [
+     "The fog came back each time it was wiped, made fresh from the air",
+     "The fog looked white and grey",
+     "The fog showed on the outside of the tumbler"
+    ],
+    "a": 0,
+    "why": "Fog that returns after every wipe is made again each time from the air around it. Nothing was carried to the tumbler. A cloud is also something that keeps happening.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14",
+   "value": {
+    "t": "count",
+    "p": "A cloud drop is 0.02 millimetres wide. How many in a row would measure 1 centimetre?",
+    "a": "500",
+    "why": "1 centimetre is 10 millimetres. 10 divided by 0.02 is 500. A line of 500 cloud drops is only as long as your fingernail is wide.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": "A strong answer notes that the wind carries new air and water through the cloud. So the cloud stays in one place while its drops keep changing. Either view can be argued, with a reason."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.a",
+   "value": "A steel tumbler with ice water inside and drops on the outside. Arrows run from the room's air to the steel, marked 'water vapour cools and turns to drops'."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "A very tall heaped cloud with a flat spread top and a short heavy shower below. Beside it, a wide flat deep grey layer with steady rain below."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": "A good question is one scientists have not settled. An example is how clouds will change as the Earth warms, or exactly how the first large drops appear. A good start is to measure clouds from aircraft and satellites over many years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Every cloud so far was made by rising air. Fog needs no rising. On a clear, still night the ground loses its heat to the sky. The air lying on the ground is cooled to its dew point, and drops form in it. That is the winter fog of Delhi, Lucknow and Patna. In the hills, fog is often a cloud that the wind has pushed against the slope. Fog drops are too small to fall as rain, but they stick to whatever they touch. Trees in the hill forests of the Nilgiris and Kodaikanal catch fog on their leaves. The drops join and drip to the soil, on days with no rain at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A fair-weather cloud about one kilometre long, wide and high holds about 500 tonnes of water. That is the weight of about a hundred elephants. So why does it not fall? Each drop does fall. But a drop that small is slowed by the air, and falls only about one centimetre each second. A small thing has a lot of surface for its weight, so the air grips it hard. The air under the cloud is rising faster than that, so the drops are carried up as they fall. Drops that sink below the cloud base meet air that is not yet full, and they turn back into vapour. The cloud is falling all the time, and being rebuilt all the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Shape is half of a cloud's name. Height is the other half. Low clouds have bases below about 2 kilometres. They are cumulus, stratus, stratocumulus (a lumpy layer) and nimbostratus. Middle clouds lie between about 2 and 7 kilometres, and their names start with 'alto': altocumulus and altostratus. High clouds lie above about 7 kilometres, and their names start with 'cirr': cirrus, cirrocumulus and cirrostratus. They are made of ice, because the air there is far below zero. The tenth kind, cumulonimbus, is so tall that it passes through all three bands."
+  },
+  {
+   "op": "set",
+   "path": "terms.31.example",
+   "value": "Cut a large hailstone and you can see rings, layers added as it travelled up and down in the cloud."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "Simpson was the first woman in the United States to earn a doctorate in weather science. She (then named Joanne Malkus) and Riehl looked at the tropics. They proposed that a few thousand very tall cumulonimbus clouds near the Equator carry most of the heat that moves from the warm sea to the high air. They called them hot towers. So these clouds help to drive the great circling winds of the tropics."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "Lindzen proposed that high clouds over hot seas shrink as the sea heats. That would let more heat out, like the iris of an eye closing in bright light. Later satellite studies have mostly not found an effect this strong, and few scientists now hold this view."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.3",
+   "value": "In winter, damp air from the west meets cold air over North India. It brings grey sheets of cloud and rain to Punjab and Delhi."
+  },
+  {
+   "op": "set",
+   "path": "terms.40.example",
+   "value": "The gas piped to some kitchens, and the gas from a biogas plant, is mostly methane."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Everything so far was about water. But the recipe of a cloud is wider than water. It needs a gas in the air, cooling, and specks to form on. Venus is wrapped in clouds of sulphuric acid drops. Mars has thin clouds of water ice, and others of frozen carbon dioxide. Titan, the largest moon of Saturn, has clouds and rain of methane, which is a gas on Earth and is burned for cooking in homes with piped gas or biogas. Jupiter's bands are clouds of frozen ammonia. So what you worked out in your room, with a tumbler of cold water, also describes the skies of other worlds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.context",
+   "value": "This card shows an engineering use of the seed idea, and why cloud seeding is so hard to prove."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "A cloud lasts minutes to hours, and the air over a place is replaced within days. So signs can reach a day or two ahead. A link across six months has not been found in rainfall records. Old sayings can be tested one by one against rain records, and a few of them hold up for a day or two ahead."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, scholars in Europe held two ideas about clouds. One was that clouds change too fast to be sorted. The other was that cloud drops must be hollow bubbles, because full drops would fall. Both fitted what people saw: clouds never hold still, and clouds float. In December 1802 Luke Howard, a London maker of medicines who watched the sky as a hobby, read a paper to a small science club. He showed that all clouds are built from three shapes and gave them Latin names. In France, Jean-Baptiste Lamarck had offered French names earlier that year, and few took them up. In 1880 John Aitken of Scotland showed that drops form on specks of dust, and hardly at all in air that has been filtered clean. Careful measuring then showed that drops are full of water and simply fall very slowly. In 1933 Tor Bergeron of Sweden explained how ice makes rain in cold clouds. In 1946 Vincent Schaefer made snow fall from a cloud with dry ice. In India, Anna Mani built up the making and testing of weather instruments from the 1950s, so that such measurements could be trusted here."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Satellites photograph the whole Earth every day, and have done so for decades. Averaged over years, cloud covers about 67 out of every 100 parts of the surface, with more over the oceans than over land."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "In 1964 two Australian scientists, Isabel Bear and Richard Thomas, named this smell petrichor. They traced part of it to oils held in dry soil. Later work showed that soil bacteria called Streptomyces make a substance named geosmin, which people can smell in tiny amounts. In Kannauj, Uttar Pradesh, perfume makers have long captured this smell as mitti attar."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "The sky looks like a place with separate objects in it. Up close, a cloud is the air itself in a certain state, with no line round it. The world may hold fewer separate things than our words suggest, and a great many happenings."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Every cloud drop forms on a speck that came from somewhere else. The speck may be salt from the sea, dust from a desert, smoke from a fire, or a bacterium who lived on a leaf."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The fog on the coldest tumbler came back within a minute of being wiped. It faded when the steel warmed to the dew point of the room. Nothing was carried to the tumbler or away from it by hand."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A cloud looks separate from the clear sky around it. The lesson showed that the clear air below the cloud holds the same water, and that the cloud is where that water has become visible. Seen and unseen are two states of one air. Consciousness is the ground from which air, water and the one who watches them all arise. A cloud is one brief shape that the ground takes. The lesson's science shows the shape and the flow. It does not prove the ground, and many scientists do not take that last step. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "story.text.26",
+   "value": "Selvi laughed. 'The wind blows straight through it. New drops are forming at the front, and old ones are drying at the back. I have seen that cloud on that hill on a hundred mornings. I doubt it has kept the same drops for ten minutes.'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Fill A with tap water. Fill B with half tap water and half fridge water. Fill C with fridge water and five ice cubes. Start the stopwatch the moment C is poured. Pour A and B just before, within half a minute, and count their time from the same start. Look at the outside of each tumbler from the side every 15 seconds. Write the time when the first grey patch shows. Stop at 3 minutes. If a tumbler has no fog by then, write 'none'."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "The fog comes back within a few seconds to a minute. This is the key observation for the roots card. The fog is something that the cold steel and the air keep doing together. It is not a thing that stays."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "Say what the test cannot tell. It shows the dew point only roughly, between two coldnesses. The steel's coldness has no number unless you use a thermometer. A real cloud forms by cooling in the sky, and no one has done this test on a cloud directly. If you have a thermometer, use it to read the temperature of the water in B and C when the test is done."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Fold one sheet in three and cut it into three equal pieces. Keep one piece flat. Crumple one into a tight ball. Tear the third into about 40 small bits."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "All three shapes are cut from the same sheet, so they have the same weight of paper. Only the shape changes. Use the second sheet for a spare, in case a drop is spoiled by a draught."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "Expect about 0.6 to 0.8 seconds for the ball, and 1.5 to 3 seconds for the flat sheet and for the bits, from about 2 metres. A puff of air from a door gives a wild time, so drop again if that happens. Stand on the floor and reach up. Do not climb on a chair. The flat sheet and the bits may be close, and either can be slowest. That is a fair result."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Rest the sheet on a tray. Dip the cotton bud in water and touch it to the sheet. Make about 10 small drops in a column down the middle, each about 2 centimetres apart. Dip the end of the teaspoon handle in the water and touch it to the top of the column to leave one bigger drop, about the size of a lentil. Dry any spills."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.kid",
+   "value": "Make 10 small drops in a line. Put one big drop at the top."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.0",
+   "value": "Wrap the tumbler in a cloth, a sock or a sponge. The wrap soaks up the drops before they reach the table."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Stand the tumbler on a plate with a rim, which catches the drops that run down."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try more surprising designs. Put a small tumbler of ice water inside a bigger empty tumbler, so that a layer of still air lies between them. Or stand the tumbler on a plate with a ring of rolled kitchen paper that draws the drops away. Test each for 15 minutes."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "This is why double-walled steel bottles stay dry on the outside. The inner wall is cold and the outer wall is not. The gap in a real flask holds almost no air, which does the job even better."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Double-walled steel bottles stay dry on the outside, because the gap between the walls keeps the outer wall warmer than the dew point. A single-walled steel tumbler of cold water gets wet, as in your fog test."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Airport weather reports give the height of the cloud base, so a pilot knows if clouds will hide the runway on landing. The reports also give the air temperature and the dew point, the same two numbers you used."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.plan",
+   "value": "Instead, borrow it from a library, or look at the free cloud photographs on the International Cloud Atlas website (cloudatlas.wmo.int)."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Walk from an air-conditioned room into the warm, damp street, if you can. Notice that spectacles or a camera lens fog for a minute and then clear. Ask whether the glass was colder or warmer than the dew point of the street air."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "The game ends when all 24 cards have been read. Add up the points. The player with the most points wins. If there is a tie, both win. For a shorter game of about 10 minutes, shuffle and read only 12 cards. Twelve cards divide evenly for 2, 3 or 4 players."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Use the same tumbler, the same amount of ice and the same room every day, or the days cannot be compared. If you miss a day, do not fill the row in later. Write 'missed' and carry on. Four days still make a chart. If you see no fog in 3 minutes, write 'none' and use the bathroom backup on another day."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.5.check.options.2",
+   "value": "The air on day 3 probably had a higher dew point, if the ice, the tumbler and the room were the same each day."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "When a grown-up has a cup of hot tea or milk, look at the steam. Notice the clear gap just above the cup, where the water is still a gas. Then notice the white part higher up, where it has cooled into drops."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Dew Line Test uses three steel tumblers of water at different coldness. It finds how cold the room's air must get before drops form, with a wipe-and-return step."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.why",
+   "value": "Each time it is carried up through supercooled drops it can add a layer of ice, which shows as a ring."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "The hailstone was carried up and down inside a tall cloud. Each time it went up through supercooled drops it gained a layer of ice. The layers show as rings."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.why",
+   "value": "The rings are layers of ice added as it travelled through the cold part of the cloud."
+  }
+ ]
+}

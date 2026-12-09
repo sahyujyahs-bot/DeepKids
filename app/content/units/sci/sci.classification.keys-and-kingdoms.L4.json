@@ -3,7 +3,7 @@
  "title": "Branching keys: finding a living being's name with yes-or-no questions",
  "level": 4,
  "summary": {
-  "text": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, which is a chain of yes-or-no questions that ends at a name. You test your key on a person who has never seen it, and you find out which questions work and which fail. Then you follow keys outwards, to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to the places where even scientists cannot agree on a name.",
+  "text": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, which is a chain of yes-or-no questions that ends at a name. You test your key on a person who has never seen it, and you find out which questions work and which fail. Then you follow keys outwards. They lead to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to the places where even scientists cannot agree on a name.",
   "art": "A child holding one seed over a hand-drawn branching chart of yes-or-no questions, with eight small bowls of kitchen seeds beside the chart."
  },
  "intro": {
@@ -65,7 +65,7 @@
    "perspectives": [
     {
      "who": "Key writers at herbaria, which are libraries of pressed plants",
-     "explanation": "They choose features that can be counted or measured on a dried plant, such as the number of petals. A feature that needs a living plant, such as smell, is left out, because the pressed plant has lost it."
+     "explanation": "They choose features that can be counted or measured on a dried plant, such as the number of petals. A feature that needs a living plant, such as smell, is left out, because the pressed plant has lost the smell."
     },
     {
      "who": "Healers and gatherers who identify plants in the forest",
@@ -91,7 +91,7 @@
    "context": "This card gives the numbers behind a key: how doubling lets a few questions separate a huge number of things."
   },
   {
-   "concept": "A key that splits each group near the middle is shorter than a key that picks off one thing at a time",
+   "concept": "A key that splits each group near the middle is shorter than a key that picks off one thing per question",
    "status": "defined",
    "definition": "A balanced key divides each group into two parts of about the same size. A lopsided key separates one thing at each step.",
    "description": "Doubling works only when each question splits a group near the middle. Suppose your first question is: Is the seed rajma? That question removes one seed and leaves seven. The next removes one more. The last seed in such a key needs seven answers, not three. Both keys are correct, and both hold seven questions in all. The balanced key is quicker to use. The lopsided key has one good use. When one kind is very common, asking about that kind first saves time on most days.",
@@ -187,7 +187,7 @@
     },
     {
      "who": "Carl Woese and George Fox, in 1977",
-     "explanation": "By comparing molecules inside cells, they found that the microbes called bacteria were really two very different groups. Woese later proposed three still larger groups, called domains, above the kingdoms."
+     "explanation": "They compared molecules inside cells. They found that what people called bacteria were really two very different groups. Later, Woese proposed three even larger groups, called domains, above the kingdoms."
     }
    ],
    "art": "Four panels: a neem tree, a kingfisher, a mushroom on a log and a circle showing rod-shaped bacteria under a microscope.",
@@ -267,7 +267,7 @@
    "description": "Itty Achudan did not need a printed key, and neither does a keerai seller in a Chennai market. She tells arai keerai from siru keerai and mulai keerai in a moment, by the whole look and feel of the bunch. Bird watchers do the same with a bird flying far away. They know the size, the shape and the way of flying together, as you know a friend from behind. This skill grows from seeing the same kinds many hundreds of times. A key is slower. But a key can be handed to a beginner, and it shows the reasons for a name.",
    "examples": [
     "You can tell a crow's call from a koel's without listing any features of the sounds.",
-    "Salim Ali's The Book of Indian Birds, first printed in 1941, helped beginners by grouping birds by size, compared with a sparrow, a myna and a crow."
+    "In Salim Ali's The Book of Indian Birds, first printed in 1941, each bird's size is given by comparison with a sparrow, a myna, a crow or another bird the reader knows."
    ],
    "perspectives": [
     {
@@ -309,7 +309,7 @@
    "concept": "A DNA barcode identifies a living being from a short stretch of their DNA",
    "status": "defined",
    "definition": "DNA is the long molecule in every cell that carries instructions passed from parents to young. A DNA barcode is one short, agreed stretch of DNA that differs between kinds.",
-   "description": "Photos fail when two kinds look alike, or when only a piece of a being is left. Then scientists can read the DNA. DNA is a long molecule inside every cell, written in four chemical letters. In 2003 Paul Hebert and his team in Canada proposed reading one short stretch, about 650 letters long, from the same gene in every animal. Members of one kind have nearly the same letters there. Different kinds usually differ. The letters are compared with a public library of named stretches. This works on a feather, a fish fillet or a caterpillar. It needs a laboratory, and the kind must already be in the library.",
+   "description": "Photos fail when two kinds look alike, or when only a piece of a being is left. Then scientists can read the DNA. DNA is a long molecule inside every cell, written in four chemical letters. In 2003 Paul Hebert and his team in Canada proposed reading one short stretch, roughly 650 letters long, from the same gene in every animal. Members of one kind have nearly the same letters there. Different kinds usually differ. The letters are compared with a public library of named stretches. This works on a feather, a fish fillet or a caterpillar. It needs a laboratory, and the kind must already be in the library.",
    "examples": [
     "A caterpillar and a butterfly of the same kind give the same barcode, though they look nothing alike.",
     "Food inspectors use barcodes to check if fish sold under one name is really another fish.",
@@ -326,7 +326,7 @@
     }
    ],
    "art": "A feather beside a strip of coloured bars, with an arrow from the strip to a shelf of similar strips, one of which matches.",
-   "context": "This card explains identifying by DNA, which works even on a feather or a caterpillar, and where it falls short."
+   "context": "This card explains identifying by DNA, which works even on a feather or a caterpillar, and where this method falls short."
   },
   {
    "concept": "Bacteria are identified by what they do in yes-or-no tests",
@@ -421,7 +421,7 @@
   },
   {
    "text": "The same plant can carry different local names a few villages apart, and one local name can cover several plants.",
-   "evidence": "The Hortus Malabaricus recorded Malayalam, Konkani and Arabic names side by side for this reason. Modern surveys of market greens in Tamil Nadu and Karnataka still find one name used for different plants in different districts."
+   "evidence": "The Hortus Malabaricus printed Malayalam, Konkani and Arabic names side by side, to help readers match plants. Ask sellers of greens in Tamil Nadu or Karnataka, and many will tell you the same: one name can mean different plants in different districts."
   }
  ],
  "challenging": [
@@ -489,7 +489,7 @@
   {
    "q": "You have a name, and every part of you is also described by questions such as tall or short, girl or boy, this language or that. Do the answers add up to you?",
    "kind": "big",
-   "hint": "Notice what a key leaves out about a seed once it has reached the name. Then ask what a form leaves out about a person."
+   "hint": "Notice what a key leaves out about a seed after the key has given the seed a name. Then ask what a form leaves out about a person."
   }
  ],
  "story": {
@@ -508,8 +508,8 @@
    "Ilakkiya held her chart close to her nose. She could not read her own questions. Worse, she could not see the leaf edges at all. Toothed or smooth? In this light every heap was the same dark green.",
    "Pushpa akka did not look down. Her hand went to one heap, pinched a leaf and lifted the pinch to her nose. 'Coriander.' Her hand went to another heap. She rolled a stem between finger and thumb. 'Mint. The stem has four corners. Feel.'",
    "Ilakkiya felt. The stem was square, like a tiny pillar. She had drawn mint ten times and never known that.",
-   "'How do you tell amaranth from spinach in the dark?' Ilakkiya asked.",
-   "'Snap the stem,' said Pushpa akka. 'Listen. This one breaks with a crack and is hollow. That one bends and is full of water.' She said it the way Ilakkiya would say that two and two are four.",
+   "'How do you tell one keerai from another in the dark?' Ilakkiya asked.",
+   "'Snap the stem,' said Pushpa akka. 'Listen. This one breaks with a crack. That one bends and is full of water.' She said it the way Ilakkiya would say that two and two are four.",
    "Imran was thinking. 'So akka also has a key,' he said slowly. 'Hers asks: does it smell sharp? Is the stem square? Does it crack? And yours asks about shapes.'",
    "'Mine needs light,' said Ilakkiya. 'Hers does not.' She did not like saying it, but it was true.",
    "Just then a brown goat, who belonged to the tea stall, pushed her head under the table. She moved her nose along the fallen leaves on the ground. She passed over the mint without stopping. She passed over the coriander. At the drumstick leaves she stopped and began to eat.",
@@ -586,7 +586,7 @@
   "practice": {
    "title": "Unnaming",
    "mins": 3,
-   "say": "Pick one leaf, seed or fruit and hold it in your palm. For one minute, look without using the name. If the name comes, let it pass. Notice colours, edges, lines and weight. Now close your eyes and feel the same things for one more minute. Open your eyes. Say one thing you noticed that the name never told you.",
+   "say": "Hold one leaf, seed or fruit in your palm. For one minute, look without using the name. If the name comes, let it pass. Notice colours, edges, lines and weight. Now close your eyes and feel the same things for one more minute. Open your eyes. Say one thing you noticed that the name never told you.",
    "kid": "Hold one leaf or seed in your palm. Look for one minute without saying the name in your head. Close your eyes and feel for one more minute. Then say one thing you noticed that the name never told you."
   },
   "ask": [
@@ -756,6 +756,12 @@
    "art": "A simple labelled drawing for this card: a mango tree belongs to the plant kingdom and a house crow belongs to the animal kingdom."
   },
   {
+   "term": "Domain",
+   "meaning": "One of the three very largest groups of life that some scientists place above the kingdoms: bacteria, archaea and the beings whose cells have a nucleus.",
+   "example": "Mushrooms, mango trees and house crows all belong to the same domain, and bacteria in curd belong to another.",
+   "art": "A simple labelled drawing for this card: three large circles for the three domains, with kingdoms drawn inside one of them."
+  },
+  {
    "term": "Plant",
    "meaning": "A living being who makes her own food from sunlight, air and water, and usually stays in one place.",
    "example": "A peepal tree makes food in her leaves from sunlight.",
@@ -852,6 +858,12 @@
    "art": "A simple labelled drawing for this card: a bird app on a phone suggests a name from a photo."
   },
   {
+   "term": "Molecule",
+   "meaning": "An extremely small piece of a substance, far too small to see even with a school microscope. DNA is one very long molecule.",
+   "example": "A spoonful of sugar in tea holds more sugar molecules than there are grains of sand on a beach.",
+   "art": "A simple labelled drawing for this card: a sugar crystal in a tea spoon, with an arrow zooming in to one tiny molecule."
+  },
+  {
    "term": "DNA",
    "meaning": "A very long molecule in every cell that carries instructions passed from parents to young.",
    "example": "A feather from a crow holds cells with the crow's DNA.",
@@ -926,7 +938,7 @@
    "days": 1,
    "question": "You build a branching key for eight dry kitchen seeds. Can a person who has never seen the key being made follow it to the right name for every seed?",
    "predict": "Before you build the key, guess. How many questions will your key need for eight seeds, and how many of the eight seeds will a stranger name correctly? Say why you think so.",
-   "fair_test": "Every seed goes through the same key, with the same stranger, one seed at a time and in a mixed-up order that the stranger does not know. The stranger answers every question alone and must not guess a name from knowing the seeds. You never hint, and you never say a seed is right or wrong until the stranger reaches a name. All eight seeds are used, because one seed can be right by luck.",
+   "fair_test": "Every seed goes through the same key, with the same stranger, one seed at a time. The seeds come in a mixed-up order that the stranger does not know. The stranger answers every question alone and must not guess a name from knowing the seeds. You never hint, and you never say a seed is right or wrong until the stranger reaches a name. All eight seeds are used, because one seed can be right by luck.",
    "results_table": [
     "Seed (in the order tested)",
     "Name the stranger reached",
@@ -1055,7 +1067,7 @@
        ]
       }
      ],
-     "parent": "If your child is the only other person at home, ask a neighbour or a friend, or video-call a relative and hold each seed up to the camera. If the stranger and the grown-up agree about every middle seed for the small question, ask a third person or write that result down as it is. Then check the next step: even if they agreed, nobody can say that small has one size. Stay quiet and let the stranger work alone. If the stranger errs, say nothing."
+     "parent": "If your child is the only other person at home, ask a neighbour or a friend. You can also video-call a relative and hold each seed up to the camera. If the stranger and the grown-up agree about every middle seed for the small question, ask a third person, or write that result down as it is. Then check the next step: even if they agreed, nobody can say that small has one size. Stay quiet and let the stranger work alone. If the stranger errs, say nothing."
     },
     {
      "id": "s5",
@@ -1136,7 +1148,7 @@
     {
      "id": "e2s1",
      "mins": 4,
-     "do": "Redraw the seed key so that every question splits a group into two equal halves if you can: 4 and 4, then 2 and 2, then 1 and 1. Count the answers that each seed needs to reach a name, counting every arrow you follow. Write each number in the table.",
+     "do": "Redraw the seed key so that every question splits a group into two equal halves if you can. Split 8 into 4 and 4, then 2 and 2, then 1 and 1. Count the answers that each seed needs to reach a name, counting every arrow you follow. Write each number in the table.",
      "say": "Look at your key. Start at the top and follow the arrows to rajma. How many answers did that take?",
      "kid": "Draw a balanced key. Count the answers to reach each seed.",
      "adult": false,
@@ -1406,7 +1418,7 @@
      "what": "Test the key on a stranger, fix one question, and write the names on the herbarium sheet."
     }
    ],
-   "record": "On the herbarium sheet, stick each leaf with its name, where you found it, the date and who named it. Write your key on the back or on another sheet.",
+   "record": "On the herbarium sheet, stick each leaf with its name, where you found it, the date and who collected it. Write your key on the back or on another sheet.",
    "safety": "Take only one leaf from a plant, ask before you take from someone else's pot, and never pull up a plant. Wash hands after handling leaves.",
    "setup": [
     {
@@ -1435,7 +1447,7 @@
      "kid": "Collect six different leaves. Press each between newspaper and write where it came from.",
      "adult": false,
      "parent": "Use whole leaves with the stalk. Leaves on a stalk with several leaflets, such as drumstick, can be pressed as one. After two days the leaves are flat but not fully dry, and that is fine for this project. Fully dry leaves take about a week.",
-     "wait": "Leave the leaves pressed for 2 days"
+     "wait": "Leave the leaves pressed until tomorrow"
     },
     {
      "id": "p1s2",
@@ -1444,7 +1456,7 @@
      "say": "Look at the leaves. What has changed in one day?",
      "kid": "Check the pressed leaves. Swap damp pages. Press them again.",
      "adult": false,
-     "parent": "Colour may fade and edges may curl. Keep the changes in mind, because a feature in a key must still be there after the plant has dried.",
+     "parent": "Colour may fade and edges may curl. Keep the changes in mind, because a feature in a key must still be there after the plant has dried. If you miss a day, do not worry. Leaves left pressed for an extra day only dry better.",
      "wait": "Leave the leaves pressed for one more day"
     },
     {
@@ -1468,7 +1480,7 @@
     {
      "id": "p1s4",
      "mins": 20,
-     "do": "Give the key and one pressed leaf at a time to a person who did not watch you write it. Write down where the stranger goes a different way. Fix one question. Then complete the sheet: name, place, date and the name of the person who first named the plant.",
+     "do": "Give the key and one pressed leaf at a time to a person who did not watch you write it. Write down where the stranger goes a different way. Fix one question. Then complete the sheet: name, place, date and the name of the person who collected the leaf, which is you.",
      "say": "Please follow only my key. Tell me when you get to a name. Where did you have to guess?",
      "kid": "Test the key on a stranger. Fix one question. Finish the sheet with names, places and dates.",
      "adult": false,
@@ -1541,11 +1553,11 @@
     {
      "id": "ch1s2",
      "mins": 20,
-     "do": "Build the sorter. A grown-up cuts a hole in the cardboard about the size of the biggest seed. Cut a second smaller hole in another sheet, and a third smaller still. Stack the sheets over cups so that a seed that does not fall through one hole slides on to the next. Draw a picture of each seed on the tray where that seed should end.",
+     "do": "Build the sorter in layers. A grown-up cuts the holes. Top sheet: cut a hole a little wider than a chana but narrower than a rajma. Try each seed over the hole before you cut it. Tilt the sheet over a cup, so the rajma slides off the low edge into the cup while the other three fall through. Second sheet: cut a hole big enough for rice and mustard but too small for a chana, and tilt it the same way, so the chana slides off. Last sheet: no hole, tilted a little, so the round mustard rolls off and the long rice grains stay. Draw a picture of each seed on the cup or tray where that seed ends.",
      "say": "Each hole asks a question: does this seed fit? The tray at the bottom says the name with a picture. Where will each seed end up?",
      "kid": "Build a sorter with holes of different sizes and trays. Draw a picture of each seed at the tray where the seed belongs.",
      "adult": true,
-     "parent": "This is the same shape as a key: each level asks a yes-or-no question, and each tray is a name."
+     "parent": "This is the same shape as a key: each level asks a yes-or-no question, and each cup is a name. If a hole will not separate two seeds, change the feature and not the seeds. Try a slope instead."
     },
     {
      "id": "ch1s3",
@@ -1572,7 +1584,7 @@
    ],
    "creative": [
     "A touch key with seeds glued on cards in a row, where a user feels the seeds and slides to the card that matches.",
-    "A game of three cups: a seed that floats goes in one cup, and a seed that sinks goes in another, so that water is the question.",
+    "A game of three cups. A seed that floats goes in one cup, and a seed that sinks goes in another, so water asks the question.",
     "A key made of a long ribbon with knots for the answers, in which a user follows the knots."
    ],
    "your_turn": "Design a sorter or key of your own for four kinds of seeds. What feature did you choose, and which feature do you think no machine could sense?"
@@ -1682,7 +1694,7 @@
       },
       {
        "f": "Seaweed (a tricky card)",
-       "b": "Tricky: scientists place the large seaweeds in several different groups, and brown seaweeds are not close kin of plants. They make their own food from light and live in the sea. Guessers may name seaweed or algae."
+       "b": "Tricky: scientists place the large seaweeds in several different groups, and brown seaweeds are not close kin of plants. They make their own food from light and live in the sea. Guessers may name seaweed or algae. On this card, any kingdom call earns the extra point."
       }
      ]
     },
@@ -1713,7 +1725,7 @@
     {
      "id": "g1s1",
      "mins": 6,
-     "do": "Cut out the 20 being cards and the 6 helper cards. Stick or hold each card with its back to the front, and shuffle the being cards face down. Draw a score sheet with a column for each player.",
+     "do": "Cut out the 20 being cards and the 6 helper cards. Glue the front and the back of each being card together, back to back, or write the clues on the back of a paper slip. Shuffle the being cards face down. Draw a score sheet with a column for each player.",
      "say": "We cut out the cards, and shuffle them. Each card shows a living being on the front, and clues on the back. Only the keeper looks at the back.",
      "kid": "Cut out the cards. Shuffle them. Draw a score sheet.",
      "adult": false,
@@ -2202,10 +2214,10 @@
     },
     {
      "t": "write",
-     "p": "A being stands still, grows as fine threads and makes no food from light. Which kingdom is she in?",
+     "p": "A sponge stays in one place on a sea rock and filters tiny living beings from the water for food. Which kingdom is she in, and which feature decides it?",
      "lines": 3,
-     "a": "The fungus kingdom. Fungi grow as threads and soak up food from what they grow on. Plants make food from light.",
-     "why": "The two features, threads and no food from light, rule out a plant, and soaking up food points to a fungus.",
+     "a": "The animal kingdom. She takes in other living beings as food. Staying still does not decide it, because plants and fungi also stay in one place.",
+     "why": "Two kinds of mistake are common here: judging by staying still, or by living in water. How a being gets food is the feature that separates the kingdoms.",
      "outcome": 5
     },
     {
@@ -2259,7 +2271,7 @@
       }
      ],
      "ask": "Which view do you find stronger for the plants of your own area? What could you test?",
-     "a": "Answers vary. A strong answer points out that apps are quick for common kinds and weak for kinds with few pictures, and suggests testing an app on an unusual plant.",
+     "a": "Answers vary. A strong answer points out that apps are quick for common kinds and weak for kinds with few pictures. It may suggest testing an app on an unusual plant.",
      "why": "Scientists still argue about this. The answer may depend on the group of living beings and on how many are named.",
      "outcome": 6
     },
@@ -2575,8 +2587,8 @@
    "a": "Every answer was caw-rect."
   },
   {
-   "j": "How many questions does it take to find a banana?",
-   "a": "Two, said the key. Three, said the monkey, because he asked for the banana."
+   "j": "Why did the botanist's key go to bed early?",
+   "a": "It was tired of branching out."
   },
   {
    "j": "What happens when a ninth guest arrives with only eight name tags?",

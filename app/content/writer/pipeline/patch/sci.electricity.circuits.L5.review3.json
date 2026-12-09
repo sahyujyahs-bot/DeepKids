@@ -1,0 +1,49 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Rajeshwari Chatterjee, from Karnataka, taught at the Indian Institute of Science in Bengaluru from the 1950s. She worked on microwaves, which are very short radio waves, used in radar and phone networks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Around 1909 Robert Millikan and Harvey Fletcher in the United States measured the charge of one electron, using tiny oil drops. Fletcher was a student. For many years the credit went to Millikan alone."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Measurements find the two equal to better than one part in a billion billion. The two particles are very different in other ways. Physicists have proposals for why the charges match, but no tested answer."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Superconductors lose all resistance. The known ones work only when very cold, or when squeezed very hard. A few claims of one that works at room temperature, including a much-discussed claim in 2023, have not held up when other laboratories repeated the tests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.concept",
+   "value": "The symbols: a cell is a long and a short line, a lamp is a circle with a cross, a switch is a lifted gap"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "An electric eel is a river fish of South America. Their body holds thousands of flat living cells, called electrocytes, joined in series. Each gives a small voltage, and together they give several hundred volts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Electrons moving through a metal keep bumping into its atoms. The bumping slows the flow and makes the metal hot. This holding back is called resistance, and it is measured in ohms. This bumping picture is a simple one, and a fuller picture is more complicated. A thick copper wire has very little resistance. The thin wire inside a lamp has a lot, which is why it glows. In a series loop the electrons must pass through every part, so the resistances add. Double the resistance on the same battery, and about half the current flows. This is the reason a second lamp in the loop makes both lamps dimmer."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "The lamp itself is a little different",
+    "The first place in a loop always gets more current",
+    "Swapping lamps changes the push of the cells"
+   ]
+  }
+ ]
+}

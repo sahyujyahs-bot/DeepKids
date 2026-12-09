@@ -1,0 +1,172 @@
+{
+ "unit": "sci.classification.keys-and-kingdoms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.concept",
+   "value": "A key that splits each group near the middle is shorter than a key that picks off one thing per question"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Photos fail when two kinds look alike, or when only a piece of a being is left. Then scientists can read the DNA. DNA is a long molecule inside every cell, written in four chemical letters. In 2003 Paul Hebert and his team in Canada proposed reading one short stretch, roughly 650 letters long, from the same gene in every animal. Members of one kind have nearly the same letters there. Different kinds usually differ. The letters are compared with a public library of named stretches. This works on a feather, a fish fillet or a caterpillar. It needs a laboratory, and the kind must already be in the library."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.context",
+   "value": "This card explains identifying by DNA, which works even on a feather or a caterpillar, and where this method falls short."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "They choose features that can be counted or measured on a dried plant, such as the number of petals. A feature that needs a living plant, such as smell, is left out, because the pressed plant has lost the smell."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.hint",
+   "value": "Notice what a key leaves out about a seed after the key has given the seed a name. Then ask what a form leaves out about a person."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Hold one leaf, seed or fruit in your palm. For one minute, look without using the name. If the name comes, let it pass. Notice colours, edges, lines and weight. Now close your eyes and feel the same things for one more minute. Open your eyes. Say one thing you noticed that the name never told you."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "They compared molecules inside cells. They found that what people called bacteria were really two very different groups. Later, Woese proposed three even larger groups, called domains, above the kingdoms."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The Hortus Malabaricus printed Malayalam, Konkani and Arabic names side by side, to help readers match plants. Ask sellers of greens in Tamil Nadu or Karnataka, and many will tell you the same: one name can mean different plants in different districts."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, which is a chain of yes-or-no questions that ends at a name. You test your key on a person who has never seen it, and you find out which questions work and which fail. Then you follow keys outwards. They lead to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to the places where even scientists cannot agree on a name."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "In Salim Ali's The Book of Indian Birds, first printed in 1941, each bird's size is given by comparison with a sparrow, a myna, a crow or another bird the reader knows."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Every seed goes through the same key, with the same stranger, one seed at a time. The seeds come in a mixed-up order that the stranger does not know. The stranger answers every question alone and must not guess a name from knowing the seeds. You never hint, and you never say a seed is right or wrong until the stranger reaches a name. All eight seeds are used, because one seed can be right by luck."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "If your child is the only other person at home, ask a neighbour or a friend. You can also video-call a relative and hold each seed up to the camera. If the stranger and the grown-up agree about every middle seed for the small question, ask a third person, or write that result down as it is. Then check the next step: even if they agreed, nobody can say that small has one size. Stay quiet and let the stranger work alone. If the stranger errs, say nothing."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Redraw the seed key so that every question splits a group into two equal halves if you can. Split 8 into 4 and 4, then 2 and 2, then 1 and 1. Count the answers that each seed needs to reach a name, counting every arrow you follow. Write each number in the table."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "A game of three cups. A seed that floats goes in one cup, and a seed that sinks goes in another, so water asks the question."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "Answers vary. A strong answer points out that apps are quick for common kinds and weak for kinds with few pictures. It may suggest testing an app on an unusual plant."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.wait",
+   "value": "Leave the leaves pressed until tomorrow"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Colour may fade and edges may curl. Keep the changes in mind, because a feature in a key must still be there after the plant has dried. If you miss a day, do not worry. Leaves left pressed for an extra day only dry better."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.do",
+   "value": "Give the key and one pressed leaf at a time to a person who did not watch you write it. Write down where the stranger goes a different way. Fix one question. Then complete the sheet: name, place, date and the name of the person who collected the leaf, which is you."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "On the herbarium sheet, stick each leaf with its name, where you found it, the date and who collected it. Write your key on the back or on another sheet."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Build the sorter in layers. A grown-up cuts the holes. Top sheet: cut a hole a little wider than a chana but narrower than a rajma. Try each seed over the hole before you cut it. Tilt the sheet over a cup, so the rajma slides off the low edge into the cup while the other three fall through. Second sheet: cut a hole big enough for rice and mustard but too small for a chana, and tilt it the same way, so the chana slides off. Last sheet: no hole, tilted a little, so the round mustard rolls off and the long rice grains stay. Draw a picture of each seed on the cup or tray where that seed ends."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "This is the same shape as a key: each level asks a yes-or-no question, and each cup is a name. If a hole will not separate two seeds, change the feature and not the seeds. Try a slope instead."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Cut out the 20 being cards and the 6 helper cards. Glue the front and the back of each being card together, back to back, or write the clues on the back of a paper slip. Shuffle the being cards face down. Draw a score sheet with a column for each player."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.19.b",
+   "value": "Tricky: scientists place the large seaweeds in several different groups, and brown seaweeds are not close kin of plants. They make their own food from light and live in the sea. Guessers may name seaweed or algae. On this card, any kingdom call earns the extra point."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4",
+   "value": {
+    "t": "write",
+    "p": "A sponge stays in one place on a sea rock and filters tiny living beings from the water for food. Which kingdom is she in, and which feature decides it?",
+    "lines": 3,
+    "a": "The animal kingdom. She takes in other living beings as food. Staying still does not decide it, because plants and fungi also stay in one place.",
+    "why": "Two kinds of mistake are common here: judging by staying still, or by living in water. How a being gets food is the feature that separates the kingdoms.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "Why did the botanist's key go to bed early?",
+    "a": "It was tired of branching out."
+   }
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "'How do you tell one keerai from another in the dark?' Ilakkiya asked."
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "'Snap the stem,' said Pushpa akka. 'Listen. This one breaks with a crack. That one bends and is full of water.' She said it the way Ilakkiya would say that two and two are four."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 24,
+   "item": {
+    "term": "Molecule",
+    "meaning": "An extremely small piece of a substance, far too small to see even with a school microscope. DNA is one very long molecule.",
+    "example": "A spoonful of sugar in tea holds more sugar molecules than there are grains of sand on a beach.",
+    "art": "A simple labelled drawing for this card: a sugar crystal in a tea spoon, with an arrow zooming in to one tiny molecule."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 8,
+   "item": {
+    "term": "Domain",
+    "meaning": "One of the three very largest groups of life that some scientists place above the kingdoms: bacteria, archaea and the beings whose cells have a nucleus.",
+    "example": "Mushrooms, mango trees and house crows all belong to the same domain, and bacteria in curd belong to another.",
+    "art": "A simple labelled drawing for this card: three large circles for the three domains, with kingdoms drawn inside one of them."
+   }
+  }
+ ]
+}

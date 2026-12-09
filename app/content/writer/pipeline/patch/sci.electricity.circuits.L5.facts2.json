@@ -1,0 +1,10 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The hands-on parts are to be written from these cards. The main investigation uses only cells, never mains electricity, and no flame or heat. Use two AA cells (3 volts in all) and two small torch lamps of the same rating, so the lamps glow visibly in series. If the family has only LEDs, the order test still works with two LEDs of the same colour and a 3 volt coin cell, but each LED must face the right way and two LEDs in series may need more than 3 volts, so torch lamps are the safer choice. Two lamps that look the same can differ in brightness. The steps must have the child swap the lamps' places, so a difference that moves with the lamp is seen to belong to the lamp and not to the position. Foil strips must be pressed firmly on the cell ends. Never join the two ends of a cell with foil alone, because the foil and cell get hot. Pointers to the parallel layout are kept to one line because another lesson covers it.\n\nFact check 8 Dec 2026: 28 items checked. 15 fine (Beck, Korzybski, Box 1976, Kirchhoff, Ohm and Copley Medal, de Santana 860 volts, Chatterjee, Volta's 'artificial electric organ', Holonyak, Poynting, Vaisheshika 5.1.15 and others from standard references), 5 corrected or softened (Feynman's remark is from a 1983 BBC interview, not the Lectures; Clarke filed the patent in 1921; the Baghdad jar's voltage range, age and the archaeologists' view; Millikan date; snail speed), 0 removed, 8 still unverified."
+  }
+ ]
+}

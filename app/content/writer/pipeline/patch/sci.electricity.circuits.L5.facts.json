@@ -1,0 +1,54 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "A clay jar found near Baghdad, perhaps two thousand years old, was an ancient electric cell."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "The jar held a copper tube with an iron rod inside. Modern copies filled with vinegar or grape juice give roughly half a volt to two volts."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "No wires or electrically plated objects have been found with such jars. Many archaeologists doubt the battery idea, and some think the jars held rolled scrolls. The age and the exact place of the find are also disputed. A voltage in a modern test does not show what the makers intended."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.context",
+   "value": "Some people hold this view and many archaeologists doubt it. It shows how to weigh a claim: ask what evidence is missing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "He described mechanical models of electricity, using cords, beads and fluid, and argued that a model you can handle helps the mind to reason."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In 1921 Edith Clarke, an American engineer, filed a patent for a graph that worked like a paper calculator. It solved sums for long power lines far faster than working by hand."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Institute of Physics (UK) recommends the rope loop model, and advises using more than one model.",
+    "Oliver Lodge's 'Modern Views of Electricity' (1889): that he used cords, beads and fluid as models of circuits.",
+    "Heraclitus fragment B103 (Diels-Kranz): the exact wording of the translation.",
+    "Samyutta Nikaya book 12 (Nidana-samyutta): the exact wording of the 'when this is, that is' formula.",
+    "Franklin's use of 'battery' and plus and minus (1740s) and Volta's study of electric fish.",
+    "Fletcher's missing credit in Millikan's oil drop work: how far the credit went to Millikan alone.",
+    "Electron drift speed in a torch wire (well under 1 mm per second) and the garden snail speed (a millimetre or more each second): check with a source.",
+    "That a science video of recent years set off a public argument about where energy flows in a circuit."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The hands-on parts are to be written from these cards. The main investigation uses only cells, never mains electricity, and no flame or heat. Use two AA cells (3 volts in all) and two small torch lamps of the same rating, so the lamps glow visibly in series. If the family has only LEDs, the order test still works with two LEDs of the same colour and a 3 volt coin cell, but each LED must face the right way and two LEDs in series may need more than 3 volts, so torch lamps are the safer choice. Two lamps that look the same can differ in brightness. The steps must have the child swap the lamps' places, so a difference that moves with the lamp is seen to belong to the lamp and not to the position. Foil strips must be pressed firmly on the cell ends. Never join the two ends of a cell with foil alone, because the foil and cell get hot. Pointers to the parallel layout are kept to one line because another lesson covers it.\n\nFact check 8 Dec 2026: 28 items checked. 16 fine (Beck, Korzybski, Box 1976, Kirchhoff, Ohm and Copley Medal, de Santana 860 volts, Chatterjee, Volta's 'artificial electric organ', Holonyak, Poynting, Vaisheshika 5.1.15, others from standard references), 5 corrected (Feynman's remark is from a 1983 BBC interview, not the Lectures; Box added 'some are useful' later; Clarke filed the patent in 1921; Baghdad jar voltage range and the archaeologists' view; Lodge), 4 softened (Millikan date, snail speed, film date, Baghdad age), 0 removed, 8 still unverified."
+  }
+ ]
+}

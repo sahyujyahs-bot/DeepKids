@@ -1543,8 +1543,7 @@
      ],
      "think": "What is the force that you almost always forget to draw?"
     }
-   ],
-   "think": "What is the force that you almost always forget to draw?"
+   ]
   },
   {
    "id": "a2",
@@ -1635,8 +1634,7 @@
      ],
      "think": "What would you look for to know if something is balanced but under strain?"
     }
-   ],
-   "think": "What would you look for to know if something is balanced but under strain?"
+   ]
   },
   {
    "id": "a3",
@@ -1737,8 +1735,7 @@
      "parent": "The Earth's pull is the weight. At first the air's push is small, so the circle speeds up. The faster it goes the harder the air pushes up, until the push equals the weight. Then the speed stops growing. A heavier stack needs a higher speed to reach this balance.",
      "think": "What would a skydiver do to change the balance?"
     }
-   ],
-   "think": "What would a skydiver do to change the balance?"
+   ]
   },
   {
    "id": "a4",
@@ -1837,8 +1834,7 @@
      ],
      "think": "A tree bent again and again by the wind grows a thicker trunk. Is that the same kind of balancing?"
     }
-   ],
-   "think": "A tree bent again and again by the wind grows a thicker trunk. Is that the same kind of balancing?"
+   ]
   },
   {
    "id": "a5",
@@ -1941,8 +1937,7 @@
      "parent": "With doubling weights, you can make any whole number up to 127 using each weight once or not at all. This is binary counting, which computers use too.",
      "think": "If you had no coins, what else could you use as a standard?"
     }
-   ],
-   "think": "If you had no coins, what else could you use as a standard?"
+   ]
   }
  ],
  "projects": [
@@ -2133,8 +2128,7 @@
      "parent": "If your numbers are close, say so. Four seedlings in each pot is a small sample, and a difference of a few millimetres could be chance. Scientists repeat tests many times. Many trees and seedlings grown in wind or touched often grow shorter and thicker, but your small test may not show it.",
      "think": "If plants sense the strain in their own wood, what else might a tree sense?"
     }
-   ],
-   "think": "If plants sense the strain in their own wood, what else might a tree sense?"
+   ]
   }
  ],
  "challenges": [

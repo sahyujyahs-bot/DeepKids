@@ -10,7 +10,7 @@
 1. I can read a diagram and say if the lamp will light, by tracing the loop with a finger.
 2. I can explain what a diagram leaves out on purpose, and why that makes it more useful.
 3. I can say what a series circuit is, and why one gap stops every part of it.
-4. I can explain that the current is the same at every point of a series loop, while the push of the cells is shared out among the parts.
+4. I can explain that the current is the same at every point of a series loop. The push of the cells is shared out among the parts.
 5. I can compare two models of a circuit, the water loop and the rope loop, and say what each gets right and wrong.
 6. I can tell the arrow that diagrams use for current from the way the electrons really move.
 
@@ -45,7 +45,7 @@
 - **Ion**: An atom or a small cluster of atoms that has gained or lost electrons, so it carries a charge. *e.g.* In the salty water inside a living cell, ions carry the charge, not electrons.
 - **Drift speed**: The slow average speed at which electrons move along a wire. In a torch wire it is far less than a millimetre each second. *e.g.* Electrons drift slower than a snail, yet the lamp lights as the switch closes.
 - **Field**: A region of space where a force would act on something placed there, such as the pull around a magnet. *e.g.* Iron filings line up around a magnet because of its magnetic field.
-- **Energy**: A word we use for what makes things happen and can be moved from one place to another. Science has no final definition of energy, only working rules for how much of it there is and where it goes. *e.g.* A cell gives energy to a lamp, and the lamp gives it out as light and warmth.
+- **Energy**: A word we use for what makes things happen and can be moved from one place to another. Science has no final definition of energy, only working rules for how much of it there is and where it goes. *e.g.* A cell gives energy to a lamp, and the lamp gives it out as light and heat.
 - **Superconductor**: A material that, when cooled enough, has no resistance at all to a current. *e.g.* A superconducting loop can keep a current going for a long time without a cell.
 - **Electrocyte**: A flat living cell, found in electric eels, that gives a small voltage. Thousands are stacked in series. *e.g.* An electric eel has thousands of electrocytes along their body.
 - **Integrated circuit**: A very small circuit, with huge numbers of tiny parts, made all together on one piece of silicon. It is also called a chip. *e.g.* The chip in a phone has billions of tiny parts.
@@ -59,17 +59,17 @@ A circuit is a closed loop that electricity can go round. You can take a photo o
 - e.g. A torch has a spring, a metal strip, a sliding switch and a plastic case. Its diagram has only a battery, a switch, a lamp and four lines.
 - e.g. The wiring of a doorbell that runs on cells can be drawn on a piece of paper the size of your palm.
 - e.g. An electrician in Kochi and an engineer in Nairobi can read the same diagram, though they share no spoken language.
-### The symbols: a cell is a long line and a short line, a lamp is a circle with a cross, a switch is a gap with a lifted line · *defined*
+### The symbols: a cell is a long and a short line, a lamp is a circle with a cross, a switch is a lifted gap · *defined*
 **Definition:** A circuit symbol is an agreed sign for one part of a circuit. The cell symbol is a long thin line for the plus end and a short thick line for the minus end.
 
 A cell is one unit that pushes electricity, such as an AA cell. Its two ends are called terminals. The symbol for a cell is two lines side by side. The long thin line is the plus terminal. The short thick line is the minus terminal. Two or more cells joined in a row make a battery, drawn as cell symbols in a row. A wire is a straight line. A lamp is a circle with a cross in it. A switch is a break in the line with a small line lifted like an open gate. When the switch is closed, the gate is drawn down.
 - e.g. A dot where two lines meet means the wires are joined there. Two lines that cross with no dot are not joined.
-- e.g. An LED, the small light in a phone torch, is drawn as a triangle pointing at a bar, with two little arrows flying off for the light.
+- e.g. An LED, the small light in a phone torch, is drawn as a triangle pointing at a bar. Two little arrows fly off it for the light.
 - e.g. On an AA cell the plus terminal is the end with the small bump. In the symbol that end is the long line.
 - **The International Electrotechnical Commission, a body of engineers from many countries that publishes standard symbols:** A lamp is a circle with a cross. A part that resists the current, called a resistor, is a plain rectangle. Most of the world's engineering drawings follow this set.
 - **Many school books in India and engineers in the United States:** A lamp is often drawn as a circle with a small loop inside, like the thin wire in an old bulb. A resistor is drawn as a zigzag line. Both sets of symbols are in use, and a good reader knows both.
 ### A diagram is a model, and a model leaves things out on purpose · *defined*
-**Definition:** A model is something made to stand for a real thing or idea, which keeps the features that matter for one question and leaves out the rest. A circuit diagram is a model of a circuit.
+**Definition:** A model is something made to stand for a real thing or idea. It keeps what matters for one question and leaves out the rest. A circuit diagram is a model of a circuit.
 
 A model can be a drawing, a toy, a story or a sum. No model keeps everything. A circuit diagram leaves out how long each wire is, what colour it is and which way it bends. Those things hardly change what a small circuit does. So leaving them out makes the diagram quicker to draw and easier to read. Scientists use models and diagrams in the same way to describe things too small, too large or too tangled to see at once. A good model is not a copy. A good model is a clear answer to one question.
 - e.g. The map of the Chennai Metro shows the stations in order on straight coloured lines. It does not show the true distance between stations or the bends of the track.
@@ -77,9 +77,9 @@ A model can be a drawing, a toy, a story or a sum. No model keeps everything. A 
 - e.g. A globe is a model of the Earth that keeps the shapes of the lands and leaves out every tree and house.
 - e.g. A circuit diagram cannot tell you if a wire is long enough to reach, so a builder also needs a layout drawing.
 - **Alfred Korzybski, a Polish-American thinker, in a talk of 1931:** He said that a map is not the land it stands for. A map is useful because it has the same pattern as the land, and it is never the same thing as the land. Forgetting this leads people to argue about the map when they should look at the land.
-- **George Box, a British statistician, in 1976:** He wrote that all models are wrong, and some are useful. He meant that every model leaves something out, so the right question is what the model is good for.
+- **George Box, a British statistician, in 1976:** He wrote that all models are wrong. In later writing he added that some are useful. He meant that every model leaves something out, so the right question is what the model is good for.
 ### One circuit can have many correct diagrams, and one diagram can be built in many ways · *defined*
-**Definition:** Two circuit diagrams are the same circuit if the same parts are joined to the same parts in the same order, however the lines are placed on the page.
+**Definition:** Two circuit diagrams are the same circuit if the same parts are joined to the same parts in the same order. It does not matter how the lines sit on the page.
 
 Draw a cell at the top of the page with a lamp below it. Now draw the cell on the left with the lamp on the right. The two drawings look different, and they are the same circuit. In both, the plus terminal is joined to one side of the lamp and the minus terminal to the other. The test is simple. Start at one part and list what it is joined to. Do the same for every part. If the two lists match, the circuits match. Mathematicians study this kind of sameness, where joining matters and shape does not. That part of mathematics is called topology.
 - e.g. Stretch a rubber band into a square, a triangle or a circle. The band is still one closed loop each time.
@@ -109,7 +109,7 @@ Metal wires hold tiny particles called electrons, which carry electric charge. W
 - **Many children and grown-ups before they test it, as teachers and researchers have recorded in many countries:** The lamp gives out light, so the lamp must use up some of the current. Then less current should come out than went in. The idea is sensible, and it fits how a tap or a food plate works.
 - **Gustav Kirchhoff, who stated the rule in 1845 while he was a student in Germany:** The current flowing into any point of a circuit equals the current flowing out of it. Charge is not made or destroyed on the way. What the lamp takes from the electrons is energy. The count of electrons stays the same.
 ### The push of the cells is called voltage, and in a series loop it is shared out among the parts · *defined*
-**Definition:** Voltage is a measure of how hard a cell pushes charge round a circuit, and of how much energy each bit of charge gives to a part. It is measured in volts. In a series circuit the voltages across the parts add up to the voltage of the battery.
+**Definition:** Voltage is a measure of how hard a cell pushes charge round a circuit. It also tells how much energy each bit of charge gives to a part. It is measured in volts. In a series circuit the voltages across the parts add up to the voltage of the battery.
 
 A cell does two things. It keeps the electrons moving, and it gives them energy to carry. The strength of this push is called voltage, and it is measured in volts. An AA cell pushes with 1.5 volts. Two AA cells in a row push with 3 volts. In a series loop the current is not shared, but the voltage is. Put two lamps of the same kind on a 3 volt battery. Each lamp gets 1.5 volts. With three such lamps, each gets 1 volt. So each lamp receives less energy each second, and glows less brightly.
 - e.g. Two cells and one lamp: the lamp gets all 3 volts. Two cells and two lamps of the same kind: 1.5 volts each.
@@ -118,7 +118,7 @@ A cell does two things. It keeps the electrons moving, and it gives them energy 
 ### Every part resists the current, and in series the resistances add up · *defined*
 **Definition:** Resistance is a measure of how much a part holds back the current. It is measured in ohms. In a series circuit the total resistance is the sum of the resistances of all the parts.
 
-Electrons moving through a metal keep bumping into its atoms. The bumping slows the flow and makes the metal hot. This holding back is called resistance, and it is measured in ohms. A thick copper wire has very little resistance. The thin wire inside a lamp has a lot, which is why it glows. In a series loop the electrons must pass through every part, so the resistances add. Double the resistance on the same battery, and about half the current flows. This is the reason a second lamp in the loop makes both lamps dimmer.
+Electrons moving through a metal keep bumping into its atoms. The bumping slows the flow and makes the metal hot. This holding back is called resistance, and it is measured in ohms. This bumping picture is a simple one, and a fuller picture is more complicated. A thick copper wire has very little resistance. The thin wire inside a lamp has a lot, which is why it glows. In a series loop the electrons must pass through every part, so the resistances add. Double the resistance on the same battery, and about half the current flows. This is the reason a second lamp in the loop makes both lamps dimmer.
 - e.g. One lamp of 10 ohms on 3 volts carries 0.3 ampere. Two such lamps in series make 20 ohms, and the current falls to 0.15 ampere.
 - e.g. The filament of a lamp changes its resistance as it heats up, so real lamps follow these sums only roughly.
 - e.g. A long, thin pencil line on paper can carry a tiny current, and a longer line has more resistance than a short one.
@@ -148,7 +148,7 @@ In everyday talk people call one AA cell a battery. In science a battery is a gr
 - **Benjamin Franklin, in letters written in the 1740s in North America:** He borrowed the army word 'battery', which meant a row of cannons fired together, for a row of glass jars that stored charge. The word later passed to rows of cells.
 - **Shopkeepers and families in everyday speech across India and elsewhere:** One AA cell is called a battery, or simply a cell. This causes no trouble in a shop. In a diagram the difference matters, because the symbol shows how many cells there are.
 ### The arrow on a diagram points from plus to minus, and the electrons move the other way · *defined*
-**Definition:** Conventional current is the direction of current that diagrams use by agreement, from the plus terminal round to the minus terminal. In metal wires the moving electrons travel the opposite way, from minus to plus.
+**Definition:** Conventional current is the direction that diagrams show for current, by agreement: from the plus end, round the loop, to the minus end. In metal wires the electrons move the opposite way, from minus to plus.
 
 In the 1740s nobody knew what moved in a wire. Benjamin Franklin guessed that one kind of electric fluid flowed from where there was more to where there was less. He named the two sides plus and minus. Diagrams, rules and arrows were built on this guess. In 1897 the British physicist J. J. Thomson found the electron. Electrons carry the kind of charge that had been named minus, so they move from the minus terminal to the plus terminal. The old arrow was kept. Every sum gives the same answer with either direction, as long as you use one direction throughout.
 - e.g. The arrow inside the LED symbol points the way conventional current can pass, from plus to minus.
@@ -160,40 +160,40 @@ In the 1740s nobody knew what moved in a wire. Benjamin Franklin guessed that on
 **Definition:** The drift speed is the average speed at which electrons move along a wire. In a torch circuit it is well under one millimetre each second. The signal that starts them moving travels at a large part of the speed of light.
 
 The lamp lights the moment you close the switch. It seems that electrons must race from the cell to the lamp. They do not. In a torch wire the electrons drift along at less than a millimetre each second. An electron leaving the cell would need many minutes to reach the lamp. The lamp lights at once because the wire is already full of electrons along its whole length. When the switch closes, the push travels round the loop at a large part of the speed of light. Every electron in the loop starts to drift at almost the same moment.
-- e.g. A hose already full of water gives water at the far end the moment you open the tap, though the water from the tap has not arrived there.
+- e.g. A hose already full of water gives water at the far end the moment you open the tap. The water that left the tap has not arrived there yet.
 - e.g. Push one end of a long row of marbles in a groove. The last marble moves almost at once, though each marble moves only a little.
-- e.g. A garden snail moves at about one millimetre each second, which is faster than the electrons drifting in a torch wire.
+- e.g. A garden snail creeps at a millimetre or more each second, which is faster than the electrons drifting in a torch wire.
 ### Two models of a circuit, the water loop and the rope loop, and where each one fails · *defined*
-**Definition:** A model of a circuit is a familiar system, such as water in pipes or a loop of rope, used to think about what cannot be seen in the wires. Each model matches the circuit in some ways and not in others.
+**Definition:** A model of a circuit is a familiar system, such as water in pipes or a loop of rope. We use it to think about what we cannot see in the wires. Each model matches the circuit in some ways and not in others.
 
 Nobody can see current, so people think with models. In the water model, a pump pushes water round a loop of full pipes, and a narrow pipe stands for a lamp. This model shows that the flow is the same all the way round. It fails in one way. Cut a water pipe and water pours out, but cut a wire and nothing spills. In the rope model, one person pulls a loop of rope round, and another grips it lightly. The gripping hand gets hot at once. This model shows that the whole loop moves together and that energy arrives wherever there is grip. It fails to show why two cells push harder.
-- e.g. In the water model, voltage is like how hard the pump pushes, current is how much water passes each second, and resistance is how narrow the pipe is.
+- e.g. In the water model, voltage is how hard the pump pushes. Current is how much water passes each second. Resistance is how narrow the pipe is.
 - e.g. In the rope model, a second gripping hand anywhere on the loop slows the whole rope, as a second lamp in series does.
 - e.g. A third model uses a crowd walking a ring road with a narrow gate. It shows the same flow at every point, and it wrongly suggests that each walker decides alone.
-- **Oliver Lodge, a British physicist, in his book 'Modern Views of Electricity' of 1889:** He built working models of circuits with cords, beads and water, and argued that a model you can handle helps the mind to reason. He also warned readers that the models were aids and not the thing itself.
+- **Oliver Lodge, a British physicist, in his book 'Modern Views of Electricity' of 1889:** He described mechanical models of electricity, using cords, beads and fluid, and argued that a model you can handle helps the mind to reason.
 - **Teachers at the Institute of Physics in Britain, in their guidance for schools:** They favour the rope loop, because it shows at once that nothing is used up and that energy is passed on by the whole loop. They advise using more than one model and asking pupils where each breaks down.
-### The energy reaches the lamp through the space around the wires · *defined*
+### The energy reaches the lamp through the space around the wires · *debated*
 **Definition:** In a circuit, energy travels from the cell to the lamp through the electric and magnetic fields in the space around the wires. The wires guide these fields.
 
-A field is a region of space where a force would act on something placed there. A magnet has a magnetic field around it. A cell in a complete circuit sets up electric and magnetic fields around the wires. In 1884 the British physicist John Henry Poynting worked out where the energy flows in such a circuit. His sums showed the energy moving through the space beside the wires, from the cell towards the lamp. The electrons in the wire guide the fields. They do not carry the energy along like parcels. This is hard to picture, and the simple models still give the right brightness for every lamp.
+A field is a region of space where a force would act on something placed there. A magnet has a magnetic field around it. A cell in a complete circuit sets up electric and magnetic fields around the wires. In 1884 the British physicist John Henry Poynting worked out where the energy flows in such a circuit. His sums showed the energy moving through the space beside the wires, from the cell towards the lamp. The electrons in the wire guide the fields. They do not carry the energy along like parcels. This is hard to picture, and the simple models still give the right brightness for every lamp. Here "space" only means the room around and between the wires. What space itself is, science cannot yet say fully, and physicists still debate it.
 - e.g. A phone charging pad passes energy to a phone through a small gap with no wire across it, using a changing magnetic field.
 - e.g. A radio aerial sends energy out into space as waves, with no wire going to the listener.
-- e.g. In 2021 a science film on this question set off a public argument among physicists and engineers about how best to describe it. They agreed on the equations.
+- e.g. A popular science video on this question set off a public argument among physicists and engineers about how best to describe it. They agreed on the equations.
 - **Physicists who follow John Henry Poynting's result of 1884:** The fields carry the energy, and this has been checked by measurement. Saying that electrons carry energy along the wire gives the wrong picture.
 - **Many electrical engineers in daily work:** For a torch or a house, it is enough to say that energy is delivered by the current and the voltage. The sums are simpler and the answers are the same. The field picture is needed for aerials, fast signals and long power lines.
 ### What is electric charge? Science can measure it, and cannot say what it is · *idea*
 **Definition:** Electric charge is the name for the property of particles that makes them attract or repel each other electrically. Physics can measure charge very exactly. It has no accepted account of what charge is made of or why it exists.
 
 This whole lesson rests on one word, charge. We use the word for whatever makes electrons repel each other and makes a cell able to push them. Physicists can count charge and predict what it will do to many decimal places. Yet no theory explains what charge is, in terms of anything simpler. Every electron ever measured has exactly the same charge. A proton, a particle in the centre of an atom, has the same amount of the opposite kind. Nobody knows why these two match so exactly. Questions like this are how science grows. What would you want to test?
-- e.g. In 1909 Robert Millikan and Harvey Fletcher in the United States measured the charge of an electron using tiny oil drops. Fletcher was a student, and for many years the credit went to Millikan alone.
+- e.g. Around 1909 Robert Millikan and Harvey Fletcher in the United States measured the charge of one electron, using tiny oil drops. Fletcher was a student. For many years the credit went to Millikan alone.
 - e.g. The words plus and minus are labels. If Franklin had swapped them, every circuit would work as it does now.
 - e.g. Some physicists propose that charge is a feature of how tiny strings vibrate, or of the shape of hidden extra directions of space. No experiment has yet tested these ideas.
 - **Kanada, in the Vaisheshika Sutra, composed in India probably between the 6th and 2nd century BCE:** He held that the world is built from tiny particles that cannot be cut further, each with qualities of its own. He also named an unseen cause, adrishta, for motions he could not explain, such as iron moving towards a magnet.
-- **Richard Feynman, an American physicist, in his Lectures on Physics of 1964:** He pointed out that physics describes how nature behaves with great success, and often cannot say why it behaves in that way. He treated this as an honest limit and not as a failure.
+- **Richard Feynman, an American physicist, in a well-known BBC television interview of 1983 about magnets:** Asked why magnets push and pull, he said he could not put it in simpler terms, because every "why" ends at something we simply accept. He treated this as an honest limit and not as a failure.
 ### Living beings build series circuits too: the electric eel stacks thousands of cells · *defined*
-**Definition:** An electric eel is a river fish of South America whose body holds thousands of flat living cells, called electrocytes, joined in series. Each gives a small voltage, and together they give several hundred volts.
+**Definition:** An electric eel is a river fish of South America. Their body holds thousands of flat living cells, called electrocytes, joined in series. Each gives a small voltage, and together they give several hundred volts.
 
-Every living cell keeps a small voltage across its outer skin, of about a tenth of a volt. Most bodies use it for signals. The electric eel has a special organ along most of their body. In it, thousands of flat cells called electrocytes are stacked face to face, like the cells in a battery. Each electrocyte gives about 0.15 volt. Joined in series, the voltages add. In 2019 a team led by Carlos David de Santana measured 860 volts from one kind of electric eel. The eel uses weak pulses to sense the water around them and strong pulses to stun prey.
+A series loop is not only something people build. Every living cell keeps a small voltage across its outer skin, of about a tenth of a volt. Most bodies use it for signals. The electric eel has a special organ along most of their body. In it, thousands of flat cells called electrocytes are stacked face to face, like the cells in a battery. Each electrocyte gives about 0.15 volt. Joined in series, the voltages add. In 2019 a team led by Carlos David de Santana measured 860 volts from one kind of electric eel. The eel uses weak pulses to sense the water around them and strong pulses to stun prey.
 - e.g. About 5,000 electrocytes at 0.15 volt each would add up to 750 volts, by the same sum as cells in a torch.
 - e.g. Alessandro Volta studied electric fish and called his pile of 1800 an 'artificial electric organ'.
 - e.g. Your own nerve cells and heart cells use the same small voltages, which a doctor's heart tracing picks up from the skin.
@@ -201,8 +201,8 @@ Every living cell keeps a small voltage across its outer skin, of about a tenth 
 **Definition:** An integrated circuit, or chip, is a complete circuit with a very large number of tiny parts made together on one small piece of silicon. Every chip begins as a circuit diagram.
 
 Every electrical thing you use was a diagram before it was a thing. For a doorbell the diagram fits on a palm. For the chip in a phone, the diagram has billions of parts, and no person could draw it by hand. Engineers draw small blocks, give each block a symbol of its own and join the blocks in larger diagrams. Computers then check every loop, as you do with a finger. The idea is the one you learned at the start. Leave out what does not matter, keep what is joined to what, and a drawing can hold a machine.
-- e.g. In 1921 Edith Clarke, an American engineer, invented a paper calculator in the form of a graph that solved sums for long power lines far faster than working by hand.
-- e.g. Rajeshwari Chatterjee, from Karnataka, taught and researched microwave engineering at the Indian Institute of Science in Bengaluru from the 1950s.
+- e.g. In 1921 Edith Clarke, an American engineer, filed a patent for a graph that worked like a paper calculator. It solved sums for long power lines far faster than working by hand.
+- e.g. Rajeshwari Chatterjee, from Karnataka, taught at the Indian Institute of Science in Bengaluru from the 1950s. She worked on very short radio waves, which are used in radar and phone networks.
 - e.g. The wiring diagram of a passenger aircraft runs to many thousands of pages, and menders use it to find one faulty join.
 
 ## Mostly agreed
@@ -221,14 +221,14 @@ Every electrical thing you use was a diagram before it was a thing. For a doorbe
 - **It is wrong to say that the wires carry the energy to the lamp.** (Physicists who teach from John Henry Poynting's result of 1884; *debated*)  
   For: The equations of electricity place the flow of energy in the fields around the wires. Energy can cross gaps with no wire, as in a charging pad.  
   Against: Many engineers reply that for a torch the wire picture predicts every measurement correctly and is easier to use. They say a description that works is not wrong, only limited.
-- **A clay jar found near Baghdad, about two thousand years old, was an ancient electric cell.** (Wilhelm König, a museum worker in Baghdad, in 1938, and some later writers; *minority*)  
-  For: The jar held a copper tube with an iron rod inside. Copies filled with vinegar or grape juice give about half a volt to one volt.  
-  Against: No wires or electrically plated objects have been found with such jars. Most archaeologists think the jars held rolled scrolls. Giving a voltage in a modern test does not show what the makers intended.
+- **A clay jar found near Baghdad, perhaps two thousand years old, was an ancient electric cell.** (Wilhelm König, a museum worker in Baghdad, in 1938, and some later writers; *minority*)  
+  For: The jar held a copper tube with an iron rod inside. Modern copies filled with vinegar or grape juice give roughly half a volt to two volts.  
+  Against: No wires or electrically plated objects have been found with such jars. Many archaeologists doubt the battery idea, and some think the jars held rolled scrolls. The age and the exact place of the find are also disputed. A voltage in a modern test does not show what the makers intended.
 
 ## Roots
 You have drawn circuits as diagrams and tested a loop of lamps. Now we ask what a loop with no first part tells us about ourselves and the world.
 
-**Deep truth.** In the Order Test, you moved the switch from before the lamps to after them. It turned both lamps off just as well. You swapped the two lamps, and each glowed as before. The current was the same at every point of the loop. So a loop has no first part and no last part, and each part acts on all the others at once.  
+**Deep truth.** In the Order Test, you moved the switch from before the lamps to after them. It turned both lamps off just as well. You swapped the two lamps, and each glowed as before, apart from small differences that moved with the lamp and not with the place. The current was the same at every point of the loop. So a loop has no first part and no last part, and each part acts on all the others at once.  
 *Habit it breaks:* We read a circuit as a line with a start and an end: the cell first, then the switch, then the lamp. That habit comes from reading sentences and walking roads. It makes us expect the first lamp to get more, and a switch to rule only what comes after it.  
 *Evidence:* With two cells, a switch and two lamps of the same kind in one loop, the lamps were equally bright in either order. The switch darkened both lamps from every position you tried.
 
@@ -329,7 +329,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
   *Parent says:* Draw the loop and put a finger on the long line of the cell. Where does your finger go next?  
   *Child mode:* Read a card. Answer and give the reason. Draw the loop if you want to.
   - Ask: A card says the lamp will not light. How can you tell without building it? (good: Trace the loop with a finger and find the gap or the open switch.; Look for a part that is not joined to the next part.)
-  - Note: If both answers are worth defending, as on card 5 where a child may say 'half as bright', accept it and read the back together.
+  - Note: If both answers are worth defending, accept them and read the back together. On card 5 a child may say 'half as bright' or 'much dimmer'. The exact amount depends on the lamp.
   - Think: Which card surprised you most?
 - **g1s3 (5 min)**  
   *Parent does:* Read the tricky pile together. Ask each player to say one way to remember the answer. Add up the cards and name the winner.  
@@ -358,7 +358,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
   - Ask: Why might they be the same? (good: Because the loop is joined all the way round.; Because the current is the same in every part of the loop.)
   - Note: Both guesses are fine at this stage. The lamps will answer.
 - **s3 (8 min) · grown-up needed**  
-  *Parent does:* Check that each lamp works. Put each lamp in its holder on its own with just one cell and two foil strips. If you use the foil method, wrap one strip tightly round the metal side of the lamp. Press the tip onto another strip and tape it down. Then build the full loop on the card and tape it down. Keep the switch open.  
+  *Parent does:* Check that each lamp works. Put each lamp in its holder on its own with just one cell and two foil strips. If you use the foil method, wrap one strip tightly round the metal side of the lamp. Press the tip onto another strip and tape it down. Then build the full loop on the card and tape it down. Make the switch from a paper clip. Tape one end of the clip flat on a foil strip, so the other end can swing. Tape a second foil strip so its end lies where the loose end of the clip lands. Swinging the clip onto that strip closes the switch. Keep the switch open.  
   *Parent says:* First we test each lamp on its own, with one cell. If a lamp stays dark, swap it for the spare.  
   *Child mode:* Test each lamp with one cell. Then build the loop from your diagram. Keep the switch open.
   - Note: Adult step. A lamp on one cell glows dimly or brightly, depending on its rating. A lamp that stays dark on one cell is broken. If lamps are hard to light, the foil is often not touching the metal tip. Press and tape firmly.
@@ -380,7 +380,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
   *Parent says:* Start your finger on a different part. Does the answer about the lamps ever change? What does your result say about which part comes first?  
   *Child mode:* Trace the loop from a different part each time. Write what you think, what you saw and why.
   - Ask: What does a loop have instead of a first part and a last part? (good: Every part is joined to two others, so each one acts on all the others at once.; It has no first part, because the finger can start anywhere.)
-  - Note: What the test cannot tell us: the lamps are equally bright, but we cannot see what the lamp takes from the loop, since the current is the same before and after it. Scientists explain this with different models, such as water in pipes or a rope loop. They still argue about which teaches best. Ask what else the child would test.
+  - Note: What the test cannot tell us: the lamps are equally bright. But we cannot see what the lamp takes from the loop, because the current is the same before and after it. Scientists explain this with different models, such as water in pipes or a rope loop. They still argue about which teaches best. Ask what else the child would test.
 ### e2 · Adding lamps: do the other lamps change when one more joins the loop? (30 min)
 - **question:** On the same two cells, one lamp, two lamps and three lamps of the same kind are joined in one loop. How does each lamp's brightness change?
 - **predict:** Guess how bright one lamp will be, then each lamp when there are two, then three. Say why you think so. Then guess what happens when you unscrew one lamp from the loop.
@@ -407,7 +407,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
   *Child mode:* Unscrew one lamp. Look at the others. Put it back. Then close the gap with foil.
   - Ask: Why did the other lamps go out when one lamp was taken away? (good: The loop has only one path, so a gap anywhere stops the current everywhere.; The unscrewed lamp left a gap in the only path.)
   - Ask: Why do the other two come back with a foil strip in the gap? (good: The strip joins the loop again, so the path is complete.)
-  - Note: Result: all lamps go dark when one is removed. With the gap joined by foil, the two lamps glow again, a little brighter than before, since the push is now shared by two lamps instead of three.
+  - Note: Result: all lamps go dark when one is removed. With the gap joined by foil, the two lamps glow again, a little brighter than before. The push is now shared by two lamps instead of three.
 - **s4 (5 min)**  
   *Parent does:* Look at your table. Ask the child to write what they think, what they saw and why. Take the cells out and put everything away.  
   *Parent says:* What did adding lamps do to the brightness of each lamp? What did a gap do? How does your diagram show that?  
@@ -451,6 +451,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
   - Ask: Which light dimmer than a single lamp on one cell? (good: Loop 6, because two lamps share the push of one cell.)
   - Think: If you could add one part to loop 3 to fix it, what would you add?
 ### a3 · The rope loop: act out a circuit with your hands (20 min)
+- **safety:** Grip the rope lightly. A rope sliding fast through a tight hand can burn the skin. Let go at once if the rope feels hot or stings.
 - **record:** Draw the rope loop as a diagram: one box for the cell and one for each lamp. Write one thing the model shows and one thing it gets wrong.
 - **a3s1 (6 min)**  
   *Parent does:* Stand in a ring. Everyone holds the rope loosely in one hand. One person, who plays the cell, pulls the rope round steadily. The others let it slide through their hands.  
@@ -460,7 +461,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
   - Ask: How fast does the rope move past each person? (good: The same speed, because the rope is one full loop.)
   - Note: If only two people are home, each person uses both hands: one hand pulls and the other hand grips.
 - **a3s2 (6 min)**  
-  *Parent does:* Now one person grips the rope a little as it slides. That person plays a lamp. Feel the warmth on their hand. Ask the cell to pull just as hard as before.  
+  *Parent does:* Now one person grips the rope a little as it slides. That person plays a lamp. Feel the heat on their hand. Ask the cell to pull just as hard as before.  
   *Parent says:* Grip the rope a little. What do you feel in your hand? What do you notice about the rope speed for everyone else?  
   *Child mode:* One person grips the rope lightly. Feel the hand. Check the rope speed.
   - Ask: What does the warm hand stand for in the model? (good: A lamp, because holding back the rope turns movement into heat and light.)
@@ -470,7 +471,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
   *Parent says:* One person lets go. What happens to the rope? What would a gap in a wire do? Where does this model fail?  
   *Child mode:* One person lets go. What happens to the rope? Say where the model fails.
   - Ask: What does letting go stand for? (good: A gap in the loop, so the whole loop stops.)
-  - Ask: Where does the rope model fail? (good: Ropes do not light up, rope moves in the open, and real electrons are everywhere in the wire at once with no one pulling them by hand.)
+  - Ask: Where does the rope model fail? (good: Ropes do not light up, and a rope moves in the open. Real electrons are everywhere in the wire at once, with no one pulling them by hand.)
   - Think: If every model gets something wrong, why do scientists keep using them?
 
 ## Projects
@@ -559,7 +560,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
    Options: Two / One / As many as there are parts  
    **Answer:** One. *Why:* A series circuit is one loop. If you chose two, you may be thinking of a loop with a split.
 13. (perspective) What should a circuit diagram show?  
-   **Answer:** Answers vary. A strong answer says the plain diagram suits finding a fault, because it shows the joins, and a picture of the real wires suits copying a gadget exactly.. *Why:* Both views are fair. They answer different questions, and no view is marked right.
+   **Answer:** Answers vary. A strong answer says the plain diagram suits finding a fault, because it shows the joins. A picture of the real wires suits copying a gadget exactly.. *Why:* Both views are fair. They answer different questions, and no view is marked right.
 14. (fill) In a series loop, one gap stops ____ of the parts.  
    **Answer:** ['all', 'every one']. *Why:* There is only one path, so a gap anywhere stops the current at every part.
 15. (mcq) Three AA cells are joined plus to minus in a row. How many volts do they push with?  
@@ -571,8 +572,8 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
    **Answer:** 1.5 volts. *Why:* The push is shared out equally among identical lamps: 6 ÷ 4 = 1.5 volts each.
 2. (fill) Two lamps of 3 ohms each sit in one series loop. The total resistance is ____ ohms.  
    **Answer:** ['6']. *Why:* In series the resistances add: 3 + 3 = 6.
-3. (truefalse) In a series loop, the first lamp uses up some current, so the second lamp gets less.  
-   **Answer:** False. *Why:* The current is the same at every point. A meter reads the same before and after each lamp.
+3. (truefalse) Two different lamps sit in one series loop. The lamp with the larger resistance gets the larger share of the push.  
+   **Answer:** True. *Why:* The same current passes through both. A part that holds back the current more takes a bigger share of the voltage. The shares still add up to the voltage of the battery.
 4. (mcq) The total resistance of a loop is doubled on the same battery. About what happens to the current?  
    Options: It drops to about half / It doubles / It stays the same  
    **Answer:** It drops to about half. *Why:* More resistance holds back the current. Twice the resistance gives about half the current.
@@ -590,7 +591,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
 10. (truefalse) Electrons drift along a torch wire faster than a person walks.  
    **Answer:** False. *Why:* The drift is far less than a millimetre each second. The lamp lights quickly because the push travels round the loop and all the electrons start together.
 11. (draw) Draw two different diagrams of one circuit with a cell, two lamps and a switch. Say what is joined to what.  
-   **Answer:** Two drawings with different layouts, for example cell on the left and cell on top. Both list the cell's plus end joined to the switch, the switch to lamp A, lamp A to lamp B, and lamp B to the minus end.. *Why:* Same joins mean the same circuit, however the lines are laid out.
+   **Answer:** Both list the same joins. The cell's plus end goes to the switch, the switch to lamp A, lamp A to lamp B, and lamp B to the minus end.. *Why:* Same joins mean the same circuit, however the lines are laid out.
 12. (mcq) A diagram shows a line from the cell that splits into two paths and joins again. Which is true?  
    Options: It is a series circuit / It has no loop / It is not a series circuit  
    **Answer:** It is not a series circuit. *Why:* A series circuit has one path only. A split gives the current more than one path.
@@ -601,9 +602,9 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
 15. (write) Name one thing a diagram leaves out. Describe a time when that thing would matter.  
    **Answer:** A good answer names one such as wire length, colour, or the shape of the wire. It says when it matters: a very long wire adds resistance, and colour matters for telling wires apart.. *Why:* A diagram is a model for one question. It can fail when the question changes.
 ### Models, arrows and open questions (challenge) (challenge, 15 questions)
-1. (mcq) Zara says the lamp nearer the cell is brighter, because the electrons get to it first. What is wrong with this?  
-   Options: Electrons start to drift everywhere in the loop at once / Lamps never differ in brightness / Electrons never reach lamps  
-   **Answer:** Electrons start to drift everywhere in the loop at once. *Why:* The wire is already full of electrons all round the loop. When the switch closes they all start together, so the current is the same at every point.
+1. (mcq) Ravi swaps two lamps in a series loop. The brighter glow moves with the lamp. What does this show?  
+   Options: The lamp itself is a little different / The first place in a loop always gets more current / Swapping lamps changes the push of the cells  
+   **Answer:** The lamp itself is a little different. *Why:* A difference that follows the lamp belongs to the lamp, for example a slightly thinner filament. The current is the same at every place in the loop, so the place cannot be the cause.
 2. (truefalse) A model that gives a wrong answer to one question is useless for every question.  
    **Answer:** False. *Why:* A model can fail on one question and answer another well. The water model fails on cut wires and still shows that the flow is the same all round.
 3. (fill) Two 3-ohm lamps and a switch of almost no resistance sit in one series loop. The total is about ____ ohms.  
@@ -666,7 +667,7 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
 8. (mcq) Two AA cells sit plus end to plus end, and a lamp joins the two minus ends. Why is the lamp dark?  
    Options: Cells cannot work without a switch / The cells use each other up / The two pushes work against each other and cancel  
    **Answer:** The two pushes work against each other and cancel. *Why:* Cells add their pushes only when joined plus to minus. Facing each other, the pushes cancel.
-9. (mcq) The water model of a circuit is wrong in one way. Which?  
+9. (mcq) Which of these is a place where the water model of a circuit fails?  
    Options: A cut water pipe spills but a cut wire does not / Water cannot go round a loop / Water pipes have no flow  
    **Answer:** A cut water pipe spills but a cut wire does not. *Why:* The model shows the same flow all round, but a cut wire does not spill. Every model fails somewhere.
 10. (mcq) A student says the rope model fails to light a lamp, so it is useless. What is the best reply?  
@@ -697,8 +698,8 @@ Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already t
 
 ## Open questions
 - **What is electric charge?** Physics measures charge and predicts its effects very exactly. No accepted theory says what charge is made of, or explains it by anything simpler.
-- **Why do an electron and a proton carry exactly equal and opposite charges?** Measurements find the two equal to better than one part in a billion billion. The particles are otherwise very different, and physicists have proposals for why the charges match, and no tested answer.
-- **Can a material carry current with no resistance at room temperature and ordinary pressure?** Superconductors lose all resistance, but the known ones need great cold or enormous pressure. Claims of a room-temperature one, including a much-discussed claim in 2023, have not held up when other laboratories repeated the tests.
+- **Why do an electron and a proton carry exactly equal and opposite charges?** Measurements find the two equal to better than one part in a billion billion. The two particles are very different in other ways. Physicists have proposals for why the charges match, but no tested answer.
+- **Can a material carry current with no resistance at room temperature, with no special cooling or squeezing?** Superconductors lose all resistance. The known ones work only when very cold, or when squeezed very hard. A few claims of one that works at room temperature, including a much-discussed claim in 2023, have not held up when other laboratories repeated the tests.
 - **What is the best first model of a circuit for a learner?** Researchers who study how children learn have compared water, rope and crowd models. Each helps with some ideas and plants a wrong idea elsewhere, and studies have not shown one to be best for everyone.
 
 ## Questions to ask kids
