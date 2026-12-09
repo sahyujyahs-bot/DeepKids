@@ -63,7 +63,7 @@
    ],
    "perspectives": [
     {
-     "who": "Al-Biruni, working in Ghazni in the 11th century CE, and Al-Khazini, who wrote The Book of the Balance of Wisdom in Merv in 1121 CE",
+     "who": "Al-Biruni, working in Ghazni in the 11th century CE, and Al-Khazini, who wrote The Book of the Balance of Wisdom in Merv in about 1121 CE",
      "explanation": "They measured the densities of metals and gems with overflow vessels and fine balances, and listed them in tables. Many of their values are close to modern ones. Jewellers used the tables to tell a true gem from a false one."
     }
    ],
@@ -497,7 +497,7 @@
  "roots": {
   "context": "We have been learning how density decides what floats and how deep. Now we ask what floating tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Straw Hydrometer test, the straw sinks until the water it pushes aside weighs the same as the straw. In salty water a smaller amount of water weighs that much, so the straw should stand higher. A floating thing sits in a space it has cleared, and the water that left that space weighs exactly what the thing weighs.",
+   "truth": "In the Straw Hydrometer test, the straw sinks until the water it pushes aside weighs the same as the straw. In salty water a smaller amount of water weighs that much, so the straw should stand higher. A floating thing sits in a hollow it has made in the water, and the water that left that hollow weighs exactly what the thing weighs.",
    "habit": "We picture a floating thing as resting on top of the water, the way a cup rests on a table, with the water as a floor. That makes the boat and the water two separate things. The test shows the float settling into the water until the two are in exact balance. So the float's height is a measurement of the liquid.",
    "evidence": "The same straw, unchanged, should stand at one mark in tap water and at a clearly higher mark in strong salt water. The only way one straw can show two levels is if its level is set jointly by its own weight and the density of the liquid."
   },
@@ -514,7 +514,7 @@
     "link": "A steel ship floats because of the air-filled space inside the hull. The steel alone would sink. The lesson's average density puts a number on the old teaching that the empty part is doing work."
    },
    {
-    "source": "Tirukkural, kural 595",
+    "source": "Tirukkural, chapter 60 (on ardour)",
     "teaching": "The stalk of a water flower is as long as the water is deep. In the same way, Tiruvalluvar says, a person rises as high as the strength of their spirit.",
     "link": "A flower floating on a pond rises and falls with the water, always staying at the surface. Tiruvalluvar uses that true observation of floating as a picture of the mind. The science gives the cause of the flower's rise. The poet draws a meaning from it that science does not test."
    },
@@ -530,7 +530,7 @@
     "status": "settled"
    },
    {
-    "text": "What mass is, and why the two ways of measuring it always agree, is not known.",
+    "text": "Nobody can yet say what mass is, or why two different tests of it always give the same answer.",
     "status": "open"
    }
   ],
@@ -554,7 +554,7 @@
  "open_questions": [
   {
    "q": "What is mass, and why do the two ways of measuring it always agree?",
-   "why_open": "Mass shows up as resistance to being moved and as the strength of gravity's pull. Experiments find the two equal to extreme accuracy. Einstein built his theory of gravity on that fact, but no theory explains why it must be so."
+   "why_open": "Mass shows up as resistance to being moved and as the strength of gravity's pull. Experiments find the two equal to extreme accuracy. Einstein built his theory of gravity on that fact, but no theory explains why it must be so. Space is another word like this. We can measure the room a thing takes up, but nobody can say what space itself is."
   },
   {
    "q": "How do sperm whales and other deep-diving whales manage their density on dives of more than a kilometre?",
@@ -581,7 +581,7 @@
    "Archimedes, On Floating Bodies, book 1.",
    "Galileo Galilei, La Bilancetta (1586) and Discourse on Bodies in Water (1612).",
    "Vitruvius, On Architecture, book 9, introduction (the crown story).",
-   "Al-Khazini, The Book of the Balance of Wisdom (1121 CE).",
+   "Al-Khazini, The Book of the Balance of Wisdom (about 1121 CE).",
    "Synesius of Cyrene, letter 15, to Hypatia.",
    "J. H. Pratt and G. B. Airy, papers on the attraction of the Himalaya, Philosophical Transactions of the Royal Society (1855).",
    "Argo programme, international ocean float array, and the Indian National Centre for Ocean Information Services.",
@@ -593,38 +593,21 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. The main investigation needs no heat, flame or electricity. The child seals one end of a 10 to 12 cm piece of drinking straw with a pea-sized ball of modelling clay, adding clay until the straw floats upright in a tall glass of tap water with about 2 cm showing. The child marks the water line on the straw with a marker, then moves the straw to a second glass with 3 heaped tablespoons of salt stirred into the same amount of water, and marks again. The straw stands clearly higher in salt water, by about 5 to 10 mm. Then the child tests one, two and three spoons, and a mystery glass, and reads the saltiness from the straw. Backups: if there is no clay, use a pencil stub with two drawing pins pushed into the bottom, or a small empty tablet bottle with rice grains inside. If the straw tips over, add clay. If it sinks, remove clay. The Class 4 lesson already floats a potato in salt water, so this test goes further by measuring. The intro's tumbler push uses a bucket of water and no small parts.",
+  "note": "Deep part only. The main investigation needs no heat, flame or electricity. The child seals one end of a 10 to 12 cm piece of drinking straw with a pea-sized ball of modelling clay, adding clay until the straw floats upright in a tall glass of tap water with about 2 cm showing. The child marks the water line on the straw with a marker, then moves the straw to a second glass with 3 heaped tablespoons of salt stirred into the same amount of water, and marks again. The straw stands clearly higher in salt water, by about 5 to 10 mm. Then the child tests one, two and three spoons, and a mystery glass, and reads the saltiness from the straw. Backups: if there is no clay, use a pencil stub with two drawing pins pushed into the bottom, or a small empty tablet bottle with rice grains inside. If the straw tips over, add clay. If it sinks, remove clay. The Class 4 lesson already floats a potato in salt water, so this test goes further by measuring. The intro's tumbler push uses a bucket of water and no small parts. Fact check 9 Dec 2026: about 30 items listed, 4 searched (INS Vikrant, Al-Khazini and Galileo 1586, Lothal debate, Tirukkural). Fine: 2 (Galileo La Bilancetta 1586; the Lothal dock-or-tank debate and S. R. Rao's excavation from 1955). Corrected or softened: 3 (INS Vikrant is about 45,000 tonnes at full load by the Ministry of Defence, not 43,000; Al-Khazini 'about 1121 CE'; Tirukkural cited by chapter 60 since the verse number could not be confirmed online). Removed: 0. Straw hydrometer numbers checked by calculation: a 10 to 12 cm straw with 2 cm showing should stand about 4 to 5 mm higher for each heaped spoon of salt in a tumbler, so 3 spoons give about 8 to 12 mm.",
   "main_investigation": "The Straw Hydrometer: build a float that reads how salty water is",
   "verify": [
-   "Densities in g per cubic cm: cork about 0.2, teak about 0.65, ice 0.92, coconut oil 0.92, sea water 1.025, milk about 1.03, honey about 1.4, glass about 2.5, aluminium 2.7, steel about 7.8, silver 10.5, lead 11.3, mercury 13.6, gold 19.3, osmium 22.6.",
-   "Ebony sinks in water.",
-   "Al-Biruni's and Al-Khazini's density tables. Al-Khazini 1121 CE at Merv.",
-   "Archimedes about 250 BCE. Vitruvius wrote about 200 years later. Galileo's La Bilancetta 1586.",
-   "INS Vikrant: about 45,000 tonnes displacement, Cochin Shipyard, 2022.",
-   "A ship with a 10 m draught rises about 25 cm from fresh water to sea water.",
-   "Dead Sea density about 1.24.",
-   "Plimsoll line law in Britain 1876. Load line letters TF, F, T, S, W.",
-   "Synesius's letter to Hypatia describing a hydroscope, about 400 CE.",
-   "Lactometer: milk about 1.03, skimming raises the reading and watering lowers it.",
-   "INS Kalvari built in Mumbai, commissioned 2017.",
-   "Swim bladder in most bony fishes. Sharks have none and have an oil-rich liver.",
-   "Water densest at about 4 °C. Ice takes about one tenth more room. Solid wax sinks in melted wax.",
-   "Tsomgo Lake in Sikkim freezes in winter.",
-   "Air about 1.2 g per litre. Helium about 0.17 g per litre. Montgolfier flight with people, Paris, 1783. Weather balloons rise above 20 km.",
-   "Vasa sank in 1628 after sailing about a kilometre.",
-   "Kattumaram meaning and the origin of 'catamaran'.",
-   "Masula boats and kettuvallam are sewn with coir. Beypore urus built without drawn plans. Parisal at Hogenakkal.",
-   "Crust about 2.7, rock beneath about 3.3. Crust about 35 to 40 km under most of India and about 70 km under the Himalaya.",
-   "Pratt and Airy 1855. Pratt lived in Calcutta. Scandinavia rising up to about 9 mm a year.",
-   "Earth 5.5, Saturn about 0.7, Sun about 1.4. Neutron star teaspoon about a billion tonnes or more.",
-   "Higgs field confirmed 2012 and accounts for about 1% of ordinary mass.",
-   "Argo: about 4,000 floats, 2,000 m, about every ten days, India takes part.",
-   "Old eggs float because the air cell grows.",
-   "Thermal expansion as a large share of sea-level rise.",
-   "Galileo and delle Colombe 1611, publication 1612, ebony chip.",
-   "Malcolm Clarke's spermaceti idea and its critics.",
-   "Lothal: S. R. Rao, about 4,400 years old, dock or tank debate.",
-   "Tao Te Ching 11. Tirukkural 595 wording. Zhuangzi chapter 6 line."
+   "Densities in g per cubic cm: cork about 0.2, teak about 0.65, ice 0.92, coconut oil 0.92, sea water 1.025, milk about 1.03, honey about 1.4, glass about 2.5, aluminium 2.7, steel about 7.8, silver 10.5, lead 11.3, mercury 13.6, gold 19.3, osmium 22.6; ebony sinks in water.",
+   "Al-Biruni's and Al-Khazini's density tables (Al-Khazini about 1121 CE at Merv); Archimedes about 250 BCE; Vitruvius about 200 years later; Galileo 1586, 1611 and 1612.",
+   "A ship with a 10 m draught rises about 25 cm from fresh water to sea water; Dead Sea density about 1.24; Plimsoll line law in Britain 1876 and the load line letters.",
+   "Synesius's letter to Hypatia describing a hydroscope, about 400 CE (letter 15); lactometer: milk about 1.03.",
+   "INS Kalvari built in Mumbai, commissioned 2017; swim bladder in most bony fishes and sharks with an oil-rich liver; water densest at about 4 degrees Celsius; Tsomgo Lake freezes in winter.",
+   "Air about 1.2 g per litre; helium about 0.17 g per litre; Montgolfier flight with people, Paris, 1783; weather balloons above 20 km; Vasa sank in 1628 after about a kilometre.",
+   "Kattumaram meaning and the origin of 'catamaran'; masula boats and kettuvallam sewn with coir; Beypore uru built without drawn plans; parisal at Hogenakkal.",
+   "Crust about 2.7, rock beneath about 3.3; crust about 35 to 40 km under most of India and about 70 km under the Himalaya; Pratt and Airy 1855; Scandinavia rising up to about 9 mm a year.",
+   "Earth 5.5, Saturn about 0.7, Sun about 1.4; neutron star teaspoon about a billion tonnes or more; Higgs field confirmed 2012 and accounts for about 1% of ordinary mass.",
+   "Argo: about 4,000 floats, 2,000 m, about every ten days, India takes part; old eggs float because the air cell grows; thermal expansion as a large share of sea-level rise.",
+   "Galileo and delle Colombe 1611, publication 1612, ebony chip; Malcolm Clarke's spermaceti idea and its critics; Lothal about 4,400 years old, dock or tank debate (both views confirmed as live).",
+   "Tao Te Ching 11; Tirukkural chapter 60 wording (now cited by chapter, not verse number); Zhuangzi chapter 6 line."
   ],
   "flashcard_words": [
    "mass",
@@ -1003,7 +986,7 @@
     {
      "id": "e1s3",
      "mins": 4,
-     "do": "Ask for the prediction before salt is added. Write it on the results page. Then, with the straw standing in the tap water, lift it out, and mark the wet line on the tape with a pencil. Write T beside the mark, for tap water.",
+     "do": "Ask for the prediction before salt is added. Write it on the results page. Then lift the straw out of the tap water and mark the wet line on the tape with a pencil. Write T beside the mark, for tap water.",
      "say": "We have marked where the water reaches on the straw. If the water had salt dissolved in it, would the straw stand higher, lower or at the same level? Why do you think so?",
      "kid": "Say if the straw will stand higher, lower or the same in salty water. Mark the wet line T.",
      "adult": false,
@@ -1039,7 +1022,7 @@
     {
      "id": "e1s5",
      "mins": 10,
-     "do": "Make three more glasses of the same size with the same amount of water. Stir 1 heaped tablespoon of salt into the first, 2 into the second and 3 into the third. Put the straw into each glass in turn and mark the wet line on a fresh strip of tape or on the same strip. Write 1, 2 and 3 beside the marks. You now have a scale from tap water to 3 spoons.",
+     "do": "Make three more glasses of the same size with the same amount of water. Stir 1 heaped tablespoon of salt into the first, 2 into the second and 3 into the third. Put the straw into each glass in turn. Mark the wet line on a fresh strip of tape or on the same strip. Write 1, 2 and 3 beside the marks. You now have a scale from tap water to 3 spoons.",
      "say": "Look at the marks. Are they evenly spaced? What do they tell you about each spoon of salt?",
      "kid": "Make glasses with 1, 2 and 3 spoons of salt. Mark the straw for each.",
      "adult": false,
@@ -1169,7 +1152,7 @@
     {
      "id": "e2s3",
      "mins": 10,
-     "do": "Shape the clay into a wide bowl, with thin walls that curve up to a rim, and lower it onto the water. Add 1-rupee coins to the middle, one at a time, and count until the boat sinks or water spills in over the rim. Write the count. Take the clay out and dry it. Do this three times, and use the middle count. Keep the coins and the clay away from children under five.",
+     "do": "Shape the clay into a wide bowl, with thin walls that curve up to a rim, and lower it onto the water. Add 1-rupee coins to the middle, one at a time. Count them until the boat sinks or water spills in over the rim. Write the count. Take the clay out and dry it. Do this three times, and use the middle count. Keep the coins and the clay away from children under five.",
      "say": "How many coins can the wide bowl carry? How does the water line change as you add coins?",
      "kid": "Make a wide bowl. Add coins one at a time. Count the coins when it sinks.",
      "adult": false,
@@ -1196,7 +1179,7 @@
     {
      "id": "e2s5",
      "mins": 8,
-     "do": "Dry everything. Fill in the 'what I think, what I saw, why' lines. Then talk about the surprise: the clay did not change, but its shape did. Ask what the air in the bowl has to do with it, and what the test cannot tell us. We did not measure the volume of the bowl or the mass of the clay exactly, so we cannot work out its density.",
+     "do": "Dry everything. Fill in the 'what I think, what I saw, why' lines. Then talk about the surprise: the clay did not change, but its shape did. Ask what the air in the bowl has to do with it, and what the test cannot tell us. We did not measure the volume of the bowl or the mass of the clay exactly. So we cannot work out its density.",
      "say": "The same clay sank as a ball and floated as a bowl. What changed? Where is the air in the bowl, and what does it do to the average density?",
      "kid": "Write what you think, what you saw and why. Say what changed when you made a bowl.",
      "adult": false,
@@ -1268,7 +1251,7 @@
       },
       {
        "f": "Steel",
-       "b": "Density: about 7.8 grams per cubic centimetre. Sinks in water as a solid block. A steel ship floats because of the air inside the hull."
+       "b": "Density: about 7.8 grams per cubic centimetre. Sinks in water as a solid block. A steel ship floats, because its hull holds so much air."
       },
       {
        "f": "Iron",
@@ -1521,7 +1504,7 @@
     {
      "id": "a2s2",
      "mins": 6,
-     "do": "Pour 3 tablespoons of cooking oil slowly over the back of the spoon in the same way, on top of the coloured water. Look at the three layers from the side. Draw them in order. Gently tilt the glass and see which layers move.",
+     "do": "Pour 3 tablespoons of cooking oil slowly over the back of the spoon in the same way. It goes on top of the coloured water. Look at the three layers from the side. Draw them in order. Gently tilt the glass and see which layers move.",
      "say": "Which layer is at the bottom, which in the middle and which at the top? Which is the densest and which is the lightest?",
      "kid": "Pour the oil on top. Draw the three layers in order.",
      "adult": false,
@@ -1652,7 +1635,7 @@
    "id": "ch1",
    "title": "Make a diver that rises and sinks without a motor",
    "mins": 35,
-   "context": "This is a design challenge. You make a small diver that rises and sinks in a bottle when you squeeze it. Then you try to make it hang still in the middle.",
+   "context": "This is a design challenge. You build a small diver for a bottle. A squeeze sends it down, and letting go brings it up. Then you try to make it hang in the middle.",
    "problem": "Make a diver that sinks when you squeeze a bottle and rises when you let go. Then make it hang still in the middle of the bottle for 5 seconds.",
    "constraints": [
     "Use a clean plastic bottle and things from the kitchen or desk.",
@@ -1706,7 +1689,7 @@
     {
      "id": "ch1s2",
      "mins": 10,
-     "do": "Put the diver in the bottle. Fill the bottle to the very top with water, so that no air is left at the top, and screw the cap on tight. Squeeze the sides of the bottle with your hands, gently at first. Watch the diver. Let go and watch. Try to make the diver sink to the bottom and then rise.",
+     "do": "Put the diver in the bottle. Fill the bottle to the very top with water, so that no air is left at the top. Screw the cap on tight. Squeeze the sides of the bottle with your hands, gently at first. Watch the diver. Let go and watch. Try to make the diver sink to the bottom and then rise.",
      "say": "What happens to the diver when you squeeze? What happens when you let go? What is happening to the air bubble inside it?",
      "kid": "Fill the bottle to the top. Cap it. Squeeze the sides. Watch the diver.",
      "adult": false,

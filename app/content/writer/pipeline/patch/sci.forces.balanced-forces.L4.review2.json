@@ -1,0 +1,55 @@
+{
+ "unit": "sci.forces.balanced-forces.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Left pushes: 70 and 40 newtons. Right push: 90 newtons. Find the net force and say what the box does."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "A heavy team in socks loses to a lighter team in rubber shoes. How, if the rope pulls both equally?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A team's best grip is 800 newtons and the rope pulls with 900. The net force on the team is ____ newtons."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "Odd one out: the Earth's pull on a coconut, the stalk's pull, the wind's push, or the coconut's pull on the Earth?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.p",
+   "value": "A friend leans on a wall and says the wall does nothing. How can you show she is wrong?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "'Because a rope has only one tightness,' said Kunjumol. 'I have made rope all my life. You cannot make one that pulls harder at one end than the other. Whatever goes in here comes out there. The rope only carries.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "This whole lesson has used the word 'force' as if everyone knew what one is. Nobody has seen a force. We see a rubber band stretch or a cart speed up, and we say a force did it. Newton's laws tell us how to calculate with forces, and the calculations work. They do not tell us what a force is. Some physicists think a force is only a helpful way of keeping accounts of motion. And the most familiar force of all may not be a force. In Einstein's theory, gravity is a bending of space and time. Even the words space and time are used in the same way. Science cannot yet say what time is, though clocks measure it very well. What do you think a force is? What could you do to check?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Make sure the rope can be stretched taut before the pullers reach the end of the floor. Sit on a smooth, clear floor with no furniture nearby. If a band stretches past double its length, use a bundle of three bands at each end. Use the same number at both ends, and check both bundles with the bottle."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.q",
+   "value": "Inside a train with covered windows, could a test with pushes and pulls tell if the train is still or running steadily?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Draw the forces on a falling circle at the start of its fall. Draw them again when it has fallen for a moment and stopped speeding up. Say why a larger weight needs a larger push of the air to balance it."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.who",
+   "value": "Al-Biruni, working in Ghazni in the 11th century CE, and Al-Khazini, who wrote The Book of the Balance of Wisdom in Merv in about 1121 CE"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.3",
+   "value": "Al-Khazini, The Book of the Balance of Wisdom (about 1121 CE)."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Tirukkural, chapter 60 (on ardour)"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Densities in g per cubic cm: cork about 0.2, teak about 0.65, ice 0.92, coconut oil 0.92, sea water 1.025, milk about 1.03, honey about 1.4, glass about 2.5, aluminium 2.7, steel about 7.8, silver 10.5, lead 11.3, mercury 13.6, gold 19.3, osmium 22.6; ebony sinks in water.",
+    "Al-Biruni's and Al-Khazini's density tables (Al-Khazini about 1121 CE at Merv); Archimedes about 250 BCE; Vitruvius about 200 years later; Galileo 1586, 1611 and 1612.",
+    "A ship with a 10 m draught rises about 25 cm from fresh water to sea water; Dead Sea density about 1.24; Plimsoll line law in Britain 1876 and the load line letters.",
+    "Synesius's letter to Hypatia describing a hydroscope, about 400 CE (letter 15); lactometer: milk about 1.03.",
+    "INS Kalvari built in Mumbai, commissioned 2017; swim bladder in most bony fishes and sharks with an oil-rich liver; water densest at about 4 degrees Celsius; Tsomgo Lake freezes in winter.",
+    "Air about 1.2 g per litre; helium about 0.17 g per litre; Montgolfier flight with people, Paris, 1783; weather balloons above 20 km; Vasa sank in 1628 after about a kilometre.",
+    "Kattumaram meaning and the origin of 'catamaran'; masula boats and kettuvallam sewn with coir; Beypore uru built without drawn plans; parisal at Hogenakkal.",
+    "Crust about 2.7, rock beneath about 3.3; crust about 35 to 40 km under most of India and about 70 km under the Himalaya; Pratt and Airy 1855; Scandinavia rising up to about 9 mm a year.",
+    "Earth 5.5, Saturn about 0.7, Sun about 1.4; neutron star teaspoon about a billion tonnes or more; Higgs field confirmed 2012 and accounts for about 1% of ordinary mass.",
+    "Argo: about 4,000 floats, 2,000 m, about every ten days, India takes part; old eggs float because the air cell grows; thermal expansion as a large share of sea-level rise.",
+    "Galileo and delle Colombe 1611, publication 1612, ebony chip; Malcolm Clarke's spermaceti idea and its critics; Lothal about 4,400 years old, dock or tank debate (both views confirmed as live).",
+    "Tao Te Ching 11; Tirukkural chapter 60 wording (now cited by chapter, not verse number); Zhuangzi chapter 6 line."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 9 Dec 2026: about 30 items listed, 4 searched (INS Vikrant, Al-Khazini and Galileo 1586, Lothal debate, Tirukkural). Fine: 2 (Galileo La Bilancetta 1586; the Lothal dock-or-tank debate and S. R. Rao's excavation from 1955). Corrected or softened: 3 (INS Vikrant is about 45,000 tonnes at full load by the Ministry of Defence, not 43,000; Al-Khazini 'about 1121 CE'; Tirukkural cited by chapter 60 since the verse number could not be confirmed online). Removed: 0. Straw hydrometer numbers checked by calculation: a 10 to 12 cm straw with 2 cm showing should stand about 4 to 5 mm higher for each heaped spoon of salt in a tumbler, so 3 spoons give about 8 to 12 mm."
+  }
+ ]
+}

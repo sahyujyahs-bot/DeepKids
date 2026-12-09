@@ -1,0 +1,15 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We picture a floating thing as resting on top of the water, the way a cup rests on a table, with the water as a floor. That makes the boat and the water two separate things. The test shows the float settling into the water until the two are in exact balance. So the float's height is a measurement of the liquid."
+  },
+  {
+   "op": "append_text",
+   "path": "open_questions.0.why_open",
+   "text": " Space is another word like this. We can measure the room a thing takes up, but nobody can say what space itself is."
+  }
+ ]
+}

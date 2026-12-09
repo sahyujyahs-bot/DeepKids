@@ -1,0 +1,50 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Ask for the prediction before salt is added. Write it on the results page. Then lift the straw out of the tap water and mark the wet line on the tape with a pencil. Write T beside the mark, for tap water."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Make three more glasses of the same size with the same amount of water. Stir 1 heaped tablespoon of salt into the first, 2 into the second and 3 into the third. Put the straw into each glass in turn. Mark the wet line on a fresh strip of tape or on the same strip. Write 1, 2 and 3 beside the marks. You now have a scale from tap water to 3 spoons."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Shape the clay into a wide bowl, with thin walls that curve up to a rim, and lower it onto the water. Add 1-rupee coins to the middle, one at a time. Count them until the boat sinks or water spills in over the rim. Write the count. Take the clay out and dry it. Do this three times, and use the middle count. Keep the coins and the clay away from children under five."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.do",
+   "value": "Dry everything. Fill in the 'what I think, what I saw, why' lines. Then talk about the surprise: the clay did not change, but its shape did. Ask what the air in the bowl has to do with it, and what the test cannot tell us. We did not measure the volume of the bowl or the mass of the clay exactly. So we cannot work out its density."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Put the diver in the bottle. Fill the bottle to the very top with water, so that no air is left at the top. Screw the cap on tight. Squeeze the sides of the bottle with your hands, gently at first. Watch the diver. Let go and watch. Try to make the diver sink to the bottom and then rise."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Nobody can yet say what mass is, or why two different tests of it always give the same answer."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.b",
+   "value": "Density: about 7.8 grams per cubic centimetre. Sinks in water as a solid block. A steel ship floats, because its hull holds so much air."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design challenge. You build a small diver for a bottle. A squeeze sends it down, and letting go brings it up. Then you try to make it hang in the middle."
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.18.description",
+   "text": " The same is true of space. When we say that volume is the space a thing takes up, we mean room that can be measured. What space itself is, and why it has the shape and size it does, is also not fully known."
+  }
+ ]
+}

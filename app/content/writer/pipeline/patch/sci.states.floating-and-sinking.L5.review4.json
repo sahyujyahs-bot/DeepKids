@@ -1,0 +1,20 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Every card has used the word mass as if we knew what it meant. We know how to measure it. A thing with more mass is harder to get moving, and gravity pulls on it more. Those are two different tests, and they always give the same answer. Nobody knows why they must. Where does mass come from? In 2012 physicists confirmed a field, named after Peter Higgs, that gives mass to the most basic particles. That explains only about one part in a hundred of the mass of an ordinary object. Nearly all the rest comes from the energy that holds the tiniest particles together inside each atom's centre. So most of your mass is energy, and what energy is, nobody can yet say."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Straw Hydrometer test, the straw sinks until the water it pushes aside weighs the same as the straw. In salty water a smaller amount of water weighs that much, so the straw should stand higher. A floating thing sits in a hollow it has made in the water, and the water that left that hollow weighs exactly what the thing weighs."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Pour 3 tablespoons of cooking oil slowly over the back of the spoon in the same way. It goes on top of the coloured water. Look at the three layers from the side. Draw them in order. Gently tilt the glass and see which layers move."
+  }
+ ]
+}

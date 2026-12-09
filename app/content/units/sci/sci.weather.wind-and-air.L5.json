@@ -49,7 +49,7 @@
    "concept": "Air has weight, and the weight of the air above presses on everything below",
    "status": "defined",
    "definition": "A cubic metre of air near the ground has a mass of about 1.2 kilograms. Air pressure is the push caused by the weight of all the air above a place.",
-   "description": "Air feels like nothing, yet it has weight. A box one metre long, wide and high holds about 1.2 kilograms of air. The air in a small bedroom weighs about as much as a ten-year-old child. Above every square metre of ground stands a column of air reaching to the edge of space. That column weighs about 10 tonnes. We do not feel crushed, because the air pushes on us equally from all sides, and our bodies push back. This push is called air pressure. Where the column above is heavier, the pressure at the ground is higher.",
+   "description": "Air feels like nothing, yet it has weight. A box one metre long, wide and high holds about 1.2 kilograms of air. The air in a small bedroom weighs about as much as a ten-year-old child. Above every square metre of ground stands a column of air reaching to the edge of space. That column weighs about 10 tonnes. We are not crushed, because the air pushes on us equally from all sides, and our bodies push back. This push is called air pressure. Where the column above is heavier, the pressure at the ground is higher.",
    "examples": [
     "A room 3 metres by 4 metres and 3 metres high holds 36 cubic metres of air. 36 times 1.2 is about 43 kilograms.",
     "A football pumped hard weighs a few grams more than the same football flat.",
@@ -58,7 +58,7 @@
    "perspectives": [
     {
      "who": "Evangelista Torricelli, in Italy, in a letter of 1644",
-     "explanation": "Torricelli wrote that we live sunk at the bottom of a sea of air, and that this air has weight. He built the first instrument to measure its pressure. Before him, most scholars held that air has no weight at all."
+     "explanation": "Torricelli wrote that we live sunk at the bottom of a sea of air, and that this air has weight. He built the first instrument to measure its pressure. Many scholars before him held that air has no weight at all."
     }
    ],
    "art": "A child standing beside a bedroom with '43 kilograms of air' written inside it, and a tall column of air above one square metre of ground labelled '10 tonnes'.",
@@ -73,7 +73,7 @@
    "examples": [
     "A balloon stretched over the mouth of an empty bottle stands up when the bottle is left in strong sunshine, and sags again in the shade.",
     "A cycle tyre pumped hard on a cool morning feels tighter by the hot afternoon.",
-    "One-tenth lighter sounds small. For the 43 kilograms of air in a bedroom it is more than 4 kilograms."
+    "One-tenth lighter sounds small. For the 43 kilograms of air in a bedroom it is about 4 kilograms."
    ],
    "one_view": "The expansion of heated air was measured in the 1700s and 1800s and is described by a simple law that scientists agree on.",
    "art": "Two equal boxes: one at 20 degrees with many dots close together marked 1.2 kilograms, one at 50 degrees with fewer dots spread out marked 1.1 kilograms.",
@@ -87,7 +87,7 @@
    "description": "Hot air does not rise by its own effort. Think of oil and water in a bottle. The water is heavier for its size, so gravity pulls the water down harder. The water slides under the oil, and the oil is pushed to the top. Air does the same. The colder air around a hot patch is heavier for its size. Gravity pulls the colder air down and in underneath. The hot air is lifted. So rising always comes with sinking somewhere else. And without gravity, nothing rises at all.",
    "examples": [
     "On the International Space Station, things have no weight. A candle flame there is a small round ball, because the hot gas has no 'up' to go to.",
-    "Hold a thin strip of paper above a tube light or a sunny windowsill, and it flutters in the rising air.",
+    "Hold a thin strip of paper above a sunny windowsill or a sun-warmed rooftop, and it flutters in the rising air.",
     "A hot-air balloon floats because the heated air inside the bag weighs less than the same amount of cooler air outside."
    ],
    "perspectives": [
@@ -106,7 +106,7 @@
   {
    "concept": "Rising air and sinking air join into a loop, and wind is the bottom of the loop",
    "status": "defined",
-   "definition": "A convection loop is a closed path of moving air or liquid: up over a hot place, across at the top, down over a cooler place and back along the bottom.",
+   "definition": "A convection loop is a closed path of moving air or liquid. It goes up over a hot place, across at the top, down over a cooler place and back along the bottom.",
    "description": "Follow the air from the last card. Cold air slides in at the bottom and lifts the hot air. The lifted air cannot pile up for ever, so at the top it spreads sideways. Away from the hot patch it cools, grows heavier and sinks. At the bottom it is drawn back towards the hot patch. The path closes into a loop. The air moving along the ground, from the cool place to the hot place, is what we call wind. We stand at the bottom of the loop, so we feel only that part. The rest passes high above.",
    "examples": [
     "Black kites and eagles over Indian cities circle without flapping. They ride columns of rising hot air over roads and roofs.",
@@ -154,7 +154,7 @@
    "definition": "A land breeze is a wind that blows from the land to the sea at night, because the land has become cooler than the sea.",
    "description": "What heats quickly also cools quickly. After sunset the land loses its heat to the sky within hours. The sea has stored the day's heat deep down and stays almost as it was. Before dawn the land is the cooler of the two. Now the heavier air is over the land. It slides out under the lighter air over the sea, and the loop runs the other way. This land breeze is weaker than the sea breeze, because the night-time difference in temperature is smaller. Twice each day, near sunrise and sunset, the two sides are equal and the air falls still.",
    "examples": [
-    "Fishers with sail boats on the coasts of Tamil Nadu and Kerala have long gone out before dawn with the land breeze behind them, and come home in the afternoon with the sea breeze.",
+    "Fishers with sail boats on the coasts of Tamil Nadu and Kerala have long gone out before dawn with the land breeze behind them. They come home in the afternoon with the sea breeze.",
     "At a large lake, such as Chilika in Odisha, the same pair of breezes blows on a smaller scale."
    ],
    "one_view": "The night-time reversal is measured in the same way as the sea breeze and is not disputed.",
@@ -202,10 +202,10 @@
   {
    "concept": "The largest loops circle the Earth: air rises near the Equator and sinks near the deserts",
    "status": "defined",
-   "definition": "A Hadley cell is a loop of air that rises near the Equator, flows away high up, sinks at about 30 degrees of latitude and returns along the surface as the trade winds.",
+   "definition": "A Hadley cell is a loop of air. It rises near the Equator and flows away high up. It sinks at about 30 degrees of latitude and returns along the surface as the trade winds.",
    "description": "The Sun heats the belt near the Equator most strongly. Air rises there all year in tall rain clouds. High up, it flows away north and south. By about 30 degrees of latitude it has cooled and sinks. Sinking air is squeezed and heated, and it holds its water, so the sky stays clear. Many of the world's great deserts lie in this belt, among them the Sahara and, partly for this reason, the Thar. From there the air returns to the Equator along the surface. The Earth's spin turns it, so north of the Equator it comes from the north-east. Sailors named these steady winds the trade winds.",
    "examples": [
-    "The band of cloud and rain where the trade winds of the two halves of the Earth meet can be seen from space as a broken white belt.",
+    "The band of cloud and rain where the trade winds of the two halves of the Earth meet can be seen from space. It looks like a broken white belt.",
     "This rain belt follows the Sun. It shifts north in the northern summer and south in the northern winter."
    ],
    "perspectives": [
@@ -225,7 +225,7 @@
    "description": "The word monsoon comes from the Arabic 'mausim', which means season. In April and May the land of India and the high ground to its north heat strongly. Pressure falls over the land. The rain belt of the last card moves north over India. Winds from the cooler ocean south of the Equator are drawn across the Equator. As they cross, the Earth's spin turns them to the right, so they arrive from the south-west. They have crossed thousands of kilometres of hot sea and are full of water vapour. The rains reach Kerala around 1 June and cover the whole country by about 8 July.",
    "examples": [
     "In Kerala the arrival is called Edavappathi, 'the middle of the month of Edavam'.",
-    "Off the coast of Somalia, about one and a half kilometres up, the monsoon wind runs in a fast stream at 50 to 100 kilometres per hour. The weather scientist J. Findlater mapped it in 1969.",
+    "Off the coast of Somalia, about one and a half kilometres up, the monsoon wind runs in a fast stream. It moves at 50 to 100 kilometres per hour. The weather scientist J. Findlater mapped it in 1969.",
     "About three-quarters of India's yearly rain falls in these four months."
    ],
    "one_view": "The dates, directions and rainfall are measured by the India Meteorological Department every year. What exactly drives the monsoon is debated, and a later card gives the debate.",
@@ -260,7 +260,7 @@
    "perspectives": [
     {
      "who": "Edmond Halley, in a paper of 1686",
-     "explanation": "Halley mapped the winds of the tropical seas and proposed that the monsoon is caused by the Sun heating the land of Asia more than the ocean. It was the first scientific account, and it is the sea-breeze picture."
+     "explanation": "Halley mapped the winds of the tropical seas. He proposed that the monsoon is caused by the Sun heating the land of Asia more than the ocean. It was the first scientific account, and it is the sea-breeze picture."
     },
     {
      "who": "Sulochana Gadgil of the Indian Institute of Science, Bengaluru, in a review of 2003 and earlier papers",
@@ -282,7 +282,7 @@
    "examples": [
     "An aeroplane from Delhi to Tokyo, flying with the jet stream, takes about an hour less than the flight back.",
     "The easterly jet over South India in the monsoon months was discovered in 1958 by the Indian weather scientist P. Koteswaram.",
-    "In the monsoon months in Tamil Nadu, high thin clouds can be seen drifting from the east while the wind at the ground blows from the west."
+    "In the monsoon months in Tamil Nadu, high thin clouds can be seen drifting from the east. At the ground the wind blows from the west."
    ],
    "perspectives": [
     {
@@ -313,11 +313,11 @@
   {
    "concept": "Builders, and termites, use rising hot air to cool their homes",
    "status": "defined",
-   "definition": "The stack effect is the flow of air through a building when hot air leaves through high openings and cooler air is drawn in through low ones.",
+   "definition": "The stack effect is the flow of air through a building. Hot air leaves through high openings, and cooler air is drawn in through low ones.",
    "description": "The first loop in this lesson can be built into a house. Give hot air a way out at the top, and cooler air must come in below. Old houses across India have small openings high in the walls for this reason. Courtyard houses, such as those of Chettinad in Tamil Nadu, let hot air rise out of the open court and draw air through the shaded rooms. The Hawa Mahal in Jaipur, built in 1799, has 953 small windows that let breezes pass through. In Iran, tall wind-catcher towers bring the breeze down into rooms. Mound-building termites build tall mounds with many tunnels, and air moves through them as the day heats and cools.",
    "examples": [
     "An exhaust fan in a kitchen is fixed high on the wall, where the hot air gathers.",
-    "The Eastgate Centre, an office block in Harare, Zimbabwe, opened in 1996. Its architect, Mick Pearce, modelled its air passages on termite mounds, and it uses far less electricity for cooling than its neighbours."
+    "The Eastgate Centre, an office block in Harare, Zimbabwe, opened in 1996. Its architect, Mick Pearce, modelled its air passages on termite mounds, and it uses much less electricity for cooling than its neighbours."
    ],
    "perspectives": [
     {
@@ -326,7 +326,7 @@
     },
     {
      "who": "Scott Turner and Rupert Soar, who measured air inside living mounds in Namibia in the 2000s",
-     "explanation": "They found no steady chimney flow. The air in the tunnels sloshes in and out as the wind gusts and as the day heats and cools, more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood."
+     "explanation": "They found no steady chimney flow. The air in the tunnels sloshes in and out as the wind gusts and as the day heats and cools. It is more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood."
     }
    ],
    "art": "A cut-away courtyard house with cool air entering low and hot air leaving from the open court, beside a cut-away termite mound with tunnels and small two-way arrows.",
@@ -338,7 +338,7 @@
    "definition": "Because the monsoon winds reverse on a known calendar, a sailing ship could cross the ocean with one wind and return with the other.",
    "description": "A wind that reverses on time is a free engine that runs both ways. Sailors of India, Arabia and East Africa learned its timetable long ago. A ship left Kerala or Gujarat for Arabia and Africa with the north-east wind of winter behind it. It came back in summer on the south-west wind. Pepper from the port of Muziris in Kerala reached Rome this way about 2,000 years ago, and Roman gold coins are still found in South India. Later the same winds carried ships of the Chola kings to South-east Asia. Whole coasts lived by this calendar.",
    "examples": [
-    "A Greek sailing guide of the 1st century CE, the Periplus of the Erythraean Sea, describes the ports of India's west coast and the season for sailing to each.",
+    "A Greek sailing guide of the 1st century CE, the Periplus of the Erythraean Sea, describes the ports of India's west coast. It also gives the season for sailing to each.",
     "Wooden sailing ships called dhows still carry goods between Gujarat, the Gulf and East Africa."
    ],
    "perspectives": [
@@ -385,7 +385,7 @@
    "description": "This lesson has explained why winds blow and which way. It cannot tell you when the next gust will hit your kite. Real wind is full of swirls, large ones that break into smaller ones and smaller still. This is called turbulence. The equations that govern flowing air were written down in the 1840s. For smooth flow they can be solved. For swirling flow nobody can solve them, and nobody has even proved that solutions always exist. A prize of one million dollars has waited for that proof since 2000. Forecasters use huge computers to get close. They cannot get it exactly.",
    "examples": [
     "Watch incense smoke in still air. It rises in a smooth thread for a hand's width, then breaks suddenly into curls.",
-    "In 1963 the weather scientist Edward Lorenz found that a tiny change in the starting numbers of his computer model gave a completely different forecast after about two weeks.",
+    "In 1963 the weather scientist Edward Lorenz found that a tiny change in the starting numbers of his computer model gave a completely different forecast. This is one reason why forecasts run out after about two weeks.",
     "The bumps felt in an aeroplane are swirls of this kind in the air."
    ],
    "perspectives": [
@@ -423,7 +423,7 @@
  "agreed": [
   {
    "text": "Almost all wind and weather happen in the lowest layer of the air, which is about 16 to 18 kilometres deep over India.",
-   "evidence": "Weather balloons released twice daily from stations across India, and satellite measurements, show that temperature falls with height up to this level and that clouds and storms stop there. Above it the air is calm and layered."
+   "evidence": "Weather balloons are released twice daily from stations across India. They, and satellites, show that temperature falls with height up to this level and that clouds and storms stop there. Above it the air is calm and layered."
   },
   {
    "text": "Air pressure halves about every five and a half kilometres you go up.",
@@ -431,11 +431,11 @@
   },
   {
    "text": "Winds drive the surface currents of the sea, and off Somalia the current reverses with the monsoon.",
-   "evidence": "Ship records going back centuries, drifting buoys and satellites show the Somali Current flowing north in summer and south in winter, in step with the monsoon wind above it."
+   "evidence": "Ship records go back centuries. With drifting buoys and satellites, they show the Somali Current flowing north in summer and south in winter, in step with the monsoon wind above it."
   },
   {
    "text": "Air mixes round the whole Earth within a year or two.",
-   "evidence": "Gases released in one half of the Earth, and dust from large volcanic eruptions such as Krakatoa in 1883 and Pinatubo in 1991, have been tracked spreading round the globe within weeks, and between the two halves within about a year."
+   "evidence": "Gases released in one half of the Earth have been tracked spreading round the globe. So has dust from large volcanic eruptions such as Krakatoa in 1883 and Pinatubo in 1991. The spread takes weeks, and mixing between the two halves takes about a year."
   }
  ],
  "challenging": [
@@ -465,7 +465,7 @@
   },
   {
    "claim": "Water swirls down a drain one way in the northern half of the Earth and the other way in the southern half.",
-   "who": "A widely repeated popular belief",
+   "who": "Showmen at Equator-line tourist stops, and many popular books",
    "for": "The Earth's spin really does turn large, slow flows such as cyclones in opposite ways in the two halves.",
    "against": "A sink drains in seconds, and the spin effect over that size and time is thousands of times weaker than the leftover motion of the water. In 1962 Ascher Shapiro detected the effect only in a wide tank left still for a full day and drained very slowly.",
    "status": "rejected",
@@ -527,18 +527,18 @@
   "text": [
    "From the roof of her house near Muppandal, Jeyanthi could count forty-one wind turbines before the hills got in the way. She was ten, and she had counted them many times. In June they had all faced west, towards the gap in the hills, with their blades going round so fast they hummed.",
    "'The kodai wind has come through the pass,' her grandmother Chellammal had said then. 'Wait for Aadi. In Aadi the wind can lift a grinding stone.'",
-   "Now it was November. Jeyanthi came home from school, climbed to the roof, and stopped. Every one of the forty-one giants had turned round. They faced the north-east, and their blades turned slowly, as if they were thinking.",
+   "Now it was November. Jeyanthi came home from school, climbed to the roof, and stopped. Every one of the forty-one giants had turned round. They faced the north-east, and their blades turned slowly, slowly, one behind another.",
    "'Paatti! Who turned the giants?'",
    "Chellammal came up the stairs one at a time. She sniffed the air. 'Nobody. The vaadai has come. Feel how cool it is.' She counted on her fingers. 'Thendral from the south, soft. Vaadai from the north, cold. Kondal from the east, with rain. Kodai from the west, strong. Four winds, child. Four visitors, each in their season.'",
    "A motorbike stopped in the lane. It was Roslin, who climbed the towers and mended the machines inside. Jeyanthi shouted her question down.",
    "Roslin took off her helmet and came up. 'Your grandmother is right. Nobody turned them. Each head has a little vane on top and a motor inside. When the wind shifts, the head turns to face it. You are looking at forty-one wind vanes.' She smiled at Chellammal. 'But I count one wind, not four. Air goes from where it presses hard to where it presses less. In June the land far to our north was hot, and the air came in from the sea side. Now that land is cooling fast, and the air is going back out.'",
    "'One visitor who comes and goes,' said Chellammal, not sounding convinced.",
-   "Jeyanthi's cousin Anthony had come up too, smelling of salt. He fished from the shore near Kanyakumari. 'You two talk about the year,' he said. 'I see it every day. Before dawn the wind blows off the land and takes my boat out. After noon it blows off the sea and brings me home. It turns round twice a day. I have never needed anyone to explain it. The sand is hot by noon and cold by night, and the sea does not care.'",
+   "Jeyanthi's cousin Anthony had come up too, smelling of salt. He fished from the shore near Kanyakumari. 'You two talk about the year,' he said. 'I see it every day. Before dawn the wind blows off the land and takes my boat out. After noon it blows off the sea and brings me home. It turns round twice a day. I have never needed anyone to explain it. The sand is hot by noon and cold by night, and the sea keeps its heat.'",
    "Above the roofs of the village two black kites hung in the air without a single flap of their wings. 'The birds know it too,' said Anthony. 'They do not need the names. They find the warm air that is rising, and they ride up on it, and slide off sideways when it is done.'",
    "Jeyanthi looked from one to the other. 'So Anthony's wind turns round in a day. And the giants' wind turns round in a year. Is the big one just the small one, grown up?'",
    "'Partly,' said Roslin. 'People who study the monsoon still argue about that. The year wind comes from so far that the turning Earth bends it. Anthony's breeze is too short to bend much. But yes. Hot side, cool side, and the air goes round.'",
    "'Goes round?' said Jeyanthi. 'Paatti says the wind comes from the north. Where does it go after it passes us?'",
-   "'On towards the sea,' said Roslin. 'Then up, somewhere. Then back, high over our heads, where we cannot feel it. It must. If air only ever left the north and none returned, the north would run out of air.'",
+   "'On towards the sea,' said Roslin. 'Then up, somewhere. Then back, high over our heads, where we cannot sense it. It must. If air only ever left the north and none returned, the north would run out of air.'",
    "Jeyanthi remembered something from Aadi. The wind on the roof had torn at the washing from the west. And far above, the thin white clouds had been sliding the other way, slowly, from the east. She had thought the sky was confused.",
    "'I saw it,' she said. 'The top going the other way.'",
    "Chellammal was quiet for a while. 'Then my four visitors are one traveller,' she said, 'who keeps coming back by another door.'",
@@ -558,7 +558,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, scholars who followed Aristotle taught that wind is a dry breath given off by the heated earth. Air itself was thought to have no weight, so it was hard to see how air could push. The idea fitted what people saw: wind seems to come from nowhere, and you cannot weigh a handful of air. Sailors on the Indian Ocean, meanwhile, used the monsoon winds by a calendar and did not need a theory. In 1644 Evangelista Torricelli in Italy showed that air has weight and presses on everything. In 1686 Edmond Halley drew the first map of the winds of the tropical seas, and proposed that the Sun's uneven heating of land and sea drives the monsoon. In 1735 George Hadley added the spin of the Earth to explain the trade winds, and in 1856 the schoolteacher William Ferrel put the sums right. In 1958 Joanne Simpson and Herbert Riehl showed that the rising part of the great loop happens in tall storm clouds. From the 1970s Sulochana Gadgil in Bengaluru showed that the monsoon belongs to a rain belt that circles the Earth.",
+  "story": "For about two thousand years, scholars who followed Aristotle taught that wind is a dry breath given off by the heated earth. Air itself was thought to have no weight, so it was hard to see how air could push. The idea fitted what people saw: wind seems to come from nowhere, and you cannot weigh a handful of air. Sailors on the Indian Ocean, meanwhile, used the monsoon winds by a calendar and did not need a theory. In 1644 Evangelista Torricelli in Italy showed that air has weight and presses on everything. In 1686 Edmond Halley drew the first map of the winds of the tropical seas. He proposed that the Sun's uneven heating of land and sea drives the monsoon. In 1735 George Hadley added the spin of the Earth to explain the trade winds, and in 1856 the schoolteacher William Ferrel put the sums right. In 1958 Joanne Simpson and Herbert Riehl showed that the rising part of the great loop happens in tall storm clouds. From the 1970s Sulochana Gadgil in Bengaluru showed that the monsoon belongs to a rain belt that circles the Earth.",
   "who": "Evangelista Torricelli, Edmond Halley, George Hadley, William Ferrel, Joanne Simpson, Herbert Riehl, Sulochana Gadgil",
   "when": "1644 to the 2000s",
   "wrong_idea": "Wind is a dry breath that rises out of the earth, and air has no weight."
@@ -567,7 +567,7 @@
   "context": "You have made a loop of moving water with ice, and followed the same loop through breezes, the monsoon and the winds of the Earth. Now we ask what wind tells us about ourselves and the world.",
   "deep_truth": {
    "truth": "In the Ice Corner Test, the blue water crept along the bottom, away from the ice. The red water at the top drifted the other way, towards the ice. The box was full, so water could leave one place only as other water came in. The sky is full of air in the same way. So every wind has a return wind somewhere, and 'a wind' is the one stretch of a closed loop that touches our skin.",
-   "habit": "We speak of a wind as a thing that starts in one place and ends in another, like a thrown ball: 'the wind comes from the sea'. That makes the wind a separate traveller with a beginning. The test shows two flows in opposite directions that cannot exist without each other.",
+   "habit": "We speak of a wind as a thing that starts in one place and ends in another, like a thrown ball. We say 'the wind comes from the sea'. That makes the wind a separate traveller with a beginning. The test shows two flows in opposite directions that cannot exist without each other.",
    "evidence": "Both colours moved at the same time, in opposite directions, at different depths, with nobody stirring. When the ice was gone and the water was all at one temperature, both stopped."
   },
   "three": {
@@ -575,7 +575,7 @@
    "what_is_life": "Falcons, dragonflies, spiders, seeds and sailors all travel on the wind, and every breathing being shares one air. Knowing how that air circulates shows how closely living beings are joined, across seas, by something none of them can see.",
    "what_is_this_world": "A sea breeze, a monsoon and a trade wind look like different things with different names. Each is the same loop at a different size, driven by the same Sun. The world repeats one pattern at many scales, and names can hide that."
   },
-  "thread": "This lesson took one small idea, heavier air sliding under lighter air, and found it in a room, on a beach, over a continent and round the planet. At every size the motion closed into a loop, and people named only the part they could feel. The breath in the child's own chest is one more such loop. Consciousness is the ground from which the air, the Sun's heat and the one who feels the wind all arise, and the wind is a plain example of parts that look separate and cannot exist alone. The science shows the loops. It does not prove the ground, and the other view below says so.",
+  "thread": "This lesson took one small idea, heavier air sliding under lighter air. It found the idea in a room, on a beach, over a continent and round the planet. At every size the motion closed into a loop, and people named only the part they could feel. The breath in the child's own chest is one more such loop. Consciousness is the ground from which the air, the Sun's heat and the one who feels the wind all arise. The wind is a plain example of parts that look separate and cannot exist alone. The science shows the loops. It does not prove the ground, and the other view below says so.",
   "teachings": [
    {
     "source": "Brihadaranyaka Upanishad 3.7.2",
@@ -595,7 +595,7 @@
   ],
   "science": [
    {
-    "text": "Air released at one place is mixed round the whole Earth within a year or two, so every breathing being draws on one shared store of air.",
+    "text": "Air released at one place is mixed round the whole Earth within a year or two. So every breathing being draws on one shared store of air.",
     "status": "settled"
    },
    {
@@ -631,7 +631,7 @@
   },
   {
    "q": "Will the monsoon winds weaken or strengthen as the Earth heats up?",
-   "why_open": "Most models show weaker winds carrying more water, so more rain in fewer bursts. Records since 1950 show a fall in rain and then a partial recovery, and haze, forests and ocean swings all play a part that has not been untangled."
+   "why_open": "Most models show weaker winds carrying more water, so more rain in fewer bursts. Records since 1950 show a fall in rain and then a partial recovery. Haze, forests and ocean swings all play a part that has not been untangled."
   },
   {
    "q": "Can turbulence be predicted exactly?",
@@ -667,7 +667,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses a clear plastic box or large clear plastic container of room-temperature tap water, ice cubes, and two colours (food colour, ink from a sketch-pen refill, or cold strong tea as one colour). No flame, no mains electricity and no hot water. Ice is placed at one end. A drop of the first colour goes on the ice and a drop of the second colour is placed gently at the surface at the far end. The child predicts which way each colour will move, then watches for 10 to 15 minutes from the side. The fair-test part repeats with ice in the middle and with no ice. The water must be still before the colours go in, so wait two minutes after filling and keep the box away from a fan. The deep truth uses blue for the bottom flow and red for the top flow, and the stopping of both when the ice has melted. The colours used in the written investigation must match, or the deep truth wording must be adjusted. Card examples that mention sunshine or a tube light are observations and not core steps. No family shape is assumed in any card. The story's grandmother and cousin are made-up characters.",
+  "note": "Deep fields only. The main investigation uses a clear plastic box or large clear plastic container of room-temperature tap water, ice cubes, and two colours (food colour, ink from a sketch-pen refill, or cold strong tea as one colour). No flame, no mains electricity and no hot water. Ice is placed at one end. A drop of the first colour goes on the ice and a drop of the second colour is placed gently at the surface at the far end. The child predicts which way each colour will move, then watches for 10 to 15 minutes from the side. The fair-test part repeats with ice in the middle and with no ice. The water must be still before the colours go in, so wait two minutes after filling and keep the box away from a fan. The deep truth uses blue for the bottom flow and red for the top flow, and the stopping of both when the ice has melted. The colours used in the written investigation must match, or the deep truth wording must be adjusted. Card examples that mention sunshine are observations and not core steps. No family shape is assumed in any card. The story's grandmother and cousin are made-up characters.",
   "main_investigation": "The Ice Corner Test: ice at one end of a clear box of still water, with two colours, to find which way the bottom water and the top water move, compared with ice in the middle and no ice.",
   "verify": [
    "Wind speeds of about 10 km per hour for a light breeze and about 70 for a storm that breaks branches.",
@@ -800,7 +800,7 @@
   },
   {
    "term": "Convection loop",
-   "meaning": "A closed path of moving air or liquid: up over a hot place, across at the top, down over a cooler place and back along the bottom.",
+   "meaning": "A closed path of moving air or liquid. It goes up over a hot place, across at the top, down over a cooler place and back along the bottom.",
    "example": "The water in the Ice Corner Test moves in a convection loop.",
    "art": "A simple labelled drawing of this scene: the water in the Ice Corner Test moves in a convection loop."
   },
@@ -1144,7 +1144,7 @@
        ]
       }
      ],
-     "parent": "Expect the blue to sink within a minute and creep along the bottom, away from the ice, in 3 to 8 minutes. The red at the top moves much more slowly towards the ice. If the red sinks straight away, it was too heavy. Mix it with a little more water, or sprinkle a few flakes of pepper or bits of paper on the surface instead, and see which way they drift. If nothing moves, check that the box was still, that the ice is touching the water, and that the room has no fan on."
+     "parent": "Expect the blue to sink within a minute and creep along the bottom, away from the ice, in 3 to 8 minutes. The red at the top moves much more slowly towards the ice. If the red sinks straight away, it was too heavy. Mix it with a little more water. Or sprinkle a few flakes of pepper or bits of paper on the surface instead, and see which way they drift. If nothing moves, check that the box was still, that the ice is touching the water, and that the room has no fan on."
     },
     {
      "id": "s4",
@@ -1174,7 +1174,7 @@
     {
      "id": "s5",
      "mins": 8,
-     "do": "While you wait for the ice to melt, write what you thought, what you saw and why for runs A and B. Draw both boxes with arrows. Then wait until all the ice has melted. This takes about 25 to 40 minutes.",
+     "do": "While you wait for the ice to melt, write what you thought, what you saw and why for runs A and B. Draw both boxes with arrows. Then wait until all the ice has melted. This takes about 25 to 40 minutes, so do something else and come back. The waiting is extra time on top of the 45 minutes.",
      "say": "Tell me what you saw. Which way did the bottom water go in each run, and which way did the top water go? Why do you think the water goes in a loop?",
      "kid": "Write three sentences about runs A and B. Draw both boxes.",
      "adult": false,
@@ -1204,7 +1204,7 @@
     {
      "id": "s6",
      "mins": 5,
-     "do": "After all the ice has melted, wait 3 minutes so that the water is still. This is Run C, with no ice. Let one drop of blue rest at the bottom at one end. Rest one drop of red on the surface at the other end. Watch for 5 minutes. Say what you see. Then tip the water down the sink and dry the box.",
+     "do": "After all the ice has melted, tip out the tinted water and refill the box with fresh room-temperature water. Wait 3 minutes so that the water is still. This is Run C, with no ice. Let one drop of blue rest at the bottom at one end. Rest one drop of red on the surface at the other end. Watch for 5 minutes. Say what you see. Then tip the water down the sink and dry the box.",
      "say": "The ice is gone, and the water is all at one temperature. What do you think the colours will do now?",
      "kid": "Wait until the ice is gone. Add a drop of blue and a drop of red. Watch. Do the colours go in a loop?",
      "adult": false,
@@ -1314,7 +1314,7 @@
        ]
       }
      ],
-     "parent": "Expect the balloon to rise and puff out to about the size of a small apple. If it barely moves, check that the balloon fits tightly on the bottle and that the water is warm and covers most of the bottle."
+     "parent": "Expect the balloon to rise and puff out to about the size of a lime. If it barely moves, check that the balloon fits tightly on the bottle and that the water is warm and covers most of the bottle."
     },
     {
      "id": "s4",
@@ -1397,7 +1397,7 @@
      "what": "Make the vane, set it outside in an open place, find north, and note the wind direction at three times in the day."
     }
    ],
-   "record": "A table with three rows, for morning, noon and evening: wind direction (from the north, south, east or west) and how strong it is (still, light, strong).",
+   "record": "A table with three rows, for morning, noon and evening. Write the wind direction (from the north, south, east or west) and how strong it is (still, light, strong).",
    "setup": [
     {
      "art": "A drinking straw with a paper arrow tail at one end and a card triangle at the other, pinned on a pencil.",
@@ -1416,7 +1416,7 @@
     {
      "id": "a1s1",
      "mins": 12,
-     "do": "A grown-up cuts a card triangle for the head and a big card square for the tail. Slit each end of the straw and push them in. The tail should be larger than the head. Balance the straw on the sharp end of a pencil that stands in a lump of clay, or push a pin through the middle of the straw into the pencil's rubber end. The straw must swing freely.",
+     "do": "A grown-up cuts a card triangle for the head and a big card square for the tail. Slit each end of the straw and push them in. The tail should be larger than the head. Balance the straw on the sharp end of a pencil that stands in a lump of clay. Or push a pin through the middle of the straw into the pencil's rubber end. The straw must swing freely.",
      "say": "The big tail catches the wind and swings round until the head points into the wind. Why do you think the tail is bigger than the head?",
      "kid": "A grown-up cuts the card. Fit the head and tail. Balance the straw on the pencil.",
      "adult": true,
@@ -1498,7 +1498,7 @@
      "say": "How much do you think the air in this room weighs? As much as a bag of rice, or a person?",
      "kid": "Measure the room's length, width and height in metres. Write the numbers.",
      "adult": false,
-     "parent": "A tape marked in metres is best. If you have no tape, a child's stride of about half a metre can be used to measure floors, and 3 metres is a fair height for most ceilings."
+     "parent": "A tape marked in metres is best. If you have no tape, a child's stride of about half a metre can measure the floor. For the height, 3 metres is a fair guess for most ceilings."
     },
     {
      "id": "a2s2",
@@ -1532,7 +1532,7 @@
     {
      "id": "a2s3",
      "mins": 4,
-     "do": "Now think about hot and cold. If the air were heated until it grew by one tenth, the same room would hold about one tenth less weight of air. Work out how many kilograms would leave.",
+     "do": "Now think about hot and cold. If the air grew by one tenth when heated, the same room would hold about one tenth less weight of air. Work out how many kilograms would leave.",
      "say": "If the room's air is heated, what happens to some of its weight? Where does that air go?",
      "kid": "Work out one tenth of your room's air weight.",
      "adult": false,
@@ -1545,7 +1545,7 @@
    "title": "The wind calendar of India: draw the two monsoons",
    "mins": 30,
    "days": 1,
-   "context": "In this activity you draw a map of India and mark the winds of June and the winds of November, and the places that get rain from each. You see how the same wind turns round and waters different coasts.",
+   "context": "In this activity you draw a map of India. You mark the winds of June and the winds of November, and the places that get rain from each. You see how the same wind turns round and waters different coasts.",
    "materials": [
     {
      "item": "an atlas or a map of India, or a school book with a map",
@@ -1797,11 +1797,11 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "Day 1. Fix the vane to a post or a balcony rail in an open place, or stand it in clay on a table outside. Find north with a compass. Rule a diary page with five rows and three columns. Read the vane in the morning, at noon and in the evening. Write the direction the wind came from, and if it was still, light or strong.",
+     "do": "Day 1. Fix the vane to a post or a balcony rail in an open place. Or stand it in clay on a table outside. Find north with a compass. Rule a diary page with five rows and three columns. Read the vane in the morning, at noon and in the evening. Write the direction the wind came from, and if it was still, light or strong.",
      "say": "We will watch the wind for five days. Do you think it will blow from the same side every time?",
      "kid": "Fix the vane. Find north. Read it three times. Write the direction.",
      "adult": false,
-     "parent": "If it is calm, write 'still'. A still reading is a real result. Try to read at the same times each day. If you live near the sea, expect the afternoon wind to come from the sea."
+     "parent": "If it is calm, write 'still'. A still reading is a real result. If you miss a reading, write 'missed' and go on. A few gaps still leave a diary. Try to read at the same times each day. If you live near the sea, expect the afternoon wind to come from the sea."
     },
     {
      "id": "p1s2",
@@ -1866,7 +1866,7 @@
    "mins": 40,
    "days": 1,
    "context": "This is a design problem. A room with no window on the windy side stays hot and still. Your job is to build a model house that moves the most air through its back room.",
-   "problem": "Build a model house from a box and make as much air as possible flow through its back room when a steady breeze blows on the front. There is more than one good answer.",
+   "problem": "Build a model house from a box. Make as much air as possible flow through its back room when a steady breeze blows on the front. There is more than one good answer.",
    "constraints": [
     "Use only things you can find at home. No electricity.",
     "Make the breeze the same each time, by waving a card fan 20 times at the same pace from 30 centimetres away.",
@@ -1900,7 +1900,7 @@
     {
      "id": "ch1s1",
      "mins": 10,
-     "do": "A grown-up cuts one small hole in the front of the shoebox, about 5 centimetres wide, and removes the back wall or cuts a hole in it. Tape five tissue streamers in a row inside, near the back. Put the lid on. Stand 30 centimetres from the front. Wave the card fan 20 times at the same pace towards the hole. Count how many streamers move.",
+     "do": "A grown-up cuts one small hole, about 5 centimetres wide, in the front of the shoebox. The grown-up also removes the back wall or cuts a hole in it. Tape five tissue streamers in a row inside, near the back. Put the lid on. Stand 30 centimetres from the front. Wave the card fan 20 times at the same pace towards the hole. Count how many streamers move.",
      "say": "How much of the breeze gets to the back room? Which streamers move?",
      "kid": "Make the plain box. Wave the fan 20 times at the same pace. Count the streamers that move.",
      "adult": true,
@@ -1930,7 +1930,7 @@
      "say": "What does a scoop do? What does a chimney do? What does a courtyard do?",
      "kid": "Build a scoop, a chimney and a courtyard. Test each one. Count the streamers.",
      "adult": false,
-     "parent": "These match real ideas. In Iran, tall towers called wind catchers bring the breeze down into rooms. A courtyard house has an open middle, which draws air through its rooms."
+     "parent": "These match real ideas. Wind catchers in Iran work like the scoop. A courtyard house has an open middle, which draws air through its rooms."
     },
     {
      "id": "ch1s4",
@@ -2097,7 +2097,7 @@
     "The reader checks the back. If the reason is different from the card but sound, the reader may still give the point, and both explain.",
     "If the guesser is wrong, another player may answer for 1 point, but no reason point.",
     "The game ends when all 24 cards have been read. The player with the most points wins. If there is a tie, both win.",
-    "If you play alone, read each card to yourself, answer aloud, check, and try to score 40 out of 48."
+    "If you play alone, read each card to yourself, answer aloud, check, and try to score 40 out of 48. For a shorter game, read only 12 cards. Twelve divides evenly for 2, 3 or 4 players."
    ],
    "flow": [
     {
@@ -2148,19 +2148,19 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Why do we not feel the weight of the air above us?",
+     "p": "A cycle tyre feels harder on a hot afternoon than on a cool morning. What has changed inside?",
      "opts": [
-      "The air has no weight",
-      "We are used to it, and it presses only from above",
-      "The air presses on us equally from all sides"
+      "The tyre has gained more air",
+      "The air has become heavier",
+      "The air's particles move faster and push harder on the walls"
      ],
      "a": 2,
-     "why": "A large weight of air presses on us, but from every side at once, and our bodies push back.",
+     "why": "Heat makes the particles of air move faster, so they hit the walls harder. Nothing has been added.",
      "outcome": 0
     },
     {
      "t": "count",
-     "p": "A room holds 30 cubic metres of air. Each cubic metre has a mass of about 1.2 kilograms. How many kilograms is the air in the room?",
+     "p": "A room holds 30 cubic metres of air, about 1.2 kilograms each. How many kilograms of air is that?",
      "a": "36",
      "why": "30 times 1.2 is 36 kilograms.",
      "outcome": 0
@@ -2184,15 +2184,15 @@
     },
     {
      "t": "mcq",
-     "p": "Smoke from a hot kitchen rises to the ceiling. What is going on?",
+     "p": "A room holds 40 kilograms of air. A second room has twice the volume. How much air does it hold?",
      "opts": [
-      "Cooler, heavier air slides in below and lifts the hot air",
-      "The hot air is pulled upwards by the ceiling",
-      "Smoke wants to go up"
+      "About 80 kilograms",
+      "About 40 kilograms",
+      "About 20 kilograms"
      ],
      "a": 0,
-     "why": "Gravity pulls the heavier cool air down. It pushes under the hot air and lifts it.",
-     "outcome": 1
+     "why": "Air has weight, so twice the room holds twice the air. The weight of air in a room is its volume times 1.2 kilograms for each cubic metre.",
+     "outcome": 0
     },
     {
      "t": "order",
@@ -2280,16 +2280,37 @@
      "outcome": 2
     },
     {
-     "t": "mcq",
-     "p": "In the Ice Corner Test the ice melted away, and the colours stopped moving. What does this show?",
-     "opts": [
-      "The colours ran out",
-      "The loop needs a difference in temperature",
-      "Ice is needed for water to move"
+     "t": "sort",
+     "p": "Sort each wind by whether it needs a hot place and a cool place.",
+     "cats": [
+      "Needs a hot place and a cool place",
+      "Does not"
      ],
-     "a": 1,
-     "why": "Once all the water was at one temperature, nothing was heavier than anything else, so the loop stopped.",
-     "outcome": 6
+     "items": [
+      [
+       "a sea breeze",
+       "Needs a hot place and a cool place"
+      ],
+      [
+       "a valley breeze",
+       "Needs a hot place and a cool place"
+      ],
+      [
+       "a mountain breeze",
+       "Needs a hot place and a cool place"
+      ],
+      [
+       "a breeze made by waving a card",
+       "Does not"
+      ],
+      [
+       "a puff from blowing on hot tea",
+       "Does not"
+      ]
+     ],
+     "a": "as given",
+     "why": "Natural breezes are made by heavier cool air sliding under lighter warm air. A waved card or a blown breath moves air by pushing it.",
+     "outcome": 1
     },
     {
      "t": "truefalse",
@@ -2312,21 +2333,21 @@
       }
      ],
      "ask": "Which view matches the Ice Corner Test better? Why?",
-     "a": "Answers vary. A strong answer says the loop view fits the test, because the bottom flow and the top flow went in opposite directions and could not exist without each other. It may add that the traveller view is still a useful way to say what we feel on our skin.",
+     "a": "Answers vary. A strong answer says the loop view fits the test. The bottom flow and the top flow went in opposite directions and could not exist without each other. It may add that the traveller view is still a useful way to say what we feel on our skin.",
      "why": "Both views describe something real. The loop shows the whole movement, and the traveller describes only the part that touches us.",
      "outcome": 2
     },
     {
      "t": "mcq",
-     "p": "A courtyard house stays cool in summer. What helps?",
+     "p": "A hot-air balloon rises when the air in its bag is heated. Why?",
      "opts": [
-      "The walls are painted blue",
-      "The roof is made of ice",
-      "Hot air rises out of the open court and cooler air is drawn in"
+      "The flame pushes the bag up",
+      "The heated air in the bag is lighter than the same amount of cooler air outside",
+      "Hot air has no weight at all"
      ],
-     "a": 2,
-     "why": "The open court lets hot air leave at the top, and cooler air must come in through the rooms.",
-     "outcome": 7
+     "a": 1,
+     "why": "Heated air spreads out, so it is lighter for its size. The heavier cooler air outside holds it up, as water holds up a cork.",
+     "outcome": 1
     },
     {
      "t": "write",
@@ -2366,15 +2387,15 @@
     },
     {
      "t": "mcq",
-     "p": "Which wind brings most of the yearly rain to Chennai?",
+     "p": "A pilot flies from Delhi to Tokyo with a jet stream behind her. Compared with the flight home, the trip takes:",
      "opts": [
-      "The south-west monsoon",
-      "The north-east monsoon",
-      "A sea breeze"
+      "More time",
+      "Less time",
+      "The same time"
      ],
      "a": 1,
-     "why": "The north-east monsoon crosses the Bay of Bengal before it reaches Tamil Nadu, so it brings rain in October to December.",
-     "outcome": 4
+     "why": "Jet streams blow from west to east at 150 to 400 kilometres per hour. Flying east with one gives a tailwind. The return flight meets it head-on.",
+     "outcome": 0
     },
     {
      "t": "match",
@@ -2441,26 +2462,26 @@
     },
     {
      "t": "count",
-     "p": "The power of a turbine rises with the cube of the wind speed. The wind speed goes from 3 to 6 metres a second. How many times more power?",
+     "p": "Power rises with the cube of wind speed. The wind goes from 3 to 6 metres a second. How many times more power?",
      "a": "8",
      "why": "The speed doubles. 2 times 2 times 2 is 8.",
      "outcome": 7
     },
     {
      "t": "mcq",
-     "p": "Why is the sea breeze stronger than the land breeze?",
+     "p": "An office block in Harare copies termite mounds. What idea does it borrow?",
      "opts": [
-      "There is more air in the day",
-      "The sea is colder than the land at night",
-      "The land and sea differ more in temperature in the day"
+      "Walls made of mud",
+      "Hidden fans in every room",
+      "Passages that let warm air leave and cooler air come in"
      ],
      "a": 2,
-     "why": "A bigger temperature difference gives a stronger push. At night the difference is smaller.",
-     "outcome": 2
+     "why": "The Eastgate Centre uses air passages so that hot air leaves and cooler air enters. The termites' own method is less well understood.",
+     "outcome": 7
     },
     {
      "t": "write",
-     "p": "Why do winds round a cyclone in the Bay of Bengal turn anticlockwise, but in the southern half of the world they turn clockwise?",
+     "p": "Why do winds round a cyclone turn anticlockwise in the Bay of Bengal but clockwise south of the Equator?",
      "lines": 3,
      "a": "Air flows in towards a low, and the Earth's spin turns moving air to the right in the north and to the left in the south. The two turns make the spiral go opposite ways.",
      "why": "The turning effect of the Earth's spin is in opposite directions on the two sides of the Equator.",
@@ -2542,19 +2563,19 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A teacher says, 'Hot air rises. What pushes it up?' Which answer is best?",
+     "p": "A fire makes hot air in a cool room, and a second fire makes it in a warm room. Where does the hot air rise faster?",
      "opts": [
-      "The hot air itself",
-      "The heavier, cooler air around it",
-      "The Sun's rays"
+      "In the warm room",
+      "In the cool room",
+      "The same in both"
      ],
      "a": 1,
-     "why": "Hot air is lighter for its size. The cooler air around it is heavier, so it slides in under the hot air and lifts it.",
+     "why": "Hot air is pushed up by the heavier air around it. The cooler the room, the heavier that air is, and the stronger the push.",
      "outcome": 1
     },
     {
      "t": "count",
-     "p": "Air at 20 degrees weighs 1.2 kilograms for each cubic metre. When it is heated to 50 degrees, it weighs 1.1 kilograms for each cubic metre. How much lighter is 36 cubic metres of the hot air than the same volume of cold air, in kilograms?",
+     "p": "Cold air: 1.2 kilograms a cubic metre. Hot air: 1.1. How much lighter is 36 cubic metres of hot air?",
      "a": "3.6",
      "why": "The difference is 0.1 kilogram for each cubic metre. 36 times 0.1 is 3.6 kilograms.",
      "outcome": 0
@@ -2568,7 +2589,7 @@
     },
     {
      "t": "mcq",
-     "p": "In the Ice Corner Test, the box was full, so water could leave one place only as other water came in. What does this tell us about a wind?",
+     "p": "The box was full, so water could leave one place only as other water came in. What does this say about wind?",
      "opts": [
       "A wind has no start",
       "Winds only blow in boxes",
@@ -2581,17 +2602,17 @@
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? Sea breeze, land breeze, valley breeze, trade winds.",
-     "a": "The trade winds, because they belong to the loop of a whole half of the Earth, and the other three are local breezes made by local heating.",
+     "a": "The trade winds. They belong to the loop of a whole half of the Earth. The other three are local breezes made by local heating.",
      "why": "The other three come from a hot place and a cool place near each other. The trade winds are part of the large loop that rises at the Equator.",
      "outcome": 1
     },
     {
      "t": "write",
-     "p": "In May, Nagpur is hotter than in July, yet the monsoon is stronger in July. Why does this make 'the monsoon is a giant sea breeze' only part of the story?",
+     "p": "In November the Sun's strongest heating has moved south. Explain how this turns the wind round over India.",
      "lines": 3,
-     "a": "If it were just a sea breeze, the monsoon would be strongest when the land is hottest. It is strongest after the land has cooled, so something else also matters, such as the heat released when vapour condenses into rain and the movement of the rain belt.",
-     "why": "A good explanation has to fit both the heat of the land and the timing of the rains.",
-     "outcome": 5
+     "a": "The land of Asia cools and pressure rises over it. Air then flows out from the land towards the ocean, from the north-east. This is the north-east monsoon.",
+     "why": "The cooling land reverses the pressure difference that drew the wind in from the sea in June.",
+     "outcome": 4
     },
     {
      "t": "order",
@@ -2632,15 +2653,15 @@
     },
     {
      "t": "mcq",
-     "p": "Chennai gets rain from the north-east wind in November and Mumbai does not. Why?",
+     "p": "At the top of Mount Everest the pressure is about one-third of the pressure at sea level. What does this say?",
      "opts": [
-      "The north-east wind at Chennai has crossed the Bay of Bengal, and at Mumbai it has crossed only land",
-      "Mumbai is higher up",
-      "Chennai is nearer the Himalaya"
+      "About one-third as much air lies above a climber there",
+      "The same air lies above her",
+      "Three times as much air lies above her"
      ],
      "a": 0,
-     "why": "A wind picks up water vapour over warm sea. A wind that crosses only land is dry.",
-     "outcome": 4
+     "why": "Pressure is the weight of the air above. Less pressure means less air above.",
+     "outcome": 0
     },
     {
      "t": "perspective",
@@ -2656,7 +2677,7 @@
       }
      ],
      "ask": "Does 'discover' mean to be the first to use something, or the first to write it down?",
-     "a": "Answers vary. A strong answer notes that many people used the winds long before any book, and that the person who writes it down may not be the person who first knew.",
+     "a": "Answers vary. A strong answer notes that many people used the winds long before any book. The person who writes it down may not be the person who first knew.",
      "why": "Both views are about real facts. The test is what we mean by the word 'discover'.",
      "outcome": 7
     },
@@ -2698,10 +2719,10 @@
     },
     {
      "t": "truefalse",
-     "p": "If the box of water were warmed evenly all over, the colours would still circle in a loop.",
-     "a": false,
-     "why": "False. The loop needs a difference in temperature. With the whole box at one temperature, nothing is heavier than anything else.",
-     "outcome": 6
+     "p": "The air you breathe out in Chennai can reach other countries within a year or two.",
+     "a": true,
+     "why": "True. Air mixes round the whole Earth within a year or two.",
+     "outcome": 7
     }
    ]
   }
@@ -2709,7 +2730,7 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A balloon sits over the mouth of a bottle. The bottle is stood in warm water. What does the balloon do, and why?",
+   "p": "A balloon sits over a bottle's mouth. The bottle is stood in warm water. What does the balloon do, and why?",
    "opts": [
     "It sags, because warm air is heavier",
     "It puffs out, because the warmed air takes up more room",
@@ -2757,7 +2778,7 @@
   },
   {
    "t": "mcq",
-   "p": "At 2 in the afternoon on a coast, the land is hotter than the sea. Which way does the wind blow along the ground?",
+   "p": "At 2 in the afternoon on a coast, the land is hotter than the sea. Which way does the ground wind blow?",
    "opts": [
     "From the land to the sea",
     "It blows along the shore",
@@ -2812,7 +2833,7 @@
     "A sea breeze"
    ],
    "a": 0,
-   "why": "The north-east wind is dry over most of India, but the part that crosses the Bay of Bengal picks up water vapour and rains on Tamil Nadu.",
+   "why": "The north-east wind is dry over most of India. The part that crosses the Bay of Bengal picks up water vapour and rains on Tamil Nadu.",
    "outcome": 4
   },
   {
@@ -2829,7 +2850,7 @@
   },
   {
    "t": "mcq",
-   "p": "In May Nagpur is hotter than in July, but the monsoon is strongest in July. What does this say about calling the monsoon a giant sea breeze?",
+   "p": "May is hotter than July at Nagpur, but the monsoon is strongest in July. What does this say about 'giant sea breeze'?",
    "opts": [
     "The idea is proved right",
     "The monsoon follows the land's heat exactly",
@@ -2843,7 +2864,7 @@
    "t": "mcq",
    "p": "Which question about the monsoon is still debated among scientists?",
    "opts": [
-    "Which cause to put first: land heating, the rain belt or the Himalaya",
+    "Which cause comes first: land heating, rain belt or Himalaya",
     "Whether the monsoon blows from the south-west",
     "Whether the monsoon brings rain"
    ],
@@ -2856,7 +2877,7 @@
    "p": "In the box test, the blue colour from the ice crept along the bottom. Why?",
    "opts": [
     "Blue is heavier than red",
-    "The meltwater is cold and heavy, so it sinks and spreads along the floor",
+    "Cold, heavy meltwater sinks and spreads along the floor",
     "The ice pushes the water sideways"
    ],
    "a": 1,
@@ -2902,10 +2923,10 @@
  ],
  "applications": [
   "The wind farm at Muppandal, near Kanyakumari in Tamil Nadu, stands at a gap in the Western Ghats where the south-west monsoon wind is squeezed through. Notice that the turbines turn to face the wind, whichever way it blows.",
-  "Old courtyard houses, such as those of Chettinad, and tall wind-catcher towers in Iran use rising hot air and the breeze to keep rooms cool without electricity. Look at an old house and notice the high openings in the walls.",
+  "Old courtyard houses, such as those of Chettinad, keep rooms cool without electricity. So do the tall wind-catcher towers of Iran. Both use rising hot air and the breeze. Look at an old house and notice the high openings in the walls.",
   "Kite flyers on Makar Sankranti in Gujarat and in other states use the wind and the rising warm air over roofs and roads. Notice that kites climb over a hot roof and sink over a cool, shaded lane.",
   "The India Meteorological Department announces the date of the monsoon's arrival over Kerala each year, and then follows it north. Farmers use the date to decide when to sow. Look at the map of the monsoon's advance on the department's website.",
-  "Fishers on the coasts of Tamil Nadu and Kerala still use the land breeze at night to sail out and the sea breeze in the afternoon to sail home. Ask someone from a fishing family when they go out and come back.",
+  "Fishers on the coasts of Tamil Nadu and Kerala still use the land breeze at night to sail out. They use the sea breeze in the afternoon to sail home. Ask someone from a fishing family when they go out and come back.",
   "Sailors of India, Arabia and East Africa crossed the Indian Ocean for over two thousand years by the monsoon's calendar. Ships went one way with the north-east wind and came back with the south-west wind. Dhows still carry goods between Gujarat, the Gulf and East Africa."
  ],
  "spotted": [
