@@ -12,6 +12,7 @@ const SCREENS = [
   ["library", "topics"],
   ["library", "have"],
   ["library", "read"],
+  ["stream", null],
   ["unit", null],
 ];
 (async () => {

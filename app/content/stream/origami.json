@@ -1,0 +1,3693 @@
+[
+ {
+  "id": "dog",
+  "name": "Dog face",
+  "level": 1,
+  "col": "soil",
+  "paper": "diamond",
+  "need": "1 square of paper, a pen",
+  "about": "A dog's face with two floppy ears. Three folds, and then you draw the face.",
+  "steps": [
+   {
+    "t": "Put the paper down like a diamond, with one corner pointing at you and the white side up. Fold the top corner down to the bottom corner. Press along the fold with your finger.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the left corner down, and then the right corner down. These are the two ears. They do not have to match exactly.",
+    "f": [
+     {
+      "a": [
+       0.3,
+       0.5
+      ],
+      "b": [
+       0.17,
+       0.67
+      ],
+      "p": [
+       0,
+       0.5
+      ]
+     },
+     {
+      "a": [
+       0.7,
+       0.5
+      ],
+      "b": [
+       0.83,
+       0.67
+      ],
+      "p": [
+       1,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the bottom tip up a little, to the back of the paper. This gives the dog a flat chin.",
+    "f": [
+     {
+      "a": [
+       0.4,
+       0.9
+      ],
+      "b": [
+       0.6,
+       0.9
+      ],
+      "p": [
+       0.5,
+       1
+      ],
+      "m": 1
+     }
+    ]
+   },
+   {
+    "t": "Draw two eyes and a nose. Your dog is ready."
+   }
+  ],
+  "face": [
+   [
+    0.4,
+    0.66,
+    0.025
+   ],
+   [
+    0.6,
+    0.66,
+    0.025
+   ],
+   [
+    0.5,
+    0.84,
+    0.04
+   ]
+  ],
+  "after": "Try it again with a bigger or smaller square. What changes if you fold the ears at a different slant?",
+  "up": 0
+ },
+ {
+  "id": "cat",
+  "name": "Cat face",
+  "level": 1,
+  "col": "sun",
+  "paper": "diamond",
+  "need": "1 square of paper, a pen",
+  "about": "A cat's face with two pointed ears. Four folds, one turn, and then you draw the face.",
+  "steps": [
+   {
+    "t": "Put the paper down like a diamond, white side up. Fold the bottom corner up to the top corner.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the top corner down, a little less than half way.",
+    "f": [
+     {
+      "a": [
+       0.2,
+       0.2
+      ],
+      "b": [
+       0.8,
+       0.2
+      ],
+      "p": [
+       0.5,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the left corner up so that its point sticks out above the top edge. Do the same with the right corner. These are the ears.",
+    "f": [
+     {
+      "a": [
+       0.42,
+       0.5
+      ],
+      "b": [
+       0.17,
+       0.33
+      ],
+      "p": [
+       0,
+       0.5
+      ]
+     },
+     {
+      "a": [
+       0.58,
+       0.5
+      ],
+      "b": [
+       0.83,
+       0.33
+      ],
+      "p": [
+       1,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Turn the paper over, from left to right.",
+    "turn": 1
+   },
+   {
+    "t": "Draw two eyes, a nose and whiskers. Your cat is ready."
+   }
+  ],
+  "face": [
+   [
+    0.38,
+    0.3,
+    0.025
+   ],
+   [
+    0.62,
+    0.3,
+    0.025
+   ],
+   [
+    0.5,
+    0.4,
+    0.03
+   ]
+  ],
+  "after": "Fold a dog and a cat from the same size of paper. Which folds are the same in both? Which one fold makes the ears point up?",
+  "up": 0
+ },
+ {
+  "id": "cup",
+  "name": "Paper cup",
+  "level": 2,
+  "col": "sky",
+  "paper": "diamond",
+  "need": "1 square of clean paper",
+  "about": "A cup that really holds water for a few minutes. Five folds. People have folded this cup for hundreds of years.",
+  "steps": [
+   {
+    "t": "Put the paper down like a diamond, white side up. Fold the bottom corner up to the top corner.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the left corner across to touch the right edge. Before you press, check that the top edge of the flap lies level, like a shelf.",
+    "f": [
+     {
+      "a": [
+       0.2929,
+       0.2071
+      ],
+      "b": [
+       0.4142,
+       0.5
+      ],
+      "p": [
+       0,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the right corner across in the same way. Its point touches the corner of the first flap.",
+    "f": [
+     {
+      "a": [
+       0.7071,
+       0.2071
+      ],
+      "b": [
+       0.5858,
+       0.5
+      ],
+      "p": [
+       1,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "t": "At the top there are two loose triangles. Fold the front one down over the flaps. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0.2929,
+       0.2071
+      ],
+      "b": [
+       0.7071,
+       0.2071
+      ],
+      "p": [
+       0.5,
+       0
+      ],
+      "at": [
+       0.5,
+       0.1
+      ],
+      "n": 1
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold the other triangle down in the same way.",
+    "f": [
+     {
+      "a": [
+       0.2929,
+       0.2071
+      ],
+      "b": [
+       0.7071,
+       0.2071
+      ],
+      "p": [
+       0.5,
+       0
+      ],
+      "at": [
+       0.5,
+       0.1
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Squeeze the two sides gently towards each other. The cup opens."
+   }
+  ],
+  "after": "Pour in a little water and count how long the cup holds it. Does thicker paper last longer? Does newspaper?",
+  "up": 0
+ },
+ {
+  "id": "dart",
+  "name": "Dart plane",
+  "level": 2,
+  "col": "peri",
+  "paper": "a4",
+  "need": "1 sheet of A4 or notebook paper",
+  "about": "A pointed paper plane that flies fast and straight. Seven folds. Take care with the first fold: if the two halves match, the plane flies well.",
+  "steps": [
+   {
+    "t": "Fold the paper in half the long way, and open it again. This crease is the middle line.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0.5,
+       1.414
+      ],
+      "p": [
+       0,
+       0.7
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the two top corners in to the middle line.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0,
+       0.5
+      ],
+      "p": [
+       0,
+       0
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       1,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the two slanted edges in to the middle line again. The nose becomes long and sharp.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0,
+       1.2071
+      ],
+      "p": [
+       0,
+       0.5
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       1,
+       1.2071
+      ],
+      "p": [
+       1,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the plane in half along the middle line, away from you, so that the flaps stay on the outside.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0.5,
+       1.414
+      ],
+      "p": [
+       0,
+       1.3
+      ],
+      "m": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the top wing over, so that its slanted edge lies along the straight edge of the body. Then turn the plane over.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0.7813,
+       1.414
+      ],
+      "p": [
+       1,
+       1.3
+      ],
+      "top": 4
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold the other wing over in the same way, to match the first.",
+    "f": [
+     {
+      "a": [
+       1,
+       0
+      ],
+      "b": [
+       0.7187,
+       1.414
+      ],
+      "p": [
+       0.5,
+       1.3
+      ],
+      "top": 4
+     }
+    ]
+   },
+   {
+    "t": "Open the two wings out flat, so that from the back the plane looks like the letter T."
+   }
+  ],
+  "art": [
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0
+     ],
+     [
+      0.08,
+      1.3
+     ],
+     [
+      0.42,
+      1.3
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0
+     ],
+     [
+      0.92,
+      1.3
+     ],
+     [
+      0.58,
+      1.3
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.5,
+      0
+     ],
+     [
+      0.42,
+      1.3
+     ],
+     [
+      0.5,
+      1.38
+     ],
+     [
+      0.58,
+      1.3
+     ]
+    ]
+   }
+  ],
+  "after": "Hold the body under the wings and push the plane forward gently. Never throw it at a person or an animal. Bend the back edges of the wings up a tiny bit: how does the flight change?",
+  "up": 0
+ },
+ {
+  "id": "boat",
+  "name": "Paper boat",
+  "level": 3,
+  "col": "tang",
+  "paper": "a4",
+  "need": "1 sheet of A4 or notebook paper",
+  "about": "The boat children float in puddles after the rain. Half way through, it is a hat. Twice you open the paper and press it flat in a new way: that is the new skill at this level.",
+  "steps": [
+   {
+    "t": "Fold the paper in half, top edge down to the bottom edge.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.707
+      ],
+      "b": [
+       1,
+       0.707
+      ],
+      "p": [
+       0.5,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold it in half from side to side and open it again, to mark the middle.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.707
+      ],
+      "b": [
+       0.5,
+       1.414
+      ],
+      "p": [
+       0,
+       1
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the two top corners down to the middle line. A strip is left over at the bottom.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.707
+      ],
+      "b": [
+       0,
+       1.207
+      ],
+      "p": [
+       0,
+       0.707
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0.707
+      ],
+      "b": [
+       1,
+       1.207
+      ],
+      "p": [
+       1,
+       0.707
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the front strip up, over the triangles. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0,
+       1.207
+      ],
+      "b": [
+       1,
+       1.207
+      ],
+      "p": [
+       0.5,
+       1.414
+      ],
+      "at": [
+       0.5,
+       1.3
+      ],
+      "n": 1
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold this strip up too. Now you have a paper hat.",
+    "f": [
+     {
+      "a": [
+       0,
+       1.207
+      ],
+      "b": [
+       1,
+       1.207
+      ],
+      "p": [
+       0.5,
+       1.414
+      ],
+      "at": [
+       0.5,
+       1.3
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Put your thumbs inside the hat and open it wide. Keep going until the two ends of the hat meet. Press it flat. It is now a diamond. Tuck the ends of the strips one under the other.",
+    "arrows": [
+     [
+      [
+       0.06,
+       1.177
+      ],
+      [
+       0.4,
+       1.287
+      ]
+     ],
+     [
+      [
+       0.94,
+       1.177
+      ],
+      [
+       0.6,
+       1.287
+      ]
+     ]
+    ],
+    "set": [
+     {
+      "p": [
+       [
+        0.5,
+        0.707
+       ],
+       [
+        0.8536,
+        1.0606
+       ],
+       [
+        0.5,
+        1.414
+       ],
+       [
+        0.1464,
+        1.0606
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.707
+       ],
+       [
+        0.8536,
+        1.0606
+       ],
+       [
+        0.5,
+        1.414
+       ],
+       [
+        0.1464,
+        1.0606
+       ]
+      ],
+      "u": 1,
+      "two": 1,
+      "c": [
+       [
+        [
+         0.5,
+         0.707
+        ],
+        [
+         0.5,
+         1.414
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the bottom corner up to the top corner, front layer only. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0.1464,
+       1.0606
+      ],
+      "b": [
+       0.8536,
+       1.0606
+      ],
+      "p": [
+       0.5,
+       1.414
+      ],
+      "at": [
+       0.5,
+       1.3
+      ],
+      "n": 1
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold this bottom corner up to the top too. Now you have a triangle.",
+    "f": [
+     {
+      "a": [
+       0.1464,
+       1.0606
+      ],
+      "b": [
+       0.8536,
+       1.0606
+      ],
+      "p": [
+       0.5,
+       1.414
+      ],
+      "at": [
+       0.5,
+       1.3
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Open the triangle from the bottom, as you did with the hat, until the two ends meet. Press it flat into a smaller diamond.",
+    "arrows": [
+     [
+      [
+       0.2,
+       1.0406
+      ],
+      [
+       0.42,
+       1.1406
+      ]
+     ],
+     [
+      [
+       0.8,
+       1.0406
+      ],
+      [
+       0.58,
+       1.1406
+      ]
+     ]
+    ],
+    "set": [
+     {
+      "p": [
+       [
+        0.5,
+        0.707
+       ],
+       [
+        0.75,
+        0.957
+       ],
+       [
+        0.5,
+        1.207
+       ],
+       [
+        0.25,
+        0.957
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.707
+       ],
+       [
+        0.75,
+        0.957
+       ],
+       [
+        0.5,
+        1.207
+       ],
+       [
+        0.25,
+        0.957
+       ]
+      ],
+      "u": 1,
+      "two": 1,
+      "c": [
+       [
+        [
+         0.5,
+         0.707
+        ],
+        [
+         0.5,
+         1.207
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "At the top there are two points. Hold one in each hand and pull them slowly apart. The boat opens. Push the bottom out a little so that it can stand.",
+    "arrows": [
+     [
+      [
+       0.47,
+       0.737
+      ],
+      [
+       0.22,
+       0.687
+      ]
+     ],
+     [
+      [
+       0.53,
+       0.737
+      ],
+      [
+       0.78,
+       0.687
+      ]
+     ]
+    ]
+   }
+  ],
+  "art": [
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.36,
+      0.56
+     ],
+     [
+      0.5,
+      0.24
+     ],
+     [
+      0.64,
+      0.56
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.02,
+      0.4
+     ],
+     [
+      0.3,
+      0.56
+     ],
+     [
+      0.7,
+      0.56
+     ],
+     [
+      0.98,
+      0.4
+     ],
+     [
+      0.76,
+      0.84
+     ],
+     [
+      0.24,
+      0.84
+     ]
+    ]
+   }
+  ],
+  "after": "Float it in a bucket or a puddle. How many small stones can it carry before it sinks? Rub a wax crayon all over the bottom of a second boat: does it float for longer?",
+  "up": 0
+ },
+ {
+  "id": "fortune",
+  "name": "Fortune teller",
+  "level": 3,
+  "col": "aqua",
+  "paper": "diamond",
+  "need": "1 square of paper, a pen",
+  "about": "A paper toy that opens and closes two ways, like a mouth. Children all over the world play with it. Many folds meet at one point here, so fold neatly.",
+  "steps": [
+   {
+    "t": "White side up. Fold corner to corner and open again. Do the same with the other two corners. The creases cross in the middle.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       0
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       0,
+       0.5
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold all four corners in to the middle. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.25
+      ],
+      "b": [
+       0.75,
+       0.25
+      ],
+      "p": [
+       0.5,
+       0
+      ]
+     },
+     {
+      "a": [
+       0.75,
+       0.25
+      ],
+      "b": [
+       0.75,
+       0.75
+      ],
+      "p": [
+       1,
+       0.5
+      ]
+     },
+     {
+      "a": [
+       0.25,
+       0.75
+      ],
+      "b": [
+       0.75,
+       0.75
+      ],
+      "p": [
+       0.5,
+       1
+      ]
+     },
+     {
+      "a": [
+       0.25,
+       0.25
+      ],
+      "b": [
+       0.25,
+       0.75
+      ],
+      "p": [
+       0,
+       0.5
+      ]
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold all four corners in to the middle again.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.25
+      ],
+      "b": [
+       0.25,
+       0.5
+      ],
+      "p": [
+       0.25,
+       0.25
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0.25
+      ],
+      "b": [
+       0.75,
+       0.5
+      ],
+      "p": [
+       0.75,
+       0.25
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0.75
+      ],
+      "b": [
+       0.75,
+       0.5
+      ],
+      "p": [
+       0.75,
+       0.75
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0.75
+      ],
+      "b": [
+       0.25,
+       0.5
+      ],
+      "p": [
+       0.25,
+       0.75
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold it in half and open again. Do the same the other way. Then turn it over.",
+    "f": [
+     {
+      "a": [
+       0.375,
+       0.375
+      ],
+      "b": [
+       0.625,
+       0.625
+      ],
+      "p": [
+       0.625,
+       0.375
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0.625,
+       0.375
+      ],
+      "b": [
+       0.375,
+       0.625
+      ],
+      "p": [
+       0.375,
+       0.375
+      ],
+      "un": 1
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "This side has four square flaps. Slide the thumb and first finger of each hand under the flaps, one finger under each. Push the four corners together into a point."
+   },
+   {
+    "t": "Open your fingers one way, close, and open the other way. To play, write a number on each of the eight small triangles inside, and a message or a dare under each one."
+   }
+  ],
+  "art": [
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0.04
+     ],
+     [
+      0.37,
+      0.37
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.5,
+      0.04
+     ],
+     [
+      0.63,
+      0.37
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.96,
+      0.5
+     ],
+     [
+      0.63,
+      0.37
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.96,
+      0.5
+     ],
+     [
+      0.63,
+      0.63
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0.96
+     ],
+     [
+      0.63,
+      0.63
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.5,
+      0.96
+     ],
+     [
+      0.37,
+      0.63
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.04,
+      0.5
+     ],
+     [
+      0.37,
+      0.63
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.04,
+      0.5
+     ],
+     [
+      0.37,
+      0.37
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   }
+  ],
+  "after": "Play with a friend. They pick a number, you open and close that many times, they pick again, and you lift the flap to read the message. Write kind messages, jokes or questions.",
+  "up": 0
+ },
+ {
+  "id": "box",
+  "name": "Masu box",
+  "level": 4,
+  "col": "soil",
+  "paper": "diamond",
+  "need": "1 square of stiff paper (a magazine cover is good)",
+  "about": "An open box with strong walls. In Japan a wooden box of this shape, the masu, was used to measure rice. The flat paper stands up into a solid shape here, and the creases you make early do that work later.",
+  "steps": [
+   {
+    "t": "White side up. Fold corner to corner and open again. Do the same with the other two corners.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       0
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       0,
+       0.5
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold all four corners in to the middle.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.25
+      ],
+      "b": [
+       0.75,
+       0.25
+      ],
+      "p": [
+       0.5,
+       0
+      ]
+     },
+     {
+      "a": [
+       0.75,
+       0.25
+      ],
+      "b": [
+       0.75,
+       0.75
+      ],
+      "p": [
+       1,
+       0.5
+      ]
+     },
+     {
+      "a": [
+       0.25,
+       0.75
+      ],
+      "b": [
+       0.75,
+       0.75
+      ],
+      "p": [
+       0.5,
+       1
+      ]
+     },
+     {
+      "a": [
+       0.25,
+       0.25
+      ],
+      "b": [
+       0.25,
+       0.75
+      ],
+      "p": [
+       0,
+       0.5
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the top edge and the bottom edge in to the middle. Press hard, then open them again.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.375
+      ],
+      "b": [
+       0.75,
+       0.375
+      ],
+      "p": [
+       0.5,
+       0.25
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0.25,
+       0.625
+      ],
+      "b": [
+       0.75,
+       0.625
+      ],
+      "p": [
+       0.5,
+       0.75
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the left edge and the right edge in to the middle. Press hard, then open them again.",
+    "f": [
+     {
+      "a": [
+       0.375,
+       0.25
+      ],
+      "b": [
+       0.375,
+       0.75
+      ],
+      "p": [
+       0.25,
+       0.5
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0.625,
+       0.25
+      ],
+      "b": [
+       0.625,
+       0.75
+      ],
+      "p": [
+       0.75,
+       0.5
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Open out the left triangle and the right triangle. Leave the top and bottom ones folded.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.25
+      ],
+      "b": [
+       0.25,
+       0.75
+      ],
+      "p": [
+       0.4,
+       0.5
+      ],
+      "at": [
+       0.3,
+       0.5
+      ],
+      "n": 1
+     },
+     {
+      "a": [
+       0.75,
+       0.25
+      ],
+      "b": [
+       0.75,
+       0.75
+      ],
+      "p": [
+       0.6,
+       0.5
+      ],
+      "at": [
+       0.7,
+       0.5
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the top and bottom edges in along their creases and stand them straight up. These are two walls of the box.",
+    "lines": [
+     {
+      "p": [
+       [
+        0.2,
+        0.375
+       ],
+       [
+        0.8,
+        0.375
+       ]
+      ]
+     },
+     {
+      "p": [
+       [
+        0.2,
+        0.625
+       ],
+       [
+        0.8,
+        0.625
+       ]
+      ]
+     }
+    ],
+    "arrows": [
+     [
+      [
+       0.5,
+       0.27
+      ],
+      [
+       0.5,
+       0.45
+      ]
+     ],
+     [
+      [
+       0.5,
+       0.73
+      ],
+      [
+       0.5,
+       0.55
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "Lift the left point. As it comes up, the slanted creases beside it fold inwards and the third wall stands up. Wrap the point over the top of that wall and press it down inside. Its tip lands in the middle of the floor.",
+    "arrows": [
+     [
+      [
+       0.03,
+       0.5
+      ],
+      [
+       0.47,
+       0.5
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "Do the same with the right point. Press the floor and the corners flat with your fingers.",
+    "arrows": [
+     [
+      [
+       0.97,
+       0.5
+      ],
+      [
+       0.53,
+       0.5
+      ]
+     ]
+    ]
+   }
+  ],
+  "art": [
+   {
+    "k": "u",
+    "p": [
+     [
+      0.1,
+      0.5
+     ],
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.5,
+      0.58
+     ],
+     [
+      0.38,
+      0.64
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.9,
+      0.5
+     ],
+     [
+      0.62,
+      0.64
+     ],
+     [
+      0.5,
+      0.58
+     ]
+    ]
+   },
+   {
+    "k": "lt",
+    "p": [
+     [
+      0.5,
+      0.58
+     ],
+     [
+      0.62,
+      0.64
+     ],
+     [
+      0.5,
+      0.7
+     ],
+     [
+      0.38,
+      0.64
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.1,
+      0.5
+     ],
+     [
+      0.38,
+      0.64
+     ],
+     [
+      0.5,
+      0.7
+     ],
+     [
+      0.5,
+      0.98
+     ],
+     [
+      0.1,
+      0.78
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0.7
+     ],
+     [
+      0.62,
+      0.64
+     ],
+     [
+      0.9,
+      0.5
+     ],
+     [
+      0.9,
+      0.78
+     ],
+     [
+      0.5,
+      0.98
+     ]
+    ]
+   }
+  ],
+  "after": "Fold a second box from a square that is one finger-width bigger. It fits over the first as a lid. What could you keep inside?",
+  "up": 0
+ },
+ {
+  "id": "balloon",
+  "name": "Water balloon",
+  "level": 4,
+  "col": "sky",
+  "paper": "square",
+  "up": 1,
+  "need": "1 square of thin paper",
+  "about": "A flat fold that you blow up into a paper cube. Small flaps tuck into small pockets to lock it shut. The same steps are done on the front and then on the back.",
+  "steps": [
+   {
+    "t": "Coloured side up. Fold corner to corner and open again. Do the same with the other two corners. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0,
+       0
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "p": [
+       1,
+       0
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       1,
+       0
+      ],
+      "b": [
+       0,
+       1
+      ],
+      "p": [
+       0,
+       0
+      ],
+      "un": 1
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold in half, edge to edge, and open again. Do the same the other way.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       0
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       0,
+       0.5
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Push the middles of the left and right edges in towards each other. The top edge comes down to the bottom edge, and the paper folds flat into a triangle.",
+    "arrows": [
+     [
+      [
+       0.02,
+       0.5
+      ],
+      [
+       0.38,
+       0.6
+      ]
+     ],
+     [
+      [
+       0.98,
+       0.5
+      ],
+      [
+       0.62,
+       0.6
+      ]
+     ]
+    ],
+    "set": [
+     {
+      "p": [
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0.5,
+        1
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.5,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0.5,
+        1
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.5,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the two bottom corners of the front layer up to the top point.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.75
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       0,
+       1
+      ],
+      "at": [
+       0.15,
+       0.95
+      ],
+      "n": 1
+     },
+     {
+      "a": [
+       0.75,
+       0.75
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       1,
+       1
+      ],
+      "at": [
+       0.85,
+       0.95
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the left and right corners of the small square in to the middle.",
+    "f": [
+     {
+      "a": [
+       0.375,
+       0.625
+      ],
+      "b": [
+       0.375,
+       0.875
+      ],
+      "p": [
+       0.25,
+       0.75
+      ],
+      "at": [
+       0.3,
+       0.75
+      ],
+      "n": 2
+     },
+     {
+      "a": [
+       0.625,
+       0.625
+      ],
+      "b": [
+       0.625,
+       0.875
+      ],
+      "p": [
+       0.75,
+       0.75
+      ],
+      "at": [
+       0.7,
+       0.75
+      ],
+      "n": 2
+     }
+    ]
+   },
+   {
+    "t": "Two loose points are left at the top. Fold each one down over the flap below it.",
+    "f": [
+     {
+      "a": [
+       0.375,
+       0.625
+      ],
+      "b": [
+       0.5,
+       0.625
+      ],
+      "p": [
+       0.48,
+       0.52
+      ],
+      "at": [
+       0.47,
+       0.58
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.375,
+        0.625
+       ],
+       [
+        0.5,
+        0.625
+       ]
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0.625
+      ],
+      "b": [
+       0.625,
+       0.625
+      ],
+      "p": [
+       0.52,
+       0.52
+      ],
+      "at": [
+       0.53,
+       0.58
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.5,
+        0.625
+       ],
+       [
+        0.625,
+        0.625
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold each of those small triangles once more, on the slant, and push it into the pocket of the flap below. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0.375,
+       0.625
+      ],
+      "b": [
+       0.5,
+       0.75
+      ],
+      "p": [
+       0.49,
+       0.64
+      ],
+      "at": [
+       0.46,
+       0.66
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.375,
+        0.625
+       ],
+       [
+        0.5,
+        0.75
+       ]
+      ]
+     },
+     {
+      "a": [
+       0.625,
+       0.625
+      ],
+      "b": [
+       0.5,
+       0.75
+      ],
+      "p": [
+       0.51,
+       0.64
+      ],
+      "at": [
+       0.54,
+       0.66
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.625,
+        0.625
+       ],
+       [
+        0.5,
+        0.75
+       ]
+      ]
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Do the same on this side. First, the two bottom corners up to the top point.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.75
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       0,
+       1
+      ],
+      "at": [
+       0.15,
+       0.95
+      ],
+      "n": 1
+     },
+     {
+      "a": [
+       0.75,
+       0.75
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       1,
+       1
+      ],
+      "at": [
+       0.85,
+       0.95
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Next, the left and right corners in to the middle.",
+    "f": [
+     {
+      "a": [
+       0.375,
+       0.625
+      ],
+      "b": [
+       0.375,
+       0.875
+      ],
+      "p": [
+       0.25,
+       0.75
+      ],
+      "at": [
+       0.3,
+       0.75
+      ],
+      "n": 2
+     },
+     {
+      "a": [
+       0.625,
+       0.625
+      ],
+      "b": [
+       0.625,
+       0.875
+      ],
+      "p": [
+       0.75,
+       0.75
+      ],
+      "at": [
+       0.7,
+       0.75
+      ],
+      "n": 2
+     }
+    ]
+   },
+   {
+    "t": "Last, the two loose points folded down and pushed into the pockets.",
+    "f": [
+     {
+      "a": [
+       0.375,
+       0.625
+      ],
+      "b": [
+       0.5,
+       0.625
+      ],
+      "p": [
+       0.48,
+       0.52
+      ],
+      "at": [
+       0.47,
+       0.58
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.375,
+        0.625
+       ],
+       [
+        0.5,
+        0.625
+       ]
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0.625
+      ],
+      "b": [
+       0.625,
+       0.625
+      ],
+      "p": [
+       0.52,
+       0.52
+      ],
+      "at": [
+       0.53,
+       0.58
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.5,
+        0.625
+       ],
+       [
+        0.625,
+        0.625
+       ]
+      ]
+     },
+     {
+      "a": [
+       0.375,
+       0.625
+      ],
+      "b": [
+       0.5,
+       0.75
+      ],
+      "p": [
+       0.49,
+       0.64
+      ],
+      "at": [
+       0.46,
+       0.66
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.375,
+        0.625
+       ],
+       [
+        0.5,
+        0.75
+       ]
+      ],
+      "hide": 1
+     },
+     {
+      "a": [
+       0.625,
+       0.625
+      ],
+      "b": [
+       0.5,
+       0.75
+      ],
+      "p": [
+       0.51,
+       0.64
+      ],
+      "at": [
+       0.54,
+       0.66
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.625,
+        0.625
+       ],
+       [
+        0.5,
+        0.75
+       ]
+      ],
+      "hide": 1
+     }
+    ]
+   },
+   {
+    "t": "Find the small hole at the bottom point. Hold the paper lightly, pull the flaps apart a little, and blow one strong puff into the hole.",
+    "arrows": [
+     [
+      [
+       0.5,
+       1.12
+      ],
+      [
+       0.5,
+       1.01
+      ]
+     ]
+    ]
+   }
+  ],
+  "art": [
+   {
+    "k": "lt",
+    "p": [
+     [
+      0.5,
+      0.2
+     ],
+     [
+      0.88,
+      0.38
+     ],
+     [
+      0.5,
+      0.56
+     ],
+     [
+      0.12,
+      0.38
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.12,
+      0.38
+     ],
+     [
+      0.5,
+      0.56
+     ],
+     [
+      0.5,
+      0.98
+     ],
+     [
+      0.12,
+      0.8
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0.56
+     ],
+     [
+      0.88,
+      0.38
+     ],
+     [
+      0.88,
+      0.8
+     ],
+     [
+      0.5,
+      0.98
+     ]
+    ]
+   }
+  ],
+  "after": "Bat it in the air like a balloon. Then fold one from a bigger square and one from a smaller square. If the paper is twice as wide, is the cube twice as wide?"
+ },
+ {
+  "id": "frog",
+  "name": "Jumping frog",
+  "level": 5,
+  "col": "forest",
+  "paper": "half",
+  "up": 1,
+  "need": "half a square of stiff paper (fold a square in half and cut along the fold), a pen",
+  "about": "A frog that jumps when you press its back. The zig-zag fold at the end is a spring: the stiffer the paper, the higher the jump.",
+  "steps": [
+   {
+    "t": "Hold the paper tall. Fold the top left corner across to the right edge, and open. Fold the top right corner across to the left edge, and open. The creases make an X.",
+    "f": [
+     {
+      "a": [
+       1,
+       0
+      ],
+      "b": [
+       0,
+       1
+      ],
+      "p": [
+       0,
+       0
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0,
+       0
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "p": [
+       1,
+       0
+      ],
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the top edge back, away from you, through the middle of the X. Open it again.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       0
+      ],
+      "un": 1,
+      "m": 1
+     }
+    ]
+   },
+   {
+    "t": "Push the two ends of that last crease in towards each other. The top comes down and folds flat into a triangle.",
+    "arrows": [
+     [
+      [
+       0.02,
+       0.5
+      ],
+      [
+       0.38,
+       0.62
+      ]
+     ],
+     [
+      [
+       0.98,
+       0.5
+      ],
+      [
+       0.62,
+       0.62
+      ]
+     ]
+    ],
+    "set": [
+     {
+      "p": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.5
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0.5,
+        1
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.5,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the two bottom corners of the triangle, front layer only, up to the top point.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.75
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       0,
+       1
+      ],
+      "at": [
+       0.15,
+       0.95
+      ],
+      "n": 1
+     },
+     {
+      "a": [
+       0.75,
+       0.75
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       1,
+       1
+      ],
+      "at": [
+       0.85,
+       0.95
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold those two points outwards, so that each sticks out past the side of the triangle. These are the front legs.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.85
+      ],
+      "b": [
+       0.34,
+       0.66
+      ],
+      "p": [
+       0.49,
+       0.52
+      ],
+      "at": [
+       0.45,
+       0.7
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.5,
+        0.85
+       ],
+       [
+        0.34,
+        0.66
+       ]
+      ]
+     },
+     {
+      "a": [
+       0.5,
+       0.85
+      ],
+      "b": [
+       0.66,
+       0.66
+      ],
+      "p": [
+       0.51,
+       0.52
+      ],
+      "at": [
+       0.55,
+       0.7
+      ],
+      "n": 1,
+      "show": [
+       [
+        0.5,
+        0.85
+       ],
+       [
+        0.66,
+        0.66
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the left side and the right side of the body in to the middle. Lift the legs a little so that the sides slide in under them.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       0.7
+      ],
+      "b": [
+       0.25,
+       2
+      ],
+      "p": [
+       0,
+       1.5
+      ],
+      "at": [
+       [
+        0.1,
+        1.5
+       ],
+       [
+        0.1,
+        0.95
+       ]
+      ],
+      "n": 1,
+      "z": 1
+     },
+     {
+      "a": [
+       0.75,
+       0.7
+      ],
+      "b": [
+       0.75,
+       2
+      ],
+      "p": [
+       1,
+       1.5
+      ],
+      "at": [
+       [
+        0.9,
+        1.5
+       ],
+       [
+        0.9,
+        0.95
+       ]
+      ],
+      "n": 1,
+      "z": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the bottom edge up to the bottom of the triangle.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       1.5
+      ],
+      "b": [
+       0.75,
+       1.5
+      ],
+      "p": [
+       0.5,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold that same part back down, in half. This zig-zag is the frog's spring. Press it hard.",
+    "f": [
+     {
+      "a": [
+       0.25,
+       1.25
+      ],
+      "b": [
+       0.75,
+       1.25
+      ],
+      "p": [
+       0.5,
+       1.02
+      ],
+      "at": [
+       [
+        0.4,
+        1.1
+       ],
+       [
+        0.6,
+        1.1
+       ]
+      ],
+      "n": 2
+     }
+    ]
+   },
+   {
+    "t": "Turn the frog over and draw two eyes.",
+    "turn": 1
+   },
+   {
+    "t": "Put the frog on a table. Press down on the back edge with one finger and let your finger slide off. The frog jumps."
+   }
+  ],
+  "face": [
+   [
+    0.4,
+    0.78,
+    0.03
+   ],
+   [
+    0.6,
+    0.78,
+    0.03
+   ]
+  ],
+  "after": "Measure the jumps with a ruler. Try glossy paper, newspaper and an old greeting card. Which frog jumps farthest? Why might that be?"
+ },
+ {
+  "id": "crane",
+  "name": "Crane",
+  "level": 5,
+  "col": "tang",
+  "paper": "square",
+  "up": 1,
+  "need": "1 square of thin paper, 15 cm or bigger",
+  "about": "The best known origami of all. In Japan the crane stands for a long life, and people fold a thousand of them as a wish for someone to get well. It uses two folds found in many harder builds: the petal fold and the inside reverse fold. Go slowly and press every crease hard.",
+  "steps": [
+   {
+    "t": "Coloured side up. Fold corner to corner and open again. Do the same with the other two corners. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0,
+       0
+      ],
+      "b": [
+       1,
+       1
+      ],
+      "p": [
+       1,
+       0
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       1,
+       0
+      ],
+      "b": [
+       0,
+       1
+      ],
+      "p": [
+       0,
+       0
+      ],
+      "un": 1
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold in half, edge to edge, and open again. Do the same the other way. Then turn the paper so that a corner points at you.",
+    "f": [
+     {
+      "a": [
+       0,
+       0.5
+      ],
+      "b": [
+       1,
+       0.5
+      ],
+      "p": [
+       0.5,
+       0
+      ],
+      "un": 1
+     },
+     {
+      "a": [
+       0.5,
+       0
+      ],
+      "b": [
+       0.5,
+       1
+      ],
+      "p": [
+       0,
+       0.5
+      ],
+      "un": 1
+     }
+    ],
+    "rot": 45
+   },
+   {
+    "t": "Bring the left and right corners down to the bottom corner, and then the top corner down on top of them. The paper folds flat into a small square, open at the bottom.",
+    "arrows": [
+     [
+      [
+       -0.15,
+       0.5
+      ],
+      [
+       0.4,
+       1.1
+      ]
+     ],
+     [
+      [
+       1.15,
+       0.5
+      ],
+      [
+       0.6,
+       1.1
+      ]
+     ]
+    ],
+    "set": [
+     {
+      "p": [
+       [
+        0.5,
+        0.1464
+       ],
+       [
+        0.8536,
+        0.5
+       ],
+       [
+        0.5,
+        0.8536
+       ],
+       [
+        0.1464,
+        0.5
+       ]
+      ],
+      "u": 1,
+      "two": 1,
+      "c": [
+       [
+        [
+         0.5,
+         0.1464
+        ],
+        [
+         0.5,
+         0.8536
+        ]
+       ]
+      ]
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.1464
+       ],
+       [
+        0.8536,
+        0.5
+       ],
+       [
+        0.5,
+        0.8536
+       ],
+       [
+        0.1464,
+        0.5
+       ]
+      ],
+      "u": 1,
+      "two": 1,
+      "c": [
+       [
+        [
+         0.5,
+         0.1464
+        ],
+        [
+         0.5,
+         0.8536
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Front layer only: fold the lower left edge and the lower right edge in to the middle line. Press, then open them again.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.8536
+      ],
+      "b": [
+       0.2929,
+       0.3536
+      ],
+      "p": [
+       0.1464,
+       0.5
+      ],
+      "at": [
+       0.3,
+       0.5
+      ],
+      "n": 1,
+      "un": 1
+     },
+     {
+      "a": [
+       0.5,
+       0.8536
+      ],
+      "b": [
+       0.7071,
+       0.3536
+      ],
+      "p": [
+       0.8536,
+       0.5
+      ],
+      "at": [
+       0.7,
+       0.5
+      ],
+      "n": 1,
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Fold the top point down over the ends of those two creases. Press, then open it again.",
+    "f": [
+     {
+      "a": [
+       0.2929,
+       0.3536
+      ],
+      "b": [
+       0.7071,
+       0.3536
+      ],
+      "p": [
+       0.5,
+       0.1464
+      ],
+      "at": [
+       0.5,
+       0.3
+      ],
+      "n": 1,
+      "un": 1
+     }
+    ]
+   },
+   {
+    "t": "Lift the bottom corner of the front layer and swing it up, along the last crease. As it goes up, the two sides come in to the middle. Press it flat into a long diamond. This is a petal fold.",
+    "arrows": [
+     [
+      [
+       0.5,
+       0.8236
+      ],
+      [
+       0.5,
+       -0.0964
+      ]
+     ]
+    ],
+    "set": [
+     {
+      "p": [
+       [
+        0.5,
+        0.1464
+       ],
+       [
+        0.8536,
+        0.5
+       ],
+       [
+        0.5,
+        0.8536
+       ],
+       [
+        0.1464,
+        0.5
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        -0.1464
+       ],
+       [
+        0.7071,
+        0.3536
+       ],
+       [
+        0.5,
+        0.8536
+       ],
+       [
+        0.2929,
+        0.3536
+       ]
+      ],
+      "u": 1,
+      "two": 1,
+      "c": [
+       [
+        [
+         0.5,
+         -0.1464
+        ],
+        [
+         0.5,
+         0.8536
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Turn the paper over, from left to right.",
+    "turn": 1
+   },
+   {
+    "t": "Do steps 4, 5 and 6 again on this side. Both sides now look the same.",
+    "arrows": [
+     [
+      [
+       0.5,
+       0.8236
+      ],
+      [
+       0.5,
+       -0.0964
+      ]
+     ]
+    ],
+    "set": [
+     {
+      "p": [
+       [
+        0.5,
+        -0.1464
+       ],
+       [
+        0.7071,
+        0.3536
+       ],
+       [
+        0.2929,
+        0.3536
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.1464
+       ],
+       [
+        0.2929,
+        0.3536
+       ],
+       [
+        0.5,
+        0.8536
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.1464
+       ],
+       [
+        0.5,
+        0.8536
+       ],
+       [
+        0.7071,
+        0.3536
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.1464
+       ],
+       [
+        0.2929,
+        0.3536
+       ],
+       [
+        0.5,
+        0.8536
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        0.1464
+       ],
+       [
+        0.5,
+        0.8536
+       ],
+       [
+        0.7071,
+        0.3536
+       ]
+      ],
+      "u": 1,
+      "two": 1
+     },
+     {
+      "p": [
+       [
+        0.5,
+        -0.1464
+       ],
+       [
+        0.7071,
+        0.3536
+       ],
+       [
+        0.2929,
+        0.3536
+       ]
+      ],
+      "u": 1,
+      "two": 1,
+      "c": [
+       [
+        [
+         0.5,
+         -0.1464
+        ],
+        [
+         0.5,
+         0.3536
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "The lower half has a slit down the middle. On the front layer, fold its left edge and its right edge in to the middle line. Then turn the paper over.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.8536
+      ],
+      "b": [
+       0.3656,
+       0.1779
+      ],
+      "p": [
+       0.2929,
+       0.3536
+      ],
+      "at": [
+       [
+        0.34,
+        0.3
+       ],
+       [
+        0.37,
+        0.45
+       ]
+      ],
+      "n": 1
+     },
+     {
+      "a": [
+       0.5,
+       0.8536
+      ],
+      "b": [
+       0.6344,
+       0.1779
+      ],
+      "p": [
+       0.7071,
+       0.3536
+      ],
+      "at": [
+       [
+        0.66,
+        0.3
+       ],
+       [
+        0.63,
+        0.45
+       ]
+      ],
+      "n": 1
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "t": "Fold the left and right edges in to the middle on this side too. The lower half is now two thin points.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.8536
+      ],
+      "b": [
+       0.3656,
+       0.1779
+      ],
+      "p": [
+       0.2929,
+       0.3536
+      ],
+      "at": [
+       [
+        0.34,
+        0.3
+       ],
+       [
+        0.37,
+        0.45
+       ]
+      ],
+      "n": 1
+     },
+     {
+      "a": [
+       0.5,
+       0.8536
+      ],
+      "b": [
+       0.6344,
+       0.1779
+      ],
+      "p": [
+       0.7071,
+       0.3536
+      ],
+      "at": [
+       [
+        0.66,
+        0.3
+       ],
+       [
+        0.63,
+        0.45
+       ]
+      ],
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "The left point becomes the neck. Fold it up and out to the left along the dashed line, press, and unfold. Then open the point a little and push it up between the two halves of the body along those creases. This is an inside reverse fold.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.42
+      ],
+      "b": [
+       0.418,
+       0.442
+      ],
+      "p": [
+       0.5,
+       0.8536
+      ],
+      "at": [
+       0.47,
+       0.6
+      ],
+      "n": 99,
+      "mid": 1,
+      "show": [
+       [
+        0.5,
+        0.42
+       ],
+       [
+        0.418,
+        0.442
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Do the same on the right. This point is the tail.",
+    "f": [
+     {
+      "a": [
+       0.5,
+       0.42
+      ],
+      "b": [
+       0.582,
+       0.442
+      ],
+      "p": [
+       0.5,
+       0.8536
+      ],
+      "at": [
+       0.53,
+       0.6
+      ],
+      "n": 99,
+      "mid": 1,
+      "show": [
+       [
+        0.5,
+        0.42
+       ],
+       [
+        0.582,
+        0.442
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold the tip of the neck down with one more inside reverse fold. This is the head.",
+    "f": [
+     {
+      "a": [
+       0.417,
+       0.159
+      ],
+      "b": [
+       0.227,
+       0.099
+      ],
+      "p": [
+       0.283,
+       0.044
+      ],
+      "at": [
+       0.303,
+       0.08
+      ],
+      "n": 99,
+      "mid": 1,
+      "show": [
+       [
+        0.36,
+        0.141
+       ],
+       [
+        0.27,
+        0.113
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fold one wing down to the front and the other wing down to the back.",
+    "f": [
+     {
+      "a": [
+       0.4005,
+       0.3536
+      ],
+      "b": [
+       0.5995,
+       0.3536
+      ],
+      "p": [
+       0.5,
+       -0.1464
+      ],
+      "at": [
+       [
+        0.5,
+        0
+       ],
+       [
+        0.43,
+        0.3
+       ],
+       [
+        0.57,
+        0.3
+       ]
+      ],
+      "n": 1
+     },
+     {
+      "a": [
+       0.4005,
+       0.3536
+      ],
+      "b": [
+       0.5995,
+       0.3536
+      ],
+      "p": [
+       0.5,
+       -0.1464
+      ],
+      "at": [
+       [
+        0.5,
+        0
+       ],
+       [
+        0.43,
+        0.3
+       ],
+       [
+        0.57,
+        0.3
+       ]
+      ],
+      "n": 1,
+      "back": 1,
+      "m": 1,
+      "hide": 1
+     }
+    ]
+   },
+   {
+    "t": "Hold the neck and the tail near the body and pull them gently apart, or blow into the small hole underneath. The body puffs out and the wings spread."
+   }
+  ],
+  "art": [
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.52,
+      0.6
+     ],
+     [
+      0.74,
+      0.1
+     ],
+     [
+      0.62,
+      0.66
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0.56
+     ],
+     [
+      0.04,
+      0.4
+     ],
+     [
+      0.4,
+      0.74
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.5,
+      0.56
+     ],
+     [
+      0.96,
+      0.4
+     ],
+     [
+      0.6,
+      0.74
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.4,
+      0.74
+     ],
+     [
+      0.5,
+      0.56
+     ],
+     [
+      0.6,
+      0.74
+     ],
+     [
+      0.5,
+      0.86
+     ]
+    ]
+   },
+   {
+    "k": "u",
+    "p": [
+     [
+      0.44,
+      0.66
+     ],
+     [
+      0.26,
+      0.12
+     ],
+     [
+      0.52,
+      0.58
+     ]
+    ]
+   },
+   {
+    "k": "sh",
+    "p": [
+     [
+      0.26,
+      0.12
+     ],
+     [
+      0.14,
+      0.22
+     ],
+     [
+      0.3,
+      0.24
+     ]
+    ]
+   }
+  ],
+  "after": "Thread several cranes on a string to hang by a window. Fold one from a square half the size: which steps get harder as the paper gets smaller?"
+ }
+]

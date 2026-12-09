@@ -476,6 +476,7 @@ document.getElementById("nav").addEventListener("click", (e) => {
   playEnter();
   if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
+  ui.ori = null; // the Stream tab opens on its list, not on the build last looked at
   sfx("tap");
   render();
   scrollTo(0, 0);

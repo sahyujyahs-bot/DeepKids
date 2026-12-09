@@ -307,6 +307,8 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     for a in acts: a['links'] = [l for l in a['links'] if l['k'] in ok]
     data['life'] = {'tags': tags, 'acts': [a for a in acts if a['links']]}
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
+# Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
+data['stream'] = {'origami': json.load(open(os.path.join(APP, 'content', 'stream', 'origami.json')))}
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
 data['combined'] = plan

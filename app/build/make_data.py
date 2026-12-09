@@ -15,7 +15,7 @@ import glob
 PACKS = {}
 from validate_pack import check as check_pack
 for f in sorted(glob.glob(os.path.join(HERE, "..", "content", "*", "*.json"))):
-    if os.path.basename(os.path.dirname(f)) in ("boards", "sources"): continue  # catalogue files, not chapter packs
+    if os.path.basename(os.path.dirname(f)) in ("boards", "sources", "stream"): continue  # catalogue files and Stream builds, not chapter packs
     if check_pack(f): print("skipping pack that fails validation:", os.path.relpath(f, HERE)); continue
     p = json.load(open(f)); PACKS[p["key"]] = {k: v for k, v in p.items() if k not in ("key", "board", "subj", "level", "n")}
 

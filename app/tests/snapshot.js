@@ -101,6 +101,7 @@ const FREEZE = () => {
       ["library", "topics"],
       ["library", "have"],
       ["library", "read"],
+      ["stream", null],
     ];
     for (const [t, seg] of tabs) {
       await p

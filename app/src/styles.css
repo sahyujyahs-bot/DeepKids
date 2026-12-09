@@ -8648,3 +8648,100 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   animation: none !important;
   transition: none !important;
 }
+
+/* Stream. Origami pictures are drawn from the folds (js/12-stream.js): --oc is the colour of the paper */
+.orisvg {
+  --oc: var(--tang);
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  max-height: 300px;
+  margin: 0 auto;
+}
+.oc-soil {
+  --oc: var(--soil);
+}
+.oc-sun {
+  --oc: var(--sun);
+}
+.oc-sky {
+  --oc: var(--sky);
+}
+.oc-peri {
+  --oc: var(--peri);
+}
+.oc-aqua {
+  --oc: var(--aqua);
+}
+.oc-forest {
+  --oc: var(--forest);
+}
+.orip {
+  stroke: var(--ink);
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+.oriu {
+  fill: var(--oc);
+}
+.orid {
+  fill: var(--surface);
+}
+.orish {
+  fill: color-mix(in srgb, var(--oc) 72%, #000);
+}
+.orilt {
+  fill: color-mix(in srgb, var(--oc) 40%, #fff);
+}
+.oricr {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 0.4;
+  opacity: 0.45;
+}
+.orifl {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.1;
+  stroke-dasharray: 4 2.5;
+}
+.orimt {
+  stroke-dasharray: 6 2 1 2;
+}
+.oriar {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.3;
+}
+.oriah,
+.orieye {
+  fill: var(--ink);
+}
+.orikeyl {
+  width: 44px;
+  height: 8px;
+  vertical-align: middle;
+}
+.orilv {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+.orilv .seg {
+  flex: 1;
+}
+.oricard {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+  padding: 16px;
+  border: 0;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.oricard .orisvg {
+  height: 170px;
+  margin-bottom: 6px;
+}
