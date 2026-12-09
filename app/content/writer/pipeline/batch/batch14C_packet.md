@@ -168,9 +168,9 @@ Deep truths nearby (do not repeat):
 - sci.water.water-sources-and-uses.L3: In the Invisible Ring, you dried a spoonful of plain tap water on a dark plate, and it left a faint white ring. That ring is minerals, dissolved by the water from rock and soil on its way to you. Water picks up a little of every place it passes through. So each g
 - sci.water.water-sources-and-uses.L5: In One Litre Earth, all the fresh lakes and rivers of the world fill less than one drop. Even so, rivers have kept running for millions of years. The Sun lifts fresh water out of the sea and leaves the salt behind. Then rain brings the water back. So a place can 
 
-## sci.weather.climate-change.L5 (Class 5) Climate and climate change
+## sci.weather.wind-and-air.L5 (Class 5) Wind and moving air
 Class 5: full depth, a ten-year-old; one level deeper than Class 4 nearby; story about 700 words.
-Covers: The greenhouse effect in simple words; global warming; what people can do; Eunice Foote.
+Covers: Warm air rises; sea and land breezes; the monsoon winds.
 
 Existing units on the topic and neighbours:
 - sci.weather.climate-change.L4: Climate and climate change: why Kerala is wet and Ladakh is dry, and what is changing
