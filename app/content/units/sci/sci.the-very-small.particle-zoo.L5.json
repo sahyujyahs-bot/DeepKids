@@ -175,7 +175,7 @@
    "concept": "All particles belong to one of two clans: bosons, named after Satyendra Nath Bose, and fermions",
    "status": "defined",
    "definition": "Fermions are particles that cannot share the same state, and all matter particles are fermions. Bosons are particles that can gather in the same state, and all force carriers are bosons.",
-   "description": "The 12 matter particles all share one habit. Two of the same kind will not sit in exactly the same state. This is why electrons in an atom stack up in layers and why matter takes up room. Such particles are called fermions, after the Italian physicist Enrico Fermi. The force carriers have the opposite habit. Any number of them can pile into the same state. A laser beam is a huge crowd of photons doing exactly this. These particles are called bosons, after Satyendra Nath Bose. In 1924 Bose, then teaching in Dhaka, worked out the right way to count photons. A British journal turned his paper down. He posted it to Albert Einstein, who translated it into German and had it published. The lesson on light as particles tells what Bose found.",
+   "description": "The 12 matter particles all share one habit. Two of the same kind will not sit in exactly the same state. This is why electrons in an atom stack up in layers and why matter takes up room. Such particles are called fermions, after the Italian physicist Enrico Fermi. The force carriers have the opposite habit. Any number of them can pile into the same state. A laser beam is a huge crowd of photons doing exactly this. These particles are called bosons, after Satyendra Nath Bose. In 1924 Bose, then teaching in Dhaka, worked out the right way to count photons. A British journal turned his paper down. He posted it to Albert Einstein, who translated it into German and had it published. The lesson 'Light comes in packets' tells what Bose found.",
    "examples": [
     "The name 'boson' was coined by Paul Dirac. Bose never received a Nobel Prize, though several were given for work that built on his.",
     "A neutron star is held up against its own gravity by the refusal of neutrons, which are fermions, to share a state."
@@ -729,6 +729,2075 @@
    "five sigma",
    "dark matter",
    "paramanu"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Atom",
+   "meaning": "The tiny building block of ordinary things, with a small centre and electrons around it.",
+   "example": "A steel tumbler is made of crores of crores of crores of atoms.",
+   "art": "A tumbler with a zoom-in circle showing a small atom."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny centre of an atom, made of protons and neutrons.",
+   "example": "A hydrogen atom has a nucleus of one proton.",
+   "art": "An atom with a small dense centre and electrons far outside."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A particle in the nucleus with a charge of plus 1. It is made of two up quarks and one down quark.",
+   "example": "Every atom of the same element has the same number of protons.",
+   "art": "A circle holding three small balls, two marked up and one marked down."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A particle in the nucleus with no charge. It is made of one up quark and two down quarks.",
+   "example": "A helium nucleus has two protons and two neutrons.",
+   "art": "A circle holding three small balls, one marked up and two marked down."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle with a charge of minus 1. As far as anyone can tell, it is not made of anything smaller.",
+   "example": "Electrons flowing through a wire make an electric current.",
+   "art": "A tiny ball marked minus 1 circling a nucleus."
+  },
+  {
+   "term": "Quark",
+   "meaning": "A particle that is a building piece of protons and neutrons. It is never found alone.",
+   "example": "A proton holds three quarks.",
+   "art": "Three small balls joined by short lines."
+  },
+  {
+   "term": "Up quark",
+   "meaning": "A kind of quark with a charge of plus two-thirds.",
+   "example": "A proton holds two up quarks.",
+   "art": "A ball marked plus two-thirds."
+  },
+  {
+   "term": "Down quark",
+   "meaning": "A kind of quark with a charge of minus one-third.",
+   "example": "A proton holds one down quark and a neutron holds two.",
+   "art": "A ball marked minus one-third."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of particles that makes some push and some pull. It comes in two kinds, positive and negative.",
+   "example": "A comb rubbed on dry hair picks up small bits of paper because of charge.",
+   "art": "A comb lifting small bits of paper."
+  },
+  {
+   "term": "Strong force",
+   "meaning": "The force that holds quarks together inside protons and neutrons. It does not weaken as quarks move apart.",
+   "example": "It is the strongest of the four forces we know, over very short distances.",
+   "art": "Two balls joined by a thick spring."
+  },
+  {
+   "term": "Gluon",
+   "meaning": "The particle that carries the strong force between quarks.",
+   "example": "Gluons pass between the quarks of a proton like glue.",
+   "art": "Three quarks joined by wavy lines marked gluon."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of, which makes it hard to push. Einstein showed that mass is a store of energy.",
+   "example": "A kilogram packet of rice has more mass than a spoon of it.",
+   "art": "A packet of rice and a spoon on a balance."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word for the amount that decides what can change. Science has no final definition of energy, only working ones, and a number that stays the same through every change.",
+   "example": "A moving cricket ball has energy of motion, and energy is stored in the proton's quarks and gluons.",
+   "art": "A ball in motion with a question mark above it."
+  },
+  {
+   "term": "MeV",
+   "meaning": "A very small unit of energy and mass used for particles. A proton is about 938 MeV.",
+   "example": "An up quark is about 2 MeV and a down quark about 5 MeV, rounded.",
+   "art": "A tiny scale with a proton on one side and a number beside it."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A particle with no charge and a very small mass that almost never bumps into anything.",
+   "example": "Billions of neutrinos from the Sun pass through your thumbnail every second.",
+   "art": "A faint arrow passing straight through a hand."
+  },
+  {
+   "term": "Muon",
+   "meaning": "A heavier copy of the electron that breaks up in a tiny fraction of a second.",
+   "example": "Muons made high in the air reach the ground and pass through roofs.",
+   "art": "A thin track coming down from clouds through a roof."
+  },
+  {
+   "term": "Family (generation)",
+   "meaning": "One of three sets of matter particles. The second and third families are heavier copies of the first.",
+   "example": "The muon belongs to the second family, with the charm quark and the strange quark.",
+   "art": "Three columns of particles, each heavier than the one before."
+  },
+  {
+   "term": "Lepton",
+   "meaning": "A kind of particle that does not feel the strong force, such as the electron, the muon and the neutrinos.",
+   "example": "The electron is the lepton found in every atom.",
+   "art": "A row of six small balls with an electron at one end."
+  },
+  {
+   "term": "Cosmic rays",
+   "meaning": "Fast particles that rain down on Earth from space.",
+   "example": "Cosmic rays hitting the air make showers of particles, including muons.",
+   "art": "Arrows from space making a shower of dots in the air."
+  },
+  {
+   "term": "Photographic plate",
+   "meaning": "A flat piece of film that shows a dark track where a fast particle passes through it.",
+   "example": "Bibha Chowdhuri left plates on mountains near Darjeeling to catch cosmic ray tracks.",
+   "art": "A small plate with a thin dark line across it."
+  },
+  {
+   "term": "Force carrier",
+   "meaning": "A particle that is passed between two things to make a force between them.",
+   "example": "The photon carries the electromagnetic force.",
+   "art": "Two skaters passing a ball between them."
+  },
+  {
+   "term": "Photon",
+   "meaning": "One packet of light. It carries the electromagnetic force.",
+   "example": "Two magnets push apart because photons pass between them.",
+   "art": "A beam of small equal dots."
+  },
+  {
+   "term": "Weak force",
+   "meaning": "The force that can change one kind of particle into another, such as a down quark into an up quark.",
+   "example": "It is why the Sun shines and why carbon-14 slowly changes into nitrogen.",
+   "art": "A down quark changing into an up quark with an arrow between them."
+  },
+  {
+   "term": "W and Z particles",
+   "meaning": "The heavy particles that carry the weak force.",
+   "example": "A W particle weighs as much as about 86 protons.",
+   "art": "Three heavy balls labelled W plus, W minus and Z."
+  },
+  {
+   "term": "Boson",
+   "meaning": "A kind of particle that can gather in the same state as others of its kind. All the force carriers are bosons.",
+   "example": "A laser beam is a huge crowd of photons in one state.",
+   "art": "Many dots stacked in one place."
+  },
+  {
+   "term": "Fermion",
+   "meaning": "A kind of particle that cannot share its state with another of its kind. All the matter particles are fermions.",
+   "example": "Electrons in an atom stack up in layers because they cannot share one state.",
+   "art": "Dots arranged in separate rows on a ladder."
+  },
+  {
+   "term": "Field",
+   "meaning": "In physics, something that has a value at every point in space. The ripples in a field are what we call particles.",
+   "example": "The air has a temperature at every point in a room, and a field has a value at every point of space.",
+   "art": "A sheet of cloth with a ripple travelling across it."
+  },
+  {
+   "term": "Ripple",
+   "meaning": "A small moving bump in something that spreads, such as a field or a rope.",
+   "example": "A flick of a skipping rope sends one ripple along it.",
+   "art": "A rope with one bump travelling along it."
+  },
+  {
+   "term": "Standard Model",
+   "meaning": "The tested theory of the 17 known particles and three of the four forces.",
+   "example": "It predicts the results of experiments to many decimal places.",
+   "art": "A table of 17 small boxes in rows."
+  },
+  {
+   "term": "Higgs field",
+   "meaning": "A field that fills all of space. Particles that feel it have mass of their own.",
+   "example": "The photon does not feel it, so it has no mass.",
+   "art": "A background of faint dots with an electron moving through."
+  },
+  {
+   "term": "Higgs boson",
+   "meaning": "A ripple in the Higgs field. It was found at CERN in 2012.",
+   "example": "It lasts less than a billionth of a trillionth of a second.",
+   "art": "A single ripple in a flat field."
+  },
+  {
+   "term": "Collider",
+   "meaning": "A machine that speeds up particles and crashes them together to make new ones.",
+   "example": "The Large Hadron Collider at CERN is a ring 27 kilometres round.",
+   "art": "A ring with two beams of dots crashing at one point."
+  },
+  {
+   "term": "Detector",
+   "meaning": "A device built in layers around a crash to record the paths and energies of the pieces.",
+   "example": "ATLAS and CMS are detectors at the Large Hadron Collider.",
+   "art": "A round onion-like machine around a crash point."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from one crest of a wave to the next crest. Shorter waves show smaller details.",
+   "example": "An electron microscope uses waves shorter than light, so it shows a virus.",
+   "art": "A wave with a ruler marking the gap between two crests."
+  },
+  {
+   "term": "Five sigma",
+   "meaning": "A very strict test of a discovery, with about 1 chance in 35 lakh that the result is only a fluke.",
+   "example": "The Higgs boson announcement passed it.",
+   "art": "A bar chart with a tall spike far above the noise."
+  },
+  {
+   "term": "Dark matter",
+   "meaning": "A kind of matter nobody has seen, guessed because galaxies behave as if they have extra pull.",
+   "example": "None of the 17 known particles could be dark matter.",
+   "art": "A galaxy with a faint cloud round it and a question mark."
+  },
+  {
+   "term": "Paramanu",
+   "meaning": "The tiny uncuttable unit of matter in the old Indian Vaisheshika teaching of Kanada.",
+   "example": "Kanada argued that if cutting went on for ever, a mustard seed and a mountain would be the same size.",
+   "art": "A mustard seed beside a mountain with a line between them."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined together, such as a water molecule with two hydrogen atoms and one oxygen atom.",
+   "example": "A drop of water holds crores of crores of water molecules.",
+   "art": "Three balls joined in a V shape, one large and two small."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass, which makes things fall. Science has no final account of why gravity exists, and it is not in the table of particles.",
+   "example": "A dropped mango falls to the floor because of gravity.",
+   "art": "A mango falling towards the ground with an arrow pointing down."
+  },
+  {
+   "term": "Space",
+   "meaning": "A word for the room in which things sit and move, and also for the emptiness between stars. Science has no final account of what space is, and some physicists think it can bend.",
+   "example": "Between the Earth and the Sun is space that light crosses in about eight minutes.",
+   "art": "The Earth and the Sun with a long gap between them and a question mark."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Build the Atom Race: a card game of 36 cards",
+   "mins": 25,
+   "players": "alone, with a parent, or with friends. One to four players.",
+   "context": "In this game you race to build the particles of a hydrogen atom and a neutron from up quarks, down quarks and electrons. You must say the charges aloud, so the sums of the lesson are used as you play.",
+   "setup": [
+    {
+     "art": "A table with 36 shuffled cards, a draw pile, an empty discard pile and each player holding 7 cards.",
+     "caption": "1. Cut out the 36 cards, shuffle and deal 7 to each player."
+    },
+    {
+     "art": "A player laying down two up cards and a down card in a row with the words plus 1 beside them.",
+     "caption": "2. Lay down a proton from up, up and down, and say the charge."
+    },
+    {
+     "art": "A hydrogen atom shown as a proton card group with an electron card beside it and the words total zero.",
+     "caption": "3. Add an electron to make a hydrogen atom, and say that the total is zero."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "36 cards: 12 up quarks, 12 down quarks, 8 electrons and 4 neutrinos",
+     "items": [
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Up quark. Charge plus two-thirds.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Down quark. Charge minus one-third.",
+      "Electron. Charge minus 1.",
+      "Electron. Charge minus 1.",
+      "Electron. Charge minus 1.",
+      "Electron. Charge minus 1.",
+      "Electron. Charge minus 1.",
+      "Electron. Charge minus 1.",
+      "Electron. Charge minus 1.",
+      "Electron. Charge minus 1.",
+      "Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it.",
+      "Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it.",
+      "Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it.",
+      "Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it."
+     ]
+    },
+    {
+     "kind": "recipe card",
+     "title": "Recipe card: what you can lay down",
+     "items": [
+      "Proton: 2 up quarks and 1 down quark. Charge plus 1. Worth 1 point.",
+      "Neutron: 1 up quark and 2 down quarks. Charge 0. Worth 2 points.",
+      "Hydrogen atom: 1 proton and 1 electron. Total charge 0. Worth 3 points.",
+      "The winning set: one hydrogen atom and one neutron laid down by the same player. That is 3 up quarks, 3 down quarks and 1 electron."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player",
+     "items": [
+      "Write each player's name down the left side.",
+      "Next to each name, write the sets laid down and their points.",
+      "At the end, write each player's total."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 36 cards and deal 7 to each player. Put the rest face down as the draw pile, and turn the top card over beside it to start the discard pile.",
+    "On your turn, draw one card, either the top card of the draw pile or the top card of the discard pile. Then, if you can, lay down a set from your hand. Then discard one card face up.",
+    "A set is a proton, a neutron or a hydrogen atom, as the recipe card says. When you lay one down, say the charge of every card and say what they add up to. If you cannot say it, the other players help, and you lay the set down on your next turn.",
+    "A hydrogen atom is a proton and an electron. You may lay down a proton first and add an electron to it later. The proton scores 1 point and the electron added to it scores 2 more.",
+    "A neutrino cannot be used in any set. If you draw one, keep it or discard it.",
+    "The first player to lay down both a hydrogen atom and a neutron wins at once.",
+    "If the draw pile runs out, shuffle the discard pile and turn it over to make a new draw pile. If it runs out a second time and nobody has won, the game ends. The player with the most points wins. If two players tie, they both win.",
+    "A player with no set to lay down can still draw and discard each turn. Nobody ever has to pass.",
+    "Playing alone: deal yourself 7 cards and play draw and discard as above. Count how many turns it takes to lay down a hydrogen atom and a neutron, and next time try to beat that number."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 36 cards and shuffle them. Read the recipe card together and check the charge of each set.",
+     "say": "Every set must add up to a whole number. Check a proton: two ups and one down. What do the charges add up to?",
+     "kid": "Cut out the cards. Read the recipe card. Check that a proton adds up to plus 1.",
+     "adult": false,
+     "parent": "Cutting is for a grown-up if the child is under 8. If there are many players, add a second set of cards."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Draw, lay down sets, say the charges, and discard.",
+     "say": "Which cards do you need next? What would the charges add up to?",
+     "kid": "Draw a card. Lay down a set and say its charges. Then discard one card.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "You hold an up quark, an up quark and an electron. What card do you need for a hydrogen atom?",
+       "good": [
+        "A down quark, to make a proton with the two ups.",
+        "One down quark, and then the electron makes it zero."
+       ]
+      }
+     ],
+     "parent": "Most of the learning is in the charge-saying. With 2 players the game often ends in about 12 turns each. If the draw pile runs out, the points decide."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "When the game ends, talk about which cards were hardest to get and why the neutrinos were no use.",
+     "say": "Which card did you wait for? Why do you think the neutrino builds nothing?",
+     "kid": "Which card did you wait for? Why did the neutrino build nothing?",
+     "adult": false,
+     "think": "Atoms are built from just three kinds of particle. Does that seem a lot, or very few, for a whole world?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Build It From Quarks: which groups of cards give whole-number charges, and what do they weigh?",
+   "mins": 30,
+   "days": 1,
+   "question": "If you make groups of quark cards with charges of plus two-thirds and minus one-third, which groups add up to a whole number? Do the masses of the three quarks add up to the mass of a proton?",
+   "predict": "Before you add, guess. Will every group of three cards give a whole-number charge, and will the three quark masses come near a proton's mass? Say why you think so.",
+   "fair_test": "The cards stay the same in every group: the same charges and the same masses. Only the number of up cards and down cards in each group changes. Every group of two, three and four cards that the six cards allow is tried, so no group is missed.",
+   "results_table": [
+    "Group of cards",
+    "Charge, as fractions",
+    "Charge, as a whole number or not",
+    "Mass of the cards added up",
+    "Name, if there is one"
+   ],
+   "materials": [
+    {
+     "item": "small paper cards or slips, 3 labelled up and 3 labelled down",
+     "qty": 6
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for every group. Write which groups give a whole-number charge. Then add the masses of a proton's and neutron's quarks and compare them with the real masses. Write one sentence each for what I think, what I saw and why.",
+   "context": "In this investigation you build protons and neutrons from paper quarks and find the sums that physicists found. You discover which groups of quarks give whole-number charges, and you see that the quarks' own masses are only a small share of the proton's mass.",
+   "setup": [
+    {
+     "art": "Six paper cards on a table, three marked up with plus two-thirds and three marked down with minus one-third.",
+     "caption": "1. Make 3 up cards and 3 down cards, with the charge written on each."
+    },
+    {
+     "art": "Three cards in a row, two up and one down, with the sum plus 1 written below.",
+     "caption": "2. Make a group of three and add the charges as fractions."
+    },
+    {
+     "art": "A results table with four groups of three, and groups of two and four, each with a charge.",
+     "caption": "3. Fill in the table for every group."
+    },
+    {
+     "art": "A bar of 938 and a tiny bar of 9 drawn side by side.",
+     "caption": "4. Add the masses and compare them with a proton's."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Cut six cards from paper. On three of them write 'up quark, charge plus two-thirds, mass about 2'. On the other three write 'down quark, charge minus one-third, mass about 5'. Draw the results table. Explain that the masses are in a tiny unit called an MeV and are rounded.",
+     "say": "Physicists weigh particles in a tiny unit. Up weighs about 2 and down about 5. We will see what they add up to.",
+     "kid": "Make 3 up cards and 3 down cards. Write the charge and the mass on each. Draw the table.",
+     "adult": false,
+     "parent": "Quarks are never found alone. These are paper stand-ins. The numbers 2 and 5 are rounded."
+    },
+    {
+     "id": "e1s2",
+     "mins": 6,
+     "do": "Make a guess before adding anything. Write down a guess. Will every group of three give a whole-number charge? Will three quark masses come near a proton's mass of about 938? Then list every different group of three cards that you can make from 3 ups and 3 downs. There are four. They hold three ups, two ups and a down, one up and two downs, or three downs.",
+     "say": "Which groups of three can we make? What do you think each group adds up to? Why do you think so?",
+     "kid": "Write your guess. Then list the 4 groups of three cards you can make.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do you think every group of three gives a whole number? Why?",
+       "good": [
+        "Maybe, because thirds add up to whole numbers in threes.",
+        "Not sure. We have to add them."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. The sums will answer."
+    },
+    {
+     "id": "e1s3",
+     "mins": 8,
+     "do": "Add the charges of each group as fractions, and write each answer. Name the proton and the neutron. Then try groups of two cards and groups of four cards in the same way and write the answers.",
+     "say": "Add each group. Two ups and a down: two-thirds plus two-thirds minus one-third. What does that make?",
+     "kid": "Add the charges of each group of three. Then try groups of two and groups of four. Which give whole numbers?",
+     "adult": false,
+     "parent": "The answers are: three ups, plus 2. Two ups and a down, plus 1, the proton. One up and two downs, zero, the neutron. Three downs, minus 1. The first and last are real particles that last a very short time. Groups of two give 4/3, 1/3 and −2/3. The groups of four that six cards allow give 5/3, 2/3 and −1/3. None of these is a whole number. In nature, a lone quark never appears, and whole charges come from three quarks.",
+     "check": {
+      "t": "mcq",
+      "q": "A group has one up quark and two down quarks. What is its charge?",
+      "options": [
+       "Zero",
+       "Plus 1",
+       "Minus 1"
+      ],
+      "a": 0,
+      "why": "Two-thirds minus one-third minus one-third is zero, so the group has no charge. That is the neutron. If you chose plus 1, you counted the up quark twice."
+     }
+    },
+    {
+     "id": "e1s4",
+     "mins": 6,
+     "do": "Add the masses. A proton is two ups and a down: 2 plus 2 plus 5. A neutron is one up and two downs: 2 plus 5 plus 5. Then write the proton's real mass beside it: about 938, and the neutron's about 940. Work out about how many parts in 100 the quarks' own masses are.",
+     "say": "How near is your sum to a real proton? What is missing?",
+     "kid": "Add the masses for the proton and the neutron. Write the real masses beside them. How big is the gap?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you notice about the sum and the real mass?",
+       "good": [
+        "The sum is far less, about a hundredth.",
+        "Nearly all the mass is missing from the three cards."
+       ]
+      }
+     ],
+     "parent": "The proton's three quarks add up to about 9, and the proton is about 938. The neutron's quarks add up to about 12, and the neutron is about 940. The quarks' own masses are about 1 part in 100. The rest is the energy of the quarks moving and of the gluon force that holds them. The numbers are rounded."
+    },
+    {
+     "id": "e1s5",
+     "mins": 5,
+     "do": "Write what I think, what I saw and why. Say what the cards cannot tell us.",
+     "say": "What did the cards show about charge? What did they show about mass? What can paper not show us?",
+     "kid": "Write what I think, what I saw and why. Write one thing the cards cannot show.",
+     "adult": false,
+     "parent": "The cards show the sums and nothing more. They cannot show why quarks are never found alone, or how the missing mass is made. A supercomputer sum that starts only from the theory of the strong force comes within a few parts in 100 of the proton's measured mass. The masses of 2 and 5 are rounded, and lighter or heavier values are used in some books.",
+     "think": "If three quarks weigh so little, where is the rest of a proton's mass? What does that say about what 'solid' means?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A packet and two teaspoons: the weight of three quarks",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you feel the difference between the mass of a proton and the mass of its three quarks, using a one-kilogram packet and two teaspoons of rice. The ratio is about 100 to 1.",
+   "materials": [
+    {
+     "item": "a 1 kilogram packet of rice, dal or sugar",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a small bowl of rice",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen scale, if you have one",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Hold the packet in one hand and two teaspoons of rice in the other, and compare."
+    }
+   ],
+   "record": "Draw the two on a balance. Write the ratio. Write one sentence on where the missing mass is.",
+   "setup": [
+    {
+     "art": "A 1 kilogram packet of rice in one hand and a small heap of rice in the other.",
+     "caption": "1. Hold the packet in one hand and a small heap of rice in the other."
+    },
+    {
+     "art": "Two level teaspoons of rice poured into a small bowl.",
+     "caption": "2. Measure two level teaspoons of rice."
+    },
+    {
+     "art": "A balance with a packet on one side and a tiny heap on the other.",
+     "caption": "3. Compare them, and draw what you find."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Hold a 1 kilogram packet of rice in one hand. Say that this stands for a proton. Now measure two level teaspoons of rice into a bowl and hold the bowl in the other hand. Say that this stands for the three quarks' own masses, which come to about 1 part in 100.",
+     "say": "The packet is the proton. The two spoons of rice are what the three quarks weigh by themselves. Which is heavier? How many times?",
+     "kid": "Hold the packet in one hand and the bowl in the other. Which is heavier? Guess how many times.",
+     "adult": false,
+     "parent": "Two level teaspoons of raw rice come to about 8 to 10 grams. A 1 kilogram packet is about 100 times that, and the real ratio of the proton to its quarks is about 100 to 1."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "If you have a kitchen scale, weigh the bowl and the packet and work out how many times heavier the packet is. Then think of a child who weighs 30 kilograms. About 1 part in 100 of that is 300 grams. Find something that weighs about 300 grams, such as a packet of biscuits.",
+     "say": "The packet is about how many times heavier than the spoons? If you weigh 30 kilograms, the quarks' own mass in you would be about 300 grams. Where is the other 29 kilograms and a bit?",
+     "kid": "Weigh both if you can. Find something that weighs about 300 grams. Where is the rest of your weight?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the rest of the packet's weight come from, in the proton?",
+       "good": [
+        "From the energy of the moving quarks and the gluon force.",
+        "From energy held inside the proton."
+       ]
+      }
+     ],
+     "parent": "If your child's weight is known, work out 1 part in 100 of it. The 1 in 100 is a share for quarks, and the electrons add a little."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Draw the two on a balance. Write what the picture means for the word 'heavy'.",
+     "say": "What do you think 'heavy' really means, if most of it is energy moving about?",
+     "kid": "Draw the packet and the bowl on a balance. Write what is odd about it.",
+     "adult": false,
+     "parent": "Science has no final account of what energy is. Say so, and ask the child what they think.",
+     "think": "If nearly all your weight is energy, is a stone solid?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Muons through your palm: how many fall on your hand each minute?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you measure the area of your palm on squared paper and use the rate of muons from the sky to work out how many pass through your hand each minute. Nothing is felt, because muons pass through things.",
+   "materials": [
+    {
+     "item": "squared paper with 1 centimetre squares, or plain paper and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Trace your palm, count the squares, and work out the muons in a minute, an hour and a day."
+    }
+   ],
+   "record": "Write the area of your palm in square centimetres. Write the number of muons for 10 seconds, 1 minute, 1 hour and 1 day.",
+   "setup": [
+    {
+     "art": "A child's hand traced on squared paper with the outline coloured in.",
+     "caption": "1. Trace your palm on squared paper."
+    },
+    {
+     "art": "The traced hand with whole squares ticked and half squares marked.",
+     "caption": "2. Count the whole squares and the half squares."
+    },
+    {
+     "art": "A table with area, time and number of muons in four rows.",
+     "caption": "3. Work out the muons for each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Spread your hand flat on squared paper and trace round it with a pencil. Count every whole square inside the outline. Then count the squares that are about half covered, and divide that number by 2. Add the two numbers.",
+     "say": "The paper has 1 centimetre squares. How many squares does your hand cover? Count the whole ones first, and then the half ones.",
+     "kid": "Trace your hand. Count whole squares. Count half squares and halve the number. Add them.",
+     "adult": false,
+     "parent": "A child's palm has an area of about 40 to 80 square centimetres. If you have no squared paper, draw a grid of 1 centimetre squares with a ruler."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "About one muon passes through each square centimetre of ground in each minute. With your palm facing the sky, work out the muons for 1 minute. Then work out the number for 10 seconds, 1 hour and 1 day.",
+     "say": "If each square centimetre gets about one muon a minute, how many does your palm get in a minute? In ten seconds? In a day?",
+     "kid": "Multiply your area by 1 for one minute. Divide by 6 for 10 seconds. Multiply by 60 for an hour, and by 24 for a day.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many muons does your palm get in a day?",
+       "good": [
+        "The area times 60 times 24, which is a number in the tens of thousands.",
+        "Tens of thousands, for a palm of about 80 square centimetres."
+       ]
+      }
+     ],
+     "parent": "For a palm of 80 square centimetres, the numbers are about 80 a minute, about 13 in 10 seconds, about 4,800 in an hour and about 115,000 in a day. The rate is about 1 per square centimetre per minute at the ground, and it changes a little with height and weather."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Ask why we feel nothing. Write one reason.",
+     "say": "Thousands of particles pass through your hand and you feel nothing. Why do you think?",
+     "kid": "Why do you feel nothing? Write your reason.",
+     "adult": false,
+     "parent": "Muons are made high in the air by cosmic rays. They pass through roofs and hands, and they rarely hit anything in the body. Neutrinos from the Sun pass through in far greater numbers.",
+     "think": "What else might be passing through you right now that you cannot feel?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "A rope as a field: make one ripple, then two",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity a skipping rope stands for a field, and each ripple you send along it stands for a particle. You count ripples and see two ripples meet and pass through each other.",
+   "materials": [
+    {
+     "item": "a skipping rope or a long dupatta about 3 metres long",
+     "qty": 1
+    },
+    {
+     "item": "a second person",
+     "qty": 1
+    },
+    {
+     "item": "a smooth floor",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Lay the rope, make one ripple, then two, then send ripples from both ends at once."
+    }
+   ],
+   "record": "Draw the rope with one ripple, and with two. Write what happens when two ripples meet.",
+   "setup": [
+    {
+     "art": "A skipping rope stretched on the floor between two people sitting at either end.",
+     "caption": "1. Stretch a skipping rope along the floor between two people."
+    },
+    {
+     "art": "One person flicking the end sideways and a single bump travelling along the rope.",
+     "caption": "2. Flick one end sideways to send a ripple."
+    },
+    {
+     "art": "Two bumps from opposite ends meeting in the middle and passing on.",
+     "caption": "3. Send one ripple from each end so that they meet."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Two people sit on the floor at the two ends of a stretched rope. They hold it just above the floor and pull it fairly tight. One person flicks their end once, quickly, sideways. Watch the ripple run along the rope.",
+     "say": "The rope is a field. One flick makes one ripple. That ripple is like one particle. Where does the ripple go?",
+     "kid": "Hold one end of the rope. Flick it once, sideways. Watch the ripple travel.",
+     "adult": false,
+     "parent": "A skipping rope is fine. A long dupatta also works. Pull it fairly tight so the ripple travels clearly."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Send two ripples, one after another. Count them. Then both people send one ripple at the same moment, one from each end, and watch them meet in the middle. Do they bounce, stop or pass through?",
+     "say": "How many ripples can you make? What happens when two meet?",
+     "kid": "Send two ripples. Count them. Then send one from each end at once. What do they do when they meet?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens when two ripples meet?",
+       "good": [
+        "They pass through each other and carry on.",
+        "They add together for a moment and then separate."
+       ]
+      }
+     ],
+     "parent": "Pulses on a rope pass through each other and continue. For a moment they add together. This is a picture of how the ripples of a field behave, and it is only a comparison."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Draw the rope with one ripple and with two. Ask what is the rope and what is the ripple. Then say where the comparison fails.",
+     "say": "Is the ripple a separate thing on the rope, or is it the rope moving? How many ropes are there?",
+     "kid": "Draw the rope with one ripple and with two. Is the ripple a thing, or the rope moving?",
+     "adult": false,
+     "parent": "The comparison fails because a rope ripple can be any size, and a field's ripples come in whole steps: one particle, two particles, never one and a half. Science has no answer yet on what a field is made of.",
+     "think": "All electrons are ripples of one field. In what way are there many electrons, and in what way only one field?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The table of 17: a one-page poster of the known particles, made over five days",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you make a poster of the 17 kinds of particle in the Standard Model, one group a day, and say on the last day what the poster leaves out. It is the short list into which the particle zoo was sorted.",
+   "materials": [
+    {
+     "item": "a large sheet of chart paper or four sheets joined together",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils or sketch pens",
+     "qty": 4
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw the table frame and fill in the 6 quarks."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Fill in the 6 leptons."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Fill in the 4 force carriers."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Add the Higgs boson, and list what the table leaves out."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Count the 17 particles and explain the poster to someone."
+    }
+   ],
+   "record": "Keep the poster. On the back, write a count of each group and a list of the things the table does not explain.",
+   "setup": [
+    {
+     "art": "A large sheet with a table frame of four groups drawn in four colours.",
+     "caption": "1. Draw the frame for four groups."
+    },
+    {
+     "art": "A column of six quark boxes with their charges written inside.",
+     "caption": "2. Fill in one group a day."
+    },
+    {
+     "art": "The finished poster with 17 boxes and a list of gaps at the bottom.",
+     "caption": "3. Count the boxes and list what is left out."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "On day 1, draw a frame with four labelled groups: quarks, leptons, force carriers and the Higgs boson. Fill in the 6 quarks. In the first family are up, plus two-thirds, and down, minus one-third. In the second are charm, plus two-thirds, and strange, minus one-third. In the third are top, plus two-thirds, and bottom, minus one-third.",
+     "say": "There are six quarks, in three families. Each family has one quark with plus two-thirds and one with minus one-third. Which family holds the two that build you?",
+     "kid": "Draw the frame. Write the 6 quarks and their charges. Circle the two that build a proton.",
+     "adult": false,
+     "parent": "The heavier quarks break up quickly into up and down quarks. Only up and down are in everyday matter."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "On day 2, fill in the 6 leptons. In the first family are the electron, minus 1, and a neutrino, 0. In the second are the muon, minus 1, and a neutrino, 0. In the third are the tau, minus 1, and a neutrino, 0.",
+     "say": "The leptons are the electron and its two heavier copies, and three neutrinos. Which is found in every atom?",
+     "kid": "Write the 6 leptons and their charges. Circle the one found in every atom.",
+     "adult": false
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "On day 3, fill in the 4 force carriers: the photon for the electromagnetic force, the gluon for the strong force, and the W and Z for the weak force. Write beside them: gravity has no carrier found yet.",
+     "say": "Each force is passed between two things by a carrier. Which carrier makes magnets push apart? Which holds quarks together?",
+     "kid": "Write the 4 force carriers and the force each carries. Write that gravity has none found yet.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which force is not in the table?",
+       "good": [
+        "Gravity, because no carrier of gravity has been found.",
+        "Gravity is not part of the Standard Model."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "On day 4, add the Higgs boson to its own box and say what the Higgs field does in one line. Then write a list of what the table leaves out: gravity, dark matter, neutrino masses, why matter and not antimatter, and 19 or so numbers put in by hand.",
+     "say": "The table is incomplete. What would you add to the list of what it leaves out?",
+     "kid": "Add the Higgs box and write one line on the Higgs field. Write what the table leaves out.",
+     "adult": false,
+     "parent": "This list matches the card on what the Standard Model leaves out. The number 19 is approximate."
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "On day 5, count the particles in each group and check that they come to 17. Explain the poster to someone at home and answer one question that they ask.",
+     "say": "Count the boxes. Do they come to 17? What would you tell someone about the table?",
+     "kid": "Count the particles. Explain the poster to someone. What did they ask?",
+     "adult": false,
+     "parent": "The count is 6 quarks, 6 leptons, 4 carriers and the Higgs boson, which is 17. If the child gets 18 or 16, count the W and Z separately.",
+     "think": "Why do you think physicists call a table with only 17 things a triumph, and also incomplete?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Read the traces: tell three hidden things apart from their prints in flour",
+   "mins": 30,
+   "context": "In this challenge you work out what made a print in a tray of flour without ever seeing the thing. A detector at CERN reads particles in the same way, from the traces they leave. A forest guard reads a leopard from pugmarks in the same way.",
+   "problem": "A grown-up presses three hidden objects into three trays of flour while you look away. Find out what each one was from the prints alone, and check your reading with a second reader. There is more than one good way.",
+   "constraints": [
+    "You may not touch or see the hidden objects until the end.",
+    "You may look at the prints from any side, measure them and draw them.",
+    "Write your guess for each print, with a reason and how sure you are.",
+    "A second person must read the same prints without hearing your guess."
+   ],
+   "materials": [
+    "3 shallow trays or plates",
+    "about 2 cups of atta or any fine flour, spread 1 centimetre thick",
+    "3 small hidden objects, such as a coin, a bottle cap and a spoon bowl",
+    "a ruler and paper",
+    "6 other small objects for making a reference library"
+   ],
+   "setup": [
+    {
+     "art": "Three plates of smooth flour on a table and a bag of hidden objects beside them.",
+     "caption": "1. Smooth flour in three plates, 1 centimetre thick."
+    },
+    {
+     "art": "A grown-up pressing a coin into the flour while a child looks away.",
+     "caption": "2. A grown-up makes three prints while you look away."
+    },
+    {
+     "art": "A child with a ruler and paper measuring a print and drawing it.",
+     "caption": "3. Measure and draw each print, then guess what made it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "A grown-up spreads flour about 1 centimetre thick in three shallow trays and smooths each with the back of a spoon. While the child looks away, the grown-up chooses three small objects, presses one into each tray, lifts it out and hides it. The objects must be different, for example a coin, a bottle cap and the bowl of a spoon.",
+     "say": "Look away while I make the prints. Then you must work out what made each one, without ever seeing it.",
+     "kid": "Look away while the prints are made. Then you read them.",
+     "adult": false,
+     "parent": "Press firmly and lift straight up so that the print is clear. Use objects that leave a clear shape and keep the objects out of sight."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Look at each print. Measure its width and how deep it is, and draw its outline. Note whether the edge is round or straight, and whether the pattern inside has lines or a smooth floor. Then make your own prints of 6 other small objects in a fourth tray and compare. Write a guess for each print with a reason and how sure you are.",
+     "say": "What does the print tell you about the object? Which of your own prints is most like it?",
+     "kid": "Measure and draw each print. Make prints of other objects to compare. Write a guess for each, with a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part of a print is the best clue to what made it?",
+       "good": [
+        "The shape of its outline, because it matches the object's edge.",
+        "The width and the pattern inside, because they match the object's size and surface."
+       ]
+      }
+     ],
+     "parent": "One mark can mislead, so compare with prints you make yourself. This is what physicists do with traces: they compare each track with tracks of known particles."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "A second reader looks at the same three prints without hearing the first reader's guess, and writes their own guesses. Then compare. Where you agree, you trust the reading more. Where you disagree, look again and see why. At the end, reveal the hidden objects.",
+     "say": "Did the second reader agree with you? What does it tell you when two readers agree? What if they disagree?",
+     "kid": "Let a second person read the prints without hearing your guess. Compare. Then reveal the objects.",
+     "adult": false,
+     "parent": "Agreement from a second reader is why a discovery in physics needs a second team. Hope for some wrong guesses, since they teach as much.",
+     "think": "A particle is known only by its traces. Is a thing more than the sum of all its traces?"
+    }
+   ],
+   "general": [
+    "Make a reference library by pressing known objects into flour and comparing each hidden print with the library.",
+    "Measure the width and the depth of each print and compare the numbers with those of known objects.",
+    "Ask a second person to read the prints without hearing your guess, and compare."
+   ],
+   "creative": [
+    "Shine a torch low across the flour from one side so that the shadows make the edges of the print stand out.",
+    "Press a sheet of thin paper gently over the print and rub with a pencil to copy its shape.",
+    "Take a photograph of each print from above, and look at it on a phone screen so that you can enlarge it."
+   ],
+   "your_turn": "Design your own way of telling two prints apart. What would make your reading more certain? What traces do you think a Higgs boson leaves, if it breaks up before we can see it?"
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which three kinds of particle build everything you can touch?",
+   "opts": [
+    "Muons, neutrinos and electrons",
+    "Photons, gluons and neutrinos",
+    "Up quarks, down quarks and electrons"
+   ],
+   "a": 2,
+   "why": "Every material thing is built from up quarks, down quarks and electrons. Muons and neutrinos pass through us and build nothing, and photons and gluons carry forces.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which quarks does a neutron hold?",
+   "opts": [
+    "One up quark and two down quarks",
+    "Two up quarks and one down quark",
+    "Three up quarks"
+   ],
+   "a": 0,
+   "why": "A neutron has no charge, and one up and two down quarks give two-thirds minus one-third minus one-third, which is zero. Two ups and a down make the proton.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which group of quarks has a whole-number charge?",
+   "opts": [
+    "One up quark and one down quark",
+    "Two up quarks and a down quark",
+    "Two up quarks and two down quarks"
+   ],
+   "a": 1,
+   "why": "Add the thirds. Two ups and a down give plus 1. One up and one down give plus one-third, and two ups and two downs give plus two-thirds, so neither is a whole number.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A group has charges of plus two-thirds, minus one-third and minus one-third. What is the total?",
+   "opts": [
+    "Zero",
+    "Plus 1",
+    "Minus two-thirds"
+   ],
+   "a": 0,
+   "why": "Two-thirds take away two-thirds leaves zero. If you chose plus 1, you added the second and third charges with the wrong sign.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Where does most of a proton's mass come from?",
+   "opts": [
+    "The quarks' own masses added together",
+    "The electrons around it",
+    "The energy of the moving quarks and the gluon force"
+   ],
+   "a": 2,
+   "why": "The quarks' own masses come to about a hundredth of the proton. The energy held in the motion and the force between them makes up nearly all the rest. Electrons are outside the proton.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "When you stand on a weighing scale, what does most of the number come from?",
+   "opts": [
+    "The Higgs field giving you weight",
+    "Energy inside protons and neutrons",
+    "The air pressing on you"
+   ],
+   "a": 1,
+   "why": "Nearly all of your weight is the energy inside protons and neutrons. The Higgs field gives quarks and electrons only their own small masses.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why do we not notice muons and neutrinos passing through our bodies?",
+   "opts": [
+    "They very rarely bump into the atoms of our bodies",
+    "They are too big to feel",
+    "They are stopped by our skin"
+   ],
+   "a": 0,
+   "why": "These particles pass straight through almost everything. They are not big, and they are not stopped by skin.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A muon should break up before it reaches the ground, yet muons reach the ground. Why?",
+   "opts": [
+    "Muons never break up",
+    "Moving near light speed makes its time run slowly",
+    "Muons are made on the ground"
+   ],
+   "a": 1,
+   "why": "For anything moving near the speed of light, time runs slowly, so the muon lasts longer as seen from the ground. Muons do break up, and they are made high in the air.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which particle carries the electromagnetic force?",
+   "opts": [
+    "The photon",
+    "The gluon",
+    "The W particle"
+   ],
+   "a": 0,
+   "why": "The photon is the packet of light and it carries the electromagnetic force. The gluon carries the strong force and the W particle carries the weak force.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which force can turn a down quark into an up quark, and is why the Sun shines?",
+   "opts": [
+    "The strong force",
+    "Gravity",
+    "The weak force"
+   ],
+   "a": 2,
+   "why": "The weak force changes one kind of particle into another. The strong force holds quarks together, and gravity is not part of the table of particles.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What does the Higgs field do?",
+   "opts": [
+    "It gives you most of your weight",
+    "It gives particles that feel it a mass of their own",
+    "It makes particles move faster"
+   ],
+   "a": 1,
+   "why": "Particles that feel the field have mass of their own, and the photon, which does not, has none. Most of your weight is energy inside protons and neutrons.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a detector at a collider record the pieces and not the Higgs boson itself?",
+   "opts": [
+    "The Higgs boson is too big to fit",
+    "Detectors can only see light",
+    "The Higgs boson breaks up almost at once"
+   ],
+   "a": 2,
+   "why": "A Higgs boson lasts far too briefly to be seen. Physicists work out its mass from the pieces that fly out.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why do physicists need higher energies to see smaller things?",
+   "opts": [
+    "A faster particle has a shorter wavelength, and waves show only details larger than themselves",
+    "Small things are always heavier",
+    "Higher energy makes things bigger"
+   ],
+   "a": 0,
+   "why": "A wave cannot show details much smaller than its own wavelength. Faster particles have shorter wavelengths, so they show finer detail.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "If an electron is a ripple in a field, what follows for two electrons?",
+   "opts": [
+    "They are two different fields",
+    "They are exactly alike, as ripples of the same field",
+    "One of them is a copy of the other"
+   ],
+   "a": 1,
+   "why": "All electrons are ripples of one electron field, which is why every electron is exactly alike.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is NOT a gap in the Standard Model?",
+   "opts": [
+    "What dark matter is",
+    "Why there are three families",
+    "The existence of the Higgs boson"
+   ],
+   "a": 2,
+   "why": "The Higgs boson was found in 2012. The model has no particle for dark matter and gives no reason for three families.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Quarks, charges and everyday matter (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what everyday matter is built from, add the charges of quarks and say where a proton's mass comes from.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which are the smallest known pieces of a proton?",
+     "opts": [
+      "Electrons",
+      "Quarks",
+      "Atoms"
+     ],
+     "a": 1,
+     "why": "A proton is made of three quarks. Electrons are outside the nucleus, and an atom is far bigger than a proton.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Every material thing you touch is built from up quarks, down quarks and ____.",
+     "a": [
+      "electrons"
+     ],
+     "why": "Up quarks and down quarks make protons and neutrons, and electrons circle the nucleus.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A particle has two up quarks and one down quark. Write its charge as a whole number.",
+     "a": "1",
+     "why": "Two-thirds plus two-thirds minus one-third is three-thirds, which is 1.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each group of three quarks by its charge.",
+     "cats": [
+      "Charge plus 1",
+      "Charge 0"
+     ],
+     "items": [
+      [
+       "up, up, down",
+       "Charge plus 1"
+      ],
+      [
+       "up, down, down",
+       "Charge 0"
+      ],
+      [
+       "down, up, up",
+       "Charge plus 1"
+      ],
+      [
+       "down, down, up",
+       "Charge 0"
+      ]
+     ],
+     "a": "as given",
+     "why": "Count the ups. Two ups and a down give plus 1, and one up and two downs give zero. The order of the quarks does not change the total.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A single quark has a charge that is a whole number.",
+     "a": false,
+     "why": "False. Quarks carry plus two-thirds or minus one-third, and whole charges come from groups.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain why the number on a weighing scale is mostly energy and not mostly quarks.",
+     "lines": 2,
+     "a": "The three quarks of a proton weigh only about a hundredth of the proton. The rest is the energy of the moving quarks and the gluon force, and by Einstein's rule that energy counts as mass.",
+     "why": "A strong answer says that the quarks' own masses are a small share and that the rest is the energy inside protons and neutrons.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each carrier to the force it carries.",
+     "pairs": [
+      [
+       "Photon",
+       "The electromagnetic force"
+      ],
+      [
+       "Gluon",
+       "The strong force"
+      ],
+      [
+       "W and Z particles",
+       "The weak force"
+      ],
+      [
+       "Gravity",
+       "No carrier has been found yet"
+      ]
+     ],
+     "a": "as given",
+     "why": "Three of nature's four forces have a carrier in the Standard Model. Gravity is the odd one out.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which kind of particle passes through your body in huge numbers every second, coming from the Sun?",
+     "opts": [
+      "Neutrinos",
+      "Protons",
+      "Gluons"
+     ],
+     "a": 0,
+     "why": "Neutrinos have no charge and very little mass, and they pass through nearly everything. Protons and gluons stay inside atoms.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a proton as three quarks. Label each with its charge and write the sum.",
+     "a": "A circle holding three small circles: two marked up with plus two-thirds and one marked down with minus one-third, with the sum plus 1 written below.",
+     "why": "The sum of the three charges is plus 1, which is the proton's charge.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Gravity is part of the Standard Model's table of particles.",
+     "a": false,
+     "why": "False. No carrier of gravity has been found, and gravity is not in the table.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from biggest to smallest.",
+     "a": [
+      "An atom",
+      "A nucleus",
+      "A proton",
+      "A quark"
+     ],
+     "why": "An atom is far bigger than its nucleus. A proton is a part of the nucleus, and a quark is a part of the proton.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "What is mass?",
+     "views": [
+      {
+       "who": "Isaac Newton, in 1687",
+       "says": "Mass is the quantity of matter in a thing. More weight means more matter packed in."
+      },
+      {
+       "who": "Albert Einstein, in 1905",
+       "says": "Mass is a measure of the energy a thing holds when it is at rest."
+      }
+     ],
+     "ask": "Which fits a proton better, and why?",
+     "a": "Answers vary. A strong answer says that the proton's mass is mostly energy, which fits Einstein, and that Newton's picture is a good rule for everyday things.",
+     "why": "A proton's mass comes mostly from energy, so Einstein's view fits it. Science has no final account of what energy is.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Electron, muon, tau, up quark.",
+     "a": "The up quark. The other three are leptons, and the up quark is a quark.",
+     "why": "Leptons do not feel the strong force and quarks do.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says particles are tiny hard balls. Write what a physicist today would say instead, in two sentences.",
+     "lines": 2,
+     "a": "A particle is a small ripple in a field that fills all of space. All electrons are ripples of the same field, which is why they are exactly alike.",
+     "why": "A strong answer says that particles are ripples in fields, and that science cannot yet say what a field is made of.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "In 1964 Higgs and others said a field fills space. What did they say a ripple of it would be?",
+     "opts": [
+      "A force that could be switched off",
+      "A kind of light",
+      "A new particle that could be looked for"
+     ],
+     "a": 2,
+     "why": "A ripple in the Higgs field is the Higgs boson. The prediction told experimenters what to look for, and it was found in 2012.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Masses, forces and machines (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can use the masses and charges of quarks, sort matter from carriers and say how a collider and a detector work.",
+   "items": [
+    {
+     "t": "count",
+     "p": "The three quarks of a neutron weigh about 12 and the neutron weighs about 940. About how many parts in 100 of the neutron's mass are the quarks' own?",
+     "a": "about 1",
+     "why": "12 ÷ 940 is about 0.013, which is about 1 part in 100.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which group of three quarks has a charge of minus 1?",
+     "opts": [
+      "Two down quarks and one up quark",
+      "Three down quarks",
+      "Three up quarks"
+     ],
+     "a": 1,
+     "why": "Three downs give minus one-third three times, which is minus 1. Two downs and an up give zero, and three ups give plus 2.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Two up quarks and a down quark weigh almost the same as a proton.",
+     "a": false,
+     "why": "False. They weigh about a hundredth of a proton. The rest is the energy inside.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each particle by whether it is matter or a force carrier.",
+     "cats": [
+      "Matter particle",
+      "Force carrier"
+     ],
+     "items": [
+      [
+       "electron",
+       "Matter particle"
+      ],
+      [
+       "photon",
+       "Force carrier"
+      ],
+      [
+       "up quark",
+       "Matter particle"
+      ],
+      [
+       "gluon",
+       "Force carrier"
+      ],
+      [
+       "neutrino",
+       "Matter particle"
+      ],
+      [
+       "W particle",
+       "Force carrier"
+      ]
+     ],
+     "a": "as given",
+     "why": "Matter particles build things, and carriers are passed between particles to make forces.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Two protons crash with enough energy to make a particle 133 times heavier than a proton. Where does the mass come from?",
+     "opts": [
+      "The protons' own mass added up",
+      "The magnets of the machine",
+      "The energy of motion of the protons"
+     ],
+     "a": 2,
+     "why": "Einstein's rule says that energy can become mass. The protons bring so much energy of motion that some of it turns into a heavy new particle.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why can one crash in a detector not prove that a new particle exists?",
+     "lines": 2,
+     "a": "Ordinary crashes can give the same pieces by chance. Physicists need many millions of crashes to see a small excess at one mass, and a second team to agree.",
+     "why": "A strong answer says one event can be a fluke and that many events and a second team make a discovery.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "The Higgs boson is a ripple in the Higgs ____.",
+     "a": [
+      "field"
+     ],
+     "why": "A particle is a ripple of its field, and the Higgs boson is the ripple of the Higgs field.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a detector around a crash, with an inner layer that traces paths and an outer layer that measures energy.",
+     "a": "Circles drawn one inside another around a crash point, an inner layer marked 'paths of charged particles bent by a magnet' and an outer layer marked 'energy of each particle'.",
+     "why": "Inner layers trace paths as a magnet bends them, and outer layers measure how much energy each piece has.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Are particles or fields the basic things?",
+     "views": [
+      {
+       "who": "Steven Weinberg and David Tong",
+       "says": "The fields are basic, and particles are what we see of them. The equations are written for fields from start to finish."
+      },
+      {
+       "who": "Richard Feynman, for much of his life",
+       "says": "Particles are basic, and fields are bookkeeping. Diagrams of particles meeting and parting are how most calculations are done."
+      }
+     ],
+     "ask": "Which would you want to test, and what would you look for?",
+     "a": "Answers vary. A strong answer notes that the theory predicts well either way, so no experiment so far chooses between them.",
+     "why": "Both are held by serious physicists, and the theory works whichever view is taken.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each particle to a fact.",
+     "pairs": [
+      [
+       "Muon",
+       "A heavier copy of the electron that breaks up quickly"
+      ],
+      [
+       "Neutrino",
+       "No charge, and passes through almost everything"
+      ],
+      [
+       "Electron",
+       "Found in every atom"
+      ],
+      [
+       "Top quark",
+       "The last quark found, and very heavy"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each fact fits the particle named. The muon and the top quark are heavier copies of first-family particles.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a gap in the Standard Model?",
+     "opts": [
+      "It has no particle that could be dark matter",
+      "It cannot predict the electron's charge",
+      "It has no force carrier for light"
+     ],
+     "a": 0,
+     "why": "Astronomers measure dark matter, and none of the 17 particles can be it. The photon, a carrier of light, is in the model.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Kanada and Democritus argued for tiny uncuttable pieces. Write one way their idea is like the quark story, and one way it is different.",
+     "lines": 2,
+     "a": "Like: both ask what the smallest pieces of matter are. Different: they argued from reasoning, without experiments, and their pieces were not quarks.",
+     "why": "A strong answer names the shared question and the different evidence.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Bibha Chowdhuri and D. M. Bose recorded tracks on photographic plates of particles heavier than electrons and lighter than protons.",
+     "a": true,
+     "why": "True. They left plates on mountains near Darjeeling and read the tracks under a microscope.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A detector sees 1 Higgs boson in every 1,000,000,000 crashes. About how many Higgs bosons are made in 5,000,000,000 crashes?",
+     "a": "5",
+     "why": "5,000,000,000 ÷ 1,000,000,000 = 5.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the weak force weak?",
+     "opts": [
+      "Its carriers have no mass",
+      "Its carriers are very heavy, so it acts only over tiny distances",
+      "It only acts on light particles"
+     ],
+     "a": 1,
+     "why": "A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Reading traces and weighing arguments (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can weigh arguments about the particle table, read traces with care and say what is still open.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says: 'The Higgs field gives me my weight.' What is missing?",
+     "opts": [
+      "The Higgs field gives only the quarks' small masses, and most weight is energy inside protons",
+      "Nothing, because the friend is right",
+      "The Higgs field gives weight only to the Earth"
+     ],
+     "a": 0,
+     "why": "Most of your weight comes from energy inside protons and neutrons. The Higgs field gives quarks and electrons their own small masses.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "In 2011 a report that neutrinos travel faster than light was confirmed.",
+     "a": false,
+     "why": "False. Careful checking found a loose cable. Strong odds and a second experiment guard against such errors.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Explain why a discovery in physics is trusted only when a second team agrees.",
+     "lines": 2,
+     "a": "One team can make a mistake, such as a loose cable. A second team with different equipment that finds the same thing is much less likely to share the mistake.",
+     "why": "A strong answer names the risk of an error and says what a second team adds.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Should CERN build a collider 90 kilometres round?",
+     "views": [
+      {
+       "who": "CERN's planning groups",
+       "says": "Higher energy and far more collisions are the surest way to find what lies beyond the table of particles."
+      },
+      {
+       "who": "Sabine Hossenfelder",
+       "says": "No theory promises new particles in reach, and the cost of well over a lakh crore rupees might fund many smaller experiments."
+      }
+     ],
+     "ask": "Which would you choose, and what would you want to know first?",
+     "a": "Answers vary. A strong answer weighs a possible discovery against cost and says what extra information would help.",
+     "why": "Both views are held by serious physicists, and the machine has not been approved.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a fair thing to say about Kanada's paramanu and quarks?",
+     "opts": [
+      "Kanada discovered quarks",
+      "Kanada asked the same kind of question, but he did not predict quarks",
+      "Kanada's paramanu are the same as quarks"
+     ],
+     "a": 1,
+     "why": "The old thinkers asked about the smallest pieces and argued from reasoning. Their pieces were not the quarks of the Standard Model.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Andrew Pickering says the table of particles was partly shaped by the choices of physicists. Give one point for and one against.",
+     "lines": 2,
+     "a": "For: experiments are designed with a theory in mind, and some data are set aside as noise. Against: the model predicted the top quark and the Higgs boson, and they were found at the predicted masses.",
+     "why": "A strong answer gives one reason on each side.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A child weighs 30 kilograms. About 1 part in 100 is the mass of quarks and electrons themselves. About how many grams is that?",
+     "a": "300",
+     "why": "1 part in 100 of 30 kilograms is 0.3 kilograms, which is 300 grams.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The weak force is weak because its carriers, the W and Z, are very ____.",
+     "a": [
+      "heavy"
+     ],
+     "why": "A W particle weighs about as much as 86 protons, and heavy carriers can reach only a tiny distance.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Photon, gluon, W particle, electron.",
+     "a": "The electron. The other three carry forces, and the electron is a matter particle.",
+     "why": "Photons carry the electromagnetic force, gluons the strong force and W particles the weak force.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each person or group to their part in the Higgs story.",
+     "pairs": [
+      [
+       "Peter Higgs",
+       "One of six who worked out the field in 1964"
+      ],
+      [
+       "Fabiola Gianotti",
+       "Led ATLAS when it announced the discovery"
+      ],
+      [
+       "Indian groups",
+       "Helped build and study the CMS detector"
+      ],
+      [
+       "RRCAT Indore",
+       "Supplied magnets and precise supports"
+      ]
+     ],
+     "a": "as given",
+     "why": "Thousands of people took part. Each did a different part of the work.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw what happens in a crash of two protons: two beams in, a burst of new particles out.",
+     "a": "Two arrows meeting at a point from opposite sides, and many lines spraying out from the point in all directions.",
+     "why": "Energy of motion becomes new particles, and the detector records the pieces.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a lone quark never be pulled free?",
+     "opts": [
+      "Quarks are too small to hold",
+      "Quarks repel each other",
+      "The pull between quarks does not fade, so the energy makes a new quark and its twin first"
+     ],
+     "a": 2,
+     "why": "As you pull, the energy you put in grows until it turns into a new pair of particles. You get two complete particles and no lone quark.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the particle zoo that nobody can answer yet, and how someone might start to find out.",
+     "lines": 2,
+     "a": "Questions such as why there are three families, what dark matter is, or what a field is made of. A start could be a bigger collider, an underground detector or a better theory.",
+     "why": "A strong answer asks a real open question and names a way to begin.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Muons reach the ground only because time runs slowly for things that move near the speed of light.",
+     "a": true,
+     "why": "True. A muon lasts a very short time, and the slowing of its time lets it reach the ground from high in the air.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Physicists disagree on whether the maths describes fields, particles, or something else. What follows?",
+     "opts": [
+      "The theory predicts well without settling the question",
+      "The theory is wrong",
+      "Nothing can be calculated"
+     ],
+     "a": 0,
+     "why": "Calculations work whichever view is taken. What the maths describes is an open question.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "applications": [
+  "An electron microscope uses fast electrons, whose waves are far shorter than light, to show things such as a virus. A college or a science museum in a large city may have one on show, and a photograph of a virus taken this way shows a size no light microscope can reach.",
+  "Hospital scanners, such as the PET scanner, use ways of catching single particles that were first worked out in physics laboratories. A scan in a city hospital rests on the same kind of detector idea as the layers at CERN.",
+  "Beams of protons from accelerators are used to treat some cancers. A proton beam gives up most of its energy at a set depth, so it can be aimed at a tumour with less harm to the tissue in front and behind. Several countries, including India, run such centres.",
+  "Carbon dating of old wood and bone works because the weak force slowly turns carbon-14 into nitrogen. A museum label that says an object is 2,000 years old may rest on this, so ask how the age was found.",
+  "The Sun shines because the weak force turns protons into neutrons in the first step of its fuel-burning. Every sunny day on a terrace in Chennai or Delhi is a use of the weak force.",
+  "Indian groups helped to build and study the CMS detector at CERN, including the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University and Delhi University. The Raja Ramanna Centre for Advanced Technology in Indore supplied magnets and precise supports for the collider.",
+  "Neutrinos were detected 2.3 kilometres down in the Kolar Gold Fields of Karnataka in 1965, by a team from the Tata Institute of Fundamental Research with partners from Osaka and Durham. The deep mine shielded the detector from other particles.",
+  "Supercomputers can calculate the mass of a proton from the theory of the strong force alone. In 2008 a team came within a few parts in 100 of the measured value, which shows the theory works."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a steel tumbler, a grain of rice and your own thumb. Notice that all three are built from the same three kinds of particle: up quarks, down quarks and electrons.",
+   "art": "A steel tumbler, a grain of rice and a thumb in a row, with the words up, down and electron beneath."
+  },
+  {
+   "text": "Stand on a weighing scale at a kirana shop or at home. Notice that nearly all the number comes from energy moving inside protons and neutrons, and only about a hundredth from the quarks' own masses.",
+   "art": "A person standing on a kitchen scale with the dial showing a number and a zoom-in on a proton."
+  },
+  {
+   "text": "On a sunny day, hold up your palm to the sky. Notice that muons pass through it every second without a sound, and neutrinos from the Sun pass through in far greater numbers.",
+   "art": "A child's palm held up to the sunny sky with faint straight lines passing through it."
+  },
+  {
+   "text": "Rub a plastic comb on dry hair and pick up bits of paper. Notice that this pull comes from electric charge, the property the quarks carry as fractions.",
+   "art": "A comb lifting small bits of paper above a table."
+  },
+  {
+   "text": "Flick a skipping rope or a dupatta held tight. Notice the single ripple that runs along it and the way two ripples pass through each other, like particles in a field.",
+   "art": "A skipping rope with a single bump travelling along it."
+  },
+  {
+   "text": "Look at the web address in your browser. Notice that the web began at CERN, among the same physicists who found the Higgs boson.",
+   "art": "A phone showing a web page, with a small drawing of a round particle collider behind it."
+  }
+ ],
+ "ask_kids": [
+  "If a proton's quarks weigh so little, where is the rest of its weight, and what does that say about the word 'solid'?",
+  "Nobody has ever seen a quark alone. Why do you think physicists are sure quarks are real?",
+  "A leopard is known by pugmarks, and a particle by its tracks. What do you know only by its traces?",
+  "If all electrons are ripples of one field, is there one electron or many?",
+  "Why do you think nature made two heavier copies of every matter particle?",
+  "Bibha Chowdhuri found tracks first but the prize went to someone else. What would be fair?",
+  "Is it right to spend a very large amount of money on a machine that might find nothing new?",
+  "If Kanada, a Buddhist thinker and a physicist were in one room, what would each ask the others?"
+ ],
+ "jokes": [
+  {
+   "j": "Why do quarks never walk alone?",
+   "a": "They need two friends to make a proton."
+  },
+  {
+   "j": "Why did the neutrino go through the wall?",
+   "a": "It never even noticed there was a wall."
+  },
+  {
+   "j": "Why did the physicist leave photographic plates on a mountain in the Himalayas?",
+   "a": "To catch the particles that came down for a visit."
+  },
+  {
+   "j": "Why was the quark so shy?",
+   "a": "Nobody has ever found one alone."
+  },
+  {
+   "j": "Why did the gluon always get the job?",
+   "a": "It was great at keeping a team together."
+  },
+  {
+   "j": "A neutron walks into a tea shop and asks, 'How much for a chai?'",
+   "a": "The shopkeeper says, 'For you, no charge.'"
+  },
+  {
+   "j": "Why did one physicist say that the finder of a new particle should be fined?",
+   "a": "There were already too many animals in the zoo."
+  },
+  {
+   "j": "Why do muons make poor friends?",
+   "a": "They break up in a few millionths of a second."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A proton has two up quarks of charge plus two-thirds and one down quark of charge minus one-third. Add the charges. Then add the charges of one up quark and two down quarks, and say which particle that is.",
+   "answer": "Proton plus 1. One up and two downs give zero, a neutron.",
+   "explain": "2/3 + 2/3 − 1/3 = 3/3 = 1. 2/3 − 1/3 − 1/3 = 0/3 = 0.",
+   "math_unit": "math.fractions.operations.L5",
+   "how": "e1",
+   "context": "This problem adds fractions of electric charge to find the charge of a proton and a neutron.",
+   "why_maths": "Adding fractions of thirds is how physicists found that quarks give whole-number charges in threes."
+  },
+  {
+   "problem": "The three quarks of a proton weigh about 9 and the proton weighs about 938. About what percentage of the proton's mass is the quarks' own mass?",
+   "answer": "About 1 per cent.",
+   "explain": "9 ÷ 938 is about 0.0096, which is about 1 per cent.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem turns the quark masses of the paper cards into a percentage of a proton.",
+   "why_maths": "A percentage shows at a glance how small the quarks' own mass is."
+  },
+  {
+   "problem": "If each square centimetre gets about one muon a minute, how many muons pass through a palm of 70 square centimetres in a day?",
+   "answer": "About 100,000.",
+   "explain": "70 × 60 × 24 = 100,800 muons in a day.",
+   "math_unit": "math.time.duration.L5",
+   "how": "a2",
+   "context": "This problem multiplies an area by a rate over a day.",
+   "why_maths": "A rate times an area times a time is how physicists count particles that cannot be seen."
+  },
+  {
+   "problem": "A collider makes up to a billion crashes a second, and about one in a billion makes a Higgs boson. About how many Higgs bosons could that give each second at most?",
+   "answer": "About 1 a second.",
+   "explain": "1,000,000,000 ÷ 1,000,000,000 = 1.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "context": "This problem divides one huge number by another to find a rate of discoveries.",
+   "why_maths": "The rate shows why finding the Higgs boson needed millions of crashes and years of patience."
+  },
+  {
+   "problem": "The Large Hadron Collider can show details down to 10⁻¹⁹ metres. A proton is about 10⁻¹⁵ metres across. How many times smaller than a proton is 10⁻¹⁹ metres?",
+   "answer": "10,000 times smaller.",
+   "explain": "10⁻¹⁵ ÷ 10⁻¹⁹ = 10⁴ = 10,000.",
+   "math_unit": "math.number-sense.powers-and-roots.L5",
+   "context": "This problem compares two sizes written as powers of ten.",
+   "why_maths": "Powers of ten are the only short way to compare sizes that differ by factors of thousands."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.the-very-small.L5",
+  "title": "Why the Very Small Is Strange",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "What is the Higgs boson? A short explainer from CERN or a physicist",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 8,
+   "youtube": "",
+   "why": "To see how the Higgs field gives some particles mass and how the boson was found.",
+   "check": "Not yet found. Find one, watch it, and check that it says the Higgs field gives quarks their own small masses and does not claim it gives most of our weight."
+  },
+  {
+   "title": "A tour of the Large Hadron Collider and its detectors",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 8,
+   "youtube": "",
+   "why": "To see the ring, the magnets and the layers of a detector at CERN.",
+   "check": "Not yet found. Find one, watch it, and check that it matches the 27 kilometre ring and the ATLAS and CMS detectors."
+  },
+  {
+   "title": "Quarks and the proton: where does the mass come from?",
+   "channel": "to be found",
+   "status": "find-id",
+   "mins": 8,
+   "youtube": "",
+   "why": "To see the sums that show the quarks' own masses are about a hundredth of the proton.",
+   "check": "Not yet found. Find one, watch it, and check that it says most of the proton's mass is the energy of the quarks and gluons."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-print",
+   "item": "Printing: 4 to 5 pages of the game cards and worksheets",
+   "kind": "printing",
+   "why": "For the 36 cards of the race game, the recipe card and the worksheets. About ₹2 to ₹5 a page at a print shop.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 36 slips of paper."
+  },
+  {
+   "id": "b-slips",
+   "item": "A packet of plain paper slips or index cards",
+   "kind": "material",
+   "why": "For the quark cards and the game. About ₹40 to ₹80.",
+   "url": "https://www.amazon.in/s?k=index+cards+plain+100",
+   "used_in": [
+    "e1",
+    "g1"
+   ],
+   "plan": "Tear a used sheet of paper into slips."
+  },
+  {
+   "id": "b-squared",
+   "item": "A squared notebook with 1 centimetre squares",
+   "kind": "material",
+   "why": "For tracing the palm in the muon activity. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=graph+notebook+1+cm",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Draw 1 centimetre squares on plain paper with a ruler."
+  },
+  {
+   "id": "b-chart",
+   "item": "Chart paper, 2 sheets",
+   "kind": "material",
+   "why": "For the poster of 17 particles. About ₹10 to ₹20 a sheet at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=chart+paper+white",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Join four sheets of plain paper with tape."
+  },
+  {
+   "id": "b-scale",
+   "item": "A kitchen scale, optional",
+   "kind": "tool",
+   "why": "To weigh the packet and the rice in the packet activity. About ₹300 to ₹600.",
+   "url": "https://www.amazon.in/s?k=kitchen+weighing+scale",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Skip the scale and compare by holding the packet and the bowl, or ask a grocer to weigh them."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which three kinds of particle make up everything you can touch?",
+   "a": "Up quarks, down quarks and electrons."
+  },
+  {
+   "q": "What do the charges of an up, an up and a down quark add up to?",
+   "a": "Plus 1. That is the proton."
+  },
+  {
+   "q": "About how much of a proton's mass is its three quarks' own mass?",
+   "a": "About a hundredth."
+  },
+  {
+   "q": "What carries the strong force between quarks?",
+   "a": "Gluons."
+  },
+  {
+   "q": "What is a particle in the modern picture?",
+   "a": "A small ripple in a field that fills space."
+  },
+  {
+   "q": "Name one thing the Standard Model leaves out.",
+   "a": "Gravity, dark matter, the masses of neutrinos, or why matter is left over."
+  }
+ ],
+ "warm": {
+  "words": [
+   "QUARK",
+   "GLUON",
+   "MUON",
+   "HIGGS",
+   "FIELD"
+  ],
+  "quiz": [
+   [
+    "A proton is made of three quarks.",
+    true,
+    "Two up quarks and one down quark."
+   ],
+   [
+    "Quarks can be pulled out and kept alone.",
+    false,
+    "The pull does not fade, so the energy turns into a new pair of particles."
+   ],
+   [
+    "Most of a proton's mass is the quarks' own mass.",
+    false,
+    "The quarks' own masses come to about a hundredth."
+   ],
+   [
+    "Neutrinos pass through almost everything.",
+    true,
+    "They have no charge, almost no mass and ignore the strong force."
+   ],
+   [
+    "The Higgs boson is a ripple in the Higgs field.",
+    true,
+    "Each particle is a ripple in its own field."
+   ],
+   [
+    "Gravity is in the table of 17 particles.",
+    false,
+    "No carrier of gravity has been found."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Photon",
+     "Gluon",
+     "W particle",
+     "Electron"
+    ],
+    "Electron",
+    "The first three carry forces, and the electron is a matter particle."
+   ],
+   [
+    [
+     "Up quark",
+     "Down quark",
+     "Muon",
+     "Proton"
+    ],
+    "Proton",
+    "The first three are among the 17 particles, and a proton is made of quarks."
+   ],
+   [
+    [
+     "Muon",
+     "Tau",
+     "Electron",
+     "Top quark"
+    ],
+    "Top quark",
+    "The first three are leptons, and the top quark is a quark."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
